@@ -1,0 +1,12 @@
+.split { display: grid; grid-template-columns: minmax(300px, 520px) minmax(280px, 1fr); gap: 20px; } @media (max-width: 1100px) { .split { grid-template-columns: 1fr; gap: 4px; } }
+.net { width: 100%; max-width: 520px; display: block; font-size: 12px; } .net text { fill: var(--ink); } .net [role=button] { cursor: pointer; outline: none; }
+.tie .hit { stroke: transparent; stroke-width: 24; } .tie .vis { stroke: #a9a9a9; } .tie.hid .vis { stroke-dasharray: 5 4; }
+.tie text, .who text { paint-order: stroke; stroke: #fff; stroke-width: 4px; font-size: 12px; } .tie text { fill: var(--ink2); font-size: 11px; }
+.tie.on .vis, .tie:focus-visible .vis, .tie:hover .vis { stroke: var(--blue); }
+.who circle { fill: #f4f4f4; stroke: var(--ink); stroke-width: 1.5; } .who.on circle { fill: #b6d5f8; stroke: var(--blue); stroke-width: 3; } .who:focus-visible circle { stroke: var(--blue); stroke-width: 4; } .who text { font-weight: 600; font-size: 13px; }
+.makers rect { fill: #fff; stroke: var(--axis); } .makers .mshow rect { fill: #f4f4f4; } .makers .on rect { fill: #b6d5f8; stroke: var(--blue); } .makers [role=button]:focus-visible rect { stroke: var(--blue); stroke-width: 3; }
+.work { stroke: var(--axis); } .work.on { stroke: var(--blue); stroke-width: 2; } .again { fill: none; stroke: var(--orange); stroke-width: 2; }
+.both { display: grid; grid-template-columns: 1fr 1fr; gap: 0 14px; } .profile { font-size: 14px; overflow-wrap: anywhere; } .profile p { margin: 8px 0; }
+.scores span { display: inline-block; font-size: 12px; border: 1px solid var(--axis); border-radius: 3px; padding: 1px 5px; margin: 0 4px 4px 0; }
+.switch button[aria-pressed=true] { background: var(--ink); color: #fff; } .choices { display: flex; flex-wrap: wrap; gap: 6px; } .link { border: 0; padding: 4px; color: #1757ac; text-decoration: underline; }
+.tab-people summary { padding: 10px 0; cursor: pointer; } .tab-people li { margin: 4px 0; }

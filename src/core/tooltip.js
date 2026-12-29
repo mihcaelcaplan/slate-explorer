@@ -41,11 +41,12 @@ export function createTooltip(ctx, dock) {
   }
 
   // Hover to read, tap to pin, Enter to pin. Use this instead of wiring events by hand.
-  function bind(el, kind, id) {
+  // pick replaces what a tap does, for tabs that show the details themselves.
+  function bind(el, kind, id, pick = () => pin(kind, id)) {
     el.addEventListener('pointerenter', e => { if (e.pointerType === 'mouse') { show(kind, id, el); if (kind === 'show') store.set({ hover: id }); } });
     el.addEventListener('pointerleave', () => { hide(); if (store.get().hover) store.set({ hover: null }); });
-    el.addEventListener('click', e => { if (!e.target.closest('a')) pin(kind, id); });
-    el.addEventListener('keydown', e => { if (e.target === el && (e.key === 'Enter' || e.key === ' ')) { e.preventDefault(); pin(kind, id); } });
+    el.addEventListener('click', e => { if (!e.target.closest('a')) { hide(); pick(); } });
+    el.addEventListener('keydown', e => { if (e.target === el && !el.matches('button') && (e.key === 'Enter' || e.key === ' ')) { e.preventDefault(); hide(); pick(); } });
     if (!el.matches('button')) { el.setAttribute('tabindex', '0'); el.setAttribute('role', 'button'); }
     return el;
   }

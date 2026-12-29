@@ -34,3 +34,12 @@ export function tag(ev, { open = false } = {}) {
   }, ev.tag);
   return h('span', { class: 'ev-wrap' }, b, detail);
 }
+
+// Redraws el without losing the keyboard focus (elements with data-k) or the sideways scroll (.scroll).
+export function redraw(el, ...kids) {
+  const k = el.contains(document.activeElement) ? document.activeElement.dataset.k : null;
+  const at = [...el.querySelectorAll('.scroll')].map(x => x.scrollLeft);
+  el.replaceChildren(...kids.flat(Infinity).filter(Boolean));
+  el.querySelectorAll('.scroll').forEach((x, i) => { x.scrollLeft = at[i] || 0; });
+  if (k) [...el.querySelectorAll('[data-k]')].find(x => x.dataset.k === k)?.focus({ preventScroll: true });
+}
