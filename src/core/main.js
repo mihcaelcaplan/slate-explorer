@@ -1,0 +1,61 @@
+import { h, picker } from './dom.js';
+import { createStore } from './store.js';
+import { load } from './data.js';
+import { createTooltip } from './tooltip.js';
+import { createNotes } from './notes.js';
+import { tabs } from '../tabs/index.js';
+
+const app = document.getElementById('app');
+
+async function start() {
+  const store = createStore();
+  const { data, layouts, missing } = await load();
+  // An old address may name a show that is gone.
+  if (!missing.bundle) store.set({ sel: store.get().sel.filter(id => data.shows[id]) });
+
+  const nav = h('nav', { 'aria-label': 'Tabs' });
+  const question = h('p', { class: 'question' });
+  const yearBox = h('span');
+  const main = h('main', { id: 'tab' });
+  const dock = h('aside', { id: 'dock', 'aria-label': 'Pinned shows' });
+  const ctx = { data, layouts, store };
+  ctx.tooltip = createTooltip(ctx, dock);
+  ctx.notes = createNotes(ctx);
+
+  app.replaceChildren(
+    h('header', {},
+      h('div', { class: 'top' }, nav, yearBox, h('button', { type: 'button', onclick: () => ctx.notes.open() }, 'Note')),
+      question),
+    h('div', { id: 'body' }, main, dock));
+
+  let clean = null, mounted = null;
+  function drawHead(st) {
+    nav.replaceChildren(...tabs.map(t => h('button', { type: 'button', 'aria-current': t.meta.id === mounted ? 'page' : null,
+      onclick: () => store.set({ tab: t.meta.id }) }, t.meta.title)));
+    nav.querySelector('[aria-current]')?.scrollIntoView({ block: 'nearest', inline: 'nearest' });
+    yearBox.replaceChildren(picker('Year', data.meta.years.map(y => [y, y]), st.year ?? data.meta.default_year,
+      v => store.set({ year: +v === data.meta.default_year ? null : +v })));
+  }
+  function draw(st, changed) {
+    const tab = tabs.find(t => t.meta.id === st.tab) || tabs[0];
+    if (mounted !== tab.meta.id) {
+      try { clean?.(); } catch (e) { console.error(e); }
+      clean = null; mounted = tab.meta.id;
+      const el = h('div', { class: `tab tab-${tab.meta.id}` });
+      main.replaceChildren(el);
+      main.scrollTop = 0;
+      question.replaceChildren(h('strong', {}, tab.meta.question), ` Status: ${tab.meta.status}.`);
+      // One broken tab must not take the others down.
+      try { clean = tab.mount(el, ctx); } catch (e) {
+        console.error(e);
+        el.replaceChildren(h('p', { class: 'error' }, `This tab failed to draw: ${e.message}`));
+      }
+      drawHead(st);
+    } else if (changed.includes('year')) drawHead(st);
+  }
+  if (missing.bundle) main.before(h('p', { class: 'error' }, 'No data yet. Run “npm run data”.'));
+  draw(store.get(), []);
+  store.subscribe(draw);
+}
+
+start().catch(e => { console.error(e); app.textContent = `The app could not start: ${e.message}`; });
