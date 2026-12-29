@@ -183,18 +183,19 @@ def analyse(ids, V, sim, layer_pct, second_pct, own_layer):
 
     # The same method on shuffled vectors. This comes first because it sets the bar: UMAP finds groups that
     # survive every seed in pure noise too, so a real group must also be closer than the ones found there.
-    rng, base_groups, base_stab, base_sim = np.random.default_rng(1), [], [], []
+    rng, base_groups, base_stab, base_sim = np.random.default_rng(1), [], {3: [], 2: []}, []
     for _ in range(8):
         Z = shuffled(V, rng)
         Z = sim(Z if sim is feeling_sim else Z / np.linalg.norm(Z, axis=1, keepdims=True))
-        rs = [umap_layout(Z, 3, s) for s in SEEDS[:10]]
-        sets = [near_sets(X, k) for X in rs]
-        base_stab.append(np.mean([overlap(a, b, k).mean() for i, a in enumerate(sets) for b in sets[i + 1:]]))
+        for d in (2, 3):         # 3D last: the groups below are looked for in 3D
+            rs = [umap_layout(Z, d, s) for s in SEEDS[:10]]
+            sets = [near_sets(X, k) for X in rs]
+            base_stab[d].append(np.mean([overlap(a, b, k).mean() for i, a in enumerate(sets) for b in sets[i + 1:]]))
         found = [g for g in candidate_groups(together(rs)) if kept(rs, g) >= KEPT]
         base_groups.append(len(found))
         base_sim += [inner(Z, g) for g in found]
     bar = float(np.quantile(base_sim, 0.95)) if base_sim else 0.0
-    out["shuffled"] = dict(stability=float(np.mean(base_stab)), groups_kept_in_seeds=float(np.mean(base_groups)), sim_bar=bar,
+    out["shuffled"] = dict(stability=float(np.mean(base_stab[3])), stability2=float(np.mean(base_stab[2])), groups_kept_in_seeds=float(np.mean(base_groups)), sim_bar=bar,
                            note="Same method, same numbers dealt to the wrong shows. Seed stability at this level means nothing.")
 
     # groups: do they survive other seeds, and a roster with a quarter of the shows taken out?
