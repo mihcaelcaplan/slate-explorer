@@ -1,0 +1,458 @@
+Slate explorer: build guide
+For the build tool, and for whoever steers it. 30 December 2026.
+
+Build a small web app for studying how TV studios put a slate together: what kinds of things
+a slate is made of, and how they relate. What we learn will feed a content strategy later. The
+app does not make that strategy.
+
+We don’t know the right view yet. So the app is a set of tabs, each a cheap experiment on
+the same data. Build several, test them against the same questions, keep what teaches us
+something, and let the final design come from the survivors.
+
+
+What is fixed and what is free
+These rules hold in every round:
+
+ • One dataset. Every tab reads the same files. No tab has private data.
+ • One selection. Picking a show in one tab keeps it picked in all the others.
+ • Every value says where it came from. It is a fact, something said, a judgement or a
+    calculation (defined below).
+ • Every 3D view has a flat twin, one tap away. It must work on a phone.
+ • The plain roster stays. It is the baseline that every other tab has to beat.
+Everything else is open: the views, the axes, the look, the libraries, and the ontology itself. If
+a round shows that the ontology is wrong, change it and note why.
+
+
+The starting ontology
+The working claim is that a slate is not a list of shows. It is a set of bets, the relations
+between them, and their order in time. The app exists to test that.
+
+
+Things
+ • Show: the title the audience sees.
+ • Season: one delivery of a show, with a date. This is what fills a calendar.
+ • Bet: the reason a show was made, such as trust in a maker, a known world, a repeatable
+    format or a star.
+ • Layer: one part of the concept: hook, genre, engine, character question or theme.
+ • Person: creator, showrunner, executive or producer.
+
+
+                                                                                                 1 / 11
+ • World: a franchise or shared setting.
+ • Slate: a roster seen from one owner’s side.
+ • Claim: something a decision maker said about how they choose, with its source.
+A show can sit in more than one slate. The Pitt belongs to HBO Max’s slate as a platform and
+to Warner Bros. Television’s as a studio. The two owners want different things from it, so
+keep platform and studio apart from day one.
+
+
+Relations
+ • Resembles: alike in one named layer, never just “similar”.
+ • Substitutes: the slate would hardly notice losing one of the two.
+ • Complements: each covers something the other lacks.
+ • Hands over to: one season ends as another begins.
+ • Extends: a spin-off or a second show in the same world.
+ • Shares a maker with: the same creator, showrunner or producer.
+
+Roles
+A role is not a property of a show. It depends on what else is in the slate that year, so the
+same show can change role. Start with these and expect to rename them:
+
+ • Anchor: returns reliably and carries the identity.
+ • Event: big, rare and expensive.
+ • Return engine: a format built to come back every year.
+ • Maker bet: backed mainly for the person.
+ • Experiment: strange and small enough to fail.
+ • Extender: grows a world that already exists.
+Write a testable rule for each role before assigning it. If two people applying the rule
+disagree often, the role is not real yet.
+
+
+Feelings
+Two shows can share a genre and leave you in opposite moods. So break each show down
+by feeling, separately from its concept.
+
+Keep three things apart, because they often disagree:
+
+ • What the characters feel. Severance’s workers can be content while we are uneasy.
+
+
+                                                                                                2 / 11
+ • What the show wants the viewer to feel. This is the one to score.
+ • The tone. How the show treats it: dry, tender, cold, playful.
+
+The elements
+Start with ten and score each from 0 to 3, with a one-line reason: warmth, amusement,
+wonder, hope, longing, grief, shame, anger, dread and tension. Drop or split elements when
+shows that clearly feel different end up with the same scores.
+
+Then name four things for each show:
+
+ • Lead feeling: the one people come back for.
+ • Counter feeling: the one that pulls against it and stops it going flat, such as grief under
+    the warmth in Ted Lasso.
+ • Movement: how the mix shifts over an episode and over a season.
+ • What stays: the feeling left when the episode ends.
+Score by season where the mix changes. All of this is judged. It describes what a show aims
+for and does not measure real viewers. If audience evidence turns up, store it separately.
+
+At slate level, the interesting part is the spread: which feelings a studio keeps offering,
+which pairings it repeats, and which it never touches.
+
+
+Characters and their relationships
+Many shows last because of a relationship that never settles. Record the people in the story
+and the ties between them, with four to six main characters per show.
+
+
+Character profile
+One short card per character:
+
+ 1. Who: name and place in the story, in one line.
+ 2. Wants: what they are chasing.
+ 3. Lacks: what they need but can’t see or won’t admit.
+ 4. Contradiction: the two sides that don’t fit together.
+ 5. Job in the engine: what kind of trouble they keep creating.
+ 6. Change: how they differ from the first season to the latest.
+
+End with a two-sentence summary for the tooltip. Mark which season each line gives away,
+so spoilers can be hidden.
+
+
+                                                                                              3 / 11
+Relationships
+A tie has two directions, because people rarely feel the same way about each other. Record
+both:
+
+ • Bond: family, work, love, friendship, mentor, rival or enemy.
+ • Feeling each way: use the same ten elements, so characters and shows can be
+     compared.
+ • Power: who can hurt or help whom more.
+ • Open question: what stays unresolved between them.
+ • Shift: the season where the tie changes, and how.
+
+ {
+     "show": "slow-horses",
+     "from": "jackson-lamb",
+     "to": "river-cartwright",
+     "bond": "work",
+     "from_feels": "open contempt, with protection underneath",
+     "to_feels": "resentment, with growing respect",
+     "power": "from",
+     "open_question": "will Lamb ever admit that River is good?",
+     "tag": "judged",
+     "reason": "first draft, needs review"
+ }
+
+
+The payoff comes from comparing shows. Strip the names and look at the shape, such as a
+damaged mentor with a stubborn student, or siblings competing for one parent. When the
+same shape sits under very different genres, that is a finding about the slate.
+
+
+The makers are a separate network
+Creators, showrunners and executives are linked by work, not by story, so never mix them
+with characters. Their summary covers shows, roles, repeat collaborators and what they
+have said about how they work, each with a source. Don’t guess at a real person’s
+personality or private life.
+
+
+Checks and questions for these two
+Check first:
+
+ • Grief scores high in Shrinking’s first season, because its creator named it as that
+     season’s theme.
+
+
+                                                                                           4 / 11
+ • Succession’s strongest ties run through one parent.
+Then ask:
+
+ • Apple’s executives say “humanity” guides their choices. Which feelings is that made of
+     on their roster, and does HBO’s mix differ?
+ • Do long-running shows depend on one unresolved relationship, or on a steady supply of
+     new ones?
+ • Which relationship shapes does a studio repeat without saying so?
+ • Do shows with a strong counter feeling last longer? Twenty-four shows can suggest this
+     but not prove it.
+
+
+Evidence
+Tag every value with one of these four, and show the tag in the tooltip:
+
+ • Fact: dates, seasons, episodes, status, people. Wikipedia first, with the link.
+ • Said: a claim by a named person, with date and source.
+ • Judged: a score or label given by a person or a model, with a one-line reason.
+ • Calculated: a distance, a cluster or a position.
+Real budgets are mostly private. Use a rough size band from 1 to 5, tagged as judged unless
+a reported figure exists. Also, our research found no solid evidence of one show directly
+passing viewers to another. Treat any such link as judged.
+
+
+The data
+Keep it in plain files that can be edited by hand. A show record could start like this:
+
+ {
+   "id": "slow-horses",
+   "title": "Slow Horses",
+   "platform": "Apple TV",
+   "studios": ["See-Saw Films"],
+   "people": [{ "name": "Will Smith", "role": "showrunner", "seasons": "1-5"
+ }],
+   "first_release": "2022-04",
+   "seasons": 6,
+   "episodes": 36,
+   "status": "renewed for seasons 7-10",
+
+
+
+
+                                                                                            5 / 11
+    "layers": {
+      "hook": "disgraced spies stuck in a dead-end office",
+      "genre": "spy thriller with workplace comedy",
+      "engine": "one book becomes one season",
+     "character_question": "can failures still be useful?",
+     "theme": "loyalty inside a rotten institution"
+   },
+   "scores": { "strange": 2, "size": 3, "repeatable": 5 },
+   "evidence": {
+     "seasons": { "tag": "fact", "source":
+ "https://en.wikipedia.org/wiki/List_of_Apple_TV_original_programming" },
+     "layers": { "tag": "judged", "reason": "first draft, needs review" },
+     "scores": { "tag": "judged", "reason": "first draft, needs review" }
+   }
+ }
+
+
+Keep seasons (with start and end dates), relations, claims, feelings, characters and ties in
+separate files that point to the show id.
+
+Start small. Use 12 Apple TV shows and 12 HBO shows, scripted only, checked by hand. Mix
+hits, quiet shows and cancellations, because a roster of hits teaches the wrong lesson. Add
+the rest of both rosters once two or three tabs prove useful, then FX, then a studio slate
+such as Bad Wolf or Warner Bros. Television.
+
+Rosters:
+
+ • Apple TV original programming
+ • HBO original programming
+ • Programs broadcast by FX
+ • Bad Wolf
+For claims, use the interviews in TV studio thinking: sources.
+
+
+Making the semantic map honest
+ • Write the text that gets embedded. Describe every show in the same short template,
+    one text per layer. Leave out titles, names, studios and awards. Otherwise the map
+    groups shows by cast and vocabulary.
+ • Embed each layer separately as well as the whole. Two shows can be far apart in genre
+    and close in theme, and that is often the interesting part.
+
+
+
+
+                                                                                               6 / 11
+ • Take neighbours from the original vectors, not from positions on screen. Squeezing
+    many dimensions into three moves things around.
+ • Check that the map is stable. Run the layout with several random seeds. Trust only the
+    groups that keep appearing.
+ • Explain closeness in words. “Near Severance” is useless without the layer they share.
+ • Treat empty space as a question. A gap can be an opportunity, a bad idea or an
+    artefact of the layout.
+
+
+The tabs to try
+Each tab starts as a rough sketch. Do not polish one before it has been tested.
+
+
+ Tab            Question it asks                         First version
+
+ Roster         What is actually in this slate?          Sortable grid. The baseline.
+
+ Meaning        Which concepts sit close together?       3D cloud, with a switch for each layer
+
+ Axes           Is the slate balanced or one kind of     3D space with three axes you choose
+                bet?
+
+ Time (4D)      How does the slate change shape?         The 3D cloud plus a year slider
+
+ Calendar       What carries the months between big      Flat lanes, one per show
+                shows?
+
+ Relations      What holds the slate together?           Network, filtered by relation type
+
+ Compare        What does one studio have that           Two rosters laid over each other
+                another lacks?
+
+ Remove one     What does a show really do for its       Take a show out and see what
+                slate?                                   changes
+
+ Unit switch    Is the show the right unit at all?       Redraw the map by season, bet or
+                                                         layer
+
+ Feeling        What does this slate make people feel,   One strip of ten elements per show,
+                and what is missing?                     plus a 3D cloud placed by feeling
+                                                         instead of concept
+
+
+
+
+                                                                                                  7 / 11
+ Tab             Question it asks                              First version
+
+ People          Which relationship keeps the show             Character network for one show. Tap
+                 going?                                        a character for the profile, tap a line
+                                                               for the tie. Switch to the makers’
+                                                               network.
+
+
+
+The 4D view
+Time is the fourth dimension. Calculate one layout for all years and keep it still, so that dots
+appear, grow and fade without jumping. Add a trail for the slate’s centre, so you can watch a
+studio drift.
+
+Two variants are worth a sketch:
+
+ • The fourth dimension is a score, such as size. A slider cuts through it and only that slice
+    stays lit.
+ • Two studios run on the same clock, starting from each one’s first year instead of the
+    calendar year.
+
+
+The tooltip
+It should be the best part of the app. Keep it to five lines:
+
+ 1. Title, years, platform and studio.
+ 2. The concept in one sentence, then its lead feeling and counter feeling.
+ 3. Its role this year, and the rule that gave it that role.
+ 4. Its nearest neighbour, and the layer they share.
+ 5. One claim from a decision maker, if there is one, with the source.
+
+Each line carries its evidence tag. Tapping pins the tooltip, and pinning two shows compares
+them.
+
+Characters and makers get the same kind of tooltip. For a character, show the two-sentence
+summary and their strongest tie.
+
+
+The loop
+Each round is short:
+
+ 1. Pick two or three questions, not features.
+
+
+
+                                                                                                         8 / 11
+ 2. Sketch one tab for each, as roughly as possible. Make at least one an odd idea that isn’t
+    in this guide.
+ 3. Test every living tab with the same questions (next section).
+ 4. Decide for each tab: keep, merge, change or drop.
+ 5. Log what the round taught, including what it changed in the ontology.
+ 6. Stop and show the person steering before starting the next round.
+
+To help something new emerge instead of a pile of tabs:
+
+ • Allow five living tabs besides the roster. A sixth means dropping or merging one.
+ • When two tabs are always used together, merge them.
+ • When people keep asking for the same filter, it is probably a missing thing or relation in
+    the ontology.
+ • Move dropped tabs to an archive with one line on why. They may come back.
+ • Every third round, add no tabs. Only merge, simplify and rename.
+Give each tab a small header in code with its id, question, guess, status and verdict, so tabs
+are easy to add and remove. Show the question at the top of the tab.
+
+
+How to judge a tab
+
+Sanity checks
+The answers are known. If a tab gets these wrong, fix the data before trusting anything else.
+
+ • For All Mankind and Star City show up as one world.
+ • House of the Dragon and A Knight of the Seven Kingdoms show up as one world with
+    very different season sizes.
+ • Shrinking and Ted Lasso show a shared maker.
+ • Severance’s long gap between seasons is plain in Time and Calendar.
+
+Discovery questions
+The answers are not known. These are the reason to build it.
+
+ • Which show would each slate miss most, and why?
+ • Do Apple and HBO differ in what they make, or in how they arrange it?
+ • Where do the experiments sit: at the edge of the map, or next to an anchor?
+
+
+
+                                                                                                9 / 11
+ • Does what executives say match what their roster shows? Apple says it has no genre
+    target. Does the map agree?
+ • What do the cancelled shows have in common, apart from being cancelled?
+
+The verdict
+A tab stays if it helped someone say something they could not have got from the roster, and
+the evidence holds when they check it. Looking impressive does not count.
+
+
+Build suggestions
+Replace any of these if something faster turns up.
+
+ • One local web app, no accounts and no server beyond a dev server.
+ • Three.js for 3D, and simple SVG or canvas for flat views.
+ • A separate script makes the embeddings and layouts and saves them to files, so the app
+    opens instantly.
+ • A small embedding model that runs locally is enough for a few hundred short texts.
+ • UMAP for the layout, with PCA as a plain comparison.
+ • Keep the tab, selection, year and filters in the page address, so a finding can be
+    reopened.
+ • A notes button on every tab that saves the current view with one sentence. These notes
+    are the raw material for the strategy.
+
+
+Round one
+ 1. Build the data files for the 24 shows. Score feelings for all of them, and write characters
+    and ties for six. Have the layers, scores, feelings and profiles reviewed before drawing
+    anything.
+ 2. Build Roster, Meaning, Time (4D), Feeling and People, sharing one selection and one
+    tooltip.
+ 3. Run the sanity checks, then the discovery questions.
+ 4. Write the log and propose two directions for round two. Stop there.
+
+Done means a person can pick a show, follow it through every tab that covers it, and see
+where every line in the tooltip came from.
+
+
+
+
+                                                                                             10 / 11
+Prompt to start the build
+
+ Read this guide in full. You are building round one only.
+
+
+ Treat the section on what is fixed as rules and everything else as a starting
+ point. Work in this order: data files, review of the data with me, then the
+ Roster, Meaning, Time, Feeling and People tabs as rough sketches.
+
+ Do not invent facts about shows. If you cannot source a value, leave it empty
+ or tag it as judged with a reason. Do not polish the visuals yet.
+
+ When the tabs run, test them against the sanity checks and discovery questions.
+ Then write log.md with what worked, what didn't, what you would change in the
+ ontology, and two different directions for round two. Include one idea that is
+ not in the guide. Stop and wait for me.
+
+
+
+
+From map to strategy
+When a finding survives several rounds, write it down as a principle with its evidence and at
+least one counterexample. Ten or so of those are the bridge to a content strategy. At that
+point, add one more tab: drop in an idea of our own, and see what it duplicates, what it
+supports and what it risks.
+
+
+
+
+                                                                                           11 / 11
+

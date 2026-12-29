@@ -1,0 +1,13 @@
+{
+  "note": "First draft by the orchestrator. Each rule must be testable from tagged data alone. A role is given per show, per slate, per year. Every matching rule is kept; the primary role is the first match in 'precedence'. Expect to rename and change these.",
+  "precedence": ["extender", "event", "anchor", "return_engine", "experiment", "maker_bet"],
+  "rules": [
+    { "role": "extender", "rule": "The show's world contains another show whose first season started earlier." },
+    { "role": "event", "rule": "Season size is 4 or 5, and the gap to the previous season is 20 months or more (or the show is limited)." },
+    { "role": "anchor", "rule": "By this year the show has released 3 or more seasons, and one of them started in this year or the year before." },
+    { "role": "return_engine", "rule": "Repeatable score is 4 or 5, and the median gap between season starts is 14 months or less (with one season: the next season is dated within 14 months)." },
+    { "role": "experiment", "rule": "Strange score is 4 or 5 and size is 1 or 2." },
+    { "role": "maker_bet", "rule": "This is the show's first or second year, it is not in an existing world, and 'maker' is among its bets with a source or reason." }
+  ],
+  "evidence": { "rules": { "tag": "judged", "reason": "Drafted from the guide's one-line role descriptions; thresholds are guesses to be tested in round one." } }
+}
