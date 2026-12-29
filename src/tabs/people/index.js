@@ -50,7 +50,7 @@ export function mount(el, ctx) {
     const cast = data.characters[showId], ties = data.ties[showId] || [], seen = st.spoilers;
     const W = 400, H = 340, R = 118, r = 24;
     const at = Object.fromEntries(cast.map((c, i) => { const a = (i / cast.length) * 2 * Math.PI - Math.PI / 2; return [c.id, { x: W / 2 + R * 1.15 * Math.cos(a), y: H / 2 - 8 + R * Math.sin(a) }]; }));
-    const short = n => n.split(/\s+/).slice(-1)[0];
+    const short = n => { const w = n.split(/\s+/); return w.at(-1).length > 2 ? w.at(-1) : w[0]; }; // "Mark S." is Mark
     const labels = cast.map(c => short(c.name)); // first names when surnames repeat, as in a family
     const label = (c, i) => (labels.filter(l => l === labels[i]).length > 1 ? c.name.replace(/^(Dr\.?|Queen|King|Prince|Princess|Ser)\s+/i, '').split(/\s+/)[0] : labels[i]);
     const pickTie = t => store.set({ who: [], filters: { 'people.tie': tieId === tieKey(t) ? null : tieKey(t) } });
@@ -72,6 +72,12 @@ export function mount(el, ctx) {
       })));
   }
 
+  function hiddenNote(ties, seen) {
+    const later = ties.map(tieSpoiler).filter(n => n > seen).sort((a, b) => a - b);
+    return later.length ? h('p', {}, `${later.length} of ${ties.length} ties are hidden because they give something away. `,
+      h('button', { type: 'button', 'data-k': 'seen-all', onclick: () => store.set({ spoilers: later.at(-1) }) }, `Show all: I have seen season ${later.at(-1)}`)) : null;
+  }
+
   function characters(st) {
     const have = Object.keys(data.characters).filter(id => data.shows[id]);
     const id = st.sel.at(-1);
@@ -84,7 +90,7 @@ export function mount(el, ctx) {
     const shapes = Object.entries(data.ties).flatMap(([sid, l]) => l.map(t => [sid, t])).filter(([, t]) => t.shape && tieSpoiler(t) <= st.spoilers);
     return [
       h('div', { class: 'split' },
-        h('div', {}, h('h2', {}, data.shows[id].title), network(id, st, who, st.filters['people.tie']),
+        h('div', {}, h('h2', {}, data.shows[id].title), network(id, st, who, st.filters['people.tie']), hiddenNote(data.ties[id] || [], st.spoilers),
           h('p', { class: 'muted' }, 'Tap a character for the profile (two to compare), a line for the tie. Thicker means more feeling in both directions together ',
             tag({ tag: 'calculated', method: 'Sum of the judged element scores in both directions.' }), '. Dashed means hidden.')),
         h('div', { class: 'detail' }, t ? tieCard(t, name, st.spoilers) : who.length
@@ -105,7 +111,7 @@ export function mount(el, ctx) {
       h('div', { class: 'controls' },
         h('div', { class: 'switch', role: 'group', 'aria-label': 'Network' }, [['', 'Characters'], ['makers', 'Makers']].map(([v, t]) =>
           h('button', { type: 'button', 'data-k': `net-${v}`, 'aria-pressed': String(makers === !!v), onclick: () => store.set({ who: [], filters: { 'people.net': v || null, 'people.tie': null } }) }, t))),
-        makers ? null : picker('Seen up to', [[0, 'nothing: hide spoilers'], ...Array.from({ length: max }, (_, i) => [i + 1, `season ${i + 1}`])], st.spoilers, v => store.set({ spoilers: +v }))),
+        makers ? null : picker('Seen up to', [[0, 'nothing: hide spoilers'], ...Array.from({ length: max }, (_, i) => [i + 1, `season ${i + 1}`])], Math.min(st.spoilers, max), v => store.set({ spoilers: +v }))),
       makers ? makersNetwork(ctx, st, cards) : characters(st));
   }
   draw();

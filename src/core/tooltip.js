@@ -16,7 +16,8 @@ export function createTooltip(ctx, dock) {
   const { store, data } = ctx;
   const float = h('div', { class: 'float', role: 'tooltip', hidden: true });
   document.body.append(float);
-  let open = true;
+  const phone = () => matchMedia('(max-width: 760px)').matches;
+  let open = !phone() || store.get().tab === 'roster'; // a reopened address shows its tab first
   let justPicked = null; // a redraw puts a new element under the mouse; do not pop up again over it
 
   function show(kind, id, anchor) {
@@ -66,7 +67,7 @@ export function createTooltip(ctx, dock) {
   }
   let lastTab = store.get().tab;
   store.subscribe((st, changed) => {
-    if (changed.includes('tab') && st.tab !== lastTab) { lastTab = st.tab; hide(); if (matchMedia('(max-width: 760px)').matches) open = false; }
+    if (changed.includes('tab') && st.tab !== lastTab) { lastTab = st.tab; hide(); if (phone()) open = false; }
     if (changed.some(k => k !== 'hover' && k !== 'filters')) drawDock();
   });
   drawDock();
