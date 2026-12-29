@@ -42,6 +42,17 @@ export function nearest(data, layouts, id) {
   return r ? { id: r.from === id ? r.to : r.from, layer: r.layer, note: r.note, ev: { tag: r.tag, reason: r.reason, source: r.source } } : null;
 }
 
+// For a show that is over by this year: the last role it had.
+function lastRoleOf(data, id, year) {
+  const byYear = data.roles[id]?.[platformSlate(data, id)] || {};
+  const y = Object.keys(byYear).filter(y => +y < year && byYear[y].primary).sort().at(-1);
+  return y ? { text: `Last role, ${y}: ${human(byYear[y].primary)}. ${byYear[y].matched[0].rule}`, ev: roleEvidence(byYear[y]) } : null;
+}
+
+const roleEvidence = role => ({ tag: 'calculated',
+  method: `Rule applied to ${role.matched[0].inputs.map(i => `${i.name} = ${i.value} (${i.tag})`).join('; ')}.`
+    + (role.matched.length > 1 ? ` Also matched: ${role.matched.slice(1).map(m => human(m.role)).join(', ')}.` : '') });
+
 function showLines({ data, layouts }, st, id) {
   const show = data.shows[id];
   if (!show) return [{ label: 'Show', parts: [none(`Unknown show: ${id}`)] }];
@@ -50,6 +61,7 @@ function showLines({ data, layouts }, st, id) {
   const per = mainPeriod(data, id);
   const year = currentYear(data, st);
   const role = roleOf(data, id, year);
+  const lastRole = lastRoleOf(data, id, year);
   const near = nearest(data, layouts, id);
   const claims = data.claims.filter(c => (c.about || []).includes(id));
   const roster = data.meta.rosters.find(r => r.shows.includes(id));
@@ -69,11 +81,10 @@ function showLines({ data, layouts }, st, id) {
     ] },
     { label: `Role in ${year}`, parts: [
       !role ? none(`not on the slate in ${year}`)
-        : role.primary ? { text: `${human(role.primary)}: ${role.matched[0].rule}`, ev: {
-          tag: 'calculated', method: `Rule applied to ${role.matched[0].inputs.map(i => `${i.name} = ${i.value} (${i.tag})`).join('; ')}.`
-            + (role.matched.length > 1 ? ` Also matched: ${role.matched.slice(1).map(m => human(m.role)).join(', ')}.` : '') } }
+        : role.primary ? { text: `${human(role.primary)}: ${role.matched[0].rule}`, ev: roleEvidence(role) }
         : { text: 'no rule matched', ev: { tag: 'calculated', method: 'Every rule in data/roles/rules.json was tried; none matched.' } },
-    ] },
+      !role ? lastRole : null,
+    ].filter(Boolean) },
     { label: 'Nearest', parts: [
       near ? { text: `${data.shows[near.id]?.title || near.id}, sharing ${human(near.layer) || 'no named layer'}${near.note ? `: ${near.note}` : ''}`, ev: near.ev }
         : none('no neighbour calculated yet'),

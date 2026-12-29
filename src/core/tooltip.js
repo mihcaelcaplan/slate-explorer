@@ -17,6 +17,7 @@ export function createTooltip(ctx, dock) {
   const float = h('div', { class: 'float', role: 'tooltip', hidden: true });
   document.body.append(float);
   let open = true;
+  let justPicked = null; // a redraw puts a new element under the mouse; do not pop up again over it
 
   function show(kind, id, anchor) {
     if (store.get().sel.includes(id) && kind === 'show') return hide(); // already in the dock
@@ -43,9 +44,9 @@ export function createTooltip(ctx, dock) {
   // Hover to read, tap to pin, Enter to pin. Use this instead of wiring events by hand.
   // pick replaces what a tap does, for tabs that show the details themselves.
   function bind(el, kind, id, pick = () => pin(kind, id)) {
-    el.addEventListener('pointerenter', e => { if (e.pointerType === 'mouse') { show(kind, id, el); if (kind === 'show') store.set({ hover: id }); } });
-    el.addEventListener('pointerleave', () => { hide(); if (store.get().hover) store.set({ hover: null }); });
-    el.addEventListener('click', e => { if (!e.target.closest('a')) { hide(); pick(); } });
+    el.addEventListener('pointerenter', e => { if (e.pointerType === 'mouse') { if (justPicked === `${kind}:${id}`) return; justPicked = null; show(kind, id, el); if (kind === 'show') store.set({ hover: id }); } });
+    el.addEventListener('pointerleave', () => { hide(); if (el.isConnected) justPicked = null; if (store.get().hover) store.set({ hover: null }); });
+    el.addEventListener('click', e => { if (!e.target.closest('a')) { hide(); justPicked = `${kind}:${id}`; pick(); } });
     el.addEventListener('keydown', e => { if (e.target === el && !el.matches('button') && (e.key === 'Enter' || e.key === ' ')) { e.preventDefault(); hide(); pick(); } });
     if (!el.matches('button')) { el.setAttribute('tabindex', '0'); el.setAttribute('role', 'button'); }
     return el;
