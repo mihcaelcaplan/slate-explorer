@@ -14,11 +14,17 @@ export function yearsOf(data, id) {
   return show.status_kind === 'running' ? `${from}–` : from === to ? from : `${from}–${to}`;
 }
 
-// The feeling period to show when no season is chosen: the latest one.
-export const mainPeriod = (data, id) => data.feelings[id]?.periods?.at(-1) || null;
+// The feeling period in force in a year: the one covering the latest season started by then.
+export function mainPeriod(data, id, year = data.meta.default_year) {
+  const periods = data.feelings[id]?.periods || [];
+  const n = (data.seasons[id]?.seasons || []).filter(x => x.start && +x.start.slice(0, 4) <= year).at(-1)?.n;
+  if (n == null) return periods.at(-1) || null;
+  return periods.find(p => { const [a, b = a] = p.seasons.split('-').map(Number); return p.seasons === 'all' || (n >= a && n <= b); }) || periods.at(-1) || null;
+}
 
 export function periodEvidence(file, period, field) {
-  return evidenceFor(period, field) || evidenceFor(file, field) || evidenceFor(file, 'periods');
+  // On the file, evidence may be per season range ("periods.2-3") or for all periods.
+  return evidenceFor(period, field) || evidenceFor(file, field) || evidenceFor(file, `periods.${period.seasons}.${field}`);
 }
 
 export const currentYear = (data, st) => st.year ?? data.meta.default_year;
@@ -58,8 +64,8 @@ function showLines({ data, layouts }, st, id) {
   if (!show) return [{ label: 'Show', parts: [none(`Unknown show: ${id}`)] }];
   const ev = f => evidenceFor(show, f);
   const file = data.feelings[id];
-  const per = mainPeriod(data, id);
   const year = currentYear(data, st);
+  const per = mainPeriod(data, id, year);
   const role = roleOf(data, id, year);
   const lastRole = lastRoleOf(data, id, year);
   const near = nearest(data, layouts, id);

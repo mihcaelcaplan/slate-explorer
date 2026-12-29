@@ -15,5 +15,6 @@ export function spread(data, showIds) {
     .filter(b => !ids.some(id => data.feelings[id].periods.some(p => p.elements[a]?.score >= 2 && p.elements[b]?.score >= 2)))
     .map(b => `${a} + ${b}`));
   return { n: ids.length, offered, leads, pairs, neverTogether,
+    neverFull: ids.length ? ELEMENTS.filter(e => !ids.some(id => reach(id, e) === 3)) : [],
     never: ids.length ? ELEMENTS.filter(e => !offered[e].length) : [], neverLead: ids.length ? ELEMENTS.filter(e => !leads.some(([k]) => k === e)) : [] };
 }

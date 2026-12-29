@@ -76,8 +76,8 @@ export function mount(el, ctx) {
       block('Which feelings lead', 'Count of shows by lead feeling. A show counts once per feeling it leads with in any season.', c => counts(c.leads)),
       block('Which pairings repeat', 'Lead and counter pairs, in that order, used by two or more shows.', c => [counts(c.pairs.filter(([, ids]) => ids.length > 1)),
         h('p', { class: 'muted' }, `Used once: ${c.pairs.filter(([, ids]) => ids.length === 1).map(([k]) => k).join('; ') || 'none'}.`)]),
-      block('What it never touches', 'No show reaches 2 on the element; no show leads with it; no show has the two elements together at 2 or more.', c => [
-        h('p', {}, `Never above 1: ${c.never.join(', ') || 'nothing'}.`), h('p', {}, `Never the lead: ${c.neverLead.join(', ') || 'nothing'}.`),
+      block('What it never touches', 'No show reaches 2, or 3, on the element; no show leads with it; no show has the two elements together at 2 or more.', c => [
+        h('p', {}, `Never above 1: ${c.never.join(', ') || 'nothing'}.`), h('p', {}, `Never at full strength, 3: ${c.neverFull.join(', ') || 'nothing'}.`), h('p', {}, `Never the lead: ${c.neverLead.join(', ') || 'nothing'}.`),
         h('p', {}, `Never strong together (${c.neverTogether.length} of 45 pairs): ${c.neverTogether.join('; ') || 'nothing'}.`)]),
     ];
   }

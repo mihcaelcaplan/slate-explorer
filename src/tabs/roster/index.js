@@ -13,7 +13,7 @@ export const meta = {
 // Each column: value to sort and print, and the evidence behind it.
 function columns(data, year) {
   const field = (key, label, path = key, print) => ({ key, label, get: x => path.split('.').reduce((o, k) => o?.[k], x), ev: x => evidenceFor(x, path), print });
-  const feel = (key, label) => ({ key, label, get: x => mainPeriod(data, x.id)?.[key], ev: x => { const p = mainPeriod(data, x.id); return p && periodEvidence(data.feelings[x.id], p, key); } });
+  const feel = (key, label) => ({ key, label, get: x => mainPeriod(data, x.id, year)?.[key], ev: x => { const p = mainPeriod(data, x.id, year); return p && periodEvidence(data.feelings[x.id], p, key); } });
   return [
     { ...field('years', 'Years', 'first_release'), print: x => yearsOf(data, x.id) },
     field('platform', 'Platform'),
