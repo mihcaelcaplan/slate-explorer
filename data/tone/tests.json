@@ -1,0 +1,689 @@
+{
+ "shows": [
+  "a-knight-of-the-seven-kingdoms",
+  "constellation",
+  "for-all-mankind",
+  "house-of-the-dragon",
+  "industry",
+  "pachinko",
+  "perry-mason",
+  "pluribus",
+  "severance",
+  "shrinking",
+  "silo",
+  "slow-horses",
+  "star-city",
+  "succession",
+  "sunny",
+  "ted-lasso",
+  "the-idol",
+  "the-last-of-us",
+  "the-penguin",
+  "the-pitt",
+  "the-studio",
+  "the-white-lotus"
+ ],
+ "comedies": 9,
+ "models": {
+  "minilm": {
+   "feelings": {
+    "warmth": {
+     "agree": 0.634,
+     "p": 0.011,
+     "above_neutral": 0.933,
+     "best_match": "warmth",
+     "own_minus_others": 0.067,
+     "label_fixed": 0.644,
+     "wordings_low": -0.037,
+     "wordings_high": 0.657,
+     "draws_low": 0.518,
+     "listed_genre_fixed": 0.606,
+     "our_label_fixed": 0.514,
+     "hand_reviews": 0.543,
+     "hand_plots": 0.393,
+     "label_reviews": 0.6,
+     "label_plots": 0.442
+    },
+    "amusement": {
+     "agree": 0.301,
+     "p": 0.56,
+     "above_neutral": 0.333,
+     "best_match": "shame",
+     "own_minus_others": -0.037,
+     "label_fixed": 0.187,
+     "wordings_low": -0.088,
+     "wordings_high": 0.501,
+     "draws_low": 0.15,
+     "listed_genre_fixed": 0.251,
+     "our_label_fixed": 0.157,
+     "hand_reviews": 0.833,
+     "hand_plots": 0.235,
+     "label_reviews": 0.701,
+     "label_plots": 0.276
+    },
+    "wonder": {
+     "agree": 0.563,
+     "p": 0.04,
+     "above_neutral": 0.9,
+     "best_match": "wonder",
+     "own_minus_others": 0.026,
+     "label_fixed": 0.538,
+     "wordings_low": 0.161,
+     "wordings_high": 0.736,
+     "draws_low": 0.397,
+     "listed_genre_fixed": 0.422,
+     "our_label_fixed": 0.254,
+     "hand_reviews": 0.643,
+     "hand_plots": 0.539,
+     "label_reviews": 0.554,
+     "label_plots": 0.775
+    },
+    "hope": {
+     "agree": 0.318,
+     "p": 0.511,
+     "above_neutral": 0.367,
+     "best_match": "wonder",
+     "own_minus_others": -0.033,
+     "label_fixed": 0.357,
+     "wordings_low": 0.064,
+     "wordings_high": 0.523,
+     "draws_low": 0.123,
+     "listed_genre_fixed": 0.143,
+     "our_label_fixed": 0.305,
+     "hand_reviews": 0.229,
+     "hand_plots": 0.545,
+     "label_reviews": 0.436,
+     "label_plots": 0.102
+    },
+    "longing": {
+     "agree": 0.497,
+     "p": 0.093,
+     "above_neutral": 0.833,
+     "best_match": "longing",
+     "own_minus_others": 0.123,
+     "label_fixed": 0.643,
+     "wordings_low": 0.097,
+     "wordings_high": 0.586,
+     "draws_low": 0.353,
+     "listed_genre_fixed": 0.499,
+     "our_label_fixed": 0.492,
+     "hand_reviews": 0.317,
+     "hand_plots": 0.511,
+     "label_reviews": 0.284,
+     "label_plots": 0.099
+    },
+    "grief": {
+     "agree": 0.317,
+     "p": 0.513,
+     "above_neutral": 0.367,
+     "best_match": "grief",
+     "own_minus_others": 0.141,
+     "label_fixed": 0.313,
+     "wordings_low": -0.069,
+     "wordings_high": 0.676,
+     "draws_low": 0.147,
+     "listed_genre_fixed": 0.301,
+     "our_label_fixed": 0.275,
+     "hand_reviews": 0.608,
+     "hand_plots": 0.576,
+     "label_reviews": 0.456,
+     "label_plots": 0.164
+    },
+    "shame": {
+     "agree": 0.649,
+     "p": 0.008,
+     "above_neutral": 0.933,
+     "best_match": "shame",
+     "own_minus_others": 0.405,
+     "label_fixed": 0.648,
+     "wordings_low": -0.092,
+     "wordings_high": 0.698,
+     "draws_low": 0.538,
+     "listed_genre_fixed": 0.611,
+     "our_label_fixed": 0.59,
+     "hand_reviews": 0.413,
+     "hand_plots": 0.679,
+     "label_reviews": 0.348,
+     "label_plots": 0.633
+    },
+    "anger": {
+     "agree": 0.477,
+     "p": 0.121,
+     "above_neutral": 0.767,
+     "best_match": "shame",
+     "own_minus_others": -0.124,
+     "label_fixed": 0.479,
+     "wordings_low": 0.15,
+     "wordings_high": 0.485,
+     "draws_low": 0.318,
+     "listed_genre_fixed": 0.469,
+     "our_label_fixed": 0.451,
+     "hand_reviews": 0.357,
+     "hand_plots": 0.489,
+     "label_reviews": 0.273,
+     "label_plots": 0.188
+    },
+    "dread": {
+     "agree": 0.583,
+     "p": 0.03,
+     "above_neutral": 0.9,
+     "best_match": "dread",
+     "own_minus_others": 0.114,
+     "label_fixed": 0.543,
+     "wordings_low": 0.18,
+     "wordings_high": 0.634,
+     "draws_low": 0.441,
+     "listed_genre_fixed": 0.445,
+     "our_label_fixed": 0.353,
+     "hand_reviews": 0.585,
+     "hand_plots": 0.263,
+     "label_reviews": 0.694,
+     "label_plots": 0.53
+    },
+    "tension": {
+     "agree": 0.439,
+     "p": 0.188,
+     "above_neutral": 0.7,
+     "best_match": "tension",
+     "own_minus_others": 0.07,
+     "label_fixed": 0.448,
+     "wordings_low": -0.013,
+     "wordings_high": 0.42,
+     "draws_low": 0.291,
+     "listed_genre_fixed": 0.438,
+     "our_label_fixed": 0.304,
+     "hand_reviews": 0.428,
+     "hand_plots": 0.43,
+     "label_reviews": 0.535,
+     "label_plots": 0.374
+    }
+   },
+   "neutral": {
+    "mean": 0.358,
+    "high": 0.543
+   },
+   "first_direction": 0.292,
+   "first_two": 0.501,
+   "amusement_dread": [
+    -0.209,
+    -0.285
+   ]
+  },
+  "bge-small": {
+   "feelings": {
+    "warmth": {
+     "agree": 0.572,
+     "p": 0.029,
+     "above_neutral": 0.933,
+     "best_match": "warmth",
+     "own_minus_others": 0.156,
+     "label_fixed": 0.599,
+     "wordings_low": 0.225,
+     "wordings_high": 0.688,
+     "draws_low": 0.412,
+     "listed_genre_fixed": 0.547,
+     "our_label_fixed": 0.49,
+     "hand_reviews": 0.586,
+     "hand_plots": 0.493,
+     "label_reviews": 0.338,
+     "label_plots": 0.601
+    },
+    "amusement": {
+     "agree": 0.544,
+     "p": 0.045,
+     "above_neutral": 0.9,
+     "best_match": "amusement",
+     "own_minus_others": 0.235,
+     "label_fixed": 0.14,
+     "wordings_low": -0.054,
+     "wordings_high": 0.767,
+     "draws_low": 0.382,
+     "listed_genre_fixed": 0.398,
+     "our_label_fixed": 0.339,
+     "hand_reviews": 0.76,
+     "hand_plots": 0.507,
+     "label_reviews": 0.714,
+     "label_plots": 0.468
+    },
+    "wonder": {
+     "agree": 0.628,
+     "p": 0.009,
+     "above_neutral": 0.933,
+     "best_match": "wonder",
+     "own_minus_others": 0.237,
+     "label_fixed": 0.544,
+     "wordings_low": 0.064,
+     "wordings_high": 0.862,
+     "draws_low": 0.491,
+     "listed_genre_fixed": 0.359,
+     "our_label_fixed": 0.419,
+     "hand_reviews": 0.699,
+     "hand_plots": 0.717,
+     "label_reviews": 0.516,
+     "label_plots": 0.817
+    },
+    "hope": {
+     "agree": 0.523,
+     "p": 0.059,
+     "above_neutral": 0.9,
+     "best_match": "hope",
+     "own_minus_others": 0.276,
+     "label_fixed": 0.549,
+     "wordings_low": -0.033,
+     "wordings_high": 0.506,
+     "draws_low": 0.376,
+     "listed_genre_fixed": 0.503,
+     "our_label_fixed": 0.483,
+     "hand_reviews": 0.393,
+     "hand_plots": 0.577,
+     "label_reviews": 0.255,
+     "label_plots": 0.316
+    },
+    "longing": {
+     "agree": 0.497,
+     "p": 0.085,
+     "above_neutral": 0.9,
+     "best_match": "longing",
+     "own_minus_others": 0.318,
+     "label_fixed": 0.53,
+     "wordings_low": -0.023,
+     "wordings_high": 0.54,
+     "draws_low": 0.323,
+     "listed_genre_fixed": 0.448,
+     "our_label_fixed": 0.394,
+     "hand_reviews": 0.328,
+     "hand_plots": 0.596,
+     "label_reviews": 0.496,
+     "label_plots": 0.36
+    },
+    "grief": {
+     "agree": 0.631,
+     "p": 0.009,
+     "above_neutral": 0.933,
+     "best_match": "grief",
+     "own_minus_others": 0.287,
+     "label_fixed": 0.591,
+     "wordings_low": -0.03,
+     "wordings_high": 0.647,
+     "draws_low": 0.503,
+     "listed_genre_fixed": 0.542,
+     "our_label_fixed": 0.517,
+     "hand_reviews": 0.515,
+     "hand_plots": 0.574,
+     "label_reviews": 0.626,
+     "label_plots": 0.424
+    },
+    "shame": {
+     "agree": 0.695,
+     "p": 0.004,
+     "above_neutral": 0.967,
+     "best_match": "shame",
+     "own_minus_others": 0.126,
+     "label_fixed": 0.702,
+     "wordings_low": 0.16,
+     "wordings_high": 0.602,
+     "draws_low": 0.582,
+     "listed_genre_fixed": 0.623,
+     "our_label_fixed": 0.551,
+     "hand_reviews": 0.641,
+     "hand_plots": 0.604,
+     "label_reviews": 0.588,
+     "label_plots": 0.549
+    },
+    "anger": {
+     "agree": 0.735,
+     "p": 0.002,
+     "above_neutral": 1.0,
+     "best_match": "anger",
+     "own_minus_others": 0.256,
+     "label_fixed": 0.724,
+     "wordings_low": 0.088,
+     "wordings_high": 0.757,
+     "draws_low": 0.629,
+     "listed_genre_fixed": 0.654,
+     "our_label_fixed": 0.449,
+     "hand_reviews": 0.43,
+     "hand_plots": 0.494,
+     "label_reviews": 0.787,
+     "label_plots": 0.674
+    },
+    "dread": {
+     "agree": 0.756,
+     "p": 0.001,
+     "above_neutral": 1.0,
+     "best_match": "dread",
+     "own_minus_others": 0.224,
+     "label_fixed": 0.761,
+     "wordings_low": 0.369,
+     "wordings_high": 0.686,
+     "draws_low": 0.644,
+     "listed_genre_fixed": 0.666,
+     "our_label_fixed": 0.56,
+     "hand_reviews": 0.663,
+     "hand_plots": 0.417,
+     "label_reviews": 0.781,
+     "label_plots": 0.615
+    },
+    "tension": {
+     "agree": 0.217,
+     "p": 0.782,
+     "above_neutral": 0.267,
+     "best_match": "dread",
+     "own_minus_others": -0.209,
+     "label_fixed": 0.208,
+     "wordings_low": -0.311,
+     "wordings_high": 0.571,
+     "draws_low": 0.056,
+     "listed_genre_fixed": 0.119,
+     "our_label_fixed": 0.031,
+     "hand_reviews": 0.259,
+     "hand_plots": 0.55,
+     "label_reviews": 0.519,
+     "label_plots": 0.372
+    }
+   },
+   "neutral": {
+    "mean": 0.286,
+    "high": 0.502
+   },
+   "first_direction": 0.314,
+   "first_two": 0.519,
+   "amusement_dread": [
+    -0.062,
+    -0.539
+   ]
+  }
+ },
+ "listed_genres": {
+  "a-knight-of-the-seven-kingdoms": "Fantasy drama, Comedy-drama",
+  "constellation": "Science fiction, Psychological thriller",
+  "for-all-mankind": "Alternate history, Drama, Science fiction",
+  "house-of-the-dragon": "Action, Adventure, Fantasy, Serial drama",
+  "industry": "Drama, Financial thriller, Erotic thriller",
+  "pachinko": "Drama",
+  "perry-mason": "Crime drama, Detective fiction, Legal drama, Historical drama, Neo-noir",
+  "pluribus": "Black comedy, Drama, Post-apocalyptic, Psychological thriller, Science fiction",
+  "severance": "Black comedy, Dystopian, Mystery box, Psychological thriller, Science fiction",
+  "shrinking": "Comedy drama",
+  "silo": "Drama, Dystopian, Science fiction",
+  "slow-horses": "Black comedy, Drama, Spy thriller",
+  "star-city": "Alternate history, Drama, Spy thriller, Science fiction",
+  "succession": "Black comedy, Comedy-drama, Family drama, Political satire, Tragicomedy",
+  "sunny": "Black comedy, Drama, Mystery thriller, Science fiction",
+  "ted-lasso": "Sports comedy-drama",
+  "the-idol": "Drama",
+  "the-last-of-us": "Post-apocalyptic, Drama, Thriller",
+  "the-penguin": "Crime drama, Gangster, Superhero",
+  "the-pitt": "Medical drama, Procedural drama, Psychological drama",
+  "the-studio": "Cringe comedy, Satire",
+  "the-white-lotus": "Black comedy, Comedy drama, Satire, Tragicomedy"
+ },
+ "genres": {
+  "shows": 280,
+  "tags": {
+   "warmth": 119,
+   "amusement": 128,
+   "wonder": 46,
+   "longing": 10,
+   "anger": 46,
+   "dread": 37,
+   "tension": 91
+  },
+  "models": {
+   "minilm": {
+    "warmth": {
+     "auc": 0.657,
+     "neutral_high": 0.594,
+     "wordings_low": 0.474,
+     "wordings_high": 0.646,
+     "rank_among_feelings": 1,
+     "best": "warmth"
+    },
+    "amusement": {
+     "auc": 0.686,
+     "neutral_high": 0.612,
+     "wordings_low": 0.553,
+     "wordings_high": 0.697,
+     "rank_among_feelings": 1,
+     "best": "amusement"
+    },
+    "wonder": {
+     "auc": 0.743,
+     "neutral_high": 0.61,
+     "wordings_low": 0.579,
+     "wordings_high": 0.721,
+     "rank_among_feelings": 1,
+     "best": "wonder"
+    },
+    "longing": {
+     "auc": 0.882,
+     "neutral_high": 0.741,
+     "wordings_low": 0.541,
+     "wordings_high": 0.859,
+     "rank_among_feelings": 1,
+     "best": "longing"
+    },
+    "anger": {
+     "auc": 0.785,
+     "neutral_high": 0.626,
+     "wordings_low": 0.549,
+     "wordings_high": 0.72,
+     "rank_among_feelings": 1,
+     "best": "anger"
+    },
+    "dread": {
+     "auc": 0.655,
+     "neutral_high": 0.611,
+     "wordings_low": 0.491,
+     "wordings_high": 0.657,
+     "rank_among_feelings": 2,
+     "best": "grief"
+    },
+    "tension": {
+     "auc": 0.677,
+     "neutral_high": 0.641,
+     "wordings_low": 0.499,
+     "wordings_high": 0.708,
+     "rank_among_feelings": 1,
+     "best": "tension"
+    }
+   },
+   "bge-small": {
+    "warmth": {
+     "auc": 0.696,
+     "neutral_high": 0.595,
+     "wordings_low": 0.465,
+     "wordings_high": 0.72,
+     "rank_among_feelings": 2,
+     "best": "amusement"
+    },
+    "amusement": {
+     "auc": 0.737,
+     "neutral_high": 0.592,
+     "wordings_low": 0.62,
+     "wordings_high": 0.75,
+     "rank_among_feelings": 1,
+     "best": "amusement"
+    },
+    "wonder": {
+     "auc": 0.802,
+     "neutral_high": 0.631,
+     "wordings_low": 0.635,
+     "wordings_high": 0.793,
+     "rank_among_feelings": 1,
+     "best": "wonder"
+    },
+    "longing": {
+     "auc": 0.76,
+     "neutral_high": 0.689,
+     "wordings_low": 0.486,
+     "wordings_high": 0.77,
+     "rank_among_feelings": 1,
+     "best": "longing"
+    },
+    "anger": {
+     "auc": 0.752,
+     "neutral_high": 0.639,
+     "wordings_low": 0.486,
+     "wordings_high": 0.749,
+     "rank_among_feelings": 1,
+     "best": "anger"
+    },
+    "dread": {
+     "auc": 0.731,
+     "neutral_high": 0.633,
+     "wordings_low": 0.587,
+     "wordings_high": 0.662,
+     "rank_among_feelings": 1,
+     "best": "dread"
+    },
+    "tension": {
+     "auc": 0.738,
+     "neutral_high": 0.59,
+     "wordings_low": 0.505,
+     "wordings_high": 0.762,
+     "rank_among_feelings": 1,
+     "best": "tension"
+    }
+   }
+  }
+ },
+ "short": {
+  "shows": 23,
+  "models": {
+   "minilm": {
+    "opening": {
+     "warmth": 0.13,
+     "amusement": 0.263,
+     "wonder": 0.686,
+     "hope": 0.421,
+     "longing": 0.32,
+     "grief": 0.423,
+     "shame": 0.218,
+     "anger": 0.467,
+     "dread": 0.593,
+     "tension": 0.388
+    },
+    "opening_neutral": {
+     "mean": 0.312,
+     "high": 0.592
+    },
+    "premise": {
+     "warmth": 0.195,
+     "amusement": 0.446,
+     "wonder": 0.579,
+     "hope": 0.426,
+     "longing": 0.21,
+     "grief": 0.504,
+     "shame": 0.247,
+     "anger": 0.45,
+     "dread": 0.617,
+     "tension": 0.336
+    },
+    "premise_neutral": {
+     "mean": 0.353,
+     "high": 0.654
+    },
+    "half_shows": 18,
+    "half_reviews": {
+     "warmth": 0.195,
+     "amusement": 0.682,
+     "wonder": 0.651,
+     "hope": 0.469,
+     "longing": 0.048,
+     "grief": 0.45,
+     "shame": 0.507,
+     "anger": 0.512,
+     "dread": 0.774,
+     "tension": 0.45
+    }
+   },
+   "bge-small": {
+    "opening": {
+     "warmth": 0.221,
+     "amusement": 0.239,
+     "wonder": 0.556,
+     "hope": 0.296,
+     "longing": 0.203,
+     "grief": 0.467,
+     "shame": 0.368,
+     "anger": 0.597,
+     "dread": 0.632,
+     "tension": 0.196
+    },
+    "opening_neutral": {
+     "mean": 0.303,
+     "high": 0.532
+    },
+    "premise": {
+     "warmth": 0.3,
+     "amusement": 0.281,
+     "wonder": 0.588,
+     "hope": 0.362,
+     "longing": 0.196,
+     "grief": 0.463,
+     "shame": 0.462,
+     "anger": 0.72,
+     "dread": 0.697,
+     "tension": 0.152
+    },
+    "premise_neutral": {
+     "mean": 0.312,
+     "high": 0.555
+    },
+    "half_shows": 18,
+    "half_reviews": {
+     "warmth": 0.285,
+     "amusement": 0.537,
+     "wonder": 0.654,
+     "hope": 0.632,
+     "longing": 0.11,
+     "grief": 0.359,
+     "shame": 0.537,
+     "anger": 0.618,
+     "dread": 0.677,
+     "tension": 0.41
+    }
+   }
+  },
+  "both_models": {
+   "opening": {
+    "warmth": 0.205,
+    "amusement": 0.312,
+    "wonder": 0.669,
+    "hope": 0.417,
+    "longing": 0.267,
+    "grief": 0.498,
+    "shame": 0.304,
+    "anger": 0.579,
+    "dread": 0.646,
+    "tension": 0.412
+   },
+   "premise": {
+    "warmth": 0.309,
+    "amusement": 0.376,
+    "wonder": 0.609,
+    "hope": 0.446,
+    "longing": 0.199,
+    "grief": 0.494,
+    "shame": 0.34,
+    "anger": 0.653,
+    "dread": 0.716,
+    "tension": 0.28
+   }
+  }
+ },
+ "rule": "Read from full text: in both models, reviews and plots agree beyond chance (p < 0.05, all ten looked at), more than nine in ten neutral sentences do, and still with the comedy label fixed (0.3); if a listed genre was predicted, it is picked out better than by nine in ten neutral sentences. And one half of a show's reviews agrees with the other half (0.5): added after the first run, because warmth passed the rest while its halves agreed at 0.2 to 0.3, which makes an agreement of 0.6 with the plots hard to believe. Read from a short text: also, in both models, short and full readings agree more than nine in ten neutral sentences do.",
+ "read_from_full_text": [
+  "wonder",
+  "shame",
+  "dread"
+ ],
+ "read_from_short_text": {
+  "opening": [
+   "wonder",
+   "dread"
+  ],
+  "premise": []
+ }
+}

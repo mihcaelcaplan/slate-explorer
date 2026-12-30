@@ -1,0 +1,88 @@
+{
+  "id": "anupamaa",
+  "title": "Anupamaa",
+  "network": "_targets",
+  "networks": [
+    "StarPlus"
+  ],
+  "first_release": "2020-07-13",
+  "genres": [
+    "Drama",
+    "Soap opera"
+  ],
+  "format": "Indian Hindi-language television drama series",
+  "wikipedia_url": "https://en.wikipedia.org/wiki/Anupamaa",
+  "opening_text": "Anupamaa is an Indian Hindi-language television drama series\nRupali Ganguly plays the titular role and the series formerly starred Sudhanshu Pandey, Madalsa Sharma and Gaurav Khanna.\nThe show revolves around Anupamaa Shah, a homemaker whose family has a low opinion of her and whose husband cheats on her.",
+  "opening_parts": [
+    {
+      "source": "lead",
+      "words": 8,
+      "cut": true
+    },
+    {
+      "source": "lead",
+      "words": 18,
+      "cut": false
+    },
+    {
+      "source": "lead",
+      "words": 22,
+      "cut": false
+    }
+  ],
+  "opening_leaks": [],
+  "named_by": [
+    "disney-plus/anupama-namaste-america"
+  ],
+  "page": {
+    "title": "Anupamaa",
+    "url": "https://en.wikipedia.org/w/index.php?oldid=1387594067",
+    "revid": 1387594067,
+    "revised": "2026-11-24T18:50:37Z",
+    "fetched": "2026-12-30",
+    "dump": "2026-12-01"
+  },
+  "licence": "CC BY-SA 4.0, by the contributors to the Wikipedia page listed",
+  "changes": "Markup, links and footnotes removed. Wording unchanged. Whole sentences, except where opening_parts says a sentence was cut short.",
+  "evidence": {
+    "page": {
+      "tag": "fact",
+      "source": "https://en.wikipedia.org/w/index.php?oldid=1387594067",
+      "date": "2026-12-30",
+      "reason": "The source of every field tagged fact."
+    },
+    "title": {
+      "tag": "fact"
+    },
+    "networks": {
+      "tag": "fact"
+    },
+    "first_release": {
+      "tag": "fact"
+    },
+    "genres": {
+      "tag": "fact"
+    },
+    "format": {
+      "tag": "fact"
+    },
+    "wikipedia_url": {
+      "tag": "fact"
+    },
+    "opening_text": {
+      "tag": "fact"
+    },
+    "opening_parts": {
+      "tag": "calculated",
+      "method": "Recorded by scripts/pool/b while copying the text."
+    },
+    "opening_leaks": {
+      "tag": "calculated",
+      "method": "Word list in scripts/pool/b/parse.py."
+    },
+    "named_by": {
+      "tag": "calculated",
+      "method": "Records in this pool whose lineage names this show."
+    }
+  }
+}

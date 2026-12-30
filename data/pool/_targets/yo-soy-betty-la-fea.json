@@ -1,0 +1,84 @@
+{
+  "id": "yo-soy-betty-la-fea",
+  "title": "Yo soy Betty, la fea",
+  "network": "_targets",
+  "networks": [
+    "RCN"
+  ],
+  "first_release": "1999-10-25",
+  "genres": [
+    "Telenovela",
+    "Romantic comedy"
+  ],
+  "format": "Colombian telenovela",
+  "wikipedia_url": "https://en.wikipedia.org/wiki/Yo_soy_Betty,_la_fea",
+  "opening_text": "Yo soy Betty, la fea (English: I am Betty, the Ugly one), often referred to simply as Betty, la fea, is a Colombian telenovela created by Fernando Gaitán.\nAna María Orozco stars as the titular character, alongside Jorge Enrique Abello, Natalia Ramírez, Lorna Cepeda, Luis Mesa and Julián Arango.",
+  "opening_parts": [
+    {
+      "source": "lead",
+      "words": 28,
+      "cut": false
+    },
+    {
+      "source": "lead",
+      "words": 21,
+      "cut": false
+    }
+  ],
+  "opening_leaks": [],
+  "named_by": [
+    "amazon/betty-la-fea-la-historia-continua",
+    "amazon/betty-la-fea-la-historia-continua"
+  ],
+  "page": {
+    "title": "Yo soy Betty, la fea",
+    "url": "https://en.wikipedia.org/w/index.php?oldid=1375493444",
+    "revid": 1375493444,
+    "revised": "2026-09-18T03:07:33Z",
+    "fetched": "2026-12-30",
+    "dump": "2026-12-01"
+  },
+  "licence": "CC BY-SA 4.0, by the contributors to the Wikipedia page listed",
+  "changes": "Markup, links and footnotes removed. Wording unchanged. Whole sentences, except where opening_parts says a sentence was cut short.",
+  "evidence": {
+    "page": {
+      "tag": "fact",
+      "source": "https://en.wikipedia.org/w/index.php?oldid=1375493444",
+      "date": "2026-12-30",
+      "reason": "The source of every field tagged fact."
+    },
+    "title": {
+      "tag": "fact"
+    },
+    "networks": {
+      "tag": "fact"
+    },
+    "first_release": {
+      "tag": "fact"
+    },
+    "genres": {
+      "tag": "fact"
+    },
+    "format": {
+      "tag": "fact"
+    },
+    "wikipedia_url": {
+      "tag": "fact"
+    },
+    "opening_text": {
+      "tag": "fact"
+    },
+    "opening_parts": {
+      "tag": "calculated",
+      "method": "Recorded by scripts/pool/b while copying the text."
+    },
+    "opening_leaks": {
+      "tag": "calculated",
+      "method": "Word list in scripts/pool/b/parse.py."
+    },
+    "named_by": {
+      "tag": "calculated",
+      "method": "Records in this pool whose lineage names this show."
+    }
+  }
+}

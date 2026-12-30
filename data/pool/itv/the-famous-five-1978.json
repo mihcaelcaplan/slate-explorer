@@ -1,0 +1,232 @@
+{
+  "id": "the-famous-five-1978",
+  "title": "The Famous Five",
+  "network": "itv",
+  "networks": [
+    "ITV"
+  ],
+  "elsewhere_first": false,
+  "first_release": "1978-07-03",
+  "last_release": "1979-08-08",
+  "running": false,
+  "seasons": 2,
+  "episodes": 26,
+  "genres": [
+    "Adventure",
+    "Children's"
+  ],
+  "format": "British television series",
+  "short_description": "British children's TV series (1978–1979)",
+  "country": [
+    "United Kingdom"
+  ],
+  "language": [
+    "English"
+  ],
+  "childrens": true,
+  "animated": false,
+  "non_english": false,
+  "wikipedia_url": "https://en.wikipedia.org/wiki/The_Famous_Five_(1978_TV_series)",
+  "premise_text": null,
+  "premise_from": null,
+  "premise_words": 0,
+  "opening_text": "The Famous Five is a British television series based on the children's books of the same name by Enid Blyton.",
+  "opening_parts": [
+    {
+      "source": "lead",
+      "words": 20,
+      "cut": false
+    }
+  ],
+  "opening_words": 20,
+  "opening_about": false,
+  "opening_leaks": [],
+  "lineage": [
+    {
+      "kind": "based_on",
+      "title": "The Famous Five",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/The_Famous_Five",
+      "by": null,
+      "target_type": null,
+      "target_description": "Series of children's novels by Enid Blyton",
+      "title_from": null,
+      "stated": "based on the children's books of the same name",
+      "sentence": "The Famous Five is a British television series based on the children's books of the same name by Enid Blyton.",
+      "where": [
+        "lead"
+      ],
+      "sourced": false,
+      "pool_id": null,
+      "target_is_show": false
+    }
+  ],
+  "inspired_by_unsourced": [],
+  "related": [
+    {
+      "title": "The Famous Five",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/The_Famous_Five_(1995_TV_series)",
+      "target_description": "1990s British television  series",
+      "note": "1995 TV series",
+      "field": "related",
+      "stated": "The Famous Five (1995 TV series)",
+      "pool_id": "itv/the-famous-five-1995"
+    },
+    {
+      "title": "Famous 5: On the Case",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Famous_5:_On_the_Case",
+      "target_description": "2008 animated television series",
+      "note": null,
+      "field": "related",
+      "stated": "Famous 5: On the Case",
+      "pool_id": null
+    },
+    {
+      "title": "The Famous Five",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/The_Famous_Five_(2023_TV_series)",
+      "target_description": "British Television series",
+      "note": "2023 TV series",
+      "field": "related",
+      "stated": "The Famous Five (2023 TV series)",
+      "pool_id": "bbc/the-famous-five-2023"
+    }
+  ],
+  "lineage_categories": [
+    "British television shows based on children's books",
+    "Adaptations of works by Enid Blyton"
+  ],
+  "page": {
+    "title": "The Famous Five (1978 TV series)",
+    "url": "https://en.wikipedia.org/w/index.php?oldid=1387282183",
+    "revid": 1387282183,
+    "revised": "2026-11-23T07:47:51Z",
+    "fetched": "2026-12-30",
+    "dump": "2026-12-01"
+  },
+  "licence": "CC BY-SA 4.0, by the contributors to the Wikipedia page listed",
+  "changes": "Markup, links and footnotes removed. Wording unchanged. Whole sentences, except where opening_parts says a sentence was cut short.",
+  "ended_before_1980": true,
+  "evidence": {
+    "page": {
+      "tag": "fact",
+      "source": "https://en.wikipedia.org/w/index.php?oldid=1387282183",
+      "date": "2026-12-30",
+      "reason": "The source of every field tagged fact, unless it names another."
+    },
+    "title": {
+      "tag": "fact"
+    },
+    "wikipedia_url": {
+      "tag": "fact"
+    },
+    "networks": {
+      "tag": "fact"
+    },
+    "network": {
+      "tag": "fact"
+    },
+    "seasons": {
+      "tag": "fact"
+    },
+    "episodes": {
+      "tag": "fact"
+    },
+    "genres": {
+      "tag": "fact"
+    },
+    "running": {
+      "tag": "fact"
+    },
+    "country": {
+      "tag": "fact"
+    },
+    "language": {
+      "tag": "fact"
+    },
+    "short_description": {
+      "tag": "fact"
+    },
+    "first_release": {
+      "tag": "fact"
+    },
+    "last_release": {
+      "tag": "fact"
+    },
+    "format": {
+      "tag": "fact",
+      "reason": "The words after 'is a' or 'was a' in the first sentence of the lead."
+    },
+    "childrens": {
+      "tag": "calculated",
+      "method": "A word in the page's own Wikipedia categories, genres, format or channel."
+    },
+    "animated": {
+      "tag": "calculated",
+      "method": "A word in the page's own Wikipedia categories, genres, format or channel."
+    },
+    "elsewhere_first": {
+      "tag": "calculated",
+      "method": "True when the infobox lists a network outside this pool before ours: a co-production, or a show that moved here."
+    },
+    "non_english": {
+      "tag": "calculated",
+      "method": "True when the infobox names languages and English is not one of them."
+    },
+    "premise_text": {
+      "tag": "fact",
+      "reason": "The page has no premise section and no lead sentence that says what the show is about."
+    },
+    "opening_text": {
+      "tag": "fact",
+      "reason": "Copied from the page; which sentences, and where the first is cut, is decided by the word rules in scripts/pool/b/parse.py."
+    },
+    "premise_from": {
+      "tag": "calculated",
+      "method": "Recorded by scripts/pool/b while copying the text."
+    },
+    "premise_words": {
+      "tag": "calculated",
+      "method": "Recorded by scripts/pool/b while copying the text."
+    },
+    "opening_parts": {
+      "tag": "calculated",
+      "method": "Recorded by scripts/pool/b while copying the text."
+    },
+    "opening_words": {
+      "tag": "calculated",
+      "method": "Recorded by scripts/pool/b while copying the text."
+    },
+    "opening_about": {
+      "tag": "calculated",
+      "method": "Recorded by scripts/pool/b while copying the text."
+    },
+    "opening_leaks": {
+      "tag": "calculated",
+      "method": "Recorded by scripts/pool/b while copying the text."
+    },
+    "lineage": {
+      "tag": "fact",
+      "reason": "Only links the infobox or lead states, or a footnoted 'inspired by' further down; each entry carries the words that state it."
+    },
+    "inspired_by_unsourced": {
+      "tag": "fact",
+      "reason": "The lead says 'inspired by' without a footnote, so it is kept out of lineage."
+    },
+    "related": {
+      "tag": "fact",
+      "reason": "Infobox 'related' and 'followed by': Wikipedia gives no direction, so these are not parents."
+    },
+    "lineage_categories": {
+      "tag": "fact",
+      "reason": "The page's own categories about where the show came from."
+    },
+    "ended_before_1980": {
+      "tag": "calculated",
+      "method": "Last (or only) broadcast date is before 1980. Kept as a possible parent."
+    },
+    "parent_named_in": {
+      "tag": "calculated",
+      "method": "A title from lineage appears in that text. Mask it before testing a parent finder."
+    }
+  },
+  "parent_named_in": []
+}

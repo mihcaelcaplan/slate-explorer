@@ -1,0 +1,86 @@
+{
+  "id": "ultraman-orb",
+  "title": "Ultraman Orb",
+  "network": "_targets",
+  "networks": [
+    "TXN (TV Tokyo)"
+  ],
+  "first_release": "2016-07-09",
+  "genres": [
+    "Superhero",
+    "Tokusatsu",
+    "Kaiju",
+    "Science fiction",
+    "Kyodai Hero"
+  ],
+  "format": "Japanese tokusatsu television series",
+  "wikipedia_url": "https://en.wikipedia.org/wiki/Ultraman_Orb",
+  "opening_text": "is a Japanese tokusatsu television series produced by Tsuburaya Productions\nA long time ago, Earth was on the brink of destruction after Lord Monsters wreaked havoc, but the monsters were sealed with the help of Ultra Warriors.",
+  "opening_parts": [
+    {
+      "source": "lead",
+      "words": 10,
+      "cut": true
+    },
+    {
+      "source": "section: story",
+      "words": 27,
+      "cut": false
+    }
+  ],
+  "opening_leaks": [],
+  "named_by": [
+    "amazon/ultraman-orb-the-origin-saga"
+  ],
+  "page": {
+    "title": "Ultraman Orb",
+    "url": "https://en.wikipedia.org/w/index.php?oldid=1374307966",
+    "revid": 1374307966,
+    "revised": "2026-09-11T05:02:19Z",
+    "fetched": "2026-12-30",
+    "dump": "2026-12-01"
+  },
+  "licence": "CC BY-SA 4.0, by the contributors to the Wikipedia page listed",
+  "changes": "Markup, links and footnotes removed. Wording unchanged. Whole sentences, except where opening_parts says a sentence was cut short.",
+  "evidence": {
+    "page": {
+      "tag": "fact",
+      "source": "https://en.wikipedia.org/w/index.php?oldid=1374307966",
+      "date": "2026-12-30",
+      "reason": "The source of every field tagged fact."
+    },
+    "title": {
+      "tag": "fact"
+    },
+    "networks": {
+      "tag": "fact"
+    },
+    "first_release": {
+      "tag": "fact"
+    },
+    "genres": {
+      "tag": "fact"
+    },
+    "format": {
+      "tag": "fact"
+    },
+    "wikipedia_url": {
+      "tag": "fact"
+    },
+    "opening_text": {
+      "tag": "fact"
+    },
+    "opening_parts": {
+      "tag": "calculated",
+      "method": "Recorded by scripts/pool/b while copying the text."
+    },
+    "opening_leaks": {
+      "tag": "calculated",
+      "method": "Word list in scripts/pool/b/parse.py."
+    },
+    "named_by": {
+      "tag": "calculated",
+      "method": "Records in this pool whose lineage names this show."
+    }
+  }
+}

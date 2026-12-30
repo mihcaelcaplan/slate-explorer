@@ -1,0 +1,2677 @@
+{
+ "cells": [
+  {
+   "kind": "comedy",
+   "twist": "danger-to-everyday",
+   "state": "too few to say",
+   "expected": 2.035,
+   "options": [
+    "girls",
+    "high-maintenance",
+    "silicon-valley",
+    "hacks",
+    "insecure",
+    "trying",
+    "a-black-lady-sketch-show",
+    "eastbound-and-down"
+   ],
+   "parent": null,
+   "has": null,
+   "evidence": {
+    "tag": "judged",
+    "by": "a language model, fresh for this sheet",
+    "reason": "Chosen from 8 premises without titles (prompts/match-1.md)."
+   }
+  },
+  {
+   "kind": "crime",
+   "twist": "striving-to-coping",
+   "state": "too few to say",
+   "expected": 1.655,
+   "options": [
+    "boardwalk-empire",
+    "barry",
+    "the-righteous-gemstones",
+    "euphoria",
+    "the-thaw",
+    "truth-be-told",
+    "bad-monkey",
+    "criminal-record"
+   ],
+   "parent": "boardwalk-empire",
+   "has": "Nucky's rise to power and control of Atlantic City",
+   "evidence": {
+    "tag": "judged",
+    "by": "a language model, fresh for this sheet",
+    "reason": "Chosen from 8 premises without titles (prompts/match-1.md)."
+   }
+  },
+  {
+   "kind": "science fiction",
+   "twist": "solver-to-implicated",
+   "state": "too few to say",
+   "expected": 1.471,
+   "options": [
+    "for-all-mankind",
+    "westworld",
+    "foundation",
+    "invasion",
+    "see",
+    "silo",
+    "avenue-5",
+    "dark-matter"
+   ],
+   "parent": "silo",
+   "has": "A sheriff digging into suspicious deaths and the silo's secrets",
+   "evidence": {
+    "tag": "judged",
+    "by": "a language model, fresh for this sheet",
+    "reason": "Chosen from 8 premises without titles (prompts/match-1.md)."
+   }
+  },
+  {
+   "kind": "science fiction",
+   "twist": "one-to-many",
+   "state": "too few to say",
+   "expected": 1.115,
+   "options": [
+    "made-for-love",
+    "monarch-legacy-of-monsters",
+    "raised-by-wolves",
+    "severance",
+    "sugar",
+    "the-last-of-us",
+    "constellation",
+    "dmz"
+   ],
+   "parent": "sugar",
+   "has": "A lone private investigator carries the whole story",
+   "evidence": {
+    "tag": "judged",
+    "by": "a language model, fresh for this sheet",
+    "reason": "Chosen from 8 premises without titles (prompts/match-1.md)."
+   }
+  },
+  {
+   "kind": "crime",
+   "twist": "public-to-private",
+   "state": "too few to say",
+   "expected": 1.053,
+   "options": [
+    "five-days",
+    "perry-mason",
+    "the-afterparty",
+    "the-mosquito-coast",
+    "tokyo-vice",
+    "women-in-blue",
+    "your-friends-and-neighbors",
+    "12-12-12"
+   ],
+   "parent": "women-in-blue",
+   "has": "First female police corps challenging a male institution in 1970s Mexico",
+   "evidence": {
+    "tag": "judged",
+    "by": "a language model, fresh for this sheet",
+    "reason": "Chosen from 8 premises without titles (prompts/match-1.md)."
+   }
+  },
+  {
+   "kind": "period",
+   "twist": "solver-to-implicated",
+   "state": "too few to say",
+   "expected": 0.903,
+   "options": [
+    "the-gilded-age",
+    "dickinson",
+    "the-deuce",
+    "gentleman-jack",
+    "pachinko",
+    "palm-royale",
+    "rome",
+    "the-buccaneers"
+   ],
+   "parent": null,
+   "has": null,
+   "evidence": {
+    "tag": "judged",
+    "by": "a language model, fresh for this sheet",
+    "reason": "Chosen from 8 premises without titles (prompts/match-1.md)."
+   }
+  },
+  {
+   "kind": "thriller",
+   "twist": "solver-to-implicated",
+   "state": "too few to say",
+   "expected": 0.899,
+   "options": [
+    "slow-horses",
+    "industry",
+    "tehran",
+    "adventure-time-fionna-and-cake",
+    "bad-sisters",
+    "surface",
+    "disclaimer",
+    "down-cemetery-road"
+   ],
+   "parent": "down-cemetery-road",
+   "has": "A private investigator hired over an explosion and missing girl",
+   "evidence": {
+    "tag": "judged",
+    "by": "a language model, fresh for this sheet",
+    "reason": "Chosen from 8 premises without titles (prompts/match-1.md)."
+   }
+  },
+  {
+   "kind": "drama",
+   "twist": "solver-to-implicated",
+   "state": "too few to say",
+   "expected": 0.898,
+   "options": [
+    "big-love",
+    "in-treatment",
+    "treme",
+    "drops-of-god",
+    "swagger",
+    "dear-edward",
+    "empire-falls",
+    "half-man"
+   ],
+   "parent": null,
+   "has": null,
+   "evidence": {
+    "tag": "judged",
+    "by": "a language model, fresh for this sheet",
+    "reason": "Chosen from 8 premises without titles (prompts/match-1.md)."
+   }
+  },
+  {
+   "kind": "science fiction",
+   "twist": "private-to-public",
+   "state": "too few to say",
+   "expected": 0.887,
+   "options": [
+    "dr-brain",
+    "dune-prophecy",
+    "extrapolations",
+    "fired-on-mars",
+    "garcia",
+    "hello-tomorrow",
+    "lanterns",
+    "lovecraft-country"
+   ],
+   "parent": "dr-brain",
+   "has": "One scientist's search for what happened to his own family",
+   "evidence": {
+    "tag": "judged",
+    "by": "a language model, fresh for this sheet",
+    "reason": "Chosen from 8 premises without titles (prompts/match-1.md)."
+   }
+  },
+  {
+   "kind": "thriller",
+   "twist": "many-to-one",
+   "state": "too few to say",
+   "expected": 0.831,
+   "options": [
+    "echo-3",
+    "imperfect-women",
+    "land-of-women",
+    "last-seen",
+    "losing-alice",
+    "prime-target",
+    "run",
+    "spy-master"
+   ],
+   "parent": "imperfect-women",
+   "has": "Three longtime women friends share the story",
+   "evidence": {
+    "tag": "judged",
+    "by": "a language model, fresh for this sheet",
+    "reason": "Chosen from 8 premises without titles (prompts/match-1.md)."
+   }
+  },
+  {
+   "kind": "comedy",
+   "twist": "impossible-to-real",
+   "state": "too few to say",
+   "expected": 0.813,
+   "options": [
+    "mythic-quest",
+    "ted-lasso",
+    "the-morning-show",
+    "and-just-like-that",
+    "animals",
+    "crashing",
+    "hung",
+    "loot"
+   ],
+   "parent": "animals",
+   "has": "Talking animals and a gas that dissolves all human life",
+   "evidence": {
+    "tag": "judged",
+    "by": "a language model, fresh for this sheet",
+    "reason": "Chosen from 8 premises without titles (prompts/match-1.md)."
+   }
+  },
+  {
+   "kind": "comedy",
+   "twist": "chance-to-intent",
+   "state": "too few to say",
+   "expected": 0.812,
+   "options": [
+    "physical",
+    "shrinking",
+    "starstruck",
+    "the-comeback",
+    "the-life-and-times-of-tim",
+    "the-white-lotus",
+    "doll-and-em",
+    "enlightened"
+   ],
+   "parent": "shrinking",
+   "has": "A wife's death that no one planned leaves him grieving",
+   "evidence": {
+    "tag": "judged",
+    "by": "a language model, fresh for this sheet",
+    "reason": "Chosen from 8 premises without titles (prompts/match-1.md)."
+   }
+  },
+  {
+   "kind": "drama",
+   "twist": "outsider-to-insider",
+   "state": "too few to say",
+   "expected": 0.779,
+   "options": [
+    "its-a-sin",
+    "john-from-cincinnati",
+    "olive-kitteridge",
+    "parades-end",
+    "proud",
+    "tell-me-you-love-me",
+    "the-idol",
+    "the-new-pope"
+   ],
+   "parent": "its-a-sin",
+   "has": "Young gay men newly arrived in London, without power",
+   "evidence": {
+    "tag": "judged",
+    "by": "a language model, fresh for this sheet",
+    "reason": "Chosen from 8 premises without titles (prompts/match-1.md)."
+   }
+  },
+  {
+   "kind": "science fiction",
+   "twist": "everyday-to-danger",
+   "state": "too few to say",
+   "expected": 0.779,
+   "options": [
+    "for-all-mankind",
+    "westworld",
+    "foundation",
+    "invasion",
+    "see",
+    "silo",
+    "avenue-5",
+    "dark-matter"
+   ],
+   "parent": null,
+   "has": null,
+   "evidence": {
+    "tag": "judged",
+    "by": "a language model, fresh for this sheet",
+    "reason": "Chosen from 8 premises without titles (prompts/match-1.md)."
+   }
+  },
+  {
+   "kind": "period",
+   "twist": "outsider-to-insider",
+   "state": "too few to say",
+   "expected": 0.777,
+   "options": [
+    "winning-time",
+    "chernobyl",
+    "chief-of-war",
+    "franklin",
+    "lessons-in-chemistry",
+    "masters-of-the-air",
+    "the-big-cigar",
+    "the-completely-made-up-adventures-of-dick-turpin"
+   ],
+   "parent": "lessons-in-chemistry",
+   "has": "A fired woman chemist, newcomer to television, shut out of science",
+   "evidence": {
+    "tag": "judged",
+    "by": "a language model, fresh for this sheet",
+    "reason": "Chosen from 8 premises without titles (prompts/match-1.md)."
+   }
+  },
+  {
+   "kind": "thriller",
+   "twist": "outsider-to-insider",
+   "state": "too few to say",
+   "expected": 0.756,
+   "options": [
+    "the-crowded-room",
+    "the-eastern-gate",
+    "the-hunt",
+    "the-last-frontier",
+    "slow-horses",
+    "industry",
+    "tehran",
+    "adventure-time-fionna-and-cake"
+   ],
+   "parent": "industry",
+   "has": "Young graduates starting at the bottom of an investment bank",
+   "evidence": {
+    "tag": "judged",
+    "by": "a language model, fresh for this sheet",
+    "reason": "Chosen from 8 premises without titles (prompts/match-1.md)."
+   }
+  },
+  {
+   "kind": "crime",
+   "twist": "real-to-impossible",
+   "state": "too few to say",
+   "expected": 0.75,
+   "options": [
+    "black-bird",
+    "city-on-fire",
+    "dope-thief",
+    "dtf-st-louis",
+    "duster",
+    "get-millie-black",
+    "lucky",
+    "mare-of-easttown"
+   ],
+   "parent": "mare-of-easttown",
+   "has": "A realistic small-town murder case with nothing unnatural",
+   "evidence": {
+    "tag": "judged",
+    "by": "a language model, fresh for this sheet",
+    "reason": "Chosen from 8 premises without titles (prompts/match-1.md)."
+   }
+  },
+  {
+   "kind": "period",
+   "twist": "striving-to-coping",
+   "state": "too few to say",
+   "expected": 0.75,
+   "options": [
+    "the-essex-serpent",
+    "the-pacific",
+    "the-seduction",
+    "the-sympathizer",
+    "veneno",
+    "the-gilded-age",
+    "dickinson",
+    "the-deuce"
+   ],
+   "parent": "the-gilded-age",
+   "has": "Bertha Russell's ambition to climb to the top of society",
+   "evidence": {
+    "tag": "judged",
+    "by": "a language model, fresh for this sheet",
+    "reason": "Chosen from 8 premises without titles (prompts/match-1.md)."
+   }
+  },
+  {
+   "kind": "crime",
+   "twist": "danger-to-everyday",
+   "state": "too few to say",
+   "expected": 0.731,
+   "options": [
+    "boardwalk-empire",
+    "barry",
+    "the-righteous-gemstones",
+    "euphoria",
+    "the-thaw",
+    "truth-be-told",
+    "bad-monkey",
+    "criminal-record"
+   ],
+   "parent": "barry",
+   "has": "A hitman's life of killing and hiding his past",
+   "evidence": {
+    "tag": "judged",
+    "by": "a language model, fresh for this sheet",
+    "reason": "Chosen from 8 premises without titles (prompts/match-1.md)."
+   }
+  },
+  {
+   "kind": "crime",
+   "twist": "joined-to-separate",
+   "state": "too few to say",
+   "expected": 0.619,
+   "options": [
+    "five-days",
+    "perry-mason",
+    "the-afterparty",
+    "the-mosquito-coast",
+    "tokyo-vice",
+    "women-in-blue",
+    "your-friends-and-neighbors",
+    "12-12-12"
+   ],
+   "parent": "the-mosquito-coast",
+   "has": "One family followed continuously on their flight through Mexico",
+   "evidence": {
+    "tag": "judged",
+    "by": "a language model, fresh for this sheet",
+    "reason": "Chosen from 8 premises without titles (prompts/match-1.md)."
+   }
+  },
+  {
+   "kind": "political",
+   "twist": "shifted-moment",
+   "state": "too few to say",
+   "expected": 0.614,
+   "options": [
+    "veep",
+    "succession",
+    "careme",
+    "suspicion",
+    "the-girls-on-the-bus",
+    "the-regime",
+    "when-no-one-sees-us",
+    "white-house-plumbers"
+   ],
+   "parent": "succession",
+   "has": "Succession fight told as it happens, in the patriarch's decline",
+   "evidence": {
+    "tag": "judged",
+    "by": "a language model, fresh for this sheet",
+    "reason": "Chosen from 8 premises without titles (prompts/match-1.md)."
+   }
+  },
+  {
+   "kind": "crime",
+   "twist": "young-to-grown",
+   "state": "too few to say",
+   "expected": 0.588,
+   "options": [
+    "black-bird",
+    "city-on-fire",
+    "dope-thief",
+    "dtf-st-louis",
+    "duster",
+    "get-millie-black",
+    "lucky",
+    "mare-of-easttown"
+   ],
+   "parent": "city-on-fire",
+   "has": "Teenagers and young people in the downtown music scene",
+   "evidence": {
+    "tag": "judged",
+    "by": "a language model, fresh for this sheet",
+    "reason": "Chosen from 8 premises without titles (prompts/match-1.md)."
+   }
+  },
+  {
+   "kind": "crime",
+   "twist": "coping-to-striving",
+   "state": "too few to say",
+   "expected": 0.579,
+   "options": [
+    "boardwalk-empire",
+    "barry",
+    "the-righteous-gemstones",
+    "euphoria",
+    "the-thaw",
+    "truth-be-told",
+    "bad-monkey",
+    "criminal-record"
+   ],
+   "parent": "euphoria",
+   "has": "A teenager adrift in drug addiction",
+   "evidence": {
+    "tag": "judged",
+    "by": "a language model, fresh for this sheet",
+    "reason": "Chosen from 8 premises without titles (prompts/match-1.md)."
+   }
+  },
+  {
+   "kind": "political",
+   "twist": "many-to-one",
+   "state": "too few to say",
+   "expected": 0.579,
+   "options": [
+    "veep",
+    "succession",
+    "careme",
+    "suspicion",
+    "the-girls-on-the-bus",
+    "the-regime",
+    "when-no-one-sees-us",
+    "white-house-plumbers"
+   ],
+   "parent": "suspicion",
+   "has": "Five suspects share the story",
+   "evidence": {
+    "tag": "judged",
+    "by": "a language model, fresh for this sheet",
+    "reason": "Chosen from 8 premises without titles (prompts/match-1.md)."
+   }
+  },
+  {
+   "kind": "science fiction",
+   "twist": "real-to-impossible",
+   "state": "too few to say",
+   "expected": 0.579,
+   "options": [
+    "made-for-love",
+    "monarch-legacy-of-monsters",
+    "raised-by-wolves",
+    "severance",
+    "sugar",
+    "the-last-of-us",
+    "constellation",
+    "dmz"
+   ],
+   "parent": "dmz",
+   "has": "A war-torn Manhattan with no unnatural element",
+   "evidence": {
+    "tag": "judged",
+    "by": "a language model, fresh for this sheet",
+    "reason": "Chosen from 8 premises without titles (prompts/match-1.md)."
+   }
+  },
+  {
+   "kind": "drama",
+   "twist": "implicated-to-solver",
+   "state": "too few to say",
+   "expected": 0.553,
+   "options": [
+    "the-passion",
+    "the-young-pope",
+    "we-are-who-we-are",
+    "big-love",
+    "in-treatment",
+    "treme",
+    "drops-of-god",
+    "swagger"
+   ],
+   "parent": "the-passion",
+   "has": "Jesus, the condemned victim of the authorities' plot",
+   "evidence": {
+    "tag": "judged",
+    "by": "a language model, fresh for this sheet",
+    "reason": "Chosen from 8 premises without titles (prompts/match-1.md)."
+   }
+  },
+  {
+   "kind": "science fiction",
+   "twist": "separate-to-joined",
+   "state": "too few to say",
+   "expected": 0.552,
+   "options": [
+    "dr-brain",
+    "dune-prophecy",
+    "extrapolations",
+    "fired-on-mars",
+    "garcia",
+    "hello-tomorrow",
+    "lanterns",
+    "lovecraft-country"
+   ],
+   "parent": "extrapolations",
+   "has": "Anthology of interconnected stories with different people across decades",
+   "evidence": {
+    "tag": "judged",
+    "by": "a language model, fresh for this sheet",
+    "reason": "Chosen from 8 premises without titles (prompts/match-1.md)."
+   }
+  },
+  {
+   "kind": "period",
+   "twist": "implicated-to-solver",
+   "state": "too few to say",
+   "expected": 0.531,
+   "options": [
+    "gentleman-jack",
+    "pachinko",
+    "palm-royale",
+    "rome",
+    "the-buccaneers",
+    "winning-time",
+    "chernobyl",
+    "chief-of-war"
+   ],
+   "parent": "pachinko",
+   "has": "Sunja, who suffers discrimination and colonial rule",
+   "evidence": {
+    "tag": "judged",
+    "by": "a language model, fresh for this sheet",
+    "reason": "Chosen from 8 premises without titles (prompts/match-1.md)."
+   }
+  },
+  {
+   "kind": "political",
+   "twist": "striving-to-coping",
+   "state": "too few to say",
+   "expected": 0.52,
+   "options": [
+    "veep",
+    "succession",
+    "careme",
+    "suspicion",
+    "the-girls-on-the-bus",
+    "the-regime",
+    "when-no-one-sees-us",
+    "white-house-plumbers"
+   ],
+   "parent": "veep",
+   "has": "Selina Meyer's pursuit of the presidency",
+   "evidence": {
+    "tag": "judged",
+    "by": "a language model, fresh for this sheet",
+    "reason": "Chosen from 8 premises without titles (prompts/match-1.md)."
+   }
+  },
+  {
+   "kind": "drama",
+   "twist": "public-to-private",
+   "state": "too few to say",
+   "expected": 0.499,
+   "options": [
+    "dear-edward",
+    "empire-falls",
+    "half-man",
+    "its-a-sin",
+    "john-from-cincinnati",
+    "olive-kitteridge",
+    "parades-end",
+    "proud"
+   ],
+   "parent": "its-a-sin",
+   "has": "The HIV/AIDS crisis striking a whole community and decade",
+   "evidence": {
+    "tag": "judged",
+    "by": "a language model, fresh for this sheet",
+    "reason": "Chosen from 8 premises without titles (prompts/match-1.md)."
+   }
+  },
+  {
+   "kind": "drama",
+   "twist": "everyday-to-danger",
+   "state": "too few to say",
+   "expected": 0.498,
+   "options": [
+    "tell-me-you-love-me",
+    "the-idol",
+    "the-new-pope",
+    "the-passion",
+    "the-young-pope",
+    "we-are-who-we-are",
+    "big-love",
+    "in-treatment"
+   ],
+   "parent": "we-are-who-we-are",
+   "has": "Teenagers' first love, friendship and self-discovery",
+   "evidence": {
+    "tag": "judged",
+    "by": "a language model, fresh for this sheet",
+    "reason": "Chosen from 8 premises without titles (prompts/match-1.md)."
+   }
+  },
+  {
+   "kind": "fantasy",
+   "twist": "solver-to-implicated",
+   "state": "too few to say",
+   "expected": 0.496,
+   "options": [
+    "game-of-thrones",
+    "true-blood",
+    "close-enough",
+    "his-dark-materials",
+    "house-of-the-dragon",
+    "the-leftovers",
+    "peacemaker",
+    "before"
+   ],
+   "parent": "before",
+   "has": "A psychiatrist looking into a disturbed child's mysterious episodes",
+   "evidence": {
+    "tag": "judged",
+    "by": "a language model, fresh for this sheet",
+    "reason": "Chosen from 8 premises without titles (prompts/match-1.md)."
+   }
+  },
+  {
+   "kind": "thriller",
+   "twist": "public-to-private",
+   "state": "too few to say",
+   "expected": 0.48,
+   "options": [
+    "bad-sisters",
+    "surface",
+    "disclaimer",
+    "down-cemetery-road",
+    "echo-3",
+    "imperfect-women",
+    "land-of-women",
+    "last-seen"
+   ],
+   "parent": null,
+   "has": null,
+   "evidence": {
+    "tag": "judged",
+    "by": "a language model, fresh for this sheet",
+    "reason": "Chosen from 8 premises without titles (prompts/match-1.md)."
+   }
+  },
+  {
+   "kind": "thriller",
+   "twist": "everyday-to-danger",
+   "state": "too few to say",
+   "expected": 0.479,
+   "options": [
+    "losing-alice",
+    "prime-target",
+    "run",
+    "spy-master",
+    "the-crowded-room",
+    "the-eastern-gate",
+    "the-hunt",
+    "the-last-frontier"
+   ],
+   "parent": "run",
+   "has": "A suburban woman's reunion and romance with her college boyfriend",
+   "evidence": {
+    "tag": "judged",
+    "by": "a language model, fresh for this sheet",
+    "reason": "Chosen from 8 premises without titles (prompts/match-1.md)."
+   }
+  },
+  {
+   "kind": "period",
+   "twist": "everyday-to-danger",
+   "state": "too few to say",
+   "expected": 0.477,
+   "options": [
+    "franklin",
+    "lessons-in-chemistry",
+    "masters-of-the-air",
+    "the-big-cigar",
+    "the-completely-made-up-adventures-of-dick-turpin",
+    "the-essex-serpent",
+    "the-pacific",
+    "the-seduction"
+   ],
+   "parent": "lessons-in-chemistry",
+   "has": "A chemist's work struggles and cooking show",
+   "evidence": {
+    "tag": "judged",
+    "by": "a language model, fresh for this sheet",
+    "reason": "Chosen from 8 premises without titles (prompts/match-1.md)."
+   }
+  },
+  {
+   "kind": "horror",
+   "twist": "solver-to-implicated",
+   "state": "too few to say",
+   "expected": 0.474,
+   "options": [
+    "servant",
+    "true-detective",
+    "pretty-little-liars",
+    "velma",
+    "liseys-story",
+    "sharp-objects",
+    "the-baby"
+   ],
+   "parent": "sharp-objects",
+   "has": "A reporter investigating the murders of two girls",
+   "evidence": {
+    "tag": "judged",
+    "by": "a language model, fresh for this sheet",
+    "reason": "Chosen from 7 premises without titles (prompts/match-1.md)."
+   }
+  },
+  {
+   "kind": "political",
+   "twist": "one-to-many",
+   "state": "too few to say",
+   "expected": 0.472,
+   "options": [
+    "veep",
+    "succession",
+    "careme",
+    "suspicion",
+    "the-girls-on-the-bus",
+    "the-regime",
+    "when-no-one-sees-us",
+    "white-house-plumbers"
+   ],
+   "parent": "careme",
+   "has": "One chef's life and rise carries the story",
+   "evidence": {
+    "tag": "judged",
+    "by": "a language model, fresh for this sheet",
+    "reason": "Chosen from 8 premises without titles (prompts/match-1.md)."
+   }
+  },
+  {
+   "kind": "science fiction",
+   "twist": "young-to-grown",
+   "state": "too few to say",
+   "expected": 0.468,
+   "options": [
+    "for-all-mankind",
+    "westworld",
+    "foundation",
+    "invasion",
+    "see",
+    "silo",
+    "avenue-5",
+    "dark-matter"
+   ],
+   "parent": null,
+   "has": null,
+   "evidence": {
+    "tag": "judged",
+    "by": "a language model, fresh for this sheet",
+    "reason": "Chosen from 8 premises without titles (prompts/match-1.md)."
+   }
+  },
+  {
+   "kind": "science fiction",
+   "twist": "coping-to-striving",
+   "state": "too few to say",
+   "expected": 0.454,
+   "options": [
+    "made-for-love",
+    "monarch-legacy-of-monsters",
+    "raised-by-wolves",
+    "severance",
+    "sugar",
+    "the-last-of-us",
+    "constellation",
+    "dmz"
+   ],
+   "parent": "severance",
+   "has": "Employees stuck in numbing work, splitting off their personal lives",
+   "evidence": {
+    "tag": "judged",
+    "by": "a language model, fresh for this sheet",
+    "reason": "Chosen from 8 premises without titles (prompts/match-1.md)."
+   }
+  },
+  {
+   "kind": "crime",
+   "twist": "characters-to-real-people",
+   "state": "too few to say",
+   "expected": 0.453,
+   "options": [
+    "five-days",
+    "perry-mason",
+    "the-afterparty",
+    "the-mosquito-coast",
+    "tokyo-vice",
+    "women-in-blue",
+    "your-friends-and-neighbors",
+    "12-12-12"
+   ],
+   "parent": "12-12-12",
+   "has": "An invented mastermind, crew and heist",
+   "evidence": {
+    "tag": "judged",
+    "by": "a language model, fresh for this sheet",
+    "reason": "Chosen from 8 premises without titles (prompts/match-1.md)."
+   }
+  },
+  {
+   "kind": "science fiction",
+   "twist": "joined-to-separate",
+   "state": "too few to say",
+   "expected": 0.446,
+   "options": [
+    "dr-brain",
+    "dune-prophecy",
+    "extrapolations",
+    "fired-on-mars",
+    "garcia",
+    "hello-tomorrow",
+    "lanterns",
+    "lovecraft-country"
+   ],
+   "parent": "lanterns",
+   "has": "The same two Lanterns follow one murder investigation throughout",
+   "evidence": {
+    "tag": "judged",
+    "by": "a language model, fresh for this sheet",
+    "reason": "Chosen from 8 premises without titles (prompts/match-1.md)."
+   }
+  },
+  {
+   "kind": "crime",
+   "twist": "grown-to-young",
+   "state": "too few to say",
+   "expected": 0.439,
+   "options": [
+    "black-bird",
+    "city-on-fire",
+    "dope-thief",
+    "dtf-st-louis",
+    "duster",
+    "get-millie-black",
+    "lucky",
+    "mare-of-easttown"
+   ],
+   "parent": "dtf-st-louis",
+   "has": "Three middle-aged adults in a love triangle",
+   "evidence": {
+    "tag": "judged",
+    "by": "a language model, fresh for this sheet",
+    "reason": "Chosen from 8 premises without titles (prompts/match-1.md)."
+   }
+  },
+  {
+   "kind": "horror",
+   "twist": "shifted-moment",
+   "state": "too few to say",
+   "expected": 0.435,
+   "options": [
+    "true-detective",
+    "pretty-little-liars",
+    "velma",
+    "liseys-story",
+    "sharp-objects",
+    "the-baby",
+    "servant"
+   ],
+   "parent": "pretty-little-liars",
+   "has": "Present-day stalking rooted in the mothers' 1999 party",
+   "evidence": {
+    "tag": "judged",
+    "by": "a language model, fresh for this sheet",
+    "reason": "Chosen from 7 premises without titles (prompts/match-1.md)."
+   }
+  },
+  {
+   "kind": "fantasy",
+   "twist": "outsider-to-insider",
+   "state": "too few to say",
+   "expected": 0.418,
+   "options": [
+    "creature-commandos",
+    "harry-potter",
+    "kite-man-hell-yeah",
+    "my-magic-closet",
+    "santa-inc",
+    "shining-girls",
+    "the-penguin",
+    "time-bandits"
+   ],
+   "parent": "harry-potter",
+   "has": "Harry, a newcomer to the wizarding world and school",
+   "evidence": {
+    "tag": "judged",
+    "by": "a language model, fresh for this sheet",
+    "reason": "Chosen from 8 premises without titles (prompts/match-1.md)."
+   }
+  },
+  {
+   "kind": "fantasy",
+   "twist": "striving-to-coping",
+   "state": "too few to say",
+   "expected": 0.416,
+   "options": [
+    "widows-bay",
+    "game-of-thrones",
+    "true-blood",
+    "close-enough",
+    "his-dark-materials",
+    "house-of-the-dragon",
+    "the-leftovers",
+    "peacemaker"
+   ],
+   "parent": "game-of-thrones",
+   "has": "Rival claimants fighting to win the Iron Throne",
+   "evidence": {
+    "tag": "judged",
+    "by": "a language model, fresh for this sheet",
+    "reason": "Chosen from 8 premises without titles (prompts/match-1.md)."
+   }
+  },
+  {
+   "kind": "horror",
+   "twist": "many-to-one",
+   "state": "too few to say",
+   "expected": 0.415,
+   "options": [
+    "pretty-little-liars",
+    "velma",
+    "liseys-story",
+    "sharp-objects",
+    "the-baby",
+    "servant",
+    "true-detective"
+   ],
+   "parent": "pretty-little-liars",
+   "has": "Five teenage girls share the story as an anonymous stalker's targets",
+   "evidence": {
+    "tag": "judged",
+    "by": "a language model, fresh for this sheet",
+    "reason": "Chosen from 7 premises without titles (prompts/match-2.md)."
+   }
+  },
+  {
+   "kind": "fantasy",
+   "twist": "one-to-many",
+   "state": "too few to say",
+   "expected": 0.403,
+   "options": [
+    "before",
+    "creature-commandos",
+    "harry-potter",
+    "kite-man-hell-yeah",
+    "my-magic-closet",
+    "santa-inc",
+    "shining-girls",
+    "the-penguin"
+   ],
+   "parent": "santa-inc",
+   "has": "Candy Smalls alone carries the story, chasing the Santa job",
+   "evidence": {
+    "tag": "judged",
+    "by": "a language model, fresh for this sheet",
+    "reason": "Chosen from 8 premises without titles (prompts/match-2.md)."
+   }
+  },
+  {
+   "kind": "political",
+   "twist": "private-to-public",
+   "state": "too few to say",
+   "expected": 0.397,
+   "options": [
+    "veep",
+    "succession",
+    "careme",
+    "suspicion",
+    "the-girls-on-the-bus",
+    "the-regime",
+    "when-no-one-sees-us",
+    "white-house-plumbers"
+   ],
+   "parent": "suspicion",
+   "has": "A kidnapping that upends only five suspects and one family",
+   "evidence": {
+    "tag": "judged",
+    "by": "a language model, fresh for this sheet",
+    "reason": "Chosen from 8 premises without titles (prompts/match-2.md)."
+   }
+  },
+  {
+   "kind": "horror",
+   "twist": "striving-to-coping",
+   "state": "too few to say",
+   "expected": 0.383,
+   "options": [
+    "velma",
+    "liseys-story",
+    "sharp-objects",
+    "the-baby",
+    "servant",
+    "true-detective",
+    "pretty-little-liars"
+   ],
+   "parent": null,
+   "has": null,
+   "evidence": {
+    "tag": "judged",
+    "by": "a language model, fresh for this sheet",
+    "reason": "Chosen from 7 premises without titles (prompts/match-2.md)."
+   }
+  },
+  {
+   "kind": "political",
+   "twist": "implicated-to-solver",
+   "state": "too few to say",
+   "expected": 0.382,
+   "options": [
+    "veep",
+    "succession",
+    "careme",
+    "suspicion",
+    "the-girls-on-the-bus",
+    "the-regime",
+    "when-no-one-sees-us",
+    "white-house-plumbers"
+   ],
+   "parent": "suspicion",
+   "has": "Five people identified by police as suspects in a kidnapping",
+   "evidence": {
+    "tag": "judged",
+    "by": "a language model, fresh for this sheet",
+    "reason": "Chosen from 8 premises without titles (prompts/match-2.md)."
+   }
+  },
+  {
+   "kind": "horror",
+   "twist": "outsider-to-insider",
+   "state": "too few to say",
+   "expected": 0.369,
+   "options": [
+    "liseys-story",
+    "sharp-objects",
+    "the-baby",
+    "servant",
+    "true-detective",
+    "pretty-little-liars",
+    "velma"
+   ],
+   "parent": null,
+   "has": null,
+   "evidence": {
+    "tag": "judged",
+    "by": "a language model, fresh for this sheet",
+    "reason": "Chosen from 7 premises without titles (prompts/match-2.md)."
+   }
+  },
+  {
+   "kind": "thriller",
+   "twist": "danger-to-everyday",
+   "state": "too few to say",
+   "expected": 0.357,
+   "options": [
+    "slow-horses",
+    "industry",
+    "tehran",
+    "adventure-time-fionna-and-cake",
+    "bad-sisters",
+    "surface",
+    "disclaimer",
+    "down-cemetery-road"
+   ],
+   "parent": "tehran",
+   "has": "A Mossad agent on a perilous undercover mission in Iran's capital",
+   "evidence": {
+    "tag": "judged",
+    "by": "a language model, fresh for this sheet",
+    "reason": "Chosen from 8 premises without titles (prompts/match-2.md)."
+   }
+  },
+  {
+   "kind": "thriller",
+   "twist": "separate-to-joined",
+   "state": "too few to say",
+   "expected": 0.354,
+   "options": [
+    "echo-3",
+    "imperfect-women",
+    "land-of-women",
+    "last-seen",
+    "losing-alice",
+    "prime-target",
+    "run",
+    "spy-master"
+   ],
+   "parent": null,
+   "has": null,
+   "evidence": {
+    "tag": "judged",
+    "by": "a language model, fresh for this sheet",
+    "reason": "Chosen from 8 premises without titles (prompts/match-2.md)."
+   }
+  },
+  {
+   "kind": "drama",
+   "twist": "separate-to-joined",
+   "state": "too few to say",
+   "expected": 0.352,
+   "options": [
+    "treme",
+    "drops-of-god",
+    "swagger",
+    "dear-edward",
+    "empire-falls",
+    "half-man",
+    "its-a-sin",
+    "john-from-cincinnati"
+   ],
+   "parent": null,
+   "has": null,
+   "evidence": {
+    "tag": "judged",
+    "by": "a language model, fresh for this sheet",
+    "reason": "Chosen from 8 premises without titles (prompts/match-2.md)."
+   }
+  },
+  {
+   "kind": "horror",
+   "twist": "one-to-many",
+   "state": "too few to say",
+   "expected": 0.346,
+   "options": [
+    "sharp-objects",
+    "the-baby",
+    "servant",
+    "true-detective",
+    "pretty-little-liars",
+    "velma",
+    "liseys-story"
+   ],
+   "parent": "sharp-objects",
+   "has": "Camille alone carries the story, investigating murders and facing her demons",
+   "evidence": {
+    "tag": "judged",
+    "by": "a language model, fresh for this sheet",
+    "reason": "Chosen from 7 premises without titles (prompts/match-2.md)."
+   }
+  },
+  {
+   "kind": "drama",
+   "twist": "danger-to-everyday",
+   "state": "too few to say",
+   "expected": 0.343,
+   "options": [
+    "olive-kitteridge",
+    "parades-end",
+    "proud",
+    "tell-me-you-love-me",
+    "the-idol",
+    "the-new-pope",
+    "the-passion",
+    "the-young-pope"
+   ],
+   "parent": "the-passion",
+   "has": "Jesus is hunted by the authorities, condemned and crucified",
+   "evidence": {
+    "tag": "judged",
+    "by": "a language model, fresh for this sheet",
+    "reason": "Chosen from 8 premises without titles (prompts/match-2.md)."
+   }
+  },
+  {
+   "kind": "thriller",
+   "twist": "real-to-impossible",
+   "state": "too few to say",
+   "expected": 0.341,
+   "options": [
+    "the-crowded-room",
+    "the-eastern-gate",
+    "the-hunt",
+    "the-last-frontier",
+    "slow-horses",
+    "industry",
+    "tehran",
+    "adventure-time-fionna-and-cake"
+   ],
+   "parent": "industry",
+   "has": "Graduates at a London investment bank in an entirely realistic world",
+   "evidence": {
+    "tag": "judged",
+    "by": "a language model, fresh for this sheet",
+    "reason": "Chosen from 8 premises without titles (prompts/match-2.md)."
+   }
+  },
+  {
+   "kind": "science fiction",
+   "twist": "characters-to-real-people",
+   "state": "too few to say",
+   "expected": 0.337,
+   "options": [
+    "for-all-mankind",
+    "westworld",
+    "foundation",
+    "invasion",
+    "see",
+    "silo",
+    "avenue-5",
+    "dark-matter"
+   ],
+   "parent": "avenue-5",
+   "has": "Invented crew and passengers stranded on a cruise ship",
+   "evidence": {
+    "tag": "judged",
+    "by": "a language model, fresh for this sheet",
+    "reason": "Chosen from 8 premises without titles (prompts/match-2.md)."
+   }
+  },
+  {
+   "kind": "period",
+   "twist": "separate-to-joined",
+   "state": "too few to say",
+   "expected": 0.335,
+   "options": [
+    "the-sympathizer",
+    "veneno",
+    "the-gilded-age",
+    "dickinson",
+    "the-deuce",
+    "gentleman-jack",
+    "pachinko",
+    "palm-royale"
+   ],
+   "parent": null,
+   "has": null,
+   "evidence": {
+    "tag": "judged",
+    "by": "a language model, fresh for this sheet",
+    "reason": "Chosen from 8 premises without titles (prompts/match-2.md)."
+   }
+  },
+  {
+   "kind": "drama",
+   "twist": "real-to-impossible",
+   "state": "too few to say",
+   "expected": 0.333,
+   "options": [
+    "we-are-who-we-are",
+    "big-love",
+    "in-treatment",
+    "treme",
+    "drops-of-god",
+    "swagger",
+    "dear-edward",
+    "empire-falls"
+   ],
+   "parent": "dear-edward",
+   "has": "A realistic world where a boy alone survives a plane crash",
+   "evidence": {
+    "tag": "judged",
+    "by": "a language model, fresh for this sheet",
+    "reason": "Chosen from 8 premises without titles (prompts/match-2.md)."
+   }
+  },
+  {
+   "kind": "science fiction",
+   "twist": "grown-to-young",
+   "state": "too few to say",
+   "expected": 0.332,
+   "options": [
+    "made-for-love",
+    "monarch-legacy-of-monsters",
+    "raised-by-wolves",
+    "severance",
+    "sugar",
+    "the-last-of-us",
+    "constellation",
+    "dmz"
+   ],
+   "parent": "severance",
+   "has": "Adult office employees with working lives and personal lives",
+   "evidence": {
+    "tag": "judged",
+    "by": "a language model, fresh for this sheet",
+    "reason": "Chosen from 8 premises without titles (prompts/match-2.md)."
+   }
+  },
+  {
+   "kind": "fantasy",
+   "twist": "implicated-to-solver",
+   "state": "too few to say",
+   "expected": 0.302,
+   "options": [
+    "time-bandits",
+    "widows-bay",
+    "game-of-thrones",
+    "true-blood",
+    "close-enough",
+    "his-dark-materials",
+    "house-of-the-dragon",
+    "the-leftovers"
+   ],
+   "parent": "the-leftovers",
+   "has": "People passively suffering the unexplained disappearance of their loved ones",
+   "evidence": {
+    "tag": "judged",
+    "by": "a language model, fresh for this sheet",
+    "reason": "Chosen from 8 premises without titles (prompts/match-2.md)."
+   }
+  },
+  {
+   "kind": "period",
+   "twist": "coping-to-striving",
+   "state": "too few to say",
+   "expected": 0.299,
+   "options": [
+    "rome",
+    "the-buccaneers",
+    "winning-time",
+    "chernobyl",
+    "chief-of-war",
+    "franklin",
+    "lessons-in-chemistry",
+    "masters-of-the-air"
+   ],
+   "parent": null,
+   "has": null,
+   "evidence": {
+    "tag": "judged",
+    "by": "a language model, fresh for this sheet",
+    "reason": "Chosen from 8 premises without titles (prompts/match-2.md)."
+   }
+  },
+  {
+   "kind": "crime",
+   "twist": "impossible-to-real",
+   "state": "too few to say",
+   "expected": 0.297,
+   "options": [
+    "boardwalk-empire",
+    "barry",
+    "the-righteous-gemstones",
+    "euphoria",
+    "the-thaw",
+    "truth-be-told",
+    "bad-monkey",
+    "criminal-record"
+   ],
+   "parent": null,
+   "has": null,
+   "evidence": {
+    "tag": "judged",
+    "by": "a language model, fresh for this sheet",
+    "reason": "Chosen from 8 premises without titles (prompts/match-2.md)."
+   }
+  },
+  {
+   "kind": "crime",
+   "twist": "chance-to-intent",
+   "state": "too few to say",
+   "expected": 0.291,
+   "options": [
+    "five-days",
+    "perry-mason",
+    "the-afterparty",
+    "the-mosquito-coast",
+    "tokyo-vice",
+    "women-in-blue",
+    "your-friends-and-neighbors",
+    "12-12-12"
+   ],
+   "parent": "your-friends-and-neighbors",
+   "has": "Coop's divorce and job loss, which simply befall him",
+   "evidence": {
+    "tag": "judged",
+    "by": "a language model, fresh for this sheet",
+    "reason": "Chosen from 8 premises without titles (prompts/match-2.md)."
+   }
+  },
+  {
+   "kind": "thriller",
+   "twist": "joined-to-separate",
+   "state": "too few to say",
+   "expected": 0.288,
+   "options": [
+    "bad-sisters",
+    "surface",
+    "disclaimer",
+    "down-cemetery-road",
+    "echo-3",
+    "imperfect-women",
+    "land-of-women",
+    "last-seen"
+   ],
+   "parent": "last-seen",
+   "has": "One dispatcher followed throughout over his own missing daughter",
+   "evidence": {
+    "tag": "judged",
+    "by": "a language model, fresh for this sheet",
+    "reason": "Chosen from 8 premises without titles (prompts/match-2.md)."
+   }
+  },
+  {
+   "kind": "horror",
+   "twist": "private-to-public",
+   "state": "too few to say",
+   "expected": 0.287,
+   "options": [
+    "the-baby",
+    "servant",
+    "true-detective",
+    "pretty-little-liars",
+    "velma",
+    "liseys-story",
+    "sharp-objects"
+   ],
+   "parent": "servant",
+   "has": "One couple's private grief over their dead baby",
+   "evidence": {
+    "tag": "judged",
+    "by": "a language model, fresh for this sheet",
+    "reason": "Chosen from 7 premises without titles (prompts/match-2.md)."
+   }
+  },
+  {
+   "kind": "drama",
+   "twist": "young-to-grown",
+   "state": "too few to say",
+   "expected": 0.279,
+   "options": [
+    "half-man",
+    "its-a-sin",
+    "john-from-cincinnati",
+    "olive-kitteridge",
+    "parades-end",
+    "proud",
+    "tell-me-you-love-me",
+    "the-idol"
+   ],
+   "parent": "its-a-sin",
+   "has": "Young gay men newly arrived in London, finding themselves",
+   "evidence": {
+    "tag": "judged",
+    "by": "a language model, fresh for this sheet",
+    "reason": "Chosen from 8 premises without titles (prompts/match-2.md)."
+   }
+  },
+  {
+   "kind": "thriller",
+   "twist": "young-to-grown",
+   "state": "too few to say",
+   "expected": 0.277,
+   "options": [
+    "losing-alice",
+    "prime-target",
+    "run",
+    "spy-master",
+    "the-crowded-room",
+    "the-eastern-gate",
+    "the-hunt",
+    "the-last-frontier"
+   ],
+   "parent": "prime-target",
+   "has": "A doctoral student still under his supervisor as lead",
+   "evidence": {
+    "tag": "judged",
+    "by": "a language model, fresh for this sheet",
+    "reason": "Chosen from 8 premises without titles (prompts/match-2.md)."
+   }
+  },
+  {
+   "kind": "thriller",
+   "twist": "coping-to-striving",
+   "state": "too few to say",
+   "expected": 0.274,
+   "options": [
+    "slow-horses",
+    "industry",
+    "tehran",
+    "adventure-time-fionna-and-cake",
+    "bad-sisters",
+    "surface",
+    "disclaimer",
+    "down-cemetery-road"
+   ],
+   "parent": "slow-horses",
+   "has": "Failed MI5 agents stuck in drudgery at a banishment office",
+   "evidence": {
+    "tag": "judged",
+    "by": "a language model, fresh for this sheet",
+    "reason": "Chosen from 8 premises without titles (prompts/match-2.md)."
+   }
+  },
+  {
+   "kind": "fantasy",
+   "twist": "public-to-private",
+   "state": "too few to say",
+   "expected": 0.271,
+   "options": [
+    "peacemaker",
+    "before",
+    "creature-commandos",
+    "harry-potter",
+    "kite-man-hell-yeah",
+    "my-magic-closet",
+    "santa-inc",
+    "shining-girls"
+   ],
+   "parent": "harry-potter",
+   "has": "A whole wizarding world threatened by Voldemort's return",
+   "evidence": {
+    "tag": "judged",
+    "by": "a language model, fresh for this sheet",
+    "reason": "Chosen from 8 premises without titles (prompts/match-2.md)."
+   }
+  },
+  {
+   "kind": "drama",
+   "twist": "joined-to-separate",
+   "state": "too few to say",
+   "expected": 0.269,
+   "options": [
+    "the-new-pope",
+    "the-passion",
+    "the-young-pope",
+    "we-are-who-we-are",
+    "big-love",
+    "in-treatment",
+    "treme",
+    "drops-of-god"
+   ],
+   "parent": "drops-of-god",
+   "has": "The same two heirs followed throughout their wine contest and quest",
+   "evidence": {
+    "tag": "judged",
+    "by": "a language model, fresh for this sheet",
+    "reason": "Chosen from 8 premises without titles (prompts/match-2.md)."
+   }
+  },
+  {
+   "kind": "period",
+   "twist": "joined-to-separate",
+   "state": "too few to say",
+   "expected": 0.267,
+   "options": [
+    "the-big-cigar",
+    "the-completely-made-up-adventures-of-dick-turpin",
+    "the-essex-serpent",
+    "the-pacific",
+    "the-seduction",
+    "the-sympathizer",
+    "veneno",
+    "the-gilded-age"
+   ],
+   "parent": "the-sympathizer",
+   "has": "One spy followed throughout, from Vietnam to California",
+   "evidence": {
+    "tag": "judged",
+    "by": "a language model, fresh for this sheet",
+    "reason": "Chosen from 8 premises without titles (prompts/match-2.md)."
+   }
+  },
+  {
+   "kind": "fantasy",
+   "twist": "everyday-to-danger",
+   "state": "too few to say",
+   "expected": 0.266,
+   "options": [
+    "the-penguin",
+    "time-bandits",
+    "widows-bay",
+    "game-of-thrones",
+    "true-blood",
+    "close-enough",
+    "his-dark-materials",
+    "house-of-the-dragon"
+   ],
+   "parent": "close-enough",
+   "has": "A couple, daughter and divorced friends in normal domestic crises",
+   "evidence": {
+    "tag": "judged",
+    "by": "a language model, fresh for this sheet",
+    "reason": "Chosen from 8 premises without titles (prompts/match-2.md)."
+   }
+  },
+  {
+   "kind": "horror",
+   "twist": "implicated-to-solver",
+   "state": "too few to say",
+   "expected": 0.266,
+   "options": [
+    "servant",
+    "true-detective",
+    "pretty-little-liars",
+    "velma",
+    "liseys-story",
+    "sharp-objects",
+    "the-baby"
+   ],
+   "parent": "pretty-little-liars",
+   "has": "Teenage girls who are victims targeted by an anonymous stalker",
+   "evidence": {
+    "tag": "judged",
+    "by": "a language model, fresh for this sheet",
+    "reason": "Chosen from 7 premises without titles (prompts/match-2.md)."
+   }
+  },
+  {
+   "kind": "horror",
+   "twist": "public-to-private",
+   "state": "too few to say",
+   "expected": 0.263,
+   "options": [
+    "true-detective",
+    "pretty-little-liars",
+    "velma",
+    "liseys-story",
+    "sharp-objects",
+    "the-baby",
+    "servant"
+   ],
+   "parent": null,
+   "has": null,
+   "evidence": {
+    "tag": "judged",
+    "by": "a language model, fresh for this sheet",
+    "reason": "Chosen from 7 premises without titles (prompts/match-2.md)."
+   }
+  },
+  {
+   "kind": "period",
+   "twist": "young-to-grown",
+   "state": "too few to say",
+   "expected": 0.26,
+   "options": [
+    "dickinson",
+    "the-deuce",
+    "gentleman-jack",
+    "pachinko",
+    "palm-royale",
+    "rome",
+    "the-buccaneers",
+    "winning-time"
+   ],
+   "parent": "the-buccaneers",
+   "has": "Five young women entering debutante season to find husbands",
+   "evidence": {
+    "tag": "judged",
+    "by": "a language model, fresh for this sheet",
+    "reason": "Chosen from 8 premises without titles (prompts/match-2.md)."
+   }
+  },
+  {
+   "kind": "horror",
+   "twist": "everyday-to-danger",
+   "state": "too few to say",
+   "expected": 0.244,
+   "options": [
+    "pretty-little-liars",
+    "velma",
+    "liseys-story",
+    "sharp-objects",
+    "the-baby",
+    "servant",
+    "true-detective"
+   ],
+   "parent": null,
+   "has": null,
+   "evidence": {
+    "tag": "judged",
+    "by": "a language model, fresh for this sheet",
+    "reason": "Chosen from 7 premises without titles (prompts/match-2.md)."
+   }
+  },
+  {
+   "kind": "political",
+   "twist": "real-to-impossible",
+   "state": "too few to say",
+   "expected": 0.239,
+   "options": [
+    "veep",
+    "succession",
+    "careme",
+    "suspicion",
+    "the-girls-on-the-bus",
+    "the-regime",
+    "when-no-one-sees-us",
+    "white-house-plumbers"
+   ],
+   "parent": "succession",
+   "has": "A realistic world of a media family fighting over succession",
+   "evidence": {
+    "tag": "judged",
+    "by": "a language model, fresh for this sheet",
+    "reason": "Chosen from 8 premises without titles (prompts/match-2.md)."
+   }
+  },
+  {
+   "kind": "political",
+   "twist": "separate-to-joined",
+   "state": "too few to say",
+   "expected": 0.239,
+   "options": [
+    "veep",
+    "succession",
+    "careme",
+    "suspicion",
+    "the-girls-on-the-bus",
+    "the-regime",
+    "when-no-one-sees-us",
+    "white-house-plumbers"
+   ],
+   "parent": null,
+   "has": null,
+   "evidence": {
+    "tag": "judged",
+    "by": "a language model, fresh for this sheet",
+    "reason": "Chosen from 8 premises without titles (prompts/match-2.md)."
+   }
+  },
+  {
+   "kind": "science fiction",
+   "twist": "impossible-to-real",
+   "state": "too few to say",
+   "expected": 0.235,
+   "options": [
+    "dr-brain",
+    "dune-prophecy",
+    "extrapolations",
+    "fired-on-mars",
+    "garcia",
+    "hello-tomorrow",
+    "lanterns",
+    "lovecraft-country"
+   ],
+   "parent": "lovecraft-country",
+   "has": "Terrifying Lovecraftian monsters loose in 1950s Jim Crow America",
+   "evidence": {
+    "tag": "judged",
+    "by": "a language model, fresh for this sheet",
+    "reason": "Chosen from 8 premises without titles (prompts/match-2.md)."
+   }
+  },
+  {
+   "kind": "political",
+   "twist": "danger-to-everyday",
+   "state": "too few to say",
+   "expected": 0.232,
+   "options": [
+    "veep",
+    "succession",
+    "careme",
+    "suspicion",
+    "the-girls-on-the-bus",
+    "the-regime",
+    "when-no-one-sees-us",
+    "white-house-plumbers"
+   ],
+   "parent": "suspicion",
+   "has": "A kidnapping, police suspicion and a missing child",
+   "evidence": {
+    "tag": "judged",
+    "by": "a language model, fresh for this sheet",
+    "reason": "Chosen from 8 premises without titles (prompts/match-2.md)."
+   }
+  },
+  {
+   "kind": "thriller",
+   "twist": "grown-to-young",
+   "state": "too few to say",
+   "expected": 0.22,
+   "options": [
+    "echo-3",
+    "imperfect-women",
+    "land-of-women",
+    "last-seen",
+    "losing-alice",
+    "prime-target",
+    "run",
+    "spy-master"
+   ],
+   "parent": "run",
+   "has": "Ruby, a grown suburban woman revisiting her college romance 17 years on",
+   "evidence": {
+    "tag": "judged",
+    "by": "a language model, fresh for this sheet",
+    "reason": "Chosen from 8 premises without titles (prompts/match-2.md)."
+   }
+  },
+  {
+   "kind": "period",
+   "twist": "characters-to-real-people",
+   "state": "too few to say",
+   "expected": 0.211,
+   "options": [
+    "chernobyl",
+    "chief-of-war",
+    "franklin",
+    "lessons-in-chemistry",
+    "masters-of-the-air",
+    "the-big-cigar",
+    "the-completely-made-up-adventures-of-dick-turpin",
+    "the-essex-serpent"
+   ],
+   "parent": "lessons-in-chemistry",
+   "has": "Elizabeth Zott, an invented chemist hosting a 1950s cooking show",
+   "evidence": {
+    "tag": "judged",
+    "by": "a language model, fresh for this sheet",
+    "reason": "Chosen from 8 premises without titles (prompts/match-2.md)."
+   }
+  },
+  {
+   "kind": "drama",
+   "twist": "characters-to-real-people",
+   "state": "too few to say",
+   "expected": 0.21,
+   "options": [
+    "swagger",
+    "dear-edward",
+    "empire-falls",
+    "half-man",
+    "its-a-sin",
+    "john-from-cincinnati",
+    "olive-kitteridge",
+    "parades-end"
+   ],
+   "parent": "its-a-sin",
+   "has": "Invented group of gay men living through the real AIDS crisis",
+   "evidence": {
+    "tag": "judged",
+    "by": "a language model, fresh for this sheet",
+    "reason": "Chosen from 8 premises without titles (prompts/match-2.md)."
+   }
+  },
+  {
+   "kind": "drama",
+   "twist": "grown-to-young",
+   "state": "too few to say",
+   "expected": 0.209,
+   "options": [
+    "proud",
+    "tell-me-you-love-me",
+    "the-idol",
+    "the-new-pope",
+    "the-passion",
+    "the-young-pope",
+    "we-are-who-we-are",
+    "big-love"
+   ],
+   "parent": "tell-me-you-love-me",
+   "has": "Three adult couples and their married therapist, some with children",
+   "evidence": {
+    "tag": "judged",
+    "by": "a language model, fresh for this sheet",
+    "reason": "Chosen from 8 premises without titles (prompts/match-2.md)."
+   }
+  },
+  {
+   "kind": "thriller",
+   "twist": "characters-to-real-people",
+   "state": "too few to say",
+   "expected": 0.207,
+   "options": [
+    "the-crowded-room",
+    "the-eastern-gate",
+    "the-hunt",
+    "the-last-frontier",
+    "slow-horses",
+    "industry",
+    "tehran",
+    "adventure-time-fionna-and-cake"
+   ],
+   "parent": "industry",
+   "has": "Invented young graduates at a fictional London investment bank",
+   "evidence": {
+    "tag": "judged",
+    "by": "a language model, fresh for this sheet",
+    "reason": "Chosen from 8 premises without titles (prompts/match-2.md)."
+   }
+  },
+  {
+   "kind": "fantasy",
+   "twist": "danger-to-everyday",
+   "state": "too few to say",
+   "expected": 0.202,
+   "options": [
+    "the-leftovers",
+    "peacemaker",
+    "before",
+    "creature-commandos",
+    "harry-potter",
+    "kite-man-hell-yeah",
+    "my-magic-closet",
+    "santa-inc"
+   ],
+   "parent": "creature-commandos",
+   "has": "A black ops team of monsters sent on deadly missions",
+   "evidence": {
+    "tag": "judged",
+    "by": "a language model, fresh for this sheet",
+    "reason": "Chosen from 8 premises without titles (prompts/match-2.md)."
+   }
+  },
+  {
+   "kind": "fantasy",
+   "twist": "real-to-impossible",
+   "state": "too few to say",
+   "expected": 0.202,
+   "options": [
+    "shining-girls",
+    "the-penguin",
+    "time-bandits",
+    "widows-bay",
+    "game-of-thrones",
+    "true-blood",
+    "close-enough",
+    "his-dark-materials"
+   ],
+   "parent": "the-penguin",
+   "has": "A gangster's rise in a criminal underworld without anything supernatural",
+   "evidence": {
+    "tag": "judged",
+    "by": "a language model, fresh for this sheet",
+    "reason": "Chosen from 8 premises without titles (prompts/match-2.md)."
+   }
+  },
+  {
+   "kind": "fantasy",
+   "twist": "separate-to-joined",
+   "state": "too few to say",
+   "expected": 0.2,
+   "options": [
+    "house-of-the-dragon",
+    "the-leftovers",
+    "peacemaker",
+    "before",
+    "creature-commandos",
+    "harry-potter",
+    "kite-man-hell-yeah",
+    "my-magic-closet"
+   ],
+   "parent": null,
+   "has": null,
+   "evidence": {
+    "tag": "judged",
+    "by": "a language model, fresh for this sheet",
+    "reason": "Chosen from 8 premises without titles (prompts/match-2.md)."
+   }
+  },
+  {
+   "kind": "period",
+   "twist": "grown-to-young",
+   "state": "too few to say",
+   "expected": 0.197,
+   "options": [
+    "the-pacific",
+    "the-seduction",
+    "the-sympathizer",
+    "veneno",
+    "the-gilded-age",
+    "dickinson",
+    "the-deuce",
+    "gentleman-jack"
+   ],
+   "parent": "the-gilded-age",
+   "has": "Bertha Russell, a grown wife and mother, climbing New York society",
+   "evidence": {
+    "tag": "judged",
+    "by": "a language model, fresh for this sheet",
+    "reason": "Chosen from 8 premises without titles (prompts/match-3.md)."
+   }
+  },
+  {
+   "kind": "political",
+   "twist": "young-to-grown",
+   "state": "too few to say",
+   "expected": 0.191,
+   "options": [
+    "veep",
+    "succession",
+    "careme",
+    "suspicion",
+    "the-girls-on-the-bus",
+    "the-regime",
+    "when-no-one-sees-us",
+    "white-house-plumbers"
+   ],
+   "parent": null,
+   "has": null,
+   "evidence": {
+    "tag": "judged",
+    "by": "a language model, fresh for this sheet",
+    "reason": "Chosen from 8 premises without titles (prompts/match-3.md)."
+   }
+  },
+  {
+   "kind": "political",
+   "twist": "joined-to-separate",
+   "state": "too few to say",
+   "expected": 0.183,
+   "options": [
+    "veep",
+    "succession",
+    "careme",
+    "suspicion",
+    "the-girls-on-the-bus",
+    "the-regime",
+    "when-no-one-sees-us",
+    "white-house-plumbers"
+   ],
+   "parent": "succession",
+   "has": "One ongoing succession story following the same Roy family",
+   "evidence": {
+    "tag": "judged",
+    "by": "a language model, fresh for this sheet",
+    "reason": "Chosen from 8 premises without titles (prompts/match-3.md)."
+   }
+  },
+  {
+   "kind": "horror",
+   "twist": "real-to-impossible",
+   "state": "too few to say",
+   "expected": 0.18,
+   "options": [
+    "velma",
+    "liseys-story",
+    "sharp-objects",
+    "the-baby",
+    "servant",
+    "true-detective",
+    "pretty-little-liars"
+   ],
+   "parent": "sharp-objects",
+   "has": "A realistic small-town murder investigation with nothing unnatural",
+   "evidence": {
+    "tag": "judged",
+    "by": "a language model, fresh for this sheet",
+    "reason": "Chosen from 7 premises without titles (prompts/match-3.md)."
+   }
+  },
+  {
+   "kind": "political",
+   "twist": "coping-to-striving",
+   "state": "too few to say",
+   "expected": 0.18,
+   "options": [
+    "veep",
+    "succession",
+    "careme",
+    "suspicion",
+    "the-girls-on-the-bus",
+    "the-regime",
+    "when-no-one-sees-us",
+    "white-house-plumbers"
+   ],
+   "parent": null,
+   "has": null,
+   "evidence": {
+    "tag": "judged",
+    "by": "a language model, fresh for this sheet",
+    "reason": "Chosen from 8 premises without titles (prompts/match-3.md)."
+   }
+  },
+  {
+   "kind": "horror",
+   "twist": "separate-to-joined",
+   "state": "too few to say",
+   "expected": 0.173,
+   "options": [
+    "liseys-story",
+    "sharp-objects",
+    "the-baby",
+    "servant",
+    "true-detective",
+    "pretty-little-liars",
+    "velma"
+   ],
+   "parent": "true-detective",
+   "has": "Separate cases with new detectives, places and times each season",
+   "evidence": {
+    "tag": "judged",
+    "by": "a language model, fresh for this sheet",
+    "reason": "Chosen from 7 premises without titles (prompts/match-3.md)."
+   }
+  },
+  {
+   "kind": "fantasy",
+   "twist": "coping-to-striving",
+   "state": "too few to say",
+   "expected": 0.159,
+   "options": [
+    "santa-inc",
+    "shining-girls",
+    "the-penguin",
+    "time-bandits",
+    "widows-bay",
+    "game-of-thrones",
+    "true-blood",
+    "close-enough"
+   ],
+   "parent": null,
+   "has": null,
+   "evidence": {
+    "tag": "judged",
+    "by": "a language model, fresh for this sheet",
+    "reason": "Chosen from 8 premises without titles (prompts/match-3.md)."
+   }
+  },
+  {
+   "kind": "fantasy",
+   "twist": "joined-to-separate",
+   "state": "too few to say",
+   "expected": 0.158,
+   "options": [
+    "his-dark-materials",
+    "house-of-the-dragon",
+    "the-leftovers",
+    "peacemaker",
+    "before",
+    "creature-commandos",
+    "harry-potter",
+    "kite-man-hell-yeah"
+   ],
+   "parent": "the-leftovers",
+   "has": "One ongoing story of the Garvey family after the Departure",
+   "evidence": {
+    "tag": "judged",
+    "by": "a language model, fresh for this sheet",
+    "reason": "Chosen from 8 premises without titles (prompts/match-3.md)."
+   }
+  },
+  {
+   "kind": "fantasy",
+   "twist": "young-to-grown",
+   "state": "too few to say",
+   "expected": 0.149,
+   "options": [
+    "my-magic-closet",
+    "santa-inc",
+    "shining-girls",
+    "the-penguin",
+    "time-bandits",
+    "widows-bay",
+    "game-of-thrones",
+    "true-blood"
+   ],
+   "parent": "my-magic-closet",
+   "has": "A 17-year-old lead searching for acceptance and self-knowledge",
+   "evidence": {
+    "tag": "judged",
+    "by": "a language model, fresh for this sheet",
+    "reason": "Chosen from 8 premises without titles (prompts/match-3.md)."
+   }
+  },
+  {
+   "kind": "horror",
+   "twist": "young-to-grown",
+   "state": "too few to say",
+   "expected": 0.149,
+   "options": [
+    "sharp-objects",
+    "the-baby",
+    "servant",
+    "true-detective",
+    "pretty-little-liars",
+    "velma",
+    "liseys-story"
+   ],
+   "parent": "pretty-little-liars",
+   "has": "Five teenage girls as the leads",
+   "evidence": {
+    "tag": "judged",
+    "by": "a language model, fresh for this sheet",
+    "reason": "Chosen from 7 premises without titles (prompts/match-3.md)."
+   }
+  },
+  {
+   "kind": "horror",
+   "twist": "joined-to-separate",
+   "state": "too few to say",
+   "expected": 0.147,
+   "options": [
+    "the-baby",
+    "servant",
+    "true-detective",
+    "pretty-little-liars",
+    "velma",
+    "liseys-story",
+    "sharp-objects"
+   ],
+   "parent": "servant",
+   "has": "One continuous story of the Turners and their nanny",
+   "evidence": {
+    "tag": "judged",
+    "by": "a language model, fresh for this sheet",
+    "reason": "Chosen from 7 premises without titles (prompts/match-3.md)."
+   }
+  },
+  {
+   "kind": "drama",
+   "twist": "chance-to-intent",
+   "state": "too few to say",
+   "expected": 0.146,
+   "options": [
+    "in-treatment",
+    "treme",
+    "drops-of-god",
+    "swagger",
+    "dear-edward",
+    "empire-falls",
+    "half-man",
+    "its-a-sin"
+   ],
+   "parent": "dear-edward",
+   "has": "A plane crash that kills the boy's family",
+   "evidence": {
+    "tag": "judged",
+    "by": "a language model, fresh for this sheet",
+    "reason": "Chosen from 8 premises without titles (prompts/match-3.md)."
+   }
+  },
+  {
+   "kind": "political",
+   "twist": "characters-to-real-people",
+   "state": "too few to say",
+   "expected": 0.144,
+   "options": [
+    "veep",
+    "succession",
+    "careme",
+    "suspicion",
+    "the-girls-on-the-bus",
+    "the-regime",
+    "when-no-one-sees-us",
+    "white-house-plumbers"
+   ],
+   "parent": "succession",
+   "has": "An invented media dynasty, the Roys, and their company",
+   "evidence": {
+    "tag": "judged",
+    "by": "a language model, fresh for this sheet",
+    "reason": "Chosen from 8 premises without titles (prompts/match-3.md)."
+   }
+  },
+  {
+   "kind": "period",
+   "twist": "impossible-to-real",
+   "state": "too few to say",
+   "expected": 0.142,
+   "options": [
+    "pachinko",
+    "palm-royale",
+    "rome",
+    "the-buccaneers",
+    "winning-time",
+    "chernobyl",
+    "chief-of-war",
+    "franklin"
+   ],
+   "parent": null,
+   "has": null,
+   "evidence": {
+    "tag": "judged",
+    "by": "a language model, fresh for this sheet",
+    "reason": "Chosen from 8 premises without titles (prompts/match-3.md)."
+   }
+  },
+  {
+   "kind": "period",
+   "twist": "chance-to-intent",
+   "state": "too few to say",
+   "expected": 0.141,
+   "options": [
+    "lessons-in-chemistry",
+    "masters-of-the-air",
+    "the-big-cigar",
+    "the-completely-made-up-adventures-of-dick-turpin",
+    "the-essex-serpent",
+    "the-pacific",
+    "the-seduction",
+    "the-sympathizer"
+   ],
+   "parent": "the-essex-serpent",
+   "has": "Tragedy blamed on a mythical serpent, not on any person",
+   "evidence": {
+    "tag": "judged",
+    "by": "a language model, fresh for this sheet",
+    "reason": "Chosen from 8 premises without titles (prompts/match-3.md)."
+   }
+  },
+  {
+   "kind": "political",
+   "twist": "grown-to-young",
+   "state": "too few to say",
+   "expected": 0.14,
+   "options": [
+    "veep",
+    "succession",
+    "careme",
+    "suspicion",
+    "the-girls-on-the-bus",
+    "the-regime",
+    "when-no-one-sees-us",
+    "white-house-plumbers"
+   ],
+   "parent": "veep",
+   "has": "A grown politician lead with a long career",
+   "evidence": {
+    "tag": "judged",
+    "by": "a language model, fresh for this sheet",
+    "reason": "Chosen from 8 premises without titles (prompts/match-3.md)."
+   }
+  },
+  {
+   "kind": "horror",
+   "twist": "coping-to-striving",
+   "state": "too few to say",
+   "expected": 0.139,
+   "options": [
+    "servant",
+    "true-detective",
+    "pretty-little-liars",
+    "velma",
+    "liseys-story",
+    "sharp-objects",
+    "the-baby"
+   ],
+   "parent": "servant",
+   "has": "A couple stuck in grief, coping through a doll",
+   "evidence": {
+    "tag": "judged",
+    "by": "a language model, fresh for this sheet",
+    "reason": "Chosen from 7 premises without titles (prompts/match-3.md)."
+   }
+  },
+  {
+   "kind": "thriller",
+   "twist": "chance-to-intent",
+   "state": "too few to say",
+   "expected": 0.136,
+   "options": [
+    "bad-sisters",
+    "surface",
+    "disclaimer",
+    "down-cemetery-road",
+    "echo-3",
+    "imperfect-women",
+    "land-of-women",
+    "last-seen"
+   ],
+   "parent": null,
+   "has": null,
+   "evidence": {
+    "tag": "judged",
+    "by": "a language model, fresh for this sheet",
+    "reason": "Chosen from 8 premises without titles (prompts/match-3.md)."
+   }
+  },
+  {
+   "kind": "fantasy",
+   "twist": "grown-to-young",
+   "state": "too few to say",
+   "expected": 0.124,
+   "options": [
+    "close-enough",
+    "his-dark-materials",
+    "house-of-the-dragon",
+    "the-leftovers",
+    "peacemaker",
+    "before",
+    "creature-commandos",
+    "harry-potter"
+   ],
+   "parent": "close-enough",
+   "has": "Leads are a couple in their thirties raising a daughter",
+   "evidence": {
+    "tag": "judged",
+    "by": "a language model, fresh for this sheet",
+    "reason": "Chosen from 8 premises without titles (prompts/match-3.md)."
+   }
+  },
+  {
+   "kind": "fantasy",
+   "twist": "characters-to-real-people",
+   "state": "too few to say",
+   "expected": 0.116,
+   "options": [
+    "kite-man-hell-yeah",
+    "my-magic-closet",
+    "santa-inc",
+    "shining-girls",
+    "the-penguin",
+    "time-bandits",
+    "widows-bay",
+    "game-of-thrones"
+   ],
+   "parent": "my-magic-closet",
+   "has": "An invented world-famous K-pop group, ACT, and an invented fan",
+   "evidence": {
+    "tag": "judged",
+    "by": "a language model, fresh for this sheet",
+    "reason": "Chosen from 8 premises without titles (prompts/match-3.md)."
+   }
+  },
+  {
+   "kind": "horror",
+   "twist": "characters-to-real-people",
+   "state": "too few to say",
+   "expected": 0.099,
+   "options": [
+    "true-detective",
+    "pretty-little-liars",
+    "velma",
+    "liseys-story",
+    "sharp-objects",
+    "the-baby",
+    "servant"
+   ],
+   "parent": "true-detective",
+   "has": "Invented detectives and invented murder cases",
+   "evidence": {
+    "tag": "judged",
+    "by": "a language model, fresh for this sheet",
+    "reason": "Chosen from 7 premises without titles (prompts/match-3.md)."
+   }
+  },
+  {
+   "kind": "political",
+   "twist": "impossible-to-real",
+   "state": "too few to say",
+   "expected": 0.099,
+   "options": [
+    "veep",
+    "succession",
+    "careme",
+    "suspicion",
+    "the-girls-on-the-bus",
+    "the-regime",
+    "when-no-one-sees-us",
+    "white-house-plumbers"
+   ],
+   "parent": null,
+   "has": null,
+   "evidence": {
+    "tag": "judged",
+    "by": "a language model, fresh for this sheet",
+    "reason": "Chosen from 8 premises without titles (prompts/match-3.md)."
+   }
+  },
+  {
+   "kind": "horror",
+   "twist": "grown-to-young",
+   "state": "too few to say",
+   "expected": 0.096,
+   "options": [
+    "pretty-little-liars",
+    "velma",
+    "liseys-story",
+    "sharp-objects",
+    "the-baby",
+    "servant",
+    "true-detective"
+   ],
+   "parent": "the-baby",
+   "has": "A 38-year-old woman whose independent life is upended by a baby",
+   "evidence": {
+    "tag": "judged",
+    "by": "a language model, fresh for this sheet",
+    "reason": "Chosen from 7 premises without titles (prompts/match-3.md)."
+   }
+  },
+  {
+   "kind": "political",
+   "twist": "chance-to-intent",
+   "state": "too few to say",
+   "expected": 0.095,
+   "options": [
+    "veep",
+    "succession",
+    "careme",
+    "suspicion",
+    "the-girls-on-the-bus",
+    "the-regime",
+    "when-no-one-sees-us",
+    "white-house-plumbers"
+   ],
+   "parent": "succession",
+   "has": "The patriarch's natural decline in health, which upends the family",
+   "evidence": {
+    "tag": "judged",
+    "by": "a language model, fresh for this sheet",
+    "reason": "Chosen from 8 premises without titles (prompts/match-3.md)."
+   }
+  },
+  {
+   "kind": "fantasy",
+   "twist": "impossible-to-real",
+   "state": "too few to say",
+   "expected": 0.08,
+   "options": [
+    "true-blood",
+    "close-enough",
+    "his-dark-materials",
+    "house-of-the-dragon",
+    "the-leftovers",
+    "peacemaker",
+    "before",
+    "creature-commandos"
+   ],
+   "parent": "true-blood",
+   "has": "Vampires living openly among humans",
+   "evidence": {
+    "tag": "judged",
+    "by": "a language model, fresh for this sheet",
+    "reason": "Chosen from 8 premises without titles (prompts/match-3.md)."
+   }
+  },
+  {
+   "kind": "fantasy",
+   "twist": "chance-to-intent",
+   "state": "too few to say",
+   "expected": 0.079,
+   "options": [
+    "harry-potter",
+    "kite-man-hell-yeah",
+    "my-magic-closet",
+    "santa-inc",
+    "shining-girls",
+    "the-penguin",
+    "time-bandits",
+    "widows-bay"
+   ],
+   "parent": "widows-bay",
+   "has": "A centuries-old curse, an impersonal force, plaguing the island town",
+   "evidence": {
+    "tag": "judged",
+    "by": "a language model, fresh for this sheet",
+    "reason": "Chosen from 8 premises without titles (prompts/match-3.md)."
+   }
+  },
+  {
+   "kind": "horror",
+   "twist": "impossible-to-real",
+   "state": "too few to say",
+   "expected": 0.067,
+   "options": [
+    "velma",
+    "liseys-story",
+    "sharp-objects",
+    "the-baby",
+    "servant",
+    "true-detective",
+    "pretty-little-liars"
+   ],
+   "parent": "the-baby",
+   "has": "A baby with violent supernatural powers",
+   "evidence": {
+    "tag": "judged",
+    "by": "a language model, fresh for this sheet",
+    "reason": "Chosen from 7 premises without titles (prompts/match-3.md)."
+   }
+  }
+ ]
+}

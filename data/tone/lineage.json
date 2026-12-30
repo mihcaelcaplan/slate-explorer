@@ -1,0 +1,71 @@
+{
+ "evidence": {
+  "tag": "calculated",
+  "method": "Tone of the first 35 words of each show; parents as stated on the child's Wikipedia page. Ranges resample whole families."
+ },
+ "kinds": {
+  "sequel_to": 6,
+  "based_on": 8,
+  "spin_off_of": 12,
+  "prequel_to": 1,
+  "parody_of": 1,
+  "remake_of": 1
+ },
+ "feelings": {
+  "wonder": {
+   "pairs": 29,
+   "families": 26,
+   "alike": -0.023,
+   "alike_low": -0.334,
+   "alike_high": 0.266,
+   "same_show": 0.439,
+   "same_shows": 652,
+   "same_genre_and_years": 0.037,
+   "same_genre_high": 0.335,
+   "share_of_tone_kept": -0.052,
+   "kept_low": -0.773,
+   "kept_high": 0.605,
+   "distance": 0.991,
+   "distance_random": 0.956,
+   "distance_same_show": 0.856,
+   "clear_pairs": 2,
+   "clear_flips": 0,
+   "flips_if_random": 0.629,
+   "up": 0,
+   "down": 0,
+   "shift": -0.426,
+   "shift_low": -0.776,
+   "shift_high": -0.086,
+   "pairs_needed": 156
+  },
+  "dread": {
+   "pairs": 29,
+   "families": 26,
+   "alike": 0.245,
+   "alike_low": -0.111,
+   "alike_high": 0.56,
+   "same_show": 0.344,
+   "same_shows": 652,
+   "same_genre_and_years": 0.181,
+   "same_genre_high": 0.483,
+   "share_of_tone_kept": 0.713,
+   "kept_low": -0.336,
+   "kept_high": 1.622,
+   "distance": 0.893,
+   "distance_random": 1.009,
+   "distance_same_show": 0.899,
+   "clear_pairs": 1,
+   "clear_flips": 0,
+   "flips_if_random": 0.774,
+   "up": 0,
+   "down": 0,
+   "shift": -0.429,
+   "shift_low": -0.701,
+   "shift_high": -0.168,
+   "pairs_needed": 255
+  }
+ },
+ "by_kind": {},
+ "enough": false,
+ "reads_as": "Too few pairs for a rate: do not use these numbers as one."
+}

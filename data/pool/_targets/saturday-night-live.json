@@ -1,0 +1,92 @@
+{
+  "id": "saturday-night-live",
+  "title": "Saturday Night Live",
+  "network": "_targets",
+  "networks": [
+    "NBC (1975–present)",
+    "Peacock (2021–present)"
+  ],
+  "first_release": "1975-10-11",
+  "genres": [
+    "Political satire",
+    "Sketch comedy",
+    "Stand-up comedy",
+    "Variety show"
+  ],
+  "format": "American late-night live sketch comedy variety show",
+  "wikipedia_url": "https://en.wikipedia.org/wiki/Saturday_Night_Live",
+  "opening_text": "Saturday Night Live (SNL) is an American late-night live sketch comedy variety show created by Lorne Michaels and developed by Michaels and Dick Ebersol\nThe show's comedy sketches are performed by a large and varying cast of repertory and newer “featured” cast members.\nThe host usually delivers a comedic monologue toward the start of the show and then performs in sketches with the cast, and introduces featured performances by a musical guest.",
+  "opening_parts": [
+    {
+      "source": "lead",
+      "words": 24,
+      "cut": true
+    },
+    {
+      "source": "lead",
+      "words": 19,
+      "cut": false
+    },
+    {
+      "source": "lead",
+      "words": 29,
+      "cut": false
+    }
+  ],
+  "opening_leaks": [],
+  "named_by": [
+    "peacock/macgruber",
+    "sky/saturday-night-live-uk"
+  ],
+  "page": {
+    "title": "Saturday Night Live",
+    "url": "https://en.wikipedia.org/w/index.php?oldid=1388931133",
+    "revid": 1388931133,
+    "revised": "2026-11-30T23:52:53Z",
+    "fetched": "2026-12-30",
+    "dump": "2026-12-01"
+  },
+  "licence": "CC BY-SA 4.0, by the contributors to the Wikipedia page listed",
+  "changes": "Markup, links and footnotes removed. Wording unchanged. Whole sentences, except where opening_parts says a sentence was cut short.",
+  "evidence": {
+    "page": {
+      "tag": "fact",
+      "source": "https://en.wikipedia.org/w/index.php?oldid=1388931133",
+      "date": "2026-12-30",
+      "reason": "The source of every field tagged fact."
+    },
+    "title": {
+      "tag": "fact"
+    },
+    "networks": {
+      "tag": "fact"
+    },
+    "first_release": {
+      "tag": "fact"
+    },
+    "genres": {
+      "tag": "fact"
+    },
+    "format": {
+      "tag": "fact"
+    },
+    "wikipedia_url": {
+      "tag": "fact"
+    },
+    "opening_text": {
+      "tag": "fact"
+    },
+    "opening_parts": {
+      "tag": "calculated",
+      "method": "Recorded by scripts/pool/b while copying the text."
+    },
+    "opening_leaks": {
+      "tag": "calculated",
+      "method": "Word list in scripts/pool/b/parse.py."
+    },
+    "named_by": {
+      "tag": "calculated",
+      "method": "Records in this pool whose lineage names this show."
+    }
+  }
+}

@@ -1,0 +1,228 @@
+{
+  "id": "still-open-all-hours",
+  "title": "Still Open All Hours",
+  "network": "bbc",
+  "networks": [
+    "BBC One"
+  ],
+  "elsewhere_first": false,
+  "first_release": "2013-12-26",
+  "last_release": "2019-12-23",
+  "running": false,
+  "seasons": 6,
+  "episodes": 41,
+  "genres": [
+    "Comedy"
+  ],
+  "format": "British sitcom",
+  "short_description": "British TV sitcom (2013–2019)",
+  "country": [
+    "United Kingdom"
+  ],
+  "language": [
+    "English"
+  ],
+  "childrens": false,
+  "animated": false,
+  "non_english": false,
+  "wikipedia_url": "https://en.wikipedia.org/wiki/Still_Open_All_Hours",
+  "premise_text": "Like Open All Hours, the sitcom is set within a small grocer's shop in the suburb of Balby, within Doncaster, South Yorkshire, and focuses on the life of Granville (David Jason) – now much older and the shop's owner, having grown into the same sort of person as his late uncle Arkwright was by learning from him his many ways of selling to customers. Assisting him in running the shop is Leroy (James Baxter), Granville's son by one of his previous girlfriends, who maintains a rather robust love life with several girls but struggles to cope with the work and sales approach of his father, much as Granville did with Arkwright.\n\nGranville maintains a love life with the sweet but absent-minded Mavis (Maggie Ollerenshaw) who loves him in return, but finds his path to her often blocked by her sister Madge (Brigit Forsyth), a miserable woman who does not like men and chooses to keep Mavis from following a relationship with Granville. Both are regular customers of the shop, alongside others from the neighbourhood onto whom Granville tries to offload products which he has bought and had little success selling on under their original identity and price.",
+  "premise_from": "section: premise",
+  "premise_words": 197,
+  "opening_text": "Still Open All Hours is a British sitcom\nThe sitcom's premise focuses on the life of a much older Granville, who now runs his late uncle's grocery shop with the assistance of his son, continuing to sell products at higher prices alongside seeking to be with his love interest.\nIt has featured the return of Lynda Baron, Stephanie Cole, and Maggie Ollerenshaw as their characters from Open All Hours.",
+  "opening_parts": [
+    {
+      "source": "lead",
+      "words": 8,
+      "cut": true
+    },
+    {
+      "source": "lead",
+      "words": 41,
+      "cut": false
+    },
+    {
+      "source": "lead",
+      "words": 20,
+      "cut": false
+    }
+  ],
+  "opening_words": 69,
+  "opening_about": true,
+  "opening_leaks": [],
+  "lineage": [
+    {
+      "kind": "sequel_to",
+      "title": "Open All Hours",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Open_All_Hours",
+      "by": null,
+      "target_type": "sitcom",
+      "target_description": "British TV sitcom (1976–1985)",
+      "title_from": null,
+      "stated": "sequel to the sitcom Open All Hours",
+      "sentence": "It is the sequel to the sitcom Open All Hours (1976–1985), in which both Clarke and Jason were involved.",
+      "where": [
+        "lead"
+      ],
+      "sourced": false,
+      "pool_id": "bbc/open-all-hours",
+      "target_is_show": true
+    }
+  ],
+  "inspired_by_unsourced": [],
+  "related": [
+    {
+      "title": "Open All Hours",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Open_All_Hours",
+      "target_description": "British TV sitcom (1976–1985)",
+      "note": null,
+      "field": "related",
+      "stated": "Open All Hours",
+      "pool_id": "bbc/open-all-hours"
+    },
+    {
+      "title": "Seven of One",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Seven_of_One",
+      "target_description": "1973 British comedy television series",
+      "note": null,
+      "field": "related",
+      "stated": "Seven of One",
+      "pool_id": null
+    }
+  ],
+  "lineage_categories": [
+    "Sequel television series"
+  ],
+  "page": {
+    "title": "Still Open All Hours",
+    "url": "https://en.wikipedia.org/w/index.php?oldid=1387305062",
+    "revid": 1387305062,
+    "revised": "2026-11-23T09:54:24Z",
+    "fetched": "2026-12-30",
+    "dump": "2026-12-01"
+  },
+  "licence": "CC BY-SA 4.0, by the contributors to the Wikipedia page listed",
+  "changes": "Markup, links and footnotes removed. Wording unchanged. Whole sentences, except where opening_parts says a sentence was cut short.",
+  "evidence": {
+    "page": {
+      "tag": "fact",
+      "source": "https://en.wikipedia.org/w/index.php?oldid=1387305062",
+      "date": "2026-12-30",
+      "reason": "The source of every field tagged fact, unless it names another."
+    },
+    "title": {
+      "tag": "fact"
+    },
+    "wikipedia_url": {
+      "tag": "fact"
+    },
+    "networks": {
+      "tag": "fact"
+    },
+    "network": {
+      "tag": "fact"
+    },
+    "seasons": {
+      "tag": "fact"
+    },
+    "episodes": {
+      "tag": "fact"
+    },
+    "genres": {
+      "tag": "fact"
+    },
+    "running": {
+      "tag": "fact"
+    },
+    "country": {
+      "tag": "fact"
+    },
+    "language": {
+      "tag": "fact"
+    },
+    "short_description": {
+      "tag": "fact"
+    },
+    "first_release": {
+      "tag": "fact"
+    },
+    "last_release": {
+      "tag": "fact"
+    },
+    "format": {
+      "tag": "fact",
+      "reason": "The words after 'is a' or 'was a' in the first sentence of the lead."
+    },
+    "childrens": {
+      "tag": "calculated",
+      "method": "A word in the page's own Wikipedia categories, genres, format or channel."
+    },
+    "animated": {
+      "tag": "calculated",
+      "method": "A word in the page's own Wikipedia categories, genres, format or channel."
+    },
+    "elsewhere_first": {
+      "tag": "calculated",
+      "method": "True when the infobox lists a network outside this pool before ours: a co-production, or a show that moved here."
+    },
+    "non_english": {
+      "tag": "calculated",
+      "method": "True when the infobox names languages and English is not one of them."
+    },
+    "premise_text": {
+      "tag": "fact"
+    },
+    "opening_text": {
+      "tag": "fact",
+      "reason": "Copied from the page; which sentences, and where the first is cut, is decided by the word rules in scripts/pool/b/parse.py."
+    },
+    "premise_from": {
+      "tag": "calculated",
+      "method": "Recorded by scripts/pool/b while copying the text."
+    },
+    "premise_words": {
+      "tag": "calculated",
+      "method": "Recorded by scripts/pool/b while copying the text."
+    },
+    "opening_parts": {
+      "tag": "calculated",
+      "method": "Recorded by scripts/pool/b while copying the text."
+    },
+    "opening_words": {
+      "tag": "calculated",
+      "method": "Recorded by scripts/pool/b while copying the text."
+    },
+    "opening_about": {
+      "tag": "calculated",
+      "method": "Recorded by scripts/pool/b while copying the text."
+    },
+    "opening_leaks": {
+      "tag": "calculated",
+      "method": "Recorded by scripts/pool/b while copying the text."
+    },
+    "lineage": {
+      "tag": "fact",
+      "reason": "Only links the infobox or lead states, or a footnoted 'inspired by' further down; each entry carries the words that state it."
+    },
+    "inspired_by_unsourced": {
+      "tag": "fact",
+      "reason": "The lead says 'inspired by' without a footnote, so it is kept out of lineage."
+    },
+    "related": {
+      "tag": "fact",
+      "reason": "Infobox 'related' and 'followed by': Wikipedia gives no direction, so these are not parents."
+    },
+    "lineage_categories": {
+      "tag": "fact",
+      "reason": "The page's own categories about where the show came from."
+    },
+    "parent_named_in": {
+      "tag": "calculated",
+      "method": "A title from lineage appears in that text. Mask it before testing a parent finder."
+    }
+  },
+  "parent_named_in": [
+    "opening_text",
+    "premise_text"
+  ]
+}

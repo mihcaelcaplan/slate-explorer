@@ -1,0 +1,215 @@
+{
+  "id": "elite",
+  "title": "Elite",
+  "network": "netflix",
+  "networks": [
+    "Netflix"
+  ],
+  "elsewhere_first": false,
+  "first_release": "2018-10-05",
+  "last_release": "2024-07-26",
+  "running": false,
+  "seasons": 8,
+  "episodes": 64,
+  "genres": [
+    "Thriller",
+    "Teen drama"
+  ],
+  "format": "Spanish teen drama series",
+  "short_description": "Spanish teen drama television series",
+  "country": [
+    "Spain"
+  ],
+  "language": [
+    "Spanish"
+  ],
+  "childrens": false,
+  "animated": false,
+  "non_english": true,
+  "wikipedia_url": "https://en.wikipedia.org/wiki/Elite_(TV_series)",
+  "premise_text": "The show is set in Las Encinas, a fictional elite high school which caters to privileged and wealthy teenagers. Though the series does have its share of light-hearted moments, Elite mainly centres around the trials and tribulations of its protagonists, exploring \"hot-button\", progressive issues such as homosexuality, classism, parental neglect, and illicit activities including drug use, crime and murder.",
+  "premise_from": "lead",
+  "premise_words": 59,
+  "opening_text": "Elite (stylized as E L I T Ǝ) is a Spanish teen drama series created by Carlos Montero and Darío Madrona for Netflix.\nThe show is set in Las Encinas, a fictional elite high school which caters to privileged and wealthy teenagers.\nThough the series does have its share of light-hearted moments, Elite mainly centres around the trials and tribulations of its protagonists, exploring \"hot-button\", progressive issues such as homosexuality, classism, parental neglect, and illicit activities including drug use, crime and murder.",
+  "opening_parts": [
+    {
+      "source": "lead",
+      "words": 23,
+      "cut": false
+    },
+    {
+      "source": "lead",
+      "words": 19,
+      "cut": false
+    },
+    {
+      "source": "lead",
+      "words": 40,
+      "cut": false
+    }
+  ],
+  "opening_words": 82,
+  "opening_about": true,
+  "opening_leaks": [],
+  "lineage": [],
+  "inspired_by_unsourced": [],
+  "related": [
+    {
+      "title": "Class",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Class_(2023_TV_series)",
+      "target_description": "Indian series",
+      "note": null,
+      "field": "related",
+      "stated": "Class",
+      "pool_id": "netflix/class-2023"
+    },
+    {
+      "title": "Blood & Water",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Blood_&_Water_(South_African_TV_series)",
+      "target_description": "South African television series",
+      "note": null,
+      "field": "related",
+      "stated": "Blood & Water",
+      "pool_id": "netflix/blood-and-water"
+    },
+    {
+      "title": "AlRawabi School for Girls",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/AlRawabi_School_for_Girls",
+      "target_description": "Jordanian streaming television miniseries",
+      "note": null,
+      "field": "related",
+      "stated": "AlRawabi School for Girls",
+      "pool_id": "netflix/alrawabi-school-for-girls"
+    }
+  ],
+  "lineage_categories": [],
+  "page": {
+    "title": "Elite (TV series)",
+    "url": "https://en.wikipedia.org/w/index.php?oldid=1381072710",
+    "revid": 1381072710,
+    "revised": "2026-10-19T20:56:50Z",
+    "fetched": "2026-12-30",
+    "dump": "2026-12-01"
+  },
+  "licence": "CC BY-SA 4.0, by the contributors to the Wikipedia page listed",
+  "changes": "Markup, links and footnotes removed. Wording unchanged. Whole sentences, except where opening_parts says a sentence was cut short.",
+  "evidence": {
+    "page": {
+      "tag": "fact",
+      "source": "https://en.wikipedia.org/w/index.php?oldid=1381072710",
+      "date": "2026-12-30",
+      "reason": "The source of every field tagged fact, unless it names another."
+    },
+    "title": {
+      "tag": "fact"
+    },
+    "wikipedia_url": {
+      "tag": "fact"
+    },
+    "networks": {
+      "tag": "fact"
+    },
+    "network": {
+      "tag": "fact"
+    },
+    "seasons": {
+      "tag": "fact"
+    },
+    "episodes": {
+      "tag": "fact"
+    },
+    "genres": {
+      "tag": "fact"
+    },
+    "running": {
+      "tag": "fact"
+    },
+    "country": {
+      "tag": "fact"
+    },
+    "language": {
+      "tag": "fact"
+    },
+    "short_description": {
+      "tag": "fact"
+    },
+    "first_release": {
+      "tag": "fact"
+    },
+    "last_release": {
+      "tag": "fact"
+    },
+    "format": {
+      "tag": "fact",
+      "reason": "The words after 'is a' or 'was a' in the first sentence of the lead."
+    },
+    "childrens": {
+      "tag": "calculated",
+      "method": "A word in the page's own Wikipedia categories, genres, format or channel."
+    },
+    "animated": {
+      "tag": "calculated",
+      "method": "A word in the page's own Wikipedia categories, genres, format or channel."
+    },
+    "elsewhere_first": {
+      "tag": "calculated",
+      "method": "True when the infobox lists a network outside this pool before ours: a co-production, or a show that moved here."
+    },
+    "non_english": {
+      "tag": "calculated",
+      "method": "True when the infobox names languages and English is not one of them."
+    },
+    "premise_text": {
+      "tag": "fact"
+    },
+    "opening_text": {
+      "tag": "fact",
+      "reason": "Copied from the page; which sentences, and where the first is cut, is decided by the word rules in scripts/pool/b/parse.py."
+    },
+    "premise_from": {
+      "tag": "calculated",
+      "method": "Recorded by scripts/pool/b while copying the text."
+    },
+    "premise_words": {
+      "tag": "calculated",
+      "method": "Recorded by scripts/pool/b while copying the text."
+    },
+    "opening_parts": {
+      "tag": "calculated",
+      "method": "Recorded by scripts/pool/b while copying the text."
+    },
+    "opening_words": {
+      "tag": "calculated",
+      "method": "Recorded by scripts/pool/b while copying the text."
+    },
+    "opening_about": {
+      "tag": "calculated",
+      "method": "Recorded by scripts/pool/b while copying the text."
+    },
+    "opening_leaks": {
+      "tag": "calculated",
+      "method": "Recorded by scripts/pool/b while copying the text."
+    },
+    "lineage": {
+      "tag": "fact",
+      "reason": "Only links the infobox or lead states, or a footnoted 'inspired by' further down; each entry carries the words that state it."
+    },
+    "inspired_by_unsourced": {
+      "tag": "fact",
+      "reason": "The lead says 'inspired by' without a footnote, so it is kept out of lineage."
+    },
+    "related": {
+      "tag": "fact",
+      "reason": "Infobox 'related' and 'followed by': Wikipedia gives no direction, so these are not parents."
+    },
+    "lineage_categories": {
+      "tag": "fact",
+      "reason": "The page's own categories about where the show came from."
+    },
+    "parent_named_in": {
+      "tag": "calculated",
+      "method": "A title from lineage appears in that text. Mask it before testing a parent finder."
+    }
+  },
+  "parent_named_in": []
+}

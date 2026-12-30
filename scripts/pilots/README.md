@@ -8,6 +8,8 @@ python3 scripts/pilots/fetch.py                                    PDFs named in
 python3 scripts/pilots/parse.py                                    scenes, speakers, dialogue, action (needs pdftotext)
 scripts/embed/.venv/bin/python scripts/pilots/measure.py           paths and arcs, against shuffled scenes
 python3 scripts/pilots/coverage.py --hbo-roster data/roster/hbo    what was looked for and what was found
+python3 scripts/pilots/subtitles.py --hbo-roster data/roster/hbo   subtitles of pilots, from an open research copy
+scripts/embed/.venv/bin/python scripts/pilots/dialogue.py          the same measures on dialogue alone, for both sources
 ```
 The Python environment is the one `npm run embed` makes.
 
@@ -45,3 +47,27 @@ Definitions and sources are at the top of `measure.py`. What to keep in mind:
 - A slow emotional shape beats random order in 2 of 15 scripts with both word lists (chance: under 1), in neither pilot.
 - Volume follows the number of scenes, so compare it only between scripts of like length.
 - Two shows cannot say anything about studios, success or status.
+
+## Subtitles, for pilots without a script
+Source: OpenSubtitles v2024 in [OPUS](https://opus.nlpl.eu/datasets/OpenSubtitles), texts first given to
+http://www.opensubtitles.org/ . No key needed. Its card gives ODC-BY for the collection and says the authors do not own
+the texts, so they are treated like the scripts: cache only, never committed. 182 of 311 pilots are usable, 16 of the 24.
+Nothing after about 2023 is in it.
+
+- **OpenSubtitles API** (`opensubtitles.py`): fills what the open copy lacks. The environment adds `Api-Key` and
+  `Authorization: Bearer <login token>` for host `api.opensubtitles.com`; both are needed to download. The account allows
+  20 a day, renewed at midnight UTC. One day's allowance was used, and the person steering chose to stop there:
+  52 English-language pilots stay without text. What was fetched: 20 pilots,
+  18 usable, with all 8 core shows that were missing.
+- **Assrt** (assrt.net, China): official API, free for personal use with credit to the site, 20 calls a minute, one key as
+  `Authorization: Bearer ...` on `api.assrt.net`. Not used yet: it needs an account. It may fill 2024-2026.
+
+**Scripts against subtitles** (15 episodes with both, dialogue only): the mood curve agrees closely (median correlation
+0.89), average mood and circuitousness fairly well, **speed not at all**, volume weakly. With about a dozen windows of
+dialogue an episode, do not mix the two sources for speed or volume.
+
+**Across 199 pilots:** a smooth mood shape beats random order in 15 with both word lists. Cancelled shows do not differ
+from others on anything. Apple's pilots use somewhat more positive words than HBO's (0.46 of a standard deviation with
+VADER, q 0.048; 0.35 with labMT, q 0.064). HBO swears more (8.3 against 5.3 words in 1,000), which explains part of it:
+without swear words, and with the share of comedies held equal, 0.40 and 0.32 remain (`mood_check.py`). One result just
+under the line after many tests, on pilots only, so treat it as something to test again and not as a finding.

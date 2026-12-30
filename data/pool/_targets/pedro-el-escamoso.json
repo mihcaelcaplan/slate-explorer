@@ -1,0 +1,84 @@
+{
+  "id": "pedro-el-escamoso",
+  "title": "Pedro el escamoso",
+  "network": "_targets",
+  "networks": [
+    "Caracol Televisión"
+  ],
+  "first_release": "2001-04-19",
+  "genres": [
+    "Telenovela",
+    "Comedy drama"
+  ],
+  "format": "Colombian telenovela",
+  "wikipedia_url": "https://en.wikipedia.org/wiki/Pedro_el_escamoso",
+  "opening_text": "Pedro el Escamoso is a Colombian telenovela created by Luis Felipe Salamanca and Dago García\nThe telenovela follows Pedro, a tacky and overly confident but charming macho man who comes from a small town in Colombia.",
+  "opening_parts": [
+    {
+      "source": "lead",
+      "words": 15,
+      "cut": true
+    },
+    {
+      "source": "lead",
+      "words": 21,
+      "cut": false
+    }
+  ],
+  "opening_leaks": [],
+  "named_by": [
+    "disney-plus/pedro-el-escamoso-mas-escamoso-que-nunca",
+    "disney-plus/pedro-el-escamoso-mas-escamoso-que-nunca"
+  ],
+  "page": {
+    "title": "Pedro el escamoso",
+    "url": "https://en.wikipedia.org/w/index.php?oldid=1375493450",
+    "revid": 1375493450,
+    "revised": "2026-09-18T03:07:35Z",
+    "fetched": "2026-12-30",
+    "dump": "2026-12-01"
+  },
+  "licence": "CC BY-SA 4.0, by the contributors to the Wikipedia page listed",
+  "changes": "Markup, links and footnotes removed. Wording unchanged. Whole sentences, except where opening_parts says a sentence was cut short.",
+  "evidence": {
+    "page": {
+      "tag": "fact",
+      "source": "https://en.wikipedia.org/w/index.php?oldid=1375493450",
+      "date": "2026-12-30",
+      "reason": "The source of every field tagged fact."
+    },
+    "title": {
+      "tag": "fact"
+    },
+    "networks": {
+      "tag": "fact"
+    },
+    "first_release": {
+      "tag": "fact"
+    },
+    "genres": {
+      "tag": "fact"
+    },
+    "format": {
+      "tag": "fact"
+    },
+    "wikipedia_url": {
+      "tag": "fact"
+    },
+    "opening_text": {
+      "tag": "fact"
+    },
+    "opening_parts": {
+      "tag": "calculated",
+      "method": "Recorded by scripts/pool/b while copying the text."
+    },
+    "opening_leaks": {
+      "tag": "calculated",
+      "method": "Word list in scripts/pool/b/parse.py."
+    },
+    "named_by": {
+      "tag": "calculated",
+      "method": "Records in this pool whose lineage names this show."
+    }
+  }
+}

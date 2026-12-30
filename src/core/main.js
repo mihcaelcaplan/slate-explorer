@@ -3,7 +3,7 @@ import { createStore } from './store.js';
 import { load } from './data.js';
 import { createTooltip } from './tooltip.js';
 import { createNotes } from './notes.js';
-import { tabs } from '../tabs/index.js';
+import { tabs, ARCHIVE } from '../tabs/index.js';
 
 const app = document.getElementById('app');
 
@@ -11,6 +11,9 @@ async function start() {
   const store = createStore();
   const { data, layouts, missing } = await load();
   // An address may name a show from the full rosters, which only Patterns loads; the tooltip says so.
+
+  const gone = ARCHIVE[store.get().tab]; // an old note may point at an archived tab
+  if (gone) store.set({ tab: gone.now, filters: gone.filters });
 
   const nav = h('nav', { 'aria-label': 'Tabs' });
   const question = h('p', { class: 'question' });
@@ -36,6 +39,8 @@ async function start() {
       v => store.set({ year: +v === data.meta.default_year ? null : +v })));
   }
   function draw(st, changed) {
+    const gone = ARCHIVE[st.tab];
+    if (gone) return store.set({ tab: gone.now, filters: gone.filters });
     const tab = tabs.find(t => t.meta.id === st.tab) || tabs[0];
     if (mounted !== tab.meta.id) {
       try { clean?.(); } catch (e) { console.error(e); }

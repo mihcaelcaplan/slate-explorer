@@ -1,0 +1,239 @@
+{
+  "id": "the-mighty-nein",
+  "title": "The Mighty Nein",
+  "network": "amazon",
+  "networks": [
+    "Amazon Prime Video"
+  ],
+  "elsewhere_first": false,
+  "first_release": "2025-11-19",
+  "last_release": null,
+  "running": true,
+  "seasons": 1,
+  "episodes": 8,
+  "genres": [
+    "Action",
+    "Adventure",
+    "Comedy drama",
+    "Fantasy"
+  ],
+  "format": "American adult animated fantasy television series",
+  "short_description": "Fantasy animated series",
+  "country": [
+    "United States"
+  ],
+  "language": [
+    "English"
+  ],
+  "childrens": false,
+  "animated": true,
+  "non_english": false,
+  "wikipedia_url": "https://en.wikipedia.org/wiki/The_Mighty_Nein",
+  "premise_text": "The Mighty Nein follows a group of misfits with troubled pasts and secrets who find themselves drawn together by circumstance. They become entangled in a larger conflict and must work together to save the realm after a powerful arcane relic known as The Beacon falls into dangerous hands.",
+  "premise_from": "section: synopsis",
+  "premise_words": 48,
+  "opening_text": "The Mighty Nein is an American adult animated fantasy television series produced by Metapigeon, Titmouse and Amazon MGM Studios for Amazon Prime Video.\nThe Mighty Nein follows a group of misfits with troubled pasts and secrets who find themselves drawn together by circumstance.\nThey become entangled in a larger conflict and must work together to save the realm after a powerful arcane relic known as The Beacon falls into dangerous hands.",
+  "opening_parts": [
+    {
+      "source": "lead",
+      "words": 23,
+      "cut": false
+    },
+    {
+      "source": "section: synopsis",
+      "words": 20,
+      "cut": false
+    },
+    {
+      "source": "section: synopsis",
+      "words": 28,
+      "cut": false
+    }
+  ],
+  "opening_words": 71,
+  "opening_about": true,
+  "opening_leaks": [],
+  "lineage": [
+    {
+      "kind": "based_on",
+      "title": "The Mighty Nein",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Critical_Role_campaign_two",
+      "by": [
+        "Critical Role"
+      ],
+      "target_type": null,
+      "target_description": "Campaign of the web series Critical Role",
+      "title_from": null,
+      "stated": "The Mighty Nein by Critical Role",
+      "sentence": null,
+      "where": [
+        "infobox"
+      ],
+      "sourced": false,
+      "pool_id": null,
+      "target_is_show": false
+    },
+    {
+      "kind": "based_on",
+      "title": "Critical Role",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Critical_Role",
+      "by": null,
+      "target_type": null,
+      "target_description": "American Dungeons & Dragons web series",
+      "title_from": null,
+      "stated": "based on campaign two of Critical Role",
+      "sentence": "The show is based on campaign two of Critical Role and is set 20 years after the events of the previous Critical Role animated series The Legend of Vox Machina.",
+      "where": [
+        "lead"
+      ],
+      "sourced": false,
+      "pool_id": "_targets/critical-role",
+      "target_is_show": true
+    }
+  ],
+  "inspired_by_unsourced": [],
+  "related": [
+    {
+      "title": "The Legend of Vox Machina",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/The_Legend_of_Vox_Machina",
+      "target_description": "2022 fantasy animated series",
+      "note": null,
+      "field": "related",
+      "stated": "The Legend of Vox Machina",
+      "pool_id": "amazon/the-legend-of-vox-machina"
+    }
+  ],
+  "lineage_categories": [
+    "Television shows based on role-playing games",
+    "Works based on Dungeons & Dragons"
+  ],
+  "page": {
+    "title": "The Mighty Nein",
+    "url": "https://en.wikipedia.org/w/index.php?oldid=1387236566",
+    "revid": 1387236566,
+    "revised": "2026-11-23T03:04:08Z",
+    "fetched": "2026-12-30",
+    "dump": "2026-12-01"
+  },
+  "licence": "CC BY-SA 4.0, by the contributors to the Wikipedia page listed",
+  "changes": "Markup, links and footnotes removed. Wording unchanged. Whole sentences, except where opening_parts says a sentence was cut short.",
+  "evidence": {
+    "page": {
+      "tag": "fact",
+      "source": "https://en.wikipedia.org/w/index.php?oldid=1387236566",
+      "date": "2026-12-30",
+      "reason": "The source of every field tagged fact, unless it names another."
+    },
+    "title": {
+      "tag": "fact"
+    },
+    "wikipedia_url": {
+      "tag": "fact"
+    },
+    "networks": {
+      "tag": "fact"
+    },
+    "network": {
+      "tag": "fact"
+    },
+    "seasons": {
+      "tag": "fact"
+    },
+    "episodes": {
+      "tag": "fact"
+    },
+    "genres": {
+      "tag": "fact"
+    },
+    "running": {
+      "tag": "fact"
+    },
+    "country": {
+      "tag": "fact"
+    },
+    "language": {
+      "tag": "fact"
+    },
+    "short_description": {
+      "tag": "fact"
+    },
+    "first_release": {
+      "tag": "fact"
+    },
+    "last_release": {
+      "tag": "fact"
+    },
+    "format": {
+      "tag": "fact",
+      "reason": "The words after 'is a' or 'was a' in the first sentence of the lead."
+    },
+    "childrens": {
+      "tag": "calculated",
+      "method": "A word in the page's own Wikipedia categories, genres, format or channel."
+    },
+    "animated": {
+      "tag": "calculated",
+      "method": "A word in the page's own Wikipedia categories, genres, format or channel."
+    },
+    "elsewhere_first": {
+      "tag": "calculated",
+      "method": "True when the infobox lists a network outside this pool before ours: a co-production, or a show that moved here."
+    },
+    "non_english": {
+      "tag": "calculated",
+      "method": "True when the infobox names languages and English is not one of them."
+    },
+    "premise_text": {
+      "tag": "fact"
+    },
+    "opening_text": {
+      "tag": "fact",
+      "reason": "Copied from the page; which sentences, and where the first is cut, is decided by the word rules in scripts/pool/b/parse.py."
+    },
+    "premise_from": {
+      "tag": "calculated",
+      "method": "Recorded by scripts/pool/b while copying the text."
+    },
+    "premise_words": {
+      "tag": "calculated",
+      "method": "Recorded by scripts/pool/b while copying the text."
+    },
+    "opening_parts": {
+      "tag": "calculated",
+      "method": "Recorded by scripts/pool/b while copying the text."
+    },
+    "opening_words": {
+      "tag": "calculated",
+      "method": "Recorded by scripts/pool/b while copying the text."
+    },
+    "opening_about": {
+      "tag": "calculated",
+      "method": "Recorded by scripts/pool/b while copying the text."
+    },
+    "opening_leaks": {
+      "tag": "calculated",
+      "method": "Recorded by scripts/pool/b while copying the text."
+    },
+    "lineage": {
+      "tag": "fact",
+      "reason": "Only links the infobox or lead states, or a footnoted 'inspired by' further down; each entry carries the words that state it."
+    },
+    "inspired_by_unsourced": {
+      "tag": "fact",
+      "reason": "The lead says 'inspired by' without a footnote, so it is kept out of lineage."
+    },
+    "related": {
+      "tag": "fact",
+      "reason": "Infobox 'related' and 'followed by': Wikipedia gives no direction, so these are not parents."
+    },
+    "lineage_categories": {
+      "tag": "fact",
+      "reason": "The page's own categories about where the show came from."
+    },
+    "parent_named_in": {
+      "tag": "calculated",
+      "method": "A title from lineage appears in that text. Mask it before testing a parent finder."
+    }
+  },
+  "parent_named_in": []
+}
