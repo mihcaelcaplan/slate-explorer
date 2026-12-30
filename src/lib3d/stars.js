@@ -1,6 +1,6 @@
 // Thousands of points. Drag turns (3D) or moves (flat), pinch or wheel zooms, tap picks. Nothing per point in the page.
 //   const sky = createStars(el, { label, onpick(q, deep), onhover(q | null) })      q: { i }, { shape } { pole: [axis, 0 low or 1 high] } or { node: [step, number] }; deep: a double tap
-//   sky.draw({ flat, pos: Int16 values, radius, shown: Uint8 per point, years: Float32 per point, groups: [{ color, size, alpha, points: [i] }],
+//   sky.draw({ flat, pos: Int16 values, radius, shown: Uint8 per point, years: Float32 per point, groups: [{ color, size, alpha, points: [i], hollow: drawn as rings }],
 //              marks: [{ i, ring, color }], lines: [{ from, to (points) or a, b (x, y, z), color, dash, width }], paths: [{ color, pts: [[x, y, z, year]] }],
 //              shapes: [{ xyz, color, on, r, text }] (diamonds), labels: see labels.js,
 //              links: { pairs: Uint16 (a, b, a, b …), strength: 0 to 1 per pair, color(a, b), quiet: fainter }, gain: 0 to 1, axes: see axes.js,
@@ -61,7 +61,7 @@ export function createStars(el, { label, onpick, onhover, onmenu }) {
     if (sc.other) { A = P.slice(); blend(); } else A = P;
     if (!gl) return;
     const p = new Float32Array(3 * m), b = sc.other && new Float32Array(3 * m), c = new Uint8Array(4 * m), a = new Float32Array(2 * m); let j = 0;
-    for (const q of sc.groups) { const base = q.colors ? null : bytes(tone(q.color)); q.live.forEach((i, at) => { const col = base || bytes(tone(q.colors(i))); for (let k = 0; k < 3; k++) { p[3 * j + k] = A[3 * i + k]; if (b) b[3 * j + k] = sc.other[3 * i + k]; } c.set(col, 4 * j); c[4 * j + 3] = 255 * q.alpha; a[2 * j] = q.size; a[2 * j + 1] = sc.years?.[i] ?? 0; j++; }); }
+    for (const q of sc.groups) { const base = q.colors ? null : bytes(tone(q.color)); q.live.forEach((i, at) => { const col = base || bytes(tone(q.colors(i))); for (let k = 0; k < 3; k++) { p[3 * j + k] = A[3 * i + k]; if (b) b[3 * j + k] = sc.other[3 * i + k]; } c.set(col, 4 * j); c[4 * j + 3] = 255 * q.alpha; a[2 * j] = q.hollow ? -q.size : q.size; a[2 * j + 1] = sc.years?.[i] ?? 0; j++; }); }
     gl.dots({ p, c, m: a, q: b, n: m });
     const L = sc.links, e = L ? Array.from(L.strength.keys()).filter(k => sc.shown[L.pairs[2 * k]] && sc.shown[L.pairs[2 * k + 1]]) : [], all = e.length;
     const lp = new Float32Array(6 * all), lq = sc.other && new Float32Array(6 * all), lc = new Uint8Array(8 * all), lm = new Float32Array(4 * all); let at = 0;
@@ -76,7 +76,7 @@ export function createStars(el, { label, onpick, onhover, onmenu }) {
 
   function dots2d(c) {      // without WebGL: the dots on the sheet behind, as before
     const tone = sc.theme?.tone || (x => x), G = grow();
-    for (const q of sc.groups) { c.globalAlpha = q.alpha; c.fillStyle = q.colors ? '' : tone(q.color); for (const i of q.live) if (visible(i)) { if (q.colors) c.fillStyle = tone(q.colors(i)); const r = q.size * K[i] * G; c.fillRect(X[i] - r, Y[i] - r, 2 * r, 2 * r); } }
+    for (const q of sc.groups) { c.globalAlpha = q.alpha; c.fillStyle = q.colors ? '' : tone(q.color); for (const i of q.live) if (visible(i)) { if (q.colors) c.fillStyle = tone(q.colors(i)); const r = q.size * K[i] * G; if (q.hollow) { c.save(); c.strokeStyle = c.fillStyle; c.fillStyle = sc.theme?.halo || '#fff'; c.lineWidth = 1.2; c.beginPath(); c.arc(X[i], Y[i], Math.max(.6, r - .6), 0, 7); c.fill(); c.stroke(); c.restore(); } else c.fillRect(X[i] - r, Y[i] - r, 2 * r, 2 * r); } }
     c.globalAlpha = 1;
   }
 
@@ -94,7 +94,7 @@ export function createStars(el, { label, onpick, onhover, onmenu }) {
         drawn = { look, t: now, zoom: v.zoom, C: [...v.C], ox: v.ox, oy: v.oy };
       }
     } else if (!has && inked) { inked = false; back.style.transform = ''; gb.setTransform(1, 0, 0, 1, 0, 0); gb.clearRect(0, 0, back.width, back.height); drawn = null; areas = []; }
-    gl?.render({ ...v, W, H, R: scale(), asp: wide(), flat: sc.flat, year, grow: G, dpr, glow: !!th.glow, mix: sc.other ? t_ : 0, fade: sc.fade ? sc.fade(v.zoom) : 1, gain: sc.bundled?.(v.zoom) ? 0 : sc.gain ?? 1, cut: Math.max(0, .62 - .26 * Math.log2(Math.max(.6, v.zoom)) - .5 * (sc.gain ?? 0)) });
+    gl?.render({ ...v, W, H, R: scale(), asp: wide(), flat: sc.flat, year, grow: G, dpr, glow: !!th.glow, paper: bytes(halo).map(x => x / 255), mix: sc.other ? t_ : 0, fade: sc.fade ? sc.fade(v.zoom) : 1, gain: sc.bundled?.(v.zoom) ? 0 : sc.gain ?? 1, cut: Math.max(0, .62 - .26 * Math.log2(Math.max(.6, v.zoom)) - .5 * (sc.gain ?? 0)) });
 
     // In front: marks, own lines, shapes, names.
     g.setTransform(dpr, 0, 0, dpr, 0, 0); g.globalAlpha = 1; g.clearRect(0, 0, W, H);
