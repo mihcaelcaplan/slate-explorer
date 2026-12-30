@@ -80,7 +80,7 @@ for r in rounds:
 
 evidence = {"tag": "calculated", "method": f"{rounds[-1]['judge']['trust']} Variety and closeness from all-mpnet-base-v2 vectors of masked text; real shows drawn 400 times, 16 at a time."}
 json.dump({"judge": rounds[-1]["judge"], "axes": meta["axes"], "real": refs, "batches": batches, "evidence": evidence}, open(os.path.join(OUT, "summary.json"), "w"), indent=1, ensure_ascii=False)
-app = os.path.join(os.path.dirname(__file__), "..", "..", "public", "data", "generated.json")
+app = os.path.join(OUT, "generated.json") if os.environ.get("GENERATED_DIR") else os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "..", "public", "data", "generated.json")
 json.dump([{**{k: p[k] for k in ("id", "target", "round", "control", "batch", "text", "layers", "evidence")}, "verdict": {k: x for k, x in p["verdict"].items() if k != "masked"}} for p in P], open(app, "w"), indent=1, ensure_ascii=False)
 print(f"{'batch':26}{'intended':>9}{'apple':>7}{'place':>7}{'near real':>10}{'in batch':>9}{'variety':>8}{'kept':>6}  collapse")
 for k, x in refs.items(): print(f"{'REAL ' + k:26}{'':9}{'':7}{x['apple_place']['mean']:7}{x['nearest_real']['mean']:10}{x['nearest_in_batch']['mean']:9}{x['variety']['mean']:8}   limits: real > {x['nearest_real']['high']}, variety < {x['variety']['low']}")
