@@ -90,7 +90,9 @@ def read(page):
     made_up = re.search(r"sketch|docudrama|mockumentary|sitcom|dramati[sz]|fictional|drama series|spoof|parody|satirical|comedy[- ]drama|scripted", head, re.I) and not re.search(r"panel|game show|quiz|talk show|chat show|stand-up|reality", head, re.I)
     sf = f"{form or ''} | {sd or ''}"
     gf = g + " | " + (form or "")
-    plainly = re.search(r"sitcom|\bdramas?\b(?![- ]documentary)|soap opera|\bthriller|mockumentary|news satire|sketch show|mock reality|pseudo-documentary", gf, re.I) and not re.search(r"(?<!pseudo-)(?<!mock )documentar|docu-?series|talk|chat|stand-?up|panel|game show|variety|(?<!mock )reality|quiz|hidden camera|true crime|music show|podcast|talent", gf, re.I)
+    gf = re.sub(r"true[- ]crime (?=drama|television series\b(?!.*document))", "crime ", gf, flags=re.I)
+    taught = re.search(r"educational|instruction", gf + (sd or ""), re.I) and re.search(r"\b(?:mystery|fantasy|science fiction)\b", g, re.I) and not re.search("documentar", gf, re.I)       # stories made for schools
+    plainly = taught or re.search(r"sitcom|\bdramas?\b(?![- ]documentary)|soap opera|\bthriller|mockumentary|news satire|sketch show|mock reality|pseudo-documentary", gf, re.I) and not re.search(r"(?<!pseudo-)(?<!mock )documentar|docu-?series|talk|chat|stand-?up|panel|game show|variety|(?<!mock )reality|quiz|hidden camera|true crime|music show|podcast|talent", gf, re.I)
     if not plainly:
         if gu and not made_up and (not gs or cu or re.search(UNSCRIPTED, sf, re.I)): return out("not scripted")
         if re.search(UNSCRIPTED, sf, re.I) and not made_up and not re.search(r"drama|sitcom|soap|serial|thriller|fiction|animat|anime", sf, re.I): return out("not scripted")
