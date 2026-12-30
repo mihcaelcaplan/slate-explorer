@@ -1,5 +1,5 @@
 // The shared tooltip: a floating card on hover, and pinned cards in the dock. Two pins compare.
-import { h, tag } from './dom.js';
+import { h, redraw, tag } from './dom.js';
 import { linesFor } from './lines.js';
 
 const partEl = p => h('span', { class: `part${p.empty ? ' empty' : ''}${p.strong ? ' strong' : ''}` }, p.text, ' ', p.ev ? tag(p.ev) : null);
@@ -13,7 +13,7 @@ export function cards(ctx, st, items, skip = []) {
 }
 
 export function createTooltip(ctx, dock) {
-  const { store, data, taste, pool } = ctx;
+  const { store, data, taste, pool, menu } = ctx;
   const titleOf = id => data.shows[id]?.title || data.more?.[id]?.title || pool.find(id)?.title || decodeURIComponent(id.split('/').at(-1)).replaceAll('_', ' ');
   // One tap: like a show, tap again to take it back.
   const like = id => h('button', { type: 'button', class: 'like', 'aria-pressed': String(taste.has(id)), 'aria-label': `Like ${titleOf(id)}`, onclick: () => taste.toggle(id) }, taste.has(id) ? '♥ Liked' : '♡ Like');
@@ -53,30 +53,55 @@ export function createTooltip(ctx, dock) {
     el.addEventListener('click', e => { if (!e.target.closest('a')) { hide(); justPicked = `${kind}:${id}`; pick(); } });
     el.addEventListener('keydown', e => { if (e.target === el && !el.matches('button') && (e.key === 'Enter' || e.key === ' ')) { e.preventDefault(); hide(); pick(); } });
     if (!el.matches('button')) { el.setAttribute('tabindex', '0'); el.setAttribute('role', 'button'); }
+    menu.label(el, kind, id);
     return el;
   }
 
-  // A tab may add to each pinned card: extend(id => node or null) -> stop. It says what is nearest itself, so that line goes.
-  const extra = new Set();
-  function extend(fn) { extra.add(fn); drawDock(); return () => { extra.delete(fn); drawDock(); }; }
-  const added = id => [...extra].map(fn => { try { return fn(id); } catch (e) { console.error(e); return null; } });
+  // A tab may add to each pinned card: extend(id => node or null, { at, without }) -> stop.
+  // at: 'end' (default) or 'top', above makers and cast. without: labels of core lines the tab says itself; 'Nearest' unless told otherwise.
+  const extra = new Map();
+  function extend(fn, { at = 'end', without = ['Nearest'] } = {}) { extra.set(fn, { at, without }); drawDock(); return () => { extra.delete(fn); drawDock(); }; }
+  const added = (id, where) => [...extra].filter(([, o]) => o.at === where).map(([fn]) => { try { return fn(id); } catch (e) { console.error(e); return null; } });
+  const addedRow = (sel, where) => { const cols = sel.map(id => added(id, where)); return cols.flat().some(Boolean) ? h('div', { class: `cards n${sel.length}` }, cols.map(c => h('div', { class: 'line' }, c))) : null; };
+
+  // A card for any other label (a group, an axis, a myth, a motif, a slate), one at a time, in the same panel.
+  // open({ kind, id, title, draw, onclose }) -> close. draw() returns the content and runs again on every refresh().
+  // The one opened last is on top: pinning a show puts the show above it. × and Escape close it; leaving the tab does too.
+  let about = null, aboutFirst = false;
+  const same = (a, b) => a && b && a.kind === b.kind && a.id === b.id;
+  function openCard(card) {
+    const old = about; about = card; aboutFirst = true; open = true; hide();
+    if (old && old !== card && !same(old, card)) old.onclose?.();
+    drawDock(); dock.scrollTop = 0;
+    return () => { if (about === card) closeCard(); };
+  }
+  function closeCard() { const old = about; if (!old) return; about = null; drawDock(); old.onclose?.(); }
+  addEventListener('keydown', e => { if (e.key === 'Escape' && about && !e.defaultPrevented && !document.querySelector('dialog[open]')) closeCard(); });
+  function aboutCard() {
+    let body = null; try { body = about.draw(); } catch (e) { console.error(e); body = h('p', { class: 'error' }, e.message); }
+    return h('section', { class: 'about', 'aria-label': about.title },
+      h('div', { class: 'dock-bar' }, about.kind ? menu.label(h('strong', { tabindex: '0' }, about.title), about.kind, about.id) : h('strong', {}, about.title), h('button', { type: 'button', class: 'fold', 'data-k': 'about-close', 'aria-label': `Close ${about.title}`, onclick: closeCard }, '×')),
+      h('div', { class: 'cards n1' }, h('div', { class: 'line' }, body)));
+  }
 
   function drawDock() {
     const st = store.get();
-    dock.hidden = !st.sel.length;
+    dock.hidden = !st.sel.length && !about;
     if (dock.hidden) return dock.replaceChildren();
-    dock.replaceChildren(
+    const pins = !st.sel.length ? null : h('section', { 'aria-label': 'Pinned shows' },
       h('div', { class: 'dock-bar' },
-        st.sel.map(id => h('span', { class: 'pin' }, titleOf(id), like(id),
+        st.sel.map(id => h('span', { class: 'pin' }, menu.label(h('span', { tabindex: '0' }, titleOf(id)), 'show', id), like(id),
           h('button', { type: 'button', 'aria-label': `Unpin ${titleOf(id)}`, onclick: () => pin('show', id) }, '×'))),
         st.sel.length < 2 ? h('span', { class: 'hint' }, 'pick another to compare') : null,
-        h('button', { type: 'button', class: 'fold', 'aria-expanded': String(open), onclick: () => { open = !open; drawDock(); } }, open ? 'Fold' : 'Details')),
-      ...(open ? [cards(ctx, st, st.sel.map(id => ['show', id]), extra.size ? ['Nearest'] : []),
-        extra.size ? h('div', { class: `cards n${st.sel.length}` }, st.sel.map(id => h('div', { class: 'line' }, added(id)))) : ''] : []));
+        h('button', { type: 'button', class: 'fold', 'aria-expanded': String(open), 'data-k': 'fold', onclick: () => { open = !open; drawDock(); } }, open ? 'Fold' : 'Details')),
+      open ? [addedRow(st.sel, 'top'), cards(ctx, st, st.sel.map(id => ['show', id]), [...extra.values()].flatMap(o => o.without)), addedRow(st.sel, 'end')] : null);
+    const card = about && aboutCard();
+    redraw(dock, aboutFirst ? [card, pins] : [pins, card]);
   }
   let lastTab = store.get().tab;
   store.subscribe((st, changed) => {
-    if (changed.includes('tab') && st.tab !== lastTab) { lastTab = st.tab; hide(); if (phone()) open = false; }
+    if (changed.includes('tab') && st.tab !== lastTab) { lastTab = st.tab; hide(); if (phone()) open = false; closeCard(); }
+    if (changed.includes('sel') && st.sel.length) aboutFirst = false;
     if (changed.some(k => k !== 'hover' && k !== 'filters')) drawDock();
   });
   taste.subscribe(drawDock);
@@ -85,5 +110,5 @@ export function createTooltip(ctx, dock) {
   store.subscribe((_, changed) => { if (changed.includes('sel')) need(); });
   need();
   drawDock();
-  return { show, hide, pin, bind, extend, refresh: drawDock };
+  return { titleOf, show, hide, pin, bind, extend, open: openCard, close: closeCard, refresh: drawDock };
 }

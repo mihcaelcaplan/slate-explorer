@@ -13,7 +13,7 @@ export const s = (tag, attrs, ...kids) => make(document.createElementNS('http://
 
 // A labelled <select>. options: [[value, label], …]
 export function picker(label, options, value, onpick) {
-  const sel = h('select', { onchange: e => onpick(e.target.value) },
+  const sel = h('select', { 'data-k': label, onchange: e => onpick(e.target.value) },
     options.map(([v, t]) => h('option', { value: v, selected: String(v) === String(value ?? '') }, t)));
   return h('label', { class: 'picker' }, h('span', {}, label), sel);
 }
@@ -35,11 +35,21 @@ export function tag(ev, { open = false } = {}) {
   return h('span', { class: 'ev-wrap' }, b, detail);
 }
 
-// Redraws el without losing the keyboard focus (elements with data-k) or the scroll of any .scroll box.
+// What an element is called, to find it again after a redraw: data-k if it has one, else its tag and its words.
+// Give data-k to a control whose words change (“Show flat”, “Show in 3D”) and to a slider. A picker has it already.
+const wordsOf = x => x.getAttribute('aria-label') || (x.matches('input, select, textarea') ? x.closest('label')?.textContent || x.placeholder || x.name : x.textContent);
+const keyOf = x => (x.dataset.k != null ? `k:${x.dataset.k}` : `${x.localName}:${wordsOf(x).trim()}`);
+const CAN = 'button, select, input, textarea, a[href], summary, [tabindex]';
+
+// Redraws el without losing the keyboard focus, the place of the text cursor, or the scroll of any .scroll box.
 export function redraw(el, ...kids) {
-  const k = el.contains(document.activeElement) ? document.activeElement.dataset.k : null;
+  const on = el !== document.activeElement && el.contains(document.activeElement) ? document.activeElement : null, k = on && keyOf(on);
+  const nth = on ? [...el.querySelectorAll(CAN)].filter(x => keyOf(x) === k).indexOf(on) : 0, caret = on?.matches('input[type=search], input[type=text], input:not([type])') ? [on.selectionStart, on.selectionEnd] : null;
   const at = [...el.querySelectorAll('.scroll')].map(x => [x.scrollLeft, x.scrollTop]);
   el.replaceChildren(...kids.flat(Infinity).filter(Boolean));
   el.querySelectorAll('.scroll').forEach((x, i) => { [x.scrollLeft, x.scrollTop] = at[i] || [0, 0]; });
-  if (k) [...el.querySelectorAll('[data-k]')].find(x => x.dataset.k === k)?.focus({ preventScroll: true });
+  if (!on || document.activeElement === on) return; // on itself may have been put back
+  const l = [...el.querySelectorAll(CAN)].filter(x => keyOf(x) === k), to = l[nth] || l[0];
+  to?.focus({ preventScroll: true });
+  if (to && caret) try { to.setSelectionRange(...caret); } catch { /* not a text field */ }
 }
