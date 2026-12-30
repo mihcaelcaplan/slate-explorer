@@ -4,7 +4,7 @@
 //              marks: [{ i, ring, color }], lines: [{ from, to (points) or a, b (x, y, z), color, dash, width }], paths: [{ color, pts: [[x, y, z, year]] }],
 //              shapes: [{ xyz, color, on, r, text }] (diamonds), labels: see labels.js,
 //              links: { pairs: Uint16 (a, b, a, b …), strength: 0 to 1 per pair, color(a, b), quiet: fainter }, gain: 0 to 1, axes: see axes.js,
-//              theme: { bg, ink, halo, glow, tone(color) }, under: [(g, view) => names of areas, see themes.js], quick: these are cheap, draw them every frame,
+//              theme: { bg, ink, halo, glow, tone(color) }, under: [(g, view) => names of areas, see themes.js], quick: these are cheap, draw them every frame, settle: draw them once more when the map rests,
 //              other: Float32 x, y, z per point, to mix with (see mix), arrows(zoom), bundled(zoom): links are drawn as bundles, fade(zoom) of small dots })
 //   sky.fit(rows) shows them all; sky.goto(i, zoom) glides to one; sky.centre(i, all) moves the point the view turns around just far
 //   enough for it to stay in the frame through a full turn (all: onto the show); sky.release() forgets it; sky.year(y) lets the years run (null: all).
@@ -75,14 +75,14 @@ export function createStars(el, { label, onpick, onhover }) {
   function paint(now) {
     frame = 0; if (!W || !sc) return;
     if (gl?.lost()) { gl = null; mid.remove(); }
-    const th = sc.theme || {}, tone = th.tone || (c => c), ink = th.ink || INK, halo = th.halo || '#fff', G = grow(), dpr = devicePixelRatio, fly = moving && !!gl, look = [v.zoom, v.yaw, v.pitch, ...v.C, v.ox, v.oy, t_, sc.gain, Math.floor(year)].join(), quick = !!sc.quick;
+    const th = sc.theme || {}, tone = th.tone || (c => c), ink = th.ink || INK, halo = th.halo || '#fff', G = grow(), dpr = devicePixelRatio, fly = moving && !!gl, look = [v.zoom, v.yaw, v.pitch, ...v.C, v.ox, v.oy, t_, sc.gain, !!sc.settle && moving, Math.floor(year)].join(), quick = !!sc.quick;
     // Behind: areas. Flat, the sheet just slides along until the map rests; in 3D it is redrawn a few times a second.
     const has = sc.under?.length || th.bg || !gl; let fresh = false;
     if (has && drawn?.look !== look) {
       if (fly && !quick && drawn && sc.flat && sc.under?.length) { const z = v.zoom / drawn.zoom, [x, y] = project(...drawn.C); back.style.transformOrigin = '0 0'; back.style.transform = `translate(${x - (W / 2 + drawn.ox) * z}px, ${y - (H / 2 + drawn.oy) * z}px) scale(${z})`; }
       else if (!fly || quick || !drawn || now - drawn.t > 180) {
         place(); fresh = inked = true; back.style.transform = ''; gb.setTransform(dpr, 0, 0, dpr, 0, 0); gb.globalAlpha = 1; gb.clearRect(0, 0, W, H); if (th.bg) { gb.fillStyle = th.bg; gb.fillRect(0, 0, W, H); }
-        areas = (sc.under || []).flatMap(f => f(gb, { W, H, zoom: v.zoom, X, Y, K, visible, alive, project, gain: sc.gain ?? 1 }) || []); gb.setLineDash([]); if (!gl) dots2d(gb);
+        areas = (sc.under || []).flatMap(f => f(gb, { W, H, zoom: v.zoom, X, Y, K, visible, alive, project, gain: sc.gain ?? 1, rest: !moving }) || []); gb.setLineDash([]); if (!gl) dots2d(gb);
         drawn = { look, t: now, zoom: v.zoom, C: [...v.C], ox: v.ox, oy: v.oy };
       }
     } else if (!has && inked) { inked = false; back.style.transform = ''; gb.setTransform(1, 0, 0, 1, 0, 0); gb.clearRect(0, 0, back.width, back.height); drawn = null; areas = []; }
@@ -190,7 +190,7 @@ export function createStars(el, { label, onpick, onhover }) {
 
   return {
     box, zoomed: () => v.zoom, gl: () => !!gl, view: () => ({ ...v }), centre, goto: (i, z = 4) => centre(i, false, Math.max(v.zoom, z)),
-    draw(next) { if (sc && sc.flat !== next.flat) v = { ...v, zoom: 1, C: [0, 0, 0], ox: 0, oy: 0 }; sc = next; load(); drawn = null; grid = null; queue(); }, again: queue,
+    draw(next) { if (sc && sc.flat !== next.flat) v = { ...v, zoom: 1, C: [0, 0, 0], ox: 0, oy: 0 }; sc = next; load(); drawn = null; grid = null; queue(); }, again() { drawn = null; queue(); },      // what stands behind has changed by itself
     mix(t) { t_ = t; blend(); stir(); },      // 0: where the shows are; 1: where sc.other puts them
     gain(x) { if (sc) { sc.gain = x; queue(); } },
     year(y, ms = 600) {      // the shader does the fading; the names wait until the years pause

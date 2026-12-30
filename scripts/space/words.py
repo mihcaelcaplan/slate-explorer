@@ -24,7 +24,7 @@ def main():
         for i, x in enumerate(said):
             c = sorted({at[w] for w in x if w in at})[:W]; M[i, :len(c)] = c
         M.tofile(os.path.join(D.D, f"space-words-{l}.bin")); out[l] = dict(per=W, words=[full[w].most_common(1)[0][0] for w in keep], share=[round(df[w] / n, 4) for w in keep]); print(l, len(keep), "words;", np.mean((M < 65535).sum(1)).round(1), "a show")
-    json.dump(out, open(os.path.join(D.D, "space-words.json"), "w"), separators=(",", ":"))
+    json.dump(dict(order=D.prints()["order"], layers=out), open(os.path.join(D.D, "space-words.json"), "w"), separators=(",", ":"))
 
 
 if __name__ == "__main__": main()

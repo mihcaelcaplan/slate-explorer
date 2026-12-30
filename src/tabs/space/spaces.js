@@ -7,23 +7,29 @@ import { dot, unit } from './maths.js';
 export const AXIS = ['#c2410c', '#1d4ed8', '#0d9488'], RANK = { pin: '#191919', near: '#b3204d', close: '#e07a3f', wide: '#d9a866', rest: '#8b98ad' }, KEEP = { stay: '#0d9488', leave: '#c2410c', come: '#7a48bd' };
 export const rgb = (c, a = 1) => [1, 3, 5].map(k => parseInt(c.slice(k, k + 2), 16)).concat(Math.round(a * 255));
 
+const TABLE = Uint32Array.from({ length: 256 }, (_, n) => { for (let k = 0; k < 8; k++) n = n & 1 ? 0xedb88320 ^ (n >>> 1) : n >>> 1; return n; });
+const crc = b => { let c = -1; for (let i = 0; i < b.length; i++) c = TABLE[(c ^ b[i]) & 255] ^ (c >>> 8); return (c ^ -1) >>> 0; };
+
 export async function openSpaces(pool) {
   const base = `${import.meta.env.BASE_URL}data/`, bytes = f => fetch(base + f).then(r => { if (!r.ok) throw new Error(`${f} is missing`); return r.arrayBuffer(); });
   const [p, about, dirs, map] = await Promise.all([pool.load(), json('space.json'), bytes('space-directions.bin'), json('map.json')]);
   if (!about || !map) throw new Error('The directions are not built yet (scripts/space/directions.py).');
-  const n = p.shows.length, words = await json('space-words.json'), common = new Map(), made = {}, all = new Int16Array(dirs), first = {}; let at = 0; for (const [l, x] of Object.entries(about.layers)) { first[l] = at; at += x.dims * about.k; }
+  // Everything here goes by a show's place in the pool, so files made from another pool would put the wrong names on the dots.
+  const words = await json('space-words.json'), stale = 'The Space data was made from another set of shows than the map. Run: sh scripts/space/build.sh', order = crc(new TextEncoder().encode(p.shows.map(x => x.id).join('\n')));
+  if (!words || about.made_from?.order !== order || words.order !== order) throw new Error(stale);
+  const n = p.shows.length, common = new Map(), made = {}, all = new Int16Array(dirs), first = {}; let at = 0; for (const [l, x] of Object.entries(about.layers)) { first[l] = at; at += x.dims * about.k; }
   const tidy = g => String(g).toLowerCase().replace(/ (?:(?:television|tv) )?series$/, '').trim(), genres = p.shows.map(x => [...new Set((x.genres || []).map(tidy))]);
 
   for (const g of genres) for (const x of g) common.set(x, (common.get(x) || 0) + 1 / n);
 
   async function layer(l) {
     return made[l] ??= (async () => {
-      const { dims, axes } = about.layers[l], [m, said, V] = await Promise.all([json(`map-${l}.json`), bytes(`space-words-${l}.bin`).then(b => new Uint16Array(b)), l === 'whole' ? p.vectors : bytes(`map-${l}.bin`).then(b => unpack(b, dims))]);
+      const { dims, axes } = about.layers[l], [m, said, V] = await Promise.all([json(`map-${l}.json`), bytes(`space-words-${l}.bin`).then(b => new Uint16Array(b)), l === 'whole' ? p.vectors : bytes(`map-${l}.bin`).then(b => { if (crc(new Uint8Array(b)) !== about.made_from.files[`map-${l}.bin`]) throw new Error(stale); return unpack(b, dims); })]);
       const has = new Float32Array(n).fill(1); for (const i of m.without) has[i] = 0;
       const main = Array.from({ length: about.k }, (_, k) => unit(Float64Array.from({ length: dims }, (_, j) => all[first[l] + k * dims + j]))), vec = i => V.subarray(i * dims, (i + 1) * dims), sims = new Map();
       const S = { id: l, dims, has, axes, main, vec, clusters: m.clusters, rows: Array.from(has.keys()).filter(i => has[i]) };
       // the words and genres of a show in this layer, and how common a word is among all shows
-      const W = words[l], often = new Map(W.words.map((w, k) => [w, W.share[k]])); S.terms = i => { const o = [...genres[i]]; for (let k = i * W.per; k < (i + 1) * W.per && said[k] < 65535; k++) o.push(W.words[said[k]]); return o; }; S.often = t => Math.max(often.get(t) || 0, common.get(t) || 0);
+      const W = words.layers[l], often = new Map(W.words.map((w, k) => [w, W.share[k]])); S.terms = i => { const o = [...genres[i]]; for (let k = i * W.per; k < (i + 1) * W.per && said[k] < 65535; k++) o.push(W.words[said[k]]); return o; }; S.often = t => Math.max(often.get(t) || 0, common.get(t) || 0);
       // cosine of every show with a vector given
       S.along = q => { const s = new Float32Array(n); for (let i = 0; i < n; i++) { let t = 0; for (let k = 0, o = i * dims; k < dims; k++) t += V[o + k] * q[k]; s[i] = t; } return s; };
       // a show's neighbours in the full vectors: order (nearest first, itself left out), rank per show, true distance per show
