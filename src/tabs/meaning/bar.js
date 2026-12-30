@@ -1,7 +1,7 @@
 // The controls of the map: Read (placed by, colour) always in sight; Filters, Look, Add and Analyse as menus; a chip for everything that is on.
 // On a phone the same menus are sheets over the lower part of the screen, opened from a bar at the bottom. a: what the map offers, see wide.js.
 import { h, redraw } from '../../core/dom.js';
-import { NAMES, PICTURES } from './explain.js';
+import { NAMES, PICTURES, SHORT } from './explain.js';
 
 const pick = (k, label, options, value, on) => h('label', { class: 'pick' }, h('span', {}, label), h('select', { 'data-k': k, 'aria-label': label, onchange: e => on(e.target.value) },
   options.map(([v, t]) => (Array.isArray(t) ? h('optgroup', { label: v }, t.map(([x, y]) => h('option', { value: x, selected: String(x) === String(value ?? '') }, y))) : h('option', { value: v, selected: String(v) === String(value ?? '') }, t)))));
@@ -58,7 +58,7 @@ export function createBar(root, a) {
   const opener = (m, text, k = m) => h('button', { type: 'button', class: 'opens', 'data-k': `open:${k}`, 'aria-expanded': String(menu === m), onclick: () => open(m, `open:${k}`) }, text);
   function draw() {
     const n = a.filters(), F = `Filters${n ? ` (${n})` : ''}`, on = a.chips(), [shown, all] = a.count();
-    redraw(read, pick('layer', 'Placed by', a.layers().map(l => [l, NAMES[l]]), a.layer(), a.setLayer), pick('by', 'Colour', a.colours(), a.by(), a.setBy), opener('filters', F), h('span', { class: 'gap' }), opener('look', 'Look'), opener('add', 'Add'), opener('analyse', 'Analyse'));
+    redraw(read, pick('layer', 'Placed by', a.layers().map(l => [l, SHORT[l]]), a.layer(), a.setLayer), pick('by', 'Colour', a.colours(), a.by(), a.setBy), opener('filters', F), h('span', { class: 'gap' }), opener('look', 'Look'), opener('add', 'Add'), opener('analyse', 'Analyse'));
     redraw(chips, h('strong', { role: 'status' }, shown === all ? `${all.toLocaleString('en')} shows` : `${shown.toLocaleString('en')} of ${all.toLocaleString('en')}`), on.map(c => h('button', { type: 'button', class: `on-chip${c.waits ? ' waits' : ''}`, 'data-k': `chip:${c.k}`, 'aria-label': `Remove ${c.text}`, title: c.waits ? 'Waits while you compare' : c.note || null, onclick: c.off }, c.text, h('span', { 'aria-hidden': 'true' }, ' ×'))).map((b, n) => a.label(b, 'chip', on[n].k)), a.slot(), on.length > 1 ? h('button', { type: 'button', class: 'as-link', 'data-k': 'clear', onclick: a.clear }, 'Clear all') : null);
     redraw(foot, opener('layer', 'Placed by', 'f1'), opener('colour', 'Colour', 'f2'), opener('filters', F, 'f3'), opener('more', 'More', 'f4'));
     pop.hidden = !menu; if (menu) { pop.className = `pop pop-${menu}`; const at = pop.scrollTop; redraw(pop, h('button', { type: 'button', class: 'shut', 'data-k': 'shut', 'aria-label': 'Close', onclick: () => close(true) }, '×'), MENUS[menu]()); pop.scrollTop = at; } else pop.replaceChildren();

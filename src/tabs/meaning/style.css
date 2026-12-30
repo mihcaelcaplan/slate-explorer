@@ -32,6 +32,7 @@
 .night .map-key { background: #0d1320dd; color: #eef2f8; border-color: #2a3750; } .night .map-key .muted { color: #aebccd; } .night .map-key button { background: none; color: inherit; }
 
 .ask { padding: 0; width: 26px; height: 26px; border-radius: 50%; line-height: 1; } .words { font-size: 13px; color: var(--ink2); margin: 1px 0 6px; max-width: 68ch; }
+.duel { display: flex; gap: 10px; align-items: center; margin-top: 6px; } .duel > div { flex: 1; min-width: 0; } .ends { display: flex; justify-content: space-between; gap: 12px; font-size: 13px; } .duel input { display: block; width: 100% !important; min-width: 0 !important; height: 26px !important; }
 .land { display: flex; flex-wrap: wrap; gap: 6px 28px; margin-top: 6px; } .slate { flex: 1 1 300px; min-width: 0; } .slate h3 { margin: 4px 0; } .slate p { margin: 4px 0; font-size: 13px; }
 .stats { display: flex; flex-wrap: wrap; gap: 6px 18px; font-size: 13px; } .stat { display: flex; flex-direction: column; }
 
@@ -42,6 +43,7 @@
   .on-line .as-link { order: -1; } .on-line strong { order: -2; } .on-line { flex-wrap: nowrap; overflow-x: auto; scrollbar-width: none; } .on-line > * { flex: none; } .on-chip { min-height: 36px; }
   .foot { display: flex; margin: 0 -8px; border-top: 1px solid var(--axis); } .foot button { flex: 1; border: 0; border-radius: 0; min-height: 50px; padding: 2px; border-top: 3px solid transparent; } .foot button[aria-expanded=true] { border-top-color: var(--ink); font-weight: 600; }
   .pop { top: auto; bottom: 51px; left: 0 !important; right: 0; width: auto; height: 45%; max-height: none; border-width: 1px 0 0; border-radius: 12px 12px 0 0; } .pop button, .pop select { min-height: 44px; }
+  .ask { width: 44px; height: 44px; margin: -9px 0; border-color: transparent; background: none; font-weight: 700; } .map-key .as-link { min-height: 44px; padding: 4px 10px !important; margin: -8px 0; } .on-line .as-link { min-height: 44px; } .slate summary { min-height: 40px; padding: 9px 0; }
   .tells .told { display: none; } .tells > strong::after { content: '.'; } .seat { height: auto; } .map-key { position: static; max-width: none; max-height: 34vh; border: 0; padding: 5px 2px; }
    .below-map { max-height: 38%; } .below { padding: 0 8px 20px; }
   #body:has(#dock .cards) .tells, #body:has(#dock .cards) .seat { display: none; } #body:has(#dock .cards) .first { min-height: 330px; }
