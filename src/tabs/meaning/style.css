@@ -12,7 +12,7 @@ body:has(.tab-meaning) .question, body:has(.tab-meaning:not(.by-year)) .top .pic
 .hits { position: absolute; z-index: 12; top: 100%; left: 0; width: max(100%, 280px); background: #fff; border: 1px solid var(--axis); border-radius: 6px; box-shadow: 0 6px 20px #0002; padding: 4px; display: grid; } .hits button { border: 0; text-align: left; min-height: 38px; }
 .bar input, .bar select, .bar button, .pop select, .pop button, .foot button { min-height: 38px; border: 1px solid #8a8a8a; border-radius: 6px; background: #fff; padding: 4px 10px; }
 .pick { display: flex; align-items: center; gap: 6px; font-size: 14px; min-width: 0; } .pick > span { color: var(--ink2); white-space: nowrap; } .bar .pick select { max-width: 190px; min-width: 0; }
-.bar button[aria-expanded=true] { background: var(--ink); color: #fff; } .menu::after { content: '\00a0▾'; font-size: 11px; } .foot .menu::after { content: none; }
+.bar button[aria-expanded=true] { background: var(--ink); color: #fff; } .opens::after { content: '\00a0▾'; font-size: 11px; } .foot .opens::after { content: none; }
 .on-line { display: flex; gap: 6px; align-items: center; flex-wrap: wrap; font-size: 14px; min-height: 30px; } .on-line strong { margin-right: 4px; white-space: nowrap; }
 .on-chip { border: 0; border-radius: 15px; background: #e6eefb; min-height: 30px; padding: 3px 11px; white-space: nowrap; } .on-chip.waits { opacity: .55; text-decoration: line-through; }
 .as-link { border: 0 !important; background: none !important; text-decoration: underline; padding: 4px !important; }
