@@ -38,6 +38,10 @@ chance), and still 82% with the pair's shared subject words blanked. In the ten 
 So critics write about the pair in like terms, but it is not a tone we can name. Critics chose many of these links
 themselves, often in the same outlets, which flatters the result; passages that name the other show are left out.
 
+**Parents that critics name** (`parents.json`, 106 rows from 215 reviews). In the 24, 38% of reviews compare the show to an
+earlier work and 17% describe it as an earlier work with a change; in the 17 linked shows, 46% and 16%. Give the first set more
+weight, since the second was partly chosen because critics had named it. 17 parents were named by two or more outlets on their own.
+
 **Known limits.** Labels were given by a language model and await a person. The held-out set was scored a few times as
 name matching was fixed; no setting was chosen on it. A sentence with a verdict in it usually also describes something, so
 verdicts cannot be cut out sentence by sentence; the praise direction is removed from the vectors instead.

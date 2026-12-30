@@ -1,6 +1,6 @@
 """Earlier works that critics themselves name when they describe a show -> data/reviews/parents.json
 
-pairs.txt was filled by reading every sentence that two word patterns picked out of the reviews (about 480). This checks each quote
+pairs.txt was filled by reading every sentence that two word patterns picked out of the reviews (about 480 for the 24 shows, 199 for the 17 linked ones). This checks each quote
 against the cached page, refuses long ones, and counts.
 """
 import collections, json, os, re
@@ -24,9 +24,11 @@ for x in rows:
 twice = [dict(show=s, parent=p, outlets=sorted(o)) for s, d in votes.items() for p, o in d.items() if len(o) > 1]
 form = lambda x: x["scope"] == "whole" and x["kind"] in ("mix", "change")
 new = lambda x: any(not p["same_source_franchise_or_maker"] for p in x["parents"])
+core = [r for r in R if os.path.exists(os.path.join(F.ROOT, "data/shows", r["show"] + ".json"))]; more = [r for r in R if r not in core]; first = {r["id"] for r in core}
+group = lambda S: dict(any_comparison=rate(lambda x: True, S), about_the_whole_show=rate(lambda x: x["scope"] == "whole", S), earlier_show_plus_change=rate(form, S), earlier_show_plus_change_new_parent=rate(lambda x: form(x) and new(x), S))
 res = dict(evidence=dict(tag="said", reason="Each row is a critic's published comparison with a short quote. Which sentences count, the kind, the scope and the few words for the change are judged by a language model; no person has checked them."),
            not_counted="Mentions of the source, the franchise or an actor's earlier parts that do not describe the show; denials that a show is like another; reader comments.",
-           counts=dict(any_comparison=rate(lambda x: True), about_the_whole_show=rate(lambda x: x["scope"] == "whole"), earlier_show_plus_change=rate(form), earlier_show_plus_change_new_parent=rate(lambda x: form(x) and new(x)), without_the_last_of_us=dict(any_comparison=rate(lambda x: True, even), earlier_show_plus_change=rate(form, even)),
+           counts=dict(the_24=group(core), the_17_linked=group(more), all=group(R), without_the_last_of_us=dict(any_comparison=rate(lambda x: True, even), earlier_show_plus_change=rate(form, even)),
                        shows_with_any=len({x["show"] for x in rows}), shows_with_plus_change=len({x["show"] for x in rows if form(x)}), of_shows=len({r["show"] for r in R}), rows=len(rows), kinds=collections.Counter(x["kind"] + " " + x["scope"] for x in rows)),
            named_by_two_or_more_outlets=twice, pairs=rows)
 json.dump(res, open(os.path.join(F.ROOT, "data/reviews/parents.json"), "w"), indent=1, ensure_ascii=False)
