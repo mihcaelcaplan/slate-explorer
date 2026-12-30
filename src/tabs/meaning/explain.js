@@ -1,18 +1,19 @@
 // What each layer is and what "near" means on it, in one line; and what each picture is.
+export const NAMES = { whole: 'the whole story', hook: 'the opening idea', genre: 'kind, place and tone', engine: 'what drives each episode', character_question: 'the main character’s question', theme: 'what it is about', story: 'drive, question and theme' };
 export const LAYERS = {
-  whole: ['All five texts together: how it starts, its kind and tone, what keeps it going, the lead’s question, what it is about.', 'the shows are alike as a whole; any one part may still differ.'],
-  hook: ['The event that sets the story going.', 'the stories begin alike.'],
-  genre: ['Kind of show, place, time and tone.', 'the same sort of show in the same sort of world.'],
-  engine: ['What makes the next episode happen: the thing that keeps bringing new trouble.', 'the stories run the same way, whatever they are about.'],
-  character_question: ['Who the lead is and what they have to settle.', 'the leads face the same inner problem.'],
-  theme: ['What the show is about underneath, and what it asks.', 'the shows ask the same thing, even in different worlds.'],
-  story: ['What keeps it going, the lead’s question and the theme, without setting or tone.', 'the same story could be told in another world.'],
+  whole: ['how it starts, its kind and tone, what drives it, the lead’s question and what it is about, all together.', 'alike as a whole; one part may still differ.'],
+  hook: ['the event that sets the story going.', 'the stories begin alike.'],
+  genre: ['what sort of show it is, where and when it plays, and its tone.', 'the same sort of show in the same sort of world.'],
+  engine: ['the thing that keeps bringing new trouble, so that there is a next episode.', 'the stories run the same way, whatever they are about.'],
+  character_question: ['who the lead is and what they have to settle.', 'the leads face the same inner problem.'],
+  theme: ['what lies underneath, and what the show asks.', 'they ask the same thing, even in different worlds.'],
+  story: ['what drives it, the lead’s question and the theme, without place or tone.', 'the same story could be told in another world.'],
 };
-export const PICTURES = share => [
-  ['PCA', 'lays the shows out along their biggest contrasts. Its axes can be named, so left and right mean something.'],
-  ['PCA of the 24', 'uses the contrasts among the 24 detailed shows only, and puts all others on them.'],
-  ['UMAP', 'keeps neighbours together. How far apart two groups lie, and which way, means nothing.'],
-  ['Any picture', `is a flattening${share ? `: this one holds ${share} of the differences` : ''}. The lists of nearest shows and the links use all of them, so believe those before the dots.`],
-];
+const rough = share => (share ? ` The map holds ${share} of the differences, so it is a rough sketch; the lists of nearest shows are exact.` : ' The map is a rough sketch; the lists of nearest shows are exact.');
+export const PICTURES = {
+  '': share => `The biggest contrasts among all shows (PCA). The axes have names, so left and right mean something.${rough(share)}`,
+  pca24: share => `The biggest contrasts among the 24 detailed shows, with all others laid on them (PCA of the 24).${rough(share)}`,
+  umap: () => 'Neighbours stay together (UMAP). How far apart two groups lie, and which way, means nothing.',
+};
 // The texts that place a show on a layer.
 export const PARTS = { whole: ['hook', 'theme'], story: ['engine', 'character_question', 'theme'] };
