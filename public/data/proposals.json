@@ -1796,11 +1796,158 @@
      "newly": 0
     }
    },
-   "stopped_by_the_brake": [
-    "cell-2-10",
-    "cell-2-11",
-    "fill-2-02"
-   ],
+   "stopped_by_the_brake": {
+    "n": 3,
+    "copy_or_close": 3,
+    "twist": 0,
+    "parent": 0,
+    "ids": [
+     "cell-2-10",
+     "cell-2-11",
+     "fill-2-02"
+    ]
+   },
+   "standing": {
+    "n": 78,
+    "twist": 27,
+    "parent": 32,
+    "tone": 76,
+    "objection_gone": 54
+   },
+   "first_read_again": null,
+   "voice": {
+    "first": {
+     "voice": 0.055,
+     "variety": 0.637
+    },
+    "rewritten_with_it": {
+     "voice": 0.073,
+     "variety": 0.601
+    },
+    "rewritten_without_it": {
+     "voice": 0.067,
+     "variety": 0.649
+    }
+   },
+   "pass_everything": 6,
+   "shortlist": [
+    "fill-1-12",
+    "fill-1-08",
+    "cell-2-09",
+    "cell-1-02",
+    "other-tone-1-07",
+    "cell-1-05",
+    "cell-2-13",
+    "cell-2-06",
+    "fill-2-15",
+    "fill-2-16"
+   ]
+  },
+  "rewrite": {
+   "objection": {
+    "rewritten_with_it": {
+     "n": 78,
+     "gone": 56,
+     "partly": 22
+    },
+    "rewritten_without_it": {
+     "n": 40,
+     "gone": 1,
+     "partly": 12
+    },
+    "left_alone": {
+     "n": 78,
+     "gone": 0,
+     "partly": 11
+    }
+   },
+   "fresh_readers": {
+    "rewritten_with_it": {
+     "n": 78,
+     "no_objection": 15
+    },
+    "rewritten_without_it": {
+     "n": 40,
+     "no_objection": 2
+    },
+    "left_alone": {
+     "n": 78,
+     "no_objection": 1
+    }
+   },
+   "checks": {
+    "copy": {
+     "fails_before": 2,
+     "fails_after": 0,
+     "newly": 0
+    },
+    "close": {
+     "fails_before": 5,
+     "fails_after": 3,
+     "newly": 1
+    },
+    "parent": {
+     "fails_before": 24,
+     "fails_after": 46,
+     "newly": 25
+    },
+    "twist": {
+     "fails_before": 33,
+     "fails_after": 52,
+     "newly": 23
+    },
+    "tone": {
+     "fails_before": 7,
+     "fails_after": 2,
+     "newly": 0
+    }
+   },
+   "checks_without_it": {
+    "copy": {
+     "fails_before": 0,
+     "fails_after": 1,
+     "newly": 1
+    },
+    "close": {
+     "fails_before": 1,
+     "fails_after": 1,
+     "newly": 0
+    },
+    "parent": {
+     "fails_before": 15,
+     "fails_after": 18,
+     "newly": 7
+    },
+    "twist": {
+     "fails_before": 19,
+     "fails_after": 26,
+     "newly": 8
+    },
+    "tone": {
+     "fails_before": 5,
+     "fails_after": 0,
+     "newly": 0
+    }
+   },
+   "stopped_by_the_brake": {
+    "n": 3,
+    "copy_or_close": 3,
+    "twist": 0,
+    "parent": 0,
+    "ids": [
+     "cell-2-10",
+     "cell-2-11",
+     "fill-2-02"
+    ]
+   },
+   "standing": {
+    "n": 78,
+    "twist": 27,
+    "parent": 32,
+    "tone": 76,
+    "objection_gone": 54
+   },
+   "first_read_again": null,
    "voice": {
     "first": {
      "voice": 0.055,
@@ -11654,6 +11801,7 @@
       }
      }
     },
+    "round": "second",
     "casting": {
      "film": 3,
      "known": 5,
@@ -11694,6 +11842,7 @@
     }
    },
    "stands": "second",
+   "braked": [],
    "casting": {
     "film": 3,
     "known": 5,
@@ -11928,6 +12077,7 @@
       }
      }
     },
+    "round": "second",
     "casting": {
      "film": 2,
      "known": 4,
@@ -11963,6 +12113,7 @@
     }
    },
    "stands": "second",
+   "braked": [],
    "casting": {
     "film": 2,
     "known": 4,
@@ -12192,6 +12343,7 @@
       }
      }
     },
+    "round": "second",
     "casting": {
      "film": 0,
      "known": 4,
@@ -12227,6 +12379,7 @@
     }
    },
    "stands": "second",
+   "braked": [],
    "casting": {
     "film": 1,
     "known": 5,
@@ -12461,6 +12614,7 @@
       }
      }
     },
+    "round": "second",
     "casting": {
      "film": 1,
      "known": 4,
@@ -12496,6 +12650,7 @@
     }
    },
    "stands": "second",
+   "braked": [],
    "casting": {
     "film": 3,
     "known": 5,
@@ -12730,6 +12885,7 @@
       }
      }
     },
+    "round": "second",
     "casting": {
      "film": 0,
      "known": 4,
@@ -12765,6 +12921,7 @@
     }
    },
    "stands": "second",
+   "braked": [],
    "casting": {
     "film": 1,
     "known": 5,
@@ -12999,6 +13156,7 @@
       }
      }
     },
+    "round": "second",
     "casting": {
      "film": 2,
      "known": 4,
@@ -13034,6 +13192,7 @@
     }
    },
    "stands": "second",
+   "braked": [],
    "casting": {
     "film": 3,
     "known": 5,
@@ -13268,6 +13427,7 @@
       }
      }
     },
+    "round": "second",
     "casting": {
      "film": 3,
      "known": 5,
@@ -13308,6 +13468,7 @@
     }
    },
    "stands": "second",
+   "braked": [],
    "casting": {
     "film": 2,
     "known": 5,
@@ -13542,6 +13703,7 @@
       }
      }
     },
+    "round": "second",
     "casting": {
      "film": 1,
      "known": 4,
@@ -13577,6 +13739,9 @@
     }
    },
    "stands": "first",
+   "braked": [
+    "it came too close to an existing show"
+   ],
    "casting": {
     "film": 2,
     "known": 4,
@@ -13806,6 +13971,7 @@
       }
      }
     },
+    "round": "second",
     "casting": {
      "film": 2,
      "known": 5,
@@ -13846,6 +14012,7 @@
     }
    },
    "stands": "second",
+   "braked": [],
    "casting": {
     "film": 2,
     "known": 5,
@@ -14080,6 +14247,7 @@
       }
      }
     },
+    "round": "second",
     "casting": {
      "film": 1,
      "known": 4,
@@ -14115,6 +14283,7 @@
     }
    },
    "stands": "second",
+   "braked": [],
    "casting": {
     "film": 0,
     "known": 4,
@@ -14344,6 +14513,7 @@
       }
      }
     },
+    "round": "second",
     "casting": {
      "film": 0,
      "known": 3,
@@ -14374,6 +14544,7 @@
     }
    },
    "stands": "second",
+   "braked": [],
    "casting": {
     "film": 1,
     "known": 3,
@@ -14598,6 +14769,7 @@
       }
      }
     },
+    "round": "second",
     "casting": {
      "film": 5,
      "known": 5,
@@ -14638,6 +14810,7 @@
     }
    },
    "stands": "second",
+   "braked": [],
    "casting": {
     "film": 5,
     "known": 5,
@@ -14872,6 +15045,7 @@
       }
      }
     },
+    "round": "second",
     "casting": {
      "film": 4,
      "known": 5,
@@ -14912,6 +15086,7 @@
     }
    },
    "stands": "second",
+   "braked": [],
    "casting": {
     "film": 2,
     "known": 4,
@@ -15141,6 +15316,7 @@
       }
      }
     },
+    "round": "second",
     "casting": {
      "film": 0,
      "known": 3,
@@ -15171,6 +15347,7 @@
     }
    },
    "stands": "second",
+   "braked": [],
    "casting": {
     "film": 0,
     "known": 2,
@@ -15390,6 +15567,7 @@
       }
      }
     },
+    "round": "second",
     "casting": {
      "film": 1,
      "known": 4,
@@ -15425,6 +15603,7 @@
     }
    },
    "stands": "second",
+   "braked": [],
    "casting": {
     "film": 3,
     "known": 5,
@@ -15659,6 +15838,7 @@
       }
      }
     },
+    "round": "second",
     "casting": {
      "film": 1,
      "known": 4,
@@ -15694,6 +15874,7 @@
     }
    },
    "stands": "second",
+   "braked": [],
    "casting": {
     "film": 2,
     "known": 5,
@@ -15928,6 +16109,7 @@
       }
      }
     },
+    "round": "second",
     "casting": {
      "film": 2,
      "known": 5,
@@ -15968,6 +16150,7 @@
     }
    },
    "stands": "second",
+   "braked": [],
    "casting": {
     "film": 1,
     "known": 5,
@@ -16202,6 +16385,7 @@
       }
      }
     },
+    "round": "second",
     "casting": {
      "film": 2,
      "known": 3,
@@ -16232,6 +16416,7 @@
     }
    },
    "stands": "second",
+   "braked": [],
    "casting": {
     "film": 1,
     "known": 3,
@@ -16456,6 +16641,7 @@
       }
      }
     },
+    "round": "second",
     "casting": {
      "film": 1,
      "known": 3,
@@ -16486,6 +16672,7 @@
     }
    },
    "stands": "second",
+   "braked": [],
    "casting": {
     "film": 3,
     "known": 4,
@@ -16715,6 +16902,7 @@
       }
      }
     },
+    "round": "second",
     "casting": {
      "film": 1,
      "known": 3,
@@ -16745,6 +16933,7 @@
     }
    },
    "stands": "second",
+   "braked": [],
    "casting": {
     "film": 1,
     "known": 5,
@@ -16979,6 +17168,7 @@
       }
      }
     },
+    "round": "second",
     "casting": {
      "film": 2,
      "known": 4,
@@ -17014,6 +17204,7 @@
     }
    },
    "stands": "second",
+   "braked": [],
    "casting": {
     "film": 2,
     "known": 5,
@@ -17248,6 +17439,7 @@
       }
      }
     },
+    "round": "second",
     "casting": {
      "film": 1,
      "known": 5,
@@ -17288,6 +17480,7 @@
     }
    },
    "stands": "second",
+   "braked": [],
    "casting": {
     "film": 1,
     "known": 5,
@@ -17522,6 +17715,7 @@
       }
      }
     },
+    "round": "second",
     "casting": {
      "film": 4,
      "known": 5,
@@ -17562,6 +17756,7 @@
     }
    },
    "stands": "second",
+   "braked": [],
    "casting": {
     "film": 1,
     "known": 4,
@@ -17791,6 +17986,7 @@
       }
      }
     },
+    "round": "second",
     "casting": {
      "film": 2,
      "known": 4,
@@ -17826,6 +18022,7 @@
     }
    },
    "stands": "second",
+   "braked": [],
    "casting": {
     "film": 2,
     "known": 4,
@@ -18055,6 +18252,7 @@
       }
      }
     },
+    "round": "second",
     "casting": {
      "film": 4,
      "known": 5,
@@ -18095,6 +18293,7 @@
     }
    },
    "stands": "second",
+   "braked": [],
    "casting": {
     "film": 0,
     "known": 4,
@@ -18324,6 +18523,7 @@
       }
      }
     },
+    "round": "second",
     "casting": {
      "film": 3,
      "known": 5,
@@ -18364,6 +18564,7 @@
     }
    },
    "stands": "second",
+   "braked": [],
    "casting": {
     "film": 2,
     "known": 5,
@@ -18598,6 +18799,7 @@
       }
      }
     },
+    "round": "second",
     "casting": {
      "film": 2,
      "known": 5,
@@ -18638,6 +18840,7 @@
     }
    },
    "stands": "second",
+   "braked": [],
    "casting": {
     "film": 4,
     "known": 4,
@@ -18867,6 +19070,7 @@
       }
      }
     },
+    "round": "second",
     "casting": {
      "film": 2,
      "known": 4,
@@ -18902,6 +19106,7 @@
     }
    },
    "stands": "second",
+   "braked": [],
    "casting": {
     "film": 2,
     "known": 4,
@@ -19131,6 +19336,7 @@
       }
      }
     },
+    "round": "second",
     "casting": {
      "film": 2,
      "known": 4,
@@ -19166,6 +19372,7 @@
     }
    },
    "stands": "second",
+   "braked": [],
    "casting": {
     "film": 1,
     "known": 4,
@@ -19395,6 +19602,7 @@
       }
      }
     },
+    "round": "second",
     "casting": {
      "film": 3,
      "known": 4,
@@ -19430,6 +19638,7 @@
     }
    },
    "stands": "second",
+   "braked": [],
    "casting": {
     "film": 3,
     "known": 5,
@@ -19664,6 +19873,7 @@
       }
      }
     },
+    "round": "second",
     "casting": {
      "film": 3,
      "known": 4,
@@ -19699,6 +19909,7 @@
     }
    },
    "stands": "second",
+   "braked": [],
    "casting": {
     "film": 2,
     "known": 3,
@@ -19923,6 +20134,7 @@
       }
      }
     },
+    "round": "second",
     "casting": {
      "film": 1,
      "known": 4,
@@ -19958,6 +20170,7 @@
     }
    },
    "stands": "second",
+   "braked": [],
    "casting": {
     "film": 2,
     "known": 3,
@@ -20182,6 +20395,7 @@
       }
      }
     },
+    "round": "second",
     "casting": {
      "film": 2,
      "known": 5,
@@ -20222,6 +20436,7 @@
     }
    },
    "stands": "second",
+   "braked": [],
    "casting": {
     "film": 3,
     "known": 5,
@@ -20456,6 +20671,7 @@
       }
      }
     },
+    "round": "second",
     "casting": {
      "film": 0,
      "known": 3,
@@ -20486,6 +20702,7 @@
     }
    },
    "stands": "second",
+   "braked": [],
    "casting": {
     "film": 0,
     "known": 5,
@@ -20720,6 +20937,7 @@
       }
      }
     },
+    "round": "second",
     "casting": {
      "film": 1,
      "known": 3,
@@ -20750,6 +20968,7 @@
     }
    },
    "stands": "second",
+   "braked": [],
    "casting": {
     "film": 2,
     "known": 3,
@@ -20974,6 +21193,7 @@
       }
      }
     },
+    "round": "second",
     "casting": {
      "film": 2,
      "known": 4,
@@ -21009,6 +21229,7 @@
     }
    },
    "stands": "second",
+   "braked": [],
    "casting": {
     "film": 2,
     "known": 4,
@@ -21238,6 +21459,7 @@
       }
      }
     },
+    "round": "second",
     "casting": {
      "film": 2,
      "known": 4,
@@ -21273,6 +21495,7 @@
     }
    },
    "stands": "second",
+   "braked": [],
    "casting": {
     "film": 1,
     "known": 4,
@@ -21502,6 +21725,7 @@
       }
      }
     },
+    "round": "second",
     "casting": {
      "film": 4,
      "known": 4,
@@ -21537,6 +21761,7 @@
     }
    },
    "stands": "second",
+   "braked": [],
    "casting": {
     "film": 2,
     "known": 4,
@@ -21766,6 +21991,7 @@
       }
      }
     },
+    "round": "second",
     "casting": {
      "film": 2,
      "known": 4,
@@ -21801,6 +22027,7 @@
     }
    },
    "stands": "second",
+   "braked": [],
    "casting": {
     "film": 2,
     "known": 4,
@@ -22030,6 +22257,7 @@
       }
      }
     },
+    "round": "second",
     "casting": {
      "film": 4,
      "known": 4,
@@ -22065,6 +22293,7 @@
     }
    },
    "stands": "second",
+   "braked": [],
    "casting": {
     "film": 4,
     "known": 4,
@@ -22418,6 +22647,7 @@
       }
      }
     },
+    "round": "second",
     "casting": {
      "film": 0,
      "known": 5,
@@ -22458,6 +22688,7 @@
     }
    },
    "stands": "second",
+   "braked": [],
    "casting": {
     "film": 0,
     "known": 4,
@@ -22687,6 +22918,7 @@
       }
      }
     },
+    "round": "second",
     "casting": {
      "film": 0,
      "known": 3,
@@ -22717,6 +22949,7 @@
     }
    },
    "stands": "second",
+   "braked": [],
    "casting": {
     "film": 1,
     "known": 4,
@@ -22946,6 +23179,7 @@
       }
      }
     },
+    "round": "second",
     "casting": {
      "film": 2,
      "known": 4,
@@ -22981,6 +23215,7 @@
     }
    },
    "stands": "second",
+   "braked": [],
    "casting": {
     "film": 2,
     "known": 4,
@@ -23210,6 +23445,7 @@
       }
      }
     },
+    "round": "second",
     "casting": {
      "film": 2,
      "known": 4,
@@ -23245,6 +23481,9 @@
     }
    },
    "stands": "first",
+   "braked": [
+    "it came too close to an existing show"
+   ],
    "casting": {
     "film": 2,
     "known": 4,
@@ -23474,6 +23713,7 @@
       }
      }
     },
+    "round": "second",
     "casting": {
      "film": 1,
      "known": 3,
@@ -23504,6 +23744,7 @@
     }
    },
    "stands": "second",
+   "braked": [],
    "casting": {
     "film": 2,
     "known": 5,
@@ -23738,6 +23979,7 @@
       }
      }
     },
+    "round": "second",
     "casting": {
      "film": 5,
      "known": 5,
@@ -23778,6 +24020,7 @@
     }
    },
    "stands": "second",
+   "braked": [],
    "casting": {
     "film": 1,
     "known": 3,
@@ -24002,6 +24245,7 @@
       }
      }
     },
+    "round": "second",
     "casting": {
      "film": 2,
      "known": 4,
@@ -24037,6 +24281,7 @@
     }
    },
    "stands": "second",
+   "braked": [],
    "casting": {
     "film": 0,
     "known": 3,
@@ -24261,6 +24506,7 @@
       }
      }
     },
+    "round": "second",
     "casting": {
      "film": 3,
      "known": 4,
@@ -24296,6 +24542,7 @@
     }
    },
    "stands": "second",
+   "braked": [],
    "casting": {
     "film": 3,
     "known": 4,
@@ -24525,6 +24772,7 @@
       }
      }
     },
+    "round": "second",
     "casting": {
      "film": 3,
      "known": 5,
@@ -24565,6 +24813,7 @@
     }
    },
    "stands": "second",
+   "braked": [],
    "casting": {
     "film": 4,
     "known": 5,
@@ -24799,6 +25048,7 @@
       }
      }
     },
+    "round": "second",
     "casting": {
      "film": 4,
      "known": 5,
@@ -24839,6 +25089,7 @@
     }
    },
    "stands": "second",
+   "braked": [],
    "casting": {
     "film": 2,
     "known": 4,
@@ -25068,6 +25319,7 @@
       }
      }
     },
+    "round": "second",
     "casting": {
      "film": 1,
      "known": 4,
@@ -25103,6 +25355,7 @@
     }
    },
    "stands": "second",
+   "braked": [],
    "casting": {
     "film": 2,
     "known": 5,
@@ -25337,6 +25590,7 @@
       }
      }
     },
+    "round": "second",
     "casting": {
      "film": 2,
      "known": 3,
@@ -25367,6 +25621,7 @@
     }
    },
    "stands": "second",
+   "braked": [],
    "casting": {
     "film": 3,
     "known": 5,
@@ -25601,6 +25856,7 @@
       }
      }
     },
+    "round": "second",
     "casting": {
      "film": 0,
      "known": 4,
@@ -25636,6 +25892,7 @@
     }
    },
    "stands": "second",
+   "braked": [],
    "casting": {
     "film": 2,
     "known": 5,
@@ -25870,6 +26127,7 @@
       }
      }
     },
+    "round": "second",
     "casting": {
      "film": 0,
      "known": 3,
@@ -25900,6 +26158,7 @@
     }
    },
    "stands": "second",
+   "braked": [],
    "casting": {
     "film": 0,
     "known": 4,
@@ -26129,6 +26388,7 @@
       }
      }
     },
+    "round": "second",
     "casting": {
      "film": 2,
      "known": 4,
@@ -26164,6 +26424,7 @@
     }
    },
    "stands": "second",
+   "braked": [],
    "casting": {
     "film": 0,
     "known": 4,
@@ -26393,6 +26654,7 @@
       }
      }
     },
+    "round": "second",
     "casting": {
      "film": 2,
      "known": 4,
@@ -26428,6 +26690,7 @@
     }
    },
    "stands": "second",
+   "braked": [],
    "casting": {
     "film": 2,
     "known": 5,
@@ -26662,6 +26925,7 @@
       }
      }
     },
+    "round": "second",
     "casting": {
      "film": 1,
      "known": 5,
@@ -26702,6 +26966,7 @@
     }
    },
    "stands": "second",
+   "braked": [],
    "casting": {
     "film": 0,
     "known": 5,
@@ -26936,6 +27201,7 @@
       }
      }
     },
+    "round": "second",
     "casting": {
      "film": 1,
      "known": 5,
@@ -26976,6 +27242,7 @@
     }
    },
    "stands": "second",
+   "braked": [],
    "casting": {
     "film": 0,
     "known": 5,
@@ -27210,6 +27477,7 @@
       }
      }
     },
+    "round": "second",
     "casting": {
      "film": 3,
      "known": 4,
@@ -27245,6 +27513,7 @@
     }
    },
    "stands": "second",
+   "braked": [],
    "casting": {
     "film": 1,
     "known": 4,
@@ -27474,6 +27743,7 @@
       }
      }
     },
+    "round": "second",
     "casting": {
      "film": 3,
      "known": 4,
@@ -27509,6 +27779,7 @@
     }
    },
    "stands": "second",
+   "braked": [],
    "casting": {
     "film": 4,
     "known": 5,
@@ -27743,6 +28014,7 @@
       }
      }
     },
+    "round": "second",
     "casting": {
      "film": 2,
      "known": 3,
@@ -27773,6 +28045,7 @@
     }
    },
    "stands": "second",
+   "braked": [],
    "casting": {
     "film": 2,
     "known": 5,
@@ -28007,6 +28280,7 @@
       }
      }
     },
+    "round": "second",
     "casting": {
      "film": 0,
      "known": 2,
@@ -28032,6 +28306,7 @@
     }
    },
    "stands": "second",
+   "braked": [],
    "casting": {
     "film": 0,
     "known": 3,
@@ -28256,6 +28531,7 @@
       }
      }
     },
+    "round": "second",
     "casting": {
      "film": 0,
      "known": 4,
@@ -28291,6 +28567,7 @@
     }
    },
    "stands": "second",
+   "braked": [],
    "casting": {
     "film": 4,
     "known": 5,
@@ -28525,6 +28802,7 @@
       }
      }
     },
+    "round": "second",
     "casting": {
      "film": 2,
      "known": 5,
@@ -28565,6 +28843,7 @@
     }
    },
    "stands": "second",
+   "braked": [],
    "casting": {
     "film": 3,
     "known": 5,
@@ -28799,6 +29078,7 @@
       }
      }
     },
+    "round": "second",
     "casting": {
      "film": 3,
      "known": 4,
@@ -28834,6 +29114,7 @@
     }
    },
    "stands": "second",
+   "braked": [],
    "casting": {
     "film": 3,
     "known": 5,
@@ -29068,6 +29349,7 @@
       }
      }
     },
+    "round": "second",
     "casting": {
      "film": 3,
      "known": 5,
@@ -29108,6 +29390,7 @@
     }
    },
    "stands": "second",
+   "braked": [],
    "casting": {
     "film": 2,
     "known": 3,
@@ -29332,6 +29615,7 @@
       }
      }
     },
+    "round": "second",
     "casting": {
      "film": 1,
      "known": 4,
@@ -29367,6 +29651,7 @@
     }
    },
    "stands": "second",
+   "braked": [],
    "casting": {
     "film": 0,
     "known": 4,
@@ -29596,6 +29881,7 @@
       }
      }
     },
+    "round": "second",
     "casting": {
      "film": 3,
      "known": 5,
@@ -29636,6 +29922,7 @@
     }
    },
    "stands": "second",
+   "braked": [],
    "casting": {
     "film": 3,
     "known": 4,
@@ -29865,6 +30152,7 @@
       }
      }
     },
+    "round": "second",
     "casting": {
      "film": 2,
      "known": 4,
@@ -29900,6 +30188,7 @@
     }
    },
    "stands": "second",
+   "braked": [],
    "casting": {
     "film": 1,
     "known": 3,
@@ -30124,6 +30413,7 @@
       }
      }
     },
+    "round": "second",
     "casting": {
      "film": 1,
      "known": 3,
@@ -30154,6 +30444,7 @@
     }
    },
    "stands": "second",
+   "braked": [],
    "casting": {
     "film": 1,
     "known": 3,
@@ -30378,6 +30669,7 @@
       }
      }
     },
+    "round": "second",
     "casting": {
      "film": 3,
      "known": 4,
@@ -30413,6 +30705,7 @@
     }
    },
    "stands": "second",
+   "braked": [],
    "casting": {
     "film": 4,
     "known": 5,
@@ -30781,6 +31074,7 @@
       }
      }
     },
+    "round": "second",
     "casting": {
      "film": 4,
      "known": 5,
@@ -30821,6 +31115,7 @@
     }
    },
    "stands": "second",
+   "braked": [],
    "casting": {
     "film": 3,
     "known": 4,
@@ -31050,6 +31345,7 @@
       }
      }
     },
+    "round": "second",
     "casting": {
      "film": 0,
      "known": 3,
@@ -31080,6 +31376,7 @@
     }
    },
    "stands": "second",
+   "braked": [],
    "casting": {
     "film": 1,
     "known": 4,
@@ -31309,6 +31606,7 @@
       }
      }
     },
+    "round": "second",
     "casting": {
      "film": 1,
      "known": 3,
@@ -31339,6 +31637,7 @@
     }
    },
    "stands": "second",
+   "braked": [],
    "casting": {
     "film": 2,
     "known": 4,
@@ -31568,6 +31867,7 @@
       }
      }
     },
+    "round": "second",
     "casting": {
      "film": 3,
      "known": 5,
@@ -31608,6 +31908,7 @@
     }
    },
    "stands": "second",
+   "braked": [],
    "casting": {
     "film": 4,
     "known": 5,
@@ -31842,6 +32143,7 @@
       }
      }
     },
+    "round": "second",
     "casting": {
      "film": 4,
      "known": 4,
@@ -31877,6 +32179,7 @@
     }
    },
    "stands": "second",
+   "braked": [],
    "casting": {
     "film": 1,
     "known": 3,
@@ -32101,6 +32404,7 @@
       }
      }
     },
+    "round": "second",
     "casting": {
      "film": 1,
      "known": 4,
@@ -32136,6 +32440,9 @@
     }
    },
    "stands": "first",
+   "braked": [
+    "it came too close to an existing show"
+   ],
    "casting": {
     "film": 1,
     "known": 3,
@@ -32360,6 +32667,7 @@
       }
      }
     },
+    "round": "second",
     "casting": {
      "film": 2,
      "known": 5,
@@ -32400,6 +32708,7 @@
     }
    },
    "stands": "second",
+   "braked": [],
    "casting": {
     "film": 1,
     "known": 4,
