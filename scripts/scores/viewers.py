@@ -14,8 +14,10 @@ def page(t):
         t = p["redirect"].split("#")[0]
 def clean(t): t = re.sub(r"<!--.*?-->", "", t, flags=re.S); return re.sub(r"<ref[^>]*/>|<ref.*?</ref>", "", t, flags=re.S | re.I)
 base = lambda t: re.sub(r" \([^)]*\)$", "", t).lower()
+def core(x): x = re.sub(r"^list of |\s+episodes$", "", x.lower()); x = re.sub(r"\s*\(?(?:season|series) \d+\)?$", "", x); return re.sub(r"^the |[^a-z0-9]", "", re.sub(r"\s*\([^)]*\)", "", x))
+def once(ps): return list({q["title"]: q for q in ps if q}.values())  # several names may lead to one page
 def lists(p):
-    t = p["text"]; own = base(p["title"]); f = lambda L: {x for x in (html(m) for m in L) if own in x.lower()}
+    t = p["text"]; own = base(p["title"]); f = lambda L: {x for x in (html(m) for m in L) if core(x) == core(own) and (not (y := re.search(r"\((\d{4})", x)) or y[1] in p["title"])}  # this show's own, not another whose name contains it
     return sorted(f(re.findall(r"(List of [^|\]\n{}#]{2,80} episodes)", t))), sorted(f(re.findall(r"(?:\|\s*link\d+\s*=\s*|\{\{\s*Main\s*\|\s*|\[\[)([^|\]\n{}#]*(?:season|series) \d+\)?)", t)), key=lambda x: int(re.findall(r"\d+", x)[-1]))
 html = lambda s: s.replace("&nbsp;", " ").strip()
 STREAM = {"netflix", "amazon", "hulu", "apple", "disney-plus", "peacock", "paramount-plus", "hbo-max", "max"}
@@ -39,13 +41,13 @@ if __name__ == "__main__":
         p = pages[s["id"]]
         if not p or s["network"] in STREAM: continue  # streamers publish no broadcast figures; their tables hold other counts
         t = clean(p["text"]); r = ratings(t); src = [p]
-        L, S = lists(p); lp = [q for q in map(page, L[:3]) if q]
+        L, S = lists(p); lp = [q for q in once(map(page, L[:3])) if q["title"] != p["title"]]
         for q in lp:
             if not r: r = ratings(clean(q["text"])); src = [q]
         if r: v, k = r, "season averages"
         else:
             e = episodes(t); src = [p]; k = "episode table"
-            sp = [q for q in map(page, S) if q]; each = [(q, episodes(clean(q["text"]))) for q in sp]; each = [(q, x) for q, x in each if len(x) >= 3]
+            sp = [q for q in once(map(page, S)) if q["title"] not in {p["title"], *(x["title"] for x in lp)}]; each = [(q, episodes(clean(q["text"]))) for q in sp]; each = [(q, x) for q, x in each if len(x) >= 3]
             le = [(q, episodes(clean(q["text"]))) for q in lp]; best = max([(len(e), [(p, e)])] + [(len(x), [(q, x)]) for q, x in le] + [(sum(len(x) for _, x in each), each)], key=lambda z: z[0])
             if best[0] < 3: how["none"] += 1; continue
             src = [q for q, _ in best[1]]; v = [sum(x) / len(x) for _, x in best[1]]
