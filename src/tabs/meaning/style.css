@@ -1,6 +1,6 @@
 /* The map fills the tab; the lists follow below it. */
 #tab:has(> .tab-meaning) { overflow: hidden auto; } .tab-meaning { height: 100%; padding: 0; }
-body:has(.tab-meaning) .question, body:has(.tab-meaning:not(.by-year)) .top .picker { display: none; }
+body:has(.tab-meaning) .question { display: none; }
 .first { height: 100%; min-height: 440px; display: flex; flex-direction: column; position: relative; padding: 8px 12px; gap: 6px; }
 .below { padding: 0 12px 24px; }
 .board { flex: 1; min-height: 0; display: flex; flex-direction: column; position: relative; --map-height: 100%; }
@@ -27,7 +27,7 @@ body:has(.tab-meaning) .question, body:has(.tab-meaning:not(.by-year)) .top .pic
 .seat { flex: none; position: relative; z-index: 3; height: 0; } .map-key { position: absolute; left: 8px; bottom: 8px; max-width: min(620px, 70%); max-height: 58vh; overflow: auto; background: #fffe; border: 1px solid var(--line); border-radius: 6px; padding: 6px 10px; font-size: 13px; }
 .map-key p { margin: 2px 0; max-width: none; } .map-key .items { display: flex; flex-wrap: wrap; gap: 3px 13px; align-items: center; } .verdict { font-weight: 600; }
 .nothing { position: absolute; z-index: 4; inset: 0; margin: auto; width: min(360px, 88%); height: fit-content; background: #fff; border: 1px solid #8a8a8a; border-radius: 8px; padding: 14px 16px; text-align: center; }
-.beside { position: absolute; z-index: 5; top: 0; right: 0; bottom: 0; width: min(360px, 100%); overflow: auto; background: #fff; border: 1px solid #8a8a8a; border-radius: 6px; padding: 4px 14px 16px; box-shadow: -6px 0 20px #0001; } .beside h2 { padding-right: 34px; }
+.radius { display: inline-flex; align-items: center; gap: 6px; font-size: 13px; } .radius input { width: 110px; } .map-key [tabindex] { border-radius: 4px; cursor: context-menu; }
 .night .map-key { background: #0d1320dd; color: #eef2f8; border-color: #2a3750; } .night .map-key .muted { color: #aebccd; } .night .map-key button { background: none; color: inherit; }
 
 .ask { padding: 0; width: 26px; height: 26px; border-radius: 50%; line-height: 1; } .words { font-size: 13px; color: var(--ink2); margin: 1px 0 6px; max-width: 68ch; }
@@ -42,6 +42,6 @@ body:has(.tab-meaning) .question, body:has(.tab-meaning:not(.by-year)) .top .pic
   .foot { display: flex; margin: 0 -8px; border-top: 1px solid var(--axis); } .foot button { flex: 1; border: 0; border-radius: 0; min-height: 50px; padding: 2px; border-top: 3px solid transparent; } .foot button[aria-expanded=true] { border-top-color: var(--ink); font-weight: 600; }
   .pop { top: auto; bottom: 51px; left: 0 !important; right: 0; width: auto; height: 45%; max-height: none; border-width: 1px 0 0; border-radius: 12px 12px 0 0; } .pop button, .pop select { min-height: 44px; }
   .tells .told { display: none; } .tells > strong::after { content: '.'; } .seat { height: auto; } .map-key { position: static; max-width: none; max-height: 34vh; border: 0; padding: 5px 2px; }
-  .beside { top: auto; height: 62%; border-radius: 12px 12px 0 0; } .below-map { max-height: 38%; } .below { padding: 0 8px 20px; }
+   .below-map { max-height: 38%; } .below { padding: 0 8px 20px; }
   #body:has(#dock .cards) .tells, #body:has(#dock .cards) .seat { display: none; } #body:has(#dock .cards) .first { min-height: 330px; }
 }

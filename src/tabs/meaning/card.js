@@ -8,7 +8,7 @@ import { vec } from '../feeling/model.js';
 const line = (label, ...kids) => h('div', { class: 'line' }, h('span', { class: 'label' }, label), ...kids);
 const SURE = ['a stray likeness', 'a loose likeness', 'that show with a change', 'as close as a remake or spin-off'];
 
-export function card(ctx, { i, slug, centre, extra, kin, btn, near, region, motifs, tone, evidence, sits, why, because, layer }) {
+export function card(ctx, { i, slug, centre, extra, kin, btn, near, region, motifs, tone, evidence, sits, because }) {
   const { data, store } = ctx, x = extra.shows[i] || {}, file = data.feelings[slug], p = file && mainPeriod(data, slug, currentYear(data, store.get()));
   const known = !!data.shows[slug];      // the card already says who made it
   const family = (side, how) => kin.filter(e => e[side] === i && (how ? e[2] === 0 : e[2] !== 0));
@@ -19,7 +19,6 @@ export function card(ctx, { i, slug, centre, extra, kin, btn, near, region, moti
   };
   const said = tone && ['wonder', 'dread'].map(f => [f, { 1: 'more than most', '-1': 'less than most' }[tone[f][i]]]).filter(t => t[1]);
   return h('div', { class: 'cards n1' }, [
-    why ? line(layer === 'Whole' ? 'How it starts and its theme (all five texts place it here)' : `${layer}: the words that place it here`, why) : null,
     !known && x.makers ? line('Makers', x.makers.join(', '), ' ', tag(extra.evidence.makers)) : null,
     kinLine('Comes from', 0), kinLine('Led to', 1),
     sits ? line('On the map', sits) : null,
