@@ -68,6 +68,7 @@ export function flows(lab) {
       pin = i; if (!pair || pair[0] !== A || pair[1] !== B) { pair = [A, B]; only = null; list = find(A, B); const both = A.rows.filter(j => B.has[j]); { const [ma, mb] = middles(A, B); L = lay(A, B, A.main, B.main, ma, mb, both); } scale = 1 / both.map(j => Math.hypot(...L.spot(j, 0))).sort((p, q) => p - q)[Math.floor(both.length * .93)]; }
       build();
     },
+    bare(from) { ask++; pair = null; bar.replaceChildren(h('div', { class: 'controls' }, target(lab, from))); },
     replay: () => { if (same) { lab.stage.seek(0); return lab.stage.play(1, 4200); } drift = !drift; build(); }, touch: () => { if (scene?.flow) { drift = scene.flow = false; draw(); } }, end() {},
   };
 }

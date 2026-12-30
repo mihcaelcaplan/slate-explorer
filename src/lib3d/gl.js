@@ -15,8 +15,8 @@ void main() { gl_Position = place(mix(p, q, uMix)); float o = out_(m.y), s = m.x
   if (uGlow > .5) { float t = max(0., 1. - d / r); float a = v.a * t * t * .42; gl_FragColor = vec4(v.rgb * a, 0.); return; }
   float a = v.a * clamp(r + .5 - d, 0., 1.); if (a <= 0.) discard; gl_FragColor = vec4(v.rgb * a, a); }`];
 // A line's alpha follows its strength; uCut hides the weak ones when seen from afar.
-const LINE = [`attribute vec3 p; attribute vec4 c; attribute vec2 m; uniform float uCut, uGain; varying vec4 v; ${PLACE}
-void main() { gl_Position = place(p); float o = clamp((out_(m.y) - uDim) / (1. - uDim), 0., 1.); v = vec4(c.rgb, c.a * o * uGain * smoothstep(uCut, min(1.2, uCut + .45), m.x)); }`,
+const LINE = [`attribute vec3 p; attribute vec4 c; attribute vec2 m; attribute vec3 q; uniform float uCut, uGain, uMix; varying vec4 v; ${PLACE}
+void main() { gl_Position = place(mix(p, q, uMix)); float o = clamp((out_(m.y) - uDim) / (1. - uDim), 0., 1.); v = vec4(c.rgb, c.a * o * uGain * smoothstep(uCut, min(1.2, uCut + .45), m.x)); }`,
 `varying vec4 v; void main() { if (v.a < .004) discard; gl_FragColor = vec4(v.rgb * v.a, v.a); }`];
 
 export function createGL(canvas) {
@@ -32,17 +32,17 @@ export function createGL(canvas) {
   function use(o, s) {
     g.useProgram(o.pr); [['p', 3, g.FLOAT, false], ['c', 4, g.UNSIGNED_BYTE, true], ['m', 2, g.FLOAT, false], ['q', 3, g.FLOAT, false]].forEach(([k, n, t, norm], i) => { g.bindBuffer(g.ARRAY_BUFFER, o[k]); g.enableVertexAttribArray(i); g.vertexAttribPointer(i, n, t, norm, 0, 0); });
     const u = o.u; g.uniform3f(u.uC, ...s.C); g.uniform4f(u.uTurn, Math.cos(s.yaw), Math.sin(s.yaw), Math.cos(s.pitch), Math.sin(s.pitch)); g.uniform4f(u.uView, s.W, s.H, s.R, 0); g.uniform2f(u.uShift, s.ox, s.oy);
-    g.uniform1f(u.uFlat, s.flat ? 1 : 0); g.uniform1f(u.uAsp, s.asp); g.uniform1f(u.uYear, s.year); g.uniform1f(u.uDim, .13);
+    g.uniform1f(u.uFlat, s.flat ? 1 : 0); g.uniform1f(u.uAsp, s.asp); g.uniform1f(u.uYear, s.year); g.uniform1f(u.uDim, .13); g.uniform1f(u.uMix, s.mix || 0);
   }
   return {
-    // p: xyz per vertex; c: rgba bytes; m: size (dots) or strength (lines), and year of release; q: where a dot goes when the view is mixed
+    // p: xyz per vertex; c: rgba bytes; m: size (dots) or strength (lines), and year of release; q: where it goes when the view is mixed
     dots: v => fill(dot, v), lines: v => fill(line, v),
     lost: () => g.isContextLost(),
     size(w, h) { canvas.width = w; canvas.height = h; g.viewport(0, 0, w, h); },
     render(s) {
       g.clearColor(0, 0, 0, 0); g.clear(g.COLOR_BUFFER_BIT); g.blendFunc(g.ONE, g.ONE_MINUS_SRC_ALPHA);
       if (line.n) { use(line, s); g.uniform1f(line.u.uCut, s.cut); g.uniform1f(line.u.uGain, s.gain); g.drawArrays(g.LINES, 0, line.n); }
-      if (!dot.n) return; use(dot, s); g.uniform1f(dot.u.uGrow, s.grow); g.uniform1f(dot.u.uDpr, s.dpr); g.uniform1f(dot.u.uMix, s.mix || 0); g.uniform1f(dot.u.uFade, s.fade ?? 1);
+      if (!dot.n) return; use(dot, s); g.uniform1f(dot.u.uGrow, s.grow); g.uniform1f(dot.u.uDpr, s.dpr); g.uniform1f(dot.u.uFade, s.fade ?? 1);
       if (s.glow) { g.blendFunc(g.ONE, g.ONE); g.uniform1f(dot.u.uGlow, 1); g.drawArrays(g.POINTS, 0, dot.n); g.blendFunc(g.ONE, g.ONE_MINUS_SRC_ALPHA); }
       g.uniform1f(dot.u.uGlow, 0); g.drawArrays(g.POINTS, 0, dot.n);
     },

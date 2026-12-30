@@ -22,7 +22,7 @@ export function poles(g, axes, { project, W, H, tone, halo, taken }) {
       for (let t = OUT; t > .3; t -= .04) {
         const [x0, y0] = project(...unit(k, high ? t : -t)); if (x0 < 0 || y0 < 0 || x0 > W || y0 > H) continue;
         const x = Math.max(6, Math.min(W - w - 6, x0 - w / 2)), y = Math.max(12, Math.min(H - 12, y0)), b = [x - 3, y - 10, x + w + 3, y + 10]; if (!free(taken, b, W, H)) continue;
-        taken.push(b); out.push({ pole: [k, high], box: b }); mark(g, k, high, x + 7, y, c, halo); stamp(g, { text: word, font: FONT, w: w - 17 }, x + 17, y, c, halo); break;
+        taken.push(b); out.push({ pole: [k, high], text: word, box: b }); mark(g, k, high, x + 7, y, c, halo); stamp(g, { text: word, font: FONT, w: w - 17 }, x + 17, y, c, halo); break;
       }
     });
   });

@@ -23,7 +23,7 @@ export function groups(rows, clusters, tint, tone = c => c, named = true) {
       const near = Math.log2(zoom), up = n ? Math.log2(AT[n - 1]) : -9, down = n < 2 ? Math.log2(AT[n]) : 99, show = Math.min(1, Math.max(0, (near - up) / .25 + .5)) * Math.min(1, Math.max(0, (down - near) / .25 + .5)); if (!show) return;      // two steps fade into each other
       const m = [...measureGroups(clusters[s], live, X, Y).values()].filter(q => q.n >= (n === 2 ? 4 : 5)).sort((a, b) => b.n - a.n), thick = q => q.n / Math.sqrt(Math.max(1, q.a * q.d - q.b * q.b)), top = m.map(thick).sort((a, b) => b - a)[Math.floor(m.length * .1)] || 1;
       for (const q of m) {
-        const r = base * Math.sqrt(q.n / live.length), turn = Math.atan2(2 * q.b, q.a - q.d) / 2, mid = (q.a + q.d) / 2, off = Math.hypot((q.a - q.d) / 2, q.b), flat = Math.min(1.7, Math.sqrt(Math.sqrt((mid + off) / Math.max(1, mid - off)))); if (q.x < -2 * r || q.y < -2 * r || q.x > W + 2 * r || q.y > H + 2 * r) continue;
+        const r = Math.min(base * Math.sqrt(q.n / live.length), 40 + 2.2 * Math.sqrt(q.a + q.d)), turn = Math.atan2(2 * q.b, q.a - q.d) / 2, mid = (q.a + q.d) / 2, off = Math.hypot((q.a - q.d) / 2, q.b), flat = Math.min(1.7, Math.sqrt(Math.sqrt((mid + off) / Math.max(1, mid - off)))); if (q.x < -2 * r || q.y < -2 * r || q.x > W + 2 * r || q.y > H + 2 * r) continue;
         const color = tone(tint?.(q.all, s, q.c) || EIGHT[clusters.big[q.all[0]] % 8]), a = show * (.22 + .4 * Math.min(1, thick(q) / top)); g.save(); g.translate(q.x, q.y); g.rotate(turn); g.scale(r * flat, r / flat);
         const f = g.createRadialGradient(0, 0, 0, 0, 0, 1); f.addColorStop(0, rgba(color, a)); f.addColorStop(.7, rgba(color, a * .7)); f.addColorStop(1, rgba(color, 0)); g.fillStyle = f; g.beginPath(); g.arc(0, 0, 1, 0, 7); g.fill(); g.restore();
         if (named && show > .5 && q.n >= (n === 2 ? 4 : 6)) out.push({ text: clusters.names[s][q.c], x: q.x, y: q.y, color: '#191919', px: 15 - n, node: [s, q.c] });
@@ -61,7 +61,7 @@ export function moves(of, a, b, rowsA, rowsB) {
   const mid = out.map(m => m.loose).sort((x, y) => x - y)[out.length >> 1] || 1; for (const m of out) m.held = m.loose < mid * .9 ? 1 : m.loose > mid * 1.1 ? -1 : 0;      // against the usual group, since every group is tightest where it was found
   return out.sort((x, y) => y.far - x.far);
 }
-export const HELD = { 1: '#0d9488', 0: '#64748b', '-1': '#c2410c' };
+export const HELD = { 1: '#0f766e', 0: '#64748b', '-1': '#c2410c' };
 export function arrows(g, list, { project, W, H, tone, halo, taken }) {
   const out = []; let named = 0;
   list.forEach((m, k) => {
@@ -71,7 +71,7 @@ export function arrows(g, list, { project, W, H, tone, halo, taken }) {
       g.beginPath(); g.moveTo(b[0], b[1]); g.lineTo(b[0] - u[0] * h - u[1] * h * .5, b[1] - u[1] * h + u[0] * h * .5); g.lineTo(b[0] - u[0] * h + u[1] * h * .5, b[1] - u[1] * h - u[0] * h * .5); g.closePath(); g.fill();
     }
     g.globalAlpha = 1; out.push({ node: m.node, box: [b[0] - 11, b[1] - 11, b[0] + 11, b[1] + 11] });
-    if (!m.on && named >= (W < 500 ? 6 : 14)) return; const font = '600 13px system-ui, sans-serif', t = measure(g, font, m.text), x = Math.max(4, Math.min(W - t - 4, b[0] - t / 2)); for (const y of [b[1] + 14, b[1] - 14]) { const box = [x - 2, y - 8, x + t + 2, y + 8]; if (!free(taken, box, W, H)) continue; taken.push(box); stamp(g, { text: m.text, font, w: t }, x, y, c, halo); out.push({ node: m.node, box }); named++; break; }
+    if (!m.on && named >= (W < 500 ? 6 : 14)) return; const font = '600 13px system-ui, sans-serif', t = measure(g, font, m.text), x = Math.max(4, Math.min(W - t - 4, b[0] - t / 2)); for (const y of [b[1] + 14, b[1] - 14]) { const box = [x - 2, y - 8, x + t + 2, y + 8]; if (!free(taken, box, W, H)) continue; taken.push(box); stamp(g, { text: m.text, font, w: t }, x, y, c, halo); out.push({ node: m.node, text: m.text, box }); named++; break; }
   });
   return out;
 }

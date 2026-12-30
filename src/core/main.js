@@ -8,7 +8,7 @@ import { createPool } from './pool.js';
 import { createForYou } from './for-you.js';
 import { createMenu } from './menu.js';
 import { showActions } from './show-actions.js';
-import { tabs, ARCHIVE, FRONT, YEAR } from '../tabs/index.js';
+import { tabs, ARCHIVE, FRONT, HOME, YEAR } from '../tabs/index.js';
 
 const app = document.getElementById('app');
 
@@ -18,7 +18,7 @@ async function start() {
   // An address may name a show from the full rosters, which only Patterns loads; the tooltip says so.
 
   const gone = ARCHIVE[store.get().tab]; // an old note may point at an archived tab
-  if (gone) store.set({ tab: gone.now, filters: gone.filters });
+  if (gone) store.set({ tab: gone.now, filters: gone.filters }, { quiet: true });
 
   const nav = h('nav', { 'aria-label': 'Tabs' });
   const older = h('details', { class: 'older' });
@@ -43,7 +43,7 @@ async function start() {
     h('header', {},
       h('div', { class: 'top' }, nav, older, yearBox, h('button', { type: 'button', onclick: () => ctx.forYou.open() }, 'For you'), h('button', { type: 'button', onclick: () => ctx.notes.open() }, 'Note')),
       question),
-    h('div', { id: 'body' }, main, dock));
+    h('div', { id: 'body' }, main, ctx.tooltip.grip, dock));
 
   let clean = null, mounted = null;
   function drawHead(st) {
@@ -70,6 +70,7 @@ async function start() {
       const el = h('div', { class: `tab tab-${tab.meta.id}` });
       main.replaceChildren(el);
       main.scrollTop = 0;
+      question.hidden = mounted === HOME; // the map needs the room
       question.replaceChildren(h('strong', {}, tab.meta.question), ` Status: ${tab.meta.status}.`);
       // One broken tab must not take the others down.
       try { clean = tab.mount(el, ctx); } catch (e) {
