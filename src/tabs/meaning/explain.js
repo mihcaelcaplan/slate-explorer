@@ -1,5 +1,7 @@
 // What each layer is and what "near" means on it, in one line; and what each picture is.
 export const NAMES = { whole: 'the whole story', hook: 'the opening idea', genre: 'kind, place and tone', engine: 'what drives each episode', character_question: 'the main character’s question', theme: 'what it is about', story: 'drive, question and theme' };
+// As short as the bar needs them.
+export const SHORT = { whole: 'whole story', hook: 'opening', genre: 'kind and place', engine: 'drive', character_question: 'question', theme: 'theme', story: 'drive to theme' };
 export const LAYERS = {
   whole: ['how it starts, its kind and tone, what drives it, the lead’s question and what it is about, all together.', 'alike as a whole; one part may still differ.'],
   hook: ['the event that sets the story going.', 'the stories begin alike.'],
