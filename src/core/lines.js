@@ -60,10 +60,25 @@ const roleEvidence = role => ({ tag: 'calculated',
   method: `Rule applied to ${role.matched[0].inputs.map(i => `${i.name} = ${i.value} (${i.tag})`).join('; ')}.`
     + (role.matched.length > 1 ? ` Also matched: ${role.matched.slice(1).map(m => human(m.role)).join(', ')}.` : '') });
 
+const castLine = (data, id) => (data.cast?.shows[id] ? [{ label: 'Cast', parts: [{ text: data.cast.shows[id], ev: data.cast.evidence }] }] : []);
+const LEADS = /creat|showrun|writ|develop/i; // the makers to name first
+function makerLine(show, ev) {
+  const all = show.people || [], first = [...all.filter(p => LEADS.test(p.role || '')), ...all.filter(p => !LEADS.test(p.role || ''))].slice(0, 4);
+  return { label: 'Made by', parts: all.length ? [{ text: first.map(p => `${p.name} (${p.role}${p.seasons ? `, season ${p.seasons}` : ''})`).join('; ') + (all.length > 4 ? `; and ${all.length - 4} more` : ''), ev }] : [none('no makers recorded')] };
+}
+function seasonLine(file) {
+  const l = file?.seasons || [];
+  return { label: 'Seasons', parts: l.length ? [{ text: l.map(x => `${x.n}: ${(x.start || '').slice(0, 4) || 'not dated'}${x.episodes ? `, ${x.episodes} episodes` : ''}`).join(' · '), ev: evidenceFor(l[0], 'start') }] : [none('no seasons recorded')] };
+}
+const wideNear = (pool, x) => {
+  const [n] = near(pool.loaded(), [x.id], { limit: 1 });
+  return n ? { text: pool.find(n.id).title, ev: { tag: 'calculated', method: `Closest of ${pool.loaded().shows.length} shows by text and shared genres, ${n.score.toFixed(2)} of 1.` } } : none('none');
+};
+
 // Shows on the full rosters but not among the 24 detailed ones. The Patterns tab puts them in data.more when it loads.
 function rosterLines({ data, pool }, id) {
   const x = data.more?.[id], wide = pool?.find(id);
-  if (!x && wide) return poolLines(pool, wide);
+  if (wide) return poolLines(data, pool, wide);
   if (!x) return [{ label: 'Show', parts: [none(/^https?:/.test(id) ? 'Loading the wide pool, or it is not built yet.' : `Not one of the detailed shows: ${id}. Open Patterns to load the full rosters.`)] }];
   const fact = { tag: 'fact', source: x.url || 'https://en.wikipedia.org/wiki/Special:Search?search=' + encodeURIComponent(x.title) };
   const near = x.near?.[0];
@@ -77,13 +92,13 @@ function rosterLines({ data, pool }, id) {
 // A show of the wide pool.
 export const spanOf = x => (x.year ? (x.running ? `${x.year}–` : x.last && x.last !== x.year ? `${x.year}–${x.last}` : `${x.year}`) : 'year not recorded');
 export const seasonsOf = x => (x.seasons ? `${x.seasons} season${x.seasons > 1 ? 's' : ''}` : 'seasons not recorded');
-function poolLines(pool, x) {
+function poolLines(data, pool, x) {
   const fact = { tag: 'fact', source: x.id };
-  const [n] = near(pool.loaded(), [x.id], { limit: 1 });
   return [
     { label: 'Title', parts: [{ text: join(x.title, spanOf(x), seasonsOf(x)), ev: fact, strong: true }, { text: join(networkName(x.network), (x.genres || []).join(', ')) || 'network not recorded', ev: fact }] },
     { label: 'Opening', parts: [x.opening ? { text: x.opening, ev: fact } : none('no opening recorded')] },
-    { label: 'Nearest', parts: [n ? { text: pool.find(n.id).title, ev: { tag: 'calculated', method: `Closest of ${pool.loaded().shows.length} shows by text and shared genres, ${n.score.toFixed(2)} of 1.` } } : none('none')] },
+    ...castLine(data, x.slug),
+    { label: 'Nearest', parts: [wideNear(pool, x)] },
   ];
 }
 const NETWORKS = { sky: 'Sky', hulu: 'Hulu', apple: 'Apple TV', hbo: 'HBO', syndication: 'Syndication', usa: 'USA', 'disney-plus': 'Disney+', 'paramount-plus': 'Paramount+', 'channel-4': 'Channel 4', 'the-cw': 'The CW', 'the-wb': 'The WB', 'comedy-central': 'Comedy Central' };
@@ -100,7 +115,7 @@ function showLines(ctx, st, id) {
   const per = mainPeriod(data, id, year);
   const role = roleOf(data, id, year);
   const lastRole = lastRoleOf(data, id, year);
-  const near = nearest(data, layouts, id);
+  const wide = ctx.pool?.find(id), near = wide ? null : nearest(data, layouts, id);
   const claims = data.claims.filter(c => (c.about || []).includes(id));
   const roster = data.meta.rosters.find(r => r.shows.includes(id));
   const claim = claims[0] || data.claims.find(c => roster && (c.about || []).includes(`slate:${roster.id}`));
@@ -117,6 +132,9 @@ function showLines(ctx, st, id) {
           + (per.seasons && per.seasons !== 'all' ? ` (season ${per.seasons})` : ''),
         ev: periodEvidence(file, per, 'lead') } : none('feelings not scored yet'),
     ] },
+    makerLine(show, ev('people')),
+    seasonLine(data.seasons[id]),
+    ...castLine(data, id),
     { label: `Role in ${year}`, parts: [
       !role ? none(`not on the slate in ${year}`)
         : role.primary ? { text: `${human(role.primary)}: ${role.matched[0].rule}`, ev: roleEvidence(role) }
@@ -124,7 +142,7 @@ function showLines(ctx, st, id) {
       !role ? lastRole : null,
     ].filter(Boolean) },
     { label: 'Nearest', parts: [
-      near ? { text: `${data.shows[near.id]?.title || near.id}, sharing ${human(near.layer) || 'no named layer'}${near.note ? `: ${near.note}` : ''}`, ev: near.ev }
+      wide ? wideNear(ctx.pool, wide) : near ? { text: `${data.shows[near.id]?.title || near.id}, sharing ${human(near.layer) || 'no named layer'}${near.note ? `: ${near.note}` : ''}`, ev: near.ev }
         : none('no neighbour calculated yet'),
     ] },
     { label: 'Claim', parts: [

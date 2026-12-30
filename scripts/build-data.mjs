@@ -1,7 +1,7 @@
 // Merges data/** into public/data/bundle.json.
 //   npm run data                 stops, writing nothing, if any file is wrong
 //   npm run data -- --partial    leaves the wrong files out and says which; for work in progress only
-import { writeFileSync, mkdirSync } from 'node:fs';
+import { writeFileSync, mkdirSync, readFileSync, existsSync } from 'node:fs';
 import { join } from 'node:path';
 import { ROOT, readData, validate, checkCorpus, report, listOf } from './check-data.mjs';
 import { calculateRoles } from './roles.mjs';
@@ -63,8 +63,13 @@ const rosters = [{ id: 'apple-tv', name: 'Apple TV', platforms: ['Apple TV', 'Ap
   .map(r => ({ ...r, shows: Object.values(shows).filter(x => r.platforms.includes(x.platform)).map(x => x.id) }));
 for (const x of Object.values(shows)) if (!rosters.some(r => r.shows.includes(x.id))) throw new Error(`data/shows/${x.id}.json platform: “${x.platform}” belongs to no roster in build-data.mjs`);
 
+// Kinds of casting only. data/cast holds actors' names; profiles.json does not, and nothing else there is read.
+const castFile = join(ROOT, 'data/cast/profiles.json');
+const profiles = existsSync(castFile) ? JSON.parse(readFileSync(castFile, 'utf8')) : null;
+const cast = profiles ? { evidence: profiles.evidence, shows: Object.fromEntries(Object.entries(profiles.shows).filter(([, x]) => x.text).map(([id, x]) => [id, x.text])) } : null;
+
 const bundle = {
-  shows, seasons, feelings, characters: lists('characters'), ties: lists('ties'), worlds, people,
+  shows, seasons, feelings, characters: lists('characters'), ties: lists('ties'), worlds, people, cast,
   relations: concat('relations'), claims: concat('claims'),
   roles: calculateRoles(rules, shows, seasons, last),
   meta: { years, default_year: starts.length ? last : null, slates: [...slates.values()], rosters, rules, left_out: [...dropped] },

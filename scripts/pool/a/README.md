@@ -7,7 +7,10 @@
 through. The dump is Wikimedia's own route for bulk reading. It means text is as of **1 December 2026**; each record has its revision id.
 
 **In:** NBC, ABC, CBS, Fox, The CW, FX (with FXX), AMC, Showtime, Starz, USA, TNT, HBO before 2005, The WB, UPN,
-Syfy (and Sci Fi Channel), Comedy Central, and first-run syndication (`syndication`). A show is filed under the first of these its infobox names. A page belongs to a network by its own
+Syfy (and Sci Fi Channel), Comedy Central, and first-run syndication (`syndication`). A show is filed under the first of these its infobox names.
+Added later: Adult Swim (with Cartoon Network's adult shows only), BBC America, PBS, MTV, CBC, Pop, IFC, Sundance TV, Freeform (with ABC Family, Fox Family and The Family
+Channel), Lifetime, A&E, MGM+ (with Epix), and live-action Nickelodeon and Disney Channel. They only take shows that no earlier network, pool B or the roster holds.
+Folders and ids already published never change: `build.py` reads them back first. A page belongs to a network by its own
 Wikipedia categories, or because it is American and its infobox names that network first. Series, miniseries, soaps, sketch and cartoons;
 `childrens` and `animated` let you leave some out. On air in 1980 or later; an older show is kept only when another record names it in `lineage`, `related` or `inspired_by_unsourced` (`ended_before_1980`).
 **Out:** everything in `excluded.json`, each with its reason.
