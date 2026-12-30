@@ -1,0 +1,7402 @@
+{
+ "evidence": {
+  "tag": "calculated",
+  "method": "Closeness of the first 35 words of the premise (names, brands, years and production facts out) to seven plain sentences per feeling, in two language models; tests in data/tone/tests.json."
+ },
+ "coordinates": [
+  "wonder",
+  "dread"
+ ],
+ "from_full_text_only": [
+  "shame"
+ ],
+ "not_read": [
+  "warmth",
+  "amusement",
+  "hope",
+  "longing",
+  "grief",
+  "anger",
+  "tension"
+ ],
+ "trust": {
+  "wonder": 0.669,
+  "dread": 0.646
+ },
+ "too_short": [
+  "beartown",
+  "bored-to-death",
+  "bringbackalice",
+  "cape-fear",
+  "catherine-the-great",
+  "chespirito-not-really-on-purpose",
+  "divorce",
+  "generation-kill",
+  "house-of-saddam",
+  "it-welcome-to-derry",
+  "julia",
+  "landscapers",
+  "liaison",
+  "life-larry-and-the-pursuit-of-unhappiness",
+  "random-acts-of-flyness",
+  "room-104",
+  "scenes-from-a-marriage",
+  "show-me-a-hero",
+  "side-quest",
+  "sort-of",
+  "star-city",
+  "stuart-fails-to-save-the-universe",
+  "that-damn-michael-che",
+  "the-brink",
+  "the-informant",
+  "the-newsroom",
+  "togetherness",
+  "war",
+  "wecrashed"
+ ],
+ "shows": {
+  "12-12-12": {
+   "title": "12 12 12",
+   "where": "roster",
+   "from_opening": {
+    "wonder": {
+     "z": 0.42,
+     "above": 0.7,
+     "likely": 0.28,
+     "likely_low": -0.67,
+     "likely_high": 1.23,
+     "sure": 0.65,
+     "models_agree": false,
+     "says": "cannot say"
+    },
+    "dread": {
+     "z": 0.18,
+     "above": 0.58,
+     "likely": 0.11,
+     "likely_low": -0.86,
+     "likely_high": 1.09,
+     "sure": 0.56,
+     "models_agree": true,
+     "says": "cannot say"
+    }
+   }
+  },
+  "bad-monkey": {
+   "title": "Bad Monkey",
+   "where": "roster",
+   "from_opening": {
+    "wonder": {
+     "z": -0.4,
+     "above": 0.39,
+     "likely": -0.27,
+     "likely_low": -1.22,
+     "likely_high": 0.69,
+     "sure": 0.64,
+     "models_agree": true,
+     "says": "cannot say"
+    },
+    "dread": {
+     "z": 0.66,
+     "above": 0.77,
+     "likely": 0.42,
+     "likely_low": -0.55,
+     "likely_high": 1.4,
+     "sure": 0.71,
+     "models_agree": true,
+     "says": "cannot say"
+    }
+   }
+  },
+  "bad-sisters": {
+   "title": "Bad Sisters",
+   "where": "roster",
+   "from_opening": {
+    "wonder": {
+     "z": -0.8,
+     "above": 0.22,
+     "likely": -0.53,
+     "likely_low": -1.49,
+     "likely_high": 0.42,
+     "sure": 0.76,
+     "models_agree": true,
+     "says": "cannot say"
+    },
+    "dread": {
+     "z": -1.06,
+     "above": 0.14,
+     "likely": -0.68,
+     "likely_low": -1.66,
+     "likely_high": 0.29,
+     "sure": 0.81,
+     "models_agree": true,
+     "says": "low"
+    }
+   }
+  },
+  "before": {
+   "title": "Before",
+   "where": "roster",
+   "from_opening": {
+    "wonder": {
+     "z": -0.21,
+     "above": 0.45,
+     "likely": -0.14,
+     "likely_low": -1.09,
+     "likely_high": 0.81,
+     "sure": 0.58,
+     "models_agree": false,
+     "says": "cannot say"
+    },
+    "dread": {
+     "z": 1.75,
+     "above": 0.95,
+     "likely": 1.13,
+     "likely_low": 0.15,
+     "likely_high": 2.11,
+     "sure": 0.93,
+     "models_agree": true,
+     "says": "high"
+    }
+   }
+  },
+  "berlin-er": {
+   "title": "Berlin ER",
+   "where": "roster",
+   "from_opening": {
+    "wonder": {
+     "z": -0.35,
+     "above": 0.41,
+     "likely": -0.23,
+     "likely_low": -1.19,
+     "likely_high": 0.72,
+     "sure": 0.62,
+     "models_agree": true,
+     "says": "cannot say"
+    },
+    "dread": {
+     "z": -0.29,
+     "above": 0.41,
+     "likely": -0.18,
+     "likely_low": -1.16,
+     "likely_high": 0.79,
+     "sure": 0.6,
+     "models_agree": true,
+     "says": "cannot say"
+    }
+   }
+  },
+  "black-bird": {
+   "title": "Black Bird",
+   "where": "roster",
+   "from_opening": {
+    "wonder": {
+     "z": -0.9,
+     "above": 0.19,
+     "likely": -0.6,
+     "likely_low": -1.56,
+     "likely_high": 0.35,
+     "sure": 0.79,
+     "models_agree": true,
+     "says": "cannot say"
+    },
+    "dread": {
+     "z": 0.01,
+     "above": 0.5,
+     "likely": 0.01,
+     "likely_low": -0.97,
+     "likely_high": 0.98,
+     "sure": 0.5,
+     "models_agree": false,
+     "says": "cannot say"
+    }
+   }
+  },
+  "brothers": {
+   "title": "Brothers",
+   "where": "roster",
+   "from_opening": {
+    "wonder": {
+     "z": -1.3,
+     "above": 0.08,
+     "likely": -0.87,
+     "likely_low": -1.82,
+     "likely_high": 0.08,
+     "sure": 0.88,
+     "models_agree": true,
+     "says": "low"
+    },
+    "dread": {
+     "z": -2.49,
+     "above": 0.0,
+     "likely": -1.61,
+     "likely_low": -2.59,
+     "likely_high": -0.63,
+     "sure": 0.98,
+     "models_agree": true,
+     "says": "low"
+    }
+   }
+  },
+  "calls": {
+   "title": "Calls",
+   "where": "roster",
+   "from_opening": {
+    "wonder": {
+     "z": 0.36,
+     "above": 0.65,
+     "likely": 0.24,
+     "likely_low": -0.71,
+     "likely_high": 1.19,
+     "sure": 0.63,
+     "models_agree": false,
+     "says": "cannot say"
+    },
+    "dread": {
+     "z": 1.05,
+     "above": 0.85,
+     "likely": 0.68,
+     "likely_low": -0.3,
+     "likely_high": 1.65,
+     "sure": 0.81,
+     "models_agree": true,
+     "says": "high"
+    }
+   }
+  },
+  "careme": {
+   "title": "Carême",
+   "where": "roster",
+   "from_opening": {
+    "wonder": {
+     "z": 1.46,
+     "above": 0.9,
+     "likely": 0.98,
+     "likely_low": 0.03,
+     "likely_high": 1.93,
+     "sure": 0.91,
+     "models_agree": true,
+     "says": "high"
+    },
+    "dread": {
+     "z": -0.07,
+     "above": 0.47,
+     "likely": -0.05,
+     "likely_low": -1.02,
+     "likely_high": 0.93,
+     "sure": 0.52,
+     "models_agree": false,
+     "says": "cannot say"
+    }
+   }
+  },
+  "central-park": {
+   "title": "Central Park",
+   "where": "roster",
+   "from_opening": {
+    "wonder": {
+     "z": -0.1,
+     "above": 0.5,
+     "likely": -0.07,
+     "likely_low": -1.02,
+     "likely_high": 0.89,
+     "sure": 0.54,
+     "models_agree": false,
+     "says": "cannot say"
+    },
+    "dread": {
+     "z": -0.07,
+     "above": 0.47,
+     "likely": -0.05,
+     "likely_low": -1.02,
+     "likely_high": 0.93,
+     "sure": 0.52,
+     "models_agree": false,
+     "says": "cannot say"
+    }
+   }
+  },
+  "chief-of-war": {
+   "title": "Chief of War",
+   "where": "roster",
+   "from_opening": {
+    "wonder": {
+     "z": 1.11,
+     "above": 0.86,
+     "likely": 0.75,
+     "likely_low": -0.21,
+     "likely_high": 1.7,
+     "sure": 0.84,
+     "models_agree": true,
+     "says": "high"
+    },
+    "dread": {
+     "z": 0.19,
+     "above": 0.59,
+     "likely": 0.12,
+     "likely_low": -0.85,
+     "likely_high": 1.1,
+     "sure": 0.56,
+     "models_agree": false,
+     "says": "cannot say"
+    }
+   }
+  },
+  "city-on-fire": {
+   "title": "City on Fire",
+   "where": "roster",
+   "from_opening": {
+    "wonder": {
+     "z": 0.73,
+     "above": 0.79,
+     "likely": 0.49,
+     "likely_low": -0.46,
+     "likely_high": 1.44,
+     "sure": 0.74,
+     "models_agree": true,
+     "says": "cannot say"
+    },
+    "dread": {
+     "z": 0.59,
+     "above": 0.73,
+     "likely": 0.38,
+     "likely_low": -0.6,
+     "likely_high": 1.36,
+     "sure": 0.69,
+     "models_agree": true,
+     "says": "cannot say"
+    }
+   }
+  },
+  "constellation": {
+   "title": "Constellation",
+   "where": "roster",
+   "from_opening": {
+    "wonder": {
+     "z": 1.71,
+     "above": 0.93,
+     "likely": 1.15,
+     "likely_low": 0.2,
+     "likely_high": 2.1,
+     "sure": 0.94,
+     "models_agree": true,
+     "says": "high"
+    },
+    "dread": {
+     "z": 1.82,
+     "above": 0.96,
+     "likely": 1.17,
+     "likely_low": 0.2,
+     "likely_high": 2.15,
+     "sure": 0.94,
+     "models_agree": true,
+     "says": "high"
+    }
+   },
+   "from_full_text": {
+    "wonder": 1.79,
+    "shame": -1.28,
+    "dread": 1.53
+   }
+  },
+  "criminal-record": {
+   "title": "Criminal Record",
+   "where": "roster",
+   "from_opening": {
+    "wonder": {
+     "z": -1.03,
+     "above": 0.14,
+     "likely": -0.69,
+     "likely_low": -1.64,
+     "likely_high": 0.26,
+     "sure": 0.82,
+     "models_agree": true,
+     "says": "low"
+    },
+    "dread": {
+     "z": 0.9,
+     "above": 0.81,
+     "likely": 0.58,
+     "likely_low": -0.39,
+     "likely_high": 1.56,
+     "sure": 0.78,
+     "models_agree": true,
+     "says": "cannot say"
+    }
+   }
+  },
+  "dark-matter": {
+   "title": "Dark Matter",
+   "where": "roster",
+   "from_opening": {
+    "wonder": {
+     "z": 0.48,
+     "above": 0.72,
+     "likely": 0.32,
+     "likely_low": -0.63,
+     "likely_high": 1.27,
+     "sure": 0.67,
+     "models_agree": true,
+     "says": "cannot say"
+    },
+    "dread": {
+     "z": 0.31,
+     "above": 0.63,
+     "likely": 0.2,
+     "likely_low": -0.78,
+     "likely_high": 1.18,
+     "sure": 0.6,
+     "models_agree": true,
+     "says": "cannot say"
+    }
+   }
+  },
+  "dear-edward": {
+   "title": "Dear Edward",
+   "where": "roster",
+   "from_opening": {
+    "wonder": {
+     "z": -1.66,
+     "above": 0.02,
+     "likely": -1.11,
+     "likely_low": -2.06,
+     "likely_high": -0.16,
+     "sure": 0.93,
+     "models_agree": true,
+     "says": "low"
+    },
+    "dread": {
+     "z": -0.48,
+     "above": 0.33,
+     "likely": -0.31,
+     "likely_low": -1.29,
+     "likely_high": 0.67,
+     "sure": 0.66,
+     "models_agree": true,
+     "says": "cannot say"
+    }
+   }
+  },
+  "defending-jacob": {
+   "title": "Defending Jacob",
+   "where": "roster",
+   "from_opening": {
+    "wonder": {
+     "z": -0.76,
+     "above": 0.23,
+     "likely": -0.51,
+     "likely_low": -1.46,
+     "likely_high": 0.44,
+     "sure": 0.75,
+     "models_agree": true,
+     "says": "cannot say"
+    },
+    "dread": {
+     "z": 0.48,
+     "above": 0.68,
+     "likely": 0.31,
+     "likely_low": -0.67,
+     "likely_high": 1.29,
+     "sure": 0.66,
+     "models_agree": true,
+     "says": "cannot say"
+    }
+   }
+  },
+  "dickinson": {
+   "title": "Dickinson",
+   "where": "roster",
+   "from_opening": {
+    "wonder": {
+     "z": 0.42,
+     "above": 0.7,
+     "likely": 0.28,
+     "likely_low": -0.67,
+     "likely_high": 1.23,
+     "sure": 0.65,
+     "models_agree": true,
+     "says": "cannot say"
+    },
+    "dread": {
+     "z": -0.57,
+     "above": 0.31,
+     "likely": -0.37,
+     "likely_low": -1.35,
+     "likely_high": 0.61,
+     "sure": 0.69,
+     "models_agree": true,
+     "says": "cannot say"
+    }
+   }
+  },
+  "disclaimer": {
+   "title": "Disclaimer",
+   "where": "roster",
+   "from_opening": {
+    "wonder": {
+     "z": 1.77,
+     "above": 0.93,
+     "likely": 1.18,
+     "likely_low": 0.23,
+     "likely_high": 2.14,
+     "sure": 0.94,
+     "models_agree": true,
+     "says": "high"
+    },
+    "dread": {
+     "z": 0.95,
+     "above": 0.82,
+     "likely": 0.61,
+     "likely_low": -0.36,
+     "likely_high": 1.59,
+     "sure": 0.79,
+     "models_agree": true,
+     "says": "cannot say"
+    }
+   }
+  },
+  "dope-thief": {
+   "title": "Dope Thief",
+   "where": "roster",
+   "from_opening": {
+    "wonder": {
+     "z": -1.07,
+     "above": 0.13,
+     "likely": -0.72,
+     "likely_low": -1.67,
+     "likely_high": 0.24,
+     "sure": 0.83,
+     "models_agree": true,
+     "says": "low"
+    },
+    "dread": {
+     "z": -0.42,
+     "above": 0.36,
+     "likely": -0.27,
+     "likely_low": -1.25,
+     "likely_high": 0.71,
+     "sure": 0.64,
+     "models_agree": true,
+     "says": "cannot say"
+    }
+   }
+  },
+  "down-cemetery-road": {
+   "title": "Down Cemetery Road",
+   "where": "roster",
+   "from_opening": {
+    "wonder": {
+     "z": 0.06,
+     "above": 0.54,
+     "likely": 0.04,
+     "likely_low": -0.91,
+     "likely_high": 0.99,
+     "sure": 0.52,
+     "models_agree": true,
+     "says": "cannot say"
+    },
+    "dread": {
+     "z": 1.04,
+     "above": 0.84,
+     "likely": 0.67,
+     "likely_low": -0.31,
+     "likely_high": 1.65,
+     "sure": 0.81,
+     "models_agree": true,
+     "says": "high"
+    }
+   }
+  },
+  "dr-brain": {
+   "title": "Dr. Brain",
+   "where": "roster",
+   "from_opening": {
+    "wonder": {
+     "z": 0.41,
+     "above": 0.69,
+     "likely": 0.27,
+     "likely_low": -0.68,
+     "likely_high": 1.22,
+     "sure": 0.64,
+     "models_agree": false,
+     "says": "cannot say"
+    },
+    "dread": {
+     "z": 0.47,
+     "above": 0.68,
+     "likely": 0.3,
+     "likely_low": -0.67,
+     "likely_high": 1.28,
+     "sure": 0.66,
+     "models_agree": false,
+     "says": "cannot say"
+    }
+   }
+  },
+  "drops-of-god": {
+   "title": "Drops of God",
+   "where": "roster",
+   "from_opening": {
+    "wonder": {
+     "z": 0.38,
+     "above": 0.67,
+     "likely": 0.25,
+     "likely_low": -0.7,
+     "likely_high": 1.2,
+     "sure": 0.63,
+     "models_agree": true,
+     "says": "cannot say"
+    },
+    "dread": {
+     "z": -1.2,
+     "above": 0.12,
+     "likely": -0.78,
+     "likely_low": -1.75,
+     "likely_high": 0.2,
+     "sure": 0.85,
+     "models_agree": true,
+     "says": "low"
+    }
+   }
+  },
+  "echo-3": {
+   "title": "Echo 3",
+   "where": "roster",
+   "from_opening": {
+    "wonder": {
+     "z": -0.34,
+     "above": 0.41,
+     "likely": -0.23,
+     "likely_low": -1.18,
+     "likely_high": 0.72,
+     "sure": 0.62,
+     "models_agree": false,
+     "says": "cannot say"
+    },
+    "dread": {
+     "z": 0.24,
+     "above": 0.61,
+     "likely": 0.15,
+     "likely_low": -0.82,
+     "likely_high": 1.13,
+     "sure": 0.58,
+     "models_agree": true,
+     "says": "cannot say"
+    }
+   }
+  },
+  "extrapolations": {
+   "title": "Extrapolations",
+   "where": "roster",
+   "from_opening": {
+    "wonder": {
+     "z": 1.32,
+     "above": 0.88,
+     "likely": 0.89,
+     "likely_low": -0.07,
+     "likely_high": 1.84,
+     "sure": 0.88,
+     "models_agree": true,
+     "says": "high"
+    },
+    "dread": {
+     "z": 0.34,
+     "above": 0.65,
+     "likely": 0.22,
+     "likely_low": -0.76,
+     "likely_high": 1.2,
+     "sure": 0.61,
+     "models_agree": true,
+     "says": "cannot say"
+    }
+   }
+  },
+  "five-days-at-memorial": {
+   "title": "Five Days at Memorial",
+   "where": "roster",
+   "from_opening": {
+    "wonder": {
+     "z": 0.02,
+     "above": 0.53,
+     "likely": 0.01,
+     "likely_low": -0.94,
+     "likely_high": 0.96,
+     "sure": 0.51,
+     "models_agree": false,
+     "says": "cannot say"
+    },
+    "dread": {
+     "z": 1.35,
+     "above": 0.91,
+     "likely": 0.87,
+     "likely_low": -0.1,
+     "likely_high": 1.85,
+     "sure": 0.87,
+     "models_agree": true,
+     "says": "high"
+    }
+   }
+  },
+  "for-all-mankind": {
+   "title": "For All Mankind",
+   "where": "roster",
+   "from_opening": {
+    "wonder": {
+     "z": 0.76,
+     "above": 0.8,
+     "likely": 0.51,
+     "likely_low": -0.45,
+     "likely_high": 1.46,
+     "sure": 0.75,
+     "models_agree": true,
+     "says": "cannot say"
+    },
+    "dread": {
+     "z": 0.12,
+     "above": 0.54,
+     "likely": 0.08,
+     "likely_low": -0.9,
+     "likely_high": 1.05,
+     "sure": 0.54,
+     "models_agree": true,
+     "says": "cannot say"
+    }
+   },
+   "from_full_text": {
+    "wonder": 1.67,
+    "shame": -0.6,
+    "dread": -0.1
+   }
+  },
+  "foundation": {
+   "title": "Foundation",
+   "where": "roster",
+   "from_opening": {
+    "wonder": {
+     "z": 2.84,
+     "above": 0.99,
+     "likely": 1.9,
+     "likely_low": 0.95,
+     "likely_high": 2.85,
+     "sure": 0.99,
+     "models_agree": true,
+     "says": "high"
+    },
+    "dread": {
+     "z": -0.3,
+     "above": 0.4,
+     "likely": -0.19,
+     "likely_low": -1.17,
+     "likely_high": 0.78,
+     "sure": 0.6,
+     "models_agree": true,
+     "says": "cannot say"
+    }
+   }
+  },
+  "franklin": {
+   "title": "Franklin",
+   "where": "roster",
+   "from_opening": {
+    "wonder": {
+     "z": 0.17,
+     "above": 0.59,
+     "likely": 0.12,
+     "likely_low": -0.83,
+     "likely_high": 1.07,
+     "sure": 0.56,
+     "models_agree": true,
+     "says": "cannot say"
+    },
+    "dread": {
+     "z": -1.36,
+     "above": 0.08,
+     "likely": -0.88,
+     "likely_low": -1.86,
+     "likely_high": 0.1,
+     "sure": 0.88,
+     "models_agree": true,
+     "says": "low"
+    }
+   }
+  },
+  "government-cheese": {
+   "title": "Government Cheese",
+   "where": "roster",
+   "from_opening": {
+    "wonder": {
+     "z": 0.77,
+     "above": 0.81,
+     "likely": 0.51,
+     "likely_low": -0.44,
+     "likely_high": 1.46,
+     "sure": 0.75,
+     "models_agree": true,
+     "says": "cannot say"
+    },
+    "dread": {
+     "z": 0.99,
+     "above": 0.83,
+     "likely": 0.64,
+     "likely_low": -0.34,
+     "likely_high": 1.62,
+     "sure": 0.8,
+     "models_agree": true,
+     "says": "cannot say"
+    }
+   }
+  },
+  "hello-tomorrow": {
+   "title": "Hello Tomorrow!",
+   "where": "roster",
+   "from_opening": {
+    "wonder": {
+     "z": 0.8,
+     "above": 0.81,
+     "likely": 0.53,
+     "likely_low": -0.42,
+     "likely_high": 1.48,
+     "sure": 0.76,
+     "models_agree": true,
+     "says": "cannot say"
+    },
+    "dread": {
+     "z": -0.86,
+     "above": 0.18,
+     "likely": -0.55,
+     "likely_low": -1.53,
+     "likely_high": 0.42,
+     "sure": 0.77,
+     "models_agree": true,
+     "says": "cannot say"
+    }
+   }
+  },
+  "high-desert": {
+   "title": "High Desert",
+   "where": "roster",
+   "from_opening": {
+    "wonder": {
+     "z": -1.57,
+     "above": 0.04,
+     "likely": -1.05,
+     "likely_low": -2.0,
+     "likely_high": -0.1,
+     "sure": 0.92,
+     "models_agree": true,
+     "says": "low"
+    },
+    "dread": {
+     "z": -0.55,
+     "above": 0.31,
+     "likely": -0.36,
+     "likely_low": -1.33,
+     "likely_high": 0.62,
+     "sure": 0.68,
+     "models_agree": true,
+     "says": "cannot say"
+    }
+   }
+  },
+  "hijack": {
+   "title": "Hijack",
+   "where": "roster",
+   "from_opening": {
+    "wonder": {
+     "z": -0.31,
+     "above": 0.42,
+     "likely": -0.21,
+     "likely_low": -1.16,
+     "likely_high": 0.75,
+     "sure": 0.61,
+     "models_agree": true,
+     "says": "cannot say"
+    },
+    "dread": {
+     "z": 0.58,
+     "above": 0.73,
+     "likely": 0.38,
+     "likely_low": -0.6,
+     "likely_high": 1.35,
+     "sure": 0.69,
+     "models_agree": false,
+     "says": "cannot say"
+    }
+   }
+  },
+  "home-before-dark": {
+   "title": "Home Before Dark",
+   "where": "roster",
+   "from_opening": {
+    "wonder": {
+     "z": -0.45,
+     "above": 0.37,
+     "likely": -0.3,
+     "likely_low": -1.26,
+     "likely_high": 0.65,
+     "sure": 0.66,
+     "models_agree": true,
+     "says": "cannot say"
+    },
+    "dread": {
+     "z": 0.66,
+     "above": 0.77,
+     "likely": 0.43,
+     "likely_low": -0.55,
+     "likely_high": 1.41,
+     "sure": 0.71,
+     "models_agree": false,
+     "says": "cannot say"
+    }
+   }
+  },
+  "imperfect-women": {
+   "title": "Imperfect Women",
+   "where": "roster",
+   "from_opening": {
+    "wonder": {
+     "z": -1.65,
+     "above": 0.03,
+     "likely": -1.11,
+     "likely_low": -2.06,
+     "likely_high": -0.16,
+     "sure": 0.93,
+     "models_agree": true,
+     "says": "low"
+    },
+    "dread": {
+     "z": 0.5,
+     "above": 0.69,
+     "likely": 0.32,
+     "likely_low": -0.66,
+     "likely_high": 1.3,
+     "sure": 0.66,
+     "models_agree": true,
+     "says": "cannot say"
+    }
+   }
+  },
+  "invasion": {
+   "title": "Invasion",
+   "where": "roster",
+   "from_opening": {
+    "wonder": {
+     "z": 2.96,
+     "above": 0.99,
+     "likely": 1.98,
+     "likely_low": 1.03,
+     "likely_high": 2.93,
+     "sure": 1.0,
+     "models_agree": true,
+     "says": "high"
+    },
+    "dread": {
+     "z": 2.37,
+     "above": 0.98,
+     "likely": 1.53,
+     "likely_low": 0.55,
+     "likely_high": 2.51,
+     "sure": 0.98,
+     "models_agree": true,
+     "says": "high"
+    }
+   }
+  },
+  "lady-in-the-lake": {
+   "title": "Lady in the Lake",
+   "where": "roster",
+   "from_opening": {
+    "wonder": {
+     "z": -1.35,
+     "above": 0.05,
+     "likely": -0.9,
+     "likely_low": -1.85,
+     "likely_high": 0.05,
+     "sure": 0.89,
+     "models_agree": true,
+     "says": "low"
+    },
+    "dread": {
+     "z": 0.49,
+     "above": 0.69,
+     "likely": 0.32,
+     "likely_low": -0.66,
+     "likely_high": 1.29,
+     "sure": 0.66,
+     "models_agree": true,
+     "says": "cannot say"
+    }
+   }
+  },
+  "land-of-women": {
+   "title": "Land of Women",
+   "where": "roster",
+   "from_opening": {
+    "wonder": {
+     "z": -1.55,
+     "above": 0.04,
+     "likely": -1.04,
+     "likely_low": -1.99,
+     "likely_high": -0.09,
+     "sure": 0.92,
+     "models_agree": true,
+     "says": "low"
+    },
+    "dread": {
+     "z": -0.22,
+     "above": 0.42,
+     "likely": -0.14,
+     "likely_low": -1.12,
+     "likely_high": 0.84,
+     "sure": 0.57,
+     "models_agree": false,
+     "says": "cannot say"
+    }
+   }
+  },
+  "last-seen": {
+   "title": "Last Seen",
+   "where": "roster",
+   "from_opening": {
+    "wonder": {
+     "z": -0.74,
+     "above": 0.24,
+     "likely": -0.49,
+     "likely_low": -1.44,
+     "likely_high": 0.46,
+     "sure": 0.75,
+     "models_agree": true,
+     "says": "cannot say"
+    },
+    "dread": {
+     "z": 0.51,
+     "above": 0.71,
+     "likely": 0.33,
+     "likely_low": -0.65,
+     "likely_high": 1.31,
+     "sure": 0.67,
+     "models_agree": false,
+     "says": "cannot say"
+    }
+   }
+  },
+  "lessons-in-chemistry": {
+   "title": "Lessons in Chemistry",
+   "where": "roster",
+   "from_opening": {
+    "wonder": {
+     "z": 0.24,
+     "above": 0.6,
+     "likely": 0.16,
+     "likely_low": -0.79,
+     "likely_high": 1.11,
+     "sure": 0.58,
+     "models_agree": true,
+     "says": "cannot say"
+    },
+    "dread": {
+     "z": -1.08,
+     "above": 0.13,
+     "likely": -0.7,
+     "likely_low": -1.68,
+     "likely_high": 0.28,
+     "sure": 0.82,
+     "models_agree": true,
+     "says": "low"
+    }
+   }
+  },
+  "liseys-story": {
+   "title": "Lisey's Story",
+   "where": "roster",
+   "from_opening": {
+    "wonder": {
+     "z": -1.11,
+     "above": 0.12,
+     "likely": -0.74,
+     "likely_low": -1.69,
+     "likely_high": 0.21,
+     "sure": 0.84,
+     "models_agree": true,
+     "says": "low"
+    },
+    "dread": {
+     "z": -0.79,
+     "above": 0.22,
+     "likely": -0.51,
+     "likely_low": -1.49,
+     "likely_high": 0.47,
+     "sure": 0.75,
+     "models_agree": true,
+     "says": "cannot say"
+    }
+   }
+  },
+  "little-america": {
+   "title": "Little America",
+   "where": "roster",
+   "from_opening": {
+    "wonder": {
+     "z": 0.83,
+     "above": 0.82,
+     "likely": 0.56,
+     "likely_low": -0.39,
+     "likely_high": 1.51,
+     "sure": 0.77,
+     "models_agree": true,
+     "says": "cannot say"
+    },
+    "dread": {
+     "z": -0.68,
+     "above": 0.27,
+     "likely": -0.44,
+     "likely_low": -1.41,
+     "likely_high": 0.54,
+     "sure": 0.72,
+     "models_agree": false,
+     "says": "cannot say"
+    }
+   }
+  },
+  "little-voice": {
+   "title": "Little Voice",
+   "where": "roster",
+   "from_opening": {
+    "wonder": {
+     "z": -1.18,
+     "above": 0.1,
+     "likely": -0.79,
+     "likely_low": -1.74,
+     "likely_high": 0.16,
+     "sure": 0.86,
+     "models_agree": true,
+     "says": "low"
+    },
+    "dread": {
+     "z": -0.75,
+     "above": 0.23,
+     "likely": -0.48,
+     "likely_low": -1.46,
+     "likely_high": 0.5,
+     "sure": 0.74,
+     "models_agree": true,
+     "says": "cannot say"
+    }
+   }
+  },
+  "loot": {
+   "title": "Loot",
+   "where": "roster",
+   "from_opening": {
+    "wonder": {
+     "z": 0.31,
+     "above": 0.63,
+     "likely": 0.2,
+     "likely_low": -0.75,
+     "likely_high": 1.16,
+     "sure": 0.61,
+     "models_agree": true,
+     "says": "cannot say"
+    },
+    "dread": {
+     "z": -1.41,
+     "above": 0.07,
+     "likely": -0.91,
+     "likely_low": -1.89,
+     "likely_high": 0.07,
+     "sure": 0.88,
+     "models_agree": true,
+     "says": "low"
+    }
+   }
+  },
+  "losing-alice": {
+   "title": "Losing Alice",
+   "where": "roster",
+   "from_opening": {
+    "wonder": {
+     "z": -0.6,
+     "above": 0.31,
+     "likely": -0.4,
+     "likely_low": -1.35,
+     "likely_high": 0.55,
+     "sure": 0.71,
+     "models_agree": true,
+     "says": "cannot say"
+    },
+    "dread": {
+     "z": -0.83,
+     "above": 0.19,
+     "likely": -0.54,
+     "likely_low": -1.51,
+     "likely_high": 0.44,
+     "sure": 0.76,
+     "models_agree": true,
+     "says": "cannot say"
+    }
+   }
+  },
+  "love-you-to-death": {
+   "title": "Love You to Death",
+   "where": "roster",
+   "from_opening": {
+    "wonder": {
+     "z": -1.9,
+     "above": 0.01,
+     "likely": -1.27,
+     "likely_low": -2.22,
+     "likely_high": -0.32,
+     "sure": 0.96,
+     "models_agree": true,
+     "says": "low"
+    },
+    "dread": {
+     "z": -1.24,
+     "above": 0.1,
+     "likely": -0.8,
+     "likely_low": -1.78,
+     "likely_high": 0.18,
+     "sure": 0.85,
+     "models_agree": true,
+     "says": "low"
+    }
+   }
+  },
+  "lucky": {
+   "title": "Lucky",
+   "where": "roster",
+   "from_opening": {
+    "wonder": {
+     "z": -0.07,
+     "above": 0.51,
+     "likely": -0.05,
+     "likely_low": -1.0,
+     "likely_high": 0.9,
+     "sure": 0.53,
+     "models_agree": false,
+     "says": "cannot say"
+    },
+    "dread": {
+     "z": 0.53,
+     "above": 0.71,
+     "likely": 0.34,
+     "likely_low": -0.64,
+     "likely_high": 1.32,
+     "sure": 0.67,
+     "models_agree": true,
+     "says": "cannot say"
+    }
+   }
+  },
+  "manhunt": {
+   "title": "Manhunt",
+   "where": "roster",
+   "from_opening": {
+    "wonder": {
+     "z": -0.99,
+     "above": 0.16,
+     "likely": -0.67,
+     "likely_low": -1.62,
+     "likely_high": 0.29,
+     "sure": 0.81,
+     "models_agree": true,
+     "says": "low"
+    },
+    "dread": {
+     "z": 0.66,
+     "above": 0.77,
+     "likely": 0.42,
+     "likely_low": -0.55,
+     "likely_high": 1.4,
+     "sure": 0.71,
+     "models_agree": true,
+     "says": "cannot say"
+    }
+   }
+  },
+  "margos-got-money-troubles": {
+   "title": "Margo's Got Money Troubles",
+   "where": "roster",
+   "from_opening": {
+    "wonder": {
+     "z": -0.88,
+     "above": 0.2,
+     "likely": -0.59,
+     "likely_low": -1.54,
+     "likely_high": 0.37,
+     "sure": 0.78,
+     "models_agree": true,
+     "says": "cannot say"
+    },
+    "dread": {
+     "z": -2.17,
+     "above": 0.01,
+     "likely": -1.4,
+     "likely_low": -2.38,
+     "likely_high": -0.42,
+     "sure": 0.97,
+     "models_agree": true,
+     "says": "low"
+    }
+   }
+  },
+  "masters-of-the-air": {
+   "title": "Masters of the Air",
+   "where": "roster",
+   "from_opening": {
+    "wonder": {
+     "z": 1.43,
+     "above": 0.89,
+     "likely": 0.96,
+     "likely_low": 0.01,
+     "likely_high": 1.91,
+     "sure": 0.9,
+     "models_agree": true,
+     "says": "high"
+    },
+    "dread": {
+     "z": 1.53,
+     "above": 0.93,
+     "likely": 0.99,
+     "likely_low": 0.01,
+     "likely_high": 1.97,
+     "sure": 0.9,
+     "models_agree": true,
+     "says": "high"
+    }
+   }
+  },
+  "maximum-pleasure-guaranteed": {
+   "title": "Maximum Pleasure Guaranteed",
+   "where": "roster",
+   "from_opening": {
+    "wonder": {
+     "z": -0.94,
+     "above": 0.18,
+     "likely": -0.63,
+     "likely_low": -1.58,
+     "likely_high": 0.32,
+     "sure": 0.8,
+     "models_agree": true,
+     "says": "low"
+    },
+    "dread": {
+     "z": -0.07,
+     "above": 0.48,
+     "likely": -0.04,
+     "likely_low": -1.02,
+     "likely_high": 0.93,
+     "sure": 0.52,
+     "models_agree": false,
+     "says": "cannot say"
+    }
+   }
+  },
+  "monarch-legacy-of-monsters": {
+   "title": "Monarch: Legacy of Monsters",
+   "where": "roster",
+   "from_opening": {
+    "wonder": {
+     "z": 2.1,
+     "above": 0.97,
+     "likely": 1.4,
+     "likely_low": 0.45,
+     "likely_high": 2.36,
+     "sure": 0.97,
+     "models_agree": true,
+     "says": "high"
+    },
+    "dread": {
+     "z": 2.26,
+     "above": 0.97,
+     "likely": 1.46,
+     "likely_low": 0.49,
+     "likely_high": 2.44,
+     "sure": 0.97,
+     "models_agree": true,
+     "says": "high"
+    }
+   }
+  },
+  "mr-corman": {
+   "title": "Mr. Corman",
+   "where": "roster",
+   "from_opening": {
+    "wonder": {
+     "z": 0.74,
+     "above": 0.79,
+     "likely": 0.5,
+     "likely_low": -0.46,
+     "likely_high": 1.45,
+     "sure": 0.75,
+     "models_agree": true,
+     "says": "cannot say"
+    },
+    "dread": {
+     "z": 0.68,
+     "above": 0.78,
+     "likely": 0.44,
+     "likely_low": -0.53,
+     "likely_high": 1.42,
+     "sure": 0.72,
+     "models_agree": true,
+     "says": "cannot say"
+    }
+   }
+  },
+  "murderbot": {
+   "title": "Murderbot",
+   "where": "roster",
+   "from_opening": {
+    "wonder": {
+     "z": 0.72,
+     "above": 0.78,
+     "likely": 0.48,
+     "likely_low": -0.47,
+     "likely_high": 1.43,
+     "sure": 0.74,
+     "models_agree": true,
+     "says": "cannot say"
+    },
+    "dread": {
+     "z": 1.91,
+     "above": 0.96,
+     "likely": 1.24,
+     "likely_low": 0.26,
+     "likely_high": 2.21,
+     "sure": 0.95,
+     "models_agree": true,
+     "says": "high"
+    }
+   }
+  },
+  "mythic-quest": {
+   "title": "Mythic Quest",
+   "where": "roster",
+   "from_opening": {
+    "wonder": {
+     "z": 1.16,
+     "above": 0.87,
+     "likely": 0.78,
+     "likely_low": -0.17,
+     "likely_high": 1.73,
+     "sure": 0.85,
+     "models_agree": true,
+     "says": "high"
+    },
+    "dread": {
+     "z": -0.26,
+     "above": 0.41,
+     "likely": -0.17,
+     "likely_low": -1.15,
+     "likely_high": 0.81,
+     "sure": 0.59,
+     "models_agree": true,
+     "says": "cannot say"
+    }
+   }
+  },
+  "nocturne": {
+   "title": "Nocturne",
+   "where": "roster",
+   "from_opening": {
+    "wonder": {
+     "z": -1.22,
+     "above": 0.09,
+     "likely": -0.82,
+     "likely_low": -1.77,
+     "likely_high": 0.14,
+     "sure": 0.86,
+     "models_agree": true,
+     "says": "low"
+    },
+    "dread": {
+     "z": 2.37,
+     "above": 0.99,
+     "likely": 1.53,
+     "likely_low": 0.56,
+     "likely_high": 2.51,
+     "sure": 0.98,
+     "models_agree": true,
+     "says": "high"
+    }
+   }
+  },
+  "pachinko": {
+   "title": "Pachinko",
+   "where": "roster",
+   "from_opening": {
+    "wonder": {
+     "z": -0.62,
+     "above": 0.31,
+     "likely": -0.42,
+     "likely_low": -1.37,
+     "likely_high": 0.54,
+     "sure": 0.71,
+     "models_agree": true,
+     "says": "cannot say"
+    },
+    "dread": {
+     "z": -0.58,
+     "above": 0.3,
+     "likely": -0.37,
+     "likely_low": -1.35,
+     "likely_high": 0.6,
+     "sure": 0.69,
+     "models_agree": true,
+     "says": "cannot say"
+    }
+   },
+   "from_full_text": {
+    "wonder": -0.34,
+    "shame": -1.25,
+    "dread": -0.75
+   }
+  },
+  "palm-royale": {
+   "title": "Palm Royale",
+   "where": "roster",
+   "from_opening": {
+    "wonder": {
+     "z": 0.08,
+     "above": 0.55,
+     "likely": 0.05,
+     "likely_low": -0.9,
+     "likely_high": 1.01,
+     "sure": 0.53,
+     "models_agree": false,
+     "says": "cannot say"
+    },
+    "dread": {
+     "z": -0.19,
+     "above": 0.43,
+     "likely": -0.12,
+     "likely_low": -1.1,
+     "likely_high": 0.86,
+     "sure": 0.56,
+     "models_agree": true,
+     "says": "cannot say"
+    }
+   }
+  },
+  "physical": {
+   "title": "Physical",
+   "where": "roster",
+   "from_opening": {
+    "wonder": {
+     "z": -0.95,
+     "above": 0.17,
+     "likely": -0.63,
+     "likely_low": -1.59,
+     "likely_high": 0.32,
+     "sure": 0.8,
+     "models_agree": true,
+     "says": "low"
+    },
+    "dread": {
+     "z": 0.48,
+     "above": 0.68,
+     "likely": 0.31,
+     "likely_low": -0.67,
+     "likely_high": 1.29,
+     "sure": 0.66,
+     "models_agree": true,
+     "says": "cannot say"
+    }
+   }
+  },
+  "pluribus": {
+   "title": "Pluribus",
+   "where": "roster",
+   "from_opening": {
+    "wonder": {
+     "z": 1.93,
+     "above": 0.96,
+     "likely": 1.29,
+     "likely_low": 0.34,
+     "likely_high": 2.24,
+     "sure": 0.96,
+     "models_agree": true,
+     "says": "high"
+    },
+    "dread": {
+     "z": 1.92,
+     "above": 0.97,
+     "likely": 1.24,
+     "likely_low": 0.26,
+     "likely_high": 2.21,
+     "sure": 0.95,
+     "models_agree": true,
+     "says": "high"
+    }
+   },
+   "from_full_text": {
+    "wonder": 0.9,
+    "shame": -1.85,
+    "dread": 1.24
+   }
+  },
+  "presumed-innocent": {
+   "title": "Presumed Innocent",
+   "where": "roster",
+   "from_opening": {
+    "wonder": {
+     "z": -1.16,
+     "above": 0.1,
+     "likely": -0.78,
+     "likely_low": -1.73,
+     "likely_high": 0.18,
+     "sure": 0.85,
+     "models_agree": true,
+     "says": "low"
+    },
+    "dread": {
+     "z": 0.33,
+     "above": 0.64,
+     "likely": 0.21,
+     "likely_low": -0.76,
+     "likely_high": 1.19,
+     "sure": 0.61,
+     "models_agree": true,
+     "says": "cannot say"
+    }
+   }
+  },
+  "prime-target": {
+   "title": "Prime Target",
+   "where": "roster",
+   "from_opening": {
+    "wonder": {
+     "z": 0.59,
+     "above": 0.75,
+     "likely": 0.39,
+     "likely_low": -0.56,
+     "likely_high": 1.34,
+     "sure": 0.7,
+     "models_agree": true,
+     "says": "cannot say"
+    },
+    "dread": {
+     "z": 0.21,
+     "above": 0.6,
+     "likely": 0.14,
+     "likely_low": -0.84,
+     "likely_high": 1.12,
+     "sure": 0.57,
+     "models_agree": false,
+     "says": "cannot say"
+    }
+   }
+  },
+  "roar": {
+   "title": "Roar",
+   "where": "roster",
+   "from_opening": {
+    "wonder": {
+     "z": 0.97,
+     "above": 0.85,
+     "likely": 0.65,
+     "likely_low": -0.3,
+     "likely_high": 1.6,
+     "sure": 0.81,
+     "models_agree": true,
+     "says": "high"
+    },
+    "dread": {
+     "z": -1.24,
+     "above": 0.1,
+     "likely": -0.8,
+     "likely_low": -1.78,
+     "likely_high": 0.17,
+     "sure": 0.85,
+     "models_agree": true,
+     "says": "low"
+    }
+   }
+  },
+  "schmigadoon": {
+   "title": "Schmigadoon!",
+   "where": "roster",
+   "from_opening": {
+    "wonder": {
+     "z": 0.28,
+     "above": 0.63,
+     "likely": 0.19,
+     "likely_low": -0.76,
+     "likely_high": 1.14,
+     "sure": 0.6,
+     "models_agree": false,
+     "says": "cannot say"
+    },
+    "dread": {
+     "z": 0.23,
+     "above": 0.61,
+     "likely": 0.15,
+     "likely_low": -0.83,
+     "likely_high": 1.12,
+     "sure": 0.58,
+     "models_agree": false,
+     "says": "cannot say"
+    }
+   }
+  },
+  "see": {
+   "title": "See",
+   "where": "roster",
+   "from_opening": {
+    "wonder": {
+     "z": 3.22,
+     "above": 1.0,
+     "likely": 2.15,
+     "likely_low": 1.2,
+     "likely_high": 3.11,
+     "sure": 1.0,
+     "models_agree": true,
+     "says": "high"
+    },
+    "dread": {
+     "z": 0.22,
+     "above": 0.6,
+     "likely": 0.14,
+     "likely_low": -0.84,
+     "likely_high": 1.12,
+     "sure": 0.57,
+     "models_agree": true,
+     "says": "cannot say"
+    }
+   }
+  },
+  "servant": {
+   "title": "Servant",
+   "where": "roster",
+   "from_opening": {
+    "wonder": {
+     "z": -0.88,
+     "above": 0.19,
+     "likely": -0.59,
+     "likely_low": -1.54,
+     "likely_high": 0.36,
+     "sure": 0.79,
+     "models_agree": true,
+     "says": "cannot say"
+    },
+    "dread": {
+     "z": -0.72,
+     "above": 0.25,
+     "likely": -0.47,
+     "likely_low": -1.44,
+     "likely_high": 0.51,
+     "sure": 0.73,
+     "models_agree": true,
+     "says": "cannot say"
+    }
+   }
+  },
+  "severance": {
+   "title": "Severance",
+   "where": "roster",
+   "from_opening": {
+    "wonder": {
+     "z": -0.56,
+     "above": 0.32,
+     "likely": -0.37,
+     "likely_low": -1.32,
+     "likely_high": 0.58,
+     "sure": 0.69,
+     "models_agree": true,
+     "says": "cannot say"
+    },
+    "dread": {
+     "z": -0.46,
+     "above": 0.34,
+     "likely": -0.29,
+     "likely_low": -1.27,
+     "likely_high": 0.68,
+     "sure": 0.65,
+     "models_agree": false,
+     "says": "cannot say"
+    }
+   },
+   "from_full_text": {
+    "wonder": -0.07,
+    "shame": -0.38,
+    "dread": 0.4
+   }
+  },
+  "shantaram": {
+   "title": "Shantaram",
+   "where": "roster",
+   "from_opening": {
+    "wonder": {
+     "z": -0.42,
+     "above": 0.38,
+     "likely": -0.28,
+     "likely_low": -1.23,
+     "likely_high": 0.67,
+     "sure": 0.65,
+     "models_agree": true,
+     "says": "cannot say"
+    },
+    "dread": {
+     "z": 0.19,
+     "above": 0.58,
+     "likely": 0.12,
+     "likely_low": -0.86,
+     "likely_high": 1.1,
+     "sure": 0.56,
+     "models_agree": true,
+     "says": "cannot say"
+    }
+   }
+  },
+  "shining-girls": {
+   "title": "Shining Girls",
+   "where": "roster",
+   "from_opening": {
+    "wonder": {
+     "z": -0.65,
+     "above": 0.29,
+     "likely": -0.43,
+     "likely_low": -1.38,
+     "likely_high": 0.52,
+     "sure": 0.72,
+     "models_agree": true,
+     "says": "cannot say"
+    },
+    "dread": {
+     "z": 0.56,
+     "above": 0.72,
+     "likely": 0.36,
+     "likely_low": -0.62,
+     "likely_high": 1.34,
+     "sure": 0.68,
+     "models_agree": false,
+     "says": "cannot say"
+    }
+   }
+  },
+  "shrinking": {
+   "title": "Shrinking",
+   "where": "roster",
+   "from_opening": {
+    "wonder": {
+     "z": -0.78,
+     "above": 0.22,
+     "likely": -0.52,
+     "likely_low": -1.47,
+     "likely_high": 0.43,
+     "sure": 0.76,
+     "models_agree": true,
+     "says": "cannot say"
+    },
+    "dread": {
+     "z": 0.72,
+     "above": 0.79,
+     "likely": 0.47,
+     "likely_low": -0.51,
+     "likely_high": 1.44,
+     "sure": 0.73,
+     "models_agree": true,
+     "says": "cannot say"
+    }
+   },
+   "from_full_text": {
+    "wonder": -1.96,
+    "shame": -0.31,
+    "dread": -1.26
+   }
+  },
+  "silo": {
+   "title": "Silo",
+   "where": "roster",
+   "from_opening": {
+    "wonder": {
+     "z": 1.78,
+     "above": 0.94,
+     "likely": 1.19,
+     "likely_low": 0.24,
+     "likely_high": 2.15,
+     "sure": 0.95,
+     "models_agree": true,
+     "says": "high"
+    },
+    "dread": {
+     "z": 0.5,
+     "above": 0.7,
+     "likely": 0.32,
+     "likely_low": -0.65,
+     "likely_high": 1.3,
+     "sure": 0.66,
+     "models_agree": false,
+     "says": "cannot say"
+    }
+   },
+   "from_full_text": {
+    "wonder": 1.26,
+    "shame": -0.01,
+    "dread": 0.51
+   }
+  },
+  "slow-horses": {
+   "title": "Slow Horses",
+   "where": "roster",
+   "from_opening": {
+    "wonder": {
+     "z": -1.5,
+     "above": 0.04,
+     "likely": -1.01,
+     "likely_low": -1.96,
+     "likely_high": -0.06,
+     "sure": 0.91,
+     "models_agree": true,
+     "says": "low"
+    },
+    "dread": {
+     "z": -0.58,
+     "above": 0.29,
+     "likely": -0.38,
+     "likely_low": -1.35,
+     "likely_high": 0.6,
+     "sure": 0.69,
+     "models_agree": true,
+     "says": "cannot say"
+    }
+   },
+   "from_full_text": {
+    "wonder": -0.39,
+    "shame": 1.14,
+    "dread": 0.82
+   }
+  },
+  "smoke": {
+   "title": "Smoke",
+   "where": "roster",
+   "from_opening": {
+    "wonder": {
+     "z": -1.19,
+     "above": 0.1,
+     "likely": -0.8,
+     "likely_low": -1.75,
+     "likely_high": 0.16,
+     "sure": 0.86,
+     "models_agree": true,
+     "says": "low"
+    },
+    "dread": {
+     "z": 1.58,
+     "above": 0.94,
+     "likely": 1.02,
+     "likely_low": 0.04,
+     "likely_high": 2.0,
+     "sure": 0.91,
+     "models_agree": true,
+     "says": "high"
+    }
+   }
+  },
+  "stick": {
+   "title": "Stick",
+   "where": "roster",
+   "from_opening": {
+    "wonder": {
+     "z": -0.47,
+     "above": 0.36,
+     "likely": -0.31,
+     "likely_low": -1.26,
+     "likely_high": 0.64,
+     "sure": 0.66,
+     "models_agree": true,
+     "says": "cannot say"
+    },
+    "dread": {
+     "z": -1.21,
+     "above": 0.11,
+     "likely": -0.78,
+     "likely_low": -1.76,
+     "likely_high": 0.2,
+     "sure": 0.85,
+     "models_agree": true,
+     "says": "low"
+    }
+   }
+  },
+  "still-up": {
+   "title": "Still Up",
+   "where": "roster",
+   "from_opening": {
+    "wonder": {
+     "z": -0.42,
+     "above": 0.38,
+     "likely": -0.28,
+     "likely_low": -1.23,
+     "likely_high": 0.67,
+     "sure": 0.65,
+     "models_agree": false,
+     "says": "cannot say"
+    },
+    "dread": {
+     "z": 1.18,
+     "above": 0.88,
+     "likely": 0.76,
+     "likely_low": -0.21,
+     "likely_high": 1.74,
+     "sure": 0.84,
+     "models_agree": true,
+     "says": "high"
+    }
+   }
+  },
+  "strange-planet": {
+   "title": "Strange Planet",
+   "where": "roster",
+   "from_opening": {
+    "wonder": {
+     "z": 1.81,
+     "above": 0.94,
+     "likely": 1.21,
+     "likely_low": 0.26,
+     "likely_high": 2.16,
+     "sure": 0.95,
+     "models_agree": true,
+     "says": "high"
+    },
+    "dread": {
+     "z": -0.73,
+     "above": 0.24,
+     "likely": -0.47,
+     "likely_low": -1.45,
+     "likely_high": 0.51,
+     "sure": 0.73,
+     "models_agree": true,
+     "says": "cannot say"
+    }
+   }
+  },
+  "sugar": {
+   "title": "Sugar",
+   "where": "roster",
+   "from_opening": {
+    "wonder": {
+     "z": 0.39,
+     "above": 0.68,
+     "likely": 0.26,
+     "likely_low": -0.69,
+     "likely_high": 1.21,
+     "sure": 0.64,
+     "models_agree": true,
+     "says": "cannot say"
+    },
+    "dread": {
+     "z": 0.65,
+     "above": 0.76,
+     "likely": 0.42,
+     "likely_low": -0.55,
+     "likely_high": 1.4,
+     "sure": 0.71,
+     "models_agree": true,
+     "says": "cannot say"
+    }
+   }
+  },
+  "sunny": {
+   "title": "Sunny",
+   "where": "roster",
+   "from_opening": {
+    "wonder": {
+     "z": -0.19,
+     "above": 0.46,
+     "likely": -0.13,
+     "likely_low": -1.08,
+     "likely_high": 0.82,
+     "sure": 0.57,
+     "models_agree": true,
+     "says": "cannot say"
+    },
+    "dread": {
+     "z": -0.73,
+     "above": 0.25,
+     "likely": -0.47,
+     "likely_low": -1.45,
+     "likely_high": 0.51,
+     "sure": 0.73,
+     "models_agree": true,
+     "says": "cannot say"
+    }
+   },
+   "from_full_text": {
+    "wonder": 0.01,
+    "shame": -0.86,
+    "dread": 0.7
+   }
+  },
+  "surface": {
+   "title": "Surface",
+   "where": "roster",
+   "from_opening": {
+    "wonder": {
+     "z": -0.67,
+     "above": 0.28,
+     "likely": -0.45,
+     "likely_low": -1.4,
+     "likely_high": 0.5,
+     "sure": 0.73,
+     "models_agree": true,
+     "says": "cannot say"
+    },
+    "dread": {
+     "z": 0.28,
+     "above": 0.62,
+     "likely": 0.18,
+     "likely_low": -0.79,
+     "likely_high": 1.16,
+     "sure": 0.59,
+     "models_agree": false,
+     "says": "cannot say"
+    }
+   }
+  },
+  "suspicion": {
+   "title": "Suspicion",
+   "where": "roster",
+   "from_opening": {
+    "wonder": {
+     "z": 0.03,
+     "above": 0.54,
+     "likely": 0.02,
+     "likely_low": -0.93,
+     "likely_high": 0.97,
+     "sure": 0.51,
+     "models_agree": false,
+     "says": "cannot say"
+    },
+    "dread": {
+     "z": 0.16,
+     "above": 0.57,
+     "likely": 0.1,
+     "likely_low": -0.88,
+     "likely_high": 1.08,
+     "sure": 0.55,
+     "models_agree": true,
+     "says": "cannot say"
+    }
+   }
+  },
+  "swagger": {
+   "title": "Swagger",
+   "where": "roster",
+   "from_opening": {
+    "wonder": {
+     "z": 0.69,
+     "above": 0.78,
+     "likely": 0.46,
+     "likely_low": -0.49,
+     "likely_high": 1.41,
+     "sure": 0.73,
+     "models_agree": true,
+     "says": "cannot say"
+    },
+    "dread": {
+     "z": -1.38,
+     "above": 0.07,
+     "likely": -0.89,
+     "likely_low": -1.87,
+     "likely_high": 0.08,
+     "sure": 0.88,
+     "models_agree": true,
+     "says": "low"
+    }
+   }
+  },
+  "ted-lasso": {
+   "title": "Ted Lasso",
+   "where": "roster",
+   "from_opening": {
+    "wonder": {
+     "z": -0.29,
+     "above": 0.43,
+     "likely": -0.19,
+     "likely_low": -1.15,
+     "likely_high": 0.76,
+     "sure": 0.6,
+     "models_agree": true,
+     "says": "cannot say"
+    },
+    "dread": {
+     "z": -1.25,
+     "above": 0.1,
+     "likely": -0.81,
+     "likely_low": -1.78,
+     "likely_high": 0.17,
+     "sure": 0.85,
+     "models_agree": true,
+     "says": "low"
+    }
+   },
+   "from_full_text": {
+    "wonder": -1.77,
+    "shame": 0.27,
+    "dread": -2.37
+   }
+  },
+  "tehran": {
+   "title": "Tehran",
+   "where": "roster",
+   "from_opening": {
+    "wonder": {
+     "z": 1.06,
+     "above": 0.85,
+     "likely": 0.71,
+     "likely_low": -0.24,
+     "likely_high": 1.66,
+     "sure": 0.83,
+     "models_agree": true,
+     "says": "high"
+    },
+    "dread": {
+     "z": 0.14,
+     "above": 0.55,
+     "likely": 0.09,
+     "likely_low": -0.89,
+     "likely_high": 1.07,
+     "sure": 0.55,
+     "models_agree": false,
+     "says": "cannot say"
+    }
+   }
+  },
+  "the-afterparty": {
+   "title": "The Afterparty",
+   "where": "roster",
+   "from_opening": {
+    "wonder": {
+     "z": -0.34,
+     "above": 0.42,
+     "likely": -0.22,
+     "likely_low": -1.18,
+     "likely_high": 0.73,
+     "sure": 0.62,
+     "models_agree": true,
+     "says": "cannot say"
+    },
+    "dread": {
+     "z": -1.35,
+     "above": 0.08,
+     "likely": -0.87,
+     "likely_low": -1.85,
+     "likely_high": 0.1,
+     "sure": 0.87,
+     "models_agree": true,
+     "says": "low"
+    }
+   }
+  },
+  "the-big-cigar": {
+   "title": "The Big Cigar",
+   "where": "roster",
+   "from_opening": {
+    "wonder": {
+     "z": -1.14,
+     "above": 0.11,
+     "likely": -0.76,
+     "likely_low": -1.72,
+     "likely_high": 0.19,
+     "sure": 0.85,
+     "models_agree": true,
+     "says": "low"
+    },
+    "dread": {
+     "z": 0.01,
+     "above": 0.5,
+     "likely": 0.01,
+     "likely_low": -0.97,
+     "likely_high": 0.98,
+     "sure": 0.5,
+     "models_agree": false,
+     "says": "cannot say"
+    }
+   }
+  },
+  "the-big-door-prize": {
+   "title": "The Big Door Prize",
+   "where": "roster",
+   "from_opening": {
+    "wonder": {
+     "z": 1.87,
+     "above": 0.95,
+     "likely": 1.25,
+     "likely_low": 0.3,
+     "likely_high": 2.2,
+     "sure": 0.95,
+     "models_agree": true,
+     "says": "high"
+    },
+    "dread": {
+     "z": 2.09,
+     "above": 0.97,
+     "likely": 1.35,
+     "likely_low": 0.37,
+     "likely_high": 2.33,
+     "sure": 0.96,
+     "models_agree": true,
+     "says": "high"
+    }
+   }
+  },
+  "the-buccaneers": {
+   "title": "The Buccaneers",
+   "where": "roster",
+   "from_opening": {
+    "wonder": {
+     "z": 1.63,
+     "above": 0.92,
+     "likely": 1.09,
+     "likely_low": 0.14,
+     "likely_high": 2.04,
+     "sure": 0.93,
+     "models_agree": true,
+     "says": "high"
+    },
+    "dread": {
+     "z": -0.86,
+     "above": 0.18,
+     "likely": -0.55,
+     "likely_low": -1.53,
+     "likely_high": 0.42,
+     "sure": 0.77,
+     "models_agree": true,
+     "says": "cannot say"
+    }
+   }
+  },
+  "the-changeling": {
+   "title": "The Changeling",
+   "where": "roster",
+   "from_opening": {
+    "wonder": {
+     "z": -0.56,
+     "above": 0.32,
+     "likely": -0.38,
+     "likely_low": -1.33,
+     "likely_high": 0.58,
+     "sure": 0.69,
+     "models_agree": true,
+     "says": "cannot say"
+    },
+    "dread": {
+     "z": 1.09,
+     "above": 0.86,
+     "likely": 0.7,
+     "likely_low": -0.27,
+     "likely_high": 1.68,
+     "sure": 0.82,
+     "models_agree": true,
+     "says": "high"
+    }
+   }
+  },
+  "the-completely-made-up-adventures-of-dick-turpin": {
+   "title": "The Completely Made-Up Adventures of Dick Turpin",
+   "where": "roster",
+   "from_opening": {
+    "wonder": {
+     "z": 0.54,
+     "above": 0.73,
+     "likely": 0.36,
+     "likely_low": -0.59,
+     "likely_high": 1.31,
+     "sure": 0.69,
+     "models_agree": true,
+     "says": "cannot say"
+    },
+    "dread": {
+     "z": -0.13,
+     "above": 0.45,
+     "likely": -0.08,
+     "likely_low": -1.06,
+     "likely_high": 0.9,
+     "sure": 0.54,
+     "models_agree": false,
+     "says": "cannot say"
+    }
+   }
+  },
+  "the-crowded-room": {
+   "title": "The Crowded Room",
+   "where": "roster",
+   "from_opening": {
+    "wonder": {
+     "z": -0.93,
+     "above": 0.18,
+     "likely": -0.62,
+     "likely_low": -1.57,
+     "likely_high": 0.33,
+     "sure": 0.8,
+     "models_agree": true,
+     "says": "cannot say"
+    },
+    "dread": {
+     "z": 0.77,
+     "above": 0.8,
+     "likely": 0.49,
+     "likely_low": -0.48,
+     "likely_high": 1.47,
+     "sure": 0.74,
+     "models_agree": true,
+     "says": "cannot say"
+    }
+   }
+  },
+  "the-essex-serpent": {
+   "title": "The Essex Serpent",
+   "where": "roster",
+   "from_opening": {
+    "wonder": {
+     "z": 0.02,
+     "above": 0.53,
+     "likely": 0.01,
+     "likely_low": -0.94,
+     "likely_high": 0.96,
+     "sure": 0.51,
+     "models_agree": false,
+     "says": "cannot say"
+    },
+    "dread": {
+     "z": 1.31,
+     "above": 0.9,
+     "likely": 0.85,
+     "likely_low": -0.13,
+     "likely_high": 1.83,
+     "sure": 0.87,
+     "models_agree": true,
+     "says": "high"
+    }
+   }
+  },
+  "the-hunt": {
+   "title": "The Hunt",
+   "where": "roster",
+   "from_opening": {
+    "wonder": {
+     "z": -1.93,
+     "above": 0.0,
+     "likely": -1.29,
+     "likely_low": -2.24,
+     "likely_high": -0.34,
+     "sure": 0.96,
+     "models_agree": true,
+     "says": "low"
+    },
+    "dread": {
+     "z": -0.37,
+     "above": 0.37,
+     "likely": -0.24,
+     "likely_low": -1.22,
+     "likely_high": 0.74,
+     "sure": 0.62,
+     "models_agree": true,
+     "says": "cannot say"
+    }
+   }
+  },
+  "the-last-days-of-ptolemy-grey": {
+   "title": "The Last Days of Ptolemy Grey",
+   "where": "roster",
+   "from_opening": {
+    "wonder": {
+     "z": -1.0,
+     "above": 0.16,
+     "likely": -0.67,
+     "likely_low": -1.62,
+     "likely_high": 0.29,
+     "sure": 0.81,
+     "models_agree": true,
+     "says": "low"
+    },
+    "dread": {
+     "z": 1.13,
+     "above": 0.87,
+     "likely": 0.73,
+     "likely_low": -0.25,
+     "likely_high": 1.7,
+     "sure": 0.83,
+     "models_agree": true,
+     "says": "high"
+    }
+   }
+  },
+  "the-last-frontier": {
+   "title": "The Last Frontier",
+   "where": "roster",
+   "from_opening": {
+    "wonder": {
+     "z": 0.4,
+     "above": 0.68,
+     "likely": 0.27,
+     "likely_low": -0.68,
+     "likely_high": 1.22,
+     "sure": 0.64,
+     "models_agree": false,
+     "says": "cannot say"
+    },
+    "dread": {
+     "z": 1.19,
+     "above": 0.88,
+     "likely": 0.77,
+     "likely_low": -0.21,
+     "likely_high": 1.75,
+     "sure": 0.84,
+     "models_agree": true,
+     "says": "high"
+    }
+   }
+  },
+  "the-last-thing-he-told-me": {
+   "title": "The Last Thing He Told Me",
+   "where": "roster",
+   "from_opening": {
+    "wonder": {
+     "z": -0.7,
+     "above": 0.26,
+     "likely": -0.47,
+     "likely_low": -1.42,
+     "likely_high": 0.48,
+     "sure": 0.74,
+     "models_agree": true,
+     "says": "cannot say"
+    },
+    "dread": {
+     "z": 0.25,
+     "above": 0.62,
+     "likely": 0.16,
+     "likely_low": -0.81,
+     "likely_high": 1.14,
+     "sure": 0.58,
+     "models_agree": true,
+     "says": "cannot say"
+    }
+   }
+  },
+  "the-morning-show": {
+   "title": "The Morning Show",
+   "where": "roster",
+   "from_opening": {
+    "wonder": {
+     "z": 0.5,
+     "above": 0.73,
+     "likely": 0.34,
+     "likely_low": -0.62,
+     "likely_high": 1.29,
+     "sure": 0.67,
+     "models_agree": false,
+     "says": "cannot say"
+    },
+    "dread": {
+     "z": 0.56,
+     "above": 0.72,
+     "likely": 0.36,
+     "likely_low": -0.62,
+     "likely_high": 1.34,
+     "sure": 0.68,
+     "models_agree": true,
+     "says": "cannot say"
+    }
+   }
+  },
+  "the-mosquito-coast": {
+   "title": "The Mosquito Coast",
+   "where": "roster",
+   "from_opening": {
+    "wonder": {
+     "z": 1.49,
+     "above": 0.91,
+     "likely": 1.0,
+     "likely_low": 0.04,
+     "likely_high": 1.95,
+     "sure": 0.91,
+     "models_agree": true,
+     "says": "high"
+    },
+    "dread": {
+     "z": 0.6,
+     "above": 0.74,
+     "likely": 0.39,
+     "likely_low": -0.59,
+     "likely_high": 1.36,
+     "sure": 0.69,
+     "models_agree": true,
+     "says": "cannot say"
+    }
+   }
+  },
+  "the-new-look": {
+   "title": "The New Look",
+   "where": "roster",
+   "from_opening": {
+    "wonder": {
+     "z": 0.26,
+     "above": 0.61,
+     "likely": 0.18,
+     "likely_low": -0.78,
+     "likely_high": 1.13,
+     "sure": 0.59,
+     "models_agree": true,
+     "says": "cannot say"
+    },
+    "dread": {
+     "z": -0.09,
+     "above": 0.46,
+     "likely": -0.06,
+     "likely_low": -1.03,
+     "likely_high": 0.92,
+     "sure": 0.53,
+     "models_agree": false,
+     "says": "cannot say"
+    }
+   }
+  },
+  "the-shrink-next-door": {
+   "title": "The Shrink Next Door",
+   "where": "roster",
+   "from_opening": {
+    "wonder": {
+     "z": -0.72,
+     "above": 0.25,
+     "likely": -0.48,
+     "likely_low": -1.44,
+     "likely_high": 0.47,
+     "sure": 0.74,
+     "models_agree": true,
+     "says": "cannot say"
+    },
+    "dread": {
+     "z": 0.97,
+     "above": 0.83,
+     "likely": 0.63,
+     "likely_low": -0.35,
+     "likely_high": 1.61,
+     "sure": 0.8,
+     "models_agree": true,
+     "says": "cannot say"
+    }
+   }
+  },
+  "the-studio": {
+   "title": "The Studio",
+   "where": "roster",
+   "from_opening": {
+    "wonder": {
+     "z": 0.54,
+     "above": 0.74,
+     "likely": 0.36,
+     "likely_low": -0.59,
+     "likely_high": 1.31,
+     "sure": 0.69,
+     "models_agree": true,
+     "says": "cannot say"
+    },
+    "dread": {
+     "z": 0.5,
+     "above": 0.7,
+     "likely": 0.33,
+     "likely_low": -0.65,
+     "likely_high": 1.3,
+     "sure": 0.66,
+     "models_agree": true,
+     "says": "cannot say"
+    }
+   },
+   "from_full_text": {
+    "wonder": 0.0,
+    "shame": 1.37,
+    "dread": 0.17
+   }
+  },
+  "time-bandits": {
+   "title": "Time Bandits",
+   "where": "roster",
+   "from_opening": {
+    "wonder": {
+     "z": 0.1,
+     "above": 0.57,
+     "likely": 0.07,
+     "likely_low": -0.88,
+     "likely_high": 1.02,
+     "sure": 0.54,
+     "models_agree": false,
+     "says": "cannot say"
+    },
+    "dread": {
+     "z": -0.14,
+     "above": 0.44,
+     "likely": -0.09,
+     "likely_low": -1.07,
+     "likely_high": 0.89,
+     "sure": 0.55,
+     "models_agree": true,
+     "says": "cannot say"
+    }
+   }
+  },
+  "truth-be-told": {
+   "title": "Truth Be Told",
+   "where": "roster",
+   "from_opening": {
+    "wonder": {
+     "z": -1.2,
+     "above": 0.09,
+     "likely": -0.8,
+     "likely_low": -1.76,
+     "likely_high": 0.15,
+     "sure": 0.86,
+     "models_agree": true,
+     "says": "low"
+    },
+    "dread": {
+     "z": -0.1,
+     "above": 0.45,
+     "likely": -0.06,
+     "likely_low": -1.04,
+     "likely_high": 0.91,
+     "sure": 0.53,
+     "models_agree": false,
+     "says": "cannot say"
+    }
+   }
+  },
+  "trying": {
+   "title": "Trying",
+   "where": "roster",
+   "from_opening": {
+    "wonder": {
+     "z": -0.68,
+     "above": 0.27,
+     "likely": -0.45,
+     "likely_low": -1.4,
+     "likely_high": 0.5,
+     "sure": 0.73,
+     "models_agree": true,
+     "says": "cannot say"
+    },
+    "dread": {
+     "z": -0.94,
+     "above": 0.16,
+     "likely": -0.61,
+     "likely_low": -1.58,
+     "likely_high": 0.37,
+     "sure": 0.79,
+     "models_agree": true,
+     "says": "cannot say"
+    }
+   }
+  },
+  "wheres-wanda": {
+   "title": "Where's Wanda?",
+   "where": "roster",
+   "from_opening": {
+    "wonder": {
+     "z": 0.27,
+     "above": 0.62,
+     "likely": 0.18,
+     "likely_low": -0.77,
+     "likely_high": 1.13,
+     "sure": 0.6,
+     "models_agree": false,
+     "says": "cannot say"
+    },
+    "dread": {
+     "z": 0.65,
+     "above": 0.76,
+     "likely": 0.42,
+     "likely_low": -0.56,
+     "likely_high": 1.4,
+     "sure": 0.71,
+     "models_agree": true,
+     "says": "cannot say"
+    }
+   }
+  },
+  "widows-bay": {
+   "title": "Widow's Bay",
+   "where": "roster",
+   "from_opening": {
+    "wonder": {
+     "z": 0.49,
+     "above": 0.73,
+     "likely": 0.33,
+     "likely_low": -0.62,
+     "likely_high": 1.28,
+     "sure": 0.67,
+     "models_agree": true,
+     "says": "cannot say"
+    },
+    "dread": {
+     "z": 1.45,
+     "above": 0.92,
+     "likely": 0.93,
+     "likely_low": -0.04,
+     "likely_high": 1.91,
+     "sure": 0.89,
+     "models_agree": true,
+     "says": "high"
+    }
+   }
+  },
+  "women-in-blue": {
+   "title": "Women in Blue",
+   "where": "roster",
+   "from_opening": {
+    "wonder": {
+     "z": -0.87,
+     "above": 0.2,
+     "likely": -0.58,
+     "likely_low": -1.53,
+     "likely_high": 0.37,
+     "sure": 0.78,
+     "models_agree": true,
+     "says": "cannot say"
+    },
+    "dread": {
+     "z": 0.81,
+     "above": 0.8,
+     "likely": 0.52,
+     "likely_low": -0.46,
+     "likely_high": 1.5,
+     "sure": 0.75,
+     "models_agree": true,
+     "says": "cannot say"
+    }
+   }
+  },
+  "your-friends-and-neighbors": {
+   "title": "Your Friends & Neighbors",
+   "where": "roster",
+   "from_opening": {
+    "wonder": {
+     "z": -1.33,
+     "above": 0.06,
+     "likely": -0.89,
+     "likely_low": -1.84,
+     "likely_high": 0.06,
+     "sure": 0.88,
+     "models_agree": true,
+     "says": "low"
+    },
+    "dread": {
+     "z": -0.14,
+     "above": 0.44,
+     "likely": -0.09,
+     "likely_low": -1.07,
+     "likely_high": 0.89,
+     "sure": 0.55,
+     "models_agree": false,
+     "says": "cannot say"
+    }
+   }
+  },
+  "a-black-lady-sketch-show": {
+   "title": "A Black Lady Sketch Show",
+   "where": "roster",
+   "from_opening": {
+    "wonder": {
+     "z": 0.28,
+     "above": 0.62,
+     "likely": 0.19,
+     "likely_low": -0.76,
+     "likely_high": 1.14,
+     "sure": 0.6,
+     "models_agree": false,
+     "says": "cannot say"
+    },
+    "dread": {
+     "z": -1.98,
+     "above": 0.02,
+     "likely": -1.28,
+     "likely_low": -2.25,
+     "likely_high": -0.3,
+     "sure": 0.95,
+     "models_agree": true,
+     "says": "low"
+    }
+   }
+  },
+  "a-knight-of-the-seven-kingdoms": {
+   "title": "A Knight of the Seven Kingdoms",
+   "where": "roster",
+   "from_opening": {
+    "wonder": {
+     "z": 0.62,
+     "above": 0.76,
+     "likely": 0.42,
+     "likely_low": -0.53,
+     "likely_high": 1.37,
+     "sure": 0.71,
+     "models_agree": true,
+     "says": "cannot say"
+    },
+    "dread": {
+     "z": 0.05,
+     "above": 0.51,
+     "likely": 0.03,
+     "likely_low": -0.94,
+     "likely_high": 1.01,
+     "sure": 0.52,
+     "models_agree": false,
+     "says": "cannot say"
+    }
+   },
+   "from_full_text": {
+    "wonder": 0.39,
+    "shame": -0.79,
+    "dread": -1.37
+   }
+  },
+  "adventure-time-fionna-and-cake": {
+   "title": "Adventure Time: Fionna and Cake",
+   "where": "roster",
+   "from_opening": {
+    "wonder": {
+     "z": 0.09,
+     "above": 0.56,
+     "likely": 0.06,
+     "likely_low": -0.89,
+     "likely_high": 1.01,
+     "sure": 0.53,
+     "models_agree": false,
+     "says": "cannot say"
+    },
+    "dread": {
+     "z": -0.49,
+     "above": 0.33,
+     "likely": -0.32,
+     "likely_low": -1.3,
+     "likely_high": 0.66,
+     "sure": 0.66,
+     "models_agree": true,
+     "says": "cannot say"
+    }
+   }
+  },
+  "and-just-like-that": {
+   "title": "And Just Like That...",
+   "where": "roster",
+   "from_opening": {
+    "wonder": {
+     "z": 0.21,
+     "above": 0.6,
+     "likely": 0.14,
+     "likely_low": -0.81,
+     "likely_high": 1.09,
+     "sure": 0.57,
+     "models_agree": true,
+     "says": "cannot say"
+    },
+    "dread": {
+     "z": -0.19,
+     "above": 0.43,
+     "likely": -0.13,
+     "likely_low": -1.1,
+     "likely_high": 0.85,
+     "sure": 0.57,
+     "models_agree": true,
+     "says": "cannot say"
+    }
+   }
+  },
+  "angry-boys": {
+   "title": "Angry Boys",
+   "where": "roster",
+   "from_opening": {
+    "wonder": {
+     "z": 0.32,
+     "above": 0.64,
+     "likely": 0.21,
+     "likely_low": -0.74,
+     "likely_high": 1.17,
+     "sure": 0.61,
+     "models_agree": true,
+     "says": "cannot say"
+    },
+    "dread": {
+     "z": -0.47,
+     "above": 0.33,
+     "likely": -0.3,
+     "likely_low": -1.28,
+     "likely_high": 0.68,
+     "sure": 0.65,
+     "models_agree": true,
+     "says": "cannot say"
+    }
+   }
+  },
+  "animals": {
+   "title": "Animals",
+   "where": "roster",
+   "from_opening": {
+    "wonder": {
+     "z": 0.41,
+     "above": 0.69,
+     "likely": 0.27,
+     "likely_low": -0.68,
+     "likely_high": 1.23,
+     "sure": 0.64,
+     "models_agree": true,
+     "says": "cannot say"
+    },
+    "dread": {
+     "z": -0.73,
+     "above": 0.24,
+     "likely": -0.47,
+     "likely_low": -1.45,
+     "likely_high": 0.51,
+     "sure": 0.73,
+     "models_agree": true,
+     "says": "cannot say"
+    }
+   }
+  },
+  "avenue-5": {
+   "title": "Avenue 5",
+   "where": "roster",
+   "from_opening": {
+    "wonder": {
+     "z": 1.42,
+     "above": 0.89,
+     "likely": 0.95,
+     "likely_low": -0.0,
+     "likely_high": 1.9,
+     "sure": 0.9,
+     "models_agree": true,
+     "says": "high"
+    },
+    "dread": {
+     "z": 0.6,
+     "above": 0.74,
+     "likely": 0.39,
+     "likely_low": -0.59,
+     "likely_high": 1.36,
+     "sure": 0.69,
+     "models_agree": false,
+     "says": "cannot say"
+    }
+   }
+  },
+  "ballers": {
+   "title": "Ballers",
+   "where": "roster",
+   "from_opening": {
+    "wonder": {
+     "z": -0.18,
+     "above": 0.48,
+     "likely": -0.12,
+     "likely_low": -1.07,
+     "likely_high": 0.83,
+     "sure": 0.56,
+     "models_agree": false,
+     "says": "cannot say"
+    },
+    "dread": {
+     "z": -1.75,
+     "above": 0.04,
+     "likely": -1.13,
+     "likely_low": -2.11,
+     "likely_high": -0.15,
+     "sure": 0.93,
+     "models_agree": true,
+     "says": "low"
+    }
+   }
+  },
+  "barry": {
+   "title": "Barry",
+   "where": "roster",
+   "from_opening": {
+    "wonder": {
+     "z": -0.97,
+     "above": 0.17,
+     "likely": -0.65,
+     "likely_low": -1.6,
+     "likely_high": 0.3,
+     "sure": 0.81,
+     "models_agree": true,
+     "says": "low"
+    },
+    "dread": {
+     "z": -0.4,
+     "above": 0.37,
+     "likely": -0.26,
+     "likely_low": -1.24,
+     "likely_high": 0.72,
+     "sure": 0.63,
+     "models_agree": true,
+     "says": "cannot say"
+    }
+   }
+  },
+  "betty": {
+   "title": "Betty",
+   "where": "roster",
+   "from_opening": {
+    "wonder": {
+     "z": -0.54,
+     "above": 0.33,
+     "likely": -0.36,
+     "likely_low": -1.32,
+     "likely_high": 0.59,
+     "sure": 0.69,
+     "models_agree": true,
+     "says": "cannot say"
+    },
+    "dread": {
+     "z": -1.02,
+     "above": 0.15,
+     "likely": -0.66,
+     "likely_low": -1.64,
+     "likely_high": 0.32,
+     "sure": 0.81,
+     "models_agree": true,
+     "says": "low"
+    }
+   }
+  },
+  "big-little-lies": {
+   "title": "Big Little Lies",
+   "where": "roster",
+   "from_opening": {
+    "wonder": {
+     "z": 1.45,
+     "above": 0.9,
+     "likely": 0.97,
+     "likely_low": 0.02,
+     "likely_high": 1.92,
+     "sure": 0.9,
+     "models_agree": true,
+     "says": "high"
+    },
+    "dread": {
+     "z": 0.42,
+     "above": 0.66,
+     "likely": 0.27,
+     "likely_low": -0.71,
+     "likely_high": 1.25,
+     "sure": 0.64,
+     "models_agree": false,
+     "says": "cannot say"
+    }
+   }
+  },
+  "big-love": {
+   "title": "Big Love",
+   "where": "roster",
+   "from_opening": {
+    "wonder": {
+     "z": 0.2,
+     "above": 0.59,
+     "likely": 0.13,
+     "likely_low": -0.82,
+     "likely_high": 1.08,
+     "sure": 0.57,
+     "models_agree": true,
+     "says": "cannot say"
+    },
+    "dread": {
+     "z": -0.73,
+     "above": 0.24,
+     "likely": -0.47,
+     "likely_low": -1.45,
+     "likely_high": 0.5,
+     "sure": 0.73,
+     "models_agree": true,
+     "says": "cannot say"
+    }
+   }
+  },
+  "boardwalk-empire": {
+   "title": "Boardwalk Empire",
+   "where": "roster",
+   "from_opening": {
+    "wonder": {
+     "z": 0.09,
+     "above": 0.55,
+     "likely": 0.06,
+     "likely_low": -0.89,
+     "likely_high": 1.01,
+     "sure": 0.53,
+     "models_agree": false,
+     "says": "cannot say"
+    },
+    "dread": {
+     "z": -0.71,
+     "above": 0.27,
+     "likely": -0.46,
+     "likely_low": -1.43,
+     "likely_high": 0.52,
+     "sure": 0.73,
+     "models_agree": true,
+     "says": "cannot say"
+    }
+   }
+  },
+  "bookie": {
+   "title": "Bookie",
+   "where": "roster",
+   "from_opening": {
+    "wonder": {
+     "z": -0.72,
+     "above": 0.26,
+     "likely": -0.48,
+     "likely_low": -1.43,
+     "likely_high": 0.47,
+     "sure": 0.74,
+     "models_agree": true,
+     "says": "cannot say"
+    },
+    "dread": {
+     "z": -1.12,
+     "above": 0.13,
+     "likely": -0.73,
+     "likely_low": -1.7,
+     "likely_high": 0.25,
+     "sure": 0.83,
+     "models_agree": true,
+     "says": "low"
+    }
+   }
+  },
+  "camping": {
+   "title": "Camping",
+   "where": "roster",
+   "from_opening": {
+    "wonder": {
+     "z": -0.86,
+     "above": 0.21,
+     "likely": -0.58,
+     "likely_low": -1.53,
+     "likely_high": 0.37,
+     "sure": 0.78,
+     "models_agree": true,
+     "says": "cannot say"
+    },
+    "dread": {
+     "z": 0.19,
+     "above": 0.59,
+     "likely": 0.12,
+     "likely_low": -0.85,
+     "likely_high": 1.1,
+     "sure": 0.56,
+     "models_agree": true,
+     "says": "cannot say"
+    }
+   }
+  },
+  "chernobyl": {
+   "title": "Chernobyl",
+   "where": "roster",
+   "from_opening": {
+    "wonder": {
+     "z": -0.12,
+     "above": 0.49,
+     "likely": -0.08,
+     "likely_low": -1.03,
+     "likely_high": 0.87,
+     "sure": 0.54,
+     "models_agree": true,
+     "says": "cannot say"
+    },
+    "dread": {
+     "z": -0.36,
+     "above": 0.38,
+     "likely": -0.23,
+     "likely_low": -1.21,
+     "likely_high": 0.75,
+     "sure": 0.62,
+     "models_agree": true,
+     "says": "cannot say"
+    }
+   }
+  },
+  "close-enough": {
+   "title": "Close Enough",
+   "where": "roster",
+   "from_opening": {
+    "wonder": {
+     "z": -1.79,
+     "above": 0.01,
+     "likely": -1.2,
+     "likely_low": -2.15,
+     "likely_high": -0.25,
+     "sure": 0.95,
+     "models_agree": true,
+     "says": "low"
+    },
+    "dread": {
+     "z": 0.01,
+     "above": 0.5,
+     "likely": 0.0,
+     "likely_low": -0.97,
+     "likely_high": 0.98,
+     "sure": 0.5,
+     "models_agree": false,
+     "says": "cannot say"
+    }
+   }
+  },
+  "crashing": {
+   "title": "Crashing",
+   "where": "roster",
+   "from_opening": {
+    "wonder": {
+     "z": -1.48,
+     "above": 0.05,
+     "likely": -0.99,
+     "likely_low": -1.94,
+     "likely_high": -0.04,
+     "sure": 0.91,
+     "models_agree": true,
+     "says": "low"
+    },
+    "dread": {
+     "z": -2.35,
+     "above": 0.0,
+     "likely": -1.52,
+     "likely_low": -2.5,
+     "likely_high": -0.54,
+     "sure": 0.98,
+     "models_agree": true,
+     "says": "low"
+    }
+   }
+  },
+  "creature-commandos": {
+   "title": "Creature Commandos",
+   "where": "roster",
+   "from_opening": {
+    "wonder": {
+     "z": 0.75,
+     "above": 0.8,
+     "likely": 0.5,
+     "likely_low": -0.45,
+     "likely_high": 1.45,
+     "sure": 0.75,
+     "models_agree": true,
+     "says": "cannot say"
+    },
+    "dread": {
+     "z": 1.37,
+     "above": 0.91,
+     "likely": 0.88,
+     "likely_low": -0.09,
+     "likely_high": 1.86,
+     "sure": 0.88,
+     "models_agree": true,
+     "says": "high"
+    }
+   }
+  },
+  "dafne-and-the-rest": {
+   "title": "Dafne and the Rest",
+   "where": "roster",
+   "from_opening": {
+    "wonder": {
+     "z": -1.25,
+     "above": 0.08,
+     "likely": -0.84,
+     "likely_low": -1.79,
+     "likely_high": 0.11,
+     "sure": 0.87,
+     "models_agree": true,
+     "says": "low"
+    },
+    "dread": {
+     "z": -0.08,
+     "above": 0.46,
+     "likely": -0.05,
+     "likely_low": -1.03,
+     "likely_high": 0.92,
+     "sure": 0.53,
+     "models_agree": false,
+     "says": "cannot say"
+    }
+   }
+  },
+  "dmz": {
+   "title": "DMZ",
+   "where": "roster",
+   "from_opening": {
+    "wonder": {
+     "z": -0.22,
+     "above": 0.45,
+     "likely": -0.15,
+     "likely_low": -1.1,
+     "likely_high": 0.8,
+     "sure": 0.58,
+     "models_agree": true,
+     "says": "cannot say"
+    },
+    "dread": {
+     "z": 0.17,
+     "above": 0.58,
+     "likely": 0.11,
+     "likely_low": -0.86,
+     "likely_high": 1.09,
+     "sure": 0.56,
+     "models_agree": false,
+     "says": "cannot say"
+    }
+   }
+  },
+  "doll-and-em": {
+   "title": "Doll & Em",
+   "where": "roster",
+   "from_opening": {
+    "wonder": {
+     "z": -0.18,
+     "above": 0.47,
+     "likely": -0.12,
+     "likely_low": -1.07,
+     "likely_high": 0.83,
+     "sure": 0.56,
+     "models_agree": false,
+     "says": "cannot say"
+    },
+    "dread": {
+     "z": -2.03,
+     "above": 0.01,
+     "likely": -1.31,
+     "likely_low": -2.29,
+     "likely_high": -0.33,
+     "sure": 0.96,
+     "models_agree": true,
+     "says": "low"
+    }
+   }
+  },
+  "dtf-st-louis": {
+   "title": "DTF St. Louis",
+   "where": "roster",
+   "from_opening": {
+    "wonder": {
+     "z": -1.32,
+     "above": 0.07,
+     "likely": -0.88,
+     "likely_low": -1.83,
+     "likely_high": 0.07,
+     "sure": 0.88,
+     "models_agree": true,
+     "says": "low"
+    },
+    "dread": {
+     "z": 0.44,
+     "above": 0.67,
+     "likely": 0.28,
+     "likely_low": -0.7,
+     "likely_high": 1.26,
+     "sure": 0.64,
+     "models_agree": true,
+     "says": "cannot say"
+    }
+   }
+  },
+  "dune-prophecy": {
+   "title": "Dune: Prophecy",
+   "where": "roster",
+   "from_opening": {
+    "wonder": {
+     "z": 1.84,
+     "above": 0.94,
+     "likely": 1.23,
+     "likely_low": 0.28,
+     "likely_high": 2.18,
+     "sure": 0.95,
+     "models_agree": true,
+     "says": "high"
+    },
+    "dread": {
+     "z": 0.51,
+     "above": 0.71,
+     "likely": 0.33,
+     "likely_low": -0.65,
+     "likely_high": 1.31,
+     "sure": 0.67,
+     "models_agree": true,
+     "says": "cannot say"
+    }
+   }
+  },
+  "duster": {
+   "title": "Duster",
+   "where": "roster",
+   "from_opening": {
+    "wonder": {
+     "z": -0.82,
+     "above": 0.22,
+     "likely": -0.55,
+     "likely_low": -1.5,
+     "likely_high": 0.4,
+     "sure": 0.77,
+     "models_agree": true,
+     "says": "cannot say"
+    },
+    "dread": {
+     "z": 0.11,
+     "above": 0.54,
+     "likely": 0.07,
+     "likely_low": -0.91,
+     "likely_high": 1.05,
+     "sure": 0.54,
+     "models_agree": true,
+     "says": "cannot say"
+    }
+   }
+  },
+  "eastbound-and-down": {
+   "title": "Eastbound & Down",
+   "where": "roster",
+   "from_opening": {
+    "wonder": {
+     "z": -0.21,
+     "above": 0.45,
+     "likely": -0.14,
+     "likely_low": -1.09,
+     "likely_high": 0.81,
+     "sure": 0.58,
+     "models_agree": false,
+     "says": "cannot say"
+    },
+    "dread": {
+     "z": -0.86,
+     "above": 0.18,
+     "likely": -0.56,
+     "likely_low": -1.53,
+     "likely_high": 0.42,
+     "sure": 0.77,
+     "models_agree": true,
+     "says": "cannot say"
+    }
+   }
+  },
+  "elizabeth-i": {
+   "title": "Elizabeth I",
+   "where": "roster",
+   "from_opening": {
+    "wonder": {
+     "z": 0.27,
+     "above": 0.62,
+     "likely": 0.18,
+     "likely_low": -0.77,
+     "likely_high": 1.13,
+     "sure": 0.6,
+     "models_agree": true,
+     "says": "cannot say"
+    },
+    "dread": {
+     "z": 0.38,
+     "above": 0.66,
+     "likely": 0.25,
+     "likely_low": -0.73,
+     "likely_high": 1.22,
+     "sure": 0.63,
+     "models_agree": false,
+     "says": "cannot say"
+    }
+   }
+  },
+  "empire-falls": {
+   "title": "Empire Falls",
+   "where": "roster",
+   "from_opening": {
+    "wonder": {
+     "z": 0.34,
+     "above": 0.65,
+     "likely": 0.23,
+     "likely_low": -0.73,
+     "likely_high": 1.18,
+     "sure": 0.62,
+     "models_agree": false,
+     "says": "cannot say"
+    },
+    "dread": {
+     "z": 0.04,
+     "above": 0.51,
+     "likely": 0.03,
+     "likely_low": -0.95,
+     "likely_high": 1.0,
+     "sure": 0.51,
+     "models_agree": false,
+     "says": "cannot say"
+    }
+   }
+  },
+  "enlightened": {
+   "title": "Enlightened",
+   "where": "roster",
+   "from_opening": {
+    "wonder": {
+     "z": -0.37,
+     "above": 0.4,
+     "likely": -0.24,
+     "likely_low": -1.2,
+     "likely_high": 0.71,
+     "sure": 0.63,
+     "models_agree": true,
+     "says": "cannot say"
+    },
+    "dread": {
+     "z": -0.1,
+     "above": 0.45,
+     "likely": -0.07,
+     "likely_low": -1.04,
+     "likely_high": 0.91,
+     "sure": 0.53,
+     "models_agree": false,
+     "says": "cannot say"
+    }
+   }
+  },
+  "euphoria": {
+   "title": "Euphoria",
+   "where": "roster",
+   "from_opening": {
+    "wonder": {
+     "z": 0.88,
+     "above": 0.83,
+     "likely": 0.59,
+     "likely_low": -0.36,
+     "likely_high": 1.54,
+     "sure": 0.78,
+     "models_agree": true,
+     "says": "cannot say"
+    },
+    "dread": {
+     "z": -0.63,
+     "above": 0.28,
+     "likely": -0.4,
+     "likely_low": -1.38,
+     "likely_high": 0.57,
+     "sure": 0.7,
+     "models_agree": true,
+     "says": "cannot say"
+    }
+   }
+  },
+  "extras": {
+   "title": "Extras",
+   "where": "roster",
+   "from_opening": {
+    "wonder": {
+     "z": 0.47,
+     "above": 0.71,
+     "likely": 0.31,
+     "likely_low": -0.64,
+     "likely_high": 1.26,
+     "sure": 0.66,
+     "models_agree": true,
+     "says": "cannot say"
+    },
+    "dread": {
+     "z": -0.58,
+     "above": 0.3,
+     "likely": -0.37,
+     "likely_low": -1.35,
+     "likely_high": 0.6,
+     "sure": 0.69,
+     "models_agree": false,
+     "says": "cannot say"
+    }
+   }
+  },
+  "fantasmas": {
+   "title": "Fantasmas",
+   "where": "roster",
+   "from_opening": {
+    "wonder": {
+     "z": 0.6,
+     "above": 0.76,
+     "likely": 0.4,
+     "likely_low": -0.55,
+     "likely_high": 1.35,
+     "sure": 0.71,
+     "models_agree": true,
+     "says": "cannot say"
+    },
+    "dread": {
+     "z": 0.37,
+     "above": 0.65,
+     "likely": 0.24,
+     "likely_low": -0.74,
+     "likely_high": 1.22,
+     "sure": 0.62,
+     "models_agree": true,
+     "says": "cannot say"
+    }
+   }
+  },
+  "fired-on-mars": {
+   "title": "Fired on Mars",
+   "where": "roster",
+   "from_opening": {
+    "wonder": {
+     "z": 0.28,
+     "above": 0.63,
+     "likely": 0.19,
+     "likely_low": -0.76,
+     "likely_high": 1.14,
+     "sure": 0.6,
+     "models_agree": true,
+     "says": "cannot say"
+    },
+    "dread": {
+     "z": -0.36,
+     "above": 0.38,
+     "likely": -0.23,
+     "likely_low": -1.21,
+     "likely_high": 0.74,
+     "sure": 0.62,
+     "models_agree": true,
+     "says": "cannot say"
+    }
+   }
+  },
+  "five-days": {
+   "title": "Five Days",
+   "where": "roster",
+   "from_opening": {
+    "wonder": {
+     "z": -0.02,
+     "above": 0.52,
+     "likely": -0.02,
+     "likely_low": -0.97,
+     "likely_high": 0.94,
+     "sure": 0.51,
+     "models_agree": false,
+     "says": "cannot say"
+    },
+    "dread": {
+     "z": 0.93,
+     "above": 0.82,
+     "likely": 0.6,
+     "likely_low": -0.38,
+     "likely_high": 1.58,
+     "sure": 0.78,
+     "models_agree": true,
+     "says": "cannot say"
+    }
+   }
+  },
+  "flight-of-the-conchords": {
+   "title": "Flight of the Conchords",
+   "where": "roster",
+   "from_opening": {
+    "wonder": {
+     "z": 0.64,
+     "above": 0.77,
+     "likely": 0.43,
+     "likely_low": -0.53,
+     "likely_high": 1.38,
+     "sure": 0.72,
+     "models_agree": true,
+     "says": "cannot say"
+    },
+    "dread": {
+     "z": -1.59,
+     "above": 0.05,
+     "likely": -1.03,
+     "likely_low": -2.0,
+     "likely_high": -0.05,
+     "sure": 0.91,
+     "models_agree": true,
+     "says": "low"
+    }
+   }
+  },
+  "full-circle": {
+   "title": "Full Circle",
+   "where": "roster",
+   "from_opening": {
+    "wonder": {
+     "z": 1.14,
+     "above": 0.87,
+     "likely": 0.76,
+     "likely_low": -0.19,
+     "likely_high": 1.72,
+     "sure": 0.85,
+     "models_agree": true,
+     "says": "high"
+    },
+    "dread": {
+     "z": 0.98,
+     "above": 0.83,
+     "likely": 0.63,
+     "likely_low": -0.34,
+     "likely_high": 1.61,
+     "sure": 0.8,
+     "models_agree": true,
+     "says": "cannot say"
+    }
+   }
+  },
+  "funny-or-die-presents": {
+   "title": "Funny or Die Presents",
+   "where": "roster",
+   "from_opening": {
+    "wonder": {
+     "z": 0.73,
+     "above": 0.79,
+     "likely": 0.49,
+     "likely_low": -0.47,
+     "likely_high": 1.44,
+     "sure": 0.74,
+     "models_agree": true,
+     "says": "cannot say"
+    },
+    "dread": {
+     "z": -1.76,
+     "above": 0.03,
+     "likely": -1.14,
+     "likely_low": -2.12,
+     "likely_high": -0.16,
+     "sure": 0.93,
+     "models_agree": true,
+     "says": "low"
+    }
+   }
+  },
+  "game-of-thrones": {
+   "title": "Game of Thrones",
+   "where": "roster",
+   "from_opening": {
+    "wonder": {
+     "z": 0.36,
+     "above": 0.66,
+     "likely": 0.24,
+     "likely_low": -0.71,
+     "likely_high": 1.19,
+     "sure": 0.63,
+     "models_agree": false,
+     "says": "cannot say"
+    },
+    "dread": {
+     "z": -0.82,
+     "above": 0.21,
+     "likely": -0.53,
+     "likely_low": -1.5,
+     "likely_high": 0.45,
+     "sure": 0.75,
+     "models_agree": true,
+     "says": "cannot say"
+    }
+   }
+  },
+  "garcia": {
+   "title": "García!",
+   "where": "roster",
+   "from_opening": {
+    "wonder": {
+     "z": -0.19,
+     "above": 0.46,
+     "likely": -0.13,
+     "likely_low": -1.08,
+     "likely_high": 0.82,
+     "sure": 0.57,
+     "models_agree": true,
+     "says": "cannot say"
+    },
+    "dread": {
+     "z": 0.6,
+     "above": 0.74,
+     "likely": 0.39,
+     "likely_low": -0.59,
+     "likely_high": 1.36,
+     "sure": 0.69,
+     "models_agree": false,
+     "says": "cannot say"
+    }
+   }
+  },
+  "generation": {
+   "title": "Generation",
+   "where": "roster",
+   "from_opening": {
+    "wonder": {
+     "z": 0.26,
+     "above": 0.61,
+     "likely": 0.17,
+     "likely_low": -0.78,
+     "likely_high": 1.12,
+     "sure": 0.59,
+     "models_agree": false,
+     "says": "cannot say"
+    },
+    "dread": {
+     "z": -0.64,
+     "above": 0.28,
+     "likely": -0.41,
+     "likely_low": -1.39,
+     "likely_high": 0.56,
+     "sure": 0.71,
+     "models_agree": false,
+     "says": "cannot say"
+    }
+   }
+  },
+  "gentleman-jack": {
+   "title": "Gentleman Jack",
+   "where": "roster",
+   "from_opening": {
+    "wonder": {
+     "z": -0.27,
+     "above": 0.44,
+     "likely": -0.18,
+     "likely_low": -1.13,
+     "likely_high": 0.77,
+     "sure": 0.6,
+     "models_agree": false,
+     "says": "cannot say"
+    },
+    "dread": {
+     "z": -0.67,
+     "above": 0.28,
+     "likely": -0.43,
+     "likely_low": -1.41,
+     "likely_high": 0.55,
+     "sure": 0.71,
+     "models_agree": true,
+     "says": "cannot say"
+    }
+   }
+  },
+  "get-millie-black": {
+   "title": "Get Millie Black",
+   "where": "roster",
+   "from_opening": {
+    "wonder": {
+     "z": -0.83,
+     "above": 0.21,
+     "likely": -0.56,
+     "likely_low": -1.51,
+     "likely_high": 0.39,
+     "sure": 0.77,
+     "models_agree": true,
+     "says": "cannot say"
+    },
+    "dread": {
+     "z": -0.74,
+     "above": 0.23,
+     "likely": -0.48,
+     "likely_low": -1.45,
+     "likely_high": 0.5,
+     "sure": 0.73,
+     "models_agree": true,
+     "says": "cannot say"
+    }
+   }
+  },
+  "getting-on": {
+   "title": "Getting On",
+   "where": "roster",
+   "from_opening": {
+    "wonder": {
+     "z": -1.06,
+     "above": 0.14,
+     "likely": -0.71,
+     "likely_low": -1.66,
+     "likely_high": 0.24,
+     "sure": 0.83,
+     "models_agree": true,
+     "says": "low"
+    },
+    "dread": {
+     "z": -1.15,
+     "above": 0.12,
+     "likely": -0.74,
+     "likely_low": -1.72,
+     "likely_high": 0.23,
+     "sure": 0.83,
+     "models_agree": true,
+     "says": "low"
+    }
+   }
+  },
+  "girls": {
+   "title": "Girls",
+   "where": "roster",
+   "from_opening": {
+    "wonder": {
+     "z": -1.14,
+     "above": 0.12,
+     "likely": -0.76,
+     "likely_low": -1.71,
+     "likely_high": 0.19,
+     "sure": 0.85,
+     "models_agree": true,
+     "says": "low"
+    },
+    "dread": {
+     "z": -1.31,
+     "above": 0.08,
+     "likely": -0.85,
+     "likely_low": -1.82,
+     "likely_high": 0.13,
+     "sure": 0.87,
+     "models_agree": true,
+     "says": "low"
+    }
+   }
+  },
+  "gossip-girl": {
+   "title": "Gossip Girl",
+   "where": "roster",
+   "from_opening": {
+    "wonder": {
+     "z": 1.98,
+     "above": 0.96,
+     "likely": 1.33,
+     "likely_low": 0.38,
+     "likely_high": 2.28,
+     "sure": 0.96,
+     "models_agree": true,
+     "says": "high"
+    },
+    "dread": {
+     "z": -0.51,
+     "above": 0.32,
+     "likely": -0.33,
+     "likely_low": -1.3,
+     "likely_high": 0.65,
+     "sure": 0.67,
+     "models_agree": true,
+     "says": "cannot say"
+    }
+   }
+  },
+  "hacks": {
+   "title": "Hacks",
+   "where": "roster",
+   "from_opening": {
+    "wonder": {
+     "z": -0.35,
+     "above": 0.41,
+     "likely": -0.24,
+     "likely_low": -1.19,
+     "likely_high": 0.71,
+     "sure": 0.62,
+     "models_agree": true,
+     "says": "cannot say"
+    },
+    "dread": {
+     "z": -1.98,
+     "above": 0.02,
+     "likely": -1.28,
+     "likely_low": -2.26,
+     "likely_high": -0.3,
+     "sure": 0.95,
+     "models_agree": true,
+     "says": "low"
+    }
+   }
+  },
+  "half-man": {
+   "title": "Half Man",
+   "where": "roster",
+   "from_opening": {
+    "wonder": {
+     "z": -1.64,
+     "above": 0.03,
+     "likely": -1.09,
+     "likely_low": -2.05,
+     "likely_high": -0.14,
+     "sure": 0.93,
+     "models_agree": true,
+     "says": "low"
+    },
+    "dread": {
+     "z": -0.32,
+     "above": 0.39,
+     "likely": -0.21,
+     "likely_low": -1.18,
+     "likely_high": 0.77,
+     "sure": 0.61,
+     "models_agree": true,
+     "says": "cannot say"
+    }
+   }
+  },
+  "harry-potter": {
+   "title": "Harry Potter",
+   "where": "roster",
+   "from_opening": {
+    "wonder": {
+     "z": 0.09,
+     "above": 0.56,
+     "likely": 0.06,
+     "likely_low": -0.89,
+     "likely_high": 1.01,
+     "sure": 0.53,
+     "models_agree": false,
+     "says": "cannot say"
+    },
+    "dread": {
+     "z": 1.23,
+     "above": 0.89,
+     "likely": 0.8,
+     "likely_low": -0.18,
+     "likely_high": 1.77,
+     "sure": 0.85,
+     "models_agree": true,
+     "says": "high"
+    }
+   }
+  },
+  "hello-ladies": {
+   "title": "Hello Ladies",
+   "where": "roster",
+   "from_opening": {
+    "wonder": {
+     "z": -0.66,
+     "above": 0.28,
+     "likely": -0.44,
+     "likely_low": -1.39,
+     "likely_high": 0.51,
+     "sure": 0.72,
+     "models_agree": false,
+     "says": "cannot say"
+    },
+    "dread": {
+     "z": 0.62,
+     "above": 0.75,
+     "likely": 0.4,
+     "likely_low": -0.58,
+     "likely_high": 1.38,
+     "sure": 0.7,
+     "models_agree": true,
+     "says": "cannot say"
+    }
+   }
+  },
+  "here-and-now": {
+   "title": "Here and Now",
+   "where": "roster",
+   "from_opening": {
+    "wonder": {
+     "z": 0.63,
+     "above": 0.76,
+     "likely": 0.42,
+     "likely_low": -0.53,
+     "likely_high": 1.37,
+     "sure": 0.71,
+     "models_agree": true,
+     "says": "cannot say"
+    },
+    "dread": {
+     "z": 1.08,
+     "above": 0.86,
+     "likely": 0.7,
+     "likely_low": -0.28,
+     "likely_high": 1.67,
+     "sure": 0.82,
+     "models_agree": true,
+     "says": "high"
+    }
+   }
+  },
+  "high-maintenance": {
+   "title": "High Maintenance",
+   "where": "roster",
+   "from_opening": {
+    "wonder": {
+     "z": -0.5,
+     "above": 0.35,
+     "likely": -0.33,
+     "likely_low": -1.28,
+     "likely_high": 0.62,
+     "sure": 0.67,
+     "models_agree": true,
+     "says": "cannot say"
+    },
+    "dread": {
+     "z": -0.32,
+     "above": 0.38,
+     "likely": -0.21,
+     "likely_low": -1.18,
+     "likely_high": 0.77,
+     "sure": 0.61,
+     "models_agree": true,
+     "says": "cannot say"
+    }
+   }
+  },
+  "his-dark-materials": {
+   "title": "His Dark Materials",
+   "where": "roster",
+   "from_opening": {
+    "wonder": {
+     "z": 1.54,
+     "above": 0.91,
+     "likely": 1.03,
+     "likely_low": 0.08,
+     "likely_high": 1.98,
+     "sure": 0.92,
+     "models_agree": true,
+     "says": "high"
+    },
+    "dread": {
+     "z": -0.93,
+     "above": 0.17,
+     "likely": -0.6,
+     "likely_low": -1.58,
+     "likely_high": 0.37,
+     "sure": 0.79,
+     "models_agree": true,
+     "says": "cannot say"
+    }
+   }
+  },
+  "house-of-the-dragon": {
+   "title": "House of the Dragon",
+   "where": "roster",
+   "from_opening": {
+    "wonder": {
+     "z": 1.44,
+     "above": 0.9,
+     "likely": 0.97,
+     "likely_low": 0.01,
+     "likely_high": 1.92,
+     "sure": 0.9,
+     "models_agree": true,
+     "says": "high"
+    },
+    "dread": {
+     "z": 1.26,
+     "above": 0.9,
+     "likely": 0.81,
+     "likely_low": -0.16,
+     "likely_high": 1.79,
+     "sure": 0.86,
+     "models_agree": false,
+     "says": "cannot say"
+    }
+   },
+   "from_full_text": {
+    "wonder": 0.35,
+    "shame": 0.68,
+    "dread": -0.18
+   }
+  },
+  "how-to-make-it-in-america": {
+   "title": "How to Make It in America",
+   "where": "roster",
+   "from_opening": {
+    "wonder": {
+     "z": 1.55,
+     "above": 0.92,
+     "likely": 1.04,
+     "likely_low": 0.09,
+     "likely_high": 1.99,
+     "sure": 0.92,
+     "models_agree": true,
+     "says": "high"
+    },
+    "dread": {
+     "z": -0.04,
+     "above": 0.48,
+     "likely": -0.02,
+     "likely_low": -1.0,
+     "likely_high": 0.95,
+     "sure": 0.51,
+     "models_agree": false,
+     "says": "cannot say"
+    }
+   }
+  },
+  "hung": {
+   "title": "Hung",
+   "where": "roster",
+   "from_opening": {
+    "wonder": {
+     "z": -0.65,
+     "above": 0.28,
+     "likely": -0.44,
+     "likely_low": -1.39,
+     "likely_high": 0.51,
+     "sure": 0.72,
+     "models_agree": true,
+     "says": "cannot say"
+    },
+    "dread": {
+     "z": -1.44,
+     "above": 0.06,
+     "likely": -0.93,
+     "likely_low": -1.91,
+     "likely_high": 0.05,
+     "sure": 0.89,
+     "models_agree": true,
+     "says": "low"
+    }
+   }
+  },
+  "i-know-this-much-is-true": {
+   "title": "I Know This Much Is True",
+   "where": "roster",
+   "from_opening": {
+    "wonder": {
+     "z": -0.64,
+     "above": 0.3,
+     "likely": -0.43,
+     "likely_low": -1.38,
+     "likely_high": 0.52,
+     "sure": 0.72,
+     "models_agree": true,
+     "says": "cannot say"
+    },
+    "dread": {
+     "z": 1.73,
+     "above": 0.95,
+     "likely": 1.11,
+     "likely_low": 0.14,
+     "likely_high": 2.09,
+     "sure": 0.93,
+     "models_agree": true,
+     "says": "high"
+    }
+   }
+  },
+  "i-love-la": {
+   "title": "I Love LA",
+   "where": "roster",
+   "from_opening": {
+    "wonder": {
+     "z": -0.2,
+     "above": 0.46,
+     "likely": -0.13,
+     "likely_low": -1.08,
+     "likely_high": 0.82,
+     "sure": 0.57,
+     "models_agree": false,
+     "says": "cannot say"
+    },
+    "dread": {
+     "z": -1.87,
+     "above": 0.03,
+     "likely": -1.21,
+     "likely_low": -2.18,
+     "likely_high": -0.23,
+     "sure": 0.94,
+     "models_agree": true,
+     "says": "low"
+    }
+   }
+  },
+  "i-may-destroy-you": {
+   "title": "I May Destroy You",
+   "where": "roster",
+   "from_opening": {
+    "wonder": {
+     "z": -0.96,
+     "above": 0.17,
+     "likely": -0.64,
+     "likely_low": -1.59,
+     "likely_high": 0.31,
+     "sure": 0.81,
+     "models_agree": true,
+     "says": "low"
+    },
+    "dread": {
+     "z": -1.06,
+     "above": 0.14,
+     "likely": -0.69,
+     "likely_low": -1.66,
+     "likely_high": 0.29,
+     "sure": 0.82,
+     "models_agree": true,
+     "says": "low"
+    }
+   }
+  },
+  "in-treatment": {
+   "title": "In Treatment",
+   "where": "roster",
+   "from_opening": {
+    "wonder": {
+     "z": -1.01,
+     "above": 0.15,
+     "likely": -0.67,
+     "likely_low": -1.62,
+     "likely_high": 0.28,
+     "sure": 0.82,
+     "models_agree": true,
+     "says": "low"
+    },
+    "dread": {
+     "z": 0.32,
+     "above": 0.64,
+     "likely": 0.21,
+     "likely_low": -0.77,
+     "likely_high": 1.19,
+     "sure": 0.61,
+     "models_agree": true,
+     "says": "cannot say"
+    }
+   }
+  },
+  "industry": {
+   "title": "Industry",
+   "where": "roster",
+   "from_opening": {
+    "wonder": {
+     "z": 0.65,
+     "above": 0.77,
+     "likely": 0.43,
+     "likely_low": -0.52,
+     "likely_high": 1.39,
+     "sure": 0.72,
+     "models_agree": true,
+     "says": "cannot say"
+    },
+    "dread": {
+     "z": -0.81,
+     "above": 0.21,
+     "likely": -0.52,
+     "likely_low": -1.5,
+     "likely_high": 0.46,
+     "sure": 0.75,
+     "models_agree": true,
+     "says": "cannot say"
+    }
+   },
+   "from_full_text": {
+    "wonder": -0.85,
+    "shame": 1.14,
+    "dread": -1.24
+   }
+  },
+  "insecure": {
+   "title": "Insecure",
+   "where": "roster",
+   "from_opening": {
+    "wonder": {
+     "z": 0.16,
+     "above": 0.58,
+     "likely": 0.11,
+     "likely_low": -0.84,
+     "likely_high": 1.06,
+     "sure": 0.56,
+     "models_agree": true,
+     "says": "cannot say"
+    },
+    "dread": {
+     "z": -0.72,
+     "above": 0.26,
+     "likely": -0.46,
+     "likely_low": -1.44,
+     "likely_high": 0.51,
+     "sure": 0.73,
+     "models_agree": true,
+     "says": "cannot say"
+    }
+   }
+  },
+  "irma-vep": {
+   "title": "Irma Vep",
+   "where": "roster",
+   "from_opening": {
+    "wonder": {
+     "z": -0.02,
+     "above": 0.52,
+     "likely": -0.01,
+     "likely_low": -0.96,
+     "likely_high": 0.94,
+     "sure": 0.51,
+     "models_agree": false,
+     "says": "cannot say"
+    },
+    "dread": {
+     "z": 1.75,
+     "above": 0.95,
+     "likely": 1.13,
+     "likely_low": 0.16,
+     "likely_high": 2.11,
+     "sure": 0.93,
+     "models_agree": true,
+     "says": "high"
+    }
+   }
+  },
+  "its-a-sin": {
+   "title": "It's a Sin",
+   "where": "roster",
+   "from_opening": {
+    "wonder": {
+     "z": -0.73,
+     "above": 0.24,
+     "likely": -0.49,
+     "likely_low": -1.44,
+     "likely_high": 0.46,
+     "sure": 0.75,
+     "models_agree": true,
+     "says": "cannot say"
+    },
+    "dread": {
+     "z": -0.41,
+     "above": 0.36,
+     "likely": -0.26,
+     "likely_low": -1.24,
+     "likely_high": 0.71,
+     "sure": 0.63,
+     "models_agree": true,
+     "says": "cannot say"
+    }
+   }
+  },
+  "jamie-private-school-girl": {
+   "title": "Ja'mie: Private School Girl",
+   "where": "roster",
+   "from_opening": {
+    "wonder": {
+     "z": 0.77,
+     "above": 0.81,
+     "likely": 0.51,
+     "likely_low": -0.44,
+     "likely_high": 1.46,
+     "sure": 0.75,
+     "models_agree": true,
+     "says": "cannot say"
+    },
+    "dread": {
+     "z": -0.74,
+     "above": 0.23,
+     "likely": -0.48,
+     "likely_low": -1.46,
+     "likely_high": 0.5,
+     "sure": 0.74,
+     "models_agree": true,
+     "says": "cannot say"
+    }
+   }
+  },
+  "john-adams": {
+   "title": "John Adams",
+   "where": "roster",
+   "from_opening": {
+    "wonder": {
+     "z": -0.64,
+     "above": 0.29,
+     "likely": -0.43,
+     "likely_low": -1.38,
+     "likely_high": 0.52,
+     "sure": 0.72,
+     "models_agree": true,
+     "says": "cannot say"
+    },
+    "dread": {
+     "z": -1.53,
+     "above": 0.06,
+     "likely": -0.99,
+     "likely_low": -1.96,
+     "likely_high": -0.01,
+     "sure": 0.9,
+     "models_agree": true,
+     "says": "low"
+    }
+   }
+  },
+  "john-from-cincinnati": {
+   "title": "John from Cincinnati",
+   "where": "roster",
+   "from_opening": {
+    "wonder": {
+     "z": 0.66,
+     "above": 0.78,
+     "likely": 0.44,
+     "likely_low": -0.51,
+     "likely_high": 1.4,
+     "sure": 0.73,
+     "models_agree": true,
+     "says": "cannot say"
+    },
+    "dread": {
+     "z": 0.01,
+     "above": 0.51,
+     "likely": 0.01,
+     "likely_low": -0.97,
+     "likely_high": 0.99,
+     "sure": 0.5,
+     "models_agree": false,
+     "says": "cannot say"
+    }
+   }
+  },
+  "jonah-from-tonga": {
+   "title": "Jonah from Tonga",
+   "where": "roster",
+   "from_opening": {
+    "wonder": {
+     "z": -0.54,
+     "above": 0.33,
+     "likely": -0.36,
+     "likely_low": -1.31,
+     "likely_high": 0.59,
+     "sure": 0.69,
+     "models_agree": true,
+     "says": "cannot say"
+    },
+    "dread": {
+     "z": 0.13,
+     "above": 0.55,
+     "likely": 0.08,
+     "likely_low": -0.9,
+     "likely_high": 1.06,
+     "sure": 0.54,
+     "models_agree": false,
+     "says": "cannot say"
+    }
+   }
+  },
+  "kite-man-hell-yeah": {
+   "title": "Kite Man: Hell Yeah!",
+   "where": "roster",
+   "from_opening": {
+    "wonder": {
+     "z": -0.09,
+     "above": 0.5,
+     "likely": -0.06,
+     "likely_low": -1.01,
+     "likely_high": 0.89,
+     "sure": 0.53,
+     "models_agree": false,
+     "says": "cannot say"
+    },
+    "dread": {
+     "z": -0.54,
+     "above": 0.32,
+     "likely": -0.35,
+     "likely_low": -1.33,
+     "likely_high": 0.63,
+     "sure": 0.68,
+     "models_agree": true,
+     "says": "cannot say"
+    }
+   }
+  },
+  "lanterns": {
+   "title": "Lanterns",
+   "where": "roster",
+   "from_opening": {
+    "wonder": {
+     "z": 2.3,
+     "above": 0.97,
+     "likely": 1.54,
+     "likely_low": 0.59,
+     "likely_high": 2.49,
+     "sure": 0.98,
+     "models_agree": true,
+     "says": "high"
+    },
+    "dread": {
+     "z": 1.25,
+     "above": 0.9,
+     "likely": 0.81,
+     "likely_low": -0.17,
+     "likely_high": 1.78,
+     "sure": 0.85,
+     "models_agree": true,
+     "says": "high"
+    }
+   }
+  },
+  "lifes-too-short": {
+   "title": "Life's Too Short",
+   "where": "roster",
+   "from_opening": {
+    "wonder": {
+     "z": 0.06,
+     "above": 0.55,
+     "likely": 0.04,
+     "likely_low": -0.91,
+     "likely_high": 0.99,
+     "sure": 0.52,
+     "models_agree": false,
+     "says": "cannot say"
+    },
+    "dread": {
+     "z": -0.88,
+     "above": 0.17,
+     "likely": -0.57,
+     "likely_low": -1.55,
+     "likely_high": 0.41,
+     "sure": 0.77,
+     "models_agree": true,
+     "says": "cannot say"
+    }
+   }
+  },
+  "little-britain-usa": {
+   "title": "Little Britain USA",
+   "where": "roster",
+   "from_opening": {
+    "wonder": {
+     "z": 0.38,
+     "above": 0.67,
+     "likely": 0.25,
+     "likely_low": -0.7,
+     "likely_high": 1.2,
+     "sure": 0.63,
+     "models_agree": true,
+     "says": "cannot say"
+    },
+    "dread": {
+     "z": -0.8,
+     "above": 0.21,
+     "likely": -0.52,
+     "likely_low": -1.5,
+     "likely_high": 0.46,
+     "sure": 0.75,
+     "models_agree": false,
+     "says": "cannot say"
+    }
+   }
+  },
+  "looking": {
+   "title": "Looking",
+   "where": "roster",
+   "from_opening": {
+    "wonder": {
+     "z": 0.24,
+     "above": 0.6,
+     "likely": 0.16,
+     "likely_low": -0.79,
+     "likely_high": 1.11,
+     "sure": 0.58,
+     "models_agree": false,
+     "says": "cannot say"
+    },
+    "dread": {
+     "z": -1.23,
+     "above": 0.11,
+     "likely": -0.79,
+     "likely_low": -1.77,
+     "likely_high": 0.18,
+     "sure": 0.85,
+     "models_agree": true,
+     "says": "low"
+    }
+   }
+  },
+  "los-espookys": {
+   "title": "Los Espookys",
+   "where": "roster",
+   "from_opening": {
+    "wonder": {
+     "z": 0.41,
+     "above": 0.69,
+     "likely": 0.28,
+     "likely_low": -0.68,
+     "likely_high": 1.23,
+     "sure": 0.64,
+     "models_agree": true,
+     "says": "cannot say"
+    },
+    "dread": {
+     "z": 3.14,
+     "above": 1.0,
+     "likely": 2.03,
+     "likely_low": 1.05,
+     "likely_high": 3.0,
+     "sure": 1.0,
+     "models_agree": true,
+     "says": "high"
+    }
+   }
+  },
+  "love-and-death": {
+   "title": "Love & Death",
+   "where": "roster",
+   "from_opening": {
+    "wonder": {
+     "z": -1.73,
+     "above": 0.02,
+     "likely": -1.16,
+     "likely_low": -2.11,
+     "likely_high": -0.2,
+     "sure": 0.94,
+     "models_agree": true,
+     "says": "low"
+    },
+    "dread": {
+     "z": -0.03,
+     "above": 0.49,
+     "likely": -0.02,
+     "likely_low": -0.99,
+     "likely_high": 0.96,
+     "sure": 0.51,
+     "models_agree": true,
+     "says": "cannot say"
+    }
+   }
+  },
+  "love-life": {
+   "title": "Love Life",
+   "where": "roster",
+   "from_opening": {
+    "wonder": {
+     "z": -1.1,
+     "above": 0.12,
+     "likely": -0.74,
+     "likely_low": -1.69,
+     "likely_high": 0.22,
+     "sure": 0.84,
+     "models_agree": true,
+     "says": "low"
+    },
+    "dread": {
+     "z": -0.82,
+     "above": 0.2,
+     "likely": -0.53,
+     "likely_low": -1.51,
+     "likely_high": 0.45,
+     "sure": 0.76,
+     "models_agree": false,
+     "says": "cannot say"
+    }
+   }
+  },
+  "lovecraft-country": {
+   "title": "Lovecraft Country",
+   "where": "roster",
+   "from_opening": {
+    "wonder": {
+     "z": -1.0,
+     "above": 0.15,
+     "likely": -0.67,
+     "likely_low": -1.62,
+     "likely_high": 0.28,
+     "sure": 0.82,
+     "models_agree": true,
+     "says": "low"
+    },
+    "dread": {
+     "z": -0.41,
+     "above": 0.36,
+     "likely": -0.26,
+     "likely_low": -1.24,
+     "likely_high": 0.71,
+     "sure": 0.63,
+     "models_agree": true,
+     "says": "cannot say"
+    }
+   }
+  },
+  "lucky-louie": {
+   "title": "Lucky Louie",
+   "where": "roster",
+   "from_opening": {
+    "wonder": {
+     "z": -0.67,
+     "above": 0.27,
+     "likely": -0.45,
+     "likely_low": -1.4,
+     "likely_high": 0.5,
+     "sure": 0.73,
+     "models_agree": true,
+     "says": "cannot say"
+    },
+    "dread": {
+     "z": -1.62,
+     "above": 0.04,
+     "likely": -1.05,
+     "likely_low": -2.03,
+     "likely_high": -0.07,
+     "sure": 0.92,
+     "models_agree": true,
+     "says": "low"
+    }
+   }
+  },
+  "madam-beja": {
+   "title": "Madam Beja",
+   "where": "roster",
+   "from_opening": {
+    "wonder": {
+     "z": 0.32,
+     "above": 0.64,
+     "likely": 0.21,
+     "likely_low": -0.74,
+     "likely_high": 1.16,
+     "sure": 0.61,
+     "models_agree": false,
+     "says": "cannot say"
+    },
+    "dread": {
+     "z": -1.07,
+     "above": 0.13,
+     "likely": -0.69,
+     "likely_low": -1.67,
+     "likely_high": 0.28,
+     "sure": 0.82,
+     "models_agree": true,
+     "says": "low"
+    }
+   }
+  },
+  "made-for-love": {
+   "title": "Made for Love",
+   "where": "roster",
+   "from_opening": {
+    "wonder": {
+     "z": 0.82,
+     "above": 0.82,
+     "likely": 0.55,
+     "likely_low": -0.4,
+     "likely_high": 1.5,
+     "sure": 0.77,
+     "models_agree": true,
+     "says": "cannot say"
+    },
+    "dread": {
+     "z": -0.44,
+     "above": 0.35,
+     "likely": -0.28,
+     "likely_low": -1.26,
+     "likely_high": 0.69,
+     "sure": 0.65,
+     "models_agree": false,
+     "says": "cannot say"
+    }
+   }
+  },
+  "mare-of-easttown": {
+   "title": "Mare of Easttown",
+   "where": "roster",
+   "from_opening": {
+    "wonder": {
+     "z": -0.27,
+     "above": 0.43,
+     "likely": -0.18,
+     "likely_low": -1.13,
+     "likely_high": 0.77,
+     "sure": 0.6,
+     "models_agree": true,
+     "says": "cannot say"
+    },
+    "dread": {
+     "z": 1.09,
+     "above": 0.87,
+     "likely": 0.71,
+     "likely_low": -0.27,
+     "likely_high": 1.68,
+     "sure": 0.82,
+     "models_agree": true,
+     "says": "high"
+    }
+   }
+  },
+  "mildred-pierce": {
+   "title": "Mildred Pierce",
+   "where": "roster",
+   "from_opening": {
+    "wonder": {
+     "z": -1.57,
+     "above": 0.03,
+     "likely": -1.05,
+     "likely_low": -2.0,
+     "likely_high": -0.1,
+     "sure": 0.92,
+     "models_agree": true,
+     "says": "low"
+    },
+    "dread": {
+     "z": -0.55,
+     "above": 0.32,
+     "likely": -0.35,
+     "likely_low": -1.33,
+     "likely_high": 0.62,
+     "sure": 0.68,
+     "models_agree": true,
+     "says": "cannot say"
+    }
+   }
+  },
+  "minx": {
+   "title": "Minx",
+   "where": "roster",
+   "from_opening": {
+    "wonder": {
+     "z": 0.43,
+     "above": 0.71,
+     "likely": 0.29,
+     "likely_low": -0.66,
+     "likely_high": 1.24,
+     "sure": 0.65,
+     "models_agree": true,
+     "says": "cannot say"
+    },
+    "dread": {
+     "z": -0.07,
+     "above": 0.47,
+     "likely": -0.05,
+     "likely_low": -1.02,
+     "likely_high": 0.93,
+     "sure": 0.52,
+     "models_agree": false,
+     "says": "cannot say"
+    }
+   }
+  },
+  "mosaic": {
+   "title": "Mosaic",
+   "where": "roster",
+   "from_opening": {
+    "wonder": {
+     "z": 0.17,
+     "above": 0.58,
+     "likely": 0.11,
+     "likely_low": -0.84,
+     "likely_high": 1.07,
+     "sure": 0.56,
+     "models_agree": false,
+     "says": "cannot say"
+    },
+    "dread": {
+     "z": 1.22,
+     "above": 0.89,
+     "likely": 0.79,
+     "likely_low": -0.19,
+     "likely_high": 1.76,
+     "sure": 0.85,
+     "models_agree": true,
+     "says": "high"
+    }
+   }
+  },
+  "mrs-fletcher": {
+   "title": "Mrs. Fletcher",
+   "where": "roster",
+   "from_opening": {
+    "wonder": {
+     "z": -0.83,
+     "above": 0.21,
+     "likely": -0.56,
+     "likely_low": -1.51,
+     "likely_high": 0.39,
+     "sure": 0.77,
+     "models_agree": true,
+     "says": "cannot say"
+    },
+    "dread": {
+     "z": -0.44,
+     "above": 0.35,
+     "likely": -0.28,
+     "likely_low": -1.26,
+     "likely_high": 0.69,
+     "sure": 0.64,
+     "models_agree": true,
+     "says": "cannot say"
+    }
+   }
+  },
+  "my-magic-closet": {
+   "title": "My Magic Closet",
+   "where": "roster",
+   "from_opening": {
+    "wonder": {
+     "z": 2.05,
+     "above": 0.97,
+     "likely": 1.37,
+     "likely_low": 0.42,
+     "likely_high": 2.32,
+     "sure": 0.97,
+     "models_agree": true,
+     "says": "high"
+    },
+    "dread": {
+     "z": 0.26,
+     "above": 0.62,
+     "likely": 0.17,
+     "likely_low": -0.81,
+     "likely_high": 1.14,
+     "sure": 0.59,
+     "models_agree": false,
+     "says": "cannot say"
+    }
+   }
+  },
+  "olive-kitteridge": {
+   "title": "Olive Kitteridge",
+   "where": "roster",
+   "from_opening": {
+    "wonder": {
+     "z": -0.4,
+     "above": 0.38,
+     "likely": -0.27,
+     "likely_low": -1.22,
+     "likely_high": 0.69,
+     "sure": 0.64,
+     "models_agree": true,
+     "says": "cannot say"
+    },
+    "dread": {
+     "z": -0.26,
+     "above": 0.42,
+     "likely": -0.17,
+     "likely_low": -1.15,
+     "likely_high": 0.81,
+     "sure": 0.59,
+     "models_agree": false,
+     "says": "cannot say"
+    }
+   }
+  },
+  "our-boys": {
+   "title": "Our Boys",
+   "where": "roster",
+   "from_opening": {
+    "wonder": {
+     "z": -0.53,
+     "above": 0.34,
+     "likely": -0.35,
+     "likely_low": -1.3,
+     "likely_high": 0.6,
+     "sure": 0.68,
+     "models_agree": true,
+     "says": "cannot say"
+    },
+    "dread": {
+     "z": 1.05,
+     "above": 0.85,
+     "likely": 0.68,
+     "likely_low": -0.3,
+     "likely_high": 1.65,
+     "sure": 0.81,
+     "models_agree": true,
+     "says": "high"
+    }
+   }
+  },
+  "our-flag-means-death": {
+   "title": "Our Flag Means Death",
+   "where": "roster",
+   "from_opening": {
+    "wonder": {
+     "z": -0.04,
+     "above": 0.51,
+     "likely": -0.03,
+     "likely_low": -0.98,
+     "likely_high": 0.93,
+     "sure": 0.51,
+     "models_agree": false,
+     "says": "cannot say"
+    },
+    "dread": {
+     "z": -0.82,
+     "above": 0.2,
+     "likely": -0.53,
+     "likely_low": -1.51,
+     "likely_high": 0.45,
+     "sure": 0.76,
+     "models_agree": true,
+     "says": "cannot say"
+    }
+   }
+  },
+  "parades-end": {
+   "title": "Parade's End",
+   "where": "roster",
+   "from_opening": {
+    "wonder": {
+     "z": 0.98,
+     "above": 0.85,
+     "likely": 0.66,
+     "likely_low": -0.29,
+     "likely_high": 1.61,
+     "sure": 0.81,
+     "models_agree": true,
+     "says": "high"
+    },
+    "dread": {
+     "z": 1.17,
+     "above": 0.88,
+     "likely": 0.76,
+     "likely_low": -0.22,
+     "likely_high": 1.73,
+     "sure": 0.84,
+     "models_agree": true,
+     "says": "high"
+    }
+   }
+  },
+  "peacemaker": {
+   "title": "Peacemaker",
+   "where": "roster",
+   "from_opening": {
+    "wonder": {
+     "z": -0.53,
+     "above": 0.33,
+     "likely": -0.35,
+     "likely_low": -1.3,
+     "likely_high": 0.6,
+     "sure": 0.68,
+     "models_agree": true,
+     "says": "cannot say"
+    },
+    "dread": {
+     "z": 0.43,
+     "above": 0.67,
+     "likely": 0.27,
+     "likely_low": -0.7,
+     "likely_high": 1.25,
+     "sure": 0.64,
+     "models_agree": true,
+     "says": "cannot say"
+    }
+   }
+  },
+  "perry-mason": {
+   "title": "Perry Mason",
+   "where": "roster",
+   "from_opening": {
+    "wonder": {
+     "z": -0.18,
+     "above": 0.47,
+     "likely": -0.12,
+     "likely_low": -1.07,
+     "likely_high": 0.83,
+     "sure": 0.56,
+     "models_agree": true,
+     "says": "cannot say"
+    },
+    "dread": {
+     "z": 0.17,
+     "above": 0.57,
+     "likely": 0.11,
+     "likely_low": -0.87,
+     "likely_high": 1.09,
+     "sure": 0.56,
+     "models_agree": true,
+     "says": "cannot say"
+    }
+   },
+   "from_full_text": {
+    "wonder": -0.48,
+    "shame": 1.09,
+    "dread": 0.2
+   }
+  },
+  "portobello": {
+   "title": "Portobello",
+   "where": "roster",
+   "from_opening": {
+    "wonder": {
+     "z": 0.36,
+     "above": 0.66,
+     "likely": 0.24,
+     "likely_low": -0.71,
+     "likely_high": 1.19,
+     "sure": 0.63,
+     "models_agree": true,
+     "says": "cannot say"
+    },
+    "dread": {
+     "z": -1.21,
+     "above": 0.12,
+     "likely": -0.78,
+     "likely_low": -1.76,
+     "likely_high": 0.2,
+     "sure": 0.85,
+     "models_agree": true,
+     "says": "low"
+    }
+   }
+  },
+  "pretty-little-liars": {
+   "title": "Pretty Little Liars",
+   "where": "roster",
+   "from_opening": {
+    "wonder": {
+     "z": 0.06,
+     "above": 0.54,
+     "likely": 0.04,
+     "likely_low": -0.91,
+     "likely_high": 0.99,
+     "sure": 0.52,
+     "models_agree": false,
+     "says": "cannot say"
+    },
+    "dread": {
+     "z": 0.67,
+     "above": 0.78,
+     "likely": 0.43,
+     "likely_low": -0.54,
+     "likely_high": 1.41,
+     "sure": 0.71,
+     "models_agree": true,
+     "says": "cannot say"
+    }
+   }
+  },
+  "proud": {
+   "title": "Proud",
+   "where": "roster",
+   "from_opening": {
+    "wonder": {
+     "z": -1.0,
+     "above": 0.15,
+     "likely": -0.67,
+     "likely_low": -1.62,
+     "likely_high": 0.28,
+     "sure": 0.82,
+     "models_agree": true,
+     "says": "low"
+    },
+    "dread": {
+     "z": -1.58,
+     "above": 0.05,
+     "likely": -1.02,
+     "likely_low": -2.0,
+     "likely_high": -0.04,
+     "sure": 0.91,
+     "models_agree": true,
+     "says": "low"
+    }
+   }
+  },
+  "rage": {
+   "title": "Rage",
+   "where": "roster",
+   "from_opening": {
+    "wonder": {
+     "z": -0.36,
+     "above": 0.4,
+     "likely": -0.24,
+     "likely_low": -1.19,
+     "likely_high": 0.71,
+     "sure": 0.63,
+     "models_agree": false,
+     "says": "cannot say"
+    },
+    "dread": {
+     "z": -2.16,
+     "above": 0.01,
+     "likely": -1.39,
+     "likely_low": -2.37,
+     "likely_high": -0.42,
+     "sure": 0.97,
+     "models_agree": true,
+     "says": "low"
+    }
+   }
+  },
+  "rain-dogs": {
+   "title": "Rain Dogs",
+   "where": "roster",
+   "from_opening": {
+    "wonder": {
+     "z": -0.58,
+     "above": 0.32,
+     "likely": -0.39,
+     "likely_low": -1.34,
+     "likely_high": 0.56,
+     "sure": 0.7,
+     "models_agree": true,
+     "says": "cannot say"
+    },
+    "dread": {
+     "z": -1.06,
+     "above": 0.14,
+     "likely": -0.68,
+     "likely_low": -1.66,
+     "likely_high": 0.29,
+     "sure": 0.81,
+     "models_agree": true,
+     "says": "low"
+    }
+   }
+  },
+  "raised-by-wolves": {
+   "title": "Raised by Wolves",
+   "where": "roster",
+   "from_opening": {
+    "wonder": {
+     "z": 1.19,
+     "above": 0.88,
+     "likely": 0.79,
+     "likely_low": -0.16,
+     "likely_high": 1.74,
+     "sure": 0.86,
+     "models_agree": true,
+     "says": "high"
+    },
+    "dread": {
+     "z": -0.31,
+     "above": 0.39,
+     "likely": -0.2,
+     "likely_low": -1.18,
+     "likely_high": 0.78,
+     "sure": 0.6,
+     "models_agree": false,
+     "says": "cannot say"
+    }
+   }
+  },
+  "rap-sh-t": {
+   "title": "Rap Sh!t",
+   "where": "roster",
+   "from_opening": {
+    "wonder": {
+     "z": -1.3,
+     "above": 0.07,
+     "likely": -0.87,
+     "likely_low": -1.82,
+     "likely_high": 0.08,
+     "sure": 0.88,
+     "models_agree": true,
+     "says": "low"
+    },
+    "dread": {
+     "z": -0.71,
+     "above": 0.26,
+     "likely": -0.46,
+     "likely_low": -1.44,
+     "likely_high": 0.52,
+     "sure": 0.73,
+     "models_agree": false,
+     "says": "cannot say"
+    }
+   }
+  },
+  "rome": {
+   "title": "Rome",
+   "where": "roster",
+   "from_opening": {
+    "wonder": {
+     "z": -0.44,
+     "above": 0.37,
+     "likely": -0.29,
+     "likely_low": -1.25,
+     "likely_high": 0.66,
+     "sure": 0.65,
+     "models_agree": true,
+     "says": "cannot say"
+    },
+    "dread": {
+     "z": 0.14,
+     "above": 0.55,
+     "likely": 0.09,
+     "likely_low": -0.89,
+     "likely_high": 1.06,
+     "sure": 0.55,
+     "models_agree": false,
+     "says": "cannot say"
+    }
+   }
+  },
+  "rooster": {
+   "title": "Rooster",
+   "where": "roster",
+   "from_opening": {
+    "wonder": {
+     "z": -0.65,
+     "above": 0.29,
+     "likely": -0.43,
+     "likely_low": -1.39,
+     "likely_high": 0.52,
+     "sure": 0.72,
+     "models_agree": true,
+     "says": "cannot say"
+    },
+    "dread": {
+     "z": -0.69,
+     "above": 0.27,
+     "likely": -0.45,
+     "likely_low": -1.42,
+     "likely_high": 0.53,
+     "sure": 0.72,
+     "models_agree": true,
+     "says": "cannot say"
+    }
+   }
+  },
+  "run": {
+   "title": "Run",
+   "where": "roster",
+   "from_opening": {
+    "wonder": {
+     "z": -1.34,
+     "above": 0.06,
+     "likely": -0.9,
+     "likely_low": -1.85,
+     "likely_high": 0.05,
+     "sure": 0.89,
+     "models_agree": true,
+     "says": "low"
+    },
+    "dread": {
+     "z": -1.01,
+     "above": 0.15,
+     "likely": -0.65,
+     "likely_low": -1.63,
+     "likely_high": 0.32,
+     "sure": 0.8,
+     "models_agree": true,
+     "says": "low"
+    }
+   }
+  },
+  "sally4ever": {
+   "title": "Sally4Ever",
+   "where": "roster",
+   "from_opening": {
+    "wonder": {
+     "z": -0.67,
+     "above": 0.27,
+     "likely": -0.45,
+     "likely_low": -1.4,
+     "likely_high": 0.5,
+     "sure": 0.73,
+     "models_agree": true,
+     "says": "cannot say"
+    },
+    "dread": {
+     "z": -0.78,
+     "above": 0.22,
+     "likely": -0.5,
+     "likely_low": -1.48,
+     "likely_high": 0.48,
+     "sure": 0.74,
+     "models_agree": true,
+     "says": "cannot say"
+    }
+   }
+  },
+  "santa-inc": {
+   "title": "Santa Inc.",
+   "where": "roster",
+   "from_opening": {
+    "wonder": {
+     "z": 1.14,
+     "above": 0.87,
+     "likely": 0.76,
+     "likely_low": -0.19,
+     "likely_high": 1.71,
+     "sure": 0.85,
+     "models_agree": true,
+     "says": "high"
+    },
+    "dread": {
+     "z": -0.1,
+     "above": 0.46,
+     "likely": -0.06,
+     "likely_low": -1.04,
+     "likely_high": 0.92,
+     "sure": 0.53,
+     "models_agree": false,
+     "says": "cannot say"
+    }
+   }
+  },
+  "scars-of-beauty": {
+   "title": "Scars of Beauty",
+   "where": "roster",
+   "from_opening": {
+    "wonder": {
+     "z": -0.63,
+     "above": 0.31,
+     "likely": -0.42,
+     "likely_low": -1.37,
+     "likely_high": 0.53,
+     "sure": 0.71,
+     "models_agree": true,
+     "says": "cannot say"
+    },
+    "dread": {
+     "z": 0.22,
+     "above": 0.6,
+     "likely": 0.14,
+     "likely_low": -0.84,
+     "likely_high": 1.12,
+     "sure": 0.57,
+     "models_agree": true,
+     "says": "cannot say"
+    }
+   }
+  },
+  "scavengers-reign": {
+   "title": "Scavengers Reign",
+   "where": "roster",
+   "from_opening": {
+    "wonder": {
+     "z": 0.86,
+     "above": 0.83,
+     "likely": 0.58,
+     "likely_low": -0.37,
+     "likely_high": 1.53,
+     "sure": 0.78,
+     "models_agree": true,
+     "says": "cannot say"
+    },
+    "dread": {
+     "z": 0.09,
+     "above": 0.53,
+     "likely": 0.06,
+     "likely_low": -0.92,
+     "likely_high": 1.04,
+     "sure": 0.53,
+     "models_agree": false,
+     "says": "cannot say"
+    }
+   }
+  },
+  "sharp-objects": {
+   "title": "Sharp Objects",
+   "where": "roster",
+   "from_opening": {
+    "wonder": {
+     "z": -1.79,
+     "above": 0.01,
+     "likely": -1.2,
+     "likely_low": -2.15,
+     "likely_high": -0.25,
+     "sure": 0.95,
+     "models_agree": true,
+     "says": "low"
+    },
+    "dread": {
+     "z": 0.45,
+     "above": 0.67,
+     "likely": 0.29,
+     "likely_low": -0.69,
+     "likely_high": 1.27,
+     "sure": 0.65,
+     "models_agree": true,
+     "says": "cannot say"
+    }
+   }
+  },
+  "silicon-valley": {
+   "title": "Silicon Valley",
+   "where": "roster",
+   "from_opening": {
+    "wonder": {
+     "z": 0.09,
+     "above": 0.56,
+     "likely": 0.06,
+     "likely_low": -0.89,
+     "likely_high": 1.01,
+     "sure": 0.53,
+     "models_agree": false,
+     "says": "cannot say"
+    },
+    "dread": {
+     "z": -0.83,
+     "above": 0.19,
+     "likely": -0.54,
+     "likely_low": -1.52,
+     "likely_high": 0.44,
+     "sure": 0.76,
+     "models_agree": true,
+     "says": "cannot say"
+    }
+   }
+  },
+  "somebody-somewhere": {
+   "title": "Somebody Somewhere",
+   "where": "roster",
+   "from_opening": {
+    "wonder": {
+     "z": -0.68,
+     "above": 0.26,
+     "likely": -0.45,
+     "likely_low": -1.4,
+     "likely_high": 0.5,
+     "sure": 0.73,
+     "models_agree": true,
+     "says": "cannot say"
+    },
+    "dread": {
+     "z": -0.24,
+     "above": 0.42,
+     "likely": -0.15,
+     "likely_low": -1.13,
+     "likely_high": 0.82,
+     "sure": 0.58,
+     "models_agree": false,
+     "says": "cannot say"
+    }
+   }
+  },
+  "spy-master": {
+   "title": "Spy/Master",
+   "where": "roster",
+   "from_opening": {
+    "wonder": {
+     "z": -0.45,
+     "above": 0.36,
+     "likely": -0.3,
+     "likely_low": -1.26,
+     "likely_high": 0.65,
+     "sure": 0.66,
+     "models_agree": true,
+     "says": "cannot say"
+    },
+    "dread": {
+     "z": 0.1,
+     "above": 0.53,
+     "likely": 0.07,
+     "likely_low": -0.91,
+     "likely_high": 1.04,
+     "sure": 0.53,
+     "models_agree": false,
+     "says": "cannot say"
+    }
+   }
+  },
+  "starstruck": {
+   "title": "Starstruck",
+   "where": "roster",
+   "from_opening": {
+    "wonder": {
+     "z": -0.76,
+     "above": 0.23,
+     "likely": -0.51,
+     "likely_low": -1.46,
+     "likely_high": 0.44,
+     "sure": 0.75,
+     "models_agree": true,
+     "says": "cannot say"
+    },
+    "dread": {
+     "z": -0.86,
+     "above": 0.17,
+     "likely": -0.56,
+     "likely_low": -1.54,
+     "likely_high": 0.42,
+     "sure": 0.77,
+     "models_agree": true,
+     "says": "cannot say"
+    }
+   }
+  },
+  "station-eleven": {
+   "title": "Station Eleven",
+   "where": "roster",
+   "from_opening": {
+    "wonder": {
+     "z": 0.1,
+     "above": 0.58,
+     "likely": 0.07,
+     "likely_low": -0.88,
+     "likely_high": 1.02,
+     "sure": 0.54,
+     "models_agree": false,
+     "says": "cannot say"
+    },
+    "dread": {
+     "z": 1.5,
+     "above": 0.92,
+     "likely": 0.97,
+     "likely_low": -0.01,
+     "likely_high": 1.95,
+     "sure": 0.9,
+     "models_agree": true,
+     "says": "high"
+    }
+   }
+  },
+  "succession": {
+   "title": "Succession",
+   "where": "roster",
+   "from_opening": {
+    "wonder": {
+     "z": -0.47,
+     "above": 0.36,
+     "likely": -0.32,
+     "likely_low": -1.27,
+     "likely_high": 0.64,
+     "sure": 0.66,
+     "models_agree": true,
+     "says": "cannot say"
+    },
+    "dread": {
+     "z": -1.76,
+     "above": 0.03,
+     "likely": -1.14,
+     "likely_low": -2.11,
+     "likely_high": -0.16,
+     "sure": 0.93,
+     "models_agree": true,
+     "says": "low"
+    }
+   },
+   "from_full_text": {
+    "wonder": -0.43,
+    "shame": 0.96,
+    "dread": -1.05
+   }
+  },
+  "task": {
+   "title": "Task",
+   "where": "roster",
+   "from_opening": {
+    "wonder": {
+     "z": -0.5,
+     "above": 0.35,
+     "likely": -0.33,
+     "likely_low": -1.29,
+     "likely_high": 0.62,
+     "sure": 0.67,
+     "models_agree": true,
+     "says": "cannot say"
+    },
+    "dread": {
+     "z": 1.04,
+     "above": 0.85,
+     "likely": 0.67,
+     "likely_low": -0.3,
+     "likely_high": 1.65,
+     "sure": 0.81,
+     "models_agree": true,
+     "says": "high"
+    }
+   }
+  },
+  "tell-me-you-love-me": {
+   "title": "Tell Me You Love Me",
+   "where": "roster",
+   "from_opening": {
+    "wonder": {
+     "z": -2.19,
+     "above": 0.0,
+     "likely": -1.46,
+     "likely_low": -2.42,
+     "likely_high": -0.51,
+     "sure": 0.98,
+     "models_agree": true,
+     "says": "low"
+    },
+    "dread": {
+     "z": -1.02,
+     "above": 0.15,
+     "likely": -0.66,
+     "likely_low": -1.64,
+     "likely_high": 0.32,
+     "sure": 0.81,
+     "models_agree": true,
+     "says": "low"
+    }
+   }
+  },
+  "ten-year-old-tom": {
+   "title": "Ten Year Old Tom",
+   "where": "roster",
+   "from_opening": {
+    "wonder": {
+     "z": -0.42,
+     "above": 0.37,
+     "likely": -0.28,
+     "likely_low": -1.23,
+     "likely_high": 0.67,
+     "sure": 0.65,
+     "models_agree": true,
+     "says": "cannot say"
+    },
+    "dread": {
+     "z": 0.76,
+     "above": 0.79,
+     "likely": 0.49,
+     "likely_low": -0.48,
+     "likely_high": 1.47,
+     "sure": 0.74,
+     "models_agree": true,
+     "says": "cannot say"
+    }
+   }
+  },
+  "the-baby": {
+   "title": "The Baby",
+   "where": "roster",
+   "from_opening": {
+    "wonder": {
+     "z": -0.1,
+     "above": 0.5,
+     "likely": -0.07,
+     "likely_low": -1.02,
+     "likely_high": 0.89,
+     "sure": 0.53,
+     "models_agree": false,
+     "says": "cannot say"
+    },
+    "dread": {
+     "z": 1.89,
+     "above": 0.96,
+     "likely": 1.22,
+     "likely_low": 0.24,
+     "likely_high": 2.2,
+     "sure": 0.95,
+     "models_agree": true,
+     "says": "high"
+    }
+   }
+  },
+  "the-chair-company": {
+   "title": "The Chair Company",
+   "where": "roster",
+   "from_opening": {
+    "wonder": {
+     "z": 1.47,
+     "above": 0.91,
+     "likely": 0.98,
+     "likely_low": 0.03,
+     "likely_high": 1.93,
+     "sure": 0.91,
+     "models_agree": true,
+     "says": "high"
+    },
+    "dread": {
+     "z": 1.55,
+     "above": 0.94,
+     "likely": 1.0,
+     "likely_low": 0.02,
+     "likely_high": 1.98,
+     "sure": 0.9,
+     "models_agree": true,
+     "says": "high"
+    }
+   }
+  },
+  "the-comeback": {
+   "title": "The Comeback",
+   "where": "roster",
+   "from_opening": {
+    "wonder": {
+     "z": -0.24,
+     "above": 0.44,
+     "likely": -0.16,
+     "likely_low": -1.11,
+     "likely_high": 0.79,
+     "sure": 0.58,
+     "models_agree": false,
+     "says": "cannot say"
+    },
+    "dread": {
+     "z": -1.27,
+     "above": 0.09,
+     "likely": -0.82,
+     "likely_low": -1.8,
+     "likely_high": 0.16,
+     "sure": 0.86,
+     "models_agree": true,
+     "says": "low"
+    }
+   }
+  },
+  "the-deuce": {
+   "title": "The Deuce",
+   "where": "roster",
+   "from_opening": {
+    "wonder": {
+     "z": -1.07,
+     "above": 0.13,
+     "likely": -0.71,
+     "likely_low": -1.66,
+     "likely_high": 0.24,
+     "sure": 0.83,
+     "models_agree": true,
+     "says": "low"
+    },
+    "dread": {
+     "z": 1.03,
+     "above": 0.84,
+     "likely": 0.66,
+     "likely_low": -0.31,
+     "likely_high": 1.64,
+     "sure": 0.81,
+     "models_agree": true,
+     "says": "high"
+    }
+   }
+  },
+  "the-eastern-gate": {
+   "title": "The Eastern Gate",
+   "where": "roster",
+   "from_opening": {
+    "wonder": {
+     "z": -0.93,
+     "above": 0.18,
+     "likely": -0.62,
+     "likely_low": -1.57,
+     "likely_high": 0.33,
+     "sure": 0.8,
+     "models_agree": true,
+     "says": "cannot say"
+    },
+    "dread": {
+     "z": -0.6,
+     "above": 0.29,
+     "likely": -0.39,
+     "likely_low": -1.36,
+     "likely_high": 0.59,
+     "sure": 0.69,
+     "models_agree": false,
+     "says": "cannot say"
+    }
+   }
+  },
+  "the-flight-attendant": {
+   "title": "The Flight Attendant",
+   "where": "roster",
+   "from_opening": {
+    "wonder": {
+     "z": -0.13,
+     "above": 0.49,
+     "likely": -0.09,
+     "likely_low": -1.04,
+     "likely_high": 0.87,
+     "sure": 0.55,
+     "models_agree": true,
+     "says": "cannot say"
+    },
+    "dread": {
+     "z": -0.56,
+     "above": 0.31,
+     "likely": -0.36,
+     "likely_low": -1.34,
+     "likely_high": 0.61,
+     "sure": 0.68,
+     "models_agree": true,
+     "says": "cannot say"
+    }
+   }
+  },
+  "the-franchise": {
+   "title": "The Franchise",
+   "where": "roster",
+   "from_opening": {
+    "wonder": {
+     "z": 1.92,
+     "above": 0.96,
+     "likely": 1.28,
+     "likely_low": 0.33,
+     "likely_high": 2.23,
+     "sure": 0.96,
+     "models_agree": true,
+     "says": "high"
+    },
+    "dread": {
+     "z": -0.03,
+     "above": 0.49,
+     "likely": -0.02,
+     "likely_low": -1.0,
+     "likely_high": 0.96,
+     "sure": 0.51,
+     "models_agree": false,
+     "says": "cannot say"
+    }
+   }
+  },
+  "the-gilded-age": {
+   "title": "The Gilded Age",
+   "where": "roster",
+   "from_opening": {
+    "wonder": {
+     "z": 0.56,
+     "above": 0.74,
+     "likely": 0.37,
+     "likely_low": -0.58,
+     "likely_high": 1.32,
+     "sure": 0.69,
+     "models_agree": true,
+     "says": "cannot say"
+    },
+    "dread": {
+     "z": 0.29,
+     "above": 0.63,
+     "likely": 0.19,
+     "likely_low": -0.79,
+     "likely_high": 1.17,
+     "sure": 0.6,
+     "models_agree": true,
+     "says": "cannot say"
+    }
+   }
+  },
+  "the-girl-before": {
+   "title": "The Girl Before",
+   "where": "roster",
+   "from_opening": {
+    "wonder": {
+     "z": -0.05,
+     "above": 0.51,
+     "likely": -0.04,
+     "likely_low": -0.99,
+     "likely_high": 0.92,
+     "sure": 0.52,
+     "models_agree": false,
+     "says": "cannot say"
+    },
+    "dread": {
+     "z": 0.85,
+     "above": 0.81,
+     "likely": 0.55,
+     "likely_low": -0.43,
+     "likely_high": 1.53,
+     "sure": 0.76,
+     "models_agree": true,
+     "says": "cannot say"
+    }
+   }
+  },
+  "the-girls-on-the-bus": {
+   "title": "The Girls on the Bus",
+   "where": "roster",
+   "from_opening": {
+    "wonder": {
+     "z": -1.04,
+     "above": 0.14,
+     "likely": -0.69,
+     "likely_low": -1.64,
+     "likely_high": 0.26,
+     "sure": 0.82,
+     "models_agree": true,
+     "says": "low"
+    },
+    "dread": {
+     "z": -1.48,
+     "above": 0.06,
+     "likely": -0.96,
+     "likely_low": -1.94,
+     "likely_high": 0.02,
+     "sure": 0.9,
+     "models_agree": true,
+     "says": "low"
+    }
+   }
+  },
+  "the-idol": {
+   "title": "The Idol",
+   "where": "roster",
+   "from_opening": {
+    "wonder": {
+     "z": 0.36,
+     "above": 0.65,
+     "likely": 0.24,
+     "likely_low": -0.71,
+     "likely_high": 1.19,
+     "sure": 0.63,
+     "models_agree": true,
+     "says": "cannot say"
+    },
+    "dread": {
+     "z": 0.53,
+     "above": 0.72,
+     "likely": 0.34,
+     "likely_low": -0.63,
+     "likely_high": 1.32,
+     "sure": 0.67,
+     "models_agree": true,
+     "says": "cannot say"
+    }
+   },
+   "from_full_text": {
+    "wonder": 0.06,
+    "shame": 2.03,
+    "dread": 0.38
+   }
+  },
+  "the-last-of-us": {
+   "title": "The Last of Us",
+   "where": "roster",
+   "from_opening": {
+    "wonder": {
+     "z": 0.63,
+     "above": 0.77,
+     "likely": 0.42,
+     "likely_low": -0.53,
+     "likely_high": 1.37,
+     "sure": 0.71,
+     "models_agree": true,
+     "says": "cannot say"
+    },
+    "dread": {
+     "z": 2.62,
+     "above": 0.99,
+     "likely": 1.69,
+     "likely_low": 0.72,
+     "likely_high": 2.67,
+     "sure": 0.99,
+     "models_agree": true,
+     "says": "high"
+    }
+   },
+   "from_full_text": {
+    "wonder": -0.0,
+    "shame": -1.47,
+    "dread": 0.85
+   }
+  },
+  "the-leftovers": {
+   "title": "The Leftovers",
+   "where": "roster",
+   "from_opening": {
+    "wonder": {
+     "z": 2.75,
+     "above": 0.99,
+     "likely": 1.84,
+     "likely_low": 0.89,
+     "likely_high": 2.79,
+     "sure": 0.99,
+     "models_agree": true,
+     "says": "high"
+    },
+    "dread": {
+     "z": 1.49,
+     "above": 0.92,
+     "likely": 0.96,
+     "likely_low": -0.01,
+     "likely_high": 1.94,
+     "sure": 0.9,
+     "models_agree": true,
+     "says": "high"
+    }
+   }
+  },
+  "the-life-and-times-of-tim": {
+   "title": "The Life & Times of Tim",
+   "where": "roster",
+   "from_opening": {
+    "wonder": {
+     "z": -0.88,
+     "above": 0.19,
+     "likely": -0.59,
+     "likely_low": -1.54,
+     "likely_high": 0.36,
+     "sure": 0.79,
+     "models_agree": true,
+     "says": "cannot say"
+    },
+    "dread": {
+     "z": 0.15,
+     "above": 0.56,
+     "likely": 0.09,
+     "likely_low": -0.88,
+     "likely_high": 1.07,
+     "sure": 0.55,
+     "models_agree": true,
+     "says": "cannot say"
+    }
+   }
+  },
+  "the-nevers": {
+   "title": "The Nevers",
+   "where": "roster",
+   "from_opening": {
+    "wonder": {
+     "z": 2.36,
+     "above": 0.98,
+     "likely": 1.58,
+     "likely_low": 0.63,
+     "likely_high": 2.53,
+     "sure": 0.98,
+     "models_agree": true,
+     "says": "high"
+    },
+    "dread": {
+     "z": 1.72,
+     "above": 0.94,
+     "likely": 1.11,
+     "likely_low": 0.13,
+     "likely_high": 2.09,
+     "sure": 0.93,
+     "models_agree": true,
+     "says": "high"
+    }
+   }
+  },
+  "the-new-pope": {
+   "title": "The New Pope",
+   "where": "roster",
+   "from_opening": {
+    "wonder": {
+     "z": 1.13,
+     "above": 0.86,
+     "likely": 0.75,
+     "likely_low": -0.2,
+     "likely_high": 1.7,
+     "sure": 0.84,
+     "models_agree": true,
+     "says": "high"
+    },
+    "dread": {
+     "z": 1.5,
+     "above": 0.93,
+     "likely": 0.97,
+     "likely_low": -0.01,
+     "likely_high": 1.95,
+     "sure": 0.9,
+     "models_agree": true,
+     "says": "high"
+    }
+   }
+  },
+  "the-no-1-ladies-detective-agency": {
+   "title": "The No. 1 Ladies' Detective Agency",
+   "where": "roster",
+   "from_opening": {
+    "wonder": {
+     "z": 0.0,
+     "above": 0.53,
+     "likely": 0.0,
+     "likely_low": -0.95,
+     "likely_high": 0.95,
+     "sure": 0.5,
+     "models_agree": false,
+     "says": "cannot say"
+    },
+    "dread": {
+     "z": 0.2,
+     "above": 0.59,
+     "likely": 0.13,
+     "likely_low": -0.85,
+     "likely_high": 1.1,
+     "sure": 0.57,
+     "models_agree": false,
+     "says": "cannot say"
+    }
+   }
+  },
+  "the-pacific": {
+   "title": "The Pacific",
+   "where": "roster",
+   "from_opening": {
+    "wonder": {
+     "z": 0.54,
+     "above": 0.74,
+     "likely": 0.36,
+     "likely_low": -0.59,
+     "likely_high": 1.32,
+     "sure": 0.69,
+     "models_agree": true,
+     "says": "cannot say"
+    },
+    "dread": {
+     "z": -0.98,
+     "above": 0.16,
+     "likely": -0.63,
+     "likely_low": -1.61,
+     "likely_high": 0.35,
+     "sure": 0.8,
+     "models_agree": true,
+     "says": "cannot say"
+    }
+   }
+  },
+  "the-passion": {
+   "title": "The Passion",
+   "where": "roster",
+   "from_opening": {
+    "wonder": {
+     "z": -1.21,
+     "above": 0.09,
+     "likely": -0.81,
+     "likely_low": -1.76,
+     "likely_high": 0.14,
+     "sure": 0.86,
+     "models_agree": true,
+     "says": "low"
+    },
+    "dread": {
+     "z": 1.08,
+     "above": 0.86,
+     "likely": 0.7,
+     "likely_low": -0.28,
+     "likely_high": 1.68,
+     "sure": 0.82,
+     "models_agree": true,
+     "says": "high"
+    }
+   }
+  },
+  "the-penguin": {
+   "title": "The Penguin",
+   "where": "roster",
+   "from_opening": {
+    "wonder": {
+     "z": 0.57,
+     "above": 0.75,
+     "likely": 0.38,
+     "likely_low": -0.57,
+     "likely_high": 1.34,
+     "sure": 0.7,
+     "models_agree": true,
+     "says": "cannot say"
+    },
+    "dread": {
+     "z": 2.35,
+     "above": 0.98,
+     "likely": 1.52,
+     "likely_low": 0.54,
+     "likely_high": 2.49,
+     "sure": 0.98,
+     "models_agree": true,
+     "says": "high"
+    }
+   },
+   "from_full_text": {
+    "wonder": 0.0,
+    "shame": 0.01,
+    "dread": 1.53
+   }
+  },
+  "the-pitt": {
+   "title": "The Pitt",
+   "where": "roster",
+   "from_opening": {
+    "wonder": {
+     "z": -1.06,
+     "above": 0.13,
+     "likely": -0.71,
+     "likely_low": -1.66,
+     "likely_high": 0.24,
+     "sure": 0.83,
+     "models_agree": true,
+     "says": "low"
+    },
+    "dread": {
+     "z": -0.75,
+     "above": 0.22,
+     "likely": -0.49,
+     "likely_low": -1.46,
+     "likely_high": 0.49,
+     "sure": 0.74,
+     "models_agree": true,
+     "says": "cannot say"
+    }
+   },
+   "from_full_text": {
+    "wonder": -1.54,
+    "shame": 0.18,
+    "dread": -0.34
+   }
+  },
+  "the-plot-against-america": {
+   "title": "The Plot Against America",
+   "where": "roster",
+   "from_opening": {
+    "wonder": {
+     "z": 2.41,
+     "above": 0.98,
+     "likely": 1.61,
+     "likely_low": 0.66,
+     "likely_high": 2.56,
+     "sure": 0.98,
+     "models_agree": true,
+     "says": "high"
+    },
+    "dread": {
+     "z": 0.06,
+     "above": 0.52,
+     "likely": 0.04,
+     "likely_low": -0.94,
+     "likely_high": 1.02,
+     "sure": 0.52,
+     "models_agree": false,
+     "says": "cannot say"
+    }
+   }
+  },
+  "the-prince": {
+   "title": "The Prince",
+   "where": "roster",
+   "from_opening": {
+    "wonder": {
+     "z": 1.38,
+     "above": 0.88,
+     "likely": 0.92,
+     "likely_low": -0.03,
+     "likely_high": 1.87,
+     "sure": 0.89,
+     "models_agree": true,
+     "says": "high"
+    },
+    "dread": {
+     "z": -0.31,
+     "above": 0.4,
+     "likely": -0.2,
+     "likely_low": -1.18,
+     "likely_high": 0.78,
+     "sure": 0.6,
+     "models_agree": true,
+     "says": "cannot say"
+    }
+   }
+  },
+  "the-regime": {
+   "title": "The Regime",
+   "where": "roster",
+   "from_opening": {
+    "wonder": {
+     "z": 0.82,
+     "above": 0.82,
+     "likely": 0.55,
+     "likely_low": -0.4,
+     "likely_high": 1.5,
+     "sure": 0.77,
+     "models_agree": true,
+     "says": "cannot say"
+    },
+    "dread": {
+     "z": 0.61,
+     "above": 0.75,
+     "likely": 0.39,
+     "likely_low": -0.59,
+     "likely_high": 1.37,
+     "sure": 0.7,
+     "models_agree": true,
+     "says": "cannot say"
+    }
+   }
+  },
+  "the-righteous-gemstones": {
+   "title": "The Righteous Gemstones",
+   "where": "roster",
+   "from_opening": {
+    "wonder": {
+     "z": 0.92,
+     "above": 0.83,
+     "likely": 0.62,
+     "likely_low": -0.33,
+     "likely_high": 1.57,
+     "sure": 0.8,
+     "models_agree": true,
+     "says": "cannot say"
+    },
+    "dread": {
+     "z": -0.17,
+     "above": 0.44,
+     "likely": -0.11,
+     "likely_low": -1.09,
+     "likely_high": 0.86,
+     "sure": 0.56,
+     "models_agree": false,
+     "says": "cannot say"
+    }
+   }
+  },
+  "the-seduction": {
+   "title": "The Seduction",
+   "where": "roster",
+   "from_opening": {
+    "wonder": {
+     "z": -0.74,
+     "above": 0.23,
+     "likely": -0.49,
+     "likely_low": -1.45,
+     "likely_high": 0.46,
+     "sure": 0.75,
+     "models_agree": true,
+     "says": "cannot say"
+    },
+    "dread": {
+     "z": 0.01,
+     "above": 0.49,
+     "likely": 0.0,
+     "likely_low": -0.97,
+     "likely_high": 0.98,
+     "sure": 0.5,
+     "models_agree": false,
+     "says": "cannot say"
+    }
+   }
+  },
+  "the-sex-lives-of-college-girls": {
+   "title": "The Sex Lives of College Girls",
+   "where": "roster",
+   "from_opening": {
+    "wonder": {
+     "z": -0.63,
+     "above": 0.3,
+     "likely": -0.42,
+     "likely_low": -1.37,
+     "likely_high": 0.53,
+     "sure": 0.71,
+     "models_agree": true,
+     "says": "cannot say"
+    },
+    "dread": {
+     "z": -1.59,
+     "above": 0.04,
+     "likely": -1.03,
+     "likely_low": -2.01,
+     "likely_high": -0.05,
+     "sure": 0.91,
+     "models_agree": true,
+     "says": "low"
+    }
+   }
+  },
+  "the-staircase": {
+   "title": "The Staircase",
+   "where": "roster",
+   "from_opening": {
+    "wonder": {
+     "z": -1.28,
+     "above": 0.08,
+     "likely": -0.86,
+     "likely_low": -1.81,
+     "likely_high": 0.1,
+     "sure": 0.88,
+     "models_agree": true,
+     "says": "low"
+    },
+    "dread": {
+     "z": 0.59,
+     "above": 0.73,
+     "likely": 0.38,
+     "likely_low": -0.6,
+     "likely_high": 1.36,
+     "sure": 0.69,
+     "models_agree": true,
+     "says": "cannot say"
+    }
+   }
+  },
+  "the-sympathizer": {
+   "title": "The Sympathizer",
+   "where": "roster",
+   "from_opening": {
+    "wonder": {
+     "z": 0.45,
+     "above": 0.71,
+     "likely": 0.3,
+     "likely_low": -0.65,
+     "likely_high": 1.25,
+     "sure": 0.66,
+     "models_agree": true,
+     "says": "cannot say"
+    },
+    "dread": {
+     "z": 0.92,
+     "above": 0.81,
+     "likely": 0.6,
+     "likely_low": -0.38,
+     "likely_high": 1.57,
+     "sure": 0.78,
+     "models_agree": true,
+     "says": "cannot say"
+    }
+   }
+  },
+  "the-thaw": {
+   "title": "The Thaw",
+   "where": "roster",
+   "from_opening": {
+    "wonder": {
+     "z": -1.44,
+     "above": 0.05,
+     "likely": -0.97,
+     "likely_low": -1.92,
+     "likely_high": -0.01,
+     "sure": 0.9,
+     "models_agree": true,
+     "says": "low"
+    },
+    "dread": {
+     "z": 0.11,
+     "above": 0.54,
+     "likely": 0.07,
+     "likely_low": -0.9,
+     "likely_high": 1.05,
+     "sure": 0.54,
+     "models_agree": true,
+     "says": "cannot say"
+    }
+   }
+  },
+  "the-third-day": {
+   "title": "The Third Day",
+   "where": "roster",
+   "from_opening": {
+    "wonder": {
+     "z": 1.64,
+     "above": 0.92,
+     "likely": 1.1,
+     "likely_low": 0.14,
+     "likely_high": 2.05,
+     "sure": 0.93,
+     "models_agree": true,
+     "says": "high"
+    },
+    "dread": {
+     "z": 0.34,
+     "above": 0.64,
+     "likely": 0.22,
+     "likely_low": -0.76,
+     "likely_high": 1.19,
+     "sure": 0.61,
+     "models_agree": true,
+     "says": "cannot say"
+    }
+   }
+  },
+  "the-time-travelers-wife": {
+   "title": "The Time Traveler's Wife",
+   "where": "roster",
+   "from_opening": {
+    "wonder": {
+     "z": 1.89,
+     "above": 0.95,
+     "likely": 1.27,
+     "likely_low": 0.31,
+     "likely_high": 2.22,
+     "sure": 0.96,
+     "models_agree": true,
+     "says": "high"
+    },
+    "dread": {
+     "z": 1.42,
+     "above": 0.91,
+     "likely": 0.92,
+     "likely_low": -0.06,
+     "likely_high": 1.89,
+     "sure": 0.88,
+     "models_agree": true,
+     "says": "high"
+    }
+   }
+  },
+  "the-tourist": {
+   "title": "The Tourist",
+   "where": "roster",
+   "from_opening": {
+    "wonder": {
+     "z": 0.39,
+     "above": 0.68,
+     "likely": 0.26,
+     "likely_low": -0.69,
+     "likely_high": 1.21,
+     "sure": 0.64,
+     "models_agree": false,
+     "says": "cannot say"
+    },
+    "dread": {
+     "z": 0.95,
+     "above": 0.82,
+     "likely": 0.61,
+     "likely_low": -0.37,
+     "likely_high": 1.59,
+     "sure": 0.79,
+     "models_agree": true,
+     "says": "cannot say"
+    }
+   }
+  },
+  "the-white-lotus": {
+   "title": "The White Lotus",
+   "where": "roster",
+   "from_opening": {
+    "wonder": {
+     "z": -0.3,
+     "above": 0.42,
+     "likely": -0.2,
+     "likely_low": -1.15,
+     "likely_high": 0.75,
+     "sure": 0.61,
+     "models_agree": true,
+     "says": "cannot say"
+    },
+    "dread": {
+     "z": -0.46,
+     "above": 0.34,
+     "likely": -0.3,
+     "likely_low": -1.28,
+     "likely_high": 0.68,
+     "sure": 0.65,
+     "models_agree": false,
+     "says": "cannot say"
+    }
+   },
+   "from_full_text": {
+    "wonder": -0.19,
+    "shame": -0.12,
+    "dread": -0.43
+   }
+  },
+  "the-young-pope": {
+   "title": "The Young Pope",
+   "where": "roster",
+   "from_opening": {
+    "wonder": {
+     "z": 0.31,
+     "above": 0.64,
+     "likely": 0.21,
+     "likely_low": -0.75,
+     "likely_high": 1.16,
+     "sure": 0.61,
+     "models_agree": false,
+     "says": "cannot say"
+    },
+    "dread": {
+     "z": -0.61,
+     "above": 0.29,
+     "likely": -0.39,
+     "likely_low": -1.37,
+     "likely_high": 0.59,
+     "sure": 0.7,
+     "models_agree": false,
+     "says": "cannot say"
+    }
+   }
+  },
+  "tokyo-vice": {
+   "title": "Tokyo Vice",
+   "where": "roster",
+   "from_opening": {
+    "wonder": {
+     "z": -0.14,
+     "above": 0.49,
+     "likely": -0.1,
+     "likely_low": -1.05,
+     "likely_high": 0.85,
+     "sure": 0.55,
+     "models_agree": false,
+     "says": "cannot say"
+    },
+    "dread": {
+     "z": 0.14,
+     "above": 0.56,
+     "likely": 0.09,
+     "likely_low": -0.89,
+     "likely_high": 1.07,
+     "sure": 0.55,
+     "models_agree": true,
+     "says": "cannot say"
+    }
+   }
+  },
+  "treme": {
+   "title": "Treme",
+   "where": "roster",
+   "from_opening": {
+    "wonder": {
+     "z": -0.25,
+     "above": 0.44,
+     "likely": -0.17,
+     "likely_low": -1.12,
+     "likely_high": 0.78,
+     "sure": 0.59,
+     "models_agree": false,
+     "says": "cannot say"
+    },
+    "dread": {
+     "z": -0.44,
+     "above": 0.35,
+     "likely": -0.29,
+     "likely_low": -1.26,
+     "likely_high": 0.69,
+     "sure": 0.65,
+     "models_agree": true,
+     "says": "cannot say"
+    }
+   }
+  },
+  "true-blood": {
+   "title": "True Blood",
+   "where": "roster",
+   "from_opening": {
+    "wonder": {
+     "z": 1.88,
+     "above": 0.95,
+     "likely": 1.26,
+     "likely_low": 0.31,
+     "likely_high": 2.21,
+     "sure": 0.95,
+     "models_agree": true,
+     "says": "high"
+    },
+    "dread": {
+     "z": 0.15,
+     "above": 0.56,
+     "likely": 0.1,
+     "likely_low": -0.88,
+     "likely_high": 1.08,
+     "sure": 0.55,
+     "models_agree": false,
+     "says": "cannot say"
+    }
+   }
+  },
+  "true-detective": {
+   "title": "True Detective",
+   "where": "roster",
+   "from_opening": {
+    "wonder": {
+     "z": 0.47,
+     "above": 0.72,
+     "likely": 0.32,
+     "likely_low": -0.64,
+     "likely_high": 1.27,
+     "sure": 0.66,
+     "models_agree": true,
+     "says": "cannot say"
+    },
+    "dread": {
+     "z": 2.65,
+     "above": 0.99,
+     "likely": 1.71,
+     "likely_low": 0.74,
+     "likely_high": 2.69,
+     "sure": 0.99,
+     "models_agree": true,
+     "says": "high"
+    }
+   }
+  },
+  "tsunami-the-aftermath": {
+   "title": "Tsunami: The Aftermath",
+   "where": "roster",
+   "from_opening": {
+    "wonder": {
+     "z": 0.09,
+     "above": 0.57,
+     "likely": 0.06,
+     "likely_low": -0.89,
+     "likely_high": 1.01,
+     "sure": 0.53,
+     "models_agree": false,
+     "says": "cannot say"
+    },
+    "dread": {
+     "z": 0.1,
+     "above": 0.53,
+     "likely": 0.06,
+     "likely_low": -0.91,
+     "likely_high": 1.04,
+     "sure": 0.53,
+     "models_agree": false,
+     "says": "cannot say"
+    }
+   }
+  },
+  "unscripted": {
+   "title": "Unscripted",
+   "where": "roster",
+   "from_opening": {
+    "wonder": {
+     "z": -0.39,
+     "above": 0.39,
+     "likely": -0.26,
+     "likely_low": -1.21,
+     "likely_high": 0.69,
+     "sure": 0.64,
+     "models_agree": false,
+     "says": "cannot say"
+    },
+    "dread": {
+     "z": -0.71,
+     "above": 0.26,
+     "likely": -0.46,
+     "likely_low": -1.44,
+     "likely_high": 0.52,
+     "sure": 0.73,
+     "models_agree": true,
+     "says": "cannot say"
+    }
+   }
+  },
+  "veep": {
+   "title": "Veep",
+   "where": "roster",
+   "from_opening": {
+    "wonder": {
+     "z": -0.38,
+     "above": 0.4,
+     "likely": -0.26,
+     "likely_low": -1.21,
+     "likely_high": 0.7,
+     "sure": 0.63,
+     "models_agree": true,
+     "says": "cannot say"
+    },
+    "dread": {
+     "z": -0.85,
+     "above": 0.19,
+     "likely": -0.55,
+     "likely_low": -1.53,
+     "likely_high": 0.43,
+     "sure": 0.76,
+     "models_agree": true,
+     "says": "cannot say"
+    }
+   }
+  },
+  "velma": {
+   "title": "Velma",
+   "where": "roster",
+   "from_opening": {
+    "wonder": {
+     "z": 0.93,
+     "above": 0.84,
+     "likely": 0.62,
+     "likely_low": -0.33,
+     "likely_high": 1.57,
+     "sure": 0.8,
+     "models_agree": true,
+     "says": "cannot say"
+    },
+    "dread": {
+     "z": 0.49,
+     "above": 0.69,
+     "likely": 0.31,
+     "likely_low": -0.66,
+     "likely_high": 1.29,
+     "sure": 0.66,
+     "models_agree": true,
+     "says": "cannot say"
+    }
+   }
+  },
+  "veneno": {
+   "title": "Veneno",
+   "where": "roster",
+   "from_opening": {
+    "wonder": {
+     "z": 0.37,
+     "above": 0.67,
+     "likely": 0.25,
+     "likely_low": -0.71,
+     "likely_high": 1.2,
+     "sure": 0.63,
+     "models_agree": true,
+     "says": "cannot say"
+    },
+    "dread": {
+     "z": -1.31,
+     "above": 0.09,
+     "likely": -0.84,
+     "likely_low": -1.82,
+     "likely_high": 0.13,
+     "sure": 0.87,
+     "models_agree": true,
+     "says": "low"
+    }
+   }
+  },
+  "vice-principals": {
+   "title": "Vice Principals",
+   "where": "roster",
+   "from_opening": {
+    "wonder": {
+     "z": -1.15,
+     "above": 0.11,
+     "likely": -0.77,
+     "likely_low": -1.72,
+     "likely_high": 0.18,
+     "sure": 0.85,
+     "models_agree": true,
+     "says": "low"
+    },
+    "dread": {
+     "z": 0.68,
+     "above": 0.78,
+     "likely": 0.44,
+     "likely_low": -0.54,
+     "likely_high": 1.42,
+     "sure": 0.72,
+     "models_agree": true,
+     "says": "cannot say"
+    }
+   }
+  },
+  "vinyl": {
+   "title": "Vinyl",
+   "where": "roster",
+   "from_opening": {
+    "wonder": {
+     "z": -0.16,
+     "above": 0.48,
+     "likely": -0.11,
+     "likely_low": -1.06,
+     "likely_high": 0.85,
+     "sure": 0.56,
+     "models_agree": true,
+     "says": "cannot say"
+    },
+    "dread": {
+     "z": 0.74,
+     "above": 0.79,
+     "likely": 0.48,
+     "likely_low": -0.5,
+     "likely_high": 1.46,
+     "sure": 0.74,
+     "models_agree": true,
+     "says": "cannot say"
+    }
+   }
+  },
+  "watchmen": {
+   "title": "Watchmen",
+   "where": "roster",
+   "from_opening": {
+    "wonder": {
+     "z": 0.19,
+     "above": 0.59,
+     "likely": 0.13,
+     "likely_low": -0.83,
+     "likely_high": 1.08,
+     "sure": 0.57,
+     "models_agree": false,
+     "says": "cannot say"
+    },
+    "dread": {
+     "z": 0.64,
+     "above": 0.76,
+     "likely": 0.41,
+     "likely_low": -0.56,
+     "likely_high": 1.39,
+     "sure": 0.71,
+     "models_agree": true,
+     "says": "cannot say"
+    }
+   }
+  },
+  "we-are-who-we-are": {
+   "title": "We Are Who We Are",
+   "where": "roster",
+   "from_opening": {
+    "wonder": {
+     "z": 0.93,
+     "above": 0.84,
+     "likely": 0.62,
+     "likely_low": -0.33,
+     "likely_high": 1.57,
+     "sure": 0.8,
+     "models_agree": true,
+     "says": "cannot say"
+    },
+    "dread": {
+     "z": 0.06,
+     "above": 0.52,
+     "likely": 0.04,
+     "likely_low": -0.94,
+     "likely_high": 1.02,
+     "sure": 0.52,
+     "models_agree": false,
+     "says": "cannot say"
+    }
+   }
+  },
+  "we-own-this-city": {
+   "title": "We Own This City",
+   "where": "roster",
+   "from_opening": {
+    "wonder": {
+     "z": -0.73,
+     "above": 0.24,
+     "likely": -0.49,
+     "likely_low": -1.44,
+     "likely_high": 0.46,
+     "sure": 0.74,
+     "models_agree": true,
+     "says": "cannot say"
+    },
+    "dread": {
+     "z": 0.37,
+     "above": 0.65,
+     "likely": 0.24,
+     "likely_low": -0.74,
+     "likely_high": 1.22,
+     "sure": 0.62,
+     "models_agree": true,
+     "says": "cannot say"
+    }
+   }
+  },
+  "westworld": {
+   "title": "Westworld",
+   "where": "roster",
+   "from_opening": {
+    "wonder": {
+     "z": 1.11,
+     "above": 0.86,
+     "likely": 0.75,
+     "likely_low": -0.21,
+     "likely_high": 1.7,
+     "sure": 0.84,
+     "models_agree": true,
+     "says": "high"
+    },
+    "dread": {
+     "z": -0.4,
+     "above": 0.37,
+     "likely": -0.26,
+     "likely_low": -1.24,
+     "likely_high": 0.72,
+     "sure": 0.63,
+     "models_agree": false,
+     "says": "cannot say"
+    }
+   }
+  },
+  "when-no-one-sees-us": {
+   "title": "When No One Sees Us",
+   "where": "roster",
+   "from_opening": {
+    "wonder": {
+     "z": -0.49,
+     "above": 0.35,
+     "likely": -0.33,
+     "likely_low": -1.28,
+     "likely_high": 0.62,
+     "sure": 0.67,
+     "models_agree": true,
+     "says": "cannot say"
+    },
+    "dread": {
+     "z": 1.16,
+     "above": 0.87,
+     "likely": 0.75,
+     "likely_low": -0.22,
+     "likely_high": 1.73,
+     "sure": 0.84,
+     "models_agree": true,
+     "says": "high"
+    }
+   }
+  },
+  "white-house-plumbers": {
+   "title": "White House Plumbers",
+   "where": "roster",
+   "from_opening": {
+    "wonder": {
+     "z": 0.47,
+     "above": 0.72,
+     "likely": 0.31,
+     "likely_low": -0.64,
+     "likely_high": 1.26,
+     "sure": 0.66,
+     "models_agree": true,
+     "says": "cannot say"
+    },
+    "dread": {
+     "z": 0.28,
+     "above": 0.63,
+     "likely": 0.18,
+     "likely_low": -0.79,
+     "likely_high": 1.16,
+     "sure": 0.59,
+     "models_agree": true,
+     "says": "cannot say"
+    }
+   }
+  },
+  "winning-time": {
+   "title": "Winning Time: The Rise of the Lakers Dynasty",
+   "where": "roster",
+   "from_opening": {
+    "wonder": {
+     "z": -0.5,
+     "above": 0.34,
+     "likely": -0.34,
+     "likely_low": -1.29,
+     "likely_high": 0.62,
+     "sure": 0.67,
+     "models_agree": true,
+     "says": "cannot say"
+    },
+    "dread": {
+     "z": -1.31,
+     "above": 0.09,
+     "likely": -0.85,
+     "likely_low": -1.82,
+     "likely_high": 0.13,
+     "sure": 0.87,
+     "models_agree": true,
+     "says": "low"
+    }
+   }
+  },
+  "years-and-years": {
+   "title": "Years and Years",
+   "where": "roster",
+   "from_opening": {
+    "wonder": {
+     "z": -1.34,
+     "above": 0.06,
+     "likely": -0.89,
+     "likely_low": -1.85,
+     "likely_high": 0.06,
+     "sure": 0.89,
+     "models_agree": true,
+     "says": "low"
+    },
+    "dread": {
+     "z": -0.29,
+     "above": 0.4,
+     "likely": -0.19,
+     "likely_low": -1.17,
+     "likely_high": 0.79,
+     "sure": 0.6,
+     "models_agree": false,
+     "says": "cannot say"
+    }
+   }
+  },
+  "young-love": {
+   "title": "Young Love",
+   "where": "roster",
+   "from_opening": {
+    "wonder": {
+     "z": -0.19,
+     "above": 0.47,
+     "likely": -0.13,
+     "likely_low": -1.08,
+     "likely_high": 0.82,
+     "sure": 0.57,
+     "models_agree": false,
+     "says": "cannot say"
+    },
+    "dread": {
+     "z": -0.28,
+     "above": 0.41,
+     "likely": -0.18,
+     "likely_low": -1.16,
+     "likely_high": 0.8,
+     "sure": 0.59,
+     "models_agree": true,
+     "says": "cannot say"
+    }
+   }
+  },
+  "youth": {
+   "title": "Youth",
+   "where": "roster",
+   "from_opening": {
+    "wonder": {
+     "z": -0.72,
+     "above": 0.25,
+     "likely": -0.48,
+     "likely_low": -1.43,
+     "likely_high": 0.47,
+     "sure": 0.74,
+     "models_agree": true,
+     "says": "cannot say"
+    },
+    "dread": {
+     "z": -1.58,
+     "above": 0.05,
+     "likely": -1.02,
+     "likely_low": -2.0,
+     "likely_high": -0.04,
+     "sure": 0.91,
+     "models_agree": true,
+     "says": "low"
+    }
+   }
+  },
+  "star-city": {
+   "title": "star-city",
+   "where": "roster",
+   "from_opening": null,
+   "from_full_text": {
+    "wonder": 1.6,
+    "shame": 0.04,
+    "dread": 0.77
+   }
+  }
+ }
+}
