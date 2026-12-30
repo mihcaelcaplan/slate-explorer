@@ -147,3 +147,17 @@ What that changed in the approach:
 - No proposal score rests on order-based shape.
 - Casting enters as described profiles of leads from facts (data-hbo, `data/cast/`); never a real person on a proposal.
 - Critics' own "X meets Y" comparisons are collected as a second ground truth for parents.
+
+### 03:05 UTC: first proposer, on the roster alone
+Merged twists, tone, pilots (subtitles) and the proposer. Propose is a tab; Time is folded into Meaning.
+- **Twists.** Subtracting the parent's vector fails (worse than a random parent). Worded twists: two sorters agree 81%
+  (chance 9%); two writers agree 69% for the found parent, 55% for a random earlier show. 21 moves in opposed pairs;
+  about three in ten real twists fit none. Tone forms no twists of its own. Parent finding cannot be scored yet: four
+  stated parents inside the roster. No studio differs in its twists beyond chance.
+- **Proposer.** 80 proposals into empty cells. Parent and twist loosen the one voice (0.085 to 0.053, real shows -0.03),
+  most of it from the parent; twist against no twist is within noise. Wanted twist read back in 36 of 64. Copy check
+  found 40 of 40 disguised real shows; 2 of 80 proposals are copies, 5 too close to the parent, 27 pass every check.
+  23 of 117 empty cells are empty because no parent has what the change starts from. Readers see an obstacle in 78 of 80.
+- **Pilots.** 182 from the Helsinki research copy of OpenSubtitles (16 of the 24, nothing after 2023); no studio or
+  outcome difference in pace, shape or mood. The OpenSubtitles secret is still refused: host must be api.opensubtitles.com.
+- **Pools.** A 195, B 934 records from the 1 December 2026 dump, both still reading it. Not merged yet.
