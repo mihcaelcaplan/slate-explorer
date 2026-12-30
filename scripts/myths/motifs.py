@@ -99,7 +99,10 @@ def keep():
             if not r or x["a"] not in have or x["b"] not in have or x["a"] == x["b"] or M[x["a"]]["tradition"] == M[x["b"]]["tradition"]: bad.append(("pair", x)); continue
             if re.search(r"\b(?:both|each|all) (?:are |is |were )?(?:listed|given|named|cited|examples?|classed|counted)\b|listed as|as examples", x["says"]): bad.append(("only listed together", x)); continue
             key = tuple(sorted((x["a"], x["b"])))
-            if key in seen: seen[key]["sources"].append(src(r)); continue
+            if key in seen:
+                if x["how"] == "same story" != seen[key]["how"]: seen[key].update(how=x["how"], says=x["says"])       # the strongest thing any sentence says
+                if src(r) not in seen[key]["sources"]: seen[key]["sources"].append(src(r))
+                continue
             seen[key] = dict(a=key[0], b=key[1], says=x["says"], how=x["how"], sources=[src(r)]); pairs.append(seen[key])
     json.dump(dict(families=fam, pairs=pairs), open(os.path.join(WORK, "stated.json"), "w"), ensure_ascii=False, indent=1)
     print(len(fam), "families;", sum(len(f["members"]) for f in fam.values()), "stated members;", len(pairs), "pairs", collections.Counter(p["how"] for p in pairs), "; refused", len(bad), bad[:4]); print("no stated member:", [k for k, f in fam.items() if not f["members"]])

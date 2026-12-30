@@ -42,7 +42,7 @@ def regions():
         I = np.flatnonzero(lab == k); mid = I[np.argsort(-sim[I, k])]; fam = sorted(((X[I, q] > 0).mean() * np.log(len(ids) / max(1, (X[:, q] > 0).sum())), F[q]) for q in range(len(F)))[::-1][:4]
         J.append(dict(region=re[k], members=[ids[i] for i in mid], families=[f[0] for _, f in fam], shares=[int(100 * (X[I, [f[0] for f in F].index(f[0])] > 0).mean()) for _, f in fam]))
         T_.append(f"GROUP {re[k]} ({len(I)} stories). Commonest motifs: {'; '.join(f[1] for _, f in fam)}\n" + "\n".join("- " + M[ids[i]]["summary"] for i in list(mid[:9]) + list(np.random.default_rng(int(k)).choice(mid[9:], 3, False) if len(mid) > 12 else [])))
-    json.dump(dict(regions=J, soft={ids[i]: {str(re[k]): round(float(w[i, k]), 2) for k in range(K) if w[i, k] >= .05} for i in range(len(ids))}), open(os.path.join(WORK, "regions-2.json"), "w"))
+    json.dump(dict(regions=J, soft={ids[i]: {str(re[k]): round(float(w[i, k]), 2) for k in range(K) if w[i, k] >= .05 or lab[i] == k} for i in range(len(ids))}), open(os.path.join(WORK, "regions-2.json"), "w"))
     open(os.path.join(OUT, "asked", "region-names.md"), "w").write(f"""Below are {K} groups of old stories from many traditions, grouped by shared motifs and by what they are about. For each group you see its commonest
 motifs, nine stories from its middle and three from anywhere in it.
 
@@ -77,7 +77,7 @@ def build():
             q = min((q for q in range(len(F)) if X[k, q] == 2 and X[j, q] == 2), key=lambda q: (X[:, q] > 0).sum()); says = F[q][1][0].lower() + F[q][1][1:]       # the rarest family they share
             links.append(dict(a=ids[k], b=ids[j], how="inferred", kind="shared motif", says=says, strength=round(float(Q[k, j]), 2)))
     for l in links: l["show"] = l["a"] not in closed and l["b"] not in closed
-    dump(dict(evidence=dict(stated=dict(tag="fact", reason="The page linked compares the two; `says` is a model's few words for it. `kind` is what the sentence claims."), inferred=dict(tag="calculated", method="Different traditions, built on one motif family, and each among the other's four closest by shared families (half) and words (half). Our guess, no scholar's claim."), show=dict(tag="judged", reason="False when either story is marked ask_first.")), links=links), "links.json", False)
+    dump(dict(evidence=dict(stated=dict(tag="fact", reason="That the page linked compares the two is the fact; the likeness itself is often one scholar's suggestion there. `says` is a model's few words for it, `kind` the strongest thing a sentence claims."), inferred=dict(tag="calculated", method="Different traditions, built on one motif family, and each among the other's four closest by shared families (half) and words (half). Our guess, no scholar's claim."), show=dict(tag="judged", reason="False when either story is marked ask_first.")), links=links), "links.json", False)
     # ---- regions ----
     old = {i: r["region"] for r in load(os.path.join(OUT, "regions-1.json"))["list"] for i in r["members"]}; both = [i for i in ids if i in old]; a, b = sorted(set(old.values())), sorted(set(here.values())); O = np.array([[sum(old[i] == x and here[i] == y for i in both) for y in b] for x in a]); r, c = linear_sum_assignment(-O); stay = int(O[r, c].sum())
     ev = dict(tag="judged", by="Claude Sonnet", reason="Named from the summaries of twelve of its stories and its commonest motifs."); R = []
