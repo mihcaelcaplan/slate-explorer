@@ -1,6 +1,6 @@
 """Main cast of each first season and what they had done before it -> data/cast/<show>.json, data/cast/profiles.json
 
-  cast.py --pages    asks Wikipedia for show, performer and filmography pages (40 titles a request, resumes from the cache)
+  cast.py --pages    reads show, performer and filmography pages from Wikipedia's bulk dump of 1 December 2026 (dump.py), resumes
   cast.py --views    asks Wikimedia for monthly page views before the premiere (one page a request, resumes from the cache)
   cast.py            builds the files from the caches; asks for nothing
 
@@ -8,7 +8,7 @@ Facts are credited work only; nothing about private life is read or stored. A pr
 facts by the rules below, with the inputs beside it. Profiles hold no names: a proposal may ask for a kind, never for a person.
 """
 import collections, datetime as D, glob, json, os, re, statistics, sys, time, urllib.error, urllib.parse, urllib.request
-import credits as C, find as F
+import credits as C, dump, find as F
 from pull import AGENT
 
 LEADS, TOP, OUT = 8, 4, os.path.join(F.ROOT, "data", "cast")
@@ -32,6 +32,16 @@ def shows():
         v["page"] = urllib.parse.unquote(v["url"].split("/wiki/")[1]).replace("_", " ").split("#")[0]; v["comedy"] = bool(re.search("comed|comic|satire|sitcom", v["genres"], re.I))
         v["base"] = re.sub(r" \((?:.*TV series|miniseries|.*series)\)$", "", v["page"]); v["premiere"] = (v["premiere"] + "-01-01")[:10]
     return out
+
+
+def read(titles):
+    """Pages by title from the dump, added to the cache next to those the API gave earlier."""
+    path = os.path.join(F.CACHE, "pages.json"); store = js(path); todo = [t for t in dict.fromkeys(titles) if t not in store]
+    print(len(todo), "pages to read", flush=True)
+    if todo:
+        for t, p in dump.pages(todo).items(): store[t] = dict(title=p["title"], revid=p["revid"], timestamp=p["timestamp"], fetched=time.strftime("%Y-%m-%d", time.gmtime()), dump=p["dump"], text=p["text"]) if p else None
+        json.dump(store, open(path + ".new", "w")); os.replace(path + ".new", path)
+    return {t: store[t] for t in titles}
 
 
 def in_first(section, name, title):
@@ -161,11 +171,11 @@ def profile(cast, animated):
 
 def main():
     todo = shows(); path = os.path.join(F.CACHE, "pages.json"); ask = "--pages" in sys.argv
-    if ask: F.wiki.pages(sorted({v["page"] for v in todo.values()} | {v["base"] + " season 1" for v in todo.values() if v["list"] == "the 24" or not v["animated"]}))
+    if ask: read(sorted({v["page"] for v in todo.values()} | {v["base"] + " season 1" for v in todo.values() if v["list"] == "the 24" or not v["animated"]}))
     store = js(path); cast = {s: leads([store[k] for k in (v["base"] + " season 1", v["page"]) if store.get(k)]) for s, v in todo.items()}
     people = sorted({x["page"] for c, _ in cast.values() for x in c if x["page"]})
     if ask:
-        got = F.wiki.pages(people); F.wiki.pages(sorted({s for p in got.values() if p and (s := C.subpage(p["text"], p["title"]))})); store = js(path)
+        got = read(people); read(sorted({s for p in got.values() if p and (s := C.subpage(p["text"], p["title"]))})); store = js(path)
     if "--views" in sys.argv:
         order = sorted(cast, key=lambda s: todo[s]["list"] != "the 24")
         fetch_views([(store[x["page"]]["title"], *w) for s in order if (w := window(todo[s]["premiere"])) for x in front(cast[s][0]) if x["page"] and store.get(x["page"])])
