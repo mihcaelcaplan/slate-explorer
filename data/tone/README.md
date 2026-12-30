@@ -9,7 +9,7 @@ summaries (22 shows). The other seven feelings did not pass and are not publishe
 | File | What is in it |
 |---|---|
 | `shows.json` | `shows.<id>.from_opening.{wonder,dread}`, and `from_full_text` for the 22. Pool shows are named `network/id` |
-| `lineage.json` | parent and child pairs, with the same-show yardstick; not enough pairs yet |
+| `lineage.json` | parent and child pairs, with the same-show yardstick |
 | `tests.json` | every test behind the choice, and the rule in words |
 | `review_closeness.npz` | closeness numbers per review passage, no text; lets the tests run without the reviews |
 
@@ -20,13 +20,21 @@ in five; `sure` how sure the side is; `says` is `high`, `low` or `cannot say`.
 **Use `says`, not `z`.** Two openings in three come back `cannot say`, and that is the honest answer for 35 words.
 
 ## Parents and children (`lineage.json`)
-**There is no base rate yet.** The pools state a parent that is also a readable show for only 29 pairs so far; about 160 to
-260 are needed before the share of tone a child keeps is known within 0.3. `enough` says whether that point is reached.
-Until then, do not feed the proposer a rate from this file. `python scripts/tone/lineage.py` reruns it as the pools grow
-(`POOL_DIRS` points it at pool folders that are not merged yet).
+**A child usually keeps its parent's tone.** From 283 show-to-show pairs that Wikipedia states (225 families):
 
-Two different 35-word stretches about the **same** show agree at only 0.44 on wonder and 0.34 on dread. So one parent and
-one child that read differently may well have the same tone; only many pairs together can say.
+| | wonder | dread |
+|---|---|---|
+| Parent and child agree | 0.42 | 0.35 |
+| Two stretches about the same show agree (the most this reading can find) | 0.48 | 0.37 |
+| Another show of the parent's genre and years, in the parent's place | 0.18 | 0.16 |
+| Share of the tone kept, 90% range | 87% (66% to 106%) | 94% (73% to 118%) |
+| Child on the other side of the middle from its parent, estimated | 17% (0% to 27%) | 11% (0% to 24%) |
+
+So "same parent, opposite tone" is the rare move for these two. The estimate in the last row assumes tone falls on a bell
+curve. The reading follows the subject, so a change of treatment ("the same dread, played for laughs") does not show here.
+Near-copies and shows that name each other are left out; kin such as "same universe" are not parents.
+
+Films and books as parents are parked: `scripts/tone/outside.py` reads them, but no result has been made from it.
 
 ## Reading a new text
 ```
