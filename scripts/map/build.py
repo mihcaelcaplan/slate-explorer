@@ -47,11 +47,11 @@ def main():
     joined = [whole(hand[i]["layer_texts"]) for i in ids] + [whole(texts[u]) for u in rest]; e = M.Embedder(M.MODELS[0]); W = np.stack([e(t) for t in joined[:len(ids)]]); X = np.concatenate([W, vectors.embed("minilm", joined[len(ids):], MODEL_DIR, 4).astype(float)]); X /= np.linalg.norm(X, axis=1, keepdims=True); n24 = len(ids)
     say(f"embedded; the two embedders agree to {float((vectors.embed('minilm', joined[:n24], MODEL_DIR, 4) * W).sum(1).min()):.4f}")
     # ---- the axes Meaning has now, rebuilt and checked against the committed picture ----
-    mu = W.mean(0); _, _, V = np.linalg.svd(W - mu, full_matrices=False); mid = X.mean(0); _, s, V2 = np.linalg.svd(X - mid, full_matrices=False); total = float(((X - mid) ** 2).sum()); pos, share, off, turn = {}, {}, 0, {}
+    mu = W.mean(0); _, _, V = np.linalg.svd(W - mu, full_matrices=False); mid = X.mean(0); _, s, V2 = np.linalg.svd(X - mid, full_matrices=False); total = float(((X - mid) ** 2).sum()); pos, share, off = {}, {}, 0
     for d in (3, 2):
         P = np.array([L["spaces"]["whole"][f"pca{d}"][i] for i in ids]); base = (W - mu) @ V[:d].T; A = np.linalg.lstsq(base, P, rcond=None)[0]; off = max(off, float(np.abs(base @ A - P).max()))
         pos[f"fixed{d}"] = (X - mu) @ V[:d].T @ A; pos[f"fixed{d}"][:n24] = P; share[f"fixed{d}"] = float((((X - mid) @ V[:d].T) ** 2).sum()) / total
-        Z = (X - mid) @ V2[:d].T; pos[f"refit{d}"] = M.turn_to(Z, pos[f"fixed{d}"]); share[f"refit{d}"] = float((s[:d] ** 2).sum()) / total; turn[d] = (V[:d].T @ A, np.linalg.lstsq(Z, pos[f"refit{d}"], rcond=None)[0])
+        Z = (X - mid) @ V2[:d].T; pos[f"refit{d}"] = M.turn_to(Z, pos[f"fixed{d}"]); share[f"refit{d}"] = float((s[:d] ** 2).sum()) / total
     assert off < 0.01, f"the rebuilt axes miss the committed picture by {off}"
     radius = {k: float(np.quantile(np.linalg.norm(p, axis=1), .98)) for k, p in pos.items()}; r3 = lambda P: np.round(np.asarray(P) * 1000).astype(int)
 
@@ -63,20 +63,10 @@ def main():
     say(json.dumps(check))
     g = [" ".join(map(str, R[u].get("genres") or [])).lower() + " " + str(R[u].get("format") or "").lower() + (" anim" if R[u].get("animated") else "") for u in order]
     ev = dict(tag="calculated", method=f"Five layer texts per show joined and embedded with {vectors.MODELS['minilm']['id']}. The texts are judged: by hand for the 24, by {' and '.join(sorted(by))} from the Wikipedia opening and premise for the rest.")
-    res = dict(evidence=ev, families=[n for n, _ in KINDS], family=[sum(1 << k for k, (_, p) in enumerate(KINDS) if re.search(p, t)) for t in g], tier=tier, share=share, radius=radius, check=check, edges=lineage(order), pitches=pitches(mu, mid, turn), **{k: r3(p).ravel().tolist() for k, p in pos.items()})
+    res = dict(evidence=ev, families=[n for n, _ in KINDS], family=[sum(1 << k for k, (_, p) in enumerate(KINDS) if re.search(p, t)) for t in g], tier=tier, share=share, radius=radius, check=check, edges=lineage(order), **{k: r3(p).ravel().tolist() for k, p in pos.items()})
     dump = lambda o, f: json.dump(M.tidy(o), open(os.path.join(OUT, f), "w"), ensure_ascii=False, separators=(",", ":"))
     dump(dict(evidence=ev, dims=X.shape[1], shows=shows), "pool-shows.json"); B.tofile(os.path.join(OUT, "pool-vectors.bin")); dump(res, "map.json")
-    say(f"{len(res['edges'])} lineage edges, {len(res['pitches'])} pitches; " + ", ".join(f"{f} {os.path.getsize(os.path.join(OUT, f)) // 1024} KB" for f in ("pool-shows.json", "pool-vectors.bin", "map.json")))
-
-
-def pitches(mu, mid, turn):
-    """invented pitches with layer texts of their own (data/layers/pitches/*.json), placed on both sets of axes"""
-    f = "data/layers/pitches/texts.json"
-    if not os.path.exists(os.path.join(ROOT, f)): return []
-    T = load(f)["pitches"]; P = [p for p in load("data/proposals/for-map.json")["pitches"] if p["id"] in T]
-    X = vectors.embed("minilm", [whole(T[p["id"]]) for p in P], MODEL_DIR, 4).astype(float); X /= np.linalg.norm(X, axis=1, keepdims=True); at = {}
-    _ = [at.update({f"fixed{d}": (X - mu) @ turn[d][0], f"refit{d}": (X - mid) @ turn[d][1]}) for d in (3, 2)]
-    return [dict(id=p["id"], arm=p["arm"], text=p["text"], lineage=p["lineage"], evidence=p["evidence"], **{k: np.round(v[i] * 1000).astype(int).tolist() for k, v in at.items()}) for i, p in enumerate(P)]
+    say(f"{len(res['edges'])} lineage edges; " + ", ".join(f"{f} {os.path.getsize(os.path.join(OUT, f)) // 1024} KB" for f in ("pool-shows.json", "pool-vectors.bin", "map.json")))
 
 
 def lineage(order):
