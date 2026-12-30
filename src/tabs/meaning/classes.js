@@ -6,7 +6,7 @@ const UK = ['bbc', 'itv', 'channel-4', 'sky'], STREAM = ['apple', 'netflix', 'am
 // A show has several genres; the first of these it has decides.
 const GENRES = ['science fiction', 'fantasy', 'horror', 'crime', 'medical', 'soap', 'comedy', 'drama'];
 export const EXTRA = [['where', 'kind of network'], ['genre', 'genre'], ['cluster', 'group']];
-const GROUPS = ['Network', 'Story', 'Axes', 'Feeling', 'Origin', 'Run', 'Cast', 'Myth', 'My groups'], GREY = '#7a7a7a', VAGUE = /^(other|not stated|elsewhere|another|on no list|ended)/;
+const GROUPS = ['Network', 'Scores', 'Story', 'Axes', 'Feeling', 'Origin', 'Run', 'Cast', 'Myth', 'My groups'], GREY = '#7a7a7a', VAGUE = /^(other|not stated|elsewhere|another|on no list|ended)/;
 // The menu: [[heading, [[value, text], …]], …]. more: public/data/map-layers.json, whose entries are called x:<key>.
 export const menu = (feelings, more) => GROUPS.map(g => [g, [...(g === 'Network' ? [['net', 'network'], EXTRA[0]] : g === 'Story' ? EXTRA.slice(1) : g === 'Feeling' ? feelings.filter(c => c[0]) : []),
   ...Object.entries(more || {}).filter(([, x]) => x.group === g).map(([k, x]) => [`x:${k}`, x.name])]]).filter(g => g[1].length);
