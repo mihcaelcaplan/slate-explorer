@@ -1,0 +1,727 @@
+{
+  "note": "Counts only; the text is not in this repository. Shares of dialogue are by words.",
+  "evidence": {
+    "scripts": {
+      "tag": "calculated",
+      "method": "scripts/pilots/parse.py on the files in data/pilots/sources.json"
+    }
+  },
+  "scripts": [
+    {
+      "id": "chernobyl-01",
+      "show": "chernobyl",
+      "episode": 1,
+      "pilot": true,
+      "pages": 55,
+      "scenes": 45,
+      "words": 10130,
+      "scene_words": {
+        "median": 162,
+        "longest": 934,
+        "shortest": 20
+      },
+      "dialogue_share": 0.304,
+      "speakers": 37,
+      "speaker_share": {
+        "DYATLOV": 0.157,
+        "BRYUKHANOV": 0.125,
+        "ZHARKOV": 0.081,
+        "AKIMOV": 0.066,
+        "LEGASOV": 0.051,
+        "RECORDED VOICE": 0.05,
+        "FOMIN": 0.049,
+        "SHCHERBINA": 0.046
+      },
+      "words_by_kind": {
+        "heading": 299,
+        "action": 7055,
+        "cue": 390,
+        "dialogue": 3075,
+        "transition": 20,
+        "parenthetical": 134
+      },
+      "quality": {
+        "words_placed": 1.0,
+        "words_in_expected_column": 0.9996,
+        "headings_with_number": 1.0,
+        "number_pairs_on_page": 48,
+        "numbered_scenes_without_int_ext": 1,
+        "numbers_out_of_order": 0,
+        "speeches_by_speakers_heard_once": 0.016,
+        "scenes_without_text": 0,
+        "page_furniture_lines_dropped": 57,
+        "front_matter_lines_dropped": 18,
+        "passed": true
+      }
+    },
+    {
+      "id": "chernobyl-02",
+      "show": "chernobyl",
+      "episode": 2,
+      "pilot": false,
+      "pages": 63,
+      "scenes": 54,
+      "words": 11605,
+      "scene_words": {
+        "median": 115.5,
+        "longest": 1137,
+        "shortest": 5
+      },
+      "dialogue_share": 0.404,
+      "speakers": 37,
+      "speaker_share": {
+        "LEGASOV": 0.322,
+        "SHCHERBINA": 0.159,
+        "KHOMYUK": 0.131,
+        "GORBACHEV": 0.05,
+        "LOUDSPEAKER": 0.04,
+        "BRYUKHANOV": 0.025,
+        "GARANIN": 0.025,
+        "VOICE": 0.023
+      },
+      "words_by_kind": {
+        "heading": 335,
+        "action": 6921,
+        "cue": 446,
+        "dialogue": 4684,
+        "parenthetical": 243,
+        "unplaced": 7,
+        "transition": 7
+      },
+      "quality": {
+        "words_placed": 0.9994,
+        "words_in_expected_column": 0.9969,
+        "headings_with_number": 1.0,
+        "number_pairs_on_page": 63,
+        "numbered_scenes_without_int_ext": 0,
+        "numbers_out_of_order": 0,
+        "speeches_by_speakers_heard_once": 0.025,
+        "scenes_without_text": 0,
+        "page_furniture_lines_dropped": 69,
+        "front_matter_lines_dropped": 21,
+        "passed": true
+      }
+    },
+    {
+      "id": "chernobyl-03",
+      "show": "chernobyl",
+      "episode": 3,
+      "pilot": false,
+      "pages": 55,
+      "scenes": 47,
+      "words": 10120,
+      "scene_words": {
+        "median": 186,
+        "longest": 641,
+        "shortest": 5
+      },
+      "dialogue_share": 0.366,
+      "speakers": 28,
+      "speaker_share": {
+        "LEGASOV": 0.29,
+        "SHCHERBINA": 0.17,
+        "KHOMYUK": 0.105,
+        "GLUKHOV": 0.097,
+        "LYUDMILLA": 0.057,
+        "VETROVA": 0.039,
+        "CHARKOV": 0.037,
+        "OLD MINER": 0.029
+      },
+      "words_by_kind": {
+        "heading": 301,
+        "action": 6418,
+        "cue": 364,
+        "dialogue": 3702,
+        "parenthetical": 241,
+        "transition": 15,
+        "unplaced": 3
+      },
+      "quality": {
+        "words_placed": 0.9997,
+        "words_in_expected_column": 0.9976,
+        "headings_with_number": 1.0,
+        "number_pairs_on_page": 48,
+        "numbered_scenes_without_int_ext": 1,
+        "numbers_out_of_order": 0,
+        "speeches_by_speakers_heard_once": 0.024,
+        "scenes_without_text": 0,
+        "page_furniture_lines_dropped": 60,
+        "front_matter_lines_dropped": 14,
+        "passed": true
+      }
+    },
+    {
+      "id": "chernobyl-04",
+      "show": "chernobyl",
+      "episode": 4,
+      "pilot": false,
+      "pages": 55,
+      "scenes": 62,
+      "words": 10878,
+      "scene_words": {
+        "median": 91.5,
+        "longest": 1058,
+        "shortest": 0
+      },
+      "dialogue_share": 0.306,
+      "speakers": 25,
+      "speaker_share": {
+        "BACHO": 0.206,
+        "LEGASOV": 0.159,
+        "TARAKANOV": 0.156,
+        "KHOMYUK": 0.147,
+        "SHCHERBINA": 0.139,
+        "OLD WOMAN": 0.042,
+        "DYATLOV": 0.036,
+        "PAVEL": 0.031
+      },
+      "words_by_kind": {
+        "heading": 360,
+        "action": 7549,
+        "cue": 335,
+        "dialogue": 3329,
+        "transition": 20,
+        "parenthetical": 203
+      },
+      "quality": {
+        "words_placed": 1.0,
+        "words_in_expected_column": 1.0,
+        "headings_with_number": 1.0,
+        "number_pairs_on_page": 70,
+        "numbered_scenes_without_int_ext": 1,
+        "numbers_out_of_order": 0,
+        "speeches_by_speakers_heard_once": 0.036,
+        "scenes_without_text": 1,
+        "page_furniture_lines_dropped": 55,
+        "front_matter_lines_dropped": 17,
+        "passed": true
+      }
+    },
+    {
+      "id": "chernobyl-05",
+      "show": "chernobyl",
+      "episode": 5,
+      "pilot": false,
+      "pages": 64,
+      "scenes": 65,
+      "words": 11709,
+      "scene_words": {
+        "median": 91,
+        "longest": 712,
+        "shortest": 6
+      },
+      "dialogue_share": 0.485,
+      "speakers": 21,
+      "speaker_share": {
+        "LEGASOV": 0.364,
+        "SHCHERBINA": 0.135,
+        "KHOMYUK": 0.103,
+        "CHARKOV": 0.09,
+        "DYATLOV": 0.085,
+        "AKIMOV": 0.058,
+        "STEPASHIN": 0.052,
+        "BRYUKHANOV": 0.023
+      },
+      "words_by_kind": {
+        "heading": 403,
+        "action": 6031,
+        "transition": 14,
+        "cue": 396,
+        "dialogue": 5678,
+        "parenthetical": 250,
+        "unplaced": 310
+      },
+      "quality": {
+        "words_placed": 0.9763,
+        "words_in_expected_column": 0.982,
+        "headings_with_number": 1.0,
+        "number_pairs_on_page": 69,
+        "numbered_scenes_without_int_ext": 1,
+        "numbers_out_of_order": 0,
+        "speeches_by_speakers_heard_once": 0.009,
+        "scenes_without_text": 0,
+        "page_furniture_lines_dropped": 72,
+        "front_matter_lines_dropped": 14,
+        "passed": true
+      }
+    },
+    {
+      "id": "station-eleven-01",
+      "show": "station-eleven",
+      "episode": 1,
+      "pilot": true,
+      "pages": 69,
+      "scenes": 41,
+      "words": 11003,
+      "scene_words": {
+        "median": 231,
+        "longest": 1037,
+        "shortest": 39
+      },
+      "dialogue_share": 0.267,
+      "speakers": 32,
+      "speaker_share": {
+        "JEEVAN": 0.402,
+        "SIYA": 0.156,
+        "YOUNG KIRSTEN": 0.13,
+        "KING LEAR": 0.059,
+        "ARTHUR": 0.041,
+        "CLARK": 0.036,
+        "FRANK": 0.027,
+        "SECURITY GUARD": 0.013
+      },
+      "words_by_kind": {
+        "heading": 432,
+        "action": 8063,
+        "cue": 714,
+        "dialogue": 2940,
+        "parenthetical": 116,
+        "unplaced": 21,
+        "transition": 3
+      },
+      "quality": {
+        "words_placed": 0.9983,
+        "words_in_expected_column": 0.9864,
+        "headings_with_number": 1.0,
+        "number_pairs_on_page": 41,
+        "numbered_scenes_without_int_ext": 0,
+        "numbers_out_of_order": 0,
+        "speeches_by_speakers_heard_once": 0.027,
+        "scenes_without_text": 0,
+        "page_furniture_lines_dropped": 51,
+        "front_matter_lines_dropped": 149,
+        "passed": true
+      }
+    },
+    {
+      "id": "station-eleven-02",
+      "show": "station-eleven",
+      "episode": 2,
+      "pilot": false,
+      "pages": 54,
+      "scenes": 48,
+      "words": 8132,
+      "scene_words": {
+        "median": 135.5,
+        "longest": 653,
+        "shortest": 22
+      },
+      "dialogue_share": 0.278,
+      "speakers": 28,
+      "speaker_share": {
+        "JEEVAN": 0.173,
+        "KIRSTEN": 0.165,
+        "ALEXANDRA": 0.092,
+        "DAVID": 0.092,
+        "DAN": 0.068,
+        "YOUNG KIRSTEN": 0.067,
+        "CHARLIE": 0.065,
+        "HAMLET": 0.042
+      },
+      "words_by_kind": {
+        "heading": 425,
+        "action": 5872,
+        "transition": 7,
+        "cue": 393,
+        "dialogue": 2260,
+        "parenthetical": 82,
+        "unplaced": 7
+      },
+      "quality": {
+        "words_placed": 0.9992,
+        "words_in_expected_column": 0.9781,
+        "headings_with_number": 1.0,
+        "number_pairs_on_page": 91,
+        "numbered_scenes_without_int_ext": 6,
+        "numbers_out_of_order": 7,
+        "speeches_by_speakers_heard_once": 0.032,
+        "scenes_without_text": 0,
+        "page_furniture_lines_dropped": 33,
+        "front_matter_lines_dropped": 171,
+        "passed": true
+      }
+    },
+    {
+      "id": "station-eleven-03",
+      "show": "station-eleven",
+      "episode": 3,
+      "pilot": false,
+      "pages": 71,
+      "scenes": 62,
+      "words": 9077,
+      "scene_words": {
+        "median": 126.5,
+        "longest": 661,
+        "shortest": 4
+      },
+      "dialogue_share": 0.405,
+      "speakers": 22,
+      "speaker_share": {
+        "MIRANDA": 0.304,
+        "ARTHUR": 0.205,
+        "FELPS": 0.107,
+        "LEON": 0.093,
+        "CLARK": 0.077,
+        "KENYA": 0.059,
+        "ELIZABETH": 0.051,
+        "AUNT PHYLLIS": 0.022
+      },
+      "words_by_kind": {
+        "heading": 669,
+        "action": 5401,
+        "cue": 742,
+        "dialogue": 3676,
+        "parenthetical": 118,
+        "unplaced": 2,
+        "transition": 3
+      },
+      "quality": {
+        "words_placed": 0.9998,
+        "words_in_expected_column": 0.9989,
+        "headings_with_number": 1.0,
+        "number_pairs_on_page": 50,
+        "numbered_scenes_without_int_ext": 7,
+        "numbers_out_of_order": 6,
+        "speeches_by_speakers_heard_once": 0.01,
+        "scenes_without_text": 0,
+        "page_furniture_lines_dropped": 68,
+        "front_matter_lines_dropped": 154,
+        "passed": true
+      }
+    },
+    {
+      "id": "station-eleven-04",
+      "show": "station-eleven",
+      "episode": 4,
+      "pilot": false,
+      "pages": 58,
+      "scenes": 39,
+      "words": 8473,
+      "scene_words": {
+        "median": 170,
+        "longest": 779,
+        "shortest": 18
+      },
+      "dialogue_share": 0.366,
+      "speakers": 22,
+      "speaker_share": {
+        "KIRSTEN": 0.217,
+        "GIL": 0.151,
+        "THE CONDUCTOR": 0.147,
+        "ALEXANDRA": 0.123,
+        "KATRINA": 0.072,
+        "YOUNG KIRSTEN": 0.05,
+        "DIETER": 0.032,
+        "TUBA": 0.026
+      },
+      "words_by_kind": {
+        "heading": 345,
+        "action": 5375,
+        "transition": 6,
+        "cue": 488,
+        "dialogue": 3098,
+        "parenthetical": 177,
+        "unplaced": 8
+      },
+      "quality": {
+        "words_placed": 0.9992,
+        "words_in_expected_column": 0.9868,
+        "headings_with_number": 1.0,
+        "number_pairs_on_page": 63,
+        "numbered_scenes_without_int_ext": 5,
+        "numbers_out_of_order": 0,
+        "speeches_by_speakers_heard_once": 0.0,
+        "scenes_without_text": 0,
+        "page_furniture_lines_dropped": 47,
+        "front_matter_lines_dropped": 138,
+        "passed": true
+      }
+    },
+    {
+      "id": "station-eleven-05",
+      "show": "station-eleven",
+      "episode": 5,
+      "pilot": false,
+      "pages": 64,
+      "scenes": 44,
+      "words": 9892,
+      "scene_words": {
+        "median": 141.0,
+        "longest": 996,
+        "shortest": 19
+      },
+      "dialogue_share": 0.382,
+      "speakers": 20,
+      "speaker_share": {
+        "CLARK": 0.472,
+        "ELIZABETH": 0.186,
+        "MILES": 0.088,
+        "YOUNG TYLER": 0.061,
+        "CONSTANCE": 0.057,
+        "TIM": 0.023,
+        "ROKER": 0.02,
+        "BRIAN": 0.018
+      },
+      "words_by_kind": {
+        "heading": 444,
+        "action": 6110,
+        "transition": 24,
+        "cue": 533,
+        "dialogue": 3782,
+        "parenthetical": 117,
+        "unplaced": 10
+      },
+      "quality": {
+        "words_placed": 0.9991,
+        "words_in_expected_column": 0.9987,
+        "headings_with_number": 1.0,
+        "number_pairs_on_page": 53,
+        "numbered_scenes_without_int_ext": 3,
+        "numbers_out_of_order": 0,
+        "speeches_by_speakers_heard_once": 0.012,
+        "scenes_without_text": 0,
+        "page_furniture_lines_dropped": 63,
+        "front_matter_lines_dropped": 148,
+        "passed": true
+      }
+    },
+    {
+      "id": "station-eleven-06",
+      "show": "station-eleven",
+      "episode": 6,
+      "pilot": false,
+      "pages": 43,
+      "scenes": 33,
+      "words": 6633,
+      "scene_words": {
+        "median": 142,
+        "longest": 635,
+        "shortest": 18
+      },
+      "dialogue_share": 0.288,
+      "speakers": 20,
+      "speaker_share": {
+        "THE PROPHET": 0.24,
+        "KIRSTEN": 0.21,
+        "MOUNTEBANC": 0.098,
+        "CODY": 0.085,
+        "SAYID": 0.078,
+        "DIETER": 0.064,
+        "GIL": 0.06,
+        "THE CONDUCTOR": 0.06
+      },
+      "words_by_kind": {
+        "heading": 312,
+        "action": 4720,
+        "cue": 351,
+        "dialogue": 1913,
+        "parenthetical": 93,
+        "transition": 3
+      },
+      "quality": {
+        "words_placed": 1.0,
+        "words_in_expected_column": 0.9967,
+        "headings_with_number": 1.0,
+        "number_pairs_on_page": 67,
+        "numbered_scenes_without_int_ext": 1,
+        "numbers_out_of_order": 0,
+        "speeches_by_speakers_heard_once": 0.018,
+        "scenes_without_text": 0,
+        "page_furniture_lines_dropped": 34,
+        "front_matter_lines_dropped": 123,
+        "passed": true
+      }
+    },
+    {
+      "id": "station-eleven-07",
+      "show": "station-eleven",
+      "episode": 7,
+      "pilot": false,
+      "pages": 59,
+      "scenes": 38,
+      "words": 9034,
+      "scene_words": {
+        "median": 214.0,
+        "longest": 984,
+        "shortest": 28
+      },
+      "dialogue_share": 0.301,
+      "speakers": 12,
+      "speaker_share": {
+        "FRANK": 0.384,
+        "JEEVAN": 0.221,
+        "YOUNG KIRSTEN": 0.161,
+        "ADULT KIRSTEN": 0.129,
+        "VOICE ON THE TV": 0.032,
+        "CAPTAIN LONAGAN": 0.024,
+        "DR. ELEVEN": 0.021,
+        "FEMALE VOICE": 0.018
+      },
+      "words_by_kind": {
+        "heading": 372,
+        "action": 6312,
+        "cue": 581,
+        "parenthetical": 131,
+        "dialogue": 2722,
+        "transition": 33,
+        "unplaced": 10
+      },
+      "quality": {
+        "words_placed": 0.999,
+        "words_in_expected_column": 0.9883,
+        "headings_with_number": 1.0,
+        "number_pairs_on_page": 57,
+        "numbered_scenes_without_int_ext": 0,
+        "numbers_out_of_order": 0,
+        "speeches_by_speakers_heard_once": 0.01,
+        "scenes_without_text": 0,
+        "page_furniture_lines_dropped": 46,
+        "front_matter_lines_dropped": 136,
+        "passed": true
+      }
+    },
+    {
+      "id": "station-eleven-08",
+      "show": "station-eleven",
+      "episode": 8,
+      "pilot": false,
+      "pages": 58,
+      "scenes": 43,
+      "words": 8806,
+      "scene_words": {
+        "median": 144,
+        "longest": 1017,
+        "shortest": 17
+      },
+      "dialogue_share": 0.386,
+      "speakers": 20,
+      "speaker_share": {
+        "CLARK": 0.373,
+        "TYLER": 0.13,
+        "ARTHUR": 0.124,
+        "KIRSTEN": 0.107,
+        "ELIZABETH": 0.08,
+        "MILES": 0.05,
+        "ALEXANDRA": 0.044,
+        "THE CONDUCTOR": 0.019
+      },
+      "words_by_kind": {
+        "heading": 476,
+        "action": 5410,
+        "cue": 456,
+        "dialogue": 3396,
+        "parenthetical": 127,
+        "transition": 11
+      },
+      "quality": {
+        "words_placed": 1.0,
+        "words_in_expected_column": 0.9943,
+        "headings_with_number": 1.0,
+        "number_pairs_on_page": 36,
+        "numbered_scenes_without_int_ext": 1,
+        "numbers_out_of_order": 0,
+        "speeches_by_speakers_heard_once": 0.012,
+        "scenes_without_text": 0,
+        "page_furniture_lines_dropped": 50,
+        "front_matter_lines_dropped": 135,
+        "passed": true
+      }
+    },
+    {
+      "id": "station-eleven-09",
+      "show": "station-eleven",
+      "episode": 9,
+      "pilot": false,
+      "pages": 58,
+      "scenes": 53,
+      "words": 8147,
+      "scene_words": {
+        "median": 140,
+        "longest": 641,
+        "shortest": 19
+      },
+      "dialogue_share": 0.246,
+      "speakers": 14,
+      "speaker_share": {
+        "JEEVAN": 0.419,
+        "TERRY": 0.258,
+        "LARA": 0.099,
+        "YOUNG KIRSTEN": 0.095,
+        "ROSE": 0.044,
+        "FRANK": 0.02,
+        "FLORA": 0.02,
+        "JENNIFER": 0.016
+      },
+      "words_by_kind": {
+        "heading": 447,
+        "action": 6145,
+        "transition": 36,
+        "cue": 461,
+        "dialogue": 2002,
+        "parenthetical": 66,
+        "unplaced": 8
+      },
+      "quality": {
+        "words_placed": 0.9991,
+        "words_in_expected_column": 0.989,
+        "headings_with_number": 1.0,
+        "number_pairs_on_page": 67,
+        "numbered_scenes_without_int_ext": 2,
+        "numbers_out_of_order": 0,
+        "speeches_by_speakers_heard_once": 0.01,
+        "scenes_without_text": 0,
+        "page_furniture_lines_dropped": 47,
+        "front_matter_lines_dropped": 152,
+        "passed": true
+      }
+    },
+    {
+      "id": "station-eleven-10",
+      "show": "station-eleven",
+      "episode": 10,
+      "pilot": false,
+      "pages": 63,
+      "scenes": 57,
+      "words": 9524,
+      "scene_words": {
+        "median": 102,
+        "longest": 865,
+        "shortest": 10
+      },
+      "dialogue_share": 0.357,
+      "speakers": 32,
+      "speaker_share": {
+        "KIRSTEN": 0.194,
+        "MIRANDA": 0.152,
+        "ELIZABETH": 0.125,
+        "CLARK": 0.096,
+        "JEEVAN": 0.066,
+        "TYLER": 0.047,
+        "MILES": 0.036,
+        "HAMLET": 0.033
+      },
+      "words_by_kind": {
+        "heading": 577,
+        "action": 6124,
+        "cue": 634,
+        "dialogue": 3400,
+        "parenthetical": 131,
+        "unplaced": 2,
+        "transition": 2
+      },
+      "quality": {
+        "words_placed": 0.9998,
+        "words_in_expected_column": 0.9895,
+        "headings_with_number": 1.0,
+        "number_pairs_on_page": 65,
+        "numbered_scenes_without_int_ext": 10,
+        "numbers_out_of_order": 0,
+        "speeches_by_speakers_heard_once": 0.031,
+        "scenes_without_text": 0,
+        "page_furniture_lines_dropped": 49,
+        "front_matter_lines_dropped": 151,
+        "passed": true
+      }
+    }
+  ]
+}
