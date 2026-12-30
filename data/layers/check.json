@@ -1,0 +1,436 @@
+{
+ "shows": 151,
+ "makers": 31,
+ "related_pairs": 19,
+ "chance": 0.133,
+ "ways": {
+  "genre labels": {
+   "maker_top20": 0.352,
+   "range": [
+    0.274,
+    0.43
+   ],
+   "maker_beats_random": 0.624,
+   "auc_range": [
+    0.58,
+    0.668
+   ],
+   "kin_top20": 0.579,
+   "kin_beats_random": 0.734
+  },
+  "35 words": {
+   "maker_top20": 0.164,
+   "range": [
+    0.124,
+    0.215
+   ],
+   "maker_beats_random": 0.509,
+   "auc_range": [
+    0.468,
+    0.551
+   ],
+   "kin_top20": 0.421,
+   "kin_beats_random": 0.632
+  },
+  "120 words": {
+   "maker_top20": 0.242,
+   "range": [
+    0.18,
+    0.312
+   ],
+   "maker_beats_random": 0.567,
+   "auc_range": [
+    0.517,
+    0.618
+   ],
+   "kin_top20": 0.553,
+   "kin_beats_random": 0.761
+  },
+  "genre labels read as text": {
+   "maker_top20": 0.398,
+   "range": [
+    0.317,
+    0.481
+   ],
+   "maker_beats_random": 0.692,
+   "auc_range": [
+    0.638,
+    0.745
+   ],
+   "kin_top20": 0.658,
+   "kin_beats_random": 0.86
+  },
+  "sonnet whole": {
+   "maker_top20": 0.387,
+   "range": [
+    0.304,
+    0.47
+   ],
+   "maker_beats_random": 0.728,
+   "auc_range": [
+    0.676,
+    0.777
+   ],
+   "kin_top20": 0.763,
+   "kin_beats_random": 0.87
+  },
+  "sonnet five layers": {
+   "maker_top20": 0.395,
+   "range": [
+    0.315,
+    0.478
+   ],
+   "maker_beats_random": 0.723,
+   "auc_range": [
+    0.674,
+    0.77
+   ],
+   "kin_top20": 0.895,
+   "kin_beats_random": 0.943
+  },
+  "sonnet: hook": {
+   "maker_top20": 0.239,
+   "range": [
+    0.191,
+    0.288
+   ],
+   "maker_beats_random": 0.577,
+   "auc_range": [
+    0.533,
+    0.62
+   ],
+   "kin_top20": 0.263,
+   "kin_beats_random": 0.532
+  },
+  "sonnet: genre": {
+   "maker_top20": 0.497,
+   "range": [
+    0.419,
+    0.578
+   ],
+   "maker_beats_random": 0.776,
+   "auc_range": [
+    0.733,
+    0.817
+   ],
+   "kin_top20": 0.868,
+   "kin_beats_random": 0.928
+  },
+  "sonnet: engine": {
+   "maker_top20": 0.309,
+   "range": [
+    0.239,
+    0.384
+   ],
+   "maker_beats_random": 0.633,
+   "auc_range": [
+    0.571,
+    0.692
+   ],
+   "kin_top20": 0.632,
+   "kin_beats_random": 0.823
+  },
+  "sonnet: character_question": {
+   "maker_top20": 0.237,
+   "range": [
+    0.183,
+    0.296
+   ],
+   "maker_beats_random": 0.625,
+   "auc_range": [
+    0.584,
+    0.663
+   ],
+   "kin_top20": 0.474,
+   "kin_beats_random": 0.722
+  },
+  "sonnet: theme": {
+   "maker_top20": 0.29,
+   "range": [
+    0.22,
+    0.368
+   ],
+   "maker_beats_random": 0.612,
+   "auc_range": [
+    0.565,
+    0.661
+   ],
+   "kin_top20": 0.342,
+   "kin_beats_random": 0.616
+  },
+  "haiku whole": {
+   "maker_top20": 0.39,
+   "range": [
+    0.32,
+    0.468
+   ],
+   "maker_beats_random": 0.704,
+   "auc_range": [
+    0.649,
+    0.756
+   ],
+   "kin_top20": 0.763,
+   "kin_beats_random": 0.889
+  },
+  "haiku five layers": {
+   "maker_top20": 0.384,
+   "range": [
+    0.309,
+    0.465
+   ],
+   "maker_beats_random": 0.707,
+   "auc_range": [
+    0.659,
+    0.753
+   ],
+   "kin_top20": 0.816,
+   "kin_beats_random": 0.921
+  },
+  "haiku: hook": {
+   "maker_top20": 0.339,
+   "range": [
+    0.266,
+    0.417
+   ],
+   "maker_beats_random": 0.658,
+   "auc_range": [
+    0.61,
+    0.706
+   ],
+   "kin_top20": 0.605,
+   "kin_beats_random": 0.767
+  },
+  "haiku: genre": {
+   "maker_top20": 0.441,
+   "range": [
+    0.363,
+    0.519
+   ],
+   "maker_beats_random": 0.732,
+   "auc_range": [
+    0.684,
+    0.778
+   ],
+   "kin_top20": 0.868,
+   "kin_beats_random": 0.949
+  },
+  "haiku: engine": {
+   "maker_top20": 0.255,
+   "range": [
+    0.196,
+    0.323
+   ],
+   "maker_beats_random": 0.614,
+   "auc_range": [
+    0.562,
+    0.663
+   ],
+   "kin_top20": 0.632,
+   "kin_beats_random": 0.823
+  },
+  "haiku: character_question": {
+   "maker_top20": 0.298,
+   "range": [
+    0.228,
+    0.374
+   ],
+   "maker_beats_random": 0.655,
+   "auc_range": [
+    0.61,
+    0.699
+   ],
+   "kin_top20": 0.526,
+   "kin_beats_random": 0.702
+  },
+  "haiku: theme": {
+   "maker_top20": 0.231,
+   "range": [
+    0.18,
+    0.285
+   ],
+   "maker_beats_random": 0.588,
+   "auc_range": [
+    0.546,
+    0.628
+   ],
+   "kin_top20": 0.395,
+   "kin_beats_random": 0.655
+  },
+  "35 words + genre labels": {
+   "maker_top20": 0.272,
+   "range": [
+    0.212,
+    0.331
+   ],
+   "maker_beats_random": 0.606,
+   "auc_range": [
+    0.56,
+    0.651
+   ],
+   "kin_top20": 0.684,
+   "kin_beats_random": 0.792
+  },
+  "120 words + genre labels": {
+   "maker_top20": 0.341,
+   "range": [
+    0.28,
+    0.403
+   ],
+   "maker_beats_random": 0.645,
+   "auc_range": [
+    0.588,
+    0.701
+   ],
+   "kin_top20": 0.789,
+   "kin_beats_random": 0.872
+  },
+  "sonnet whole + genre labels": {
+   "maker_top20": 0.444,
+   "range": [
+    0.366,
+    0.524
+   ],
+   "maker_beats_random": 0.744,
+   "auc_range": [
+    0.691,
+    0.793
+   ],
+   "kin_top20": 0.842,
+   "kin_beats_random": 0.882
+  },
+  "sonnet five layers + genre labels": {
+   "maker_top20": 0.422,
+   "range": [
+    0.347,
+    0.5
+   ],
+   "maker_beats_random": 0.734,
+   "auc_range": [
+    0.685,
+    0.778
+   ],
+   "kin_top20": 0.868,
+   "kin_beats_random": 0.946
+  },
+  "haiku whole + genre labels": {
+   "maker_top20": 0.46,
+   "range": [
+    0.392,
+    0.53
+   ],
+   "maker_beats_random": 0.724,
+   "auc_range": [
+    0.673,
+    0.771
+   ],
+   "kin_top20": 0.842,
+   "kin_beats_random": 0.903
+  },
+  "haiku five layers + genre labels": {
+   "maker_top20": 0.427,
+   "range": [
+    0.347,
+    0.511
+   ],
+   "maker_beats_random": 0.722,
+   "auc_range": [
+    0.675,
+    0.765
+   ],
+   "kin_top20": 0.895,
+   "kin_beats_random": 0.937
+  }
+ },
+ "against": {
+  "sonnet whole minus 35 words": [
+   0.223,
+   0.145,
+   0.296
+  ],
+  "sonnet whole minus 120 words": [
+   0.145,
+   0.091,
+   0.199
+  ],
+  "sonnet whole minus genre labels": [
+   0.035,
+   -0.062,
+   0.137
+  ],
+  "sonnet whole minus genre labels read as text": [
+   -0.011,
+   -0.097,
+   0.073
+  ],
+  "haiku whole minus 35 words": [
+   0.226,
+   0.161,
+   0.296
+  ],
+  "haiku whole minus 120 words": [
+   0.148,
+   0.102,
+   0.196
+  ],
+  "haiku whole minus genre labels": [
+   0.038,
+   -0.057,
+   0.135
+  ],
+  "haiku whole minus genre labels read as text": [
+   -0.008,
+   -0.089,
+   0.075
+  ],
+  "sonnet whole + genre labels minus genre labels": [
+   0.091,
+   0.035,
+   0.153
+  ],
+  "haiku whole + genre labels minus genre labels": [
+   0.108,
+   0.059,
+   0.156
+  ],
+  "sonnet: genre minus genre labels read as text": [
+   0.099,
+   0.035,
+   0.164
+  ],
+  "haiku: genre minus genre labels read as text": [
+   0.043,
+   -0.016,
+   0.108
+  ],
+  "sonnet whole + genre labels minus 35 words + genre labels": [
+   0.172,
+   0.102,
+   0.245
+  ],
+  "haiku whole + genre labels minus 35 words + genre labels": [
+   0.188,
+   0.126,
+   0.253
+  ],
+  "sonnet whole beats random more often than genre labels": [
+   0.104,
+   0.05,
+   0.154
+  ],
+  "sonnet whole beats random more often than genre read as text": [
+   0.036,
+   -0.025,
+   0.096
+  ],
+  "haiku whole beats random more often than genre labels": [
+   0.08,
+   0.024,
+   0.134
+  ],
+  "haiku whole beats random more often than genre read as text": [
+   0.012,
+   -0.052,
+   0.072
+  ]
+ }
+}

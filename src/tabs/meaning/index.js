@@ -1,7 +1,8 @@
-// One cloud, two ways to look at it.
+// Every show with layer texts, the 24 in detail, and the 24 over time.
 import { h } from '../../core/dom.js';
 import { mount as closeness } from './closeness.js';
 import { mount as time } from './time.js';
+import { mount as wide } from './wide.js';
 
 export const meta = {
   id: 'meaning', title: 'Meaning',
@@ -10,18 +11,18 @@ export const meta = {
   status: 'sketch', verdict: null, covers: ['show', 'season'],
 };
 
-const VIEWS = { closeness: ['Closeness', closeness], time: ['Over time', time] };
+const VIEWS = { wide: ['All shows', wide], closeness: ['The 24', closeness], time: ['Over time', time] };
 
 export function mount(el, ctx) {
   const { store } = ctx, bar = h('div', { class: 'controls switch', role: 'group', 'aria-label': 'View' }), body = h('div');
   el.append(bar, body);
   let shown = null, clean = null;
   function draw() {
-    const v = VIEWS[store.get().filters['meaning.view']] ? store.get().filters['meaning.view'] : 'closeness';
+    const v = VIEWS[store.get().filters['meaning.view']] ? store.get().filters['meaning.view'] : 'wide';
     if (v === shown) return;
     clean?.(); shown = v; body.replaceChildren();
     bar.replaceChildren(...Object.entries(VIEWS).map(([id, [name]]) => h('button', { type: 'button', 'aria-pressed': String(id === v),
-      onclick: () => store.set({ filters: { 'meaning.view': id === 'closeness' ? null : id } }) }, name)));
+      onclick: () => store.set({ filters: { 'meaning.view': id === 'wide' ? null : id } }) }, name)));
     clean = VIEWS[v][1](body, ctx);
   }
   draw();
