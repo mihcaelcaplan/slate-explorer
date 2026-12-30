@@ -3,7 +3,7 @@ what they do. Working life only. No request is made here."""
 import re
 
 STOP = re.compile(r"stage|theat|broadway|video ?game|music|audio|radio|podcast|award|nomination|director|producer|writer|commercial|advert|discograph|book|web|online|as (?:a )?(?:crew|host)|reference|note", re.I)
-SECTION = re.compile(r"^==\s*(?:[^=\n]*filmography|[^=\n]*credits|[^=\n]*performances|acting[^=\n]*|screen[^=\n]*|film(?:s| and)[^=\n]*|selected[^=\n]*(?:work|role)s?|works?|roles|television[^=\n]*)\s*==\s*$", re.M | re.I)
+SECTION = re.compile(r"^==\s*(?:[^=\n]*filmography[^=\n]*|[^=\n]*credits[^=\n]*|[^=\n]*performances|acting[^=\n]*|screen[^=\n]*|film[^=\n]*|tv[^=\n]*|selected[^=\n]*(?:work|role)s?|works?|roles|television[^=\n]*)\s*==\s*$", re.M | re.I)
 MAIN = re.compile(r"\b(?:main|lead(?:ing)?|regular|starring|star|title|titular)\s+(?:role|cast|character|part)|series regular|(?:^|\W)(?:main|regular)(?:\s*[;,(:]|\s*$)|co-?lead\b|\blead\b(?=\s*(?:$|;|,|\())", re.I | re.M)
 LESS = re.compile(r"recurring|guest|cameo|minor|supporting role|voice", re.I)
 WORK = ["comedian", "comic", "singer", "songwriter", "rapper", "musician", "dancer", "model", "filmmaker", "film director", "director", "screenwriter", "playwright", "writer", "producer", "television presenter", "presenter",
@@ -16,7 +16,7 @@ def intro(t): return re.split(r"^==[^=]", t, maxsplit=1, flags=re.M)[0]
 
 def subpage(text, title):
     """The page a filmography was moved to, if the section only points there."""
-    t = clean(text); m = re.search(r"\{\{\s*(?:main|see also|further|main article)\s*\|\s*([^}|]*(?:filmography|credits|performances|on screen and stage|roles)[^}|]*)", t, re.I)
+    t = clean(text); m = re.search(r"\{\{\s*(?:main|see ?also|further|main ?article)\s*\|\s*([^}|]*(?:filmography|credits|performances|\bon (?:stage|screen)|roles)[^}|]*)", t, re.I)
     return m[1].strip() if m else None
 
 
@@ -36,10 +36,10 @@ def named(text, year, plain):
     return out
 
 
-def rows(text):
+def rows(text, whole=False):
     """[(year, 'film' | 'tv' | None, main part? True/False/None)] from tables and lists of screen work, or None if the page has none."""
-    t = clean(text); found = []; part = []
-    for m in SECTION.finditer(t):
+    t = clean(text); found = []; part = [t] if whole else []       # whole: the page is nothing but a list of work
+    for m in () if whole else SECTION.finditer(t):
         if STOP.search(m[0]) and not re.search("filmography|film|televis|acting|credits", m[0], re.I): continue
         end = re.search(r"^==[^=]", t[m.end():], re.M); part.append(t[m.end():m.end() + end.start()] if end else t[m.end():])
     if not part and re.search(r"\{\|", t) and re.search(r"^===*\s*(?:film|television)", t, re.M | re.I):         # tables under a career section, or a page that is one long filmography
@@ -77,9 +77,9 @@ def rows(text):
     return found or None
 
 
-def before(text, year):
+def before(text, year, whole=False):
     """dict of counts for the years before the premiere, or None where the page lists no screen work."""
-    r = rows(text)
+    r = rows(text, whole)
     if r is None: return None
     b = [x for x in r if x[0] < year]; tv = [x for x in b if x[1] == "tv"]; told = [x for x in tv if x[2] is not None]
     return dict(films=sum(x[1] == "film" for x in b), series=len(tv), main_parts_in_series=sum(x[2] is True for x in tv) if not tv or len(told) * 2 >= len(tv) or any(x[2] for x in tv) else None,

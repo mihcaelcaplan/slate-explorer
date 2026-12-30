@@ -90,9 +90,14 @@
         "main_parts_in_series": 3,
         "first_year": 1998
       },
-      "views_asked": false,
-      "views_before": null,
-      "fame": null,
+      "views_asked": true,
+      "views_before": {
+        "monthly_mean": 129659,
+        "months": 12,
+        "start": "2021-11-01",
+        "end": "2022-11-01"
+      },
+      "fame": "very well known",
       "kind": "film actor who has had main parts in series",
       "marks": [],
       "evidence": {
@@ -111,7 +116,7 @@
           "tag": "fact",
           "source": "https://wikimedia.org/api/rest_v1/",
           "date": "2026-12-30",
-          "reason": "Not asked yet."
+          "reason": "Mean monthly readers of the English page before the premiere."
         },
         "kind": {
           "tag": "judged",
@@ -459,21 +464,26 @@
           "year": 2022
         }
       ],
-      "before": null,
+      "before": {
+        "films": 73,
+        "series": 18,
+        "main_parts_in_series": 1,
+        "first_year": 1966
+      },
       "views_asked": false,
       "views_before": null,
       "fame": null,
-      "kind": "work before not listed",
+      "kind": "film actor who has had main parts in series",
       "marks": [],
       "evidence": {
         "before": {
           "tag": "calculated",
           "method": "Rows of the film and television tables or lists dated before the premiere year. A main part is one the page calls main, lead or regular, or 8 or more episodes a year.",
-          "source": "https://en.wikipedia.org/w/index.php?oldid=1392132491"
+          "source": "https://en.wikipedia.org/w/index.php?oldid=1387459912"
         },
         "calling": {
           "tag": "fact",
-          "source": "https://en.wikipedia.org/w/index.php?oldid=1392132491",
+          "source": "https://en.wikipedia.org/w/index.php?oldid=1387459912",
           "date": "2026-12-30",
           "reason": "Words from the page's first sentence as it stands today, so they may describe later fame."
         },
@@ -497,13 +507,13 @@
   "profile": {
     "shape": null,
     "first_lead": "film actor who has had main parts in series",
-    "first_lead_known": null,
+    "first_lead_known": "very well known",
     "new_to_screen": 1,
     "leads": 7,
     "marks": [],
     "commonest_kind": "series regular before",
     "billing_alphabetical": false,
-    "text": "How well known they were cannot be told. First billed: film actor who has had main parts in series."
+    "text": "How well known they were cannot be told. First billed: film actor who has had main parts in series, very well known."
   },
   "evidence": {
     "leads": {

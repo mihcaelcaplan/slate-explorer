@@ -239,7 +239,12 @@
           "year": 2015
         }
       ],
-      "before": null,
+      "before": {
+        "films": 62,
+        "series": 79,
+        "main_parts_in_series": 6,
+        "first_year": 1976
+      },
       "views_asked": true,
       "views_before": {
         "monthly_mean": 101623,
@@ -248,17 +253,85 @@
         "end": "2023-12-01"
       },
       "fame": "very well known",
-      "kind": "work before not listed",
+      "kind": "series regular many times over",
       "marks": [],
       "evidence": {
         "before": {
           "tag": "calculated",
           "method": "Rows of the film and television tables or lists dated before the premiere year. A main part is one the page calls main, lead or regular, or 8 or more episodes a year.",
-          "source": "https://en.wikipedia.org/w/index.php?oldid=1392867722"
+          "source": "https://en.wikipedia.org/w/index.php?oldid=1385751317"
         },
         "calling": {
           "tag": "fact",
-          "source": "https://en.wikipedia.org/w/index.php?oldid=1392867722",
+          "source": "https://en.wikipedia.org/w/index.php?oldid=1385751317",
+          "date": "2026-12-30",
+          "reason": "Words from the page's first sentence as it stands today, so they may describe later fame."
+        },
+        "views_before": {
+          "tag": "fact",
+          "source": "https://wikimedia.org/api/rest_v1/",
+          "date": "2026-12-30",
+          "reason": "Mean monthly readers of the English page before the premiere."
+        },
+        "kind": {
+          "tag": "judged",
+          "reason": "Sorted by the rules in scripts/reviews/cast.py from the counts beside it."
+        },
+        "fame": {
+          "tag": "judged",
+          "reason": "Cut at 5,000, 30,000 and 100,000 readers a month; cut-offs chosen by hand."
+        }
+      }
+    },
+    {
+      "billing": 3,
+      "name": "James D'Arcy",
+      "page": "James D'Arcy",
+      "first_season": null,
+      "calling": [
+        "film director",
+        "screenwriter",
+        "actor"
+      ],
+      "named_before": [
+        {
+          "title": "Dunkirk",
+          "year": 2017
+        },
+        {
+          "title": "Oppenheimer",
+          "year": 2023
+        },
+        {
+          "title": "Made in Italy",
+          "year": 2020
+        }
+      ],
+      "before": {
+        "films": 40,
+        "series": 44,
+        "main_parts_in_series": 4,
+        "first_year": 1996
+      },
+      "views_asked": true,
+      "views_before": {
+        "monthly_mean": 49887,
+        "months": 12,
+        "start": "2022-12-01",
+        "end": "2023-12-01"
+      },
+      "fame": "well known",
+      "kind": "series regular many times over",
+      "marks": [],
+      "evidence": {
+        "before": {
+          "tag": "calculated",
+          "method": "Rows of the film and television tables or lists dated before the premiere year. A main part is one the page calls main, lead or regular, or 8 or more episodes a year.",
+          "source": "https://en.wikipedia.org/w/index.php?oldid=1393343955"
+        },
+        "calling": {
+          "tag": "fact",
+          "source": "https://en.wikipedia.org/w/index.php?oldid=1393343955",
           "date": "2026-12-30",
           "reason": "Words from the page's first sentence as it stands today, so they may describe later fame."
         },
@@ -529,15 +602,15 @@
     }
   ],
   "profile": {
-    "shape": "a few well-known names among lesser-known players",
+    "shape": "ensemble of well-known faces",
     "first_lead": "film actor who has had main parts in series",
     "first_lead_known": "well known",
     "new_to_screen": 3,
-    "leads": 7,
+    "leads": 8,
     "marks": [],
     "commonest_kind": "no page of their own",
     "billing_alphabetical": false,
-    "text": "A few well-known names among lesser-known players. First billed: film actor who has had main parts in series, well known. 3 of 7 leads new to the screen."
+    "text": "Ensemble of well-known faces. First billed: film actor who has had main parts in series, well known. 3 of 8 leads new to the screen."
   },
   "evidence": {
     "leads": {

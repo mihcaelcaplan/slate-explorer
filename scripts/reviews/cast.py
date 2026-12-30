@@ -118,11 +118,11 @@ def fetch_views(todo):
             except urllib.error.HTTPError as e:
                 if e.code == 404: got = []; break
                 if e.code not in (429, 503): raise
-                gap = min(15, gap * 1.2); time.sleep(int(e.headers.get("Retry-After") or 0) + 15 * (i + 1))
+                time.sleep(int(e.headers.get("Retry-After") or 20) + 2 + 5 * i)
             except (TimeoutError, urllib.error.URLError, ConnectionError): time.sleep(10)
         else: raise SystemExit("Wikimedia keeps refusing. Try again later; do not work around it.")
         store[f"{page}|{start}|{end}"] = got
-        if n % 20 == 0 or n == len(todo) - 1: json.dump(store, open(VPATH + ".new", "w")); os.replace(VPATH + ".new", VPATH); print(n, f"gap {gap:.1f}s", flush=True)
+        if n % 10 == 0 or n == len(todo) - 1: json.dump(store, open(VPATH + ".new", "w")); os.replace(VPATH + ".new", VPATH); print(n, time.strftime("%T"), flush=True)
     json.dump(store, open(VPATH, "w"))
 
 
@@ -186,9 +186,9 @@ def main():
         if any(x["page"] and x["page"] not in store for x in c): waiting += 1; continue
         for i, x in enumerate(c, 1):
             p = store.get(x["page"]) if x["page"] else None; real = p["title"] if p else None
-            if real and re.search(r"\|\s*(?:num_episodes|network)\s*=|disambiguation", p["text"][:4000]): continue        # not a person
+            if real and re.search(r"\|\s*num_episodes\s*=|\{\{\s*(?:disambig|hndis|human name disambiguation|infobox television)\b", p["text"], re.I): continue        # not a person
             sub = C.subpage(p["text"], real) if p else None; q = store.get(sub) if sub else None; key = f"{real}|{w[0]}|{w[1]}" if w else None
-            n = seen.get(key); b = C.before((q or p)["text"], year) if p else None
+            n = seen.get(key); b = C.before((q or p)["text"], year, bool(q)) if p else None
             fact = {"tag": "fact", "source": "https://en.wikipedia.org/w/index.php?oldid=%d" % (q or p or src)["revid"], "date": (q or p or src)["fetched"]}
             r = dict(billing=i, name=x["name"], page=real, first_season=x["first_season"], calling=C.calling(p["text"]) if p else None, named_before=C.named(p["text"], year, F.plain) if p else [], before=b, views_asked=n is not None,
                      views_before=dict(monthly_mean=round(statistics.mean(n)), months=len(n), start=str(w[0]), end=str(w[1])) if n else None)
