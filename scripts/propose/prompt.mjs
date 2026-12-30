@@ -1,10 +1,11 @@
 // node scripts/propose/prompt.mjs
 // Picks the cells, deals them to arms and batches, and writes one prompt per batch to data/proposals/prompts/.
 // A fresh proposer gets that file and nothing else.
-import { mkdirSync, writeFileSync } from 'node:fs';
+import { mkdirSync, readFileSync, writeFileSync } from 'node:fs';
 import { join } from 'node:path';
 import { OUT, PER_BATCH, ARMS, RUNS, TONES } from './plan.mjs';
 import { source, emptyCells } from './source.mjs';
+import { premise } from './premise.mjs';
 import { FORMAT, OUTPUT_LAYERS } from './format.mjs';
 
 const src = await source(), EXTRA = Number(process.argv[2] ?? 2); // batches of empty cells beyond the test
@@ -14,30 +15,22 @@ const shuffle = l => { const x = [...l]; for (let i = x.length - 1; i > 0; i--) 
 
 // The order of the empty cells: first those empty beyond chance, then those where most shows were to be expected. Few cells
 // can be called empty with any confidence; the state goes with the proposal. Within that, spread over parents and twists.
-const usedK = {}, usedT = {}, usedP = {}, pool = shuffle(emptyCells(src));
+const usedK = {}, usedT = {}, usedP = {}, 
+  // Only cells where a reader found a parent that has what the move changes (match.mjs).
+  pool = shuffle(JSON.parse(readFileSync(join(OUT, 'match.json'), 'utf8')).cells.filter(c => c.parent));
 function take(n) {
   const out = [];
   while (out.length < n && pool.length) {
-    const cost = c => 2 * (usedK[c.kind] || 0) + 2 * (usedT[c.twist] || 0) - (c.state === 'empty' ? 6 : 0) - c.expected;
+    const cost = c => 4 * (usedP[c.parent] || 0) + 2 * (usedK[c.kind] || 0) + 2 * (usedT[c.twist] || 0) - (c.state === 'empty' ? 6 : 0) - c.expected;
     let best = 0; pool.forEach((c, i) => { if (cost(c) < cost(pool[best])) best = i; });
     const [c] = pool.splice(best, 1); usedK[c.kind] = (usedK[c.kind] || 0) + 1; usedT[c.twist] = (usedT[c.twist] || 0) + 1;
-    out.push({ kind: c.kind, twist: c.twist, state: c.state, parent: parentFor(c) });
+    usedP[c.parent] = (usedP[c.parent] || 0) + 1;
+    out.push({ kind: c.kind, twist: c.twist, state: c.state, parent: c.parent });
   }
   return out;
 }
-// One actual show of the parent kind to start from: "X, with Y changed" needs an X. Long-running shows first, because the
-// idea only works with a parent people know; each is used once while there are others.
-function parentFor(c) {
-  const l = Object.entries(src.shows).filter(([, x]) => x.own_kind === c.kind && x.text && x.text.split(/\s+/).length >= 25);
-  l.sort(([a, x], [b, y]) => (usedP[a] || 0) - (usedP[b] || 0) || Math.min(6, y.seasons || 0) - Math.min(6, x.seasons || 0) || (a < b ? -1 : 1));
-  const [id] = l[0]; usedP[id] = (usedP[id] || 0) + 1; return id;
-}
 const N = Object.fromEntries(TONES.map(t => [t.id, t]));
-// The parent's premise without its title or cast: the generator needs the story, not the name.
-const premise = id => { const x = src.shows[id], names = s => x.cast.filter(n => s.includes(n)).length + (/\b(co-?stars?|starring|portrayed by|played by)\b/i.test(s) ? 2 : 0);
-  const t = x.text.split(/(?<=[.!?])\s+(?=[A-Z])/).filter(s => names(s) < 2).join(' ').replace(/\s*\((?:[A-ZÀ-Þ][^()]*)\)/g, '').replace(/\s+/g, ' ').trim();
-  const cut = t.replace(new RegExp(x.title.replace(/[.*+?^${}()|[\]\\]/g, '\\$&'), 'g'), 'The series').split(' '); return cut.length > 110 ? `${cut.slice(0, 110).join(' ')} …` : cut.join(' '); };
-const line = (c, i, arm) => `${i + 1}. Known show: ${premise(c.parent)}\n${arm === 'no_twist' ? '' : `   The one change: ${T[c.given].name}. ${T[c.given].says} For example: ${T[c.given].moves.slice(0, 3).join(' ')}\n`}   Tone: ${N[c.tone].says}`;
+const line = (c, i, arm) => `${i + 1}. Known show: ${premise(src.shows[c.parent])}\n${arm === 'no_twist' ? '' : `   The one change: ${T[c.given].name}. ${T[c.given].says} For example: ${T[c.given].moves.slice(0, 3).join(' ')}\n`}   Tone: ${N[c.tone].says}`;
 function text(arm, cells) {
   const n = cells.length || PER_BATCH;
   const task = arm === 'nothing' ? `Invent ${n} new scripted television series.`

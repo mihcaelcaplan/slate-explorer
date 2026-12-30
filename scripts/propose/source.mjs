@@ -19,6 +19,7 @@ export async function source() {
   }
   const cells = {}, row = {};
   for (const c of g.cells) { cells[`${c.parent_kind}/${c.twist}`] = { ids: c.ids, expected: c.expected, state: c.state }; for (const id of c.ids) row[id] = c.parent_kind; }
+  const known = new Set(v.twists.map(t => t.id));
   const shows = {};
   const add = (id, x = {}) => {
     const r = records[id] || {};
@@ -30,12 +31,13 @@ export async function source() {
     const y = add(x.id, x), p = x.parents?.[0];
     y.parents = (x.parents || []).map(({ id, title, how }) => ({ id, title, how }));
     if (!x.twist || !p) continue;
-    y.kind = row[x.id] || p.kind; y.twist = x.twist.id; y.clear = x.twist.clear;
+    y.kind = row[x.id] || p.kind; y.twist = known.has(x.twist.id) && x.twist.id !== 'unlisted' ? x.twist.id : null; y.clear = x.twist.clear;
     y.twist_text = x.twist.sentence?.replace(/^Like A\b/, `Like ${p.title}`) || null;
     y.evidence = { ...x.twist.evidence, reason: `${p.how === 'found' ? 'The parent is the closest earlier show in the pool, not a known source' : `The parent is ${p.how}`}. ${x.twist.evidence?.reason || ''}` };
   }
   for (const x of s.shows) for (const p of x.parents || []) add(p.id, p); // parents too early to have parents of their own
   return { source: 'data/twists', pool: v.pool, wide: !!v.pool?.wide, evidence: { grid: g.evidence }, kinds: g.parent_kinds.map(k => ({ id: k, name: k[0].toUpperCase() + k.slice(1) })),
-    twists: v.twists.map(t => ({ id: t.id, name: t.name, says: t.description, holds: t.holds, moves: t.examples.slice(0, 6).map(e => e.move) })), cells, shows };
+    // The second and later sentences of a description tell sorters what else to consider; a proposer only needs the first.
+    twists: v.twists.filter(t => t.id !== 'unlisted').map(t => ({ id: t.id, name: t.name, axis: t.axis, form: t.kind, says: t.description.split(/(?<=\.)\s+(?=[A-Z])/)[0], sorting: t.description, holds: t.holds, moves: t.examples.slice(0, 6).map(e => e.move) })), cells, shows };
 }
-export const emptyCells = src => Object.entries(src.cells).filter(([, c]) => !c.ids.length).map(([k, c]) => { const [kind, twist] = k.split('/'); return { kind, twist, ...c }; });
+export const emptyCells = src => Object.entries(src.cells).filter(([, c]) => !c.ids.length && !/impossible/.test(c.state)).map(([k, c]) => { const [kind, twist] = k.split('/'); return { kind, twist, ...c }; });
