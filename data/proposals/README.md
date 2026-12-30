@@ -10,6 +10,8 @@ never mixed into `data/shows`, `data/roster` or `data/pool`, and no real person 
 | `match.json` | for each empty cell, the parent a blind reader chose, or that none has what the change starts from |
 | `plants.json` | twenty real premises with every name changed. They test the readers. **Not proposals** |
 | `readback.json`, `found.json`, `tone.json`, `voice.json` | what each check returned |
+| `readers.json` | the readers' raw answers |
+| `casting-test.json` | do close stories cast the same kind of lead? |
 | `prompts/` | exactly what every writer and reader was shown |
 | `pilot/` | a first round on the twist lane's rough vocabulary, since replaced |
 | `public/data/proposals.json` | for the Propose tab: the 80 empty-cell pitches with their checks, the grid and the shows |
@@ -24,6 +26,11 @@ never mixed into `data/shows`, `data/roster` or `data/pool`, and no real person 
 - **Twist.** One model words the change from parent to pitch, another sorts it into the vocabulary. Neither knows what was asked.
 - **Tone.** The same reader, in one word. Read from text alone, tone mostly cannot be told (`data/tone`).
 - **Why nobody has made it.** The reader's opinion, kept beside the pitch. Not a score.
+
+**Casting** is a description, not a check: the kind of work the first-billed lead of the five nearest real shows had done before,
+from `data/cast/profiles.json`. Kinds only. The files with names are never read here, and nobody is attached to a proposal.
+Close stories share film-or-series a little more than chance (59% against 53%, comedy held fixed, p = 0.004); the finer kinds do not
+(24% against 22%, p = 0.11).
 
 No combined score: the tab counts checks passed. Writers and readers are one family of model. They agree more easily with
 each other than with people, and a reader cannot recognise a show it has never heard of.
@@ -49,4 +56,4 @@ each other than with people, and a reader cannot recognise a show it has never h
 ## Run it again (when `data/twists` changes)
 `node scripts/propose/match.mjs` → answers → `match.mjs <folder>` · `prompt.mjs 2` → fresh writers → `collect.mjs <folder>` ·
 `readback.py parents`, `write`, `sort`, `keep` (Python from `scripts/embed/.venv`) · `reader.mjs <folder>` → fresh readers ·
-`npm run -s tone` into `tone.json` · `voice.py` · `npm run propose -- <reader answers>`. Each script's first lines say what it needs.
+`npm run -s tone` into `tone.json` · `voice.py` · `casting.py` · `npm run propose -- <folder of reader answers>`. Each script's first lines say what it needs.
