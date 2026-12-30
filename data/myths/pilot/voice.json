@@ -1,0 +1,43 @@
+{
+ "real": {
+  "variety": {
+   "mean": 0.647,
+   "low": 0.592,
+   "high": 0.697
+  },
+  "voice": {
+   "mean": -0.03,
+   "low": -0.047,
+   "high": -0.013
+  },
+  "place_spread": {
+   "mean": 0.281,
+   "low": 0.226,
+   "high": 0.335
+  }
+ },
+ "batches": {
+  "myth-1": {
+   "arm": "myth",
+   "variety": 0.651,
+   "voice": 0.089,
+   "nearest_real": 0.5,
+   "apple_place": 0.633,
+   "place_spread": 0.24,
+   "across": null
+  },
+  "show-1": {
+   "arm": "show",
+   "variety": 0.654,
+   "voice": 0.063,
+   "nearest_real": 0.569,
+   "apple_place": 0.649,
+   "place_spread": 0.29,
+   "across": null
+  }
+ },
+ "evidence": {
+  "tag": "calculated",
+  "method": "all-mpnet-base-v2 vectors of masked text; real shows from the two rosters drawn 400 times, 16 at a time; judge from scripts/axes."
+ }
+}
