@@ -48,7 +48,7 @@ Answer with a JSON list, one object per premise, in the same order, and nothing 
 
 17. In Edinburgh in 1982, four gay men in their fifties hold the positions they spent decades reaching: judge Alasdair Kinnoch, surgeon Ivor Penhale, banker Colin Rae and club owner Teddy Voss. They dine together every Sunday. When Penhale's hospital admits young men with an illness nobody can name, he begins recognising them from Voss's club. The four use their influence to keep the matter quiet, and Rae starts coughing.
 
-18. Queen Isaude Carrow has lost the war for the crown and both her sons. The victor spares her on one condition: she must carry the dead home. At each keep she returns a family's fallen and answers for them, but refuses to open the last two coffins. Something from the forest follows the carts, and the keeps behind her fall silent.
+18. Queen Isaude Carrow has lost the war for the crown and both her sons. The victor spares her on one condition: she must carry the dead home. At each keep she returns a family's fallen and answers for them, but refuses to open the last two coffins. Something from the forest follows, and the keeps behind her fall silent.
 
 19. This American version of an Australian sketch comedy keeps the original format, with the same pair of comedians taking nearly all the roles. Familiar figures return, among them the carer Des and his supposedly disabled charge Kev, the self-declared only gay villager Gethin Prowse, the lovestruck political aide Julian Fane, the unconvincing female impersonator Lavinia Peel, the cruel slimming-club leader Doreen Stubbs and the fast-talking delinquent Kayleigh Mott. They are joined by several creations devised for the new programme.
 

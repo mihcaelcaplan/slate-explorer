@@ -158,7 +158,7 @@ B: In the occupied hill city of somewhere, a wandering preacher is arrested, and
 
 p036
 A: However, his newfound celebrity places him in the gaze of politicians who want to use him as a spy.
-B: In some time somewhere, foundlings someone, someone and someone cook at a harbour inn where foreign envoys lodge, and become famous for their sugar sculptures. A minister orders them to learn what each guest is hiding. someone listens, someone searches the rooms and someone models what they find in sugar. Every guest brings one marvel, such as a seed, a lens or a star chart. Put together, the models begin to form a coast that no map shows.
+B: In some time somewhere, foundlings someone, someone and someone cook at a harbour inn where foreign envoys lodge, and become famous for their sugar sculptures. A minister orders them to learn what each guest is hiding. someone listens, someone searches rooms and someone models what they find in sugar. Every guest brings one marvel, such as a seed, a lens or a star chart. Put together, the models form a coast that no map shows.
 
 p037
 A: A devastating crime has an impact on a decades-long friendship of three women. As someone (someone) and someone (someone) process their grief and help the police investigate someone's (someone) murder, the investigation unravels a dark web of secrets.

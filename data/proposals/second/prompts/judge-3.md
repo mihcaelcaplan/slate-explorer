@@ -23,7 +23,7 @@ Answer with a JSON list of exactly 49 objects, in the same order, and nothing el
 6. Pitch: Married Rotterdam locksmiths Joost and Hanne Verbeek are suspected of kidnapping an heiress. Shunned by honest customers, they open doors for people with things to hide, and each room holds another trace of her. Every night someone changes their own locks.
    Objection: The hook is one puzzle: once we learn how the belongings get in, the story is over. It is a film or a short limited series.
 
-7. Pitch: Queen Isaude Carrow has lost the war for the crown and both her sons. The victor spares her on one condition: she must carry the dead home. At each keep she returns a family's fallen and answers for them, but refuses to open the last two coffins. Something from the forest follows the carts, and the keeps behind her fall silent.
+7. Pitch: Queen Isaude Carrow has lost the war for the crown and both her sons. The victor spares her on one condition: she must carry the dead home. At each keep she returns a family's fallen and answers for them, but refuses to open the last two coffins. Something from the forest follows, and the keeps behind her fall silent.
    Objection: It is one situation in one place with a grieving, passive lead. It suits a film better than a series that must keep going.
 
 8. Pitch: In Quito in 1974, four recruits to Ecuador's first women's police squad are given whistles and no cases, so they police their own families. They put Remedios Paz's former fiancé under surveillance, question an aunt's three suitors and raid a christening over a missing cake. Each investigation offends another relative, whose grievance becomes the next case. Remedios's mother keeps the files.

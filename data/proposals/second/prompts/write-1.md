@@ -174,7 +174,7 @@ B: Every winter for twenty years, a different resident of one somewhere town con
 
 p040
 A: Several simultaneous plotlines. The first story arc follows a war of succession among competing claimants for control of the group of the something, with other noble families fighting for independence from the throne. The second concerns the actions of the exiled scion to reclaim the throne; the third chronicles the threat of the impending winter, as well as the legendary creatures and fierce peoples of the somewhere.
-B: Queen someone has lost the war for the crown and both her sons. The victor spares her on one condition: she must carry the dead home. At each keep she returns a family's fallen and answers for them, but refuses to open the last two coffins. Something from the forest follows the carts, and the keeps behind her fall silent.
+B: Queen someone has lost the war for the crown and both her sons. The victor spares her on one condition: she must carry the dead home. At each keep she returns a family's fallen and answers for them, but refuses to open the last two coffins. Something from the forest follows, and the keeps behind her fall silent.
 
 p041
 A: someone interacts with historical characters in both his personal and political life, including mobsters, politicians, government agents, and the common folk who look up to him. The federal government also takes an interest in the bootlegging and other illegal activities in the area, sending agents to investigate possible mob connections as well as someone's lifestyle—expensive and lavish for a county political figure. The final season jumps ahead seven years to some time as something nears its end.
