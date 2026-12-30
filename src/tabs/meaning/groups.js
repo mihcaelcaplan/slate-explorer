@@ -19,11 +19,21 @@ export function unpack(s, n) {
 }
 export const signature = shows => { let a = 0x811c9dc5; for (const x of shows) for (let i = 0; i < x.id.length; i++) a = Math.imul(a ^ x.id.charCodeAt(i), 0x01000193) >>> 0; return a.toString(36); };
 
+// A group from storage, a file or an address is taken only in this shape; anything else in it is dropped.
+const say = (x, n) => (typeof x === 'string' ? x.slice(0, n) : ''), plain = o => (o && typeof o === 'object' && !Array.isArray(o) ? o : null);
+export function clean(g) {
+  if (!plain(g) || !/^[a-z0-9]{3,12}$/.test(g.id) || !say(g.name, 80) || !Array.isArray(g.shows)) return null; const m = plain(g.made) || {}, v = plain(m.view), t = plain(m.take);
+  return { id: g.id, name: say(g.name, 80), color: /^#[0-9a-f]{6}$/i.test(g.color) ? g.color : COLORS[0], shows: g.shows.filter(x => typeof x === 'string').slice(0, 20000), made: { from: say(m.from, 60) || 'group', lines: (Array.isArray(m.lines) ? m.lines : []).filter(x => typeof x === 'string').slice(0, 12).map(x => x.slice(0, 400)), at: say(m.at, 30),
+    ...(v && t && typeof t.t === 'string' ? { take: t, view: { layer: say(v.layer, 40), flat: !!v.flat, sel: (Array.isArray(v.sel) ? v.sel : []).filter(x => typeof x === 'string').slice(0, 2), filters: Object.fromEntries(Object.entries(plain(v.filters) || {}).filter(([k, x]) => /^[a-z0-9]{1,8}$/.test(k) && typeof x === 'string')) } } : {}) } };
+}
+const read = () => { try { const l = JSON.parse(localStorage.getItem(KEY)); return Array.isArray(l) ? l.map(clean).filter(Boolean) : []; } catch { return []; } };
+// For the notes file, from whichever tab is open: the groups of this device, and groups from a file added to them.
+export const carried = { get: read, set(list) { const own = read(), had = new Set(own.map(g => g.id)); try { localStorage.setItem(KEY, JSON.stringify([...own, ...(Array.isArray(list) ? list : []).map(clean).filter(g => g && !had.has(g.id) && had.add(g.id))])); } catch { return; } dispatchEvent(new Event(KEY)); } };
+
 export function createGroups({ shows, index, changed }) {
-  const good = g => g && typeof g.id === 'string' && /^[a-z0-9]{3,12}$/.test(g.id) && typeof g.name === 'string' && Array.isArray(g.shows), read = () => { try { const l = JSON.parse(localStorage.getItem(KEY)); return Array.isArray(l) ? l.filter(good) : []; } catch { return []; } };
   const order = signature(shows), sets = new WeakMap(); let own = read(), guests = [], stored = true, version = 0;
   const save = () => { version++; try { localStorage.setItem(KEY, JSON.stringify(own)); stored = true; } catch { stored = false; } };      // a sandboxed page keeps them for this visit only
-  addEventListener('storage', heard); function heard(e) { if (e.key === KEY) { own = read(); version++; changed(); } }
+  const heard = e => { if (e.type === KEY || e.key === KEY) { own = read(); guests = guests.filter(g => !own.some(x => x.id === g.id)); version++; changed(); } }; addEventListener('storage', heard); addEventListener(KEY, heard);
   const all = () => [...own, ...guests], find = id => all().find(g => g.id === id), rows = g => { if (!sets.has(g)) sets.set(g, new Set(g.shows.map(id => index.get(id)).filter(i => i != null))); return sets.get(g); };
   const fresh = name => { const used = new Set(all().map(g => g.name)); if (!used.has(name)) return name; let n = 2; while (used.has(`${name} ${n}`)) n++; return `${name} ${n}`; };
   const swap = (id, change) => { const f = l => l.map(g => (g.id === id ? { ...g, ...change } : g)); own = f(own); guests = f(guests); save(); };
@@ -32,13 +42,12 @@ export function createGroups({ shows, index, changed }) {
     keep(name, members, made) { const used = all().map(g => g.color), g = { id: Array.from(crypto.getRandomValues(new Uint8Array(5)), x => (x % 36).toString(36)).join(''), name: fresh(name), color: COLORS.find(c => !used.includes(c)) || COLORS[all().length % COLORS.length], shows: [...members].map(i => shows[i].id), made: { ...made, at: new Date().toISOString() } }; own.push(g); save(); return g; },
     rename(id, name) { if (name.trim()) swap(id, { name: name.trim().slice(0, 80) }); }, change: (id, members, made) => swap(id, { shows: [...members].map(i => shows[i].id), made }), drop(id) { own = own.filter(g => g.id !== id); guests = guests.filter(g => g.id !== id); save(); },
     adopt(id) { const g = guests.find(x => x.id === id); if (g) { guests = guests.filter(x => x !== g); own.push({ ...g, guest: undefined }); save(); } },
-    merge(list) { for (const g of list.filter(good)) if (!own.some(x => x.id === g.id)) { guests = guests.filter(x => x.id !== g.id); own.push(g); } save(); changed(); },
     // ---- the address ----
     // -> { text, left: ids that did not fit }
     write(ids) { let text = '', left = []; for (const id of ids) { const g = find(id); if (!g) continue; const s = [g.id, g.color.slice(1), order, pack(rows(g), shows.length), text64([...new TextEncoder().encode(g.name)]), text64([...new TextEncoder().encode(g.made?.from || '')])].join('.'); if (text.length + s.length > MOST) left.push(id); else text += (text ? '*' : '') + s; } return { text, left }; },
     // Groups of an address that are not on this device come in as guests. -> how many could not be read, being made on another set of shows.
-    read(text) { let lost = 0; for (const s of text.split('*').filter(Boolean)) { try { const [id, color, o, members, name, from] = s.split('.'), say = x => new TextDecoder().decode(new Uint8Array(from64(x || ''))); if (find(id)) continue; if (o !== order || !/^[0-9a-f]{6}$/.test(color)) { lost++; continue; } const g = { id, name: say(name).slice(0, 80) || 'a group', color: `#${color}`, shows: unpack(members, shows.length).map(i => shows[i].id), made: { from: say(from) || 'group', lines: ['It came with the address.'] }, guest: true }; if (good(g)) { guests.push(g); version++; } } catch { lost++; } } return lost; },
-    stop: () => removeEventListener('storage', heard),
+    read(text) { let lost = 0; for (const s of text.split('*').filter(Boolean)) { try { const [id, color, o, members, name, from] = s.split('.'), text_ = x => new TextDecoder().decode(new Uint8Array(from64(x || ''))); if (find(id)) continue; if (o !== order || !/^[0-9a-f]{6}$/.test(color)) { lost++; continue; } const g = clean({ id, name: text_(name) || 'a group', color: `#${color}`, shows: unpack(members, shows.length).map(i => shows[i].id), made: { from: text_(from), lines: ['It came with the address.'] } }); if (g) { guests.push({ ...g, guest: true }); version++; } } catch { lost++; } } return lost; },
+    stop() { removeEventListener('storage', heard); removeEventListener(KEY, heard); },
   };
 }
 
