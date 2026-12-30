@@ -88,6 +88,8 @@ def evaluate(name, y, R, groups, views, boring, year, footing, shuffled):
     jobs["only_all_facts"] = (engine.linear(zb(*facts.values())), None, None)
     jobs["text_minus_facts"] = (engine.linear(main), None, wide(facts))
     jobs["second_minus_facts"] = (engine.linear(second), None, wide(facts))
+    jobs["opening_minus_facts"] = (engine.linear(views["opening"]), None, wide(facts))
+    jobs["opening_second_minus_facts"] = (engine.linear(views["opening_second"]), None, wide(facts))
     jobs["text_minus_facts_and_wording"] = (engine.linear(main), None, wide(boring))
     jobs["text_same_years"] = (engine.linear(main), close, None)
     jobs["facts_plus_text"] = (engine.linear(zb(*facts.values())) + engine.linear(main), None, None)
@@ -126,6 +128,8 @@ def main():
 
     views = {"masked": vectors.embed("minilm", text, MODEL_DIR, 4), "second_model": vectors.embed("bge-small", text, MODEL_DIR, 4),
              "as_written": vectors.embed("minilm", [r["raw"] for r in R], MODEL_DIR, 4), "no_genre_words": vectors.embed("minilm", genre_text(text), MODEL_DIR, 4)}
+    short = [roster.opening(t) for t in text]
+    views.update(opening=vectors.embed("minilm", short, MODEL_DIR, 4), opening_second=vectors.embed("bge-small", short, MODEL_DIR, 4))
     say("embedded")
     gnames, G = genre_table(R)
     words = np.array([[np.log(len(r["raw"].split())), np.log(len(t.split()))] for r, t in zip(R, text)])

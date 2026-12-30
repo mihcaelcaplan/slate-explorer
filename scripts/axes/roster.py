@@ -29,6 +29,16 @@ def story(text, title=None):
     return " ".join(x for x in keep if x)
 
 
+AFTERWARDS = re.compile(r"\b(seasons?|series (?:two|three|four|[2-9])|later|subsequent\w*|eventually|over the years|continu\w+|return\w*|meanwhile)\b", re.I)
+
+
+def opening(text, words=35):
+    """Only what could have been written in the first week: no sentence about seasons or what came later, and the same
+    short length for all. Pages of long-running shows keep growing, so the full text partly knows how things turned out."""
+    keep = [x for x in SENTENCE.split(text) if not AFTERWARDS.search(x)] or [AFTERWARDS.sub("", text)]
+    return " ".join(" ".join(keep).split()[:words])
+
+
 def cached_ner(texts):
     path = os.path.join(HERE, ".cache", "ner.json")
     store = json.load(open(path)) if os.path.exists(path) else {}

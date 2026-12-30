@@ -15,6 +15,7 @@ const TESTS = [
   ['text_masked', 'Premise, names and brands hidden'], ['text_second_model', 'The same, by a second language model'],
   ['text_same_years', 'Comparing only shows from about the same year'], ['text_no_genre_words', 'Genre words hidden too'], ['text_as_written', 'Premise as written, names and all'],
   ['text_minus_facts', 'What is left once year, length, genre and format are taken out'], ['second_minus_facts', 'The same, by the second model'], ['text_minus_facts_and_wording', 'Small words and punctuation taken out as well'],
+  ['text_opening', 'Opening words only, nothing about seasons or what came later'], ['text_opening_second', 'The same, by the second model'], ['opening_minus_facts', 'Opening words with the facts taken out'], ['opening_second_minus_facts', 'The same, by the second model'],
   ['only_year', 'Release year alone'], ['only_length', 'Length of the premise alone'], ['only_genre', 'Listed genres alone'], ['only_format', 'Format alone: animated, not in English, miniseries, where on the page the premise stood'], ['only_studio', 'Which studio alone'], ['only_wording', 'Small words and punctuation alone'], ['only_all_facts', 'All facts together, wording left out'],
   ['strict', 'Premise'], ['strict_second', 'Premise, second model'], ['strict_facts', 'Facts together'], ['strict_minus_facts', 'Premise with the facts taken out'], ['strict_second_minus_facts', 'The same, by the second model'],
 ];
@@ -71,20 +72,22 @@ function drawAxes(el, { data, store, tooltip }, ax, gen) {
   function sentence(t) {
     const r = ax.targets[t]?.results, T = ax.targets[t];
     if (!r) return null;
-    const a = r.text_masked, m = r.text_minus_facts, m2 = r.second_minus_facts, plain = r.only_all_facts;
+    const a = r.text_masked, m = r.text_minus_facts, m2 = r.second_minus_facts, plain = r.only_all_facts, o = r.opening_minus_facts, o2 = r.opening_second_minus_facts;
+    const beyond = good(m) && good(m2), early = good(o) && good(o2);
     const head = !good(a) ? 'No. The premise does no better than luck.'
-      : good(m) && good(m2) ? 'Yes, and beyond plain facts.'
+      : beyond && early ? 'Yes, and beyond plain facts.'
+        : beyond ? 'Not fairly. The signal comes from text written after the outcome was known.'
         : plain.auc >= a.auc ? 'Yes, but plain facts do it better.'
           : 'Yes, but we cannot show that it goes beyond plain facts.';
     return h('li', {}, h('strong', {}, `${TARGET[t]}? ${head} `), `Given one show of each kind that it has never seen, it picks the right one ${pct(a.auc)} of the time. A coin gets 50%, luck can reach ${pct(a.chance_high)}, and year, length, genre and format alone get ${pct(plain.auc)}. `,
-      `With those taken out, the premise keeps ${pct(m.auc)} (p = ${m.p.toFixed(2)}); a second language model gets ${pct(m2.auc)} (p = ${m2.p.toFixed(2)}). `,
+      `With those taken out, the premise keeps ${pct(m.auc)} (p = ${m.p.toFixed(2)}); a second language model gets ${pct(m2.auc)} (p = ${m2.p.toFixed(2)}). From the opening words alone, with nothing about seasons or later events, ${pct(o.auc)} and ${pct(o2.auc)} are left. `,
       h('span', { class: 'muted' }, `${a.positive} ${T.positive}, ${a.n - a.positive} ${T.negative}.`));
   }
   put(verdict,
     ax.draft ? h('p', { class: 'error', style: 'padding:0' }, 'Draft on the 24 detailed shows only. Nothing below counts until the full rosters are in.') : null,
     h('p', {}, `${ax.counts.shows} scripted shows: ${ax.counts.apple} Apple, ${ax.counts.hbo} HBO from 2015 on. `, tag(ax.evidence)),
     h('ul', {}, Object.keys(TARGET).map(sentence)),
-    h('p', { class: 'muted' }, `Left out because Wikipedia has no premise, or too little story in it: ${ax.counts.left_out.apple.length} Apple, ${ax.counts.left_out.hbo.length} HBO.`));
+    h('p', { class: 'muted' }, `Left out because Wikipedia has no premise, or too little story in it: ${ax.counts.left_out.apple.length} Apple, ${ax.counts.left_out.hbo.length} HBO.${ax.older_hbo ? ` The last two questions also use ${ax.older_hbo.shows} HBO shows from 2005 to 2014. Pages of long-running shows keep growing, which is why the opening words are tested on their own.` : ''}`));
 
   // ---- every check, on one scale ----
   function drawTests() {

@@ -46,10 +46,12 @@ procedure. The regularisation is chosen inside the training shows only.
 | `only_format`, `only_all_facts` | Animated, not in English, miniseries, where on the page the premise came from; and all plain facts together. |
 | `text_minus_facts`, `second_minus_facts` | Is anything left once year, length, genre and format are taken out of the vectors? What they predict is learned from the training shows only. |
 | `text_minus_facts_and_wording` | The same with small words and punctuation taken out as well. |
+| `text_opening`, `opening_minus_facts` (and `_second`) | The first 35 words, without sentences about seasons or what came later. Wikipedia pages are edited after a show succeeds or fails, so the full text partly knows the outcome. For cancelled and one season, believe these rows and not the full premise. |
 | `strict`, `strict_*` | The same tests on English, live-action shows from 2019 on only. |
 | `text_same_years` | Counting only pairs first released within a year of each other. |
 
-Two more targets run through the same tests: cancelled, and one season against three or more. For those, the studio is
+Two more targets run through the same tests: cancelled, and one season against three or more. They also use the HBO
+shows from 2005 to 2014, which the studio question, the axes and the judge leave out. For those, the studio is
 one of the boring facts.
 
 **Axes** are the main directions left when the studio direction is taken out. One holds if it is found again when a
