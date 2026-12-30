@@ -74,6 +74,14 @@ Y = load("public/data/map-cards.json"); near = lambda names, of, rest: (lambda t
 r = [x["name"] for x in Y["regions"]]; classes("myths", "Myth", "nearest region of myth", r, [r[k] if k >= 0 else None for k in Y["region"]], "closeness in words, not descent; the seven commonest have a colour", dict(tag="calculated", method="Engine, question and theme texts of shows and myths, public/data/map-myths.json."), **near(r, Y["region"], "other regions"))
 m, of = Y["motifs"], [x[0] if x else -1 for x in Y["motif"]]; classes("motif", "Myth", "nearest motif", m, [m[k] if k >= 0 else None for k in of], "only where the words lie close; closeness in words, not descent", Y["motif_evidence"], **near(m, of, "other motifs"))
 
+# ---- scores: critics and audience, never blended. IMDb is not here: scripts/scores/private.py adds it to a private copy ----
+F = os.path.join(ROOT, "data/scores/scores.json")
+if os.path.exists(F):
+    S = load("data/scores/scores.json")["shows"]; crit = [S.get(u, {}).get("critics", {}) for u in ids]; aud = [S.get(u, {}).get("audience", {}).get("tvmaze") for u in ids]; ENDS = ["lower score", "higher score"]
+    scale("critics", "Scores", "critics’ score", [c.get("score") for c in crit], ENDS, "Rotten Tomatoes (share of good reviews) and Metacritic (average mark), averaged; as the show’s Wikipedia page gives them", dict(tag="calculated", method="data/scores/scores.json: seasons averaged first, then the two sites."))
+    out["critics"]["parts"] = {"Rotten Tomatoes": [c.get("rotten_tomatoes") for c in crit], "Metacritic": [c.get("metacritic") for c in crit]}
+    scale("audience", "Scores", "audience score", aud, ENDS, "viewers’ rating on TVmaze, times ten", dict(tag="fact", reason="TVmaze (tvmaze.com), CC BY-SA; data/scores/scores.json.")); out["audience"]["parts"] = {"TVmaze": aud}
+
 json.dump(dict(layers=out), open(os.path.join(ROOT, "public/data/map-layers.json"), "w"), ensure_ascii=False, separators=(",", ":"))
 for k, x in out.items(): print(k, x["have"], dict(zip(x["classes"], [x["values"].count(i) for i in range(len(x["classes"]))])) if x["kind"] == "class" else sorted(v for v in x["values"] if v is not None)[:: max(1, x["have"] // 6)])
 print(os.path.getsize(os.path.join(ROOT, "public/data/map-layers.json")) // 1024, "KB")
