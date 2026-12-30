@@ -28,7 +28,7 @@
 .seat { flex: none; position: relative; z-index: 3; height: 0; } .map-key { position: absolute; left: 8px; bottom: 8px; max-width: min(620px, 70%); max-height: 58vh; overflow: auto; background: #fffe; border: 1px solid var(--line); border-radius: 6px; padding: 6px 10px; font-size: 13px; }
 .map-key p { margin: 2px 0; max-width: none; } .map-key .items { display: flex; flex-wrap: wrap; gap: 3px 13px; align-items: center; } .verdict { font-weight: 600; }
 .nothing { position: absolute; z-index: 4; inset: 0; margin: auto; width: min(360px, 88%); height: fit-content; background: #fff; border: 1px solid #8a8a8a; border-radius: 8px; padding: 14px 16px; text-align: center; }
-.radius { display: inline-flex; align-items: center; gap: 6px; font-size: 13px; } .radius input { width: 110px; } .map-key [tabindex] { border-radius: 4px; cursor: context-menu; }
+.radius { display: inline-flex; align-items: center; gap: 6px; font-size: 13px; } .radius input { width: 110px; margin: 0; } .radius label { display: inline-flex; align-items: center; gap: 6px; } .map-key [tabindex] { border-radius: 4px; cursor: context-menu; }
 .night .map-key { background: #0d1320dd; color: #eef2f8; border-color: #2a3750; } .night .map-key .muted { color: #aebccd; } .night .map-key button { background: none; color: inherit; }
 
 .ask { padding: 0; width: 26px; height: 26px; border-radius: 50%; line-height: 1; } .words { font-size: 13px; color: var(--ink2); margin: 1px 0 6px; max-width: 68ch; }
@@ -39,6 +39,7 @@
 .first { container-type: inline-size; } .bar button { white-space: nowrap; }
 @container (max-width: 1080px) { .bar .pick > span { display: none; } .find { flex-basis: 150px; } .bar .pick select { max-width: 150px; } .bar, .dyn { gap: 6px; } .bar button { padding: 4px 8px; } }
 @media (max-width: 760px) {
+  .radius input { width: 58px; } .radius .told { display: none; }
   .first { padding: 6px 8px 0; } .dyn { display: none; } .find { flex: 1; } .bar input, .bar button { min-height: 44px; }
   .on-line .as-link { order: -1; } .on-line strong { order: -2; } .on-line { flex-wrap: nowrap; overflow-x: auto; scrollbar-width: none; } .on-line > * { flex: none; } .on-chip { min-height: 36px; }
   .foot { display: flex; margin: 0 -8px; border-top: 1px solid var(--axis); } .foot button { flex: 1; border: 0; border-radius: 0; min-height: 50px; padding: 2px; border-top: 3px solid transparent; } .foot button[aria-expanded=true] { border-top-color: var(--ink); font-weight: 600; }
