@@ -13,6 +13,7 @@ from roster import mask, vectors, MODEL_DIR
 
 CACHE = os.path.join(HERE, ".cache"); OUT = os.path.join(ROOT, "data", "twists")
 BRANCHES = ("lane/pool-a", "lane/pool-b")
+FIELD = os.environ.get("TWIST_FIELD", "opening")      # "premise": the first words of the premise wherever there is one; tried, see README
 WORDS = 35                       # the cut scripts/axes uses: what could have been written in the first week
 OWNER = {"apple": "apple", "hbo": "hbo"}
 
@@ -115,7 +116,9 @@ def load():
     N = roster.masked(more, [r["id"] for r in R], titles=[r["title"] for r in R]); keep = []
     for r, w, m, n in zip(R, raw, M, N):
         m = telling(m)
-        if len(roster.opening(m, WORDS).split()) < 20 and n: m = telling(n) if len(telling(n).split()) > len(m.split()) else m
+        r["text_from"] = "opening_text" if r["opening_raw"] else "premise_text, first words"
+        if FIELD == "premise" and n: m = telling(n); r["text_from"] = "premise_text, first words"
+        elif len(roster.opening(m, WORDS).split()) < 20 and n and len(telling(n).split()) > len(m.split()): m = telling(n); r["text_from"] = "premise_text, first words"
         m = re.sub(r"\s*\((?:someone|something|somewhere|a group|[\s,&]|and|as)+\)", "", m)        # the cast in brackets, already masked
         r["text"] = roster.opening(m, WORDS); r["named"] = " ".join(w.split()[:WORDS])
         r["kinds"] = [k for k, e in GRE.items() if any(e.search(str(g)) for g in r["genres"] + [r["list_genre"] or ""])] or ["other"]
