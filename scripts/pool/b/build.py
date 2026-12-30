@@ -4,7 +4,7 @@ Everything is copied from Wikipedia; nothing is written by hand or by a model. S
   scripts/pool/b/dump.sh               reads Wikipedia's bulk dump into .cache/dump (about 35 minutes, no API)
   python3 scripts/pool/b/build.py      writes records from what is there, using all processors. Works on part of the dump too
 """
-import collections, glob, json, multiprocessing, os, re, sys, unicodedata
+import collections, glob, json, multiprocessing, os, re, subprocess, sys, tempfile, unicodedata
 import parse as P
 
 HERE = os.path.dirname(os.path.abspath(__file__)); ROOT = os.path.abspath(os.path.join(HERE, "..", "..", ".."))
@@ -89,6 +89,8 @@ def read(page):
     sf = f"{form or ''} | {sd or ''}"
     if gu and not made_up and (not gs or cu or re.search(UNSCRIPTED, sf, re.I)): return out("not scripted")
     if re.search(UNSCRIPTED, sf, re.I) and not made_up and not re.search(r"drama|sitcom|soap|serial|thriller|fiction|animat|anime", sf, re.I): return out("not scripted")
+    if not gs and re.search(r"entertainment|popular science|science (?:show|programme)|documentary series|\bpresented by|\bhosted by", sf + " " + (ident.text if ident else ""), re.I) and not re.search(r"sitcom|drama|sketch|animat|puppet", sf, re.I): return out("not scripted")
+    if re.search(r"nature documentary|\breality\b|current affairs|talk show|talent show|quiz|game show|panel (?:show|game)|cookery|cooking", g + " " + (form or ""), re.I) and not re.search(r"sitcom|\bdramas?\b|mockumentary|parody|spoof|fiction|sketch|soap|animat|anime", g + " " + (form or ""), re.I): return out("not scripted")
     if cu and not gs and not made_up: return out("not scripted")
     if not gs and not cs and not re.search(SCRIPTED, sf, re.I): return out("nothing on the page says that it is scripted")
     if re.search(r"\bpre-?school|\bnursery\b|\btoddlers?\b", head + catline, re.I): return out("preschool")
@@ -97,7 +99,7 @@ def read(page):
     if (la or ("9999" if running else fr)) < "1980": return out("ended before 1980")
 
     rev = f"https://en.wikipedia.org/w/index.php?oldid={page['revid']}"
-    fact = lambda **k: dict(tag="fact", source=rev, date=TODAY, **k)
+    fact = lambda **k: dict(tag="fact", **k)            # the source of every fact is evidence["page"]
     me = dict(page=page["title"], names={P.norm(title), P.norm(P.text_of(box.get("show_name") or box.get("name") or title))}); log = []
     boxed, related = P.from_box(box, me)
     lin = boxed + P.from_lead(paras, me, log) + P.franchises(paras, me, log) + P.body_inspired(text, title, me, log)
@@ -135,7 +137,7 @@ def read(page):
     ev["related"] = fact(reason="Infobox 'related' and 'followed by': Wikipedia gives no direction, so these are not parents.")
     ev["lineage_categories"] = fact(reason="The page's own categories about where the show came from.")
     if other: ev["pool_overlap"] = calc("US networks in the infobox, which pool A covers.")
-    rec["evidence"] = ev
+    rec["evidence"] = {"page": dict(tag="fact", source=rev, date=TODAY, reason="The source of every field tagged fact, unless it names another."), **ev}
     return "keep", rec, [dict(show=page["title"], **x) for x in log]
 
 
@@ -180,12 +182,16 @@ NOT_WORK = r"\b(?:city|town|country|county|village|borough|region|state|suburb|i
 BARE = r"(?:the |an? )?(?:\d{4} )?(?:[a-z][\w'-]* ?)+$|\d{4} [A-Z]?\w+(?: \w+)?$|.*\b(?:same|similar) (?:name|title)|.*\beponymous"
 
 
+CREDIT = r"\b(?:original |an? )?(?:idea|concept|characters?|story|format|scripts?|creation)s? (?:\w+ )?(?:by|from|of)\b|\b(?:created|devised|conceived|originated) by\b"
+
+
 def settle(x, page, desc, rec):
     """What a link in running text points at. Wikipedia's own short description of the target decides; nothing is guessed.
     Returns False when the target is not a work, a character or a life the show could come from."""
     s = x.get("sentence") or x["stated"]; t = x["title"]; same = re.search(r"\bof the same (?:name|title)|\beponymous|\bsame-titled|\bsame[- ]named", s, re.I)
     if re.search(r"\b(?:appear\w*|seem\w*|thought|believed|rumou?red|said) to (?:be|have been) (?:\w+ )?(?:based|inspired)", s) and not re.match(r"\W*(?:The|This) (?:series|show|programme|drama|sitcom)", s): return False
     if x["where"] == "lead" and x["kind"] in ("based_on", "remake_of") and re.search(r"\b(?:with|unlike|like|against|than|as|to|rivalry) an? (?:\w+ )?adaptation of|\b(?:feature film|film|movie|stage|radio|American|US|U\.S\.) (?:adaptation|version|remake) of", s) and not re.search(r"^[^.]{0,60}\b(?:is|was) an?\b", s): return False
+    if x["kind"] == "based_on" and (t is None or re.search(r"^(?:an? |the )?(?:original )?(?:idea|concept|characters?|format|story|series|creation)s?\b", t, re.I)) and re.search(CREDIT, x["stated"] + " | " + s, re.I): return False
     if x.get("target_type") == "short": x["target_type"] = None
     if t is None:
         if same: x["title"], x["title_from"] = rec["title"], "the page says 'of the same name'"
@@ -213,6 +219,49 @@ def settle(x, page, desc, rec):
     return True
 
 
+TV = r"\b(?:television|TV|sitcom|soap opera|telenovela|miniseries|web series|anime (?:television )?series|streaming)\b"
+
+
+def other_pools():
+    """{Wikipedia page url: record path} for data/roster and for pool A as it now stands on its branch."""
+    got = {}
+    for f in glob.glob(os.path.join(ROOT, "data", "roster", "*", "*.json")):
+        u = json.load(open(f)).get("wikipedia_url")
+        if u: got[u] = "roster/" + "/".join(f.split(os.sep)[-2:])[:-5]
+    with tempfile.TemporaryDirectory() as d:
+        a = subprocess.run(["git", "-C", ROOT, "archive", "origin/lane/pool-a", "data/pool"], capture_output=True)
+        if a.returncode: print("pool A has no records yet"); return got
+        subprocess.run(["tar", "-x", "-C", d], input=a.stdout, check=True)
+        for f in glob.glob(os.path.join(d, "data", "pool", "*", "*.json")):
+            r = json.load(open(f)); net = f.split(os.sep)[-2]
+            if net not in OURS and net != "_targets" and r.get("wikipedia_url"): got.setdefault(r["wikipedia_url"], net + "/" + os.path.basename(f)[:-5])
+    return got
+
+
+def _pages(f):
+    out = []
+    for l in open(f):
+        t = json.loads(l[:l.index(', "pageid"')] + "}")["title"]
+        if t in WANT: out.append(json.loads(l))
+    return out
+
+
+def stub(page):
+    """A thin record for a show that one of ours names as its parent and that no pool holds."""
+    text = P.no_comments(page["text"]); box = P.infobox(text); paras = P.lead(text); form = P.form(paras); title, dis = split_title(page["title"])
+    if not box: return None
+    if form and re.search(WORK, form, re.I) and not re.search(TV + r"|\b(?:show|programme|program|serial|animated|cartoon)\b", form, re.I): return None
+    if form and re.search(r"\b(?:film|movie)\b", form, re.I) and not re.search(r"\bseries\b|\bpart", form, re.I): return None
+    d = P.dates(box.get("first_aired") or box.get("released") or box.get("first_run")); y = sorted(re.findall(r"\b((?:19|20)\d\d)\b[\w' -]* debuts", " | ".join(P.categories(text))))
+    parts, op = P.opening(paras, P.premise_section(text), title); nets = P.plain_items(box.get("network") or box.get("channel") or "")
+    rev = f"https://en.wikipedia.org/w/index.php?oldid={page['revid']}"; f = dict(tag="fact")
+    return dict(id=slug(title) + (f"-{dis}" if dis else ""), title=title, network="_targets", networks=nets, first_release=min((x for x in d if x != "present"), default=y[0] if y else None), genres=P.plain_items(box.get("genre")), format=form,
+                wikipedia_url="https://en.wikipedia.org/wiki/" + page["title"].replace(" ", "_"), opening_text=op, opening_parts=[dict(source=p["source"], words=len(p["text"].split()), cut=p["cut"]) for p in parts], opening_leaks=P.leaks(op), named_by=[],
+                page=dict(title=page["title"], url=rev, revid=page["revid"], revised=page["timestamp"], fetched=TODAY, dump=DUMPED), licence=LICENCE, changes=CHANGES,
+                evidence={"page": dict(tag="fact", source=rev, date=TODAY, reason="The source of every field tagged fact."), **{k: f for k in ("title", "networks", "first_release", "genres", "format", "wikipedia_url", "opening_text")},
+                          "opening_parts": dict(tag="calculated", method="Recorded by scripts/pool/b while copying the text."), "opening_leaks": dict(tag="calculated", method="Word list in scripts/pool/b/parse.py."), "named_by": dict(tag="calculated", method="Records in this pool whose lineage names this show.")})
+
+
 def tidy_links(rec, true, ids, dropped):
     """As in pool A: merge what infobox and lead both say, give every target its real page, drop links to the show itself."""
     url = lambda p: "https://en.wikipedia.org/wiki/" + p.replace(" ", "_") if p else None
@@ -224,7 +273,7 @@ def tidy_links(rec, true, ids, dropped):
     for x in rec["lineage"]:
         page, desc, real = target(x)
         if page and page == rec["page"]["title"]: continue
-        if not settle(x, page, desc, rec): dropped.append(dict(show=rec["page"]["title"], kind=x["kind"], why=f"the linked page is not a work: {x['title']} ({desc})", sentence=x.get("sentence") or x["stated"])); continue
+        if not settle(x, page, desc, rec): dropped.append(dict(show=rec["page"]["title"], kind=x["kind"], why=f"creator credit, or the target is not a work: {x['title']} ({desc})", sentence=x.get("sentence") or x["stated"])); continue
         if not x["link"]: page = desc = None
         name = x["title"]; key = (x["kind"], page or P.norm(name or x["stated"]))
         same = next((k for k in done if k[0] == x["kind"] and (k == key or (name and P.norm(name) == P.norm(done[k]["title"] or "") and (not page or not done[k]["wikipedia_url"])))), None)
@@ -269,13 +318,30 @@ def main():
         while r["id"] in used: r["id"] += "-b"
         used.add(r["id"])
     true = resolve({up(x["link"]) for r in recs for x in r["lineage"] + r["related"] if x["link"]})
-    ids = {r["page"]["title"]: f"{r['network']}/{r['id']}" for r in recs}
+    ids = {u.split("/wiki/")[1].replace("_", " "): v for u, v in other_pools().items()}
+    ids.update({r["page"]["title"]: f"{r['network']}/{r['id']}" for r in recs})
     for r in recs: tidy_links(r, true, ids, logs)
+    # shows named as a parent that no pool holds get a stub, so a declared parent can always be found
+    page_of = lambda x: x["wikipedia_url"].split("/wiki/")[1].replace("_", " ") if x["wikipedia_url"] else None
+    missing = {page_of(x) for r in recs for x in r["lineage"] if x["wikipedia_url"] and not x["pool_id"]}
+    with multiprocessing.Pool(4, _want, (missing,)) as pool: stubs = [z for l in pool.imap_unordered(_pages, files) for z in map(stub, l) if z]
+    stubs.sort(key=lambda z: (z["first_release"] or "9", z["page"]["title"])); taken = set(); byurl = {}
+    for z in stubs:
+        while z["id"] in taken: z["id"] += "-" + (z["first_release"] or "b")[:4]
+        taken.add(z["id"]); byurl[z["wikipedia_url"]] = z
+    for r in recs:
+        for x in r["lineage"]:
+            z = byurl.get(x["wikipedia_url"])
+            if z and not x["pool_id"]: x["pool_id"] = "_targets/" + z["id"]; z["named_by"].append(f"{r['network']}/{r['id']}")
+            x["target_is_show"] = bool(x["pool_id"])
     keep = set()
     for r in recs:
         d = os.path.join(OUT, r["network"]); os.makedirs(d, exist_ok=True); f = os.path.join(d, r["id"] + ".json"); keep.add(f)
         with open(f, "w") as h: h.write(json.dumps(r, indent=2, ensure_ascii=False) + "\n")
-    for n in OURS:                                                  # records this script wrote earlier under another name
+    for z in stubs:
+        d = os.path.join(OUT, "_targets"); os.makedirs(d, exist_ok=True); f = os.path.join(d, z["id"] + ".json"); keep.add(f)
+        with open(f, "w") as h: h.write(json.dumps(z, indent=2, ensure_ascii=False) + "\n")
+    for n in OURS + ["_targets"]:                                   # records this script wrote earlier under another name
         d = os.path.join(OUT, n)
         for f in os.listdir(d) if os.path.isdir(d) else []:
             if os.path.join(d, f) not in keep: os.remove(os.path.join(d, f))
@@ -285,6 +351,8 @@ def main():
     print(len(files), "dump files,", len(recs), "records", dict(C(r["network"] for r in recs)))
     print("decades", sorted(C(r["first_release"][:3] + "0s" for r in recs).items()))
     print("premise", pc(lambda r: r["premise_text"]), "opening", pc(lambda r: r["opening_text"]), "opening says what it is about", pc(lambda r: r["opening_about"]), "lineage", pc(lambda r: r["lineage"]), "related", pc(lambda r: r["related"]))
+    show = [(r, x) for r in recs for x in r["lineage"] if x["target_is_show"]]
+    print("links", sum(len(r["lineage"]) for r in recs), "| to a show", len(show), "from", len({r["id"] for r, _ in show}), "records", dict(C(x["kind"] for _, x in show)), "| target held by", dict(C("ours" if x["pool_id"].split("/")[0] in OURS else "roster" if x["pool_id"].startswith("roster") else "stub" if x["pool_id"].startswith("_") else "pool A" for _, x in show)), "| stubs", len(stubs), "| without a page", sum(not x["wikipedia_url"] for r in recs for x in r["lineage"]))
     print("lineage kinds", C(x["kind"] for r in recs for x in r["lineage"]).most_common()); print("left out", C(x["why"] for x in outs).most_common())
 
 

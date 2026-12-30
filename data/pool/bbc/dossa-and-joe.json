@@ -58,78 +58,56 @@
   "licence": "CC BY-SA 4.0, by the contributors to the Wikipedia page listed",
   "changes": "Markup, links and footnotes removed. Wording unchanged. Whole sentences, except where opening_parts says a sentence was cut short.",
   "evidence": {
-    "title": {
+    "page": {
       "tag": "fact",
       "source": "https://en.wikipedia.org/w/index.php?oldid=1387280812",
-      "date": "2026-12-30"
+      "date": "2026-12-30",
+      "reason": "The source of every field tagged fact, unless it names another."
+    },
+    "title": {
+      "tag": "fact"
     },
     "wikipedia_url": {
-      "tag": "fact",
-      "source": "https://en.wikipedia.org/w/index.php?oldid=1387280812",
-      "date": "2026-12-30"
+      "tag": "fact"
     },
     "networks": {
-      "tag": "fact",
-      "source": "https://en.wikipedia.org/w/index.php?oldid=1387280812",
-      "date": "2026-12-30"
+      "tag": "fact"
     },
     "network": {
       "tag": "fact",
-      "source": "https://en.wikipedia.org/w/index.php?oldid=1387280812",
-      "date": "2026-12-30",
       "reason": "Filed by Wikipedia category; the infobox does not name a network."
     },
     "seasons": {
-      "tag": "fact",
-      "source": "https://en.wikipedia.org/w/index.php?oldid=1387280812",
-      "date": "2026-12-30"
+      "tag": "fact"
     },
     "episodes": {
       "tag": "fact",
-      "source": "https://en.wikipedia.org/w/index.php?oldid=1387280812",
-      "date": "2026-12-30",
       "reason": "Not stated in the infobox."
     },
     "genres": {
-      "tag": "fact",
-      "source": "https://en.wikipedia.org/w/index.php?oldid=1387280812",
-      "date": "2026-12-30"
+      "tag": "fact"
     },
     "running": {
-      "tag": "fact",
-      "source": "https://en.wikipedia.org/w/index.php?oldid=1387280812",
-      "date": "2026-12-30"
+      "tag": "fact"
     },
     "country": {
-      "tag": "fact",
-      "source": "https://en.wikipedia.org/w/index.php?oldid=1387280812",
-      "date": "2026-12-30"
+      "tag": "fact"
     },
     "language": {
-      "tag": "fact",
-      "source": "https://en.wikipedia.org/w/index.php?oldid=1387280812",
-      "date": "2026-12-30"
+      "tag": "fact"
     },
     "short_description": {
-      "tag": "fact",
-      "source": "https://en.wikipedia.org/w/index.php?oldid=1387280812",
-      "date": "2026-12-30"
+      "tag": "fact"
     },
     "first_release": {
-      "tag": "fact",
-      "source": "https://en.wikipedia.org/w/index.php?oldid=1387280812",
-      "date": "2026-12-30"
+      "tag": "fact"
     },
     "last_release": {
       "tag": "fact",
-      "source": "https://en.wikipedia.org/w/index.php?oldid=1387280812",
-      "date": "2026-12-30",
       "reason": "Year only, from the page's 'endings' category."
     },
     "format": {
       "tag": "fact",
-      "source": "https://en.wikipedia.org/w/index.php?oldid=1387280812",
-      "date": "2026-12-30",
       "reason": "The words after 'is a' or 'was a' in the first sentence of the lead."
     },
     "childrens": {
@@ -149,14 +127,10 @@
       "method": "True when the infobox names languages and English is not one of them."
     },
     "premise_text": {
-      "tag": "fact",
-      "source": "https://en.wikipedia.org/w/index.php?oldid=1387280812",
-      "date": "2026-12-30"
+      "tag": "fact"
     },
     "opening_text": {
       "tag": "fact",
-      "source": "https://en.wikipedia.org/w/index.php?oldid=1387280812",
-      "date": "2026-12-30",
       "reason": "Copied from the page; which sentences, and where the first is cut, is decided by the word rules in scripts/pool/b/parse.py."
     },
     "premise_from": {
@@ -185,20 +159,14 @@
     },
     "lineage": {
       "tag": "fact",
-      "source": "https://en.wikipedia.org/w/index.php?oldid=1387280812",
-      "date": "2026-12-30",
       "reason": "Only links the infobox or lead states, or a footnoted 'inspired by' further down; each entry carries the words that state it."
     },
     "related": {
       "tag": "fact",
-      "source": "https://en.wikipedia.org/w/index.php?oldid=1387280812",
-      "date": "2026-12-30",
       "reason": "Infobox 'related' and 'followed by': Wikipedia gives no direction, so these are not parents."
     },
     "lineage_categories": {
       "tag": "fact",
-      "source": "https://en.wikipedia.org/w/index.php?oldid=1387280812",
-      "date": "2026-12-30",
       "reason": "The page's own categories about where the show came from."
     },
     "parent_named_in": {

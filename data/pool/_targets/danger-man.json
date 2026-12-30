@@ -1,0 +1,85 @@
+{
+  "id": "danger-man",
+  "title": "Danger Man",
+  "network": "_targets",
+  "networks": [
+    "ITV"
+  ],
+  "first_release": "1960-09-11",
+  "genres": [
+    "Spy",
+    "Action-adventure"
+  ],
+  "format": "British espionage television series",
+  "wikipedia_url": "https://en.wikipedia.org/wiki/Danger_Man",
+  "opening_text": "Danger Man (retitled Secret Agent in the United States for the revived series, and Destination Danger and John Drake in other overseas markets) is a British espionage television series\nThe series revolves around the character of John Drake, a skilled and intelligent secret agent who takes on dangerous and complex assignments.",
+  "opening_parts": [
+    {
+      "source": "lead",
+      "words": 29,
+      "cut": true
+    },
+    {
+      "source": "section: premise",
+      "words": 22,
+      "cut": false
+    }
+  ],
+  "opening_leaks": [
+    "revived"
+  ],
+  "named_by": [
+    "itv/danger-mouse-1981"
+  ],
+  "page": {
+    "title": "Danger Man",
+    "url": "https://en.wikipedia.org/w/index.php?oldid=1387279467",
+    "revid": 1387279467,
+    "revised": "2026-11-23T07:29:52Z",
+    "fetched": "2026-12-30",
+    "dump": "2026-12-01"
+  },
+  "licence": "CC BY-SA 4.0, by the contributors to the Wikipedia page listed",
+  "changes": "Markup, links and footnotes removed. Wording unchanged. Whole sentences, except where opening_parts says a sentence was cut short.",
+  "evidence": {
+    "page": {
+      "tag": "fact",
+      "source": "https://en.wikipedia.org/w/index.php?oldid=1387279467",
+      "date": "2026-12-30",
+      "reason": "The source of every field tagged fact."
+    },
+    "title": {
+      "tag": "fact"
+    },
+    "networks": {
+      "tag": "fact"
+    },
+    "first_release": {
+      "tag": "fact"
+    },
+    "genres": {
+      "tag": "fact"
+    },
+    "format": {
+      "tag": "fact"
+    },
+    "wikipedia_url": {
+      "tag": "fact"
+    },
+    "opening_text": {
+      "tag": "fact"
+    },
+    "opening_parts": {
+      "tag": "calculated",
+      "method": "Recorded by scripts/pool/b while copying the text."
+    },
+    "opening_leaks": {
+      "tag": "calculated",
+      "method": "Word list in scripts/pool/b/parse.py."
+    },
+    "named_by": {
+      "tag": "calculated",
+      "method": "Records in this pool whose lineage names this show."
+    }
+  }
+}

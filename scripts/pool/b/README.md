@@ -26,3 +26,13 @@ HBO or Apple first, US channel first (pool A), pages about a book or franchise t
 
 `elsewhere_first` marks a show the infobox lists first on a network outside this pool. Join to pool A and `data/roster` on `wikipedia_url`.
 `parse_a.py` is a snapshot of pool A's parser; `parse.py` adds what British wording needs ("series" for a season, "dramatisation").
+
+**Shows named as parents.** `pool_id` on a link points at this pool, pool A (read from its branch at each build), `data/roster`, or
+`_targets/`: a thin stub, written when a page names a television show that no pool holds. `target_is_show` marks those links; they are what
+a parent finder can be scored on. Credits such as "an original idea by X" or "created by X" are not parents and are dropped.
+
+**Evidence.** `evidence.page` is the source of every field tagged `fact`; the other entries carry only the tag and, where there is
+something to say, a reason or method.
+
+**Any article by title.** `lookup.py` reads any Wikipedia article from the same dump without the API: `python3 scripts/pool/b/lookup.py
+"Idris Elba"`, or `from lookup import pages`. The first run downloads the dump's index (about 270 MB).

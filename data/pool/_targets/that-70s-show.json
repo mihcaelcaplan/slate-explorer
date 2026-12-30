@@ -1,0 +1,87 @@
+{
+  "id": "that-70s-show",
+  "title": "That '70s Show",
+  "network": "_targets",
+  "networks": [
+    "Fox"
+  ],
+  "first_release": "1998-08-23",
+  "genres": [
+    "Teen sitcom"
+  ],
+  "format": "American television teen sitcom",
+  "wikipedia_url": "https://en.wikipedia.org/wiki/That_'70s_Show",
+  "opening_text": "That '70s Show is an American television teen sitcom\nThe series focuses on the lives of a group of six teenage friends living in the fictional town of Point Place, Wisconsin, from 1976 to 1979.\nThe ensemble cast features Topher Grace, Mila Kunis, Ashton Kutcher, Danny Masterson, Laura Prepon, Wilmer Valderrama, Lisa Robin Kelly, Debra Jo Rupp, Kurtwood Smith, Don Stark, Tommy Chong, and Tanya Roberts.",
+  "opening_parts": [
+    {
+      "source": "lead",
+      "words": 9,
+      "cut": true
+    },
+    {
+      "source": "lead",
+      "words": 26,
+      "cut": false
+    },
+    {
+      "source": "lead",
+      "words": 31,
+      "cut": false
+    }
+  ],
+  "opening_leaks": [],
+  "named_by": [
+    "itv/days-like-these"
+  ],
+  "page": {
+    "title": "That '70s Show",
+    "url": "https://en.wikipedia.org/w/index.php?oldid=1387256059",
+    "revid": 1387256059,
+    "revised": "2026-11-23T04:52:23Z",
+    "fetched": "2026-12-30",
+    "dump": "2026-12-01"
+  },
+  "licence": "CC BY-SA 4.0, by the contributors to the Wikipedia page listed",
+  "changes": "Markup, links and footnotes removed. Wording unchanged. Whole sentences, except where opening_parts says a sentence was cut short.",
+  "evidence": {
+    "page": {
+      "tag": "fact",
+      "source": "https://en.wikipedia.org/w/index.php?oldid=1387256059",
+      "date": "2026-12-30",
+      "reason": "The source of every field tagged fact."
+    },
+    "title": {
+      "tag": "fact"
+    },
+    "networks": {
+      "tag": "fact"
+    },
+    "first_release": {
+      "tag": "fact"
+    },
+    "genres": {
+      "tag": "fact"
+    },
+    "format": {
+      "tag": "fact"
+    },
+    "wikipedia_url": {
+      "tag": "fact"
+    },
+    "opening_text": {
+      "tag": "fact"
+    },
+    "opening_parts": {
+      "tag": "calculated",
+      "method": "Recorded by scripts/pool/b while copying the text."
+    },
+    "opening_leaks": {
+      "tag": "calculated",
+      "method": "Word list in scripts/pool/b/parse.py."
+    },
+    "named_by": {
+      "tag": "calculated",
+      "method": "Records in this pool whose lineage names this show."
+    }
+  }
+}

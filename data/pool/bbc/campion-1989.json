@@ -49,10 +49,10 @@
     {
       "kind": "based_on",
       "title": "Albert Campion",
-      "wikipedia_url": null,
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Albert_Campion",
       "by": null,
       "target_type": "novels",
-      "target_description": null,
+      "target_description": "Fictional character in novels by Margery Allingham",
       "title_from": null,
       "stated": "adapted from the Albert Campion",
       "sentence": "Each of the eight stories featured across the two series, broadcast in 1989 and 1990 respectively, are adapted from the Albert Campion mystery novels written by Margery Allingham.",
@@ -60,7 +60,8 @@
         "lead"
       ],
       "sourced": false,
-      "pool_id": null
+      "pool_id": null,
+      "target_is_show": false
     }
   ],
   "related": [],
@@ -76,75 +77,53 @@
   "licence": "CC BY-SA 4.0, by the contributors to the Wikipedia page listed",
   "changes": "Markup, links and footnotes removed. Wording unchanged. Whole sentences, except where opening_parts says a sentence was cut short.",
   "evidence": {
-    "title": {
-      "tag": "fact",
-      "source": "https://en.wikipedia.org/w/index.php?oldid=1388843510",
-      "date": "2026-12-30"
-    },
-    "wikipedia_url": {
-      "tag": "fact",
-      "source": "https://en.wikipedia.org/w/index.php?oldid=1388843510",
-      "date": "2026-12-30"
-    },
-    "networks": {
-      "tag": "fact",
-      "source": "https://en.wikipedia.org/w/index.php?oldid=1388843510",
-      "date": "2026-12-30"
-    },
-    "network": {
-      "tag": "fact",
-      "source": "https://en.wikipedia.org/w/index.php?oldid=1388843510",
-      "date": "2026-12-30"
-    },
-    "seasons": {
-      "tag": "fact",
-      "source": "https://en.wikipedia.org/w/index.php?oldid=1388843510",
-      "date": "2026-12-30"
-    },
-    "episodes": {
-      "tag": "fact",
-      "source": "https://en.wikipedia.org/w/index.php?oldid=1388843510",
-      "date": "2026-12-30"
-    },
-    "genres": {
-      "tag": "fact",
-      "source": "https://en.wikipedia.org/w/index.php?oldid=1388843510",
-      "date": "2026-12-30"
-    },
-    "running": {
-      "tag": "fact",
-      "source": "https://en.wikipedia.org/w/index.php?oldid=1388843510",
-      "date": "2026-12-30"
-    },
-    "country": {
-      "tag": "fact",
-      "source": "https://en.wikipedia.org/w/index.php?oldid=1388843510",
-      "date": "2026-12-30"
-    },
-    "language": {
-      "tag": "fact",
-      "source": "https://en.wikipedia.org/w/index.php?oldid=1388843510",
-      "date": "2026-12-30"
-    },
-    "short_description": {
-      "tag": "fact",
-      "source": "https://en.wikipedia.org/w/index.php?oldid=1388843510",
-      "date": "2026-12-30"
-    },
-    "first_release": {
-      "tag": "fact",
-      "source": "https://en.wikipedia.org/w/index.php?oldid=1388843510",
-      "date": "2026-12-30"
-    },
-    "last_release": {
-      "tag": "fact",
-      "source": "https://en.wikipedia.org/w/index.php?oldid=1388843510",
-      "date": "2026-12-30"
-    },
-    "format": {
+    "page": {
       "tag": "fact",
       "source": "https://en.wikipedia.org/w/index.php?oldid=1388843510",
       "date": "2026-12-30",
+      "reason": "The source of every field tagged fact, unless it names another."
+    },
+    "title": {
+      "tag": "fact"
+    },
+    "wikipedia_url": {
+      "tag": "fact"
+    },
+    "networks": {
+      "tag": "fact"
+    },
+    "network": {
+      "tag": "fact"
+    },
+    "seasons": {
+      "tag": "fact"
+    },
+    "episodes": {
+      "tag": "fact"
+    },
+    "genres": {
+      "tag": "fact"
+    },
+    "running": {
+      "tag": "fact"
+    },
+    "country": {
+      "tag": "fact"
+    },
+    "language": {
+      "tag": "fact"
+    },
+    "short_description": {
+      "tag": "fact"
+    },
+    "first_release": {
+      "tag": "fact"
+    },
+    "last_release": {
+      "tag": "fact"
+    },
+    "format": {
+      "tag": "fact",
       "reason": "The words after 'is a' or 'was a' in the first sentence of the lead."
     },
     "childrens": {
@@ -164,14 +143,10 @@
       "method": "True when the infobox names languages and English is not one of them."
     },
     "premise_text": {
-      "tag": "fact",
-      "source": "https://en.wikipedia.org/w/index.php?oldid=1388843510",
-      "date": "2026-12-30"
+      "tag": "fact"
     },
     "opening_text": {
       "tag": "fact",
-      "source": "https://en.wikipedia.org/w/index.php?oldid=1388843510",
-      "date": "2026-12-30",
       "reason": "Copied from the page; which sentences, and where the first is cut, is decided by the word rules in scripts/pool/b/parse.py."
     },
     "premise_from": {
@@ -200,20 +175,14 @@
     },
     "lineage": {
       "tag": "fact",
-      "source": "https://en.wikipedia.org/w/index.php?oldid=1388843510",
-      "date": "2026-12-30",
       "reason": "Only links the infobox or lead states, or a footnoted 'inspired by' further down; each entry carries the words that state it."
     },
     "related": {
       "tag": "fact",
-      "source": "https://en.wikipedia.org/w/index.php?oldid=1388843510",
-      "date": "2026-12-30",
       "reason": "Infobox 'related' and 'followed by': Wikipedia gives no direction, so these are not parents."
     },
     "lineage_categories": {
       "tag": "fact",
-      "source": "https://en.wikipedia.org/w/index.php?oldid=1388843510",
-      "date": "2026-12-30",
       "reason": "The page's own categories about where the show came from."
     },
     "parent_named_in": {
