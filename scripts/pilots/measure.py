@@ -107,6 +107,24 @@ def shortest(D, rng, starts=30):
     return best
 
 
+def unrelated(id):
+    """Pairs of scenes that share no speaker and no place word: True where a likeness cannot come from the same people or set."""
+    S = [s for s in json.load(open(os.path.join(CACHE, "parsed", id + ".json")))["scenes"] if len(" ".join(b["text"] for b in s["blocks"]).split()) >= MIN_WORDS]
+    who = [{b["who"] for b in s["blocks"] if b["kind"] == "dialogue"} for s in S]
+    stop = {"int", "ext", "day", "night", "later", "continuous", "same", "time", "moments", "morning", "evening", "dawn", "dusk", "the", "chicago", "pripyat", "chernobyl"}
+    place = [{w for w in re.findall(r"[a-z']{3,}", s["heading"].lower()) if w not in stop} for s in S]
+    return np.array([[not (who[i] & who[j]) and not (place[i] & place[j]) for j in range(len(S))] for i in range(len(S))])
+
+
+def unrelated_steps(D, M, rng):
+    """Mean length of the steps between unrelated neighbours, against the same in random order."""
+    n = len(D); f = lambda p: (lambda m: D[p[:-1], p[1:]][m].mean() if m.sum() > 2 else np.nan)(M[p[:-1], p[1:]])
+    a = np.arange(n); true = f(a); steps = int(M[a[:-1], a[1:]].sum())
+    if not true == true: return dict(steps=steps, p_slower=None)
+    null = np.array([f(np.r_[0, rng.permutation(n - 2) + 1, n - 1]) for _ in range(SHUFFLES)]); null = null[~np.isnan(null)]
+    return dict(steps=steps, mean_step=round(float(true), 4), shuffled=round(float(null.mean()), 4), z=round(float((true - null.mean()) / null.std()), 2), p_slower=round(float((1 + (null <= true).sum()) / (len(null) + 1)), 4))
+
+
 def path_stats(V, rng):
     D = dist(V); n = len(D); true = float(D[np.arange(n - 1), np.arange(1, n)].sum()); short = shortest(D, rng); vol, r = volume(V)
     null = np.empty(SHUFFLES)
@@ -138,7 +156,7 @@ def arc_stats(pairs, rng):
 
 def one(job):
     id, name, V, Vw, seed = job; rng = np.random.default_rng(seed)
-    a, D = path_stats(V, rng); b, _ = path_stats(Vw, rng); return id, name, a, b, [round(float(D[i, i + 1]), 4) for i in range(len(D) - 1)]
+    a, D = path_stats(V, rng); b, _ = path_stats(Vw, rng); a["unrelated_steps"] = unrelated_steps(D, unrelated(id), rng); return id, name, a, b, [round(float(D[i, i + 1]), 4) for i in range(len(D) - 1)]
 
 
 def scene_texts(id):
@@ -178,10 +196,12 @@ def main():
     for name in (s["id"] for s in embed.MODELS):
         for unit in ("scenes", "windows"):
             ps = [r["paths"][name][unit]["p_slower"] for r in R]; S[f"path, {unit}, {name}"] = dict(slower_than_shuffled_p05=sum(p <= .05 for p in ps), faster_than_shuffled_p05=sum(r["paths"][name][unit]["p_faster"] <= .05 for r in R), median_z=float(np.median([r["paths"][name][unit]["z"] for r in R])), fisher_p=fisher(ps))
+        u = [r["paths"][name]["scenes"]["unrelated_steps"] for r in R]; ps = [x["p_slower"] for x in u if x["p_slower"]]
+        S[f"path, scenes that share no speaker or place, {name}"] = dict(scripts=len(ps), slower_than_shuffled_p05=sum(p <= .05 for p in ps), median_z=float(np.median([x["z"] for x in u if x["p_slower"]])), fisher_p=fisher(ps))
     for k in PYPI:
         ps = [r["arc"][k]["p"] for r in R]; S[f"arc, {k}"] = dict(beats_shuffled_p05=sum(p <= .05 for p in ps), expected_by_chance=round(.05 * len(R), 2), fisher_p=fisher(ps))
     S["arc, both word lists"] = dict(median_agreement=float(np.median([r["arc_agreement"] for r in R])), both_beat_shuffled=sum(all(r["arc"][k]["p"] <= .05 for k in PYPI) for r in R))
-    json.dump(dict(note="Numbers only. First and last scene stay in place when scenes are shuffled, so speed and circuitousness are one test and not two; volume does not depend on order and cannot be tested this way.", evidence={"scripts": {"tag": "calculated", "method": f"scripts/pilots/measure.py; {SHUFFLES} shuffles per script; models {', '.join(s['id'] for s in embed.MODELS)}"}}, summary=S, scripts=R), open(os.path.join(OUT, "measures.json"), "w"), indent=1, ensure_ascii=False)
+    json.dump(dict(note="Numbers only. First and last scene stay in place when scenes are shuffled, so speed and circuitousness are one test and not two; volume does not depend on order and cannot be tested this way.", evidence={"scripts": {"tag": "calculated", "method": f"scripts/pilots/measure.py; {SHUFFLES} shuffles per script; models {', '.join(s['id'] for s in embed.MODELS)}"}}, summary=S, scripts=R), open(os.path.join(OUT, "measures.json"), "w"), indent=1, ensure_ascii=False, default=lambda v: v.item())
     for k, v in S.items(): print(k, v)
 
 

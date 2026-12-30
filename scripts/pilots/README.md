@@ -37,3 +37,11 @@ Definitions and sources are at the top of `measure.py`. What to keep in mind:
 - With fewer scenes than the vectors have dimensions, the ellipsoid lives in the points' own subspace, as in the paper.
   Volumes of scripts with different scene counts then compare poorly.
 - **Arcs are below their authors' minimum** (10,000 words per window; a script has about that many in all).
+
+## First results (15 scripts, 2 shows, both HBO limited series)
+- Every script moves in shorter steps than the same scenes in random order, by scene and by 250-word window, in both models.
+- Among neighbouring scenes that share no speaker and no place word, 7 of 15 still do; in both models that holds for
+  four of the five Chernobyl scripts and for few of Station Eleven's. Much of the first result is shared cast and setting.
+- A slow emotional shape beats random order in 2 of 15 scripts with both word lists (chance: under 1), in neither pilot.
+- Volume follows the number of scenes, so compare it only between scripts of like length.
+- Two shows cannot say anything about studios, success or status.
