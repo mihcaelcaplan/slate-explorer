@@ -1,0 +1,143 @@
+{
+  "id": "vasilisa-the-beautiful",
+  "title": "Vasilisa the Beautiful",
+  "tradition": "slavic",
+  "tradition_name": "Slavic",
+  "region": "Eastern and Central Europe, Balkans",
+  "people": "Russian",
+  "period": "collected by Alexander Afanasyev",
+  "standing": "historical literature and living folk tradition",
+  "care": null,
+  "wikipedia_url": "https://en.wikipedia.org/wiki/Vasilisa_the_Beautiful",
+  "page": {
+    "title": "Vasilisa the Beautiful",
+    "url": "https://en.wikipedia.org/w/index.php?oldid=1356476943",
+    "revid": 1356476943,
+    "revised": "2026-05-28T00:43:37Z",
+    "fetched": "2026-12-30",
+    "dump": "2026-12-01"
+  },
+  "licence": "Source page: CC BY-SA 4.0, by the contributors to the Wikipedia page listed. No wording of the page is kept here.",
+  "summary": "Vasilisa's dying mother leaves her a doll that helps her whenever it is fed. Her stepmother loads her with work, and while her merchant father is away sends her to the forest hut of Baba Yaga for fire. Baba Yaga makes her work as a servant under threat of death, and the doll gets every task done. On hearing of her mother's blessing, Baba Yaga turns her out but gives her a skull with burning eyes, whose light burns the stepmother and her daughters to ash. Vasilisa moves to the city and weaves cloth so fine that it reaches the king, who meets her and marries her.",
+  "codes": [
+    {
+      "system": "ATU",
+      "code": "480B",
+      "stated": "Haney classified the tale as type AT 480B*, in the Aarne-Thompson-Uther Index. Variants In some versions, the tale ends with the death of the stepmother and stepsisters, and Vasilisa lives peacefully with her father after their removal.",
+      "where": "text",
+      "source": "https://en.wikipedia.org/w/index.php?oldid=1356476943"
+    },
+    {
+      "system": "ATU",
+      "code": "480",
+      "stated": "She returns in the two Koscei mini-series that follow. A graphic version of the Vasilisa story, drawn by Kadi Fedoruk (creator of the webcomic Blindsprings), appears in Valor: Swords, a comic anthology of re-imagined fairy tales that pays h",
+      "where": "text",
+      "source": "https://en.wikipedia.org/w/index.php?oldid=1356476943"
+    },
+    {
+      "system": "ATU",
+      "code": "460",
+      "stated": ". Category:Russian fairy tales Category:Russian folklore characters Category:Fairy tales collected by Alexander Afanasyev Category:Female characters in fairy tales Category:Baba Yaga Category:Slavic folklore characters Category:Folklore fea",
+      "where": "text",
+      "source": "https://en.wikipedia.org/w/index.php?oldid=1356476943"
+    }
+  ],
+  "labels": {
+    "booker": "rags to riches",
+    "thompson": [
+      "G",
+      "D",
+      "H"
+    ],
+    "journey": "yes"
+  },
+  "pilot": {
+    "named": {
+      "who": "Vasilisa is a merchant's daughter, and her helper is a doll left by her dead mother.",
+      "where": "The hut of Baba Yaga in a dark forest, behind a fence of bones and skulls.",
+      "wants": "Vasilisa wants to get fire and leave the hut alive.",
+      "obstacle": "Baba Yaga will kill her if she fails at any task, and her stepmother at home hopes she will.",
+      "repeats": "Baba Yaga sets new work, and the doll secretly helps Vasilisa to finish it in time.",
+      "opening": "Vasilisa, a merchant's daughter, who is sent by her stepmother to fetch fire from Baba Yaga's hut in the forest and must work there as a servant under threat of death, helped in secret by her late mother's doll."
+    },
+    "masked": {
+      "who": "Someone is a merchant's daughter, and her helper is a doll left by her dead mother.",
+      "where": "The hut of someone in a dark forest, behind a fence of bones and skulls.",
+      "wants": "Someone wants to get fire and leave the hut alive.",
+      "obstacle": "Someone will kill her if she fails at any task, and her stepmother at home hopes she will.",
+      "repeats": "Someone sets new work, and the doll secretly helps someone to finish it in time.",
+      "opening": "Someone, a merchant's daughter, who is sent by her stepmother to fetch fire from someone's hut in the forest and must work there as a servant under threat of death, helped in secret by her late mother's doll."
+    }
+  },
+  "evidence": {
+    "page": {
+      "tag": "fact",
+      "source": "https://en.wikipedia.org/w/index.php?oldid=1356476943",
+      "date": "2026-12-30",
+      "reason": "The source of every field tagged fact."
+    },
+    "title": {
+      "tag": "fact"
+    },
+    "wikipedia_url": {
+      "tag": "fact"
+    },
+    "tradition": {
+      "tag": "judged",
+      "by": "a language model, writer writer-21",
+      "reason": "The lane's grouping of the page, see scripts/myths/candidates.json."
+    },
+    "tradition_name": {
+      "tag": "judged",
+      "by": "a language model, writer writer-21",
+      "reason": "As tradition."
+    },
+    "region": {
+      "tag": "judged",
+      "by": "a language model, writer writer-21",
+      "reason": "As tradition."
+    },
+    "people": {
+      "tag": "judged",
+      "by": "a language model, writer writer-21",
+      "reason": "Read off the page text by the writer; null when the text names none."
+    },
+    "period": {
+      "tag": "judged",
+      "by": "a language model, writer writer-21",
+      "reason": "Only when the page text states it."
+    },
+    "standing": {
+      "tag": "judged",
+      "by": "a language model, writer writer-21",
+      "reason": "The lane's note on whether the tradition is living; a caution, not a finding."
+    },
+    "care": {
+      "tag": "judged",
+      "by": "a language model, writer writer-21",
+      "reason": "The lane's caution for the tradition, plus what the writer found the page to say about sacred or restricted material."
+    },
+    "licence": {
+      "tag": "fact"
+    },
+    "summary": {
+      "tag": "judged",
+      "by": "a language model, writer writer-21",
+      "reason": "A writer's paraphrase of the page's lead and story sections, told to add nothing from elsewhere. Prompt: data/myths/asked/writer.md."
+    },
+    "codes": {
+      "tag": "fact",
+      "reason": "Tale-type and motif numbers the page itself states, each with the words that state it. A code Wikipedia gives is Wikipedia's claim about the index, not checked against the index."
+    },
+    "labels": {
+      "tag": "judged",
+      "by": "a language model, writer writer-21",
+      "reason": "The writer's own sorting into Booker's seven plots, Thompson's chapters and a journey shape. Labels only."
+    },
+    "pilot": {
+      "tag": "judged",
+      "by": "a language model, writer writer-21",
+      "reason": "The story restated as the opening situation of a series, and again with names masked, by the same writer from the same text."
+    }
+  }
+}

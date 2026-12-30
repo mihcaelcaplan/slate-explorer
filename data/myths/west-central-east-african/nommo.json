@@ -1,0 +1,120 @@
+{
+  "id": "nommo",
+  "title": "Nommo",
+  "tradition": "west-central-east-african",
+  "tradition_name": "Other West, Central and East African",
+  "region": "Sub-Saharan Africa",
+  "people": "Dogon",
+  "period": null,
+  "standing": "living oral traditions",
+  "care": "Oral traditions of living peoples; some versions are held by griots or elders. Only what the public page tells is used. The text says further accounts were reported to two French anthropologists as secret teachings; those are left out here.",
+  "wikipedia_url": "https://en.wikipedia.org/wiki/Nommo",
+  "page": {
+    "title": "Nommo",
+    "url": "https://en.wikipedia.org/w/index.php?oldid=1384686826",
+    "revid": 1384686826,
+    "revised": "2026-11-09T15:56:48Z",
+    "fetched": "2026-12-30",
+    "dump": "2026-12-01"
+  },
+  "licence": "Source page: CC BY-SA 4.0, by the contributors to the Wikipedia page listed. No wording of the page is kept here.",
+  "summary": "In Dogon belief, the sky god Amma makes Nommo before any other living being. Soon after, Nommo changes and multiplies into eight, four sets of twins. One of the twins rebels against the order Amma has set over the universe. To put his creation right, Amma sacrifices another of Nommo's offspring; the body is cut apart and the pieces are flung far across the universe. The Dogon hold that a Binu shrine was raised wherever a piece came down, which is why such shrines are spread across their traditional land. The Nommo, fish-like water beings, are also said to be the source of the first Hogon.",
+  "codes": [],
+  "labels": {
+    "booker": "none of these",
+    "thompson": [
+      "A",
+      "V"
+    ],
+    "journey": "no"
+  },
+  "pilot": {
+    "named": {
+      "who": "Amma, the sky god, and the Nommo, twin water spirits he made before all other living things.",
+      "where": "The newly ordered universe and the land below, before people have shrines.",
+      "wants": "Amma wants his creation to keep the order he gave it.",
+      "obstacle": "One of the twins rebels against that order.",
+      "repeats": "Each act of rebellion calls for a costly act to restore order, and each restoring leaves a new holy place on the land.",
+      "opening": "Amma, a sky god who makes a first living being that multiplies into four sets of twins, sees one twin rise against the order of his universe and must decide what he will give up to set it right."
+    },
+    "masked": {
+      "who": "Someone, the sky god, and a group of twin water spirits he made before all other living things.",
+      "where": "The newly ordered universe and the land below, before people have shrines.",
+      "wants": "Someone wants his creation to keep the order he gave it.",
+      "obstacle": "One of the twins rebels against that order.",
+      "repeats": "Each act of rebellion calls for a costly act to restore order, and each restoring leaves a new holy place on the land.",
+      "opening": "Someone, a sky god who makes a first living being that multiplies into four sets of twins, sees one twin rise against the order of his universe and must decide what he will give up to set it right."
+    }
+  },
+  "evidence": {
+    "page": {
+      "tag": "fact",
+      "source": "https://en.wikipedia.org/w/index.php?oldid=1384686826",
+      "date": "2026-12-30",
+      "reason": "The source of every field tagged fact."
+    },
+    "title": {
+      "tag": "fact"
+    },
+    "wikipedia_url": {
+      "tag": "fact"
+    },
+    "tradition": {
+      "tag": "judged",
+      "by": "a language model, writer writer-05",
+      "reason": "The lane's grouping of the page, see scripts/myths/candidates.json."
+    },
+    "tradition_name": {
+      "tag": "judged",
+      "by": "a language model, writer writer-05",
+      "reason": "As tradition."
+    },
+    "region": {
+      "tag": "judged",
+      "by": "a language model, writer writer-05",
+      "reason": "As tradition."
+    },
+    "people": {
+      "tag": "judged",
+      "by": "a language model, writer writer-05",
+      "reason": "Read off the page text by the writer; null when the text names none."
+    },
+    "period": {
+      "tag": "judged",
+      "by": "a language model, writer writer-05",
+      "reason": "Only when the page text states it."
+    },
+    "standing": {
+      "tag": "judged",
+      "by": "a language model, writer writer-05",
+      "reason": "The lane's note on whether the tradition is living; a caution, not a finding."
+    },
+    "care": {
+      "tag": "judged",
+      "by": "a language model, writer writer-05",
+      "reason": "The lane's caution for the tradition, plus what the writer found the page to say about sacred or restricted material."
+    },
+    "licence": {
+      "tag": "fact"
+    },
+    "summary": {
+      "tag": "judged",
+      "by": "a language model, writer writer-05",
+      "reason": "A writer's paraphrase of the page's lead and story sections, told to add nothing from elsewhere. Prompt: data/myths/asked/writer.md."
+    },
+    "codes": {
+      "tag": "fact",
+      "reason": "Tale-type and motif numbers the page itself states, each with the words that state it. A code Wikipedia gives is Wikipedia's claim about the index, not checked against the index."
+    },
+    "labels": {
+      "tag": "judged",
+      "by": "a language model, writer writer-05",
+      "reason": "The writer's own sorting into Booker's seven plots, Thompson's chapters and a journey shape. Labels only."
+    },
+    "pilot": {
+      "tag": "judged",
+      "by": "a language model, writer writer-05",
+      "reason": "The story restated as the opening situation of a series, and again with names masked, by the same writer from the same text."
+    }
+  }
+}

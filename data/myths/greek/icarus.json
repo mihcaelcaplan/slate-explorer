@@ -1,0 +1,121 @@
+{
+  "id": "icarus",
+  "title": "The fall of Icarus",
+  "tradition": "greek",
+  "tradition_name": "Greek",
+  "region": "Mediterranean Europe",
+  "people": "Greek",
+  "period": null,
+  "standing": "historical; retold continuously",
+  "care": null,
+  "wikipedia_url": "https://en.wikipedia.org/wiki/Icarus",
+  "page": {
+    "title": "Icarus",
+    "url": "https://en.wikipedia.org/w/index.php?oldid=1387071012",
+    "revid": 1387071012,
+    "revised": "2026-11-22T09:03:48Z",
+    "fetched": "2026-12-30",
+    "dump": "2026-12-01"
+  },
+  "licence": "Source page: CC BY-SA 4.0, by the contributors to the Wikipedia page listed. No wording of the page is kept here.",
+  "summary": "The craftsman Daedalus builds a labyrinth on Crete for King Minos to hold the Minotaur. When Theseus gets out of it, Minos suspects Daedalus of helping and locks him up with his son Icarus. Daedalus makes two pairs of wings from feathers and beeswax so they can leave the island. He tells Icarus to keep clear of both the sea and the Sun. Thrilled by flying, Icarus climbs too high, the wax melts, the feathers drop away and he falls into the sea and drowns. Daedalus mourns him, names the nearby land Icaria and hangs up his own wings in Apollo's temple, never to fly again.",
+  "codes": [],
+  "labels": {
+    "booker": "tragedy",
+    "thompson": [
+      "F",
+      "R",
+      "J"
+    ],
+    "journey": "no"
+  },
+  "pilot": {
+    "named": {
+      "who": "Daedalus is a master craftsman, and Icarus is his young son.",
+      "where": "They are held on the island of Crete, near the labyrinth Daedalus built for King Minos.",
+      "wants": "They want to escape the island and be free.",
+      "obstacle": "Minos keeps them locked up, and the only way out is by wings that sea and Sun can ruin.",
+      "repeats": "The father keeps inventing ways out and giving warnings, and the son keeps being tempted to ignore them.",
+      "opening": "Daedalus, a master craftsman imprisoned with his son Icarus on the island of Crete by King Minos, who builds wings of feathers and wax so that they can escape, and tries to keep the eager boy safe."
+    },
+    "masked": {
+      "who": "Someone is a master craftsman, and someone is his young son.",
+      "where": "They are held on the island of somewhere, near the maze someone built for a king.",
+      "wants": "They want to escape the island and be free.",
+      "obstacle": "Someone keeps them locked up, and the only way out is by wings that sea and sun can ruin.",
+      "repeats": "The father keeps inventing ways out and giving warnings, and the son keeps being tempted to ignore them.",
+      "opening": "Someone, a master craftsman imprisoned with his son someone on the island of somewhere by a king, who builds wings of feathers and wax so that they can escape, and tries to keep the eager boy safe."
+    }
+  },
+  "evidence": {
+    "page": {
+      "tag": "fact",
+      "source": "https://en.wikipedia.org/w/index.php?oldid=1387071012",
+      "date": "2026-12-30",
+      "reason": "The source of every field tagged fact."
+    },
+    "title": {
+      "tag": "fact"
+    },
+    "wikipedia_url": {
+      "tag": "fact"
+    },
+    "tradition": {
+      "tag": "judged",
+      "by": "a language model, writer writer-19",
+      "reason": "The lane's grouping of the page, see scripts/myths/candidates.json."
+    },
+    "tradition_name": {
+      "tag": "judged",
+      "by": "a language model, writer writer-19",
+      "reason": "As tradition."
+    },
+    "region": {
+      "tag": "judged",
+      "by": "a language model, writer writer-19",
+      "reason": "As tradition."
+    },
+    "people": {
+      "tag": "judged",
+      "by": "a language model, writer writer-19",
+      "reason": "Read off the page text by the writer; null when the text names none."
+    },
+    "period": {
+      "tag": "judged",
+      "by": "a language model, writer writer-19",
+      "reason": "Only when the page text states it."
+    },
+    "standing": {
+      "tag": "judged",
+      "by": "a language model, writer writer-19",
+      "reason": "The lane's note on whether the tradition is living; a caution, not a finding."
+    },
+    "care": {
+      "tag": "judged",
+      "by": "a language model, writer writer-19",
+      "reason": "The lane's caution for the tradition, plus what the writer found the page to say about sacred or restricted material."
+    },
+    "licence": {
+      "tag": "fact"
+    },
+    "summary": {
+      "tag": "judged",
+      "by": "a language model, writer writer-19",
+      "reason": "A writer's paraphrase of the page's lead and story sections, told to add nothing from elsewhere. Prompt: data/myths/asked/writer.md."
+    },
+    "codes": {
+      "tag": "fact",
+      "reason": "Tale-type and motif numbers the page itself states, each with the words that state it. A code Wikipedia gives is Wikipedia's claim about the index, not checked against the index."
+    },
+    "labels": {
+      "tag": "judged",
+      "by": "a language model, writer writer-19",
+      "reason": "The writer's own sorting into Booker's seven plots, Thompson's chapters and a journey shape. Labels only."
+    },
+    "pilot": {
+      "tag": "judged",
+      "by": "a language model, writer writer-19",
+      "reason": "The story restated as the opening situation of a series, and again with names masked, by the same writer from the same text."
+    }
+  }
+}

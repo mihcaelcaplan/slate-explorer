@@ -1,0 +1,120 @@
+{
+  "id": "aeneid",
+  "title": "Aeneid",
+  "tradition": "roman",
+  "tradition_name": "Roman",
+  "region": "Mediterranean Europe",
+  "people": "Roman",
+  "period": "written by Virgil, 29 to 19 BC; older accounts from the sixth century BC",
+  "standing": "historical",
+  "care": null,
+  "wikipedia_url": "https://en.wikipedia.org/wiki/Aeneid",
+  "page": {
+    "title": "Aeneid",
+    "url": "https://en.wikipedia.org/w/index.php?oldid=1388651643",
+    "revid": 1388651643,
+    "revised": "2026-11-29T05:59:17Z",
+    "fetched": "2026-12-30",
+    "dump": "2026-12-01"
+  },
+  "licence": "Source page: CC BY-SA 4.0, by the contributors to the Wikipedia page listed. No wording of the page is kept here.",
+  "summary": "Aeneas, a Trojan, escapes the fall of Troy and leads a fleet in search of a second home. It has been foretold that in Italy he will found a noble and brave people known to every nation. The goddess Juno resents the Trojans: she was passed over in the judgement of Paris, her favoured city Carthage is fated to be destroyed by Aeneas' descendants, and the Trojan prince Ganymede took her daughter Hebe's place as cupbearer to Jupiter. After wandering from Troy to Italy, the Trojans fight a war against the Latins and win, and the two peoples become one under the Latin name; Aeneas becomes ancestor of the Romans.",
+  "codes": [],
+  "labels": {
+    "booker": "the quest",
+    "thompson": [
+      "M",
+      "A"
+    ],
+    "journey": "partly"
+  },
+  "pilot": {
+    "named": {
+      "who": "Aeneas, a leader of the Trojans, and the fleet of fellow survivors who follow him.",
+      "where": "The Mediterranean after the fall of Troy, a world of sea routes, cities and watchful gods.",
+      "wants": "He wants to reach Italy and found the new home that has been foretold for his people.",
+      "obstacle": "The goddess Juno resents his people and stands against their voyage, and the Latins will fight them when they land.",
+      "repeats": "The fleet puts in at a new shore, finds refuge or danger there, and is driven on again by storm, prophecy or a god's ill will.",
+      "opening": "Aeneas, a leader of the Trojans who escaped the burning of his city, sails with a fleet of survivors toward Italy, where prophecy says he will found a great people, while the goddess Juno works against him."
+    },
+    "masked": {
+      "who": "Someone, a leader of a group, and the fleet of fellow survivors who follow him.",
+      "where": "Somewhere after the fall of somewhere, a world of sea routes, cities and watchful gods.",
+      "wants": "He wants to reach somewhere and found the new home that has been foretold for his people.",
+      "obstacle": "The goddess someone resents his people and stands against their voyage, and a group will fight them when they land.",
+      "repeats": "The fleet puts in at a new shore, finds refuge or danger there, and is driven on again by storm, prophecy or a god's ill will.",
+      "opening": "Someone, a leader of a group who escaped the burning of his city, sails with a fleet of survivors toward somewhere, where prophecy says he will found a great people, while the goddess someone works against him."
+    }
+  },
+  "evidence": {
+    "page": {
+      "tag": "fact",
+      "source": "https://en.wikipedia.org/w/index.php?oldid=1388651643",
+      "date": "2026-12-30",
+      "reason": "The source of every field tagged fact."
+    },
+    "title": {
+      "tag": "fact"
+    },
+    "wikipedia_url": {
+      "tag": "fact"
+    },
+    "tradition": {
+      "tag": "judged",
+      "by": "a language model, writer writer-06",
+      "reason": "The lane's grouping of the page, see scripts/myths/candidates.json."
+    },
+    "tradition_name": {
+      "tag": "judged",
+      "by": "a language model, writer writer-06",
+      "reason": "As tradition."
+    },
+    "region": {
+      "tag": "judged",
+      "by": "a language model, writer writer-06",
+      "reason": "As tradition."
+    },
+    "people": {
+      "tag": "judged",
+      "by": "a language model, writer writer-06",
+      "reason": "Read off the page text by the writer; null when the text names none."
+    },
+    "period": {
+      "tag": "judged",
+      "by": "a language model, writer writer-06",
+      "reason": "Only when the page text states it."
+    },
+    "standing": {
+      "tag": "judged",
+      "by": "a language model, writer writer-06",
+      "reason": "The lane's note on whether the tradition is living; a caution, not a finding."
+    },
+    "care": {
+      "tag": "judged",
+      "by": "a language model, writer writer-06",
+      "reason": "The lane's caution for the tradition, plus what the writer found the page to say about sacred or restricted material."
+    },
+    "licence": {
+      "tag": "fact"
+    },
+    "summary": {
+      "tag": "judged",
+      "by": "a language model, writer writer-06",
+      "reason": "A writer's paraphrase of the page's lead and story sections, told to add nothing from elsewhere. Prompt: data/myths/asked/writer.md."
+    },
+    "codes": {
+      "tag": "fact",
+      "reason": "Tale-type and motif numbers the page itself states, each with the words that state it. A code Wikipedia gives is Wikipedia's claim about the index, not checked against the index."
+    },
+    "labels": {
+      "tag": "judged",
+      "by": "a language model, writer writer-06",
+      "reason": "The writer's own sorting into Booker's seven plots, Thompson's chapters and a journey shape. Labels only."
+    },
+    "pilot": {
+      "tag": "judged",
+      "by": "a language model, writer writer-06",
+      "reason": "The story restated as the opening situation of a series, and again with names masked, by the same writer from the same text."
+    }
+  }
+}

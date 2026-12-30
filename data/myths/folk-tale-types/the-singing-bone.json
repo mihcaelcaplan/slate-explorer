@@ -1,0 +1,137 @@
+{
+  "id": "the-singing-bone",
+  "title": "The Singing Bone",
+  "tradition": "folk-tale-types",
+  "tradition_name": "International folk tale types (mostly European collections)",
+  "region": "International",
+  "people": "German",
+  "period": null,
+  "standing": "folk tales in wide circulation",
+  "care": null,
+  "wikipedia_url": "https://en.wikipedia.org/wiki/The_Singing_Bone",
+  "page": {
+    "title": "The Singing Bone",
+    "url": "https://en.wikipedia.org/w/index.php?oldid=1370629707",
+    "revid": 1370629707,
+    "revised": "2026-08-22T04:48:19Z",
+    "fetched": "2026-12-30",
+    "dump": "2026-12-01"
+  },
+  "licence": "Source page: CC BY-SA 4.0, by the contributors to the Wikipedia page listed. No wording of the page is kept here.",
+  "summary": "A boar is ruining a country, and whoever kills it may marry the princess. Two brothers go after it. A dwarf gives the younger a spear, and with this he kills the beast. On his way back he meets the elder, who has been drinking to find his courage. The elder gives him drink, hears what happened, then kills him at a bridge, buries him under it and claims the princess. Later a shepherd makes a horn mouthpiece from a bone found there, and it sings of the crime. The king has the bridge searched. The elder is drowned, and the younger is given a fine grave.",
+  "codes": [
+    {
+      "system": "ATU",
+      "code": "780",
+      "stated": "ATU 780",
+      "where": "infobox",
+      "source": "https://en.wikipedia.org/w/index.php?oldid=1370629707"
+    },
+    {
+      "system": "ATU",
+      "code": "750",
+      "stated": "The squire is miraculously revived at the end of the tale, and the knight is not executed but instead must become the now knighted squire's servant as punishment. References External links Category:Grimms' Fairy Tales Category:Fiction about",
+      "where": "text",
+      "source": "https://en.wikipedia.org/w/index.php?oldid=1370629707"
+    }
+  ],
+  "labels": {
+    "booker": "tragedy",
+    "thompson": [
+      "E",
+      "K",
+      "Q",
+      "N"
+    ],
+    "journey": "no"
+  },
+  "pilot": {
+    "named": {
+      "who": "Two brothers, one brave and one jealous, are both hunting the same boar.",
+      "where": "The story takes place in a kingdom that the boar is laying waste.",
+      "wants": "Each brother wants to kill the boar and marry the king's daughter.",
+      "obstacle": "The elder brother lacks courage and will murder the younger to take his prize.",
+      "repeats": "The elder must keep his crime hidden at court, while what lies under the bridge can bring it to light.",
+      "opening": "Two brothers who set out to kill a boar for the hand of a princess, the younger armed with a dwarf's spear, and the elder ready to murder him, steal his prize and hide the truth from the king."
+    },
+    "masked": {
+      "who": "Two brothers, one brave and one jealous, are both hunting the same boar.",
+      "where": "The story takes place in a kingdom that the boar is laying waste.",
+      "wants": "Each brother wants to kill the boar and marry the king's daughter.",
+      "obstacle": "The elder brother lacks courage and will murder the younger to take his prize.",
+      "repeats": "The elder must keep his crime hidden at court, while what lies under the bridge can bring it to light.",
+      "opening": "Two brothers who set out to kill a boar for the hand of a princess, the younger armed with a dwarf's spear, and the elder ready to murder him, steal his prize and hide the truth from the king."
+    }
+  },
+  "evidence": {
+    "page": {
+      "tag": "fact",
+      "source": "https://en.wikipedia.org/w/index.php?oldid=1370629707",
+      "date": "2026-12-30",
+      "reason": "The source of every field tagged fact."
+    },
+    "title": {
+      "tag": "fact"
+    },
+    "wikipedia_url": {
+      "tag": "fact"
+    },
+    "tradition": {
+      "tag": "judged",
+      "by": "a language model, writer writer-11",
+      "reason": "The lane's grouping of the page, see scripts/myths/candidates.json."
+    },
+    "tradition_name": {
+      "tag": "judged",
+      "by": "a language model, writer writer-11",
+      "reason": "As tradition."
+    },
+    "region": {
+      "tag": "judged",
+      "by": "a language model, writer writer-11",
+      "reason": "As tradition."
+    },
+    "people": {
+      "tag": "judged",
+      "by": "a language model, writer writer-11",
+      "reason": "Read off the page text by the writer; null when the text names none."
+    },
+    "period": {
+      "tag": "judged",
+      "by": "a language model, writer writer-11",
+      "reason": "Only when the page text states it."
+    },
+    "standing": {
+      "tag": "judged",
+      "by": "a language model, writer writer-11",
+      "reason": "The lane's note on whether the tradition is living; a caution, not a finding."
+    },
+    "care": {
+      "tag": "judged",
+      "by": "a language model, writer writer-11",
+      "reason": "The lane's caution for the tradition, plus what the writer found the page to say about sacred or restricted material."
+    },
+    "licence": {
+      "tag": "fact"
+    },
+    "summary": {
+      "tag": "judged",
+      "by": "a language model, writer writer-11",
+      "reason": "A writer's paraphrase of the page's lead and story sections, told to add nothing from elsewhere. Prompt: data/myths/asked/writer.md."
+    },
+    "codes": {
+      "tag": "fact",
+      "reason": "Tale-type and motif numbers the page itself states, each with the words that state it. A code Wikipedia gives is Wikipedia's claim about the index, not checked against the index."
+    },
+    "labels": {
+      "tag": "judged",
+      "by": "a language model, writer writer-11",
+      "reason": "The writer's own sorting into Booker's seven plots, Thompson's chapters and a journey shape. Labels only."
+    },
+    "pilot": {
+      "tag": "judged",
+      "by": "a language model, writer writer-11",
+      "reason": "The story restated as the opening situation of a series, and again with names masked, by the same writer from the same text."
+    }
+  }
+}

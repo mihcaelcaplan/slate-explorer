@@ -1,0 +1,120 @@
+{
+  "id": "nibelungenlied",
+  "title": "Nibelungenlied (The Song of the Nibelungs)",
+  "tradition": "european-medieval",
+  "tradition_name": "Germanic and other European epic and legend",
+  "region": "Europe",
+  "people": "Germanic (Middle High German)",
+  "period": "around 1200",
+  "standing": "historical literature and folk legend",
+  "care": null,
+  "wikipedia_url": "https://en.wikipedia.org/wiki/Nibelungenlied",
+  "page": {
+    "title": "Nibelungenlied",
+    "url": "https://en.wikipedia.org/w/index.php?oldid=1383797509",
+    "revid": 1383797509,
+    "revised": "2026-11-04T22:55:11Z",
+    "fetched": "2026-12-30",
+    "dump": "2026-12-01"
+  },
+  "licence": "Source page: CC BY-SA 4.0, by the contributors to the Wikipedia page listed. No wording of the page is kept here.",
+  "summary": "Kriemhild, princess of the Burgundians at Worms, dreams of doom and swears not to marry. Siegfried, a dragon-slayer with skin no weapon can pierce, comes to court her; her brother King Gunther promises her hand if Siegfried helps him win the mighty Icelandic queen Brünhild. Siegfried, posing as a vassal and hidden by a cloak of invisibility, wins the contests and later subdues Brünhild, taking her ring and belt. Years on, the queens quarrel over rank and Kriemhild shows the tokens. Gunther's vassal Hagen murders Siegfried. Widowed, Kriemhild marries Etzel, king of the Huns, and invites her kin to his court; her revenge destroys the Burgundians, Etzel's kingdom and herself.",
+  "codes": [],
+  "labels": {
+    "booker": "tragedy",
+    "thompson": [
+      "K",
+      "Q"
+    ],
+    "journey": "no"
+  },
+  "pilot": {
+    "named": {
+      "who": "Kriemhild, a princess of the Burgundians, her husband Siegfried, her brother King Gunther, his wife Brünhild and his vassal Hagen.",
+      "where": "The royal court at Worms and the lands around it, in an age of knights, dragons and hoards.",
+      "wants": "The princess wants her husband honoured as a king, and her brother's wife wants to know why a supposed vassal was given a king's sister.",
+      "obstacle": "Both marriages rest on a deception that the two husbands cannot admit.",
+      "repeats": "Each time the two queens clash over rank and the men scramble to keep the secret buried.",
+      "opening": "Kriemhild, a princess at the court of Worms, who marries the dragon-slayer Siegfried after he secretly helps her brother King Gunther win the warrior queen Brünhild, a deception that sets the two women and their husbands against each other."
+    },
+    "masked": {
+      "who": "Someone, a princess of a group, her husband someone, her brother King someone, his wife someone and his vassal someone.",
+      "where": "The royal court at somewhere and the lands around it, in an age of knights, dragons and hoards.",
+      "wants": "The princess wants her husband honoured as a king, and her brother's wife wants to know why a supposed vassal was given a king's sister.",
+      "obstacle": "Both marriages rest on a deception that the two husbands cannot admit.",
+      "repeats": "Each time the two queens clash over rank and the men scramble to keep the secret buried.",
+      "opening": "Someone, a princess at the court of somewhere, who marries the dragon-slayer someone after he secretly helps her brother King someone win the warrior queen someone, a deception that sets the two women and their husbands against each other."
+    }
+  },
+  "evidence": {
+    "page": {
+      "tag": "fact",
+      "source": "https://en.wikipedia.org/w/index.php?oldid=1383797509",
+      "date": "2026-12-30",
+      "reason": "The source of every field tagged fact."
+    },
+    "title": {
+      "tag": "fact"
+    },
+    "wikipedia_url": {
+      "tag": "fact"
+    },
+    "tradition": {
+      "tag": "judged",
+      "by": "a language model, writer writer-07",
+      "reason": "The lane's grouping of the page, see scripts/myths/candidates.json."
+    },
+    "tradition_name": {
+      "tag": "judged",
+      "by": "a language model, writer writer-07",
+      "reason": "As tradition."
+    },
+    "region": {
+      "tag": "judged",
+      "by": "a language model, writer writer-07",
+      "reason": "As tradition."
+    },
+    "people": {
+      "tag": "judged",
+      "by": "a language model, writer writer-07",
+      "reason": "Read off the page text by the writer; null when the text names none."
+    },
+    "period": {
+      "tag": "judged",
+      "by": "a language model, writer writer-07",
+      "reason": "Only when the page text states it."
+    },
+    "standing": {
+      "tag": "judged",
+      "by": "a language model, writer writer-07",
+      "reason": "The lane's note on whether the tradition is living; a caution, not a finding."
+    },
+    "care": {
+      "tag": "judged",
+      "by": "a language model, writer writer-07",
+      "reason": "The lane's caution for the tradition, plus what the writer found the page to say about sacred or restricted material."
+    },
+    "licence": {
+      "tag": "fact"
+    },
+    "summary": {
+      "tag": "judged",
+      "by": "a language model, writer writer-07",
+      "reason": "A writer's paraphrase of the page's lead and story sections, told to add nothing from elsewhere. Prompt: data/myths/asked/writer.md."
+    },
+    "codes": {
+      "tag": "fact",
+      "reason": "Tale-type and motif numbers the page itself states, each with the words that state it. A code Wikipedia gives is Wikipedia's claim about the index, not checked against the index."
+    },
+    "labels": {
+      "tag": "judged",
+      "by": "a language model, writer writer-07",
+      "reason": "The writer's own sorting into Booker's seven plots, Thompson's chapters and a journey shape. Labels only."
+    },
+    "pilot": {
+      "tag": "judged",
+      "by": "a language model, writer writer-07",
+      "reason": "The story restated as the opening situation of a series, and again with names masked, by the same writer from the same text."
+    }
+  }
+}

@@ -1,0 +1,129 @@
+{
+  "id": "sadko",
+  "title": "Sadko",
+  "tradition": "slavic",
+  "tradition_name": "Slavic",
+  "region": "Eastern and Central Europe, Balkans",
+  "people": "Russian",
+  "period": null,
+  "standing": "historical literature and living folk tradition",
+  "care": null,
+  "wikipedia_url": "https://en.wikipedia.org/wiki/Sadko",
+  "page": {
+    "title": "Sadko",
+    "url": "https://en.wikipedia.org/w/index.php?oldid=1370966750",
+    "revid": 1370966750,
+    "revised": "2026-08-23T23:34:29Z",
+    "fetched": "2026-12-30",
+    "dump": "2026-12-01"
+  },
+  "licence": "Source page: CC BY-SA 4.0, by the contributors to the Wikipedia page listed. No wording of the page is kept here.",
+  "summary": "Sadko, a gusli player of Novgorod, pleases the Sea Tsar with his music. The Tsar helps him win a bet with the merchants over a gold-finned fish, and Sadko becomes rich. He trades at sea but fails to pay the Tsar his due, so his ships are stopped. Lots are drawn for a living sacrifice, and Sadko goes overboard. Below, his playing makes the Tsar dance and roughens the sea. Saint Mikola tells him to stop, and to choose the last maiden offered as a bride but not embrace her. Sadko weds Chernava, keeps his distance, and wakes at home, back with his wife.",
+  "codes": [
+    {
+      "system": "ATU",
+      "code": "677",
+      "stated": "In Ransom's version, the Sea Tsar's youngest daughter is named Volkhov, which is the river Sadko has always cherished. Analysis Tale type The story of Sadko is classified in the international Aarne-Thompson-Uther Index as tale type ATU 677*",
+      "where": "text",
+      "source": "https://en.wikipedia.org/w/index.php?oldid=1370966750"
+    }
+  ],
+  "labels": {
+    "booker": "voyage and return",
+    "thompson": [
+      "F",
+      "C",
+      "N"
+    ],
+    "journey": "yes"
+  },
+  "pilot": {
+    "named": {
+      "who": "Sadko is a musician turned rich merchant who owes his fortune to the Sea Tsar.",
+      "where": "The trading city of Novgorod, the open sea, and the ruler's realm beneath it.",
+      "wants": "He wants to get home from the bottom of the sea to his city and his wife.",
+      "obstacle": "The Sea Tsar loves his music and means to keep him there with a bride.",
+      "repeats": "Every time he plays, the ruler dances and the sea grows rough, and Sadko must find a way to stop without giving offence.",
+      "opening": "Sadko, a poor musician made rich by the ruler of the sea, who neglects to pay him his due, is cast overboard from his own ship, and must play for him below the waves while looking for a way home."
+    },
+    "masked": {
+      "who": "Someone is a musician turned rich merchant who owes his fortune to someone, the ruler of the sea.",
+      "where": "The trading city of somewhere, the open sea, and the ruler's realm beneath it.",
+      "wants": "He wants to get home from the bottom of the sea to his city and his wife.",
+      "obstacle": "Someone loves his music and means to keep him there with a bride.",
+      "repeats": "Every time he plays, the ruler dances and the sea grows rough, and someone must find a way to stop without giving offence.",
+      "opening": "Someone, a poor musician made rich by the ruler of the sea, who neglects to pay him his due, is cast overboard from his own ship, and must play for him below the waves while looking for a way home."
+    }
+  },
+  "evidence": {
+    "page": {
+      "tag": "fact",
+      "source": "https://en.wikipedia.org/w/index.php?oldid=1370966750",
+      "date": "2026-12-30",
+      "reason": "The source of every field tagged fact."
+    },
+    "title": {
+      "tag": "fact"
+    },
+    "wikipedia_url": {
+      "tag": "fact"
+    },
+    "tradition": {
+      "tag": "judged",
+      "by": "a language model, writer writer-12",
+      "reason": "The lane's grouping of the page, see scripts/myths/candidates.json."
+    },
+    "tradition_name": {
+      "tag": "judged",
+      "by": "a language model, writer writer-12",
+      "reason": "As tradition."
+    },
+    "region": {
+      "tag": "judged",
+      "by": "a language model, writer writer-12",
+      "reason": "As tradition."
+    },
+    "people": {
+      "tag": "judged",
+      "by": "a language model, writer writer-12",
+      "reason": "Read off the page text by the writer; null when the text names none."
+    },
+    "period": {
+      "tag": "judged",
+      "by": "a language model, writer writer-12",
+      "reason": "Only when the page text states it."
+    },
+    "standing": {
+      "tag": "judged",
+      "by": "a language model, writer writer-12",
+      "reason": "The lane's note on whether the tradition is living; a caution, not a finding."
+    },
+    "care": {
+      "tag": "judged",
+      "by": "a language model, writer writer-12",
+      "reason": "The lane's caution for the tradition, plus what the writer found the page to say about sacred or restricted material."
+    },
+    "licence": {
+      "tag": "fact"
+    },
+    "summary": {
+      "tag": "judged",
+      "by": "a language model, writer writer-12",
+      "reason": "A writer's paraphrase of the page's lead and story sections, told to add nothing from elsewhere. Prompt: data/myths/asked/writer.md."
+    },
+    "codes": {
+      "tag": "fact",
+      "reason": "Tale-type and motif numbers the page itself states, each with the words that state it. A code Wikipedia gives is Wikipedia's claim about the index, not checked against the index."
+    },
+    "labels": {
+      "tag": "judged",
+      "by": "a language model, writer writer-12",
+      "reason": "The writer's own sorting into Booker's seven plots, Thompson's chapters and a journey shape. Labels only."
+    },
+    "pilot": {
+      "tag": "judged",
+      "by": "a language model, writer writer-12",
+      "reason": "The story restated as the opening situation of a series, and again with names masked, by the same writer from the same text."
+    }
+  }
+}

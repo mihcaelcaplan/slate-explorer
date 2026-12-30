@@ -1,0 +1,120 @@
+{
+  "id": "andvaranaut",
+  "title": "Andvaranaut (Andvari's ring)",
+  "tradition": "norse",
+  "tradition_name": "Norse",
+  "region": "Northern Europe",
+  "people": "Norse",
+  "period": null,
+  "standing": "historical; revived by modern Heathen groups",
+  "care": null,
+  "wikipedia_url": "https://en.wikipedia.org/wiki/Andvaranaut",
+  "page": {
+    "title": "Andvaranaut",
+    "url": "https://en.wikipedia.org/w/index.php?oldid=1379787605",
+    "revid": 1379787605,
+    "revised": "2026-10-11T23:20:01Z",
+    "fetched": "2026-12-30",
+    "dump": "2026-12-01"
+  },
+  "licence": "Source page: CC BY-SA 4.0, by the contributors to the Wikipedia page listed. No wording of the page is kept here.",
+  "summary": "Andvari owns a magic ring, Andvaranaut, that helps find gold. The god Loki steals his treasure and the ring with it, and Andvari in revenge lays a curse on the ring: ruin for whoever holds it. Loki has by accident killed Ótr, son of Hreidmar, king of the dwarves, and hands the ring over as payment. Ótr's brother Fafnir murders Hreidmar, takes the ring and becomes a dragon to guard it. Sigurd kills Fafnir and gives the ring to Brynhildr. Grimhild, the Nibelung queen, then steers Sigurd and Brynhildr into marrying her children, and the curse passes into her family.",
+  "codes": [],
+  "labels": {
+    "booker": "tragedy",
+    "thompson": [
+      "D",
+      "M"
+    ],
+    "journey": "no"
+  },
+  "pilot": {
+    "named": {
+      "who": "Andvari's cursed gold ring and the chain of people who hold it: Loki the thief, the dwarf king Hreidmar, his son Fafnir, the hero Sigurd and Brynhildr.",
+      "where": "The world of the Norse gods, dwarves and heroes, where treasure is paid for a killing.",
+      "wants": "Each holder wants the ring and the gold it can find.",
+      "obstacle": "Andvari has cursed it to bring ruin on whoever owns it.",
+      "repeats": "The ring passes to a new owner by theft, payment, murder or gift, and the curse follows it.",
+      "opening": "Loki, a mischievous god, who steals a gold-finding ring from its owner Andvari, hears it cursed to destroy whoever holds it, and quickly passes it on to a dwarf king as payment for a son he has killed."
+    },
+    "masked": {
+      "who": "Someone's cursed gold ring and the chain of people who hold it: someone the thief, the dwarf king someone, his son someone, the hero someone and someone.",
+      "where": "The world of a group's gods, dwarves and heroes, where treasure is paid for a killing.",
+      "wants": "Each holder wants the ring and the gold it can find.",
+      "obstacle": "Someone has cursed it to bring ruin on whoever owns it.",
+      "repeats": "The ring passes to a new owner by theft, payment, murder or gift, and the curse follows it.",
+      "opening": "Someone, a mischievous god, who steals a gold-finding ring from its owner someone, hears it cursed to destroy whoever holds it, and quickly passes it on to a dwarf king as payment for a son he has killed."
+    }
+  },
+  "evidence": {
+    "page": {
+      "tag": "fact",
+      "source": "https://en.wikipedia.org/w/index.php?oldid=1379787605",
+      "date": "2026-12-30",
+      "reason": "The source of every field tagged fact."
+    },
+    "title": {
+      "tag": "fact"
+    },
+    "wikipedia_url": {
+      "tag": "fact"
+    },
+    "tradition": {
+      "tag": "judged",
+      "by": "a language model, writer writer-02",
+      "reason": "The lane's grouping of the page, see scripts/myths/candidates.json."
+    },
+    "tradition_name": {
+      "tag": "judged",
+      "by": "a language model, writer writer-02",
+      "reason": "As tradition."
+    },
+    "region": {
+      "tag": "judged",
+      "by": "a language model, writer writer-02",
+      "reason": "As tradition."
+    },
+    "people": {
+      "tag": "judged",
+      "by": "a language model, writer writer-02",
+      "reason": "Read off the page text by the writer; null when the text names none."
+    },
+    "period": {
+      "tag": "judged",
+      "by": "a language model, writer writer-02",
+      "reason": "Only when the page text states it."
+    },
+    "standing": {
+      "tag": "judged",
+      "by": "a language model, writer writer-02",
+      "reason": "The lane's note on whether the tradition is living; a caution, not a finding."
+    },
+    "care": {
+      "tag": "judged",
+      "by": "a language model, writer writer-02",
+      "reason": "The lane's caution for the tradition, plus what the writer found the page to say about sacred or restricted material."
+    },
+    "licence": {
+      "tag": "fact"
+    },
+    "summary": {
+      "tag": "judged",
+      "by": "a language model, writer writer-02",
+      "reason": "A writer's paraphrase of the page's lead and story sections, told to add nothing from elsewhere. Prompt: data/myths/asked/writer.md."
+    },
+    "codes": {
+      "tag": "fact",
+      "reason": "Tale-type and motif numbers the page itself states, each with the words that state it. A code Wikipedia gives is Wikipedia's claim about the index, not checked against the index."
+    },
+    "labels": {
+      "tag": "judged",
+      "by": "a language model, writer writer-02",
+      "reason": "The writer's own sorting into Booker's seven plots, Thompson's chapters and a journey shape. Labels only."
+    },
+    "pilot": {
+      "tag": "judged",
+      "by": "a language model, writer writer-02",
+      "reason": "The story restated as the opening situation of a series, and again with names masked, by the same writer from the same text."
+    }
+  }
+}

@@ -1,0 +1,120 @@
+{
+  "id": "zal",
+  "title": "Zāl",
+  "tradition": "persian",
+  "tradition_name": "Persian",
+  "region": "Iran and Central Asia",
+  "people": "Persian (Iranian)",
+  "period": null,
+  "standing": "historical literature, still widely recited",
+  "care": null,
+  "wikipedia_url": "https://en.wikipedia.org/wiki/Zāl",
+  "page": {
+    "title": "Zāl",
+    "url": "https://en.wikipedia.org/w/index.php?oldid=1360602674",
+    "revid": 1360602674,
+    "revised": "2026-06-22T14:35:33Z",
+    "fetched": "2026-12-30",
+    "dump": "2026-12-01"
+  },
+  "licence": "Source page: CC BY-SA 4.0, by the contributors to the Wikipedia page listed. No wording of the page is kept here.",
+  "summary": "Zal, king in Sistan and father of the hero Rostam, raises and trains his son and sends him on many campaigns, while serving as general and adviser to the king and winning victories over the Turanians. He has another son, Shagad, by a servant; warned the child is evil, he will not abandon him, so as not to repeat the wrong his own father Sam did. When Esfandiyar challenges Rostam, Zal warns against the fight, heals the wounded Rostam and calls the Simurgh for help. He lives over three centuries, sees his sons kill each other, is jailed by Esfandiyar's son Bahman, freed, rules again and dies naturally.",
+  "codes": [],
+  "labels": {
+    "booker": "tragedy",
+    "thompson": [
+      "P",
+      "M"
+    ],
+    "journey": "no"
+  },
+  "pilot": {
+    "named": {
+      "who": "Zal, an aged king and general, his son the hero Rostam, and a younger son, Shagad, whom counsellors call evil.",
+      "where": "Zabulistan and the courts of legendary Iran, at war with the Turanians.",
+      "wants": "He wants to guide his sons and keep his house and kingdom standing.",
+      "obstacle": "His sons take on fights he warns against, and enemies wait to avenge the men they kill.",
+      "repeats": "Each time the hero son goes on a campaign and the father must advise, heal or call on a powerful being to bring him through.",
+      "opening": "Zal, a long-lived king and general of legendary Iran, who trains his son Rostam into a great warrior and sends him on campaigns, standing behind him with counsel, healing and the help of a powerful being he can summon."
+    },
+    "masked": {
+      "who": "Someone, an aged king and general, his son the hero someone, and a younger son, someone, whom counsellors call evil.",
+      "where": "Somewhere and the courts of legendary somewhere, at war with a group.",
+      "wants": "He wants to guide his sons and keep his house and kingdom standing.",
+      "obstacle": "His sons take on fights he warns against, and enemies wait to avenge the men they kill.",
+      "repeats": "Each time the hero son goes on a campaign and the father must advise, heal or call on a powerful being to bring him through.",
+      "opening": "Someone, a long-lived king and general of legendary somewhere, who trains his son someone into a great warrior and sends him on campaigns, standing behind him with counsel, healing and the help of a powerful being he can summon."
+    }
+  },
+  "evidence": {
+    "page": {
+      "tag": "fact",
+      "source": "https://en.wikipedia.org/w/index.php?oldid=1360602674",
+      "date": "2026-12-30",
+      "reason": "The source of every field tagged fact."
+    },
+    "title": {
+      "tag": "fact"
+    },
+    "wikipedia_url": {
+      "tag": "fact"
+    },
+    "tradition": {
+      "tag": "judged",
+      "by": "a language model, writer writer-07",
+      "reason": "The lane's grouping of the page, see scripts/myths/candidates.json."
+    },
+    "tradition_name": {
+      "tag": "judged",
+      "by": "a language model, writer writer-07",
+      "reason": "As tradition."
+    },
+    "region": {
+      "tag": "judged",
+      "by": "a language model, writer writer-07",
+      "reason": "As tradition."
+    },
+    "people": {
+      "tag": "judged",
+      "by": "a language model, writer writer-07",
+      "reason": "Read off the page text by the writer; null when the text names none."
+    },
+    "period": {
+      "tag": "judged",
+      "by": "a language model, writer writer-07",
+      "reason": "Only when the page text states it."
+    },
+    "standing": {
+      "tag": "judged",
+      "by": "a language model, writer writer-07",
+      "reason": "The lane's note on whether the tradition is living; a caution, not a finding."
+    },
+    "care": {
+      "tag": "judged",
+      "by": "a language model, writer writer-07",
+      "reason": "The lane's caution for the tradition, plus what the writer found the page to say about sacred or restricted material."
+    },
+    "licence": {
+      "tag": "fact"
+    },
+    "summary": {
+      "tag": "judged",
+      "by": "a language model, writer writer-07",
+      "reason": "A writer's paraphrase of the page's lead and story sections, told to add nothing from elsewhere. Prompt: data/myths/asked/writer.md."
+    },
+    "codes": {
+      "tag": "fact",
+      "reason": "Tale-type and motif numbers the page itself states, each with the words that state it. A code Wikipedia gives is Wikipedia's claim about the index, not checked against the index."
+    },
+    "labels": {
+      "tag": "judged",
+      "by": "a language model, writer writer-07",
+      "reason": "The writer's own sorting into Booker's seven plots, Thompson's chapters and a journey shape. Labels only."
+    },
+    "pilot": {
+      "tag": "judged",
+      "by": "a language model, writer writer-07",
+      "reason": "The story restated as the opening situation of a series, and again with names masked, by the same writer from the same text."
+    }
+  }
+}

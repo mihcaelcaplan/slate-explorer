@@ -1,0 +1,121 @@
+{
+  "id": "kalevala",
+  "title": "Kalevala",
+  "tradition": "finnic-baltic-uralic",
+  "tradition_name": "Finnic, Baltic, Hungarian and Sámi",
+  "region": "Northern and Eastern Europe",
+  "people": "Finnish, Karelian and Ingrian",
+  "period": "Compiled from oral folklore by Elias Lönnrot; first published in 1835, enlarged in 1849",
+  "standing": "historical literature and living folk tradition",
+  "care": "Sámi narratives belong to a living Indigenous people. Only what the public page tells is used. The epic as it stands is a 19th-century compilation made by Elias Lönnrot from older oral poetry.",
+  "wikipedia_url": "https://en.wikipedia.org/wiki/Kalevala",
+  "page": {
+    "title": "Kalevala",
+    "url": "https://en.wikipedia.org/w/index.php?oldid=1384327673",
+    "revid": 1384327673,
+    "revised": "2026-11-07T19:16:22Z",
+    "fetched": "2026-12-30",
+    "dump": "2026-12-01"
+  },
+  "licence": "Source page: CC BY-SA 4.0, by the contributors to the Wikipedia page listed. No wording of the page is kept here.",
+  "summary": "The earth forms from a bird's broken egg, and Väinämöinen, the first man, is born to Ilmatar. After beating Joukahainen in a contest of song and losing Aino, who drowns herself, he seeks a bride in the northern land of Pohjola. Its mistress, Louhi, bargains for the Sampo, a device that brings wealth, and the smith Ilmarinen is made to forge it. Lemminkäinen also goes courting there, is killed at the river of death, and is pieced together by his mother. Väinämöinen wins spells from the giant Vipunen, but the maiden chooses Ilmarinen. Lemminkäinen, not invited to the wedding, sets out for Pohjola in anger.",
+  "codes": [],
+  "labels": {
+    "booker": "the quest",
+    "thompson": [
+      "A",
+      "D",
+      "H"
+    ],
+    "journey": "partly"
+  },
+  "pilot": {
+    "named": {
+      "who": "Väinämöinen the singer, Ilmarinen the smith and Lemminkäinen are three men who go courting in the north.",
+      "where": "The story is set in Väinölä and in Pohjola, the northern land ruled by Louhi, where songs work magic.",
+      "wants": "Each of them wants to win a daughter of Louhi as his bride.",
+      "obstacle": "Louhi sets dangerous tasks and demands the Sampo, and the suitors are rivals.",
+      "repeats": "One man after another sails north, faces impossible tasks, and comes home changed or without a bride.",
+      "opening": "Väinämöinen, a singer and the first man, who travels to the northern land of Pohjola to seek a bride, and his rivals Ilmarinen and Lemminkäinen, as its mistress Louhi sets each suitor a perilous price for her daughter."
+    },
+    "masked": {
+      "who": "Someone the singer, someone the smith and someone are three men who go courting in the north.",
+      "where": "The story is set in somewhere and in somewhere, the northern land ruled by someone, where songs work magic.",
+      "wants": "Each of them wants to win a daughter of someone as his bride.",
+      "obstacle": "Someone sets dangerous tasks and demands a wealth-making machine, and the suitors are rivals.",
+      "repeats": "One man after another sails north, faces impossible tasks, and comes home changed or without a bride.",
+      "opening": "Someone, a singer and the first man, who travels to the northern land of somewhere to seek a bride, and his rivals someone and someone, as its mistress someone sets each suitor a perilous price for her daughter."
+    }
+  },
+  "evidence": {
+    "page": {
+      "tag": "fact",
+      "source": "https://en.wikipedia.org/w/index.php?oldid=1384327673",
+      "date": "2026-12-30",
+      "reason": "The source of every field tagged fact."
+    },
+    "title": {
+      "tag": "fact"
+    },
+    "wikipedia_url": {
+      "tag": "fact"
+    },
+    "tradition": {
+      "tag": "judged",
+      "by": "a language model, writer writer-20",
+      "reason": "The lane's grouping of the page, see scripts/myths/candidates.json."
+    },
+    "tradition_name": {
+      "tag": "judged",
+      "by": "a language model, writer writer-20",
+      "reason": "As tradition."
+    },
+    "region": {
+      "tag": "judged",
+      "by": "a language model, writer writer-20",
+      "reason": "As tradition."
+    },
+    "people": {
+      "tag": "judged",
+      "by": "a language model, writer writer-20",
+      "reason": "Read off the page text by the writer; null when the text names none."
+    },
+    "period": {
+      "tag": "judged",
+      "by": "a language model, writer writer-20",
+      "reason": "Only when the page text states it."
+    },
+    "standing": {
+      "tag": "judged",
+      "by": "a language model, writer writer-20",
+      "reason": "The lane's note on whether the tradition is living; a caution, not a finding."
+    },
+    "care": {
+      "tag": "judged",
+      "by": "a language model, writer writer-20",
+      "reason": "The lane's caution for the tradition, plus what the writer found the page to say about sacred or restricted material."
+    },
+    "licence": {
+      "tag": "fact"
+    },
+    "summary": {
+      "tag": "judged",
+      "by": "a language model, writer writer-20",
+      "reason": "A writer's paraphrase of the page's lead and story sections, told to add nothing from elsewhere. Prompt: data/myths/asked/writer.md."
+    },
+    "codes": {
+      "tag": "fact",
+      "reason": "Tale-type and motif numbers the page itself states, each with the words that state it. A code Wikipedia gives is Wikipedia's claim about the index, not checked against the index."
+    },
+    "labels": {
+      "tag": "judged",
+      "by": "a language model, writer writer-20",
+      "reason": "The writer's own sorting into Booker's seven plots, Thompson's chapters and a journey shape. Labels only."
+    },
+    "pilot": {
+      "tag": "judged",
+      "by": "a language model, writer writer-20",
+      "reason": "The story restated as the opening situation of a series, and again with names masked, by the same writer from the same text."
+    }
+  }
+}

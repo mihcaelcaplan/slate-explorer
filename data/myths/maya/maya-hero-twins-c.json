@@ -1,0 +1,120 @@
+{
+  "id": "maya-hero-twins-c",
+  "title": "The defeat of Seven Macaw (Vucub Caquix)",
+  "tradition": "maya",
+  "tradition_name": "Maya",
+  "region": "Mesoamerica",
+  "people": "Kʼicheʼ Maya",
+  "period": "Written down in the colonial-era Popol Vuh; the Twins appear in Maya art of 200–900 AD",
+  "standing": "historical texts; living Maya peoples and practice",
+  "care": "The Popol Vuh is a sacred text of the Kʼicheʼ Maya, a living people. Described from public encyclopaedic text only. The Popol Vuh is a sacred text of the Kʼicheʼ Maya, a living people.",
+  "wikipedia_url": "https://en.wikipedia.org/wiki/Maya_Hero_Twins",
+  "page": {
+    "title": "Maya Hero Twins",
+    "url": "https://en.wikipedia.org/w/index.php?oldid=1375499160",
+    "revid": 1375499160,
+    "revised": "2026-09-18T03:56:19Z",
+    "fetched": "2026-12-30",
+    "dump": "2026-12-01"
+  },
+  "licence": "Source page: CC BY-SA 4.0, by the contributors to the Wikipedia page listed. No wording of the page is kept here.",
+  "summary": "The god Huracan comes to the twins Hunahpu and Xbalanque about Seven Macaw, a vain and arrogant god who has gathered worshippers by falsely claiming to be the sun or the moon. He wears metal ornaments in his wings and false teeth made of gems. The twins creep up while he is eating in a tree and shoot him in the jaw with a blowgun. He falls but is only wounded, and he seizes Hunahpu and tears off his arm as the young man tries to get away. In the end the twins destroy both Seven Macaw and his two sons.",
+  "codes": [],
+  "labels": {
+    "booker": "overcoming the monster",
+    "thompson": [
+      "A",
+      "L"
+    ],
+    "journey": "no"
+  },
+  "pilot": {
+    "named": {
+      "who": "Hunahpu and Xbalanque are twin brothers and hunters, sent against the false god Seven Macaw by the god Huracan.",
+      "where": "They live on an earth where gods walk among people and gather followers.",
+      "wants": "The twins want to bring down a boastful god who claims to be the sun or the moon.",
+      "obstacle": "Seven Macaw is strong and has worshippers, and he survives their first attack and tears off Hunahpu's arm.",
+      "repeats": "The twins must keep finding new ways to attack a proud enemy, and then his two sons.",
+      "opening": "Hunahpu and Xbalanque, twin brothers and hunters, who are sent by the god Huracan to bring down Seven Macaw, a vain god posing as the sun, but whose first ambush leaves one of them badly maimed."
+    },
+    "masked": {
+      "who": "Someone and someone are twin brothers and hunters, sent against the false god someone by the god someone.",
+      "where": "They live on an earth where gods walk among people and gather followers.",
+      "wants": "The twins want to bring down a boastful god who claims to be the sun or the moon.",
+      "obstacle": "Someone is strong and has worshippers, and he survives their first attack and tears off someone's arm.",
+      "repeats": "The twins must keep finding new ways to attack a proud enemy, and then his two sons.",
+      "opening": "Someone and someone, twin brothers and hunters, who are sent by the god someone to bring down someone, a vain god posing as the sun, but whose first ambush leaves one of them badly maimed."
+    }
+  },
+  "evidence": {
+    "page": {
+      "tag": "fact",
+      "source": "https://en.wikipedia.org/w/index.php?oldid=1375499160",
+      "date": "2026-12-30",
+      "reason": "The source of every field tagged fact."
+    },
+    "title": {
+      "tag": "fact"
+    },
+    "wikipedia_url": {
+      "tag": "fact"
+    },
+    "tradition": {
+      "tag": "judged",
+      "by": "a language model, writer writer-20",
+      "reason": "The lane's grouping of the page, see scripts/myths/candidates.json."
+    },
+    "tradition_name": {
+      "tag": "judged",
+      "by": "a language model, writer writer-20",
+      "reason": "As tradition."
+    },
+    "region": {
+      "tag": "judged",
+      "by": "a language model, writer writer-20",
+      "reason": "As tradition."
+    },
+    "people": {
+      "tag": "judged",
+      "by": "a language model, writer writer-20",
+      "reason": "Read off the page text by the writer; null when the text names none."
+    },
+    "period": {
+      "tag": "judged",
+      "by": "a language model, writer writer-20",
+      "reason": "Only when the page text states it."
+    },
+    "standing": {
+      "tag": "judged",
+      "by": "a language model, writer writer-20",
+      "reason": "The lane's note on whether the tradition is living; a caution, not a finding."
+    },
+    "care": {
+      "tag": "judged",
+      "by": "a language model, writer writer-20",
+      "reason": "The lane's caution for the tradition, plus what the writer found the page to say about sacred or restricted material."
+    },
+    "licence": {
+      "tag": "fact"
+    },
+    "summary": {
+      "tag": "judged",
+      "by": "a language model, writer writer-20",
+      "reason": "A writer's paraphrase of the page's lead and story sections, told to add nothing from elsewhere. Prompt: data/myths/asked/writer.md."
+    },
+    "codes": {
+      "tag": "fact",
+      "reason": "Left empty: the page holds several stories and its codes cannot be tied to one of them."
+    },
+    "labels": {
+      "tag": "judged",
+      "by": "a language model, writer writer-20",
+      "reason": "The writer's own sorting into Booker's seven plots, Thompson's chapters and a journey shape. Labels only."
+    },
+    "pilot": {
+      "tag": "judged",
+      "by": "a language model, writer writer-20",
+      "reason": "The story restated as the opening situation of a series, and again with names masked, by the same writer from the same text."
+    }
+  }
+}

@@ -1,0 +1,120 @@
+{
+  "id": "ayar-cachi",
+  "title": "Ayar Cachi",
+  "tradition": "andean-south-american",
+  "tradition_name": "Inca, Andean and other South American",
+  "region": "South America",
+  "people": "Inca",
+  "period": null,
+  "standing": "historical texts and living Indigenous and folk traditions",
+  "care": "Many are oral traditions of living Indigenous peoples. Only what the public page tells is used.",
+  "wikipedia_url": "https://en.wikipedia.org/wiki/Ayar_Cachi",
+  "page": {
+    "title": "Ayar Cachi",
+    "url": "https://en.wikipedia.org/w/index.php?oldid=1388264477",
+    "revid": 1388264477,
+    "revised": "2026-11-27T09:41:43Z",
+    "fetched": "2026-12-30",
+    "dump": "2026-12-01"
+  },
+  "licence": "Source page: CC BY-SA 4.0, by the contributors to the Wikipedia page listed. No wording of the page is kept here.",
+  "summary": "Ayar Cachi is a brother of Manco Cápac, who came out of the Paqariq Tampu cave, so strong that one stone from his sling could bring down hills. On the journey toward Cuzco's valley he is cruel both to the people they meet and to their own followers. His brothers and sisters fear their people will leave them and plan his death. Manco Cápac says things were left behind at the windows they emerged from and asks him to fetch them. Tampu-Chacay goes with him and, once Ayar Cachi is inside the window Ccapac-tocco, blocks it with a boulder. Ayar Cachi turns Tampu-Chacay to stone but cannot get out.",
+  "codes": [],
+  "labels": {
+    "booker": "tragedy",
+    "thompson": [
+      "K",
+      "S"
+    ],
+    "journey": "no"
+  },
+  "pilot": {
+    "named": {
+      "who": "Ayar Cachi, a fiercely strong brother, his brother Manco Cápac and their other brothers and sisters, leading their people together.",
+      "where": "The mountain road from the cave of Paqariq Tampu toward Cuzco, at the beginning of the Incas.",
+      "wants": "The brothers and sisters want to lead their people to a new home and keep them loyal.",
+      "obstacle": "Ayar Cachi's strength and cruelty frighten everyone and may drive their followers away.",
+      "repeats": "At each stop on the road his temper harms someone, and the others must decide how long they can bear him.",
+      "opening": "Ayar Cachi, a man so strong that his sling can level hills, travels with his brothers and sisters toward a new homeland, but his cruelty to strangers and followers alike leads his own family to plot against him."
+    },
+    "masked": {
+      "who": "Someone, a fiercely strong brother, his brother someone and their other brothers and sisters, leading their people together.",
+      "where": "The mountain road from the cave of somewhere toward somewhere, at the beginning of a group.",
+      "wants": "The brothers and sisters want to lead their people to a new home and keep them loyal.",
+      "obstacle": "Someone's strength and cruelty frighten everyone and may drive their followers away.",
+      "repeats": "At each stop on the road his temper harms someone, and the others must decide how long they can bear him.",
+      "opening": "Someone, a man so strong that his sling can level hills, travels with his brothers and sisters toward a new homeland, but his cruelty to strangers and followers alike leads his own family to plot against him."
+    }
+  },
+  "evidence": {
+    "page": {
+      "tag": "fact",
+      "source": "https://en.wikipedia.org/w/index.php?oldid=1388264477",
+      "date": "2026-12-30",
+      "reason": "The source of every field tagged fact."
+    },
+    "title": {
+      "tag": "fact"
+    },
+    "wikipedia_url": {
+      "tag": "fact"
+    },
+    "tradition": {
+      "tag": "judged",
+      "by": "a language model, writer writer-05",
+      "reason": "The lane's grouping of the page, see scripts/myths/candidates.json."
+    },
+    "tradition_name": {
+      "tag": "judged",
+      "by": "a language model, writer writer-05",
+      "reason": "As tradition."
+    },
+    "region": {
+      "tag": "judged",
+      "by": "a language model, writer writer-05",
+      "reason": "As tradition."
+    },
+    "people": {
+      "tag": "judged",
+      "by": "a language model, writer writer-05",
+      "reason": "Read off the page text by the writer; null when the text names none."
+    },
+    "period": {
+      "tag": "judged",
+      "by": "a language model, writer writer-05",
+      "reason": "Only when the page text states it."
+    },
+    "standing": {
+      "tag": "judged",
+      "by": "a language model, writer writer-05",
+      "reason": "The lane's note on whether the tradition is living; a caution, not a finding."
+    },
+    "care": {
+      "tag": "judged",
+      "by": "a language model, writer writer-05",
+      "reason": "The lane's caution for the tradition, plus what the writer found the page to say about sacred or restricted material."
+    },
+    "licence": {
+      "tag": "fact"
+    },
+    "summary": {
+      "tag": "judged",
+      "by": "a language model, writer writer-05",
+      "reason": "A writer's paraphrase of the page's lead and story sections, told to add nothing from elsewhere. Prompt: data/myths/asked/writer.md."
+    },
+    "codes": {
+      "tag": "fact",
+      "reason": "Tale-type and motif numbers the page itself states, each with the words that state it. A code Wikipedia gives is Wikipedia's claim about the index, not checked against the index."
+    },
+    "labels": {
+      "tag": "judged",
+      "by": "a language model, writer writer-05",
+      "reason": "The writer's own sorting into Booker's seven plots, Thompson's chapters and a journey shape. Labels only."
+    },
+    "pilot": {
+      "tag": "judged",
+      "by": "a language model, writer writer-05",
+      "reason": "The story restated as the opening situation of a series, and again with names masked, by the same writer from the same text."
+    }
+  }
+}

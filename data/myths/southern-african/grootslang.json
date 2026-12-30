@@ -1,0 +1,120 @@
+{
+  "id": "grootslang",
+  "title": "The Grootslang and the Wonder Hole",
+  "tradition": "southern-african",
+  "tradition_name": "Zulu, Xhosa, Sotho and San",
+  "region": "Southern Africa",
+  "people": null,
+  "period": null,
+  "standing": "living oral traditions",
+  "care": "Oral traditions of living peoples. Only what the public page tells is used. The page calls one account of the creature's creation an unverified myth spread online, so it is left out here.",
+  "wikipedia_url": "https://en.wikipedia.org/wiki/Grootslang",
+  "page": {
+    "title": "Grootslang",
+    "url": "https://en.wikipedia.org/w/index.php?oldid=1387873636",
+    "revid": 1387873636,
+    "revised": "2026-11-25T20:53:48Z",
+    "fetched": "2026-12-30",
+    "dump": "2026-12-01"
+  },
+  "licence": "Source page: CC BY-SA 4.0, by the contributors to the Wikipedia page listed. No wording of the page is kept here.",
+  "summary": "The Grootslang, a huge snake, is said to live in a very deep Richtersveld cave called the Wonder Hole. Legend fills the cave with diamonds, and some say the creature is a spirit set to keep treasure seekers out, its nearness felt as a crushing evil. Local tales speak of two white men who went down after stones that shone like fire. In another account a lone prospector is lowered on a cable to a ledge. He sees tunnels leading on and smells sulphur, but bats fly at him, he drops his torch and has to be hauled up. He never goes down there again.",
+  "codes": [],
+  "labels": {
+    "booker": "voyage and return",
+    "thompson": [
+      "B",
+      "N"
+    ],
+    "journey": "partly"
+  },
+  "pilot": {
+    "named": {
+      "who": "A lone prospector is searching for diamonds, and the Grootslang is the giant snake said to guard them.",
+      "where": "A bottomless cave in the dry Richtersveld, near the Orange River.",
+      "wants": "He wants to bring up the treasure said to fill the cave.",
+      "obstacle": "The cave is deep, dark and foul, and its guardian is said to keep all seekers away.",
+      "repeats": "Another treasure seeker hears the tale, goes down into the dark and comes back frightened or with nothing.",
+      "opening": "A lone prospector, a treasure seeker who has himself lowered by cable into a deep cave said to be full of diamonds, as he meets darkness, bats and the fear of the giant snake that guards it."
+    },
+    "masked": {
+      "who": "A lone prospector is searching for diamonds, and someone is the giant snake said to guard them.",
+      "where": "A bottomless cave in the dry somewhere, near somewhere.",
+      "wants": "He wants to bring up the treasure said to fill the cave.",
+      "obstacle": "The cave is deep, dark and foul, and its guardian is said to keep all seekers away.",
+      "repeats": "Another treasure seeker hears the tale, goes down into the dark and comes back frightened or with nothing.",
+      "opening": "A lone prospector, a treasure seeker who has himself lowered by cable into a deep cave said to be full of diamonds, as he meets darkness, bats and the fear of the giant snake that guards it."
+    }
+  },
+  "evidence": {
+    "page": {
+      "tag": "fact",
+      "source": "https://en.wikipedia.org/w/index.php?oldid=1387873636",
+      "date": "2026-12-30",
+      "reason": "The source of every field tagged fact."
+    },
+    "title": {
+      "tag": "fact"
+    },
+    "wikipedia_url": {
+      "tag": "fact"
+    },
+    "tradition": {
+      "tag": "judged",
+      "by": "a language model, writer writer-17",
+      "reason": "The lane's grouping of the page, see scripts/myths/candidates.json."
+    },
+    "tradition_name": {
+      "tag": "judged",
+      "by": "a language model, writer writer-17",
+      "reason": "As tradition."
+    },
+    "region": {
+      "tag": "judged",
+      "by": "a language model, writer writer-17",
+      "reason": "As tradition."
+    },
+    "people": {
+      "tag": "judged",
+      "by": "a language model, writer writer-17",
+      "reason": "Read off the page text by the writer; null when the text names none."
+    },
+    "period": {
+      "tag": "judged",
+      "by": "a language model, writer writer-17",
+      "reason": "Only when the page text states it."
+    },
+    "standing": {
+      "tag": "judged",
+      "by": "a language model, writer writer-17",
+      "reason": "The lane's note on whether the tradition is living; a caution, not a finding."
+    },
+    "care": {
+      "tag": "judged",
+      "by": "a language model, writer writer-17",
+      "reason": "The lane's caution for the tradition, plus what the writer found the page to say about sacred or restricted material."
+    },
+    "licence": {
+      "tag": "fact"
+    },
+    "summary": {
+      "tag": "judged",
+      "by": "a language model, writer writer-17",
+      "reason": "A writer's paraphrase of the page's lead and story sections, told to add nothing from elsewhere. Prompt: data/myths/asked/writer.md."
+    },
+    "codes": {
+      "tag": "fact",
+      "reason": "Tale-type and motif numbers the page itself states, each with the words that state it. A code Wikipedia gives is Wikipedia's claim about the index, not checked against the index."
+    },
+    "labels": {
+      "tag": "judged",
+      "by": "a language model, writer writer-17",
+      "reason": "The writer's own sorting into Booker's seven plots, Thompson's chapters and a journey shape. Labels only."
+    },
+    "pilot": {
+      "tag": "judged",
+      "by": "a language model, writer writer-17",
+      "reason": "The story restated as the opening situation of a series, and again with names masked, by the same writer from the same text."
+    }
+  }
+}

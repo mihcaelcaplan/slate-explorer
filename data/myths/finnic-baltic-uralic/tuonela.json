@@ -1,0 +1,121 @@
+{
+  "id": "tuonela",
+  "title": "Lemminkäinen and the swan of Tuonela",
+  "tradition": "finnic-baltic-uralic",
+  "tradition_name": "Finnic, Baltic, Hungarian and Sámi",
+  "region": "Northern and Eastern Europe",
+  "people": "Finnish and Karelian",
+  "period": null,
+  "standing": "historical literature and living folk tradition",
+  "care": "Sámi narratives belong to a living Indigenous people. Only what the public page tells is used.",
+  "wikipedia_url": "https://en.wikipedia.org/wiki/Tuonela",
+  "page": {
+    "title": "Tuonela",
+    "url": "https://en.wikipedia.org/w/index.php?oldid=1366385586",
+    "revid": 1366385586,
+    "revised": "2026-07-27T18:43:13Z",
+    "fetched": "2026-12-30",
+    "dump": "2026-12-01"
+  },
+  "licence": "Source page: CC BY-SA 4.0, by the contributors to the Wikipedia page listed. No wording of the page is kept here.",
+  "summary": "Lemminkäinen, an adventurer with shaman's powers, travels to Pohjola to court the daughter of Louhi, a mighty old sorceress. Louhi sets him three tasks before he may have her. The third is to kill the swan of Tuonela, the land of the dead. While he attempts it, a water snake cuts him to pieces and he is thrown into a whirlpool in the river there. A magic charm warns his mother that he has died. She goes to the river, rakes up the parts of his body, joins them together with a bee's help and returns him to life.",
+  "codes": [],
+  "labels": {
+    "booker": "rebirth",
+    "thompson": [
+      "E",
+      "H",
+      "D"
+    ],
+    "journey": "yes"
+  },
+  "pilot": {
+    "named": {
+      "who": "Lemminkäinen is a roving adventurer with magic powers, and his mother watches over him from afar.",
+      "where": "The story moves between their home, the sorceress Louhi's land of Pohjola and the river of the dead at Tuonela.",
+      "wants": "He wants to marry Louhi's daughter, and his mother wants him alive.",
+      "obstacle": "Louhi demands three tasks, and the last one sends him to the deadly river of the underworld.",
+      "repeats": "Each new task puts him in danger, and each time his mother must learn of it and try to save him.",
+      "opening": "Lemminkäinen, an adventurer with magic powers, who courts the daughter of the sorceress Louhi by taking on three dangerous tasks, while his mother stands ready to follow him even to the river of the dead."
+    },
+    "masked": {
+      "who": "Someone is a roving adventurer with magic powers, and his mother watches over him from afar.",
+      "where": "The story moves between their home, the sorceress someone's land of somewhere and the river of the dead at somewhere.",
+      "wants": "He wants to marry someone's daughter, and his mother wants him alive.",
+      "obstacle": "Someone demands three tasks, and the last one sends him to the deadly river of the underworld.",
+      "repeats": "Each new task puts him in danger, and each time his mother must learn of it and try to save him.",
+      "opening": "Someone, an adventurer with magic powers, who courts the daughter of the sorceress someone by taking on three dangerous tasks, while his mother stands ready to follow him even to the river of the dead."
+    }
+  },
+  "evidence": {
+    "page": {
+      "tag": "fact",
+      "source": "https://en.wikipedia.org/w/index.php?oldid=1366385586",
+      "date": "2026-12-30",
+      "reason": "The source of every field tagged fact."
+    },
+    "title": {
+      "tag": "fact"
+    },
+    "wikipedia_url": {
+      "tag": "fact"
+    },
+    "tradition": {
+      "tag": "judged",
+      "by": "a language model, writer writer-19",
+      "reason": "The lane's grouping of the page, see scripts/myths/candidates.json."
+    },
+    "tradition_name": {
+      "tag": "judged",
+      "by": "a language model, writer writer-19",
+      "reason": "As tradition."
+    },
+    "region": {
+      "tag": "judged",
+      "by": "a language model, writer writer-19",
+      "reason": "As tradition."
+    },
+    "people": {
+      "tag": "judged",
+      "by": "a language model, writer writer-19",
+      "reason": "Read off the page text by the writer; null when the text names none."
+    },
+    "period": {
+      "tag": "judged",
+      "by": "a language model, writer writer-19",
+      "reason": "Only when the page text states it."
+    },
+    "standing": {
+      "tag": "judged",
+      "by": "a language model, writer writer-19",
+      "reason": "The lane's note on whether the tradition is living; a caution, not a finding."
+    },
+    "care": {
+      "tag": "judged",
+      "by": "a language model, writer writer-19",
+      "reason": "The lane's caution for the tradition, plus what the writer found the page to say about sacred or restricted material."
+    },
+    "licence": {
+      "tag": "fact"
+    },
+    "summary": {
+      "tag": "judged",
+      "by": "a language model, writer writer-19",
+      "reason": "A writer's paraphrase of the page's lead and story sections, told to add nothing from elsewhere. Prompt: data/myths/asked/writer.md."
+    },
+    "codes": {
+      "tag": "fact",
+      "reason": "Tale-type and motif numbers the page itself states, each with the words that state it. A code Wikipedia gives is Wikipedia's claim about the index, not checked against the index."
+    },
+    "labels": {
+      "tag": "judged",
+      "by": "a language model, writer writer-19",
+      "reason": "The writer's own sorting into Booker's seven plots, Thompson's chapters and a journey shape. Labels only."
+    },
+    "pilot": {
+      "tag": "judged",
+      "by": "a language model, writer writer-19",
+      "reason": "The story restated as the opening situation of a series, and again with names masked, by the same writer from the same text."
+    }
+  }
+}

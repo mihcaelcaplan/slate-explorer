@@ -1,0 +1,120 @@
+{
+  "id": "amir-arsalan",
+  "title": "Amir Arsalan",
+  "tradition": "persian",
+  "tradition_name": "Persian",
+  "region": "Iran and Central Asia",
+  "people": "Persian",
+  "period": "told to the Qajar shah in the 19th century; the legend is said to be much older",
+  "standing": "historical literature, still widely recited",
+  "care": null,
+  "wikipedia_url": "https://en.wikipedia.org/wiki/Amir_Arsalan",
+  "page": {
+    "title": "Amir Arsalan",
+    "url": "https://en.wikipedia.org/w/index.php?oldid=1381996023",
+    "revid": 1381996023,
+    "revised": "2026-10-25T23:48:48Z",
+    "fetched": "2026-12-30",
+    "dump": "2026-12-01"
+  },
+  "licence": "Source page: CC BY-SA 4.0, by the contributors to the Wikipedia page listed. No wording of the page is kept here.",
+  "summary": "Khawaja Noman, an Egyptian merchant sailing to Hindustan, stops at an island and finds the pregnant Queen of Rûm, stranded after Sam Khan, a vassal of King Petrus of Farang, killed her husband Malik-Shah and seized Constantinople. He marries her, returns to Egypt and raises her son Arsalan as his own, hiding his birth. Arsalan learns seven languages, insists on training with horse and sword, and at eighteen kills a lion, saving the Khedive of Egypt. At court an envoy, Almas Khan, brings a letter demanding that Arsalan, named as Malik-Shah's son, be handed over. Arsalan kills him, and the whole delegation dies in the fight.",
+  "codes": [],
+  "labels": {
+    "booker": "rags to riches",
+    "thompson": [
+      "L",
+      "N"
+    ],
+    "journey": "no"
+  },
+  "pilot": {
+    "named": {
+      "who": "Arsalan, a young man raised as a merchant's son, his stepfather Khawaja Noman and his mother, the widowed queen of Rûm.",
+      "where": "Egypt and the seas and kingdoms around it, in a world of kings, merchants and rival courts.",
+      "wants": "Arsalan wants the life of a rider and swordsman rather than a trader, and his enemies want him handed over.",
+      "obstacle": "He is the hidden son of a murdered king, and Petrus, king of Farang, whose vassal took the throne, knows who he is.",
+      "repeats": "Envoys and enemies from Farang keep coming for Arsalan, and each time his sword and temper make matters larger.",
+      "opening": "Arsalan, a young man brought up in Egypt as a merchant's son, who is in truth the heir of the murdered king of Rûm, and whose killing of a foreign envoy sets him against his father's enemies."
+    },
+    "masked": {
+      "who": "Someone, a young man raised as a merchant's son, his stepfather someone and his mother, the widowed queen of somewhere.",
+      "where": "Somewhere and the seas and kingdoms around it, in a world of kings, merchants and rival courts.",
+      "wants": "Someone wants the life of a rider and swordsman rather than a trader, and his enemies want him handed over.",
+      "obstacle": "He is the hidden son of a murdered king, and someone, king of somewhere, whose vassal took the throne, knows who he is.",
+      "repeats": "Envoys and enemies from somewhere keep coming for someone, and each time his sword and temper make matters larger.",
+      "opening": "Someone, a young man brought up in somewhere as a merchant's son, who is in truth the heir of the murdered king of somewhere, and whose killing of a foreign envoy sets him against his father's enemies."
+    }
+  },
+  "evidence": {
+    "page": {
+      "tag": "fact",
+      "source": "https://en.wikipedia.org/w/index.php?oldid=1381996023",
+      "date": "2026-12-30",
+      "reason": "The source of every field tagged fact."
+    },
+    "title": {
+      "tag": "fact"
+    },
+    "wikipedia_url": {
+      "tag": "fact"
+    },
+    "tradition": {
+      "tag": "judged",
+      "by": "a language model, writer writer-03",
+      "reason": "The lane's grouping of the page, see scripts/myths/candidates.json."
+    },
+    "tradition_name": {
+      "tag": "judged",
+      "by": "a language model, writer writer-03",
+      "reason": "As tradition."
+    },
+    "region": {
+      "tag": "judged",
+      "by": "a language model, writer writer-03",
+      "reason": "As tradition."
+    },
+    "people": {
+      "tag": "judged",
+      "by": "a language model, writer writer-03",
+      "reason": "Read off the page text by the writer; null when the text names none."
+    },
+    "period": {
+      "tag": "judged",
+      "by": "a language model, writer writer-03",
+      "reason": "Only when the page text states it."
+    },
+    "standing": {
+      "tag": "judged",
+      "by": "a language model, writer writer-03",
+      "reason": "The lane's note on whether the tradition is living; a caution, not a finding."
+    },
+    "care": {
+      "tag": "judged",
+      "by": "a language model, writer writer-03",
+      "reason": "The lane's caution for the tradition, plus what the writer found the page to say about sacred or restricted material."
+    },
+    "licence": {
+      "tag": "fact"
+    },
+    "summary": {
+      "tag": "judged",
+      "by": "a language model, writer writer-03",
+      "reason": "A writer's paraphrase of the page's lead and story sections, told to add nothing from elsewhere. Prompt: data/myths/asked/writer.md."
+    },
+    "codes": {
+      "tag": "fact",
+      "reason": "Tale-type and motif numbers the page itself states, each with the words that state it. A code Wikipedia gives is Wikipedia's claim about the index, not checked against the index."
+    },
+    "labels": {
+      "tag": "judged",
+      "by": "a language model, writer writer-03",
+      "reason": "The writer's own sorting into Booker's seven plots, Thompson's chapters and a journey shape. Labels only."
+    },
+    "pilot": {
+      "tag": "judged",
+      "by": "a language model, writer writer-03",
+      "reason": "The story restated as the opening situation of a series, and again with names masked, by the same writer from the same text."
+    }
+  }
+}

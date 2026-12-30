@@ -1,0 +1,128 @@
+{
+  "id": "rhodopis",
+  "title": "Rhodopis and the sandal",
+  "tradition": "egyptian",
+  "tradition_name": "Egyptian",
+  "region": "North Africa",
+  "people": "Greek accounts set in Egypt",
+  "period": "late first century BCE or early first century CE (Strabo)",
+  "standing": "historical",
+  "care": "Rhodopis was a real person; the text notes that Herodotus doubted the stories tying her to a pyramid.",
+  "wikipedia_url": "https://en.wikipedia.org/wiki/Rhodopis",
+  "page": {
+    "title": "Rhodopis",
+    "url": "https://en.wikipedia.org/w/index.php?oldid=1382597530",
+    "revid": 1382597530,
+    "revised": "2026-10-29T11:58:06Z",
+    "fetched": "2026-12-30",
+    "dump": "2026-12-01"
+  },
+  "licence": "Source page: CC BY-SA 4.0, by the contributors to the Wikipedia page listed. No wording of the page is kept here.",
+  "summary": "Rhodopis, born in Thrace, was a slave on Samos alongside the fable-teller Aesop and was later taken to Naucratis in Egypt, where Charaxos, brother of the poet Sappho, paid for her freedom. As a free courtesan she grew rich. Strabo and Aelian tell that one day while she bathed an eagle snatched her sandal, flew off and let it fall into the king's lap; Aelian names him Psammetichus. Struck by this, the king ordered a search for the woman who owned it; she was found and brought to him, and he married her. When she died a pyramid was built as her tomb.",
+  "codes": [
+    {
+      "system": "ATU",
+      "code": "500",
+      "stated": "Rhodopis' love for Aesop also inspired a painting by Angelika Kauffmann, and the television film Aesop and Rhodope (1953). Notes References Works cited External links The Ancient Greek Cinderella, Tales of Times Forgotten The Egyptian Cinde",
+      "where": "text",
+      "source": "https://en.wikipedia.org/w/index.php?oldid=1382597530"
+    }
+  ],
+  "labels": {
+    "booker": "rags to riches",
+    "thompson": [
+      "N",
+      "L"
+    ],
+    "journey": "no"
+  },
+  "pilot": {
+    "named": {
+      "who": "Rhodopis, a freed slave turned wealthy courtesan, and the king who seeks her.",
+      "where": "The trading town of Naucratis in Egypt, and the king's court.",
+      "wants": "The king wants to find the woman whose sandal fell into his lap.",
+      "obstacle": "He has only the sandal and does not know who or where she is.",
+      "repeats": "The king's searchers carry the sandal from woman to woman, looking for its owner.",
+      "opening": "Rhodopis, a former slave who has become a rich courtesan in a trading town in Egypt, loses a sandal to an eagle while bathing, and the bird drops it before a king who orders its owner found."
+    },
+    "masked": {
+      "who": "Someone, a freed slave turned wealthy courtesan, and the king who seeks her.",
+      "where": "The trading town of somewhere in somewhere, and the king's court.",
+      "wants": "The king wants to find the woman whose sandal fell into his lap.",
+      "obstacle": "He has only the sandal and does not know who or where she is.",
+      "repeats": "The king's searchers carry the sandal from woman to woman, looking for its owner.",
+      "opening": "Someone, a former slave who has become a rich courtesan in a trading town in somewhere, loses a sandal to an eagle while bathing, and the bird drops it before a king who orders its owner found."
+    }
+  },
+  "evidence": {
+    "page": {
+      "tag": "fact",
+      "source": "https://en.wikipedia.org/w/index.php?oldid=1382597530",
+      "date": "2026-12-30",
+      "reason": "The source of every field tagged fact."
+    },
+    "title": {
+      "tag": "fact"
+    },
+    "wikipedia_url": {
+      "tag": "fact"
+    },
+    "tradition": {
+      "tag": "judged",
+      "by": "a language model, writer writer-01",
+      "reason": "The lane's grouping of the page, see scripts/myths/candidates.json."
+    },
+    "tradition_name": {
+      "tag": "judged",
+      "by": "a language model, writer writer-01",
+      "reason": "As tradition."
+    },
+    "region": {
+      "tag": "judged",
+      "by": "a language model, writer writer-01",
+      "reason": "As tradition."
+    },
+    "people": {
+      "tag": "judged",
+      "by": "a language model, writer writer-01",
+      "reason": "Read off the page text by the writer; null when the text names none."
+    },
+    "period": {
+      "tag": "judged",
+      "by": "a language model, writer writer-01",
+      "reason": "Only when the page text states it."
+    },
+    "standing": {
+      "tag": "judged",
+      "by": "a language model, writer writer-01",
+      "reason": "The lane's note on whether the tradition is living; a caution, not a finding."
+    },
+    "care": {
+      "tag": "judged",
+      "by": "a language model, writer writer-01",
+      "reason": "The lane's caution for the tradition, plus what the writer found the page to say about sacred or restricted material."
+    },
+    "licence": {
+      "tag": "fact"
+    },
+    "summary": {
+      "tag": "judged",
+      "by": "a language model, writer writer-01",
+      "reason": "A writer's paraphrase of the page's lead and story sections, told to add nothing from elsewhere. Prompt: data/myths/asked/writer.md."
+    },
+    "codes": {
+      "tag": "fact",
+      "reason": "Tale-type and motif numbers the page itself states, each with the words that state it. A code Wikipedia gives is Wikipedia's claim about the index, not checked against the index."
+    },
+    "labels": {
+      "tag": "judged",
+      "by": "a language model, writer writer-01",
+      "reason": "The writer's own sorting into Booker's seven plots, Thompson's chapters and a journey shape. Labels only."
+    },
+    "pilot": {
+      "tag": "judged",
+      "by": "a language model, writer writer-01",
+      "reason": "The story restated as the opening situation of a series, and again with names masked, by the same writer from the same text."
+    }
+  }
+}

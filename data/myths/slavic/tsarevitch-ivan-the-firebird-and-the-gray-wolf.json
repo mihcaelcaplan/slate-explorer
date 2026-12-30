@@ -1,0 +1,135 @@
+{
+  "id": "tsarevitch-ivan-the-firebird-and-the-gray-wolf",
+  "title": "Tsarevitch Ivan, the Firebird and the Gray Wolf",
+  "tradition": "slavic",
+  "tradition_name": "Slavic",
+  "region": "Eastern and Central Europe, Balkans",
+  "people": "Russian",
+  "period": "collected by Alexander Afanasyev",
+  "standing": "historical literature and living folk tradition",
+  "care": null,
+  "wikipedia_url": "https://en.wikipedia.org/wiki/Tsarevitch_Ivan,_the_Firebird_and_the_Gray_Wolf",
+  "page": {
+    "title": "Tsarevitch Ivan, the Firebird and the Gray Wolf",
+    "url": "https://en.wikipedia.org/w/index.php?oldid=1263265884",
+    "revid": 1263265884,
+    "revised": "2024-12-15T17:50:56Z",
+    "fetched": "2026-12-30",
+    "dump": "2026-12-01"
+  },
+  "licence": "Source page: CC BY-SA 4.0, by the contributors to the Wikipedia page listed. No wording of the page is kept here.",
+  "summary": "A king's golden apples are stolen nightly by the Firebird. His youngest son, Ivan, stays awake but grabs one feather, and the king still longs for the bird. Ivan rides out, a gray wolf eats his horse, then carries him. Ignoring the wolf's warnings, Ivan touches the bird's golden cage and then a bridle, and two kings send him on, first for the Horse with the Golden Mane, then for Helen the Beautiful. The wolf carries Helen off and, by taking her shape and the horse's, lets Ivan keep everything. His brothers murder him and claim the prizes, but the wolf restores him with the waters of death and life.",
+  "codes": [
+    {
+      "system": "ATU",
+      "code": "550",
+      "stated": "ATU 550 (Bird, Horse and Princess)",
+      "where": "infobox",
+      "source": "https://en.wikipedia.org/w/index.php?oldid=1263265884"
+    },
+    {
+      "system": "ATU",
+      "code": "500",
+      "stated": "In its first redaction, the hero (the third prince) fetches the feather from the golden bird; a wolf devours his horse to regain its strength and promises to help the prince in a chain of quests for the golden bird, a golden colt and a prin",
+      "where": "text",
+      "source": "https://en.wikipedia.org/w/index.php?oldid=1263265884"
+    }
+  ],
+  "labels": {
+    "booker": "the quest",
+    "thompson": [
+      "H",
+      "B"
+    ],
+    "journey": "partly"
+  },
+  "pilot": {
+    "named": {
+      "who": "Ivan Tsarevich, a king's youngest son, the gray wolf who carries him, and two jealous elder brothers.",
+      "where": "A string of fairy-tale kingdoms, each with a guarded treasure.",
+      "wants": "Ivan wants to bring the Firebird home and win his father's favour.",
+      "obstacle": "He cannot resist touching what the wolf warns him to leave, so each king sets him a harder errand.",
+      "repeats": "In each kingdom Ivan is tempted, caught and sent after a new prize, and the wolf helps him out.",
+      "opening": "Ivan Tsarevich, a king's youngest son who sets out to catch the bird stealing his father's golden apples, and who travels from kingdom to kingdom on the back of a talking wolf that ate his horse."
+    },
+    "masked": {
+      "who": "Someone, a king's youngest son, the gray wolf who carries him, and two jealous elder brothers.",
+      "where": "A string of fairy-tale kingdoms, each with a guarded treasure.",
+      "wants": "Someone wants to bring a magic bird home and win his father's favour.",
+      "obstacle": "He cannot resist touching what the wolf warns him to leave, so each king sets him a harder errand.",
+      "repeats": "In each kingdom someone is tempted, caught and sent after a new prize, and the wolf helps him out.",
+      "opening": "Someone, a king's youngest son who sets out to catch the bird stealing his father's golden apples, and who travels from kingdom to kingdom on the back of a talking wolf that ate his horse."
+    }
+  },
+  "evidence": {
+    "page": {
+      "tag": "fact",
+      "source": "https://en.wikipedia.org/w/index.php?oldid=1263265884",
+      "date": "2026-12-30",
+      "reason": "The source of every field tagged fact."
+    },
+    "title": {
+      "tag": "fact"
+    },
+    "wikipedia_url": {
+      "tag": "fact"
+    },
+    "tradition": {
+      "tag": "judged",
+      "by": "a language model, writer writer-04",
+      "reason": "The lane's grouping of the page, see scripts/myths/candidates.json."
+    },
+    "tradition_name": {
+      "tag": "judged",
+      "by": "a language model, writer writer-04",
+      "reason": "As tradition."
+    },
+    "region": {
+      "tag": "judged",
+      "by": "a language model, writer writer-04",
+      "reason": "As tradition."
+    },
+    "people": {
+      "tag": "judged",
+      "by": "a language model, writer writer-04",
+      "reason": "Read off the page text by the writer; null when the text names none."
+    },
+    "period": {
+      "tag": "judged",
+      "by": "a language model, writer writer-04",
+      "reason": "Only when the page text states it."
+    },
+    "standing": {
+      "tag": "judged",
+      "by": "a language model, writer writer-04",
+      "reason": "The lane's note on whether the tradition is living; a caution, not a finding."
+    },
+    "care": {
+      "tag": "judged",
+      "by": "a language model, writer writer-04",
+      "reason": "The lane's caution for the tradition, plus what the writer found the page to say about sacred or restricted material."
+    },
+    "licence": {
+      "tag": "fact"
+    },
+    "summary": {
+      "tag": "judged",
+      "by": "a language model, writer writer-04",
+      "reason": "A writer's paraphrase of the page's lead and story sections, told to add nothing from elsewhere. Prompt: data/myths/asked/writer.md."
+    },
+    "codes": {
+      "tag": "fact",
+      "reason": "Tale-type and motif numbers the page itself states, each with the words that state it. A code Wikipedia gives is Wikipedia's claim about the index, not checked against the index."
+    },
+    "labels": {
+      "tag": "judged",
+      "by": "a language model, writer writer-04",
+      "reason": "The writer's own sorting into Booker's seven plots, Thompson's chapters and a journey shape. Labels only."
+    },
+    "pilot": {
+      "tag": "judged",
+      "by": "a language model, writer writer-04",
+      "reason": "The story restated as the opening situation of a series, and again with names masked, by the same writer from the same text."
+    }
+  }
+}

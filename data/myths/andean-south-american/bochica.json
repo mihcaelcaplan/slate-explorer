@@ -1,0 +1,120 @@
+{
+  "id": "bochica",
+  "title": "The coming of Bochica",
+  "tradition": "andean-south-american",
+  "tradition_name": "Inca, Andean and other South American",
+  "region": "South America",
+  "people": "Muisca",
+  "period": "named in records from 1563; told as a civilising hero in a 1688 history by Lucas Fernández de Piedrahita",
+  "standing": "historical texts and living Indigenous and folk traditions",
+  "care": "Many are oral traditions of living Indigenous peoples. Only what the public page tells is used. The text says there is little documentation about Bochica, and its fuller account comes from a Spanish bishop.",
+  "wikipedia_url": "https://en.wikipedia.org/wiki/Bochica",
+  "page": {
+    "title": "Bochica",
+    "url": "https://en.wikipedia.org/w/index.php?oldid=1386988580",
+    "revid": 1386988580,
+    "revised": "2026-11-21T21:43:09Z",
+    "fetched": "2026-12-30",
+    "dump": "2026-12-01"
+  },
+  "licence": "Source page: CC BY-SA 4.0, by the contributors to the Wikipedia page listed. No wording of the page is kept here.",
+  "summary": "Bochica, in the account of a Spanish bishop, comes down to earth to found the religion of the Muisca. He appears first at Pasca and later at Gámeza, where the people receive him kindly. He withdraws to the Toya cave, and chiefs from Tópaga, Tota, Pesca, Firavitoba and other places come there to seek his wisdom. Chiminigagua, the supreme being, then sends them to Sugamuxi. That city becomes sacred: the Temple of the Sun is to be raised there, and religious festivals are held around Bochica's arrival.",
+  "codes": [],
+  "labels": {
+    "booker": "none of these",
+    "thompson": [
+      "A",
+      "V"
+    ],
+    "journey": "no"
+  },
+  "pilot": {
+    "named": {
+      "who": "Bochica is a wise figure who has come down to earth, and the chiefs of many towns are his visitors.",
+      "where": "A cave near Gámeza in the high Andes, in the land of the Muisca.",
+      "wants": "The chiefs want his wisdom, and he has come to found their religion.",
+      "obstacle": "He has withdrawn from the towns, so whoever wants his counsel must travel to the cave.",
+      "repeats": "Another chief arrives from another town to consult him.",
+      "opening": "Bochica, a wise figure who has come down to earth among the Muisca, who is welcomed by the people of Gámeza and withdraws to a cave, where the chiefs of one town after another come to ask his counsel."
+    },
+    "masked": {
+      "who": "Someone is a wise figure who has come down to earth, and the chiefs of many towns are his visitors.",
+      "where": "A cave near somewhere in the high mountains, in the land of a group.",
+      "wants": "The chiefs want his wisdom, and he has come to found their religion.",
+      "obstacle": "He has withdrawn from the towns, so whoever wants his counsel must travel to the cave.",
+      "repeats": "Another chief arrives from another town to consult him.",
+      "opening": "Someone, a wise figure who has come down to earth among a group, who is welcomed by the people of somewhere and withdraws to a cave, where the chiefs of one town after another come to ask his counsel."
+    }
+  },
+  "evidence": {
+    "page": {
+      "tag": "fact",
+      "source": "https://en.wikipedia.org/w/index.php?oldid=1386988580",
+      "date": "2026-12-30",
+      "reason": "The source of every field tagged fact."
+    },
+    "title": {
+      "tag": "fact"
+    },
+    "wikipedia_url": {
+      "tag": "fact"
+    },
+    "tradition": {
+      "tag": "judged",
+      "by": "a language model, writer writer-21",
+      "reason": "The lane's grouping of the page, see scripts/myths/candidates.json."
+    },
+    "tradition_name": {
+      "tag": "judged",
+      "by": "a language model, writer writer-21",
+      "reason": "As tradition."
+    },
+    "region": {
+      "tag": "judged",
+      "by": "a language model, writer writer-21",
+      "reason": "As tradition."
+    },
+    "people": {
+      "tag": "judged",
+      "by": "a language model, writer writer-21",
+      "reason": "Read off the page text by the writer; null when the text names none."
+    },
+    "period": {
+      "tag": "judged",
+      "by": "a language model, writer writer-21",
+      "reason": "Only when the page text states it."
+    },
+    "standing": {
+      "tag": "judged",
+      "by": "a language model, writer writer-21",
+      "reason": "The lane's note on whether the tradition is living; a caution, not a finding."
+    },
+    "care": {
+      "tag": "judged",
+      "by": "a language model, writer writer-21",
+      "reason": "The lane's caution for the tradition, plus what the writer found the page to say about sacred or restricted material."
+    },
+    "licence": {
+      "tag": "fact"
+    },
+    "summary": {
+      "tag": "judged",
+      "by": "a language model, writer writer-21",
+      "reason": "A writer's paraphrase of the page's lead and story sections, told to add nothing from elsewhere. Prompt: data/myths/asked/writer.md."
+    },
+    "codes": {
+      "tag": "fact",
+      "reason": "Tale-type and motif numbers the page itself states, each with the words that state it. A code Wikipedia gives is Wikipedia's claim about the index, not checked against the index."
+    },
+    "labels": {
+      "tag": "judged",
+      "by": "a language model, writer writer-21",
+      "reason": "The writer's own sorting into Booker's seven plots, Thompson's chapters and a journey shape. Labels only."
+    },
+    "pilot": {
+      "tag": "judged",
+      "by": "a language model, writer writer-21",
+      "reason": "The story restated as the opening situation of a series, and again with names masked, by the same writer from the same text."
+    }
+  }
+}

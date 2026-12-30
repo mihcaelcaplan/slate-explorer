@@ -1,0 +1,121 @@
+{
+  "id": "haft-peykar",
+  "title": "Haft Peykar",
+  "tradition": "persian",
+  "tradition_name": "Persian",
+  "region": "Iran and Central Asia",
+  "people": "Persian",
+  "period": "written in 1197 by Nizami Ganjavi",
+  "standing": "historical literature, still widely recited",
+  "care": null,
+  "wikipedia_url": "https://en.wikipedia.org/wiki/Haft_Peykar",
+  "page": {
+    "title": "Haft Peykar",
+    "url": "https://en.wikipedia.org/w/index.php?oldid=1383798051",
+    "revid": 1383798051,
+    "revised": "2026-11-04T22:58:43Z",
+    "fetched": "2026-12-30",
+    "dump": "2026-12-01"
+  },
+  "licence": "Source page: CC BY-SA 4.0, by the contributors to the Wikipedia page listed. No wording of the page is kept here.",
+  "summary": "King Bahram Gur, famous as a hunter, sends for seven princesses, each from a different region of the world, and marries them. He has a palace built with seven domes, one for each bride. Every dome belongs to a day of the week, is ruled by that day's planet and carries the planet's colour. Bahram goes to the domes one after another. In each he feasts, drinks, enjoys his bride's company and hears the tale she tells him. The seven tales make up the poem, and the colours have been read as stages of love that lead from impure black to pure white.",
+  "codes": [],
+  "labels": {
+    "booker": "none of these",
+    "thompson": [
+      "T",
+      "J",
+      "P"
+    ],
+    "journey": "no"
+  },
+  "pilot": {
+    "named": {
+      "who": "Bahram Gur is a king and hunter married to seven princesses from seven regions of the world.",
+      "where": "The world is his palace, which has seven domes in seven colours, one for each day of the week.",
+      "wants": "He is searching for some kind of spiritual answer among feasts, love and stories.",
+      "obstacle": "He must learn to tell worldly love from sacred love.",
+      "repeats": "Each day he visits another dome, and the bride who lives there tells him a new tale.",
+      "opening": "Bahram Gur, a king known for his hunting, who marries seven princesses from different regions, builds them a palace of seven coloured domes, and visits one bride each day of the week to feast and hear her tale."
+    },
+    "masked": {
+      "who": "Someone is a king and hunter married to seven princesses from seven regions of the world.",
+      "where": "The world is his palace, which has seven domes in seven colours, one for each day of the week.",
+      "wants": "He is searching for some kind of spiritual answer among feasts, love and stories.",
+      "obstacle": "He must learn to tell worldly love from sacred love.",
+      "repeats": "Each day he visits another dome, and the bride who lives there tells him a new tale.",
+      "opening": "Someone, a king known for his hunting, who marries seven princesses from different regions, builds them a palace of seven coloured domes, and visits one bride each day of the week to feast and hear her tale."
+    }
+  },
+  "evidence": {
+    "page": {
+      "tag": "fact",
+      "source": "https://en.wikipedia.org/w/index.php?oldid=1383798051",
+      "date": "2026-12-30",
+      "reason": "The source of every field tagged fact."
+    },
+    "title": {
+      "tag": "fact"
+    },
+    "wikipedia_url": {
+      "tag": "fact"
+    },
+    "tradition": {
+      "tag": "judged",
+      "by": "a language model, writer writer-15",
+      "reason": "The lane's grouping of the page, see scripts/myths/candidates.json."
+    },
+    "tradition_name": {
+      "tag": "judged",
+      "by": "a language model, writer writer-15",
+      "reason": "As tradition."
+    },
+    "region": {
+      "tag": "judged",
+      "by": "a language model, writer writer-15",
+      "reason": "As tradition."
+    },
+    "people": {
+      "tag": "judged",
+      "by": "a language model, writer writer-15",
+      "reason": "Read off the page text by the writer; null when the text names none."
+    },
+    "period": {
+      "tag": "judged",
+      "by": "a language model, writer writer-15",
+      "reason": "Only when the page text states it."
+    },
+    "standing": {
+      "tag": "judged",
+      "by": "a language model, writer writer-15",
+      "reason": "The lane's note on whether the tradition is living; a caution, not a finding."
+    },
+    "care": {
+      "tag": "judged",
+      "by": "a language model, writer writer-15",
+      "reason": "The lane's caution for the tradition, plus what the writer found the page to say about sacred or restricted material."
+    },
+    "licence": {
+      "tag": "fact"
+    },
+    "summary": {
+      "tag": "judged",
+      "by": "a language model, writer writer-15",
+      "reason": "A writer's paraphrase of the page's lead and story sections, told to add nothing from elsewhere. Prompt: data/myths/asked/writer.md."
+    },
+    "codes": {
+      "tag": "fact",
+      "reason": "Tale-type and motif numbers the page itself states, each with the words that state it. A code Wikipedia gives is Wikipedia's claim about the index, not checked against the index."
+    },
+    "labels": {
+      "tag": "judged",
+      "by": "a language model, writer writer-15",
+      "reason": "The writer's own sorting into Booker's seven plots, Thompson's chapters and a journey shape. Labels only."
+    },
+    "pilot": {
+      "tag": "judged",
+      "by": "a language model, writer writer-15",
+      "reason": "The story restated as the opening situation of a series, and again with names masked, by the same writer from the same text."
+    }
+  }
+}

@@ -1,0 +1,121 @@
+{
+  "id": "gaius-mucius-scaevola",
+  "title": "Gaius Mucius Scaevola",
+  "tradition": "roman",
+  "tradition_name": "Roman",
+  "region": "Mediterranean Europe",
+  "people": "Roman",
+  "period": null,
+  "standing": "historical",
+  "care": "The text says he was possibly mythical.",
+  "wikipedia_url": "https://en.wikipedia.org/wiki/Gaius_Mucius_Scaevola",
+  "page": {
+    "title": "Gaius Mucius Scaevola",
+    "url": "https://en.wikipedia.org/w/index.php?oldid=1374571610",
+    "revid": 1374571610,
+    "revised": "2026-09-12T21:30:39Z",
+    "fetched": "2026-12-30",
+    "dump": "2026-12-01"
+  },
+  "licence": "Source page: CC BY-SA 4.0, by the contributors to the Wikipedia page listed. No wording of the page is kept here.",
+  "summary": "Lars Porsena, king of Clusium, is besieging Rome. With the Senate's approval, the young Gaius Mucius Cordus slips into the enemy camp to kill him. It is pay day, and two men in similar dress stand on a platform; Mucius stabs the king's scribe by mistake. Captured, he tells Porsena that he is only the first of three hundred youths who have volunteered for the task. He puts his right hand into a sacrificial fire and shows no pain. Astonished, the king frees him and sends envoys to offer peace. Mucius gains the name Scaevola, meaning left-handed, and is given land by the Tiber.",
+  "codes": [],
+  "labels": {
+    "booker": "none of these",
+    "thompson": [
+      "W",
+      "H",
+      "R"
+    ],
+    "journey": "no"
+  },
+  "pilot": {
+    "named": {
+      "who": "Gaius Mucius is a young Roman, and Lars Porsena is the enemy king he has been sent to kill.",
+      "where": "Rome under siege, and the Etruscan army camp outside it.",
+      "wants": "Mucius wants to kill the king and end the siege.",
+      "obstacle": "He does not know the king by sight, and he is caught after killing the wrong man.",
+      "repeats": "Three hundred youths are said to have sworn to try, each at the risk of his own life.",
+      "opening": "Gaius Mucius, a young Roman, who enters the camp of the besieging king Lars Porsena to assassinate him, kills the king's scribe by mistake, and must face his captor while claiming that three hundred others will follow him."
+    },
+    "masked": {
+      "who": "Someone is a young man of a group, and someone is the enemy king he has been sent to kill.",
+      "where": "Somewhere under siege, and the army camp of a group outside it.",
+      "wants": "Someone wants to kill the king and end the siege.",
+      "obstacle": "He does not know the king by sight, and he is caught after killing the wrong man.",
+      "repeats": "Three hundred youths are said to have sworn to try, each at the risk of his own life.",
+      "opening": "Someone, a young man of a group, who enters the camp of the besieging king someone to assassinate him, kills the king's scribe by mistake, and must face his captor while claiming that three hundred others will follow him."
+    }
+  },
+  "evidence": {
+    "page": {
+      "tag": "fact",
+      "source": "https://en.wikipedia.org/w/index.php?oldid=1374571610",
+      "date": "2026-12-30",
+      "reason": "The source of every field tagged fact."
+    },
+    "title": {
+      "tag": "fact"
+    },
+    "wikipedia_url": {
+      "tag": "fact"
+    },
+    "tradition": {
+      "tag": "judged",
+      "by": "a language model, writer writer-21",
+      "reason": "The lane's grouping of the page, see scripts/myths/candidates.json."
+    },
+    "tradition_name": {
+      "tag": "judged",
+      "by": "a language model, writer writer-21",
+      "reason": "As tradition."
+    },
+    "region": {
+      "tag": "judged",
+      "by": "a language model, writer writer-21",
+      "reason": "As tradition."
+    },
+    "people": {
+      "tag": "judged",
+      "by": "a language model, writer writer-21",
+      "reason": "Read off the page text by the writer; null when the text names none."
+    },
+    "period": {
+      "tag": "judged",
+      "by": "a language model, writer writer-21",
+      "reason": "Only when the page text states it."
+    },
+    "standing": {
+      "tag": "judged",
+      "by": "a language model, writer writer-21",
+      "reason": "The lane's note on whether the tradition is living; a caution, not a finding."
+    },
+    "care": {
+      "tag": "judged",
+      "by": "a language model, writer writer-21",
+      "reason": "The lane's caution for the tradition, plus what the writer found the page to say about sacred or restricted material."
+    },
+    "licence": {
+      "tag": "fact"
+    },
+    "summary": {
+      "tag": "judged",
+      "by": "a language model, writer writer-21",
+      "reason": "A writer's paraphrase of the page's lead and story sections, told to add nothing from elsewhere. Prompt: data/myths/asked/writer.md."
+    },
+    "codes": {
+      "tag": "fact",
+      "reason": "Tale-type and motif numbers the page itself states, each with the words that state it. A code Wikipedia gives is Wikipedia's claim about the index, not checked against the index."
+    },
+    "labels": {
+      "tag": "judged",
+      "by": "a language model, writer writer-21",
+      "reason": "The writer's own sorting into Booker's seven plots, Thompson's chapters and a journey shape. Labels only."
+    },
+    "pilot": {
+      "tag": "judged",
+      "by": "a language model, writer writer-21",
+      "reason": "The story restated as the opening situation of a series, and again with names masked, by the same writer from the same text."
+    }
+  }
+}

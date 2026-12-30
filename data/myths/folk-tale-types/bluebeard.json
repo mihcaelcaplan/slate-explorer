@@ -1,0 +1,142 @@
+{
+  "id": "bluebeard",
+  "title": "Bluebeard",
+  "tradition": "folk-tale-types",
+  "tradition_name": "International folk tale types (mostly European collections)",
+  "region": "International",
+  "people": "French",
+  "period": "published by Charles Perrault in 1697",
+  "standing": "folk tales in wide circulation",
+  "care": null,
+  "wikipedia_url": "https://en.wikipedia.org/wiki/Bluebeard",
+  "page": {
+    "title": "Bluebeard",
+    "url": "https://en.wikipedia.org/w/index.php?oldid=1384829557",
+    "revid": 1384829557,
+    "revised": "2026-11-10T06:19:00Z",
+    "fetched": "2026-12-30",
+    "dump": "2026-12-01"
+  },
+  "licence": "Source page: CC BY-SA 4.0, by the contributors to the Wikipedia page listed. No wording of the page is kept here.",
+  "summary": "Bluebeard is a rich nobleman whose six earlier wives have vanished. A neighbour's youngest daughter marries him and moves to his palace. Leaving on a trip, he hands her every key but forbids one underground room. During a party she slips away and opens it, finding blood and the bodies of the six wives hung on the walls. She drops the key, and its enchanted stain will not wash off. Bluebeard returns, sees the key and moves to kill her; she asks time to pray with her sister Anne. Anne and their brothers arrive and kill him, and the wife inherits everything, buries the dead wives and remarries.",
+  "codes": [
+    {
+      "system": "ATU",
+      "code": "312",
+      "stated": "ATU 312 (The Bluebeard, The Maiden-Killer)",
+      "where": "infobox",
+      "source": "https://en.wikipedia.org/w/index.php?oldid=1384829557"
+    },
+    {
+      "system": "ATU",
+      "code": "311",
+      "stated": "The type is closely related to Aarne–Thompson type 311 in which the heroine rescues herself and her sisters, in such tales as Fitcher's Bird, The Old Dame and Her Hen, and How the Devil Married Three Sisters.",
+      "where": "text",
+      "source": "https://en.wikipedia.org/w/index.php?oldid=1384829557"
+    },
+    {
+      "system": "ATU",
+      "code": "300",
+      "stated": "L., folktales of Aarne-Thompson types 312 and 312A about women whose brothers rescue them from their ruthless husbands or abductors – University of Pittsburgh Botstein, Leon, Concert notes on Dukas' Ariane et Barbe-bleue Glimmerglass Opera'",
+      "where": "text",
+      "source": "https://en.wikipedia.org/w/index.php?oldid=1384829557"
+    }
+  ],
+  "labels": {
+    "booker": "overcoming the monster",
+    "thompson": [
+      "C",
+      "S"
+    ],
+    "journey": "no"
+  },
+  "pilot": {
+    "named": {
+      "who": "A young wife, her sister Anne, and her rich husband Bluebeard, whose six earlier wives disappeared.",
+      "where": "A luxurious palace in the countryside, far from her family.",
+      "wants": "She wants to know what her husband hides and to survive her marriage.",
+      "obstacle": "One room is forbidden, and a magic key betrays anyone who opens it.",
+      "repeats": "Each locked door she opens brings her closer to her husband's secret while he may return at any moment.",
+      "opening": "A young bride, the newest wife of a wealthy nobleman whose six previous wives have vanished, who is left alone in his palace with every key and a single underground room she is forbidden to enter."
+    },
+    "masked": {
+      "who": "A young wife, her sister someone, and her rich husband someone, whose six earlier wives disappeared.",
+      "where": "A luxurious palace in the countryside, far from her family.",
+      "wants": "She wants to know what her husband hides and to survive her marriage.",
+      "obstacle": "One room is forbidden, and a magic key betrays anyone who opens it.",
+      "repeats": "Each locked door she opens brings her closer to her husband's secret while he may return at any moment.",
+      "opening": "A young bride, the newest wife of a wealthy nobleman whose six previous wives have vanished, who is left alone in his palace with every key and a single underground room she is forbidden to enter."
+    }
+  },
+  "evidence": {
+    "page": {
+      "tag": "fact",
+      "source": "https://en.wikipedia.org/w/index.php?oldid=1384829557",
+      "date": "2026-12-30",
+      "reason": "The source of every field tagged fact."
+    },
+    "title": {
+      "tag": "fact"
+    },
+    "wikipedia_url": {
+      "tag": "fact"
+    },
+    "tradition": {
+      "tag": "judged",
+      "by": "a language model, writer writer-04",
+      "reason": "The lane's grouping of the page, see scripts/myths/candidates.json."
+    },
+    "tradition_name": {
+      "tag": "judged",
+      "by": "a language model, writer writer-04",
+      "reason": "As tradition."
+    },
+    "region": {
+      "tag": "judged",
+      "by": "a language model, writer writer-04",
+      "reason": "As tradition."
+    },
+    "people": {
+      "tag": "judged",
+      "by": "a language model, writer writer-04",
+      "reason": "Read off the page text by the writer; null when the text names none."
+    },
+    "period": {
+      "tag": "judged",
+      "by": "a language model, writer writer-04",
+      "reason": "Only when the page text states it."
+    },
+    "standing": {
+      "tag": "judged",
+      "by": "a language model, writer writer-04",
+      "reason": "The lane's note on whether the tradition is living; a caution, not a finding."
+    },
+    "care": {
+      "tag": "judged",
+      "by": "a language model, writer writer-04",
+      "reason": "The lane's caution for the tradition, plus what the writer found the page to say about sacred or restricted material."
+    },
+    "licence": {
+      "tag": "fact"
+    },
+    "summary": {
+      "tag": "judged",
+      "by": "a language model, writer writer-04",
+      "reason": "A writer's paraphrase of the page's lead and story sections, told to add nothing from elsewhere. Prompt: data/myths/asked/writer.md."
+    },
+    "codes": {
+      "tag": "fact",
+      "reason": "Tale-type and motif numbers the page itself states, each with the words that state it. A code Wikipedia gives is Wikipedia's claim about the index, not checked against the index."
+    },
+    "labels": {
+      "tag": "judged",
+      "by": "a language model, writer writer-04",
+      "reason": "The writer's own sorting into Booker's seven plots, Thompson's chapters and a journey shape. Labels only."
+    },
+    "pilot": {
+      "tag": "judged",
+      "by": "a language model, writer writer-04",
+      "reason": "The story restated as the opening situation of a series, and again with names masked, by the same writer from the same text."
+    }
+  }
+}

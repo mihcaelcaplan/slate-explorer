@@ -1,0 +1,121 @@
+{
+  "id": "alpamysh",
+  "title": "Alpamysh",
+  "tradition": "inner-asian",
+  "tradition_name": "Turkic, Mongolian and Tibetan epic",
+  "region": "Central and Inner Asia",
+  "people": "Turkic peoples of Central Asia (among them Uzbeks, Kazakhs and Karakalpaks)",
+  "period": "perhaps 6th to 8th centuries; final form between the 14th and 17th centuries",
+  "standing": "living epic performance traditions",
+  "care": null,
+  "wikipedia_url": "https://en.wikipedia.org/wiki/Alpamysh",
+  "page": {
+    "title": "Alpamysh",
+    "url": "https://en.wikipedia.org/w/index.php?oldid=1380734105",
+    "revid": 1380734105,
+    "revised": "2026-10-17T14:37:43Z",
+    "fetched": "2026-12-30",
+    "dump": "2026-12-01"
+  },
+  "licence": "Source page: CC BY-SA 4.0, by the contributors to the Wikipedia page listed. No wording of the page is kept here.",
+  "summary": "Alpamysh and Barchin, of the Konirat tribe, are promised to each other as children. Their fathers quarrel, and hers, Baysari, moves the family to Kalmyk country. There the ruler's strongmen want Barchin, so she says she will marry whoever wins four contests, and sends for Alpamysh. Karajan, a Kalmyk strongman who becomes his friend, wins the race on Alpamysh's horse despite cheating. Alpamysh beats the strongest wrestler and takes Barchin home as his wife. Later he goes back to help Baysari, who is being mistreated, and is captured. He returns after seven years, just as his wife is about to be forced to marry a usurper.",
+  "codes": [],
+  "labels": {
+    "booker": "the quest",
+    "thompson": [
+      "H",
+      "T",
+      "R"
+    ],
+    "journey": "partly"
+  },
+  "pilot": {
+    "named": {
+      "who": "Alpamysh is a young hero, and Barchin is the bride promised to him since childhood.",
+      "where": "The story is set among the Konirat tribe and in the Kalmyk country where Barchin's father has moved.",
+      "wants": "Alpamysh and Barchin want to be married and live among their own people.",
+      "obstacle": "Their fathers have quarrelled, and the strongmen of the Kalmyk ruler want Barchin for themselves.",
+      "repeats": "New contests, tricks and captures keep pulling the couple apart, and each time they must find a way back.",
+      "opening": "Alpamysh, a young hero of the Konirat tribe, who rides into Kalmyk country to compete for Barchin, his promised bride since childhood, against the strongmen of a foreign ruler who want her for themselves."
+    },
+    "masked": {
+      "who": "Someone is a young hero, and someone is the bride promised to him since childhood.",
+      "where": "The story is set among a group and in the country of a group where someone's father has moved.",
+      "wants": "Someone and someone want to be married and live among their own people.",
+      "obstacle": "Their fathers have quarrelled, and the strongmen of a foreign ruler want someone for themselves.",
+      "repeats": "New contests, tricks and captures keep pulling the couple apart, and each time they must find a way back.",
+      "opening": "Someone, a young hero of a group, who rides into the country of a group to compete for someone, his promised bride since childhood, against the strongmen of a foreign ruler who want her for themselves."
+    }
+  },
+  "evidence": {
+    "page": {
+      "tag": "fact",
+      "source": "https://en.wikipedia.org/w/index.php?oldid=1380734105",
+      "date": "2026-12-30",
+      "reason": "The source of every field tagged fact."
+    },
+    "title": {
+      "tag": "fact"
+    },
+    "wikipedia_url": {
+      "tag": "fact"
+    },
+    "tradition": {
+      "tag": "judged",
+      "by": "a language model, writer writer-19",
+      "reason": "The lane's grouping of the page, see scripts/myths/candidates.json."
+    },
+    "tradition_name": {
+      "tag": "judged",
+      "by": "a language model, writer writer-19",
+      "reason": "As tradition."
+    },
+    "region": {
+      "tag": "judged",
+      "by": "a language model, writer writer-19",
+      "reason": "As tradition."
+    },
+    "people": {
+      "tag": "judged",
+      "by": "a language model, writer writer-19",
+      "reason": "Read off the page text by the writer; null when the text names none."
+    },
+    "period": {
+      "tag": "judged",
+      "by": "a language model, writer writer-19",
+      "reason": "Only when the page text states it."
+    },
+    "standing": {
+      "tag": "judged",
+      "by": "a language model, writer writer-19",
+      "reason": "The lane's note on whether the tradition is living; a caution, not a finding."
+    },
+    "care": {
+      "tag": "judged",
+      "by": "a language model, writer writer-19",
+      "reason": "The lane's caution for the tradition, plus what the writer found the page to say about sacred or restricted material."
+    },
+    "licence": {
+      "tag": "fact"
+    },
+    "summary": {
+      "tag": "judged",
+      "by": "a language model, writer writer-19",
+      "reason": "A writer's paraphrase of the page's lead and story sections, told to add nothing from elsewhere. Prompt: data/myths/asked/writer.md."
+    },
+    "codes": {
+      "tag": "fact",
+      "reason": "Tale-type and motif numbers the page itself states, each with the words that state it. A code Wikipedia gives is Wikipedia's claim about the index, not checked against the index."
+    },
+    "labels": {
+      "tag": "judged",
+      "by": "a language model, writer writer-19",
+      "reason": "The writer's own sorting into Booker's seven plots, Thompson's chapters and a journey shape. Labels only."
+    },
+    "pilot": {
+      "tag": "judged",
+      "by": "a language model, writer writer-19",
+      "reason": "The story restated as the opening situation of a series, and again with names masked, by the same writer from the same text."
+    }
+  }
+}

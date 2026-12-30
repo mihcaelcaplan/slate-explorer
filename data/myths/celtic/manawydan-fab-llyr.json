@@ -1,0 +1,120 @@
+{
+  "id": "manawydan-fab-llyr",
+  "title": "Manawydan fab Llŷr",
+  "tradition": "celtic",
+  "tradition_name": "Celtic (Irish, Welsh, Scottish, Breton)",
+  "region": "Northwestern Europe",
+  "people": "Welsh",
+  "period": "Medieval Welsh literature",
+  "standing": "historical literature and living folk tradition",
+  "care": null,
+  "wikipedia_url": "https://en.wikipedia.org/wiki/Manawydan_fab_Llŷr",
+  "page": {
+    "title": "Manawydan fab Llŷr",
+    "url": "https://en.wikipedia.org/w/index.php?oldid=1332352481",
+    "revid": 1332352481,
+    "revised": "2026-01-11T10:35:12Z",
+    "fetched": "2026-12-30",
+    "dump": "2026-12-01"
+  },
+  "licence": "Source page: CC BY-SA 4.0, by the contributors to the Wikipedia page listed. No wording of the page is kept here.",
+  "summary": "Manawydan settles in Dyfed with his friend Pryderi and marries Pryderi's mother, Rhiannon. A magical mist then empties the land of everyone but those two, Rhiannon and Pryderi's wife Cigfa. The men try trades in England, but jealous craftsmen drive them out. Later Pryderi, and then Rhiannon, touch a golden bowl in a strange fort and vanish with it. Manawydan sows wheat, and when mice ruin his fields he catches one and resolves to hang it. A bishop pleads for the mouse, who is his wife. The enchanter Llwyd's revenge is revealed, and Manawydan wins the captives' release and the end of the spell.",
+  "codes": [],
+  "labels": {
+    "booker": "overcoming the monster",
+    "thompson": [
+      "D",
+      "R"
+    ],
+    "journey": "partly"
+  },
+  "pilot": {
+    "named": {
+      "who": "Manawydan, rightful king of Britain, his wife Rhiannon, her son Pryderi, and Pryderi's wife Cigfa.",
+      "where": "The kingdom of Dyfed, emptied of people and herds by a magical mist.",
+      "wants": "They want to make a living and to see the land restored.",
+      "obstacle": "An unknown enchanter is taking revenge on them, and jealous tradesmen drive them out of every town.",
+      "repeats": "They try a new trade or a new crop, lose it, and return to the empty land to face another enchantment.",
+      "opening": "Manawydan, the rightful king of Britain, who settles in Dyfed with his wife Rhiannon, his friend Pryderi and Pryderi's wife Cigfa, and must find a way to live when a magical mist leaves the four alone in an empty land."
+    },
+    "masked": {
+      "who": "Someone, rightful king of somewhere, his wife someone, her son someone, and someone's wife someone.",
+      "where": "The kingdom of somewhere, emptied of people and herds by a magical mist.",
+      "wants": "They want to make a living and to see the land restored.",
+      "obstacle": "An unknown enchanter is taking revenge on them, and jealous tradesmen drive them out of every town.",
+      "repeats": "They try a new trade or a new crop, lose it, and return to the empty land to face another enchantment.",
+      "opening": "Someone, the rightful king of somewhere, who settles in somewhere with his wife someone, his friend someone and someone's wife someone, and must find a way to live when a magical mist leaves the four alone in an empty land."
+    }
+  },
+  "evidence": {
+    "page": {
+      "tag": "fact",
+      "source": "https://en.wikipedia.org/w/index.php?oldid=1332352481",
+      "date": "2026-12-30",
+      "reason": "The source of every field tagged fact."
+    },
+    "title": {
+      "tag": "fact"
+    },
+    "wikipedia_url": {
+      "tag": "fact"
+    },
+    "tradition": {
+      "tag": "judged",
+      "by": "a language model, writer writer-13",
+      "reason": "The lane's grouping of the page, see scripts/myths/candidates.json."
+    },
+    "tradition_name": {
+      "tag": "judged",
+      "by": "a language model, writer writer-13",
+      "reason": "As tradition."
+    },
+    "region": {
+      "tag": "judged",
+      "by": "a language model, writer writer-13",
+      "reason": "As tradition."
+    },
+    "people": {
+      "tag": "judged",
+      "by": "a language model, writer writer-13",
+      "reason": "Read off the page text by the writer; null when the text names none."
+    },
+    "period": {
+      "tag": "judged",
+      "by": "a language model, writer writer-13",
+      "reason": "Only when the page text states it."
+    },
+    "standing": {
+      "tag": "judged",
+      "by": "a language model, writer writer-13",
+      "reason": "The lane's note on whether the tradition is living; a caution, not a finding."
+    },
+    "care": {
+      "tag": "judged",
+      "by": "a language model, writer writer-13",
+      "reason": "The lane's caution for the tradition, plus what the writer found the page to say about sacred or restricted material."
+    },
+    "licence": {
+      "tag": "fact"
+    },
+    "summary": {
+      "tag": "judged",
+      "by": "a language model, writer writer-13",
+      "reason": "A writer's paraphrase of the page's lead and story sections, told to add nothing from elsewhere. Prompt: data/myths/asked/writer.md."
+    },
+    "codes": {
+      "tag": "fact",
+      "reason": "Tale-type and motif numbers the page itself states, each with the words that state it. A code Wikipedia gives is Wikipedia's claim about the index, not checked against the index."
+    },
+    "labels": {
+      "tag": "judged",
+      "by": "a language model, writer writer-13",
+      "reason": "The writer's own sorting into Booker's seven plots, Thompson's chapters and a journey shape. Labels only."
+    },
+    "pilot": {
+      "tag": "judged",
+      "by": "a language model, writer writer-13",
+      "reason": "The story restated as the opening situation of a series, and again with names masked, by the same writer from the same text."
+    }
+  }
+}

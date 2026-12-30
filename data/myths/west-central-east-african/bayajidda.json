@@ -1,0 +1,121 @@
+{
+  "id": "bayajidda",
+  "title": "The legend of Bayajidda",
+  "tradition": "west-central-east-african",
+  "tradition_name": "Other West, Central and East African",
+  "region": "Sub-Saharan Africa",
+  "people": "Hausa",
+  "period": null,
+  "standing": "living oral traditions",
+  "care": "Oral traditions of living peoples; some versions are held by griots or elders. Only what the public page tells is used. This is an oral tradition of a living people, and the text notes that versions of it differ.",
+  "wikipedia_url": "https://en.wikipedia.org/wiki/Bayajidda",
+  "page": {
+    "title": "Bayajidda",
+    "url": "https://en.wikipedia.org/w/index.php?oldid=1372443711",
+    "revid": 1372443711,
+    "revised": "2026-08-31T19:38:24Z",
+    "fetched": "2026-12-30",
+    "dump": "2026-12-01"
+  },
+  "licence": "Source page: CC BY-SA 4.0, by the contributors to the Wikipedia page listed. No wording of the page is kept here.",
+  "summary": "Bayajidda, a prince of Baghdad, is exiled when Queen Zidam conquers the city. In Borno he marries the king's daughter, Magaram, but the king strips him of his men or plots against him, and the couple flee. Leaving her with their son Biram, he travels on to Daura, where a serpent named Sarki guards the well and lets people draw water only once a week. He kills it and keeps the head. Others falsely claim the deed, but his proof convinces Queen Daurama. He declines half the town and asks to marry her. Her son Bawo and his other sons father the rulers of the Hausa states.",
+  "codes": [],
+  "labels": {
+    "booker": "overcoming the monster",
+    "thompson": [
+      "B",
+      "H",
+      "P"
+    ],
+    "journey": "partly"
+  },
+  "pilot": {
+    "named": {
+      "who": "Bayajidda is an exiled prince, and Daurama is the queen whose town he frees from a serpent.",
+      "where": "The story is set in Daura, a West African town with a guarded well, among small kingdoms.",
+      "wants": "Bayajidda wants a new place for himself after losing his home, and he asks for the queen's hand.",
+      "obstacle": "Custom forbids the town's queens to marry, and a son by a concubine unsettles the household.",
+      "repeats": "The newcomer must find his footing in the town while rival claims grow between the women and their sons.",
+      "opening": "Bayajidda, a prince driven from Baghdad, who loses his followers to a scheming king, kills the serpent guarding the well of Daura, and asks to marry its queen, Daurama, although custom forbids the town's queens to wed."
+    },
+    "masked": {
+      "who": "Someone is an exiled prince, and someone is the queen whose town he frees from a serpent.",
+      "where": "The story is set in somewhere, a town with a guarded well, among small kingdoms.",
+      "wants": "Someone wants a new place for himself after losing his home, and he asks for the queen's hand.",
+      "obstacle": "Custom forbids the town's queens to marry, and a son by a concubine unsettles the household.",
+      "repeats": "The newcomer must find his footing in the town while rival claims grow between the women and their sons.",
+      "opening": "Someone, a prince driven from somewhere, who loses his followers to a scheming king, kills the serpent guarding the well of somewhere, and asks to marry its queen, someone, although custom forbids the town's queens to wed."
+    }
+  },
+  "evidence": {
+    "page": {
+      "tag": "fact",
+      "source": "https://en.wikipedia.org/w/index.php?oldid=1372443711",
+      "date": "2026-12-30",
+      "reason": "The source of every field tagged fact."
+    },
+    "title": {
+      "tag": "fact"
+    },
+    "wikipedia_url": {
+      "tag": "fact"
+    },
+    "tradition": {
+      "tag": "judged",
+      "by": "a language model, writer writer-20",
+      "reason": "The lane's grouping of the page, see scripts/myths/candidates.json."
+    },
+    "tradition_name": {
+      "tag": "judged",
+      "by": "a language model, writer writer-20",
+      "reason": "As tradition."
+    },
+    "region": {
+      "tag": "judged",
+      "by": "a language model, writer writer-20",
+      "reason": "As tradition."
+    },
+    "people": {
+      "tag": "judged",
+      "by": "a language model, writer writer-20",
+      "reason": "Read off the page text by the writer; null when the text names none."
+    },
+    "period": {
+      "tag": "judged",
+      "by": "a language model, writer writer-20",
+      "reason": "Only when the page text states it."
+    },
+    "standing": {
+      "tag": "judged",
+      "by": "a language model, writer writer-20",
+      "reason": "The lane's note on whether the tradition is living; a caution, not a finding."
+    },
+    "care": {
+      "tag": "judged",
+      "by": "a language model, writer writer-20",
+      "reason": "The lane's caution for the tradition, plus what the writer found the page to say about sacred or restricted material."
+    },
+    "licence": {
+      "tag": "fact"
+    },
+    "summary": {
+      "tag": "judged",
+      "by": "a language model, writer writer-20",
+      "reason": "A writer's paraphrase of the page's lead and story sections, told to add nothing from elsewhere. Prompt: data/myths/asked/writer.md."
+    },
+    "codes": {
+      "tag": "fact",
+      "reason": "Tale-type and motif numbers the page itself states, each with the words that state it. A code Wikipedia gives is Wikipedia's claim about the index, not checked against the index."
+    },
+    "labels": {
+      "tag": "judged",
+      "by": "a language model, writer writer-20",
+      "reason": "The writer's own sorting into Booker's seven plots, Thompson's chapters and a journey shape. Labels only."
+    },
+    "pilot": {
+      "tag": "judged",
+      "by": "a language model, writer writer-20",
+      "reason": "The story restated as the opening situation of a series, and again with names masked, by the same writer from the same text."
+    }
+  }
+}

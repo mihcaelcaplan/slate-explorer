@@ -1,0 +1,120 @@
+{
+  "id": "korean-creation-narratives",
+  "title": "Mireuk and Seokga (Korean creation narratives)",
+  "tradition": "korean",
+  "tradition_name": "Korean",
+  "region": "East Asia",
+  "people": "Korean",
+  "period": "transcribed between the 1920s and 1980s",
+  "standing": "living tradition; several are shamanic ritual narratives still performed",
+  "care": "The bonpuri and Bari narratives are sung in shamanic rites. Described from public encyclopaedic text only. These are shamanic narratives, and the text says the Jeju Island version is still sung in its ritual setting today.",
+  "wikipedia_url": "https://en.wikipedia.org/wiki/Korean_creation_narratives",
+  "page": {
+    "title": "Korean creation narratives",
+    "url": "https://en.wikipedia.org/w/index.php?oldid=1383928677",
+    "revid": 1383928677,
+    "revised": "2026-11-05T17:26:35Z",
+    "fetched": "2026-12-30",
+    "dump": "2026-12-01"
+  },
+  "licence": "Source page: CC BY-SA 4.0, by the contributors to the Wikipedia page listed. No wording of the page is kept here.",
+  "summary": "In the mainland Korean narratives the god Mireuk makes the world and begins an age of plenty. In one northern telling he prays holding a gold and a silver platter, insects fall from heaven onto them, and these grow into men and women. The god Seokga then challenges him for the world. Mireuk wins the early contests, such as lowering a bottle on a rope into the sea and freezing a river in midsummer, but Seokga refuses to accept defeat. In the last contest each grows a flower; Mireuk's is better, but Seokga steals it while he sleeps. Mireuk departs, Seokga rules humanity, and the age of plenty ends.",
+  "codes": [],
+  "labels": {
+    "booker": "none of these",
+    "thompson": [
+      "A",
+      "K"
+    ],
+    "journey": "no"
+  },
+  "pilot": {
+    "named": {
+      "who": "Mireuk, the god who made the world, and Seokga, the rival god who challenges him for it.",
+      "where": "The newly made world in its first age, when people live in plenty.",
+      "wants": "Each god wants to be the ruler of the human world.",
+      "obstacle": "Seokga will not accept any defeat and is ready to cheat.",
+      "repeats": "The two gods meet in one contest of power after another, and every result is disputed.",
+      "opening": "Mireuk, a creator god who brings people into being and gives them an age of plenty, and who is drawn into contest after contest by a rival god determined to take the human world by any means."
+    },
+    "masked": {
+      "who": "Someone, the god who made the world, and someone, the rival god who challenges him for it.",
+      "where": "The newly made world in its first age, when people live in plenty.",
+      "wants": "Each god wants to be the ruler of the human world.",
+      "obstacle": "Someone will not accept any defeat and is ready to cheat.",
+      "repeats": "The two gods meet in one contest of power after another, and every result is disputed.",
+      "opening": "Someone, a creator god who brings people into being and gives them an age of plenty, and who is drawn into contest after contest by a rival god determined to take the human world by any means."
+    }
+  },
+  "evidence": {
+    "page": {
+      "tag": "fact",
+      "source": "https://en.wikipedia.org/w/index.php?oldid=1383928677",
+      "date": "2026-12-30",
+      "reason": "The source of every field tagged fact."
+    },
+    "title": {
+      "tag": "fact"
+    },
+    "wikipedia_url": {
+      "tag": "fact"
+    },
+    "tradition": {
+      "tag": "judged",
+      "by": "a language model, writer writer-04",
+      "reason": "The lane's grouping of the page, see scripts/myths/candidates.json."
+    },
+    "tradition_name": {
+      "tag": "judged",
+      "by": "a language model, writer writer-04",
+      "reason": "As tradition."
+    },
+    "region": {
+      "tag": "judged",
+      "by": "a language model, writer writer-04",
+      "reason": "As tradition."
+    },
+    "people": {
+      "tag": "judged",
+      "by": "a language model, writer writer-04",
+      "reason": "Read off the page text by the writer; null when the text names none."
+    },
+    "period": {
+      "tag": "judged",
+      "by": "a language model, writer writer-04",
+      "reason": "Only when the page text states it."
+    },
+    "standing": {
+      "tag": "judged",
+      "by": "a language model, writer writer-04",
+      "reason": "The lane's note on whether the tradition is living; a caution, not a finding."
+    },
+    "care": {
+      "tag": "judged",
+      "by": "a language model, writer writer-04",
+      "reason": "The lane's caution for the tradition, plus what the writer found the page to say about sacred or restricted material."
+    },
+    "licence": {
+      "tag": "fact"
+    },
+    "summary": {
+      "tag": "judged",
+      "by": "a language model, writer writer-04",
+      "reason": "A writer's paraphrase of the page's lead and story sections, told to add nothing from elsewhere. Prompt: data/myths/asked/writer.md."
+    },
+    "codes": {
+      "tag": "fact",
+      "reason": "Tale-type and motif numbers the page itself states, each with the words that state it. A code Wikipedia gives is Wikipedia's claim about the index, not checked against the index."
+    },
+    "labels": {
+      "tag": "judged",
+      "by": "a language model, writer writer-04",
+      "reason": "The writer's own sorting into Booker's seven plots, Thompson's chapters and a journey shape. Labels only."
+    },
+    "pilot": {
+      "tag": "judged",
+      "by": "a language model, writer writer-04",
+      "reason": "The story restated as the opening situation of a series, and again with names masked, by the same writer from the same text."
+    }
+  }
+}

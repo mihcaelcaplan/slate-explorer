@@ -1,0 +1,120 @@
+{
+  "id": "ragnarok",
+  "title": "Ragnarök",
+  "tradition": "norse",
+  "tradition_name": "Norse",
+  "region": "Northern Europe",
+  "people": "Norse",
+  "period": "Written down in the 13th century, from earlier traditional sources",
+  "standing": "historical; revived by modern Heathen groups",
+  "care": null,
+  "wikipedia_url": "https://en.wikipedia.org/wiki/Ragnarök",
+  "page": {
+    "title": "Ragnarök",
+    "url": "https://en.wikipedia.org/w/index.php?oldid=1384614454",
+    "revid": 1384614454,
+    "revised": "2026-11-09T03:51:17Z",
+    "fetched": "2026-12-30",
+    "dump": "2026-12-01"
+  },
+  "licence": "Source page: CC BY-SA 4.0, by the contributors to the Wikipedia page listed. No wording of the page is kept here.",
+  "summary": "Ragnarök is the foretold end of the present world. A great battle will be fought in which many of the chief figures die, among them the gods Odin, Thor, Týr, Freyr and Heimdall, and Loki as well. Natural disasters will follow one another: the world will burn, and at last it will sink under water. Afterwards the land will rise again, clean and fertile. The gods who live through it, or who come back, will meet once more. Two human beings, Líf and Lífþrasir, will also survive, and from them the world will be peopled again.",
+  "codes": [],
+  "labels": {
+    "booker": "rebirth",
+    "thompson": [
+      "A",
+      "M"
+    ],
+    "journey": "no"
+  },
+  "pilot": {
+    "named": {
+      "who": "Odin, Thor and their fellow gods are the powers of the world, and Líf and Lífþrasir are two humans who will outlive its end.",
+      "where": "The story is set in a world of gods and humans as its foretold destruction comes near.",
+      "wants": "The gods face their last battle, and the two humans need to live through it.",
+      "obstacle": "It is foretold that the gods will die and that fire and flood will destroy the world.",
+      "repeats": "Another foretold disaster arrives and brings the final battle closer.",
+      "opening": "Líf and Lífþrasir, two humans in a world whose end has been foretold, who live through fire, flood and a great battle in which Odin, Thor and other gods will die, and from whom the world will be peopled again."
+    },
+    "masked": {
+      "who": "Someone, someone and their fellow gods are the powers of the world, and someone and someone are two humans who will outlive its end.",
+      "where": "The story is set in a world of gods and humans as its foretold destruction comes near.",
+      "wants": "The gods face their last battle, and the two humans need to live through it.",
+      "obstacle": "It is foretold that the gods will die and that fire and flood will destroy the world.",
+      "repeats": "Another foretold disaster arrives and brings the final battle closer.",
+      "opening": "Someone and someone, two humans in a world whose end has been foretold, who live through fire, flood and a great battle in which someone, someone and other gods will die, and from whom the world will be peopled again."
+    }
+  },
+  "evidence": {
+    "page": {
+      "tag": "fact",
+      "source": "https://en.wikipedia.org/w/index.php?oldid=1384614454",
+      "date": "2026-12-30",
+      "reason": "The source of every field tagged fact."
+    },
+    "title": {
+      "tag": "fact"
+    },
+    "wikipedia_url": {
+      "tag": "fact"
+    },
+    "tradition": {
+      "tag": "judged",
+      "by": "a language model, writer writer-16",
+      "reason": "The lane's grouping of the page, see scripts/myths/candidates.json."
+    },
+    "tradition_name": {
+      "tag": "judged",
+      "by": "a language model, writer writer-16",
+      "reason": "As tradition."
+    },
+    "region": {
+      "tag": "judged",
+      "by": "a language model, writer writer-16",
+      "reason": "As tradition."
+    },
+    "people": {
+      "tag": "judged",
+      "by": "a language model, writer writer-16",
+      "reason": "Read off the page text by the writer; null when the text names none."
+    },
+    "period": {
+      "tag": "judged",
+      "by": "a language model, writer writer-16",
+      "reason": "Only when the page text states it."
+    },
+    "standing": {
+      "tag": "judged",
+      "by": "a language model, writer writer-16",
+      "reason": "The lane's note on whether the tradition is living; a caution, not a finding."
+    },
+    "care": {
+      "tag": "judged",
+      "by": "a language model, writer writer-16",
+      "reason": "The lane's caution for the tradition, plus what the writer found the page to say about sacred or restricted material."
+    },
+    "licence": {
+      "tag": "fact"
+    },
+    "summary": {
+      "tag": "judged",
+      "by": "a language model, writer writer-16",
+      "reason": "A writer's paraphrase of the page's lead and story sections, told to add nothing from elsewhere. Prompt: data/myths/asked/writer.md."
+    },
+    "codes": {
+      "tag": "fact",
+      "reason": "Tale-type and motif numbers the page itself states, each with the words that state it. A code Wikipedia gives is Wikipedia's claim about the index, not checked against the index."
+    },
+    "labels": {
+      "tag": "judged",
+      "by": "a language model, writer writer-16",
+      "reason": "The writer's own sorting into Booker's seven plots, Thompson's chapters and a journey shape. Labels only."
+    },
+    "pilot": {
+      "tag": "judged",
+      "by": "a language model, writer writer-16",
+      "reason": "The story restated as the opening situation of a series, and again with names masked, by the same writer from the same text."
+    }
+  }
+}

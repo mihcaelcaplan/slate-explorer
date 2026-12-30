@@ -1,0 +1,120 @@
+{
+  "id": "qallupilluit",
+  "title": "The grandmother, the grandson and the Qallupilluit",
+  "tradition": "inuit",
+  "tradition_name": "Inuit and other Arctic",
+  "region": "Arctic",
+  "people": "Inuit",
+  "period": null,
+  "standing": "living traditions",
+  "care": "Oral traditions of living peoples. Only what the public page tells is used. This belongs to the oral tradition of living peoples, and the tale is told in different versions.",
+  "wikipedia_url": "https://en.wikipedia.org/wiki/Qallupilluit",
+  "page": {
+    "title": "Qallupilluit",
+    "url": "https://en.wikipedia.org/w/index.php?oldid=1375577385",
+    "revid": 1375577385,
+    "revised": "2026-09-18T17:14:15Z",
+    "fetched": "2026-12-30",
+    "dump": "2026-12-01"
+  },
+  "licence": "Source page: CC BY-SA 4.0, by the contributors to the Wikipedia page listed. No wording of the page is kept here.",
+  "summary": "The Qallupilluit are beings who live under the water by the Arctic ice and are said to take children who come too close. In one tale a grandmother has no food for her grandson. She calls a Qallupilluit to take him, believing he will be better off. When the hunters of the group have success again, a young couple set out to bring him back. They find him tied to a piece of seaweed, but each time they come near, the creature pulls him under. They hide close by through the night and cut him free at sunrise. In some versions he later becomes a great hunter.",
+  "codes": [],
+  "labels": {
+    "booker": "overcoming the monster",
+    "thompson": [
+      "R",
+      "G"
+    ],
+    "journey": "partly"
+  },
+  "pilot": {
+    "named": {
+      "who": "A young couple have taken it upon themselves to recover a boy whose grandmother gave him away.",
+      "where": "The place is a frozen northern shore, where creatures live under the water by the ice.",
+      "wants": "They want to bring the boy back to his people.",
+      "obstacle": "A Qallupilluit keeps him tied with seaweed and drags him under whenever they come near.",
+      "repeats": "They track the boy along the ice, get close, lose him to the water and must think of a quieter way.",
+      "opening": "A young couple, members of a hunting people on a frozen shore, who set out to recover a boy given up by his starving grandmother to a Qallupilluit, a creature that pulls him beneath the waves whenever they approach."
+    },
+    "masked": {
+      "who": "A young couple have taken it upon themselves to recover a boy whose grandmother gave him away.",
+      "where": "The place is a frozen northern shore, where creatures live under the water by the ice.",
+      "wants": "They want to bring the boy back to his people.",
+      "obstacle": "A water creature keeps him tied with seaweed and drags him under whenever they come near.",
+      "repeats": "They track the boy along the ice, get close, lose him to the water and must think of a quieter way.",
+      "opening": "A young couple, members of a hunting people on a frozen shore, who set out to recover a boy given up by his starving grandmother to a water creature, a creature that pulls him beneath the waves whenever they approach."
+    }
+  },
+  "evidence": {
+    "page": {
+      "tag": "fact",
+      "source": "https://en.wikipedia.org/w/index.php?oldid=1375577385",
+      "date": "2026-12-30",
+      "reason": "The source of every field tagged fact."
+    },
+    "title": {
+      "tag": "fact"
+    },
+    "wikipedia_url": {
+      "tag": "fact"
+    },
+    "tradition": {
+      "tag": "judged",
+      "by": "a language model, writer writer-23",
+      "reason": "The lane's grouping of the page, see scripts/myths/candidates.json."
+    },
+    "tradition_name": {
+      "tag": "judged",
+      "by": "a language model, writer writer-23",
+      "reason": "As tradition."
+    },
+    "region": {
+      "tag": "judged",
+      "by": "a language model, writer writer-23",
+      "reason": "As tradition."
+    },
+    "people": {
+      "tag": "judged",
+      "by": "a language model, writer writer-23",
+      "reason": "Read off the page text by the writer; null when the text names none."
+    },
+    "period": {
+      "tag": "judged",
+      "by": "a language model, writer writer-23",
+      "reason": "Only when the page text states it."
+    },
+    "standing": {
+      "tag": "judged",
+      "by": "a language model, writer writer-23",
+      "reason": "The lane's note on whether the tradition is living; a caution, not a finding."
+    },
+    "care": {
+      "tag": "judged",
+      "by": "a language model, writer writer-23",
+      "reason": "The lane's caution for the tradition, plus what the writer found the page to say about sacred or restricted material."
+    },
+    "licence": {
+      "tag": "fact"
+    },
+    "summary": {
+      "tag": "judged",
+      "by": "a language model, writer writer-23",
+      "reason": "A writer's paraphrase of the page's lead and story sections, told to add nothing from elsewhere. Prompt: data/myths/asked/writer.md."
+    },
+    "codes": {
+      "tag": "fact",
+      "reason": "Tale-type and motif numbers the page itself states, each with the words that state it. A code Wikipedia gives is Wikipedia's claim about the index, not checked against the index."
+    },
+    "labels": {
+      "tag": "judged",
+      "by": "a language model, writer writer-23",
+      "reason": "The writer's own sorting into Booker's seven plots, Thompson's chapters and a journey shape. Labels only."
+    },
+    "pilot": {
+      "tag": "judged",
+      "by": "a language model, writer writer-23",
+      "reason": "The story restated as the opening situation of a series, and again with names masked, by the same writer from the same text."
+    }
+  }
+}

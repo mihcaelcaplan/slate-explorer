@@ -1,0 +1,135 @@
+{
+  "id": "the-brave-little-tailor",
+  "title": "The Brave Little Tailor",
+  "tradition": "folk-tale-types",
+  "tradition_name": "International folk tale types (mostly European collections)",
+  "region": "International",
+  "people": "German",
+  "period": null,
+  "standing": "folk tales in wide circulation",
+  "care": null,
+  "wikipedia_url": "https://en.wikipedia.org/wiki/The_Brave_Little_Tailor",
+  "page": {
+    "title": "The Brave Little Tailor",
+    "url": "https://en.wikipedia.org/w/index.php?oldid=1376860604",
+    "revid": 1376860604,
+    "revised": "2026-09-26T17:27:29Z",
+    "fetched": "2026-12-30",
+    "dump": "2026-12-01"
+  },
+  "licence": "Source page: CC BY-SA 4.0, by the contributors to the Wikipedia page listed. No wording of the page is kept here.",
+  "summary": "A tailor swats seven flies at once and makes a belt boasting of it, without saying they were flies. He goes out into the world. A giant takes the seven for men and tests him, but the tailor wins each trial by a trick and survives a night attack. In the king's service he frightens the soldiers, so the king sends him to be killed. He makes two giants destroy each other and traps a unicorn and a boar. He marries the princess and gets half the kingdom. When she learns his trade and wants him gone, he scares off the king's servants with pretended sleep talk and stays king.",
+  "codes": [
+    {
+      "system": "ATU",
+      "code": "1640",
+      "stated": "ATU 1640 (The Brave Tailor)",
+      "where": "infobox",
+      "source": "https://en.wikipedia.org/w/index.php?oldid=1376860604"
+    },
+    {
+      "system": "ATU",
+      "code": "1000",
+      "stated": ". External links Listen to Peter Ustinov read The Story of the Little Tailor in both English and French on the Internet Archive Category:Fairy tales about giants Category:Fiction about tailors Category:German fairy tales Category:Grimms' Fa",
+      "where": "text",
+      "source": "https://en.wikipedia.org/w/index.php?oldid=1376860604"
+    }
+  ],
+  "labels": {
+    "booker": "rags to riches",
+    "thompson": [
+      "K",
+      "H"
+    ],
+    "journey": "no"
+  },
+  "pilot": {
+    "named": {
+      "who": "A poor tailor has joined a king's service, and everyone believes he once killed seven men at one stroke.",
+      "where": "A fairy-tale kingdom with giants, a unicorn and a wild boar in its woods.",
+      "wants": "He wants to make his fortune and win the reward the king has promised.",
+      "obstacle": "The king fears him and keeps sending him on tasks meant to kill him.",
+      "repeats": "A new deadly task is set, and he gets through it by wit while hiding what he really is.",
+      "opening": "A tailor, a small man who is taken for a great warrior because of a boast about killing flies, as he enters a king's service and uses tricks to survive one deadly task after another."
+    },
+    "masked": {
+      "who": "A poor tailor has joined a king's service, and everyone believes he once killed seven men at one stroke.",
+      "where": "A fairy-tale kingdom with giants, a unicorn and a wild boar in its woods.",
+      "wants": "He wants to make his fortune and win the reward the king has promised.",
+      "obstacle": "The king fears him and keeps sending him on tasks meant to kill him.",
+      "repeats": "A new deadly task is set, and he gets through it by wit while hiding what he really is.",
+      "opening": "A tailor, a small man who is taken for a great warrior because of a boast about killing flies, as he enters a king's service and uses tricks to survive one deadly task after another."
+    }
+  },
+  "evidence": {
+    "page": {
+      "tag": "fact",
+      "source": "https://en.wikipedia.org/w/index.php?oldid=1376860604",
+      "date": "2026-12-30",
+      "reason": "The source of every field tagged fact."
+    },
+    "title": {
+      "tag": "fact"
+    },
+    "wikipedia_url": {
+      "tag": "fact"
+    },
+    "tradition": {
+      "tag": "judged",
+      "by": "a language model, writer writer-17",
+      "reason": "The lane's grouping of the page, see scripts/myths/candidates.json."
+    },
+    "tradition_name": {
+      "tag": "judged",
+      "by": "a language model, writer writer-17",
+      "reason": "As tradition."
+    },
+    "region": {
+      "tag": "judged",
+      "by": "a language model, writer writer-17",
+      "reason": "As tradition."
+    },
+    "people": {
+      "tag": "judged",
+      "by": "a language model, writer writer-17",
+      "reason": "Read off the page text by the writer; null when the text names none."
+    },
+    "period": {
+      "tag": "judged",
+      "by": "a language model, writer writer-17",
+      "reason": "Only when the page text states it."
+    },
+    "standing": {
+      "tag": "judged",
+      "by": "a language model, writer writer-17",
+      "reason": "The lane's note on whether the tradition is living; a caution, not a finding."
+    },
+    "care": {
+      "tag": "judged",
+      "by": "a language model, writer writer-17",
+      "reason": "The lane's caution for the tradition, plus what the writer found the page to say about sacred or restricted material."
+    },
+    "licence": {
+      "tag": "fact"
+    },
+    "summary": {
+      "tag": "judged",
+      "by": "a language model, writer writer-17",
+      "reason": "A writer's paraphrase of the page's lead and story sections, told to add nothing from elsewhere. Prompt: data/myths/asked/writer.md."
+    },
+    "codes": {
+      "tag": "fact",
+      "reason": "Tale-type and motif numbers the page itself states, each with the words that state it. A code Wikipedia gives is Wikipedia's claim about the index, not checked against the index."
+    },
+    "labels": {
+      "tag": "judged",
+      "by": "a language model, writer writer-17",
+      "reason": "The writer's own sorting into Booker's seven plots, Thompson's chapters and a journey shape. Labels only."
+    },
+    "pilot": {
+      "tag": "judged",
+      "by": "a language model, writer writer-17",
+      "reason": "The story restated as the opening situation of a series, and again with names masked, by the same writer from the same text."
+    }
+  }
+}

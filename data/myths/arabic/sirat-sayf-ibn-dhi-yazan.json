@@ -1,0 +1,120 @@
+{
+  "id": "sirat-sayf-ibn-dhi-yazan",
+  "title": "Sirat Sayf ibn Dhi Yazan",
+  "tradition": "arabic",
+  "tradition_name": "Arabic",
+  "region": "West Asia and North Africa",
+  "people": "Arab",
+  "period": "15th to 16th century CE",
+  "standing": "historical literature and living storytelling",
+  "care": null,
+  "wikipedia_url": "https://en.wikipedia.org/wiki/Sirat_Sayf_ibn_Dhi-Yazan",
+  "page": {
+    "title": "Sirat Sayf ibn Dhi-Yazan",
+    "url": "https://en.wikipedia.org/w/index.php?oldid=1349465977",
+    "revid": 1349465977,
+    "revised": "2026-04-17T13:08:21Z",
+    "fetched": "2026-12-30",
+    "dump": "2026-12-01"
+  },
+  "licence": "Source page: CC BY-SA 4.0, by the contributors to the Wikipedia page listed. No wording of the page is kept here.",
+  "summary": "Dhū Yazan, a king of Yemen brought to belief in one god by his vizier Yathrib, conquers as far as Abyssinia and founds a city there, angering its ruler Sayfa Ar'ed. The sorceress Qamarīyah, sent to poison him, marries him, becomes regent when he dies and leaves their baby Sayf in the desert. King Afrah raises the boy as Wash Al-Fala. He loves Afrah's daughter Shamah and is set tasks meant to destroy him; a hermit reveals his true birth. Seeking the Book of the Nile, Sayf, helped by supernatural beings, frees the river's waters for Egypt, marries Shamah, hands power to his son Miṣr and withdraws to a mountain.",
+  "codes": [],
+  "labels": {
+    "booker": "the quest",
+    "thompson": [
+      "H",
+      "L"
+    ],
+    "journey": "partly"
+  },
+  "pilot": {
+    "named": {
+      "who": "Sayf, a foundling prince raised under another name by King Afrah, and Shamah, the king's daughter whom he loves.",
+      "where": "The courts and wild lands of Abyssinia, with Yemen behind and Egypt ahead, in a world of sorcery and supernatural helpers.",
+      "wants": "Sayf wants to marry Shamah, learn who he is, and free the held-back waters of the Nile.",
+      "obstacle": "The ruler Sayfa Ar'ed fears him and sets deadly tasks, and his own mother Qamarīyah, a sorceress, wants power for herself.",
+      "repeats": "Each new task sends him into danger meant to kill him, and each time he comes back with more renown and more of the truth.",
+      "opening": "Sayf, a foundling raised as a king's son in Abyssinia who does not know he is heir to Yemen, takes on a run of deadly tasks to win his foster sister Shamah while a fearful ruler plots his death."
+    },
+    "masked": {
+      "who": "Someone, a foundling prince raised under another name by a king, and someone, the king's daughter whom he loves.",
+      "where": "The courts and wild lands of somewhere, with somewhere behind and somewhere ahead, in a world of sorcery and supernatural helpers.",
+      "wants": "Someone wants to marry someone, learn who he is, and free the held-back waters of a great river.",
+      "obstacle": "The ruler someone fears him and sets deadly tasks, and his own mother someone, a sorceress, wants power for herself.",
+      "repeats": "Each new task sends him into danger meant to kill him, and each time he comes back with more renown and more of the truth.",
+      "opening": "Someone, a foundling raised as a king's son in somewhere who does not know he is heir to somewhere, takes on a run of deadly tasks to win his foster sister someone while a fearful ruler plots his death."
+    }
+  },
+  "evidence": {
+    "page": {
+      "tag": "fact",
+      "source": "https://en.wikipedia.org/w/index.php?oldid=1349465977",
+      "date": "2026-12-30",
+      "reason": "The source of every field tagged fact."
+    },
+    "title": {
+      "tag": "fact"
+    },
+    "wikipedia_url": {
+      "tag": "fact"
+    },
+    "tradition": {
+      "tag": "judged",
+      "by": "a language model, writer writer-05",
+      "reason": "The lane's grouping of the page, see scripts/myths/candidates.json."
+    },
+    "tradition_name": {
+      "tag": "judged",
+      "by": "a language model, writer writer-05",
+      "reason": "As tradition."
+    },
+    "region": {
+      "tag": "judged",
+      "by": "a language model, writer writer-05",
+      "reason": "As tradition."
+    },
+    "people": {
+      "tag": "judged",
+      "by": "a language model, writer writer-05",
+      "reason": "Read off the page text by the writer; null when the text names none."
+    },
+    "period": {
+      "tag": "judged",
+      "by": "a language model, writer writer-05",
+      "reason": "Only when the page text states it."
+    },
+    "standing": {
+      "tag": "judged",
+      "by": "a language model, writer writer-05",
+      "reason": "The lane's note on whether the tradition is living; a caution, not a finding."
+    },
+    "care": {
+      "tag": "judged",
+      "by": "a language model, writer writer-05",
+      "reason": "The lane's caution for the tradition, plus what the writer found the page to say about sacred or restricted material."
+    },
+    "licence": {
+      "tag": "fact"
+    },
+    "summary": {
+      "tag": "judged",
+      "by": "a language model, writer writer-05",
+      "reason": "A writer's paraphrase of the page's lead and story sections, told to add nothing from elsewhere. Prompt: data/myths/asked/writer.md."
+    },
+    "codes": {
+      "tag": "fact",
+      "reason": "Tale-type and motif numbers the page itself states, each with the words that state it. A code Wikipedia gives is Wikipedia's claim about the index, not checked against the index."
+    },
+    "labels": {
+      "tag": "judged",
+      "by": "a language model, writer writer-05",
+      "reason": "The writer's own sorting into Booker's seven plots, Thompson's chapters and a journey shape. Labels only."
+    },
+    "pilot": {
+      "tag": "judged",
+      "by": "a language model, writer writer-05",
+      "reason": "The story restated as the opening situation of a series, and again with names masked, by the same writer from the same text."
+    }
+  }
+}

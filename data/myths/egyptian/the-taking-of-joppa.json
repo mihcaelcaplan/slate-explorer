@@ -1,0 +1,119 @@
+{
+  "id": "the-taking-of-joppa",
+  "title": "The Taking of Joppa",
+  "tradition": "egyptian",
+  "tradition_name": "Egyptian",
+  "region": "North Africa",
+  "people": "Egyptian",
+  "period": null,
+  "standing": "historical",
+  "care": "The beginning of the tale is lost, and scholars disagree about whether real events lie behind it.",
+  "wikipedia_url": "https://en.wikipedia.org/wiki/The_Taking_of_Joppa",
+  "page": {
+    "title": "The Taking of Joppa",
+    "url": "https://en.wikipedia.org/w/index.php?oldid=1317373929",
+    "revid": 1317373929,
+    "revised": "2025-10-17T19:49:31Z",
+    "fetched": "2026-12-30",
+    "dump": "2026-12-01"
+  },
+  "licence": "Source page: CC BY-SA 4.0, by the contributors to the Wikipedia page listed. No wording of the page is kept here.",
+  "summary": "The opening of this Egyptian tale is lost. Djehuty, a general of Thutmose III, is trying to take the Canaanite town of Joppa. He invites its prince to a feast at his camp outside the town and there knocks him unconscious. He then conceals two hundred soldiers in sacks and loads them on pack animals. A charioteer is sent ahead to tell the townspeople that the Egyptians have given up and are sending tribute. The animals and their loads are let in. Once inside, the hidden men come out of the sacks and capture the town.",
+  "codes": [],
+  "labels": {
+    "booker": "none of these",
+    "thompson": [
+      "K"
+    ],
+    "journey": "no"
+  },
+  "pilot": {
+    "named": {
+      "who": "Djehuty is a general serving Thutmose III, and the prince of Joppa is his opponent.",
+      "where": "The story is set in an army camp outside the town of Joppa, in ancient Canaan.",
+      "wants": "Djehuty wants to capture the town for his king.",
+      "obstacle": "The town is in enemy hands, and his men cannot simply walk in.",
+      "repeats": "The general has to think up new tricks to outwit the people inside the town.",
+      "opening": "Djehuty, a general of Thutmose III camped outside the town of Joppa, who sets out to capture it by trickery, inviting its prince to a feast, hiding soldiers in sacks and spreading false news of an Egyptian surrender."
+    },
+    "masked": {
+      "who": "Someone is a general serving someone, a king, and the prince of somewhere is his opponent.",
+      "where": "The story is set in an army camp outside the town of somewhere, in ancient somewhere.",
+      "wants": "Someone wants to capture the town for his king.",
+      "obstacle": "The town is in enemy hands, and his men cannot simply walk in.",
+      "repeats": "The general has to think up new tricks to outwit the people inside the town.",
+      "opening": "Someone, a general of someone camped outside the town of somewhere, who sets out to capture it by trickery, inviting its prince to a feast, hiding soldiers in sacks and spreading false news of a group's surrender."
+    }
+  },
+  "evidence": {
+    "page": {
+      "tag": "fact",
+      "source": "https://en.wikipedia.org/w/index.php?oldid=1317373929",
+      "date": "2026-12-30",
+      "reason": "The source of every field tagged fact."
+    },
+    "title": {
+      "tag": "fact"
+    },
+    "wikipedia_url": {
+      "tag": "fact"
+    },
+    "tradition": {
+      "tag": "judged",
+      "by": "a language model, writer writer-20",
+      "reason": "The lane's grouping of the page, see scripts/myths/candidates.json."
+    },
+    "tradition_name": {
+      "tag": "judged",
+      "by": "a language model, writer writer-20",
+      "reason": "As tradition."
+    },
+    "region": {
+      "tag": "judged",
+      "by": "a language model, writer writer-20",
+      "reason": "As tradition."
+    },
+    "people": {
+      "tag": "judged",
+      "by": "a language model, writer writer-20",
+      "reason": "Read off the page text by the writer; null when the text names none."
+    },
+    "period": {
+      "tag": "judged",
+      "by": "a language model, writer writer-20",
+      "reason": "Only when the page text states it."
+    },
+    "standing": {
+      "tag": "judged",
+      "by": "a language model, writer writer-20",
+      "reason": "The lane's note on whether the tradition is living; a caution, not a finding."
+    },
+    "care": {
+      "tag": "judged",
+      "by": "a language model, writer writer-20",
+      "reason": "The lane's caution for the tradition, plus what the writer found the page to say about sacred or restricted material."
+    },
+    "licence": {
+      "tag": "fact"
+    },
+    "summary": {
+      "tag": "judged",
+      "by": "a language model, writer writer-20",
+      "reason": "A writer's paraphrase of the page's lead and story sections, told to add nothing from elsewhere. Prompt: data/myths/asked/writer.md."
+    },
+    "codes": {
+      "tag": "fact",
+      "reason": "Tale-type and motif numbers the page itself states, each with the words that state it. A code Wikipedia gives is Wikipedia's claim about the index, not checked against the index."
+    },
+    "labels": {
+      "tag": "judged",
+      "by": "a language model, writer writer-20",
+      "reason": "The writer's own sorting into Booker's seven plots, Thompson's chapters and a journey shape. Labels only."
+    },
+    "pilot": {
+      "tag": "judged",
+      "by": "a language model, writer writer-20",
+      "reason": "The story restated as the opening situation of a series, and again with names masked, by the same writer from the same text."
+    }
+  }
+}

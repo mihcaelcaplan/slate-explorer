@@ -1,0 +1,121 @@
+{
+  "id": "lady-of-the-lake",
+  "title": "The Lady of the Lake and Lancelot",
+  "tradition": "arthurian",
+  "tradition_name": "Arthurian",
+  "region": "Western Europe",
+  "people": null,
+  "period": "12th-century poems; under this title in 13th-century French prose",
+  "standing": "historical literature",
+  "care": null,
+  "wikipedia_url": "https://en.wikipedia.org/wiki/Lady_of_the_Lake",
+  "page": {
+    "title": "Lady of the Lake",
+    "url": "https://en.wikipedia.org/w/index.php?oldid=1388421913",
+    "revid": 1388421913,
+    "revised": "2026-11-28T03:47:32Z",
+    "fetched": "2026-12-30",
+    "dump": "2026-12-01"
+  },
+  "licence": "Source page: CC BY-SA 4.0, by the contributors to the Wikipedia page listed. No wording of the page is kept here.",
+  "summary": "After King Ban dies, the Lady of the Lake steals his infant son Lancelot from his mother and brings him up in an enchanted realm hidden beneath the illusion of a lake. She teaches him letters, arts and fighting, and has her damsel Saraïde rescue his cousins, the orphans Bors and Lionel, from King Claudas. When he is a youth she sends him to Arthur's court, where he appears unnamed as the White Knight. From afar she aids him with maidens, magical gear and a protective ring, while he wins fame and learns who he is. She encourages his love for Guinevere, and comes herself to heal his madness.",
+  "codes": [],
+  "labels": {
+    "booker": "none of these",
+    "thompson": [
+      "F",
+      "D",
+      "R"
+    ],
+    "journey": "partly"
+  },
+  "pilot": {
+    "named": {
+      "who": "The Lady of the Lake is an enchantress and the foster mother of the young knight Lancelot.",
+      "where": "She lives in a magic realm disguised as a lake, while he goes out to King Arthur's court.",
+      "wants": "She wants him to become an unmatched knight and to learn who he really is.",
+      "obstacle": "He faces enchantments, dangerous adventures and returning bouts of madness.",
+      "repeats": "Each time he is in trouble, she sends a maiden or a magic gift, or comes in person to restore him.",
+      "opening": "The Lady of the Lake, an enchantress living in a realm disguised as water, who has raised the stolen child Lancelot to be a knight and now guards him with magic and messengers as he seeks his name."
+    },
+    "masked": {
+      "who": "Someone is an enchantress and the foster mother of the young knight someone.",
+      "where": "She lives in a magic realm disguised as a lake, while he goes out to someone's court.",
+      "wants": "She wants him to become an unmatched knight and to learn who he really is.",
+      "obstacle": "He faces enchantments, dangerous adventures and returning bouts of madness.",
+      "repeats": "Each time he is in trouble, she sends a maiden or a magic gift, or comes in person to restore him.",
+      "opening": "Someone, an enchantress living in a realm disguised as water, who has raised the stolen child someone to be a knight and now guards him with magic and messengers as he seeks his name."
+    }
+  },
+  "evidence": {
+    "page": {
+      "tag": "fact",
+      "source": "https://en.wikipedia.org/w/index.php?oldid=1388421913",
+      "date": "2026-12-30",
+      "reason": "The source of every field tagged fact."
+    },
+    "title": {
+      "tag": "fact"
+    },
+    "wikipedia_url": {
+      "tag": "fact"
+    },
+    "tradition": {
+      "tag": "judged",
+      "by": "a language model, writer writer-14",
+      "reason": "The lane's grouping of the page, see scripts/myths/candidates.json."
+    },
+    "tradition_name": {
+      "tag": "judged",
+      "by": "a language model, writer writer-14",
+      "reason": "As tradition."
+    },
+    "region": {
+      "tag": "judged",
+      "by": "a language model, writer writer-14",
+      "reason": "As tradition."
+    },
+    "people": {
+      "tag": "judged",
+      "by": "a language model, writer writer-14",
+      "reason": "Read off the page text by the writer; null when the text names none."
+    },
+    "period": {
+      "tag": "judged",
+      "by": "a language model, writer writer-14",
+      "reason": "Only when the page text states it."
+    },
+    "standing": {
+      "tag": "judged",
+      "by": "a language model, writer writer-14",
+      "reason": "The lane's note on whether the tradition is living; a caution, not a finding."
+    },
+    "care": {
+      "tag": "judged",
+      "by": "a language model, writer writer-14",
+      "reason": "The lane's caution for the tradition, plus what the writer found the page to say about sacred or restricted material."
+    },
+    "licence": {
+      "tag": "fact"
+    },
+    "summary": {
+      "tag": "judged",
+      "by": "a language model, writer writer-14",
+      "reason": "A writer's paraphrase of the page's lead and story sections, told to add nothing from elsewhere. Prompt: data/myths/asked/writer.md."
+    },
+    "codes": {
+      "tag": "fact",
+      "reason": "Tale-type and motif numbers the page itself states, each with the words that state it. A code Wikipedia gives is Wikipedia's claim about the index, not checked against the index."
+    },
+    "labels": {
+      "tag": "judged",
+      "by": "a language model, writer writer-14",
+      "reason": "The writer's own sorting into Booker's seven plots, Thompson's chapters and a journey shape. Labels only."
+    },
+    "pilot": {
+      "tag": "judged",
+      "by": "a language model, writer writer-14",
+      "reason": "The story restated as the opening situation of a series, and again with names masked, by the same writer from the same text."
+    }
+  }
+}

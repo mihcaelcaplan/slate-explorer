@@ -1,0 +1,120 @@
+{
+  "id": "tale-of-the-shipwrecked-sailor",
+  "title": "Tale of the Shipwrecked Sailor",
+  "tradition": "egyptian",
+  "tradition_name": "Egyptian",
+  "region": "North Africa",
+  "people": "Ancient Egyptian",
+  "period": "Middle Kingdom",
+  "standing": "historical",
+  "care": null,
+  "wikipedia_url": "https://en.wikipedia.org/wiki/Tale_of_the_Shipwrecked_Sailor",
+  "page": {
+    "title": "Tale of the Shipwrecked Sailor",
+    "url": "https://en.wikipedia.org/w/index.php?oldid=1374418737",
+    "revid": 1374418737,
+    "revised": "2026-09-11T23:36:24Z",
+    "fetched": "2026-12-30",
+    "dump": "2026-12-01"
+  },
+  "licence": "Source page: CC BY-SA 4.0, by the contributors to the Wikipedia page listed. No wording of the page is kept here.",
+  "summary": "A retainer returns from a failed voyage, afraid of facing the king. His attendant tells his own story. Once his ship of 120 men was lost in a storm and he alone was washed onto an island rich in food. A giant serpent came, questioned him, and told him not to fear: after four months a ship of men he knew would take him home. The serpent told how a falling star had burned its 74 kin, called itself Lord of Punt, laughed at his promised gifts, and loaded him with incense, tusks and animals. The island would vanish. The king rewarded him; his master stays gloomy.",
+  "codes": [],
+  "labels": {
+    "booker": "voyage and return",
+    "thompson": [
+      "B",
+      "F"
+    ],
+    "journey": "yes"
+  },
+  "pilot": {
+    "named": {
+      "who": "A sailor, the only survivor of a wrecked royal ship, and a giant talking serpent who rules the island he lands on.",
+      "where": "A rich island in the sea, far from Egypt on the way to the king's mines.",
+      "wants": "The sailor wants to live through his months on the island and get home to his family and king.",
+      "obstacle": "He is alone, far from home, and at the mercy of a huge serpent whose own kin have all died.",
+      "repeats": "Day after day the sailor and the serpent talk, trading stories of loss and advice on courage until the rescue ship comes.",
+      "opening": "A sailor, sole survivor of a royal ship lost in a storm, who is washed onto a rich island ruled by a giant serpent, the last of its kind, and must wait there four months for rescue."
+    },
+    "masked": {
+      "who": "A sailor, the only survivor of a wrecked royal ship, and a giant talking serpent who rules the island he lands on.",
+      "where": "A rich island in the sea, far from somewhere on the way to the king's mines.",
+      "wants": "The sailor wants to live through his months on the island and get home to his family and king.",
+      "obstacle": "He is alone, far from home, and at the mercy of a huge serpent whose own kin have all died.",
+      "repeats": "Day after day the sailor and the serpent talk, trading stories of loss and advice on courage until the rescue ship comes.",
+      "opening": "A sailor, sole survivor of a royal ship lost in a storm, who is washed onto a rich island ruled by a giant serpent, the last of its kind, and must wait there four months for rescue."
+    }
+  },
+  "evidence": {
+    "page": {
+      "tag": "fact",
+      "source": "https://en.wikipedia.org/w/index.php?oldid=1374418737",
+      "date": "2026-12-30",
+      "reason": "The source of every field tagged fact."
+    },
+    "title": {
+      "tag": "fact"
+    },
+    "wikipedia_url": {
+      "tag": "fact"
+    },
+    "tradition": {
+      "tag": "judged",
+      "by": "a language model, writer writer-03",
+      "reason": "The lane's grouping of the page, see scripts/myths/candidates.json."
+    },
+    "tradition_name": {
+      "tag": "judged",
+      "by": "a language model, writer writer-03",
+      "reason": "As tradition."
+    },
+    "region": {
+      "tag": "judged",
+      "by": "a language model, writer writer-03",
+      "reason": "As tradition."
+    },
+    "people": {
+      "tag": "judged",
+      "by": "a language model, writer writer-03",
+      "reason": "Read off the page text by the writer; null when the text names none."
+    },
+    "period": {
+      "tag": "judged",
+      "by": "a language model, writer writer-03",
+      "reason": "Only when the page text states it."
+    },
+    "standing": {
+      "tag": "judged",
+      "by": "a language model, writer writer-03",
+      "reason": "The lane's note on whether the tradition is living; a caution, not a finding."
+    },
+    "care": {
+      "tag": "judged",
+      "by": "a language model, writer writer-03",
+      "reason": "The lane's caution for the tradition, plus what the writer found the page to say about sacred or restricted material."
+    },
+    "licence": {
+      "tag": "fact"
+    },
+    "summary": {
+      "tag": "judged",
+      "by": "a language model, writer writer-03",
+      "reason": "A writer's paraphrase of the page's lead and story sections, told to add nothing from elsewhere. Prompt: data/myths/asked/writer.md."
+    },
+    "codes": {
+      "tag": "fact",
+      "reason": "Tale-type and motif numbers the page itself states, each with the words that state it. A code Wikipedia gives is Wikipedia's claim about the index, not checked against the index."
+    },
+    "labels": {
+      "tag": "judged",
+      "by": "a language model, writer writer-03",
+      "reason": "The writer's own sorting into Booker's seven plots, Thompson's chapters and a journey shape. Labels only."
+    },
+    "pilot": {
+      "tag": "judged",
+      "by": "a language model, writer writer-03",
+      "reason": "The story restated as the opening situation of a series, and again with names masked, by the same writer from the same text."
+    }
+  }
+}

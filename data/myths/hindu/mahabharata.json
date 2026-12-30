@@ -1,0 +1,120 @@
+{
+  "id": "mahabharata",
+  "title": "Mahabharata (the struggle for the throne of Hastinapura)",
+  "tradition": "hindu",
+  "tradition_name": "Hindu",
+  "region": "South Asia",
+  "people": "Hindu",
+  "period": "Probably compiled between the 3rd century BCE and the 3rd century CE; oldest preserved parts around 400 BCE",
+  "standing": "living tradition; sacred narrative for many",
+  "care": "Sacred to practising Hindus. Described from public encyclopaedic text only. The text says this epic is revered in Hinduism and contains the Bhagavad Gita, a prominent sacred text, so it should be treated as living scripture.",
+  "wikipedia_url": "https://en.wikipedia.org/wiki/Mahabharata",
+  "page": {
+    "title": "Mahabharata",
+    "url": "https://en.wikipedia.org/w/index.php?oldid=1388027109",
+    "revid": 1388027109,
+    "revised": "2026-11-26T10:41:13Z",
+    "fetched": "2026-12-30",
+    "dump": "2026-12-01"
+  },
+  "licence": "Source page: CC BY-SA 4.0, by the contributors to the Wikipedia page listed. No wording of the page is kept here.",
+  "summary": "Two sets of princely cousins, the Kauravas and the Pandavas, contend for the throne of Hastinapura. Their quarrel over the succession grows into a war fought at Kurukshetra. Among the Pandavas is Prince Arjuna, whose charioteer and guide is Krishna; the two talk together about duty and rightful action, and the epic asks what makes a war just. Many other tales are set within the main one. The whole is later recited by the sage Vaisampayana, a disciple of Vyasa, to King Janamejaya, Arjuna's great-grandson, and many years afterwards by the storyteller Ugrashrava Sauti to sages gathered in a forest.",
+  "codes": [],
+  "labels": {
+    "booker": "none of these",
+    "thompson": [
+      "P",
+      "V"
+    ],
+    "journey": "no"
+  },
+  "pilot": {
+    "named": {
+      "who": "Arjuna, a Pandava prince, his charioteer and guide Krishna, and the rival cousins called the Kauravas.",
+      "where": "The kingdom of Hastinapura in ancient India, and the battlefield of Kurukshetra.",
+      "wants": "Each side of the family wants the throne.",
+      "obstacle": "The rivals are their own cousins, and the dispute over who should rule is leading to war.",
+      "repeats": "Each stage of the struggle raises again the question of what duty demands and whether a war can be just.",
+      "opening": "Arjuna, a prince of the Pandavas, who is drawn into a war with his cousins the Kauravas over the throne of Hastinapura, and who turns to his charioteer Krishna for guidance on duty and rightful action."
+    },
+    "masked": {
+      "who": "Someone, a prince of a group, his charioteer and guide someone, and the rival cousins called a group.",
+      "where": "The kingdom of somewhere in ancient somewhere, and the battlefield of somewhere.",
+      "wants": "Each side of the family wants the throne.",
+      "obstacle": "The rivals are their own cousins, and the dispute over who should rule is leading to war.",
+      "repeats": "Each stage of the struggle raises again the question of what duty demands and whether a war can be just.",
+      "opening": "Someone, a prince of a group, who is drawn into a war with his cousins a group over the throne of somewhere, and who turns to his charioteer someone for guidance on duty and rightful action."
+    }
+  },
+  "evidence": {
+    "page": {
+      "tag": "fact",
+      "source": "https://en.wikipedia.org/w/index.php?oldid=1388027109",
+      "date": "2026-12-30",
+      "reason": "The source of every field tagged fact."
+    },
+    "title": {
+      "tag": "fact"
+    },
+    "wikipedia_url": {
+      "tag": "fact"
+    },
+    "tradition": {
+      "tag": "judged",
+      "by": "a language model, writer writer-13",
+      "reason": "The lane's grouping of the page, see scripts/myths/candidates.json."
+    },
+    "tradition_name": {
+      "tag": "judged",
+      "by": "a language model, writer writer-13",
+      "reason": "As tradition."
+    },
+    "region": {
+      "tag": "judged",
+      "by": "a language model, writer writer-13",
+      "reason": "As tradition."
+    },
+    "people": {
+      "tag": "judged",
+      "by": "a language model, writer writer-13",
+      "reason": "Read off the page text by the writer; null when the text names none."
+    },
+    "period": {
+      "tag": "judged",
+      "by": "a language model, writer writer-13",
+      "reason": "Only when the page text states it."
+    },
+    "standing": {
+      "tag": "judged",
+      "by": "a language model, writer writer-13",
+      "reason": "The lane's note on whether the tradition is living; a caution, not a finding."
+    },
+    "care": {
+      "tag": "judged",
+      "by": "a language model, writer writer-13",
+      "reason": "The lane's caution for the tradition, plus what the writer found the page to say about sacred or restricted material."
+    },
+    "licence": {
+      "tag": "fact"
+    },
+    "summary": {
+      "tag": "judged",
+      "by": "a language model, writer writer-13",
+      "reason": "A writer's paraphrase of the page's lead and story sections, told to add nothing from elsewhere. Prompt: data/myths/asked/writer.md."
+    },
+    "codes": {
+      "tag": "fact",
+      "reason": "Tale-type and motif numbers the page itself states, each with the words that state it. A code Wikipedia gives is Wikipedia's claim about the index, not checked against the index."
+    },
+    "labels": {
+      "tag": "judged",
+      "by": "a language model, writer writer-13",
+      "reason": "The writer's own sorting into Booker's seven plots, Thompson's chapters and a journey shape. Labels only."
+    },
+    "pilot": {
+      "tag": "judged",
+      "by": "a language model, writer writer-13",
+      "reason": "The story restated as the opening situation of a series, and again with names masked, by the same writer from the same text."
+    }
+  }
+}

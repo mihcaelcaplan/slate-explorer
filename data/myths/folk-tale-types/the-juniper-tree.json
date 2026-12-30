@@ -1,0 +1,136 @@
+{
+  "id": "the-juniper-tree",
+  "title": "The Juniper Tree",
+  "tradition": "folk-tale-types",
+  "tradition_name": "International folk tale types (mostly European collections)",
+  "region": "International",
+  "people": "German",
+  "period": "published by the Brothers Grimm in 1812",
+  "standing": "folk tales in wide circulation",
+  "care": null,
+  "wikipedia_url": "https://en.wikipedia.org/wiki/The_Juniper_Tree_(fairy_tale)",
+  "page": {
+    "title": "The Juniper Tree (fairy tale)",
+    "url": "https://en.wikipedia.org/w/index.php?oldid=1362859774",
+    "revid": 1362859774,
+    "revised": "2026-07-06T17:30:15Z",
+    "fetched": "2026-12-30",
+    "dump": "2026-12-01"
+  },
+  "licence": "Source page: CC BY-SA 4.0, by the contributors to the Wikipedia page listed. No wording of the page is kept here.",
+  "summary": "A wife who longed for a child dies after bearing a son and is buried under a juniper tree. Her husband marries again and has a daughter, Marlinchen. The stepmother, who hates the boy, kills him with the lid of an apple chest, lets Marlinchen think she did it, and serves him to his father as soup. Marlinchen buries the bones under the tree, and a bird flies out. It sings of the murder in town and is given a gold chain, red shoes and a millstone. It gives the chain to the father and the shoes to Marlinchen, then drops the millstone on the stepmother. The boy returns.",
+  "codes": [
+    {
+      "system": "ATU",
+      "code": "720",
+      "stated": "ATU 720 (The Juniper Tree; formerly My Mother She Killed Me, My Father He Ate Me)",
+      "where": "infobox",
+      "source": "https://en.wikipedia.org/w/index.php?oldid=1362859774"
+    },
+    {
+      "system": "ATU",
+      "code": "700",
+      "stated": "Ashliman (2000–2007) Category:Grimms' Fairy Tales Category:Trees in culture Category:The Devil in fairy tales Category:Fairy tales about shapeshifting Category:Fairy tales about resurrection Category:Fairy tales about stepmothers Category:F",
+      "where": "text",
+      "source": "https://en.wikipedia.org/w/index.php?oldid=1362859774"
+    }
+  ],
+  "labels": {
+    "booker": "rebirth",
+    "thompson": [
+      "E",
+      "S",
+      "Q"
+    ],
+    "journey": "no"
+  },
+  "pilot": {
+    "named": {
+      "who": "Marlinchen is a young girl, and the bird is her murdered half-brother in another shape.",
+      "where": "A wealthy family's house with a juniper tree in the courtyard, and the town around it.",
+      "wants": "The bird wants its murder known and wants to come home to its father and sister.",
+      "obstacle": "The stepmother who killed the boy still rules the house and has lied to his father about where he went.",
+      "repeats": "The bird sings about the crime to another of the townspeople and is offered a gift to sing it again.",
+      "opening": "Marlinchen, a young girl, who buries the bones of her murdered half-brother beneath the juniper tree at their home, and a bird that rises from it to sing of the crime around the town while her guilty mother remains unpunished."
+    },
+    "masked": {
+      "who": "Someone is a young girl, and the bird is her murdered half-brother in another shape.",
+      "where": "A wealthy family's house with a tree in the courtyard, and the town around it.",
+      "wants": "The bird wants its murder known and wants to come home to its father and sister.",
+      "obstacle": "The stepmother who killed the boy still rules the house and has lied to his father about where he went.",
+      "repeats": "The bird sings about the crime to another of the townspeople and is offered a gift to sing it again.",
+      "opening": "Someone, a young girl, who buries the bones of her murdered half-brother beneath the tree at their home, and a bird that rises from it to sing of the crime around the town while her guilty mother remains unpunished."
+    }
+  },
+  "evidence": {
+    "page": {
+      "tag": "fact",
+      "source": "https://en.wikipedia.org/w/index.php?oldid=1362859774",
+      "date": "2026-12-30",
+      "reason": "The source of every field tagged fact."
+    },
+    "title": {
+      "tag": "fact"
+    },
+    "wikipedia_url": {
+      "tag": "fact"
+    },
+    "tradition": {
+      "tag": "judged",
+      "by": "a language model, writer writer-21",
+      "reason": "The lane's grouping of the page, see scripts/myths/candidates.json."
+    },
+    "tradition_name": {
+      "tag": "judged",
+      "by": "a language model, writer writer-21",
+      "reason": "As tradition."
+    },
+    "region": {
+      "tag": "judged",
+      "by": "a language model, writer writer-21",
+      "reason": "As tradition."
+    },
+    "people": {
+      "tag": "judged",
+      "by": "a language model, writer writer-21",
+      "reason": "Read off the page text by the writer; null when the text names none."
+    },
+    "period": {
+      "tag": "judged",
+      "by": "a language model, writer writer-21",
+      "reason": "Only when the page text states it."
+    },
+    "standing": {
+      "tag": "judged",
+      "by": "a language model, writer writer-21",
+      "reason": "The lane's note on whether the tradition is living; a caution, not a finding."
+    },
+    "care": {
+      "tag": "judged",
+      "by": "a language model, writer writer-21",
+      "reason": "The lane's caution for the tradition, plus what the writer found the page to say about sacred or restricted material."
+    },
+    "licence": {
+      "tag": "fact"
+    },
+    "summary": {
+      "tag": "judged",
+      "by": "a language model, writer writer-21",
+      "reason": "A writer's paraphrase of the page's lead and story sections, told to add nothing from elsewhere. Prompt: data/myths/asked/writer.md."
+    },
+    "codes": {
+      "tag": "fact",
+      "reason": "Tale-type and motif numbers the page itself states, each with the words that state it. A code Wikipedia gives is Wikipedia's claim about the index, not checked against the index."
+    },
+    "labels": {
+      "tag": "judged",
+      "by": "a language model, writer writer-21",
+      "reason": "The writer's own sorting into Booker's seven plots, Thompson's chapters and a journey shape. Labels only."
+    },
+    "pilot": {
+      "tag": "judged",
+      "by": "a language model, writer writer-21",
+      "reason": "The story restated as the opening situation of a series, and again with names masked, by the same writer from the same text."
+    }
+  }
+}

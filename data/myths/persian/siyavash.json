@@ -1,0 +1,121 @@
+{
+  "id": "siyavash",
+  "title": "Siyâvash and the trial by fire",
+  "tradition": "persian",
+  "tradition_name": "Persian",
+  "region": "Iran and Central Asia",
+  "people": "Persian (Iranian)",
+  "period": null,
+  "standing": "historical literature, still widely recited",
+  "care": null,
+  "wikipedia_url": "https://en.wikipedia.org/wiki/Siyâvash",
+  "page": {
+    "title": "Siyâvash",
+    "url": "https://en.wikipedia.org/w/index.php?oldid=1305986779",
+    "revid": 1305986779,
+    "revised": "2025-08-15T07:23:50Z",
+    "fetched": "2026-12-30",
+    "dump": "2026-12-01"
+  },
+  "licence": "Source page: CC BY-SA 4.0, by the contributors to the Wikipedia page listed. No wording of the page is kept here.",
+  "summary": "Siyâvash is the son of the Shah, Kay Kāvus, and a woman who is not noble, so he is sent away to be trained by the hero Rostam. He returns an accomplished young man and is made ruler of Ctesiphon. His stepmother, Queen Sudabeh, desires him and offers to have the Shah killed so they can reign together. He refuses. Afraid of exposure, she accuses him of rape with false evidence. The Shah finds signs against her but still makes Siyâvash ride through a mountain of fire. He and his black horse come out unhurt, and the Shah orders the Queen's death.",
+  "codes": [],
+  "labels": {
+    "booker": "none of these",
+    "thompson": [
+      "K",
+      "H",
+      "T"
+    ],
+    "journey": "no"
+  },
+  "pilot": {
+    "named": {
+      "who": "Siyâvash is a young prince, the son of the Shah, Kay Kāvus, and the stepson of Queen Sudabeh.",
+      "where": "The story takes place at the royal court of Iran in its earliest days.",
+      "wants": "Siyâvash wants to prove his worth to his father and live honestly.",
+      "obstacle": "Sudabeh desires him, and turns to plots and false charges when he refuses her.",
+      "repeats": "The Queen can lay a new trap, and Siyâvash must stay truthful before a father who doubts him.",
+      "opening": "Siyâvash, a prince trained far from home by the hero Rostam, who returns to the court of his father, the Shah, and must hold to the truth while his stepmother, Queen Sudabeh, tries to seduce and then to destroy him."
+    },
+    "masked": {
+      "who": "Someone is a young prince, the son of the ruler, someone, and the stepson of Queen someone.",
+      "where": "The story takes place at the royal court of somewhere in its earliest days.",
+      "wants": "Someone wants to prove his worth to his father and live honestly.",
+      "obstacle": "Someone desires him, and turns to plots and false charges when he refuses her.",
+      "repeats": "The Queen can lay a new trap, and someone must stay truthful before a father who doubts him.",
+      "opening": "Someone, a prince trained far from home by the hero someone, who returns to the court of his father, the ruler, and must hold to the truth while his stepmother, Queen someone, tries to seduce and then to destroy him."
+    }
+  },
+  "evidence": {
+    "page": {
+      "tag": "fact",
+      "source": "https://en.wikipedia.org/w/index.php?oldid=1305986779",
+      "date": "2026-12-30",
+      "reason": "The source of every field tagged fact."
+    },
+    "title": {
+      "tag": "fact"
+    },
+    "wikipedia_url": {
+      "tag": "fact"
+    },
+    "tradition": {
+      "tag": "judged",
+      "by": "a language model, writer writer-11",
+      "reason": "The lane's grouping of the page, see scripts/myths/candidates.json."
+    },
+    "tradition_name": {
+      "tag": "judged",
+      "by": "a language model, writer writer-11",
+      "reason": "As tradition."
+    },
+    "region": {
+      "tag": "judged",
+      "by": "a language model, writer writer-11",
+      "reason": "As tradition."
+    },
+    "people": {
+      "tag": "judged",
+      "by": "a language model, writer writer-11",
+      "reason": "Read off the page text by the writer; null when the text names none."
+    },
+    "period": {
+      "tag": "judged",
+      "by": "a language model, writer writer-11",
+      "reason": "Only when the page text states it."
+    },
+    "standing": {
+      "tag": "judged",
+      "by": "a language model, writer writer-11",
+      "reason": "The lane's note on whether the tradition is living; a caution, not a finding."
+    },
+    "care": {
+      "tag": "judged",
+      "by": "a language model, writer writer-11",
+      "reason": "The lane's caution for the tradition, plus what the writer found the page to say about sacred or restricted material."
+    },
+    "licence": {
+      "tag": "fact"
+    },
+    "summary": {
+      "tag": "judged",
+      "by": "a language model, writer writer-11",
+      "reason": "A writer's paraphrase of the page's lead and story sections, told to add nothing from elsewhere. Prompt: data/myths/asked/writer.md."
+    },
+    "codes": {
+      "tag": "fact",
+      "reason": "Tale-type and motif numbers the page itself states, each with the words that state it. A code Wikipedia gives is Wikipedia's claim about the index, not checked against the index."
+    },
+    "labels": {
+      "tag": "judged",
+      "by": "a language model, writer writer-11",
+      "reason": "The writer's own sorting into Booker's seven plots, Thompson's chapters and a journey shape. Labels only."
+    },
+    "pilot": {
+      "tag": "judged",
+      "by": "a language model, writer writer-11",
+      "reason": "The story restated as the opening situation of a series, and again with names masked, by the same writer from the same text."
+    }
+  }
+}

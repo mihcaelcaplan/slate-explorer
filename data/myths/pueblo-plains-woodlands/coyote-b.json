@@ -1,0 +1,120 @@
+{
+  "id": "coyote-b",
+  "title": "Coyote Went to Get Basketry Material (Origin of the Horse)",
+  "tradition": "pueblo-plains-woodlands",
+  "tradition_name": "Other North American (Pueblo, Plains, Woodlands, Southeast)",
+  "region": "North America",
+  "people": "Chemehuevi",
+  "period": null,
+  "standing": "living traditions of many distinct nations",
+  "care": "Each story belongs to a named nation; some are sacred and seasonally told. Only what the public page tells is used; ceremonial detail is left out. Some stories of these nations are sacred and seasonally told; only what the public page tells is given.",
+  "wikipedia_url": "https://en.wikipedia.org/wiki/Coyote_(mythology)",
+  "page": {
+    "title": "Coyote (mythology)",
+    "url": "https://en.wikipedia.org/w/index.php?oldid=1373807611",
+    "revid": 1373807611,
+    "revised": "2026-09-08T01:43:31Z",
+    "fetched": "2026-12-30",
+    "dump": "2026-12-01"
+  },
+  "licence": "Source page: CC BY-SA 4.0, by the contributors to the Wikipedia page listed. No wording of the page is kept here.",
+  "summary": "Coyote's grandson is sent to visit him and warned to keep out of a cave on the way. Caught by dark and rain, he sleeps there and wakes changed, and travels on among mountain sheep. Wolf tells Coyote the biggest sheep is his grandson, so Coyote feeds it bunchgrass and kills smaller ones. The younger of the two Sky-Down-feather-Brothers shoots the big sheep, which turns back into a boy. For revenge Coyote hides the water, Black Spider webs over the hole in the sky, and the bird Parotsokitapitsi keeps Coyote from being tricked. The brothers are trapped and bitten. Coyote finds his grandson revived and gone, now a horse.",
+  "codes": [],
+  "labels": {
+    "booker": "none of these",
+    "thompson": [
+      "A",
+      "C"
+    ],
+    "journey": "no"
+  },
+  "pilot": {
+    "named": {
+      "who": "Coyote, his grandson who has been changed into a great mountain sheep, and Wolf, who advises him.",
+      "where": "The desert and mountain country of Chemehuevi tradition, under a sky with a hole in it.",
+      "wants": "Coyote wants to keep his changed grandson safe and, once he is killed, to take revenge on the two brothers from the sky.",
+      "obstacle": "The elder brother sees through Coyote's hiding places, and Coyote himself is easily fooled.",
+      "repeats": "The brothers call out to trick Coyote into showing himself, and his helper has to hold him back.",
+      "opening": "Coyote, a grandfather whose grandson disobeys a warning, sleeps in a forbidden cave and comes out as a great mountain sheep, and who must protect the boy and later avenge him against two brothers from the sky."
+    },
+    "masked": {
+      "who": "Someone, his grandson who has been changed into a great mountain sheep, and someone, who advises him.",
+      "where": "The desert and mountain country of a group's tradition, under a sky with a hole in it.",
+      "wants": "Someone wants to keep his changed grandson safe and, once he is killed, to take revenge on the two brothers from the sky.",
+      "obstacle": "The elder brother sees through someone's hiding places, and someone himself is easily fooled.",
+      "repeats": "The brothers call out to trick someone into showing himself, and his helper has to hold him back.",
+      "opening": "Someone, a grandfather whose grandson disobeys a warning, sleeps in a forbidden cave and comes out as a great mountain sheep, and who must protect the boy and later avenge him against two brothers from the sky."
+    }
+  },
+  "evidence": {
+    "page": {
+      "tag": "fact",
+      "source": "https://en.wikipedia.org/w/index.php?oldid=1373807611",
+      "date": "2026-12-30",
+      "reason": "The source of every field tagged fact."
+    },
+    "title": {
+      "tag": "fact"
+    },
+    "wikipedia_url": {
+      "tag": "fact"
+    },
+    "tradition": {
+      "tag": "judged",
+      "by": "a language model, writer writer-02",
+      "reason": "The lane's grouping of the page, see scripts/myths/candidates.json."
+    },
+    "tradition_name": {
+      "tag": "judged",
+      "by": "a language model, writer writer-02",
+      "reason": "As tradition."
+    },
+    "region": {
+      "tag": "judged",
+      "by": "a language model, writer writer-02",
+      "reason": "As tradition."
+    },
+    "people": {
+      "tag": "judged",
+      "by": "a language model, writer writer-02",
+      "reason": "Read off the page text by the writer; null when the text names none."
+    },
+    "period": {
+      "tag": "judged",
+      "by": "a language model, writer writer-02",
+      "reason": "Only when the page text states it."
+    },
+    "standing": {
+      "tag": "judged",
+      "by": "a language model, writer writer-02",
+      "reason": "The lane's note on whether the tradition is living; a caution, not a finding."
+    },
+    "care": {
+      "tag": "judged",
+      "by": "a language model, writer writer-02",
+      "reason": "The lane's caution for the tradition, plus what the writer found the page to say about sacred or restricted material."
+    },
+    "licence": {
+      "tag": "fact"
+    },
+    "summary": {
+      "tag": "judged",
+      "by": "a language model, writer writer-02",
+      "reason": "A writer's paraphrase of the page's lead and story sections, told to add nothing from elsewhere. Prompt: data/myths/asked/writer.md."
+    },
+    "codes": {
+      "tag": "fact",
+      "reason": "Left empty: the page holds several stories and its codes cannot be tied to one of them."
+    },
+    "labels": {
+      "tag": "judged",
+      "by": "a language model, writer writer-02",
+      "reason": "The writer's own sorting into Booker's seven plots, Thompson's chapters and a journey shape. Labels only."
+    },
+    "pilot": {
+      "tag": "judged",
+      "by": "a language model, writer writer-02",
+      "reason": "The story restated as the opening situation of a series, and again with names masked, by the same writer from the same text."
+    }
+  }
+}

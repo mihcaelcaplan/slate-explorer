@@ -1,0 +1,120 @@
+{
+  "id": "orpheus-and-eurydice",
+  "title": "Orpheus and Eurydice",
+  "tradition": "greek",
+  "tradition_name": "Greek",
+  "region": "Mediterranean Europe",
+  "people": "Greek",
+  "period": null,
+  "standing": "historical; retold continuously",
+  "care": null,
+  "wikipedia_url": "https://en.wikipedia.org/wiki/Orpheus_and_Eurydice",
+  "page": {
+    "title": "Orpheus and Eurydice",
+    "url": "https://en.wikipedia.org/w/index.php?oldid=1387948501",
+    "revid": 1387948501,
+    "revised": "2026-11-26T03:37:39Z",
+    "fetched": "2026-12-30",
+    "dump": "2026-12-01"
+  },
+  "licence": "Source page: CC BY-SA 4.0, by the contributors to the Wikipedia page listed. No wording of the page is kept here.",
+  "summary": "Orpheus of Thrace, taught the lyre by Apollo, marries Eurydice, though Hymen foretells their happiness will not last. Soon after, in the forest with the Nymphs, she dies of a snake's bite. Orpheus's grieving music moves gods and mortals, and he goes down alive to the underworld, charming Cerberus. His song moves Hades, who lets Eurydice follow him out provided he does not look back. Near the exit, hearing no footsteps, he doubts, turns, and she is lost for good. He cannot enter again. He plays on in mourning until he is killed, torn apart by beasts or by the Maenads, and his head goes on singing.",
+  "codes": [],
+  "labels": {
+    "booker": "tragedy",
+    "thompson": [
+      "C",
+      "F"
+    ],
+    "journey": "yes"
+  },
+  "pilot": {
+    "named": {
+      "who": "Orpheus, a musician whose playing nothing can resist, and Eurydice, his wife.",
+      "where": "A land of forests, and the underworld of the dead below it.",
+      "wants": "Orpheus wants to bring his dead wife back to the living world.",
+      "obstacle": "The ruler of the dead allows it only if he never looks back at her on the way out.",
+      "repeats": "At each barrier among the dead, Orpheus must win his way past with music alone.",
+      "opening": "Orpheus, a musician whose playing can move beasts, people and gods, who loses his new wife to a snake's bite and walks alive into the underworld to win her back with a song."
+    },
+    "masked": {
+      "who": "Someone, a musician whose playing nothing can resist, and someone, his wife.",
+      "where": "A land of forests, and the underworld of the dead below it.",
+      "wants": "Someone wants to bring his dead wife back to the living world.",
+      "obstacle": "The ruler of the dead allows it only if he never looks back at her on the way out.",
+      "repeats": "At each barrier among the dead, someone must win his way past with music alone.",
+      "opening": "Someone, a musician whose playing can move beasts, people and gods, who loses his new wife to a snake's bite and walks alive into the underworld to win her back with a song."
+    }
+  },
+  "evidence": {
+    "page": {
+      "tag": "fact",
+      "source": "https://en.wikipedia.org/w/index.php?oldid=1387948501",
+      "date": "2026-12-30",
+      "reason": "The source of every field tagged fact."
+    },
+    "title": {
+      "tag": "fact"
+    },
+    "wikipedia_url": {
+      "tag": "fact"
+    },
+    "tradition": {
+      "tag": "judged",
+      "by": "a language model, writer writer-04",
+      "reason": "The lane's grouping of the page, see scripts/myths/candidates.json."
+    },
+    "tradition_name": {
+      "tag": "judged",
+      "by": "a language model, writer writer-04",
+      "reason": "As tradition."
+    },
+    "region": {
+      "tag": "judged",
+      "by": "a language model, writer writer-04",
+      "reason": "As tradition."
+    },
+    "people": {
+      "tag": "judged",
+      "by": "a language model, writer writer-04",
+      "reason": "Read off the page text by the writer; null when the text names none."
+    },
+    "period": {
+      "tag": "judged",
+      "by": "a language model, writer writer-04",
+      "reason": "Only when the page text states it."
+    },
+    "standing": {
+      "tag": "judged",
+      "by": "a language model, writer writer-04",
+      "reason": "The lane's note on whether the tradition is living; a caution, not a finding."
+    },
+    "care": {
+      "tag": "judged",
+      "by": "a language model, writer writer-04",
+      "reason": "The lane's caution for the tradition, plus what the writer found the page to say about sacred or restricted material."
+    },
+    "licence": {
+      "tag": "fact"
+    },
+    "summary": {
+      "tag": "judged",
+      "by": "a language model, writer writer-04",
+      "reason": "A writer's paraphrase of the page's lead and story sections, told to add nothing from elsewhere. Prompt: data/myths/asked/writer.md."
+    },
+    "codes": {
+      "tag": "fact",
+      "reason": "Tale-type and motif numbers the page itself states, each with the words that state it. A code Wikipedia gives is Wikipedia's claim about the index, not checked against the index."
+    },
+    "labels": {
+      "tag": "judged",
+      "by": "a language model, writer writer-04",
+      "reason": "The writer's own sorting into Booker's seven plots, Thompson's chapters and a journey shape. Labels only."
+    },
+    "pilot": {
+      "tag": "judged",
+      "by": "a language model, writer writer-04",
+      "reason": "The story restated as the opening situation of a series, and again with names masked, by the same writer from the same text."
+    }
+  }
+}

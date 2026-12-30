@@ -1,0 +1,120 @@
+{
+  "id": "maya-hero-twins-a",
+  "title": "Blood Moon and the birth of the Hero Twins",
+  "tradition": "maya",
+  "tradition_name": "Maya",
+  "region": "Mesoamerica",
+  "people": "Kʼicheʼ Maya",
+  "period": "Written down in the colonial-era Popol Vuh; the Twins appear in Maya art of 200–900 AD",
+  "standing": "historical texts; living Maya peoples and practice",
+  "care": "The Popol Vuh is a sacred text of the Kʼicheʼ Maya, a living people. Described from public encyclopaedic text only. The Popol Vuh is a sacred text of the Kʼicheʼ Maya, a living people.",
+  "wikipedia_url": "https://en.wikipedia.org/wiki/Maya_Hero_Twins",
+  "page": {
+    "title": "Maya Hero Twins",
+    "url": "https://en.wikipedia.org/w/index.php?oldid=1375499160",
+    "revid": 1375499160,
+    "revised": "2026-09-18T03:56:19Z",
+    "fetched": "2026-12-30",
+    "dump": "2026-12-01"
+  },
+  "licence": "Source page: CC BY-SA 4.0, by the contributors to the Wikipedia page listed. No wording of the page is kept here.",
+  "summary": "The lords of the underworld Xibalba invite Hun Hunahpu and his brother to a ballgame, defeat them and put them to death. Hun Hunahpu's head, set in a tree, speaks to Blood Moon, a lord's daughter, and its spittle makes her pregnant. Condemned to die, she persuades the owl messengers to spare her and deliver a false heart of tree sap. She climbs to the world above, where Xmucane, the dead man's mother, tests her by demanding a netful of corn from a single plant. The plant yields enough. Her sons, Hunahpu and Xbalanque, grow up to beat the underworld lords and avenge their father.",
+  "codes": [],
+  "labels": {
+    "booker": "none of these",
+    "thompson": [
+      "T",
+      "H"
+    ],
+    "journey": "partly"
+  },
+  "pilot": {
+    "named": {
+      "who": "Blood Moon is a daughter of an underworld lord, pregnant by the dead Hun Hunahpu, and Xmucane is his mother.",
+      "where": "The story moves between Xibalba, the underworld, and a family house in the world above.",
+      "wants": "Blood Moon wants to stay alive and have her children accepted by their father's family.",
+      "obstacle": "The lords of the underworld have ordered her death, and Xmucane does not believe her story.",
+      "repeats": "Again and again she must prove that she is telling the truth, with help from unexpected quarters.",
+      "opening": "Blood Moon, a young woman of the underworld Xibalba, who becomes pregnant after a dead man's head speaks to her, escapes a death sentence and must win over his doubting mother in the world above."
+    },
+    "masked": {
+      "who": "Someone is a daughter of an underworld lord, pregnant by the dead someone, and someone is his mother.",
+      "where": "The story moves between somewhere, the underworld, and a family house in the world above.",
+      "wants": "Someone wants to stay alive and have her children accepted by their father's family.",
+      "obstacle": "The lords of the underworld have ordered her death, and someone does not believe her story.",
+      "repeats": "Again and again she must prove that she is telling the truth, with help from unexpected quarters.",
+      "opening": "Someone, a young woman of the underworld somewhere, who becomes pregnant after a dead man's head speaks to her, escapes a death sentence and must win over his doubting mother in the world above."
+    }
+  },
+  "evidence": {
+    "page": {
+      "tag": "fact",
+      "source": "https://en.wikipedia.org/w/index.php?oldid=1375499160",
+      "date": "2026-12-30",
+      "reason": "The source of every field tagged fact."
+    },
+    "title": {
+      "tag": "fact"
+    },
+    "wikipedia_url": {
+      "tag": "fact"
+    },
+    "tradition": {
+      "tag": "judged",
+      "by": "a language model, writer writer-20",
+      "reason": "The lane's grouping of the page, see scripts/myths/candidates.json."
+    },
+    "tradition_name": {
+      "tag": "judged",
+      "by": "a language model, writer writer-20",
+      "reason": "As tradition."
+    },
+    "region": {
+      "tag": "judged",
+      "by": "a language model, writer writer-20",
+      "reason": "As tradition."
+    },
+    "people": {
+      "tag": "judged",
+      "by": "a language model, writer writer-20",
+      "reason": "Read off the page text by the writer; null when the text names none."
+    },
+    "period": {
+      "tag": "judged",
+      "by": "a language model, writer writer-20",
+      "reason": "Only when the page text states it."
+    },
+    "standing": {
+      "tag": "judged",
+      "by": "a language model, writer writer-20",
+      "reason": "The lane's note on whether the tradition is living; a caution, not a finding."
+    },
+    "care": {
+      "tag": "judged",
+      "by": "a language model, writer writer-20",
+      "reason": "The lane's caution for the tradition, plus what the writer found the page to say about sacred or restricted material."
+    },
+    "licence": {
+      "tag": "fact"
+    },
+    "summary": {
+      "tag": "judged",
+      "by": "a language model, writer writer-20",
+      "reason": "A writer's paraphrase of the page's lead and story sections, told to add nothing from elsewhere. Prompt: data/myths/asked/writer.md."
+    },
+    "codes": {
+      "tag": "fact",
+      "reason": "Left empty: the page holds several stories and its codes cannot be tied to one of them."
+    },
+    "labels": {
+      "tag": "judged",
+      "by": "a language model, writer writer-20",
+      "reason": "The writer's own sorting into Booker's seven plots, Thompson's chapters and a journey shape. Labels only."
+    },
+    "pilot": {
+      "tag": "judged",
+      "by": "a language model, writer writer-20",
+      "reason": "The story restated as the opening situation of a series, and again with names masked, by the same writer from the same text."
+    }
+  }
+}

@@ -1,0 +1,121 @@
+{
+  "id": "cain-and-abel",
+  "title": "Cain and Abel",
+  "tradition": "hebrew-bible",
+  "tradition_name": "Hebrew Bible and Jewish narrative",
+  "region": "West Asia",
+  "people": "Hebrew Bible; also part of Jewish, Christian and Muslim tradition",
+  "period": "Date disputed; estimates run from the 9th-8th centuries BCE to the Hellenistic period",
+  "standing": "living sacred scripture in Judaism, Christianity and, in part, Islam",
+  "care": "Sacred scripture for living religions. Described from public encyclopaedic text only, as narrative. This is scripture for living religions and is told here only as narrative.",
+  "wikipedia_url": "https://en.wikipedia.org/wiki/Cain_and_Abel",
+  "page": {
+    "title": "Cain and Abel",
+    "url": "https://en.wikipedia.org/w/index.php?oldid=1386520110",
+    "revid": 1386520110,
+    "revised": "2026-11-19T00:21:59Z",
+    "fetched": "2026-12-30",
+    "dump": "2026-12-01"
+  },
+  "licence": "Source page: CC BY-SA 4.0, by the contributors to the Wikipedia page listed. No wording of the page is kept here.",
+  "summary": "Adam and Eve's first children are Cain and Abel. Cain, the elder, works the soil, and Abel keeps sheep. Each brings God an offering from his own work. God looks with favour on what Abel gives but not on what Cain gives, and Cain kills his brother. When God asks about Abel, Cain answers that he is not responsible for watching over him. God curses him to a wandering life but also sets a mark on him, so that nobody will kill him. Cain settles in the land of Nod, builds a city and begins a family line with Enoch.",
+  "codes": [],
+  "labels": {
+    "booker": "tragedy",
+    "thompson": [
+      "A",
+      "Q",
+      "S"
+    ],
+    "journey": "no"
+  },
+  "pilot": {
+    "named": {
+      "who": "Cain is a farmer and Abel is a shepherd, and they are the eldest sons of Adam and Eve.",
+      "where": "They live in the first days of the human family, on the land they farm and graze.",
+      "wants": "Cain wants God to accept his offering as he accepts his brother's.",
+      "obstacle": "God favours Abel's offering and not Cain's, and Cain turns against his brother.",
+      "repeats": "The brothers can bring their offerings again, and each time one may be favoured and the other passed over.",
+      "opening": "Cain, a farmer and the first son of Adam and Eve, who sees God favour the offering of his younger brother Abel, a shepherd, over his own, and whose anger leads to murder and a life of wandering."
+    },
+    "masked": {
+      "who": "Someone is a farmer and someone is a shepherd, and they are the eldest sons of someone and someone.",
+      "where": "They live in the first days of the human family, on the land they farm and graze.",
+      "wants": "Someone wants someone to accept his offering as he accepts his brother's.",
+      "obstacle": "Someone favours someone's offering and not someone's, and someone turns against his brother.",
+      "repeats": "The brothers can bring their offerings again, and each time one may be favoured and the other passed over.",
+      "opening": "Someone, a farmer and the first son of someone and someone, who sees someone favour the offering of his younger brother someone, a shepherd, over his own, and whose anger leads to murder and a life of wandering."
+    }
+  },
+  "evidence": {
+    "page": {
+      "tag": "fact",
+      "source": "https://en.wikipedia.org/w/index.php?oldid=1386520110",
+      "date": "2026-12-30",
+      "reason": "The source of every field tagged fact."
+    },
+    "title": {
+      "tag": "fact"
+    },
+    "wikipedia_url": {
+      "tag": "fact"
+    },
+    "tradition": {
+      "tag": "judged",
+      "by": "a language model, writer writer-11",
+      "reason": "The lane's grouping of the page, see scripts/myths/candidates.json."
+    },
+    "tradition_name": {
+      "tag": "judged",
+      "by": "a language model, writer writer-11",
+      "reason": "As tradition."
+    },
+    "region": {
+      "tag": "judged",
+      "by": "a language model, writer writer-11",
+      "reason": "As tradition."
+    },
+    "people": {
+      "tag": "judged",
+      "by": "a language model, writer writer-11",
+      "reason": "Read off the page text by the writer; null when the text names none."
+    },
+    "period": {
+      "tag": "judged",
+      "by": "a language model, writer writer-11",
+      "reason": "Only when the page text states it."
+    },
+    "standing": {
+      "tag": "judged",
+      "by": "a language model, writer writer-11",
+      "reason": "The lane's note on whether the tradition is living; a caution, not a finding."
+    },
+    "care": {
+      "tag": "judged",
+      "by": "a language model, writer writer-11",
+      "reason": "The lane's caution for the tradition, plus what the writer found the page to say about sacred or restricted material."
+    },
+    "licence": {
+      "tag": "fact"
+    },
+    "summary": {
+      "tag": "judged",
+      "by": "a language model, writer writer-11",
+      "reason": "A writer's paraphrase of the page's lead and story sections, told to add nothing from elsewhere. Prompt: data/myths/asked/writer.md."
+    },
+    "codes": {
+      "tag": "fact",
+      "reason": "Tale-type and motif numbers the page itself states, each with the words that state it. A code Wikipedia gives is Wikipedia's claim about the index, not checked against the index."
+    },
+    "labels": {
+      "tag": "judged",
+      "by": "a language model, writer writer-11",
+      "reason": "The writer's own sorting into Booker's seven plots, Thompson's chapters and a journey shape. Labels only."
+    },
+    "pilot": {
+      "tag": "judged",
+      "by": "a language model, writer writer-11",
+      "reason": "The story restated as the opening situation of a series, and again with names masked, by the same writer from the same text."
+    }
+  }
+}

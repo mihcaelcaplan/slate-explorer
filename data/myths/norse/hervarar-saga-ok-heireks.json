@@ -1,0 +1,121 @@
+{
+  "id": "hervarar-saga-ok-heireks",
+  "title": "The Saga of Hervör and Heidrek",
+  "tradition": "norse",
+  "tradition_name": "Norse",
+  "region": "Northern Europe",
+  "people": "Norse",
+  "period": "13th century, drawing on older sagas",
+  "standing": "historical; revived by modern Heathen groups",
+  "care": null,
+  "wikipedia_url": "https://en.wikipedia.org/wiki/Hervarar_saga_ok_Heiðreks",
+  "page": {
+    "title": "Hervarar saga ok Heiðreks",
+    "url": "https://en.wikipedia.org/w/index.php?oldid=1388104923",
+    "revid": 1388104923,
+    "revised": "2026-11-26T16:42:01Z",
+    "fetched": "2026-12-30",
+    "dump": "2026-12-01"
+  },
+  "licence": "Source page: CC BY-SA 4.0, by the contributors to the Wikipedia page listed. No wording of the page is kept here.",
+  "summary": "Two dwarfs forge and curse the sword Tyrfingr for King Svafrlami; once drawn, it must taste blood. The berserker Arngrímr wins it, and his son Angantýr dies in a duel and is buried with it. Angantýr's daughter Hervör, a shieldmaiden, calls up her dead father at his barrow and claims the sword. Her son Heiðrekr goes against his father's good advice in youth, later rules wisely, and is killed after a riddle contest with the disguised Óðinn. His sons Angantýr and Hlöðr then fight over what he left. The Huns side with Hlöðr, but Angantýr defeats and kills him.",
+  "codes": [],
+  "labels": {
+    "booker": "tragedy",
+    "thompson": [
+      "D",
+      "E",
+      "H"
+    ],
+    "journey": "no"
+  },
+  "pilot": {
+    "named": {
+      "who": "Hervör is a shieldmaiden, the daughter of a dead warrior named Angantýr.",
+      "where": "The story is set in a northern world of kings, duels and burial mounds where the dead can speak.",
+      "wants": "She wants to claim her inheritance, the magic sword Tyrfingr.",
+      "obstacle": "The sword is cursed and lies in the barrow with her dead father, whom she must call up.",
+      "repeats": "Every time the sword is drawn it must take blood, and each generation of the family has to live with owning it.",
+      "opening": "Hervör, a shieldmaiden, who summons her dead father Angantýr from his burial mound to claim the cursed sword Tyrfingr, which must draw blood whenever it is bared, and carries it back into the life of her family."
+    },
+    "masked": {
+      "who": "Someone is a warrior woman, the daughter of a dead warrior named someone.",
+      "where": "The story is set in a northern world of kings, duels and burial mounds where the dead can speak.",
+      "wants": "She wants to claim her inheritance, a magic sword.",
+      "obstacle": "The sword is cursed and lies in the burial mound with her dead father, whom she must call up.",
+      "repeats": "Every time the sword is drawn it must take blood, and each generation of the family has to live with owning it.",
+      "opening": "Someone, a warrior woman, who summons her dead father someone from his burial mound to claim a cursed sword, which must draw blood whenever it is bared, and carries it back into the life of her family."
+    }
+  },
+  "evidence": {
+    "page": {
+      "tag": "fact",
+      "source": "https://en.wikipedia.org/w/index.php?oldid=1388104923",
+      "date": "2026-12-30",
+      "reason": "The source of every field tagged fact."
+    },
+    "title": {
+      "tag": "fact"
+    },
+    "wikipedia_url": {
+      "tag": "fact"
+    },
+    "tradition": {
+      "tag": "judged",
+      "by": "a language model, writer writer-19",
+      "reason": "The lane's grouping of the page, see scripts/myths/candidates.json."
+    },
+    "tradition_name": {
+      "tag": "judged",
+      "by": "a language model, writer writer-19",
+      "reason": "As tradition."
+    },
+    "region": {
+      "tag": "judged",
+      "by": "a language model, writer writer-19",
+      "reason": "As tradition."
+    },
+    "people": {
+      "tag": "judged",
+      "by": "a language model, writer writer-19",
+      "reason": "Read off the page text by the writer; null when the text names none."
+    },
+    "period": {
+      "tag": "judged",
+      "by": "a language model, writer writer-19",
+      "reason": "Only when the page text states it."
+    },
+    "standing": {
+      "tag": "judged",
+      "by": "a language model, writer writer-19",
+      "reason": "The lane's note on whether the tradition is living; a caution, not a finding."
+    },
+    "care": {
+      "tag": "judged",
+      "by": "a language model, writer writer-19",
+      "reason": "The lane's caution for the tradition, plus what the writer found the page to say about sacred or restricted material."
+    },
+    "licence": {
+      "tag": "fact"
+    },
+    "summary": {
+      "tag": "judged",
+      "by": "a language model, writer writer-19",
+      "reason": "A writer's paraphrase of the page's lead and story sections, told to add nothing from elsewhere. Prompt: data/myths/asked/writer.md."
+    },
+    "codes": {
+      "tag": "fact",
+      "reason": "Tale-type and motif numbers the page itself states, each with the words that state it. A code Wikipedia gives is Wikipedia's claim about the index, not checked against the index."
+    },
+    "labels": {
+      "tag": "judged",
+      "by": "a language model, writer writer-19",
+      "reason": "The writer's own sorting into Booker's seven plots, Thompson's chapters and a journey shape. Labels only."
+    },
+    "pilot": {
+      "tag": "judged",
+      "by": "a language model, writer writer-19",
+      "reason": "The story restated as the opening situation of a series, and again with names masked, by the same writer from the same text."
+    }
+  }
+}

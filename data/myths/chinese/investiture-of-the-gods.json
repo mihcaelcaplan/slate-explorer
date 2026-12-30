@@ -1,0 +1,122 @@
+{
+  "id": "investiture-of-the-gods",
+  "title": "Investiture of the Gods",
+  "tradition": "chinese",
+  "tradition_name": "Chinese",
+  "region": "East Asia",
+  "people": "Chinese",
+  "period": "16th century (Ming dynasty)",
+  "standing": "living folk tradition and historical literature",
+  "care": null,
+  "wikipedia_url": "https://en.wikipedia.org/wiki/Investiture_of_the_Gods",
+  "page": {
+    "title": "Investiture of the Gods",
+    "url": "https://en.wikipedia.org/w/index.php?oldid=1384242228",
+    "revid": 1384242228,
+    "revised": "2026-11-07T08:09:29Z",
+    "fetched": "2026-12-30",
+    "dump": "2026-12-01"
+  },
+  "licence": "Source page: CC BY-SA 4.0, by the contributors to the Wikipedia page listed. No wording of the page is kept here.",
+  "summary": "Di Xin, the final Shang king, offends the goddess Nüwa with a poem about her statue. She sends three spirits to bring him down. One, a fox, takes the form of Su Daji and becomes his concubine, and under her spell he grows cruel. Ji Fa of Zhou raises an army against him, guided by Jiang Ziya, a Taoist priest of Mount Kunlun. Gods, immortals and demons join both sides. Jiang Ziya also holds a list of those who are to be made gods. The Shang fall, the Zhou dynasty begins, and heroes and some fallen enemies are given places in heaven.",
+  "codes": [],
+  "labels": {
+    "booker": "overcoming the monster",
+    "thompson": [
+      "A",
+      "D",
+      "F",
+      "K"
+    ],
+    "journey": "no"
+  },
+  "pilot": {
+    "named": {
+      "who": "Jiang Ziya is a Taoist priest who serves Ji Fa, the leader of Zhou, against the king Di Xin.",
+      "where": "The story takes place in ancient China as the Shang dynasty declines, with immortals and spirits close at hand.",
+      "wants": "Jiang Ziya wants to bring down Di Xin and name the new gods on his list.",
+      "obstacle": "Di Xin is ruled by Daji, a fox spirit in a woman's form, and has demons and immortals fighting for him.",
+      "repeats": "Each battle brings a new supernatural fighter to one side or the other, and more names on the list are settled.",
+      "opening": "Jiang Ziya, a Taoist priest of Mount Kunlun, who helps Ji Fa of Zhou make war on the tyrant Di Xin and his fox spirit concubine Daji, and who carries a list of those who will become gods."
+    },
+    "masked": {
+      "who": "Someone is a priest who serves someone, the leader of a group, against the king someone.",
+      "where": "The story takes place in ancient somewhere as a group declines, with immortals and spirits close at hand.",
+      "wants": "Someone wants to bring down someone and name the new gods on his list.",
+      "obstacle": "Someone is ruled by someone, a fox spirit in a woman's form, and has demons and immortals fighting for him.",
+      "repeats": "Each battle brings a new supernatural fighter to one side or the other, and more names on the list are settled.",
+      "opening": "Someone, a priest of somewhere, who helps someone of a group make war on the tyrant someone and his fox spirit concubine someone, and who carries a list of those who will become gods."
+    }
+  },
+  "evidence": {
+    "page": {
+      "tag": "fact",
+      "source": "https://en.wikipedia.org/w/index.php?oldid=1384242228",
+      "date": "2026-12-30",
+      "reason": "The source of every field tagged fact."
+    },
+    "title": {
+      "tag": "fact"
+    },
+    "wikipedia_url": {
+      "tag": "fact"
+    },
+    "tradition": {
+      "tag": "judged",
+      "by": "a language model, writer writer-11",
+      "reason": "The lane's grouping of the page, see scripts/myths/candidates.json."
+    },
+    "tradition_name": {
+      "tag": "judged",
+      "by": "a language model, writer writer-11",
+      "reason": "As tradition."
+    },
+    "region": {
+      "tag": "judged",
+      "by": "a language model, writer writer-11",
+      "reason": "As tradition."
+    },
+    "people": {
+      "tag": "judged",
+      "by": "a language model, writer writer-11",
+      "reason": "Read off the page text by the writer; null when the text names none."
+    },
+    "period": {
+      "tag": "judged",
+      "by": "a language model, writer writer-11",
+      "reason": "Only when the page text states it."
+    },
+    "standing": {
+      "tag": "judged",
+      "by": "a language model, writer writer-11",
+      "reason": "The lane's note on whether the tradition is living; a caution, not a finding."
+    },
+    "care": {
+      "tag": "judged",
+      "by": "a language model, writer writer-11",
+      "reason": "The lane's caution for the tradition, plus what the writer found the page to say about sacred or restricted material."
+    },
+    "licence": {
+      "tag": "fact"
+    },
+    "summary": {
+      "tag": "judged",
+      "by": "a language model, writer writer-11",
+      "reason": "A writer's paraphrase of the page's lead and story sections, told to add nothing from elsewhere. Prompt: data/myths/asked/writer.md."
+    },
+    "codes": {
+      "tag": "fact",
+      "reason": "Tale-type and motif numbers the page itself states, each with the words that state it. A code Wikipedia gives is Wikipedia's claim about the index, not checked against the index."
+    },
+    "labels": {
+      "tag": "judged",
+      "by": "a language model, writer writer-11",
+      "reason": "The writer's own sorting into Booker's seven plots, Thompson's chapters and a journey shape. Labels only."
+    },
+    "pilot": {
+      "tag": "judged",
+      "by": "a language model, writer writer-11",
+      "reason": "The story restated as the opening situation of a series, and again with names masked, by the same writer from the same text."
+    }
+  }
+}

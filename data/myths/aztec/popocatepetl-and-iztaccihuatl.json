@@ -1,0 +1,120 @@
+{
+  "id": "popocatepetl-and-iztaccihuatl",
+  "title": "Popocatépetl and Iztaccíhuatl",
+  "tradition": "aztec",
+  "tradition_name": "Aztec (Nahua) and Mexican folk",
+  "region": "Mesoamerica",
+  "people": "Nahua (Aztec)",
+  "period": null,
+  "standing": "historical texts; living Nahua peoples and folk tradition",
+  "care": null,
+  "wikipedia_url": "https://en.wikipedia.org/wiki/Popocatépetl_and_Iztaccíhuatl",
+  "page": {
+    "title": "Popocatépetl and Iztaccíhuatl",
+    "url": "https://en.wikipedia.org/w/index.php?oldid=1374204757",
+    "revid": 1374204757,
+    "revised": "2026-09-10T14:07:22Z",
+    "fetched": "2026-12-30",
+    "dump": "2026-12-01"
+  },
+  "licence": "Source page: CC BY-SA 4.0, by the contributors to the Wikipedia page listed. No wording of the page is kept here.",
+  "summary": "Iztaccíhuatl, daughter of the Aztec emperor in Tenochtitlan, loves Popocatépetl, a warrior serving her father. The emperor sends him to a war in the south, promising the marriage on his return, though he expects him to die. A false report, in one telling sent by a warrior who hates him, says Popocatépetl has fallen, and the princess sickens and dies of sorrow. He comes home victorious, refuses the throne, kills those who lied, and carries her body to the mountains. As he kneels beside her the gods cover both with snow and make them mountains: she the sleeping woman, he a volcano that still rages.",
+  "codes": [],
+  "labels": {
+    "booker": "tragedy",
+    "thompson": [
+      "A",
+      "T"
+    ],
+    "journey": "no"
+  },
+  "pilot": {
+    "named": {
+      "who": "Popocatépetl, a warrior captain, and Iztaccíhuatl, the emperor's daughter, who love each other.",
+      "where": "Tenochtitlan, the capital of the Aztecs, and a far southern war front, in a world where gods can turn people into mountains.",
+      "wants": "They want to marry, and Popocatépetl wants to win the war that will earn him her hand.",
+      "obstacle": "The emperor does not want the match and expects him to die, and a rival warrior sends false word of his death.",
+      "repeats": "Each campaign brings new battles for him and new rumours for her, while rivals and the court work to keep them apart.",
+      "opening": "Popocatépetl, a warrior captain who loves the emperor's daughter Iztaccíhuatl, is sent to a distant southern war with her hand as the promised prize, while at court in Tenochtitlan an unwilling emperor and a jealous rival work against his return."
+    },
+    "masked": {
+      "who": "Someone, a warrior captain, and someone, the emperor's daughter, who love each other.",
+      "where": "Somewhere, the capital of a group, and a far southern war front, in a world where gods can turn people into mountains.",
+      "wants": "They want to marry, and someone wants to win the war that will earn him her hand.",
+      "obstacle": "The emperor does not want the match and expects him to die, and a rival warrior sends false word of his death.",
+      "repeats": "Each campaign brings new battles for him and new rumours for her, while rivals and the court work to keep them apart.",
+      "opening": "Someone, a warrior captain who loves the emperor's daughter someone, is sent to a distant southern war with her hand as the promised prize, while at court in somewhere an unwilling emperor and a jealous rival work against his return."
+    }
+  },
+  "evidence": {
+    "page": {
+      "tag": "fact",
+      "source": "https://en.wikipedia.org/w/index.php?oldid=1374204757",
+      "date": "2026-12-30",
+      "reason": "The source of every field tagged fact."
+    },
+    "title": {
+      "tag": "fact"
+    },
+    "wikipedia_url": {
+      "tag": "fact"
+    },
+    "tradition": {
+      "tag": "judged",
+      "by": "a language model, writer writer-05",
+      "reason": "The lane's grouping of the page, see scripts/myths/candidates.json."
+    },
+    "tradition_name": {
+      "tag": "judged",
+      "by": "a language model, writer writer-05",
+      "reason": "As tradition."
+    },
+    "region": {
+      "tag": "judged",
+      "by": "a language model, writer writer-05",
+      "reason": "As tradition."
+    },
+    "people": {
+      "tag": "judged",
+      "by": "a language model, writer writer-05",
+      "reason": "Read off the page text by the writer; null when the text names none."
+    },
+    "period": {
+      "tag": "judged",
+      "by": "a language model, writer writer-05",
+      "reason": "Only when the page text states it."
+    },
+    "standing": {
+      "tag": "judged",
+      "by": "a language model, writer writer-05",
+      "reason": "The lane's note on whether the tradition is living; a caution, not a finding."
+    },
+    "care": {
+      "tag": "judged",
+      "by": "a language model, writer writer-05",
+      "reason": "The lane's caution for the tradition, plus what the writer found the page to say about sacred or restricted material."
+    },
+    "licence": {
+      "tag": "fact"
+    },
+    "summary": {
+      "tag": "judged",
+      "by": "a language model, writer writer-05",
+      "reason": "A writer's paraphrase of the page's lead and story sections, told to add nothing from elsewhere. Prompt: data/myths/asked/writer.md."
+    },
+    "codes": {
+      "tag": "fact",
+      "reason": "Tale-type and motif numbers the page itself states, each with the words that state it. A code Wikipedia gives is Wikipedia's claim about the index, not checked against the index."
+    },
+    "labels": {
+      "tag": "judged",
+      "by": "a language model, writer writer-05",
+      "reason": "The writer's own sorting into Booker's seven plots, Thompson's chapters and a journey shape. Labels only."
+    },
+    "pilot": {
+      "tag": "judged",
+      "by": "a language model, writer writer-05",
+      "reason": "The story restated as the opening situation of a series, and again with names masked, by the same writer from the same text."
+    }
+  }
+}

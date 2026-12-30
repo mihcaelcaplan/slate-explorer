@@ -1,0 +1,120 @@
+{
+  "id": "pele",
+  "title": "Pele's journey to Hawaiʻi",
+  "tradition": "hawaiian",
+  "tradition_name": "Hawaiian",
+  "region": "Polynesia (Hawaiʻi)",
+  "people": "Hawaiian",
+  "period": "first published accounts written down by William Ellis",
+  "standing": "living tradition",
+  "care": "Moʻolelo of a living Indigenous people; some belong to particular families and places. Only what the public page tells is used. The text says Pele is still revered and addressed with titles of respect, and that versions of her story differ.",
+  "wikipedia_url": "https://en.wikipedia.org/wiki/Pele_(deity)",
+  "page": {
+    "title": "Pele (deity)",
+    "url": "https://en.wikipedia.org/w/index.php?oldid=1377669031",
+    "revid": 1377669031,
+    "revised": "2026-09-30T13:14:13Z",
+    "fetched": "2026-12-30",
+    "dump": "2026-12-01"
+  },
+  "licence": "Source page: CC BY-SA 4.0, by the contributors to the Wikipedia page listed. No wording of the page is kept here.",
+  "summary": "Pele, goddess of fire and volcanoes, is a daughter of Haumea in the far land of Kuaihelani. Her elder sister Nāmaka, a sea goddess, fears her sister's drive will overwhelm their homeland and drives her out. Her brother Kāmohoaliʻi carries her south by canoe with the young Hiʻiaka and other brothers. Along the island chain Pele tries to kindle her fires and uses a divining rod called Paʻoa to choose a home, but Nāmaka pursues her. The sisters fight and Pele's body is torn apart; her bones form a hill at Kahikinui, while her spirit escapes to Hawaiʻi and lives on in the fire pit Halemaʻumaʻu on Kīlauea.",
+  "codes": [],
+  "labels": {
+    "booker": "the quest",
+    "thompson": [
+      "A",
+      "R"
+    ],
+    "journey": "partly"
+  },
+  "pilot": {
+    "named": {
+      "who": "Pele, a goddess of fire, her elder sister Nāmaka, a sea goddess who hunts her, and the brothers and little sister Hiʻiaka who travel with her.",
+      "where": "A canoe voyage across the ocean from a far homeland along a chain of islands to Hawaiʻi.",
+      "wants": "Pele wants to find a new home where her fires can burn.",
+      "obstacle": "Her sister the sea follows her from island to island, bent on putting an end to her.",
+      "repeats": "Pele lands on another island and tries to light her fires, and Nāmaka arrives to drive her on.",
+      "opening": "Pele, a goddess of fire driven from her homeland by her elder sister Nāmaka, a sea goddess, who sails south by canoe with her brothers and her young sister Hiʻiaka, seeking an island where her fires can burn."
+    },
+    "masked": {
+      "who": "Someone, a goddess of fire, her elder sister someone, a sea goddess who hunts her, and the brothers and little sister someone who travel with her.",
+      "where": "A canoe voyage across the ocean from a far homeland along a chain of islands to somewhere.",
+      "wants": "Someone wants to find a new home where her fires can burn.",
+      "obstacle": "Her sister the sea follows her from island to island, bent on putting an end to her.",
+      "repeats": "Someone lands on another island and tries to light her fires, and someone arrives to drive her on.",
+      "opening": "Someone, a goddess of fire driven from her homeland by her elder sister someone, a sea goddess, who sails south by canoe with her brothers and her young sister someone, seeking an island where her fires can burn."
+    }
+  },
+  "evidence": {
+    "page": {
+      "tag": "fact",
+      "source": "https://en.wikipedia.org/w/index.php?oldid=1377669031",
+      "date": "2026-12-30",
+      "reason": "The source of every field tagged fact."
+    },
+    "title": {
+      "tag": "fact"
+    },
+    "wikipedia_url": {
+      "tag": "fact"
+    },
+    "tradition": {
+      "tag": "judged",
+      "by": "a language model, writer writer-08",
+      "reason": "The lane's grouping of the page, see scripts/myths/candidates.json."
+    },
+    "tradition_name": {
+      "tag": "judged",
+      "by": "a language model, writer writer-08",
+      "reason": "As tradition."
+    },
+    "region": {
+      "tag": "judged",
+      "by": "a language model, writer writer-08",
+      "reason": "As tradition."
+    },
+    "people": {
+      "tag": "judged",
+      "by": "a language model, writer writer-08",
+      "reason": "Read off the page text by the writer; null when the text names none."
+    },
+    "period": {
+      "tag": "judged",
+      "by": "a language model, writer writer-08",
+      "reason": "Only when the page text states it."
+    },
+    "standing": {
+      "tag": "judged",
+      "by": "a language model, writer writer-08",
+      "reason": "The lane's note on whether the tradition is living; a caution, not a finding."
+    },
+    "care": {
+      "tag": "judged",
+      "by": "a language model, writer writer-08",
+      "reason": "The lane's caution for the tradition, plus what the writer found the page to say about sacred or restricted material."
+    },
+    "licence": {
+      "tag": "fact"
+    },
+    "summary": {
+      "tag": "judged",
+      "by": "a language model, writer writer-08",
+      "reason": "A writer's paraphrase of the page's lead and story sections, told to add nothing from elsewhere. Prompt: data/myths/asked/writer.md."
+    },
+    "codes": {
+      "tag": "fact",
+      "reason": "Tale-type and motif numbers the page itself states, each with the words that state it. A code Wikipedia gives is Wikipedia's claim about the index, not checked against the index."
+    },
+    "labels": {
+      "tag": "judged",
+      "by": "a language model, writer writer-08",
+      "reason": "The writer's own sorting into Booker's seven plots, Thompson's chapters and a journey shape. Labels only."
+    },
+    "pilot": {
+      "tag": "judged",
+      "by": "a language model, writer writer-08",
+      "reason": "The story restated as the opening situation of a series, and again with names masked, by the same writer from the same text."
+    }
+  }
+}

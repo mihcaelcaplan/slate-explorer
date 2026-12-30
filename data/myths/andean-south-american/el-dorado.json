@@ -1,0 +1,120 @@
+{
+  "id": "el-dorado",
+  "title": "El Dorado",
+  "tradition": "andean-south-american",
+  "tradition_name": "Inca, Andean and other South American",
+  "region": "South America",
+  "people": "Muisca, as told in Spanish accounts",
+  "period": "16th century",
+  "standing": "historical texts and living Indigenous and folk traditions",
+  "care": "Many are oral traditions of living Indigenous peoples. Only what the public page tells is used. The legend comes from sixteenth-century Spanish accounts about the Muisca rather than from the Muisca's own telling, and the text mostly follows European searches for it.",
+  "wikipedia_url": "https://en.wikipedia.org/wiki/El_Dorado",
+  "page": {
+    "title": "El Dorado",
+    "url": "https://en.wikipedia.org/w/index.php?oldid=1383009623",
+    "revid": 1383009623,
+    "revised": "2026-10-31T14:11:50Z",
+    "fetched": "2026-12-30",
+    "dump": "2026-12-01"
+  },
+  "licence": "Source page: CC BY-SA 4.0, by the contributors to the Wikipedia page listed. No wording of the page is kept here.",
+  "summary": "Spanish accounts tell of a Muisca ruler, the Golden One, who covers himself in gold dust and washes it off in a sacred lake; the name comes to mean a lost city of gold. Hearing of gold from a mountain people, Ambrosius Dalfinger, governor of Coro, leads expeditions inland; he follows a salt trail into the freezing highlands, turns back and dies from a poisoned arrow. His deputy Nikolaus Federmann returns with nothing and is banished. Diego de Ordaz, on the Orinoco, is told of a rich kingdom up the Meta River but is stopped by falling water. Later searchers move the city to the Amazon and the Guianas.",
+  "codes": [],
+  "labels": {
+    "booker": "the quest",
+    "thompson": [
+      "F",
+      "N"
+    ],
+    "journey": "partly"
+  },
+  "pilot": {
+    "named": {
+      "who": "Ambrosius Dalfinger, governor of Coro, his ambitious deputy Nikolaus Federmann, and rival captains such as Diego de Ordaz.",
+      "where": "The coasts, rivers and highlands of South America in the 1530s.",
+      "wants": "They want to find the mountain people whose land is said to be the source of all the gold.",
+      "obstacle": "They do not know the land, sickness and cold wear them down, the peoples they rob fight back, and every clue points further on.",
+      "repeats": "Each expedition hears a new rumour of gold further inland and comes back with less than it hoped.",
+      "opening": "Ambrosius Dalfinger, a governor of the settlement of Coro, who leads expeditions inland after rumours of a mountain people rich in gold, while his deputy Nikolaus Federmann and rival captains chase the same stories by other routes."
+    },
+    "masked": {
+      "who": "Someone, governor of somewhere, his ambitious deputy someone, and rival captains such as someone.",
+      "where": "The coasts, rivers and highlands of somewhere in the 1530s.",
+      "wants": "They want to find the mountain people whose land is said to be the source of all the gold.",
+      "obstacle": "They do not know the land, sickness and cold wear them down, the peoples they rob fight back, and every clue points further on.",
+      "repeats": "Each expedition hears a new rumour of gold further inland and comes back with less than it hoped.",
+      "opening": "Someone, a governor of the settlement of somewhere, who leads expeditions inland after rumours of a mountain people rich in gold, while his deputy someone and rival captains chase the same stories by other routes."
+    }
+  },
+  "evidence": {
+    "page": {
+      "tag": "fact",
+      "source": "https://en.wikipedia.org/w/index.php?oldid=1383009623",
+      "date": "2026-12-30",
+      "reason": "The source of every field tagged fact."
+    },
+    "title": {
+      "tag": "fact"
+    },
+    "wikipedia_url": {
+      "tag": "fact"
+    },
+    "tradition": {
+      "tag": "judged",
+      "by": "a language model, writer writer-07",
+      "reason": "The lane's grouping of the page, see scripts/myths/candidates.json."
+    },
+    "tradition_name": {
+      "tag": "judged",
+      "by": "a language model, writer writer-07",
+      "reason": "As tradition."
+    },
+    "region": {
+      "tag": "judged",
+      "by": "a language model, writer writer-07",
+      "reason": "As tradition."
+    },
+    "people": {
+      "tag": "judged",
+      "by": "a language model, writer writer-07",
+      "reason": "Read off the page text by the writer; null when the text names none."
+    },
+    "period": {
+      "tag": "judged",
+      "by": "a language model, writer writer-07",
+      "reason": "Only when the page text states it."
+    },
+    "standing": {
+      "tag": "judged",
+      "by": "a language model, writer writer-07",
+      "reason": "The lane's note on whether the tradition is living; a caution, not a finding."
+    },
+    "care": {
+      "tag": "judged",
+      "by": "a language model, writer writer-07",
+      "reason": "The lane's caution for the tradition, plus what the writer found the page to say about sacred or restricted material."
+    },
+    "licence": {
+      "tag": "fact"
+    },
+    "summary": {
+      "tag": "judged",
+      "by": "a language model, writer writer-07",
+      "reason": "A writer's paraphrase of the page's lead and story sections, told to add nothing from elsewhere. Prompt: data/myths/asked/writer.md."
+    },
+    "codes": {
+      "tag": "fact",
+      "reason": "Tale-type and motif numbers the page itself states, each with the words that state it. A code Wikipedia gives is Wikipedia's claim about the index, not checked against the index."
+    },
+    "labels": {
+      "tag": "judged",
+      "by": "a language model, writer writer-07",
+      "reason": "The writer's own sorting into Booker's seven plots, Thompson's chapters and a journey shape. Labels only."
+    },
+    "pilot": {
+      "tag": "judged",
+      "by": "a language model, writer writer-07",
+      "reason": "The story restated as the opening situation of a series, and again with names masked, by the same writer from the same text."
+    }
+  }
+}

@@ -1,0 +1,135 @@
+{
+  "id": "little-red-riding-hood",
+  "title": "Little Red Riding Hood",
+  "tradition": "folk-tale-types",
+  "tradition_name": "International folk tale types (mostly European collections)",
+  "region": "International",
+  "people": "European (French, Italian and German)",
+  "period": "first recorded in literary form by Charles Perrault; origins before the 17th century",
+  "standing": "folk tales in wide circulation",
+  "care": null,
+  "wikipedia_url": "https://en.wikipedia.org/wiki/Little_Red_Riding_Hood",
+  "page": {
+    "title": "Little Red Riding Hood",
+    "url": "https://en.wikipedia.org/w/index.php?oldid=1385422614",
+    "revid": 1385422614,
+    "revised": "2026-11-13T05:54:19Z",
+    "fetched": "2026-12-30",
+    "dump": "2026-12-01"
+  },
+  "licence": "Source page: CC BY-SA 4.0, by the contributors to the Wikipedia page listed. No wording of the page is kept here.",
+  "summary": "A girl called Little Red Riding Hood crosses the woods carrying food to her sick grandmother. A wolf who wants to eat her asks her destination and suggests she gather flowers. While she does, he reaches the grandmother's house, gets in by passing himself off as the girl, swallows the old woman whole and waits in her bed in disguise. The girl remarks on her grandmother's odd looks and finally her teeth, and the wolf eats her too. In Perrault's telling it ends there; in the Grimms' version a hunter cuts the sleeping wolf open, both emerge unharmed, and stones in his belly kill him.",
+  "codes": [
+    {
+      "system": "ATU",
+      "code": "333",
+      "stated": "333",
+      "where": "infobox",
+      "source": "https://en.wikipedia.org/w/index.php?oldid=1385422614"
+    },
+    {
+      "system": "ATU",
+      "code": "300",
+      "stated": "Additionally, its counterpart Abnormality, \"Big and Will be Bad Wolf\", also appears and is a reference to the Big Bad Wolf archetype. In musicals Little Red Riding Hood is one of the central characters in the Broadway musical Into the Woods",
+      "where": "text",
+      "source": "https://en.wikipedia.org/w/index.php?oldid=1385422614"
+    }
+  ],
+  "labels": {
+    "booker": "overcoming the monster",
+    "thompson": [
+      "K",
+      "B"
+    ],
+    "journey": "no"
+  },
+  "pilot": {
+    "named": {
+      "who": "A young girl in a red hooded cape, her sickly grandmother, and a wolf who stalks them.",
+      "where": "A path through the woods between the girl's home and her grandmother's house, in a fairy-tale countryside.",
+      "wants": "The girl wants to bring food safely to her grandmother.",
+      "obstacle": "A wolf who wants to eat her learns her errand and gets there first in disguise.",
+      "repeats": "The girl sets out on an errand through the woods, and the wolf finds a new trick to delay or deceive her.",
+      "opening": "A young girl in a red hooded cape, who carries food across the forest to her ailing grandmother, and who is stalked by a wolf that talks her into dawdling so he can reach the house before her."
+    },
+    "masked": {
+      "who": "A young girl in a red hooded cape, her sickly grandmother, and a wolf who stalks them.",
+      "where": "A path through the woods between the girl's home and her grandmother's house, in a fairy-tale countryside.",
+      "wants": "The girl wants to bring food safely to her grandmother.",
+      "obstacle": "A wolf who wants to eat her learns her errand and gets there first in disguise.",
+      "repeats": "The girl sets out on an errand through the woods, and the wolf finds a new trick to delay or deceive her.",
+      "opening": "A young girl in a red hooded cape, who carries food across the forest to her ailing grandmother, and who is stalked by a wolf that talks her into dawdling so he can reach the house before her."
+    }
+  },
+  "evidence": {
+    "page": {
+      "tag": "fact",
+      "source": "https://en.wikipedia.org/w/index.php?oldid=1385422614",
+      "date": "2026-12-30",
+      "reason": "The source of every field tagged fact."
+    },
+    "title": {
+      "tag": "fact"
+    },
+    "wikipedia_url": {
+      "tag": "fact"
+    },
+    "tradition": {
+      "tag": "judged",
+      "by": "a language model, writer writer-08",
+      "reason": "The lane's grouping of the page, see scripts/myths/candidates.json."
+    },
+    "tradition_name": {
+      "tag": "judged",
+      "by": "a language model, writer writer-08",
+      "reason": "As tradition."
+    },
+    "region": {
+      "tag": "judged",
+      "by": "a language model, writer writer-08",
+      "reason": "As tradition."
+    },
+    "people": {
+      "tag": "judged",
+      "by": "a language model, writer writer-08",
+      "reason": "Read off the page text by the writer; null when the text names none."
+    },
+    "period": {
+      "tag": "judged",
+      "by": "a language model, writer writer-08",
+      "reason": "Only when the page text states it."
+    },
+    "standing": {
+      "tag": "judged",
+      "by": "a language model, writer writer-08",
+      "reason": "The lane's note on whether the tradition is living; a caution, not a finding."
+    },
+    "care": {
+      "tag": "judged",
+      "by": "a language model, writer writer-08",
+      "reason": "The lane's caution for the tradition, plus what the writer found the page to say about sacred or restricted material."
+    },
+    "licence": {
+      "tag": "fact"
+    },
+    "summary": {
+      "tag": "judged",
+      "by": "a language model, writer writer-08",
+      "reason": "A writer's paraphrase of the page's lead and story sections, told to add nothing from elsewhere. Prompt: data/myths/asked/writer.md."
+    },
+    "codes": {
+      "tag": "fact",
+      "reason": "Tale-type and motif numbers the page itself states, each with the words that state it. A code Wikipedia gives is Wikipedia's claim about the index, not checked against the index."
+    },
+    "labels": {
+      "tag": "judged",
+      "by": "a language model, writer writer-08",
+      "reason": "The writer's own sorting into Booker's seven plots, Thompson's chapters and a journey shape. Labels only."
+    },
+    "pilot": {
+      "tag": "judged",
+      "by": "a language model, writer writer-08",
+      "reason": "The story restated as the opening situation of a series, and again with names masked, by the same writer from the same text."
+    }
+  }
+}

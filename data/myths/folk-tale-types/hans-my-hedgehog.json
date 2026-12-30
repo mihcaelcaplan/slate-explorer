@@ -1,0 +1,142 @@
+{
+  "id": "hans-my-hedgehog",
+  "title": "Hans My Hedgehog",
+  "tradition": "folk-tale-types",
+  "tradition_name": "International folk tale types (mostly European collections)",
+  "region": "International",
+  "people": "German",
+  "period": "First published in 1815",
+  "standing": "folk tales in wide circulation",
+  "care": null,
+  "wikipedia_url": "https://en.wikipedia.org/wiki/Hans_My_Hedgehog",
+  "page": {
+    "title": "Hans My Hedgehog",
+    "url": "https://en.wikipedia.org/w/index.php?oldid=1387383976",
+    "revid": 1387383976,
+    "revised": "2026-11-23T18:51:56Z",
+    "fetched": "2026-12-30",
+    "dump": "2026-12-01"
+  },
+  "licence": "Source page: CC BY-SA 4.0, by the contributors to the Wikipedia page listed. No wording of the page is kept here.",
+  "summary": "A childless farmer wishes for a child, even a hedgehog, and his wife bears a boy who is hedgehog from the waist up. At eight, Hans rides off on a cockerel to live in the woods with his animals and bagpipes. He guides two lost kings home, each in return for whatever first greets him there, which proves to be a daughter. The first king cheats, and Hans wounds and shames his daughter. The second princess keeps her father's word and marries Hans. On the wedding night his hedgehog skin is burned, and he becomes a handsome man. Years later he brings his father to live with him.",
+  "codes": [
+    {
+      "system": "ATU",
+      "code": "441",
+      "stated": "ATU 441",
+      "where": "infobox",
+      "source": "https://en.wikipedia.org/w/index.php?oldid=1387383976"
+    },
+    {
+      "system": "ATU",
+      "code": "400",
+      "stated": "Ashliman Category:Grimms' Fairy Tales Category:Works about hedgehogs Category:Fairy tales about magic Category:Fairy tales about shapeshifting Category:Child characters in literature Category:Male characters in literature Category:Male char",
+      "where": "text",
+      "source": "https://en.wikipedia.org/w/index.php?oldid=1387383976"
+    },
+    {
+      "system": "Thompson motif",
+      "code": "D721.3",
+      "stated": "synonymous, like Porc and Porcaril\". The animal skin \"Grimm's tale, \"Hans, My Hedgehog,\" exhibits motif D721.3 \"Disenchantment by destroying skin (covering)\". This motif",
+      "where": "text",
+      "source": "https://en.wikipedia.org/w/index.php?oldid=1387383976"
+    }
+  ],
+  "labels": {
+    "booker": "rags to riches",
+    "thompson": [
+      "D",
+      "T"
+    ],
+    "journey": "no"
+  },
+  "pilot": {
+    "named": {
+      "who": "Hans My Hedgehog is a farmer's son, hedgehog above the waist and human below.",
+      "where": "He lives in a deep wood with his pigs and donkeys, between the lands of two kings.",
+      "wants": "He wants to make his fortune and to have the bargains he strikes honoured.",
+      "obstacle": "His looks make others despise him, and one king has already set out to cheat him.",
+      "repeats": "Lost travellers hear his bagpipes, he offers them the way home at a price, and he goes to collect what was promised.",
+      "opening": "Hans My Hedgehog, a farmer's son born half hedgehog, who lives in the woods with his animals and guides two lost kings home in return for a promise, then sets out to learn which of them will keep it."
+    },
+    "masked": {
+      "who": "Someone is a farmer's son, hedgehog above the waist and human below.",
+      "where": "He lives in a deep wood with his pigs and donkeys, between the lands of two kings.",
+      "wants": "He wants to make his fortune and to have the bargains he strikes honoured.",
+      "obstacle": "His looks make others despise him, and one king has already set out to cheat him.",
+      "repeats": "Lost travellers hear his bagpipes, he offers them the way home at a price, and he goes to collect what was promised.",
+      "opening": "Someone, a farmer's son born half hedgehog, who lives in the woods with his animals and guides two lost kings home in return for a promise, then sets out to learn which of them will keep it."
+    }
+  },
+  "evidence": {
+    "page": {
+      "tag": "fact",
+      "source": "https://en.wikipedia.org/w/index.php?oldid=1387383976",
+      "date": "2026-12-30",
+      "reason": "The source of every field tagged fact."
+    },
+    "title": {
+      "tag": "fact"
+    },
+    "wikipedia_url": {
+      "tag": "fact"
+    },
+    "tradition": {
+      "tag": "judged",
+      "by": "a language model, writer writer-23",
+      "reason": "The lane's grouping of the page, see scripts/myths/candidates.json."
+    },
+    "tradition_name": {
+      "tag": "judged",
+      "by": "a language model, writer writer-23",
+      "reason": "As tradition."
+    },
+    "region": {
+      "tag": "judged",
+      "by": "a language model, writer writer-23",
+      "reason": "As tradition."
+    },
+    "people": {
+      "tag": "judged",
+      "by": "a language model, writer writer-23",
+      "reason": "Read off the page text by the writer; null when the text names none."
+    },
+    "period": {
+      "tag": "judged",
+      "by": "a language model, writer writer-23",
+      "reason": "Only when the page text states it."
+    },
+    "standing": {
+      "tag": "judged",
+      "by": "a language model, writer writer-23",
+      "reason": "The lane's note on whether the tradition is living; a caution, not a finding."
+    },
+    "care": {
+      "tag": "judged",
+      "by": "a language model, writer writer-23",
+      "reason": "The lane's caution for the tradition, plus what the writer found the page to say about sacred or restricted material."
+    },
+    "licence": {
+      "tag": "fact"
+    },
+    "summary": {
+      "tag": "judged",
+      "by": "a language model, writer writer-23",
+      "reason": "A writer's paraphrase of the page's lead and story sections, told to add nothing from elsewhere. Prompt: data/myths/asked/writer.md."
+    },
+    "codes": {
+      "tag": "fact",
+      "reason": "Tale-type and motif numbers the page itself states, each with the words that state it. A code Wikipedia gives is Wikipedia's claim about the index, not checked against the index."
+    },
+    "labels": {
+      "tag": "judged",
+      "by": "a language model, writer writer-23",
+      "reason": "The writer's own sorting into Booker's seven plots, Thompson's chapters and a journey shape. Labels only."
+    },
+    "pilot": {
+      "tag": "judged",
+      "by": "a language model, writer writer-23",
+      "reason": "The story restated as the opening situation of a series, and again with names masked, by the same writer from the same text."
+    }
+  }
+}

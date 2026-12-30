@@ -1,0 +1,122 @@
+{
+  "id": "chasa-bon-puri",
+  "title": "Chasa Bonpuri",
+  "tradition": "korean",
+  "tradition_name": "Korean",
+  "region": "East Asia",
+  "people": "Korean (Jeju Island)",
+  "period": "passed down orally; one version dates from 1933",
+  "standing": "living tradition; several are shamanic ritual narratives still performed",
+  "care": "The bonpuri and Bari narratives are sung in shamanic rites. Described from public encyclopaedic text only. This narrative is sung in shamanic rites and exists in several versions; only the public page's outline is given.",
+  "wikipedia_url": "https://en.wikipedia.org/wiki/Chasa_bon-puri",
+  "page": {
+    "title": "Chasa bon-puri",
+    "url": "https://en.wikipedia.org/w/index.php?oldid=1376496107",
+    "revid": 1376496107,
+    "revised": "2026-09-24T14:06:55Z",
+    "fetched": "2026-12-30",
+    "dump": "2026-12-01"
+  },
+  "licence": "Source page: CC BY-SA 4.0, by the contributors to the Wikipedia page listed. No wording of the page is kept here.",
+  "summary": "Three princes, made monks to lengthen their short lives, are murdered for their cloth by the wife of Gwayangsaeng. They return as lotus flowers, then orbs, and are born as her triplets, only to drop dead at fifteen. She demands that the king, Gimchi Wonnim, summon Yeomra, god of the dead. He sends his general Gangnim, who was late to court, to capture him. Helped by his wife's offerings and by spirits, Gangnim reaches the underworld, chains Yeomra and gains his promise to come. He returns after what proves to be three years and is jailed. Yeomra arrives, and the bones are found in the river.",
+  "codes": [],
+  "labels": {
+    "booker": "voyage and return",
+    "thompson": [
+      "E",
+      "F",
+      "H",
+      "Q"
+    ],
+    "journey": "yes"
+  },
+  "pilot": {
+    "named": {
+      "who": "Gangnim is a general in the service of King Gimchi Wonnim and is helped by his resourceful wife.",
+      "where": "The world is the realm of Gwayang and the underworld that lies beyond a lake.",
+      "wants": "He wants to capture Yeomra, the god of the dead, as his king has ordered.",
+      "obstacle": "The god has thousands of soldiers and tries to escape, and time passes differently below.",
+      "repeats": "Gangnim meets gods and spirits on the road who help him or test him.",
+      "opening": "Gangnim, a general late for his king's summons, who is sent as a punishment to the underworld to capture Yeomra, the god of the dead, and bring him back to explain why three brothers died on one day."
+    },
+    "masked": {
+      "who": "Someone is a general in the service of King someone and is helped by his resourceful wife.",
+      "where": "The world is the realm of somewhere and the underworld that lies beyond a lake.",
+      "wants": "He wants to capture someone, the god of the dead, as his king has ordered.",
+      "obstacle": "The god has thousands of soldiers and tries to escape, and time passes differently below.",
+      "repeats": "Someone meets gods and spirits on the road who help him or test him.",
+      "opening": "Someone, a general late for his king's summons, who is sent as a punishment to the underworld to capture someone, the god of the dead, and bring him back to explain why three brothers died on one day."
+    }
+  },
+  "evidence": {
+    "page": {
+      "tag": "fact",
+      "source": "https://en.wikipedia.org/w/index.php?oldid=1376496107",
+      "date": "2026-12-30",
+      "reason": "The source of every field tagged fact."
+    },
+    "title": {
+      "tag": "fact"
+    },
+    "wikipedia_url": {
+      "tag": "fact"
+    },
+    "tradition": {
+      "tag": "judged",
+      "by": "a language model, writer writer-15",
+      "reason": "The lane's grouping of the page, see scripts/myths/candidates.json."
+    },
+    "tradition_name": {
+      "tag": "judged",
+      "by": "a language model, writer writer-15",
+      "reason": "As tradition."
+    },
+    "region": {
+      "tag": "judged",
+      "by": "a language model, writer writer-15",
+      "reason": "As tradition."
+    },
+    "people": {
+      "tag": "judged",
+      "by": "a language model, writer writer-15",
+      "reason": "Read off the page text by the writer; null when the text names none."
+    },
+    "period": {
+      "tag": "judged",
+      "by": "a language model, writer writer-15",
+      "reason": "Only when the page text states it."
+    },
+    "standing": {
+      "tag": "judged",
+      "by": "a language model, writer writer-15",
+      "reason": "The lane's note on whether the tradition is living; a caution, not a finding."
+    },
+    "care": {
+      "tag": "judged",
+      "by": "a language model, writer writer-15",
+      "reason": "The lane's caution for the tradition, plus what the writer found the page to say about sacred or restricted material."
+    },
+    "licence": {
+      "tag": "fact"
+    },
+    "summary": {
+      "tag": "judged",
+      "by": "a language model, writer writer-15",
+      "reason": "A writer's paraphrase of the page's lead and story sections, told to add nothing from elsewhere. Prompt: data/myths/asked/writer.md."
+    },
+    "codes": {
+      "tag": "fact",
+      "reason": "Tale-type and motif numbers the page itself states, each with the words that state it. A code Wikipedia gives is Wikipedia's claim about the index, not checked against the index."
+    },
+    "labels": {
+      "tag": "judged",
+      "by": "a language model, writer writer-15",
+      "reason": "The writer's own sorting into Booker's seven plots, Thompson's chapters and a journey shape. Labels only."
+    },
+    "pilot": {
+      "tag": "judged",
+      "by": "a language model, writer writer-15",
+      "reason": "The story restated as the opening situation of a series, and again with names masked, by the same writer from the same text."
+    }
+  }
+}

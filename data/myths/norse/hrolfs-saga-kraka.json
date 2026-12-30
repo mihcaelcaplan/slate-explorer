@@ -1,0 +1,120 @@
+{
+  "id": "hrolfs-saga-kraka",
+  "title": "The Saga of King Hrolf Kraki",
+  "tradition": "norse",
+  "tradition_name": "Norse",
+  "region": "Northern Europe",
+  "people": "Danish (Norse)",
+  "period": "Surviving form dates to about 1400",
+  "standing": "historical; revived by modern Heathen groups",
+  "care": null,
+  "wikipedia_url": "https://en.wikipedia.org/wiki/Hrólfs_saga_kraka",
+  "page": {
+    "title": "Hrólfs saga kraka",
+    "url": "https://en.wikipedia.org/w/index.php?oldid=1375419322",
+    "revid": 1375419322,
+    "revised": "2026-09-17T17:34:50Z",
+    "fetched": "2026-12-30",
+    "dump": "2026-12-01"
+  },
+  "licence": "Source page: CC BY-SA 4.0, by the contributors to the Wikipedia page listed. No wording of the page is kept here.",
+  "summary": "Helgi, a Danish king, unknowingly marries his own daughter Yrsa, and they have a son, Hrólf. When her mother, Queen Oluf, reveals the truth, Yrsa leaves and later becomes the wife of the Swedish king Aðils, who kills Helgi in battle. Hrólf succeeds him and gathers twelve berserkers. Urged by Bödvar Bjarki, he goes to Uppsala to claim his father's gold. Aðils sets traps, a trial by fire, a troll in boar shape and a burning hall against them, and they survive it all. Yrsa gives her son treasure and horses, and the Danes scatter gold behind them as Aðils pursues.",
+  "codes": [],
+  "labels": {
+    "booker": "the quest",
+    "thompson": [
+      "H",
+      "K"
+    ],
+    "journey": "partly"
+  },
+  "pilot": {
+    "named": {
+      "who": "Hrólf is a young Danish king with twelve chosen warriors, and his mother Yrsa is married to his father's killer.",
+      "where": "The world is one of northern halls, rival kings and gods in disguise.",
+      "wants": "He wants to recover the gold that the Swedish king Aðils took from his father.",
+      "obstacle": "The king pretends to welcome him while setting traps, fires and armed men against him.",
+      "repeats": "Each night in the hall brings a new test or ambush, which the warriors must survive while his mother secretly helps.",
+      "opening": "Hrólf, a young Danish king with twelve berserkers, who goes to the hall of the Swedish king Aðils to claim his dead father's gold, and who must survive his host's traps with help from his mother Yrsa, now queen there."
+    },
+    "masked": {
+      "who": "Someone is a young king of a group with twelve chosen warriors, and his mother someone is married to his father's killer.",
+      "where": "The world is one of northern halls, rival kings and gods in disguise.",
+      "wants": "He wants to recover the gold that a rival king, someone, took from his father.",
+      "obstacle": "The king pretends to welcome him while setting traps, fires and armed men against him.",
+      "repeats": "Each night in the hall brings a new test or ambush, which the warriors must survive while his mother secretly helps.",
+      "opening": "Someone, a young king of a group with twelve fierce warriors, who goes to the hall of a rival king, someone, to claim his dead father's gold, and who must survive his host's traps with help from his mother someone, now queen there."
+    }
+  },
+  "evidence": {
+    "page": {
+      "tag": "fact",
+      "source": "https://en.wikipedia.org/w/index.php?oldid=1375419322",
+      "date": "2026-12-30",
+      "reason": "The source of every field tagged fact."
+    },
+    "title": {
+      "tag": "fact"
+    },
+    "wikipedia_url": {
+      "tag": "fact"
+    },
+    "tradition": {
+      "tag": "judged",
+      "by": "a language model, writer writer-23",
+      "reason": "The lane's grouping of the page, see scripts/myths/candidates.json."
+    },
+    "tradition_name": {
+      "tag": "judged",
+      "by": "a language model, writer writer-23",
+      "reason": "As tradition."
+    },
+    "region": {
+      "tag": "judged",
+      "by": "a language model, writer writer-23",
+      "reason": "As tradition."
+    },
+    "people": {
+      "tag": "judged",
+      "by": "a language model, writer writer-23",
+      "reason": "Read off the page text by the writer; null when the text names none."
+    },
+    "period": {
+      "tag": "judged",
+      "by": "a language model, writer writer-23",
+      "reason": "Only when the page text states it."
+    },
+    "standing": {
+      "tag": "judged",
+      "by": "a language model, writer writer-23",
+      "reason": "The lane's note on whether the tradition is living; a caution, not a finding."
+    },
+    "care": {
+      "tag": "judged",
+      "by": "a language model, writer writer-23",
+      "reason": "The lane's caution for the tradition, plus what the writer found the page to say about sacred or restricted material."
+    },
+    "licence": {
+      "tag": "fact"
+    },
+    "summary": {
+      "tag": "judged",
+      "by": "a language model, writer writer-23",
+      "reason": "A writer's paraphrase of the page's lead and story sections, told to add nothing from elsewhere. Prompt: data/myths/asked/writer.md."
+    },
+    "codes": {
+      "tag": "fact",
+      "reason": "Tale-type and motif numbers the page itself states, each with the words that state it. A code Wikipedia gives is Wikipedia's claim about the index, not checked against the index."
+    },
+    "labels": {
+      "tag": "judged",
+      "by": "a language model, writer writer-23",
+      "reason": "The writer's own sorting into Booker's seven plots, Thompson's chapters and a journey shape. Labels only."
+    },
+    "pilot": {
+      "tag": "judged",
+      "by": "a language model, writer writer-23",
+      "reason": "The story restated as the opening situation of a series, and again with names masked, by the same writer from the same text."
+    }
+  }
+}

@@ -1,0 +1,120 @@
+{
+  "id": "hatupatu",
+  "title": "Hatupatu and Kurangaituku",
+  "tradition": "maori",
+  "tradition_name": "Māori",
+  "region": "Polynesia (Aotearoa New Zealand)",
+  "people": "Te Arawa (Māori)",
+  "period": null,
+  "standing": "living tradition; versions belong to particular iwi",
+  "care": "Narratives belong to iwi and hapū and differ between them. Only what the public page tells is used; tapu knowledge is not sought. The story differs between peoples: the page says the Raukawa version has Hatupatu hunting unlawfully on their land and Kurangaituku nursing him back to health.",
+  "wikipedia_url": "https://en.wikipedia.org/wiki/Hatupatu",
+  "page": {
+    "title": "Hatupatu",
+    "url": "https://en.wikipedia.org/w/index.php?oldid=1344588224",
+    "revid": 1344588224,
+    "revised": "2026-03-21T10:45:35Z",
+    "fetched": "2026-12-30",
+    "dump": "2026-12-01"
+  },
+  "licence": "Source page: CC BY-SA 4.0, by the contributors to the Wikipedia page listed. No wording of the page is kept here.",
+  "summary": "Hatupatu goes bird hunting with his older brothers, who mock him. He secretly raids their store of preserved birds and fakes an attack, until they find out and kill him. A fly sent by his parents revives him by magic. He then meets Kurangaituku, a bird-woman with winged arms, who holds him in her cave as a husband. He escapes, but a small bird warns her. Hatupatu hides inside a rock that opens at his chant, then runs on to Whakarewarewa, where she falls into a hot pool and dies. Back home on Mokoia Island, he defeats his brothers when they attack him again.",
+  "codes": [],
+  "labels": {
+    "booker": "voyage and return",
+    "thompson": [
+      "G",
+      "R"
+    ],
+    "journey": "yes"
+  },
+  "pilot": {
+    "named": {
+      "who": "Hatupatu is a mocked youngest brother, and Kurangaituku is the bird-woman who holds him as her husband.",
+      "where": "The story is set among the lakes, forests and hot pools around Rotorua.",
+      "wants": "Hatupatu wants to escape the cave and get home to his parents.",
+      "obstacle": "Kurangaituku can cross the land in a few steps, and his own brothers have already killed him once.",
+      "repeats": "Each time he finds a hiding place, the bird-woman picks up his trail again.",
+      "opening": "Hatupatu, a mocked younger brother brought back to life after his brothers killed him, who is held in a cave by the bird-woman Kurangaituku and must outrun her across a land of lakes and hot pools to reach home."
+    },
+    "masked": {
+      "who": "Someone is a mocked youngest brother, and someone is the bird-woman who holds him as her husband.",
+      "where": "The story is set among the lakes, forests and hot pools around somewhere.",
+      "wants": "Someone wants to escape the cave and get home to his parents.",
+      "obstacle": "Someone can cross the land in a few steps, and his own brothers have already killed him once.",
+      "repeats": "Each time he finds a hiding place, the bird-woman picks up his trail again.",
+      "opening": "Someone, a mocked younger brother brought back to life after his brothers killed him, who is held in a cave by the bird-woman someone and must outrun her across a land of lakes and hot pools to reach home."
+    }
+  },
+  "evidence": {
+    "page": {
+      "tag": "fact",
+      "source": "https://en.wikipedia.org/w/index.php?oldid=1344588224",
+      "date": "2026-12-30",
+      "reason": "The source of every field tagged fact."
+    },
+    "title": {
+      "tag": "fact"
+    },
+    "wikipedia_url": {
+      "tag": "fact"
+    },
+    "tradition": {
+      "tag": "judged",
+      "by": "a language model, writer writer-16",
+      "reason": "The lane's grouping of the page, see scripts/myths/candidates.json."
+    },
+    "tradition_name": {
+      "tag": "judged",
+      "by": "a language model, writer writer-16",
+      "reason": "As tradition."
+    },
+    "region": {
+      "tag": "judged",
+      "by": "a language model, writer writer-16",
+      "reason": "As tradition."
+    },
+    "people": {
+      "tag": "judged",
+      "by": "a language model, writer writer-16",
+      "reason": "Read off the page text by the writer; null when the text names none."
+    },
+    "period": {
+      "tag": "judged",
+      "by": "a language model, writer writer-16",
+      "reason": "Only when the page text states it."
+    },
+    "standing": {
+      "tag": "judged",
+      "by": "a language model, writer writer-16",
+      "reason": "The lane's note on whether the tradition is living; a caution, not a finding."
+    },
+    "care": {
+      "tag": "judged",
+      "by": "a language model, writer writer-16",
+      "reason": "The lane's caution for the tradition, plus what the writer found the page to say about sacred or restricted material."
+    },
+    "licence": {
+      "tag": "fact"
+    },
+    "summary": {
+      "tag": "judged",
+      "by": "a language model, writer writer-16",
+      "reason": "A writer's paraphrase of the page's lead and story sections, told to add nothing from elsewhere. Prompt: data/myths/asked/writer.md."
+    },
+    "codes": {
+      "tag": "fact",
+      "reason": "Tale-type and motif numbers the page itself states, each with the words that state it. A code Wikipedia gives is Wikipedia's claim about the index, not checked against the index."
+    },
+    "labels": {
+      "tag": "judged",
+      "by": "a language model, writer writer-16",
+      "reason": "The writer's own sorting into Booker's seven plots, Thompson's chapters and a journey shape. Labels only."
+    },
+    "pilot": {
+      "tag": "judged",
+      "by": "a language model, writer writer-16",
+      "reason": "The story restated as the opening situation of a series, and again with names masked, by the same writer from the same text."
+    }
+  }
+}

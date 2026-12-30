@@ -1,0 +1,120 @@
+{
+  "id": "journey-to-the-west",
+  "title": "Journey to the West",
+  "tradition": "chinese",
+  "tradition_name": "Chinese",
+  "region": "East Asia",
+  "people": "Chinese",
+  "period": "Novel published in the 16th century; earlier versions in book form by the Southern Song dynasty (1127–1279)",
+  "standing": "living folk tradition and historical literature",
+  "care": null,
+  "wikipedia_url": "https://en.wikipedia.org/wiki/Journey_to_the_West",
+  "page": {
+    "title": "Journey to the West",
+    "url": "https://en.wikipedia.org/w/index.php?oldid=1388934688",
+    "revid": 1388934688,
+    "revised": "2026-12-01T00:22:43Z",
+    "fetched": "2026-12-30",
+    "dump": "2026-12-01"
+  },
+  "licence": "Source page: CC BY-SA 4.0, by the contributors to the Wikipedia page listed. No wording of the page is kept here.",
+  "summary": "On Flower Fruit Mountain a monkey, Sun Wukong, is born from a stone egg. He learns combat, the art of changing shape and the secrets of immortality, and wins a grand title by force and cunning. Later Guanyin and the Buddha give him the task of becoming first disciple to the monk Tang Sanzang, who is travelling to India to collect Buddhist scriptures. Three more disciples, Zhu Bajie, Sha Wujing and White Dragon Horse, join them, each hoping to atone for past sins. The pilgrims face opponents on the road, including a contest with three Taoist demons in Cart Slow Kingdom.",
+  "codes": [],
+  "labels": {
+    "booker": "the quest",
+    "thompson": [
+      "F",
+      "V"
+    ],
+    "journey": "partly"
+  },
+  "pilot": {
+    "named": {
+      "who": "Tang Sanzang is a monk, and Sun Wukong, a powerful monkey, is the first of his four disciples.",
+      "where": "They travel the long road from China to India in a world of demons, dragons and immortals.",
+      "wants": "The monk wants to bring back Buddhist scriptures, and the disciples want to atone for their sins.",
+      "obstacle": "The road is very long, and demons stand in their way.",
+      "repeats": "The pilgrims reach another kingdom and must win a contest with the demons who hold power there.",
+      "opening": "Tang Sanzang, a monk travelling from China to India to collect Buddhist scriptures, who is guarded by Sun Wukong, a shape-changing monkey, and three other disciples, all making the journey to atone for their past sins."
+    },
+    "masked": {
+      "who": "Someone is a monk, and someone, a powerful monkey, is the first of his four disciples.",
+      "where": "They travel the long road from somewhere to somewhere in a world of demons, dragons and immortals.",
+      "wants": "The monk wants to bring back sacred books, and the disciples want to atone for their sins.",
+      "obstacle": "The road is very long, and demons stand in their way.",
+      "repeats": "The pilgrims reach another kingdom and must win a contest with the demons who hold power there.",
+      "opening": "Someone, a monk travelling from somewhere to somewhere to collect sacred books, who is guarded by someone, a shape-changing monkey, and three other disciples, all making the journey to atone for their past sins."
+    }
+  },
+  "evidence": {
+    "page": {
+      "tag": "fact",
+      "source": "https://en.wikipedia.org/w/index.php?oldid=1388934688",
+      "date": "2026-12-30",
+      "reason": "The source of every field tagged fact."
+    },
+    "title": {
+      "tag": "fact"
+    },
+    "wikipedia_url": {
+      "tag": "fact"
+    },
+    "tradition": {
+      "tag": "judged",
+      "by": "a language model, writer writer-09",
+      "reason": "The lane's grouping of the page, see scripts/myths/candidates.json."
+    },
+    "tradition_name": {
+      "tag": "judged",
+      "by": "a language model, writer writer-09",
+      "reason": "As tradition."
+    },
+    "region": {
+      "tag": "judged",
+      "by": "a language model, writer writer-09",
+      "reason": "As tradition."
+    },
+    "people": {
+      "tag": "judged",
+      "by": "a language model, writer writer-09",
+      "reason": "Read off the page text by the writer; null when the text names none."
+    },
+    "period": {
+      "tag": "judged",
+      "by": "a language model, writer writer-09",
+      "reason": "Only when the page text states it."
+    },
+    "standing": {
+      "tag": "judged",
+      "by": "a language model, writer writer-09",
+      "reason": "The lane's note on whether the tradition is living; a caution, not a finding."
+    },
+    "care": {
+      "tag": "judged",
+      "by": "a language model, writer writer-09",
+      "reason": "The lane's caution for the tradition, plus what the writer found the page to say about sacred or restricted material."
+    },
+    "licence": {
+      "tag": "fact"
+    },
+    "summary": {
+      "tag": "judged",
+      "by": "a language model, writer writer-09",
+      "reason": "A writer's paraphrase of the page's lead and story sections, told to add nothing from elsewhere. Prompt: data/myths/asked/writer.md."
+    },
+    "codes": {
+      "tag": "fact",
+      "reason": "Tale-type and motif numbers the page itself states, each with the words that state it. A code Wikipedia gives is Wikipedia's claim about the index, not checked against the index."
+    },
+    "labels": {
+      "tag": "judged",
+      "by": "a language model, writer writer-09",
+      "reason": "The writer's own sorting into Booker's seven plots, Thompson's chapters and a journey shape. Labels only."
+    },
+    "pilot": {
+      "tag": "judged",
+      "by": "a language model, writer writer-09",
+      "reason": "The story restated as the opening situation of a series, and again with names masked, by the same writer from the same text."
+    }
+  }
+}

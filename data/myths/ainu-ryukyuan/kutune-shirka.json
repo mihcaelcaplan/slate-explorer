@@ -1,0 +1,120 @@
+{
+  "id": "kutune-shirka",
+  "title": "Kutune Shirka",
+  "tradition": "ainu-ryukyuan",
+  "tradition_name": "Ainu and Ryukyuan",
+  "region": "East Asia",
+  "people": "Ainu",
+  "period": "First recorded in the 1920s",
+  "standing": "living traditions of Indigenous and minority peoples",
+  "care": "Indigenous oral tradition. Only what the public page tells is used. The page describes this as a sacred epic of the Ainu, a living Indigenous people.",
+  "wikipedia_url": "https://en.wikipedia.org/wiki/Kutune_Shirka",
+  "page": {
+    "title": "Kutune Shirka",
+    "url": "https://en.wikipedia.org/w/index.php?oldid=1075287095",
+    "revid": 1075287095,
+    "revised": "2022-03-04T22:39:13Z",
+    "fetched": "2026-12-30",
+    "dump": "2026-12-01"
+  },
+  "licence": "Source page: CC BY-SA 4.0, by the contributors to the Wikipedia page listed. No wording of the page is kept here.",
+  "summary": "At his home the hero hears of a sea otter that is golden. An unnamed man has promised his sister in marriage, along with a rich dowry, to whoever catches it. Men come from many tribes and places to try, while a red-haired hag looks on. The hero is the one who takes the otter, and he carries it back home. The other tribes are jealous, and what remains of the epic tells of the fighting that follows. A magic sword helps him through his battles. The poem stops suddenly, just as another episode seems to be starting, and no known version goes further.",
+  "codes": [],
+  "labels": {
+    "booker": "the quest",
+    "thompson": [
+      "H",
+      "D"
+    ],
+    "journey": "no"
+  },
+  "pilot": {
+    "named": {
+      "who": "An unnamed hero owns a magic sword and has won a golden sea otter that many men wanted.",
+      "where": "A coast of rival tribes and scattered homes, where magic is part of life.",
+      "wants": "He wants to keep the prize he won and hold his own against his enemies.",
+      "obstacle": "The other tribes are jealous and make war on him.",
+      "repeats": "Another rival comes to fight, and the magic sword helps him through the battle.",
+      "opening": "An unnamed hero, a warrior who carries a magic sword and captures a golden sea otter sought by men of many tribes, as the jealousy of his rivals draws him into one battle after another."
+    },
+    "masked": {
+      "who": "An unnamed hero owns a magic sword and has won a golden sea otter that many men wanted.",
+      "where": "A coast of rival tribes and scattered homes, where magic is part of life.",
+      "wants": "He wants to keep the prize he won and hold his own against his enemies.",
+      "obstacle": "The other tribes are jealous and make war on him.",
+      "repeats": "Another rival comes to fight, and the magic sword helps him through the battle.",
+      "opening": "An unnamed hero, a warrior who carries a magic sword and captures a golden sea otter sought by men of many tribes, as the jealousy of his rivals draws him into one battle after another."
+    }
+  },
+  "evidence": {
+    "page": {
+      "tag": "fact",
+      "source": "https://en.wikipedia.org/w/index.php?oldid=1075287095",
+      "date": "2026-12-30",
+      "reason": "The source of every field tagged fact."
+    },
+    "title": {
+      "tag": "fact"
+    },
+    "wikipedia_url": {
+      "tag": "fact"
+    },
+    "tradition": {
+      "tag": "judged",
+      "by": "a language model, writer writer-17",
+      "reason": "The lane's grouping of the page, see scripts/myths/candidates.json."
+    },
+    "tradition_name": {
+      "tag": "judged",
+      "by": "a language model, writer writer-17",
+      "reason": "As tradition."
+    },
+    "region": {
+      "tag": "judged",
+      "by": "a language model, writer writer-17",
+      "reason": "As tradition."
+    },
+    "people": {
+      "tag": "judged",
+      "by": "a language model, writer writer-17",
+      "reason": "Read off the page text by the writer; null when the text names none."
+    },
+    "period": {
+      "tag": "judged",
+      "by": "a language model, writer writer-17",
+      "reason": "Only when the page text states it."
+    },
+    "standing": {
+      "tag": "judged",
+      "by": "a language model, writer writer-17",
+      "reason": "The lane's note on whether the tradition is living; a caution, not a finding."
+    },
+    "care": {
+      "tag": "judged",
+      "by": "a language model, writer writer-17",
+      "reason": "The lane's caution for the tradition, plus what the writer found the page to say about sacred or restricted material."
+    },
+    "licence": {
+      "tag": "fact"
+    },
+    "summary": {
+      "tag": "judged",
+      "by": "a language model, writer writer-17",
+      "reason": "A writer's paraphrase of the page's lead and story sections, told to add nothing from elsewhere. Prompt: data/myths/asked/writer.md."
+    },
+    "codes": {
+      "tag": "fact",
+      "reason": "Tale-type and motif numbers the page itself states, each with the words that state it. A code Wikipedia gives is Wikipedia's claim about the index, not checked against the index."
+    },
+    "labels": {
+      "tag": "judged",
+      "by": "a language model, writer writer-17",
+      "reason": "The writer's own sorting into Booker's seven plots, Thompson's chapters and a journey shape. Labels only."
+    },
+    "pilot": {
+      "tag": "judged",
+      "by": "a language model, writer writer-17",
+      "reason": "The story restated as the opening situation of a series, and again with names masked, by the same writer from the same text."
+    }
+  }
+}

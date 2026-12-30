@@ -1,0 +1,120 @@
+{
+  "id": "story-of-wenamun",
+  "title": "Story of Wenamun",
+  "tradition": "egyptian",
+  "tradition_name": "Egyptian",
+  "region": "North Africa",
+  "people": "Egyptian",
+  "period": null,
+  "standing": "historical",
+  "care": "Scholars have long been unsure whether the text is fiction or a genuine record, and the only copy breaks off before the end.",
+  "wikipedia_url": "https://en.wikipedia.org/wiki/Story_of_Wenamun",
+  "page": {
+    "title": "Story of Wenamun",
+    "url": "https://en.wikipedia.org/w/index.php?oldid=1377046626",
+    "revid": 1377046626,
+    "revised": "2026-09-27T17:13:37Z",
+    "fetched": "2026-12-30",
+    "dump": "2026-12-01"
+  },
+  "licence": "Source page: CC BY-SA 4.0, by the contributors to the Wikipedia page listed. No wording of the page is kept here.",
+  "summary": "Wenamun, a priest of Amun at Karnak, is sent by the high priest Herihor to Byblos for cedar to build a ship for the god's image. At Dor one of his crew steals his gold and silver, and Prince Beder does not repay him. At Byblos the king, Zakar-Baal, refuses to hand over the timber free, as custom once required, and Wenamun must send home for payment. Nearly a year later he has his wood, but Tjeker ships are after him because he tried to rob their people. He escapes to Alashiya, is nearly killed by a mob, and seeks the queen's protection. There the text ends.",
+  "codes": [],
+  "labels": {
+    "booker": "the quest",
+    "thompson": [
+      "P",
+      "N"
+    ],
+    "journey": "partly"
+  },
+  "pilot": {
+    "named": {
+      "who": "Wenamun is a temple priest travelling abroad on an errand for his high priest, Herihor.",
+      "where": "The story is set in the ports and royal courts of the ancient eastern Mediterranean.",
+      "wants": "He wants to bring home timber for a new ship to carry the image of the god Amun.",
+      "obstacle": "His money has been stolen, and foreign rulers no longer give his country what it asks for.",
+      "repeats": "At each port he must plead with another ruler for help, payment or protection.",
+      "opening": "Wenamun, a priest of Amun sent overseas to fetch timber for a sacred ship, who is robbed by one of his own sailors and must bargain his way from port to port among rulers who owe him little respect."
+    },
+    "masked": {
+      "who": "Someone is a temple priest travelling abroad on an errand for his high priest, someone.",
+      "where": "The story is set in the ports and royal courts of somewhere, an ancient sea coast.",
+      "wants": "He wants to bring home timber for a new ship to carry the image of the god someone.",
+      "obstacle": "His money has been stolen, and foreign rulers no longer give his country what it asks for.",
+      "repeats": "At each port he must plead with another ruler for help, payment or protection.",
+      "opening": "Someone, a priest of someone sent overseas to fetch timber for a sacred ship, who is robbed by one of his own sailors and must bargain his way from port to port among rulers who owe him little respect."
+    }
+  },
+  "evidence": {
+    "page": {
+      "tag": "fact",
+      "source": "https://en.wikipedia.org/w/index.php?oldid=1377046626",
+      "date": "2026-12-30",
+      "reason": "The source of every field tagged fact."
+    },
+    "title": {
+      "tag": "fact"
+    },
+    "wikipedia_url": {
+      "tag": "fact"
+    },
+    "tradition": {
+      "tag": "judged",
+      "by": "a language model, writer writer-20",
+      "reason": "The lane's grouping of the page, see scripts/myths/candidates.json."
+    },
+    "tradition_name": {
+      "tag": "judged",
+      "by": "a language model, writer writer-20",
+      "reason": "As tradition."
+    },
+    "region": {
+      "tag": "judged",
+      "by": "a language model, writer writer-20",
+      "reason": "As tradition."
+    },
+    "people": {
+      "tag": "judged",
+      "by": "a language model, writer writer-20",
+      "reason": "Read off the page text by the writer; null when the text names none."
+    },
+    "period": {
+      "tag": "judged",
+      "by": "a language model, writer writer-20",
+      "reason": "Only when the page text states it."
+    },
+    "standing": {
+      "tag": "judged",
+      "by": "a language model, writer writer-20",
+      "reason": "The lane's note on whether the tradition is living; a caution, not a finding."
+    },
+    "care": {
+      "tag": "judged",
+      "by": "a language model, writer writer-20",
+      "reason": "The lane's caution for the tradition, plus what the writer found the page to say about sacred or restricted material."
+    },
+    "licence": {
+      "tag": "fact"
+    },
+    "summary": {
+      "tag": "judged",
+      "by": "a language model, writer writer-20",
+      "reason": "A writer's paraphrase of the page's lead and story sections, told to add nothing from elsewhere. Prompt: data/myths/asked/writer.md."
+    },
+    "codes": {
+      "tag": "fact",
+      "reason": "Tale-type and motif numbers the page itself states, each with the words that state it. A code Wikipedia gives is Wikipedia's claim about the index, not checked against the index."
+    },
+    "labels": {
+      "tag": "judged",
+      "by": "a language model, writer writer-20",
+      "reason": "The writer's own sorting into Booker's seven plots, Thompson's chapters and a journey shape. Labels only."
+    },
+    "pilot": {
+      "tag": "judged",
+      "by": "a language model, writer writer-20",
+      "reason": "The story restated as the opening situation of a series, and again with names masked, by the same writer from the same text."
+    }
+  }
+}

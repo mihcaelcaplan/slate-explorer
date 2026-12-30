@@ -1,0 +1,120 @@
+{
+  "id": "tower-of-babel",
+  "title": "The Tower of Babel",
+  "tradition": "hebrew-bible",
+  "tradition_name": "Hebrew Bible and Jewish narrative",
+  "region": "West Asia",
+  "people": "Israelite; Hebrew Bible (Genesis 11)",
+  "period": null,
+  "standing": "living sacred scripture in Judaism, Christianity and, in part, Islam",
+  "care": "Sacred scripture for living religions. Described from public encyclopaedic text only, as narrative. This is a narrative from scripture held sacred by living religions and is described here only as a story.",
+  "wikipedia_url": "https://en.wikipedia.org/wiki/Tower_of_Babel",
+  "page": {
+    "title": "Tower of Babel",
+    "url": "https://en.wikipedia.org/w/index.php?oldid=1388545656",
+    "revid": 1388545656,
+    "revised": "2026-11-28T18:30:45Z",
+    "fetched": "2026-12-30",
+    "dump": "2026-12-01"
+  },
+  "licence": "Source page: CC BY-SA 4.0, by the contributors to the Wikipedia page listed. No wording of the page is kept here.",
+  "summary": "In the Book of Genesis, all of humankind is one people speaking one language. They travel to Shinar, in lower Mesopotamia, and agree to build a great city there with a tower tall enough to reach the sky. Yahweh watches the work and remarks on how much people can do when united. He then confuses their speech so that they cannot understand one another, and scatters them across the world. The city is left unfinished. The story is told to explain why there are many languages and cultures.",
+  "codes": [],
+  "labels": {
+    "booker": "tragedy",
+    "thompson": [
+      "A",
+      "Q"
+    ],
+    "journey": "no"
+  },
+  "pilot": {
+    "named": {
+      "who": "The people of the whole earth, one community with a single language, and Yahweh, who watches them.",
+      "where": "The plain of Shinar, in ancient times, where a city is going up.",
+      "wants": "The builders want a great city with a tower that reaches the sky.",
+      "obstacle": "Yahweh sees what their unity can achieve and confuses their speech.",
+      "repeats": "Builders who can no longer understand each other try to go on working together and drift apart.",
+      "opening": "The builders of Babel, a single people who all speak one language, settle in the land of Shinar and begin raising a city and a tower meant to reach the sky, watched by Yahweh, who confuses their speech."
+    },
+    "masked": {
+      "who": "The people of the whole earth, one community with a single language, and someone, who watches them.",
+      "where": "The plain of somewhere, in ancient times, where a city is going up.",
+      "wants": "The builders want a great city with a tower that reaches the sky.",
+      "obstacle": "Someone sees what their unity can achieve and confuses their speech.",
+      "repeats": "Builders who can no longer understand each other try to go on working together and drift apart.",
+      "opening": "The builders of somewhere, a single people who all speak one language, settle in the land of somewhere and begin raising a city and a tower meant to reach the sky, watched by someone, who confuses their speech."
+    }
+  },
+  "evidence": {
+    "page": {
+      "tag": "fact",
+      "source": "https://en.wikipedia.org/w/index.php?oldid=1388545656",
+      "date": "2026-12-30",
+      "reason": "The source of every field tagged fact."
+    },
+    "title": {
+      "tag": "fact"
+    },
+    "wikipedia_url": {
+      "tag": "fact"
+    },
+    "tradition": {
+      "tag": "judged",
+      "by": "a language model, writer writer-01",
+      "reason": "The lane's grouping of the page, see scripts/myths/candidates.json."
+    },
+    "tradition_name": {
+      "tag": "judged",
+      "by": "a language model, writer writer-01",
+      "reason": "As tradition."
+    },
+    "region": {
+      "tag": "judged",
+      "by": "a language model, writer writer-01",
+      "reason": "As tradition."
+    },
+    "people": {
+      "tag": "judged",
+      "by": "a language model, writer writer-01",
+      "reason": "Read off the page text by the writer; null when the text names none."
+    },
+    "period": {
+      "tag": "judged",
+      "by": "a language model, writer writer-01",
+      "reason": "Only when the page text states it."
+    },
+    "standing": {
+      "tag": "judged",
+      "by": "a language model, writer writer-01",
+      "reason": "The lane's note on whether the tradition is living; a caution, not a finding."
+    },
+    "care": {
+      "tag": "judged",
+      "by": "a language model, writer writer-01",
+      "reason": "The lane's caution for the tradition, plus what the writer found the page to say about sacred or restricted material."
+    },
+    "licence": {
+      "tag": "fact"
+    },
+    "summary": {
+      "tag": "judged",
+      "by": "a language model, writer writer-01",
+      "reason": "A writer's paraphrase of the page's lead and story sections, told to add nothing from elsewhere. Prompt: data/myths/asked/writer.md."
+    },
+    "codes": {
+      "tag": "fact",
+      "reason": "Tale-type and motif numbers the page itself states, each with the words that state it. A code Wikipedia gives is Wikipedia's claim about the index, not checked against the index."
+    },
+    "labels": {
+      "tag": "judged",
+      "by": "a language model, writer writer-01",
+      "reason": "The writer's own sorting into Booker's seven plots, Thompson's chapters and a journey shape. Labels only."
+    },
+    "pilot": {
+      "tag": "judged",
+      "by": "a language model, writer writer-01",
+      "reason": "The story restated as the opening situation of a series, and again with names masked, by the same writer from the same text."
+    }
+  }
+}

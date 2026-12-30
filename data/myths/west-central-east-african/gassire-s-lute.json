@@ -1,0 +1,120 @@
+{
+  "id": "gassire-s-lute",
+  "title": "Gassire's Lute",
+  "tradition": "west-central-east-african",
+  "tradition_name": "Other West, Central and East African",
+  "region": "Sub-Saharan Africa",
+  "people": "Soninke",
+  "period": "collected by Leo Frobenius and published in 1921",
+  "standing": "living oral traditions",
+  "care": "Oral traditions of living peoples; some versions are held by griots or elders. Only what the public page tells is used. The text says this is the one Soninke epic from its collector that has not been corroborated, so some question its authenticity; it is attributed to the oral tradition of a living people.",
+  "wikipedia_url": "https://en.wikipedia.org/wiki/Gassire's_Lute",
+  "page": {
+    "title": "Gassire's Lute",
+    "url": "https://en.wikipedia.org/w/index.php?oldid=1383798417",
+    "revid": 1383798417,
+    "revised": "2026-11-04T23:01:07Z",
+    "fetched": "2026-12-30",
+    "dump": "2026-12-01"
+  },
+  "licence": "Source page: CC BY-SA 4.0, by the contributors to the Wikipedia page listed. No wording of the page is kept here.",
+  "summary": "Gassire, a prince of Wagadu, is heir to his father, but the old king will not die. Gassire makes himself a great warrior. An old wise man tells him he will never be king: he will give up that aim to play the lute, and the empire will fall. Gassire hears a lute and has one made, but it stays silent. He learns it will sound only if he goes into battle, then only if his sons do; seven sons die and still it is mute. The people exile him for his violence. In the desert with his last son, he sings of the empire and the lute plays.",
+  "codes": [],
+  "labels": {
+    "booker": "tragedy",
+    "thompson": [
+      "M",
+      "L"
+    ],
+    "journey": "partly"
+  },
+  "pilot": {
+    "named": {
+      "who": "Gassire, a warrior prince of Wagadu, his aged father the king, and his eight sons.",
+      "where": "The empire of Wagadu and the desert beyond it.",
+      "wants": "Gassire wants to be king, and then wants his silent lute to sing.",
+      "obstacle": "His father will not die, a wise man has foretold he will never rule, and the lute will not sound without battle.",
+      "repeats": "Gassire leads his sons into fight after fight hoping the lute will sound, and each time it costs him more.",
+      "opening": "Gassire, a warrior prince of Wagadu, who tires of waiting for his old father's throne, is told he will become a singer instead of a king, and sends his sons into battle to make his lute sound."
+    },
+    "masked": {
+      "who": "Someone, a warrior prince of somewhere, his aged father the king, and his eight sons.",
+      "where": "The empire of somewhere and the desert beyond it.",
+      "wants": "Someone wants to be king, and then wants his silent lute to sing.",
+      "obstacle": "His father will not die, a wise man has foretold he will never rule, and the lute will not sound without battle.",
+      "repeats": "Someone leads his sons into fight after fight hoping the lute will sound, and each time it costs him more.",
+      "opening": "Someone, a warrior prince of somewhere, who tires of waiting for his old father's throne, is told he will become a singer instead of a king, and sends his sons into battle to make his lute sound."
+    }
+  },
+  "evidence": {
+    "page": {
+      "tag": "fact",
+      "source": "https://en.wikipedia.org/w/index.php?oldid=1383798417",
+      "date": "2026-12-30",
+      "reason": "The source of every field tagged fact."
+    },
+    "title": {
+      "tag": "fact"
+    },
+    "wikipedia_url": {
+      "tag": "fact"
+    },
+    "tradition": {
+      "tag": "judged",
+      "by": "a language model, writer writer-03",
+      "reason": "The lane's grouping of the page, see scripts/myths/candidates.json."
+    },
+    "tradition_name": {
+      "tag": "judged",
+      "by": "a language model, writer writer-03",
+      "reason": "As tradition."
+    },
+    "region": {
+      "tag": "judged",
+      "by": "a language model, writer writer-03",
+      "reason": "As tradition."
+    },
+    "people": {
+      "tag": "judged",
+      "by": "a language model, writer writer-03",
+      "reason": "Read off the page text by the writer; null when the text names none."
+    },
+    "period": {
+      "tag": "judged",
+      "by": "a language model, writer writer-03",
+      "reason": "Only when the page text states it."
+    },
+    "standing": {
+      "tag": "judged",
+      "by": "a language model, writer writer-03",
+      "reason": "The lane's note on whether the tradition is living; a caution, not a finding."
+    },
+    "care": {
+      "tag": "judged",
+      "by": "a language model, writer writer-03",
+      "reason": "The lane's caution for the tradition, plus what the writer found the page to say about sacred or restricted material."
+    },
+    "licence": {
+      "tag": "fact"
+    },
+    "summary": {
+      "tag": "judged",
+      "by": "a language model, writer writer-03",
+      "reason": "A writer's paraphrase of the page's lead and story sections, told to add nothing from elsewhere. Prompt: data/myths/asked/writer.md."
+    },
+    "codes": {
+      "tag": "fact",
+      "reason": "Tale-type and motif numbers the page itself states, each with the words that state it. A code Wikipedia gives is Wikipedia's claim about the index, not checked against the index."
+    },
+    "labels": {
+      "tag": "judged",
+      "by": "a language model, writer writer-03",
+      "reason": "The writer's own sorting into Booker's seven plots, Thompson's chapters and a journey shape. Labels only."
+    },
+    "pilot": {
+      "tag": "judged",
+      "by": "a language model, writer writer-03",
+      "reason": "The story restated as the opening situation of a series, and again with names masked, by the same writer from the same text."
+    }
+  }
+}

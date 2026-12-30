@@ -1,0 +1,120 @@
+{
+  "id": "kiviuq",
+  "title": "The legend of Kiviuq",
+  "tradition": "inuit",
+  "tradition_name": "Inuit and other Arctic",
+  "region": "Arctic",
+  "people": "Inuit",
+  "period": null,
+  "standing": "living traditions",
+  "care": "Oral traditions of living peoples. Only what the public page tells is used. This belongs to the living oral tradition of the Inuit, and versions differ with the place and the storyteller.",
+  "wikipedia_url": "https://en.wikipedia.org/wiki/Kiviuq",
+  "page": {
+    "title": "Kiviuq",
+    "url": "https://en.wikipedia.org/w/index.php?oldid=1338978133",
+    "revid": 1338978133,
+    "revised": "2026-02-18T08:15:18Z",
+    "fetched": "2026-12-30",
+    "dump": "2026-12-01"
+  },
+  "licence": "Source page: CC BY-SA 4.0, by the contributors to the Wikipedia page listed. No wording of the page is kept here.",
+  "summary": "A boy who lives with his grandmother is mocked and mistreated by everyone except Kiviuq. The old woman plans revenge. She turns her grandson into a seal and sends him swimming out to sea, and the men paddle after him to hunt. A storm rises and drowns them all, sparing only the seal and Kiviuq. The boy swims home and becomes human again, while Kiviuq drifts away in his kayak to wander among many foreign peoples, meeting spirits, giants and sea monsters. The Netsilik say that his face is slowly turning to stone, and that the world will end when the change is complete.",
+  "codes": [],
+  "labels": {
+    "booker": "none of these",
+    "thompson": [
+      "D",
+      "F"
+    ],
+    "journey": "partly"
+  },
+  "pilot": {
+    "named": {
+      "who": "Kiviuq is a hunter with supernatural powers, the only man who was kind to a bullied boy.",
+      "where": "He travels the seas and coasts of the far north, among spirits, giants and sea monsters.",
+      "wants": "He wants to survive the storm that drowned his companions and make his way through the lands beyond.",
+      "obstacle": "The sea has carried him far from his people, and dangerous beings cross his path everywhere.",
+      "repeats": "He keeps arriving among strangers in new lands, meets a new danger, overcomes it and travels on.",
+      "opening": "Kiviuq, a northern hunter with supernatural powers, who alone survives a storm raised by an old woman to avenge her bullied grandson, and who drifts on in his kayak through foreign lands, facing giants, spirits and sea monsters."
+    },
+    "masked": {
+      "who": "Someone is a hunter with supernatural powers, the only man who was kind to a bullied boy.",
+      "where": "He travels the seas and coasts of the far north, among spirits, giants and sea monsters.",
+      "wants": "He wants to survive the storm that drowned his companions and make his way through the lands beyond.",
+      "obstacle": "The sea has carried him far from his people, and dangerous beings cross his path everywhere.",
+      "repeats": "He keeps arriving among strangers in new lands, meets a new danger, overcomes it and travels on.",
+      "opening": "Someone, a northern hunter with supernatural powers, who alone survives a storm raised by an old woman to avenge her bullied grandson, and who drifts on in his small boat through foreign lands, facing giants, spirits and sea monsters."
+    }
+  },
+  "evidence": {
+    "page": {
+      "tag": "fact",
+      "source": "https://en.wikipedia.org/w/index.php?oldid=1338978133",
+      "date": "2026-12-30",
+      "reason": "The source of every field tagged fact."
+    },
+    "title": {
+      "tag": "fact"
+    },
+    "wikipedia_url": {
+      "tag": "fact"
+    },
+    "tradition": {
+      "tag": "judged",
+      "by": "a language model, writer writer-23",
+      "reason": "The lane's grouping of the page, see scripts/myths/candidates.json."
+    },
+    "tradition_name": {
+      "tag": "judged",
+      "by": "a language model, writer writer-23",
+      "reason": "As tradition."
+    },
+    "region": {
+      "tag": "judged",
+      "by": "a language model, writer writer-23",
+      "reason": "As tradition."
+    },
+    "people": {
+      "tag": "judged",
+      "by": "a language model, writer writer-23",
+      "reason": "Read off the page text by the writer; null when the text names none."
+    },
+    "period": {
+      "tag": "judged",
+      "by": "a language model, writer writer-23",
+      "reason": "Only when the page text states it."
+    },
+    "standing": {
+      "tag": "judged",
+      "by": "a language model, writer writer-23",
+      "reason": "The lane's note on whether the tradition is living; a caution, not a finding."
+    },
+    "care": {
+      "tag": "judged",
+      "by": "a language model, writer writer-23",
+      "reason": "The lane's caution for the tradition, plus what the writer found the page to say about sacred or restricted material."
+    },
+    "licence": {
+      "tag": "fact"
+    },
+    "summary": {
+      "tag": "judged",
+      "by": "a language model, writer writer-23",
+      "reason": "A writer's paraphrase of the page's lead and story sections, told to add nothing from elsewhere. Prompt: data/myths/asked/writer.md."
+    },
+    "codes": {
+      "tag": "fact",
+      "reason": "Tale-type and motif numbers the page itself states, each with the words that state it. A code Wikipedia gives is Wikipedia's claim about the index, not checked against the index."
+    },
+    "labels": {
+      "tag": "judged",
+      "by": "a language model, writer writer-23",
+      "reason": "The writer's own sorting into Booker's seven plots, Thompson's chapters and a journey shape. Labels only."
+    },
+    "pilot": {
+      "tag": "judged",
+      "by": "a language model, writer writer-23",
+      "reason": "The story restated as the opening situation of a series, and again with names masked, by the same writer from the same text."
+    }
+  }
+}

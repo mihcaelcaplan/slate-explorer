@@ -1,0 +1,120 @@
+{
+  "id": "khosrow-and-shirin",
+  "title": "Khosrow and Shirin",
+  "tradition": "persian",
+  "tradition_name": "Persian",
+  "region": "Iran and Central Asia",
+  "people": "Persian",
+  "period": "Poem by Nizami Ganjavi (1141–1209), from a tale already known",
+  "standing": "historical literature, still widely recited",
+  "care": "The page says this is a highly fictional telling of the love of a real king, Khosrow II, and Shirin.",
+  "wikipedia_url": "https://en.wikipedia.org/wiki/Khosrow_and_Shirin",
+  "page": {
+    "title": "Khosrow and Shirin",
+    "url": "https://en.wikipedia.org/w/index.php?oldid=1385949941",
+    "revid": 1385949941,
+    "revised": "2026-11-16T02:28:43Z",
+    "fetched": "2026-12-30",
+    "dump": "2026-12-01"
+  },
+  "licence": "Source page: CC BY-SA 4.0, by the contributors to the Wikipedia page listed. No wording of the page is kept here.",
+  "summary": "Prince Khosrow falls in love with the Armenian princess Shirin from his friend Shapur's description, and she with his picture. Each sets off to find the other, and they keep missing one another. After the general Bahrām Chobin seizes the throne, Shirin refuses marriage until Khosrow wins it back. He does so with the Caesar's help, but must marry the Caesar's daughter Mariam. He sends his rival, the sculptor Farhad, to carve a mountain, and false news of Shirin's death drives Farhad to suicide. After Mariam dies, Khosrow and Shirin finally marry. His son Shiroyeh murders him to have Shirin, who kills herself and shares Khosrow's grave.",
+  "codes": [],
+  "labels": {
+    "booker": "tragedy",
+    "thompson": [
+      "T",
+      "K"
+    ],
+    "journey": "no"
+  },
+  "pilot": {
+    "named": {
+      "who": "Khosrow is a Persian prince, Shirin is an Armenian princess, and they love each other before they have met.",
+      "where": "The story moves between the royal courts of Mada'in and Armenia.",
+      "wants": "Khosrow and Shirin want to find each other and marry.",
+      "obstacle": "A usurper, a forced marriage and Khosrow's own conduct keep them apart.",
+      "repeats": "Whenever one of them reaches the other's country, some new event has sent the other away.",
+      "opening": "Khosrow, a Persian prince who falls in love with the Armenian princess Shirin from a friend's description, who sets out to find her just as she leaves home to look for him, while a usurper threatens his throne."
+    },
+    "masked": {
+      "who": "Someone is a prince of a group, someone is a princess of a group, and they love each other before they have met.",
+      "where": "The story moves between the royal courts of somewhere and somewhere.",
+      "wants": "Someone and someone want to find each other and marry.",
+      "obstacle": "A usurper, a forced marriage and someone's own conduct keep them apart.",
+      "repeats": "Whenever one of them reaches the other's country, some new event has sent the other away.",
+      "opening": "Someone, a prince of a group who falls in love with the foreign princess someone from a friend's description, who sets out to find her just as she leaves home to look for him, while a usurper threatens his throne."
+    }
+  },
+  "evidence": {
+    "page": {
+      "tag": "fact",
+      "source": "https://en.wikipedia.org/w/index.php?oldid=1385949941",
+      "date": "2026-12-30",
+      "reason": "The source of every field tagged fact."
+    },
+    "title": {
+      "tag": "fact"
+    },
+    "wikipedia_url": {
+      "tag": "fact"
+    },
+    "tradition": {
+      "tag": "judged",
+      "by": "a language model, writer writer-16",
+      "reason": "The lane's grouping of the page, see scripts/myths/candidates.json."
+    },
+    "tradition_name": {
+      "tag": "judged",
+      "by": "a language model, writer writer-16",
+      "reason": "As tradition."
+    },
+    "region": {
+      "tag": "judged",
+      "by": "a language model, writer writer-16",
+      "reason": "As tradition."
+    },
+    "people": {
+      "tag": "judged",
+      "by": "a language model, writer writer-16",
+      "reason": "Read off the page text by the writer; null when the text names none."
+    },
+    "period": {
+      "tag": "judged",
+      "by": "a language model, writer writer-16",
+      "reason": "Only when the page text states it."
+    },
+    "standing": {
+      "tag": "judged",
+      "by": "a language model, writer writer-16",
+      "reason": "The lane's note on whether the tradition is living; a caution, not a finding."
+    },
+    "care": {
+      "tag": "judged",
+      "by": "a language model, writer writer-16",
+      "reason": "The lane's caution for the tradition, plus what the writer found the page to say about sacred or restricted material."
+    },
+    "licence": {
+      "tag": "fact"
+    },
+    "summary": {
+      "tag": "judged",
+      "by": "a language model, writer writer-16",
+      "reason": "A writer's paraphrase of the page's lead and story sections, told to add nothing from elsewhere. Prompt: data/myths/asked/writer.md."
+    },
+    "codes": {
+      "tag": "fact",
+      "reason": "Tale-type and motif numbers the page itself states, each with the words that state it. A code Wikipedia gives is Wikipedia's claim about the index, not checked against the index."
+    },
+    "labels": {
+      "tag": "judged",
+      "by": "a language model, writer writer-16",
+      "reason": "The writer's own sorting into Booker's seven plots, Thompson's chapters and a journey shape. Labels only."
+    },
+    "pilot": {
+      "tag": "judged",
+      "by": "a language model, writer writer-16",
+      "reason": "The story restated as the opening situation of a series, and again with names masked, by the same writer from the same text."
+    }
+  }
+}

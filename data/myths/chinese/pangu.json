@@ -1,0 +1,119 @@
+{
+  "id": "pangu",
+  "title": "Pangu",
+  "tradition": "chinese",
+  "tradition_name": "Chinese",
+  "region": "East Asia",
+  "people": "Chinese",
+  "period": "Three Kingdoms period, earliest known record",
+  "standing": "living folk tradition and historical literature",
+  "care": null,
+  "wikipedia_url": "https://en.wikipedia.org/wiki/Pangu",
+  "page": {
+    "title": "Pangu",
+    "url": "https://en.wikipedia.org/w/index.php?oldid=1371686458",
+    "revid": 1371686458,
+    "revised": "2026-08-27T21:45:54Z",
+    "fetched": "2026-12-30",
+    "dump": "2026-12-01"
+  },
+  "licence": "Source page: CC BY-SA 4.0, by the contributors to the Wikipedia page listed. No wording of the page is kept here.",
+  "summary": "At first there is nothing but a formless state, which over about 18,000 years gathers into a cosmic egg. Inside it yin and yang come into balance and Pangu, a hairy horned giant, wakes. With a swing of his great axe he splits yin from yang, making the murky earth and the clear sky, then stands between them pushing the sky up; every day sky, earth and Pangu each change by ten feet. When he dies his body becomes the world: breath turns to wind and cloud, voice to thunder, eyes to Sun and Moon, blood to rivers, fur to forests, and the fleas on him to animals.",
+  "codes": [],
+  "labels": {
+    "booker": "none of these",
+    "thompson": [
+      "A"
+    ],
+    "journey": "no"
+  },
+  "pilot": {
+    "named": {
+      "who": "Pangu, a horned giant born from the cosmic egg, alone or in some versions helped by four lucky beasts.",
+      "where": "The space between a newly split earth and sky at the beginning of the world.",
+      "wants": "He wants to keep earth and sky apart until the world holds its shape.",
+      "obstacle": "The two halves must be held apart day after day for thousands of years, and the work will take his whole life.",
+      "repeats": "Each day the sky rises, the earth sinks, and he must grow taller to hold them apart.",
+      "opening": "Pangu, a horned and hairy giant who wakes inside a cosmic egg, splits it into earth and sky with his axe, and then stands between the two for thousands of years pushing them apart as all three grow."
+    },
+    "masked": {
+      "who": "Someone, a horned giant born from the cosmic egg, alone or in some versions helped by four lucky beasts.",
+      "where": "The space between a newly split earth and sky at the beginning of the world.",
+      "wants": "He wants to keep earth and sky apart until the world holds its shape.",
+      "obstacle": "The two halves must be held apart day after day for thousands of years, and the work will take his whole life.",
+      "repeats": "Each day the sky rises, the earth sinks, and he must grow taller to hold them apart.",
+      "opening": "Someone, a horned and hairy giant who wakes inside a cosmic egg, splits it into earth and sky with his axe, and then stands between the two for thousands of years pushing them apart as all three grow."
+    }
+  },
+  "evidence": {
+    "page": {
+      "tag": "fact",
+      "source": "https://en.wikipedia.org/w/index.php?oldid=1371686458",
+      "date": "2026-12-30",
+      "reason": "The source of every field tagged fact."
+    },
+    "title": {
+      "tag": "fact"
+    },
+    "wikipedia_url": {
+      "tag": "fact"
+    },
+    "tradition": {
+      "tag": "judged",
+      "by": "a language model, writer writer-07",
+      "reason": "The lane's grouping of the page, see scripts/myths/candidates.json."
+    },
+    "tradition_name": {
+      "tag": "judged",
+      "by": "a language model, writer writer-07",
+      "reason": "As tradition."
+    },
+    "region": {
+      "tag": "judged",
+      "by": "a language model, writer writer-07",
+      "reason": "As tradition."
+    },
+    "people": {
+      "tag": "judged",
+      "by": "a language model, writer writer-07",
+      "reason": "Read off the page text by the writer; null when the text names none."
+    },
+    "period": {
+      "tag": "judged",
+      "by": "a language model, writer writer-07",
+      "reason": "Only when the page text states it."
+    },
+    "standing": {
+      "tag": "judged",
+      "by": "a language model, writer writer-07",
+      "reason": "The lane's note on whether the tradition is living; a caution, not a finding."
+    },
+    "care": {
+      "tag": "judged",
+      "by": "a language model, writer writer-07",
+      "reason": "The lane's caution for the tradition, plus what the writer found the page to say about sacred or restricted material."
+    },
+    "licence": {
+      "tag": "fact"
+    },
+    "summary": {
+      "tag": "judged",
+      "by": "a language model, writer writer-07",
+      "reason": "A writer's paraphrase of the page's lead and story sections, told to add nothing from elsewhere. Prompt: data/myths/asked/writer.md."
+    },
+    "codes": {
+      "tag": "fact",
+      "reason": "Tale-type and motif numbers the page itself states, each with the words that state it. A code Wikipedia gives is Wikipedia's claim about the index, not checked against the index."
+    },
+    "labels": {
+      "tag": "judged",
+      "by": "a language model, writer writer-07",
+      "reason": "The writer's own sorting into Booker's seven plots, Thompson's chapters and a journey shape. Labels only."
+    },
+    "pilot": {
+      "tag": "judged",
+      "by": "a language model, writer writer-07",
+      "reason": "The story restated as the opening situation of a series, and again with names masked, by the same writer from the same text."
+    }
+  }
+}

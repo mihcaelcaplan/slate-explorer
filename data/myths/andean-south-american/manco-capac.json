@@ -1,0 +1,120 @@
+{
+  "id": "manco-capac",
+  "title": "Legend of the Ayar brothers",
+  "tradition": "andean-south-american",
+  "tradition_name": "Inca, Andean and other South American",
+  "region": "South America",
+  "people": "Inca",
+  "period": null,
+  "standing": "historical texts and living Indigenous and folk traditions",
+  "care": "Many are oral traditions of living Indigenous peoples. Only what the public page tells is used. The text says a second legend, in which he is a child of the sun god, is questioned as a true Inca legend because no written form of it is known before 1609.",
+  "wikipedia_url": "https://en.wikipedia.org/wiki/Manco_Cápac",
+  "page": {
+    "title": "Manco Cápac",
+    "url": "https://en.wikipedia.org/w/index.php?oldid=1368317122",
+    "revid": 1368317122,
+    "revised": "2026-08-08T10:03:02Z",
+    "fetched": "2026-12-30",
+    "dump": "2026-12-01"
+  },
+  "licence": "Source page: CC BY-SA 4.0, by the contributors to the Wikipedia page listed. No wording of the page is kept here.",
+  "summary": "Manco Cápac, or Ayar Manco, is the son of Viracocha of Paqariq Tampu, south of Cusco. He lives there with his brothers Ayar Auca, Ayar Cachi and Ayar Uchu and their sisters Mama Ocllo, Mama Huaco, Mama Raua and Mama Ipacura. They join their people with other tribes met on their travels and set out to conquer the tribes of the Cusco Valley, carrying a golden staff said to come from his father. In some versions Manco rids himself of his three brothers, trapping them or turning them to stone, and so becomes leader of Cusco. He marries his sister Mama Ocllo and they have a son, Sinchi Roca.",
+  "codes": [],
+  "labels": {
+    "booker": "the quest",
+    "thompson": [
+      "A",
+      "P"
+    ],
+    "journey": "no"
+  },
+  "pilot": {
+    "named": {
+      "who": "Ayar Manco, his three brothers and their four sisters, children of one house, with Mama Ocllo his sister and later wife.",
+      "where": "The road from Paqariq Tampu to the Cusco Valley, in a mountain land of many tribes.",
+      "wants": "They want to conquer the valley and found a city there.",
+      "obstacle": "Other tribes hold the valley, and only one of the four brothers can lead.",
+      "repeats": "Each time the travelling family meets another tribe to join or fight, and another brother falls out of the way.",
+      "opening": "Ayar Manco, a son of Viracocha who carries a golden staff from his father, and who leads his three brothers and four sisters towards a valley they mean to conquer, removing his brothers one by one to rule alone."
+    },
+    "masked": {
+      "who": "Someone, his three brothers and their four sisters, children of one house, with someone his sister and later wife.",
+      "where": "The road from somewhere to somewhere, in a mountain land of many tribes.",
+      "wants": "They want to conquer the valley and found a city there.",
+      "obstacle": "Other tribes hold the valley, and only one of the four brothers can lead.",
+      "repeats": "Each time the travelling family meets another tribe to join or fight, and another brother falls out of the way.",
+      "opening": "Someone, a son of someone who carries a golden staff from his father, and who leads his three brothers and four sisters towards a valley they mean to conquer, removing his brothers one by one to rule alone."
+    }
+  },
+  "evidence": {
+    "page": {
+      "tag": "fact",
+      "source": "https://en.wikipedia.org/w/index.php?oldid=1368317122",
+      "date": "2026-12-30",
+      "reason": "The source of every field tagged fact."
+    },
+    "title": {
+      "tag": "fact"
+    },
+    "wikipedia_url": {
+      "tag": "fact"
+    },
+    "tradition": {
+      "tag": "judged",
+      "by": "a language model, writer writer-07",
+      "reason": "The lane's grouping of the page, see scripts/myths/candidates.json."
+    },
+    "tradition_name": {
+      "tag": "judged",
+      "by": "a language model, writer writer-07",
+      "reason": "As tradition."
+    },
+    "region": {
+      "tag": "judged",
+      "by": "a language model, writer writer-07",
+      "reason": "As tradition."
+    },
+    "people": {
+      "tag": "judged",
+      "by": "a language model, writer writer-07",
+      "reason": "Read off the page text by the writer; null when the text names none."
+    },
+    "period": {
+      "tag": "judged",
+      "by": "a language model, writer writer-07",
+      "reason": "Only when the page text states it."
+    },
+    "standing": {
+      "tag": "judged",
+      "by": "a language model, writer writer-07",
+      "reason": "The lane's note on whether the tradition is living; a caution, not a finding."
+    },
+    "care": {
+      "tag": "judged",
+      "by": "a language model, writer writer-07",
+      "reason": "The lane's caution for the tradition, plus what the writer found the page to say about sacred or restricted material."
+    },
+    "licence": {
+      "tag": "fact"
+    },
+    "summary": {
+      "tag": "judged",
+      "by": "a language model, writer writer-07",
+      "reason": "A writer's paraphrase of the page's lead and story sections, told to add nothing from elsewhere. Prompt: data/myths/asked/writer.md."
+    },
+    "codes": {
+      "tag": "fact",
+      "reason": "Tale-type and motif numbers the page itself states, each with the words that state it. A code Wikipedia gives is Wikipedia's claim about the index, not checked against the index."
+    },
+    "labels": {
+      "tag": "judged",
+      "by": "a language model, writer writer-07",
+      "reason": "The writer's own sorting into Booker's seven plots, Thompson's chapters and a journey shape. Labels only."
+    },
+    "pilot": {
+      "tag": "judged",
+      "by": "a language model, writer writer-07",
+      "reason": "The story restated as the opening situation of a series, and again with names masked, by the same writer from the same text."
+    }
+  }
+}

@@ -1,0 +1,120 @@
+{
+  "id": "the-foolish-old-man-removes-the-mountains",
+  "title": "The Foolish Old Man Removes the Mountains",
+  "tradition": "chinese",
+  "tradition_name": "Chinese",
+  "region": "East Asia",
+  "people": "Chinese",
+  "period": "4th century BC, in the Liezi",
+  "standing": "living folk tradition and historical literature",
+  "care": null,
+  "wikipedia_url": "https://en.wikipedia.org/wiki/The_Foolish_Old_Man_Removes_the_Mountains",
+  "page": {
+    "title": "The Foolish Old Man Removes the Mountains",
+    "url": "https://en.wikipedia.org/w/index.php?oldid=1341844000",
+    "revid": 1341844000,
+    "revised": "2026-03-05T11:09:32Z",
+    "fetched": "2026-12-30",
+    "dump": "2026-12-01"
+  },
+  "licence": "Source page: CC BY-SA 4.0, by the contributors to the Wikipedia page listed. No wording of the page is kept here.",
+  "summary": "An old man of ninety lives close to two mountains, named in some tellings as Taihang and Wangwu, and is vexed that they block his way. He sets out to dig them away with hoes and baskets, though a single trip between the mountain and his home takes a whole year. When people question so hopeless a task, he answers that he may die before it is done, but his children and their descendants will carry on, and one day the mountains will be gone. The gods in Heaven are impressed by his labour and his refusal to give up, and command that the mountains be parted.",
+  "codes": [],
+  "labels": {
+    "booker": "none of these",
+    "thompson": [
+      "J",
+      "Q"
+    ],
+    "journey": "no"
+  },
+  "pilot": {
+    "named": {
+      "who": "The Foolish Old Man is ninety years old and the head of a family he counts on to carry on his work.",
+      "where": "The story is set beside the two mountains of Taihang and Wangwu, under the eyes of the gods.",
+      "wants": "He wants to dig away the mountains that block his way.",
+      "obstacle": "He has only hoes and baskets, one trip takes a year, and others think it cannot be done.",
+      "repeats": "Each year brings another load, another doubter to answer and another turn for his children to take up the digging.",
+      "opening": "The Foolish Old Man, a ninety-year-old who lives beside two mountains that block his way, and who sets out to dig them away with hoes and baskets, trusting his children and later generations to finish the work."
+    },
+    "masked": {
+      "who": "Someone is ninety years old and the head of a family he counts on to carry on his work.",
+      "where": "The story is set beside the two mountains of somewhere and somewhere, under the eyes of the gods.",
+      "wants": "He wants to dig away the mountains that block his way.",
+      "obstacle": "He has only hoes and baskets, one trip takes a year, and others think it cannot be done.",
+      "repeats": "Each year brings another load, another doubter to answer and another turn for his children to take up the digging.",
+      "opening": "Someone, a ninety-year-old who lives beside two mountains that block his way, and who sets out to dig them away with hoes and baskets, trusting his children and later generations to finish the work."
+    }
+  },
+  "evidence": {
+    "page": {
+      "tag": "fact",
+      "source": "https://en.wikipedia.org/w/index.php?oldid=1341844000",
+      "date": "2026-12-30",
+      "reason": "The source of every field tagged fact."
+    },
+    "title": {
+      "tag": "fact"
+    },
+    "wikipedia_url": {
+      "tag": "fact"
+    },
+    "tradition": {
+      "tag": "judged",
+      "by": "a language model, writer writer-18",
+      "reason": "The lane's grouping of the page, see scripts/myths/candidates.json."
+    },
+    "tradition_name": {
+      "tag": "judged",
+      "by": "a language model, writer writer-18",
+      "reason": "As tradition."
+    },
+    "region": {
+      "tag": "judged",
+      "by": "a language model, writer writer-18",
+      "reason": "As tradition."
+    },
+    "people": {
+      "tag": "judged",
+      "by": "a language model, writer writer-18",
+      "reason": "Read off the page text by the writer; null when the text names none."
+    },
+    "period": {
+      "tag": "judged",
+      "by": "a language model, writer writer-18",
+      "reason": "Only when the page text states it."
+    },
+    "standing": {
+      "tag": "judged",
+      "by": "a language model, writer writer-18",
+      "reason": "The lane's note on whether the tradition is living; a caution, not a finding."
+    },
+    "care": {
+      "tag": "judged",
+      "by": "a language model, writer writer-18",
+      "reason": "The lane's caution for the tradition, plus what the writer found the page to say about sacred or restricted material."
+    },
+    "licence": {
+      "tag": "fact"
+    },
+    "summary": {
+      "tag": "judged",
+      "by": "a language model, writer writer-18",
+      "reason": "A writer's paraphrase of the page's lead and story sections, told to add nothing from elsewhere. Prompt: data/myths/asked/writer.md."
+    },
+    "codes": {
+      "tag": "fact",
+      "reason": "Tale-type and motif numbers the page itself states, each with the words that state it. A code Wikipedia gives is Wikipedia's claim about the index, not checked against the index."
+    },
+    "labels": {
+      "tag": "judged",
+      "by": "a language model, writer writer-18",
+      "reason": "The writer's own sorting into Booker's seven plots, Thompson's chapters and a journey shape. Labels only."
+    },
+    "pilot": {
+      "tag": "judged",
+      "by": "a language model, writer writer-18",
+      "reason": "The story restated as the opening situation of a series, and again with names masked, by the same writer from the same text."
+    }
+  }
+}

@@ -1,0 +1,120 @@
+{
+  "id": "anansi-a",
+  "title": "How the Sky-God's stories came to be Anansi's stories",
+  "tradition": "akan",
+  "tradition_name": "Akan",
+  "region": "West Africa",
+  "people": "Akan-Ashanti",
+  "period": "oral tradition; recorded by R.S. Rattray",
+  "standing": "living folk tradition",
+  "care": null,
+  "wikipedia_url": "https://en.wikipedia.org/wiki/Anansi",
+  "page": {
+    "title": "Anansi",
+    "url": "https://en.wikipedia.org/w/index.php?oldid=1388629735",
+    "revid": 1388629735,
+    "revised": "2026-11-29T03:07:56Z",
+    "fetched": "2026-12-30",
+    "dump": "2026-12-01"
+  },
+  "licence": "Source page: CC BY-SA 4.0, by the contributors to the Wikipedia page listed. No wording of the page is kept here.",
+  "summary": "The sky god Nyame keeps every story for himself, and Anansi the spider wants them. Nyame names his price: Anansi must bring him the python Onini, the hornets called Mmoboro, the leopard Osebo and the dwarf Mmoatia. Anansi accepts and even stakes his own mother, Ya Nsia. With advice from his wife Aso, he fools each creature in turn and captures it. He then takes them all, and his mother, to Nyame. The god gathers his elders, chiefs and war leaders, praises what Anansi has done, and proclaims that from now on the tales will carry the Spider's name.",
+  "codes": [],
+  "labels": {
+    "booker": "the quest",
+    "thompson": [
+      "H",
+      "K"
+    ],
+    "journey": "partly"
+  },
+  "pilot": {
+    "named": {
+      "who": "Anansi is a cunning spider, helped by his clever wife Aso.",
+      "where": "The story is set between the forest of dangerous creatures and the court of the sky god Nyame.",
+      "wants": "He wants to own all the stories that the sky god keeps to himself.",
+      "obstacle": "The price is the capture of four creatures far more dangerous than he is, with his own mother as part of the stake.",
+      "repeats": "Each time the pair go after another creature, they must find the trick that will make it walk into capture.",
+      "opening": "Anansi, a small and cunning spider, who bargains with the sky god Nyame for all the stories in the world and must, with the advice of his wife Aso, capture four dangerous creatures by trickery to pay for them."
+    },
+    "masked": {
+      "who": "Someone is a cunning spider, helped by his clever wife someone.",
+      "where": "The story is set between the forest of dangerous creatures and the court of the sky god someone.",
+      "wants": "He wants to own all the stories that the sky god keeps to himself.",
+      "obstacle": "The price is the capture of four creatures far more dangerous than he is, with his own mother as part of the stake.",
+      "repeats": "Each time the pair go after another creature, they must find the trick that will make it walk into capture.",
+      "opening": "Someone, a small and cunning spider, who bargains with the sky god someone for all the stories in the world and must, with the advice of his wife someone, capture four dangerous creatures by trickery to pay for them."
+    }
+  },
+  "evidence": {
+    "page": {
+      "tag": "fact",
+      "source": "https://en.wikipedia.org/w/index.php?oldid=1388629735",
+      "date": "2026-12-30",
+      "reason": "The source of every field tagged fact."
+    },
+    "title": {
+      "tag": "fact"
+    },
+    "wikipedia_url": {
+      "tag": "fact"
+    },
+    "tradition": {
+      "tag": "judged",
+      "by": "a language model, writer writer-18",
+      "reason": "The lane's grouping of the page, see scripts/myths/candidates.json."
+    },
+    "tradition_name": {
+      "tag": "judged",
+      "by": "a language model, writer writer-18",
+      "reason": "As tradition."
+    },
+    "region": {
+      "tag": "judged",
+      "by": "a language model, writer writer-18",
+      "reason": "As tradition."
+    },
+    "people": {
+      "tag": "judged",
+      "by": "a language model, writer writer-18",
+      "reason": "Read off the page text by the writer; null when the text names none."
+    },
+    "period": {
+      "tag": "judged",
+      "by": "a language model, writer writer-18",
+      "reason": "Only when the page text states it."
+    },
+    "standing": {
+      "tag": "judged",
+      "by": "a language model, writer writer-18",
+      "reason": "The lane's note on whether the tradition is living; a caution, not a finding."
+    },
+    "care": {
+      "tag": "judged",
+      "by": "a language model, writer writer-18",
+      "reason": "The lane's caution for the tradition, plus what the writer found the page to say about sacred or restricted material."
+    },
+    "licence": {
+      "tag": "fact"
+    },
+    "summary": {
+      "tag": "judged",
+      "by": "a language model, writer writer-18",
+      "reason": "A writer's paraphrase of the page's lead and story sections, told to add nothing from elsewhere. Prompt: data/myths/asked/writer.md."
+    },
+    "codes": {
+      "tag": "fact",
+      "reason": "Left empty: the page holds several stories and its codes cannot be tied to one of them."
+    },
+    "labels": {
+      "tag": "judged",
+      "by": "a language model, writer writer-18",
+      "reason": "The writer's own sorting into Booker's seven plots, Thompson's chapters and a journey shape. Labels only."
+    },
+    "pilot": {
+      "tag": "judged",
+      "by": "a language model, writer writer-18",
+      "reason": "The story restated as the opening situation of a series, and again with names masked, by the same writer from the same text."
+    }
+  }
+}

@@ -1,0 +1,120 @@
+{
+  "id": "haloa",
+  "title": "The birth of Hāloa",
+  "tradition": "hawaiian",
+  "tradition_name": "Hawaiian",
+  "region": "Polynesia (Hawaiʻi)",
+  "people": "Hawaiian",
+  "period": null,
+  "standing": "living tradition",
+  "care": "Moʻolelo of a living Indigenous people; some belong to particular families and places. Only what the public page tells is used. This tells of the ancestry of a living people, and only what the public page tells is given.",
+  "wikipedia_url": "https://en.wikipedia.org/wiki/Hāloa",
+  "page": {
+    "title": "Hāloa",
+    "url": "https://en.wikipedia.org/w/index.php?oldid=1370248443",
+    "revid": 1370248443,
+    "revised": "2026-08-20T00:53:31Z",
+    "fetched": "2026-12-30",
+    "dump": "2026-12-01"
+  },
+  "licence": "Source page: CC BY-SA 4.0, by the contributors to the Wikipedia page listed. No wording of the page is kept here.",
+  "summary": "Papahānaumoku, mother of Earth, marries Wākea, father of Heaven, and gives birth to several of the Hawaiian Islands. While she is away in her native land, Wākea has other islands with other goddesses. She returns, has Oahu with another god, and then rejoins Wākea to complete the islands. They also have a daughter, Hoʻohōkūkalani. When she is grown, Wākea unites with her, and their first child, Hāloa, is born dead. From the ground where he is buried grows the taro, the people's staple food. A second child, given the same name, lives in good health and becomes the ancestor of the Hawaiian people.",
+  "codes": [],
+  "labels": {
+    "booker": "none of these",
+    "thompson": [
+      "A",
+      "T"
+    ],
+    "journey": "no"
+  },
+  "pilot": {
+    "named": {
+      "who": "Papahānaumoku and Wākea are the mother of Earth and the father of Heaven, and Hoʻohōkūkalani is their daughter.",
+      "where": "The story is set among the Hawaiian Islands as they are being born.",
+      "wants": "The family brings forth islands, food and children to fill the new world.",
+      "obstacle": "The couple part and take other partners, and the first child Hāloa is born dead.",
+      "repeats": "Each union, parting and birth brings something new into the world, and each loss can turn into new life.",
+      "opening": "Papahānaumoku, the mother of Earth, who with Wākea, the father of Heaven, gives birth to the Hawaiian Islands and to a daughter whose sons, one lost and one living, will provide food and descendants."
+    },
+    "masked": {
+      "who": "Someone and someone are the mother of earth and the father of heaven, and someone is their daughter.",
+      "where": "The story is set among the islands of somewhere as they are being born.",
+      "wants": "The family brings forth islands, food and children to fill the new world.",
+      "obstacle": "The couple part and take other partners, and the first child someone is born dead.",
+      "repeats": "Each union, parting and birth brings something new into the world, and each loss can turn into new life.",
+      "opening": "Someone, the mother of earth, who with someone, the father of heaven, gives birth to the islands of somewhere and to a daughter whose sons, one lost and one living, will provide food and descendants."
+    }
+  },
+  "evidence": {
+    "page": {
+      "tag": "fact",
+      "source": "https://en.wikipedia.org/w/index.php?oldid=1370248443",
+      "date": "2026-12-30",
+      "reason": "The source of every field tagged fact."
+    },
+    "title": {
+      "tag": "fact"
+    },
+    "wikipedia_url": {
+      "tag": "fact"
+    },
+    "tradition": {
+      "tag": "judged",
+      "by": "a language model, writer writer-19",
+      "reason": "The lane's grouping of the page, see scripts/myths/candidates.json."
+    },
+    "tradition_name": {
+      "tag": "judged",
+      "by": "a language model, writer writer-19",
+      "reason": "As tradition."
+    },
+    "region": {
+      "tag": "judged",
+      "by": "a language model, writer writer-19",
+      "reason": "As tradition."
+    },
+    "people": {
+      "tag": "judged",
+      "by": "a language model, writer writer-19",
+      "reason": "Read off the page text by the writer; null when the text names none."
+    },
+    "period": {
+      "tag": "judged",
+      "by": "a language model, writer writer-19",
+      "reason": "Only when the page text states it."
+    },
+    "standing": {
+      "tag": "judged",
+      "by": "a language model, writer writer-19",
+      "reason": "The lane's note on whether the tradition is living; a caution, not a finding."
+    },
+    "care": {
+      "tag": "judged",
+      "by": "a language model, writer writer-19",
+      "reason": "The lane's caution for the tradition, plus what the writer found the page to say about sacred or restricted material."
+    },
+    "licence": {
+      "tag": "fact"
+    },
+    "summary": {
+      "tag": "judged",
+      "by": "a language model, writer writer-19",
+      "reason": "A writer's paraphrase of the page's lead and story sections, told to add nothing from elsewhere. Prompt: data/myths/asked/writer.md."
+    },
+    "codes": {
+      "tag": "fact",
+      "reason": "Tale-type and motif numbers the page itself states, each with the words that state it. A code Wikipedia gives is Wikipedia's claim about the index, not checked against the index."
+    },
+    "labels": {
+      "tag": "judged",
+      "by": "a language model, writer writer-19",
+      "reason": "The writer's own sorting into Booker's seven plots, Thompson's chapters and a journey shape. Labels only."
+    },
+    "pilot": {
+      "tag": "judged",
+      "by": "a language model, writer writer-19",
+      "reason": "The story restated as the opening situation of a series, and again with names masked, by the same writer from the same text."
+    }
+  }
+}

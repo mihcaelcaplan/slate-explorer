@@ -1,0 +1,120 @@
+{
+  "id": "tagaloa",
+  "title": "Lu and the naming of Samoa",
+  "tradition": "pacific-other",
+  "tradition_name": "Other Pacific (Samoa, Tonga, Tahiti, Rapa Nui, Melanesia, Micronesia)",
+  "region": "Oceania",
+  "people": "Samoan",
+  "period": null,
+  "standing": "living traditions",
+  "care": "Oral traditions of living peoples. Only what the public page tells is used. The page gives only brief outlines of several separate legends, and this record joins two of them.",
+  "wikipedia_url": "https://en.wikipedia.org/wiki/Tagaloa",
+  "page": {
+    "title": "Tagaloa",
+    "url": "https://en.wikipedia.org/w/index.php?oldid=1381252115",
+    "revid": 1381252115,
+    "revised": "2026-10-21T01:04:33Z",
+    "fetched": "2026-12-30",
+    "dump": "2026-12-01"
+  },
+  "licence": "Source page: CC BY-SA 4.0, by the contributors to the Wikipedia page listed. No wording of the page is kept here.",
+  "summary": "Tagaloa, chief of the gods, lives in the heavens and makes the sky, the sea, the land and people. In one legend he rolls two stones down from above, and they become the islands of Savai'i and Upolu. In another, he has a son, Moa, and a daughter, Lu, whose own son is also named Lu. The younger Lu quarrels with his uncle Moa. He flees the heavens, comes to the earth and gives it the name Samoa.",
+  "codes": [],
+  "labels": {
+    "booker": "none of these",
+    "thompson": [
+      "A",
+      "P"
+    ],
+    "journey": "partly"
+  },
+  "pilot": {
+    "named": {
+      "who": "Young Lu is the grandson of Tagaloa, chief of the gods, and the nephew of Moa.",
+      "where": "The story is set in the heavens and on the islands Tagaloa made below them.",
+      "wants": "Lu wants to get away from his uncle and have a place of his own.",
+      "obstacle": "His quarrel with Moa has set him against his own family in the heavens.",
+      "repeats": "The family quarrel can flare up again while Lu goes on settling and naming the earth.",
+      "opening": "Lu, a young grandson of Tagaloa, chief of the gods, who quarrels with his uncle Moa, flees the heavens where his family lives, and makes a new home on the earth below, which he names Samoa."
+    },
+    "masked": {
+      "who": "Young someone is the grandson of someone, chief of the gods, and the nephew of someone.",
+      "where": "The story is set in the heavens and on the islands someone made below them.",
+      "wants": "Someone wants to get away from his uncle and have a place of his own.",
+      "obstacle": "His quarrel with someone has set him against his own family in the heavens.",
+      "repeats": "The family quarrel can flare up again while someone goes on settling and naming the earth.",
+      "opening": "Someone, a young grandson of someone, chief of the gods, who quarrels with his uncle someone, flees the heavens where his family lives, and makes a new home on the earth below, which he names somewhere."
+    }
+  },
+  "evidence": {
+    "page": {
+      "tag": "fact",
+      "source": "https://en.wikipedia.org/w/index.php?oldid=1381252115",
+      "date": "2026-12-30",
+      "reason": "The source of every field tagged fact."
+    },
+    "title": {
+      "tag": "fact"
+    },
+    "wikipedia_url": {
+      "tag": "fact"
+    },
+    "tradition": {
+      "tag": "judged",
+      "by": "a language model, writer writer-19",
+      "reason": "The lane's grouping of the page, see scripts/myths/candidates.json."
+    },
+    "tradition_name": {
+      "tag": "judged",
+      "by": "a language model, writer writer-19",
+      "reason": "As tradition."
+    },
+    "region": {
+      "tag": "judged",
+      "by": "a language model, writer writer-19",
+      "reason": "As tradition."
+    },
+    "people": {
+      "tag": "judged",
+      "by": "a language model, writer writer-19",
+      "reason": "Read off the page text by the writer; null when the text names none."
+    },
+    "period": {
+      "tag": "judged",
+      "by": "a language model, writer writer-19",
+      "reason": "Only when the page text states it."
+    },
+    "standing": {
+      "tag": "judged",
+      "by": "a language model, writer writer-19",
+      "reason": "The lane's note on whether the tradition is living; a caution, not a finding."
+    },
+    "care": {
+      "tag": "judged",
+      "by": "a language model, writer writer-19",
+      "reason": "The lane's caution for the tradition, plus what the writer found the page to say about sacred or restricted material."
+    },
+    "licence": {
+      "tag": "fact"
+    },
+    "summary": {
+      "tag": "judged",
+      "by": "a language model, writer writer-19",
+      "reason": "A writer's paraphrase of the page's lead and story sections, told to add nothing from elsewhere. Prompt: data/myths/asked/writer.md."
+    },
+    "codes": {
+      "tag": "fact",
+      "reason": "Tale-type and motif numbers the page itself states, each with the words that state it. A code Wikipedia gives is Wikipedia's claim about the index, not checked against the index."
+    },
+    "labels": {
+      "tag": "judged",
+      "by": "a language model, writer writer-19",
+      "reason": "The writer's own sorting into Booker's seven plots, Thompson's chapters and a journey shape. Labels only."
+    },
+    "pilot": {
+      "tag": "judged",
+      "by": "a language model, writer writer-19",
+      "reason": "The story restated as the opening situation of a series, and again with names masked, by the same writer from the same text."
+    }
+  }
+}

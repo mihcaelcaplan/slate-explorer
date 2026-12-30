@@ -1,0 +1,120 @@
+{
+  "id": "the-exodus",
+  "title": "The Exodus",
+  "tradition": "hebrew-bible",
+  "tradition_name": "Hebrew Bible and Jewish narrative",
+  "region": "West Asia",
+  "people": "Israelites (Jewish people)",
+  "period": null,
+  "standing": "living sacred scripture in Judaism, Christianity and, in part, Islam",
+  "care": "Sacred scripture for living religions. Described from public encyclopaedic text only, as narrative. This is sacred scripture in Judaism, also important in Christianity and Islam, and the text says most scholars do not take it as an accurate historical account.",
+  "wikipedia_url": "https://en.wikipedia.org/wiki/The_Exodus",
+  "page": {
+    "title": "The Exodus",
+    "url": "https://en.wikipedia.org/w/index.php?oldid=1383254093",
+    "revid": 1383254093,
+    "revised": "2026-11-01T19:32:59Z",
+    "fetched": "2026-12-30",
+    "dump": "2026-12-01"
+  },
+  "licence": "Source page: CC BY-SA 4.0, by the contributors to the Wikipedia page listed. No wording of the page is kept here.",
+  "summary": "The Israelites live in Egypt for 430 years, according to the Book of Exodus, and are held there in bondage. The story includes plagues that strike Egypt. Under the leadership of Moses the people leave the country, a multitude said to number about 600,000 men besides the women and children. They pass through the Red Sea by a miraculous crossing and come into the desert. There they build a tabernacle and wander for a time, still seeking the Promised Land. The account runs through four books of the Pentateuch, and Jews recall it in daily prayers and at Passover.",
+  "codes": [],
+  "labels": {
+    "booker": "the quest",
+    "thompson": [
+      "R",
+      "V"
+    ],
+    "journey": "partly"
+  },
+  "pilot": {
+    "named": {
+      "who": "Moses is the leader of the Israelites, a people who have just left bondage.",
+      "where": "They are in the desert beyond the Red Sea, after their escape from Egypt.",
+      "wants": "They want to reach the Promised Land.",
+      "obstacle": "They are a very large multitude, and a desert lies in the way.",
+      "repeats": "The people move on through the desert to another place, and Moses must lead them further.",
+      "opening": "Moses, the leader of the Israelites, who brings his people out of bondage in Egypt and through the Red Sea, and then has to guide a great multitude across the desert in search of the Promised Land."
+    },
+    "masked": {
+      "who": "Someone is the leader of a group, a people who have just left bondage.",
+      "where": "They are in the desert beyond somewhere, after their escape from somewhere.",
+      "wants": "They want to reach somewhere.",
+      "obstacle": "They are a very large multitude, and a desert lies in the way.",
+      "repeats": "The people move on through the desert to another place, and someone must lead them further.",
+      "opening": "Someone, the leader of a group, who brings his people out of bondage in somewhere and through somewhere, and then has to guide a great multitude across the desert in search of somewhere."
+    }
+  },
+  "evidence": {
+    "page": {
+      "tag": "fact",
+      "source": "https://en.wikipedia.org/w/index.php?oldid=1383254093",
+      "date": "2026-12-30",
+      "reason": "The source of every field tagged fact."
+    },
+    "title": {
+      "tag": "fact"
+    },
+    "wikipedia_url": {
+      "tag": "fact"
+    },
+    "tradition": {
+      "tag": "judged",
+      "by": "a language model, writer writer-09",
+      "reason": "The lane's grouping of the page, see scripts/myths/candidates.json."
+    },
+    "tradition_name": {
+      "tag": "judged",
+      "by": "a language model, writer writer-09",
+      "reason": "As tradition."
+    },
+    "region": {
+      "tag": "judged",
+      "by": "a language model, writer writer-09",
+      "reason": "As tradition."
+    },
+    "people": {
+      "tag": "judged",
+      "by": "a language model, writer writer-09",
+      "reason": "Read off the page text by the writer; null when the text names none."
+    },
+    "period": {
+      "tag": "judged",
+      "by": "a language model, writer writer-09",
+      "reason": "Only when the page text states it."
+    },
+    "standing": {
+      "tag": "judged",
+      "by": "a language model, writer writer-09",
+      "reason": "The lane's note on whether the tradition is living; a caution, not a finding."
+    },
+    "care": {
+      "tag": "judged",
+      "by": "a language model, writer writer-09",
+      "reason": "The lane's caution for the tradition, plus what the writer found the page to say about sacred or restricted material."
+    },
+    "licence": {
+      "tag": "fact"
+    },
+    "summary": {
+      "tag": "judged",
+      "by": "a language model, writer writer-09",
+      "reason": "A writer's paraphrase of the page's lead and story sections, told to add nothing from elsewhere. Prompt: data/myths/asked/writer.md."
+    },
+    "codes": {
+      "tag": "fact",
+      "reason": "Tale-type and motif numbers the page itself states, each with the words that state it. A code Wikipedia gives is Wikipedia's claim about the index, not checked against the index."
+    },
+    "labels": {
+      "tag": "judged",
+      "by": "a language model, writer writer-09",
+      "reason": "The writer's own sorting into Booker's seven plots, Thompson's chapters and a journey shape. Labels only."
+    },
+    "pilot": {
+      "tag": "judged",
+      "by": "a language model, writer writer-09",
+      "reason": "The story restated as the opening situation of a series, and again with names masked, by the same writer from the same text."
+    }
+  }
+}

@@ -1,0 +1,120 @@
+{
+  "id": "tochmarc-etaine",
+  "title": "The Wooing of Étaín",
+  "tradition": "celtic",
+  "tradition_name": "Celtic (Irish, Welsh, Scottish, Breton)",
+  "region": "Northwestern Europe",
+  "people": "Irish",
+  "period": "language of the 8th or 9th century; manuscripts c. 1106 and c. 1401",
+  "standing": "historical literature and living folk tradition",
+  "care": null,
+  "wikipedia_url": "https://en.wikipedia.org/wiki/Tochmarc_Étaíne",
+  "page": {
+    "title": "Tochmarc Étaíne",
+    "url": "https://en.wikipedia.org/w/index.php?oldid=1383156063",
+    "revid": 1383156063,
+    "revised": "2026-11-01T07:22:24Z",
+    "fetched": "2026-12-30",
+    "dump": "2026-12-01"
+  },
+  "licence": "Source page: CC BY-SA 4.0, by the contributors to the Wikipedia page listed. No wording of the page is kept here.",
+  "summary": "Midir of the Tuatha Dé Danann demands Étaín, daughter of Ailill of the Ulaid, as compensation for an injury, and his foster-son Aengus wins her by labours and her weight in gold and silver. Midir's jealous first wife Fúamnach turns her into a pool, from which she emerges as a purple fly, and twice blows her away with storms. After fourteen years she falls into a cup, is swallowed by the wife of Étar and reborn. She marries the High King Eochu Airem. Midir comes for her in disguise, then beats Eochu at fidchell for an embrace, and the pair fly off through the skylight as swans.",
+  "codes": [],
+  "labels": {
+    "booker": "none of these",
+    "thompson": [
+      "D",
+      "T"
+    ],
+    "journey": "no"
+  },
+  "pilot": {
+    "named": {
+      "who": "Étaín, a mortal woman reborn with no memory of her first life, her husband the chief king Eochu Airem, and Midir, her husband from that earlier life.",
+      "where": "Tara and the royal houses of early Ireland, bordering a realm of otherworldly beings.",
+      "wants": "The first husband wants her back, and the king wants to keep his queen.",
+      "obstacle": "She does not know her first husband and will go with him only if the king agrees to release her.",
+      "repeats": "Each time the first husband returns in a new guise or with a new wager to win her from the king.",
+      "opening": "Étaín, a woman of the Ulaid reborn a thousand years after being turned into a fly by a jealous rival, who is now queen to the chief king Eochu Airem while Midir, her otherworldly first husband, schemes to reclaim her."
+    },
+    "masked": {
+      "who": "Someone, a mortal woman reborn with no memory of her first life, her husband the chief king someone, and someone, her husband from that earlier life.",
+      "where": "Somewhere and the royal houses of early somewhere, bordering a realm of otherworldly beings.",
+      "wants": "The first husband wants her back, and the king wants to keep his queen.",
+      "obstacle": "She does not know her first husband and will go with him only if the king agrees to release her.",
+      "repeats": "Each time the first husband returns in a new guise or with a new wager to win her from the king.",
+      "opening": "Someone, a woman of a group reborn a thousand years after being turned into a fly by a jealous rival, who is now queen to the chief king someone while someone, her otherworldly first husband, schemes to reclaim her."
+    }
+  },
+  "evidence": {
+    "page": {
+      "tag": "fact",
+      "source": "https://en.wikipedia.org/w/index.php?oldid=1383156063",
+      "date": "2026-12-30",
+      "reason": "The source of every field tagged fact."
+    },
+    "title": {
+      "tag": "fact"
+    },
+    "wikipedia_url": {
+      "tag": "fact"
+    },
+    "tradition": {
+      "tag": "judged",
+      "by": "a language model, writer writer-07",
+      "reason": "The lane's grouping of the page, see scripts/myths/candidates.json."
+    },
+    "tradition_name": {
+      "tag": "judged",
+      "by": "a language model, writer writer-07",
+      "reason": "As tradition."
+    },
+    "region": {
+      "tag": "judged",
+      "by": "a language model, writer writer-07",
+      "reason": "As tradition."
+    },
+    "people": {
+      "tag": "judged",
+      "by": "a language model, writer writer-07",
+      "reason": "Read off the page text by the writer; null when the text names none."
+    },
+    "period": {
+      "tag": "judged",
+      "by": "a language model, writer writer-07",
+      "reason": "Only when the page text states it."
+    },
+    "standing": {
+      "tag": "judged",
+      "by": "a language model, writer writer-07",
+      "reason": "The lane's note on whether the tradition is living; a caution, not a finding."
+    },
+    "care": {
+      "tag": "judged",
+      "by": "a language model, writer writer-07",
+      "reason": "The lane's caution for the tradition, plus what the writer found the page to say about sacred or restricted material."
+    },
+    "licence": {
+      "tag": "fact"
+    },
+    "summary": {
+      "tag": "judged",
+      "by": "a language model, writer writer-07",
+      "reason": "A writer's paraphrase of the page's lead and story sections, told to add nothing from elsewhere. Prompt: data/myths/asked/writer.md."
+    },
+    "codes": {
+      "tag": "fact",
+      "reason": "Tale-type and motif numbers the page itself states, each with the words that state it. A code Wikipedia gives is Wikipedia's claim about the index, not checked against the index."
+    },
+    "labels": {
+      "tag": "judged",
+      "by": "a language model, writer writer-07",
+      "reason": "The writer's own sorting into Booker's seven plots, Thompson's chapters and a journey shape. Labels only."
+    },
+    "pilot": {
+      "tag": "judged",
+      "by": "a language model, writer writer-07",
+      "reason": "The story restated as the opening situation of a series, and again with names masked, by the same writer from the same text."
+    }
+  }
+}

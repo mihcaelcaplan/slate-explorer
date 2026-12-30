@@ -1,0 +1,135 @@
+{
+  "id": "the-ebony-horse",
+  "title": "The Ebony Horse",
+  "tradition": "arabic",
+  "tradition_name": "Arabic",
+  "region": "West Asia and North Africa",
+  "people": null,
+  "period": null,
+  "standing": "historical literature and living storytelling",
+  "care": null,
+  "wikipedia_url": "https://en.wikipedia.org/wiki/The_Ebony_Horse",
+  "page": {
+    "title": "The Ebony Horse",
+    "url": "https://en.wikipedia.org/w/index.php?oldid=1387461403",
+    "revid": 1387461403,
+    "revised": "2026-11-24T01:28:37Z",
+    "fetched": "2026-12-30",
+    "dump": "2026-12-01"
+  },
+  "licence": "Source page: CC BY-SA 4.0, by the contributors to the Wikipedia page listed. No wording of the page is kept here.",
+  "summary": "An Indian inventor brings a mechanical horse that flies to Shiraz in Persia. The king's son mounts it, cannot make it land, and is carried far away. In Bengal he falls in love with a princess, and she agrees to ride home with him. The inventor, jailed over the prince's disappearance, is freed and takes revenge by flying off with her. Cashmere's king rescues her but plans to marry her against her will, so she feigns madness. The prince tracks her down, poses as a doctor and says the horse is needed for her cure. The two fly home and marry.",
+  "codes": [
+    {
+      "system": "ATU",
+      "code": "575",
+      "stated": "ATU 575 (The Prince's Wings)",
+      "where": "infobox",
+      "source": "https://en.wikipedia.org/w/index.php?oldid=1387461403"
+    },
+    {
+      "system": "ATU",
+      "code": "560",
+      "stated": "Access date: 11 January 2025. External links The Book of the Thousand Nights and One Night/The Enchanted Horse on Wikisource (translation by John Payne) Category:One Thousand and One Nights characters Category:Male characters in literature ",
+      "where": "text",
+      "source": "https://en.wikipedia.org/w/index.php?oldid=1387461403"
+    }
+  ],
+  "labels": {
+    "booker": "the quest",
+    "thompson": [
+      "R",
+      "K"
+    ],
+    "journey": "partly"
+  },
+  "pilot": {
+    "named": {
+      "who": "A prince of Persia loves a princess of Bengal, and a wronged inventor has carried her off on his flying mechanical horse.",
+      "where": "The royal courts of Persia, Bengal and Cashmere, with long flights between them.",
+      "wants": "The prince wants to find the princess and bring her home.",
+      "obstacle": "She is held by a king who means to marry her, and the prince does not know where she is.",
+      "repeats": "The horse carries someone off to another kingdom, and the lovers must use disguise and pretence to meet again.",
+      "opening": "A Persian prince, a young man who is carried far away by a mechanical flying horse and falls in love with a princess, as its angry inventor abducts her and he wanders from kingdom to kingdom to find her."
+    },
+    "masked": {
+      "who": "A prince of somewhere loves a princess of somewhere, and a wronged inventor has carried her off on his flying mechanical horse.",
+      "where": "The royal courts of somewhere, somewhere and somewhere, with long flights between them.",
+      "wants": "The prince wants to find the princess and bring her home.",
+      "obstacle": "She is held by a king who means to marry her, and the prince does not know where she is.",
+      "repeats": "The horse carries someone off to another kingdom, and the lovers must use disguise and pretence to meet again.",
+      "opening": "A prince of somewhere, a young man who is carried far away by a mechanical flying horse and falls in love with a princess, as its angry inventor abducts her and he wanders from kingdom to kingdom to find her."
+    }
+  },
+  "evidence": {
+    "page": {
+      "tag": "fact",
+      "source": "https://en.wikipedia.org/w/index.php?oldid=1387461403",
+      "date": "2026-12-30",
+      "reason": "The source of every field tagged fact."
+    },
+    "title": {
+      "tag": "fact"
+    },
+    "wikipedia_url": {
+      "tag": "fact"
+    },
+    "tradition": {
+      "tag": "judged",
+      "by": "a language model, writer writer-17",
+      "reason": "The lane's grouping of the page, see scripts/myths/candidates.json."
+    },
+    "tradition_name": {
+      "tag": "judged",
+      "by": "a language model, writer writer-17",
+      "reason": "As tradition."
+    },
+    "region": {
+      "tag": "judged",
+      "by": "a language model, writer writer-17",
+      "reason": "As tradition."
+    },
+    "people": {
+      "tag": "judged",
+      "by": "a language model, writer writer-17",
+      "reason": "Read off the page text by the writer; null when the text names none."
+    },
+    "period": {
+      "tag": "judged",
+      "by": "a language model, writer writer-17",
+      "reason": "Only when the page text states it."
+    },
+    "standing": {
+      "tag": "judged",
+      "by": "a language model, writer writer-17",
+      "reason": "The lane's note on whether the tradition is living; a caution, not a finding."
+    },
+    "care": {
+      "tag": "judged",
+      "by": "a language model, writer writer-17",
+      "reason": "The lane's caution for the tradition, plus what the writer found the page to say about sacred or restricted material."
+    },
+    "licence": {
+      "tag": "fact"
+    },
+    "summary": {
+      "tag": "judged",
+      "by": "a language model, writer writer-17",
+      "reason": "A writer's paraphrase of the page's lead and story sections, told to add nothing from elsewhere. Prompt: data/myths/asked/writer.md."
+    },
+    "codes": {
+      "tag": "fact",
+      "reason": "Tale-type and motif numbers the page itself states, each with the words that state it. A code Wikipedia gives is Wikipedia's claim about the index, not checked against the index."
+    },
+    "labels": {
+      "tag": "judged",
+      "by": "a language model, writer writer-17",
+      "reason": "The writer's own sorting into Booker's seven plots, Thompson's chapters and a journey shape. Labels only."
+    },
+    "pilot": {
+      "tag": "judged",
+      "by": "a language model, writer writer-17",
+      "reason": "The story restated as the opening situation of a series, and again with names masked, by the same writer from the same text."
+    }
+  }
+}

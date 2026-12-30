@@ -1,0 +1,119 @@
+{
+  "id": "baiame",
+  "title": "The Baiame story",
+  "tradition": "aboriginal-australian",
+  "tradition_name": "Aboriginal Australian",
+  "region": "Australia",
+  "people": "Several Aboriginal Australian peoples of south-eastern Australia, including the Wonnarua, Kamilaroi, Guringay, Eora, Darkinjung and Wiradjuri",
+  "period": null,
+  "standing": "living traditions of many distinct peoples; much is held by custodians",
+  "care": "Many stories are owned by particular peoples and custodians, and some knowledge is secret or restricted by gender or initiation. Only publicly told versions on the public page are used; where a page says material is secret or restricted, it is left out and the record says so. Each record names the people the page names. The page says that speaking Baiame's name in public was forbidden and that his images and sites, often places of male initiation, were closed to women; the initiation detail is left out here.",
+  "wikipedia_url": "https://en.wikipedia.org/wiki/Baiame",
+  "page": {
+    "title": "Baiame",
+    "url": "https://en.wikipedia.org/w/index.php?oldid=1357426228",
+    "revid": 1357426228,
+    "revised": "2026-06-02T15:38:48Z",
+    "fetched": "2026-12-30",
+    "dump": "2026-12-01"
+  },
+  "licence": "Source page: CC BY-SA 4.0, by the contributors to the Wikipedia page listed. No wording of the page is kept here.",
+  "summary": "Baiame, a creator and sky father for several peoples of south-eastern Australia, leaves the sky and comes down to the land. There he makes the rivers, the mountains and the forests across every country. He then turns to the people and gives them laws to live by, along with their traditions, songs and culture. Once the work is complete he goes back up above, and people remember him as a father and hero of the sky. Ganhanbili and Birrangulu are named as his wives, and a figure called Dharramalan is his son in some tellings and his brother in others.",
+  "codes": [],
+  "labels": {
+    "booker": "none of these",
+    "thompson": [
+      "A"
+    ],
+    "journey": "no"
+  },
+  "pilot": {
+    "named": {
+      "who": "Baiame is a creator from the sky, married to Ganhanbili and to Birrangulu, with a son, Dharramalan.",
+      "where": "The land lies below the sky at the time when its rivers, mountains and forests are first being made.",
+      "wants": "Baiame wants to shape the land and give its people laws, songs and traditions.",
+      "obstacle": "The land has no rivers or forests yet, and its people have not yet been given their laws.",
+      "repeats": "He can make another part of the land, or give the people another law, song or custom.",
+      "opening": "Baiame, a creator who comes down from the sky to a land still without rivers, mountains or forests, who shapes each country in turn and gives its people their laws, songs and traditions before he returns above."
+    },
+    "masked": {
+      "who": "Someone is a creator from the sky, married to someone and to someone, with a son, someone.",
+      "where": "The land lies below the sky at the time when its rivers, mountains and forests are first being made.",
+      "wants": "Someone wants to shape the land and give its people laws, songs and traditions.",
+      "obstacle": "The land has no rivers or forests yet, and its people have not yet been given their laws.",
+      "repeats": "He can make another part of the land, or give the people another law, song or custom.",
+      "opening": "Someone, a creator who comes down from the sky to a land still without rivers, mountains or forests, who shapes each country in turn and gives its people their laws, songs and traditions before he returns above."
+    }
+  },
+  "evidence": {
+    "page": {
+      "tag": "fact",
+      "source": "https://en.wikipedia.org/w/index.php?oldid=1357426228",
+      "date": "2026-12-30",
+      "reason": "The source of every field tagged fact."
+    },
+    "title": {
+      "tag": "fact"
+    },
+    "wikipedia_url": {
+      "tag": "fact"
+    },
+    "tradition": {
+      "tag": "judged",
+      "by": "a language model, writer writer-11",
+      "reason": "The lane's grouping of the page, see scripts/myths/candidates.json."
+    },
+    "tradition_name": {
+      "tag": "judged",
+      "by": "a language model, writer writer-11",
+      "reason": "As tradition."
+    },
+    "region": {
+      "tag": "judged",
+      "by": "a language model, writer writer-11",
+      "reason": "As tradition."
+    },
+    "people": {
+      "tag": "judged",
+      "by": "a language model, writer writer-11",
+      "reason": "Read off the page text by the writer; null when the text names none."
+    },
+    "period": {
+      "tag": "judged",
+      "by": "a language model, writer writer-11",
+      "reason": "Only when the page text states it."
+    },
+    "standing": {
+      "tag": "judged",
+      "by": "a language model, writer writer-11",
+      "reason": "The lane's note on whether the tradition is living; a caution, not a finding."
+    },
+    "care": {
+      "tag": "judged",
+      "by": "a language model, writer writer-11",
+      "reason": "The lane's caution for the tradition, plus what the writer found the page to say about sacred or restricted material."
+    },
+    "licence": {
+      "tag": "fact"
+    },
+    "summary": {
+      "tag": "judged",
+      "by": "a language model, writer writer-11",
+      "reason": "A writer's paraphrase of the page's lead and story sections, told to add nothing from elsewhere. Prompt: data/myths/asked/writer.md."
+    },
+    "codes": {
+      "tag": "fact",
+      "reason": "Tale-type and motif numbers the page itself states, each with the words that state it. A code Wikipedia gives is Wikipedia's claim about the index, not checked against the index."
+    },
+    "labels": {
+      "tag": "judged",
+      "by": "a language model, writer writer-11",
+      "reason": "The writer's own sorting into Booker's seven plots, Thompson's chapters and a journey shape. Labels only."
+    },
+    "pilot": {
+      "tag": "judged",
+      "by": "a language model, writer writer-11",
+      "reason": "The story restated as the opening situation of a series, and again with names masked, by the same writer from the same text."
+    }
+  }
+}

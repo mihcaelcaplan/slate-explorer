@@ -1,0 +1,120 @@
+{
+  "id": "theseus",
+  "title": "Theseus",
+  "tradition": "greek",
+  "tradition_name": "Greek",
+  "region": "Mediterranean Europe",
+  "people": "Greek",
+  "period": "Sources include a writer of the mid-fifth century BC",
+  "standing": "historical; retold continuously",
+  "care": null,
+  "wikipedia_url": "https://en.wikipedia.org/wiki/Theseus",
+  "page": {
+    "title": "Theseus",
+    "url": "https://en.wikipedia.org/w/index.php?oldid=1384898744",
+    "revid": 1384898744,
+    "revised": "2026-11-10T18:17:11Z",
+    "fetched": "2026-12-30",
+    "dump": "2026-12-01"
+  },
+  "licence": "Source page: CC BY-SA 4.0, by the contributors to the Wikipedia page listed. No wording of the page is kept here.",
+  "summary": "Aegeus, childless king of Athens, fathers a son with Aethra, who is also visited that night by the god Poseidon. Aegeus hides his sword and sandals beneath a great rock and goes home. Grown up, Theseus shifts the rock, learns who his father is, and walks to Athens by the dangerous land road, beating many bandits. At court he finds Aegeus married to Medea, who schemes against him. He later kills the Minotaur, part man and part bull, and unites Attica under Athens as king. In the end he loses the city's favour, and Lycomedes of Skyros throws him from a cliff.",
+  "codes": [],
+  "labels": {
+    "booker": "overcoming the monster",
+    "thompson": [
+      "H",
+      "G"
+    ],
+    "journey": "partly"
+  },
+  "pilot": {
+    "named": {
+      "who": "Theseus is a young man raised by his mother Aethra, and Aegeus is the royal father he has never met.",
+      "where": "The story is set on the dangerous coast road from Troezen to Athens, in a world of gods and monsters.",
+      "wants": "Theseus wants to carry his father's sword and sandals to Athens and claim his birthright.",
+      "obstacle": "Bandits and underworld enemies hold the road, and the king's wife Medea plots against him at court.",
+      "repeats": "At each stage of the road another dangerous enemy waits to be beaten.",
+      "opening": "Theseus, a young man raised by his mother Aethra, who recovers a sword and sandals hidden by his father, King Aegeus, and sets out alone along a road held by bandits to claim his birthright in Athens."
+    },
+    "masked": {
+      "who": "Someone is a young man raised by his mother someone, and someone is the royal father he has never met.",
+      "where": "The story is set on the dangerous coast road from somewhere to somewhere, in a world of gods and monsters.",
+      "wants": "Someone wants to carry his father's sword and sandals to somewhere and claim his birthright.",
+      "obstacle": "Bandits and underworld enemies hold the road, and the king's wife someone plots against him at court.",
+      "repeats": "At each stage of the road another dangerous enemy waits to be beaten.",
+      "opening": "Someone, a young man raised by his mother someone, who recovers a sword and sandals hidden by his father, King someone, and sets out alone along a road held by bandits to claim his birthright in somewhere."
+    }
+  },
+  "evidence": {
+    "page": {
+      "tag": "fact",
+      "source": "https://en.wikipedia.org/w/index.php?oldid=1384898744",
+      "date": "2026-12-30",
+      "reason": "The source of every field tagged fact."
+    },
+    "title": {
+      "tag": "fact"
+    },
+    "wikipedia_url": {
+      "tag": "fact"
+    },
+    "tradition": {
+      "tag": "judged",
+      "by": "a language model, writer writer-16",
+      "reason": "The lane's grouping of the page, see scripts/myths/candidates.json."
+    },
+    "tradition_name": {
+      "tag": "judged",
+      "by": "a language model, writer writer-16",
+      "reason": "As tradition."
+    },
+    "region": {
+      "tag": "judged",
+      "by": "a language model, writer writer-16",
+      "reason": "As tradition."
+    },
+    "people": {
+      "tag": "judged",
+      "by": "a language model, writer writer-16",
+      "reason": "Read off the page text by the writer; null when the text names none."
+    },
+    "period": {
+      "tag": "judged",
+      "by": "a language model, writer writer-16",
+      "reason": "Only when the page text states it."
+    },
+    "standing": {
+      "tag": "judged",
+      "by": "a language model, writer writer-16",
+      "reason": "The lane's note on whether the tradition is living; a caution, not a finding."
+    },
+    "care": {
+      "tag": "judged",
+      "by": "a language model, writer writer-16",
+      "reason": "The lane's caution for the tradition, plus what the writer found the page to say about sacred or restricted material."
+    },
+    "licence": {
+      "tag": "fact"
+    },
+    "summary": {
+      "tag": "judged",
+      "by": "a language model, writer writer-16",
+      "reason": "A writer's paraphrase of the page's lead and story sections, told to add nothing from elsewhere. Prompt: data/myths/asked/writer.md."
+    },
+    "codes": {
+      "tag": "fact",
+      "reason": "Tale-type and motif numbers the page itself states, each with the words that state it. A code Wikipedia gives is Wikipedia's claim about the index, not checked against the index."
+    },
+    "labels": {
+      "tag": "judged",
+      "by": "a language model, writer writer-16",
+      "reason": "The writer's own sorting into Booker's seven plots, Thompson's chapters and a journey shape. Labels only."
+    },
+    "pilot": {
+      "tag": "judged",
+      "by": "a language model, writer writer-16",
+      "reason": "The story restated as the opening situation of a series, and again with names masked, by the same writer from the same text."
+    }
+  }
+}

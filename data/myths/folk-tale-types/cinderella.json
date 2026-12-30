@@ -1,0 +1,142 @@
+{
+  "id": "cinderella",
+  "title": "Cinderella (the Rhodopis version)",
+  "tradition": "folk-tale-types",
+  "tradition_name": "International folk tale types (mostly European collections)",
+  "region": "International",
+  "people": "Greek, told by Greeks living in Egypt",
+  "period": "recorded by Strabo between 7 BC and AD 23",
+  "standing": "folk tales in wide circulation",
+  "care": null,
+  "wikipedia_url": "https://en.wikipedia.org/wiki/Cinderella",
+  "page": {
+    "title": "Cinderella",
+    "url": "https://en.wikipedia.org/w/index.php?oldid=1387617905",
+    "revid": 1387617905,
+    "revised": "2026-11-24T21:15:56Z",
+    "fetched": "2026-12-30",
+    "dump": "2026-12-01"
+  },
+  "licence": "Source page: CC BY-SA 4.0, by the contributors to the Wikipedia page listed. No wording of the page is kept here.",
+  "summary": "In the oldest known version, Rhodopis is a courtesan, by some accounts once a slave, living at Naucratis, a Greek settlement in Egypt. While she bathes, an eagle seizes a sandal out of her maid's hands and flies with it to Memphis, where the king is giving judgement outdoors. The bird drops the sandal in his lap. Struck by its fine shape and by the oddness of the event, he sends men throughout the land to find its owner. She is found at Naucratis, brought to Memphis and becomes the king's wife.",
+  "codes": [
+    {
+      "system": "ATU",
+      "code": "510",
+      "stated": "ATU 510 A (Persecuted Heroine)",
+      "where": "infobox",
+      "source": "https://en.wikipedia.org/w/index.php?oldid=1387617905"
+    },
+    {
+      "system": "ATU",
+      "code": "510B",
+      "stated": "(This makes the opera Aarne-Thompson type 510B.) He also made the economic basis for such hostility unusually clear, in that Don Magnifico wishes to make his own daughters' dowries larger, to attract a grander match, which is impossible if ",
+      "where": "text",
+      "source": "https://en.wikipedia.org/w/index.php?oldid=1387617905"
+    },
+    {
+      "system": "ATU",
+      "code": "500",
+      "stated": "Category:European fairy tales Category:European folklore characters Category:Fairy tales about fairies Category:Fictional orphans Category:Female characters in fairy tales Category:Folklore featuring impossible tasks Category:Fairy tales ab",
+      "where": "text",
+      "source": "https://en.wikipedia.org/w/index.php?oldid=1387617905"
+    }
+  ],
+  "labels": {
+    "booker": "rags to riches",
+    "thompson": [
+      "N",
+      "L"
+    ],
+    "journey": "no"
+  },
+  "pilot": {
+    "named": {
+      "who": "Rhodopis, a courtesan from Greece and former slave, her maid, and the king of Egypt, who has never seen her.",
+      "where": "The settlement of Naucratis and the royal city of Memphis in Egypt long ago.",
+      "wants": "The king wants to find the woman whose sandal fell into his lap.",
+      "obstacle": "He has only a sandal to go by, and she is an unknown foreigner in a distant town.",
+      "repeats": "The king's men travel from town to town seeking the owner of the sandal, while Rhodopis lives on unaware.",
+      "opening": "Rhodopis, a courtesan from Greece living at Naucratis in Egypt, whose sandal is carried off by an eagle and dropped in the lap of the king at Memphis, who sends men across the country to find its owner."
+    },
+    "masked": {
+      "who": "Someone, a courtesan from somewhere and former slave, her maid, and the king of somewhere, who has never seen her.",
+      "where": "The settlement of somewhere and the royal city of somewhere in somewhere long ago.",
+      "wants": "The king wants to find the woman whose sandal fell into his lap.",
+      "obstacle": "He has only a sandal to go by, and she is an unknown foreigner in a distant town.",
+      "repeats": "The king's men travel from town to town seeking the owner of the sandal, while someone lives on unaware.",
+      "opening": "Someone, a courtesan from somewhere living at somewhere in somewhere, whose sandal is carried off by an eagle and dropped in the lap of the king at somewhere, who sends men across the country to find its owner."
+    }
+  },
+  "evidence": {
+    "page": {
+      "tag": "fact",
+      "source": "https://en.wikipedia.org/w/index.php?oldid=1387617905",
+      "date": "2026-12-30",
+      "reason": "The source of every field tagged fact."
+    },
+    "title": {
+      "tag": "fact"
+    },
+    "wikipedia_url": {
+      "tag": "fact"
+    },
+    "tradition": {
+      "tag": "judged",
+      "by": "a language model, writer writer-08",
+      "reason": "The lane's grouping of the page, see scripts/myths/candidates.json."
+    },
+    "tradition_name": {
+      "tag": "judged",
+      "by": "a language model, writer writer-08",
+      "reason": "As tradition."
+    },
+    "region": {
+      "tag": "judged",
+      "by": "a language model, writer writer-08",
+      "reason": "As tradition."
+    },
+    "people": {
+      "tag": "judged",
+      "by": "a language model, writer writer-08",
+      "reason": "Read off the page text by the writer; null when the text names none."
+    },
+    "period": {
+      "tag": "judged",
+      "by": "a language model, writer writer-08",
+      "reason": "Only when the page text states it."
+    },
+    "standing": {
+      "tag": "judged",
+      "by": "a language model, writer writer-08",
+      "reason": "The lane's note on whether the tradition is living; a caution, not a finding."
+    },
+    "care": {
+      "tag": "judged",
+      "by": "a language model, writer writer-08",
+      "reason": "The lane's caution for the tradition, plus what the writer found the page to say about sacred or restricted material."
+    },
+    "licence": {
+      "tag": "fact"
+    },
+    "summary": {
+      "tag": "judged",
+      "by": "a language model, writer writer-08",
+      "reason": "A writer's paraphrase of the page's lead and story sections, told to add nothing from elsewhere. Prompt: data/myths/asked/writer.md."
+    },
+    "codes": {
+      "tag": "fact",
+      "reason": "Tale-type and motif numbers the page itself states, each with the words that state it. A code Wikipedia gives is Wikipedia's claim about the index, not checked against the index."
+    },
+    "labels": {
+      "tag": "judged",
+      "by": "a language model, writer writer-08",
+      "reason": "The writer's own sorting into Booker's seven plots, Thompson's chapters and a journey shape. Labels only."
+    },
+    "pilot": {
+      "tag": "judged",
+      "by": "a language model, writer writer-08",
+      "reason": "The story restated as the opening situation of a series, and again with names masked, by the same writer from the same text."
+    }
+  }
+}

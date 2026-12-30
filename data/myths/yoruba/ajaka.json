@@ -1,0 +1,120 @@
+{
+  "id": "ajaka",
+  "title": "Ajaka",
+  "tradition": "yoruba",
+  "tradition_name": "Yoruba",
+  "region": "West Africa",
+  "people": "Yoruba (Oyo)",
+  "period": null,
+  "standing": "living religion (Ìṣẹ̀ṣe) and its diaspora forms",
+  "care": "Orisha narratives belong to a living religion; some knowledge is held by initiates. Only what the public page tells is used. The text treats Ajaka as a former emperor and his brother Shango as a semi-legendary figure who became a deity, so history and legend are mixed here.",
+  "wikipedia_url": "https://en.wikipedia.org/wiki/Ajaka",
+  "page": {
+    "title": "Ajaka",
+    "url": "https://en.wikipedia.org/w/index.php?oldid=1370197835",
+    "revid": 1370197835,
+    "revised": "2026-08-19T18:03:10Z",
+    "fetched": "2026-12-30",
+    "dump": "2026-12-01"
+  },
+  "licence": "Source page: CC BY-SA 4.0, by the contributors to the Wikipedia page listed. No wording of the page is kept here.",
+  "summary": "Ajaka rules Oyo first as regent and heir for his father Oranyan. He is a peaceful man in a violent age, keeping to palace matters and giving his warriors more liberty than custom allowed, and this is taken for weakness. After his chiefs repeatedly defy him he is removed, and his warlike brother Shango is made emperor. When Shango dies, and comes to be honoured as a god of thunder, Ajaka is called back to the throne. In his second reign he turns warlike like his brother. With Salekoudi as his chief minister, the Ogidigbo drum comes to Oyo. His only daughter is killed by fire soon after marrying.",
+  "codes": [],
+  "labels": {
+    "booker": "none of these",
+    "thompson": [
+      "P",
+      "L"
+    ],
+    "journey": "no"
+  },
+  "pilot": {
+    "named": {
+      "who": "Ajaka, a mild emperor, his warlike brother Shango, and the chiefs who serve them.",
+      "where": "The court and war camps of Oyo, an empire in a fierce and unsettled age.",
+      "wants": "Ajaka wants to rule in peace and keep to the affairs of his palace.",
+      "obstacle": "His chiefs read his mildness as weakness and defy him, and his brother is ready to take his place.",
+      "repeats": "Each act of defiance from a chief forces him to choose between his gentle nature and the hard rule his age expects.",
+      "opening": "Ajaka, a mild-mannered emperor who inherits Oyo from his father in a violent age, tries to govern peacefully from his palace while defiant chiefs and his warlike brother Shango press him toward losing the throne or changing his nature."
+    },
+    "masked": {
+      "who": "Someone, a mild emperor, his warlike brother someone, and the chiefs who serve them.",
+      "where": "The court and war camps of somewhere, an empire in a fierce and unsettled age.",
+      "wants": "Someone wants to rule in peace and keep to the affairs of his palace.",
+      "obstacle": "His chiefs read his mildness as weakness and defy him, and his brother is ready to take his place.",
+      "repeats": "Each act of defiance from a chief forces him to choose between his gentle nature and the hard rule his age expects.",
+      "opening": "Someone, a mild-mannered emperor who inherits somewhere from his father in a violent age, tries to govern peacefully from his palace while defiant chiefs and his warlike brother someone press him toward losing the throne or changing his nature."
+    }
+  },
+  "evidence": {
+    "page": {
+      "tag": "fact",
+      "source": "https://en.wikipedia.org/w/index.php?oldid=1370197835",
+      "date": "2026-12-30",
+      "reason": "The source of every field tagged fact."
+    },
+    "title": {
+      "tag": "fact"
+    },
+    "wikipedia_url": {
+      "tag": "fact"
+    },
+    "tradition": {
+      "tag": "judged",
+      "by": "a language model, writer writer-05",
+      "reason": "The lane's grouping of the page, see scripts/myths/candidates.json."
+    },
+    "tradition_name": {
+      "tag": "judged",
+      "by": "a language model, writer writer-05",
+      "reason": "As tradition."
+    },
+    "region": {
+      "tag": "judged",
+      "by": "a language model, writer writer-05",
+      "reason": "As tradition."
+    },
+    "people": {
+      "tag": "judged",
+      "by": "a language model, writer writer-05",
+      "reason": "Read off the page text by the writer; null when the text names none."
+    },
+    "period": {
+      "tag": "judged",
+      "by": "a language model, writer writer-05",
+      "reason": "Only when the page text states it."
+    },
+    "standing": {
+      "tag": "judged",
+      "by": "a language model, writer writer-05",
+      "reason": "The lane's note on whether the tradition is living; a caution, not a finding."
+    },
+    "care": {
+      "tag": "judged",
+      "by": "a language model, writer writer-05",
+      "reason": "The lane's caution for the tradition, plus what the writer found the page to say about sacred or restricted material."
+    },
+    "licence": {
+      "tag": "fact"
+    },
+    "summary": {
+      "tag": "judged",
+      "by": "a language model, writer writer-05",
+      "reason": "A writer's paraphrase of the page's lead and story sections, told to add nothing from elsewhere. Prompt: data/myths/asked/writer.md."
+    },
+    "codes": {
+      "tag": "fact",
+      "reason": "Tale-type and motif numbers the page itself states, each with the words that state it. A code Wikipedia gives is Wikipedia's claim about the index, not checked against the index."
+    },
+    "labels": {
+      "tag": "judged",
+      "by": "a language model, writer writer-05",
+      "reason": "The writer's own sorting into Booker's seven plots, Thompson's chapters and a journey shape. Labels only."
+    },
+    "pilot": {
+      "tag": "judged",
+      "by": "a language model, writer writer-05",
+      "reason": "The story restated as the opening situation of a series, and again with names masked, by the same writer from the same text."
+    }
+  }
+}

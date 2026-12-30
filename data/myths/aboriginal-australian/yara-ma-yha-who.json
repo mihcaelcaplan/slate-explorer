@@ -1,0 +1,120 @@
+{
+  "id": "yara-ma-yha-who",
+  "title": "Yara-ma-yha-who",
+  "tradition": "aboriginal-australian",
+  "tradition_name": "Aboriginal Australian",
+  "region": "Australia",
+  "people": "Aboriginal peoples of south-eastern Australia (no particular people named)",
+  "period": "Recounted by David Unaipon",
+  "standing": "living traditions of many distinct peoples; much is held by custodians",
+  "care": "Many stories are owned by particular peoples and custodians, and some knowledge is secret or restricted by gender or initiation. Only publicly told versions on the public page are used; where a page says material is secret or restricted, it is left out and the record says so. Each record names the people the page names. This is an Aboriginal story, and the text does not name the particular people it belongs to.",
+  "wikipedia_url": "https://en.wikipedia.org/wiki/Yara-ma-yha-who",
+  "page": {
+    "title": "Yara-ma-yha-who",
+    "url": "https://en.wikipedia.org/w/index.php?oldid=1357885294",
+    "revid": 1357885294,
+    "revised": "2026-06-05T07:10:01Z",
+    "fetched": "2026-12-30",
+    "dump": "2026-12-01"
+  },
+  "licence": "Source page: CC BY-SA 4.0, by the contributors to the Wikipedia page listed. No wording of the page is kept here.",
+  "summary": "The Yara-ma-yha-who, a small red being like a frog with a huge head and no teeth, waits in a fig tree. A traveller lies down to rest beneath it. The creature drops and draws out blood through the suckers on its hands and feet, then swallows the person, drinks water and sleeps. On waking it brings the traveller up again, shorter and redder than before. Someone caught many times turns into a Yara-ma-yha-who. As it hunts only living prey and only by day, a traveller may escape by pretending to be dead until sunset.",
+  "codes": [],
+  "labels": {
+    "booker": "overcoming the monster",
+    "thompson": [
+      "G",
+      "D"
+    ],
+    "journey": "no"
+  },
+  "pilot": {
+    "named": {
+      "who": "A traveller on foot is watched by the Yara-ma-yha-who, a small red creature that feeds on blood.",
+      "where": "They are in the country of south-eastern Australia, where the creature lives in fig trees.",
+      "wants": "The traveller wants to rest in the shade and go on safely.",
+      "obstacle": "The creature drops from the tree, and each time it swallows a person that person becomes more like it.",
+      "repeats": "A traveller stops under a fig tree by day and must play dead until sunset or be caught.",
+      "opening": "A traveller on foot, who rests beneath a fig tree where the Yara-ma-yha-who lives and must lie as if dead until sunset, because each time the creature swallows a person it returns them smaller, redder and more like itself."
+    },
+    "masked": {
+      "who": "A traveller on foot is watched by someone, a small red creature that feeds on blood.",
+      "where": "They are in the country of somewhere, where the creature lives in fig trees.",
+      "wants": "The traveller wants to rest in the shade and go on safely.",
+      "obstacle": "The creature drops from the tree, and each time it swallows a person that person becomes more like it.",
+      "repeats": "A traveller stops under a fig tree by day and must play dead until sunset or be caught.",
+      "opening": "A traveller on foot, who rests beneath a fig tree where someone lives and must lie as if dead until sunset, because each time the creature swallows a person it returns them smaller, redder and more like itself."
+    }
+  },
+  "evidence": {
+    "page": {
+      "tag": "fact",
+      "source": "https://en.wikipedia.org/w/index.php?oldid=1357885294",
+      "date": "2026-12-30",
+      "reason": "The source of every field tagged fact."
+    },
+    "title": {
+      "tag": "fact"
+    },
+    "wikipedia_url": {
+      "tag": "fact"
+    },
+    "tradition": {
+      "tag": "judged",
+      "by": "a language model, writer writer-09",
+      "reason": "The lane's grouping of the page, see scripts/myths/candidates.json."
+    },
+    "tradition_name": {
+      "tag": "judged",
+      "by": "a language model, writer writer-09",
+      "reason": "As tradition."
+    },
+    "region": {
+      "tag": "judged",
+      "by": "a language model, writer writer-09",
+      "reason": "As tradition."
+    },
+    "people": {
+      "tag": "judged",
+      "by": "a language model, writer writer-09",
+      "reason": "Read off the page text by the writer; null when the text names none."
+    },
+    "period": {
+      "tag": "judged",
+      "by": "a language model, writer writer-09",
+      "reason": "Only when the page text states it."
+    },
+    "standing": {
+      "tag": "judged",
+      "by": "a language model, writer writer-09",
+      "reason": "The lane's note on whether the tradition is living; a caution, not a finding."
+    },
+    "care": {
+      "tag": "judged",
+      "by": "a language model, writer writer-09",
+      "reason": "The lane's caution for the tradition, plus what the writer found the page to say about sacred or restricted material."
+    },
+    "licence": {
+      "tag": "fact"
+    },
+    "summary": {
+      "tag": "judged",
+      "by": "a language model, writer writer-09",
+      "reason": "A writer's paraphrase of the page's lead and story sections, told to add nothing from elsewhere. Prompt: data/myths/asked/writer.md."
+    },
+    "codes": {
+      "tag": "fact",
+      "reason": "Tale-type and motif numbers the page itself states, each with the words that state it. A code Wikipedia gives is Wikipedia's claim about the index, not checked against the index."
+    },
+    "labels": {
+      "tag": "judged",
+      "by": "a language model, writer writer-09",
+      "reason": "The writer's own sorting into Booker's seven plots, Thompson's chapters and a journey shape. Labels only."
+    },
+    "pilot": {
+      "tag": "judged",
+      "by": "a language model, writer writer-09",
+      "reason": "The story restated as the opening situation of a series, and again with names masked, by the same writer from the same text."
+    }
+  }
+}

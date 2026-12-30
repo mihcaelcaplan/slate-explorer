@@ -1,0 +1,120 @@
+{
+  "id": "korpokkur",
+  "title": "The Korpokkur",
+  "tradition": "ainu-ryukyuan",
+  "tradition_name": "Ainu and Ryukyuan",
+  "region": "East Asia",
+  "people": "Ainu",
+  "period": null,
+  "standing": "living traditions of Indigenous and minority peoples",
+  "care": "Indigenous oral tradition. Only what the public page tells is used.",
+  "wikipedia_url": "https://en.wikipedia.org/wiki/Korpokkur",
+  "page": {
+    "title": "Korpokkur",
+    "url": "https://en.wikipedia.org/w/index.php?oldid=1388276968",
+    "revid": 1388276968,
+    "revised": "2026-11-27T11:16:24Z",
+    "fetched": "2026-12-30",
+    "dump": "2026-12-01"
+  },
+  "licence": "Source page: CC BY-SA 4.0, by the contributors to the Wikipedia page listed. No wording of the page is kept here.",
+  "summary": "The Ainu say the Korpokkur lived in their land before them: small, quick people, good at fishing, living in pits roofed with butterbur leaves. They were friendly to the Ainu, sending venison, fish and other catch and trading goods, but they could not bear being looked at and left their gifts by night. A young Ainu man wanted to see one. He hid by the window where gifts were left, seized the hand that reached in and pulled the visitor inside. She was a beautiful Korpokkur woman, and so angry at his rudeness that her people have never been seen since. Their pits and tools are said to remain.",
+  "codes": [],
+  "labels": {
+    "booker": "none of these",
+    "thompson": [
+      "C",
+      "F"
+    ],
+    "journey": "no"
+  },
+  "pilot": {
+    "named": {
+      "who": "A young man of the Ainu, his village, and the Korpokkur, small unseen neighbours who bring gifts.",
+      "where": "A village in the northern islands, beside the hidden pit homes of a smaller, older people.",
+      "wants": "The young man wants to see with his own eyes who leaves the gifts.",
+      "obstacle": "The little people cannot stand being seen and come only at night.",
+      "repeats": "Night after night gifts arrive at the window, and each one tempts the villagers to look or to leave well alone.",
+      "opening": "A young villager, a man whose people receive fish and game each night from small neighbours who refuse to be seen, lies in wait at the window to catch one of the gift-bringers and learn what they look like."
+    },
+    "masked": {
+      "who": "A young man of a group, his village, and another group, small unseen neighbours who bring gifts.",
+      "where": "A village in the northern islands, beside the hidden pit homes of a smaller, older people.",
+      "wants": "The young man wants to see with his own eyes who leaves the gifts.",
+      "obstacle": "The little people cannot stand being seen and come only at night.",
+      "repeats": "Night after night gifts arrive at the window, and each one tempts the villagers to look or to leave well alone.",
+      "opening": "A young villager, a man whose people receive fish and game each night from small neighbours who refuse to be seen, lies in wait at the window to catch one of the gift-bringers and learn what they look like."
+    }
+  },
+  "evidence": {
+    "page": {
+      "tag": "fact",
+      "source": "https://en.wikipedia.org/w/index.php?oldid=1388276968",
+      "date": "2026-12-30",
+      "reason": "The source of every field tagged fact."
+    },
+    "title": {
+      "tag": "fact"
+    },
+    "wikipedia_url": {
+      "tag": "fact"
+    },
+    "tradition": {
+      "tag": "judged",
+      "by": "a language model, writer writer-05",
+      "reason": "The lane's grouping of the page, see scripts/myths/candidates.json."
+    },
+    "tradition_name": {
+      "tag": "judged",
+      "by": "a language model, writer writer-05",
+      "reason": "As tradition."
+    },
+    "region": {
+      "tag": "judged",
+      "by": "a language model, writer writer-05",
+      "reason": "As tradition."
+    },
+    "people": {
+      "tag": "judged",
+      "by": "a language model, writer writer-05",
+      "reason": "Read off the page text by the writer; null when the text names none."
+    },
+    "period": {
+      "tag": "judged",
+      "by": "a language model, writer writer-05",
+      "reason": "Only when the page text states it."
+    },
+    "standing": {
+      "tag": "judged",
+      "by": "a language model, writer writer-05",
+      "reason": "The lane's note on whether the tradition is living; a caution, not a finding."
+    },
+    "care": {
+      "tag": "judged",
+      "by": "a language model, writer writer-05",
+      "reason": "The lane's caution for the tradition, plus what the writer found the page to say about sacred or restricted material."
+    },
+    "licence": {
+      "tag": "fact"
+    },
+    "summary": {
+      "tag": "judged",
+      "by": "a language model, writer writer-05",
+      "reason": "A writer's paraphrase of the page's lead and story sections, told to add nothing from elsewhere. Prompt: data/myths/asked/writer.md."
+    },
+    "codes": {
+      "tag": "fact",
+      "reason": "Tale-type and motif numbers the page itself states, each with the words that state it. A code Wikipedia gives is Wikipedia's claim about the index, not checked against the index."
+    },
+    "labels": {
+      "tag": "judged",
+      "by": "a language model, writer writer-05",
+      "reason": "The writer's own sorting into Booker's seven plots, Thompson's chapters and a journey shape. Labels only."
+    },
+    "pilot": {
+      "tag": "judged",
+      "by": "a language model, writer writer-05",
+      "reason": "The story restated as the opening situation of a series, and again with names masked, by the same writer from the same text."
+    }
+  }
+}

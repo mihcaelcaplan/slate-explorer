@@ -1,0 +1,135 @@
+{
+  "id": "the-smith-and-the-devil",
+  "title": "The Smith and the Devil",
+  "tradition": "folk-tale-types",
+  "tradition_name": "International folk tale types (mostly European collections)",
+  "region": "International",
+  "people": null,
+  "period": "collected by the Brothers Grimm, 1812-1815",
+  "standing": "folk tales in wide circulation",
+  "care": null,
+  "wikipedia_url": "https://en.wikipedia.org/wiki/The_Smith_and_the_Devil",
+  "page": {
+    "title": "The Smith and the Devil",
+    "url": "https://en.wikipedia.org/w/index.php?oldid=1355298273",
+    "revid": 1355298273,
+    "revised": "2026-05-21T01:50:43Z",
+    "fetched": "2026-12-30",
+    "dump": "2026-12-01"
+  },
+  "licence": "Source page: CC BY-SA 4.0, by the contributors to the Wikipedia page listed. No wording of the page is kept here.",
+  "summary": "A smith strikes a bargain with a wicked being, usually the Devil, though in other tellings it is Death, a demon or a genie. He promises his soul and receives a special power in return. In one version the power is to join any material to any other. Once he has it, the smith turns it on the one who gave it: he fixes the Devil to something that cannot be moved. Held fast, the Devil cannot collect what he is owed, and the smith goes back on the deal and keeps his soul. Versions are known from Russia, Gascony, the Southern Appalachians and Kashubia.",
+  "codes": [
+    {
+      "system": "ATU",
+      "code": "330",
+      "stated": "ATU 330",
+      "where": "infobox",
+      "source": "https://en.wikipedia.org/w/index.php?oldid=1355298273"
+    },
+    {
+      "system": "ATU",
+      "code": "300",
+      "stated": "However, according to historical linguist Václav Blažek: \"The apparent fact, that there is no common designation of \"smith\" in the Indo-European lexicon, could be disappointing at first sight, but the same may be said about other crafts, in",
+      "where": "text",
+      "source": "https://en.wikipedia.org/w/index.php?oldid=1355298273"
+    }
+  ],
+  "labels": {
+    "booker": "overcoming the monster",
+    "thompson": [
+      "K",
+      "D"
+    ],
+    "journey": "no"
+  },
+  "pilot": {
+    "named": {
+      "who": "The smith is a clever craftsman, and the Devil is the partner to whom he has sold his soul.",
+      "where": "The story is set in a world where evil beings make bargains with working people.",
+      "wants": "The smith wants to keep his new power and his soul as well.",
+      "obstacle": "The bargain is made, and the Devil means to collect his price.",
+      "repeats": "Each time the Devil comes to be paid, the smith must use his craft and his wits to hold him off.",
+      "opening": "A smith, a craftsman who sells his soul to the Devil for the power to weld anything to anything, and who then sets about using that same power to trap his creditor and escape the price of the bargain."
+    },
+    "masked": {
+      "who": "The smith is a clever craftsman, and someone is the partner to whom he has sold his soul.",
+      "where": "The story is set in a world where evil beings make bargains with working people.",
+      "wants": "The smith wants to keep his new power and his soul as well.",
+      "obstacle": "The bargain is made, and someone means to collect his price.",
+      "repeats": "Each time someone comes to be paid, the smith must use his craft and his wits to hold him off.",
+      "opening": "A smith, a craftsman who sells his soul to someone for the power to weld anything to anything, and who then sets about using that same power to trap his creditor and escape the price of the bargain."
+    }
+  },
+  "evidence": {
+    "page": {
+      "tag": "fact",
+      "source": "https://en.wikipedia.org/w/index.php?oldid=1355298273",
+      "date": "2026-12-30",
+      "reason": "The source of every field tagged fact."
+    },
+    "title": {
+      "tag": "fact"
+    },
+    "wikipedia_url": {
+      "tag": "fact"
+    },
+    "tradition": {
+      "tag": "judged",
+      "by": "a language model, writer writer-18",
+      "reason": "The lane's grouping of the page, see scripts/myths/candidates.json."
+    },
+    "tradition_name": {
+      "tag": "judged",
+      "by": "a language model, writer writer-18",
+      "reason": "As tradition."
+    },
+    "region": {
+      "tag": "judged",
+      "by": "a language model, writer writer-18",
+      "reason": "As tradition."
+    },
+    "people": {
+      "tag": "judged",
+      "by": "a language model, writer writer-18",
+      "reason": "Read off the page text by the writer; null when the text names none."
+    },
+    "period": {
+      "tag": "judged",
+      "by": "a language model, writer writer-18",
+      "reason": "Only when the page text states it."
+    },
+    "standing": {
+      "tag": "judged",
+      "by": "a language model, writer writer-18",
+      "reason": "The lane's note on whether the tradition is living; a caution, not a finding."
+    },
+    "care": {
+      "tag": "judged",
+      "by": "a language model, writer writer-18",
+      "reason": "The lane's caution for the tradition, plus what the writer found the page to say about sacred or restricted material."
+    },
+    "licence": {
+      "tag": "fact"
+    },
+    "summary": {
+      "tag": "judged",
+      "by": "a language model, writer writer-18",
+      "reason": "A writer's paraphrase of the page's lead and story sections, told to add nothing from elsewhere. Prompt: data/myths/asked/writer.md."
+    },
+    "codes": {
+      "tag": "fact",
+      "reason": "Tale-type and motif numbers the page itself states, each with the words that state it. A code Wikipedia gives is Wikipedia's claim about the index, not checked against the index."
+    },
+    "labels": {
+      "tag": "judged",
+      "by": "a language model, writer writer-18",
+      "reason": "The writer's own sorting into Booker's seven plots, Thompson's chapters and a journey shape. Labels only."
+    },
+    "pilot": {
+      "tag": "judged",
+      "by": "a language model, writer writer-18",
+      "reason": "The story restated as the opening situation of a series, and again with names masked, by the same writer from the same text."
+    }
+  }
+}

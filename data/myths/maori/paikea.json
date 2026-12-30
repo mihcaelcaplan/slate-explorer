@@ -1,0 +1,120 @@
+{
+  "id": "paikea",
+  "title": "Paikea",
+  "tradition": "maori",
+  "tradition_name": "Māori",
+  "region": "Polynesia (Aotearoa New Zealand)",
+  "people": "Māori (Kāti Kurī of Ngāi Tahu)",
+  "period": null,
+  "standing": "living tradition; versions belong to particular iwi",
+  "care": "Narratives belong to iwi and hapū and differ between them. Only what the public page tells is used; tapu knowledge is not sought. Paikea is an ancestor of living Māori tribes whose accounts differ, and only the version on the public page is used.",
+  "wikipedia_url": "https://en.wikipedia.org/wiki/Paikea",
+  "page": {
+    "title": "Paikea",
+    "url": "https://en.wikipedia.org/w/index.php?oldid=1370247445",
+    "revid": 1370247445,
+    "revised": "2026-08-20T00:46:04Z",
+    "fetched": "2026-12-30",
+    "dump": "2026-12-01"
+  },
+  "licence": "Source page: CC BY-SA 4.0, by the contributors to the Wikipedia page listed. No wording of the page is kept here.",
+  "summary": "In a version linked to the Kāti Kurī, Paikea is the youngest and best loved son of Uenuku, and his brothers are jealous. They plan to murder him while out fishing and to tell their father he drowned. Paikea pretends to be asleep that night and overhears them. The next day he sinks the canoe on purpose, and his brothers die. He is left alone in the sea, holding on to the wreckage and expecting death. Then a whale comes to help him and bears him as far as Whāngārā.",
+  "codes": [],
+  "labels": {
+    "booker": "none of these",
+    "thompson": [
+      "B",
+      "K"
+    ],
+    "journey": "partly"
+  },
+  "pilot": {
+    "named": {
+      "who": "Paikea is the youngest and favourite son of Uenuku, and his older brothers are plotting to kill him.",
+      "where": "A family home by the sea and the open ocean beyond it.",
+      "wants": "He wants to stay alive.",
+      "obstacle": "His brothers are many and jealous, and the sea is as dangerous as they are.",
+      "repeats": "He learns of a danger just in time and must outwit his own family or trust the sea to carry him.",
+      "opening": "Paikea, a favourite youngest son who overhears his jealous brothers planning to murder him while out fishing, as he sinks their canoe, is left alone in the sea and is carried to a distant shore by a whale."
+    },
+    "masked": {
+      "who": "Someone is the youngest and favourite son of someone, and his older brothers are plotting to kill him.",
+      "where": "A family home by the sea and the open ocean beyond it.",
+      "wants": "He wants to stay alive.",
+      "obstacle": "His brothers are many and jealous, and the sea is as dangerous as they are.",
+      "repeats": "He learns of a danger just in time and must outwit his own family or trust the sea to carry him.",
+      "opening": "Someone, a favourite youngest son who overhears his jealous brothers planning to murder him while out fishing, as he sinks their canoe, is left alone in the sea and is carried to a distant shore by a whale."
+    }
+  },
+  "evidence": {
+    "page": {
+      "tag": "fact",
+      "source": "https://en.wikipedia.org/w/index.php?oldid=1370247445",
+      "date": "2026-12-30",
+      "reason": "The source of every field tagged fact."
+    },
+    "title": {
+      "tag": "fact"
+    },
+    "wikipedia_url": {
+      "tag": "fact"
+    },
+    "tradition": {
+      "tag": "judged",
+      "by": "a language model, writer writer-17",
+      "reason": "The lane's grouping of the page, see scripts/myths/candidates.json."
+    },
+    "tradition_name": {
+      "tag": "judged",
+      "by": "a language model, writer writer-17",
+      "reason": "As tradition."
+    },
+    "region": {
+      "tag": "judged",
+      "by": "a language model, writer writer-17",
+      "reason": "As tradition."
+    },
+    "people": {
+      "tag": "judged",
+      "by": "a language model, writer writer-17",
+      "reason": "Read off the page text by the writer; null when the text names none."
+    },
+    "period": {
+      "tag": "judged",
+      "by": "a language model, writer writer-17",
+      "reason": "Only when the page text states it."
+    },
+    "standing": {
+      "tag": "judged",
+      "by": "a language model, writer writer-17",
+      "reason": "The lane's note on whether the tradition is living; a caution, not a finding."
+    },
+    "care": {
+      "tag": "judged",
+      "by": "a language model, writer writer-17",
+      "reason": "The lane's caution for the tradition, plus what the writer found the page to say about sacred or restricted material."
+    },
+    "licence": {
+      "tag": "fact"
+    },
+    "summary": {
+      "tag": "judged",
+      "by": "a language model, writer writer-17",
+      "reason": "A writer's paraphrase of the page's lead and story sections, told to add nothing from elsewhere. Prompt: data/myths/asked/writer.md."
+    },
+    "codes": {
+      "tag": "fact",
+      "reason": "Tale-type and motif numbers the page itself states, each with the words that state it. A code Wikipedia gives is Wikipedia's claim about the index, not checked against the index."
+    },
+    "labels": {
+      "tag": "judged",
+      "by": "a language model, writer writer-17",
+      "reason": "The writer's own sorting into Booker's seven plots, Thompson's chapters and a journey shape. Labels only."
+    },
+    "pilot": {
+      "tag": "judged",
+      "by": "a language model, writer writer-17",
+      "reason": "The story restated as the opening situation of a series, and again with names masked, by the same writer from the same text."
+    }
+  }
+}

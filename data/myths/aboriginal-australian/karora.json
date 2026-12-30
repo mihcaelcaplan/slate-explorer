@@ -1,0 +1,119 @@
+{
+  "id": "karora",
+  "title": "Karora",
+  "tradition": "aboriginal-australian",
+  "tradition_name": "Aboriginal Australian",
+  "region": "Australia",
+  "people": "Arrernte",
+  "period": null,
+  "standing": "living traditions of many distinct peoples; much is held by custodians",
+  "care": "Many stories are owned by particular peoples and custodians, and some knowledge is secret or restricted by gender or initiation. Only publicly told versions on the public page are used; where a page says material is secret or restricted, it is left out and the record says so. Each record names the people the page names. This is an Arrernte story and the text says the place where it ends is a sacred site; only the publicly told version is given.",
+  "wikipedia_url": "https://en.wikipedia.org/wiki/Karora",
+  "page": {
+    "title": "Karora",
+    "url": "https://en.wikipedia.org/w/index.php?oldid=1377002769",
+    "revid": 1377002769,
+    "revised": "2026-09-27T11:00:25Z",
+    "fetched": "2026-12-30",
+    "dump": "2026-12-01"
+  },
+  "licence": "Source page: CC BY-SA 4.0, by the contributors to the Wikipedia page listed. No wording of the page is kept here.",
+  "summary": "In the Dreamtime Karora, a bandicoot ancestor, sleeps in the earth with a living pole rising from his head to the sky. Bandicoots come out of his body as the first sun rises. He follows, eats two, and sleeps; a bullroarer from under his arm becomes a young man, whose dance on Karora's waking is the first ceremony. More sons follow until the bandicoots are eaten. Hunting hungry, the sons lame a sandhill wallaby, who cries that he is a man like them. Karora leads them to the waterhole, where a flood of honey sweeps the sons away to the wallaby man. They remain as rocks; Karora sleeps on there.",
+  "codes": [],
+  "labels": {
+    "booker": "none of these",
+    "thompson": [
+      "A"
+    ],
+    "journey": "no"
+  },
+  "pilot": {
+    "named": {
+      "who": "Karora, a bandicoot ancestor, and the many sons who come out of his sleeping body.",
+      "where": "Arrernte country in the Dreamtime, around a waterhole where the first sun has just risen.",
+      "wants": "They want enough game to feed a family that keeps growing.",
+      "obstacle": "The bandicoots their father made have all been eaten, and what they hunt next turns out to be a man like themselves.",
+      "repeats": "The father sleeps and new sons appear, the sons go out to hunt, and what they do on the hunt changes the land.",
+      "opening": "Karora, a bandicoot ancestor who sleeps in the earth at the beginning of the world, wakes to find animals and then sons coming out of his body, and must feed a family that grows with every sleep."
+    },
+    "masked": {
+      "who": "Someone, a small animal ancestor, and the many sons who come out of his sleeping body.",
+      "where": "A group's country in the time of creation, around a waterhole where the first sun has just risen.",
+      "wants": "They want enough game to feed a family that keeps growing.",
+      "obstacle": "The small animals their father made have all been eaten, and what they hunt next turns out to be a man like themselves.",
+      "repeats": "The father sleeps and new sons appear, the sons go out to hunt, and what they do on the hunt changes the land.",
+      "opening": "Someone, a small animal ancestor who sleeps in the earth at the beginning of the world, wakes to find animals and then sons coming out of his body, and must feed a family that grows with every sleep."
+    }
+  },
+  "evidence": {
+    "page": {
+      "tag": "fact",
+      "source": "https://en.wikipedia.org/w/index.php?oldid=1377002769",
+      "date": "2026-12-30",
+      "reason": "The source of every field tagged fact."
+    },
+    "title": {
+      "tag": "fact"
+    },
+    "wikipedia_url": {
+      "tag": "fact"
+    },
+    "tradition": {
+      "tag": "judged",
+      "by": "a language model, writer writer-06",
+      "reason": "The lane's grouping of the page, see scripts/myths/candidates.json."
+    },
+    "tradition_name": {
+      "tag": "judged",
+      "by": "a language model, writer writer-06",
+      "reason": "As tradition."
+    },
+    "region": {
+      "tag": "judged",
+      "by": "a language model, writer writer-06",
+      "reason": "As tradition."
+    },
+    "people": {
+      "tag": "judged",
+      "by": "a language model, writer writer-06",
+      "reason": "Read off the page text by the writer; null when the text names none."
+    },
+    "period": {
+      "tag": "judged",
+      "by": "a language model, writer writer-06",
+      "reason": "Only when the page text states it."
+    },
+    "standing": {
+      "tag": "judged",
+      "by": "a language model, writer writer-06",
+      "reason": "The lane's note on whether the tradition is living; a caution, not a finding."
+    },
+    "care": {
+      "tag": "judged",
+      "by": "a language model, writer writer-06",
+      "reason": "The lane's caution for the tradition, plus what the writer found the page to say about sacred or restricted material."
+    },
+    "licence": {
+      "tag": "fact"
+    },
+    "summary": {
+      "tag": "judged",
+      "by": "a language model, writer writer-06",
+      "reason": "A writer's paraphrase of the page's lead and story sections, told to add nothing from elsewhere. Prompt: data/myths/asked/writer.md."
+    },
+    "codes": {
+      "tag": "fact",
+      "reason": "Tale-type and motif numbers the page itself states, each with the words that state it. A code Wikipedia gives is Wikipedia's claim about the index, not checked against the index."
+    },
+    "labels": {
+      "tag": "judged",
+      "by": "a language model, writer writer-06",
+      "reason": "The writer's own sorting into Booker's seven plots, Thompson's chapters and a journey shape. Labels only."
+    },
+    "pilot": {
+      "tag": "judged",
+      "by": "a language model, writer writer-06",
+      "reason": "The story restated as the opening situation of a series, and again with names masked, by the same writer from the same text."
+    }
+  }
+}

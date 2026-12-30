@@ -1,0 +1,119 @@
+{
+  "id": "tutanekai",
+  "title": "Hinemoa and Tūtānekai",
+  "tradition": "maori",
+  "tradition_name": "Māori",
+  "region": "Polynesia (Aotearoa New Zealand)",
+  "people": "Māori (Ngāti Whakaue, Te Arawa)",
+  "period": null,
+  "standing": "living tradition; versions belong to particular iwi",
+  "care": "Narratives belong to iwi and hapū and differ between them. Only what the public page tells is used; tapu knowledge is not sought. The story concerns ancestors of a living iwi, Ngāti Whakaue, and such narratives belong to iwi and hapū and differ between them.",
+  "wikipedia_url": "https://en.wikipedia.org/wiki/Tūtānekai",
+  "page": {
+    "title": "Tūtānekai",
+    "url": "https://en.wikipedia.org/w/index.php?oldid=1334514335",
+    "revid": 1334514335,
+    "revised": "2026-01-24T00:54:25Z",
+    "fetched": "2026-12-30",
+    "dump": "2026-12-01"
+  },
+  "licence": "Source page: CC BY-SA 4.0, by the contributors to the Wikipedia page listed. No wording of the page is kept here.",
+  "summary": "Tūtānekai, raised by a chief on Mokoia Island although another man is his father, falls in love with Hinemoa, a high-born young woman whose people refuse every suitor. They have never spoken. Each night he plays the flute and she hears it across the lake. Her people haul the canoes ashore to keep her in, so she ties gourds together as floats and swims to the island by night. Warming herself in a hot spring, she smashes the gourds of the slave fetching his water until Tūtānekai comes himself and finds her. They marry, and her father, expected to object, gives his consent.",
+  "codes": [],
+  "labels": {
+    "booker": "comedy",
+    "thompson": [
+      "T"
+    ],
+    "journey": "no"
+  },
+  "pilot": {
+    "named": {
+      "who": "Tūtānekai is a chief's foster son, and Hinemoa is the high-born young woman he loves.",
+      "where": "The story is set on Mokoia Island and the shores of Lake Rotorua, in Māori New Zealand.",
+      "wants": "They want to meet and marry.",
+      "obstacle": "Her people refuse every suitor and pull the canoes from the water so that she cannot leave.",
+      "repeats": "His flute sounds across the lake, she looks for a way to reach him, and their families watch them.",
+      "opening": "Hinemoa, a high-born young woman whose people turn away every suitor, who falls in love with Tūtānekai, a chief's foster son, on hearing his flute across the lake and decides to swim to his island."
+    },
+    "masked": {
+      "who": "Someone is a chief's foster son, and someone is the high-born young woman he loves.",
+      "where": "The story is set on an island somewhere and the shores of a lake somewhere, in the land of a group.",
+      "wants": "They want to meet and marry.",
+      "obstacle": "Her people refuse every suitor and pull the canoes from the water so that she cannot leave.",
+      "repeats": "His flute sounds across the lake, she looks for a way to reach him, and their families watch them.",
+      "opening": "Someone, a high-born young woman whose people turn away every suitor, who falls in love with someone, a chief's foster son, on hearing his flute across the lake and decides to swim to his island."
+    }
+  },
+  "evidence": {
+    "page": {
+      "tag": "fact",
+      "source": "https://en.wikipedia.org/w/index.php?oldid=1334514335",
+      "date": "2026-12-30",
+      "reason": "The source of every field tagged fact."
+    },
+    "title": {
+      "tag": "fact"
+    },
+    "wikipedia_url": {
+      "tag": "fact"
+    },
+    "tradition": {
+      "tag": "judged",
+      "by": "a language model, writer writer-10",
+      "reason": "The lane's grouping of the page, see scripts/myths/candidates.json."
+    },
+    "tradition_name": {
+      "tag": "judged",
+      "by": "a language model, writer writer-10",
+      "reason": "As tradition."
+    },
+    "region": {
+      "tag": "judged",
+      "by": "a language model, writer writer-10",
+      "reason": "As tradition."
+    },
+    "people": {
+      "tag": "judged",
+      "by": "a language model, writer writer-10",
+      "reason": "Read off the page text by the writer; null when the text names none."
+    },
+    "period": {
+      "tag": "judged",
+      "by": "a language model, writer writer-10",
+      "reason": "Only when the page text states it."
+    },
+    "standing": {
+      "tag": "judged",
+      "by": "a language model, writer writer-10",
+      "reason": "The lane's note on whether the tradition is living; a caution, not a finding."
+    },
+    "care": {
+      "tag": "judged",
+      "by": "a language model, writer writer-10",
+      "reason": "The lane's caution for the tradition, plus what the writer found the page to say about sacred or restricted material."
+    },
+    "licence": {
+      "tag": "fact"
+    },
+    "summary": {
+      "tag": "judged",
+      "by": "a language model, writer writer-10",
+      "reason": "A writer's paraphrase of the page's lead and story sections, told to add nothing from elsewhere. Prompt: data/myths/asked/writer.md."
+    },
+    "codes": {
+      "tag": "fact",
+      "reason": "Tale-type and motif numbers the page itself states, each with the words that state it. A code Wikipedia gives is Wikipedia's claim about the index, not checked against the index."
+    },
+    "labels": {
+      "tag": "judged",
+      "by": "a language model, writer writer-10",
+      "reason": "The writer's own sorting into Booker's seven plots, Thompson's chapters and a journey shape. Labels only."
+    },
+    "pilot": {
+      "tag": "judged",
+      "by": "a language model, writer writer-10",
+      "reason": "The story restated as the opening situation of a series, and again with names masked, by the same writer from the same text."
+    }
+  }
+}

@@ -1,0 +1,120 @@
+{
+  "id": "deirdre",
+  "title": "Deirdre",
+  "tradition": "celtic",
+  "tradition_name": "Celtic (Irish, Welsh, Scottish, Breton)",
+  "region": "Northwestern Europe",
+  "people": "Irish",
+  "period": null,
+  "standing": "historical literature and living folk tradition",
+  "care": null,
+  "wikipedia_url": "https://en.wikipedia.org/wiki/Deirdre",
+  "page": {
+    "title": "Deirdre",
+    "url": "https://en.wikipedia.org/w/index.php?oldid=1366142511",
+    "revid": 1366142511,
+    "revised": "2026-07-26T14:49:31Z",
+    "fetched": "2026-12-30",
+    "dump": "2026-12-01"
+  },
+  "licence": "Source page: CC BY-SA 4.0, by the contributors to the Wikipedia page listed. No wording of the page is kept here.",
+  "summary": "Before Deirdre is born, the druid Cathbad foretells that her beauty will bring war and exile to Ulster. King Conchobar has her raised in seclusion to be his wife. She falls in love with the warrior Naoise and flees with him and his brothers to Scotland. Conchobar lures them back with a promise of safety carried by Fergus, then attacks. Naoise is killed by Éogan mac Durthacht's spear, his brothers die too, and Fergus goes into exile. Conchobar takes Deirdre as wife. After a year of her coldness he decides to hand her to Éogan, and on the way she throws herself from the chariot and dies.",
+  "codes": [],
+  "labels": {
+    "booker": "tragedy",
+    "thompson": [
+      "T",
+      "M"
+    ],
+    "journey": "no"
+  },
+  "pilot": {
+    "named": {
+      "who": "Deirdre is a young woman promised to King Conchobar, and Naoise is the warrior she loves.",
+      "where": "The story is set in the wild country of Scotland, in exile from the royal court of Ulster.",
+      "wants": "Deirdre and Naoise want to live freely together.",
+      "obstacle": "The humiliated king is hunting them, and a prophecy says her beauty will bring bloodshed.",
+      "repeats": "The couple settle in another beautiful place, and the king's messengers or spies come after them.",
+      "opening": "Deirdre, a young woman raised in seclusion to marry King Conchobar, who flees to Scotland with the warrior Naoise and his two brothers and lives there by hunting and fishing while the humiliated king tries to track them down."
+    },
+    "masked": {
+      "who": "Someone is a young woman promised to King someone, and someone is the warrior she loves.",
+      "where": "The story is set in the wild country of somewhere, in exile from the royal court of somewhere.",
+      "wants": "Someone and someone want to live freely together.",
+      "obstacle": "The humiliated king is hunting them, and a prophecy says her beauty will bring bloodshed.",
+      "repeats": "The couple settle in another beautiful place, and the king's messengers or spies come after them.",
+      "opening": "Someone, a young woman raised in seclusion to marry King someone, who flees to somewhere with the warrior someone and his two brothers and lives there by hunting and fishing while the humiliated king tries to track them down."
+    }
+  },
+  "evidence": {
+    "page": {
+      "tag": "fact",
+      "source": "https://en.wikipedia.org/w/index.php?oldid=1366142511",
+      "date": "2026-12-30",
+      "reason": "The source of every field tagged fact."
+    },
+    "title": {
+      "tag": "fact"
+    },
+    "wikipedia_url": {
+      "tag": "fact"
+    },
+    "tradition": {
+      "tag": "judged",
+      "by": "a language model, writer writer-16",
+      "reason": "The lane's grouping of the page, see scripts/myths/candidates.json."
+    },
+    "tradition_name": {
+      "tag": "judged",
+      "by": "a language model, writer writer-16",
+      "reason": "As tradition."
+    },
+    "region": {
+      "tag": "judged",
+      "by": "a language model, writer writer-16",
+      "reason": "As tradition."
+    },
+    "people": {
+      "tag": "judged",
+      "by": "a language model, writer writer-16",
+      "reason": "Read off the page text by the writer; null when the text names none."
+    },
+    "period": {
+      "tag": "judged",
+      "by": "a language model, writer writer-16",
+      "reason": "Only when the page text states it."
+    },
+    "standing": {
+      "tag": "judged",
+      "by": "a language model, writer writer-16",
+      "reason": "The lane's note on whether the tradition is living; a caution, not a finding."
+    },
+    "care": {
+      "tag": "judged",
+      "by": "a language model, writer writer-16",
+      "reason": "The lane's caution for the tradition, plus what the writer found the page to say about sacred or restricted material."
+    },
+    "licence": {
+      "tag": "fact"
+    },
+    "summary": {
+      "tag": "judged",
+      "by": "a language model, writer writer-16",
+      "reason": "A writer's paraphrase of the page's lead and story sections, told to add nothing from elsewhere. Prompt: data/myths/asked/writer.md."
+    },
+    "codes": {
+      "tag": "fact",
+      "reason": "Tale-type and motif numbers the page itself states, each with the words that state it. A code Wikipedia gives is Wikipedia's claim about the index, not checked against the index."
+    },
+    "labels": {
+      "tag": "judged",
+      "by": "a language model, writer writer-16",
+      "reason": "The writer's own sorting into Booker's seven plots, Thompson's chapters and a journey shape. Labels only."
+    },
+    "pilot": {
+      "tag": "judged",
+      "by": "a language model, writer writer-16",
+      "reason": "The story restated as the opening situation of a series, and again with names masked, by the same writer from the same text."
+    }
+  }
+}

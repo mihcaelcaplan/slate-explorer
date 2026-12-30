@@ -1,0 +1,128 @@
+{
+  "id": "rumpelstiltskin",
+  "title": "Rumpelstiltskin",
+  "tradition": "folk-tale-types",
+  "tradition_name": "International folk tale types (mostly European collections)",
+  "region": "International",
+  "people": "German",
+  "period": "collected by the Brothers Grimm, 1812",
+  "standing": "folk tales in wide circulation",
+  "care": null,
+  "wikipedia_url": "https://en.wikipedia.org/wiki/Rumpelstiltskin",
+  "page": {
+    "title": "Rumpelstiltskin",
+    "url": "https://en.wikipedia.org/w/index.php?oldid=1387485441",
+    "revid": 1387485441,
+    "revised": "2026-11-24T04:01:39Z",
+    "fetched": "2026-12-30",
+    "dump": "2026-12-01"
+  },
+  "licence": "Source page: CC BY-SA 4.0, by the contributors to the Wikipedia page listed. No wording of the page is kept here.",
+  "summary": "A miller boasts to the king that his daughter can turn straw into gold by spinning. The king locks her in with straw and demands gold by morning or death. A little imp spins it for her necklace, then for her ring, and the third night, when the king promises marriage, for her first child. She becomes queen. When the baby is born the imp comes to collect, but will drop the bargain if she guesses his name within three days. She finds his cottage in the woods and overhears him singing his name, Rumpelstiltskin. She names him, and he flies into a rage and is gone.",
+  "codes": [
+    {
+      "system": "ATU",
+      "code": "500",
+      "stated": "pp. 125–131. All these tales are classified in the Aarne–Thompson–Uther Index as tale type ATU 500, \"The Name of the Supernatural Helper\".",
+      "where": "text",
+      "source": "https://en.wikipedia.org/w/index.php?oldid=1387485441"
+    }
+  ],
+  "labels": {
+    "booker": "overcoming the monster",
+    "thompson": [
+      "H",
+      "D"
+    ],
+    "journey": "no"
+  },
+  "pilot": {
+    "named": {
+      "who": "A miller's daughter who becomes queen, the king who married her for gold, and a little imp who did her spinning.",
+      "where": "A king's castle and the woods around it, in a fairy-tale kingdom.",
+      "wants": "She wants to stay alive and, later, to keep her first child.",
+      "obstacle": "She owes the child to the imp unless she can learn his secret name.",
+      "repeats": "She is set impossible tasks and must bargain with the imp, each bargain costing more than the last.",
+      "opening": "A miller's daughter, a young woman who is locked in a tower by a king and told to turn straw into gold or die, and who strikes ever costlier bargains with a nameless imp to survive."
+    },
+    "masked": {
+      "who": "A miller's daughter who becomes queen, the king who married her for gold, and a little imp who did her spinning.",
+      "where": "A king's castle and the woods around it, in a fairy-tale kingdom.",
+      "wants": "She wants to stay alive and, later, to keep her first child.",
+      "obstacle": "She owes the child to the imp unless she can learn his secret name.",
+      "repeats": "She is set impossible tasks and must bargain with the imp, each bargain costing more than the last.",
+      "opening": "A miller's daughter, a young woman who is locked in a tower by a king and told to turn straw into gold or die, and who strikes ever costlier bargains with a nameless imp to survive."
+    }
+  },
+  "evidence": {
+    "page": {
+      "tag": "fact",
+      "source": "https://en.wikipedia.org/w/index.php?oldid=1387485441",
+      "date": "2026-12-30",
+      "reason": "The source of every field tagged fact."
+    },
+    "title": {
+      "tag": "fact"
+    },
+    "wikipedia_url": {
+      "tag": "fact"
+    },
+    "tradition": {
+      "tag": "judged",
+      "by": "a language model, writer writer-04",
+      "reason": "The lane's grouping of the page, see scripts/myths/candidates.json."
+    },
+    "tradition_name": {
+      "tag": "judged",
+      "by": "a language model, writer writer-04",
+      "reason": "As tradition."
+    },
+    "region": {
+      "tag": "judged",
+      "by": "a language model, writer writer-04",
+      "reason": "As tradition."
+    },
+    "people": {
+      "tag": "judged",
+      "by": "a language model, writer writer-04",
+      "reason": "Read off the page text by the writer; null when the text names none."
+    },
+    "period": {
+      "tag": "judged",
+      "by": "a language model, writer writer-04",
+      "reason": "Only when the page text states it."
+    },
+    "standing": {
+      "tag": "judged",
+      "by": "a language model, writer writer-04",
+      "reason": "The lane's note on whether the tradition is living; a caution, not a finding."
+    },
+    "care": {
+      "tag": "judged",
+      "by": "a language model, writer writer-04",
+      "reason": "The lane's caution for the tradition, plus what the writer found the page to say about sacred or restricted material."
+    },
+    "licence": {
+      "tag": "fact"
+    },
+    "summary": {
+      "tag": "judged",
+      "by": "a language model, writer writer-04",
+      "reason": "A writer's paraphrase of the page's lead and story sections, told to add nothing from elsewhere. Prompt: data/myths/asked/writer.md."
+    },
+    "codes": {
+      "tag": "fact",
+      "reason": "Tale-type and motif numbers the page itself states, each with the words that state it. A code Wikipedia gives is Wikipedia's claim about the index, not checked against the index."
+    },
+    "labels": {
+      "tag": "judged",
+      "by": "a language model, writer writer-04",
+      "reason": "The writer's own sorting into Booker's seven plots, Thompson's chapters and a journey shape. Labels only."
+    },
+    "pilot": {
+      "tag": "judged",
+      "by": "a language model, writer writer-04",
+      "reason": "The story restated as the opening situation of a series, and again with names masked, by the same writer from the same text."
+    }
+  }
+}

@@ -1,0 +1,121 @@
+{
+  "id": "hou-yi",
+  "title": "Hou Yi and the ten suns",
+  "tradition": "chinese",
+  "tradition_name": "Chinese",
+  "region": "East Asia",
+  "people": "Chinese",
+  "period": null,
+  "standing": "living folk tradition and historical literature",
+  "care": null,
+  "wikipedia_url": "https://en.wikipedia.org/wiki/Hou_Yi",
+  "page": {
+    "title": "Hou Yi",
+    "url": "https://en.wikipedia.org/w/index.php?oldid=1380150203",
+    "revid": 1380150203,
+    "revised": "2026-10-14T02:14:03Z",
+    "fetched": "2026-12-30",
+    "dump": "2026-12-01"
+  },
+  "licence": "Source page: CC BY-SA 4.0, by the contributors to the Wikipedia page listed. No wording of the page is kept here.",
+  "summary": "Ten suns used to cross the sky in turn, until they came out together to play and scorched the earth. Emperor Yao sends the archer Hou Yi to stop them. Hou Yi reasons with them, then makes a show of threatening them, and at last shoots them down one after another, sparing the last for people's sake. He also defeats beasts that trouble humans. The gods give him a pill of immortality. While he is hunting, his apprentice Feng Meng breaks in to steal it, and his wife Chang'e swallows it and flies to the moon. In another version he turns tyrant and she drinks the elixir to stop him.",
+  "codes": [],
+  "labels": {
+    "booker": "overcoming the monster",
+    "thompson": [
+      "A",
+      "D",
+      "F"
+    ],
+    "journey": "no"
+  },
+  "pilot": {
+    "named": {
+      "who": "Hou Yi is a great archer in the service of Emperor Yao, and Chang'e is his wife.",
+      "where": "The story is set in an early world where ten suns and strange beasts trouble the people below.",
+      "wants": "Hou Yi wants to make the earth safe for people to live on.",
+      "obstacle": "The suns will not listen to him, and dangerous beasts roam the land.",
+      "repeats": "Each time one threat is ended the ruler sends him after another, while the home he leaves behind is open to thieves.",
+      "opening": "Hou Yi, a great archer, who is sent by Emperor Yao to rein in ten suns that are burning the earth and to hunt the beasts that trouble its people, while his wife Chang'e waits at home."
+    },
+    "masked": {
+      "who": "Someone is a great archer in the service of a ruler, and someone is his wife.",
+      "where": "The story is set in an early world where ten suns and strange beasts trouble the people below.",
+      "wants": "Someone wants to make the earth safe for people to live on.",
+      "obstacle": "The suns will not listen to him, and dangerous beasts roam the land.",
+      "repeats": "Each time one threat is ended the ruler sends him after another, while the home he leaves behind is open to thieves.",
+      "opening": "Someone, a great archer, who is sent by a ruler to rein in ten suns that are burning the earth and to hunt the beasts that trouble its people, while his wife someone waits at home."
+    }
+  },
+  "evidence": {
+    "page": {
+      "tag": "fact",
+      "source": "https://en.wikipedia.org/w/index.php?oldid=1380150203",
+      "date": "2026-12-30",
+      "reason": "The source of every field tagged fact."
+    },
+    "title": {
+      "tag": "fact"
+    },
+    "wikipedia_url": {
+      "tag": "fact"
+    },
+    "tradition": {
+      "tag": "judged",
+      "by": "a language model, writer writer-19",
+      "reason": "The lane's grouping of the page, see scripts/myths/candidates.json."
+    },
+    "tradition_name": {
+      "tag": "judged",
+      "by": "a language model, writer writer-19",
+      "reason": "As tradition."
+    },
+    "region": {
+      "tag": "judged",
+      "by": "a language model, writer writer-19",
+      "reason": "As tradition."
+    },
+    "people": {
+      "tag": "judged",
+      "by": "a language model, writer writer-19",
+      "reason": "Read off the page text by the writer; null when the text names none."
+    },
+    "period": {
+      "tag": "judged",
+      "by": "a language model, writer writer-19",
+      "reason": "Only when the page text states it."
+    },
+    "standing": {
+      "tag": "judged",
+      "by": "a language model, writer writer-19",
+      "reason": "The lane's note on whether the tradition is living; a caution, not a finding."
+    },
+    "care": {
+      "tag": "judged",
+      "by": "a language model, writer writer-19",
+      "reason": "The lane's caution for the tradition, plus what the writer found the page to say about sacred or restricted material."
+    },
+    "licence": {
+      "tag": "fact"
+    },
+    "summary": {
+      "tag": "judged",
+      "by": "a language model, writer writer-19",
+      "reason": "A writer's paraphrase of the page's lead and story sections, told to add nothing from elsewhere. Prompt: data/myths/asked/writer.md."
+    },
+    "codes": {
+      "tag": "fact",
+      "reason": "Tale-type and motif numbers the page itself states, each with the words that state it. A code Wikipedia gives is Wikipedia's claim about the index, not checked against the index."
+    },
+    "labels": {
+      "tag": "judged",
+      "by": "a language model, writer writer-19",
+      "reason": "The writer's own sorting into Booker's seven plots, Thompson's chapters and a journey shape. Labels only."
+    },
+    "pilot": {
+      "tag": "judged",
+      "by": "a language model, writer writer-19",
+      "reason": "The story restated as the opening situation of a series, and again with names masked, by the same writer from the same text."
+    }
+  }
+}

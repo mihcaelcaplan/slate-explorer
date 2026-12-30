@@ -1,0 +1,120 @@
+{
+  "id": "pania",
+  "title": "Pania of the Reef",
+  "tradition": "maori",
+  "tradition_name": "Māori",
+  "region": "Polynesia (Aotearoa New Zealand)",
+  "people": "Māori",
+  "period": null,
+  "standing": "living tradition; versions belong to particular iwi",
+  "care": "Narratives belong to iwi and hapū and differ between them. Only what the public page tells is used; tapu knowledge is not sought. This is a narrative of a living people; Māori narratives belong to particular tribes and kin groups and differ between them, and only the public account is used.",
+  "wikipedia_url": "https://en.wikipedia.org/wiki/Pania",
+  "page": {
+    "title": "Pania",
+    "url": "https://en.wikipedia.org/w/index.php?oldid=1356515769",
+    "revid": 1356515769,
+    "revised": "2026-05-28T06:18:11Z",
+    "fetched": "2026-12-30",
+    "dump": "2026-12-01"
+  },
+  "licence": "Source page: CC BY-SA 4.0, by the contributors to the Wikipedia page listed. No wording of the page is kept here.",
+  "summary": "Pania, a maiden of the sea, comes ashore each evening to rest by a stream. She watches Karitoki, a chief's son, drink there, and at last whispers a spell that makes him turn. They fall in love and marry in secret, but every morning she must go back to the sea or die. Nobody believes Karitoki's boasts about her. An elder tells him that swallowing cooked food would keep her from returning to the sea. He puts some in her mouth while she sleeps, but an owl's cry wakes her. She flees, and her people draw her under. Some say she can still be seen beneath the water, arms outstretched.",
+  "codes": [],
+  "labels": {
+    "booker": "tragedy",
+    "thompson": [
+      "C",
+      "T"
+    ],
+    "journey": "no"
+  },
+  "pilot": {
+    "named": {
+      "who": "Pania is a maiden of the sea, secretly married to Karitoki, a chief's son.",
+      "where": "They meet where a stream runs into a bay, between his village and her reef.",
+      "wants": "She wants to share her nights with him and keep her life in the sea.",
+      "obstacle": "She must return to the water every sunrise, and he wants to be believed and to keep her on land.",
+      "repeats": "She comes at dusk and leaves at dawn, he tells his friends about her, and nobody believes him.",
+      "opening": "Pania, a maiden of the sea, who is secretly married to Karitoki, a chief's son, and who comes to him each night but must return to her reef at sunrise, while he grows impatient to keep her on land."
+    },
+    "masked": {
+      "who": "Someone is a maiden of the sea, secretly married to someone, a chief's son.",
+      "where": "They meet where a stream runs into a bay, between his village and her reef.",
+      "wants": "She wants to share her nights with him and keep her life in the sea.",
+      "obstacle": "She must return to the water every sunrise, and he wants to be believed and to keep her on land.",
+      "repeats": "She comes at dusk and leaves at dawn, he tells his friends about her, and nobody believes him.",
+      "opening": "Someone, a maiden of the sea, who is secretly married to someone, a chief's son, and who comes to him each night but must return to her reef at sunrise, while he grows impatient to keep her on land."
+    }
+  },
+  "evidence": {
+    "page": {
+      "tag": "fact",
+      "source": "https://en.wikipedia.org/w/index.php?oldid=1356515769",
+      "date": "2026-12-30",
+      "reason": "The source of every field tagged fact."
+    },
+    "title": {
+      "tag": "fact"
+    },
+    "wikipedia_url": {
+      "tag": "fact"
+    },
+    "tradition": {
+      "tag": "judged",
+      "by": "a language model, writer writer-23",
+      "reason": "The lane's grouping of the page, see scripts/myths/candidates.json."
+    },
+    "tradition_name": {
+      "tag": "judged",
+      "by": "a language model, writer writer-23",
+      "reason": "As tradition."
+    },
+    "region": {
+      "tag": "judged",
+      "by": "a language model, writer writer-23",
+      "reason": "As tradition."
+    },
+    "people": {
+      "tag": "judged",
+      "by": "a language model, writer writer-23",
+      "reason": "Read off the page text by the writer; null when the text names none."
+    },
+    "period": {
+      "tag": "judged",
+      "by": "a language model, writer writer-23",
+      "reason": "Only when the page text states it."
+    },
+    "standing": {
+      "tag": "judged",
+      "by": "a language model, writer writer-23",
+      "reason": "The lane's note on whether the tradition is living; a caution, not a finding."
+    },
+    "care": {
+      "tag": "judged",
+      "by": "a language model, writer writer-23",
+      "reason": "The lane's caution for the tradition, plus what the writer found the page to say about sacred or restricted material."
+    },
+    "licence": {
+      "tag": "fact"
+    },
+    "summary": {
+      "tag": "judged",
+      "by": "a language model, writer writer-23",
+      "reason": "A writer's paraphrase of the page's lead and story sections, told to add nothing from elsewhere. Prompt: data/myths/asked/writer.md."
+    },
+    "codes": {
+      "tag": "fact",
+      "reason": "Tale-type and motif numbers the page itself states, each with the words that state it. A code Wikipedia gives is Wikipedia's claim about the index, not checked against the index."
+    },
+    "labels": {
+      "tag": "judged",
+      "by": "a language model, writer writer-23",
+      "reason": "The writer's own sorting into Booker's seven plots, Thompson's chapters and a journey shape. Labels only."
+    },
+    "pilot": {
+      "tag": "judged",
+      "by": "a language model, writer writer-23",
+      "reason": "The story restated as the opening situation of a series, and again with names masked, by the same writer from the same text."
+    }
+  }
+}

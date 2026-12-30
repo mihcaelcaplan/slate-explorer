@@ -1,0 +1,121 @@
+{
+  "id": "simcheongga",
+  "title": "Simcheongga",
+  "tradition": "korean",
+  "tradition_name": "Korean",
+  "region": "East Asia",
+  "people": "Korean",
+  "period": "recorded in the time of King Sunjo of Joseon; exact date of the sung version unknown",
+  "standing": "living tradition; several are shamanic ritual narratives still performed",
+  "care": "The bonpuri and Bari narratives are sung in shamanic rites. Described from public encyclopaedic text only.",
+  "wikipedia_url": "https://en.wikipedia.org/wiki/Simcheongga",
+  "page": {
+    "title": "Simcheongga",
+    "url": "https://en.wikipedia.org/w/index.php?oldid=1332623751",
+    "revid": 1332623751,
+    "revised": "2026-01-12T22:21:29Z",
+    "fetched": "2026-12-30",
+    "dump": "2026-12-01"
+  },
+  "licence": "Source page: CC BY-SA 4.0, by the contributors to the Wikipedia page listed. No wording of the page is kept here.",
+  "summary": "Simcheong is the daughter of Sim Hak-Gyu, a blind man whom people call Sim-Bongsa. The two are ordinary people living a hard life in the late Joseon period, and it falls to Simcheong to look after her father. The tale, sung in five acts, passes through much sorrow and hardship. At its high point Sim-Bongsa gets his sight back. After him, other blind people recover their sight as well, and the story closes in celebration, with people who had been at a disadvantage coming through their troubles to a happy end.",
+  "codes": [],
+  "labels": {
+    "booker": "rebirth",
+    "thompson": [
+      "L",
+      "F",
+      "P"
+    ],
+    "journey": "no"
+  },
+  "pilot": {
+    "named": {
+      "who": "Simcheong is a daughter, and Sim Hak-Gyu is the blind father she looks after.",
+      "where": "The world of ordinary people in the late Joseon Dynasty.",
+      "wants": "Simcheong wants to take care of her father through their hard life.",
+      "obstacle": "He cannot see, and they live among the disadvantaged with many hardships to face.",
+      "repeats": "Each day brings another hardship that the daughter must meet for both of them.",
+      "opening": "Simcheong, a young woman of the ordinary people in the late Joseon Dynasty, who has to take care of her blind father, Sim Hak-Gyu, as the two of them face one hardship after another in their difficult daily life."
+    },
+    "masked": {
+      "who": "Someone is a daughter, and someone is the blind father she looks after.",
+      "where": "The world of ordinary people in the late years of an old kingdom.",
+      "wants": "Someone wants to take care of her father through their hard life.",
+      "obstacle": "He cannot see, and they live among the disadvantaged with many hardships to face.",
+      "repeats": "Each day brings another hardship that the daughter must meet for both of them.",
+      "opening": "Someone, a young woman of the ordinary people in the late years of an old kingdom, who has to take care of her blind father, someone, as the two of them face one hardship after another in their difficult daily life."
+    }
+  },
+  "evidence": {
+    "page": {
+      "tag": "fact",
+      "source": "https://en.wikipedia.org/w/index.php?oldid=1332623751",
+      "date": "2026-12-30",
+      "reason": "The source of every field tagged fact."
+    },
+    "title": {
+      "tag": "fact"
+    },
+    "wikipedia_url": {
+      "tag": "fact"
+    },
+    "tradition": {
+      "tag": "judged",
+      "by": "a language model, writer writer-21",
+      "reason": "The lane's grouping of the page, see scripts/myths/candidates.json."
+    },
+    "tradition_name": {
+      "tag": "judged",
+      "by": "a language model, writer writer-21",
+      "reason": "As tradition."
+    },
+    "region": {
+      "tag": "judged",
+      "by": "a language model, writer writer-21",
+      "reason": "As tradition."
+    },
+    "people": {
+      "tag": "judged",
+      "by": "a language model, writer writer-21",
+      "reason": "Read off the page text by the writer; null when the text names none."
+    },
+    "period": {
+      "tag": "judged",
+      "by": "a language model, writer writer-21",
+      "reason": "Only when the page text states it."
+    },
+    "standing": {
+      "tag": "judged",
+      "by": "a language model, writer writer-21",
+      "reason": "The lane's note on whether the tradition is living; a caution, not a finding."
+    },
+    "care": {
+      "tag": "judged",
+      "by": "a language model, writer writer-21",
+      "reason": "The lane's caution for the tradition, plus what the writer found the page to say about sacred or restricted material."
+    },
+    "licence": {
+      "tag": "fact"
+    },
+    "summary": {
+      "tag": "judged",
+      "by": "a language model, writer writer-21",
+      "reason": "A writer's paraphrase of the page's lead and story sections, told to add nothing from elsewhere. Prompt: data/myths/asked/writer.md."
+    },
+    "codes": {
+      "tag": "fact",
+      "reason": "Tale-type and motif numbers the page itself states, each with the words that state it. A code Wikipedia gives is Wikipedia's claim about the index, not checked against the index."
+    },
+    "labels": {
+      "tag": "judged",
+      "by": "a language model, writer writer-21",
+      "reason": "The writer's own sorting into Booker's seven plots, Thompson's chapters and a journey shape. Labels only."
+    },
+    "pilot": {
+      "tag": "judged",
+      "by": "a language model, writer writer-21",
+      "reason": "The story restated as the opening situation of a series, and again with names masked, by the same writer from the same text."
+    }
+  }
+}

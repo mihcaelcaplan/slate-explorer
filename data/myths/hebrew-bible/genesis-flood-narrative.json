@@ -1,0 +1,120 @@
+{
+  "id": "genesis-flood-narrative",
+  "title": "The Genesis flood narrative",
+  "tradition": "hebrew-bible",
+  "tradition_name": "Hebrew Bible and Jewish narrative",
+  "region": "West Asia",
+  "people": "Hebrew",
+  "period": "probably around the 5th century BCE, from older Mesopotamian traditions",
+  "standing": "living sacred scripture in Judaism, Christianity and, in part, Islam",
+  "care": "Sacred scripture for living religions. Described from public encyclopaedic text only, as narrative. This is sacred scripture for living religions and is described here only as narrative.",
+  "wikipedia_url": "https://en.wikipedia.org/wiki/Genesis_flood_narrative",
+  "page": {
+    "title": "Genesis flood narrative",
+    "url": "https://en.wikipedia.org/w/index.php?oldid=1386492614",
+    "revid": 1386492614,
+    "revised": "2026-11-18T21:26:35Z",
+    "fetched": "2026-12-30",
+    "dump": "2026-12-01"
+  },
+  "licence": "Source page: CC BY-SA 4.0, by the contributors to the Wikipedia page listed. No wording of the page is kept here.",
+  "summary": "Ten generations after Adam, God sees that the earth is full of violence and that people think only of evil, and decides to destroy what he has made. He finds one righteous man, Noah, tells him of the plan and has him build an ark. Noah goes aboard with his companions and the animals. Rain falls for forty days, the mountains are covered, and everything outside the ark dies. The waters slowly sink and the ark settles on the mountains of Ararat. Once the ground is dry Noah offers a sacrifice, and God promises never to end all life by flood again.",
+  "codes": [],
+  "labels": {
+    "booker": "rebirth",
+    "thompson": [
+      "A",
+      "Q"
+    ],
+    "journey": "partly"
+  },
+  "pilot": {
+    "named": {
+      "who": "Noah is a righteous man whom God trusts with a warning, and he leads the people and animals in his care.",
+      "where": "The story is set on an early earth full of violence, and then aboard an ark on a sea that covers the mountains.",
+      "wants": "Noah wants to follow God's instructions and bring everyone aboard safely through the flood.",
+      "obstacle": "The water destroys all other life and takes many months to go down.",
+      "repeats": "Day after day he must keep people and animals alive and watch for dry land.",
+      "opening": "Noah, a righteous man in a violent age, who is warned by God of a flood that will cover the earth and must build an ark to carry people and animals until dry land appears again."
+    },
+    "masked": {
+      "who": "Someone is a righteous man whom someone trusts with a warning, and he leads the people and animals in his care.",
+      "where": "The story is set on an early earth full of violence, and then aboard a great boat on a sea that covers the mountains.",
+      "wants": "Someone wants to follow someone's instructions and bring everyone aboard safely through the flood.",
+      "obstacle": "The water destroys all other life and takes many months to go down.",
+      "repeats": "Day after day he must keep people and animals alive and watch for dry land.",
+      "opening": "Someone, a righteous man in a violent age, who is warned by someone of a flood that will cover the earth and must build a great boat to carry people and animals until dry land appears again."
+    }
+  },
+  "evidence": {
+    "page": {
+      "tag": "fact",
+      "source": "https://en.wikipedia.org/w/index.php?oldid=1386492614",
+      "date": "2026-12-30",
+      "reason": "The source of every field tagged fact."
+    },
+    "title": {
+      "tag": "fact"
+    },
+    "wikipedia_url": {
+      "tag": "fact"
+    },
+    "tradition": {
+      "tag": "judged",
+      "by": "a language model, writer writer-19",
+      "reason": "The lane's grouping of the page, see scripts/myths/candidates.json."
+    },
+    "tradition_name": {
+      "tag": "judged",
+      "by": "a language model, writer writer-19",
+      "reason": "As tradition."
+    },
+    "region": {
+      "tag": "judged",
+      "by": "a language model, writer writer-19",
+      "reason": "As tradition."
+    },
+    "people": {
+      "tag": "judged",
+      "by": "a language model, writer writer-19",
+      "reason": "Read off the page text by the writer; null when the text names none."
+    },
+    "period": {
+      "tag": "judged",
+      "by": "a language model, writer writer-19",
+      "reason": "Only when the page text states it."
+    },
+    "standing": {
+      "tag": "judged",
+      "by": "a language model, writer writer-19",
+      "reason": "The lane's note on whether the tradition is living; a caution, not a finding."
+    },
+    "care": {
+      "tag": "judged",
+      "by": "a language model, writer writer-19",
+      "reason": "The lane's caution for the tradition, plus what the writer found the page to say about sacred or restricted material."
+    },
+    "licence": {
+      "tag": "fact"
+    },
+    "summary": {
+      "tag": "judged",
+      "by": "a language model, writer writer-19",
+      "reason": "A writer's paraphrase of the page's lead and story sections, told to add nothing from elsewhere. Prompt: data/myths/asked/writer.md."
+    },
+    "codes": {
+      "tag": "fact",
+      "reason": "Tale-type and motif numbers the page itself states, each with the words that state it. A code Wikipedia gives is Wikipedia's claim about the index, not checked against the index."
+    },
+    "labels": {
+      "tag": "judged",
+      "by": "a language model, writer writer-19",
+      "reason": "The writer's own sorting into Booker's seven plots, Thompson's chapters and a journey shape. Labels only."
+    },
+    "pilot": {
+      "tag": "judged",
+      "by": "a language model, writer writer-19",
+      "reason": "The story restated as the opening situation of a series, and again with names masked, by the same writer from the same text."
+    }
+  }
+}

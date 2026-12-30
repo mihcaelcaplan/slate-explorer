@@ -1,0 +1,120 @@
+{
+  "id": "fereydun",
+  "title": "Fereydun and Azhi Dahaka",
+  "tradition": "persian",
+  "tradition_name": "Persian",
+  "region": "Iran and Central Asia",
+  "people": "Iranian (Zoroastrian and Persian)",
+  "period": "told in the Avesta, later Middle Persian texts and the 11th-century Shahnameh",
+  "standing": "historical literature, still widely recited",
+  "care": "The text says the Avesta, where he appears, is the sacred book of Zoroastrians, and that details differ between the sources.",
+  "wikipedia_url": "https://en.wikipedia.org/wiki/Fereydun",
+  "page": {
+    "title": "Fereydun",
+    "url": "https://en.wikipedia.org/w/index.php?oldid=1387993264",
+    "revid": 1387993264,
+    "revised": "2026-11-26T07:28:47Z",
+    "fetched": "2026-12-30",
+    "dump": "2026-12-01"
+  },
+  "licence": "Source page: CC BY-SA 4.0, by the contributors to the Wikipedia page listed. No wording of the page is kept here.",
+  "summary": "Fereydun, a fighter and healer with powers of transformation, seeks to defeat Azhi Dahaka, a three-headed, six-eyed dragon made to destroy the good world. He asks Anahita, goddess of the waters, for her blessing and overcomes him. In the Avesta he kills the dragon; in later texts Ahura Mazda stops him, lest noxious creatures pour from the corpse, so Fereydun chains him in a cave atop Mount Damavand until the end of days. Fereydun reigns five hundred years, then divides the world among his sons Salm, Tur and Iraj. The elder two murder Iraj. Fereydun hides and raises Iraj's line, and its descendant Manuchehr kills both brothers in revenge.",
+  "codes": [],
+  "labels": {
+    "booker": "overcoming the monster",
+    "thompson": [
+      "B",
+      "D"
+    ],
+    "journey": "no"
+  },
+  "pilot": {
+    "named": {
+      "who": "Fereydun, a warrior, healer and shape-changer, the goddess Anahita whose blessing he seeks, and the three-headed dragon Azhi Dahaka.",
+      "where": "Iran in mythical times, from the citadel of the dragon to Mount Damavand.",
+      "wants": "Fereydun wants to defeat the dragon that was made to ruin the good world.",
+      "obstacle": "The dragon is the strongest creature of the evil spirit, and it too honours the same goddess.",
+      "repeats": "Fereydun uses his powers of healing and transformation against another demon, spell or wound dealt by a dragon.",
+      "opening": "Fereydun, a warrior and healer of Iran long ago who can change his own shape and that of others, and who asks the goddess Anahita to bless his fight against Azhi Dahaka, a three-headed dragon bent on destroying the world."
+    },
+    "masked": {
+      "who": "Someone, a warrior, healer and shape-changer, the goddess someone whose blessing he seeks, and the three-headed dragon someone.",
+      "where": "Somewhere in mythical times, from the citadel of the dragon to somewhere.",
+      "wants": "Someone wants to defeat the dragon that was made to ruin the good world.",
+      "obstacle": "The dragon is the strongest creature of the evil spirit, and it too honours the same goddess.",
+      "repeats": "Someone uses his powers of healing and transformation against another demon, spell or wound dealt by a dragon.",
+      "opening": "Someone, a warrior and healer of somewhere long ago who can change his own shape and that of others, and who asks the goddess someone to bless his fight against someone, a three-headed dragon bent on destroying the world."
+    }
+  },
+  "evidence": {
+    "page": {
+      "tag": "fact",
+      "source": "https://en.wikipedia.org/w/index.php?oldid=1387993264",
+      "date": "2026-12-30",
+      "reason": "The source of every field tagged fact."
+    },
+    "title": {
+      "tag": "fact"
+    },
+    "wikipedia_url": {
+      "tag": "fact"
+    },
+    "tradition": {
+      "tag": "judged",
+      "by": "a language model, writer writer-08",
+      "reason": "The lane's grouping of the page, see scripts/myths/candidates.json."
+    },
+    "tradition_name": {
+      "tag": "judged",
+      "by": "a language model, writer writer-08",
+      "reason": "As tradition."
+    },
+    "region": {
+      "tag": "judged",
+      "by": "a language model, writer writer-08",
+      "reason": "As tradition."
+    },
+    "people": {
+      "tag": "judged",
+      "by": "a language model, writer writer-08",
+      "reason": "Read off the page text by the writer; null when the text names none."
+    },
+    "period": {
+      "tag": "judged",
+      "by": "a language model, writer writer-08",
+      "reason": "Only when the page text states it."
+    },
+    "standing": {
+      "tag": "judged",
+      "by": "a language model, writer writer-08",
+      "reason": "The lane's note on whether the tradition is living; a caution, not a finding."
+    },
+    "care": {
+      "tag": "judged",
+      "by": "a language model, writer writer-08",
+      "reason": "The lane's caution for the tradition, plus what the writer found the page to say about sacred or restricted material."
+    },
+    "licence": {
+      "tag": "fact"
+    },
+    "summary": {
+      "tag": "judged",
+      "by": "a language model, writer writer-08",
+      "reason": "A writer's paraphrase of the page's lead and story sections, told to add nothing from elsewhere. Prompt: data/myths/asked/writer.md."
+    },
+    "codes": {
+      "tag": "fact",
+      "reason": "Tale-type and motif numbers the page itself states, each with the words that state it. A code Wikipedia gives is Wikipedia's claim about the index, not checked against the index."
+    },
+    "labels": {
+      "tag": "judged",
+      "by": "a language model, writer writer-08",
+      "reason": "The writer's own sorting into Booker's seven plots, Thompson's chapters and a journey shape. Labels only."
+    },
+    "pilot": {
+      "tag": "judged",
+      "by": "a language model, writer writer-08",
+      "reason": "The story restated as the opening situation of a series, and again with names masked, by the same writer from the same text."
+    }
+  }
+}

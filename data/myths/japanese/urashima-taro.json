@@ -1,0 +1,143 @@
+{
+  "id": "urashima-taro",
+  "title": "Urashima Tarō",
+  "tradition": "japanese",
+  "tradition_name": "Japanese",
+  "region": "East Asia",
+  "people": "Japanese",
+  "period": "8th century in its earliest form",
+  "standing": "living tradition (Shinto narratives) and folk tales",
+  "care": "Kojiki and Nihon Shoki narratives remain part of Shinto. Described from public encyclopaedic text only.",
+  "wikipedia_url": "https://en.wikipedia.org/wiki/Urashima_Tarō",
+  "page": {
+    "title": "Urashima Tarō",
+    "url": "https://en.wikipedia.org/w/index.php?oldid=1386465954",
+    "revid": 1386465954,
+    "revised": "2026-11-18T18:17:08Z",
+    "fetched": "2026-12-30",
+    "dump": "2026-12-01"
+  },
+  "licence": "Source page: CC BY-SA 4.0, by the contributors to the Wikipedia page listed. No wording of the page is kept here.",
+  "summary": "Urashima Tarō, a young fisherman, rescues a small turtle from children who are hurting it. A day later a much larger turtle tells him that he saved the sea emperor's daughter, and carries him down to the undersea Dragon Palace. He meets the princess Otohime and stays three days. Missing his old mother, he asks to leave, and Otohime gives him a box that has to stay shut. At home everyone he knew is gone, for three hundred years have passed. In his grief he opens the box. White smoke pours out and he becomes an old man, since the box had held his old age.",
+  "codes": [
+    {
+      "system": "ATU",
+      "code": "681",
+      "stated": "Từ Thức's story is collected in Truyền kỳ mạn lục by Nguyễn Dữ. The tale of Urashima Taro holds many similarities with tales of the international catalogue Aarne–Thompson–Uther Index, grouped under type ATU 681, \"The Relativity of Time\".",
+      "where": "text",
+      "source": "https://en.wikipedia.org/w/index.php?oldid=1386465954"
+    },
+    {
+      "system": "ATU",
+      "code": "460",
+      "stated": "In it, Tarō is a schoolboy given to making up stories who is trying to grow a turtle to 99 cm, at which point he believes it will take him to the Dragon Palace. See also , JAMSTEC's autonomous underwater vehicle capable of diving up to dept",
+      "where": "text",
+      "source": "https://en.wikipedia.org/w/index.php?oldid=1386465954"
+    },
+    {
+      "system": "ATU",
+      "code": "650",
+      "stated": "In it, Tarō is a schoolboy given to making up stories who is trying to grow a turtle to 99 cm, at which point he believes it will take him to the Dragon Palace. See also , JAMSTEC's autonomous underwater vehicle capable of diving up to dept",
+      "where": "text",
+      "source": "https://en.wikipedia.org/w/index.php?oldid=1386465954"
+    }
+  ],
+  "labels": {
+    "booker": "voyage and return",
+    "thompson": [
+      "F",
+      "C",
+      "D"
+    ],
+    "journey": "yes"
+  },
+  "pilot": {
+    "named": {
+      "who": "Urashima Tarō is a young fisherman and the guest of Otohime, the sea emperor's daughter.",
+      "where": "The story is set in a Japanese fishing village and a palace on the sea floor.",
+      "wants": "He wants to enjoy the palace and still go home to his ageing mother.",
+      "obstacle": "Time runs differently under the sea, and he does not know how much is passing on land.",
+      "repeats": "Each day the palace shows him a new wonder while the thought of home pulls at him.",
+      "opening": "Urashima Tarō, a young fisherman who saves a turtle and is carried to a palace under the sea, who lives there as the guest of a princess while far more time than he knows passes in his village."
+    },
+    "masked": {
+      "who": "Someone is a young fisherman and the guest of someone, the sea emperor's daughter.",
+      "where": "The story is set in a group's fishing village and a palace on the sea floor.",
+      "wants": "He wants to enjoy the palace and still go home to his ageing mother.",
+      "obstacle": "Time runs differently under the sea, and he does not know how much is passing on land.",
+      "repeats": "Each day the palace shows him a new wonder while the thought of home pulls at him.",
+      "opening": "Someone, a young fisherman who saves a turtle and is carried to a palace under the sea, who lives there as the guest of a princess while far more time than he knows passes in his village."
+    }
+  },
+  "evidence": {
+    "page": {
+      "tag": "fact",
+      "source": "https://en.wikipedia.org/w/index.php?oldid=1386465954",
+      "date": "2026-12-30",
+      "reason": "The source of every field tagged fact."
+    },
+    "title": {
+      "tag": "fact"
+    },
+    "wikipedia_url": {
+      "tag": "fact"
+    },
+    "tradition": {
+      "tag": "judged",
+      "by": "a language model, writer writer-10",
+      "reason": "The lane's grouping of the page, see scripts/myths/candidates.json."
+    },
+    "tradition_name": {
+      "tag": "judged",
+      "by": "a language model, writer writer-10",
+      "reason": "As tradition."
+    },
+    "region": {
+      "tag": "judged",
+      "by": "a language model, writer writer-10",
+      "reason": "As tradition."
+    },
+    "people": {
+      "tag": "judged",
+      "by": "a language model, writer writer-10",
+      "reason": "Read off the page text by the writer; null when the text names none."
+    },
+    "period": {
+      "tag": "judged",
+      "by": "a language model, writer writer-10",
+      "reason": "Only when the page text states it."
+    },
+    "standing": {
+      "tag": "judged",
+      "by": "a language model, writer writer-10",
+      "reason": "The lane's note on whether the tradition is living; a caution, not a finding."
+    },
+    "care": {
+      "tag": "judged",
+      "by": "a language model, writer writer-10",
+      "reason": "The lane's caution for the tradition, plus what the writer found the page to say about sacred or restricted material."
+    },
+    "licence": {
+      "tag": "fact"
+    },
+    "summary": {
+      "tag": "judged",
+      "by": "a language model, writer writer-10",
+      "reason": "A writer's paraphrase of the page's lead and story sections, told to add nothing from elsewhere. Prompt: data/myths/asked/writer.md."
+    },
+    "codes": {
+      "tag": "fact",
+      "reason": "Tale-type and motif numbers the page itself states, each with the words that state it. A code Wikipedia gives is Wikipedia's claim about the index, not checked against the index."
+    },
+    "labels": {
+      "tag": "judged",
+      "by": "a language model, writer writer-10",
+      "reason": "The writer's own sorting into Booker's seven plots, Thompson's chapters and a journey shape. Labels only."
+    },
+    "pilot": {
+      "tag": "judged",
+      "by": "a language model, writer writer-10",
+      "reason": "The story restated as the opening situation of a series, and again with names masked, by the same writer from the same text."
+    }
+  }
+}

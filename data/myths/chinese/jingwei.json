@@ -1,0 +1,120 @@
+{
+  "id": "jingwei",
+  "title": "Jingwei fills the sea",
+  "tradition": "chinese",
+  "tradition_name": "Chinese",
+  "region": "East Asia",
+  "people": "Chinese",
+  "period": null,
+  "standing": "living folk tradition and historical literature",
+  "care": null,
+  "wikipedia_url": "https://en.wikipedia.org/wiki/Jingwei",
+  "page": {
+    "title": "Jingwei",
+    "url": "https://en.wikipedia.org/w/index.php?oldid=1365802046",
+    "revid": 1365802046,
+    "revised": "2026-07-24T13:50:57Z",
+    "fetched": "2026-12-30",
+    "dump": "2026-12-01"
+  },
+  "licence": "Source page: CC BY-SA 4.0, by the contributors to the Wikipedia page listed. No wording of the page is kept here.",
+  "summary": "Nüwa, a daughter of Yandi, is playing in the Eastern Sea when she drowns. She does not simply vanish but is changed into a bird named Jingwei. The bird resolves to fill in the sea that took her life. Again and again she picks up a twig or a pebble, carries it out in her beak and drops it into the water, and she never stops. The poet Tao Qian later set her beside Xingtian, another figure who keeps struggling after disaster, and wrote of how neither of them is able to break free from the past.",
+  "codes": [],
+  "labels": {
+    "booker": "none of these",
+    "thompson": [
+      "D",
+      "W"
+    ],
+    "journey": "no"
+  },
+  "pilot": {
+    "named": {
+      "who": "Jingwei is a bird who was once Nüwa, the daughter of Yandi.",
+      "where": "The story is set on the shore and over the waters of the Eastern Sea.",
+      "wants": "She wants to fill up the sea in which she drowned.",
+      "obstacle": "The sea is vast, and she can carry only one twig or pebble at a time.",
+      "repeats": "Every day she gathers another twig or pebble, flies out and drops it into the water.",
+      "opening": "Jingwei, a bird who was once Yandi's daughter Nüwa and drowned while playing in the Eastern Sea, and who now carries twigs and pebbles out over the water one at a time, determined to fill it in."
+    },
+    "masked": {
+      "who": "Someone is a bird who was once someone, the daughter of someone.",
+      "where": "The story is set on the shore and over the waters of somewhere, a sea.",
+      "wants": "She wants to fill up the sea in which she drowned.",
+      "obstacle": "The sea is vast, and she can carry only one twig or pebble at a time.",
+      "repeats": "Every day she gathers another twig or pebble, flies out and drops it into the water.",
+      "opening": "Someone, a bird who was once someone's daughter someone and drowned while playing in somewhere, a sea, and who now carries twigs and pebbles out over the water one at a time, determined to fill it in."
+    }
+  },
+  "evidence": {
+    "page": {
+      "tag": "fact",
+      "source": "https://en.wikipedia.org/w/index.php?oldid=1365802046",
+      "date": "2026-12-30",
+      "reason": "The source of every field tagged fact."
+    },
+    "title": {
+      "tag": "fact"
+    },
+    "wikipedia_url": {
+      "tag": "fact"
+    },
+    "tradition": {
+      "tag": "judged",
+      "by": "a language model, writer writer-20",
+      "reason": "The lane's grouping of the page, see scripts/myths/candidates.json."
+    },
+    "tradition_name": {
+      "tag": "judged",
+      "by": "a language model, writer writer-20",
+      "reason": "As tradition."
+    },
+    "region": {
+      "tag": "judged",
+      "by": "a language model, writer writer-20",
+      "reason": "As tradition."
+    },
+    "people": {
+      "tag": "judged",
+      "by": "a language model, writer writer-20",
+      "reason": "Read off the page text by the writer; null when the text names none."
+    },
+    "period": {
+      "tag": "judged",
+      "by": "a language model, writer writer-20",
+      "reason": "Only when the page text states it."
+    },
+    "standing": {
+      "tag": "judged",
+      "by": "a language model, writer writer-20",
+      "reason": "The lane's note on whether the tradition is living; a caution, not a finding."
+    },
+    "care": {
+      "tag": "judged",
+      "by": "a language model, writer writer-20",
+      "reason": "The lane's caution for the tradition, plus what the writer found the page to say about sacred or restricted material."
+    },
+    "licence": {
+      "tag": "fact"
+    },
+    "summary": {
+      "tag": "judged",
+      "by": "a language model, writer writer-20",
+      "reason": "A writer's paraphrase of the page's lead and story sections, told to add nothing from elsewhere. Prompt: data/myths/asked/writer.md."
+    },
+    "codes": {
+      "tag": "fact",
+      "reason": "Tale-type and motif numbers the page itself states, each with the words that state it. A code Wikipedia gives is Wikipedia's claim about the index, not checked against the index."
+    },
+    "labels": {
+      "tag": "judged",
+      "by": "a language model, writer writer-20",
+      "reason": "The writer's own sorting into Booker's seven plots, Thompson's chapters and a journey shape. Labels only."
+    },
+    "pilot": {
+      "tag": "judged",
+      "by": "a language model, writer writer-20",
+      "reason": "The story restated as the opening situation of a series, and again with names masked, by the same writer from the same text."
+    }
+  }
+}

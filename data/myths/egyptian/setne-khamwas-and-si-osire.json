@@ -1,0 +1,121 @@
+{
+  "id": "setne-khamwas-and-si-osire",
+  "title": "Setne Khamwas and Si-Osire (Setne II)",
+  "tradition": "egyptian",
+  "tradition_name": "Egyptian",
+  "region": "North Africa",
+  "people": "Egyptian",
+  "period": "Known from a papyrus of Roman Egypt",
+  "standing": "historical",
+  "care": null,
+  "wikipedia_url": "https://en.wikipedia.org/wiki/Setne_Khamwas_and_Si-Osire",
+  "page": {
+    "title": "Setne Khamwas and Si-Osire",
+    "url": "https://en.wikipedia.org/w/index.php?oldid=1373972013",
+    "revid": 1373972013,
+    "revised": "2026-09-09T01:55:22Z",
+    "fetched": "2026-12-30",
+    "dump": "2026-12-01"
+  },
+  "licence": "Source page: CC BY-SA 4.0, by the contributors to the Wikipedia page listed. No wording of the page is kept here.",
+  "summary": "Setne, Ramesses II's scholarly son, and his wife Mehusekhe pray for a son and are given Si-Osire, a boy of astonishing gifts. When Setne envies a rich man's grand funeral over a poor man's lonely one, the boy leads him through the halls of the dead. There the poor man stands honoured beside Osiris, while the rich man suffers with a gate turning on his eye, because deeds are weighed after death. At twelve, Si-Osire answers a Kushite chieftain's challenge to read a sealed letter. He proves to be a magician of an earlier age, returned to save Egypt, and vanishes. The couple later have another son.",
+  "codes": [],
+  "labels": {
+    "booker": "voyage and return",
+    "thompson": [
+      "E",
+      "Q",
+      "D"
+    ],
+    "journey": "yes"
+  },
+  "pilot": {
+    "named": {
+      "who": "Setne is a scholar prince, and Si-Osire is his young son with extraordinary powers.",
+      "where": "The story is set at the royal court of Egypt and in the Duat, the land of the dead.",
+      "wants": "Setne wants to understand his son and the truths the boy can show him.",
+      "obstacle": "The boy is hiding who he really is, and a foreign magician threatens the kingdom.",
+      "repeats": "The father judges something by how it looks, and the son shows him what lies behind it.",
+      "opening": "Setne, a scholar prince of Egypt whose long-awaited son Si-Osire astonishes his tutors, leads his father through the halls of the dead, and at twelve must defend the kingdom against a foreign magician's challenge."
+    },
+    "masked": {
+      "who": "Someone is a scholar prince, and someone is his young son with extraordinary powers.",
+      "where": "The story is set at the royal court of somewhere and in somewhere, the land of the dead.",
+      "wants": "Someone wants to understand his son and the truths the boy can show him.",
+      "obstacle": "The boy is hiding who he really is, and a foreign magician threatens the kingdom.",
+      "repeats": "The father judges something by how it looks, and the son shows him what lies behind it.",
+      "opening": "Someone, a scholar prince of somewhere whose long-awaited son someone astonishes his tutors, leads his father through the halls of the dead, and at twelve must defend the kingdom against a foreign magician's challenge."
+    }
+  },
+  "evidence": {
+    "page": {
+      "tag": "fact",
+      "source": "https://en.wikipedia.org/w/index.php?oldid=1373972013",
+      "date": "2026-12-30",
+      "reason": "The source of every field tagged fact."
+    },
+    "title": {
+      "tag": "fact"
+    },
+    "wikipedia_url": {
+      "tag": "fact"
+    },
+    "tradition": {
+      "tag": "judged",
+      "by": "a language model, writer writer-20",
+      "reason": "The lane's grouping of the page, see scripts/myths/candidates.json."
+    },
+    "tradition_name": {
+      "tag": "judged",
+      "by": "a language model, writer writer-20",
+      "reason": "As tradition."
+    },
+    "region": {
+      "tag": "judged",
+      "by": "a language model, writer writer-20",
+      "reason": "As tradition."
+    },
+    "people": {
+      "tag": "judged",
+      "by": "a language model, writer writer-20",
+      "reason": "Read off the page text by the writer; null when the text names none."
+    },
+    "period": {
+      "tag": "judged",
+      "by": "a language model, writer writer-20",
+      "reason": "Only when the page text states it."
+    },
+    "standing": {
+      "tag": "judged",
+      "by": "a language model, writer writer-20",
+      "reason": "The lane's note on whether the tradition is living; a caution, not a finding."
+    },
+    "care": {
+      "tag": "judged",
+      "by": "a language model, writer writer-20",
+      "reason": "The lane's caution for the tradition, plus what the writer found the page to say about sacred or restricted material."
+    },
+    "licence": {
+      "tag": "fact"
+    },
+    "summary": {
+      "tag": "judged",
+      "by": "a language model, writer writer-20",
+      "reason": "A writer's paraphrase of the page's lead and story sections, told to add nothing from elsewhere. Prompt: data/myths/asked/writer.md."
+    },
+    "codes": {
+      "tag": "fact",
+      "reason": "Tale-type and motif numbers the page itself states, each with the words that state it. A code Wikipedia gives is Wikipedia's claim about the index, not checked against the index."
+    },
+    "labels": {
+      "tag": "judged",
+      "by": "a language model, writer writer-20",
+      "reason": "The writer's own sorting into Booker's seven plots, Thompson's chapters and a journey shape. Labels only."
+    },
+    "pilot": {
+      "tag": "judged",
+      "by": "a language model, writer writer-20",
+      "reason": "The story restated as the opening situation of a series, and again with names masked, by the same writer from the same text."
+    }
+  }
+}

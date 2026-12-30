@@ -1,0 +1,119 @@
+{
+  "id": "djang-kawu",
+  "title": "The Djang'kawu",
+  "tradition": "aboriginal-australian",
+  "tradition_name": "Aboriginal Australian",
+  "region": "Australia",
+  "people": "Yolngu (Dhuwa moiety), Arnhem Land",
+  "period": null,
+  "standing": "living traditions of many distinct peoples; much is held by custodians",
+  "care": "Many stories are owned by particular peoples and custodians, and some knowledge is secret or restricted by gender or initiation. Only publicly told versions on the public page are used; where a page says material is secret or restricted, it is left out and the record says so. Each record names the people the page names. This is a creation story of the living Yolngu people, tied to ceremonial law and hidden sacred objects; only what the public page tells is used here.",
+  "wikipedia_url": "https://en.wikipedia.org/wiki/Djang'kawu",
+  "page": {
+    "title": "Djang'kawu",
+    "url": "https://en.wikipedia.org/w/index.php?oldid=1329158073",
+    "revid": 1329158073,
+    "revised": "2025-12-24T02:50:20Z",
+    "fetched": "2026-12-30",
+    "dump": "2026-12-01"
+  },
+  "licence": "Source page: CC BY-SA 4.0, by the contributors to the Wikipedia page listed. No wording of the page is kept here.",
+  "summary": "Three siblings, two sisters and a brother, cross the sea at night by canoe from the island of Baralku, following the Morning Star, and land at Yalangbara. The sisters, Bitjiwurrurru and Madalatj, look after ceremonial law. Along their way they make freshwater wells by driving digging sticks into the sand, and the sticks become plants while other belongings become features of the land. At Balma the sisters bear the first people of the Rirratjingu clan and hold the first ngarra ceremony. They meet Makassans cooking trepang and ask them to go. Then they travel on westwards, giving birth to more clans of the Dhuwa moiety.",
+  "codes": [],
+  "labels": {
+    "booker": "none of these",
+    "thompson": [
+      "A"
+    ],
+    "journey": "no"
+  },
+  "pilot": {
+    "named": {
+      "who": "The Djang'kawu are two sisters, Bitjiwurrurru and Madalatj, and their brother, who are creation ancestors.",
+      "where": "The coast and dunes around Yalangbara, in a land that is still being made.",
+      "wants": "They want to shape the land, fill it with plants and animals, and bring its first clans into being.",
+      "obstacle": "The land lies unformed and without fresh water, and on one island strangers are already camped.",
+      "repeats": "At each stop on the way west they make wells and living things, found a new clan, and move on.",
+      "opening": "The Djang'kawu, two sisters and a brother, who cross the sea by canoe under the Morning Star and travel westwards through an unformed land, making wells, plants and rocks and giving birth to its first clans."
+    },
+    "masked": {
+      "who": "Someone and someone are two sisters who travel with their brother, and all three are creation ancestors.",
+      "where": "The coast and dunes around somewhere, in a land that is still being made.",
+      "wants": "They want to shape the land, fill it with plants and animals, and bring its first clans into being.",
+      "obstacle": "The land lies unformed and without fresh water, and on one island strangers are already camped.",
+      "repeats": "At each stop on the way west they make wells and living things, found a new clan, and move on.",
+      "opening": "Someone, two sisters and a brother, who cross the sea by canoe under a bright star and travel westwards through an unformed land, making wells, plants and rocks and giving birth to its first clans."
+    }
+  },
+  "evidence": {
+    "page": {
+      "tag": "fact",
+      "source": "https://en.wikipedia.org/w/index.php?oldid=1329158073",
+      "date": "2026-12-30",
+      "reason": "The source of every field tagged fact."
+    },
+    "title": {
+      "tag": "fact"
+    },
+    "wikipedia_url": {
+      "tag": "fact"
+    },
+    "tradition": {
+      "tag": "judged",
+      "by": "a language model, writer writer-12",
+      "reason": "The lane's grouping of the page, see scripts/myths/candidates.json."
+    },
+    "tradition_name": {
+      "tag": "judged",
+      "by": "a language model, writer writer-12",
+      "reason": "As tradition."
+    },
+    "region": {
+      "tag": "judged",
+      "by": "a language model, writer writer-12",
+      "reason": "As tradition."
+    },
+    "people": {
+      "tag": "judged",
+      "by": "a language model, writer writer-12",
+      "reason": "Read off the page text by the writer; null when the text names none."
+    },
+    "period": {
+      "tag": "judged",
+      "by": "a language model, writer writer-12",
+      "reason": "Only when the page text states it."
+    },
+    "standing": {
+      "tag": "judged",
+      "by": "a language model, writer writer-12",
+      "reason": "The lane's note on whether the tradition is living; a caution, not a finding."
+    },
+    "care": {
+      "tag": "judged",
+      "by": "a language model, writer writer-12",
+      "reason": "The lane's caution for the tradition, plus what the writer found the page to say about sacred or restricted material."
+    },
+    "licence": {
+      "tag": "fact"
+    },
+    "summary": {
+      "tag": "judged",
+      "by": "a language model, writer writer-12",
+      "reason": "A writer's paraphrase of the page's lead and story sections, told to add nothing from elsewhere. Prompt: data/myths/asked/writer.md."
+    },
+    "codes": {
+      "tag": "fact",
+      "reason": "Tale-type and motif numbers the page itself states, each with the words that state it. A code Wikipedia gives is Wikipedia's claim about the index, not checked against the index."
+    },
+    "labels": {
+      "tag": "judged",
+      "by": "a language model, writer writer-12",
+      "reason": "The writer's own sorting into Booker's seven plots, Thompson's chapters and a journey shape. Labels only."
+    },
+    "pilot": {
+      "tag": "judged",
+      "by": "a language model, writer writer-12",
+      "reason": "The story restated as the opening situation of a series, and again with names masked, by the same writer from the same text."
+    }
+  }
+}

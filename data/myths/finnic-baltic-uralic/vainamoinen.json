@@ -1,0 +1,121 @@
+{
+  "id": "vainamoinen",
+  "title": "Väinämöinen, the birth of the world and the singing contest with Joukahainen",
+  "tradition": "finnic-baltic-uralic",
+  "tradition_name": "Finnic, Baltic, Hungarian and Sámi",
+  "region": "Northern and Eastern Europe",
+  "people": "Finnish and Karelian",
+  "period": null,
+  "standing": "historical literature and living folk tradition",
+  "care": "Sámi narratives belong to a living Indigenous people. Only what the public page tells is used.",
+  "wikipedia_url": "https://en.wikipedia.org/wiki/Väinämöinen",
+  "page": {
+    "title": "Väinämöinen",
+    "url": "https://en.wikipedia.org/w/index.php?oldid=1370839060",
+    "revid": 1370839060,
+    "revised": "2026-08-23T09:55:47Z",
+    "fetched": "2026-12-30",
+    "dump": "2026-12-01"
+  },
+  "licence": "Source page: CC BY-SA 4.0, by the contributors to the Wikipedia page listed. No wording of the page is kept here.",
+  "summary": "In Karelian songs, Väinämöinen is shot by an enemy, sometimes named as Joukahainen, and falls into the sea before the world exists. He lies in the water with one knee above it, and a bird lays on the knee. When he moves, the eggs drop and break, and earth and sky are formed from them. He also shapes the sea floor as he lies there. In songs from several regions he later meets Joukahainen in a contest of magic singing. Väinämöinen wins, because he knows more about how the world began, having set the stars and raised the mountains himself.",
+  "codes": [],
+  "labels": {
+    "booker": "none of these",
+    "thompson": [
+      "A",
+      "D",
+      "H"
+    ],
+    "journey": "no"
+  },
+  "pilot": {
+    "named": {
+      "who": "Väinämöinen is an old and wise singer of magic songs, and Joukahainen is his rival.",
+      "where": "The story is set on the first sea and in the young world that forms from it.",
+      "wants": "Väinämöinen wants to hold his place as the singer who knows how everything began.",
+      "obstacle": "Joukahainen challenges his knowledge and is, in some songs, the enemy who shot him into the sea.",
+      "repeats": "Rivals can keep coming to test him, and each contest calls up another memory of how the world was made.",
+      "opening": "Väinämöinen, an old and wise singer with a magical voice, who lay in the sea when earth and sky were formed and must now prove his knowledge of the beginning in a singing contest against his rival Joukahainen."
+    },
+    "masked": {
+      "who": "Someone is an old and wise singer of magic songs, and someone is his rival.",
+      "where": "The story is set on the first sea and in the young world that forms from it.",
+      "wants": "Someone wants to hold his place as the singer who knows how everything began.",
+      "obstacle": "Someone challenges his knowledge and is, in some songs, the enemy who shot him into the sea.",
+      "repeats": "Rivals can keep coming to test him, and each contest calls up another memory of how the world was made.",
+      "opening": "Someone, an old and wise singer with a magical voice, who lay in the sea when earth and sky were formed and must now prove his knowledge of the beginning in a singing contest against his rival someone."
+    }
+  },
+  "evidence": {
+    "page": {
+      "tag": "fact",
+      "source": "https://en.wikipedia.org/w/index.php?oldid=1370839060",
+      "date": "2026-12-30",
+      "reason": "The source of every field tagged fact."
+    },
+    "title": {
+      "tag": "fact"
+    },
+    "wikipedia_url": {
+      "tag": "fact"
+    },
+    "tradition": {
+      "tag": "judged",
+      "by": "a language model, writer writer-19",
+      "reason": "The lane's grouping of the page, see scripts/myths/candidates.json."
+    },
+    "tradition_name": {
+      "tag": "judged",
+      "by": "a language model, writer writer-19",
+      "reason": "As tradition."
+    },
+    "region": {
+      "tag": "judged",
+      "by": "a language model, writer writer-19",
+      "reason": "As tradition."
+    },
+    "people": {
+      "tag": "judged",
+      "by": "a language model, writer writer-19",
+      "reason": "Read off the page text by the writer; null when the text names none."
+    },
+    "period": {
+      "tag": "judged",
+      "by": "a language model, writer writer-19",
+      "reason": "Only when the page text states it."
+    },
+    "standing": {
+      "tag": "judged",
+      "by": "a language model, writer writer-19",
+      "reason": "The lane's note on whether the tradition is living; a caution, not a finding."
+    },
+    "care": {
+      "tag": "judged",
+      "by": "a language model, writer writer-19",
+      "reason": "The lane's caution for the tradition, plus what the writer found the page to say about sacred or restricted material."
+    },
+    "licence": {
+      "tag": "fact"
+    },
+    "summary": {
+      "tag": "judged",
+      "by": "a language model, writer writer-19",
+      "reason": "A writer's paraphrase of the page's lead and story sections, told to add nothing from elsewhere. Prompt: data/myths/asked/writer.md."
+    },
+    "codes": {
+      "tag": "fact",
+      "reason": "Tale-type and motif numbers the page itself states, each with the words that state it. A code Wikipedia gives is Wikipedia's claim about the index, not checked against the index."
+    },
+    "labels": {
+      "tag": "judged",
+      "by": "a language model, writer writer-19",
+      "reason": "The writer's own sorting into Booker's seven plots, Thompson's chapters and a journey shape. Labels only."
+    },
+    "pilot": {
+      "tag": "judged",
+      "by": "a language model, writer writer-19",
+      "reason": "The story restated as the opening situation of a series, and again with names masked, by the same writer from the same text."
+    }
+  }
+}

@@ -1,0 +1,120 @@
+{
+  "id": "kintu",
+  "title": "Kintu",
+  "tradition": "west-central-east-african",
+  "tradition_name": "Other West, Central and East African",
+  "region": "Sub-Saharan Africa",
+  "people": "Baganda (Buganda, Uganda)",
+  "period": null,
+  "standing": "living oral traditions",
+  "care": "Oral traditions of living peoples; some versions are held by griots or elders. Only what the public page tells is used.",
+  "wikipedia_url": "https://en.wikipedia.org/wiki/Kintu",
+  "page": {
+    "title": "Kintu",
+    "url": "https://en.wikipedia.org/w/index.php?oldid=1386904506",
+    "revid": 1386904506,
+    "revised": "2026-11-21T09:04:08Z",
+    "fetched": "2026-12-30",
+    "dump": "2026-12-01"
+  },
+  "licence": "Source page: CC BY-SA 4.0, by the contributors to the Wikipedia page listed. No wording of the page is kept here.",
+  "summary": "Kintu, the first person, lives on the plains of Uganda with one cow. Nambi, daughter of the sky god Ggulu, meets him, and he is taken to the sky, where Ggulu sets five trials. Kintu passes them and wins Nambi and crops as dowry, with a warning never to turn back lest her brother Walumbe, who is death, follow. Kintu goes back for the hen's millet and Walumbe comes down with them. Refused a child of theirs, Walumbe begins killing the children. Ggulu sends his son Kayiikuuzi to catch him, but Walumbe hides in holes in the ground, the children's screams spoil the trap, and death stays on earth.",
+  "codes": [],
+  "labels": {
+    "booker": "none of these",
+    "thompson": [
+      "A",
+      "C"
+    ],
+    "journey": "yes"
+  },
+  "pilot": {
+    "named": {
+      "who": "Kintu, the first man, his wife Nambi from the sky, and her brother Walumbe, who is death and lives with them.",
+      "where": "The first farm on earth in Buganda, beneath a sky ruled by the wife's father.",
+      "wants": "The couple want to raise their children and their crops in peace.",
+      "obstacle": "The brother claims a child as his own and, refused, kills them one after another.",
+      "repeats": "Each time the brother takes another child and the family or the sky god's helpers try again to catch him as he slips into the ground.",
+      "opening": "Kintu, the first man on earth, who wins the sky god's daughter Nambi through five trials but brings her brother Walumbe, death itself, down to live with them, and must protect their children from him."
+    },
+    "masked": {
+      "who": "Someone, the first man, his wife someone from the sky, and her brother someone, who is death and lives with them.",
+      "where": "The first farm on earth in somewhere, beneath a sky ruled by the wife's father.",
+      "wants": "The couple want to raise their children and their crops in peace.",
+      "obstacle": "The brother claims a child as his own and, refused, kills them one after another.",
+      "repeats": "Each time the brother takes another child and the family or the sky god's helpers try again to catch him as he slips into the ground.",
+      "opening": "Someone, the first man on earth, who wins the sky god's daughter someone through five trials but brings her brother someone, death itself, down to live with them, and must protect their children from him."
+    }
+  },
+  "evidence": {
+    "page": {
+      "tag": "fact",
+      "source": "https://en.wikipedia.org/w/index.php?oldid=1386904506",
+      "date": "2026-12-30",
+      "reason": "The source of every field tagged fact."
+    },
+    "title": {
+      "tag": "fact"
+    },
+    "wikipedia_url": {
+      "tag": "fact"
+    },
+    "tradition": {
+      "tag": "judged",
+      "by": "a language model, writer writer-07",
+      "reason": "The lane's grouping of the page, see scripts/myths/candidates.json."
+    },
+    "tradition_name": {
+      "tag": "judged",
+      "by": "a language model, writer writer-07",
+      "reason": "As tradition."
+    },
+    "region": {
+      "tag": "judged",
+      "by": "a language model, writer writer-07",
+      "reason": "As tradition."
+    },
+    "people": {
+      "tag": "judged",
+      "by": "a language model, writer writer-07",
+      "reason": "Read off the page text by the writer; null when the text names none."
+    },
+    "period": {
+      "tag": "judged",
+      "by": "a language model, writer writer-07",
+      "reason": "Only when the page text states it."
+    },
+    "standing": {
+      "tag": "judged",
+      "by": "a language model, writer writer-07",
+      "reason": "The lane's note on whether the tradition is living; a caution, not a finding."
+    },
+    "care": {
+      "tag": "judged",
+      "by": "a language model, writer writer-07",
+      "reason": "The lane's caution for the tradition, plus what the writer found the page to say about sacred or restricted material."
+    },
+    "licence": {
+      "tag": "fact"
+    },
+    "summary": {
+      "tag": "judged",
+      "by": "a language model, writer writer-07",
+      "reason": "A writer's paraphrase of the page's lead and story sections, told to add nothing from elsewhere. Prompt: data/myths/asked/writer.md."
+    },
+    "codes": {
+      "tag": "fact",
+      "reason": "Tale-type and motif numbers the page itself states, each with the words that state it. A code Wikipedia gives is Wikipedia's claim about the index, not checked against the index."
+    },
+    "labels": {
+      "tag": "judged",
+      "by": "a language model, writer writer-07",
+      "reason": "The writer's own sorting into Booker's seven plots, Thompson's chapters and a journey shape. Labels only."
+    },
+    "pilot": {
+      "tag": "judged",
+      "by": "a language model, writer writer-07",
+      "reason": "The story restated as the opening situation of a series, and again with names masked, by the same writer from the same text."
+    }
+  }
+}

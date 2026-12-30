@@ -1,0 +1,135 @@
+{
+  "id": "shita-kiri-suzume",
+  "title": "Shita-kiri Suzume (Tongue-Cut Sparrow)",
+  "tradition": "japanese",
+  "tradition_name": "Japanese",
+  "region": "East Asia",
+  "people": "Japanese",
+  "period": null,
+  "standing": "living tradition (Shinto narratives) and folk tales",
+  "care": "Kojiki and Nihon Shoki narratives remain part of Shinto. Described from public encyclopaedic text only.",
+  "wikipedia_url": "https://en.wikipedia.org/wiki/Shita-kiri_Suzume",
+  "page": {
+    "title": "Shita-kiri Suzume",
+    "url": "https://en.wikipedia.org/w/index.php?oldid=1311731284",
+    "revid": 1311731284,
+    "revised": "2025-09-16T16:26:57Z",
+    "fetched": "2026-12-30",
+    "dump": "2026-12-01"
+  },
+  "licence": "Source page: CC BY-SA 4.0, by the contributors to the Wikipedia page listed. No wording of the page is kept here.",
+  "summary": "A poor, kind woodcutter finds a hurt sparrow on the mountain and nurses it at home, though his greedy wife begrudges the rice. While he is away the hungry bird eats her starch, and she cuts out its tongue and drives it off. The old man searches until other sparrows guide him to their inn among the bamboo, where he is fed and entertained. Offered a large or a small basket, he takes the small one and finds treasure at home. His wife rushes to claim the large one, opens it too early despite a warning, and tumbles down the mountain in fright at the snakes and monsters inside.",
+  "codes": [
+    {
+      "system": "ATU",
+      "code": "480",
+      "stated": "They startled her so much that she tumbled all the way down the mountain, presumably to her death. Moral The purity of friendship overcomes the evil of greed and jealousy. Greed only leads to one's own demise. Variants The tale is classifie",
+      "where": "text",
+      "source": "https://en.wikipedia.org/w/index.php?oldid=1311731284"
+    },
+    {
+      "system": "ATU",
+      "code": "460",
+      "stated": "Mitford (1871), William Elliot Griffis (1880), David Thomson (as volume 2 of Hasegawa Takejirō's Japanese Fairy Tale Series, 1885), Yei Theodora Ozaki (1903), Teresa Peirce Williston (1904), and many others. See also The Fountain of Youth T",
+      "where": "text",
+      "source": "https://en.wikipedia.org/w/index.php?oldid=1311731284"
+    }
+  ],
+  "labels": {
+    "booker": "none of these",
+    "thompson": [
+      "Q",
+      "B"
+    ],
+    "journey": "partly"
+  },
+  "pilot": {
+    "named": {
+      "who": "A kind old woodcutter, his greedy wife, and the injured sparrow he has taken in.",
+      "where": "A poor home below the mountains, near a bamboo grove where sparrows keep an inn.",
+      "wants": "The old man wants to care for the sparrow and to find it again after it is driven away.",
+      "obstacle": "His wife resents every grain of rice the bird eats, and she has cut out its tongue.",
+      "repeats": "The old man's kindness and his wife's greed keep meeting the sparrows, who give each visitor a choice of gifts.",
+      "opening": "An old woodcutter, a poor and gentle man married to a greedy wife, who rescues an injured sparrow in the mountains and must go looking for it after his wife cuts out its tongue and sends it away."
+    },
+    "masked": {
+      "who": "A kind old woodcutter, his greedy wife, and the injured sparrow he has taken in.",
+      "where": "A poor home below the mountains, near a bamboo grove where sparrows keep an inn.",
+      "wants": "The old man wants to care for the sparrow and to find it again after it is driven away.",
+      "obstacle": "His wife resents every grain of rice the bird eats, and she has cut out its tongue.",
+      "repeats": "The old man's kindness and his wife's greed keep meeting the sparrows, who give each visitor a choice of gifts.",
+      "opening": "An old woodcutter, a poor and gentle man married to a greedy wife, who rescues an injured sparrow in the mountains and must go looking for it after his wife cuts out its tongue and sends it away."
+    }
+  },
+  "evidence": {
+    "page": {
+      "tag": "fact",
+      "source": "https://en.wikipedia.org/w/index.php?oldid=1311731284",
+      "date": "2026-12-30",
+      "reason": "The source of every field tagged fact."
+    },
+    "title": {
+      "tag": "fact"
+    },
+    "wikipedia_url": {
+      "tag": "fact"
+    },
+    "tradition": {
+      "tag": "judged",
+      "by": "a language model, writer writer-13",
+      "reason": "The lane's grouping of the page, see scripts/myths/candidates.json."
+    },
+    "tradition_name": {
+      "tag": "judged",
+      "by": "a language model, writer writer-13",
+      "reason": "As tradition."
+    },
+    "region": {
+      "tag": "judged",
+      "by": "a language model, writer writer-13",
+      "reason": "As tradition."
+    },
+    "people": {
+      "tag": "judged",
+      "by": "a language model, writer writer-13",
+      "reason": "Read off the page text by the writer; null when the text names none."
+    },
+    "period": {
+      "tag": "judged",
+      "by": "a language model, writer writer-13",
+      "reason": "Only when the page text states it."
+    },
+    "standing": {
+      "tag": "judged",
+      "by": "a language model, writer writer-13",
+      "reason": "The lane's note on whether the tradition is living; a caution, not a finding."
+    },
+    "care": {
+      "tag": "judged",
+      "by": "a language model, writer writer-13",
+      "reason": "The lane's caution for the tradition, plus what the writer found the page to say about sacred or restricted material."
+    },
+    "licence": {
+      "tag": "fact"
+    },
+    "summary": {
+      "tag": "judged",
+      "by": "a language model, writer writer-13",
+      "reason": "A writer's paraphrase of the page's lead and story sections, told to add nothing from elsewhere. Prompt: data/myths/asked/writer.md."
+    },
+    "codes": {
+      "tag": "fact",
+      "reason": "Tale-type and motif numbers the page itself states, each with the words that state it. A code Wikipedia gives is Wikipedia's claim about the index, not checked against the index."
+    },
+    "labels": {
+      "tag": "judged",
+      "by": "a language model, writer writer-13",
+      "reason": "The writer's own sorting into Booker's seven plots, Thompson's chapters and a journey shape. Labels only."
+    },
+    "pilot": {
+      "tag": "judged",
+      "by": "a language model, writer writer-13",
+      "reason": "The story restated as the opening situation of a series, and again with names masked, by the same writer from the same text."
+    }
+  }
+}

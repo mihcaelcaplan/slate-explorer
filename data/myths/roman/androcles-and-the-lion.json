@@ -1,0 +1,135 @@
+{
+  "id": "androcles-and-the-lion",
+  "title": "Androcles and the Lion",
+  "tradition": "roman",
+  "tradition_name": "Roman",
+  "region": "Mediterranean Europe",
+  "people": "Roman",
+  "period": "earliest surviving account 2nd century (Aulus Gellius)",
+  "standing": "historical",
+  "care": null,
+  "wikipedia_url": "https://en.wikipedia.org/wiki/Androcles_and_the_Lion",
+  "page": {
+    "title": "Androcles and the Lion",
+    "url": "https://en.wikipedia.org/w/index.php?oldid=1385335592",
+    "revid": 1385335592,
+    "revised": "2026-11-12T21:21:20Z",
+    "fetched": "2026-12-30",
+    "dump": "2026-12-01"
+  },
+  "licence": "Source page: CC BY-SA 4.0, by the contributors to the Wikipedia page listed. No wording of the page is kept here.",
+  "summary": "Androclus is a slave who runs away from a master who had been consul and shelters in a cave that proves to be a hurt lion's lair. He draws a large thorn from its paw, and the grateful lion turns gentle and shares its kills with him. After three years he longs for human company, leaves, is caught as a runaway and sent to Rome, where he is condemned to face wild beasts in the Circus Maximus before the emperor. The most fearsome beast is the same lion, which greets him with affection. The emperor questions him, pardons him and gives him the lion.",
+  "codes": [
+    {
+      "system": "ATU",
+      "code": "156",
+      "stated": "ATU 156",
+      "where": "infobox",
+      "source": "https://en.wikipedia.org/w/index.php?oldid=1385335592"
+    },
+    {
+      "system": "ATU",
+      "code": "150",
+      "stated": "Ashliman Category:1st-century Romans Category:1st-millennium short stories Category:Aesop's Fables Category:ATU 150-199 Category:Imperial Roman slaves and freedmen Category:Legendary Roman people",
+      "where": "text",
+      "source": "https://en.wikipedia.org/w/index.php?oldid=1385335592"
+    }
+  ],
+  "labels": {
+    "booker": "voyage and return",
+    "thompson": [
+      "B",
+      "Q"
+    ],
+    "journey": "partly"
+  },
+  "pilot": {
+    "named": {
+      "who": "Androclus, a runaway slave, and the lion whose paw he healed.",
+      "where": "A wilderness cave, and later the arena and streets of Rome.",
+      "wants": "Androclus wants freedom and a life among people again.",
+      "obstacle": "He is a fugitive slave, and when caught he is condemned to the beasts.",
+      "repeats": "Man and lion look after each other, sharing food and facing each new danger side by side.",
+      "opening": "Androclus, a runaway slave who hides in a cave, finds it home to a wounded lion, pulls a thorn from its paw and wins a companion that shares its prey with him and will not forget him."
+    },
+    "masked": {
+      "who": "Someone, a runaway slave, and the lion whose paw he healed.",
+      "where": "A wilderness cave, and later the arena and streets of somewhere.",
+      "wants": "Someone wants freedom and a life among people again.",
+      "obstacle": "He is a fugitive slave, and when caught he is condemned to the beasts.",
+      "repeats": "Man and lion look after each other, sharing food and facing each new danger side by side.",
+      "opening": "Someone, a runaway slave who hides in a cave, finds it home to a wounded lion, pulls a thorn from its paw and wins a companion that shares its prey with him and will not forget him."
+    }
+  },
+  "evidence": {
+    "page": {
+      "tag": "fact",
+      "source": "https://en.wikipedia.org/w/index.php?oldid=1385335592",
+      "date": "2026-12-30",
+      "reason": "The source of every field tagged fact."
+    },
+    "title": {
+      "tag": "fact"
+    },
+    "wikipedia_url": {
+      "tag": "fact"
+    },
+    "tradition": {
+      "tag": "judged",
+      "by": "a language model, writer writer-04",
+      "reason": "The lane's grouping of the page, see scripts/myths/candidates.json."
+    },
+    "tradition_name": {
+      "tag": "judged",
+      "by": "a language model, writer writer-04",
+      "reason": "As tradition."
+    },
+    "region": {
+      "tag": "judged",
+      "by": "a language model, writer writer-04",
+      "reason": "As tradition."
+    },
+    "people": {
+      "tag": "judged",
+      "by": "a language model, writer writer-04",
+      "reason": "Read off the page text by the writer; null when the text names none."
+    },
+    "period": {
+      "tag": "judged",
+      "by": "a language model, writer writer-04",
+      "reason": "Only when the page text states it."
+    },
+    "standing": {
+      "tag": "judged",
+      "by": "a language model, writer writer-04",
+      "reason": "The lane's note on whether the tradition is living; a caution, not a finding."
+    },
+    "care": {
+      "tag": "judged",
+      "by": "a language model, writer writer-04",
+      "reason": "The lane's caution for the tradition, plus what the writer found the page to say about sacred or restricted material."
+    },
+    "licence": {
+      "tag": "fact"
+    },
+    "summary": {
+      "tag": "judged",
+      "by": "a language model, writer writer-04",
+      "reason": "A writer's paraphrase of the page's lead and story sections, told to add nothing from elsewhere. Prompt: data/myths/asked/writer.md."
+    },
+    "codes": {
+      "tag": "fact",
+      "reason": "Tale-type and motif numbers the page itself states, each with the words that state it. A code Wikipedia gives is Wikipedia's claim about the index, not checked against the index."
+    },
+    "labels": {
+      "tag": "judged",
+      "by": "a language model, writer writer-04",
+      "reason": "The writer's own sorting into Booker's seven plots, Thompson's chapters and a journey shape. Labels only."
+    },
+    "pilot": {
+      "tag": "judged",
+      "by": "a language model, writer writer-04",
+      "reason": "The story restated as the opening situation of a series, and again with names masked, by the same writer from the same text."
+    }
+  }
+}

@@ -1,0 +1,120 @@
+{
+  "id": "westcar-papyrus",
+  "title": "Tales of the Westcar Papyrus",
+  "tradition": "egyptian",
+  "tradition_name": "Egyptian",
+  "region": "North Africa",
+  "people": "Ancient Egyptian",
+  "period": "written about the 18th to 16th century BC, possibly the Thirteenth Dynasty",
+  "standing": "historical",
+  "care": null,
+  "wikipedia_url": "https://en.wikipedia.org/wiki/Westcar_Papyrus",
+  "page": {
+    "title": "Westcar Papyrus",
+    "url": "https://en.wikipedia.org/w/index.php?oldid=1372874947",
+    "revid": 1372874947,
+    "revised": "2026-09-02T18:50:18Z",
+    "fetched": "2026-12-30",
+    "dump": "2026-12-01"
+  },
+  "licence": "Source page: CC BY-SA 4.0, by the contributors to the Wikipedia page listed. No wording of the page is kept here.",
+  "summary": "At the court of King Khufu his sons take turns telling of wonders worked by magicians and priests, and after each tale Khufu orders offerings for the king it honoured. Khafre tells how the chief lector Ubaoner, finding his wife with a townsman, made a wax crocodile that came alive in water and dragged the man under; King Nebka had the wife burned. Baufra tells how Djadjaemankh folded the palace lake back to recover a rower's turquoise fish pendant for the bored King Sneferu. Hordjedef then speaks of a living wonder-worker, Dedi, and Khufu has him brought to court and has animals beheaded before him.",
+  "codes": [],
+  "labels": {
+    "booker": "none of these",
+    "thompson": [
+      "D",
+      "F"
+    ],
+    "journey": "no"
+  },
+  "pilot": {
+    "named": {
+      "who": "King Khufu and his sons Khafre, Baufra and Hordjedef, who tell him tales, and the wonder-worker Dedi.",
+      "where": "The royal court of Egypt long ago, where magic by learned priests is taken as real.",
+      "wants": "Khufu wants to hear of marvels and to see one performed before him.",
+      "obstacle": "The great wonders belong to the reigns of earlier kings, and the one living wonder-worker is an old townsman far from court.",
+      "repeats": "Another son steps forward with a tale of a priest's magic under an earlier king, and Khufu rewards the telling with offerings.",
+      "opening": "Khufu, a king of Egypt long ago, who listens as his sons Khafre, Baufra and Hordjedef each tell a tale of magic worked by a priest under an earlier king, until one names a living wonder-worker to summon."
+    },
+    "masked": {
+      "who": "Someone and his sons someone, someone and someone, who tell him tales, and the wonder-worker someone.",
+      "where": "The royal court of somewhere long ago, where magic by learned priests is taken as real.",
+      "wants": "Someone wants to hear of marvels and to see one performed before him.",
+      "obstacle": "The great wonders belong to the reigns of earlier kings, and the one living wonder-worker is an old townsman far from court.",
+      "repeats": "Another son steps forward with a tale of a priest's magic under an earlier king, and someone rewards the telling with offerings.",
+      "opening": "Someone, a king of somewhere long ago, who listens as his sons someone, someone and someone each tell a tale of magic worked by a priest under an earlier king, until one names a living wonder-worker to summon."
+    }
+  },
+  "evidence": {
+    "page": {
+      "tag": "fact",
+      "source": "https://en.wikipedia.org/w/index.php?oldid=1372874947",
+      "date": "2026-12-30",
+      "reason": "The source of every field tagged fact."
+    },
+    "title": {
+      "tag": "fact"
+    },
+    "wikipedia_url": {
+      "tag": "fact"
+    },
+    "tradition": {
+      "tag": "judged",
+      "by": "a language model, writer writer-08",
+      "reason": "The lane's grouping of the page, see scripts/myths/candidates.json."
+    },
+    "tradition_name": {
+      "tag": "judged",
+      "by": "a language model, writer writer-08",
+      "reason": "As tradition."
+    },
+    "region": {
+      "tag": "judged",
+      "by": "a language model, writer writer-08",
+      "reason": "As tradition."
+    },
+    "people": {
+      "tag": "judged",
+      "by": "a language model, writer writer-08",
+      "reason": "Read off the page text by the writer; null when the text names none."
+    },
+    "period": {
+      "tag": "judged",
+      "by": "a language model, writer writer-08",
+      "reason": "Only when the page text states it."
+    },
+    "standing": {
+      "tag": "judged",
+      "by": "a language model, writer writer-08",
+      "reason": "The lane's note on whether the tradition is living; a caution, not a finding."
+    },
+    "care": {
+      "tag": "judged",
+      "by": "a language model, writer writer-08",
+      "reason": "The lane's caution for the tradition, plus what the writer found the page to say about sacred or restricted material."
+    },
+    "licence": {
+      "tag": "fact"
+    },
+    "summary": {
+      "tag": "judged",
+      "by": "a language model, writer writer-08",
+      "reason": "A writer's paraphrase of the page's lead and story sections, told to add nothing from elsewhere. Prompt: data/myths/asked/writer.md."
+    },
+    "codes": {
+      "tag": "fact",
+      "reason": "Tale-type and motif numbers the page itself states, each with the words that state it. A code Wikipedia gives is Wikipedia's claim about the index, not checked against the index."
+    },
+    "labels": {
+      "tag": "judged",
+      "by": "a language model, writer writer-08",
+      "reason": "The writer's own sorting into Booker's seven plots, Thompson's chapters and a journey shape. Labels only."
+    },
+    "pilot": {
+      "tag": "judged",
+      "by": "a language model, writer writer-08",
+      "reason": "The story restated as the opening situation of a series, and again with names masked, by the same writer from the same text."
+    }
+  }
+}

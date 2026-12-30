@@ -1,0 +1,120 @@
+{
+  "id": "namaka",
+  "title": "Nāmaka and Pele",
+  "tradition": "hawaiian",
+  "tradition_name": "Hawaiian",
+  "region": "Polynesia (Hawaiʻi)",
+  "people": "Hawaiian",
+  "period": null,
+  "standing": "living tradition",
+  "care": "Moʻolelo of a living Indigenous people; some belong to particular families and places. Only what the public page tells is used. A tradition of a living people that may belong to particular families and places; only the public page's account is given.",
+  "wikipedia_url": "https://en.wikipedia.org/wiki/Nāmaka",
+  "page": {
+    "title": "Nāmaka",
+    "url": "https://en.wikipedia.org/w/index.php?oldid=1370250427",
+    "revid": 1370250427,
+    "revised": "2026-08-20T01:06:43Z",
+    "fetched": "2026-12-30",
+    "dump": "2026-12-01"
+  },
+  "licence": "Source page: CC BY-SA 4.0, by the contributors to the Wikipedia page listed. No wording of the page is kept here.",
+  "summary": "Nāmaka is a sea goddess, daughter of Ku-waha-ilo and Haumea and elder sister of Pele. She takes ʻAukelenuiaʻīkū, a newcomer, as her husband, but he afterwards marries Pele. That is why Pele leaves for Hawaii with the Hiʻiaka sisters, Malulani and Kaʻōhelo. The sisters quarrel, and Nāmaka hurls great waves at the land and houses Pele holds. Pele fights back with her family's help, but Nāmaka defeats her. In another telling Nāmaka drives Pele away after Pele starts a great fire by keeping too near the fire god Lono-makua.",
+  "codes": [],
+  "labels": {
+    "booker": "none of these",
+    "thompson": [
+      "A",
+      "T"
+    ],
+    "journey": "no"
+  },
+  "pilot": {
+    "named": {
+      "who": "Nāmaka, a sea goddess, and her younger sister Pele, with the many brothers and sisters who take sides.",
+      "where": "Islands in a wide ocean, in a world of gods.",
+      "wants": "Nāmaka wants to punish the sister who took her husband and drive her off.",
+      "obstacle": "Pele has fled across the sea and is backed by her family.",
+      "repeats": "Where Pele settles, Nāmaka's waves arrive to tear the place down, and the family must fight again.",
+      "opening": "Nāmaka, a sea goddess whose husband leaves her for her younger sister, and who turns on that sister and her followers, sending great waves against the lands and homes they hold while the family fights back."
+    },
+    "masked": {
+      "who": "Someone, a sea goddess, and her younger sister someone, with the many brothers and sisters who take sides.",
+      "where": "Islands in a wide ocean, in a world of gods.",
+      "wants": "Someone wants to punish the sister who took her husband and drive her off.",
+      "obstacle": "Someone has fled across the sea and is backed by her family.",
+      "repeats": "Where someone settles, someone's waves arrive to tear the place down, and the family must fight again.",
+      "opening": "Someone, a sea goddess whose husband leaves her for her younger sister, and who turns on that sister and her followers, sending great waves against the lands and homes they hold while the family fights back."
+    }
+  },
+  "evidence": {
+    "page": {
+      "tag": "fact",
+      "source": "https://en.wikipedia.org/w/index.php?oldid=1370250427",
+      "date": "2026-12-30",
+      "reason": "The source of every field tagged fact."
+    },
+    "title": {
+      "tag": "fact"
+    },
+    "wikipedia_url": {
+      "tag": "fact"
+    },
+    "tradition": {
+      "tag": "judged",
+      "by": "a language model, writer writer-04",
+      "reason": "The lane's grouping of the page, see scripts/myths/candidates.json."
+    },
+    "tradition_name": {
+      "tag": "judged",
+      "by": "a language model, writer writer-04",
+      "reason": "As tradition."
+    },
+    "region": {
+      "tag": "judged",
+      "by": "a language model, writer writer-04",
+      "reason": "As tradition."
+    },
+    "people": {
+      "tag": "judged",
+      "by": "a language model, writer writer-04",
+      "reason": "Read off the page text by the writer; null when the text names none."
+    },
+    "period": {
+      "tag": "judged",
+      "by": "a language model, writer writer-04",
+      "reason": "Only when the page text states it."
+    },
+    "standing": {
+      "tag": "judged",
+      "by": "a language model, writer writer-04",
+      "reason": "The lane's note on whether the tradition is living; a caution, not a finding."
+    },
+    "care": {
+      "tag": "judged",
+      "by": "a language model, writer writer-04",
+      "reason": "The lane's caution for the tradition, plus what the writer found the page to say about sacred or restricted material."
+    },
+    "licence": {
+      "tag": "fact"
+    },
+    "summary": {
+      "tag": "judged",
+      "by": "a language model, writer writer-04",
+      "reason": "A writer's paraphrase of the page's lead and story sections, told to add nothing from elsewhere. Prompt: data/myths/asked/writer.md."
+    },
+    "codes": {
+      "tag": "fact",
+      "reason": "Tale-type and motif numbers the page itself states, each with the words that state it. A code Wikipedia gives is Wikipedia's claim about the index, not checked against the index."
+    },
+    "labels": {
+      "tag": "judged",
+      "by": "a language model, writer writer-04",
+      "reason": "The writer's own sorting into Booker's seven plots, Thompson's chapters and a journey shape. Labels only."
+    },
+    "pilot": {
+      "tag": "judged",
+      "by": "a language model, writer writer-04",
+      "reason": "The story restated as the opening situation of a series, and again with names masked, by the same writer from the same text."
+    }
+  }
+}

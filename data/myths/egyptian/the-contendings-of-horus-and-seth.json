@@ -1,0 +1,120 @@
+{
+  "id": "the-contendings-of-horus-and-seth",
+  "title": "The Contendings of Horus and Seth",
+  "tradition": "egyptian",
+  "tradition_name": "Egyptian",
+  "region": "North Africa",
+  "people": "Ancient Egyptian",
+  "period": "Twentieth Dynasty of Egypt",
+  "standing": "historical",
+  "care": null,
+  "wikipedia_url": "https://en.wikipedia.org/wiki/The_Contendings_of_Horus_and_Seth",
+  "page": {
+    "title": "The Contendings of Horus and Seth",
+    "url": "https://en.wikipedia.org/w/index.php?oldid=1377679320",
+    "revid": 1377679320,
+    "revised": "2026-09-30T14:43:33Z",
+    "fetched": "2026-12-30",
+    "dump": "2026-12-01"
+  },
+  "licence": "Source page: CC BY-SA 4.0, by the contributors to the Wikipedia page listed. No wording of the page is kept here.",
+  "summary": "With Osiris gone, the question is who will hold his throne: Horus or Seth. The story is set at a pause in their fighting, when both have taken their case before the Ennead, the company of gods. Each pleads his claim, and the gods give their views. The two then meet in a series of contests to settle the kingship, and Horus gets the better of Seth every time. Later they fight a number of drawn-out battles, until Horus at last prevails and takes the crown. The tale sets the pattern of a throne passing from a father to his son.",
+  "codes": [],
+  "labels": {
+    "booker": "none of these",
+    "thompson": [
+      "H",
+      "P"
+    ],
+    "journey": "no"
+  },
+  "pilot": {
+    "named": {
+      "who": "Horus and Seth, two gods who each claim the throne of the dead king Osiris, and the Ennead, the gods who judge them.",
+      "where": "The court of the gods of Egypt, during a pause in a long war.",
+      "wants": "Each wants to be named king in place of Osiris.",
+      "obstacle": "The judging gods each have their own opinion and neither rival will give way.",
+      "repeats": "The two meet in one contest after another, and after each the court argues again over who has the better claim.",
+      "opening": "Horus, a god who claims the throne of the dead king Osiris, brings his case against his rival Seth before a court of gods and must beat him in contest after contest to be named king."
+    },
+    "masked": {
+      "who": "Someone and someone, two gods who each claim the throne of the dead king someone, and a group, the gods who judge them.",
+      "where": "The court of the gods of somewhere, during a pause in a long war.",
+      "wants": "Each wants to be named king in place of someone.",
+      "obstacle": "The judging gods each have their own opinion and neither rival will give way.",
+      "repeats": "The two meet in one contest after another, and after each the court argues again over who has the better claim.",
+      "opening": "Someone, a god who claims the throne of the dead king someone, brings his case against his rival someone before a court of gods and must beat him in contest after contest to be named king."
+    }
+  },
+  "evidence": {
+    "page": {
+      "tag": "fact",
+      "source": "https://en.wikipedia.org/w/index.php?oldid=1377679320",
+      "date": "2026-12-30",
+      "reason": "The source of every field tagged fact."
+    },
+    "title": {
+      "tag": "fact"
+    },
+    "wikipedia_url": {
+      "tag": "fact"
+    },
+    "tradition": {
+      "tag": "judged",
+      "by": "a language model, writer writer-05",
+      "reason": "The lane's grouping of the page, see scripts/myths/candidates.json."
+    },
+    "tradition_name": {
+      "tag": "judged",
+      "by": "a language model, writer writer-05",
+      "reason": "As tradition."
+    },
+    "region": {
+      "tag": "judged",
+      "by": "a language model, writer writer-05",
+      "reason": "As tradition."
+    },
+    "people": {
+      "tag": "judged",
+      "by": "a language model, writer writer-05",
+      "reason": "Read off the page text by the writer; null when the text names none."
+    },
+    "period": {
+      "tag": "judged",
+      "by": "a language model, writer writer-05",
+      "reason": "Only when the page text states it."
+    },
+    "standing": {
+      "tag": "judged",
+      "by": "a language model, writer writer-05",
+      "reason": "The lane's note on whether the tradition is living; a caution, not a finding."
+    },
+    "care": {
+      "tag": "judged",
+      "by": "a language model, writer writer-05",
+      "reason": "The lane's caution for the tradition, plus what the writer found the page to say about sacred or restricted material."
+    },
+    "licence": {
+      "tag": "fact"
+    },
+    "summary": {
+      "tag": "judged",
+      "by": "a language model, writer writer-05",
+      "reason": "A writer's paraphrase of the page's lead and story sections, told to add nothing from elsewhere. Prompt: data/myths/asked/writer.md."
+    },
+    "codes": {
+      "tag": "fact",
+      "reason": "Tale-type and motif numbers the page itself states, each with the words that state it. A code Wikipedia gives is Wikipedia's claim about the index, not checked against the index."
+    },
+    "labels": {
+      "tag": "judged",
+      "by": "a language model, writer writer-05",
+      "reason": "The writer's own sorting into Booker's seven plots, Thompson's chapters and a journey shape. Labels only."
+    },
+    "pilot": {
+      "tag": "judged",
+      "by": "a language model, writer writer-05",
+      "reason": "The story restated as the opening situation of a series, and again with names masked, by the same writer from the same text."
+    }
+  }
+}

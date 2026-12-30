@@ -1,0 +1,120 @@
+{
+  "id": "ollantay",
+  "title": "Ollantay",
+  "tradition": "andean-south-american",
+  "tradition_name": "Inca, Andean and other South American",
+  "region": "South America",
+  "people": "Inca (Quechua)",
+  "period": "oldest known manuscript 18th century; first published 1857",
+  "standing": "historical texts and living Indigenous and folk traditions",
+  "care": "Many are oral traditions of living Indigenous peoples. Only what the public page tells is used. The text says the origin is disputed: some hold the play to be Inca, others colonial Hispanic.",
+  "wikipedia_url": "https://en.wikipedia.org/wiki/Ollantay",
+  "page": {
+    "title": "Ollantay",
+    "url": "https://en.wikipedia.org/w/index.php?oldid=1384251414",
+    "revid": 1384251414,
+    "revised": "2026-11-07T09:33:00Z",
+    "fetched": "2026-12-30",
+    "dump": "2026-12-01"
+  },
+  "licence": "Source page: CC BY-SA 4.0, by the contributors to the Wikipedia page listed. No wording of the page is kept here.",
+  "summary": "Ollantay, a commoner raised to general, secretly loves Cusi Coyllur, daughter of the Inca ruler Pachacutec. When he asks to marry her he is driven from court, and she is locked away, where she bears a daughter, Ima Sumac. Believing her dead, Ollantay leads a rebellion from Ollantaytambo that lasts ten years. After Pachacutec dies, his son Tupac Yupanqui sends Rumi Nawi, who fakes wounds to get inside the gates and captures the rebels. The new ruler condemns them, then pardons and promotes them. Ima Sumac begs him to free her mother; he finds his own sister in the prison and gives her in marriage to Ollantay.",
+  "codes": [],
+  "labels": {
+    "booker": "comedy",
+    "thompson": [
+      "T",
+      "R"
+    ],
+    "journey": "no"
+  },
+  "pilot": {
+    "named": {
+      "who": "Ollantay is a general born a commoner, and Cusi Coyllur is the ruler's daughter and his secret love.",
+      "where": "The story is set in the Inca empire, between the capital Cusco and a rebel mountain city.",
+      "wants": "He wants to marry her openly, and she wants to be free with their child.",
+      "obstacle": "Her father Pachacutec forbids the match because of his birth, drives him out and imprisons her.",
+      "repeats": "Again and again the rebels face the ruler's armies and tricks, while the prisoner and her hidden daughter hold out in the capital.",
+      "opening": "Ollantay, a general of common birth in the Inca empire, who is expelled for asking to marry the ruler's daughter Cusi Coyllur and starts a rebellion, not knowing that she is alive in prison with their child."
+    },
+    "masked": {
+      "who": "Someone is a general born a commoner, and someone is the ruler's daughter and his secret love.",
+      "where": "The story is set in the empire of a group, between the capital somewhere and a rebel mountain city.",
+      "wants": "He wants to marry her openly, and she wants to be free with their child.",
+      "obstacle": "Her father someone forbids the match because of his birth, drives him out and imprisons her.",
+      "repeats": "Again and again the rebels face the ruler's armies and tricks, while the prisoner and her hidden daughter hold out in the capital.",
+      "opening": "Someone, a general of common birth in the empire of a group, who is expelled for asking to marry the ruler's daughter someone and starts a rebellion, not knowing that she is alive in prison with their child."
+    }
+  },
+  "evidence": {
+    "page": {
+      "tag": "fact",
+      "source": "https://en.wikipedia.org/w/index.php?oldid=1384251414",
+      "date": "2026-12-30",
+      "reason": "The source of every field tagged fact."
+    },
+    "title": {
+      "tag": "fact"
+    },
+    "wikipedia_url": {
+      "tag": "fact"
+    },
+    "tradition": {
+      "tag": "judged",
+      "by": "a language model, writer writer-18",
+      "reason": "The lane's grouping of the page, see scripts/myths/candidates.json."
+    },
+    "tradition_name": {
+      "tag": "judged",
+      "by": "a language model, writer writer-18",
+      "reason": "As tradition."
+    },
+    "region": {
+      "tag": "judged",
+      "by": "a language model, writer writer-18",
+      "reason": "As tradition."
+    },
+    "people": {
+      "tag": "judged",
+      "by": "a language model, writer writer-18",
+      "reason": "Read off the page text by the writer; null when the text names none."
+    },
+    "period": {
+      "tag": "judged",
+      "by": "a language model, writer writer-18",
+      "reason": "Only when the page text states it."
+    },
+    "standing": {
+      "tag": "judged",
+      "by": "a language model, writer writer-18",
+      "reason": "The lane's note on whether the tradition is living; a caution, not a finding."
+    },
+    "care": {
+      "tag": "judged",
+      "by": "a language model, writer writer-18",
+      "reason": "The lane's caution for the tradition, plus what the writer found the page to say about sacred or restricted material."
+    },
+    "licence": {
+      "tag": "fact"
+    },
+    "summary": {
+      "tag": "judged",
+      "by": "a language model, writer writer-18",
+      "reason": "A writer's paraphrase of the page's lead and story sections, told to add nothing from elsewhere. Prompt: data/myths/asked/writer.md."
+    },
+    "codes": {
+      "tag": "fact",
+      "reason": "Tale-type and motif numbers the page itself states, each with the words that state it. A code Wikipedia gives is Wikipedia's claim about the index, not checked against the index."
+    },
+    "labels": {
+      "tag": "judged",
+      "by": "a language model, writer writer-18",
+      "reason": "The writer's own sorting into Booker's seven plots, Thompson's chapters and a journey shape. Labels only."
+    },
+    "pilot": {
+      "tag": "judged",
+      "by": "a language model, writer writer-18",
+      "reason": "The story restated as the opening situation of a series, and again with names masked, by the same writer from the same text."
+    }
+  }
+}

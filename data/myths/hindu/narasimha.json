@@ -1,0 +1,120 @@
+{
+  "id": "narasimha",
+  "title": "Narasimha and Hiranyakashipu",
+  "tradition": "hindu",
+  "tradition_name": "Hindu",
+  "region": "South Asia",
+  "people": "Hindu",
+  "period": null,
+  "standing": "living tradition; sacred narrative for many",
+  "care": "Sacred to practising Hindus. Described from public encyclopaedic text only. Sacred to practising Hindus; described only from public encyclopaedic text.",
+  "wikipedia_url": "https://en.wikipedia.org/wiki/Narasimha",
+  "page": {
+    "title": "Narasimha",
+    "url": "https://en.wikipedia.org/w/index.php?oldid=1388856204",
+    "revid": 1388856204,
+    "revised": "2026-11-30T14:20:14Z",
+    "fetched": "2026-12-30",
+    "dump": "2026-12-01"
+  },
+  "licence": "Source page: CC BY-SA 4.0, by the contributors to the Wikipedia page listed. No wording of the page is kept here.",
+  "summary": "After Vishnu, as the boar Varaha, kills the demon Hiranyaksha, the elder brother Hiranyakashipu seeks revenge. By long austerities he wins from Brahma a boon: no man or beast can kill him, inside or outside, by day or night, on the ground or in the sky, with any weapon. He persecutes Vishnu's worshippers, among them his own son Prahlada, whom Vishnu shields. Mocking the boy, he strikes a pillar with his mace. Vishnu bursts out as Narasimha, part man and part lion, and at twilight, on a threshold, lays the king across his lap and tears him open with his nails. Prahlada's prayer then calms the god's rage.",
+  "codes": [],
+  "labels": {
+    "booker": "overcoming the monster",
+    "thompson": [
+      "M",
+      "V"
+    ],
+    "journey": "no"
+  },
+  "pilot": {
+    "named": {
+      "who": "Hiranyakashipu, a demon king; his son Prahlada, who worships the god his father hates; and Vishnu, who watches over the boy.",
+      "where": "The demon king's palace, in the world of the Hindu scriptures where gods grant boons.",
+      "wants": "Hiranyakashipu wants revenge on Vishnu and to be acknowledged as lord of all, starting with his own son.",
+      "obstacle": "Prahlada will not give up his devotion, and Vishnu protects him from every attempt on his life.",
+      "repeats": "The king tries again and again to break or kill his son, and each time the boy comes through unharmed and unshaken.",
+      "opening": "Hiranyakashipu, a demon king made almost unkillable by a god's boon, who persecutes the worshippers of Vishnu to avenge his brother, and whose own young son Prahlada defies him by remaining devoted to that same god."
+    },
+    "masked": {
+      "who": "Someone, a demon king; his son someone, who worships the god his father hates; and someone, who watches over the boy.",
+      "where": "The demon king's palace, in the world of a group's scriptures where gods grant boons.",
+      "wants": "Someone wants revenge on someone and to be acknowledged as lord of all, starting with his own son.",
+      "obstacle": "Someone will not give up his devotion, and someone protects him from every attempt on his life.",
+      "repeats": "The king tries again and again to break or kill his son, and each time the boy comes through unharmed and unshaken.",
+      "opening": "Someone, a demon king made almost unkillable by a god's boon, who persecutes the worshippers of someone to avenge his brother, and whose own young son someone defies him by remaining devoted to that same god."
+    }
+  },
+  "evidence": {
+    "page": {
+      "tag": "fact",
+      "source": "https://en.wikipedia.org/w/index.php?oldid=1388856204",
+      "date": "2026-12-30",
+      "reason": "The source of every field tagged fact."
+    },
+    "title": {
+      "tag": "fact"
+    },
+    "wikipedia_url": {
+      "tag": "fact"
+    },
+    "tradition": {
+      "tag": "judged",
+      "by": "a language model, writer writer-03",
+      "reason": "The lane's grouping of the page, see scripts/myths/candidates.json."
+    },
+    "tradition_name": {
+      "tag": "judged",
+      "by": "a language model, writer writer-03",
+      "reason": "As tradition."
+    },
+    "region": {
+      "tag": "judged",
+      "by": "a language model, writer writer-03",
+      "reason": "As tradition."
+    },
+    "people": {
+      "tag": "judged",
+      "by": "a language model, writer writer-03",
+      "reason": "Read off the page text by the writer; null when the text names none."
+    },
+    "period": {
+      "tag": "judged",
+      "by": "a language model, writer writer-03",
+      "reason": "Only when the page text states it."
+    },
+    "standing": {
+      "tag": "judged",
+      "by": "a language model, writer writer-03",
+      "reason": "The lane's note on whether the tradition is living; a caution, not a finding."
+    },
+    "care": {
+      "tag": "judged",
+      "by": "a language model, writer writer-03",
+      "reason": "The lane's caution for the tradition, plus what the writer found the page to say about sacred or restricted material."
+    },
+    "licence": {
+      "tag": "fact"
+    },
+    "summary": {
+      "tag": "judged",
+      "by": "a language model, writer writer-03",
+      "reason": "A writer's paraphrase of the page's lead and story sections, told to add nothing from elsewhere. Prompt: data/myths/asked/writer.md."
+    },
+    "codes": {
+      "tag": "fact",
+      "reason": "Tale-type and motif numbers the page itself states, each with the words that state it. A code Wikipedia gives is Wikipedia's claim about the index, not checked against the index."
+    },
+    "labels": {
+      "tag": "judged",
+      "by": "a language model, writer writer-03",
+      "reason": "The writer's own sorting into Booker's seven plots, Thompson's chapters and a journey shape. Labels only."
+    },
+    "pilot": {
+      "tag": "judged",
+      "by": "a language model, writer writer-03",
+      "reason": "The story restated as the opening situation of a series, and again with names masked, by the same writer from the same text."
+    }
+  }
+}

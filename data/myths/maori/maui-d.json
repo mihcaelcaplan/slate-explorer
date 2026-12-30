@@ -1,0 +1,122 @@
+{
+  "id": "maui-d",
+  "title": "Māui and Mahuika",
+  "tradition": "maori",
+  "tradition_name": "Māori",
+  "region": "Polynesia (Aotearoa New Zealand)",
+  "people": "Māori",
+  "period": null,
+  "standing": "living tradition; versions belong to particular iwi",
+  "care": "Narratives belong to iwi and hapū and differ between them. Only what the public page tells is used; tapu knowledge is not sought. These narratives belong to iwi and hapū and differ between them; only the public page's outline is given.",
+  "wikipedia_url": "https://en.wikipedia.org/wiki/Māui_(Māori_mythology)",
+  "page": {
+    "title": "Māui (Māori mythology)",
+    "url": "https://en.wikipedia.org/w/index.php?oldid=1386333511",
+    "revid": 1386333511,
+    "revised": "2026-11-18T00:16:24Z",
+    "fetched": "2026-12-30",
+    "dump": "2026-12-01"
+  },
+  "licence": "Source page: CC BY-SA 4.0, by the contributors to the Wikipedia page listed. No wording of the page is kept here.",
+  "summary": "Curious about fire's origin, Māui puts out every village fire one night. His mother Taranga, the village leader, says someone must ask the fire goddess Mahuika for more. Māui goes to her cave in a burning mountain at the world's edge, and she gives him a flaming fingernail. He puts out one nail after another until she loses patience and sends fire after him. He turns into a hawk, but land and sea are burning, so he prays to the gods of weather and thunder, who send rain. Her last nail misses him and lands in trees, whose dry sticks he teaches people to rub together for fire.",
+  "codes": [],
+  "labels": {
+    "booker": "voyage and return",
+    "thompson": [
+      "A",
+      "D",
+      "K",
+      "R"
+    ],
+    "journey": "yes"
+  },
+  "pilot": {
+    "named": {
+      "who": "Māui is a curious trickster whose mother Taranga leads their village.",
+      "where": "The world is a cluster of villages with a fire goddess's burning mountain at the end of the Earth.",
+      "wants": "He wants to find out where fire comes from.",
+      "obstacle": "The fire goddess Mahuika grows angry at his tricks and sends flames after him.",
+      "repeats": "Māui tests a powerful being too far, escapes narrowly and brings something useful home.",
+      "opening": "Māui, a curious trickster and son of the village leader Taranga, who puts out all his people's fires to learn where fire comes from and must then ask for more from Mahuika, the goddess of fire."
+    },
+    "masked": {
+      "who": "Someone is a curious trickster whose mother someone leads their village.",
+      "where": "The world is a cluster of villages with a fire goddess's burning mountain at the end of the earth.",
+      "wants": "He wants to find out where fire comes from.",
+      "obstacle": "The fire goddess someone grows angry at his tricks and sends flames after him.",
+      "repeats": "Someone tests a powerful being too far, escapes narrowly and brings something useful home.",
+      "opening": "Someone, a curious trickster and son of the village leader someone, who puts out all his people's fires to learn where fire comes from and must then ask for more from someone, the goddess of fire."
+    }
+  },
+  "evidence": {
+    "page": {
+      "tag": "fact",
+      "source": "https://en.wikipedia.org/w/index.php?oldid=1386333511",
+      "date": "2026-12-30",
+      "reason": "The source of every field tagged fact."
+    },
+    "title": {
+      "tag": "fact"
+    },
+    "wikipedia_url": {
+      "tag": "fact"
+    },
+    "tradition": {
+      "tag": "judged",
+      "by": "a language model, writer writer-15",
+      "reason": "The lane's grouping of the page, see scripts/myths/candidates.json."
+    },
+    "tradition_name": {
+      "tag": "judged",
+      "by": "a language model, writer writer-15",
+      "reason": "As tradition."
+    },
+    "region": {
+      "tag": "judged",
+      "by": "a language model, writer writer-15",
+      "reason": "As tradition."
+    },
+    "people": {
+      "tag": "judged",
+      "by": "a language model, writer writer-15",
+      "reason": "Read off the page text by the writer; null when the text names none."
+    },
+    "period": {
+      "tag": "judged",
+      "by": "a language model, writer writer-15",
+      "reason": "Only when the page text states it."
+    },
+    "standing": {
+      "tag": "judged",
+      "by": "a language model, writer writer-15",
+      "reason": "The lane's note on whether the tradition is living; a caution, not a finding."
+    },
+    "care": {
+      "tag": "judged",
+      "by": "a language model, writer writer-15",
+      "reason": "The lane's caution for the tradition, plus what the writer found the page to say about sacred or restricted material."
+    },
+    "licence": {
+      "tag": "fact"
+    },
+    "summary": {
+      "tag": "judged",
+      "by": "a language model, writer writer-15",
+      "reason": "A writer's paraphrase of the page's lead and story sections, told to add nothing from elsewhere. Prompt: data/myths/asked/writer.md."
+    },
+    "codes": {
+      "tag": "fact",
+      "reason": "Left empty: the page holds several stories and its codes cannot be tied to one of them."
+    },
+    "labels": {
+      "tag": "judged",
+      "by": "a language model, writer writer-15",
+      "reason": "The writer's own sorting into Booker's seven plots, Thompson's chapters and a journey shape. Labels only."
+    },
+    "pilot": {
+      "tag": "judged",
+      "by": "a language model, writer writer-15",
+      "reason": "The story restated as the opening situation of a series, and again with names masked, by the same writer from the same text."
+    }
+  }
+}

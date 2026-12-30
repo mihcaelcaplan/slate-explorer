@@ -1,0 +1,135 @@
+{
+  "id": "the-three-little-pigs",
+  "title": "The Three Little Pigs",
+  "tradition": "folk-tale-types",
+  "tradition_name": "International folk tale types (mostly European collections)",
+  "region": "International",
+  "people": "English",
+  "period": "printed versions from the 1840s; thought to be much older",
+  "standing": "folk tales in wide circulation",
+  "care": null,
+  "wikipedia_url": "https://en.wikipedia.org/wiki/The_Three_Little_Pigs",
+  "page": {
+    "title": "The Three Little Pigs",
+    "url": "https://en.wikipedia.org/w/index.php?oldid=1386554052",
+    "revid": 1386554052,
+    "revised": "2026-11-19T03:52:34Z",
+    "fetched": "2026-12-30",
+    "dump": "2026-12-01"
+  },
+  "licence": "Source page: CC BY-SA 4.0, by the contributors to the Wikipedia page listed. No wording of the page is kept here.",
+  "summary": "Three little pigs are sent out by their mother to seek their fortune. The first builds a house of straw; the wolf blows it down and eats him. The second builds with sticks and meets the same end. The third builds with bricks, and the wolf cannot blow the house in. The wolf then tries to meet the pig at a turnip field, an apple orchard and a fair, but the pig always goes early and avoids him. Furious, the wolf climbs down the chimney; the pig has a pot of water heating on the fire, the wolf falls in and dies, and the pig eats him for dinner.",
+  "codes": [
+    {
+      "system": "ATU",
+      "code": "124",
+      "stated": "124",
+      "where": "infobox",
+      "source": "https://en.wikipedia.org/w/index.php?oldid=1386554052"
+    },
+    {
+      "system": "ATU",
+      "code": "100",
+      "stated": "Text of the story edited by Terri Windling Category:1853 short stories Category:1850s children's books Category:British short stories adapted into films Category:Animal tales Category:Big Bad Wolf Category:Fables Category:English fairy tale",
+      "where": "text",
+      "source": "https://en.wikipedia.org/w/index.php?oldid=1386554052"
+    }
+  ],
+  "labels": {
+    "booker": "overcoming the monster",
+    "thompson": [
+      "B",
+      "K"
+    ],
+    "journey": "no"
+  },
+  "pilot": {
+    "named": {
+      "who": "The third of three pig brothers, alone in his brick house, and the wolf who has eaten the other two.",
+      "where": "A countryside of talking animals with fields, an orchard and a fair, and the pig's brick house.",
+      "wants": "The pig wants to live safely in his house; the wolf wants to eat him.",
+      "obstacle": "The wolf cannot blow the house down, so he keeps inviting the pig out to places where he can catch him.",
+      "repeats": "The wolf proposes a meeting, the pig gets there early and is home again before the wolf arrives.",
+      "opening": "A young pig, sent out by his mother to seek his fortune, who builds his house of bricks after a wolf has blown down his brothers' weaker houses and eaten them, and who must keep outwitting that wolf."
+    },
+    "masked": {
+      "who": "The third of three pig brothers, alone in his brick house, and the wolf who has eaten the other two.",
+      "where": "A countryside of talking animals with fields, an orchard and a fair, and the pig's brick house.",
+      "wants": "The pig wants to live safely in his house; the wolf wants to eat him.",
+      "obstacle": "The wolf cannot blow the house down, so he keeps inviting the pig out to places where he can catch him.",
+      "repeats": "The wolf proposes a meeting, the pig gets there early and is home again before the wolf arrives.",
+      "opening": "A young pig, sent out by his mother to seek his fortune, who builds his house of bricks after a wolf has blown down his brothers' weaker houses and eaten them, and who must keep outwitting that wolf."
+    }
+  },
+  "evidence": {
+    "page": {
+      "tag": "fact",
+      "source": "https://en.wikipedia.org/w/index.php?oldid=1386554052",
+      "date": "2026-12-30",
+      "reason": "The source of every field tagged fact."
+    },
+    "title": {
+      "tag": "fact"
+    },
+    "wikipedia_url": {
+      "tag": "fact"
+    },
+    "tradition": {
+      "tag": "judged",
+      "by": "a language model, writer writer-03",
+      "reason": "The lane's grouping of the page, see scripts/myths/candidates.json."
+    },
+    "tradition_name": {
+      "tag": "judged",
+      "by": "a language model, writer writer-03",
+      "reason": "As tradition."
+    },
+    "region": {
+      "tag": "judged",
+      "by": "a language model, writer writer-03",
+      "reason": "As tradition."
+    },
+    "people": {
+      "tag": "judged",
+      "by": "a language model, writer writer-03",
+      "reason": "Read off the page text by the writer; null when the text names none."
+    },
+    "period": {
+      "tag": "judged",
+      "by": "a language model, writer writer-03",
+      "reason": "Only when the page text states it."
+    },
+    "standing": {
+      "tag": "judged",
+      "by": "a language model, writer writer-03",
+      "reason": "The lane's note on whether the tradition is living; a caution, not a finding."
+    },
+    "care": {
+      "tag": "judged",
+      "by": "a language model, writer writer-03",
+      "reason": "The lane's caution for the tradition, plus what the writer found the page to say about sacred or restricted material."
+    },
+    "licence": {
+      "tag": "fact"
+    },
+    "summary": {
+      "tag": "judged",
+      "by": "a language model, writer writer-03",
+      "reason": "A writer's paraphrase of the page's lead and story sections, told to add nothing from elsewhere. Prompt: data/myths/asked/writer.md."
+    },
+    "codes": {
+      "tag": "fact",
+      "reason": "Tale-type and motif numbers the page itself states, each with the words that state it. A code Wikipedia gives is Wikipedia's claim about the index, not checked against the index."
+    },
+    "labels": {
+      "tag": "judged",
+      "by": "a language model, writer writer-03",
+      "reason": "The writer's own sorting into Booker's seven plots, Thompson's chapters and a journey shape. Labels only."
+    },
+    "pilot": {
+      "tag": "judged",
+      "by": "a language model, writer writer-03",
+      "reason": "The story restated as the opening situation of a series, and again with names masked, by the same writer from the same text."
+    }
+  }
+}

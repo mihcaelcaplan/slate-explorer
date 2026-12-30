@@ -1,0 +1,120 @@
+{
+  "id": "kalila-wa-dimna",
+  "title": "Kalīla wa-Dimna",
+  "tradition": "arabic",
+  "tradition_name": "Arabic",
+  "region": "West Asia and North Africa",
+  "people": "Arabic and Persian, from an Indian source",
+  "period": "8th-century Arabic version; Indian source of the 4th-6th centuries CE",
+  "standing": "historical literature and living storytelling",
+  "care": "The text says the traditional account of how the book came to be is probably a blend of fact and fiction.",
+  "wikipedia_url": "https://en.wikipedia.org/wiki/Kalīla_wa-Dimna",
+  "page": {
+    "title": "Kalīla wa-Dimna",
+    "url": "https://en.wikipedia.org/w/index.php?oldid=1384332887",
+    "revid": 1384332887,
+    "revised": "2026-11-07T19:43:17Z",
+    "fetched": "2026-12-30",
+    "dump": "2026-12-01"
+  },
+  "licence": "Source page: CC BY-SA 4.0, by the contributors to the Wikipedia page listed. No wording of the page is kept here.",
+  "summary": "By tradition the Brahman philosopher Bidpai advises Dabshalim, a cruel king of India, by telling him nested animal fables so that he will rule with moderation and mercy. In them two jackals, Kalila and Dimna, serve at the court of the lion king Bankala; Kalila is content, while Dimna strives endlessly for fame. Word of the book reaches the Sasanian king Khosrow I, who sends the physician Borzuya to India to fetch and translate it. As his reward Borzuya asks that a short account of his own life be added to the book.",
+  "codes": [],
+  "labels": {
+    "booker": "none of these",
+    "thompson": [
+      "J",
+      "B"
+    ],
+    "journey": "no"
+  },
+  "pilot": {
+    "named": {
+      "who": "Bidpai, a philosopher, and Dabshalim, the cruel king he advises; inside his tales, the jackals Kalila and Dimna at the court of the lion Bankala.",
+      "where": "A royal court in India long ago, and within the tales an animal kingdom ruled by a lion.",
+      "wants": "Bidpai wants to turn Dabshalim into a moderate and merciful ruler.",
+      "obstacle": "The king is cruel, so the lessons must come wrapped in animal stories, where the hunger of Dimna for fame keeps stirring trouble.",
+      "repeats": "Each time the king asks for a parable, Bidpai tells another tale of the jackals and the lion, with further tales nested inside.",
+      "opening": "Bidpai, a philosopher at the court of the cruel king Dabshalim of India, who answers each royal request with a fable about two jackals, contented Kalila and ambitious Dimna, serving a lion king, hoping to teach his master mercy."
+    },
+    "masked": {
+      "who": "Someone, a philosopher, and someone, the cruel king he advises; inside his tales, the jackals someone and someone at the court of the lion someone.",
+      "where": "A royal court in somewhere long ago, and within the tales an animal kingdom ruled by a lion.",
+      "wants": "Someone wants to turn someone into a moderate and merciful ruler.",
+      "obstacle": "The king is cruel, so the lessons must come wrapped in animal stories, where the hunger of someone for fame keeps stirring trouble.",
+      "repeats": "Each time the king asks for a parable, someone tells another tale of the jackals and the lion, with further tales nested inside.",
+      "opening": "Someone, a philosopher at the court of the cruel king someone of somewhere, who answers each royal request with a fable about two jackals, contented someone and ambitious someone, serving a lion king, hoping to teach his master mercy."
+    }
+  },
+  "evidence": {
+    "page": {
+      "tag": "fact",
+      "source": "https://en.wikipedia.org/w/index.php?oldid=1384332887",
+      "date": "2026-12-30",
+      "reason": "The source of every field tagged fact."
+    },
+    "title": {
+      "tag": "fact"
+    },
+    "wikipedia_url": {
+      "tag": "fact"
+    },
+    "tradition": {
+      "tag": "judged",
+      "by": "a language model, writer writer-08",
+      "reason": "The lane's grouping of the page, see scripts/myths/candidates.json."
+    },
+    "tradition_name": {
+      "tag": "judged",
+      "by": "a language model, writer writer-08",
+      "reason": "As tradition."
+    },
+    "region": {
+      "tag": "judged",
+      "by": "a language model, writer writer-08",
+      "reason": "As tradition."
+    },
+    "people": {
+      "tag": "judged",
+      "by": "a language model, writer writer-08",
+      "reason": "Read off the page text by the writer; null when the text names none."
+    },
+    "period": {
+      "tag": "judged",
+      "by": "a language model, writer writer-08",
+      "reason": "Only when the page text states it."
+    },
+    "standing": {
+      "tag": "judged",
+      "by": "a language model, writer writer-08",
+      "reason": "The lane's note on whether the tradition is living; a caution, not a finding."
+    },
+    "care": {
+      "tag": "judged",
+      "by": "a language model, writer writer-08",
+      "reason": "The lane's caution for the tradition, plus what the writer found the page to say about sacred or restricted material."
+    },
+    "licence": {
+      "tag": "fact"
+    },
+    "summary": {
+      "tag": "judged",
+      "by": "a language model, writer writer-08",
+      "reason": "A writer's paraphrase of the page's lead and story sections, told to add nothing from elsewhere. Prompt: data/myths/asked/writer.md."
+    },
+    "codes": {
+      "tag": "fact",
+      "reason": "Tale-type and motif numbers the page itself states, each with the words that state it. A code Wikipedia gives is Wikipedia's claim about the index, not checked against the index."
+    },
+    "labels": {
+      "tag": "judged",
+      "by": "a language model, writer writer-08",
+      "reason": "The writer's own sorting into Booker's seven plots, Thompson's chapters and a journey shape. Labels only."
+    },
+    "pilot": {
+      "tag": "judged",
+      "by": "a language model, writer writer-08",
+      "reason": "The story restated as the opening situation of a series, and again with names masked, by the same writer from the same text."
+    }
+  }
+}

@@ -1,0 +1,120 @@
+{
+  "id": "fenrir",
+  "title": "The binding of Fenrir",
+  "tradition": "norse",
+  "tradition_name": "Norse",
+  "region": "Northern Europe",
+  "people": "Norse",
+  "period": "13th century (Poetic Edda and Prose Edda), from older sources",
+  "standing": "historical; revived by modern Heathen groups",
+  "care": null,
+  "wikipedia_url": "https://en.wikipedia.org/wiki/Fenrir",
+  "page": {
+    "title": "Fenrir",
+    "url": "https://en.wikipedia.org/w/index.php?oldid=1386409862",
+    "revid": 1386409862,
+    "revised": "2026-11-18T10:49:16Z",
+    "fetched": "2026-12-30",
+    "dump": "2026-12-01"
+  },
+  "licence": "Source page: CC BY-SA 4.0, by the contributors to the Wikipedia page listed. No wording of the page is kept here.",
+  "summary": "Fenrir is a monstrous wolf, born to Loki and the giantess Angrboða, with Hel and Jörmungandr as his siblings. The gods know prophecies that he will bring great trouble, and they see how fast he is growing, so they bind him. In the binding Fenrir takes the right hand of Týr, one of the gods, in his jaws and bites it off. It is foretold that at Ragnarök he will help set the world on fire and will kill Odin, and that Odin's son Víðarr will then kill him. Two other wolves, Sköll and Hati, are his offspring.",
+  "codes": [],
+  "labels": {
+    "booker": "overcoming the monster",
+    "thompson": [
+      "M",
+      "B"
+    ],
+    "journey": "no"
+  },
+  "pilot": {
+    "named": {
+      "who": "Fenrir, a monstrous wolf and son of Loki, and the gods who fear him, among them Týr and Odin.",
+      "where": "The world of the Norse gods in the time before Ragnarök.",
+      "wants": "The gods want to keep the fast-growing wolf from doing the harm that has been foretold.",
+      "obstacle": "The prophecies say he will kill Odin, and binding him costs Týr his hand.",
+      "repeats": "The wolf grows bigger and the gods must try once more to hold him without setting off what they fear.",
+      "opening": "Fenrir, a monstrous wolf and son of the god Loki, who grows so fast, and is the subject of such dark prophecies, that the gods decide to bind him, at the cost of one god's right hand."
+    },
+    "masked": {
+      "who": "Someone, a monstrous wolf and son of someone, and the gods who fear him, among them someone and someone.",
+      "where": "The world of a group's gods in the time before the end of the world.",
+      "wants": "The gods want to keep the fast-growing wolf from doing the harm that has been foretold.",
+      "obstacle": "The prophecies say he will kill someone, and binding him costs someone his hand.",
+      "repeats": "The wolf grows bigger and the gods must try once more to hold him without setting off what they fear.",
+      "opening": "Someone, a monstrous wolf and son of the god someone, who grows so fast, and is the subject of such dark prophecies, that the gods decide to bind him, at the cost of one god's right hand."
+    }
+  },
+  "evidence": {
+    "page": {
+      "tag": "fact",
+      "source": "https://en.wikipedia.org/w/index.php?oldid=1386409862",
+      "date": "2026-12-30",
+      "reason": "The source of every field tagged fact."
+    },
+    "title": {
+      "tag": "fact"
+    },
+    "wikipedia_url": {
+      "tag": "fact"
+    },
+    "tradition": {
+      "tag": "judged",
+      "by": "a language model, writer writer-02",
+      "reason": "The lane's grouping of the page, see scripts/myths/candidates.json."
+    },
+    "tradition_name": {
+      "tag": "judged",
+      "by": "a language model, writer writer-02",
+      "reason": "As tradition."
+    },
+    "region": {
+      "tag": "judged",
+      "by": "a language model, writer writer-02",
+      "reason": "As tradition."
+    },
+    "people": {
+      "tag": "judged",
+      "by": "a language model, writer writer-02",
+      "reason": "Read off the page text by the writer; null when the text names none."
+    },
+    "period": {
+      "tag": "judged",
+      "by": "a language model, writer writer-02",
+      "reason": "Only when the page text states it."
+    },
+    "standing": {
+      "tag": "judged",
+      "by": "a language model, writer writer-02",
+      "reason": "The lane's note on whether the tradition is living; a caution, not a finding."
+    },
+    "care": {
+      "tag": "judged",
+      "by": "a language model, writer writer-02",
+      "reason": "The lane's caution for the tradition, plus what the writer found the page to say about sacred or restricted material."
+    },
+    "licence": {
+      "tag": "fact"
+    },
+    "summary": {
+      "tag": "judged",
+      "by": "a language model, writer writer-02",
+      "reason": "A writer's paraphrase of the page's lead and story sections, told to add nothing from elsewhere. Prompt: data/myths/asked/writer.md."
+    },
+    "codes": {
+      "tag": "fact",
+      "reason": "Tale-type and motif numbers the page itself states, each with the words that state it. A code Wikipedia gives is Wikipedia's claim about the index, not checked against the index."
+    },
+    "labels": {
+      "tag": "judged",
+      "by": "a language model, writer writer-02",
+      "reason": "The writer's own sorting into Booker's seven plots, Thompson's chapters and a journey shape. Labels only."
+    },
+    "pilot": {
+      "tag": "judged",
+      "by": "a language model, writer writer-02",
+      "reason": "The story restated as the opening situation of a series, and again with names masked, by the same writer from the same text."
+    }
+  }
+}

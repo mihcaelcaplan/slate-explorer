@@ -1,0 +1,120 @@
+{
+  "id": "samson",
+  "title": "Samson",
+  "tradition": "hebrew-bible",
+  "tradition_name": "Hebrew Bible and Jewish narrative",
+  "region": "West Asia",
+  "people": "Israelites (Hebrew Bible)",
+  "period": null,
+  "standing": "living sacred scripture in Judaism, Christianity and, in part, Islam",
+  "care": "Sacred scripture for living religions. Described from public encyclopaedic text only, as narrative. This is sacred scripture for living religions and is described here only as narrative.",
+  "wikipedia_url": "https://en.wikipedia.org/wiki/Samson",
+  "page": {
+    "title": "Samson",
+    "url": "https://en.wikipedia.org/w/index.php?oldid=1386544284",
+    "revid": 1386544284,
+    "revised": "2026-11-19T02:52:19Z",
+    "fetched": "2026-12-30",
+    "dump": "2026-12-01"
+  },
+  "licence": "Source page: CC BY-SA 4.0, by the contributors to the Wikipedia page listed. No wording of the page is kept here.",
+  "summary": "An angel tells the childless wife of Manoah, an Israelite of Zorah, that her son will begin to free Israel from the Philistines and must never cut his hair. Samson grows up with God-given strength, tears a lion apart, and marries a Philistine woman of Timnah; at the feast his riddle about honey in the lion's carcass is given away by his bride under threat. Later his lover Delilah, sent by Philistine officials, has his hair cut as he sleeps. Blinded and set to grind grain at Gaza, he prays in the temple of Dagon, regains his strength and pulls down the pillars, dying with his captors.",
+  "codes": [],
+  "labels": {
+    "booker": "tragedy",
+    "thompson": [
+      "C",
+      "K"
+    ],
+    "journey": "no"
+  },
+  "pilot": {
+    "named": {
+      "who": "Samson, a man of Israel vowed to God from birth, the son of Manoah and his wife.",
+      "where": "The hills of Israel and the cities of Philistia, in a time of conflict between the two.",
+      "wants": "He wants to live and love as he pleases among the Philistines while striking at them.",
+      "obstacle": "His strength hangs on a vow about his uncut hair, and the people he loves are pressed to betray him.",
+      "repeats": "Each time the Philistines set a trap through someone close to him and he breaks out by sheer strength.",
+      "opening": "Samson, a man of Israel dedicated to God before his birth and gifted with strength while his hair stays uncut, who keeps falling for women of the Philistines as their people look for a way to bring him down."
+    },
+    "masked": {
+      "who": "Someone, a man of somewhere vowed to God from birth, the son of someone and his wife.",
+      "where": "The hills of somewhere and the cities of somewhere, in a time of conflict between the two.",
+      "wants": "He wants to live and love as he pleases among a group while striking at them.",
+      "obstacle": "His strength hangs on a vow about his uncut hair, and the people he loves are pressed to betray him.",
+      "repeats": "Each time a group set a trap through a person close to him and he breaks out by sheer strength.",
+      "opening": "Someone, a man of somewhere dedicated to God before his birth and gifted with strength while his hair stays uncut, who keeps falling for women of a group as their people look for a way to bring him down."
+    }
+  },
+  "evidence": {
+    "page": {
+      "tag": "fact",
+      "source": "https://en.wikipedia.org/w/index.php?oldid=1386544284",
+      "date": "2026-12-30",
+      "reason": "The source of every field tagged fact."
+    },
+    "title": {
+      "tag": "fact"
+    },
+    "wikipedia_url": {
+      "tag": "fact"
+    },
+    "tradition": {
+      "tag": "judged",
+      "by": "a language model, writer writer-07",
+      "reason": "The lane's grouping of the page, see scripts/myths/candidates.json."
+    },
+    "tradition_name": {
+      "tag": "judged",
+      "by": "a language model, writer writer-07",
+      "reason": "As tradition."
+    },
+    "region": {
+      "tag": "judged",
+      "by": "a language model, writer writer-07",
+      "reason": "As tradition."
+    },
+    "people": {
+      "tag": "judged",
+      "by": "a language model, writer writer-07",
+      "reason": "Read off the page text by the writer; null when the text names none."
+    },
+    "period": {
+      "tag": "judged",
+      "by": "a language model, writer writer-07",
+      "reason": "Only when the page text states it."
+    },
+    "standing": {
+      "tag": "judged",
+      "by": "a language model, writer writer-07",
+      "reason": "The lane's note on whether the tradition is living; a caution, not a finding."
+    },
+    "care": {
+      "tag": "judged",
+      "by": "a language model, writer writer-07",
+      "reason": "The lane's caution for the tradition, plus what the writer found the page to say about sacred or restricted material."
+    },
+    "licence": {
+      "tag": "fact"
+    },
+    "summary": {
+      "tag": "judged",
+      "by": "a language model, writer writer-07",
+      "reason": "A writer's paraphrase of the page's lead and story sections, told to add nothing from elsewhere. Prompt: data/myths/asked/writer.md."
+    },
+    "codes": {
+      "tag": "fact",
+      "reason": "Tale-type and motif numbers the page itself states, each with the words that state it. A code Wikipedia gives is Wikipedia's claim about the index, not checked against the index."
+    },
+    "labels": {
+      "tag": "judged",
+      "by": "a language model, writer writer-07",
+      "reason": "The writer's own sorting into Booker's seven plots, Thompson's chapters and a journey shape. Labels only."
+    },
+    "pilot": {
+      "tag": "judged",
+      "by": "a language model, writer writer-07",
+      "reason": "The story restated as the opening situation of a series, and again with names masked, by the same writer from the same text."
+    }
+  }
+}

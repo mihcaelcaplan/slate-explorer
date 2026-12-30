@@ -1,0 +1,128 @@
+{
+  "id": "oedipus",
+  "title": "Oedipus",
+  "tradition": "greek",
+  "tradition_name": "Greek",
+  "region": "Mediterranean Europe",
+  "people": "Greek",
+  "period": null,
+  "standing": "historical; retold continuously",
+  "care": null,
+  "wikipedia_url": "https://en.wikipedia.org/wiki/Oedipus",
+  "page": {
+    "title": "Oedipus",
+    "url": "https://en.wikipedia.org/w/index.php?oldid=1385218750",
+    "revid": 1385218750,
+    "revised": "2026-11-12T10:58:04Z",
+    "fetched": "2026-12-30",
+    "dump": "2026-12-01"
+  },
+  "licence": "Source page: CC BY-SA 4.0, by the contributors to the Wikipedia page listed. No wording of the page is kept here.",
+  "summary": "An oracle warns King Laius of Thebes that his son will kill him, so the baby's ankles are pierced and he is handed to a servant to abandon. Passed between shepherds, he is adopted by Polybus and Merope of Corinth and named Oedipus. Told at Delphi that he will kill his father and marry his mother, he avoids Corinth, kills Laius in a quarrel at a crossroads, answers the Sphinx's riddle and is rewarded with the throne of Thebes and Queen Jocasta, his mother. Years later a plague strikes; seeking Laius's killer, he sends for the prophet Tiresias, who warns him not to look.",
+  "codes": [
+    {
+      "system": "ATU",
+      "code": "931",
+      "stated": "In folkloristics, the myth of Oedipus is classified in the international Aarne-Thompson-Uther Index as tale type ATU 931, \"Oedipus\". Family tree Oedipus complex Sigmund Freud used the name \"the Oedipus complex\" to explain the origin of cert",
+      "where": "text",
+      "source": "https://en.wikipedia.org/w/index.php?oldid=1385218750"
+    }
+  ],
+  "labels": {
+    "booker": "tragedy",
+    "thompson": [
+      "M",
+      "N"
+    ],
+    "journey": "no"
+  },
+  "pilot": {
+    "named": {
+      "who": "Oedipus, king of Thebes, married to the widowed queen Jocasta, with her brother Creon at his side.",
+      "where": "The city of Thebes, in an age of oracles, struck by a plague that makes everything barren.",
+      "wants": "He wants to end the plague by finding and exiling the killer of the old king Laius.",
+      "obstacle": "He does not know that he himself killed Laius, who was his father, and that his wife is his mother.",
+      "repeats": "Each time a new witness or prophet is questioned and brings him a step closer to a truth he does not want.",
+      "opening": "Oedipus, a foundling raised in Corinth who won the throne of Thebes by answering a monster's riddle, who now hunts the killer of the previous king without knowing the dead man was his father and the queen his mother."
+    },
+    "masked": {
+      "who": "Someone, king of somewhere, married to the widowed queen someone, with her brother someone at his side.",
+      "where": "The city of somewhere, in an age of oracles, struck by a plague that makes everything barren.",
+      "wants": "He wants to end the plague by finding and exiling the killer of the old king someone.",
+      "obstacle": "He does not know that he himself killed someone, who was his father, and that his wife is his mother.",
+      "repeats": "Each time a new witness or prophet is questioned and brings him a step closer to a truth he does not want.",
+      "opening": "Someone, a foundling raised in somewhere who won the throne of somewhere by answering a monster's riddle, who now hunts the killer of the previous king without knowing the dead man was his father and the queen his mother."
+    }
+  },
+  "evidence": {
+    "page": {
+      "tag": "fact",
+      "source": "https://en.wikipedia.org/w/index.php?oldid=1385218750",
+      "date": "2026-12-30",
+      "reason": "The source of every field tagged fact."
+    },
+    "title": {
+      "tag": "fact"
+    },
+    "wikipedia_url": {
+      "tag": "fact"
+    },
+    "tradition": {
+      "tag": "judged",
+      "by": "a language model, writer writer-07",
+      "reason": "The lane's grouping of the page, see scripts/myths/candidates.json."
+    },
+    "tradition_name": {
+      "tag": "judged",
+      "by": "a language model, writer writer-07",
+      "reason": "As tradition."
+    },
+    "region": {
+      "tag": "judged",
+      "by": "a language model, writer writer-07",
+      "reason": "As tradition."
+    },
+    "people": {
+      "tag": "judged",
+      "by": "a language model, writer writer-07",
+      "reason": "Read off the page text by the writer; null when the text names none."
+    },
+    "period": {
+      "tag": "judged",
+      "by": "a language model, writer writer-07",
+      "reason": "Only when the page text states it."
+    },
+    "standing": {
+      "tag": "judged",
+      "by": "a language model, writer writer-07",
+      "reason": "The lane's note on whether the tradition is living; a caution, not a finding."
+    },
+    "care": {
+      "tag": "judged",
+      "by": "a language model, writer writer-07",
+      "reason": "The lane's caution for the tradition, plus what the writer found the page to say about sacred or restricted material."
+    },
+    "licence": {
+      "tag": "fact"
+    },
+    "summary": {
+      "tag": "judged",
+      "by": "a language model, writer writer-07",
+      "reason": "A writer's paraphrase of the page's lead and story sections, told to add nothing from elsewhere. Prompt: data/myths/asked/writer.md."
+    },
+    "codes": {
+      "tag": "fact",
+      "reason": "Tale-type and motif numbers the page itself states, each with the words that state it. A code Wikipedia gives is Wikipedia's claim about the index, not checked against the index."
+    },
+    "labels": {
+      "tag": "judged",
+      "by": "a language model, writer writer-07",
+      "reason": "The writer's own sorting into Booker's seven plots, Thompson's chapters and a journey shape. Labels only."
+    },
+    "pilot": {
+      "tag": "judged",
+      "by": "a language model, writer writer-07",
+      "reason": "The story restated as the opening situation of a series, and again with names masked, by the same writer from the same text."
+    }
+  }
+}

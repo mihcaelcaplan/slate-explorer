@@ -1,0 +1,119 @@
+{
+  "id": "nuwa",
+  "title": "Nüwa creates humanity and mends Heaven",
+  "tradition": "chinese",
+  "tradition_name": "Chinese",
+  "region": "East Asia",
+  "people": "Chinese",
+  "period": null,
+  "standing": "living folk tradition and historical literature",
+  "care": "Nüwa is a goddess still venerated in Chinese folk religion and other traditions, and the versions of her story differ.",
+  "wikipedia_url": "https://en.wikipedia.org/wiki/Nüwa",
+  "page": {
+    "title": "Nüwa",
+    "url": "https://en.wikipedia.org/w/index.php?oldid=1380988560",
+    "revid": 1380988560,
+    "revised": "2026-10-19T07:52:45Z",
+    "fetched": "2026-12-30",
+    "dump": "2026-12-01"
+  },
+  "licence": "Source page: CC BY-SA 4.0, by the contributors to the Wikipedia page listed. No wording of the page is kept here.",
+  "summary": "The goddess Nüwa, who has a human face and a snake's body, grows ever lonelier and begins to shape people from yellow earth. Making each one by hand takes too much time and strength, so she drags a string through mud and produces the rest in great numbers. The hand-made people become the nobles, and the others the commoners. In another story, a battle between deities breaks the pillars that hold up Heaven, which collapses amid great floods. Nüwa patches the holes in the sky with stones of five colours and uses the legs of a tortoise to repair the pillars.",
+  "codes": [],
+  "labels": {
+    "booker": "none of these",
+    "thompson": [
+      "A"
+    ],
+    "journey": "no"
+  },
+  "pilot": {
+    "named": {
+      "who": "Nüwa is a goddess with a human face and a snake's body, and the maker of the first people.",
+      "where": "The world is newly formed, and its sky rests on pillars.",
+      "wants": "She wants company in her loneliness and a world where her people can live.",
+      "obstacle": "Making people one by one exhausts her, and battling deities have broken the pillars and let in the floods.",
+      "repeats": "She makes more people, and she must keep repairing the damage done to the sky and the earth.",
+      "opening": "Nüwa, a lonely goddess with a snake's body, who shapes the first people out of yellow earth and mud, and who has to mend the broken sky when a battle between deities brings floods upon the world."
+    },
+    "masked": {
+      "who": "Someone is a goddess with a human face and a snake's body, and the maker of the first people.",
+      "where": "The world is newly formed, and its sky rests on pillars.",
+      "wants": "She wants company in her loneliness and a world where her people can live.",
+      "obstacle": "Making people one by one exhausts her, and battling deities have broken the pillars and let in the floods.",
+      "repeats": "She makes more people, and she must keep repairing the damage done to the sky and the earth.",
+      "opening": "Someone, a lonely goddess with a snake's body, who shapes the first people out of yellow earth and mud, and who has to mend the broken sky when a battle between deities brings floods upon the world."
+    }
+  },
+  "evidence": {
+    "page": {
+      "tag": "fact",
+      "source": "https://en.wikipedia.org/w/index.php?oldid=1380988560",
+      "date": "2026-12-30",
+      "reason": "The source of every field tagged fact."
+    },
+    "title": {
+      "tag": "fact"
+    },
+    "wikipedia_url": {
+      "tag": "fact"
+    },
+    "tradition": {
+      "tag": "judged",
+      "by": "a language model, writer writer-23",
+      "reason": "The lane's grouping of the page, see scripts/myths/candidates.json."
+    },
+    "tradition_name": {
+      "tag": "judged",
+      "by": "a language model, writer writer-23",
+      "reason": "As tradition."
+    },
+    "region": {
+      "tag": "judged",
+      "by": "a language model, writer writer-23",
+      "reason": "As tradition."
+    },
+    "people": {
+      "tag": "judged",
+      "by": "a language model, writer writer-23",
+      "reason": "Read off the page text by the writer; null when the text names none."
+    },
+    "period": {
+      "tag": "judged",
+      "by": "a language model, writer writer-23",
+      "reason": "Only when the page text states it."
+    },
+    "standing": {
+      "tag": "judged",
+      "by": "a language model, writer writer-23",
+      "reason": "The lane's note on whether the tradition is living; a caution, not a finding."
+    },
+    "care": {
+      "tag": "judged",
+      "by": "a language model, writer writer-23",
+      "reason": "The lane's caution for the tradition, plus what the writer found the page to say about sacred or restricted material."
+    },
+    "licence": {
+      "tag": "fact"
+    },
+    "summary": {
+      "tag": "judged",
+      "by": "a language model, writer writer-23",
+      "reason": "A writer's paraphrase of the page's lead and story sections, told to add nothing from elsewhere. Prompt: data/myths/asked/writer.md."
+    },
+    "codes": {
+      "tag": "fact",
+      "reason": "Tale-type and motif numbers the page itself states, each with the words that state it. A code Wikipedia gives is Wikipedia's claim about the index, not checked against the index."
+    },
+    "labels": {
+      "tag": "judged",
+      "by": "a language model, writer writer-23",
+      "reason": "The writer's own sorting into Booker's seven plots, Thompson's chapters and a journey shape. Labels only."
+    },
+    "pilot": {
+      "tag": "judged",
+      "by": "a language model, writer writer-23",
+      "reason": "The story restated as the opening situation of a series, and again with names masked, by the same writer from the same text."
+    }
+  }
+}

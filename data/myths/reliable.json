@@ -1,0 +1,235 @@
+{
+ "evidence": {
+  "tag": "calculated",
+  "method": "scripts/myths/tests.py pool. A second writer wrote the sample from the same pages and instructions without seeing the first; both are language models of one family."
+ },
+ "records": 506,
+ "by_tradition": {
+  "folk-tale-types": 34,
+  "chinese": 16,
+  "hebrew-bible": 16,
+  "hindu": 16,
+  "japanese": 16,
+  "maori": 16,
+  "andean-south-american": 15,
+  "arabic": 15,
+  "arthurian": 15,
+  "celtic": 15,
+  "egyptian": 15,
+  "european-medieval": 15,
+  "greek": 15,
+  "korean": 15,
+  "aboriginal-australian": 14,
+  "mesopotamian": 14,
+  "norse": 14,
+  "persian": 14,
+  "southeast-asian": 14,
+  "west-central-east-african": 14,
+  "aztec": 13,
+  "hawaiian": 13,
+  "finnic-baltic-uralic": 12,
+  "pacific-other": 12,
+  "pueblo-plains-woodlands": 12,
+  "buddhist-jataka": 11,
+  "slavic": 11,
+  "ainu-ryukyuan": 10,
+  "caucasian": 10,
+  "inner-asian": 10,
+  "roman": 10,
+  "inuit": 9,
+  "maya": 9,
+  "anatolian-levantine": 8,
+  "yoruba": 8,
+  "navajo": 7,
+  "southern-african": 7,
+  "caribbean-diaspora": 6,
+  "akan": 5,
+  "pacific-northwest": 5
+ },
+ "with_codes": 72,
+ "capitalised_words_left_in_masked": {
+  "records": 48,
+  "list": {
+   "yhi": [
+    "Earth"
+   ],
+   "bachue": [
+    "Earth"
+   ],
+   "kon": [
+    "North",
+    "South"
+   ],
+   "pacha-kamaq": [
+    "Earth",
+    "Sun"
+   ],
+   "one-thousand-and-one-nights": [
+    "King"
+   ],
+   "lancelot-the-knight-of-the-cart": [
+    "King",
+    "Queen"
+   ],
+   "parzival": [
+    "King",
+    "Queen"
+   ],
+   "peredur-son-of-efrawg": [
+    "King"
+   ],
+   "sir-gawain-and-the-green-knight": [
+    "King",
+    "New",
+    "Year"
+   ],
+   "tristan-and-iseult": [
+    "King"
+   ],
+   "angulimala": [
+    "King"
+   ],
+   "mahanipata-jataka-a": [
+    "King"
+   ],
+   "mahanipata-jataka-b": [
+    "East"
+   ],
+   "mahanipata-jataka-c": [
+    "King"
+   ],
+   "mahanipata-jataka-d": [
+    "King"
+   ],
+   "mahanipata-jataka-f": [
+    "King"
+   ],
+   "artavasdes-i-of-armenia": [
+    "King",
+    "Queen"
+   ],
+   "deirdre": [
+    "King"
+   ],
+   "tain-bo-cuailnge": [
+    "Queen"
+   ],
+   "chang-e": [
+    "Moon"
+   ],
+   "kuafu": [
+    "Sun"
+   ],
+   "beowulf": [
+    "King"
+   ],
+   "melusine": [
+    "Saturday"
+   ],
+   "nibelungenlied": [
+    "King"
+   ],
+   "the-three-spinners": [
+    "Queen"
+   ],
+   "tom-thumb": [
+    "King",
+    "Princess"
+   ],
+   "golden-fleece": [
+    "King"
+   ],
+   "labours-of-hercules": [
+    "King"
+   ],
+   "theseus": [
+    "King"
+   ],
+   "book-of-esther": [
+    "King"
+   ],
+   "daniel-in-the-lions-den": [
+    "God",
+    "King"
+   ],
+   "goliath": [
+    "King"
+   ],
+   "samson": [
+    "God"
+   ],
+   "nala": [
+    "King"
+   ],
+   "shakuntala": [
+    "King"
+   ],
+   "vamana": [
+    "King"
+   ],
+   "ural-batyr": [
+    "Death"
+   ],
+   "the-tale-of-the-bamboo-cutter": [
+    "Moon"
+   ],
+   "white-hare-of-inaba": [
+    "Princess"
+   ],
+   "chasa-bon-puri": [
+    "King"
+   ],
+   "hong-gildong-jeon": [
+    "King"
+   ],
+   "nayenezgani": [
+    "Sun",
+    "Sun's"
+   ],
+   "volsunga-saga": [
+    "King"
+   ],
+   "olifat": [
+    "Earth",
+    "Heaven"
+   ],
+   "siyavash": [
+    "Queen"
+   ],
+   "sang-thong": [
+    "Princess"
+   ],
+   "kebra-nagast": [
+    "King",
+    "Queen"
+   ],
+   "mawu-lisa": [
+    "Earth"
+   ]
+  }
+ },
+ "two_writers": {
+  "sample": 60,
+  "agree_whether_there_is_a_story": 0.983,
+  "both_wrote": 49,
+  "second_finds_first": {
+   "first_place": 0.959,
+   "first_three": 0.98,
+   "median_place": 1.0,
+   "among": 506,
+   "chance_first": 0.002
+  },
+  "booker": {
+   "agree": 0.796,
+   "chance": 0.164
+  },
+  "journey": {
+   "agree": 0.837,
+   "chance": 0.453
+  },
+  "thompson_share_a_chapter": {
+   "agree": 0.959,
+   "chance": 0.317
+  }
+ }
+}

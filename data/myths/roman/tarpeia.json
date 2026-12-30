@@ -1,0 +1,121 @@
+{
+  "id": "tarpeia",
+  "title": "Tarpeia",
+  "tradition": "roman",
+  "tradition_name": "Roman",
+  "region": "Mediterranean Europe",
+  "people": "Roman",
+  "period": null,
+  "standing": "historical",
+  "care": "The text says ancient writers disagree about her motives, and one, Piso, held that she never meant to betray Rome.",
+  "wikipedia_url": "https://en.wikipedia.org/wiki/Tarpeia",
+  "page": {
+    "title": "Tarpeia",
+    "url": "https://en.wikipedia.org/w/index.php?oldid=1369884971",
+    "revid": 1369884971,
+    "revised": "2026-08-17T20:08:50Z",
+    "fetched": "2026-12-30",
+    "dump": "2026-12-01"
+  },
+  "licence": "Source page: CC BY-SA 4.0, by the contributors to the Wikipedia page listed. No wording of the page is kept here.",
+  "summary": "The Sabine king Titus Tatius is besieging Rome after the abduction of the Sabine women. Tarpeia, a Vestal Virgin and daughter of the citadel's commander, Spurius Tarpeius, goes to his camp and offers to let his men in. In return she asks for what they wear on their left arms, meaning their gold bracelets. The Sabines throw their shields, also carried on that arm, on top of her and crush her to death. Her body is flung from a cliff that then bears her name and becomes the place where traitors are executed. The Sabines still cannot take the Forum, whose gates Janus guards with boiling water.",
+  "codes": [],
+  "labels": {
+    "booker": "tragedy",
+    "thompson": [
+      "K",
+      "Q",
+      "W"
+    ],
+    "journey": "no"
+  },
+  "pilot": {
+    "named": {
+      "who": "Tarpeia is a priestess and the daughter of Spurius Tarpeius, who commands the citadel of Rome.",
+      "where": "Rome under siege by the Sabines, in its earliest days.",
+      "wants": "Tarpeia wants the gold bracelets that the enemy soldiers wear.",
+      "obstacle": "The only thing she can trade is entry to the city her father defends, and the enemy may not honour the bargain.",
+      "repeats": "She moves between the citadel and the enemy camp with a secret that could cost the city everything.",
+      "opening": "Tarpeia, a priestess and daughter of the commander of Rome's citadel, who goes secretly to the camp of the besieging Sabine king Titus Tatius and offers to let his soldiers into the city in exchange for their gold bracelets."
+    },
+    "masked": {
+      "who": "Someone is a priestess and the daughter of someone, who commands the citadel of somewhere.",
+      "where": "Somewhere under siege by a group, in its earliest days.",
+      "wants": "Someone wants the gold bracelets that the enemy soldiers wear.",
+      "obstacle": "The only thing she can trade is entry to the city her father defends, and the enemy may not honour the bargain.",
+      "repeats": "She moves between the citadel and the enemy camp with a secret that could cost the city everything.",
+      "opening": "Someone, a priestess and daughter of the commander of somewhere's citadel, who goes secretly to the camp of the besieging king someone of a group and offers to let his soldiers into the city in exchange for their gold bracelets."
+    }
+  },
+  "evidence": {
+    "page": {
+      "tag": "fact",
+      "source": "https://en.wikipedia.org/w/index.php?oldid=1369884971",
+      "date": "2026-12-30",
+      "reason": "The source of every field tagged fact."
+    },
+    "title": {
+      "tag": "fact"
+    },
+    "wikipedia_url": {
+      "tag": "fact"
+    },
+    "tradition": {
+      "tag": "judged",
+      "by": "a language model, writer writer-21",
+      "reason": "The lane's grouping of the page, see scripts/myths/candidates.json."
+    },
+    "tradition_name": {
+      "tag": "judged",
+      "by": "a language model, writer writer-21",
+      "reason": "As tradition."
+    },
+    "region": {
+      "tag": "judged",
+      "by": "a language model, writer writer-21",
+      "reason": "As tradition."
+    },
+    "people": {
+      "tag": "judged",
+      "by": "a language model, writer writer-21",
+      "reason": "Read off the page text by the writer; null when the text names none."
+    },
+    "period": {
+      "tag": "judged",
+      "by": "a language model, writer writer-21",
+      "reason": "Only when the page text states it."
+    },
+    "standing": {
+      "tag": "judged",
+      "by": "a language model, writer writer-21",
+      "reason": "The lane's note on whether the tradition is living; a caution, not a finding."
+    },
+    "care": {
+      "tag": "judged",
+      "by": "a language model, writer writer-21",
+      "reason": "The lane's caution for the tradition, plus what the writer found the page to say about sacred or restricted material."
+    },
+    "licence": {
+      "tag": "fact"
+    },
+    "summary": {
+      "tag": "judged",
+      "by": "a language model, writer writer-21",
+      "reason": "A writer's paraphrase of the page's lead and story sections, told to add nothing from elsewhere. Prompt: data/myths/asked/writer.md."
+    },
+    "codes": {
+      "tag": "fact",
+      "reason": "Tale-type and motif numbers the page itself states, each with the words that state it. A code Wikipedia gives is Wikipedia's claim about the index, not checked against the index."
+    },
+    "labels": {
+      "tag": "judged",
+      "by": "a language model, writer writer-21",
+      "reason": "The writer's own sorting into Booker's seven plots, Thompson's chapters and a journey shape. Labels only."
+    },
+    "pilot": {
+      "tag": "judged",
+      "by": "a language model, writer writer-21",
+      "reason": "The story restated as the opening situation of a series, and again with names masked, by the same writer from the same text."
+    }
+  }
+}

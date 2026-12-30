@@ -1,0 +1,120 @@
+{
+  "id": "branwen-ferch-llyr",
+  "title": "Branwen ferch Llŷr (Branwen, daughter of Llŷr)",
+  "tradition": "celtic",
+  "tradition_name": "Celtic (Irish, Welsh, Scottish, Breton)",
+  "region": "Northwestern Europe",
+  "people": "Welsh",
+  "period": "medieval; found in the Red Book of Hergest and White Book of Rhydderch",
+  "standing": "historical literature and living folk tradition",
+  "care": null,
+  "wikipedia_url": "https://en.wikipedia.org/wiki/Branwen_ferch_Llŷr",
+  "page": {
+    "title": "Branwen ferch Llŷr",
+    "url": "https://en.wikipedia.org/w/index.php?oldid=1387842951",
+    "revid": 1387842951,
+    "revised": "2026-11-25T18:34:38Z",
+    "fetched": "2026-12-30",
+    "dump": "2026-12-01"
+  },
+  "licence": "Source page: CC BY-SA 4.0, by the contributors to the Wikipedia page listed. No wording of the page is kept here.",
+  "summary": "Matholwch, king of Ireland, sails to Harlech and marries Branwen, sister of Bendigeidfran, Britain's high king. Her half-brother Efnisien, angry at not being asked, maims Matholwch's horses; Bran makes amends with a cauldron that revives the dead. In Ireland Branwen bears a son, Gwern, but is later sent to the kitchens and beaten. She trains a starling to carry word to her brother, who crosses with an army. At a peace feast Efnisien throws Gwern on the fire and battle follows. Efnisien dies destroying the cauldron. Seven men survive; Branwen dies of grief. Bran's severed head keeps them company for years until it is buried facing France.",
+  "codes": [],
+  "labels": {
+    "booker": "tragedy",
+    "thompson": [
+      "P",
+      "E"
+    ],
+    "journey": "partly"
+  },
+  "pilot": {
+    "named": {
+      "who": "Branwen, a princess of Britain married to Matholwch, king of Ireland, her brother the high king Bendigeidfran, and their quarrelsome half-brother Efnisien.",
+      "where": "The courts of Britain and Ireland in a legendary age, with the sea between them.",
+      "wants": "Branwen wants to be freed from mistreatment, and her brother wants to bring her home.",
+      "obstacle": "An old insult still angers her husband's people, and Efnisien's rages wreck every attempt at peace.",
+      "repeats": "An offer of peace or a gift is made between the two islands, and a fresh insult or act of violence undoes it.",
+      "opening": "Branwen, a princess of Britain married to the king of Ireland to join the two islands, is beaten and sent to the kitchens over an old insult, and sends a tamed starling across the sea to call her brother."
+    },
+    "masked": {
+      "who": "Someone, a princess of somewhere married to someone, king of somewhere, her brother the high king someone, and their quarrelsome half-brother someone.",
+      "where": "The courts of somewhere and somewhere in a legendary age, with the sea between them.",
+      "wants": "Someone wants to be freed from mistreatment, and her brother wants to bring her home.",
+      "obstacle": "An old insult still angers her husband's people, and someone's rages wreck every attempt at peace.",
+      "repeats": "An offer of peace or a gift is made between the two islands, and a fresh insult or act of violence undoes it.",
+      "opening": "Someone, a princess of somewhere married to the king of somewhere to join the two islands, is beaten and sent to the kitchens over an old insult, and sends a tamed starling across the sea to call her brother."
+    }
+  },
+  "evidence": {
+    "page": {
+      "tag": "fact",
+      "source": "https://en.wikipedia.org/w/index.php?oldid=1387842951",
+      "date": "2026-12-30",
+      "reason": "The source of every field tagged fact."
+    },
+    "title": {
+      "tag": "fact"
+    },
+    "wikipedia_url": {
+      "tag": "fact"
+    },
+    "tradition": {
+      "tag": "judged",
+      "by": "a language model, writer writer-01",
+      "reason": "The lane's grouping of the page, see scripts/myths/candidates.json."
+    },
+    "tradition_name": {
+      "tag": "judged",
+      "by": "a language model, writer writer-01",
+      "reason": "As tradition."
+    },
+    "region": {
+      "tag": "judged",
+      "by": "a language model, writer writer-01",
+      "reason": "As tradition."
+    },
+    "people": {
+      "tag": "judged",
+      "by": "a language model, writer writer-01",
+      "reason": "Read off the page text by the writer; null when the text names none."
+    },
+    "period": {
+      "tag": "judged",
+      "by": "a language model, writer writer-01",
+      "reason": "Only when the page text states it."
+    },
+    "standing": {
+      "tag": "judged",
+      "by": "a language model, writer writer-01",
+      "reason": "The lane's note on whether the tradition is living; a caution, not a finding."
+    },
+    "care": {
+      "tag": "judged",
+      "by": "a language model, writer writer-01",
+      "reason": "The lane's caution for the tradition, plus what the writer found the page to say about sacred or restricted material."
+    },
+    "licence": {
+      "tag": "fact"
+    },
+    "summary": {
+      "tag": "judged",
+      "by": "a language model, writer writer-01",
+      "reason": "A writer's paraphrase of the page's lead and story sections, told to add nothing from elsewhere. Prompt: data/myths/asked/writer.md."
+    },
+    "codes": {
+      "tag": "fact",
+      "reason": "Tale-type and motif numbers the page itself states, each with the words that state it. A code Wikipedia gives is Wikipedia's claim about the index, not checked against the index."
+    },
+    "labels": {
+      "tag": "judged",
+      "by": "a language model, writer writer-01",
+      "reason": "The writer's own sorting into Booker's seven plots, Thompson's chapters and a journey shape. Labels only."
+    },
+    "pilot": {
+      "tag": "judged",
+      "by": "a language model, writer writer-01",
+      "reason": "The story restated as the opening situation of a series, and again with names masked, by the same writer from the same text."
+    }
+  }
+}

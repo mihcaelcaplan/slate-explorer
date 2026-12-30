@@ -1,0 +1,120 @@
+{
+  "id": "petit-jean-state-park",
+  "title": "The legend of Petit Jean",
+  "tradition": "caribbean-diaspora",
+  "tradition_name": "Caribbean and African-American folk",
+  "region": "Americas (African diaspora)",
+  "people": null,
+  "period": null,
+  "standing": "living folk tradition",
+  "care": "Several of these were recorded and popularised in dialect collections whose framing is disputed; the page's own notes on this are kept.",
+  "wikipedia_url": "https://en.wikipedia.org/wiki/Petit_Jean_State_Park",
+  "page": {
+    "title": "Petit Jean State Park",
+    "url": "https://en.wikipedia.org/w/index.php?oldid=1384150735",
+    "revid": 1384150735,
+    "revised": "2026-11-06T21:23:54Z",
+    "fetched": "2026-12-30",
+    "dump": "2026-12-01"
+  },
+  "licence": "Source page: CC BY-SA 4.0, by the contributors to the Wikipedia page listed. No wording of the page is kept here.",
+  "summary": "A young French woman of the 18th century learns that the man she is engaged to means to go exploring in the Louisiana Territory. She crops her hair, dresses as a boy and is taken on as cabin boy. She lives through the sea crossing, and the expedition sets off into the country. When they come to the mountain she falls sick. As she is dying she tells her fiancé who she really is. She is buried on the mountain under her shipboard name, Petit Jean, or Little John, instead of her own.",
+  "codes": [],
+  "labels": {
+    "booker": "tragedy",
+    "thompson": [
+      "K",
+      "T"
+    ],
+    "journey": "partly"
+  },
+  "pilot": {
+    "named": {
+      "who": "A young French woman, known on board as Petit Jean, is engaged to a man who is leaving to explore.",
+      "where": "The story takes place on a ship and then in the Louisiana Territory in the 18th century.",
+      "wants": "She wants to stay close to her fiancé on his expedition.",
+      "obstacle": "She can only go if everyone, her fiancé included, takes her for a cabin boy.",
+      "repeats": "Each stage of the voyage and the march could give away who she is.",
+      "opening": "Petit Jean, a young French woman of the 18th century disguised as a cabin boy, who joins the expedition of her own fiancé to the Louisiana Territory and must keep him and the whole crew from learning who she is."
+    },
+    "masked": {
+      "who": "A young woman of a group, known on board as someone, is engaged to a man who is leaving to explore.",
+      "where": "The story takes place on a ship and then in somewhere in the 18th century.",
+      "wants": "She wants to stay close to her fiancé on his expedition.",
+      "obstacle": "She can only go if everyone, her fiancé included, takes her for a cabin boy.",
+      "repeats": "Each stage of the voyage and the march could give away who she is.",
+      "opening": "Someone, a young woman of a group of the 18th century disguised as a cabin boy, who joins the expedition of her own fiancé to somewhere and must keep him and the whole crew from learning who she is."
+    }
+  },
+  "evidence": {
+    "page": {
+      "tag": "fact",
+      "source": "https://en.wikipedia.org/w/index.php?oldid=1384150735",
+      "date": "2026-12-30",
+      "reason": "The source of every field tagged fact."
+    },
+    "title": {
+      "tag": "fact"
+    },
+    "wikipedia_url": {
+      "tag": "fact"
+    },
+    "tradition": {
+      "tag": "judged",
+      "by": "a language model, writer writer-11",
+      "reason": "The lane's grouping of the page, see scripts/myths/candidates.json."
+    },
+    "tradition_name": {
+      "tag": "judged",
+      "by": "a language model, writer writer-11",
+      "reason": "As tradition."
+    },
+    "region": {
+      "tag": "judged",
+      "by": "a language model, writer writer-11",
+      "reason": "As tradition."
+    },
+    "people": {
+      "tag": "judged",
+      "by": "a language model, writer writer-11",
+      "reason": "Read off the page text by the writer; null when the text names none."
+    },
+    "period": {
+      "tag": "judged",
+      "by": "a language model, writer writer-11",
+      "reason": "Only when the page text states it."
+    },
+    "standing": {
+      "tag": "judged",
+      "by": "a language model, writer writer-11",
+      "reason": "The lane's note on whether the tradition is living; a caution, not a finding."
+    },
+    "care": {
+      "tag": "judged",
+      "by": "a language model, writer writer-11",
+      "reason": "The lane's caution for the tradition, plus what the writer found the page to say about sacred or restricted material."
+    },
+    "licence": {
+      "tag": "fact"
+    },
+    "summary": {
+      "tag": "judged",
+      "by": "a language model, writer writer-11",
+      "reason": "A writer's paraphrase of the page's lead and story sections, told to add nothing from elsewhere. Prompt: data/myths/asked/writer.md."
+    },
+    "codes": {
+      "tag": "fact",
+      "reason": "Tale-type and motif numbers the page itself states, each with the words that state it. A code Wikipedia gives is Wikipedia's claim about the index, not checked against the index."
+    },
+    "labels": {
+      "tag": "judged",
+      "by": "a language model, writer writer-11",
+      "reason": "The writer's own sorting into Booker's seven plots, Thompson's chapters and a journey shape. Labels only."
+    },
+    "pilot": {
+      "tag": "judged",
+      "by": "a language model, writer writer-11",
+      "reason": "The story restated as the opening situation of a series, and again with names masked, by the same writer from the same text."
+    }
+  }
+}

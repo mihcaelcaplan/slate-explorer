@@ -1,0 +1,120 @@
+{
+  "id": "the-tale-of-the-bamboo-cutter",
+  "title": "The Tale of the Bamboo Cutter",
+  "tradition": "japanese",
+  "tradition_name": "Japanese",
+  "region": "East Asia",
+  "people": "Japanese",
+  "period": "late 9th or early 10th century",
+  "standing": "living tradition (Shinto narratives) and folk tales",
+  "care": "Kojiki and Nihon Shoki narratives remain part of Shinto. Described from public encyclopaedic text only.",
+  "wikipedia_url": "https://en.wikipedia.org/wiki/The_Tale_of_the_Bamboo_Cutter",
+  "page": {
+    "title": "The Tale of the Bamboo Cutter",
+    "url": "https://en.wikipedia.org/w/index.php?oldid=1389013726",
+    "revid": 1389013726,
+    "revised": "2026-12-01T09:08:27Z",
+    "fetched": "2026-12-30",
+    "dump": "2026-12-01"
+  },
+  "licence": "Source page: CC BY-SA 4.0, by the contributors to the Wikipedia page listed. No wording of the page is kept here.",
+  "summary": "An old bamboo cutter, Taketori no Okina, finds a thumb-sized baby inside a shining stalk; he and his wife raise her as Kaguya-hime, and gold found in later stalks makes them rich. She grows into a beautiful woman. Five nobles court her, and she sets each an impossible task; all fail. The Emperor proposes and is refused, though they write for three years. Weeping at the full moon, she reveals she belongs to the Moon and must return. The Emperor's guards are blinded when heavenly beings descend. She leaves letters, her robe and some elixir of immortality, and once a feather robe is placed on her she forgets her sorrow.",
+  "codes": [],
+  "labels": {
+    "booker": "voyage and return",
+    "thompson": [
+      "F",
+      "H"
+    ],
+    "journey": "partly"
+  },
+  "pilot": {
+    "named": {
+      "who": "Kaguya-hime, a young woman found as a baby inside a bamboo stalk, and the old bamboo cutter and his wife who raised her.",
+      "where": "A bamboo cutter's house in Japan long ago, with the Moon as a distant home of heavenly beings.",
+      "wants": "Kaguya-hime wants to stay unmarried and remain with her adoptive parents.",
+      "obstacle": "Noble suitors and the emperor keep pressing her, and her own people on the Moon will come to take her back.",
+      "repeats": "A new suitor arrives, is set an impossible task, and is caught out or defeated trying to complete it.",
+      "opening": "Kaguya-hime, a young woman of unearthly beauty who was found as a baby inside a glowing bamboo stalk, turns away noble suitors with impossible tasks while hiding from her adoptive parents that she belongs to the Moon."
+    },
+    "masked": {
+      "who": "Someone, a young woman found as a baby inside a bamboo stalk, and the old bamboo cutter and his wife who raised her.",
+      "where": "A bamboo cutter's house in somewhere long ago, with the Moon as a distant home of heavenly beings.",
+      "wants": "Someone wants to stay unmarried and remain with her adoptive parents.",
+      "obstacle": "Noble suitors and the emperor keep pressing her, and her own people on the Moon will come to take her back.",
+      "repeats": "A new suitor arrives, is set an impossible task, and is caught out or defeated trying to complete it.",
+      "opening": "Someone, a young woman of unearthly beauty who was found as a baby inside a glowing bamboo stalk, turns away noble suitors with impossible tasks while hiding from her adoptive parents that she belongs to the Moon."
+    }
+  },
+  "evidence": {
+    "page": {
+      "tag": "fact",
+      "source": "https://en.wikipedia.org/w/index.php?oldid=1389013726",
+      "date": "2026-12-30",
+      "reason": "The source of every field tagged fact."
+    },
+    "title": {
+      "tag": "fact"
+    },
+    "wikipedia_url": {
+      "tag": "fact"
+    },
+    "tradition": {
+      "tag": "judged",
+      "by": "a language model, writer writer-01",
+      "reason": "The lane's grouping of the page, see scripts/myths/candidates.json."
+    },
+    "tradition_name": {
+      "tag": "judged",
+      "by": "a language model, writer writer-01",
+      "reason": "As tradition."
+    },
+    "region": {
+      "tag": "judged",
+      "by": "a language model, writer writer-01",
+      "reason": "As tradition."
+    },
+    "people": {
+      "tag": "judged",
+      "by": "a language model, writer writer-01",
+      "reason": "Read off the page text by the writer; null when the text names none."
+    },
+    "period": {
+      "tag": "judged",
+      "by": "a language model, writer writer-01",
+      "reason": "Only when the page text states it."
+    },
+    "standing": {
+      "tag": "judged",
+      "by": "a language model, writer writer-01",
+      "reason": "The lane's note on whether the tradition is living; a caution, not a finding."
+    },
+    "care": {
+      "tag": "judged",
+      "by": "a language model, writer writer-01",
+      "reason": "The lane's caution for the tradition, plus what the writer found the page to say about sacred or restricted material."
+    },
+    "licence": {
+      "tag": "fact"
+    },
+    "summary": {
+      "tag": "judged",
+      "by": "a language model, writer writer-01",
+      "reason": "A writer's paraphrase of the page's lead and story sections, told to add nothing from elsewhere. Prompt: data/myths/asked/writer.md."
+    },
+    "codes": {
+      "tag": "fact",
+      "reason": "Tale-type and motif numbers the page itself states, each with the words that state it. A code Wikipedia gives is Wikipedia's claim about the index, not checked against the index."
+    },
+    "labels": {
+      "tag": "judged",
+      "by": "a language model, writer writer-01",
+      "reason": "The writer's own sorting into Booker's seven plots, Thompson's chapters and a journey shape. Labels only."
+    },
+    "pilot": {
+      "tag": "judged",
+      "by": "a language model, writer writer-01",
+      "reason": "The story restated as the opening situation of a series, and again with names masked, by the same writer from the same text."
+    }
+  }
+}

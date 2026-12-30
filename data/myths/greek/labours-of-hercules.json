@@ -1,0 +1,120 @@
+{
+  "id": "labours-of-hercules",
+  "title": "Labours of Hercules",
+  "tradition": "greek",
+  "tradition_name": "Greek",
+  "region": "Mediterranean Europe",
+  "people": "Greek",
+  "period": "fixed as a cycle of twelve in a lost epic by Peisander, 7th to 6th centuries BC",
+  "standing": "historical; retold continuously",
+  "care": null,
+  "wikipedia_url": "https://en.wikipedia.org/wiki/Labours_of_Hercules",
+  "page": {
+    "title": "Labours of Hercules",
+    "url": "https://en.wikipedia.org/w/index.php?oldid=1387577364",
+    "revid": 1387577364,
+    "revised": "2026-11-24T16:57:48Z",
+    "fetched": "2026-12-30",
+    "dump": "2026-12-01"
+  },
+  "licence": "Source page: CC BY-SA 4.0, by the contributors to the Wikipedia page listed. No wording of the page is kept here.",
+  "summary": "The goddess Hera has tried to kill Heracles since his birth. She sends a madness on him, and in it he kills his wife and children. Wishing to atone, he goes to the Oracle of Delphi and prays to Apollo for guidance. He is told to serve Eurystheus, king of Mycenae. The king sends him out on a series of hard feats, the labours, which came to be counted as twelve. Among them are encounters with the Nemean lion, the Hydra, a boar, a hind, the Stymphalian birds, the Cretan Bull and the mares of Diomedes. Heracles accomplishes them in the king's service.",
+  "codes": [],
+  "labels": {
+    "booker": "overcoming the monster",
+    "thompson": [
+      "H",
+      "B"
+    ],
+    "journey": "partly"
+  },
+  "pilot": {
+    "named": {
+      "who": "Heracles is a great hero who has killed his own family, and Eurystheus is the king he must now serve.",
+      "where": "Mycenae, a kingdom in a world of gods, oracles and dangerous beasts.",
+      "wants": "Heracles wants to atone for killing his wife and children.",
+      "obstacle": "The goddess Hera, who sent the madness that made him do it, has wanted him dead since his birth.",
+      "repeats": "The king sends him out on one difficult feat after another.",
+      "opening": "Heracles, a great hero, who kills his wife and children in a madness sent by the goddess Hera and who must atone by serving King Eurystheus of Mycenae, performing each of the difficult feats the king sets him."
+    },
+    "masked": {
+      "who": "Someone is a great hero who has killed his own family, and someone is the king he must now serve.",
+      "where": "Somewhere, a kingdom in a world of gods, oracles and dangerous beasts.",
+      "wants": "Someone wants to atone for killing his wife and children.",
+      "obstacle": "The goddess someone, who sent the madness that made him do it, has wanted him dead since his birth.",
+      "repeats": "The king sends him out on one difficult feat after another.",
+      "opening": "Someone, a great hero, who kills his wife and children in a madness sent by the goddess someone and who must atone by serving King someone of somewhere, performing each of the difficult feats the king sets him."
+    }
+  },
+  "evidence": {
+    "page": {
+      "tag": "fact",
+      "source": "https://en.wikipedia.org/w/index.php?oldid=1387577364",
+      "date": "2026-12-30",
+      "reason": "The source of every field tagged fact."
+    },
+    "title": {
+      "tag": "fact"
+    },
+    "wikipedia_url": {
+      "tag": "fact"
+    },
+    "tradition": {
+      "tag": "judged",
+      "by": "a language model, writer writer-21",
+      "reason": "The lane's grouping of the page, see scripts/myths/candidates.json."
+    },
+    "tradition_name": {
+      "tag": "judged",
+      "by": "a language model, writer writer-21",
+      "reason": "As tradition."
+    },
+    "region": {
+      "tag": "judged",
+      "by": "a language model, writer writer-21",
+      "reason": "As tradition."
+    },
+    "people": {
+      "tag": "judged",
+      "by": "a language model, writer writer-21",
+      "reason": "Read off the page text by the writer; null when the text names none."
+    },
+    "period": {
+      "tag": "judged",
+      "by": "a language model, writer writer-21",
+      "reason": "Only when the page text states it."
+    },
+    "standing": {
+      "tag": "judged",
+      "by": "a language model, writer writer-21",
+      "reason": "The lane's note on whether the tradition is living; a caution, not a finding."
+    },
+    "care": {
+      "tag": "judged",
+      "by": "a language model, writer writer-21",
+      "reason": "The lane's caution for the tradition, plus what the writer found the page to say about sacred or restricted material."
+    },
+    "licence": {
+      "tag": "fact"
+    },
+    "summary": {
+      "tag": "judged",
+      "by": "a language model, writer writer-21",
+      "reason": "A writer's paraphrase of the page's lead and story sections, told to add nothing from elsewhere. Prompt: data/myths/asked/writer.md."
+    },
+    "codes": {
+      "tag": "fact",
+      "reason": "Tale-type and motif numbers the page itself states, each with the words that state it. A code Wikipedia gives is Wikipedia's claim about the index, not checked against the index."
+    },
+    "labels": {
+      "tag": "judged",
+      "by": "a language model, writer writer-21",
+      "reason": "The writer's own sorting into Booker's seven plots, Thompson's chapters and a journey shape. Labels only."
+    },
+    "pilot": {
+      "tag": "judged",
+      "by": "a language model, writer writer-21",
+      "reason": "The story restated as the opening situation of a series, and again with names masked, by the same writer from the same text."
+    }
+  }
+}

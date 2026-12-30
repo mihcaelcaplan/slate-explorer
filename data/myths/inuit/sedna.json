@@ -1,0 +1,120 @@
+{
+  "id": "sedna",
+  "title": "Sedna",
+  "tradition": "inuit",
+  "tradition_name": "Inuit and other Arctic",
+  "region": "Arctic",
+  "people": "Inuit",
+  "period": null,
+  "standing": "living traditions",
+  "care": "Oral traditions of living peoples. Only what the public page tells is used.",
+  "wikipedia_url": "https://en.wikipedia.org/wiki/Sedna_(mythology)",
+  "page": {
+    "title": "Sedna (mythology)",
+    "url": "https://en.wikipedia.org/w/index.php?oldid=1388757213",
+    "revid": 1388757213,
+    "revised": "2026-11-29T23:29:33Z",
+    "fetched": "2026-12-30",
+    "dump": "2026-12-01"
+  },
+  "licence": "Source page: CC BY-SA 4.0, by the contributors to the Wikipedia page listed. No wording of the page is kept here.",
+  "summary": "A young woman will not marry any human suitor. In one telling her angry father says a dog will be her husband, and his dog comes as a man; she bears her children on an island. In another she marries a seabird that appears as a man, is unhappy, and flees in her father's boat. The birds chase them and raise a storm, and the frightened father throws her overboard. She clings to the side and her fingers are cut away; the pieces become whales, walruses and seals. She sinks to the sea floor and becomes the powerful spirit who rules the sea animals and the underworld Adlivun.",
+  "codes": [],
+  "labels": {
+    "booker": "tragedy",
+    "thompson": [
+      "A",
+      "S"
+    ],
+    "journey": "no"
+  },
+  "pilot": {
+    "named": {
+      "who": "A young woman who refuses every suitor, her father, and the bird husband who appears as a man.",
+      "where": "A cold northern coast of camps, islands and open boats, where animals can take human shape.",
+      "wants": "She wants to choose her own life, and then to get away from a husband who deceived her.",
+      "obstacle": "Her father is angry and afraid, and her husband's kind can raise storms at sea.",
+      "repeats": "Suitors and strange visitors keep arriving, and every crossing by boat puts daughter and father at the mercy of the sea.",
+      "opening": "A young woman, a daughter who turns away every human suitor and ends up married to a seabird in the shape of a man, tries to escape home across the water in her father's boat with the birds in pursuit."
+    },
+    "masked": {
+      "who": "A young woman who refuses every suitor, her father, and the bird husband who appears as a man.",
+      "where": "A cold northern coast of camps, islands and open boats, where animals can take human shape.",
+      "wants": "She wants to choose her own life, and then to get away from a husband who deceived her.",
+      "obstacle": "Her father is angry and afraid, and her husband's kind can raise storms at sea.",
+      "repeats": "Suitors and strange visitors keep arriving, and every crossing by boat puts daughter and father at the mercy of the sea.",
+      "opening": "A young woman, a daughter who turns away every human suitor and ends up married to a seabird in the shape of a man, tries to escape home across the water in her father's boat with the birds in pursuit."
+    }
+  },
+  "evidence": {
+    "page": {
+      "tag": "fact",
+      "source": "https://en.wikipedia.org/w/index.php?oldid=1388757213",
+      "date": "2026-12-30",
+      "reason": "The source of every field tagged fact."
+    },
+    "title": {
+      "tag": "fact"
+    },
+    "wikipedia_url": {
+      "tag": "fact"
+    },
+    "tradition": {
+      "tag": "judged",
+      "by": "a language model, writer writer-05",
+      "reason": "The lane's grouping of the page, see scripts/myths/candidates.json."
+    },
+    "tradition_name": {
+      "tag": "judged",
+      "by": "a language model, writer writer-05",
+      "reason": "As tradition."
+    },
+    "region": {
+      "tag": "judged",
+      "by": "a language model, writer writer-05",
+      "reason": "As tradition."
+    },
+    "people": {
+      "tag": "judged",
+      "by": "a language model, writer writer-05",
+      "reason": "Read off the page text by the writer; null when the text names none."
+    },
+    "period": {
+      "tag": "judged",
+      "by": "a language model, writer writer-05",
+      "reason": "Only when the page text states it."
+    },
+    "standing": {
+      "tag": "judged",
+      "by": "a language model, writer writer-05",
+      "reason": "The lane's note on whether the tradition is living; a caution, not a finding."
+    },
+    "care": {
+      "tag": "judged",
+      "by": "a language model, writer writer-05",
+      "reason": "The lane's caution for the tradition, plus what the writer found the page to say about sacred or restricted material."
+    },
+    "licence": {
+      "tag": "fact"
+    },
+    "summary": {
+      "tag": "judged",
+      "by": "a language model, writer writer-05",
+      "reason": "A writer's paraphrase of the page's lead and story sections, told to add nothing from elsewhere. Prompt: data/myths/asked/writer.md."
+    },
+    "codes": {
+      "tag": "fact",
+      "reason": "Tale-type and motif numbers the page itself states, each with the words that state it. A code Wikipedia gives is Wikipedia's claim about the index, not checked against the index."
+    },
+    "labels": {
+      "tag": "judged",
+      "by": "a language model, writer writer-05",
+      "reason": "The writer's own sorting into Booker's seven plots, Thompson's chapters and a journey shape. Labels only."
+    },
+    "pilot": {
+      "tag": "judged",
+      "by": "a language model, writer writer-05",
+      "reason": "The story restated as the opening situation of a series, and again with names masked, by the same writer from the same text."
+    }
+  }
+}

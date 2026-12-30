@@ -1,0 +1,120 @@
+{
+  "id": "the-quarrel-of-apophis-and-seqenenre",
+  "title": "The Quarrel of Apophis and Seqenenre",
+  "tradition": "egyptian",
+  "tradition_name": "Egyptian",
+  "region": "North Africa",
+  "people": "ancient Egyptian",
+  "period": "known from a papyrus copied in the reign of Merenptah, 19th Dynasty",
+  "standing": "historical",
+  "care": null,
+  "wikipedia_url": "https://en.wikipedia.org/wiki/The_Quarrel_of_Apophis_and_Seqenenre",
+  "page": {
+    "title": "The Quarrel of Apophis and Seqenenre",
+    "url": "https://en.wikipedia.org/w/index.php?oldid=1377469421",
+    "revid": 1377469421,
+    "revised": "2026-09-29T15:12:32Z",
+    "fetched": "2026-12-30",
+    "dump": "2026-12-01"
+  },
+  "licence": "Source page: CC BY-SA 4.0, by the contributors to the Wikipedia page listed. No wording of the page is kept here.",
+  "summary": "Two kings share Egypt near the close of the Second Intermediate Period. Apophis, the Hyksos king, lives at Avaris in the Nile Delta, while Seqenenre governs Thebes, hundreds of miles off. Apophis sends Seqenenre an impossible complaint to answer: the hippopotami at Thebes, he says, are so noisy that he cannot sleep. The ending no longer survives. It is presumed that Seqenenre worked out an answer, perhaps with a wise adviser helping him, since the tale belongs with other Egyptian stories about contests of wisdom. The tale is not accurate history.",
+  "codes": [],
+  "labels": {
+    "booker": "none of these",
+    "thompson": [
+      "H",
+      "J"
+    ],
+    "journey": "no"
+  },
+  "pilot": {
+    "named": {
+      "who": "Seqenenre is the ruler of Thebes, and Apophis is the rival king who challenges him.",
+      "where": "The land is ancient Egypt, with one king in Thebes and the other far away at Avaris.",
+      "wants": "Seqenenre wants to find an answer to the challenge he has been sent.",
+      "obstacle": "Apophis makes an impossible complaint that hippopotami hundreds of miles away keep him awake.",
+      "repeats": "One king can set the other a puzzle that seems to have no answer.",
+      "opening": "Seqenenre, the local ruler of Thebes, who must find a reply when Apophis, a rival king living hundreds of miles away at Avaris, sends him the impossible complaint that the noise of Theban hippopotami is ruining his sleep."
+    },
+    "masked": {
+      "who": "Someone is the ruler of somewhere, and someone is the rival king who challenges him.",
+      "where": "The land is somewhere long ago, with one king in one city and the other far away in another.",
+      "wants": "Someone wants to find an answer to the challenge he has been sent.",
+      "obstacle": "Someone makes an impossible complaint that river animals hundreds of miles away keep him awake.",
+      "repeats": "One king can set the other a puzzle that seems to have no answer.",
+      "opening": "Someone, the local ruler of somewhere, who must find a reply when someone, a rival king living hundreds of miles away at somewhere, sends him the impossible complaint that the noise of local river animals is ruining his sleep."
+    }
+  },
+  "evidence": {
+    "page": {
+      "tag": "fact",
+      "source": "https://en.wikipedia.org/w/index.php?oldid=1377469421",
+      "date": "2026-12-30",
+      "reason": "The source of every field tagged fact."
+    },
+    "title": {
+      "tag": "fact"
+    },
+    "wikipedia_url": {
+      "tag": "fact"
+    },
+    "tradition": {
+      "tag": "judged",
+      "by": "a language model, writer writer-15",
+      "reason": "The lane's grouping of the page, see scripts/myths/candidates.json."
+    },
+    "tradition_name": {
+      "tag": "judged",
+      "by": "a language model, writer writer-15",
+      "reason": "As tradition."
+    },
+    "region": {
+      "tag": "judged",
+      "by": "a language model, writer writer-15",
+      "reason": "As tradition."
+    },
+    "people": {
+      "tag": "judged",
+      "by": "a language model, writer writer-15",
+      "reason": "Read off the page text by the writer; null when the text names none."
+    },
+    "period": {
+      "tag": "judged",
+      "by": "a language model, writer writer-15",
+      "reason": "Only when the page text states it."
+    },
+    "standing": {
+      "tag": "judged",
+      "by": "a language model, writer writer-15",
+      "reason": "The lane's note on whether the tradition is living; a caution, not a finding."
+    },
+    "care": {
+      "tag": "judged",
+      "by": "a language model, writer writer-15",
+      "reason": "The lane's caution for the tradition, plus what the writer found the page to say about sacred or restricted material."
+    },
+    "licence": {
+      "tag": "fact"
+    },
+    "summary": {
+      "tag": "judged",
+      "by": "a language model, writer writer-15",
+      "reason": "A writer's paraphrase of the page's lead and story sections, told to add nothing from elsewhere. Prompt: data/myths/asked/writer.md."
+    },
+    "codes": {
+      "tag": "fact",
+      "reason": "Tale-type and motif numbers the page itself states, each with the words that state it. A code Wikipedia gives is Wikipedia's claim about the index, not checked against the index."
+    },
+    "labels": {
+      "tag": "judged",
+      "by": "a language model, writer writer-15",
+      "reason": "The writer's own sorting into Booker's seven plots, Thompson's chapters and a journey shape. Labels only."
+    },
+    "pilot": {
+      "tag": "judged",
+      "by": "a language model, writer writer-15",
+      "reason": "The story restated as the opening situation of a series, and again with names masked, by the same writer from the same text."
+    }
+  }
+}

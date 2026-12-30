@@ -1,0 +1,120 @@
+{
+  "id": "odyssey",
+  "title": "Odyssey",
+  "tradition": "greek",
+  "tradition_name": "Greek",
+  "region": "Mediterranean Europe",
+  "people": "Greek",
+  "period": "Composed around the 8th or 7th century BC",
+  "standing": "historical; retold continuously",
+  "care": null,
+  "wikipedia_url": "https://en.wikipedia.org/wiki/Odyssey",
+  "page": {
+    "title": "Odyssey",
+    "url": "https://en.wikipedia.org/w/index.php?oldid=1388831087",
+    "revid": 1388831087,
+    "revised": "2026-11-30T09:25:54Z",
+    "fetched": "2026-12-30",
+    "dump": "2026-12-01"
+  },
+  "licence": "Source page: CC BY-SA 4.0, by the contributors to the Wikipedia page listed. No wording of the page is kept here.",
+  "summary": "Ten years after the Trojan War, Odysseus, king of Ithaca, is still not home. Suitors crowd his wife Penelope, who delays them by secretly undoing her weaving, while their son Telemachus seeks news of him. Freed from the nymph Calypso and wrecked by Poseidon, Odysseus reaches the Phaeacians and tells his story: he blinded the cyclops Polyphemus, resisted Circe's magic, spoke with the dead, and passed the Sirens, Scylla and Charybdis. His men died after eating the sun god's cattle, leaving him the only survivor. The dead prophet Tiresias has told him that he will reach home but must later make another journey.",
+  "codes": [],
+  "labels": {
+    "booker": "voyage and return",
+    "thompson": [
+      "F",
+      "G"
+    ],
+    "journey": "yes"
+  },
+  "pilot": {
+    "named": {
+      "who": "Odysseus, king of Ithaca, his wife Penelope, and their son Telemachus.",
+      "where": "The seas and strange islands between Troy and Ithaca, in an age of gods and monsters.",
+      "wants": "Odysseus wants to get home, and his wife and son want him back.",
+      "obstacle": "The god Poseidon is his enemy, and at home a crowd of suitors presses Penelope to remarry.",
+      "repeats": "Each landfall brings a new host, danger or temptation, while at home the suitors must be put off once more.",
+      "opening": "Odysseus, a king trying to sail home to Ithaca years after the Trojan War, who meets monsters, enchantresses and angry gods on the way while his wife Penelope and son Telemachus contend with the suitors filling his house."
+    },
+    "masked": {
+      "who": "Someone, king of somewhere, his wife someone, and their son someone.",
+      "where": "The seas and strange islands between somewhere and somewhere, in an age of gods and monsters.",
+      "wants": "Someone wants to get home, and his wife and son want him back.",
+      "obstacle": "The god someone is his enemy, and at home a crowd of suitors presses someone to remarry.",
+      "repeats": "Each landfall brings a new host, danger or temptation, while at home the suitors must be put off once more.",
+      "opening": "Someone, a king trying to sail home to somewhere years after a long war, who meets monsters, enchantresses and angry gods on the way while his wife someone and son someone contend with the suitors filling his house."
+    }
+  },
+  "evidence": {
+    "page": {
+      "tag": "fact",
+      "source": "https://en.wikipedia.org/w/index.php?oldid=1388831087",
+      "date": "2026-12-30",
+      "reason": "The source of every field tagged fact."
+    },
+    "title": {
+      "tag": "fact"
+    },
+    "wikipedia_url": {
+      "tag": "fact"
+    },
+    "tradition": {
+      "tag": "judged",
+      "by": "a language model, writer writer-13",
+      "reason": "The lane's grouping of the page, see scripts/myths/candidates.json."
+    },
+    "tradition_name": {
+      "tag": "judged",
+      "by": "a language model, writer writer-13",
+      "reason": "As tradition."
+    },
+    "region": {
+      "tag": "judged",
+      "by": "a language model, writer writer-13",
+      "reason": "As tradition."
+    },
+    "people": {
+      "tag": "judged",
+      "by": "a language model, writer writer-13",
+      "reason": "Read off the page text by the writer; null when the text names none."
+    },
+    "period": {
+      "tag": "judged",
+      "by": "a language model, writer writer-13",
+      "reason": "Only when the page text states it."
+    },
+    "standing": {
+      "tag": "judged",
+      "by": "a language model, writer writer-13",
+      "reason": "The lane's note on whether the tradition is living; a caution, not a finding."
+    },
+    "care": {
+      "tag": "judged",
+      "by": "a language model, writer writer-13",
+      "reason": "The lane's caution for the tradition, plus what the writer found the page to say about sacred or restricted material."
+    },
+    "licence": {
+      "tag": "fact"
+    },
+    "summary": {
+      "tag": "judged",
+      "by": "a language model, writer writer-13",
+      "reason": "A writer's paraphrase of the page's lead and story sections, told to add nothing from elsewhere. Prompt: data/myths/asked/writer.md."
+    },
+    "codes": {
+      "tag": "fact",
+      "reason": "Tale-type and motif numbers the page itself states, each with the words that state it. A code Wikipedia gives is Wikipedia's claim about the index, not checked against the index."
+    },
+    "labels": {
+      "tag": "judged",
+      "by": "a language model, writer writer-13",
+      "reason": "The writer's own sorting into Booker's seven plots, Thompson's chapters and a journey shape. Labels only."
+    },
+    "pilot": {
+      "tag": "judged",
+      "by": "a language model, writer writer-13",
+      "reason": "The story restated as the opening situation of a series, and again with names masked, by the same writer from the same text."
+    }
+  }
+}

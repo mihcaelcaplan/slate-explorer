@@ -1,0 +1,135 @@
+{
+  "id": "the-goose-girl",
+  "title": "The Goose Girl",
+  "tradition": "folk-tale-types",
+  "tradition_name": "International folk tale types (mostly European collections)",
+  "region": "International",
+  "people": "German",
+  "period": "published by the Brothers Grimm, 1815",
+  "standing": "folk tales in wide circulation",
+  "care": null,
+  "wikipedia_url": "https://en.wikipedia.org/wiki/The_Goose_Girl",
+  "page": {
+    "title": "The Goose Girl",
+    "url": "https://en.wikipedia.org/w/index.php?oldid=1370857979",
+    "revid": 1370857979,
+    "revised": "2026-08-23T12:46:09Z",
+    "fetched": "2026-12-30",
+    "dump": "2026-12-01"
+  },
+  "licence": "Source page: CC BY-SA 4.0, by the contributors to the Wikipedia page listed. No wording of the page is kept here.",
+  "summary": "A queen sends her daughter off to marry far away, with a talking horse, Falada, a maid and a protective charm. The maid turns defiant and the charm is lost in a river. The maid forces her to swap clothes and horses and swear silence, then poses as the bride. The princess is sent to herd geese with the boy Conrad; Falada is killed, but his head, nailed over a gateway, still speaks to her. Conrad complains of strange happenings; the king watches, then listens as she tells her tale to an iron stove. The false bride is put to death and the king marries the true princess.",
+  "codes": [
+    {
+      "system": "ATU",
+      "code": "533",
+      "stated": "ATU 533",
+      "where": "infobox",
+      "source": "https://en.wikipedia.org/w/index.php?oldid=1370857979"
+    },
+    {
+      "system": "ATU",
+      "code": "500",
+      "stated": "It was published in 2024 by Tor Books. Other adaptations Although an original story, the German opera Königskinder by Engelbert Humperdinck was inspired by Brothers Grimm fairy tales, particularly \"The Goose Girl\". In the Doom Patrol comics",
+      "where": "text",
+      "source": "https://en.wikipedia.org/w/index.php?oldid=1370857979"
+    }
+  ],
+  "labels": {
+    "booker": "rags to riches",
+    "thompson": [
+      "K",
+      "Q"
+    ],
+    "journey": "partly"
+  },
+  "pilot": {
+    "named": {
+      "who": "A princess forced to live as a goose girl, the maid who stole her place, and Conrad, the boy who herds with her.",
+      "where": "A foreign king's palace and its goose meadow, in a fairy-tale land.",
+      "wants": "The princess wants her true place back.",
+      "obstacle": "She has sworn on her life never to tell any living being what the maid did.",
+      "repeats": "Each day odd things happen around the goose girl, and those near her come closer to guessing who she is.",
+      "opening": "A princess, a bride sent abroad to marry, who is robbed of her clothes, horse and name by her own maid on the road and must herd geese at the palace, bound by an oath of silence."
+    },
+    "masked": {
+      "who": "A princess forced to live as a goose girl, the maid who stole her place, and someone, the boy who herds with her.",
+      "where": "A foreign king's palace and its goose meadow, in a fairy-tale land.",
+      "wants": "The princess wants her true place back.",
+      "obstacle": "She has sworn on her life never to tell any living being what the maid did.",
+      "repeats": "Each day odd things happen around the goose girl, and those near her come closer to guessing who she is.",
+      "opening": "A princess, a bride sent abroad to marry, who is robbed of her clothes, horse and name by her own maid on the road and must herd geese at the palace, bound by an oath of silence."
+    }
+  },
+  "evidence": {
+    "page": {
+      "tag": "fact",
+      "source": "https://en.wikipedia.org/w/index.php?oldid=1370857979",
+      "date": "2026-12-30",
+      "reason": "The source of every field tagged fact."
+    },
+    "title": {
+      "tag": "fact"
+    },
+    "wikipedia_url": {
+      "tag": "fact"
+    },
+    "tradition": {
+      "tag": "judged",
+      "by": "a language model, writer writer-04",
+      "reason": "The lane's grouping of the page, see scripts/myths/candidates.json."
+    },
+    "tradition_name": {
+      "tag": "judged",
+      "by": "a language model, writer writer-04",
+      "reason": "As tradition."
+    },
+    "region": {
+      "tag": "judged",
+      "by": "a language model, writer writer-04",
+      "reason": "As tradition."
+    },
+    "people": {
+      "tag": "judged",
+      "by": "a language model, writer writer-04",
+      "reason": "Read off the page text by the writer; null when the text names none."
+    },
+    "period": {
+      "tag": "judged",
+      "by": "a language model, writer writer-04",
+      "reason": "Only when the page text states it."
+    },
+    "standing": {
+      "tag": "judged",
+      "by": "a language model, writer writer-04",
+      "reason": "The lane's note on whether the tradition is living; a caution, not a finding."
+    },
+    "care": {
+      "tag": "judged",
+      "by": "a language model, writer writer-04",
+      "reason": "The lane's caution for the tradition, plus what the writer found the page to say about sacred or restricted material."
+    },
+    "licence": {
+      "tag": "fact"
+    },
+    "summary": {
+      "tag": "judged",
+      "by": "a language model, writer writer-04",
+      "reason": "A writer's paraphrase of the page's lead and story sections, told to add nothing from elsewhere. Prompt: data/myths/asked/writer.md."
+    },
+    "codes": {
+      "tag": "fact",
+      "reason": "Tale-type and motif numbers the page itself states, each with the words that state it. A code Wikipedia gives is Wikipedia's claim about the index, not checked against the index."
+    },
+    "labels": {
+      "tag": "judged",
+      "by": "a language model, writer writer-04",
+      "reason": "The writer's own sorting into Booker's seven plots, Thompson's chapters and a journey shape. Labels only."
+    },
+    "pilot": {
+      "tag": "judged",
+      "by": "a language model, writer writer-04",
+      "reason": "The story restated as the opening situation of a series, and again with names masked, by the same writer from the same text."
+    }
+  }
+}

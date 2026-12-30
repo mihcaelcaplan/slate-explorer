@@ -1,0 +1,119 @@
+{
+  "id": "akan-religion",
+  "title": "Akan creation myth",
+  "tradition": "akan",
+  "tradition_name": "Akan",
+  "region": "West Africa",
+  "people": "Akan",
+  "period": null,
+  "standing": "living folk tradition",
+  "care": "This is part of a religion still practised by some Akan people, and it varies greatly by region and subgroup.",
+  "wikipedia_url": "https://en.wikipedia.org/wiki/Akan_religion",
+  "page": {
+    "title": "Akan religion",
+    "url": "https://en.wikipedia.org/w/index.php?oldid=1385360823",
+    "revid": 1385360823,
+    "revised": "2026-11-12T23:59:07Z",
+    "fetched": "2026-12-30",
+    "dump": "2026-12-01"
+  },
+  "licence": "Source page: CC BY-SA 4.0, by the contributors to the Wikipedia page listed. No wording of the page is kept here.",
+  "summary": "In Akan oral tradition Nyame is the first being of all. He makes Asase Yaa, who becomes his wife. She in turn creates Abo, a deity who is the first cluster of stones. Afterwards Bosompo appears and marries Abo, and from this marriage come the first abosom, the gods. Some of the abosom choose to live in the physical world and turn into features of the land such as lakes and mountains. Others make their home in the realm of spirit. Nyame and Asase Yaa have further children as well, among them Anansi, Tano, Bia and Epo.",
+  "codes": [],
+  "labels": {
+    "booker": "none of these",
+    "thompson": [
+      "A"
+    ],
+    "journey": "no"
+  },
+  "pilot": {
+    "named": {
+      "who": "Nyame, the first being, and his wife Asase Yaa are the parents of a growing family of gods.",
+      "where": "The story is set at the beginning of things, when the physical world and the spirit world are being filled.",
+      "wants": "They want to bring other beings into existence.",
+      "obstacle": "At first there is no one but Nyame, and each new god must find a place in one world or the other.",
+      "repeats": "New gods are born, and each one either becomes a part of the land or goes to live among the spirits.",
+      "opening": "Nyame, the first being, who makes Asase Yaa as his wife, and the family of gods that comes after them, some of whom settle in the world as mountains and lakes while the rest live among spirits."
+    },
+    "masked": {
+      "who": "Someone, the first being, and his wife someone are the parents of a growing family of gods.",
+      "where": "The story is set at the beginning of things, when the physical world and the spirit world are being filled.",
+      "wants": "They want to bring other beings into existence.",
+      "obstacle": "At first there is no one but someone, and each new god must find a place in one world or the other.",
+      "repeats": "New gods are born, and each one either becomes a part of the land or goes to live among the spirits.",
+      "opening": "Someone, the first being, who makes someone as his wife, and the family of gods that comes after them, some of whom settle in the world as mountains and lakes while the rest live among spirits."
+    }
+  },
+  "evidence": {
+    "page": {
+      "tag": "fact",
+      "source": "https://en.wikipedia.org/w/index.php?oldid=1385360823",
+      "date": "2026-12-30",
+      "reason": "The source of every field tagged fact."
+    },
+    "title": {
+      "tag": "fact"
+    },
+    "wikipedia_url": {
+      "tag": "fact"
+    },
+    "tradition": {
+      "tag": "judged",
+      "by": "a language model, writer writer-14",
+      "reason": "The lane's grouping of the page, see scripts/myths/candidates.json."
+    },
+    "tradition_name": {
+      "tag": "judged",
+      "by": "a language model, writer writer-14",
+      "reason": "As tradition."
+    },
+    "region": {
+      "tag": "judged",
+      "by": "a language model, writer writer-14",
+      "reason": "As tradition."
+    },
+    "people": {
+      "tag": "judged",
+      "by": "a language model, writer writer-14",
+      "reason": "Read off the page text by the writer; null when the text names none."
+    },
+    "period": {
+      "tag": "judged",
+      "by": "a language model, writer writer-14",
+      "reason": "Only when the page text states it."
+    },
+    "standing": {
+      "tag": "judged",
+      "by": "a language model, writer writer-14",
+      "reason": "The lane's note on whether the tradition is living; a caution, not a finding."
+    },
+    "care": {
+      "tag": "judged",
+      "by": "a language model, writer writer-14",
+      "reason": "The lane's caution for the tradition, plus what the writer found the page to say about sacred or restricted material."
+    },
+    "licence": {
+      "tag": "fact"
+    },
+    "summary": {
+      "tag": "judged",
+      "by": "a language model, writer writer-14",
+      "reason": "A writer's paraphrase of the page's lead and story sections, told to add nothing from elsewhere. Prompt: data/myths/asked/writer.md."
+    },
+    "codes": {
+      "tag": "fact",
+      "reason": "Tale-type and motif numbers the page itself states, each with the words that state it. A code Wikipedia gives is Wikipedia's claim about the index, not checked against the index."
+    },
+    "labels": {
+      "tag": "judged",
+      "by": "a language model, writer writer-14",
+      "reason": "The writer's own sorting into Booker's seven plots, Thompson's chapters and a journey shape. Labels only."
+    },
+    "pilot": {
+      "tag": "judged",
+      "by": "a language model, writer writer-14",
+      "reason": "The story restated as the opening situation of a series, and again with names masked, by the same writer from the same text."
+    }
+  }
+}

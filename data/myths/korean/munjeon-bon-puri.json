@@ -1,0 +1,120 @@
+{
+  "id": "munjeon-bon-puri",
+  "title": "Munjeon Bonpuri",
+  "tradition": "korean",
+  "tradition_name": "Korean",
+  "region": "East Asia",
+  "people": "Korean (Jeju Island)",
+  "period": null,
+  "standing": "living tradition; several are shamanic ritual narratives still performed",
+  "care": "The bonpuri and Bari narratives are sung in shamanic rites. Described from public encyclopaedic text only. This is a shamanic narrative of Jeju Island, sung in rites, about deities believed to live within the house.",
+  "wikipedia_url": "https://en.wikipedia.org/wiki/Munjeon_bon-puri",
+  "page": {
+    "title": "Munjeon bon-puri",
+    "url": "https://en.wikipedia.org/w/index.php?oldid=1378273819",
+    "revid": 1378273819,
+    "revised": "2026-10-03T19:47:47Z",
+    "fetched": "2026-12-30",
+    "dump": "2026-12-01"
+  },
+  "licence": "Source page: CC BY-SA 4.0, by the contributors to the Wikipedia page listed. No wording of the page is kept here.",
+  "summary": "Namseonbi, a wasteful husband, sails off to trade grain for his hungry family. Noiljadae, an innkeeper's daughter, strips him of everything, and he goes blind in a hut. His wife Yeosan Buin finds him, but Noiljadae lures her into a bottomless lake, where she drowns, and goes home in her place. Only the youngest of seven sons, Nokdisaengin, sees through her. She feigns illness and has Namseonbi told that the boy's liver is the cure. Nokdisaengin gives her a boar's liver instead, and the brothers catch her out. She hangs herself. The brothers pray to Cheonjiwang for their mother and find only her bones.",
+  "codes": [],
+  "labels": {
+    "booker": "overcoming the monster",
+    "thompson": [
+      "K",
+      "S"
+    ],
+    "journey": "no"
+  },
+  "pilot": {
+    "named": {
+      "who": "Nokdisaengin is the youngest of seven brothers, the sons of Namseonbi and Yeosan Buin.",
+      "where": "They live in a poor village in a kingdom of old, a boat journey from the village where their father was ruined.",
+      "wants": "He wants to expose the woman who came home in his mother's place and to get his real mother back.",
+      "obstacle": "Noiljadae has fooled his blind father and his six brothers, and she wants him dead.",
+      "repeats": "She keeps inventing new disguises and false cures, and he keeps having to see through them and win his brothers over.",
+      "opening": "Nokdisaengin, the youngest of seven brothers in a poor village, who realises that the woman who has come home with his blind father is not his mother but Noiljadae, an impostor now plotting to have him killed."
+    },
+    "masked": {
+      "who": "Someone is the youngest of seven brothers, the sons of someone and someone.",
+      "where": "They live in a poor village in a kingdom of old, a boat journey from the village where their father was ruined.",
+      "wants": "He wants to expose the woman who came home in his mother's place and to get his real mother back.",
+      "obstacle": "Someone has fooled his blind father and his six brothers, and she wants him dead.",
+      "repeats": "She keeps inventing new disguises and false cures, and he keeps having to see through them and win his brothers over.",
+      "opening": "Someone, the youngest of seven brothers in a poor village, who realises that the woman who has come home with his blind father is not his mother but someone, an impostor now plotting to have him killed."
+    }
+  },
+  "evidence": {
+    "page": {
+      "tag": "fact",
+      "source": "https://en.wikipedia.org/w/index.php?oldid=1378273819",
+      "date": "2026-12-30",
+      "reason": "The source of every field tagged fact."
+    },
+    "title": {
+      "tag": "fact"
+    },
+    "wikipedia_url": {
+      "tag": "fact"
+    },
+    "tradition": {
+      "tag": "judged",
+      "by": "a language model, writer writer-23",
+      "reason": "The lane's grouping of the page, see scripts/myths/candidates.json."
+    },
+    "tradition_name": {
+      "tag": "judged",
+      "by": "a language model, writer writer-23",
+      "reason": "As tradition."
+    },
+    "region": {
+      "tag": "judged",
+      "by": "a language model, writer writer-23",
+      "reason": "As tradition."
+    },
+    "people": {
+      "tag": "judged",
+      "by": "a language model, writer writer-23",
+      "reason": "Read off the page text by the writer; null when the text names none."
+    },
+    "period": {
+      "tag": "judged",
+      "by": "a language model, writer writer-23",
+      "reason": "Only when the page text states it."
+    },
+    "standing": {
+      "tag": "judged",
+      "by": "a language model, writer writer-23",
+      "reason": "The lane's note on whether the tradition is living; a caution, not a finding."
+    },
+    "care": {
+      "tag": "judged",
+      "by": "a language model, writer writer-23",
+      "reason": "The lane's caution for the tradition, plus what the writer found the page to say about sacred or restricted material."
+    },
+    "licence": {
+      "tag": "fact"
+    },
+    "summary": {
+      "tag": "judged",
+      "by": "a language model, writer writer-23",
+      "reason": "A writer's paraphrase of the page's lead and story sections, told to add nothing from elsewhere. Prompt: data/myths/asked/writer.md."
+    },
+    "codes": {
+      "tag": "fact",
+      "reason": "Tale-type and motif numbers the page itself states, each with the words that state it. A code Wikipedia gives is Wikipedia's claim about the index, not checked against the index."
+    },
+    "labels": {
+      "tag": "judged",
+      "by": "a language model, writer writer-23",
+      "reason": "The writer's own sorting into Booker's seven plots, Thompson's chapters and a journey shape. Labels only."
+    },
+    "pilot": {
+      "tag": "judged",
+      "by": "a language model, writer writer-23",
+      "reason": "The story restated as the opening situation of a series, and again with names masked, by the same writer from the same text."
+    }
+  }
+}

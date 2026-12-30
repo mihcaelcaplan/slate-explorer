@@ -1,0 +1,120 @@
+{
+  "id": "abou-hassan",
+  "title": "Abou Hassan (The Sleeper Awakened)",
+  "tradition": "arabic",
+  "tradition_name": "Arabic",
+  "region": "West Asia and North Africa",
+  "people": "Arabic (Arabian Nights)",
+  "period": null,
+  "standing": "historical literature and living storytelling",
+  "care": null,
+  "wikipedia_url": "https://en.wikipedia.org/wiki/Abou_Hassan_(story)",
+  "page": {
+    "title": "Abou Hassan (story)",
+    "url": "https://en.wikipedia.org/w/index.php?oldid=1293827020",
+    "revid": 1293827020,
+    "revised": "2025-06-03T22:36:34Z",
+    "fetched": "2026-12-30",
+    "dump": "2026-12-01"
+  },
+  "licence": "Source page: CC BY-SA 4.0, by the contributors to the Wikipedia page listed. No wording of the page is kept here.",
+  "summary": "Abou Hassan is a young Baghdad merchant. While he sleeps he is carried into the palace of the caliph Haroun-al-Raschid, and when he wakes he is led to believe that he really is the Caliph. The joke is the work of Haroun himself, who enjoys such pranks, and he plays it on Abou a second time. In the end the Caliph takes the merchant as his favourite.",
+  "codes": [],
+  "labels": {
+    "booker": "comedy",
+    "thompson": [
+      "K",
+      "L"
+    ],
+    "journey": "partly"
+  },
+  "pilot": {
+    "named": {
+      "who": "Abou Hassan, a young merchant, and Haroun-al-Raschid, the ruler who plays jokes on him.",
+      "where": "The city of Baghdad and the ruler's palace.",
+      "wants": "Abou wants to know who he really is when he wakes; the ruler wants to be amused.",
+      "obstacle": "Everything around him is arranged to make him believe he is the ruler.",
+      "repeats": "Abou falls asleep in one life and wakes in another, never sure which is real.",
+      "opening": "Abou Hassan, a young merchant who is carried in his sleep to the ruler's palace and wakes to be told he is the ruler himself, the victim of a jest the real ruler plays on him more than once."
+    },
+    "masked": {
+      "who": "Someone, a young merchant, and someone, the ruler who plays jokes on him.",
+      "where": "The city of somewhere and the ruler's palace.",
+      "wants": "Someone wants to know who he really is when he wakes; the ruler wants to be amused.",
+      "obstacle": "Everything around him is arranged to make him believe he is the ruler.",
+      "repeats": "Someone falls asleep in one life and wakes in another, never sure which is real.",
+      "opening": "Someone, a young merchant who is carried in his sleep to the ruler's palace and wakes to be told he is the ruler himself, the victim of a jest the real ruler plays on him more than once."
+    }
+  },
+  "evidence": {
+    "page": {
+      "tag": "fact",
+      "source": "https://en.wikipedia.org/w/index.php?oldid=1293827020",
+      "date": "2026-12-30",
+      "reason": "The source of every field tagged fact."
+    },
+    "title": {
+      "tag": "fact"
+    },
+    "wikipedia_url": {
+      "tag": "fact"
+    },
+    "tradition": {
+      "tag": "judged",
+      "by": "a language model, writer writer-04",
+      "reason": "The lane's grouping of the page, see scripts/myths/candidates.json."
+    },
+    "tradition_name": {
+      "tag": "judged",
+      "by": "a language model, writer writer-04",
+      "reason": "As tradition."
+    },
+    "region": {
+      "tag": "judged",
+      "by": "a language model, writer writer-04",
+      "reason": "As tradition."
+    },
+    "people": {
+      "tag": "judged",
+      "by": "a language model, writer writer-04",
+      "reason": "Read off the page text by the writer; null when the text names none."
+    },
+    "period": {
+      "tag": "judged",
+      "by": "a language model, writer writer-04",
+      "reason": "Only when the page text states it."
+    },
+    "standing": {
+      "tag": "judged",
+      "by": "a language model, writer writer-04",
+      "reason": "The lane's note on whether the tradition is living; a caution, not a finding."
+    },
+    "care": {
+      "tag": "judged",
+      "by": "a language model, writer writer-04",
+      "reason": "The lane's caution for the tradition, plus what the writer found the page to say about sacred or restricted material."
+    },
+    "licence": {
+      "tag": "fact"
+    },
+    "summary": {
+      "tag": "judged",
+      "by": "a language model, writer writer-04",
+      "reason": "A writer's paraphrase of the page's lead and story sections, told to add nothing from elsewhere. Prompt: data/myths/asked/writer.md."
+    },
+    "codes": {
+      "tag": "fact",
+      "reason": "Tale-type and motif numbers the page itself states, each with the words that state it. A code Wikipedia gives is Wikipedia's claim about the index, not checked against the index."
+    },
+    "labels": {
+      "tag": "judged",
+      "by": "a language model, writer writer-04",
+      "reason": "The writer's own sorting into Booker's seven plots, Thompson's chapters and a journey shape. Labels only."
+    },
+    "pilot": {
+      "tag": "judged",
+      "by": "a language model, writer writer-04",
+      "reason": "The story restated as the opening situation of a series, and again with names masked, by the same writer from the same text."
+    }
+  }
+}

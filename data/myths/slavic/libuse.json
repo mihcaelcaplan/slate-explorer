@@ -1,0 +1,120 @@
+{
+  "id": "libuse",
+  "title": "Libuše and Přemysl",
+  "tradition": "slavic",
+  "tradition_name": "Slavic",
+  "region": "Eastern and Central Europe, Balkans",
+  "people": "Czech",
+  "period": null,
+  "standing": "historical literature and living folk tradition",
+  "care": "The text notes a theory that the names of her family arose from a chronicler misreading an old message.",
+  "wikipedia_url": "https://en.wikipedia.org/wiki/Libuše",
+  "page": {
+    "title": "Libuše",
+    "url": "https://en.wikipedia.org/w/index.php?oldid=1355383886",
+    "revid": 1355383886,
+    "revised": "2026-05-21T14:50:33Z",
+    "fetched": "2026-12-30",
+    "dump": "2026-12-01"
+  },
+  "licence": "Source page: CC BY-SA 4.0, by the contributors to the Wikipedia page listed. No wording of the page is kept here.",
+  "summary": "Libuše, youngest and wisest daughter of the Czech ruler Krok, can see the future, unlike her sisters Kazi the healer and Teta the magician, and her father picks her to judge the people after him. From a cliff over the Vltava she foretells a glorious city and orders Prague built. The men of the tribe resent a woman's rule and demand she marry. Already in love with the ploughman Přemysl, she describes a vision of a farmer with a broken sandal and has her councillors follow a loosed horse to Stadice. They bring him back, she weds him, and their sons continue the Přemyslid line.",
+  "codes": [],
+  "labels": {
+    "booker": "none of these",
+    "thompson": [
+      "M",
+      "T"
+    ],
+    "journey": "no"
+  },
+  "pilot": {
+    "named": {
+      "who": "Libuše, a young ruler who sees the future, the ploughman Přemysl whom she loves, and the men of her tribe who doubt her.",
+      "where": "A castle above the river Vltava in the early Czech lands, in legendary times.",
+      "wants": "Libuše wants to rule wisely, found a great city and marry the man she has chosen.",
+      "obstacle": "The men of the tribe do not accept a woman as ruler and press her to take a husband.",
+      "repeats": "A dispute or demand comes before her, she answers with a prophecy, and her councillors must go out and find that it is true.",
+      "opening": "Libuše, the last-born daughter of the ruler Krok, who inherits his seat because she can see the future, and who must answer the men of the Czech tribe when they demand she marry, though she loves a ploughman."
+    },
+    "masked": {
+      "who": "Someone, a young ruler who sees the future, the ploughman someone whom she loves, and the men of her tribe who doubt her.",
+      "where": "A castle above the river somewhere in the early lands of a group, in legendary times.",
+      "wants": "Someone wants to rule wisely, found a great city and marry the man she has chosen.",
+      "obstacle": "The men of the tribe do not accept a woman as ruler and press her to take a husband.",
+      "repeats": "A dispute or demand comes before her, she answers with a prophecy, and her councillors must go out and find that it is true.",
+      "opening": "Someone, the last-born daughter of the ruler someone, who inherits his seat because she can see the future, and who must answer the men of a group when they demand she marry, though she loves a ploughman."
+    }
+  },
+  "evidence": {
+    "page": {
+      "tag": "fact",
+      "source": "https://en.wikipedia.org/w/index.php?oldid=1355383886",
+      "date": "2026-12-30",
+      "reason": "The source of every field tagged fact."
+    },
+    "title": {
+      "tag": "fact"
+    },
+    "wikipedia_url": {
+      "tag": "fact"
+    },
+    "tradition": {
+      "tag": "judged",
+      "by": "a language model, writer writer-08",
+      "reason": "The lane's grouping of the page, see scripts/myths/candidates.json."
+    },
+    "tradition_name": {
+      "tag": "judged",
+      "by": "a language model, writer writer-08",
+      "reason": "As tradition."
+    },
+    "region": {
+      "tag": "judged",
+      "by": "a language model, writer writer-08",
+      "reason": "As tradition."
+    },
+    "people": {
+      "tag": "judged",
+      "by": "a language model, writer writer-08",
+      "reason": "Read off the page text by the writer; null when the text names none."
+    },
+    "period": {
+      "tag": "judged",
+      "by": "a language model, writer writer-08",
+      "reason": "Only when the page text states it."
+    },
+    "standing": {
+      "tag": "judged",
+      "by": "a language model, writer writer-08",
+      "reason": "The lane's note on whether the tradition is living; a caution, not a finding."
+    },
+    "care": {
+      "tag": "judged",
+      "by": "a language model, writer writer-08",
+      "reason": "The lane's caution for the tradition, plus what the writer found the page to say about sacred or restricted material."
+    },
+    "licence": {
+      "tag": "fact"
+    },
+    "summary": {
+      "tag": "judged",
+      "by": "a language model, writer writer-08",
+      "reason": "A writer's paraphrase of the page's lead and story sections, told to add nothing from elsewhere. Prompt: data/myths/asked/writer.md."
+    },
+    "codes": {
+      "tag": "fact",
+      "reason": "Tale-type and motif numbers the page itself states, each with the words that state it. A code Wikipedia gives is Wikipedia's claim about the index, not checked against the index."
+    },
+    "labels": {
+      "tag": "judged",
+      "by": "a language model, writer writer-08",
+      "reason": "The writer's own sorting into Booker's seven plots, Thompson's chapters and a journey shape. Labels only."
+    },
+    "pilot": {
+      "tag": "judged",
+      "by": "a language model, writer writer-08",
+      "reason": "The story restated as the opening situation of a series, and again with names masked, by the same writer from the same text."
+    }
+  }
+}

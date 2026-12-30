@@ -1,0 +1,142 @@
+{
+  "id": "aladdin",
+  "title": "Aladdin",
+  "tradition": "arabic",
+  "tradition_name": "Arabic",
+  "region": "West Asia and North Africa",
+  "people": "Middle Eastern folk tale associated with the One Thousand and One Nights",
+  "period": null,
+  "standing": "historical literature and living storytelling",
+  "care": "The text says the tale was not in the original Nights but was added by the Frenchman Antoine Galland from a tale told by the Syrian storyteller Hanna Diyab.",
+  "wikipedia_url": "https://en.wikipedia.org/wiki/Aladdin",
+  "page": {
+    "title": "Aladdin",
+    "url": "https://en.wikipedia.org/w/index.php?oldid=1386729106",
+    "revid": 1386729106,
+    "revised": "2026-11-20T05:54:42Z",
+    "fetched": "2026-12-30",
+    "dump": "2026-12-01"
+  },
+  "licence": "Source page: CC BY-SA 4.0, by the contributors to the Wikipedia page listed. No wording of the page is kept here.",
+  "summary": "Aladdin, a poor youth in a city of China, is approached by a sorcerer posing as his dead father's brother. The sorcerer sends him into a trapped magic cave for an oil lamp, lending him a ring, then betrays him and leaves him shut in. Rubbing the ring, Aladdin calls a genie who frees him. A stronger genie appears from the lamp. With its help he grows rich and marries Princess Badroulbadour. The sorcerer tricks the princess out of the lamp and carries their palace off; Aladdin follows with the ring's genie, kills him and later kills his disguised brother too. He inherits the sultan's throne.",
+  "codes": [
+    {
+      "system": "ATU",
+      "code": "561",
+      "stated": "ATU 561 (Aladdin)",
+      "where": "infobox",
+      "source": "https://en.wikipedia.org/w/index.php?oldid=1386729106"
+    },
+    {
+      "system": "ATU",
+      "code": "560",
+      "stated": "In the Index, the \"Aladdin\" story is situated next to two similar tale types: ATU 560, The Magic Ring, and ATU 562, The Spirit in the Blue Light.",
+      "where": "text",
+      "source": "https://en.wikipedia.org/w/index.php?oldid=1386729106"
+    },
+    {
+      "system": "ATU",
+      "code": "562",
+      "stated": "In the Index, the \"Aladdin\" story is situated next to two similar tale types: ATU 560, The Magic Ring, and ATU 562, The Spirit in the Blue Light.",
+      "where": "text",
+      "source": "https://en.wikipedia.org/w/index.php?oldid=1386729106"
+    }
+  ],
+  "labels": {
+    "booker": "rags to riches",
+    "thompson": [
+      "D",
+      "K"
+    ],
+    "journey": "partly"
+  },
+  "pilot": {
+    "named": {
+      "who": "Aladdin, a poor tailor's son, his mother, and the genie that must serve whoever holds an old lamp.",
+      "where": "A city in China, with a magic cave and a sultan's court.",
+      "wants": "Aladdin wants wealth, the hand of the sultan's daughter, and to keep the lamp.",
+      "obstacle": "A sorcerer who first sent him for the lamp wants it back and will use any trick to get it.",
+      "repeats": "An enemy schemes to take the lamp or harm Aladdin, and he must outwit them with the help of a genie.",
+      "opening": "Aladdin, a poor tailor's son who is tricked by a sorcerer into fetching an old lamp from a magic cave, discovers that a powerful genie serves whoever holds it and uses it to court a sultan's daughter."
+    },
+    "masked": {
+      "who": "Someone, a poor tailor's son, his mother, and the bound spirit that must serve whoever holds an old lamp.",
+      "where": "A city in somewhere, with a magic cave and a ruler's court.",
+      "wants": "Someone wants wealth, the hand of the ruler's daughter, and to keep the lamp.",
+      "obstacle": "A sorcerer who first sent him for the lamp wants it back and will use any trick to get it.",
+      "repeats": "An enemy schemes to take the lamp or harm someone, and he must outwit them with the help of a bound spirit.",
+      "opening": "Someone, a poor tailor's son who is tricked by a sorcerer into fetching an old lamp from a magic cave, discovers that a powerful bound spirit serves whoever holds it and uses it to court a ruler's daughter."
+    }
+  },
+  "evidence": {
+    "page": {
+      "tag": "fact",
+      "source": "https://en.wikipedia.org/w/index.php?oldid=1386729106",
+      "date": "2026-12-30",
+      "reason": "The source of every field tagged fact."
+    },
+    "title": {
+      "tag": "fact"
+    },
+    "wikipedia_url": {
+      "tag": "fact"
+    },
+    "tradition": {
+      "tag": "judged",
+      "by": "a language model, writer writer-01",
+      "reason": "The lane's grouping of the page, see scripts/myths/candidates.json."
+    },
+    "tradition_name": {
+      "tag": "judged",
+      "by": "a language model, writer writer-01",
+      "reason": "As tradition."
+    },
+    "region": {
+      "tag": "judged",
+      "by": "a language model, writer writer-01",
+      "reason": "As tradition."
+    },
+    "people": {
+      "tag": "judged",
+      "by": "a language model, writer writer-01",
+      "reason": "Read off the page text by the writer; null when the text names none."
+    },
+    "period": {
+      "tag": "judged",
+      "by": "a language model, writer writer-01",
+      "reason": "Only when the page text states it."
+    },
+    "standing": {
+      "tag": "judged",
+      "by": "a language model, writer writer-01",
+      "reason": "The lane's note on whether the tradition is living; a caution, not a finding."
+    },
+    "care": {
+      "tag": "judged",
+      "by": "a language model, writer writer-01",
+      "reason": "The lane's caution for the tradition, plus what the writer found the page to say about sacred or restricted material."
+    },
+    "licence": {
+      "tag": "fact"
+    },
+    "summary": {
+      "tag": "judged",
+      "by": "a language model, writer writer-01",
+      "reason": "A writer's paraphrase of the page's lead and story sections, told to add nothing from elsewhere. Prompt: data/myths/asked/writer.md."
+    },
+    "codes": {
+      "tag": "fact",
+      "reason": "Tale-type and motif numbers the page itself states, each with the words that state it. A code Wikipedia gives is Wikipedia's claim about the index, not checked against the index."
+    },
+    "labels": {
+      "tag": "judged",
+      "by": "a language model, writer writer-01",
+      "reason": "The writer's own sorting into Booker's seven plots, Thompson's chapters and a journey shape. Labels only."
+    },
+    "pilot": {
+      "tag": "judged",
+      "by": "a language model, writer writer-01",
+      "reason": "The story restated as the opening situation of a series, and again with names masked, by the same writer from the same text."
+    }
+  }
+}

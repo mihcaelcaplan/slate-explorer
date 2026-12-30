@@ -1,0 +1,120 @@
+{
+  "id": "robin-hood",
+  "title": "Robin Hood",
+  "tradition": "european-medieval",
+  "tradition_name": "Germanic and other European epic and legend",
+  "region": "Europe",
+  "people": "English",
+  "period": "earliest known ballads 15th century; rhymes about him mentioned in the 1370s",
+  "standing": "historical literature and folk legend",
+  "care": null,
+  "wikipedia_url": "https://en.wikipedia.org/wiki/Robin_Hood",
+  "page": {
+    "title": "Robin Hood",
+    "url": "https://en.wikipedia.org/w/index.php?oldid=1388429042",
+    "revid": 1388429042,
+    "revised": "2026-11-28T04:31:38Z",
+    "fetched": "2026-12-30",
+    "dump": "2026-12-01"
+  },
+  "licence": "Source page: CC BY-SA 4.0, by the contributors to the Wikipedia page listed. No wording of the page is kept here.",
+  "summary": "Robin Hood is an outlaw with great skill as an archer. The oldest ballads make him a commoner; later tellings make him a nobleman back from the Crusades whose lands the Sheriff of Nottingham has seized. He lives in the greenwood with his Merry Men, such as Will Scarlet and Little John, and in later versions loves Maid Marian. He robs rich people for the benefit of poor ones and fights the Sheriff, who often helps Prince John take the place of absent King Richard. In one early compilation King Edward pardons him, but he later rejects this and goes back to the forest.",
+  "codes": [],
+  "labels": {
+    "booker": "none of these",
+    "thompson": [
+      "P",
+      "R"
+    ],
+    "journey": "no"
+  },
+  "pilot": {
+    "named": {
+      "who": "Robin Hood is an outlaw archer who leads the Merry Men and loves Maid Marian.",
+      "where": "The story is set in the greenwood of medieval England, near Nottingham, while King Richard is away.",
+      "wants": "He wants to take from the rich for the sake of the poor and to stay loyal to the absent king.",
+      "obstacle": "The Sheriff of Nottingham has taken his lands and is helping Prince John to seize power.",
+      "repeats": "The band keeps robbing the rich, and the Sheriff remains their sworn enemy.",
+      "opening": "Robin Hood, a skilled archer whose lands Nottingham's Sheriff has seized, who lives as an outlaw in the greenwood with the Merry Men, robbing the rich for the poor while Prince John usurps the throne."
+    },
+    "masked": {
+      "who": "Someone is an outlaw archer who leads a group and loves someone.",
+      "where": "The story is set in the greenwood of medieval somewhere, near somewhere, while someone is away.",
+      "wants": "He wants to take from the rich for the sake of the poor and to stay loyal to the absent king.",
+      "obstacle": "A local lawman of somewhere has taken his lands and is helping someone to seize power.",
+      "repeats": "The band keeps robbing the rich, and the local lawman remains their sworn enemy.",
+      "opening": "Someone, a skilled archer whose lands somewhere's local lawman has seized, who lives as an outlaw in the greenwood with a group, robbing the rich for the poor while someone usurps the throne."
+    }
+  },
+  "evidence": {
+    "page": {
+      "tag": "fact",
+      "source": "https://en.wikipedia.org/w/index.php?oldid=1388429042",
+      "date": "2026-12-30",
+      "reason": "The source of every field tagged fact."
+    },
+    "title": {
+      "tag": "fact"
+    },
+    "wikipedia_url": {
+      "tag": "fact"
+    },
+    "tradition": {
+      "tag": "judged",
+      "by": "a language model, writer writer-14",
+      "reason": "The lane's grouping of the page, see scripts/myths/candidates.json."
+    },
+    "tradition_name": {
+      "tag": "judged",
+      "by": "a language model, writer writer-14",
+      "reason": "As tradition."
+    },
+    "region": {
+      "tag": "judged",
+      "by": "a language model, writer writer-14",
+      "reason": "As tradition."
+    },
+    "people": {
+      "tag": "judged",
+      "by": "a language model, writer writer-14",
+      "reason": "Read off the page text by the writer; null when the text names none."
+    },
+    "period": {
+      "tag": "judged",
+      "by": "a language model, writer writer-14",
+      "reason": "Only when the page text states it."
+    },
+    "standing": {
+      "tag": "judged",
+      "by": "a language model, writer writer-14",
+      "reason": "The lane's note on whether the tradition is living; a caution, not a finding."
+    },
+    "care": {
+      "tag": "judged",
+      "by": "a language model, writer writer-14",
+      "reason": "The lane's caution for the tradition, plus what the writer found the page to say about sacred or restricted material."
+    },
+    "licence": {
+      "tag": "fact"
+    },
+    "summary": {
+      "tag": "judged",
+      "by": "a language model, writer writer-14",
+      "reason": "A writer's paraphrase of the page's lead and story sections, told to add nothing from elsewhere. Prompt: data/myths/asked/writer.md."
+    },
+    "codes": {
+      "tag": "fact",
+      "reason": "Tale-type and motif numbers the page itself states, each with the words that state it. A code Wikipedia gives is Wikipedia's claim about the index, not checked against the index."
+    },
+    "labels": {
+      "tag": "judged",
+      "by": "a language model, writer writer-14",
+      "reason": "The writer's own sorting into Booker's seven plots, Thompson's chapters and a journey shape. Labels only."
+    },
+    "pilot": {
+      "tag": "judged",
+      "by": "a language model, writer writer-14",
+      "reason": "The story restated as the opening situation of a series, and again with names masked, by the same writer from the same text."
+    }
+  }
+}

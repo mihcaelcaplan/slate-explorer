@@ -1,0 +1,119 @@
+{
+  "id": "rymskvia",
+  "title": "Þrymskviða",
+  "tradition": "norse",
+  "tradition_name": "Norse",
+  "region": "Northern Europe",
+  "people": "Norse",
+  "period": null,
+  "standing": "historical; revived by modern Heathen groups",
+  "care": null,
+  "wikipedia_url": "https://en.wikipedia.org/wiki/Þrymskviða",
+  "page": {
+    "title": "Þrymskviða",
+    "url": "https://en.wikipedia.org/w/index.php?oldid=1375465685",
+    "revid": 1375465685,
+    "revised": "2026-09-17T23:29:13Z",
+    "fetched": "2026-12-30",
+    "dump": "2026-12-01"
+  },
+  "licence": "Source page: CC BY-SA 4.0, by the contributors to the Wikipedia page listed. No wording of the page is kept here.",
+  "summary": "Thor wakes to find his hammer Mjölnir gone. Loki borrows Freyja's feather cloak, flies to Jötunheimr and learns that the lord Þrymr has buried it deep underground and will return it only if Freyja becomes his bride. Freyja furiously refuses. At an assembly of the gods Heimdallr proposes dressing Thor as the bride; Thor fears mockery but Loki persuades him and goes along as handmaid. At the feast the bride eats whole animals and has burning eyes, and Loki explains each oddity away. Then the hammer is brought out to be laid in the bride's lap to bless the wedding.",
+  "codes": [],
+  "labels": {
+    "booker": "comedy",
+    "thompson": [
+      "K"
+    ],
+    "journey": "partly"
+  },
+  "pilot": {
+    "named": {
+      "who": "Thor, a god whose strength rests on his hammer, and Loki, the quick-witted companion who helps him.",
+      "where": "The halls of the gods and Jötunheimr, the land of their giant enemies.",
+      "wants": "Thor wants his stolen hammer back before the giants overrun the gods' home.",
+      "obstacle": "Þrymr has buried it deep in the earth and will trade it only for Freyja as his bride, and she refuses.",
+      "repeats": "Thor must keep up a disguise as a bride while Loki invents an excuse for every slip.",
+      "opening": "Thor, a god who wakes to find his hammer stolen by a giant lord demanding a goddess as his bride, and who must travel to the giants' hall disguised as that bride with Loki as his handmaid."
+    },
+    "masked": {
+      "who": "Someone, a god whose strength rests on his hammer, and someone, the quick-witted companion who helps him.",
+      "where": "The halls of the gods and somewhere, the land of their giant enemies.",
+      "wants": "Someone wants his stolen hammer back before the giants overrun the gods' home.",
+      "obstacle": "Someone has buried it deep in the earth and will trade it only for someone as his bride, and she refuses.",
+      "repeats": "Someone must keep up a disguise as a bride while someone invents an excuse for every slip.",
+      "opening": "Someone, a god who wakes to find his hammer stolen by a giant lord demanding a goddess as his bride, and who must travel to the giants' hall disguised as that bride with someone as his handmaid."
+    }
+  },
+  "evidence": {
+    "page": {
+      "tag": "fact",
+      "source": "https://en.wikipedia.org/w/index.php?oldid=1375465685",
+      "date": "2026-12-30",
+      "reason": "The source of every field tagged fact."
+    },
+    "title": {
+      "tag": "fact"
+    },
+    "wikipedia_url": {
+      "tag": "fact"
+    },
+    "tradition": {
+      "tag": "judged",
+      "by": "a language model, writer writer-04",
+      "reason": "The lane's grouping of the page, see scripts/myths/candidates.json."
+    },
+    "tradition_name": {
+      "tag": "judged",
+      "by": "a language model, writer writer-04",
+      "reason": "As tradition."
+    },
+    "region": {
+      "tag": "judged",
+      "by": "a language model, writer writer-04",
+      "reason": "As tradition."
+    },
+    "people": {
+      "tag": "judged",
+      "by": "a language model, writer writer-04",
+      "reason": "Read off the page text by the writer; null when the text names none."
+    },
+    "period": {
+      "tag": "judged",
+      "by": "a language model, writer writer-04",
+      "reason": "Only when the page text states it."
+    },
+    "standing": {
+      "tag": "judged",
+      "by": "a language model, writer writer-04",
+      "reason": "The lane's note on whether the tradition is living; a caution, not a finding."
+    },
+    "care": {
+      "tag": "judged",
+      "by": "a language model, writer writer-04",
+      "reason": "The lane's caution for the tradition, plus what the writer found the page to say about sacred or restricted material."
+    },
+    "licence": {
+      "tag": "fact"
+    },
+    "summary": {
+      "tag": "judged",
+      "by": "a language model, writer writer-04",
+      "reason": "A writer's paraphrase of the page's lead and story sections, told to add nothing from elsewhere. Prompt: data/myths/asked/writer.md."
+    },
+    "codes": {
+      "tag": "fact",
+      "reason": "Tale-type and motif numbers the page itself states, each with the words that state it. A code Wikipedia gives is Wikipedia's claim about the index, not checked against the index."
+    },
+    "labels": {
+      "tag": "judged",
+      "by": "a language model, writer writer-04",
+      "reason": "The writer's own sorting into Booker's seven plots, Thompson's chapters and a journey shape. Labels only."
+    },
+    "pilot": {
+      "tag": "judged",
+      "by": "a language model, writer writer-04",
+      "reason": "The story restated as the opening situation of a series, and again with names masked, by the same writer from the same text."
+    }
+  }
+}

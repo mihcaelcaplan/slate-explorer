@@ -1,0 +1,135 @@
+{
+  "id": "rapunzel",
+  "title": "Rapunzel",
+  "tradition": "folk-tale-types",
+  "tradition_name": "International folk tale types (mostly European collections)",
+  "region": "International",
+  "people": "German",
+  "period": "published by the Brothers Grimm in 1812, from older French and Italian versions",
+  "standing": "folk tales in wide circulation",
+  "care": null,
+  "wikipedia_url": "https://en.wikipedia.org/wiki/Rapunzel",
+  "page": {
+    "title": "Rapunzel",
+    "url": "https://en.wikipedia.org/w/index.php?oldid=1388791429",
+    "revid": 1388791429,
+    "revised": "2026-11-30T03:14:01Z",
+    "fetched": "2026-12-30",
+    "dump": "2026-12-01"
+  },
+  "licence": "Source page: CC BY-SA 4.0, by the contributors to the Wikipedia page listed. No wording of the page is kept here.",
+  "summary": "A man steals garden plants for his pregnant wife, and the sorceress who owns them makes him promise her the baby. She names the girl Rapunzel and, when she is twelve, shuts her in a tower without stairs or door, climbing up by her long hair. A prince hears Rapunzel sing, learns the trick, and secretly marries her. The sorceress finds out, cuts off the hair, sends Rapunzel into the wilds and confronts the prince, who leaps from the tower and is blinded by thorns. Rapunzel bears twins. Years later the wandering prince hears her singing, and they find each other again.",
+  "codes": [
+    {
+      "system": "ATU",
+      "code": "310",
+      "stated": "ATU 310 (The Maiden in the Tower)",
+      "where": "infobox",
+      "source": "https://en.wikipedia.org/w/index.php?oldid=1388791429"
+    },
+    {
+      "system": "ATU",
+      "code": "300",
+      "stated": "The classification is based on Antti Aarne and Stith Thompson, The Types of the Folktale: A Classification and Bibliography, (Helsinki, 1961). English comparison of the 1812 and 1857 versions of Rapunzel Category:Grimms' Fairy Tales Categor",
+      "where": "text",
+      "source": "https://en.wikipedia.org/w/index.php?oldid=1388791429"
+    }
+  ],
+  "labels": {
+    "booker": "rebirth",
+    "thompson": [
+      "R",
+      "T"
+    ],
+    "journey": "no"
+  },
+  "pilot": {
+    "named": {
+      "who": "Rapunzel is a girl with very long hair, raised by the sorceress who took her from her parents, and secretly married to a prince.",
+      "where": "A tower without stairs or door in the middle of a forest, in a fairy-tale land.",
+      "wants": "Rapunzel and the prince want to escape together and live freely.",
+      "obstacle": "The sorceress keeps Rapunzel shut in the tower, and there is no way down except her own hair.",
+      "repeats": "The sorceress visits by day and the prince by night, and the lovers must keep their secret while they prepare to flee.",
+      "opening": "Rapunzel, a long-haired girl held in a forest tower by the sorceress who raised her, who secretly marries a prince and plans to escape with him, while her captor still climbs up to visit each day."
+    },
+    "masked": {
+      "who": "Someone is a girl with very long hair, raised by the sorceress who took her from her parents, and secretly married to a prince.",
+      "where": "A tower without stairs or door in the middle of a forest, in a fairy-tale land.",
+      "wants": "Someone and the prince want to escape together and live freely.",
+      "obstacle": "The sorceress keeps someone shut in the tower, and there is no way down except her own hair.",
+      "repeats": "The sorceress visits by day and the prince by night, and the lovers must keep their secret while they prepare to flee.",
+      "opening": "Someone, a long-haired girl held in a forest tower by the sorceress who raised her, who secretly marries a prince and plans to escape with him, while her captor still climbs up to visit each day."
+    }
+  },
+  "evidence": {
+    "page": {
+      "tag": "fact",
+      "source": "https://en.wikipedia.org/w/index.php?oldid=1388791429",
+      "date": "2026-12-30",
+      "reason": "The source of every field tagged fact."
+    },
+    "title": {
+      "tag": "fact"
+    },
+    "wikipedia_url": {
+      "tag": "fact"
+    },
+    "tradition": {
+      "tag": "judged",
+      "by": "a language model, writer writer-22",
+      "reason": "The lane's grouping of the page, see scripts/myths/candidates.json."
+    },
+    "tradition_name": {
+      "tag": "judged",
+      "by": "a language model, writer writer-22",
+      "reason": "As tradition."
+    },
+    "region": {
+      "tag": "judged",
+      "by": "a language model, writer writer-22",
+      "reason": "As tradition."
+    },
+    "people": {
+      "tag": "judged",
+      "by": "a language model, writer writer-22",
+      "reason": "Read off the page text by the writer; null when the text names none."
+    },
+    "period": {
+      "tag": "judged",
+      "by": "a language model, writer writer-22",
+      "reason": "Only when the page text states it."
+    },
+    "standing": {
+      "tag": "judged",
+      "by": "a language model, writer writer-22",
+      "reason": "The lane's note on whether the tradition is living; a caution, not a finding."
+    },
+    "care": {
+      "tag": "judged",
+      "by": "a language model, writer writer-22",
+      "reason": "The lane's caution for the tradition, plus what the writer found the page to say about sacred or restricted material."
+    },
+    "licence": {
+      "tag": "fact"
+    },
+    "summary": {
+      "tag": "judged",
+      "by": "a language model, writer writer-22",
+      "reason": "A writer's paraphrase of the page's lead and story sections, told to add nothing from elsewhere. Prompt: data/myths/asked/writer.md."
+    },
+    "codes": {
+      "tag": "fact",
+      "reason": "Tale-type and motif numbers the page itself states, each with the words that state it. A code Wikipedia gives is Wikipedia's claim about the index, not checked against the index."
+    },
+    "labels": {
+      "tag": "judged",
+      "by": "a language model, writer writer-22",
+      "reason": "The writer's own sorting into Booker's seven plots, Thompson's chapters and a journey shape. Labels only."
+    },
+    "pilot": {
+      "tag": "judged",
+      "by": "a language model, writer writer-22",
+      "reason": "The story restated as the opening situation of a series, and again with names masked, by the same writer from the same text."
+    }
+  }
+}

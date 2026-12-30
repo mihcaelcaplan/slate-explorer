@@ -127,11 +127,18 @@ def record(x, a, c, by):
 
 
 def keep():
-    X, C = load(); at = {x["id"]: x for x in X}; dropped = json.load(open(os.path.join(WORK, "dropped-at-fetch.json"))); n = collections.Counter(); bad = []; seen = set()
+    X, C = load(); at = {}; import shutil
+    # Two pages can share an id (Māui is told in Aotearoa and in Hawaiʻi, Coyote by several nations). The page holding several stories
+    # owns the lettered ids, the page holding one owns the plain id and gets its tradition added, so no story is credited to another people.
+    twice = {i for i, n in collections.Counter(x["id"] for x in X).items() if n > 1}
+    for x in X: at[x["id"] + ("/many" if x["id"] in twice and x["take"] > 1 else "")] = x
+    for d in {x["tradition"] for x in X}: shutil.rmtree(os.path.join(OUT, d), ignore_errors=True)
+    dropped = json.load(open(os.path.join(WORK, "dropped-at-fetch.json"))); n = collections.Counter(); bad = []; seen = set()
     for f in sorted(os.listdir(os.path.join(WORK, "answers"))):
         if not f.startswith("writer-"): continue
         for a in json.load(open(os.path.join(WORK, "answers", f))):
-            base = a["id"] if a["id"] in at else re.sub(r"-[a-h]$", "", a["id"]); x = at.get(base)
+            base = a["id"] if a["id"] in at else re.sub(r"-[a-h]$", "", a["id"]); x = at.get(base + "/many") if base != a["id"] and base in twice else at.get(base)
+            if a["id"] in twice: a["id"] += "-" + x["tradition"]
             if not x or a["id"] in seen: bad.append((f, a.get("id"))); continue
             seen.add(a["id"])
             if not a.get("keep"): dropped.append(dict(tradition=x["tradition"], title=x["title"], reason="the writer found no story told on the page: " + str(a.get("why", "")))); continue

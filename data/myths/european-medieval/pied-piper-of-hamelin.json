@@ -1,0 +1,121 @@
+{
+  "id": "pied-piper-of-hamelin",
+  "title": "The Pied Piper of Hamelin",
+  "tradition": "european-medieval",
+  "tradition_name": "Germanic and other European epic and legend",
+  "region": "Europe",
+  "people": "German",
+  "period": "Middle Ages",
+  "standing": "historical literature and folk legend",
+  "care": null,
+  "wikipedia_url": "https://en.wikipedia.org/wiki/Pied_Piper_of_Hamelin",
+  "page": {
+    "title": "Pied Piper of Hamelin",
+    "url": "https://en.wikipedia.org/w/index.php?oldid=1385300270",
+    "revid": 1385300270,
+    "revised": "2026-11-12T18:03:11Z",
+    "fetched": "2026-12-30",
+    "dump": "2026-12-01"
+  },
+  "licence": "Source page: CC BY-SA 4.0, by the contributors to the Wikipedia page listed. No wording of the page is kept here.",
+  "summary": "The town of Hamelin is overrun by rats. A stranger in many-coloured clothes says he can catch them, and the burgermeister agrees to a fee of 1,000 guilders. The man plays his pipe and draws them into the River Weser, where they drown. The burgermeister then refuses the full fee and blames him for the rats. The piper leaves in anger. On a saints' day, with the grown-ups at church, he comes back in green and plays again. This time 130 children go after him into a mountain cave and vanish. At most three are left to tell the town. Other versions have the children drowned or returned for payment.",
+  "codes": [],
+  "labels": {
+    "booker": "tragedy",
+    "thompson": [
+      "D",
+      "M",
+      "Q"
+    ],
+    "journey": "no"
+  },
+  "pilot": {
+    "named": {
+      "who": "The Pied Piper is a stranger with a magic pipe, hired as a rat-catcher by the burgermeister of a town.",
+      "where": "The story is set in the medieval town of Hamelin, between the River Weser and the mountains.",
+      "wants": "The town wants to be rid of its rats, and the piper wants the pay he was promised.",
+      "obstacle": "Once the rats are gone, the burgermeister breaks his word and blames the piper for the plague.",
+      "repeats": "Whenever the stranger plays, something in the town must follow him, and the debt is still unpaid.",
+      "opening": "The Pied Piper, a stranger in many-coloured clothes, who rids the town of Hamelin of its rats with a magic pipe and, when the burgermeister refuses to pay what he promised, turns the same music on the town's children."
+    },
+    "masked": {
+      "who": "Someone is a stranger with a magic pipe, hired as a rat-catcher by the mayor of a town.",
+      "where": "The story is set in the medieval town of somewhere, between somewhere and the mountains.",
+      "wants": "The town wants to be rid of its rats, and someone wants the pay he was promised.",
+      "obstacle": "Once the rats are gone, the mayor breaks his word and blames someone for the plague.",
+      "repeats": "Whenever the stranger plays, something in the town must follow him, and the debt is still unpaid.",
+      "opening": "Someone, a stranger in many-coloured clothes, who rids the town of somewhere of its rats with a magic pipe and, when the mayor refuses to pay what he promised, turns the same music on the town's children."
+    }
+  },
+  "evidence": {
+    "page": {
+      "tag": "fact",
+      "source": "https://en.wikipedia.org/w/index.php?oldid=1385300270",
+      "date": "2026-12-30",
+      "reason": "The source of every field tagged fact."
+    },
+    "title": {
+      "tag": "fact"
+    },
+    "wikipedia_url": {
+      "tag": "fact"
+    },
+    "tradition": {
+      "tag": "judged",
+      "by": "a language model, writer writer-14",
+      "reason": "The lane's grouping of the page, see scripts/myths/candidates.json."
+    },
+    "tradition_name": {
+      "tag": "judged",
+      "by": "a language model, writer writer-14",
+      "reason": "As tradition."
+    },
+    "region": {
+      "tag": "judged",
+      "by": "a language model, writer writer-14",
+      "reason": "As tradition."
+    },
+    "people": {
+      "tag": "judged",
+      "by": "a language model, writer writer-14",
+      "reason": "Read off the page text by the writer; null when the text names none."
+    },
+    "period": {
+      "tag": "judged",
+      "by": "a language model, writer writer-14",
+      "reason": "Only when the page text states it."
+    },
+    "standing": {
+      "tag": "judged",
+      "by": "a language model, writer writer-14",
+      "reason": "The lane's note on whether the tradition is living; a caution, not a finding."
+    },
+    "care": {
+      "tag": "judged",
+      "by": "a language model, writer writer-14",
+      "reason": "The lane's caution for the tradition, plus what the writer found the page to say about sacred or restricted material."
+    },
+    "licence": {
+      "tag": "fact"
+    },
+    "summary": {
+      "tag": "judged",
+      "by": "a language model, writer writer-14",
+      "reason": "A writer's paraphrase of the page's lead and story sections, told to add nothing from elsewhere. Prompt: data/myths/asked/writer.md."
+    },
+    "codes": {
+      "tag": "fact",
+      "reason": "Tale-type and motif numbers the page itself states, each with the words that state it. A code Wikipedia gives is Wikipedia's claim about the index, not checked against the index."
+    },
+    "labels": {
+      "tag": "judged",
+      "by": "a language model, writer writer-14",
+      "reason": "The writer's own sorting into Booker's seven plots, Thompson's chapters and a journey shape. Labels only."
+    },
+    "pilot": {
+      "tag": "judged",
+      "by": "a language model, writer writer-14",
+      "reason": "The story restated as the opening situation of a series, and again with names masked, by the same writer from the same text."
+    }
+  }
+}
