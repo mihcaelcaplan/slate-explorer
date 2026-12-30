@@ -1,6 +1,7 @@
 // What the tooltip says. Pure: takes data, returns lines, draws nothing.
 // line = { label, parts: [ { text, ev, link? } ] }
 import { ELEMENTS, evidenceFor, human } from './evidence.js';
+import { near } from './taste-maths.js';
 
 const join = (...a) => a.filter(Boolean).join(' · ');
 const none = text => ({ text, ev: null, empty: true });
@@ -60,9 +61,10 @@ const roleEvidence = role => ({ tag: 'calculated',
     + (role.matched.length > 1 ? ` Also matched: ${role.matched.slice(1).map(m => human(m.role)).join(', ')}.` : '') });
 
 // Shows on the full rosters but not among the 24 detailed ones. The Patterns tab puts them in data.more when it loads.
-function rosterLines(data, id) {
-  const x = data.more?.[id];
-  if (!x) return [{ label: 'Show', parts: [none(`Not one of the detailed shows: ${id}. Open Patterns to load the full rosters.`)] }];
+function rosterLines({ data, pool }, id) {
+  const x = data.more?.[id], wide = pool?.find(id);
+  if (!x && wide) return poolLines(pool, wide);
+  if (!x) return [{ label: 'Show', parts: [none(/^https?:/.test(id) ? 'Loading the wide pool, or it is not built yet.' : `Not one of the detailed shows: ${id}. Open Patterns to load the full rosters.`)] }];
   const fact = { tag: 'fact', source: x.url || 'https://en.wikipedia.org/wiki/Special:Search?search=' + encodeURIComponent(x.title) };
   const near = x.near?.[0];
   return [
@@ -72,9 +74,26 @@ function rosterLines(data, id) {
   ];
 }
 
-function showLines({ data, layouts }, st, id) {
+// A show of the wide pool.
+export const spanOf = x => (x.year ? (x.running ? `${x.year}–` : x.last && x.last !== x.year ? `${x.year}–${x.last}` : `${x.year}`) : 'year not recorded');
+export const seasonsOf = x => (x.seasons ? `${x.seasons} season${x.seasons > 1 ? 's' : ''}` : 'seasons not recorded');
+function poolLines(pool, x) {
+  const fact = { tag: 'fact', source: x.id };
+  const [n] = near(pool.loaded(), [x.id], { limit: 1 });
+  return [
+    { label: 'Title', parts: [{ text: join(x.title, spanOf(x), seasonsOf(x)), ev: fact, strong: true }, { text: join(networkName(x.network), (x.genres || []).join(', ')) || 'network not recorded', ev: fact }] },
+    { label: 'Opening', parts: [x.opening ? { text: x.opening, ev: fact } : none('no opening recorded')] },
+    { label: 'Nearest', parts: [n ? { text: pool.find(n.id).title, ev: { tag: 'calculated', method: `Closest text vector of ${pool.loaded().shows.length} shows, cosine ${n.score.toFixed(2)}.` } } : none('none')] },
+  ];
+}
+const NETWORKS = { apple: 'Apple TV', hbo: 'HBO', syndication: 'Syndication', usa: 'USA', 'disney-plus': 'Disney+', 'paramount-plus': 'Paramount+', 'channel-4': 'Channel 4', 'the-cw': 'The CW', 'the-wb': 'The WB', 'comedy-central': 'Comedy Central' };
+export const networkName = n => NETWORKS[n] || (/^[a-z0-9]{2,4}$/.test(n || '') ? n.toUpperCase() : /^[a-z]/.test(n || '') ? n[0].toUpperCase() + n.slice(1) : n || '');
+
+function showLines(ctx, st, id) {
+  const { data, layouts } = ctx;
+  if (!data.shows[id]) id = ctx.pool?.find(id)?.slug || id; // the same show under its address
   const show = data.shows[id];
-  if (!show) return rosterLines(data, id);
+  if (!show) return rosterLines(ctx, id);
   const ev = f => evidenceFor(show, f);
   const file = data.feelings[id];
   const year = currentYear(data, st);
