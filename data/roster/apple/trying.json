@@ -1,0 +1,117 @@
+{
+  "id": "trying",
+  "title": "Trying",
+  "platform": "Apple TV",
+  "first_release": "2020-05-01",
+  "seasons": 5,
+  "episodes": 40,
+  "status": "Pending",
+  "status_kind": "running",
+  "genres": [
+    "Comedy"
+  ],
+  "list_genre": "Comedy",
+  "world": null,
+  "related": null,
+  "wikipedia_url": "https://en.wikipedia.org/wiki/Trying_(TV_series)",
+  "list_section": "Current programming / Comedy",
+  "premise_text": "The series follows Nikki and Jason, a couple who really want to become parents but who struggle with conceiving a child. In order to have a baby they decide to adopt, only to face a whole list of new challenges and surprises that come with the adoption process. Additionally, Series 4 begins with a six year time-jump and focuses on Nikki and Jason as they deal with life as parents and all the trials and tribulations that come with it.",
+  "premise_from": {
+    "kind": "section",
+    "section": "Premise",
+    "words": 80
+  },
+  "lead_premise_text": "The series stars Esther Smith and Rafe Spall as couple Nikki and Jason, respectively, and initially focuses on their desire to become parents.",
+  "cast_names": [],
+  "leaks": [
+    "series"
+  ],
+  "licence": "CC BY-SA 4.0, by the contributors to the Wikipedia pages listed",
+  "changes": "Markup, links and footnotes removed. Wording unchanged.",
+  "pages": [
+    {
+      "title": "Trying (TV series)",
+      "url": "https://en.wikipedia.org/w/index.php?oldid=1392438028",
+      "revid": 1392438028,
+      "revised": "2026-12-19T22:09:57Z",
+      "fetched": "2026-12-30"
+    }
+  ],
+  "evidence": {
+    "title": {
+      "tag": "fact",
+      "source": "https://en.wikipedia.org/w/index.php?oldid=1393246164",
+      "date": "2026-12-30"
+    },
+    "platform": {
+      "tag": "fact",
+      "source": "https://en.wikipedia.org/w/index.php?oldid=1393246164",
+      "date": "2026-12-30"
+    },
+    "first_release": {
+      "tag": "fact",
+      "source": "https://en.wikipedia.org/w/index.php?oldid=1393246164",
+      "date": "2026-12-30"
+    },
+    "seasons": {
+      "tag": "fact",
+      "source": "https://en.wikipedia.org/w/index.php?oldid=1393246164",
+      "date": "2026-12-30"
+    },
+    "episodes": {
+      "tag": "fact",
+      "source": "https://en.wikipedia.org/w/index.php?oldid=1393246164",
+      "date": "2026-12-30"
+    },
+    "status": {
+      "tag": "fact",
+      "source": "https://en.wikipedia.org/w/index.php?oldid=1393246164",
+      "date": "2026-12-30"
+    },
+    "list_genre": {
+      "tag": "fact",
+      "source": "https://en.wikipedia.org/w/index.php?oldid=1393246164",
+      "date": "2026-12-30"
+    },
+    "list_section": {
+      "tag": "fact",
+      "source": "https://en.wikipedia.org/w/index.php?oldid=1393246164",
+      "date": "2026-12-30"
+    },
+    "status_kind": {
+      "tag": "fact",
+      "source": "https://en.wikipedia.org/w/index.php?oldid=1393246164",
+      "date": "2026-12-30"
+    },
+    "genres": {
+      "tag": "fact",
+      "source": "https://en.wikipedia.org/w/index.php?oldid=1392438028",
+      "date": "2026-12-30"
+    },
+    "wikipedia_url": {
+      "tag": "fact",
+      "source": "https://en.wikipedia.org/w/index.php?oldid=1392438028",
+      "date": "2026-12-30"
+    },
+    "premise_text": {
+      "tag": "fact",
+      "source": "https://en.wikipedia.org/w/index.php?oldid=1392438028",
+      "date": "2026-12-30",
+      "reason": "Copied from Wikipedia at the revision given. That is where the text came from, not a check that it is right."
+    },
+    "lead_premise_text": {
+      "tag": "fact",
+      "source": "https://en.wikipedia.org/w/index.php?oldid=1392438028",
+      "date": "2026-12-30",
+      "reason": "Sentences of the lead picked by a word rule in scripts/roster/apple/fetch.py."
+    },
+    "cast_names": {
+      "tag": "calculated",
+      "method": "Names from the page's infobox cast list that appear in premise_text."
+    },
+    "leaks": {
+      "tag": "calculated",
+      "method": "Words in premise_text that name the platform or say that this is a TV show, found by a word list."
+    }
+  }
+}

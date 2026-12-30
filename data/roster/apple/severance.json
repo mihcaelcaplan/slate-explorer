@@ -1,0 +1,121 @@
+{
+  "id": "severance",
+  "title": "Severance",
+  "platform": "Apple TV",
+  "first_release": "2022-02-18",
+  "seasons": 2,
+  "episodes": 19,
+  "status": "Renewed",
+  "status_kind": "running",
+  "genres": [
+    "Black comedy",
+    "Dystopian",
+    "Mystery box",
+    "Psychological thriller",
+    "Science fiction"
+  ],
+  "list_genre": "Science fiction thriller",
+  "world": null,
+  "related": null,
+  "wikipedia_url": "https://en.wikipedia.org/wiki/Severance_(TV_series)",
+  "list_section": "Current programming / Drama",
+  "premise_text": "The series follows employees at Lumon Industries, a sinister biotechnology corporation, who have undergone \"severance\"—a procedure that splits a person's memories between work and their personal life.",
+  "premise_from": {
+    "kind": "lead",
+    "section": null,
+    "words": 27
+  },
+  "lead_premise_text": "The series follows employees at Lumon Industries, a sinister biotechnology corporation, who have undergone \"severance\"—a procedure that splits a person's memories between work and their personal life.",
+  "cast_names": [],
+  "leaks": [
+    "series"
+  ],
+  "licence": "CC BY-SA 4.0, by the contributors to the Wikipedia pages listed",
+  "changes": "Markup, links and footnotes removed. Wording unchanged.",
+  "pages": [
+    {
+      "title": "Severance (TV series)",
+      "url": "https://en.wikipedia.org/w/index.php?oldid=1393420751",
+      "revid": 1393420751,
+      "revised": "2026-12-26T19:35:47Z",
+      "fetched": "2026-12-30"
+    }
+  ],
+  "evidence": {
+    "title": {
+      "tag": "fact",
+      "source": "https://en.wikipedia.org/w/index.php?oldid=1393246164",
+      "date": "2026-12-30"
+    },
+    "platform": {
+      "tag": "fact",
+      "source": "https://en.wikipedia.org/w/index.php?oldid=1393246164",
+      "date": "2026-12-30"
+    },
+    "first_release": {
+      "tag": "fact",
+      "source": "https://en.wikipedia.org/w/index.php?oldid=1393246164",
+      "date": "2026-12-30"
+    },
+    "seasons": {
+      "tag": "fact",
+      "source": "https://en.wikipedia.org/w/index.php?oldid=1393246164",
+      "date": "2026-12-30"
+    },
+    "episodes": {
+      "tag": "fact",
+      "source": "https://en.wikipedia.org/w/index.php?oldid=1393246164",
+      "date": "2026-12-30"
+    },
+    "status": {
+      "tag": "fact",
+      "source": "https://en.wikipedia.org/w/index.php?oldid=1393246164",
+      "date": "2026-12-30"
+    },
+    "list_genre": {
+      "tag": "fact",
+      "source": "https://en.wikipedia.org/w/index.php?oldid=1393246164",
+      "date": "2026-12-30"
+    },
+    "list_section": {
+      "tag": "fact",
+      "source": "https://en.wikipedia.org/w/index.php?oldid=1393246164",
+      "date": "2026-12-30"
+    },
+    "status_kind": {
+      "tag": "fact",
+      "source": "https://en.wikipedia.org/w/index.php?oldid=1393246164",
+      "date": "2026-12-30"
+    },
+    "genres": {
+      "tag": "fact",
+      "source": "https://en.wikipedia.org/w/index.php?oldid=1393420751",
+      "date": "2026-12-30"
+    },
+    "wikipedia_url": {
+      "tag": "fact",
+      "source": "https://en.wikipedia.org/w/index.php?oldid=1393420751",
+      "date": "2026-12-30"
+    },
+    "premise_text": {
+      "tag": "fact",
+      "source": "https://en.wikipedia.org/w/index.php?oldid=1393420751",
+      "date": "2026-12-30",
+      "reason": "Copied from Wikipedia at the revision given. That is where the text came from, not a check that it is right."
+    },
+    "lead_premise_text": {
+      "tag": "fact",
+      "source": "https://en.wikipedia.org/w/index.php?oldid=1393420751",
+      "date": "2026-12-30",
+      "reason": "Sentences of the lead picked by a word rule in scripts/roster/apple/fetch.py."
+    },
+    "cast_names": {
+      "tag": "calculated",
+      "method": "Names from the page's infobox cast list that appear in premise_text."
+    },
+    "leaks": {
+      "tag": "calculated",
+      "method": "Words in premise_text that name the platform or say that this is a TV show, found by a word list."
+    }
+  }
+}
