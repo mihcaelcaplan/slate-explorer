@@ -1,0 +1,65 @@
+{
+  "show": "one-mississippi",
+  "premiere": "2016-09-09",
+  "reviews": [
+    {
+      "id": "529e4779d85e7435",
+      "outlet": "indiewire.com",
+      "critic": "Ben Travers",
+      "date": "2016-09-09",
+      "days_from_premiere": 0,
+      "url": "https://indiewire.com/2016/09/one-mississippi-review-tig-notaro-amazon-comedy-fearless-funny-1201724973",
+      "retrieved": "2026-12-30",
+      "sha256": "aa27df1ba8beac502c087c2a352e6bec763dd15ae45003280576a5b3ffd7ef83",
+      "words": 871,
+      "found_through": "search",
+      "panel": true,
+      "mentions_renewal": false,
+      "shares": {
+        "story": 0.49,
+        "performance": 0.03,
+        "experience": 0.11,
+        "craft": 0.19,
+        "background": 0.05,
+        "verdict": 0.05
+      },
+      "judging": 0.19,
+      "performers": [
+        "Tig Notaro"
+      ],
+      "evidence": {
+        "date": {
+          "tag": "fact",
+          "source": "https://indiewire.com/2016/09/one-mississippi-review-tig-notaro-amazon-comedy-fearless-funny-1201724973",
+          "reason": "Publication date from the page itself, checked against the premiere."
+        },
+        "shares": {
+          "tag": "calculated",
+          "method": "Sentences sorted by a small classifier trained on data/reviews/labels.json; held-out accuracy is in findings.json."
+        },
+        "judging": {
+          "tag": "calculated",
+          "method": "Sentences sorted by a small classifier trained on data/reviews/labels.json; held-out accuracy is in findings.json."
+        },
+        "performers": {
+          "tag": "calculated",
+          "method": "Sentences sorted by a small classifier trained on data/reviews/labels.json; held-out accuracy is in findings.json."
+        }
+      }
+    }
+  ],
+  "performers": [],
+  "in_the_24": false,
+  "evidence": {
+    "premiere": {
+      "tag": "fact",
+      "source": "https://indiewire.com/2016/09/one-mississippi-review-tig-notaro-amazon-comedy-fearless-funny-1201724973",
+      "reason": "Date from scripts/reviews/extra.json, held against the dates of the reviews; not yet checked on Wikipedia."
+    },
+    "performers": {
+      "tag": "calculated",
+      "method": "Sentences sorted by a small classifier trained on data/reviews/labels.json; held-out accuracy is in findings.json.",
+      "reason": "How many reviews discuss a performer, in how many of them with a judgement, and which words from a fixed list stand in sentences about that performer alone. The words are not always praise."
+    }
+  }
+}

@@ -1,0 +1,90 @@
+{
+  "show": "high-maintenance",
+  "title": "High Maintenance",
+  "premiere": "2016-01-01",
+  "list": "roster",
+  "animated": false,
+  "comedy": true,
+  "source": {
+    "page": "High Maintenance",
+    "url": "https://en.wikipedia.org/w/index.php?oldid=1389350574",
+    "fetched": "2026-12-30"
+  },
+  "leads": [
+    {
+      "billing": 1,
+      "name": "Ben Sinclair",
+      "page": "Ben Sinclair (actor)",
+      "first_season": null,
+      "calling": [
+        "director",
+        "writer",
+        "producer",
+        "actor"
+      ],
+      "named_before": [],
+      "before": {
+        "films": 4,
+        "series": 9,
+        "main_parts_in_series": 0,
+        "first_year": 2010
+      },
+      "views_asked": false,
+      "views_before": null,
+      "fame": null,
+      "kind": "supporting player in a first main part in a series",
+      "marks": [],
+      "evidence": {
+        "before": {
+          "tag": "calculated",
+          "method": "Rows of the film and television tables or lists dated before the premiere year. A main part is one the page calls main, lead or regular, or 8 or more episodes a year.",
+          "source": "https://en.wikipedia.org/w/index.php?oldid=1383503969"
+        },
+        "calling": {
+          "tag": "fact",
+          "source": "https://en.wikipedia.org/w/index.php?oldid=1383503969",
+          "date": "2026-12-30",
+          "reason": "Words from the page's first sentence as it stands today, so they may describe later fame."
+        },
+        "views_before": {
+          "tag": "fact",
+          "source": "https://wikimedia.org/api/rest_v1/",
+          "date": "2026-12-30",
+          "reason": "Not asked yet."
+        },
+        "kind": {
+          "tag": "judged",
+          "reason": "Sorted by the rules in scripts/reviews/cast.py from the counts beside it."
+        },
+        "fame": {
+          "tag": "judged",
+          "reason": "Cut at 5,000, 30,000 and 100,000 readers a month; cut-offs chosen by hand."
+        }
+      }
+    }
+  ],
+  "profile": {
+    "shape": null,
+    "first_lead": "supporting player in a first main part in a series",
+    "first_lead_known": null,
+    "new_to_screen": 0,
+    "leads": 1,
+    "marks": [],
+    "commonest_kind": null,
+    "billing_alphabetical": false,
+    "text": "How well known they were cannot be told. First billed: supporting player in a first main part in a series."
+  },
+  "evidence": {
+    "leads": {
+      "tag": "fact",
+      "source": "https://en.wikipedia.org/w/index.php?oldid=1389350574",
+      "date": "2026-12-30",
+      "reason": "Billing order on the page, at most 8. first_season is null where the page does not say; then later regulars may be among them."
+    },
+    "profile": {
+      "tag": "judged",
+      "reason": "A kind of casting read off the leads by the rules in scripts/reviews/cast.py.",
+      "inputs": "leads"
+    }
+  }
+}

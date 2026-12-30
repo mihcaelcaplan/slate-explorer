@@ -1,0 +1,2350 @@
+{
+ "evidence": {
+  "tag": "said",
+  "reason": "Each row is a critic's published comparison with a short quote. Which sentences count, the kind, the scope and the few words for the change are judged by a language model; no person has checked them."
+ },
+ "not_counted": "Mentions of the source, the franchise or an actor's earlier parts that do not describe the show; denials that a show is like another; reader comments.",
+ "counts": {
+  "the_24": {
+   "any_comparison": {
+    "reviews": 51,
+    "of": 133
+   },
+   "about_the_whole_show": {
+    "reviews": 32,
+    "of": 133
+   },
+   "earlier_show_plus_change": {
+    "reviews": 23,
+    "of": 133
+   },
+   "earlier_show_plus_change_new_parent": {
+    "reviews": 20,
+    "of": 133
+   }
+  },
+  "the_17_linked": {
+   "any_comparison": {
+    "reviews": 38,
+    "of": 82
+   },
+   "about_the_whole_show": {
+    "reviews": 25,
+    "of": 82
+   },
+   "earlier_show_plus_change": {
+    "reviews": 13,
+    "of": 82
+   },
+   "earlier_show_plus_change_new_parent": {
+    "reviews": 9,
+    "of": 82
+   }
+  },
+  "all": {
+   "any_comparison": {
+    "reviews": 89,
+    "of": 215
+   },
+   "about_the_whole_show": {
+    "reviews": 57,
+    "of": 215
+   },
+   "earlier_show_plus_change": {
+    "reviews": 36,
+    "of": 215
+   },
+   "earlier_show_plus_change_new_parent": {
+    "reviews": 29,
+    "of": 215
+   }
+  },
+  "without_the_last_of_us": {
+   "any_comparison": {
+    "reviews": 86,
+    "of": 196
+   },
+   "earlier_show_plus_change": {
+    "reviews": 35,
+    "of": 196
+   }
+  },
+  "shows_with_any": 39,
+  "shows_with_plus_change": 25,
+  "of_shows": 41,
+  "rows": 106,
+  "kinds": {
+   "like part": 33,
+   "change whole": 33,
+   "like whole": 23,
+   "change part": 10,
+   "mix whole": 6,
+   "mix part": 1
+  }
+ },
+ "named_by_two_or_more_outlets": [
+  {
+   "show": "sunny",
+   "parent": "Her",
+   "outlets": [
+    "thewrap.com",
+    "variety.com"
+   ]
+  },
+  {
+   "show": "slow-horses",
+   "parent": "George Smiley stories",
+   "outlets": [
+    "indiewire.com",
+    "slantmagazine.com"
+   ]
+  },
+  {
+   "show": "shrinking",
+   "parent": "Ted Lasso",
+   "outlets": [
+    "indiewire.com",
+    "tvguide.com"
+   ]
+  },
+  {
+   "show": "ted-lasso",
+   "parent": "Major League",
+   "outlets": [
+    "denofgeek.com",
+    "indiewire.com",
+    "pastemagazine.com"
+   ]
+  },
+  {
+   "show": "severance",
+   "parent": "The Office",
+   "outlets": [
+    "avclub.com",
+    "thewrap.com"
+   ]
+  },
+  {
+   "show": "pluribus",
+   "parent": "Invasion of the Body Snatchers",
+   "outlets": [
+    "slantmagazine.com",
+    "tvguide.com"
+   ]
+  },
+  {
+   "show": "the-pitt",
+   "parent": "ER",
+   "outlets": [
+    "indiewire.com",
+    "pastemagazine.com",
+    "thewrap.com"
+   ]
+  },
+  {
+   "show": "the-studio",
+   "parent": "The Player",
+   "outlets": [
+    "pastemagazine.com",
+    "thewrap.com"
+   ]
+  },
+  {
+   "show": "the-last-of-us",
+   "parent": "The Walking Dead",
+   "outlets": [
+    "digitalspy.com",
+    "indiewire.com"
+   ]
+  },
+  {
+   "show": "creature-commandos",
+   "parent": "The Suicide Squad",
+   "outlets": [
+    "thewrap.com",
+    "variety.com"
+   ]
+  },
+  {
+   "show": "lanterns",
+   "parent": "Friday Night Lights",
+   "outlets": [
+    "avclub.com",
+    "thewrap.com"
+   ]
+  },
+  {
+   "show": "veep",
+   "parent": "The Office",
+   "outlets": [
+    "avclub.com",
+    "variety.com"
+   ]
+  },
+  {
+   "show": "girls",
+   "parent": "Sex and the City",
+   "outlets": [
+    "indiewire.com",
+    "slantmagazine.com"
+   ]
+  },
+  {
+   "show": "game-of-thrones",
+   "parent": "The Lord of the Rings",
+   "outlets": [
+    "pastemagazine.com",
+    "slantmagazine.com"
+   ]
+  },
+  {
+   "show": "the-good-place",
+   "parent": "Lost",
+   "outlets": [
+    "avclub.com",
+    "thewrap.com"
+   ]
+  },
+  {
+   "show": "better-call-saul",
+   "parent": "Breaking Bad",
+   "outlets": [
+    "denofgeek.com",
+    "slantmagazine.com",
+    "thewrap.com"
+   ]
+  },
+  {
+   "show": "andor",
+   "parent": "Star Wars series",
+   "outlets": [
+    "denofgeek.com",
+    "variety.com"
+   ]
+  }
+ ],
+ "pairs": [
+  {
+   "show": "sunny",
+   "parents": [
+    {
+     "title": "Her",
+     "same_source_franchise_or_maker": false
+    }
+   ],
+   "kind": "like",
+   "scope": "part",
+   "change": null,
+   "quote": "soft sci-fi aesthetic reminiscent of Spike Jonze’s “Her.”",
+   "critic": "Alison Herman",
+   "outlet": "variety.com",
+   "date": "2024-07-10",
+   "url": "https://variety.com/2024/tv/tv-reviews/sunny-review-rashida-jones-robot-apple-tv-1236064215/",
+   "review": "0b1b30910ea4758e",
+   "tag": "said"
+  },
+  {
+   "show": "sunny",
+   "parents": [
+    {
+     "title": "Black Mirror",
+     "same_source_franchise_or_maker": false
+    }
+   ],
+   "kind": "change",
+   "scope": "whole",
+   "change": "one episode stretched to a season",
+   "quote": "feel like a Black Mirror installment that has gone on a long, long time",
+   "critic": "Saloni Gajjar",
+   "outlet": "avclub.com",
+   "date": "2024-07-08",
+   "url": "https://www.avclub.com/sunny-review-apple-tv-plus-rashida-jones-1851572227",
+   "review": "2c86eae8aef3faa9",
+   "tag": "said"
+  },
+  {
+   "show": "sunny",
+   "parents": [
+    {
+     "title": "The Flight Attendant",
+     "same_source_franchise_or_maker": false
+    }
+   ],
+   "kind": "like",
+   "scope": "whole",
+   "change": null,
+   "quote": "In tone it sometimes resembles The Flight Attendant",
+   "critic": "Keith Phipps",
+   "outlet": "tvguide.com",
+   "date": "2024-07-01",
+   "url": "https://www.tvguide.com/news/sunny-review-apple-tv/",
+   "review": "d50fd4e0035cebcd",
+   "tag": "said"
+  },
+  {
+   "show": "sunny",
+   "parents": [
+    {
+     "title": "Her",
+     "same_source_franchise_or_maker": false
+    },
+    {
+     "title": "A.I.",
+     "same_source_franchise_or_maker": false
+    }
+   ],
+   "kind": "like",
+   "scope": "part",
+   "change": null,
+   "quote": "some character dynamics recall Spielberg’s “A.I.,”",
+   "critic": null,
+   "outlet": "thewrap.com",
+   "date": "2024-07-09",
+   "url": "https://www.thewrap.com/sunny-review-rashida-jones-apple-tv-plus/",
+   "review": "15b8d5be149eae34",
+   "tag": "said"
+  },
+  {
+   "show": "constellation",
+   "parents": [
+    {
+     "title": "Gravity",
+     "same_source_franchise_or_maker": false
+    }
+   ],
+   "kind": "change",
+   "scope": "part",
+   "change": "stretched from 90 minutes into two episodes",
+   "quote": "are a riff on “Gravity,”",
+   "critic": "Alison Herman",
+   "outlet": "variety.com",
+   "date": "2024-02-21",
+   "url": "https://variety.com/2024/tv/reviews/constellation-review-noomi-rapace-jonathan-banks-1235918429/",
+   "review": "33f88434c7cd8bbd",
+   "tag": "said"
+  },
+  {
+   "show": "constellation",
+   "parents": [
+    {
+     "title": "Interstellar",
+     "same_source_franchise_or_maker": false
+    },
+    {
+     "title": "Inception",
+     "same_source_franchise_or_maker": false
+    },
+    {
+     "title": "The OA",
+     "same_source_franchise_or_maker": false
+    },
+    {
+     "title": "Black Mirror",
+     "same_source_franchise_or_maker": false
+    }
+   ],
+   "kind": "like",
+   "scope": "part",
+   "change": null,
+   "quote": "can be traced to everything from Interstellar to Inception",
+   "critic": "Saloni Gajjar",
+   "outlet": "avclub.com",
+   "date": "2024-02-15",
+   "url": "https://www.avclub.com/constellation-review-apple-tv-plus-sci-fi-1851248458",
+   "review": "f7137085c5bffd81",
+   "tag": "said"
+  },
+  {
+   "show": "industry",
+   "parents": [
+    {
+     "title": "Succession",
+     "same_source_franchise_or_maker": false
+    },
+    {
+     "title": "Grey's Anatomy",
+     "same_source_franchise_or_maker": false
+    }
+   ],
+   "kind": "mix",
+   "scope": "whole",
+   "change": null,
+   "quote": "“Succession” meets “Grey’s Anatomy,”",
+   "critic": "Amber Dowling",
+   "outlet": "variety.com",
+   "date": "2020-11-09",
+   "url": "https://variety.com/2020/tv/reviews/industry-puts-a-hazy-sexual-spin-on-high-end-investment-banking-tv-review-1234826338/",
+   "review": "a1acdf5a5bf16b97",
+   "tag": "said"
+  },
+  {
+   "show": "industry",
+   "parents": [
+    {
+     "title": "The Wolf of Wall Street",
+     "same_source_franchise_or_maker": false
+    },
+    {
+     "title": "Melrose Place",
+     "same_source_franchise_or_maker": false
+    }
+   ],
+   "kind": "mix",
+   "scope": "whole",
+   "change": null,
+   "quote": "“Wolf of Wall Street” meets “Melrose Place,”",
+   "critic": "Amber Dowling",
+   "outlet": "variety.com",
+   "date": "2020-11-09",
+   "url": "https://variety.com/2020/tv/reviews/industry-puts-a-hazy-sexual-spin-on-high-end-investment-banking-tv-review-1234826338/",
+   "review": "a1acdf5a5bf16b97",
+   "tag": "said"
+  },
+  {
+   "show": "industry",
+   "parents": [
+    {
+     "title": "Margin Call",
+     "same_source_franchise_or_maker": false
+    }
+   ],
+   "kind": "change",
+   "scope": "whole",
+   "change": "set in Britain",
+   "quote": "like a British “Margin Call,”",
+   "critic": "Ben Travers",
+   "outlet": "indiewire.com",
+   "date": "2020-11-09",
+   "url": "https://www.indiewire.com/criticism/shows/industry-hbo-review-tv-series-1234597325/",
+   "review": "1c5332d7f092ca7d",
+   "tag": "said"
+  },
+  {
+   "show": "industry",
+   "parents": [
+    {
+     "title": "Skins",
+     "same_source_franchise_or_maker": false
+    },
+    {
+     "title": "This Life",
+     "same_source_franchise_or_maker": false
+    }
+   ],
+   "kind": "mix",
+   "scope": "whole",
+   "change": null,
+   "quote": "think Skins meets This Life",
+   "critic": null,
+   "outlet": "denofgeek.com",
+   "date": "2020-11-09",
+   "url": "https://www.denofgeek.com/tv/industry-review-hbo-finance-drama-is-softer-hearted-than-youd-expect/",
+   "review": "14dbf45025483533",
+   "tag": "said"
+  },
+  {
+   "show": "industry",
+   "parents": [
+    {
+     "title": "Girls",
+     "same_source_franchise_or_maker": false
+    }
+   ],
+   "kind": "like",
+   "scope": "part",
+   "change": null,
+   "quote": "whose Girls was clearly an influence on the tone",
+   "critic": null,
+   "outlet": "denofgeek.com",
+   "date": "2020-11-09",
+   "url": "https://www.denofgeek.com/tv/industry-review-hbo-finance-drama-is-softer-hearted-than-youd-expect/",
+   "review": "14dbf45025483533",
+   "tag": "said"
+  },
+  {
+   "show": "perry-mason",
+   "parents": [
+    {
+     "title": "Penny Dreadful: City of Angels",
+     "same_source_franchise_or_maker": false
+    }
+   ],
+   "kind": "like",
+   "scope": "part",
+   "change": null,
+   "quote": "takes place in the same milieu",
+   "critic": "Daniel D&#039;Addario",
+   "outlet": "variety.com",
+   "date": "2020-06-19",
+   "url": "https://variety.com/2020/tv/reviews/perry-mason-matthew-rhys-1234641974/",
+   "review": "c96c7323f1c14564",
+   "tag": "said"
+  },
+  {
+   "show": "perry-mason",
+   "parents": [
+    {
+     "title": "Law & Order",
+     "same_source_franchise_or_maker": false
+    }
+   ],
+   "kind": "like",
+   "scope": "part",
+   "change": null,
+   "quote": "Perry Mason is set up like Law & Order",
+   "critic": null,
+   "outlet": "denofgeek.com",
+   "date": "2020-06-17",
+   "url": "https://www.denofgeek.com/tv/perry-mason-review/",
+   "review": "c7dc12ed20cf14d4",
+   "tag": "said"
+  },
+  {
+   "show": "somebody-somewhere",
+   "parents": [
+    {
+     "title": "One Mississippi",
+     "same_source_franchise_or_maker": false
+    },
+    {
+     "title": "Baskets",
+     "same_source_franchise_or_maker": false
+    }
+   ],
+   "kind": "like",
+   "scope": "whole",
+   "change": null,
+   "quote": "recent TV character studies such as “One Mississippi” and “Baskets.”",
+   "critic": "Daniel D&#039;Addario",
+   "outlet": "variety.com",
+   "date": "2022-01-07",
+   "url": "https://variety.com/2022/tv/reviews/bridget-everett-hbo-somebody-somewhere-1235141514/",
+   "review": "ada986ae05b2bf3b",
+   "tag": "said"
+  },
+  {
+   "show": "the-idol",
+   "parents": [
+    {
+     "title": "Blonde",
+     "same_source_franchise_or_maker": false
+    }
+   ],
+   "kind": "change",
+   "scope": "whole",
+   "change": "written as an erotic thriller, with better music",
+   "quote": "“Blonde” as Joe Eszterhas might have written it, but with better music",
+   "critic": "Peter Debruge",
+   "outlet": "variety.com",
+   "date": "2023-05-23",
+   "url": "https://variety.com/2023/tv/reviews/the-idol-review-the-weeknd-lily-rose-depp-1235622311/",
+   "review": "15e9482bed0abd3a",
+   "tag": "said"
+  },
+  {
+   "show": "the-idol",
+   "parents": [
+    {
+     "title": "In the Loop",
+     "same_source_franchise_or_maker": false
+    },
+    {
+     "title": "Veep",
+     "same_source_franchise_or_maker": false
+    }
+   ],
+   "kind": "like",
+   "scope": "part",
+   "change": null,
+   "quote": "the way “In the Loop” and “Veep” showed their characters",
+   "critic": "Peter Debruge",
+   "outlet": "variety.com",
+   "date": "2023-05-23",
+   "url": "https://variety.com/2023/tv/reviews/the-idol-review-the-weeknd-lily-rose-depp-1235622311/",
+   "review": "15e9482bed0abd3a",
+   "tag": "said"
+  },
+  {
+   "show": "a-knight-of-the-seven-kingdoms",
+   "parents": [
+    {
+     "title": "Andor",
+     "same_source_franchise_or_maker": false
+    }
+   ],
+   "kind": "change",
+   "scope": "whole",
+   "change": "inside the Game of Thrones world",
+   "quote": "franchise’s answer to “Andor.”",
+   "critic": "Alison Herman",
+   "outlet": "variety.com",
+   "date": "2026-01-13",
+   "url": "https://variety.com/2026/tv/reviews/knight-of-the-seven-kingdoms-review-game-of-thrones-prequel-1236621563/",
+   "review": "ef55fd7b9b8f465e",
+   "tag": "said"
+  },
+  {
+   "show": "a-knight-of-the-seven-kingdoms",
+   "parents": [
+    {
+     "title": "Game of Thrones",
+     "same_source_franchise_or_maker": true
+    }
+   ],
+   "kind": "change",
+   "scope": "whole",
+   "change": "smaller, and openly comic",
+   "quote": "a different kind of Game of Thrones show",
+   "critic": "Liam Mathews",
+   "outlet": "tvguide.com",
+   "date": "2026-01-13",
+   "url": "https://www.tvguide.com/news/knight-of-the-seven-kingdoms-review-game-of-thrones-prequel-hbo/",
+   "review": "144f8d74d6e81390",
+   "tag": "said"
+  },
+  {
+   "show": "slow-horses",
+   "parents": [
+    {
+     "title": "George Smiley stories",
+     "same_source_franchise_or_maker": false
+    }
+   ],
+   "kind": "change",
+   "scope": "part",
+   "change": "unruly and rude",
+   "quote": "like George Smiley’s unruly, churlish cousin",
+   "critic": "Steve Greene",
+   "outlet": "indiewire.com",
+   "date": "2022-03-25",
+   "url": "https://www.indiewire.com/criticism/shows/slow-horses-review-gary-oldman-apple-tv-plus-spy-show-1234710974/",
+   "review": "27c64553b3fd14c4",
+   "tag": "said"
+  },
+  {
+   "show": "slow-horses",
+   "parents": [
+    {
+     "title": "George Smiley stories",
+     "same_source_franchise_or_maker": false
+    }
+   ],
+   "kind": "change",
+   "scope": "part",
+   "change": "a distorted mirror image",
+   "quote": "funhouse-mirror reflection of John Le Carre’s George Smiley",
+   "critic": null,
+   "outlet": "slantmagazine.com",
+   "date": "2022-03-27",
+   "url": "https://www.slantmagazine.com/tv/slow-horses-review-gary-oldman/",
+   "review": "6f03ae775a5d41a0",
+   "tag": "said"
+  },
+  {
+   "show": "slow-horses",
+   "parents": [
+    {
+     "title": "24",
+     "same_source_franchise_or_maker": false
+    }
+   ],
+   "kind": "like",
+   "scope": "part",
+   "change": null,
+   "quote": "24-style ticking-clock histrionics",
+   "critic": null,
+   "outlet": "slantmagazine.com",
+   "date": "2022-03-27",
+   "url": "https://www.slantmagazine.com/tv/slow-horses-review-gary-oldman/",
+   "review": "6f03ae775a5d41a0",
+   "tag": "said"
+  },
+  {
+   "show": "slow-horses",
+   "parents": [
+    {
+     "title": "The Americans",
+     "same_source_franchise_or_maker": false
+    }
+   ],
+   "kind": "like",
+   "scope": "whole",
+   "change": null,
+   "quote": "at times recalls The Americans",
+   "critic": null,
+   "outlet": "slantmagazine.com",
+   "date": "2022-03-27",
+   "url": "https://www.slantmagazine.com/tv/slow-horses-review-gary-oldman/",
+   "review": "6f03ae775a5d41a0",
+   "tag": "said"
+  },
+  {
+   "show": "shrinking",
+   "parents": [
+    {
+     "title": "Ted Lasso",
+     "same_source_franchise_or_maker": true
+    }
+   ],
+   "kind": "change",
+   "scope": "whole",
+   "change": "a second one, lifted by one actor",
+   "quote": "Harrison Ford Towers Over Ted Lasso 2",
+   "critic": "Ben Travers",
+   "outlet": "indiewire.com",
+   "date": "2023-01-23",
+   "url": "https://www.indiewire.com/criticism/shows/shrinking-review-apple-tv-plus-harrison-ford-ted-lasso-1234801517/",
+   "review": "172b142009d4399c",
+   "tag": "said"
+  },
+  {
+   "show": "shrinking",
+   "parents": [
+    {
+     "title": "Ted Lasso",
+     "same_source_franchise_or_maker": true
+    },
+    {
+     "title": "Cougar Town",
+     "same_source_franchise_or_maker": true
+    }
+   ],
+   "kind": "change",
+   "scope": "whole",
+   "change": "skips the scene-setting first season",
+   "quote": "fast-forwarded past the scene-setting first season",
+   "critic": "Keith Phipps",
+   "outlet": "tvguide.com",
+   "date": "2023-01-23",
+   "url": "https://www.tvguide.com/news/shrinking-review-ted-lasso-team-wins-again-easygoing-jason-segel-sitcom/",
+   "review": "24b41efb1996d25d",
+   "tag": "said"
+  },
+  {
+   "show": "ted-lasso",
+   "parents": [
+    {
+     "title": "Major League",
+     "same_source_franchise_or_maker": false
+    }
+   ],
+   "kind": "change",
+   "scope": "whole",
+   "change": "soccer, a divorce, and a kinder attitude",
+   "quote": "A few superficial tweaks mask just how much the latter owes to the former",
+   "critic": "Ben Travers",
+   "outlet": "indiewire.com",
+   "date": "2020-08-14",
+   "url": "https://www.indiewire.com/criticism/shows/ted-lasso-review-jason-sudeikis-apple-tv-plus-1234579113/",
+   "review": "3ec8b629b111523e",
+   "tag": "said"
+  },
+  {
+   "show": "ted-lasso",
+   "parents": [
+    {
+     "title": "Major League",
+     "same_source_franchise_or_maker": false
+    }
+   ],
+   "kind": "change",
+   "scope": "whole",
+   "change": "a nice guy in over his head",
+   "quote": "Ted Lasso borrows from the plot of Major League",
+   "critic": null,
+   "outlet": "denofgeek.com",
+   "date": "2020-08-13",
+   "url": "https://www.denofgeek.com/tv/ted-lasso-review-spoiler-free/",
+   "review": "f2dea43350fd18ee",
+   "tag": "said"
+  },
+  {
+   "show": "ted-lasso",
+   "parents": [
+    {
+     "title": "Major League",
+     "same_source_franchise_or_maker": false
+    }
+   ],
+   "kind": "like",
+   "scope": "part",
+   "change": null,
+   "quote": "a la Rachel Phelps in Major League",
+   "critic": "Shane Ryan",
+   "outlet": "pastemagazine.com",
+   "date": "2020-08-14",
+   "url": "https://www.pastemagazine.com/comedy/ted-lasso/ted-lasso-review-jason-sudeikis",
+   "review": "e09eccfd134d835e",
+   "tag": "said"
+  },
+  {
+   "show": "severance",
+   "parents": [
+    {
+     "title": "The Office",
+     "same_source_franchise_or_maker": false
+    }
+   ],
+   "kind": "change",
+   "scope": "whole",
+   "change": "directed like a Hitchcock film",
+   "quote": "“What if Hitchcock had directed The Office?”",
+   "critic": "Stephen Robinson",
+   "outlet": "avclub.com",
+   "date": "2022-02-07",
+   "url": "https://www.avclub.com/severance-review-apple-tv-plus-1848475563",
+   "review": "8578fd52cc1d333f",
+   "tag": "said"
+  },
+  {
+   "show": "severance",
+   "parents": [
+    {
+     "title": "The Prisoner",
+     "same_source_franchise_or_maker": false
+    }
+   ],
+   "kind": "like",
+   "scope": "part",
+   "change": null,
+   "quote": "a modern version of Patrick McGoohan’s character from The Prisoner",
+   "critic": "Stephen Robinson",
+   "outlet": "avclub.com",
+   "date": "2022-02-07",
+   "url": "https://www.avclub.com/severance-review-apple-tv-plus-1848475563",
+   "review": "8578fd52cc1d333f",
+   "tag": "said"
+  },
+  {
+   "show": "severance",
+   "parents": [
+    {
+     "title": "Being John Malkovich",
+     "same_source_franchise_or_maker": false
+    }
+   ],
+   "kind": "like",
+   "scope": "part",
+   "change": null,
+   "quote": "more like Being John Malkovich than Zoolander",
+   "critic": "Stephen Robinson",
+   "outlet": "avclub.com",
+   "date": "2022-02-07",
+   "url": "https://www.avclub.com/severance-review-apple-tv-plus-1848475563",
+   "review": "8578fd52cc1d333f",
+   "tag": "said"
+  },
+  {
+   "show": "severance",
+   "parents": [
+    {
+     "title": "The X-Files",
+     "same_source_franchise_or_maker": false
+    }
+   ],
+   "kind": "like",
+   "scope": "part",
+   "change": null,
+   "quote": "with an undercurrent of The X-Files",
+   "critic": "Stephen Robinson",
+   "outlet": "avclub.com",
+   "date": "2022-02-07",
+   "url": "https://www.avclub.com/severance-review-apple-tv-plus-1848475563",
+   "review": "8578fd52cc1d333f",
+   "tag": "said"
+  },
+  {
+   "show": "severance",
+   "parents": [
+    {
+     "title": "Office Space",
+     "same_source_franchise_or_maker": false
+    },
+    {
+     "title": "The Office",
+     "same_source_franchise_or_maker": false
+    }
+   ],
+   "kind": "like",
+   "scope": "part",
+   "change": null,
+   "quote": "might be the go-to pop culture reference point",
+   "critic": null,
+   "outlet": "thewrap.com",
+   "date": "2022-02-16",
+   "url": "https://www.thewrap.com/severance-apple-series-review-adam-scott-ben-stiller/",
+   "review": "42f48441d18df71d",
+   "tag": "said"
+  },
+  {
+   "show": "pluribus",
+   "parents": [
+    {
+     "title": "Severance",
+     "same_source_franchise_or_maker": false
+    }
+   ],
+   "kind": "like",
+   "scope": "whole",
+   "change": null,
+   "quote": "lots of comparisons to Apple TV’s other successful existential",
+   "critic": "Lacy Baugher Milas",
+   "outlet": "pastemagazine.com",
+   "date": "2025-11-07",
+   "url": "https://www.pastemagazine.com/tv/apple-tv/pluribus-review",
+   "review": "ea4f19fac32b1dca",
+   "tag": "said"
+  },
+  {
+   "show": "pluribus",
+   "parents": [
+    {
+     "title": "The Andromeda Strain",
+     "same_source_franchise_or_maker": false
+    },
+    {
+     "title": "Invasion of the Body Snatchers",
+     "same_source_franchise_or_maker": false
+    }
+   ],
+   "kind": "like",
+   "scope": "part",
+   "change": null,
+   "quote": "The Andromeda Strain and Invasion of the Body Snatchers",
+   "critic": null,
+   "outlet": "slantmagazine.com",
+   "date": "2025-11-07",
+   "url": "https://www.slantmagazine.com/tv/pluribus-review-vince-gilligan-rhea-seehorn/",
+   "review": "0d20fed1e9eacaff",
+   "tag": "said"
+  },
+  {
+   "show": "pluribus",
+   "parents": [
+    {
+     "title": "Brave New World",
+     "same_source_franchise_or_maker": false
+    },
+    {
+     "title": "Invasion of the Body Snatchers",
+     "same_source_franchise_or_maker": false
+    },
+    {
+     "title": "The X-Files",
+     "same_source_franchise_or_maker": true
+    }
+   ],
+   "kind": "mix",
+   "scope": "part",
+   "change": null,
+   "quote": "by way of Invasion of the Body Snatchers",
+   "critic": "Kelly Connolly",
+   "outlet": "tvguide.com",
+   "date": "2025-11-07",
+   "url": "https://www.tvguide.com/news/pluribus-review-rhea-seehorn-vince-gilligan-sci-fi-show/",
+   "review": "5bc13ed9866d4b11",
+   "tag": "said"
+  },
+  {
+   "show": "pluribus",
+   "parents": [
+    {
+     "title": "The Good Place",
+     "same_source_franchise_or_maker": false
+    }
+   ],
+   "kind": "change",
+   "scope": "whole",
+   "change": "done in the manner of The Twilight Zone",
+   "quote": "-style take on The Good Place",
+   "critic": "Kelly Connolly",
+   "outlet": "tvguide.com",
+   "date": "2025-11-07",
+   "url": "https://www.tvguide.com/news/pluribus-review-rhea-seehorn-vince-gilligan-sci-fi-show/",
+   "review": "5bc13ed9866d4b11",
+   "tag": "said"
+  },
+  {
+   "show": "pluribus",
+   "parents": [
+    {
+     "title": "Breaking Bad",
+     "same_source_franchise_or_maker": true
+    },
+    {
+     "title": "Better Call Saul",
+     "same_source_franchise_or_maker": true
+    }
+   ],
+   "kind": "like",
+   "scope": "whole",
+   "change": null,
+   "quote": "remind me quite a bit of the first seasons",
+   "critic": "Ben Travers",
+   "outlet": "indiewire.com",
+   "date": "2025-11-07",
+   "url": "https://www.indiewire.com/criticism/shows/pluribus-review-vince-gilligan-series-1235159034/",
+   "review": "3aa5a23c434d86cd",
+   "tag": "said"
+  },
+  {
+   "show": "pachinko",
+   "parents": [
+    {
+     "title": "The Godfather Part II",
+     "same_source_franchise_or_maker": false
+    }
+   ],
+   "kind": "like",
+   "scope": "part",
+   "change": null,
+   "quote": "Think The Godfather Part II.",
+   "critic": "Keith Phipps",
+   "outlet": "tvguide.com",
+   "date": "2022-03-18",
+   "url": "https://www.tvguide.com/news/pachinko-series-review-apple-tv-korean-immigrant-epic/",
+   "review": "300c9bc1d2cf2a11",
+   "tag": "said"
+  },
+  {
+   "show": "the-pitt",
+   "parents": [
+    {
+     "title": "ER",
+     "same_source_franchise_or_maker": false
+    },
+    {
+     "title": "24",
+     "same_source_franchise_or_maker": false
+    }
+   ],
+   "kind": "mix",
+   "scope": "whole",
+   "change": null,
+   "quote": "it’s a blend of ER and 24",
+   "critic": "Terry Terrones",
+   "outlet": "pastemagazine.com",
+   "date": "2025-01-08",
+   "url": "https://www.pastemagazine.com/tv/the-pitt/noah-wyle-is-sensational-in-scrubs-in-new-er-drama-the-pitt",
+   "review": "b7067010123f10aa",
+   "tag": "said"
+  },
+  {
+   "show": "the-pitt",
+   "parents": [
+    {
+     "title": "ER",
+     "same_source_franchise_or_maker": false
+    }
+   ],
+   "kind": "like",
+   "scope": "whole",
+   "change": null,
+   "quote": "A Competent 'E.R.' Clone",
+   "critic": "Ben Travers",
+   "outlet": "indiewire.com",
+   "date": "2025-01-09",
+   "url": "https://www.indiewire.com/criticism/shows/the-pitt-review-er-tv-series-1235083277/",
+   "review": "f92b0fc1cf623ea2",
+   "tag": "said"
+  },
+  {
+   "show": "the-pitt",
+   "parents": [
+    {
+     "title": "ER",
+     "same_source_franchise_or_maker": false
+    }
+   ],
+   "kind": "change",
+   "scope": "whole",
+   "change": "same doctor and actor type under another name",
+   "quote": "play a barbarian not named Conan",
+   "critic": null,
+   "outlet": "thewrap.com",
+   "date": "2025-01-09",
+   "url": "https://www.thewrap.com/the-pitt-review-max-noah-wyle-er/",
+   "review": "36306017bcc77d1d",
+   "tag": "said"
+  },
+  {
+   "show": "for-all-mankind",
+   "parents": [
+    {
+     "title": "Mad Men",
+     "same_source_franchise_or_maker": false
+    },
+    {
+     "title": "The Martian",
+     "same_source_franchise_or_maker": false
+    }
+   ],
+   "kind": "mix",
+   "scope": "whole",
+   "change": null,
+   "quote": "a Mad Men meets The Martian vibe",
+   "critic": "Jacob Oller",
+   "outlet": "pastemagazine.com",
+   "date": "2019-10-28",
+   "url": "https://www.pastemagazine.com/articles/2019/10/for-all-mankind-review-apple.html",
+   "review": "bc50d422ded619c4",
+   "tag": "said"
+  },
+  {
+   "show": "winning-time",
+   "parents": [
+    {
+     "title": "For All Mankind",
+     "same_source_franchise_or_maker": false
+    }
+   ],
+   "kind": "change",
+   "scope": "whole",
+   "change": "about basketball",
+   "quote": "a basketball-centric cousin to For All Mankind",
+   "critic": "Alexis Gunderson",
+   "outlet": "pastemagazine.com",
+   "date": "2022-03-04",
+   "url": "https://www.pastemagazine.com/tv/winning-time/winning-time-the-rise-of-the-lakers-dynasty-review",
+   "review": "bba2b5375711779f",
+   "tag": "said"
+  },
+  {
+   "show": "winning-time",
+   "parents": [
+    {
+     "title": "The Big Short",
+     "same_source_franchise_or_maker": true
+    }
+   ],
+   "kind": "like",
+   "scope": "part",
+   "change": null,
+   "quote": "very similar to The Big Short in the way",
+   "critic": "Noel Murray",
+   "outlet": "avclub.com",
+   "date": "2022-03-03",
+   "url": "https://www.avclub.com/winning-time-review-adam-mckay-hbo-1848608019",
+   "review": "b5a16e753f800268",
+   "tag": "said"
+  },
+  {
+   "show": "the-studio",
+   "parents": [
+    {
+     "title": "Curb Your Enthusiasm",
+     "same_source_franchise_or_maker": false
+    }
+   ],
+   "kind": "like",
+   "scope": "whole",
+   "change": null,
+   "quote": "a comedy that The Studio often resembles",
+   "critic": "Garrett Martin",
+   "outlet": "pastemagazine.com",
+   "date": "2025-03-27",
+   "url": "https://www.pastemagazine.com/tv/the-studio/seth-rogens-show-biz-parody-the-studio-loves-movies-more-than-it-hates-hollywood",
+   "review": "37d91b116de95a7f",
+   "tag": "said"
+  },
+  {
+   "show": "the-studio",
+   "parents": [
+    {
+     "title": "The Player",
+     "same_source_franchise_or_maker": false
+    }
+   ],
+   "kind": "like",
+   "scope": "part",
+   "change": null,
+   "quote": "again channels The Player",
+   "critic": "Garrett Martin",
+   "outlet": "pastemagazine.com",
+   "date": "2025-03-27",
+   "url": "https://www.pastemagazine.com/tv/the-studio/seth-rogens-show-biz-parody-the-studio-loves-movies-more-than-it-hates-hollywood",
+   "review": "37d91b116de95a7f",
+   "tag": "said"
+  },
+  {
+   "show": "the-studio",
+   "parents": [
+    {
+     "title": "Birdman",
+     "same_source_franchise_or_maker": false
+    },
+    {
+     "title": "The Player",
+     "same_source_franchise_or_maker": false
+    }
+   ],
+   "kind": "like",
+   "scope": "part",
+   "change": null,
+   "quote": "owe a bit more to the recent “Birdman,”",
+   "critic": null,
+   "outlet": "thewrap.com",
+   "date": "2025-03-08",
+   "url": "https://www.thewrap.com/the-studio-review-seth-rogen-apple-tv-plus/",
+   "review": "0e477222fd6da2fa",
+   "tag": "said"
+  },
+  {
+   "show": "the-studio",
+   "parents": [
+    {
+     "title": "The Office",
+     "same_source_franchise_or_maker": false
+    }
+   ],
+   "kind": "like",
+   "scope": "part",
+   "change": null,
+   "quote": "those Michael Scott found himself in on “The Office”",
+   "critic": null,
+   "outlet": "thewrap.com",
+   "date": "2025-03-08",
+   "url": "https://www.thewrap.com/the-studio-review-seth-rogen-apple-tv-plus/",
+   "review": "0e477222fd6da2fa",
+   "tag": "said"
+  },
+  {
+   "show": "silo",
+   "parents": [
+    {
+     "title": "Lost",
+     "same_source_franchise_or_maker": false
+    }
+   ],
+   "kind": "like",
+   "scope": "part",
+   "change": null,
+   "quote": "in the tradition of series such as “Lost,”",
+   "critic": "Richard Roeper",
+   "outlet": "chicago.suntimes.com",
+   "date": "2023-05-04",
+   "url": "https://chicago.suntimes.com/movies-and-tv/2023/5/4/23709661/silo-review-apple-series-rebecca-ferguson-hugh-howey",
+   "review": "c7faad9f2f2d74be",
+   "tag": "said"
+  },
+  {
+   "show": "silo",
+   "parents": [
+    {
+     "title": "Fallout (games)",
+     "same_source_franchise_or_maker": false
+    }
+   ],
+   "kind": "change",
+   "scope": "part",
+   "change": "without the comedy and retro-futurism",
+   "quote": "something out of a Fallout game",
+   "critic": null,
+   "outlet": "slantmagazine.com",
+   "date": "2023-05-04",
+   "url": "https://www.slantmagazine.com/tv/silo-review-rebecca-ferguson/",
+   "review": "436ad34937b2cc0c",
+   "tag": "said"
+  },
+  {
+   "show": "silo",
+   "parents": [
+    {
+     "title": "Justified",
+     "same_source_franchise_or_maker": true
+    }
+   ],
+   "kind": "like",
+   "scope": "part",
+   "change": null,
+   "quote": "recalls Yost’s work on Justified",
+   "critic": null,
+   "outlet": "slantmagazine.com",
+   "date": "2023-05-04",
+   "url": "https://www.slantmagazine.com/tv/silo-review-rebecca-ferguson/",
+   "review": "436ad34937b2cc0c",
+   "tag": "said"
+  },
+  {
+   "show": "succession",
+   "parents": [
+    {
+     "title": "Arrested Development",
+     "same_source_franchise_or_maker": false
+    }
+   ],
+   "kind": "change",
+   "scope": "whole",
+   "change": "darker",
+   "quote": "“Is this another version of the Bluths?”",
+   "critic": null,
+   "outlet": "denofgeek.com",
+   "date": "2018-06-04",
+   "url": "https://www.denofgeek.com/tv/succession-review-hbo-satire-of-wealthy-elite-more-dark-than-comical/",
+   "review": "36f57a2869b3a139",
+   "tag": "said"
+  },
+  {
+   "show": "succession",
+   "parents": [
+    {
+     "title": "The Bourne films",
+     "same_source_franchise_or_maker": false
+    }
+   ],
+   "kind": "change",
+   "scope": "whole",
+   "change": "with no action",
+   "quote": "watching a Bourne movie without any action sequences",
+   "critic": "Liam Mathews",
+   "outlet": "tvguide.com",
+   "date": "2018-06-01",
+   "url": "https://www.tvguide.com/news/succession-hbo-review/",
+   "review": "450624b521aa5a68",
+   "tag": "said"
+  },
+  {
+   "show": "succession",
+   "parents": [
+    {
+     "title": "Veep",
+     "same_source_franchise_or_maker": true
+    },
+    {
+     "title": "The Thick of It",
+     "same_source_franchise_or_maker": true
+    }
+   ],
+   "kind": "like",
+   "scope": "whole",
+   "change": null,
+   "quote": "is a clear influence on the new drama",
+   "critic": "Liam Mathews",
+   "outlet": "tvguide.com",
+   "date": "2018-06-01",
+   "url": "https://www.tvguide.com/news/succession-hbo-review/",
+   "review": "450624b521aa5a68",
+   "tag": "said"
+  },
+  {
+   "show": "the-white-lotus",
+   "parents": [
+    {
+     "title": "Agatha Christie whodunits",
+     "same_source_franchise_or_maker": false
+    }
+   ],
+   "kind": "like",
+   "scope": "part",
+   "change": null,
+   "quote": "reads like an Agatha Christie whodunit",
+   "critic": null,
+   "outlet": "slantmagazine.com",
+   "date": "2021-06-30",
+   "url": "https://www.slantmagazine.com/tv/the-white-lotus-review/",
+   "review": "f4c081b6668d54cc",
+   "tag": "said"
+  },
+  {
+   "show": "star-city",
+   "parents": [
+    {
+     "title": "Chernobyl",
+     "same_source_franchise_or_maker": false
+    }
+   ],
+   "kind": "change",
+   "scope": "whole",
+   "change": "moved to the space race",
+   "quote": "Think “Chernobyl,” with characters speaking English rather than Russian",
+   "critic": null,
+   "outlet": "thewrap.com",
+   "date": "2026-05-28",
+   "url": "https://www.thewrap.com/creative-content/tv-shows/star-city-review-for-all-mankind-spinoff-apple/",
+   "review": "b90e7ce5f60d71f9",
+   "tag": "said"
+  },
+  {
+   "show": "star-city",
+   "parents": [
+    {
+     "title": "The Conversation",
+     "same_source_franchise_or_maker": false
+    }
+   ],
+   "kind": "like",
+   "scope": "part",
+   "change": null,
+   "quote": "Feeling more like Francis Ford Coppola’s “The Conversation”",
+   "critic": null,
+   "outlet": "thewrap.com",
+   "date": "2026-05-28",
+   "url": "https://www.thewrap.com/creative-content/tv-shows/star-city-review-for-all-mankind-spinoff-apple/",
+   "review": "b90e7ce5f60d71f9",
+   "tag": "said"
+  },
+  {
+   "show": "house-of-the-dragon",
+   "parents": [
+    {
+     "title": "Dark Shadows",
+     "same_source_franchise_or_maker": false
+    }
+   ],
+   "kind": "change",
+   "scope": "whole",
+   "change": "with dragons",
+   "quote": "more “Dark Shadows” with dragons",
+   "critic": null,
+   "outlet": "thewrap.com",
+   "date": "2022-08-19",
+   "url": "https://www.thewrap.com/house-of-the-dragon-review-hbo-game-of-thrones/",
+   "review": "a312037455dc8061",
+   "tag": "said"
+  },
+  {
+   "show": "the-last-of-us",
+   "parents": [
+    {
+     "title": "The Walking Dead",
+     "same_source_franchise_or_maker": false
+    }
+   ],
+   "kind": "like",
+   "scope": "whole",
+   "change": null,
+   "quote": "a timely successor to “The Walking Dead,”",
+   "critic": "Ben Travers",
+   "outlet": "indiewire.com",
+   "date": "2023-01-10",
+   "url": "https://indiewire.com/2023/01/last-of-us-hbo-review-1234797493",
+   "review": "a7d2cbd271f564c6",
+   "tag": "said"
+  },
+  {
+   "show": "the-last-of-us",
+   "parents": [
+    {
+     "title": "The Leftovers",
+     "same_source_franchise_or_maker": false
+    }
+   ],
+   "kind": "like",
+   "scope": "whole",
+   "change": null,
+   "quote": "another spin on the post-apocalyptic drama",
+   "critic": "Ben Travers",
+   "outlet": "indiewire.com",
+   "date": "2023-01-10",
+   "url": "https://indiewire.com/2023/01/last-of-us-hbo-review-1234797493",
+   "review": "a7d2cbd271f564c6",
+   "tag": "said"
+  },
+  {
+   "show": "the-last-of-us",
+   "parents": [
+    {
+     "title": "The Walking Dead",
+     "same_source_franchise_or_maker": false
+    }
+   ],
+   "kind": "change",
+   "scope": "whole",
+   "change": "more money and more time",
+   "quote": "Think The Walking Dead's first season, but with more money",
+   "critic": "David Opie",
+   "outlet": "digitalspy.com",
+   "date": "2023-01-10",
+   "url": "https://www.digitalspy.com/tv/ustv/a42429477/last-of-us-review-tv/",
+   "review": "2e6a25dabd9115ab",
+   "tag": "said"
+  },
+  {
+   "show": "the-last-of-us",
+   "parents": [
+    {
+     "title": "Black Mirror",
+     "same_source_franchise_or_maker": false
+    }
+   ],
+   "kind": "like",
+   "scope": "part",
+   "change": null,
+   "quote": "a successor of sorts to “Black Mirror” at its best",
+   "critic": "Daniel D&#039;Addario",
+   "outlet": "variety.com",
+   "date": "2023-01-10",
+   "url": "https://variety.com/2023/tv/reviews/the-last-of-us-hbo-review-1235480139/",
+   "review": "7da10f79e3fef2d2",
+   "tag": "said"
+  },
+  {
+   "show": "the-penguin",
+   "parents": [
+    {
+     "title": "Scarface (1932)",
+     "same_source_franchise_or_maker": false
+    }
+   ],
+   "kind": "change",
+   "scope": "whole",
+   "change": "on a larger scale",
+   "quote": "original Paul Muni 1932 Scarface writ large",
+   "critic": "Martin Robinson",
+   "outlet": "standard.co.uk",
+   "date": "2024-09-12",
+   "url": "https://www.standard.co.uk/culture/tvfilm/colin-farrell-the-penguin-review-batman-b1181219.html",
+   "review": "4209d2817453cbf0",
+   "tag": "said"
+  },
+  {
+   "show": "the-penguin",
+   "parents": [
+    {
+     "title": "Joker",
+     "same_source_franchise_or_maker": false
+    },
+    {
+     "title": "Daredevil",
+     "same_source_franchise_or_maker": false
+    }
+   ],
+   "kind": "like",
+   "scope": "whole",
+   "change": null,
+   "quote": "draws inspiration from New York thrillers",
+   "critic": "Gavia Baker-Whitelaw",
+   "outlet": "tvguide.com",
+   "date": "2024-09-16",
+   "url": "https://www.tvguide.com/news/the-penguin-review-hbo-series-colin-farrell-cristin-milioti/",
+   "review": "ba077d33d6a62934",
+   "tag": "said"
+  },
+  {
+   "show": "the-penguin",
+   "parents": [
+    {
+     "title": "The Sopranos",
+     "same_source_franchise_or_maker": false
+    }
+   ],
+   "kind": "like",
+   "scope": "part",
+   "change": null,
+   "quote": "or for a Sopranos reboot for that matter",
+   "critic": "Tanzim Pardiwalla",
+   "outlet": "filmfare.com",
+   "date": "2024-09-20",
+   "url": "https://www.filmfare.com/reviews/web-series/the-penguin-review-colin-farrells-crime-drama-is-peak-superhero-tv-68550.html",
+   "review": "60036dbb88215c2e",
+   "tag": "said"
+  },
+  {
+   "show": "the-penguin",
+   "parents": [
+    {
+     "title": "Breaking Bad",
+     "same_source_franchise_or_maker": false
+    }
+   ],
+   "kind": "like",
+   "scope": "part",
+   "change": null,
+   "quote": "“Breaking Bad”-style squirming",
+   "critic": null,
+   "outlet": "thewrap.com",
+   "date": "2024-09-19",
+   "url": "https://www.thewrap.com/the-penguin-review-colin-farrell-hbo/",
+   "review": "50ae8630b8bd0b3a",
+   "tag": "said"
+  },
+  {
+   "show": "the-americans",
+   "parents": [
+    {
+     "title": "No Way Out",
+     "same_source_franchise_or_maker": false
+    },
+    {
+     "title": "The Riches",
+     "same_source_franchise_or_maker": false
+    }
+   ],
+   "kind": "like",
+   "scope": "part",
+   "change": null,
+   "quote": "perhaps as much of a debt to “The Riches,”",
+   "critic": "Brian Lowry",
+   "outlet": "variety.com",
+   "date": "2013-01-29",
+   "url": "https://variety.com/2013/tv/reviews/the-americans-1117949116/",
+   "review": "a71af7c79f93235c",
+   "tag": "said"
+  },
+  {
+   "show": "the-americans",
+   "parents": [
+    {
+     "title": "Alias",
+     "same_source_franchise_or_maker": false
+    }
+   ],
+   "kind": "change",
+   "scope": "part",
+   "change": "nearer the ground",
+   "quote": "more grounded than the likes of “Alias”",
+   "critic": "Alison Willmore",
+   "outlet": "indiewire.com",
+   "date": "2013-01-31",
+   "url": "https://www.indiewire.com/criticism/shows/the-americans-an-immigrant-tale-as-sexy-russian-spy-story-41481/",
+   "review": "b6bbccf459c91ef5",
+   "tag": "said"
+  },
+  {
+   "show": "the-americans",
+   "parents": [
+    {
+     "title": "Homeland",
+     "same_source_franchise_or_maker": false
+    }
+   ],
+   "kind": "change",
+   "scope": "whole",
+   "change": "lighter, at risk of being thinner",
+   "quote": "seeming like a watered-down Homeland",
+   "critic": null,
+   "outlet": "slantmagazine.com",
+   "date": "2013-01-17",
+   "url": "https://www.slantmagazine.com/tv/the-americans-season-one/",
+   "review": "5adb4ec556a31b30",
+   "tag": "said"
+  },
+  {
+   "show": "baskets",
+   "parents": [
+    {
+     "title": "Louie",
+     "same_source_franchise_or_maker": false
+    },
+    {
+     "title": "Girls",
+     "same_source_franchise_or_maker": false
+    },
+    {
+     "title": "Togetherness",
+     "same_source_franchise_or_maker": false
+    }
+   ],
+   "kind": "like",
+   "scope": "whole",
+   "change": null,
+   "quote": "auteur-driven fare like “Louie,” “Girls” and “Togetherness”",
+   "critic": "Maureen Ryan",
+   "outlet": "variety.com",
+   "date": "2016-01-19",
+   "url": "https://variety.com/2016/tv/reviews/zach-galifianakis-baskets-review-1201675963/",
+   "review": "43c7417e0647639f",
+   "tag": "said"
+  },
+  {
+   "show": "creature-commandos",
+   "parents": [
+    {
+     "title": "The Suicide Squad",
+     "same_source_franchise_or_maker": true
+    }
+   ],
+   "kind": "change",
+   "scope": "whole",
+   "change": "done again, animated",
+   "quote": "explicitly and shamelessly, a redux of “The Suicide Squad,”",
+   "critic": "Alison Herman",
+   "outlet": "variety.com",
+   "date": "2024-12-05",
+   "url": "https://variety.com/2024/tv/tv-reviews/creature-commandos-review-james-gunn-dcu-1236235477/",
+   "review": "beeb15e7c796bab3",
+   "tag": "said"
+  },
+  {
+   "show": "creature-commandos",
+   "parents": [
+    {
+     "title": "The Suicide Squad",
+     "same_source_franchise_or_maker": true
+    }
+   ],
+   "kind": "like",
+   "scope": "whole",
+   "change": null,
+   "quote": "how closely it resembles “The Suicide Squad”",
+   "critic": null,
+   "outlet": "thewrap.com",
+   "date": "2024-12-04",
+   "url": "https://www.thewrap.com/creature-commandos-review-james-gunn-max/",
+   "review": "9721ed16b0a52317",
+   "tag": "said"
+  },
+  {
+   "show": "creature-commandos",
+   "parents": [
+    {
+     "title": "Invincible",
+     "same_source_franchise_or_maker": false
+    }
+   ],
+   "kind": "change",
+   "scope": "part",
+   "change": "more nimble between mayhem and whimsy",
+   "quote": "gnarly violence will surely be compared to Invincible",
+   "critic": "Jarrod Jones",
+   "outlet": "avclub.com",
+   "date": "2024-12-02",
+   "url": "https://www.avclub.com/creature-commandos-review-max-tv-dc",
+   "review": "cf9061556980eef3",
+   "tag": "said"
+  },
+  {
+   "show": "lanterns",
+   "parents": [
+    {
+     "title": "Watchmen",
+     "same_source_franchise_or_maker": true
+    }
+   ],
+   "kind": "like",
+   "scope": "whole",
+   "change": null,
+   "quote": "Its wry humor and grounded fantasy recall “Watchmen,”",
+   "critic": "Alison Herman",
+   "outlet": "variety.com",
+   "date": "2026-08-14",
+   "url": "https://variety.com/2026/tv/reviews/lanterns-review-kyle-chandler-aaron-pierre-hbo-dc-1236833207/",
+   "review": "96bfdf3a94263ab8",
+   "tag": "said"
+  },
+  {
+   "show": "lanterns",
+   "parents": [
+    {
+     "title": "Friday Night Lights",
+     "same_source_franchise_or_maker": false
+    }
+   ],
+   "kind": "like",
+   "scope": "part",
+   "change": null,
+   "quote": "welcome nod to Friday Night Lights",
+   "critic": "Dennis Perkins",
+   "outlet": "avclub.com",
+   "date": "2026-08-14",
+   "url": "https://www.avclub.com/lanterns-review-hbo-kyle-chandler-aaron-pierre",
+   "review": "e2003d0bcc451414",
+   "tag": "said"
+  },
+  {
+   "show": "lanterns",
+   "parents": [
+    {
+     "title": "True Detective",
+     "same_source_franchise_or_maker": true
+    }
+   ],
+   "kind": "like",
+   "scope": "whole",
+   "change": null,
+   "quote": "The debt that Lanterns owes to True Detective is immediately apparent",
+   "critic": null,
+   "outlet": "denofgeek.com",
+   "date": "2026-08-17",
+   "url": "https://www.denofgeek.com/tv/lanterns-episode-1-review-hued-detective/",
+   "review": "f7d65126b21b0437",
+   "tag": "said"
+  },
+  {
+   "show": "lanterns",
+   "parents": [
+    {
+     "title": "Friday Night Lights",
+     "same_source_franchise_or_maker": false
+    },
+    {
+     "title": "Fargo",
+     "same_source_franchise_or_maker": false
+    }
+   ],
+   "kind": "mix",
+   "scope": "whole",
+   "change": null,
+   "quote": "“Friday Night Lights in Fargo.”",
+   "critic": null,
+   "outlet": "thewrap.com",
+   "date": "2026-08-14",
+   "url": "https://www.thewrap.com/creative-content/reviews/lanterns-review-hbo-kyle-chandler-aaron-pierre/",
+   "review": "839177cd8fc48f01",
+   "tag": "said"
+  },
+  {
+   "show": "daredevil",
+   "parents": [
+    {
+     "title": "Batman",
+     "same_source_franchise_or_maker": false
+    }
+   ],
+   "kind": "change",
+   "scope": "part",
+   "change": "from the other comics house",
+   "quote": "casts the blind hero as Marvel’s version of Batman",
+   "critic": "Brian Lowry",
+   "outlet": "variety.com",
+   "date": "2015-04-01",
+   "url": "https://variety.com/2015/tv/reviews/tv-review-marvels-daredevil-1201460066/",
+   "review": "bd3b04e69c5a8c2c",
+   "tag": "said"
+  },
+  {
+   "show": "daredevil",
+   "parents": [
+    {
+     "title": "Law & Order",
+     "same_source_franchise_or_maker": false
+    }
+   ],
+   "kind": "change",
+   "scope": "whole",
+   "change": "darker, among superheroes",
+   "quote": "more akin to a dark “Law & Order” episode",
+   "critic": "Nikola Grozdanovic",
+   "outlet": "indiewire.com",
+   "date": "2015-04-13",
+   "url": "https://www.indiewire.com/2015/04/netflixs-daredevil-is-an-awesome-achievement-and-marvels-most-graphic-grounded-effort-to-date-265129/",
+   "review": "ba9afaa3fd9bf543",
+   "tag": "said"
+  },
+  {
+   "show": "daredevil",
+   "parents": [
+    {
+     "title": "True Detective",
+     "same_source_franchise_or_maker": false
+    }
+   ],
+   "kind": "like",
+   "scope": "part",
+   "change": null,
+   "quote": "a look that is far more True Detective",
+   "critic": null,
+   "outlet": "denofgeek.com",
+   "date": "2015-04-10",
+   "url": "https://www.denofgeek.com/comics/marvels-daredevil-netflix-series-a-spoiler-free-review/",
+   "review": "163be6c2b8c263ab",
+   "tag": "said"
+  },
+  {
+   "show": "veep",
+   "parents": [
+    {
+     "title": "Curb Your Enthusiasm",
+     "same_source_franchise_or_maker": false
+    }
+   ],
+   "kind": "change",
+   "scope": "whole",
+   "change": "set in Washington, and limper",
+   "quote": "limp version of “Curb Your Enthusiasm” against a D.C. backdrop",
+   "critic": "Brian Lowry",
+   "outlet": "variety.com",
+   "date": "2012-04-20",
+   "url": "https://variety.com/2012/tv/reviews/veep-1117947412/",
+   "review": "48981a3532c0ebcc",
+   "tag": "said"
+  },
+  {
+   "show": "veep",
+   "parents": [
+    {
+     "title": "The Office",
+     "same_source_franchise_or_maker": false
+    }
+   ],
+   "kind": "change",
+   "scope": "whole",
+   "change": "swearing, in government",
+   "quote": "“The Office” with F-bombs",
+   "critic": "Brian Lowry",
+   "outlet": "variety.com",
+   "date": "2012-04-20",
+   "url": "https://variety.com/2012/tv/reviews/veep-1117947412/",
+   "review": "48981a3532c0ebcc",
+   "tag": "said"
+  },
+  {
+   "show": "veep",
+   "parents": [
+    {
+     "title": "The Office",
+     "same_source_franchise_or_maker": false
+    }
+   ],
+   "kind": "like",
+   "scope": "whole",
+   "change": null,
+   "quote": "already invited comparisons to The Office",
+   "critic": "Meredith Blake",
+   "outlet": "avclub.com",
+   "date": "2012-04-22",
+   "url": "https://www.avclub.com/veep-fundraiser-1798172503",
+   "review": "6b5daa3612bd20cd",
+   "tag": "said"
+  },
+  {
+   "show": "veep",
+   "parents": [
+    {
+     "title": "Parks and Recreation",
+     "same_source_franchise_or_maker": false
+    }
+   ],
+   "kind": "change",
+   "scope": "whole",
+   "change": "swearing, and everyone hates each other",
+   "quote": "like Parks & Recreation with tons of swearing",
+   "critic": "Garrett Martin",
+   "outlet": "pastemagazine.com",
+   "date": "2012-04-23",
+   "url": "https://www.pastemagazine.com/tv/veep/veep-review-fundraiser-episode-101",
+   "review": "5cbcc77666006b09",
+   "tag": "said"
+  },
+  {
+   "show": "veep",
+   "parents": [
+    {
+     "title": "The Thick of It",
+     "same_source_franchise_or_maker": true
+    }
+   ],
+   "kind": "change",
+   "scope": "whole",
+   "change": "retooled for an American network",
+   "quote": "a new attempt to retool Ianucci’s biggest hit for an American network",
+   "critic": "Garrett Martin",
+   "outlet": "pastemagazine.com",
+   "date": "2012-04-23",
+   "url": "https://www.pastemagazine.com/tv/veep/veep-review-fundraiser-episode-101",
+   "review": "5cbcc77666006b09",
+   "tag": "said"
+  },
+  {
+   "show": "girls",
+   "parents": [
+    {
+     "title": "Sex and the City",
+     "same_source_franchise_or_maker": false
+    }
+   ],
+   "kind": "change",
+   "scope": "whole",
+   "change": "without the sheen",
+   "quote": "directly contrasts the sheen of both “Sex and the City”",
+   "critic": "Maggie Lange",
+   "outlet": "indiewire.com",
+   "date": "2012-04-16",
+   "url": "https://www.indiewire.com/criticism/shows/sex-the-gritty-lena-dunhams-girls-pilot-is-coarse-sensitive-and-promising-181878/",
+   "review": "cfcf26a61e9e9db8",
+   "tag": "said"
+  },
+  {
+   "show": "girls",
+   "parents": [
+    {
+     "title": "Sex and the City",
+     "same_source_franchise_or_maker": false
+    }
+   ],
+   "kind": "change",
+   "scope": "whole",
+   "change": "more complicated aims",
+   "quote": "more interesting and more complicated than Sex and the City",
+   "critic": null,
+   "outlet": "slantmagazine.com",
+   "date": "2012-04-13",
+   "url": "https://www.slantmagazine.com/tv/girls-season-one/",
+   "review": "f3fe0646f8da40cd",
+   "tag": "said"
+  },
+  {
+   "show": "game-of-thrones",
+   "parents": [
+    {
+     "title": "The Tudors",
+     "same_source_franchise_or_maker": false
+    },
+    {
+     "title": "The Lord of the Rings",
+     "same_source_franchise_or_maker": false
+    }
+   ],
+   "kind": "like",
+   "scope": "whole",
+   "change": null,
+   "quote": "more Tudors than Lord of the Rings",
+   "critic": "Josh Jackson",
+   "outlet": "pastemagazine.com",
+   "date": "2011-04-18",
+   "url": "https://www.pastemagazine.com/tv/game-of-thrones/game-of-thrones-series-premiere-review",
+   "review": "cf1a7c1fa8600411",
+   "tag": "said"
+  },
+  {
+   "show": "game-of-thrones",
+   "parents": [
+    {
+     "title": "The Lord of the Rings",
+     "same_source_franchise_or_maker": false
+    }
+   ],
+   "kind": "like",
+   "scope": "whole",
+   "change": null,
+   "quote": "the family resemblance is certainly apparent",
+   "critic": null,
+   "outlet": "slantmagazine.com",
+   "date": "2011-04-16",
+   "url": "https://www.slantmagazine.com/tv/game-of-thrones-season-one/",
+   "review": "c846865db2fba19d",
+   "tag": "said"
+  },
+  {
+   "show": "the-walking-dead",
+   "parents": [
+    {
+     "title": "Lost",
+     "same_source_franchise_or_maker": false
+    }
+   ],
+   "kind": "like",
+   "scope": "part",
+   "change": null,
+   "quote": "reminiscent of the first sighting of the Others on Lost",
+   "critic": "Leonard Pierce",
+   "outlet": "avclub.com",
+   "date": "2010-10-31",
+   "url": "https://www.avclub.com/the-walking-dead-days-gone-bye-1798166397",
+   "review": "ba2f69f74ca84caa",
+   "tag": "said"
+  },
+  {
+   "show": "the-leftovers",
+   "parents": [
+    {
+     "title": "Lost",
+     "same_source_franchise_or_maker": true
+    }
+   ],
+   "kind": "like",
+   "scope": "part",
+   "change": null,
+   "quote": "like Damon Lindelof’s last successful TV venture Lost",
+   "critic": "Robert Ham",
+   "outlet": "pastemagazine.com",
+   "date": "2014-06-30",
+   "url": "https://www.pastemagazine.com/articles/2014/06/the-leftovers-pilot.html",
+   "review": "7d04a339bc36ccd6",
+   "tag": "said"
+  },
+  {
+   "show": "the-leftovers",
+   "parents": [
+    {
+     "title": "Twin Peaks",
+     "same_source_franchise_or_maker": false
+    },
+    {
+     "title": "True Detective",
+     "same_source_franchise_or_maker": false
+    }
+   ],
+   "kind": "like",
+   "scope": "whole",
+   "change": null,
+   "quote": "early comparisons to “Twin Peaks” and HBO’s own “True Detective”",
+   "critic": null,
+   "outlet": "thewrap.com",
+   "date": "2014-06-27",
+   "url": "https://www.thewrap.com/the-leftovers-review-damon-lindelof-explores-the-great-spiritual-unknown-in-moody-hbo-series/",
+   "review": "3a753fd08e6b9b3c",
+   "tag": "said"
+  },
+  {
+   "show": "the-good-place",
+   "parents": [
+    {
+     "title": "Lost",
+     "same_source_franchise_or_maker": false
+    }
+   ],
+   "kind": "like",
+   "scope": "part",
+   "change": null,
+   "quote": "the Lost-like flashbacks to her actual life",
+   "critic": "Erik Adams",
+   "outlet": "avclub.com",
+   "date": "2016-09-16",
+   "url": "https://www.avclub.com/kristen-bell-and-ted-danson-find-a-great-home-in-a-good-1798188961",
+   "review": "8b5c81d170062e84",
+   "tag": "said"
+  },
+  {
+   "show": "the-good-place",
+   "parents": [
+    {
+     "title": "Lost",
+     "same_source_franchise_or_maker": false
+    }
+   ],
+   "kind": "change",
+   "scope": "whole",
+   "change": "meant to be funny",
+   "quote": "Think “Lost” but intentionally funny",
+   "critic": null,
+   "outlet": "thewrap.com",
+   "date": "2016-09-16",
+   "url": "https://www.thewrap.com/the-good-place-review-kristen-bell-goes-to-heaven-and-finds-ted-danson/",
+   "review": "7619eb9a3f72ca2c",
+   "tag": "said"
+  },
+  {
+   "show": "the-good-place",
+   "parents": [
+    {
+     "title": "Parks and Recreation",
+     "same_source_franchise_or_maker": true
+    }
+   ],
+   "kind": "change",
+   "scope": "part",
+   "change": "gentler, no one stands out as much",
+   "quote": "no character pops as much as Ron Swanson did",
+   "critic": "Maureen Ryan",
+   "outlet": "variety.com",
+   "date": "2016-09-15",
+   "url": "https://variety.com/2016/tv/reviews/tv-review-good-place-kristen-bell-ted-danson-michael-schur-1201854191/",
+   "review": "670bc65ac66d521c",
+   "tag": "said"
+  },
+  {
+   "show": "the-flight-attendant",
+   "parents": [
+    {
+     "title": "USA Network's light dramas",
+     "same_source_franchise_or_maker": false
+    }
+   ],
+   "kind": "like",
+   "scope": "whole",
+   "change": null,
+   "quote": "hearkens back to USA’s “Characters Welcome” motto",
+   "critic": "Danette Chavez",
+   "outlet": "avclub.com",
+   "date": "2020-11-26",
+   "url": "https://www.avclub.com/kaley-cuoco-takes-a-trip-back-to-blue-sky-tv-on-the-fli-1845738157",
+   "review": "cdbad83d4f148175",
+   "tag": "said"
+  },
+  {
+   "show": "better-call-saul",
+   "parents": [
+    {
+     "title": "Breaking Bad",
+     "same_source_franchise_or_maker": true
+    },
+    {
+     "title": "Mad Men",
+     "same_source_franchise_or_maker": false
+    }
+   ],
+   "kind": "like",
+   "scope": "whole",
+   "change": null,
+   "quote": "a consumerist identity fable like Breaking Bad, or even Mad Men",
+   "critic": null,
+   "outlet": "slantmagazine.com",
+   "date": "2015-02-02",
+   "url": "https://www.slantmagazine.com/tv/better-call-saul-season-one/",
+   "review": "8b26cd3226abd6b3",
+   "tag": "said"
+  },
+  {
+   "show": "better-call-saul",
+   "parents": [
+    {
+     "title": "Breaking Bad",
+     "same_source_franchise_or_maker": true
+    }
+   ],
+   "kind": "change",
+   "scope": "whole",
+   "change": "much lighter",
+   "quote": "the tone is much lighter",
+   "critic": null,
+   "outlet": "denofgeek.com",
+   "date": "2015-02-09",
+   "url": "https://www.denofgeek.com/tv/better-call-saul-premiere-review/",
+   "review": "01533a543aecc5c0",
+   "tag": "said"
+  },
+  {
+   "show": "better-call-saul",
+   "parents": [
+    {
+     "title": "Breaking Bad",
+     "same_source_franchise_or_maker": true
+    }
+   ],
+   "kind": "like",
+   "scope": "whole",
+   "change": null,
+   "quote": "just the next season of “Breaking Bad.”",
+   "critic": null,
+   "outlet": "thewrap.com",
+   "date": "2015-02-06",
+   "url": "https://www.thewrap.com/better-call-saul-review-bob-odenkirk-leads-worthy-successor-to-breaking-bad/",
+   "review": "002bcbc0e8898c98",
+   "tag": "said"
+  },
+  {
+   "show": "peacemaker",
+   "parents": [
+    {
+     "title": "The Suicide Squad",
+     "same_source_franchise_or_maker": true
+    }
+   ],
+   "kind": "like",
+   "scope": "whole",
+   "change": null,
+   "quote": "Much like “The Suicide Squad,” “Peacemaker” spends a bit of time",
+   "critic": "Ben Travers",
+   "outlet": "indiewire.com",
+   "date": "2022-01-13",
+   "url": "https://www.indiewire.com/criticism/shows/peacemaker-review-hbo-max-james-gunn-1234689873/",
+   "review": "fcc7768c16364739",
+   "tag": "said"
+  },
+  {
+   "show": "peacemaker",
+   "parents": [
+    {
+     "title": "The Office",
+     "same_source_franchise_or_maker": false
+    }
+   ],
+   "kind": "change",
+   "scope": "part",
+   "change": "swearing and killing, among superheroes",
+   "quote": "the DC version of Michael Scott",
+   "critic": "Terry Terrones",
+   "outlet": "pastemagazine.com",
+   "date": "2022-01-11",
+   "url": "https://pastemagazine.com/tv/hbo-max/peacemaker-review-john-cena-james-gunn",
+   "review": "1b4ebafee9475c4a",
+   "tag": "said"
+  },
+  {
+   "show": "andor",
+   "parents": [
+    {
+     "title": "The Wire",
+     "same_source_franchise_or_maker": false
+    }
+   ],
+   "kind": "change",
+   "scope": "whole",
+   "change": "set in space",
+   "quote": "suggest The Wire, only set in the cosmos",
+   "critic": null,
+   "outlet": "slantmagazine.com",
+   "date": "2022-09-20",
+   "url": "https://www.slantmagazine.com/tv/andor-review-star-wars/",
+   "review": "001d9893d9632b59",
+   "tag": "said"
+  },
+  {
+   "show": "andor",
+   "parents": [
+    {
+     "title": "Blade Runner",
+     "same_source_franchise_or_maker": false
+    }
+   ],
+   "kind": "like",
+   "scope": "part",
+   "change": null,
+   "quote": "looks more like “Blade Runner” than a “Star Wars” show",
+   "critic": null,
+   "outlet": "thewrap.com",
+   "date": "2022-09-20",
+   "url": "https://www.thewrap.com/andor-review-star-wars-disney-plus-diego-luna/",
+   "review": "202b7273a78a751c",
+   "tag": "said"
+  },
+  {
+   "show": "andor",
+   "parents": [
+    {
+     "title": "Star Wars series",
+     "same_source_franchise_or_maker": true
+    }
+   ],
+   "kind": "change",
+   "scope": "whole",
+   "change": "more tangible and lived-in",
+   "quote": "immediately different from its “Star Wars” television predecessors",
+   "critic": "Caroline Framke",
+   "outlet": "variety.com",
+   "date": "2022-09-20",
+   "url": "https://variety.com/2022/tv/reviews/andor-review-star-wars-rogue-one-disney-plus-1235376955/",
+   "review": "58811f26fca47c34",
+   "tag": "said"
+  },
+  {
+   "show": "andor",
+   "parents": [
+    {
+     "title": "Star Wars series",
+     "same_source_franchise_or_maker": true
+    }
+   ],
+   "kind": "change",
+   "scope": "whole",
+   "change": "no nostalgia",
+   "quote": "the most anti-nostalgia Star Wars project ever made",
+   "critic": null,
+   "outlet": "denofgeek.com",
+   "date": "2022-09-21",
+   "url": "https://www.denofgeek.com/tv/star-wars-andor-review/",
+   "review": "4e0ec845b4c25c51",
+   "tag": "said"
+  },
+  {
+   "show": "andor",
+   "parents": [
+    {
+     "title": "The Mandalorian",
+     "same_source_franchise_or_maker": true
+    }
+   ],
+   "kind": "change",
+   "scope": "part",
+   "change": "one long story, not single adventures",
+   "quote": "Unlike The Mandalorian's standalone adventures",
+   "critic": "Andrew James Myers",
+   "outlet": "tvguide.com",
+   "date": "2022-09-20",
+   "url": "https://www.tvguide.com/news/andor-review-star-wars-prequel-series-anti-fascist-anthem-disney-plus/",
+   "review": "f66fb412fe1b7c12",
+   "tag": "said"
+  }
+ ]
+}

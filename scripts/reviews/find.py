@@ -72,6 +72,7 @@ def main():
                             cited_date=str(when), days=(when - p0).days, wiki=dict(title=page["title"], revid=page["revid"]))
                 if url not in {r["url"] for r in rows}: rows.append(out_)
         out[sid] = dict(premiere=s["premiere"], reviews=rows)
+    for sid, (_, prem) in json.load(open(os.path.join(HERE, "extra.json")))["shows"].items(): out[sid] = dict(premiere=prem, reviews=[])
     os.makedirs(CACHE, exist_ok=True)
     json.dump(out, open(os.path.join(CACHE, "found.json"), "w"), indent=1, ensure_ascii=False)
     return out
