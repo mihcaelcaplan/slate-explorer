@@ -45,10 +45,10 @@
     {
       "kind": "based_on",
       "title": "The Cadfael Chronicles",
-      "wikipedia_url": null,
+      "wikipedia_url": "https://en.wikipedia.org/wiki/The_Cadfael_Chronicles",
       "by": null,
-      "target_type": "novels",
-      "target_description": null,
+      "target_type": "real events",
+      "target_description": "Murder mystery series",
       "title_from": null,
       "stated": "based on The Cadfael Chronicles",
       "sentence": "Cadfael is a British mystery television series that aired on ITV between 29 May 1994 and 28 December 1998, based on The Cadfael Chronicles novels written by Ellis Peters.",
@@ -60,6 +60,7 @@
       "target_is_show": false
     }
   ],
+  "inspired_by_unsourced": [],
   "related": [],
   "lineage_categories": [
     "Television shows based on British novels"
@@ -175,6 +176,10 @@
     "lineage": {
       "tag": "fact",
       "reason": "Only links the infobox or lead states, or a footnoted 'inspired by' further down; each entry carries the words that state it."
+    },
+    "inspired_by_unsourced": {
+      "tag": "fact",
+      "reason": "The lead says 'inspired by' without a footnote, so it is kept out of lineage."
     },
     "related": {
       "tag": "fact",

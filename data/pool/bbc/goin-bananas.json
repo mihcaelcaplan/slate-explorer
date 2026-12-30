@@ -45,6 +45,7 @@
   "opening_about": false,
   "opening_leaks": [],
   "lineage": [],
+  "inspired_by_unsourced": [],
   "related": [
     {
       "title": "Goin' Bulilit",
@@ -57,8 +58,8 @@
     },
     {
       "title": "Banana Sundae",
-      "wikipedia_url": null,
-      "target_description": null,
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Banana_Sundae",
+      "target_description": "2008–20 Philippine television sketch comedy show",
       "note": null,
       "field": "related",
       "stated": "Banana Sundae",
@@ -179,6 +180,10 @@
     "lineage": {
       "tag": "fact",
       "reason": "Only links the infobox or lead states, or a footnoted 'inspired by' further down; each entry carries the words that state it."
+    },
+    "inspired_by_unsourced": {
+      "tag": "fact",
+      "reason": "The lead says 'inspired by' without a footnote, so it is kept out of lineage."
     },
     "related": {
       "tag": "fact",

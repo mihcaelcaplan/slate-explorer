@@ -72,10 +72,10 @@
     {
       "kind": "spin_off_of",
       "title": "The Boys",
-      "wikipedia_url": null,
+      "wikipedia_url": "https://en.wikipedia.org/wiki/The_Boys_(TV_series)",
       "by": null,
       "target_type": null,
-      "target_description": null,
+      "target_description": "American satirical superhero series",
       "title_from": null,
       "stated": "spin-off of The Boys",
       "sentence": "Gen V is an American satirical superhero television series, developed by Craig Rosenberg, Evan Goldberg and Eric Kripke, serving as a spin-off of The Boys by Kripke and loosely based on The Boys comic book story arc We Gotta Go Now by Garth Ennis, Darick Robertson, and John Higgins.",
@@ -83,8 +83,8 @@
         "lead"
       ],
       "sourced": false,
-      "pool_id": null,
-      "target_is_show": false
+      "pool_id": "amazon/the-boys",
+      "target_is_show": true
     },
     {
       "kind": "based_on",
@@ -121,6 +121,7 @@
       "target_is_show": false
     }
   ],
+  "inspired_by_unsourced": [],
   "related": [
     {
       "title": "The Boys",
@@ -246,6 +247,10 @@
     "lineage": {
       "tag": "fact",
       "reason": "Only links the infobox or lead states, or a footnoted 'inspired by' further down; each entry carries the words that state it."
+    },
+    "inspired_by_unsourced": {
+      "tag": "fact",
+      "reason": "The lead says 'inspired by' without a footnote, so it is kept out of lineage."
     },
     "related": {
       "tag": "fact",

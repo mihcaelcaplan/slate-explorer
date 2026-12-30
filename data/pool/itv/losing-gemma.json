@@ -30,11 +30,11 @@
   "premise_text": "The plot centres on the disappearance of the eponymous Gemma (Leskovac) after she goes backpacking with friend Esther (Eve) in India.",
   "premise_from": "lead",
   "premise_words": 21,
-  "opening_text": "Losing Gemma is a two-part British television thriller, based on the\nThe plot centres on the disappearance of the eponymous Gemma (Leskovac) after she goes backpacking with friend Esther (Eve) in India.",
+  "opening_text": "Losing Gemma is a two-part British television thriller\nThe plot centres on the disappearance of the eponymous Gemma (Leskovac) after she goes backpacking with friend Esther (Eve) in India.",
   "opening_parts": [
     {
       "source": "lead",
-      "words": 11,
+      "words": 8,
       "cut": true
     },
     {
@@ -43,7 +43,7 @@
       "cut": false
     }
   ],
-  "opening_words": 32,
+  "opening_words": 29,
   "opening_about": true,
   "opening_leaks": [],
   "lineage": [
@@ -67,6 +67,7 @@
       "target_is_show": false
     }
   ],
+  "inspired_by_unsourced": [],
   "related": [],
   "lineage_categories": [],
   "page": {
@@ -179,6 +180,10 @@
     "lineage": {
       "tag": "fact",
       "reason": "Only links the infobox or lead states, or a footnoted 'inspired by' further down; each entry carries the words that state it."
+    },
+    "inspired_by_unsourced": {
+      "tag": "fact",
+      "reason": "The lead says 'inspired by' without a footnote, so it is kept out of lineage."
     },
     "related": {
       "tag": "fact",

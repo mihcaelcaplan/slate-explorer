@@ -57,15 +57,17 @@
       "target_description": "Book by Nick Cave",
       "title_from": null,
       "stated": "The Death of Bunny Munro by Nick Cave",
-      "sentence": null,
+      "sentence": "The Death of Bunny Munro is a British dark comedy television miniseries based on the 2009 novel by Nick Cave.",
       "where": [
-        "infobox"
+        "infobox",
+        "lead"
       ],
       "sourced": false,
       "pool_id": null,
       "target_is_show": false
     }
   ],
+  "inspired_by_unsourced": [],
   "related": [],
   "lineage_categories": [
     "Television shows based on Australian novels"
@@ -180,6 +182,10 @@
     "lineage": {
       "tag": "fact",
       "reason": "Only links the infobox or lead states, or a footnoted 'inspired by' further down; each entry carries the words that state it."
+    },
+    "inspired_by_unsourced": {
+      "tag": "fact",
+      "reason": "The lead says 'inspired by' without a footnote, so it is kept out of lineage."
     },
     "related": {
       "tag": "fact",

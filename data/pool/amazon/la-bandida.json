@@ -1,0 +1,182 @@
+{
+  "id": "la-bandida",
+  "title": "La Bandida",
+  "network": "amazon",
+  "networks": [
+    "Amazon Video"
+  ],
+  "elsewhere_first": false,
+  "first_release": "2019-03-01",
+  "last_release": "2019",
+  "running": false,
+  "seasons": 1,
+  "episodes": 62,
+  "genres": [
+    "Telenovela"
+  ],
+  "format": "Mexican telenovela",
+  "short_description": "Mexican television series",
+  "country": [
+    "Mexico"
+  ],
+  "language": [
+    "Spanish"
+  ],
+  "childrens": false,
+  "animated": false,
+  "non_english": true,
+  "wikipedia_url": "https://en.wikipedia.org/wiki/La_Bandida_(TV_series)",
+  "premise_text": "Graciela's life was not easy, she was orphaned and also became a very young widow. She started stealing, placing bets and dealing with alcohol. In this way she managed to amass a great fortune, which she invested in the creation of a dating house. Inspired by the 30s, the series will initially tell the beginning of the protagonist as a trafficker, in a role that will be played by Julieta Grajales, to subsequently present Graciela (Sandra Echeverría) in her adult stage, where most of the story will take place.",
+  "premise_from": "section: plot",
+  "premise_words": 89,
+  "opening_text": "La Bandida is a Mexican telenovela produced by Andrés Santamaría.\nIt stars Sandra Echeverría as the titular character.",
+  "opening_parts": [
+    {
+      "source": "lead",
+      "words": 10,
+      "cut": false
+    },
+    {
+      "source": "lead",
+      "words": 8,
+      "cut": false
+    }
+  ],
+  "opening_words": 18,
+  "opening_about": true,
+  "opening_leaks": [],
+  "lineage": [],
+  "inspired_by_unsourced": [],
+  "related": [],
+  "lineage_categories": [],
+  "page": {
+    "title": "La Bandida (TV series)",
+    "url": "https://en.wikipedia.org/w/index.php?oldid=1375439396",
+    "revid": 1375439396,
+    "revised": "2026-09-17T19:57:56Z",
+    "fetched": "2026-12-30",
+    "dump": "2026-12-01"
+  },
+  "licence": "CC BY-SA 4.0, by the contributors to the Wikipedia page listed",
+  "changes": "Markup, links and footnotes removed. Wording unchanged. Whole sentences, except where opening_parts says a sentence was cut short.",
+  "evidence": {
+    "page": {
+      "tag": "fact",
+      "source": "https://en.wikipedia.org/w/index.php?oldid=1375439396",
+      "date": "2026-12-30",
+      "reason": "The source of every field tagged fact, unless it names another."
+    },
+    "title": {
+      "tag": "fact"
+    },
+    "wikipedia_url": {
+      "tag": "fact"
+    },
+    "networks": {
+      "tag": "fact"
+    },
+    "network": {
+      "tag": "fact"
+    },
+    "seasons": {
+      "tag": "fact"
+    },
+    "episodes": {
+      "tag": "fact"
+    },
+    "genres": {
+      "tag": "fact"
+    },
+    "running": {
+      "tag": "fact"
+    },
+    "country": {
+      "tag": "fact"
+    },
+    "language": {
+      "tag": "fact"
+    },
+    "short_description": {
+      "tag": "fact"
+    },
+    "first_release": {
+      "tag": "fact"
+    },
+    "last_release": {
+      "tag": "fact",
+      "reason": "Year only, from the page's 'endings' category."
+    },
+    "format": {
+      "tag": "fact",
+      "reason": "The words after 'is a' or 'was a' in the first sentence of the lead."
+    },
+    "childrens": {
+      "tag": "calculated",
+      "method": "A word in the page's own Wikipedia categories, genres, format or channel."
+    },
+    "animated": {
+      "tag": "calculated",
+      "method": "A word in the page's own Wikipedia categories, genres, format or channel."
+    },
+    "elsewhere_first": {
+      "tag": "calculated",
+      "method": "True when the infobox lists a network outside this pool before ours: a co-production, or a show that moved here."
+    },
+    "non_english": {
+      "tag": "calculated",
+      "method": "True when the infobox names languages and English is not one of them."
+    },
+    "premise_text": {
+      "tag": "fact"
+    },
+    "opening_text": {
+      "tag": "fact",
+      "reason": "Copied from the page; which sentences, and where the first is cut, is decided by the word rules in scripts/pool/b/parse.py."
+    },
+    "premise_from": {
+      "tag": "calculated",
+      "method": "Recorded by scripts/pool/b while copying the text."
+    },
+    "premise_words": {
+      "tag": "calculated",
+      "method": "Recorded by scripts/pool/b while copying the text."
+    },
+    "opening_parts": {
+      "tag": "calculated",
+      "method": "Recorded by scripts/pool/b while copying the text."
+    },
+    "opening_words": {
+      "tag": "calculated",
+      "method": "Recorded by scripts/pool/b while copying the text."
+    },
+    "opening_about": {
+      "tag": "calculated",
+      "method": "Recorded by scripts/pool/b while copying the text."
+    },
+    "opening_leaks": {
+      "tag": "calculated",
+      "method": "Recorded by scripts/pool/b while copying the text."
+    },
+    "lineage": {
+      "tag": "fact",
+      "reason": "Only links the infobox or lead states, or a footnoted 'inspired by' further down; each entry carries the words that state it."
+    },
+    "inspired_by_unsourced": {
+      "tag": "fact",
+      "reason": "The lead says 'inspired by' without a footnote, so it is kept out of lineage."
+    },
+    "related": {
+      "tag": "fact",
+      "reason": "Infobox 'related' and 'followed by': Wikipedia gives no direction, so these are not parents."
+    },
+    "lineage_categories": {
+      "tag": "fact",
+      "reason": "The page's own categories about where the show came from."
+    },
+    "parent_named_in": {
+      "tag": "calculated",
+      "method": "A title from lineage appears in that text. Mask it before testing a parent finder."
+    }
+  },
+  "parent_named_in": []
+}

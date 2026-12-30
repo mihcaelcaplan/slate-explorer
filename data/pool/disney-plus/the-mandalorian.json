@@ -30,11 +30,11 @@
   "premise_text": "Beginning five years after the events of the film Return of the Jedi (1983) and the fall of the Galactic Empire, The Mandalorian follows Din Djarin, a lone Mandalorian bounty hunter working in the outer reaches of the galaxy. He is hired by Imperial remnant forces to retrieve the child Grogu, but instead goes on the run to protect the infant. While looking to reunite Grogu with his kind, he is pursued by former Imperial commander Moff Gideon, who wants to exploit Grogu's connection to the Force. The duo then travel to Mandalore so Djarin can redeem himself for the transgression of removing his helmet.",
   "premise_from": "section: premise",
   "premise_words": 105,
-  "opening_text": "The Mandalorian, also known as Star Wars: The Mandalorian, is an American space Western television series created by Jon Favreau for the\nIt follows a lone bounty hunter who protects a Force-sensitive child, Grogu, from remnant Imperial forces.",
+  "opening_text": "The Mandalorian, also known as Star Wars: The Mandalorian, is an American space Western television series created by Jon Favreau\nIt follows a lone bounty hunter who protects a Force-sensitive child, Grogu, from remnant Imperial forces.",
   "opening_parts": [
     {
       "source": "lead",
-      "words": 22,
+      "words": 20,
       "cut": true
     },
     {
@@ -43,19 +43,19 @@
       "cut": false
     }
   ],
-  "opening_words": 38,
+  "opening_words": 36,
   "opening_about": true,
   "opening_leaks": [],
   "lineage": [
     {
       "kind": "based_on",
       "title": "Star Wars",
-      "wikipedia_url": null,
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Star_Wars",
       "by": [
         "George Lucas"
       ],
       "target_type": null,
-      "target_description": null,
+      "target_description": "American media franchise",
       "title_from": null,
       "stated": "Star Wars by George Lucas",
       "sentence": null,
@@ -67,6 +67,7 @@
       "target_is_show": false
     }
   ],
+  "inspired_by_unsourced": [],
   "related": [
     {
       "title": "The Book of Boba Fett",
@@ -209,6 +210,10 @@
     "lineage": {
       "tag": "fact",
       "reason": "Only links the infobox or lead states, or a footnoted 'inspired by' further down; each entry carries the words that state it."
+    },
+    "inspired_by_unsourced": {
+      "tag": "fact",
+      "reason": "The lead says 'inspired by' without a footnote, so it is kept out of lineage."
     },
     "related": {
       "tag": "fact",

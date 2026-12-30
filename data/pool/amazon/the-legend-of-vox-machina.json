@@ -51,10 +51,10 @@
     {
       "kind": "based_on",
       "title": "Critical Role",
-      "wikipedia_url": null,
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Critical_Role",
       "by": null,
       "target_type": null,
-      "target_description": null,
+      "target_description": "American Dungeons & Dragons web series",
       "title_from": null,
       "stated": "Critical Role (campaign one)Dungeons & Dragons",
       "sentence": null,
@@ -62,16 +62,16 @@
         "infobox"
       ],
       "sourced": false,
-      "pool_id": null,
-      "target_is_show": false
+      "pool_id": "_targets/critical-role",
+      "target_is_show": true
     },
     {
       "kind": "based_on",
       "title": "Dungeons & Dragons",
-      "wikipedia_url": null,
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Dungeons_&_Dragons",
       "by": null,
       "target_type": "series",
-      "target_description": null,
+      "target_description": "Fantasy role-playing game",
       "title_from": null,
       "stated": "Critical Role (campaign one)Dungeons & Dragons",
       "sentence": "The series is based on the first campaign of the Dungeons & Dragons web series Critical Role.",
@@ -84,6 +84,7 @@
       "target_is_show": false
     }
   ],
+  "inspired_by_unsourced": [],
   "related": [
     {
       "title": "The Mighty Nein",
@@ -209,6 +210,10 @@
     "lineage": {
       "tag": "fact",
       "reason": "Only links the infobox or lead states, or a footnoted 'inspired by' further down; each entry carries the words that state it."
+    },
+    "inspired_by_unsourced": {
+      "tag": "fact",
+      "reason": "The lead says 'inspired by' without a footnote, so it is kept out of lineage."
     },
     "related": {
       "tag": "fact",

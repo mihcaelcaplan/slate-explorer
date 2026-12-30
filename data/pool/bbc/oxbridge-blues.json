@@ -29,11 +29,11 @@
   "premise_text": "It is an anthology of seven approximately 75-minute television plays by Frederic Raphael, most of which focus on relationships of one kind or another. Most of the plays except one take place in England; \"He'll See You Now\" takes place in the U.S., and \"Sleeps Six\" takes place in England and France. He described the television series as \"mostly kind of chamber pieces – modest dramas about love and sex and honour and marriage\".",
   "premise_from": "lead",
   "premise_words": 74,
-  "opening_text": "Oxbridge Blues is a 1984 British television series, produced\nIt is an anthology of seven approximately 75-minute television plays by Frederic Raphael, most of which focus on relationships of one kind or another.\nMost of the plays except one take place in England; \"He'll See You Now\" takes place in the U.S., and \"Sleeps Six\" takes place in England and France.\nHe described the television series as \"mostly kind of chamber pieces – modest dramas about love and sex and honour and marriage\".",
+  "opening_text": "Oxbridge Blues is a 1984 British television series\nIt is an anthology of seven approximately 75-minute television plays by Frederic Raphael, most of which focus on relationships of one kind or another.\nMost of the plays except one take place in England; \"He'll See You Now\" takes place in the U.S., and \"Sleeps Six\" takes place in England and France.\nHe described the television series as \"mostly kind of chamber pieces – modest dramas about love and sex and honour and marriage\".",
   "opening_parts": [
     {
       "source": "lead",
-      "words": 9,
+      "words": 8,
       "cut": true
     },
     {
@@ -52,10 +52,11 @@
       "cut": false
     }
   ],
-  "opening_words": 83,
+  "opening_words": 82,
   "opening_about": true,
   "opening_leaks": [],
   "lineage": [],
+  "inspired_by_unsourced": [],
   "related": [],
   "lineage_categories": [],
   "page": {
@@ -169,6 +170,10 @@
     "lineage": {
       "tag": "fact",
       "reason": "Only links the infobox or lead states, or a footnoted 'inspired by' further down; each entry carries the words that state it."
+    },
+    "inspired_by_unsourced": {
+      "tag": "fact",
+      "reason": "The lead says 'inspired by' without a footnote, so it is kept out of lineage."
     },
     "related": {
       "tag": "fact",

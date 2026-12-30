@@ -30,7 +30,7 @@
   "premise_text": "Set against the backdrop of the Regency era, the eight siblings of the noble and powerful Bridgerton family – Anthony, Benedict, Colin, Daphne, Eloise, Francesca, Gregory, and Hyacinth – navigate London high society in search of love, surrounded by friends and rivals.",
   "premise_from": "section: premise",
   "premise_words": 42,
-  "opening_text": "Bridgerton is an American alternative history, Regency romance television series created by Chris Van Dusen for Netflix.\nThe series is set during the early 19th century, in an alternative London Regency era, in which George III established racial equality and granted aristocratic titles to people of color due to Queen Charlotte's fictionalized African heritage within the series.\nA second prequel, focusing on Violet Bridgerton, is in development.",
+  "opening_text": "Bridgerton is an American alternative history, Regency romance television series created by Chris Van Dusen for Netflix.\nThe series is set during the early 19th century, in an alternative London Regency era, in which George III established racial equality and granted aristocratic titles to people of color due to Queen Charlotte's fictionalized African heritage within the series.",
   "opening_parts": [
     {
       "source": "lead",
@@ -41,14 +41,9 @@
       "source": "lead",
       "words": 40,
       "cut": false
-    },
-    {
-      "source": "lead",
-      "words": 10,
-      "cut": false
     }
   ],
-  "opening_words": 67,
+  "opening_words": 57,
   "opening_about": true,
   "opening_leaks": [],
   "lineage": [
@@ -73,6 +68,7 @@
       "target_is_show": false
     }
   ],
+  "inspired_by_unsourced": [],
   "related": [
     {
       "title": "Queen Charlotte: A Bridgerton Story",
@@ -197,6 +193,10 @@
     "lineage": {
       "tag": "fact",
       "reason": "Only links the infobox or lead states, or a footnoted 'inspired by' further down; each entry carries the words that state it."
+    },
+    "inspired_by_unsourced": {
+      "tag": "fact",
+      "reason": "The lead says 'inspired by' without a footnote, so it is kept out of lineage."
     },
     "related": {
       "tag": "fact",

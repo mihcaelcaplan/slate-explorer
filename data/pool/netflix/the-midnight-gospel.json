@@ -52,10 +52,10 @@
     {
       "kind": "based_on",
       "title": "The Duncan Trussell Family Hour",
-      "wikipedia_url": null,
+      "wikipedia_url": "https://en.wikipedia.org/wiki/The_Duncan_Trussell_Family_Hour",
       "by": null,
       "target_type": "podcast",
-      "target_description": null,
+      "target_description": "Religion and spirituality podcast",
       "title_from": null,
       "stated": "derived from earlier episodes of Trussell's podcast The Duncan Trussell Family Hour",
       "sentence": "The interviews are derived from earlier episodes of Trussell's podcast The Duncan Trussell Family Hour.",
@@ -67,11 +67,12 @@
       "target_is_show": false
     }
   ],
+  "inspired_by_unsourced": [],
   "related": [
     {
       "title": "The Duncan Trussell Family Hour",
-      "wikipedia_url": null,
-      "target_description": null,
+      "wikipedia_url": "https://en.wikipedia.org/wiki/The_Duncan_Trussell_Family_Hour",
+      "target_description": "Religion and spirituality podcast",
       "note": null,
       "field": "related",
       "stated": "The Duncan Trussell Family Hour",
@@ -193,6 +194,10 @@
     "lineage": {
       "tag": "fact",
       "reason": "Only links the infobox or lead states, or a footnoted 'inspired by' further down; each entry carries the words that state it."
+    },
+    "inspired_by_unsourced": {
+      "tag": "fact",
+      "reason": "The lead says 'inspired by' without a footnote, so it is kept out of lineage."
     },
     "related": {
       "tag": "fact",

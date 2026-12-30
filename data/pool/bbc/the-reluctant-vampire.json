@@ -29,12 +29,12 @@
   "premise_text": "Described as a coming-of-age sitcom, a young vampire leads a double life.",
   "premise_from": "section: premise",
   "premise_words": 12,
-  "opening_text": "The Reluctant Vampire is a six-part British sitcom that is an adaptation\nDescribed as a coming-of-age sitcom, a young vampire leads a double life.",
+  "opening_text": "The Reluctant Vampire is a six-part British sitcom that is an adaptation of the 1982 children's novel of the same name written by Eric and Gary Morecambe.\nDescribed as a coming-of-age sitcom, a young vampire leads a double life.",
   "opening_parts": [
     {
       "source": "lead",
-      "words": 12,
-      "cut": true
+      "words": 27,
+      "cut": false
     },
     {
       "source": "section: premise",
@@ -42,7 +42,7 @@
       "cut": false
     }
   ],
-  "opening_words": 24,
+  "opening_words": 39,
   "opening_about": true,
   "opening_leaks": [],
   "lineage": [
@@ -53,7 +53,7 @@
       "by": [
         "Eric and Gary Morecambe"
       ],
-      "target_type": "sitcom",
+      "target_type": null,
       "target_description": null,
       "title_from": null,
       "stated": "The Reluctant Vampire by Eric and Gary Morecambe",
@@ -67,6 +67,7 @@
       "target_is_show": false
     }
   ],
+  "inspired_by_unsourced": [],
   "related": [],
   "lineage_categories": [],
   "page": {
@@ -179,6 +180,10 @@
     "lineage": {
       "tag": "fact",
       "reason": "Only links the infobox or lead states, or a footnoted 'inspired by' further down; each entry carries the words that state it."
+    },
+    "inspired_by_unsourced": {
+      "tag": "fact",
+      "reason": "The lead says 'inspired by' without a footnote, so it is kept out of lineage."
     },
     "related": {
       "tag": "fact",

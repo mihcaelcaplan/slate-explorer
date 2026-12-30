@@ -30,11 +30,11 @@
   "premise_text": "The series begins in 2399, 20 years after Jean-Luc Picard's last appearance in Star Trek: Nemesis (2002), and finds the character still deeply affected by the death of Data in that film as well as the destruction of the planet Romulus in the film Star Trek (2009). Retired from Starfleet and living on his family's vineyard, Picard is drawn into a new adventure when he is visited by a synthetic \"daughter\" of Data, one of several new synthetic beings or \"synths\". Picard fights for their right to exist and gives his life to save them.\n\nAfter Picard's consciousness is transferred into a synthetic body, the second season moves forward to 2401. Picard and his companions are living new lives when his old adversary Q, an extra-dimensional being, traps them in an alternate reality. They travel back in time to the 21st century to save the future of the galaxy. In the third season, Picard learns that he has a son who is being hunted by mysterious enemies. He reunites with the former crew of the USS Enterprise to protect his son and face a new invasion by the Borg.",
   "premise_from": "section: premise",
   "premise_words": 189,
-  "opening_text": "Star Trek: Picard is an American science fiction television series created by Akiva Goldsman, Michael Chabon, Kirsten Beyer, and Alex Kurtzman for the\nThe series focuses on retired Starfleet Admiral Jean-Luc Picard.\nPatrick Stewart stars as Picard, reprising his role from the series Star Trek: The Next Generation as well as other Star Trek media.",
+  "opening_text": "Star Trek: Picard is an American science fiction television series created by Akiva Goldsman, Michael Chabon, Kirsten Beyer, and Alex Kurtzman\nThe series focuses on retired Starfleet Admiral Jean-Luc Picard.\nPatrick Stewart stars as Picard, reprising his role from the series Star Trek: The Next Generation as well as other Star Trek media.",
   "opening_parts": [
     {
       "source": "lead",
-      "words": 23,
+      "words": 21,
       "cut": true
     },
     {
@@ -48,19 +48,19 @@
       "cut": false
     }
   ],
-  "opening_words": 55,
+  "opening_words": 53,
   "opening_about": true,
   "opening_leaks": [],
   "lineage": [
     {
       "kind": "based_on",
       "title": "Star Trek: The Next Generation",
-      "wikipedia_url": null,
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Star_Trek:_The_Next_Generation",
       "by": [
         "Gene Roddenberry"
       ],
       "target_type": null,
-      "target_description": null,
+      "target_description": "American science fiction television series",
       "title_from": null,
       "stated": "Star Trek: The Next Generation by Gene Roddenberry",
       "sentence": null,
@@ -68,10 +68,11 @@
         "infobox"
       ],
       "sourced": false,
-      "pool_id": null,
-      "target_is_show": false
+      "pool_id": "_targets/star-trek-the-next-generation",
+      "target_is_show": true
     }
   ],
+  "inspired_by_unsourced": [],
   "related": [
     {
       "title": "Star Trek",
@@ -84,8 +85,8 @@
     },
     {
       "title": "Star Trek: The Next Generation",
-      "wikipedia_url": null,
-      "target_description": null,
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Star_Trek:_The_Next_Generation",
+      "target_description": "American science fiction television series",
       "note": null,
       "field": "related",
       "stated": "Star Trek: The Next Generation",
@@ -218,6 +219,10 @@
     "lineage": {
       "tag": "fact",
       "reason": "Only links the infobox or lead states, or a footnoted 'inspired by' further down; each entry carries the words that state it."
+    },
+    "inspired_by_unsourced": {
+      "tag": "fact",
+      "reason": "The lead says 'inspired by' without a footnote, so it is kept out of lineage."
     },
     "related": {
       "tag": "fact",

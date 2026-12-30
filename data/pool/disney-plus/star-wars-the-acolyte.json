@@ -31,11 +31,11 @@
   "premise_text": "The Acolyte is set at the end of the Star Wars franchise's High Republic era, approximately 100 years before Star Wars: Episode I – The Phantom Menace (1999). It sees a respected Jedi Master investigating a series of crimes that bring him into contact with a former Padawan learner and reveal sinister forces.",
   "premise_from": "section: premise",
   "premise_words": 53,
-  "opening_text": "The Acolyte, also known as Star Wars: The Acolyte, is an American science fiction television series created by Leslye Headland for the\nIt is part of the Star Wars franchise, set at the end of the High Republic era before the events of the Skywalker Saga, and follows a Jedi investigation into a series of crimes.",
+  "opening_text": "The Acolyte, also known as Star Wars: The Acolyte, is an American science fiction television series created by Leslye Headland\nIt is part of the Star Wars franchise, set at the end of the High Republic era before the events of the Skywalker Saga, and follows a Jedi investigation into a series of crimes.",
   "opening_parts": [
     {
       "source": "lead",
-      "words": 22,
+      "words": 20,
       "cut": true
     },
     {
@@ -44,19 +44,19 @@
       "cut": false
     }
   ],
-  "opening_words": 56,
+  "opening_words": 54,
   "opening_about": true,
   "opening_leaks": [],
   "lineage": [
     {
       "kind": "based_on",
       "title": "Star Wars",
-      "wikipedia_url": null,
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Star_Wars",
       "by": [
         "George Lucas"
       ],
       "target_type": null,
-      "target_description": null,
+      "target_description": "American media franchise",
       "title_from": null,
       "stated": "Star Wars by George Lucas",
       "sentence": null,
@@ -70,10 +70,10 @@
     {
       "kind": "part_of_franchise",
       "title": "Star Wars",
-      "wikipedia_url": null,
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Star_Wars",
       "by": null,
       "target_type": "franchise",
-      "target_description": null,
+      "target_description": "American media franchise",
       "title_from": null,
       "stated": "part of the Star Wars franchise",
       "sentence": "It is part of the Star Wars franchise, set at the end of the High Republic era before the events of the Skywalker Saga, and follows a Jedi investigation into a series of crimes.",
@@ -85,6 +85,7 @@
       "target_is_show": false
     }
   ],
+  "inspired_by_unsourced": [],
   "related": [
     {
       "title": "Star Wars: The High Republic",
@@ -209,6 +210,10 @@
     "lineage": {
       "tag": "fact",
       "reason": "Only links the infobox or lead states, or a footnoted 'inspired by' further down; each entry carries the words that state it."
+    },
+    "inspired_by_unsourced": {
+      "tag": "fact",
+      "reason": "The lead says 'inspired by' without a footnote, so it is kept out of lineage."
     },
     "related": {
       "tag": "fact",

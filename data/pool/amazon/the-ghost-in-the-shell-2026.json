@@ -33,11 +33,11 @@
   "premise_text": "Set in Japan in 2029, Motoko Kusanagi is a cyborg who leads an elite combat unit that includes fellow cyborg Batou. In a world connected by vast information networks, where cybernetic enhancement has increasingly blurred the distinction between humans and machines, Kusanagi seeks to establish a specialized force capable of responding proactively to emerging technological and security threats.\n\nAt the same time, Daisuke Aramaki of the Ministry of Home Affairs is planning a similar organization and recruits Kusanagi and her team. Together, they form Public Security Section 9, an aggressive tactical unit that investigates cybercrime and terrorism. Their operations eventually draw them toward a mysterious unidentified hacker known as the Puppet Master, who can infiltrate cybernetic minds and manipulate people as unwitting agents.",
   "premise_from": "section: plot",
   "premise_words": 123,
-  "opening_text": "is a Japanese anime television series produced by Science Saru, based\nSet in Japan in 2029, Motoko Kusanagi is a cyborg who leads an elite combat unit that includes fellow cyborg Batou.\nIn a world connected by vast information networks, where cybernetic enhancement has increasingly blurred the distinction between humans and machines, Kusanagi seeks to establish a specialized force capable of responding proactively to emerging technological and security threats.\nAt the same time, Daisuke Aramaki of the Ministry of Home Affairs is planning a similar organization and recruits Kusanagi and her team.",
+  "opening_text": "is a Japanese anime television series produced by Science Saru\nSet in Japan in 2029, Motoko Kusanagi is a cyborg who leads an elite combat unit that includes fellow cyborg Batou.\nIn a world connected by vast information networks, where cybernetic enhancement has increasingly blurred the distinction between humans and machines, Kusanagi seeks to establish a specialized force capable of responding proactively to emerging technological and security threats.",
   "opening_parts": [
     {
       "source": "lead",
-      "words": 11,
+      "words": 10,
       "cut": true
     },
     {
@@ -49,14 +49,9 @@
       "source": "section: plot",
       "words": 37,
       "cut": false
-    },
-    {
-      "source": "section: plot",
-      "words": 23,
-      "cut": false
     }
   ],
-  "opening_words": 92,
+  "opening_words": 68,
   "opening_about": true,
   "opening_leaks": [],
   "lineage": [
@@ -81,6 +76,7 @@
       "target_is_show": false
     }
   ],
+  "inspired_by_unsourced": [],
   "related": [],
   "lineage_categories": [
     "Anime reboots",
@@ -199,6 +195,10 @@
     "lineage": {
       "tag": "fact",
       "reason": "Only links the infobox or lead states, or a footnoted 'inspired by' further down; each entry carries the words that state it."
+    },
+    "inspired_by_unsourced": {
+      "tag": "fact",
+      "reason": "The lead says 'inspired by' without a footnote, so it is kept out of lineage."
     },
     "related": {
       "tag": "fact",

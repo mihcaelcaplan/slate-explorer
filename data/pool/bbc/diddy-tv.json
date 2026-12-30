@@ -1,0 +1,228 @@
+{
+  "id": "diddy-tv",
+  "title": "Diddy TV",
+  "network": "bbc",
+  "networks": [
+    "CBBC",
+    "YouTube (Shorts)"
+  ],
+  "elsewhere_first": false,
+  "first_release": "2016-03-14",
+  "last_release": "2018-12-20",
+  "running": false,
+  "seasons": 4,
+  "episodes": 40,
+  "genres": [
+    "Comedy",
+    "Parody",
+    "Slapstick"
+  ],
+  "format": "British children's sketch comedy series",
+  "short_description": "British children's comedy series",
+  "country": [
+    "United Kingdom"
+  ],
+  "language": [],
+  "childrens": true,
+  "animated": false,
+  "non_english": false,
+  "wikipedia_url": "https://en.wikipedia.org/wiki/Diddy_TV",
+  "premise_text": "The Diddy Movies boss, Larry Weinsteinberger (Bingbongberger from episodes 2 to 8 of season one), filed for bankruptcy due to his movies resulting in catastrophic money loss. But with the last of his money, he quits producing movies and launches a television station for Diddy Dick and Dom on channel 6597423. It parodies shows like Doctor Who, Top of the Pops, Deadly 60, and Countdown. The channel also parodies sports TV and sitcoms, and features adverts starring Dick and Dom.",
+  "premise_from": "section: premise",
+  "premise_words": 80,
+  "opening_text": "Diddy TV is a British children's sketch comedy series on CBBC.\nThe series features various parodies of television series including Top of the Pops and The Great British Bake Off.",
+  "opening_parts": [
+    {
+      "source": "lead",
+      "words": 11,
+      "cut": false
+    },
+    {
+      "source": "lead",
+      "words": 19,
+      "cut": false
+    }
+  ],
+  "opening_words": 30,
+  "opening_about": true,
+  "opening_leaks": [],
+  "lineage": [
+    {
+      "kind": "sequel_to",
+      "title": "Diddy Dick and Dom",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Dick_&_Dom_in_da_Bungalow",
+      "by": null,
+      "target_type": "sketches",
+      "target_description": "British children's TV series (2002–2006)",
+      "title_from": null,
+      "stated": "sequel series to the Diddy Dick and Dom",
+      "sentence": "It is a sequel series to the Diddy Dick and Dom sketches on Dick & Dom in da Bungalow and Diddy Movies.",
+      "where": [
+        "lead"
+      ],
+      "sourced": false,
+      "pool_id": "_targets/dick-and-dom-in-da-bungalow",
+      "target_is_show": true
+    }
+  ],
+  "inspired_by_unsourced": [],
+  "related": [
+    {
+      "title": "Diddy Pod",
+      "wikipedia_url": null,
+      "target_description": null,
+      "note": null,
+      "field": "related",
+      "stated": "Diddy Pod",
+      "pool_id": null
+    },
+    {
+      "title": "Diddy Dick and Dom",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Dick_&_Dom_in_da_Bungalow",
+      "target_description": "British children's TV series (2002–2006)",
+      "note": null,
+      "field": "related",
+      "stated": "Diddy Dick and Dom",
+      "pool_id": null
+    }
+  ],
+  "lineage_categories": [],
+  "page": {
+    "title": "Diddy TV",
+    "url": "https://en.wikipedia.org/w/index.php?oldid=1387463811",
+    "revid": 1387463811,
+    "revised": "2026-11-24T01:41:49Z",
+    "fetched": "2026-12-30",
+    "dump": "2026-12-01"
+  },
+  "licence": "CC BY-SA 4.0, by the contributors to the Wikipedia page listed",
+  "changes": "Markup, links and footnotes removed. Wording unchanged. Whole sentences, except where opening_parts says a sentence was cut short.",
+  "pool_overlap": [
+    "YouTube (Shorts)"
+  ],
+  "evidence": {
+    "page": {
+      "tag": "fact",
+      "source": "https://en.wikipedia.org/w/index.php?oldid=1387463811",
+      "date": "2026-12-30",
+      "reason": "The source of every field tagged fact, unless it names another."
+    },
+    "title": {
+      "tag": "fact"
+    },
+    "wikipedia_url": {
+      "tag": "fact"
+    },
+    "networks": {
+      "tag": "fact"
+    },
+    "network": {
+      "tag": "fact"
+    },
+    "seasons": {
+      "tag": "fact"
+    },
+    "episodes": {
+      "tag": "fact"
+    },
+    "genres": {
+      "tag": "fact"
+    },
+    "running": {
+      "tag": "fact"
+    },
+    "country": {
+      "tag": "fact"
+    },
+    "language": {
+      "tag": "fact"
+    },
+    "short_description": {
+      "tag": "fact"
+    },
+    "first_release": {
+      "tag": "fact"
+    },
+    "last_release": {
+      "tag": "fact"
+    },
+    "format": {
+      "tag": "fact",
+      "reason": "The words after 'is a' or 'was a' in the first sentence of the lead."
+    },
+    "childrens": {
+      "tag": "calculated",
+      "method": "A word in the page's own Wikipedia categories, genres, format or channel."
+    },
+    "animated": {
+      "tag": "calculated",
+      "method": "A word in the page's own Wikipedia categories, genres, format or channel."
+    },
+    "elsewhere_first": {
+      "tag": "calculated",
+      "method": "True when the infobox lists a network outside this pool before ours: a co-production, or a show that moved here."
+    },
+    "non_english": {
+      "tag": "calculated",
+      "method": "True when the infobox names languages and English is not one of them."
+    },
+    "premise_text": {
+      "tag": "fact"
+    },
+    "opening_text": {
+      "tag": "fact",
+      "reason": "Copied from the page; which sentences, and where the first is cut, is decided by the word rules in scripts/pool/b/parse.py."
+    },
+    "premise_from": {
+      "tag": "calculated",
+      "method": "Recorded by scripts/pool/b while copying the text."
+    },
+    "premise_words": {
+      "tag": "calculated",
+      "method": "Recorded by scripts/pool/b while copying the text."
+    },
+    "opening_parts": {
+      "tag": "calculated",
+      "method": "Recorded by scripts/pool/b while copying the text."
+    },
+    "opening_words": {
+      "tag": "calculated",
+      "method": "Recorded by scripts/pool/b while copying the text."
+    },
+    "opening_about": {
+      "tag": "calculated",
+      "method": "Recorded by scripts/pool/b while copying the text."
+    },
+    "opening_leaks": {
+      "tag": "calculated",
+      "method": "Recorded by scripts/pool/b while copying the text."
+    },
+    "lineage": {
+      "tag": "fact",
+      "reason": "Only links the infobox or lead states, or a footnoted 'inspired by' further down; each entry carries the words that state it."
+    },
+    "inspired_by_unsourced": {
+      "tag": "fact",
+      "reason": "The lead says 'inspired by' without a footnote, so it is kept out of lineage."
+    },
+    "related": {
+      "tag": "fact",
+      "reason": "Infobox 'related' and 'followed by': Wikipedia gives no direction, so these are not parents."
+    },
+    "lineage_categories": {
+      "tag": "fact",
+      "reason": "The page's own categories about where the show came from."
+    },
+    "pool_overlap": {
+      "tag": "calculated",
+      "method": "US networks in the infobox, which pool A covers."
+    },
+    "parent_named_in": {
+      "tag": "calculated",
+      "method": "A title from lineage appears in that text. Mask it before testing a parent finder."
+    }
+  },
+  "parent_named_in": [
+    "premise_text"
+  ]
+}

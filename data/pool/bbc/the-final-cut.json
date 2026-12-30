@@ -52,17 +52,19 @@
   ],
   "opening_words": 90,
   "opening_about": true,
-  "opening_leaks": [],
+  "opening_leaks": [
+    "final"
+  ],
   "lineage": [
     {
       "kind": "based_on",
       "title": "The Final Cut",
-      "wikipedia_url": "https://en.wikipedia.org/wiki/Michael_Dobbs",
+      "wikipedia_url": null,
       "by": [
         "Michael Dobbs"
       ],
       "target_type": null,
-      "target_description": "British politician and author (born 1948)",
+      "target_description": null,
       "title_from": null,
       "stated": "The Final Cut by Michael Dobbs",
       "sentence": "Directed by Mike Vardy, the serial, based on Michael Dobbs's 1994 novel of the same name, was adapted for television by Andrew Davies.",
@@ -75,15 +77,16 @@
       "target_is_show": false
     }
   ],
+  "inspired_by_unsourced": [],
   "related": [
     {
       "title": "House of Cards",
-      "wikipedia_url": null,
-      "target_description": null,
+      "wikipedia_url": "https://en.wikipedia.org/wiki/House_of_Cards_(British_TV_series)",
+      "target_description": "1990 British television serial",
       "note": null,
       "field": "related",
       "stated": "House of Cards",
-      "pool_id": null
+      "pool_id": "bbc/house-of-cards"
     },
     {
       "title": "To Play the King",
@@ -209,6 +212,10 @@
     "lineage": {
       "tag": "fact",
       "reason": "Only links the infobox or lead states, or a footnoted 'inspired by' further down; each entry carries the words that state it."
+    },
+    "inspired_by_unsourced": {
+      "tag": "fact",
+      "reason": "The lead says 'inspired by' without a footnote, so it is kept out of lineage."
     },
     "related": {
       "tag": "fact",

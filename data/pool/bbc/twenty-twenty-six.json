@@ -55,10 +55,10 @@
     {
       "kind": "sequel_to",
       "title": "Twenty Twelve",
-      "wikipedia_url": null,
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Twenty_Twelve",
       "by": null,
       "target_type": null,
-      "target_description": null,
+      "target_description": "British TV sitcom series",
       "title_from": null,
       "stated": "follow-up to Twenty Twelve",
       "sentence": "The series is a follow-up to Twenty Twelve, which followed the 2012 Summer Olympics, and W1A, which satirised the management of the BBC.",
@@ -66,10 +66,11 @@
         "lead"
       ],
       "sourced": false,
-      "pool_id": null,
-      "target_is_show": false
+      "pool_id": "bbc/twenty-twelve",
+      "target_is_show": true
     }
   ],
+  "inspired_by_unsourced": [],
   "related": [
     {
       "title": "W1A",
@@ -82,12 +83,12 @@
     },
     {
       "title": "Twenty Twelve",
-      "wikipedia_url": null,
-      "target_description": null,
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Twenty_Twelve",
+      "target_description": "British TV sitcom series",
       "note": null,
       "field": "related",
       "stated": "Twenty Twelve",
-      "pool_id": null
+      "pool_id": "bbc/twenty-twelve"
     }
   ],
   "lineage_categories": [],
@@ -201,6 +202,10 @@
     "lineage": {
       "tag": "fact",
       "reason": "Only links the infobox or lead states, or a footnoted 'inspired by' further down; each entry carries the words that state it."
+    },
+    "inspired_by_unsourced": {
+      "tag": "fact",
+      "reason": "The lead says 'inspired by' without a footnote, so it is kept out of lineage."
     },
     "related": {
       "tag": "fact",

@@ -50,12 +50,12 @@
     {
       "kind": "based_on",
       "title": "Juana la virgen",
-      "wikipedia_url": null,
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Jane_the_Virgin_(Venezuelan_TV_series)",
       "by": [
         "Perla Farías"
       ],
       "target_type": null,
-      "target_description": null,
+      "target_description": "2002 telenovela",
       "title_from": null,
       "stated": "Juana la virgen by Perla Farías",
       "sentence": null,
@@ -63,8 +63,8 @@
         "infobox"
       ],
       "sourced": false,
-      "pool_id": null,
-      "target_is_show": false
+      "pool_id": "_targets/jane-the-virgin",
+      "target_is_show": true
     },
     {
       "kind": "based_on",
@@ -83,25 +83,8 @@
         "lead"
       ],
       "sourced": true,
-      "pool_id": "_targets/jane-the-virgin",
+      "pool_id": "_targets/jane-the-virgin-2014",
       "target_is_show": true
-    },
-    {
-      "kind": "based_on",
-      "title": null,
-      "wikipedia_url": null,
-      "by": null,
-      "target_type": null,
-      "target_description": null,
-      "title_from": null,
-      "stated": "director =",
-      "sentence": null,
-      "where": [
-        "infobox"
-      ],
-      "sourced": false,
-      "pool_id": null,
-      "target_is_show": false
     },
     {
       "kind": "based_on",
@@ -139,28 +122,11 @@
     },
     {
       "kind": "based_on",
-      "title": null,
-      "wikipedia_url": null,
-      "by": null,
-      "target_type": null,
-      "target_description": null,
-      "title_from": null,
-      "stated": "starring =",
-      "sentence": null,
-      "where": [
-        "infobox"
-      ],
-      "sourced": false,
-      "pool_id": null,
-      "target_is_show": false
-    },
-    {
-      "kind": "based_on",
       "title": "Shweta Basu Prasad",
-      "wikipedia_url": null,
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Shweta_Basu_Prasad",
       "by": null,
-      "target_type": null,
-      "target_description": null,
+      "target_type": "life of a person",
+      "target_description": "Indian actress (born 1991)",
       "title_from": null,
       "stated": "Shweta Basu Prasad",
       "sentence": null,
@@ -174,10 +140,10 @@
     {
       "kind": "based_on",
       "title": "Aashim Gulati",
-      "wikipedia_url": null,
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Aashim_Gulati",
       "by": null,
-      "target_type": null,
-      "target_description": null,
+      "target_type": "life of a person",
+      "target_description": "Indian actor (born 1990)",
       "title_from": null,
       "stated": "Aashim Gulati",
       "sentence": null,
@@ -193,7 +159,7 @@
       "title": "Abhay Mahajan",
       "wikipedia_url": "https://en.wikipedia.org/wiki/Abhay_Mahajan",
       "by": null,
-      "target_type": null,
+      "target_type": "life of a person",
       "target_description": "Indian actor",
       "title_from": null,
       "stated": "Abhay Mahajan",
@@ -210,7 +176,7 @@
       "title": "Sonali Kulkarni",
       "wikipedia_url": "https://en.wikipedia.org/wiki/Sonali_Kulkarni",
       "by": null,
-      "target_type": null,
+      "target_type": "life of a person",
       "target_description": "Indian actress (born 1974)",
       "title_from": null,
       "stated": "Sonali Kulkarni",
@@ -227,7 +193,7 @@
       "title": "Apara Mehta",
       "wikipedia_url": "https://en.wikipedia.org/wiki/Apara_Mehta",
       "by": null,
-      "target_type": null,
+      "target_type": "life of a person",
       "target_description": "Indian television and Bollywood actress (born 1960)",
       "title_from": null,
       "stated": "Apara Mehta",
@@ -244,7 +210,7 @@
       "title": "Jaaved Jaaferi",
       "wikipedia_url": "https://en.wikipedia.org/wiki/Jaaved_Jaaferi",
       "by": null,
-      "target_type": null,
+      "target_type": "life of a person",
       "target_description": "Indian film actor, dancer, hip hop artist and comedian (born 1962)",
       "title_from": null,
       "stated": "Jaaved Jaaferi",
@@ -257,6 +223,7 @@
       "target_is_show": false
     }
   ],
+  "inspired_by_unsourced": [],
   "related": [],
   "lineage_categories": [],
   "page": {
@@ -370,6 +337,10 @@
     "lineage": {
       "tag": "fact",
       "reason": "Only links the infobox or lead states, or a footnoted 'inspired by' further down; each entry carries the words that state it."
+    },
+    "inspired_by_unsourced": {
+      "tag": "fact",
+      "reason": "The lead says 'inspired by' without a footnote, so it is kept out of lineage."
     },
     "related": {
       "tag": "fact",

@@ -31,12 +31,17 @@
   "premise_text": "Valeria, Simón's wife, is murdered by a crime syndicate in order to remove her intact and compatible heart and transplant it into another person. This person is Camila, the wife of a wealthy man, who remains unclear about the true origin of her new heart. Simón, desperate and driven by revenge, enters the dangerous world of organ trafficking. Camila, too, increasingly searches for answers and questions everything. Meanwhile, Simón dives further and further down the abyss to find those responsible for his wife's death and make them pay. During his journey, Simón falls in love with Camila, who is allowed to live on thanks to the stolen heart of his murdered wife. When they both find out the truth, things become drastically more complicated and everything takes an even more life-threatening turn.",
   "premise_from": "section: plot",
   "premise_words": 132,
-  "opening_text": "The Marked Heart is a Colombian thriller drama\nSimón, desperate and driven by revenge, enters the dangerous world of organ trafficking.\nCamila, too, increasingly searches for answers and questions everything.\nMeanwhile, Simón dives further and further down the abyss to find those responsible for his wife's death and make them pay.",
+  "opening_text": "The Marked Heart is a Colombian thriller drama\nThis person is Camila, the wife of a wealthy man, who remains unclear about the true origin of her new heart.\nSimón, desperate and driven by revenge, enters the dangerous world of organ trafficking.\nCamila, too, increasingly searches for answers and questions everything.",
   "opening_parts": [
     {
       "source": "lead",
       "words": 8,
       "cut": true
+    },
+    {
+      "source": "section: plot",
+      "words": 21,
+      "cut": false
     },
     {
       "source": "section: plot",
@@ -47,17 +52,13 @@
       "source": "section: plot",
       "words": 9,
       "cut": false
-    },
-    {
-      "source": "section: plot",
-      "words": 21,
-      "cut": false
     }
   ],
   "opening_words": 51,
   "opening_about": true,
   "opening_leaks": [],
   "lineage": [],
+  "inspired_by_unsourced": [],
   "related": [],
   "lineage_categories": [],
   "page": {
@@ -170,6 +171,10 @@
     "lineage": {
       "tag": "fact",
       "reason": "Only links the infobox or lead states, or a footnoted 'inspired by' further down; each entry carries the words that state it."
+    },
+    "inspired_by_unsourced": {
+      "tag": "fact",
+      "reason": "The lead says 'inspired by' without a footnote, so it is kept out of lineage."
     },
     "related": {
       "tag": "fact",

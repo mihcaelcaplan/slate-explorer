@@ -52,10 +52,10 @@
     {
       "kind": "spin_off_of",
       "title": "Doctor Who",
-      "wikipedia_url": null,
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Doctor_Who",
       "by": null,
       "target_type": "programme",
-      "target_description": null,
+      "target_description": "British science fiction TV series (1963–2025)",
       "title_from": null,
       "stated": "spin-off of the long-running BBC science fiction programme Doctor Who",
       "sentence": "The programme is a spin-off of the long-running BBC science fiction programme Doctor Who, and the second primarily targeted towards children after Totally Doctor Who.",
@@ -63,19 +63,20 @@
         "lead"
       ],
       "sourced": false,
-      "pool_id": null,
-      "target_is_show": false
+      "pool_id": "bbc/doctor-who",
+      "target_is_show": true
     }
   ],
+  "inspired_by_unsourced": [],
   "related": [
     {
       "title": "Doctor Who",
-      "wikipedia_url": null,
-      "target_description": null,
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Doctor_Who",
+      "target_description": "British science fiction TV series (1963–2025)",
       "note": null,
       "field": "related",
       "stated": "Doctor Who",
-      "pool_id": null
+      "pool_id": "bbc/doctor-who"
     },
     {
       "title": "Torchwood",
@@ -210,6 +211,10 @@
     "lineage": {
       "tag": "fact",
       "reason": "Only links the infobox or lead states, or a footnoted 'inspired by' further down; each entry carries the words that state it."
+    },
+    "inspired_by_unsourced": {
+      "tag": "fact",
+      "reason": "The lead says 'inspired by' without a footnote, so it is kept out of lineage."
     },
     "related": {
       "tag": "fact",

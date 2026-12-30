@@ -30,11 +30,11 @@
   "premise_text": "Mercenaries Boba Fett and Fennec Shand attempt to make a name for themselves in the galaxy's underworld by taking over the territory once controlled by Jabba the Hutt on Tatooine. Fett calls upon the Mandalorian, Din Djarin, to help consolidate his power while Djarin's ward Grogu trains to be a Jedi with Luke Skywalker.",
   "premise_from": "section: premise",
   "premise_words": 54,
-  "opening_text": "The Book of Boba Fett, also known as Star Wars: The Book of Boba Fett, is an American space Western television miniseries created by Jon Favreau for the\nThe Book of Boba Fett follows bounty hunter Boba Fett from The Mandalorian and other Star Wars media as he establishes himself as the new crime lord of Jabba the Hutt's former territory.\nTemuera Morrison stars as the title character, with Ming-Na Wen and Pedro Pascal also starring.",
+  "opening_text": "The Book of Boba Fett, also known as Star Wars: The Book of Boba Fett, is an American space Western television miniseries created by Jon Favreau\nThe Book of Boba Fett follows bounty hunter Boba Fett from The Mandalorian and other Star Wars media as he establishes himself as the new crime lord of Jabba the Hutt's former territory.\nTemuera Morrison stars as the title character, with Ming-Na Wen and Pedro Pascal also starring.",
   "opening_parts": [
     {
       "source": "lead",
-      "words": 28,
+      "words": 26,
       "cut": true
     },
     {
@@ -48,19 +48,19 @@
       "cut": false
     }
   ],
-  "opening_words": 76,
+  "opening_words": 74,
   "opening_about": true,
   "opening_leaks": [],
   "lineage": [
     {
       "kind": "based_on",
       "title": "Star Wars",
-      "wikipedia_url": null,
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Star_Wars",
       "by": [
         "George Lucas"
       ],
       "target_type": null,
-      "target_description": null,
+      "target_description": "American media franchise",
       "title_from": null,
       "stated": "Star Wars by George Lucas",
       "sentence": null,
@@ -72,12 +72,29 @@
       "target_is_show": false
     },
     {
+      "kind": "spin_off_of",
+      "title": "The Mandalorian",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/The_Mandalorian",
+      "by": null,
+      "target_type": null,
+      "target_description": "American television series",
+      "title_from": null,
+      "stated": "spin-off from The Mandalorian",
+      "sentence": "It is part of the Star Wars franchise and a spin-off from The Mandalorian, taking place in the same timeframe as that series and its other interconnected spin-offs after the events of the film Return of the Jedi (1983).",
+      "where": [
+        "lead"
+      ],
+      "sourced": false,
+      "pool_id": "disney-plus/the-mandalorian",
+      "target_is_show": true
+    },
+    {
       "kind": "part_of_franchise",
       "title": "Star Wars",
-      "wikipedia_url": null,
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Star_Wars",
       "by": null,
       "target_type": "franchise",
-      "target_description": null,
+      "target_description": "American media franchise",
       "title_from": null,
       "stated": "part of the Star Wars franchise",
       "sentence": "It is part of the Star Wars franchise and a spin-off from The Mandalorian, taking place in the same timeframe as that series and its other interconnected spin-offs after the events of the film Return of the Jedi (1983).",
@@ -89,6 +106,7 @@
       "target_is_show": false
     }
   ],
+  "inspired_by_unsourced": [],
   "related": [
     {
       "title": "The Mandalorian",
@@ -232,6 +250,10 @@
       "tag": "fact",
       "reason": "Only links the infobox or lead states, or a footnoted 'inspired by' further down; each entry carries the words that state it."
     },
+    "inspired_by_unsourced": {
+      "tag": "fact",
+      "reason": "The lead says 'inspired by' without a footnote, so it is kept out of lineage."
+    },
     "related": {
       "tag": "fact",
       "reason": "Infobox 'related' and 'followed by': Wikipedia gives no direction, so these are not parents."
@@ -246,6 +268,7 @@
     }
   },
   "parent_named_in": [
-    "opening_text"
+    "opening_text",
+    "premise_text"
   ]
 }

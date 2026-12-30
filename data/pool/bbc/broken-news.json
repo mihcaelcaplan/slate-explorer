@@ -26,10 +26,10 @@
   "animated": false,
   "non_english": false,
   "wikipedia_url": "https://en.wikipedia.org/wiki/Broken_News",
-  "premise_text": "A large part of the comedy came from observations about the nature of news presentation rather than the stories themselves.",
+  "premise_text": "A large part of the comedy came from observations about the nature of news presentation rather than the stories themselves. The programme centred on Britain's addiction to 24-hour news channels.",
   "premise_from": "lead",
-  "premise_words": 20,
-  "opening_text": "Broken News is a comedy programme\nA large part of the comedy came from observations about the nature of news presentation rather than the stories themselves.",
+  "premise_words": 30,
+  "opening_text": "Broken News is a comedy programme\nA large part of the comedy came from observations about the nature of news presentation rather than the stories themselves.\nThe programme centred on Britain's addiction to 24-hour news channels.",
   "opening_parts": [
     {
       "source": "lead",
@@ -40,12 +40,18 @@
       "source": "lead",
       "words": 20,
       "cut": false
+    },
+    {
+      "source": "lead",
+      "words": 10,
+      "cut": false
     }
   ],
-  "opening_words": 26,
+  "opening_words": 36,
   "opening_about": true,
   "opening_leaks": [],
   "lineage": [],
+  "inspired_by_unsourced": [],
   "related": [],
   "lineage_categories": [],
   "page": {
@@ -158,6 +164,10 @@
     "lineage": {
       "tag": "fact",
       "reason": "Only links the infobox or lead states, or a footnoted 'inspired by' further down; each entry carries the words that state it."
+    },
+    "inspired_by_unsourced": {
+      "tag": "fact",
+      "reason": "The lead says 'inspired by' without a footnote, so it is kept out of lineage."
     },
     "related": {
       "tag": "fact",

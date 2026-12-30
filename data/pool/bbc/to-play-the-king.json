@@ -47,12 +47,12 @@
     {
       "kind": "based_on",
       "title": "To Play the King",
-      "wikipedia_url": "https://en.wikipedia.org/wiki/Michael_Dobbs",
+      "wikipedia_url": null,
       "by": [
         "Michael Dobbs"
       ],
-      "target_type": "novel",
-      "target_description": "British politician and author (born 1948)",
+      "target_type": null,
+      "target_description": null,
       "title_from": null,
       "stated": "To Play the King by Michael Dobbs",
       "sentence": "Directed by Paul Seed, the serial was based on Michael Dobbs' 1992 novel of the same name and adapted for television by Andrew Davies.",
@@ -65,15 +65,16 @@
       "target_is_show": false
     }
   ],
+  "inspired_by_unsourced": [],
   "related": [
     {
       "title": "House of Cards",
-      "wikipedia_url": null,
-      "target_description": null,
+      "wikipedia_url": "https://en.wikipedia.org/wiki/House_of_Cards_(British_TV_series)",
+      "target_description": "1990 British television serial",
       "note": null,
       "field": "related",
       "stated": "House of Cards",
-      "pool_id": null
+      "pool_id": "bbc/house-of-cards"
     },
     {
       "title": "The Final Cut",
@@ -199,6 +200,10 @@
     "lineage": {
       "tag": "fact",
       "reason": "Only links the infobox or lead states, or a footnoted 'inspired by' further down; each entry carries the words that state it."
+    },
+    "inspired_by_unsourced": {
+      "tag": "fact",
+      "reason": "The lead says 'inspired by' without a footnote, so it is kept out of lineage."
     },
     "related": {
       "tag": "fact",

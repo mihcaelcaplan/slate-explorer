@@ -60,8 +60,26 @@
       "sourced": false,
       "pool_id": "_targets/historias-para-no-dormir",
       "target_is_show": true
+    },
+    {
+      "kind": "reboot_of",
+      "title": "Historias para no dormir",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Historias_para_no_dormir",
+      "by": null,
+      "target_type": null,
+      "target_description": null,
+      "title_from": null,
+      "stated": "reboot of the series of the same name",
+      "sentence": "Stories to Stay Awake  is a Spanish horror anthology television series consisting of a reboot of the series of the same name created by Chicho Ibáñez Serrador and broadcast on TVE from 1966 to 1982.",
+      "where": [
+        "lead"
+      ],
+      "sourced": false,
+      "pool_id": "_targets/historias-para-no-dormir",
+      "target_is_show": true
     }
   ],
+  "inspired_by_unsourced": [],
   "related": [],
   "lineage_categories": [],
   "page": {
@@ -175,6 +193,10 @@
     "lineage": {
       "tag": "fact",
       "reason": "Only links the infobox or lead states, or a footnoted 'inspired by' further down; each entry carries the words that state it."
+    },
+    "inspired_by_unsourced": {
+      "tag": "fact",
+      "reason": "The lead says 'inspired by' without a footnote, so it is kept out of lineage."
     },
     "related": {
       "tag": "fact",

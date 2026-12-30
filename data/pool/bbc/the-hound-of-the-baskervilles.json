@@ -42,12 +42,12 @@
     {
       "kind": "based_on",
       "title": "The Hound of the Baskervilles",
-      "wikipedia_url": null,
+      "wikipedia_url": "https://en.wikipedia.org/wiki/The_Hound_of_the_Baskervilles",
       "by": [
         "Arthur Conan Doyle"
       ],
       "target_type": "novel",
-      "target_description": null,
+      "target_description": "1902 crime detective novel by Arthur Conan Doyle",
       "title_from": null,
       "stated": "The Hound of the Baskervilles by Arthur Conan Doyle",
       "sentence": "The serial is based on Arthur Conan Doyle's 1902 Sherlock Holmes novel The Hound of the Baskervilles.",
@@ -60,6 +60,7 @@
       "target_is_show": false
     }
   ],
+  "inspired_by_unsourced": [],
   "related": [],
   "lineage_categories": [
     "Films based on The Hound of the Baskervilles"
@@ -177,6 +178,10 @@
     "lineage": {
       "tag": "fact",
       "reason": "Only links the infobox or lead states, or a footnoted 'inspired by' further down; each entry carries the words that state it."
+    },
+    "inspired_by_unsourced": {
+      "tag": "fact",
+      "reason": "The lead says 'inspired by' without a footnote, so it is kept out of lineage."
     },
     "related": {
       "tag": "fact",

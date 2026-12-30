@@ -44,33 +44,17 @@
     {
       "kind": "based_on",
       "title": "My Life with the Walter Boys",
-      "wikipedia_url": null,
+      "wikipedia_url": "https://en.wikipedia.org/wiki/My_Life_with_the_Walter_Boys_(novel)",
       "by": [
         "Ali Novak"
       ],
-      "target_type": null,
-      "target_description": null,
+      "target_type": "novel",
+      "target_description": "2014 novel by Ali Novak",
       "title_from": null,
       "stated": "My Life with the Walter Boys by Ali Novak",
-      "sentence": null,
-      "where": [
-        "infobox"
-      ],
-      "sourced": false,
-      "pool_id": null,
-      "target_is_show": false
-    },
-    {
-      "kind": "based_on",
-      "title": "Ali Novak",
-      "wikipedia_url": null,
-      "by": null,
-      "target_type": null,
-      "target_description": null,
-      "title_from": null,
-      "stated": "adaptation of Ali Novak",
       "sentence": "It is an adaptation of Ali Novak's 2014 novel of the same name, which was first published on Wattpad, and stars Nikki Rodriguez, Noah LaLonde, and Ashby Gentry.",
       "where": [
+        "infobox",
         "lead"
       ],
       "sourced": true,
@@ -78,6 +62,7 @@
       "target_is_show": false
     }
   ],
+  "inspired_by_unsourced": [],
   "related": [],
   "lineage_categories": [
     "Television shows based on American novels"
@@ -193,6 +178,10 @@
     "lineage": {
       "tag": "fact",
       "reason": "Only links the infobox or lead states, or a footnoted 'inspired by' further down; each entry carries the words that state it."
+    },
+    "inspired_by_unsourced": {
+      "tag": "fact",
+      "reason": "The lead says 'inspired by' without a footnote, so it is kept out of lineage."
     },
     "related": {
       "tag": "fact",

@@ -61,12 +61,12 @@
     {
       "kind": "based_on",
       "title": "The Amazing World of Gumball",
-      "wikipedia_url": null,
+      "wikipedia_url": "https://en.wikipedia.org/wiki/The_Amazing_World_of_Gumball",
       "by": [
         "Ben Bocquelet"
       ],
       "target_type": null,
-      "target_description": null,
+      "target_description": "Animated sitcom",
       "title_from": null,
       "stated": "The Amazing World of Gumball by Ben Bocquelet",
       "sentence": null,
@@ -74,15 +74,16 @@
         "infobox"
       ],
       "sourced": false,
-      "pool_id": null,
-      "target_is_show": false
+      "pool_id": "_targets/the-amazing-world-of-gumball",
+      "target_is_show": true
     }
   ],
+  "inspired_by_unsourced": [],
   "related": [
     {
       "title": "The Amazing World of Gumball",
-      "wikipedia_url": null,
-      "target_description": null,
+      "wikipedia_url": "https://en.wikipedia.org/wiki/The_Amazing_World_of_Gumball",
+      "target_description": "Animated sitcom",
       "note": null,
       "field": "related",
       "stated": "The Amazing World of Gumball",
@@ -200,6 +201,10 @@
     "lineage": {
       "tag": "fact",
       "reason": "Only links the infobox or lead states, or a footnoted 'inspired by' further down; each entry carries the words that state it."
+    },
+    "inspired_by_unsourced": {
+      "tag": "fact",
+      "reason": "The lead says 'inspired by' without a footnote, so it is kept out of lineage."
     },
     "related": {
       "tag": "fact",

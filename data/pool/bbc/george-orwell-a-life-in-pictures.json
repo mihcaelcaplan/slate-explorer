@@ -46,15 +46,16 @@
   "opening_about": true,
   "opening_leaks": [],
   "lineage": [],
+  "inspired_by_unsourced": [],
   "related": [
     {
       "title": "Agatha Christie: A Life in Pictures",
-      "wikipedia_url": null,
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Agatha_Christie:_A_Life_in_Pictures",
       "target_description": null,
       "note": null,
       "field": "related",
       "stated": "Agatha Christie: A Life in Pictures",
-      "pool_id": null
+      "pool_id": "bbc/agatha-christie-a-life-in-pictures"
     },
     {
       "title": "Elizabeth David: A Life in Recipes",
@@ -189,6 +190,10 @@
     "lineage": {
       "tag": "fact",
       "reason": "Only links the infobox or lead states, or a footnoted 'inspired by' further down; each entry carries the words that state it."
+    },
+    "inspired_by_unsourced": {
+      "tag": "fact",
+      "reason": "The lead says 'inspired by' without a footnote, so it is kept out of lineage."
     },
     "related": {
       "tag": "fact",

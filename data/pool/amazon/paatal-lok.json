@@ -61,23 +61,24 @@
   "opening_leaks": [],
   "lineage": [
     {
-      "kind": "inspired_by",
-      "title": "Dharti",
+      "kind": "based_on",
+      "title": "The Story of My Assassins",
       "wikipedia_url": null,
       "by": null,
-      "target_type": null,
+      "target_type": "novel",
       "target_description": null,
       "title_from": null,
-      "stated": "inspired by traditional concepts of Svarga, Dharti and Paatal",
-      "sentence": "Paatal Lok is inspired by traditional concepts of Svarga, Dharti and Paatal (heaven, earth and the Underworld), as metaphors for the different classes of India and the four estates, with Paatal (Underworld) being served as the prime phase of the storyline, which takes place in East Delhi, Delhi.",
+      "stated": "Loosely based on Tarun Tejpal's 2010 novel The Story of My Assassins",
+      "sentence": "Loosely based on Tarun Tejpal's 2010 novel The Story of My Assassins, the first season is about a disillusioned cop who lands the case of an assassination attempt gone wrong.",
       "where": [
-        "section: Synopsis"
+        "lead"
       ],
       "sourced": true,
       "pool_id": null,
       "target_is_show": false
     }
   ],
+  "inspired_by_unsourced": [],
   "related": [],
   "lineage_categories": [],
   "page": {
@@ -191,6 +192,10 @@
       "tag": "fact",
       "reason": "Only links the infobox or lead states, or a footnoted 'inspired by' further down; each entry carries the words that state it."
     },
+    "inspired_by_unsourced": {
+      "tag": "fact",
+      "reason": "The lead says 'inspired by' without a footnote, so it is kept out of lineage."
+    },
     "related": {
       "tag": "fact",
       "reason": "Infobox 'related' and 'followed by': Wikipedia gives no direction, so these are not parents."
@@ -204,8 +209,5 @@
       "method": "A title from lineage appears in that text. Mask it before testing a parent finder."
     }
   },
-  "parent_named_in": [
-    "opening_text",
-    "premise_text"
-  ]
+  "parent_named_in": []
 }

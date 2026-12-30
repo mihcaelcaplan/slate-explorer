@@ -31,16 +31,11 @@
   "premise_text": "Unlike the film, it does not adapt a particular novel of Mead's series, but instead takes the basics, inspirations, and elements from the six novels, using them to tell a different story. The series takes place in 1997 and features characters from the books and re-imagined versions of others. It revolves around Rose Hathaway who is a guardian-in-training Dhampir, and Lissa Dragomir, who is a Moroi princess, and follows their life and adventures at the St Vladimir's Academy, a boarding school.",
   "premise_from": "lead",
   "premise_words": 81,
-  "opening_text": "Vampire Academy is an American fantasy horror television series based on the novels series of the same name by Richelle Mead.\nUnlike the film, it does not adapt a particular novel of Mead's series, but instead takes the basics, inspirations, and elements from the six novels, using them to tell a different story.\nThe series takes place in 1997 and features characters from the books and re-imagined versions of others.\nIt revolves around Rose Hathaway who is a guardian-in-training Dhampir, and Lissa Dragomir, who is a Moroi princess, and follows their life and adventures at the St Vladimir's Academy, a boarding school.",
+  "opening_text": "Vampire Academy is an American fantasy horror television series based on the novels series of the same name by Richelle Mead.\nThe series takes place in 1997 and features characters from the books and re-imagined versions of others.\nIt revolves around Rose Hathaway who is a guardian-in-training Dhampir, and Lissa Dragomir, who is a Moroi princess, and follows their life and adventures at the St Vladimir's Academy, a boarding school.",
   "opening_parts": [
     {
       "source": "lead",
       "words": 21,
-      "cut": false
-    },
-    {
-      "source": "lead",
-      "words": 32,
       "cut": false
     },
     {
@@ -54,7 +49,7 @@
       "cut": false
     }
   ],
-  "opening_words": 102,
+  "opening_words": 70,
   "opening_about": true,
   "opening_leaks": [],
   "lineage": [
@@ -65,7 +60,7 @@
       "by": [
         "Richelle Mead"
       ],
-      "target_type": "novel",
+      "target_type": null,
       "target_description": "Series of young adult paranormal romance novels by Richelle Mead",
       "title_from": null,
       "stated": "Vampire Academy by Richelle Mead",
@@ -79,6 +74,7 @@
       "target_is_show": false
     }
   ],
+  "inspired_by_unsourced": [],
   "related": [],
   "lineage_categories": [
     "Live action television shows based on films",
@@ -195,6 +191,10 @@
     "lineage": {
       "tag": "fact",
       "reason": "Only links the infobox or lead states, or a footnoted 'inspired by' further down; each entry carries the words that state it."
+    },
+    "inspired_by_unsourced": {
+      "tag": "fact",
+      "reason": "The lead says 'inspired by' without a footnote, so it is kept out of lineage."
     },
     "related": {
       "tag": "fact",

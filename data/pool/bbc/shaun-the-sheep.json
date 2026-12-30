@@ -58,10 +58,10 @@
     {
       "kind": "spin_off_of",
       "title": "Wallace & Gromit",
-      "wikipedia_url": null,
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Wallace_&_Gromit",
       "by": null,
       "target_type": "franchise",
-      "target_description": null,
+      "target_description": "British claymation comedy franchise",
       "title_from": null,
       "stated": "spin-off of the Wallace & Gromit",
       "sentence": "Produced by Aardman Animations, it is a spin-off of the Wallace & Gromit franchise, focusing on the adventures of Shaun the Sheep, who previously appeared in A Close Shave (1995), as the leader of his flock on a British farm.",
@@ -75,10 +75,10 @@
     {
       "kind": "part_of_franchise",
       "title": "Wallace & Gromit",
-      "wikipedia_url": null,
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Wallace_&_Gromit",
       "by": null,
       "target_type": "franchise",
-      "target_description": null,
+      "target_description": "British claymation comedy franchise",
       "title_from": null,
       "stated": "spin-off of the Wallace & Gromit franchise",
       "sentence": "Produced by Aardman Animations, it is a spin-off of the Wallace & Gromit franchise, focusing on the adventures of Shaun the Sheep, who previously appeared in A Close Shave (1995), as the leader of his flock on a British farm.",
@@ -90,11 +90,12 @@
       "target_is_show": false
     }
   ],
+  "inspired_by_unsourced": [],
   "related": [
     {
       "title": "Wallace & Gromit",
-      "wikipedia_url": null,
-      "target_description": null,
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Wallace_&_Gromit",
+      "target_description": "British claymation comedy franchise",
       "note": null,
       "field": "related",
       "stated": "Wallace & Gromit",
@@ -225,6 +226,10 @@
     "lineage": {
       "tag": "fact",
       "reason": "Only links the infobox or lead states, or a footnoted 'inspired by' further down; each entry carries the words that state it."
+    },
+    "inspired_by_unsourced": {
+      "tag": "fact",
+      "reason": "The lead says 'inspired by' without a footnote, so it is kept out of lineage."
     },
     "related": {
       "tag": "fact",

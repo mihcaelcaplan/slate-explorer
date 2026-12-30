@@ -54,15 +54,16 @@
   "opening_about": true,
   "opening_leaks": [],
   "lineage": [],
+  "inspired_by_unsourced": [],
   "related": [
     {
       "title": "Fraggle Rock: The Animated Series",
-      "wikipedia_url": null,
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Fraggle_Rock:_The_Animated_Series",
       "target_description": null,
       "note": null,
       "field": "related",
       "stated": "Fraggle Rock: The Animated Series",
-      "pool_id": null
+      "pool_id": "nbc/fraggle-rock-the-animated-series"
     },
     {
       "title": "Fraggle Rock: Back to the Rock",
@@ -75,8 +76,8 @@
     },
     {
       "title": "The Doozers",
-      "wikipedia_url": null,
-      "target_description": null,
+      "wikipedia_url": "https://en.wikipedia.org/wiki/The_Doozers",
+      "target_description": "2010s animated TV series",
       "note": null,
       "field": "related",
       "stated": "The Doozers",
@@ -201,6 +202,10 @@
     "lineage": {
       "tag": "fact",
       "reason": "Only links the infobox or lead states, or a footnoted 'inspired by' further down; each entry carries the words that state it."
+    },
+    "inspired_by_unsourced": {
+      "tag": "fact",
+      "reason": "The lead says 'inspired by' without a footnote, so it is kept out of lineage."
     },
     "related": {
       "tag": "fact",

@@ -42,10 +42,10 @@
     {
       "kind": "sequel_to",
       "title": "Till Death Us Do Part",
-      "wikipedia_url": null,
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Till_Death_Us_Do_Part",
       "by": null,
       "target_type": null,
-      "target_description": null,
+      "target_description": "British television sitcom (1965–1975)",
       "title_from": null,
       "stated": "sequel to the successful Till Death Us Do Part",
       "sentence": "It is a sequel to the successful Till Death Us Do Part, which ran between 1966 and 1975, and Till Death..., which ran for one series of six episodes in 1981.",
@@ -53,15 +53,16 @@
         "lead"
       ],
       "sourced": false,
-      "pool_id": null,
-      "target_is_show": false
+      "pool_id": "_targets/till-death-us-do-part",
+      "target_is_show": true
     }
   ],
+  "inspired_by_unsourced": [],
   "related": [
     {
       "title": "Till Death Us Do Part",
-      "wikipedia_url": null,
-      "target_description": null,
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Till_Death_Us_Do_Part",
+      "target_description": "British television sitcom (1965–1975)",
       "note": null,
       "field": "related",
       "stated": "Till Death Us Do Part",
@@ -69,12 +70,12 @@
     },
     {
       "title": "Till Death",
-      "wikipedia_url": null,
-      "target_description": null,
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Till_Death...",
+      "target_description": "British TV sitcom (1981)",
       "note": null,
       "field": "related",
       "stated": "Till Death...",
-      "pool_id": null
+      "pool_id": "itv/till-death"
     }
   ],
   "lineage_categories": [
@@ -191,6 +192,10 @@
     "lineage": {
       "tag": "fact",
       "reason": "Only links the infobox or lead states, or a footnoted 'inspired by' further down; each entry carries the words that state it."
+    },
+    "inspired_by_unsourced": {
+      "tag": "fact",
+      "reason": "The lead says 'inspired by' without a footnote, so it is kept out of lineage."
     },
     "related": {
       "tag": "fact",

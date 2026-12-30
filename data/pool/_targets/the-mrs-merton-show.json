@@ -1,0 +1,82 @@
+{
+  "id": "the-mrs-merton-show",
+  "title": "The Mrs Merton Show",
+  "network": "_targets",
+  "networks": [
+    "Granada TV (pilot)",
+    "BBC Two (series 1–2)",
+    "BBC One (series 3–4)"
+  ],
+  "first_release": "1993-12-05",
+  "genres": [],
+  "format": "mock talk show",
+  "wikipedia_url": "https://en.wikipedia.org/wiki/The_Mrs_Merton_Show",
+  "opening_text": "The Mrs Merton Show was a mock talk show starring Caroline Aherne, also credited as Caroline Hook, as the elderly host Mrs Dorothy Merton.\nThe Mrs Merton Show was a mock chat show which featured real-life celebrities getting outrageous faux-naïf questions from Aherne in her Mrs Merton persona.",
+  "opening_parts": [
+    {
+      "source": "lead",
+      "words": 24,
+      "cut": false
+    },
+    {
+      "source": "section: format",
+      "words": 24,
+      "cut": false
+    }
+  ],
+  "opening_leaks": [],
+  "named_by": [
+    "bbc/mrs-merton-and-malcolm"
+  ],
+  "page": {
+    "title": "The Mrs Merton Show",
+    "url": "https://en.wikipedia.org/w/index.php?oldid=1387294887",
+    "revid": 1387294887,
+    "revised": "2026-11-23T08:57:45Z",
+    "fetched": "2026-12-30",
+    "dump": "2026-12-01"
+  },
+  "licence": "CC BY-SA 4.0, by the contributors to the Wikipedia page listed",
+  "changes": "Markup, links and footnotes removed. Wording unchanged. Whole sentences, except where opening_parts says a sentence was cut short.",
+  "evidence": {
+    "page": {
+      "tag": "fact",
+      "source": "https://en.wikipedia.org/w/index.php?oldid=1387294887",
+      "date": "2026-12-30",
+      "reason": "The source of every field tagged fact."
+    },
+    "title": {
+      "tag": "fact"
+    },
+    "networks": {
+      "tag": "fact"
+    },
+    "first_release": {
+      "tag": "fact"
+    },
+    "genres": {
+      "tag": "fact"
+    },
+    "format": {
+      "tag": "fact"
+    },
+    "wikipedia_url": {
+      "tag": "fact"
+    },
+    "opening_text": {
+      "tag": "fact"
+    },
+    "opening_parts": {
+      "tag": "calculated",
+      "method": "Recorded by scripts/pool/b while copying the text."
+    },
+    "opening_leaks": {
+      "tag": "calculated",
+      "method": "Word list in scripts/pool/b/parse.py."
+    },
+    "named_by": {
+      "tag": "calculated",
+      "method": "Records in this pool whose lineage names this show."
+    }
+  }
+}

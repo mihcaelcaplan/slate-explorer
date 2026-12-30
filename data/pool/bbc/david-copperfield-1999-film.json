@@ -50,25 +50,9 @@
       "target_description": "1849–1850 novel by Charles Dickens",
       "title_from": null,
       "stated": "David Copperfield by Charles Dickens",
-      "sentence": null,
-      "where": [
-        "infobox"
-      ],
-      "sourced": false,
-      "pool_id": null,
-      "target_is_show": false
-    },
-    {
-      "kind": "based_on",
-      "title": "Charles Dickens",
-      "wikipedia_url": null,
-      "by": null,
-      "target_type": null,
-      "target_description": null,
-      "title_from": null,
-      "stated": "adaptation of Charles Dickens",
       "sentence": "David Copperfield is a two-part BBC television drama adaptation of Charles Dickens's 1850 novel of the same name, written by Adrian Hodges.",
       "where": [
+        "infobox",
         "lead"
       ],
       "sourced": false,
@@ -76,6 +60,7 @@
       "target_is_show": false
     }
   ],
+  "inspired_by_unsourced": [],
   "related": [],
   "lineage_categories": [
     "Films based on David Copperfield",
@@ -193,6 +178,10 @@
       "tag": "fact",
       "reason": "Only links the infobox or lead states, or a footnoted 'inspired by' further down; each entry carries the words that state it."
     },
+    "inspired_by_unsourced": {
+      "tag": "fact",
+      "reason": "The lead says 'inspired by' without a footnote, so it is kept out of lineage."
+    },
     "related": {
       "tag": "fact",
       "reason": "Infobox 'related' and 'followed by': Wikipedia gives no direction, so these are not parents."
@@ -206,7 +195,5 @@
       "method": "A title from lineage appears in that text. Mask it before testing a parent finder."
     }
   },
-  "parent_named_in": [
-    "opening_text"
-  ]
+  "parent_named_in": []
 }

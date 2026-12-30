@@ -54,6 +54,23 @@
   "lineage": [
     {
       "kind": "based_on",
+      "title": "To All the Boys",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/To_All_the_Boys_(franchise)",
+      "by": null,
+      "target_type": null,
+      "target_description": "Romance film series",
+      "title_from": null,
+      "stated": "Characters by",
+      "sentence": null,
+      "where": [
+        "infobox"
+      ],
+      "sourced": false,
+      "pool_id": null,
+      "target_is_show": false
+    },
+    {
+      "kind": "based_on",
       "title": "Jenny Han",
       "wikipedia_url": null,
       "by": null,
@@ -72,10 +89,10 @@
     {
       "kind": "spin_off_of",
       "title": "To All the Boys",
-      "wikipedia_url": null,
+      "wikipedia_url": "https://en.wikipedia.org/wiki/To_All_the_Boys_(franchise)",
       "by": null,
       "target_type": "series",
-      "target_description": null,
+      "target_description": "Romance film series",
       "title_from": null,
       "stated": "spin-off of the To All the Boys",
       "sentence": "It is a spin-off of the To All the Boys film series (itself an adaptation of Han's book trilogy To All the Boys I've Loved Before), and marks as the first Netflix television series to be spun off from a Netflix original film.",
@@ -87,11 +104,12 @@
       "target_is_show": false
     }
   ],
+  "inspired_by_unsourced": [],
   "related": [
     {
       "title": "To All the Boys I've Loved Before",
-      "wikipedia_url": null,
-      "target_description": null,
+      "wikipedia_url": "https://en.wikipedia.org/wiki/To_All_the_Boys_(franchise)",
+      "target_description": "Romance film series",
       "note": null,
       "field": "related",
       "stated": "To All the Boys I've Loved Before",
@@ -213,6 +231,10 @@
     "lineage": {
       "tag": "fact",
       "reason": "Only links the infobox or lead states, or a footnoted 'inspired by' further down; each entry carries the words that state it."
+    },
+    "inspired_by_unsourced": {
+      "tag": "fact",
+      "reason": "The lead says 'inspired by' without a footnote, so it is kept out of lineage."
     },
     "related": {
       "tag": "fact",

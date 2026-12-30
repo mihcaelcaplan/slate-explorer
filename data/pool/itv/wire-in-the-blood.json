@@ -49,12 +49,12 @@
     {
       "kind": "based_on",
       "title": "Tony Hill and Carol Jordan series",
-      "wikipedia_url": "https://en.wikipedia.org/wiki/Val_McDermid",
+      "wikipedia_url": null,
       "by": [
         "Val McDermid"
       ],
       "target_type": null,
-      "target_description": "Scottish crime novel writer (born 1955)",
+      "target_description": null,
       "title_from": null,
       "stated": "Tony Hill and Carol Jordan series by Val McDermid",
       "sentence": null,
@@ -64,27 +64,9 @@
       "sourced": false,
       "pool_id": null,
       "target_is_show": false
-    },
-    {
-      "kind": "based_on",
-      "title": null,
-      "wikipedia_url": null,
-      "by": [
-        "Tony Hill and Carol Jordan series"
-      ],
-      "target_type": "novels",
-      "target_description": null,
-      "title_from": null,
-      "stated": "based on the Tony Hill and Carol Jordan series",
-      "sentence": "The series is based on the Tony Hill and Carol Jordan series of novels by Scottish writer Val McDermid.",
-      "where": [
-        "lead"
-      ],
-      "sourced": false,
-      "pool_id": null,
-      "target_is_show": false
     }
   ],
+  "inspired_by_unsourced": [],
   "related": [],
   "lineage_categories": [
     "Television shows based on British novels"
@@ -199,6 +181,10 @@
     "lineage": {
       "tag": "fact",
       "reason": "Only links the infobox or lead states, or a footnoted 'inspired by' further down; each entry carries the words that state it."
+    },
+    "inspired_by_unsourced": {
+      "tag": "fact",
+      "reason": "The lead says 'inspired by' without a footnote, so it is kept out of lineage."
     },
     "related": {
       "tag": "fact",

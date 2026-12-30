@@ -75,10 +75,10 @@
     {
       "kind": "part_of_franchise",
       "title": "Dragon Ball",
-      "wikipedia_url": null,
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Dragon_Ball",
       "by": null,
       "target_type": "franchise",
-      "target_description": null,
+      "target_description": "Japanese media franchise created by Akira Toriyama",
       "title_from": null,
       "stated": "installment in the Dragon Ball media franchise",
       "sentence": "It is the sixth televised animated installment in the Dragon Ball media franchise, and the second and last to have a story directly conceived for it by franchise creator Akira Toriyama, who died shortly before its release in March 2024.",
@@ -90,6 +90,7 @@
       "target_is_show": false
     }
   ],
+  "inspired_by_unsourced": [],
   "related": [
     {
       "title": "Dragon Ball",
@@ -102,8 +103,8 @@
     },
     {
       "title": "Dragon Ball",
-      "wikipedia_url": null,
-      "target_description": null,
+      "wikipedia_url": "https://en.wikipedia.org/wiki/List_of_Dragon_Ball_films",
+      "target_description": "None",
       "note": null,
       "field": "related",
       "stated": "List of all Dragon Ball films",
@@ -223,6 +224,10 @@
     "lineage": {
       "tag": "fact",
       "reason": "Only links the infobox or lead states, or a footnoted 'inspired by' further down; each entry carries the words that state it."
+    },
+    "inspired_by_unsourced": {
+      "tag": "fact",
+      "reason": "The lead says 'inspired by' without a footnote, so it is kept out of lineage."
     },
     "related": {
       "tag": "fact",

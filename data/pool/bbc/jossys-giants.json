@@ -26,21 +26,27 @@
   "animated": false,
   "non_english": false,
   "wikipedia_url": "https://en.wikipedia.org/wiki/Jossy's_Giants",
-  "premise_text": null,
-  "premise_from": null,
-  "premise_words": 0,
-  "opening_text": "Jossy's Giants is a children's footballing comedy drama",
+  "premise_text": "The show's plot centred on a boys' football team, the Glipton Grasshoppers, and their enthusiastic Geordie manager Joswell 'Jossy' Blair.",
+  "premise_from": "lead",
+  "premise_words": 20,
+  "opening_text": "Jossy's Giants is a children's footballing comedy drama\nThe show's plot centred on a boys' football team, the Glipton Grasshoppers, and their enthusiastic Geordie manager Joswell 'Jossy' Blair.",
   "opening_parts": [
     {
       "source": "lead",
       "words": 8,
       "cut": true
+    },
+    {
+      "source": "lead",
+      "words": 20,
+      "cut": false
     }
   ],
-  "opening_words": 8,
-  "opening_about": false,
+  "opening_words": 28,
+  "opening_about": true,
   "opening_leaks": [],
   "lineage": [],
+  "inspired_by_unsourced": [],
   "related": [],
   "lineage_categories": [],
   "page": {
@@ -120,8 +126,7 @@
       "method": "True when the infobox names languages and English is not one of them."
     },
     "premise_text": {
-      "tag": "fact",
-      "reason": "The page has no premise section and no lead sentence that says what the show is about."
+      "tag": "fact"
     },
     "opening_text": {
       "tag": "fact",
@@ -154,6 +159,10 @@
     "lineage": {
       "tag": "fact",
       "reason": "Only links the infobox or lead states, or a footnoted 'inspired by' further down; each entry carries the words that state it."
+    },
+    "inspired_by_unsourced": {
+      "tag": "fact",
+      "reason": "The lead says 'inspired by' without a footnote, so it is kept out of lineage."
     },
     "related": {
       "tag": "fact",

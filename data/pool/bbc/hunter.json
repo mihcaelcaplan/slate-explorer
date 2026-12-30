@@ -55,10 +55,10 @@
     {
       "kind": "sequel_to",
       "title": "Five Days",
-      "wikipedia_url": null,
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Five_Days_(TV_series)",
       "by": null,
       "target_type": null,
-      "target_description": null,
+      "target_description": "British dramatic television series",
       "title_from": null,
       "stated": "follow-up to Five Days",
       "sentence": "Hunter is a two-part BBC One police crime drama, commissioned in 2008 as a follow-up to Five Days, the 2007 series which introduced the protagonists of Hunter – DSI Iain Barclay (Hugh Bonneville) and DS Amy Foster (Janet McTeer) – who reprise their roles as the dysfunctional detective pair.",
@@ -66,10 +66,11 @@
         "lead"
       ],
       "sourced": false,
-      "pool_id": null,
-      "target_is_show": false
+      "pool_id": "roster/hbo/five-days",
+      "target_is_show": true
     }
   ],
+  "inspired_by_unsourced": [],
   "related": [],
   "lineage_categories": [],
   "page": {
@@ -182,6 +183,10 @@
     "lineage": {
       "tag": "fact",
       "reason": "Only links the infobox or lead states, or a footnoted 'inspired by' further down; each entry carries the words that state it."
+    },
+    "inspired_by_unsourced": {
+      "tag": "fact",
+      "reason": "The lead says 'inspired by' without a footnote, so it is kept out of lineage."
     },
     "related": {
       "tag": "fact",

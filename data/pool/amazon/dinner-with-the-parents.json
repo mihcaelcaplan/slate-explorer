@@ -54,12 +54,12 @@
     {
       "kind": "based_on",
       "title": "Friday Night Dinner",
-      "wikipedia_url": null,
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Friday_Night_Dinner",
       "by": [
         "Robert Popper"
       ],
       "target_type": null,
-      "target_description": null,
+      "target_description": "British television sitcom (2011–2020)",
       "title_from": null,
       "stated": "Friday Night Dinner by Robert Popper",
       "sentence": null,
@@ -67,8 +67,16 @@
         "infobox"
       ],
       "sourced": false,
-      "pool_id": null,
-      "target_is_show": false
+      "pool_id": "channel-4/friday-night-dinner",
+      "target_is_show": true
+    }
+  ],
+  "inspired_by_unsourced": [
+    {
+      "title": "Friday Night Dinner",
+      "sentence": "Though inspired by Friday Night Dinner, Beckerman based the characters on his own family from Pittsburgh, including the addition of a live-in grandmother.",
+      "wikipedia_url": null,
+      "pool_id": null
     }
   ],
   "related": [],
@@ -185,6 +193,10 @@
     "lineage": {
       "tag": "fact",
       "reason": "Only links the infobox or lead states, or a footnoted 'inspired by' further down; each entry carries the words that state it."
+    },
+    "inspired_by_unsourced": {
+      "tag": "fact",
+      "reason": "The lead says 'inspired by' without a footnote, so it is kept out of lineage."
     },
     "related": {
       "tag": "fact",

@@ -29,7 +29,7 @@
   "premise_text": "The series presents dramatised accounts of five distinct unsolved murders from British history. Actor and Academy Award-winning screenwriter Julian Fellowes appears as a \"historical detective\", who guides the audience through the events leading up to the murder, and proposes a solution to each case.\n\nFellowes presents and narrates each episode, sometimes walking into the action to explain a point. He appears again at the end to conclude the case, putting forward his theory on the identity and motivation of the murderer.\n\nFellowes co-wrote all five episodes of the series.",
   "premise_from": "section: overview",
   "premise_words": 89,
-  "opening_text": "Julian Fellowes Investigates: A Most Mysterious Murder is a British five-part docudrama series produced by Touchpaper Television (part of the RDF Media Group), which premièred on BBC One\nThe series presents dramatised accounts of five distinct unsolved murders from British history.",
+  "opening_text": "Julian Fellowes Investigates: A Most Mysterious Murder is a British five-part docudrama series produced by Touchpaper Television (part of the RDF Media Group), which premièred on BBC One\nThe series presents dramatised accounts of five distinct unsolved murders from British history.\nActor and Academy Award-winning screenwriter Julian Fellowes appears as a \"historical detective\", who guides the audience through the events leading up to the murder, and proposes a solution to each case.",
   "opening_parts": [
     {
       "source": "lead",
@@ -40,12 +40,20 @@
       "source": "section: overview",
       "words": 13,
       "cut": false
+    },
+    {
+      "source": "section: overview",
+      "words": 31,
+      "cut": false
     }
   ],
-  "opening_words": 41,
+  "opening_words": 72,
   "opening_about": true,
-  "opening_leaks": [],
+  "opening_leaks": [
+    "award-winning"
+  ],
   "lineage": [],
+  "inspired_by_unsourced": [],
   "related": [],
   "lineage_categories": [],
   "page": {
@@ -158,6 +166,10 @@
     "lineage": {
       "tag": "fact",
       "reason": "Only links the infobox or lead states, or a footnoted 'inspired by' further down; each entry carries the words that state it."
+    },
+    "inspired_by_unsourced": {
+      "tag": "fact",
+      "reason": "The lead says 'inspired by' without a footnote, so it is kept out of lineage."
     },
     "related": {
       "tag": "fact",

@@ -86,8 +86,26 @@
       "sourced": false,
       "pool_id": "_targets/the-fresh-prince-of-bel-air",
       "target_is_show": true
+    },
+    {
+      "kind": "based_on",
+      "title": "Bel-Air",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Bel-Air_(film)",
+      "by": null,
+      "target_type": null,
+      "target_description": "2019 short fan film",
+      "title_from": null,
+      "stated": "based on Cooper's short fan film of the same title",
+      "sentence": "It is a reimagined version of the sitcom The Fresh Prince of Bel-Air and is based on Cooper's short fan film of the same title.",
+      "where": [
+        "lead"
+      ],
+      "sourced": false,
+      "pool_id": null,
+      "target_is_show": false
     }
   ],
+  "inspired_by_unsourced": [],
   "related": [],
   "lineage_categories": [
     "American television series reboots",
@@ -203,6 +221,10 @@
     "lineage": {
       "tag": "fact",
       "reason": "Only links the infobox or lead states, or a footnoted 'inspired by' further down; each entry carries the words that state it."
+    },
+    "inspired_by_unsourced": {
+      "tag": "fact",
+      "reason": "The lead says 'inspired by' without a footnote, so it is kept out of lineage."
     },
     "related": {
       "tag": "fact",

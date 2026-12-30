@@ -30,15 +30,15 @@
   "premise_text": null,
   "premise_from": null,
   "premise_words": 0,
-  "opening_text": "Masoom is an Indian Hindi-language psychological thriller television series created by Gurmeet Singh based",
+  "opening_text": "Masoom is an Indian Hindi-language psychological thriller television series created by Gurmeet Singh based on the 2018 Irish drama series Blood by Sophie Petzal for Disney+ Hotstar.",
   "opening_parts": [
     {
       "source": "lead",
-      "words": 14,
-      "cut": true
+      "words": 27,
+      "cut": false
     }
   ],
-  "opening_words": 14,
+  "opening_words": 27,
   "opening_about": false,
   "opening_leaks": [],
   "lineage": [
@@ -63,6 +63,7 @@
       "target_is_show": true
     }
   ],
+  "inspired_by_unsourced": [],
   "related": [],
   "lineage_categories": [],
   "page": {
@@ -179,6 +180,10 @@
       "tag": "fact",
       "reason": "Only links the infobox or lead states, or a footnoted 'inspired by' further down; each entry carries the words that state it."
     },
+    "inspired_by_unsourced": {
+      "tag": "fact",
+      "reason": "The lead says 'inspired by' without a footnote, so it is kept out of lineage."
+    },
     "related": {
       "tag": "fact",
       "reason": "Infobox 'related' and 'followed by': Wikipedia gives no direction, so these are not parents."
@@ -192,5 +197,7 @@
       "method": "A title from lineage appears in that text. Mask it before testing a parent finder."
     }
   },
-  "parent_named_in": []
+  "parent_named_in": [
+    "opening_text"
+  ]
 }

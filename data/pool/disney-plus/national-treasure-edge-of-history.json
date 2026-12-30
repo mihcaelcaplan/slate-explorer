@@ -47,12 +47,34 @@
   "opening_leaks": [],
   "lineage": [
     {
+      "kind": "based_on",
+      "title": "National Treasure",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/National_Treasure_(franchise)",
+      "by": [
+        "Jim Kouf",
+        "Oren Aviv",
+        "Charles Segars"
+      ],
+      "target_type": "franchise",
+      "target_description": "Film franchise",
+      "title_from": null,
+      "stated": "Characters by Jim Kouf, Oren Aviv, Charles Segars",
+      "sentence": "It is based on, and a continuation of, the National Treasure franchise.",
+      "where": [
+        "infobox",
+        "lead"
+      ],
+      "sourced": false,
+      "pool_id": null,
+      "target_is_show": false
+    },
+    {
       "kind": "revival_of",
       "title": "National Treasure",
-      "wikipedia_url": null,
+      "wikipedia_url": "https://en.wikipedia.org/wiki/National_Treasure_(franchise)",
       "by": null,
       "target_type": "franchise",
-      "target_description": null,
+      "target_description": "Film franchise",
       "title_from": null,
       "stated": "continuation of, the National Treasure",
       "sentence": "It is based on, and a continuation of, the National Treasure franchise.",
@@ -62,30 +84,14 @@
       "sourced": false,
       "pool_id": null,
       "target_is_show": false
-    },
-    {
-      "kind": "based_on",
-      "title": "National Treasure",
-      "wikipedia_url": null,
-      "by": null,
-      "target_type": "franchise",
-      "target_description": null,
-      "title_from": null,
-      "stated": "based on, and a continuation of, the National Treasure",
-      "sentence": "It is based on, and a continuation of, the National Treasure franchise.",
-      "where": [
-        "lead"
-      ],
-      "sourced": false,
-      "pool_id": null,
-      "target_is_show": false
     }
   ],
+  "inspired_by_unsourced": [],
   "related": [
     {
       "title": "National Treasure",
-      "wikipedia_url": null,
-      "target_description": null,
+      "wikipedia_url": "https://en.wikipedia.org/wiki/National_Treasure_(franchise)",
+      "target_description": "Film franchise",
       "note": null,
       "field": "related",
       "stated": "National Treasure",
@@ -207,6 +213,10 @@
     "lineage": {
       "tag": "fact",
       "reason": "Only links the infobox or lead states, or a footnoted 'inspired by' further down; each entry carries the words that state it."
+    },
+    "inspired_by_unsourced": {
+      "tag": "fact",
+      "reason": "The lead says 'inspired by' without a footnote, so it is kept out of lineage."
     },
     "related": {
       "tag": "fact",

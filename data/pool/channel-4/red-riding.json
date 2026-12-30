@@ -28,7 +28,7 @@
   "premise_text": "The events take place between 1974 and 1983 and are set partially against the background of the Yorkshire Ripper killings. Set in Leeds, Bradford, Halifax, and the rest of West Yorkshire, both books and films follow several recurring fictional characters through a bleak and violent world of police corruption and organised crime. The novels and television versions blend elements of fact, fiction, and conspiracy theory into a confection dubbed \"Yorkshire Noir\" by some critics. They offer a chronologically fractured narrative and do not present neat resolutions.",
   "premise_from": "section: overview",
   "premise_words": 86,
-  "opening_text": "Red Riding is a British crime drama limited series written by Tony Grisoni and based on the book series of the same name by David Peace.\nThe events take place between 1974 and 1983 and are set partially against the background of the Yorkshire Ripper killings.\nSet in Leeds, Bradford, Halifax, and the rest of West Yorkshire, both books and films follow several recurring fictional characters through a bleak and violent world of police corruption and organised crime.",
+  "opening_text": "Red Riding is a British crime drama limited series written by Tony Grisoni and based on the book series of the same name by David Peace.\nThe events take place between 1974 and 1983 and are set partially against the background of the Yorkshire Ripper killings.\nSet in Leeds, Bradford, Halifax, and the rest of West Yorkshire, both books and films follow several recurring fictional characters through a bleak and violent world of police corruption and organised crime.\nThe novels and television versions blend elements of fact, fiction, and conspiracy theory into a confection dubbed \"Yorkshire Noir\" by some critics.",
   "opening_parts": [
     {
       "source": "lead",
@@ -44,9 +44,14 @@
       "source": "section: overview",
       "words": 32,
       "cut": false
+    },
+    {
+      "source": "section: overview",
+      "words": 22,
+      "cut": false
     }
   ],
-  "opening_words": 78,
+  "opening_words": 100,
   "opening_about": true,
   "opening_leaks": [],
   "lineage": [
@@ -57,7 +62,7 @@
       "by": [
         "David Peace"
       ],
-      "target_type": "book series",
+      "target_type": null,
       "target_description": null,
       "title_from": null,
       "stated": "Red Riding by David Peace",
@@ -71,6 +76,7 @@
       "target_is_show": false
     }
   ],
+  "inspired_by_unsourced": [],
   "related": [],
   "lineage_categories": [
     "Television shows based on British novels"
@@ -186,6 +192,10 @@
     "lineage": {
       "tag": "fact",
       "reason": "Only links the infobox or lead states, or a footnoted 'inspired by' further down; each entry carries the words that state it."
+    },
+    "inspired_by_unsourced": {
+      "tag": "fact",
+      "reason": "The lead says 'inspired by' without a footnote, so it is kept out of lineage."
     },
     "related": {
       "tag": "fact",

@@ -54,10 +54,10 @@
     {
       "kind": "based_on",
       "title": "Cambridge University",
-      "wikipedia_url": null,
+      "wikipedia_url": "https://en.wikipedia.org/wiki/University_of_Cambridge",
       "by": null,
       "target_type": "true story",
-      "target_description": null,
+      "target_description": "Public collegiate university in England",
       "title_from": null,
       "stated": "based on the true story of four Cambridge University",
       "sentence": "Cambridge Spies is a four-part British drama written by Peter Moffat and directed by Tim Fywell, that was first broadcast on BBC Two in May 2003 and is based on the true story of four Cambridge University students who are recruited in 1934 to spy for the Soviet Union.",
@@ -69,6 +69,7 @@
       "target_is_show": false
     }
   ],
+  "inspired_by_unsourced": [],
   "related": [],
   "lineage_categories": [
     "Television series based on actual events"
@@ -184,6 +185,10 @@
     "lineage": {
       "tag": "fact",
       "reason": "Only links the infobox or lead states, or a footnoted 'inspired by' further down; each entry carries the words that state it."
+    },
+    "inspired_by_unsourced": {
+      "tag": "fact",
+      "reason": "The lead says 'inspired by' without a footnote, so it is kept out of lineage."
     },
     "related": {
       "tag": "fact",

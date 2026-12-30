@@ -50,13 +50,13 @@
     {
       "kind": "based_on",
       "title": "Yellowstone",
-      "wikipedia_url": null,
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Yellowstone_(TV_series)",
       "by": [
         "Taylor Sheridan",
         "John Linson"
       ],
       "target_type": null,
-      "target_description": null,
+      "target_description": "American television series (2018–2024)",
       "title_from": null,
       "stated": "Yellowstone by Taylor Sheridan, John Linson",
       "sentence": null,
@@ -64,18 +64,52 @@
         "infobox"
       ],
       "sourced": false,
-      "pool_id": null,
-      "target_is_show": false
+      "pool_id": "_targets/yellowstone",
+      "target_is_show": true
+    },
+    {
+      "kind": "sequel_to",
+      "title": "1883",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/1883_(TV_series)",
+      "by": null,
+      "target_type": null,
+      "target_description": "American Western drama miniseries",
+      "title_from": null,
+      "stated": "sequel to 1883",
+      "sentence": "The series serves as a prequel to Yellowstone (2018–2024), a sequel to 1883 (2021–2022), and is the third television series in the Yellowstone franchise.",
+      "where": [
+        "lead"
+      ],
+      "sourced": false,
+      "pool_id": "paramount-plus/1883",
+      "target_is_show": true
     },
     {
       "kind": "prequel_to",
       "title": "Yellowstone",
-      "wikipedia_url": null,
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Yellowstone_(TV_series)",
       "by": null,
       "target_type": null,
-      "target_description": null,
+      "target_description": "American television series (2018–2024)",
       "title_from": null,
       "stated": "prequel to Yellowstone",
+      "sentence": "The series serves as a prequel to Yellowstone (2018–2024), a sequel to 1883 (2021–2022), and is the third television series in the Yellowstone franchise.",
+      "where": [
+        "lead"
+      ],
+      "sourced": false,
+      "pool_id": "_targets/yellowstone",
+      "target_is_show": true
+    },
+    {
+      "kind": "part_of_franchise",
+      "title": "Yellowstone",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Yellowstone_(franchise)",
+      "by": null,
+      "target_type": "franchise",
+      "target_description": "American media franchise",
+      "title_from": null,
+      "stated": "series in the Yellowstone franchise",
       "sentence": "The series serves as a prequel to Yellowstone (2018–2024), a sequel to 1883 (2021–2022), and is the third television series in the Yellowstone franchise.",
       "where": [
         "lead"
@@ -85,11 +119,12 @@
       "target_is_show": false
     }
   ],
+  "inspired_by_unsourced": [],
   "related": [
     {
       "title": "Yellowstone",
-      "wikipedia_url": null,
-      "target_description": null,
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Yellowstone_(franchise)",
+      "target_description": "American media franchise",
       "note": null,
       "field": "related",
       "stated": "Yellowstone franchise",
@@ -210,6 +245,10 @@
     "lineage": {
       "tag": "fact",
       "reason": "Only links the infobox or lead states, or a footnoted 'inspired by' further down; each entry carries the words that state it."
+    },
+    "inspired_by_unsourced": {
+      "tag": "fact",
+      "reason": "The lead says 'inspired by' without a footnote, so it is kept out of lineage."
     },
     "related": {
       "tag": "fact",

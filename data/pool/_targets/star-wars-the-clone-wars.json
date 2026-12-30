@@ -1,0 +1,85 @@
+{
+  "id": "star-wars-the-clone-wars",
+  "title": "Star Wars: The Clone Wars",
+  "network": "_targets",
+  "networks": [
+    "Cartoon Network"
+  ],
+  "first_release": "2008-10-03",
+  "genres": [
+    "Action",
+    "Adventure",
+    "Science fiction",
+    "Fantasy"
+  ],
+  "format": "American animated science fiction television series",
+  "wikipedia_url": "https://en.wikipedia.org/wiki/Star_Wars:_The_Clone_Wars",
+  "opening_text": "Star Wars: The Clone Wars is an American animated science fiction television series created by George Lucas and produced by Lucasfilm Animation.\nThe series explores themes rarely touched on in youth entertainment, such as war, genocide, sexism, gender roles, racism, slavery, imperialism, totalitarianism, corporatism, class warfare, political corruption, indoctrination, animal cruelty, and free choice.",
+  "opening_parts": [
+    {
+      "source": "lead",
+      "words": 22,
+      "cut": false
+    },
+    {
+      "source": "lead",
+      "words": 32,
+      "cut": false
+    }
+  ],
+  "opening_leaks": [],
+  "named_by": [
+    "disney-plus/star-wars-the-bad-batch"
+  ],
+  "page": {
+    "title": "Star Wars: The Clone Wars",
+    "url": "https://en.wikipedia.org/w/index.php?oldid=1387252855",
+    "revid": 1387252855,
+    "revised": "2026-11-23T04:35:58Z",
+    "fetched": "2026-12-30",
+    "dump": "2026-12-01"
+  },
+  "licence": "CC BY-SA 4.0, by the contributors to the Wikipedia page listed",
+  "changes": "Markup, links and footnotes removed. Wording unchanged. Whole sentences, except where opening_parts says a sentence was cut short.",
+  "evidence": {
+    "page": {
+      "tag": "fact",
+      "source": "https://en.wikipedia.org/w/index.php?oldid=1387252855",
+      "date": "2026-12-30",
+      "reason": "The source of every field tagged fact."
+    },
+    "title": {
+      "tag": "fact"
+    },
+    "networks": {
+      "tag": "fact"
+    },
+    "first_release": {
+      "tag": "fact"
+    },
+    "genres": {
+      "tag": "fact"
+    },
+    "format": {
+      "tag": "fact"
+    },
+    "wikipedia_url": {
+      "tag": "fact"
+    },
+    "opening_text": {
+      "tag": "fact"
+    },
+    "opening_parts": {
+      "tag": "calculated",
+      "method": "Recorded by scripts/pool/b while copying the text."
+    },
+    "opening_leaks": {
+      "tag": "calculated",
+      "method": "Word list in scripts/pool/b/parse.py."
+    },
+    "named_by": {
+      "tag": "calculated",
+      "method": "Records in this pool whose lineage names this show."
+    }
+  }
+}

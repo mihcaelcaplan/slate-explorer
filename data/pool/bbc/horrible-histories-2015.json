@@ -29,12 +29,12 @@
   "premise_text": "Over the years, the show has featured a large ensemble cast.",
   "premise_from": "lead",
   "premise_words": 11,
-  "opening_text": "Horrible Histories is a 2015 reboot\nOver the years, the show has featured a large ensemble cast.",
+  "opening_text": "Horrible Histories is a 2015 reboot of the 2009 television series of the same name; based on the bestselling book series by Terry Deary; featuring a new format, cast and production team.\nOver the years, the show has featured a large ensemble cast.",
   "opening_parts": [
     {
       "source": "lead",
-      "words": 6,
-      "cut": true
+      "words": 32,
+      "cut": false
     },
     {
       "source": "lead",
@@ -42,7 +42,7 @@
       "cut": false
     }
   ],
-  "opening_words": 17,
+  "opening_words": 43,
   "opening_about": true,
   "opening_leaks": [],
   "lineage": [
@@ -82,6 +82,7 @@
       "target_is_show": true
     }
   ],
+  "inspired_by_unsourced": [],
   "related": [
     {
       "title": "Horrible Histories",
@@ -206,6 +207,10 @@
     "lineage": {
       "tag": "fact",
       "reason": "Only links the infobox or lead states, or a footnoted 'inspired by' further down; each entry carries the words that state it."
+    },
+    "inspired_by_unsourced": {
+      "tag": "fact",
+      "reason": "The lead says 'inspired by' without a footnote, so it is kept out of lineage."
     },
     "related": {
       "tag": "fact",

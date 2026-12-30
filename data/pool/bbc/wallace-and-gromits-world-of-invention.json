@@ -30,7 +30,7 @@
   "premise_text": "Each episode is focused on a specific theme that underlines the various inventions explored by the programme, as well as the side-plot of the animated escapades of Wallace and Gromit - while the former acts as host, the latter mainly tries to focus on running the film equipment the pair uses in the basement of their home. The side-plots often focus on an invention that Wallace has created to improve the pair's lives, inspired by the topical theme of the episode. Often the invention backfires due to bad construction or a mishap. Most of the programme consists of live-action segments. Most of these are narrated by Ashley Jensen, and focus on a novel invention and/or a modern inventor, with the exception of a recurring segment entitled \"It Never Got Off the Drawing Board\", which is presented by Jem Stansfield (referred to as Wallace's \"science correspondent\") and focuses on an invention that never got past the design or prototype stage. In a segment entitled \"Contraption Countdown\" and narrated by Wallace's archivist Goronwy (voiced by John Sparkes), the show features a countdown of five or six inventions documented in archive footage, connected to the episode's theme.",
   "premise_from": "section: premise",
   "premise_words": 194,
-  "opening_text": "Wallace & Gromit's World of Invention is a British science-themed miniseries, starring Peter Sallis, Ashley Jensen, Jem Stansfield, and John Sparkes, produced by Aardman Animations\nOften the invention backfires due to bad construction or a mishap.\nMost of the programme consists of live-action segments.\nMost of these are narrated by Ashley Jensen, and focus on a novel invention and/or a modern inventor, with the exception of a recurring segment entitled \"It Never Got Off the Drawing Board\", which is presented by Jem Stansfield (referred to as Wallace's \"science correspondent\") and focuses on an invention that never got past the design or prototype stage.",
+  "opening_text": "Wallace & Gromit's World of Invention is a British science-themed miniseries, starring Peter Sallis, Ashley Jensen, Jem Stansfield, and John Sparkes, produced by Aardman Animations\nOften the invention backfires due to bad construction or a mishap.\nMost of the programme consists of live-action segments.",
   "opening_parts": [
     {
       "source": "lead",
@@ -46,26 +46,21 @@
       "source": "section: premise",
       "words": 8,
       "cut": false
-    },
-    {
-      "source": "section: premise",
-      "words": 59,
-      "cut": false
     }
   ],
-  "opening_words": 103,
+  "opening_words": 44,
   "opening_about": true,
   "opening_leaks": [],
   "lineage": [
     {
       "kind": "based_on",
       "title": "Wallace & Gromit",
-      "wikipedia_url": null,
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Wallace_&_Gromit",
       "by": [
         "Nick Park"
       ],
       "target_type": null,
-      "target_description": null,
+      "target_description": "British claymation comedy franchise",
       "title_from": null,
       "stated": "Wallace & Gromit by Nick Park",
       "sentence": null,
@@ -77,11 +72,12 @@
       "target_is_show": false
     }
   ],
+  "inspired_by_unsourced": [],
   "related": [
     {
       "title": "Wallace & Gromit: A Matter of Loaf and Death",
-      "wikipedia_url": null,
-      "target_description": null,
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Wallace_&_Gromit:_A_Matter_of_Loaf_and_Death",
+      "target_description": "2008 animated short film by Nick Park",
       "note": null,
       "field": "related",
       "stated": "Wallace & Gromit: A Matter of Loaf and Death",
@@ -200,6 +196,10 @@
     "lineage": {
       "tag": "fact",
       "reason": "Only links the infobox or lead states, or a footnoted 'inspired by' further down; each entry carries the words that state it."
+    },
+    "inspired_by_unsourced": {
+      "tag": "fact",
+      "reason": "The lead says 'inspired by' without a footnote, so it is kept out of lineage."
     },
     "related": {
       "tag": "fact",

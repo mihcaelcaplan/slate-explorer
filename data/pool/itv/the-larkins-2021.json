@@ -29,32 +29,27 @@
   "premise_text": "Both the novel and the series are set in rural 1950s Kent.",
   "premise_from": "lead",
   "premise_words": 12,
-  "opening_text": "The Larkins is an English comedy-drama television series, produced by Objective Fiction and Genial Productions.\nBoth the novel and the series are set in rural 1950s Kent.",
+  "opening_text": "The Larkins is an English comedy-drama television series, produced by Objective Fiction and Genial Productions.",
   "opening_parts": [
     {
       "source": "lead",
       "words": 15,
       "cut": false
-    },
-    {
-      "source": "lead",
-      "words": 12,
-      "cut": false
     }
   ],
-  "opening_words": 27,
-  "opening_about": true,
+  "opening_words": 15,
+  "opening_about": false,
   "opening_leaks": [],
   "lineage": [
     {
       "kind": "based_on",
       "title": "The Darling Buds of May",
-      "wikipedia_url": null,
+      "wikipedia_url": "https://en.wikipedia.org/wiki/The_Darling_Buds_of_May_(novel)",
       "by": [
         "H. E. Bates"
       ],
       "target_type": "novel",
-      "target_description": null,
+      "target_description": "1958 novel by H.E. Bates",
       "title_from": null,
       "stated": "The Darling Buds of May by H. E. Bates",
       "sentence": "The series is the most recent adaptation of H. E. Bates novel The Darling Buds of May.",
@@ -67,6 +62,7 @@
       "target_is_show": false
     }
   ],
+  "inspired_by_unsourced": [],
   "related": [],
   "lineage_categories": [
     "British television series reboots",
@@ -182,6 +178,10 @@
     "lineage": {
       "tag": "fact",
       "reason": "Only links the infobox or lead states, or a footnoted 'inspired by' further down; each entry carries the words that state it."
+    },
+    "inspired_by_unsourced": {
+      "tag": "fact",
+      "reason": "The lead says 'inspired by' without a footnote, so it is kept out of lineage."
     },
     "related": {
       "tag": "fact",

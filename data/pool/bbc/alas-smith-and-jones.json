@@ -56,7 +56,26 @@
   "opening_words": 81,
   "opening_about": true,
   "opening_leaks": [],
-  "lineage": [],
+  "lineage": [
+    {
+      "kind": "spin_off_of",
+      "title": "Not the Nine O'Clock News",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Not_the_Nine_O'Clock_News",
+      "by": null,
+      "target_type": "show",
+      "target_description": "British television comedy sketch show (1979–1982)",
+      "title_from": null,
+      "stated": "spin-off from Not the Nine O'Clock News",
+      "sentence": "A spin-off from Not the Nine O'Clock News, the show had a brief run in the United States on A&E and PBS in the late 1980s, as well as on CBS in the early 1990s during their late-night block.",
+      "where": [
+        "lead"
+      ],
+      "sourced": false,
+      "pool_id": "bbc/not-the-nine-oclock-news",
+      "target_is_show": true
+    }
+  ],
+  "inspired_by_unsourced": [],
   "related": [
     {
       "title": "Not the Nine O'Clock News",
@@ -180,6 +199,10 @@
       "tag": "fact",
       "reason": "Only links the infobox or lead states, or a footnoted 'inspired by' further down; each entry carries the words that state it."
     },
+    "inspired_by_unsourced": {
+      "tag": "fact",
+      "reason": "The lead says 'inspired by' without a footnote, so it is kept out of lineage."
+    },
     "related": {
       "tag": "fact",
       "reason": "Infobox 'related' and 'followed by': Wikipedia gives no direction, so these are not parents."
@@ -193,5 +216,8 @@
       "method": "A title from lineage appears in that text. Mask it before testing a parent finder."
     }
   },
-  "parent_named_in": []
+  "parent_named_in": [
+    "opening_text",
+    "premise_text"
+  ]
 }

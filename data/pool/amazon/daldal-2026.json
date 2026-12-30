@@ -65,27 +65,9 @@
       "sourced": false,
       "pool_id": null,
       "target_is_show": false
-    },
-    {
-      "kind": "based_on",
-      "title": null,
-      "wikipedia_url": null,
-      "by": [
-        "Vish Dhamija"
-      ],
-      "target_type": null,
-      "target_description": null,
-      "title_from": null,
-      "stated": "based on Vish Dhamija",
-      "sentence": "The series is based on Vish Dhamija's bestselling novel Bhendi Bazaar.",
-      "where": [
-        "lead"
-      ],
-      "sourced": true,
-      "pool_id": null,
-      "target_is_show": false
     }
   ],
+  "inspired_by_unsourced": [],
   "related": [],
   "lineage_categories": [],
   "page": {
@@ -199,6 +181,10 @@
     "lineage": {
       "tag": "fact",
       "reason": "Only links the infobox or lead states, or a footnoted 'inspired by' further down; each entry carries the words that state it."
+    },
+    "inspired_by_unsourced": {
+      "tag": "fact",
+      "reason": "The lead says 'inspired by' without a footnote, so it is kept out of lineage."
     },
     "related": {
       "tag": "fact",

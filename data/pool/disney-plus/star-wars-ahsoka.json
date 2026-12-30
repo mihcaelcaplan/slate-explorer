@@ -31,11 +31,11 @@
   "premise_text": "After the fall of the Galactic Empire in the film Return of the Jedi (1983), former Jedi apprentice Ahsoka Tano joins with her own former apprentice, Sabine Wren, and other characters from the animated series Star Wars Rebels (2014–2018) to prevent Grand Admiral Thrawn—who is stranded in another galaxy—from returning and uniting the remnants of the Empire against the fledgling New Republic. The first season ends with Thrawn returning from the other galaxy, leaving Ahsoka and Sabine stranded there. In the second season, Ahsoka and Sabine go on a journey related to the mysterious Mortis gods and confront the fallen Jedi Baylan Skoll while Thrawn leads the Empire against the New Republic.",
   "premise_from": "section: premise",
   "premise_words": 112,
-  "opening_text": "Ahsoka, also known as Star Wars: Ahsoka, is an American space fantasy television series created by Dave Filoni for the\nAhsoka follows former Jedi apprentice Ahsoka Tano and her allies as they defend the fledgling New Republic against remnants of the Galactic Empire.\nRosario Dawson stars as the title character, reprising her role from The Mandalorian.",
+  "opening_text": "Ahsoka, also known as Star Wars: Ahsoka, is an American space fantasy television series created by Dave Filoni\nAhsoka follows former Jedi apprentice Ahsoka Tano and her allies as they defend the fledgling New Republic against remnants of the Galactic Empire.\nRosario Dawson stars as the title character, reprising her role from The Mandalorian.",
   "opening_parts": [
     {
       "source": "lead",
-      "words": 20,
+      "words": 18,
       "cut": true
     },
     {
@@ -49,19 +49,19 @@
       "cut": false
     }
   ],
-  "opening_words": 56,
+  "opening_words": 54,
   "opening_about": true,
   "opening_leaks": [],
   "lineage": [
     {
       "kind": "based_on",
       "title": "Star Wars",
-      "wikipedia_url": null,
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Star_Wars",
       "by": [
         "George Lucas"
       ],
       "target_type": null,
-      "target_description": null,
+      "target_description": "American media franchise",
       "title_from": null,
       "stated": "Star Wars by George Lucas",
       "sentence": null,
@@ -71,6 +71,23 @@
       "sourced": false,
       "pool_id": null,
       "target_is_show": false
+    },
+    {
+      "kind": "spin_off_of",
+      "title": "The Mandalorian",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/The_Mandalorian",
+      "by": null,
+      "target_type": null,
+      "target_description": "American television series",
+      "title_from": null,
+      "stated": "spin-off from The Mandalorian",
+      "sentence": "It is part of the Star Wars franchise and a spin-off from The Mandalorian (2019–2023), taking place in the same timeframe as that series and its other interconnected spin-offs after the events of the film Return of the Jedi (1983).",
+      "where": [
+        "lead"
+      ],
+      "sourced": false,
+      "pool_id": "disney-plus/the-mandalorian",
+      "target_is_show": true
     },
     {
       "kind": "revival_of",
@@ -92,10 +109,10 @@
     {
       "kind": "part_of_franchise",
       "title": "Star Wars",
-      "wikipedia_url": null,
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Star_Wars",
       "by": null,
       "target_type": "franchise",
-      "target_description": null,
+      "target_description": "American media franchise",
       "title_from": null,
       "stated": "part of the Star Wars franchise",
       "sentence": "It is part of the Star Wars franchise and a spin-off from The Mandalorian (2019–2023), taking place in the same timeframe as that series and its other interconnected spin-offs after the events of the film Return of the Jedi (1983).",
@@ -107,6 +124,7 @@
       "target_is_show": false
     }
   ],
+  "inspired_by_unsourced": [],
   "related": [
     {
       "title": "Star Wars Rebels",
@@ -258,6 +276,10 @@
     "lineage": {
       "tag": "fact",
       "reason": "Only links the infobox or lead states, or a footnoted 'inspired by' further down; each entry carries the words that state it."
+    },
+    "inspired_by_unsourced": {
+      "tag": "fact",
+      "reason": "The lead says 'inspired by' without a footnote, so it is kept out of lineage."
     },
     "related": {
       "tag": "fact",

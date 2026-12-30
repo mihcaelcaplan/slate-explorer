@@ -70,10 +70,10 @@
     {
       "kind": "sequel_to",
       "title": "Jurassic World Camp Cretaceous",
-      "wikipedia_url": null,
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Jurassic_World_Camp_Cretaceous",
       "by": null,
       "target_type": null,
-      "target_description": null,
+      "target_description": "American animated television series",
       "title_from": null,
       "stated": "sequel to Jurassic World Camp Cretaceous",
       "sentence": "It serves as a direct sequel to Jurassic World Camp Cretaceous (2020–2022), and takes place both before and during the events of Jurassic World Dominion (2022).",
@@ -81,16 +81,16 @@
         "lead"
       ],
       "sourced": false,
-      "pool_id": null,
-      "target_is_show": false
+      "pool_id": "netflix/jurassic-world-camp-cretaceous",
+      "target_is_show": true
     },
     {
       "kind": "part_of_franchise",
       "title": "Jurassic Park",
-      "wikipedia_url": null,
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Jurassic_Park_(franchise)",
       "by": null,
       "target_type": "franchise",
-      "target_description": null,
+      "target_description": "American science fiction media franchise",
       "title_from": null,
       "stated": "series in the Jurassic Park franchise",
       "sentence": "Produced by Amblin Entertainment, Universal Television, and DreamWorks Animation Television, it is the second television series in the Jurassic Park franchise.",
@@ -102,15 +102,16 @@
       "target_is_show": false
     }
   ],
+  "inspired_by_unsourced": [],
   "related": [
     {
       "title": "Jurassic World Camp Cretaceous",
-      "wikipedia_url": null,
-      "target_description": null,
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Jurassic_World_Camp_Cretaceous",
+      "target_description": "American animated television series",
       "note": null,
       "field": "related",
       "stated": "Jurassic World Camp Cretaceous",
-      "pool_id": null
+      "pool_id": "netflix/jurassic-world-camp-cretaceous"
     }
   ],
   "lineage_categories": [
@@ -228,6 +229,10 @@
     "lineage": {
       "tag": "fact",
       "reason": "Only links the infobox or lead states, or a footnoted 'inspired by' further down; each entry carries the words that state it."
+    },
+    "inspired_by_unsourced": {
+      "tag": "fact",
+      "reason": "The lead says 'inspired by' without a footnote, so it is kept out of lineage."
     },
     "related": {
       "tag": "fact",

@@ -59,23 +59,6 @@
       "target_is_show": true
     },
     {
-      "kind": "remake_of",
-      "title": "Rebelde Way",
-      "wikipedia_url": "https://en.wikipedia.org/wiki/Rebelde_Way",
-      "by": null,
-      "target_type": "telenovela",
-      "target_description": "Argentine soap opera",
-      "title_from": null,
-      "stated": "remake of the Argentine telenovela Rebelde Way",
-      "sentence": "It is a sequel to the 2004 Mexican telenovela Rebelde, which is in turn a remake of the Argentine telenovela Rebelde Way, by Cris Morena, and is the fifth version produced worldwide.",
-      "where": [
-        "lead"
-      ],
-      "sourced": true,
-      "pool_id": "_targets/rebelde-way",
-      "target_is_show": true
-    },
-    {
       "kind": "sequel_to",
       "title": "Rebelde",
       "wikipedia_url": "https://en.wikipedia.org/wiki/Rebelde",
@@ -93,6 +76,7 @@
       "target_is_show": true
     }
   ],
+  "inspired_by_unsourced": [],
   "related": [
     {
       "title": "Rebelde Way",
@@ -141,8 +125,8 @@
     },
     {
       "title": "Rebelde",
-      "wikipedia_url": null,
-      "target_description": null,
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Rebelde_(Brazilian_TV_series)",
+      "target_description": "Brazilian soap opera",
       "note": "2011",
       "field": "related",
       "stated": "Rebelde (2011)",
@@ -264,6 +248,10 @@
     "lineage": {
       "tag": "fact",
       "reason": "Only links the infobox or lead states, or a footnoted 'inspired by' further down; each entry carries the words that state it."
+    },
+    "inspired_by_unsourced": {
+      "tag": "fact",
+      "reason": "The lead says 'inspired by' without a footnote, so it is kept out of lineage."
     },
     "related": {
       "tag": "fact",

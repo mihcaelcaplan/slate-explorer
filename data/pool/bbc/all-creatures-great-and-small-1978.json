@@ -99,13 +99,11 @@
     },
     {
       "kind": "based_on",
-      "title": null,
-      "wikipedia_url": null,
-      "by": [
-        "Brian Sinclair"
-      ],
-      "target_type": null,
-      "target_description": null,
+      "title": "Brian Sinclair",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Brian_Sinclair_(veterinary_surgeon)",
+      "by": null,
+      "target_type": "life of a person",
+      "target_description": "British veterinarian (1915–1988)",
       "title_from": null,
       "stated": "based on Brian Sinclair",
       "sentence": "Set in the Yorkshire Dales and beginning in the mid-1930s, it stars Christopher Timothy as Herriot, Robert Hardy as Siegfried Farnon (based on Donald Sinclair), the proprietor of the Skeldale House surgery, and Peter Davison as Siegfried's \"little brother\", Tristan (based on Brian Sinclair).",
@@ -115,25 +113,9 @@
       "sourced": false,
       "pool_id": null,
       "target_is_show": false
-    },
-    {
-      "kind": "based_on",
-      "title": null,
-      "wikipedia_url": null,
-      "by": null,
-      "target_type": null,
-      "target_description": null,
-      "title_from": null,
-      "stated": "based on Joan Wight), was initially played by Carol Drinkwater",
-      "sentence": "Herriot's wife, Helen (based on Joan Wight), was initially played by Carol Drinkwater and in the later series by Lynda Bellingham.",
-      "where": [
-        "lead"
-      ],
-      "sourced": false,
-      "pool_id": null,
-      "target_is_show": false
     }
   ],
+  "inspired_by_unsourced": [],
   "related": [
     {
       "title": "All Creatures Great and Small",
@@ -259,6 +241,10 @@
     "lineage": {
       "tag": "fact",
       "reason": "Only links the infobox or lead states, or a footnoted 'inspired by' further down; each entry carries the words that state it."
+    },
+    "inspired_by_unsourced": {
+      "tag": "fact",
+      "reason": "The lead says 'inspired by' without a footnote, so it is kept out of lineage."
     },
     "related": {
       "tag": "fact",

@@ -45,13 +45,13 @@
   "lineage": [
     {
       "kind": "based_on",
-      "title": "John Wyndham",
-      "wikipedia_url": null,
+      "title": "The Day of the Triffids",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/The_Day_of_the_Triffids",
       "by": null,
       "target_type": null,
-      "target_description": null,
+      "target_description": "1951 novel by John Wyndham",
       "title_from": null,
-      "stated": "adaptation of John Wyndham",
+      "stated": "adaptation of John Wyndham's 1951 eponymous novel",
       "sentence": "It is a loose adaptation of John Wyndham's 1951 eponymous novel.",
       "where": [
         "lead"
@@ -61,6 +61,7 @@
       "target_is_show": false
     }
   ],
+  "inspired_by_unsourced": [],
   "related": [],
   "lineage_categories": [
     "Television shows based on British novels",
@@ -178,6 +179,10 @@
     "lineage": {
       "tag": "fact",
       "reason": "Only links the infobox or lead states, or a footnoted 'inspired by' further down; each entry carries the words that state it."
+    },
+    "inspired_by_unsourced": {
+      "tag": "fact",
+      "reason": "The lead says 'inspired by' without a footnote, so it is kept out of lineage."
     },
     "related": {
       "tag": "fact",

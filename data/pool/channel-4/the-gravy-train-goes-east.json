@@ -30,7 +30,7 @@
   "premise_text": "It was the sequel to The Gravy Train. Dorfman (from the first serial) has to assess the chances of the Balkan state of Slaka who want to join the E.C..",
   "premise_from": "section: plot",
   "premise_words": 30,
-  "opening_text": "The Gravy Train Goes East is a British satirical sequel comedy-drama series written and created by Malcolm Bradbury and directed by James Cellan Jones.\nDorfman (from the first serial) has to assess the chances of the Balkan state of Slaka who want to join the E.C..",
+  "opening_text": "The Gravy Train Goes East is a British satirical sequel comedy-drama series written and created by Malcolm Bradbury and directed by James Cellan Jones.\nIt was the sequel to The Gravy Train.\nDorfman (from the first serial) has to assess the chances of the Balkan state of Slaka who want to join the E.C..",
   "opening_parts": [
     {
       "source": "lead",
@@ -39,21 +39,26 @@
     },
     {
       "source": "section: plot",
+      "words": 8,
+      "cut": false
+    },
+    {
+      "source": "section: plot",
       "words": 22,
       "cut": false
     }
   ],
-  "opening_words": 46,
+  "opening_words": 54,
   "opening_about": true,
   "opening_leaks": [],
   "lineage": [
     {
       "kind": "sequel_to",
       "title": "The Gravy Train",
-      "wikipedia_url": null,
+      "wikipedia_url": "https://en.wikipedia.org/wiki/The_Gravy_Train_(TV_series)",
       "by": null,
       "target_type": null,
-      "target_description": null,
+      "target_description": "British television series (1990)",
       "title_from": null,
       "stated": "sequel to the successor, The Gravy Train",
       "sentence": "It was a spiritual, but comical sequel to the successor, The Gravy Train in 1990, the last year.",
@@ -61,10 +66,11 @@
         "lead"
       ],
       "sourced": false,
-      "pool_id": null,
-      "target_is_show": false
+      "pool_id": "channel-4/the-gravy-train",
+      "target_is_show": true
     }
   ],
+  "inspired_by_unsourced": [],
   "related": [
     {
       "title": "The Gravy Train",
@@ -189,6 +195,10 @@
     "lineage": {
       "tag": "fact",
       "reason": "Only links the infobox or lead states, or a footnoted 'inspired by' further down; each entry carries the words that state it."
+    },
+    "inspired_by_unsourced": {
+      "tag": "fact",
+      "reason": "The lead says 'inspired by' without a footnote, so it is kept out of lineage."
     },
     "related": {
       "tag": "fact",

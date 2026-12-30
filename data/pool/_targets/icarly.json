@@ -1,0 +1,93 @@
+{
+  "id": "icarly",
+  "title": "ICarly",
+  "network": "_targets",
+  "networks": [
+    "Nickelodeon"
+  ],
+  "first_release": "2007-09-08",
+  "genres": [
+    "Teen sitcom"
+  ],
+  "format": "American teen sitcom",
+  "wikipedia_url": "https://en.wikipedia.org/wiki/ICarly",
+  "opening_text": "iCarly is an American teen sitcom created by Dan Schneider\nWhen Carly Shay and her best friend Sam Puckett improvise comedy at a school talent show audition, tech-savvy Freddie Benson records it and posts it online without informing them.\nAfter seeing the girls' strong chemistry and banter, the online audience clamors for more, and thus they decide to create and host their own web show called iCarly.\nThe trio find their normal adolescent lives thrown for a loop when they discover that they have become online sensations as their show – which features talent contests, recipes, problem-solving, and random dancing – garners international accolades.",
+  "opening_parts": [
+    {
+      "source": "lead",
+      "words": 10,
+      "cut": true
+    },
+    {
+      "source": "section: premise",
+      "words": 29,
+      "cut": false
+    },
+    {
+      "source": "section: premise",
+      "words": 28,
+      "cut": false
+    },
+    {
+      "source": "section: premise",
+      "words": 37,
+      "cut": false
+    }
+  ],
+  "opening_leaks": [],
+  "named_by": [
+    "paramount-plus/icarly-2021",
+    "paramount-plus/icarly-2021"
+  ],
+  "page": {
+    "title": "ICarly",
+    "url": "https://en.wikipedia.org/w/index.php?oldid=1388904295",
+    "revid": 1388904295,
+    "revised": "2026-11-30T20:34:47Z",
+    "fetched": "2026-12-30",
+    "dump": "2026-12-01"
+  },
+  "licence": "CC BY-SA 4.0, by the contributors to the Wikipedia page listed",
+  "changes": "Markup, links and footnotes removed. Wording unchanged. Whole sentences, except where opening_parts says a sentence was cut short.",
+  "evidence": {
+    "page": {
+      "tag": "fact",
+      "source": "https://en.wikipedia.org/w/index.php?oldid=1388904295",
+      "date": "2026-12-30",
+      "reason": "The source of every field tagged fact."
+    },
+    "title": {
+      "tag": "fact"
+    },
+    "networks": {
+      "tag": "fact"
+    },
+    "first_release": {
+      "tag": "fact"
+    },
+    "genres": {
+      "tag": "fact"
+    },
+    "format": {
+      "tag": "fact"
+    },
+    "wikipedia_url": {
+      "tag": "fact"
+    },
+    "opening_text": {
+      "tag": "fact"
+    },
+    "opening_parts": {
+      "tag": "calculated",
+      "method": "Recorded by scripts/pool/b while copying the text."
+    },
+    "opening_leaks": {
+      "tag": "calculated",
+      "method": "Word list in scripts/pool/b/parse.py."
+    },
+    "named_by": {
+      "tag": "calculated",
+      "method": "Records in this pool whose lineage names this show."
+    }
+  }
+}

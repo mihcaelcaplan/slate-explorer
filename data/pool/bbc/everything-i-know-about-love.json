@@ -51,25 +51,9 @@
       "target_description": "2018 memoir by Dolly Alderton",
       "title_from": null,
       "stated": "Everything I Know About Love by Dolly Alderton",
-      "sentence": null,
-      "where": [
-        "infobox"
-      ],
-      "sourced": false,
-      "pool_id": null,
-      "target_is_show": false
-    },
-    {
-      "kind": "based_on",
-      "title": "Dolly Alderton",
-      "wikipedia_url": null,
-      "by": null,
-      "target_type": null,
-      "target_description": null,
-      "title_from": null,
-      "stated": "based on Dolly Alderton",
       "sentence": "Everything I Know About Love is a British comedy-drama television series based on Dolly Alderton's fictionalised memoir of the same name, adapted by Alderton herself and produced by Working Title Television for BBC One and Peacock.",
       "where": [
+        "infobox",
         "lead"
       ],
       "sourced": false,
@@ -77,6 +61,7 @@
       "target_is_show": false
     }
   ],
+  "inspired_by_unsourced": [],
   "related": [],
   "lineage_categories": [
     "Television shows based on British novels"
@@ -193,6 +178,10 @@
       "tag": "fact",
       "reason": "Only links the infobox or lead states, or a footnoted 'inspired by' further down; each entry carries the words that state it."
     },
+    "inspired_by_unsourced": {
+      "tag": "fact",
+      "reason": "The lead says 'inspired by' without a footnote, so it is kept out of lineage."
+    },
     "related": {
       "tag": "fact",
       "reason": "Infobox 'related' and 'followed by': Wikipedia gives no direction, so these are not parents."
@@ -206,7 +195,5 @@
       "method": "A title from lineage appears in that text. Mask it before testing a parent finder."
     }
   },
-  "parent_named_in": [
-    "opening_text"
-  ]
+  "parent_named_in": []
 }

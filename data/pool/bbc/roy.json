@@ -75,6 +75,7 @@
       "target_is_show": false
     }
   ],
+  "inspired_by_unsourced": [],
   "related": [
     {
       "title": "Badly Drawn Roy (2006)",
@@ -87,17 +88,17 @@
     },
     {
       "title": "The Roy Files",
-      "wikipedia_url": null,
+      "wikipedia_url": "https://en.wikipedia.org/wiki/The_Roy_Files",
       "target_description": null,
       "note": "2015–16",
       "field": "related",
       "stated": "The Roy Files (2015–16)",
-      "pool_id": null
+      "pool_id": "bbc/the-roy-files"
     },
     {
       "title": "Little Roy",
-      "wikipedia_url": null,
-      "target_description": null,
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Little_Roy_(TV_series)",
+      "target_description": "Animated television series by Rob Burke and Ronan Burke",
       "note": "2016–17",
       "field": "related",
       "stated": "Little Roy (2016–17)",
@@ -218,6 +219,10 @@
     "lineage": {
       "tag": "fact",
       "reason": "Only links the infobox or lead states, or a footnoted 'inspired by' further down; each entry carries the words that state it."
+    },
+    "inspired_by_unsourced": {
+      "tag": "fact",
+      "reason": "The lead says 'inspired by' without a footnote, so it is kept out of lineage."
     },
     "related": {
       "tag": "fact",

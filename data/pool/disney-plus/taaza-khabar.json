@@ -31,7 +31,7 @@
   "premise_text": "Taaza Khabar follows the story of Vasant \"Vasya\" Gawade, a sanitation worker in Mumbai whose life takes an unexpected turn when he acquires a mystical power that allows him to receive news before it happens. In Season 1, Vasya initially uses this ability for personal gain, seeking to escape his life of poverty and uplift his loved ones. However, as his fortunes rise, he becomes entangled in a dangerous world of crime, ambition, and betrayal, learning that power comes with unforeseen consequences.\n\nIn Season 2, Vasya faces fallout of his actions from the previous season. With enemies closing in and his relationships unraveling, he struggles to maintain control over his destiny and the power that once seemed like a blessing. As his world grows darker and more treacherous, Vasya is forced to confront difficult choices about loyalty, morality, and the true cost of altering fate.",
   "premise_from": "section: premise",
   "premise_words": 145,
-  "opening_text": "Taaza Khabar is an Indian comedy thriller television series on Disney+ Hotstar.\nTaaza Khabar follows the story of Vasant \"Vasya\" Gawade, a sanitation worker in Mumbai whose life takes an unexpected turn when he acquires a mystical power that allows him to receive news before it happens.",
+  "opening_text": "Taaza Khabar is an Indian comedy thriller television series on Disney+ Hotstar.\nTaaza Khabar follows the story of Vasant \"Vasya\" Gawade, a sanitation worker in Mumbai whose life takes an unexpected turn when he acquires a mystical power that allows him to receive news before it happens.\nIn Season 1, Vasya initially uses this ability for personal gain, seeking to escape his life of poverty and uplift his loved ones.\nHowever, as his fortunes rise, he becomes entangled in a dangerous world of crime, ambition, and betrayal, learning that power comes with unforeseen consequences.",
   "opening_parts": [
     {
       "source": "lead",
@@ -42,12 +42,25 @@
       "source": "section: premise",
       "words": 35,
       "cut": false
+    },
+    {
+      "source": "section: premise",
+      "words": 23,
+      "cut": false
+    },
+    {
+      "source": "section: premise",
+      "words": 24,
+      "cut": false
     }
   ],
-  "opening_words": 47,
+  "opening_words": 94,
   "opening_about": true,
-  "opening_leaks": [],
+  "opening_leaks": [
+    "season"
+  ],
   "lineage": [],
+  "inspired_by_unsourced": [],
   "related": [],
   "lineage_categories": [],
   "page": {
@@ -160,6 +173,10 @@
     "lineage": {
       "tag": "fact",
       "reason": "Only links the infobox or lead states, or a footnoted 'inspired by' further down; each entry carries the words that state it."
+    },
+    "inspired_by_unsourced": {
+      "tag": "fact",
+      "reason": "The lead says 'inspired by' without a footnote, so it is kept out of lineage."
     },
     "related": {
       "tag": "fact",

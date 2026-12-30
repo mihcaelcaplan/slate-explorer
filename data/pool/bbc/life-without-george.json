@@ -26,21 +26,27 @@
   "animated": false,
   "non_english": false,
   "wikipedia_url": "https://en.wikipedia.org/wiki/Life_Without_George",
-  "premise_text": null,
-  "premise_from": null,
-  "premise_words": 0,
-  "opening_text": "Life Without George is a BBC comedy series created and written by Penny Croft (Val Hudson also wrote part of some episodes).",
+  "premise_text": "Starring Carol Royle and Simon Cadell, it centred on a young woman's struggle to adapt to life after being left by her partner, George.",
+  "premise_from": "lead",
+  "premise_words": 24,
+  "opening_text": "Life Without George is a BBC comedy series created and written by Penny Croft (Val Hudson also wrote part of some episodes).\nStarring Carol Royle and Simon Cadell, it centred on a young woman's struggle to adapt to life after being left by her partner, George.",
   "opening_parts": [
     {
       "source": "lead",
       "words": 22,
       "cut": false
+    },
+    {
+      "source": "lead",
+      "words": 24,
+      "cut": false
     }
   ],
-  "opening_words": 22,
-  "opening_about": false,
+  "opening_words": 46,
+  "opening_about": true,
   "opening_leaks": [],
   "lineage": [],
+  "inspired_by_unsourced": [],
   "related": [],
   "lineage_categories": [],
   "page": {
@@ -120,8 +126,7 @@
       "method": "True when the infobox names languages and English is not one of them."
     },
     "premise_text": {
-      "tag": "fact",
-      "reason": "The page has no premise section and no lead sentence that says what the show is about."
+      "tag": "fact"
     },
     "opening_text": {
       "tag": "fact",
@@ -154,6 +159,10 @@
     "lineage": {
       "tag": "fact",
       "reason": "Only links the infobox or lead states, or a footnoted 'inspired by' further down; each entry carries the words that state it."
+    },
+    "inspired_by_unsourced": {
+      "tag": "fact",
+      "reason": "The lead says 'inspired by' without a footnote, so it is kept out of lineage."
     },
     "related": {
       "tag": "fact",

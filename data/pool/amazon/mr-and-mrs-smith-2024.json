@@ -69,6 +69,14 @@
       "target_is_show": false
     }
   ],
+  "inspired_by_unsourced": [
+    {
+      "title": "Mr. & Mrs. Smith",
+      "sentence": "It is inspired by the 2005 film Mr. & Mrs. Smith written by Simon Kinberg, although instead of following a married couple of competing spies like the film, the series stars Glover and Maya Erskine as two strangers paired up as a duo of spies who must live undercover as a married couple; instead of real names, John and Jane Smith are aliases given to the characters and the other agents working for the same organization.",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Mr._&_Mrs._Smith_(2005_film)",
+      "pool_id": null
+    }
+  ],
   "related": [],
   "lineage_categories": [
     "Live action television shows based on films"
@@ -183,6 +191,10 @@
     "lineage": {
       "tag": "fact",
       "reason": "Only links the infobox or lead states, or a footnoted 'inspired by' further down; each entry carries the words that state it."
+    },
+    "inspired_by_unsourced": {
+      "tag": "fact",
+      "reason": "The lead says 'inspired by' without a footnote, so it is kept out of lineage."
     },
     "related": {
       "tag": "fact",

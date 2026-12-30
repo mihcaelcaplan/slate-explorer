@@ -53,29 +53,13 @@
       "by": [
         "Jane Austen"
       ],
-      "target_type": null,
+      "target_type": "novel",
       "target_description": "1814 novel by Jane Austen",
       "title_from": null,
       "stated": "Mansfield Park by Jane Austen",
-      "sentence": null,
-      "where": [
-        "infobox"
-      ],
-      "sourced": false,
-      "pool_id": null,
-      "target_is_show": false
-    },
-    {
-      "kind": "based_on",
-      "title": "Jane Austen",
-      "wikipedia_url": null,
-      "by": null,
-      "target_type": null,
-      "target_description": null,
-      "title_from": null,
-      "stated": "adapted from Jane Austen",
       "sentence": "Mansfield Park is a 1983 British six-part television drama serial, made by the BBC, and adapted from Jane Austen's 1814 novel of the same name.",
       "where": [
+        "infobox",
         "lead"
       ],
       "sourced": false,
@@ -83,6 +67,7 @@
       "target_is_show": false
     }
   ],
+  "inspired_by_unsourced": [],
   "related": [],
   "lineage_categories": [
     "Television shows based on works by Jane Austen"
@@ -198,6 +183,10 @@
       "tag": "fact",
       "reason": "Only links the infobox or lead states, or a footnoted 'inspired by' further down; each entry carries the words that state it."
     },
+    "inspired_by_unsourced": {
+      "tag": "fact",
+      "reason": "The lead says 'inspired by' without a footnote, so it is kept out of lineage."
+    },
     "related": {
       "tag": "fact",
       "reason": "Infobox 'related' and 'followed by': Wikipedia gives no direction, so these are not parents."
@@ -211,8 +200,5 @@
       "method": "A title from lineage appears in that text. Mask it before testing a parent finder."
     }
   },
-  "parent_named_in": [
-    "opening_text",
-    "premise_text"
-  ]
+  "parent_named_in": []
 }

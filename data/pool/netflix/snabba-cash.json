@@ -31,11 +31,16 @@
   "premise_text": "In Season 1, Leya (Evin Ahmad), a single mother of Middle Eastern ancestry, is desperate for startup funding for an artificial intelligence firm she founded. Leya, like many others in the mostly immigrant housing developments where she resides, has few alternatives. She believes her only option is to borrow money from her drug-dealing brother-in-law Ravy (Dada Fungula Bozela), which jeopardises her future when he becomes a partner in her company.\n\nSeason 2 takes place one year later. Leya is pushing her startup towards a public offering while Ravy battles a ruthless new competitor for control of the drug trade. Leya's connections with the underworld continue to threaten her successful business career.",
   "premise_from": "section: synopsis",
   "premise_words": 111,
-  "opening_text": "Snabba Cash is a 2021 Swedish television series written by Jens Lapidus and Oskar Söderlund (screenwriter) and directed by Jesper Ganslandt.\nLeya, like many others in the mostly immigrant housing developments where she resides, has few alternatives.\nShe believes her only option is to borrow money from her drug-dealing brother-in-law Ravy (Dada Fungula Bozela), which jeopardises her future when he becomes a partner in her company.",
+  "opening_text": "Snabba Cash is a 2021 Swedish television series written by Jens Lapidus and Oskar Söderlund (screenwriter) and directed by Jesper Ganslandt.\nIn Season 1, Leya (Evin Ahmad), a single mother of Middle Eastern ancestry, is desperate for startup funding for an artificial intelligence firm she founded.\nLeya, like many others in the mostly immigrant housing developments where she resides, has few alternatives.\nShe believes her only option is to borrow money from her drug-dealing brother-in-law Ravy (Dada Fungula Bozela), which jeopardises her future when he becomes a partner in her company.",
   "opening_parts": [
     {
       "source": "lead",
       "words": 21,
+      "cut": false
+    },
+    {
+      "source": "section: synopsis",
+      "words": 25,
       "cut": false
     },
     {
@@ -49,9 +54,11 @@
       "cut": false
     }
   ],
-  "opening_words": 66,
+  "opening_words": 91,
   "opening_about": true,
-  "opening_leaks": [],
+  "opening_leaks": [
+    "season"
+  ],
   "lineage": [
     {
       "kind": "based_on",
@@ -71,6 +78,7 @@
       "target_is_show": false
     }
   ],
+  "inspired_by_unsourced": [],
   "related": [],
   "lineage_categories": [
     "Television shows based on Swedish novels"
@@ -185,6 +193,10 @@
     "lineage": {
       "tag": "fact",
       "reason": "Only links the infobox or lead states, or a footnoted 'inspired by' further down; each entry carries the words that state it."
+    },
+    "inspired_by_unsourced": {
+      "tag": "fact",
+      "reason": "The lead says 'inspired by' without a footnote, so it is kept out of lineage."
     },
     "related": {
       "tag": "fact",

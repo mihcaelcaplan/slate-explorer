@@ -58,8 +58,26 @@
       "sourced": false,
       "pool_id": null,
       "target_is_show": false
+    },
+    {
+      "kind": "remake_of",
+      "title": "The Confidence Man JP",
+      "wikipedia_url": null,
+      "by": null,
+      "target_type": "series",
+      "target_description": null,
+      "title_from": null,
+      "stated": "remake of the original Japanese 2018 drama, The Confidence Man JP",
+      "sentence": "A remake of the original Japanese 2018 drama, The Confidence Man JP, the series follows three con artists who devise elaborate and unconventional schemes to exploit individuals driven by greed, set against the backdrop of the real estate and financial sectors.",
+      "where": [
+        "lead"
+      ],
+      "sourced": true,
+      "pool_id": null,
+      "target_is_show": false
     }
   ],
+  "inspired_by_unsourced": [],
   "related": [
     {
       "title": "The Confidence Man JP",
@@ -185,6 +203,10 @@
     "lineage": {
       "tag": "fact",
       "reason": "Only links the infobox or lead states, or a footnoted 'inspired by' further down; each entry carries the words that state it."
+    },
+    "inspired_by_unsourced": {
+      "tag": "fact",
+      "reason": "The lead says 'inspired by' without a footnote, so it is kept out of lineage."
     },
     "related": {
       "tag": "fact",

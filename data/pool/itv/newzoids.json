@@ -30,7 +30,7 @@
   "premise_text": "However, it differed in that each puppet featured no moveable eyes or mouths, as these were applied with the use of CGI during editing. Newzoids featured the voice actors Jon Culshaw, Debra Stephenson and Lewis MacLeod, all from the BBC Radio 4 comedy Dead Ringers, and featured satirical appearances by Nigel Farage, Boris Johnson, Jeremy Clarkson and Prince George of Cambridge.",
   "premise_from": "lead",
   "premise_words": 61,
-  "opening_text": "Newzoids is a British topical satirical sketch show, which was co-produced by Citrus Television and Factory for ITV\nHowever, it differed in that each puppet featured no moveable eyes or mouths, as these were applied with the use of CGI during editing.\nNewzoids featured the voice actors Jon Culshaw, Debra Stephenson and Lewis MacLeod, all from the BBC Radio 4 comedy Dead Ringers, and featured satirical appearances by Nigel Farage, Boris Johnson, Jeremy Clarkson and Prince George of Cambridge.",
+  "opening_text": "Newzoids is a British topical satirical sketch show, which was co-produced by Citrus Television and Factory for ITV\nNewzoids featured the voice actors Jon Culshaw, Debra Stephenson and Lewis MacLeod, all from the BBC Radio 4 comedy Dead Ringers, and featured satirical appearances by Nigel Farage, Boris Johnson, Jeremy Clarkson and Prince George of Cambridge.",
   "opening_parts": [
     {
       "source": "lead",
@@ -39,19 +39,15 @@
     },
     {
       "source": "lead",
-      "words": 24,
-      "cut": false
-    },
-    {
-      "source": "lead",
       "words": 37,
       "cut": false
     }
   ],
-  "opening_words": 79,
+  "opening_words": 55,
   "opening_about": true,
   "opening_leaks": [],
   "lineage": [],
+  "inspired_by_unsourced": [],
   "related": [
     {
       "title": "Spitting Image",
@@ -73,12 +69,12 @@
     },
     {
       "title": "Headcases",
-      "wikipedia_url": null,
-      "target_description": null,
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Headcases",
+      "target_description": "2008 television series",
       "note": null,
       "field": "related",
       "stated": "Headcases",
-      "pool_id": null
+      "pool_id": "itv/headcases"
     },
     {
       "title": "Dead Ringers",
@@ -201,6 +197,10 @@
     "lineage": {
       "tag": "fact",
       "reason": "Only links the infobox or lead states, or a footnoted 'inspired by' further down; each entry carries the words that state it."
+    },
+    "inspired_by_unsourced": {
+      "tag": "fact",
+      "reason": "The lead says 'inspired by' without a footnote, so it is kept out of lineage."
     },
     "related": {
       "tag": "fact",

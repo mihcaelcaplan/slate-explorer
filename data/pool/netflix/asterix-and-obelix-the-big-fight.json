@@ -72,10 +72,10 @@
     {
       "kind": "based_on",
       "title": "Asterix",
-      "wikipedia_url": null,
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Asterix",
       "by": null,
       "target_type": "franchise",
-      "target_description": null,
+      "target_description": "Series of French comic albums",
       "title_from": null,
       "stated": "based on the Asterix",
       "sentence": "Asterix and Obelix: The Big Fight (French: Astérix et Obélix: Le Combat des chefs) is a French 3D animated miniseries based on the Asterix franchise and consisting of five episodes, created by Alain Chabat, Benoît Oullion, and Pierre-Alain Bloch, and directed by Chabat and Fabrice Joubert.",
@@ -87,6 +87,7 @@
       "target_is_show": false
     }
   ],
+  "inspired_by_unsourced": [],
   "related": [],
   "lineage_categories": [
     "Television series based on French comics"
@@ -203,6 +204,10 @@
     "lineage": {
       "tag": "fact",
       "reason": "Only links the infobox or lead states, or a footnoted 'inspired by' further down; each entry carries the words that state it."
+    },
+    "inspired_by_unsourced": {
+      "tag": "fact",
+      "reason": "The lead says 'inspired by' without a footnote, so it is kept out of lineage."
     },
     "related": {
       "tag": "fact",

@@ -55,9 +55,25 @@
       "target_description": "UK sci-fi comedy radio series, 1978–2018",
       "title_from": null,
       "stated": "The Hitchhiker's Guide to the Galaxy by Douglas Adams",
+      "sentence": null,
+      "where": [
+        "infobox"
+      ],
+      "sourced": false,
+      "pool_id": null,
+      "target_is_show": false
+    },
+    {
+      "kind": "based_on",
+      "title": "The Hitchhiker's Guide to the Galaxy",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/The_Hitchhiker's_Guide_to_the_Galaxy",
+      "by": null,
+      "target_type": null,
+      "target_description": "Science fiction series",
+      "title_from": null,
+      "stated": "adaptation of Douglas Adams' The Hitchhiker's Guide to the Galaxy",
       "sentence": "The Hitchhiker's Guide to the Galaxy is a BBC television adaptation of Douglas Adams' The Hitchhiker's Guide to the Galaxy which aired between 5 January and 9 February 1981 on BBC2 in the United Kingdom.",
       "where": [
-        "infobox",
         "lead"
       ],
       "sourced": false,
@@ -65,6 +81,7 @@
       "target_is_show": false
     }
   ],
+  "inspired_by_unsourced": [],
   "related": [
     {
       "title": "The Hitchhiker's Guide to the Galaxy",
@@ -191,6 +208,10 @@
     "lineage": {
       "tag": "fact",
       "reason": "Only links the infobox or lead states, or a footnoted 'inspired by' further down; each entry carries the words that state it."
+    },
+    "inspired_by_unsourced": {
+      "tag": "fact",
+      "reason": "The lead says 'inspired by' without a footnote, so it is kept out of lineage."
     },
     "related": {
       "tag": "fact",

@@ -62,12 +62,12 @@
     {
       "kind": "based_on",
       "title": "11/22/63",
-      "wikipedia_url": null,
+      "wikipedia_url": "https://en.wikipedia.org/wiki/11/22/63",
       "by": [
         "Stephen King"
       ],
       "target_type": "novel",
-      "target_description": null,
+      "target_description": "2011 novel by Stephen King",
       "title_from": null,
       "stated": "11/22/63 by Stephen King",
       "sentence": "11.22.63 is an American science fiction thriller television miniseries based on the 2011 novel 11/22/63 by Stephen King, and consisting of eight episodes, in which a time traveler (portrayed by James Franco) attempts to stop the assassination of John F. Kennedy.",
@@ -80,6 +80,7 @@
       "target_is_show": false
     }
   ],
+  "inspired_by_unsourced": [],
   "related": [],
   "lineage_categories": [
     "Television shows based on works by Stephen King"
@@ -195,6 +196,10 @@
     "lineage": {
       "tag": "fact",
       "reason": "Only links the infobox or lead states, or a footnoted 'inspired by' further down; each entry carries the words that state it."
+    },
+    "inspired_by_unsourced": {
+      "tag": "fact",
+      "reason": "The lead says 'inspired by' without a footnote, so it is kept out of lineage."
     },
     "related": {
       "tag": "fact",

@@ -27,10 +27,10 @@
   "animated": false,
   "non_english": false,
   "wikipedia_url": "https://en.wikipedia.org/wiki/Maelstrom_(TV_series)",
-  "premise_text": "She finds herself involved in the mysterious dealings of the family of her deceased benefactor—and that someone is out to kill her.",
+  "premise_text": "Maelstrom was essentially a thriller series, centring on a young woman who travels to Norway to claim an inheritance. She finds herself involved in the mysterious dealings of the family of her deceased benefactor—and that someone is out to kill her.",
   "premise_from": "lead",
-  "premise_words": 22,
-  "opening_text": "Maelstrom is a six-part BBC television drama\nShe finds herself involved in the mysterious dealings of the family of her deceased benefactor—and that someone is out to kill her.",
+  "premise_words": 41,
+  "opening_text": "Maelstrom is a six-part BBC television drama\nMaelstrom was essentially a thriller series, centring on a young woman who travels to Norway to claim an inheritance.\nShe finds herself involved in the mysterious dealings of the family of her deceased benefactor—and that someone is out to kill her.",
   "opening_parts": [
     {
       "source": "lead",
@@ -39,14 +39,20 @@
     },
     {
       "source": "lead",
+      "words": 19,
+      "cut": false
+    },
+    {
+      "source": "lead",
       "words": 22,
       "cut": false
     }
   ],
-  "opening_words": 29,
+  "opening_words": 48,
   "opening_about": true,
   "opening_leaks": [],
   "lineage": [],
+  "inspired_by_unsourced": [],
   "related": [],
   "lineage_categories": [],
   "page": {
@@ -159,6 +165,10 @@
     "lineage": {
       "tag": "fact",
       "reason": "Only links the infobox or lead states, or a footnoted 'inspired by' further down; each entry carries the words that state it."
+    },
+    "inspired_by_unsourced": {
+      "tag": "fact",
+      "reason": "The lead says 'inspired by' without a footnote, so it is kept out of lineage."
     },
     "related": {
       "tag": "fact",

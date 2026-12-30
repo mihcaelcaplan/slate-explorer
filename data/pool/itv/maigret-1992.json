@@ -59,25 +59,9 @@
       "sourced": false,
       "pool_id": null,
       "target_is_show": false
-    },
-    {
-      "kind": "based_on",
-      "title": null,
-      "wikipedia_url": null,
-      "by": null,
-      "target_type": "books",
-      "target_description": null,
-      "title_from": null,
-      "stated": "adaptation of the books by Georges Simenon",
-      "sentence": "It is an adaptation of the books by Georges Simenon featuring his fictional French detective Jules Maigret.",
-      "where": [
-        "lead"
-      ],
-      "sourced": true,
-      "pool_id": null,
-      "target_is_show": false
     }
   ],
+  "inspired_by_unsourced": [],
   "related": [],
   "lineage_categories": [
     "Television shows based on Belgian novels",
@@ -194,6 +178,10 @@
     "lineage": {
       "tag": "fact",
       "reason": "Only links the infobox or lead states, or a footnoted 'inspired by' further down; each entry carries the words that state it."
+    },
+    "inspired_by_unsourced": {
+      "tag": "fact",
+      "reason": "The lead says 'inspired by' without a footnote, so it is kept out of lineage."
     },
     "related": {
       "tag": "fact",

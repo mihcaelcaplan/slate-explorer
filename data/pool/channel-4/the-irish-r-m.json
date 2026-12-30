@@ -50,7 +50,7 @@
   "lineage": [
     {
       "kind": "based_on",
-      "title": "Irish R.M",
+      "title": "Irish R.M.",
       "wikipedia_url": null,
       "by": [
         "Somerville and Ross"
@@ -66,25 +66,9 @@
       "sourced": false,
       "pool_id": null,
       "target_is_show": false
-    },
-    {
-      "kind": "based_on",
-      "title": null,
-      "wikipedia_url": null,
-      "by": null,
-      "target_type": "trilogy",
-      "target_description": null,
-      "title_from": null,
-      "stated": "based on a trilogy of books by the Anglo-Irish",
-      "sentence": "The Irish R.M. is an Irish-British television comedy-drama series based on a trilogy of books by the Anglo-Irish novelists Somerville and Ross.",
-      "where": [
-        "lead"
-      ],
-      "sourced": false,
-      "pool_id": null,
-      "target_is_show": false
     }
   ],
+  "inspired_by_unsourced": [],
   "related": [],
   "lineage_categories": [],
   "page": {
@@ -197,6 +181,10 @@
     "lineage": {
       "tag": "fact",
       "reason": "Only links the infobox or lead states, or a footnoted 'inspired by' further down; each entry carries the words that state it."
+    },
+    "inspired_by_unsourced": {
+      "tag": "fact",
+      "reason": "The lead says 'inspired by' without a footnote, so it is kept out of lineage."
     },
     "related": {
       "tag": "fact",

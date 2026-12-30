@@ -74,11 +74,13 @@
       "kind": "based_on",
       "title": "Light as a Feather",
       "wikipedia_url": null,
-      "by": null,
-      "target_type": "television series",
+      "by": [
+        "Zoe Aarsen"
+      ],
+      "target_type": null,
       "target_description": null,
       "title_from": "the page says 'of the same name'",
-      "stated": "of the same name",
+      "stated": "based on the book of the same name",
       "sentence": "Light as a Feather is an American supernatural thriller television series, based on the book of the same name by Zoe Aarsen, that premiered on October 12, 2018, on Hulu.",
       "where": [
         "lead"
@@ -88,6 +90,7 @@
       "target_is_show": false
     }
   ],
+  "inspired_by_unsourced": [],
   "related": [],
   "lineage_categories": [
     "Television shows based on American novels"
@@ -202,6 +205,10 @@
     "lineage": {
       "tag": "fact",
       "reason": "Only links the infobox or lead states, or a footnoted 'inspired by' further down; each entry carries the words that state it."
+    },
+    "inspired_by_unsourced": {
+      "tag": "fact",
+      "reason": "The lead says 'inspired by' without a footnote, so it is kept out of lineage."
     },
     "related": {
       "tag": "fact",

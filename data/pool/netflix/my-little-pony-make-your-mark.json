@@ -67,6 +67,7 @@
       "target_is_show": false
     }
   ],
+  "inspired_by_unsourced": [],
   "related": [
     {
       "title": "My Little Pony: A New Generation",
@@ -97,8 +98,8 @@
     },
     {
       "title": "My Little Pony: Friendship Is Magic",
-      "wikipedia_url": null,
-      "target_description": null,
+      "wikipedia_url": "https://en.wikipedia.org/wiki/My_Little_Pony:_Friendship_Is_Magic",
+      "target_description": "American-Canadian animated series",
       "note": "2010–2019",
       "field": "related",
       "stated": "My Little Pony: Friendship Is Magic (2010–2019)",
@@ -227,6 +228,10 @@
     "lineage": {
       "tag": "fact",
       "reason": "Only links the infobox or lead states, or a footnoted 'inspired by' further down; each entry carries the words that state it."
+    },
+    "inspired_by_unsourced": {
+      "tag": "fact",
+      "reason": "The lead says 'inspired by' without a footnote, so it is kept out of lineage."
     },
     "related": {
       "tag": "fact",

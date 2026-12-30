@@ -1,0 +1,83 @@
+{
+  "id": "star-trek-the-animated-series",
+  "title": "Star Trek: The Animated Series",
+  "network": "_targets",
+  "networks": [
+    "NBC"
+  ],
+  "first_release": "1973-09-08",
+  "genres": [
+    "Adventure",
+    "Science fiction"
+  ],
+  "format": "American animated science fiction television series",
+  "wikipedia_url": "https://en.wikipedia.org/wiki/Star_Trek:_The_Animated_Series",
+  "opening_text": "Star Trek (commonly referred to as Star Trek: The Animated Series or TAS) is an American animated science fiction television series created by Gene Roddenberry.\nThis resulted in Roddenberry's decision to continue the series in animated form, with the medium allowing for spectacular imagery and non-humanoid aliens the original series could not practically depict.",
+  "opening_parts": [
+    {
+      "source": "lead",
+      "words": 25,
+      "cut": false
+    },
+    {
+      "source": "lead",
+      "words": 29,
+      "cut": false
+    }
+  ],
+  "opening_leaks": [],
+  "named_by": [
+    "paramount-plus/star-trek-very-short-treks"
+  ],
+  "page": {
+    "title": "Star Trek: The Animated Series",
+    "url": "https://en.wikipedia.org/w/index.php?oldid=1388905025",
+    "revid": 1388905025,
+    "revised": "2026-11-30T20:39:55Z",
+    "fetched": "2026-12-30",
+    "dump": "2026-12-01"
+  },
+  "licence": "CC BY-SA 4.0, by the contributors to the Wikipedia page listed",
+  "changes": "Markup, links and footnotes removed. Wording unchanged. Whole sentences, except where opening_parts says a sentence was cut short.",
+  "evidence": {
+    "page": {
+      "tag": "fact",
+      "source": "https://en.wikipedia.org/w/index.php?oldid=1388905025",
+      "date": "2026-12-30",
+      "reason": "The source of every field tagged fact."
+    },
+    "title": {
+      "tag": "fact"
+    },
+    "networks": {
+      "tag": "fact"
+    },
+    "first_release": {
+      "tag": "fact"
+    },
+    "genres": {
+      "tag": "fact"
+    },
+    "format": {
+      "tag": "fact"
+    },
+    "wikipedia_url": {
+      "tag": "fact"
+    },
+    "opening_text": {
+      "tag": "fact"
+    },
+    "opening_parts": {
+      "tag": "calculated",
+      "method": "Recorded by scripts/pool/b while copying the text."
+    },
+    "opening_leaks": {
+      "tag": "calculated",
+      "method": "Word list in scripts/pool/b/parse.py."
+    },
+    "named_by": {
+      "tag": "calculated",
+      "method": "Records in this pool whose lineage names this show."
+    }
+  }
+}

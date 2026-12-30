@@ -29,11 +29,16 @@
   "premise_text": "The film was directed by Stephen Frears and stars Ian McKellen as Walter, a man with learning difficulties. The story focuses initially on his youth in which his parents attempt, with little success, to have him adapt into the conditions of a \"normal\" life. Walter's father dies, followed soon after by his mother. The social services bureaucracy then place him in a psychiatric institution. Walter is molested by another patient, witnesses the murder of a patient by another patient having a breakdown and remains in the institution for the rest of the film.",
   "premise_from": "section: plot",
   "premise_words": 93,
-  "opening_text": "Walter is a British television drama directed by Stephen Frears and starring Ian McKellen, Barbara Jefford, Tony Melody, David Ryall, Keith Allen, Paula Tilbrook, and Jim Broadbent.\nThe story focuses initially on his youth in which his parents attempt, with little success, to have him adapt into the conditions of a \"normal\" life.\nWalter's father dies, followed soon after by his mother.\nThe social services bureaucracy then place him in a psychiatric institution.",
+  "opening_text": "Walter is a British television drama directed by Stephen Frears and starring Ian McKellen, Barbara Jefford, Tony Melody, David Ryall, Keith Allen, Paula Tilbrook, and Jim Broadbent.\nThe film was directed by Stephen Frears and stars Ian McKellen as Walter, a man with learning difficulties.\nThe story focuses initially on his youth in which his parents attempt, with little success, to have him adapt into the conditions of a \"normal\" life.\nWalter's father dies, followed soon after by his mother.",
   "opening_parts": [
     {
       "source": "lead",
       "words": 27,
+      "cut": false
+    },
+    {
+      "source": "section: plot",
+      "words": 18,
       "cut": false
     },
     {
@@ -45,14 +50,9 @@
       "source": "section: plot",
       "words": 9,
       "cut": false
-    },
-    {
-      "source": "section: plot",
-      "words": 11,
-      "cut": false
     }
   ],
-  "opening_words": 73,
+  "opening_words": 80,
   "opening_about": true,
   "opening_leaks": [],
   "lineage": [
@@ -63,7 +63,7 @@
       "by": [
         "David Cook"
       ],
-      "target_type": "novel",
+      "target_type": null,
       "target_description": null,
       "title_from": null,
       "stated": "Walter by David Cook",
@@ -77,6 +77,7 @@
       "target_is_show": false
     }
   ],
+  "inspired_by_unsourced": [],
   "related": [],
   "lineage_categories": [],
   "page": {
@@ -191,6 +192,10 @@
     "lineage": {
       "tag": "fact",
       "reason": "Only links the infobox or lead states, or a footnoted 'inspired by' further down; each entry carries the words that state it."
+    },
+    "inspired_by_unsourced": {
+      "tag": "fact",
+      "reason": "The lead says 'inspired by' without a footnote, so it is kept out of lineage."
     },
     "related": {
       "tag": "fact",

@@ -49,12 +49,10 @@
     {
       "kind": "based_on",
       "title": "Just One Look",
-      "wikipedia_url": null,
-      "by": [
-        "Harlan Coben"
-      ],
-      "target_type": null,
-      "target_description": null,
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Just_One_Look_(novel)",
+      "by": null,
+      "target_type": "novel",
+      "target_description": "Novel by Harlan Coben",
       "title_from": null,
       "stated": "Just One Look by Harlan Coben",
       "sentence": "Just One Look is a 2025 Polish crime thriller television series based on Harlan Coben's 2004 novel of the same name.",
@@ -67,6 +65,7 @@
       "target_is_show": false
     }
   ],
+  "inspired_by_unsourced": [],
   "related": [],
   "lineage_categories": [
     "Television shows based on works by Harlan Coben"
@@ -182,6 +181,10 @@
     "lineage": {
       "tag": "fact",
       "reason": "Only links the infobox or lead states, or a footnoted 'inspired by' further down; each entry carries the words that state it."
+    },
+    "inspired_by_unsourced": {
+      "tag": "fact",
+      "reason": "The lead says 'inspired by' without a footnote, so it is kept out of lineage."
     },
     "related": {
       "tag": "fact",

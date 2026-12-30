@@ -22,10 +22,12 @@ HBO or Apple first, US channel first (pool A), pages about a book or franchise t
 - `title_from` is set when the page says "the novel of the same name", so the title is the show's own.
 - `target_description` is Wikipedia's short description of the target page. Links to places, professions, channels and so on are dropped by it.
 - `part_of_franchise` is kin, not a parent. `related` comes without a direction and is kept outside `lineage`.
+- `target_type` "life of a person" or "real events" marks a true story: a source, but not a work.
+- `inspired_by_unsourced`: the lead says "inspired by" without a footnote, so it stays out of `lineage`.
 - `lineage_rejected.json` lists every sentence that looked like a link and was not taken, with the reason.
 
 `elsewhere_first` marks a show the infobox lists first on a network outside this pool. Join to pool A and `data/roster` on `wikipedia_url`.
-`parse_a.py` is a snapshot of pool A's parser; `parse.py` adds what British wording needs ("series" for a season, "dramatisation").
+`parse_a.py` is a snapshot of pool A's parser (commit c78f9d5); `parse.py` adds what British wording needs ("series" for a season, "dramatisation").
 
 **Shows named as parents.** `pool_id` on a link points at this pool, pool A (read from its branch at each build), `data/roster`, or
 `_targets/`: a thin stub, written when a page names a television show that no pool holds. `target_is_show` marks those links; they are what

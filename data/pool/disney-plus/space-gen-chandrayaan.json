@@ -53,11 +53,11 @@
   "lineage": [
     {
       "kind": "based_on",
-      "title": "India’s Chandrayaan lunar exploration programme",
-      "wikipedia_url": null,
+      "title": "Chandrayaan programme",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Chandrayaan_programme",
       "by": null,
       "target_type": "series",
-      "target_description": null,
+      "target_description": "Indian Lunar exploration programme",
       "title_from": null,
       "stated": "Based on India’s Chandrayaan lunar exploration programme",
       "sentence": "Based on India’s Chandrayaan lunar exploration programme, the series dramatizes the period between the failure of the Chandrayaan-2 mission in 2019 and the successful soft landing of Chandrayaan-3 near the Moon’s south pole.",
@@ -71,10 +71,10 @@
     {
       "kind": "based_on",
       "title": "Chandrayaan-2",
-      "wikipedia_url": null,
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Chandrayaan-2",
       "by": null,
-      "target_type": null,
-      "target_description": null,
+      "target_type": "life of a person",
+      "target_description": "Indian lunar mission (2019–Present)",
       "title_from": null,
       "stated": "dramatizes the period between the failure of the Chandrayaan-2",
       "sentence": "Based on India’s Chandrayaan lunar exploration programme, the series dramatizes the period between the failure of the Chandrayaan-2 mission in 2019 and the successful soft landing of Chandrayaan-3 near the Moon’s south pole.",
@@ -86,6 +86,7 @@
       "target_is_show": false
     }
   ],
+  "inspired_by_unsourced": [],
   "related": [],
   "lineage_categories": [],
   "page": {
@@ -198,6 +199,10 @@
     "lineage": {
       "tag": "fact",
       "reason": "Only links the infobox or lead states, or a footnoted 'inspired by' further down; each entry carries the words that state it."
+    },
+    "inspired_by_unsourced": {
+      "tag": "fact",
+      "reason": "The lead says 'inspired by' without a footnote, so it is kept out of lineage."
     },
     "related": {
       "tag": "fact",

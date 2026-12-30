@@ -45,12 +45,12 @@
     {
       "kind": "based_on",
       "title": "He Is Psychometric",
-      "wikipedia_url": null,
+      "wikipedia_url": "https://en.wikipedia.org/wiki/He_Is_Psychometric",
       "by": [
         "Jin Ah Yang"
       ],
       "target_type": "series",
-      "target_description": null,
+      "target_description": "2019 South Korean television series",
       "title_from": null,
       "stated": "He Is Psychometric by Jin Ah Yang",
       "sentence": "Touch Me Not is an incomplete Indian Telugu-language mystery thriller television series directed by Ramana Teja and written by Chaarvi Murari with dialogues by Venkatesh Nimmalapudi, based on the tvN series He Is Psychometric.",
@@ -59,10 +59,11 @@
         "lead"
       ],
       "sourced": true,
-      "pool_id": null,
-      "target_is_show": false
+      "pool_id": "_targets/he-is-psychometric",
+      "target_is_show": true
     }
   ],
+  "inspired_by_unsourced": [],
   "related": [],
   "lineage_categories": [
     "Indian television series based on non-Indian television series"
@@ -180,6 +181,10 @@
     "lineage": {
       "tag": "fact",
       "reason": "Only links the infobox or lead states, or a footnoted 'inspired by' further down; each entry carries the words that state it."
+    },
+    "inspired_by_unsourced": {
+      "tag": "fact",
+      "reason": "The lead says 'inspired by' without a footnote, so it is kept out of lineage."
     },
     "related": {
       "tag": "fact",

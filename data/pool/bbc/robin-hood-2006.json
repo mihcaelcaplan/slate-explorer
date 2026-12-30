@@ -46,10 +46,10 @@
     {
       "kind": "based_on",
       "title": "Robin Hood",
-      "wikipedia_url": null,
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Robin_Hood",
       "by": null,
       "target_type": "programme",
-      "target_description": null,
+      "target_description": "Heroic outlaw in English folklore",
       "title_from": null,
       "stated": "Based on the traditional stories of legendary English folk hero Robin Hood",
       "sentence": "Based on the traditional stories of legendary English folk hero Robin Hood, the programme started on 7 October 2006.",
@@ -61,9 +61,10 @@
       "target_is_show": false
     }
   ],
+  "inspired_by_unsourced": [],
   "related": [
     {
-      "title": "Robin Hood (1953)",
+      "title": "Robin Hood",
       "wikipedia_url": "https://en.wikipedia.org/wiki/Robin_Hood_(1953_TV_series)",
       "target_description": "1953 TV series",
       "note": "1953",
@@ -184,6 +185,10 @@
     "lineage": {
       "tag": "fact",
       "reason": "Only links the infobox or lead states, or a footnoted 'inspired by' further down; each entry carries the words that state it."
+    },
+    "inspired_by_unsourced": {
+      "tag": "fact",
+      "reason": "The lead says 'inspired by' without a footnote, so it is kept out of lineage."
     },
     "related": {
       "tag": "fact",

@@ -29,7 +29,7 @@
   "premise_text": "The series chronicles the transatlantic romance between Edie Miller (Rashida Jones), who is from New York City and Michael Antonioni (Stephen Moyer), who is from London. NY-LON is the first British drama filmed in both London and New York City. The scenes in New York City were filmed in the neighborhoods of the Lower East Side and East Village.",
   "premise_from": "section: synopsis",
   "premise_words": 59,
-  "opening_text": "NY-LON is a 2004 British drama series\nThe series chronicles the transatlantic romance between Edie Miller (Rashida Jones), who is from New York City and Michael Antonioni (Stephen Moyer), who is from London.",
+  "opening_text": "NY-LON is a 2004 British drama series\nThe series chronicles the transatlantic romance between Edie Miller (Rashida Jones), who is from New York City and Michael Antonioni (Stephen Moyer), who is from London.\nNY-LON is the first British drama filmed in both London and New York City.\nThe scenes in New York City were filmed in the neighborhoods of the Lower East Side and East Village.",
   "opening_parts": [
     {
       "source": "lead",
@@ -40,12 +40,23 @@
       "source": "section: synopsis",
       "words": 26,
       "cut": false
+    },
+    {
+      "source": "section: synopsis",
+      "words": 14,
+      "cut": false
+    },
+    {
+      "source": "section: synopsis",
+      "words": 19,
+      "cut": false
     }
   ],
-  "opening_words": 33,
+  "opening_words": 66,
   "opening_about": true,
   "opening_leaks": [],
   "lineage": [],
+  "inspired_by_unsourced": [],
   "related": [],
   "lineage_categories": [],
   "page": {
@@ -158,6 +169,10 @@
     "lineage": {
       "tag": "fact",
       "reason": "Only links the infobox or lead states, or a footnoted 'inspired by' further down; each entry carries the words that state it."
+    },
+    "inspired_by_unsourced": {
+      "tag": "fact",
+      "reason": "The lead says 'inspired by' without a footnote, so it is kept out of lineage."
     },
     "related": {
       "tag": "fact",

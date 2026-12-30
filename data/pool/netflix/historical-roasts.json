@@ -41,7 +41,26 @@
   "opening_words": 10,
   "opening_about": false,
   "opening_leaks": [],
-  "lineage": [],
+  "lineage": [
+    {
+      "kind": "based_on",
+      "title": "Historical Roasts",
+      "wikipedia_url": null,
+      "by": null,
+      "target_type": null,
+      "target_description": null,
+      "title_from": "the page says 'of the same name'",
+      "stated": "Based on the Los Angeles live comedy show of the same name",
+      "sentence": "Based on the Los Angeles live comedy show of the same name, created by Eddie Furth, Ryan Pigg and Samee Junio, the series \"roasts\" historical figures including Abraham Lincoln, Martin Luther King Jr., and Cleopatra.",
+      "where": [
+        "lead"
+      ],
+      "sourced": true,
+      "pool_id": null,
+      "target_is_show": false
+    }
+  ],
+  "inspired_by_unsourced": [],
   "related": [
     {
       "title": "Comedy Central Roast",
@@ -165,6 +184,10 @@
     "lineage": {
       "tag": "fact",
       "reason": "Only links the infobox or lead states, or a footnoted 'inspired by' further down; each entry carries the words that state it."
+    },
+    "inspired_by_unsourced": {
+      "tag": "fact",
+      "reason": "The lead says 'inspired by' without a footnote, so it is kept out of lineage."
     },
     "related": {
       "tag": "fact",

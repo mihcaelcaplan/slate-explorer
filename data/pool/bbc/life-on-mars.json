@@ -51,6 +51,7 @@
   "opening_about": true,
   "opening_leaks": [],
   "lineage": [],
+  "inspired_by_unsourced": [],
   "related": [
     {
       "title": "Ashes to Ashes",
@@ -68,12 +69,12 @@
       "note": "American TV series",
       "field": "related",
       "stated": "Life on Mars (American TV series)",
-      "pool_id": null
+      "pool_id": "abc/life-on-mars"
     },
     {
       "title": "Life on Mars",
-      "wikipedia_url": null,
-      "target_description": null,
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Life_on_Mars_(South_Korean_TV_series)",
+      "target_description": "2018 South Korean television series",
       "note": "South Korean TV series",
       "field": "related",
       "stated": "Life on Mars (South Korean TV series)",
@@ -193,6 +194,10 @@
     "lineage": {
       "tag": "fact",
       "reason": "Only links the infobox or lead states, or a footnoted 'inspired by' further down; each entry carries the words that state it."
+    },
+    "inspired_by_unsourced": {
+      "tag": "fact",
+      "reason": "The lead says 'inspired by' without a footnote, so it is kept out of lineage."
     },
     "related": {
       "tag": "fact",

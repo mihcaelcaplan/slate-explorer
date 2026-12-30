@@ -42,7 +42,26 @@
   "opening_words": 21,
   "opening_about": false,
   "opening_leaks": [],
-  "lineage": [],
+  "lineage": [
+    {
+      "kind": "based_on",
+      "title": "As You Like It",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/As_You_Like_It",
+      "by": null,
+      "target_type": null,
+      "target_description": "Pastoral comedy by William Shakespeare",
+      "title_from": null,
+      "stated": "adaptation of Shakespeare's As You Like It",
+      "sentence": "Development began in 1975 when Messina saw that the grounds of Glamis Castle would make a perfect location for an adaptation of Shakespeare's As You Like It for the Play of the Month series.",
+      "where": [
+        "lead"
+      ],
+      "sourced": false,
+      "pool_id": null,
+      "target_is_show": false
+    }
+  ],
+  "inspired_by_unsourced": [],
   "related": [],
   "lineage_categories": [
     "Films based on A Midsummer Night's Dream",
@@ -184,6 +203,10 @@
     "lineage": {
       "tag": "fact",
       "reason": "Only links the infobox or lead states, or a footnoted 'inspired by' further down; each entry carries the words that state it."
+    },
+    "inspired_by_unsourced": {
+      "tag": "fact",
+      "reason": "The lead says 'inspired by' without a footnote, so it is kept out of lineage."
     },
     "related": {
       "tag": "fact",

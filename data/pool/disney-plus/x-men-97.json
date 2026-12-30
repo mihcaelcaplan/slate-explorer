@@ -31,34 +31,23 @@
   "premise_text": "X-Men '97 continues the story of X-Men: The Animated Series (1992–1997). In both series, mutants are people born with superhuman abilities that generally manifest during puberty. The X-Men are a team of mutant superheroes founded by Professor Charles Xavier to protect mutants and humans alike. At the end of The Animated Series, Xavier nearly dies in an assassination attempt and is taken to space to be healed by the alien Shi'ar Empire. X-Men '97 begins a year later and sees the X-Men facing new challenges without Xavier, under the leadership of their former adversary Magneto. As with the original series, X-Men '97 combines action, soap opera-style drama, and exploration of serious topics.\n\nIn the first season, the X-Men face Bastion and his new Sentinel program which targets mutants, with Xavier eventually returning to help the team. This conflict ends with the X-Men being scattered throughout time, from Ancient Egypt to the far future, and in the second season they must find their way back to the 1990s to stop Apocalypse.",
   "premise_from": "section: premise",
   "premise_words": 170,
-  "opening_text": "X-Men '97 is an American animated television series created by Beau DeMayo for the\nX-Men '97 continues the story of X-Men: The Animated Series (1992–1997).\nIn both series, mutants are people born with superhuman abilities that generally manifest during puberty.\nThe X-Men are a team of mutant superheroes founded by Professor Charles Xavier to protect mutants and humans alike.",
+  "opening_text": "X-Men '97 is an American animated television series created by Beau DeMayo\nX-Men '97 continues the story of X-Men: The Animated Series (1992–1997).",
   "opening_parts": [
     {
       "source": "lead",
-      "words": 14,
+      "words": 12,
       "cut": true
     },
     {
       "source": "section: premise",
       "words": 11,
       "cut": false
-    },
-    {
-      "source": "section: premise",
-      "words": 15,
-      "cut": false
-    },
-    {
-      "source": "section: premise",
-      "words": 19,
-      "cut": false
     }
   ],
-  "opening_words": 59,
+  "opening_words": 23,
   "opening_about": true,
   "opening_leaks": [
-    "1992–1997",
-    "both series"
+    "1992–1997"
   ],
   "lineage": [
     {
@@ -81,10 +70,10 @@
     {
       "kind": "based_on",
       "title": "X-Men",
-      "wikipedia_url": null,
+      "wikipedia_url": "https://en.wikipedia.org/wiki/X-Men",
       "by": null,
       "target_type": "comics",
-      "target_description": null,
+      "target_description": "Marvel Comics superhero team of mutants",
       "title_from": null,
       "stated": "based on the Marvel Comics superhero team the X-Men",
       "sentence": "X-Men '97 is an American animated television series created by Beau DeMayo for the streaming service Disney+, based on the Marvel Comics superhero team the X-Men.",
@@ -113,6 +102,7 @@
       "target_is_show": true
     }
   ],
+  "inspired_by_unsourced": [],
   "related": [
     {
       "title": "X-Men: The Animated Series",
@@ -240,6 +230,10 @@
     "lineage": {
       "tag": "fact",
       "reason": "Only links the infobox or lead states, or a footnoted 'inspired by' further down; each entry carries the words that state it."
+    },
+    "inspired_by_unsourced": {
+      "tag": "fact",
+      "reason": "The lead says 'inspired by' without a footnote, so it is kept out of lineage."
     },
     "related": {
       "tag": "fact",

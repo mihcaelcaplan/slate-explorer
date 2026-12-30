@@ -103,8 +103,8 @@
       "by": null,
       "target_type": null,
       "target_description": null,
-      "title_from": null,
-      "stated": "based on Hasbro",
+      "title_from": "the page says 'of the same name'",
+      "stated": "based on Hasbro's collectable toy line of the same name",
       "sentence": "Transformers: BotBots is an animated television series based on Hasbro's collectable toy line of the same name, which is a spin-off of the wider Transformers franchise by Hasbro, and produced by Entertainment One and Boulder Media.",
       "where": [
         "lead"
@@ -114,6 +114,7 @@
       "target_is_show": false
     }
   ],
+  "inspired_by_unsourced": [],
   "related": [],
   "lineage_categories": [
     "American animated television spinoffs",
@@ -230,6 +231,10 @@
     "lineage": {
       "tag": "fact",
       "reason": "Only links the infobox or lead states, or a footnoted 'inspired by' further down; each entry carries the words that state it."
+    },
+    "inspired_by_unsourced": {
+      "tag": "fact",
+      "reason": "The lead says 'inspired by' without a footnote, so it is kept out of lineage."
     },
     "related": {
       "tag": "fact",

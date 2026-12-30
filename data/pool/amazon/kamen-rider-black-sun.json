@@ -33,12 +33,12 @@
   "premise_text": "In 2022, Japan is divided by tensions between humans and kaijin, people transformed through government-sponsored experiments who continue to face widespread discrimination. Aoi Izumi, a young activist campaigning for kaijin rights, encounters Kotaro Minami, a reclusive kaijin known as Black Sun. Initially hired to assassinate her, Kotaro instead protects Aoi after discovering that her necklace contains a Kingstone, one of two objects needed to determine the successor to the dying Creation King.\n\nFlashbacks to 1972 reveal that Kotaro and his childhood friend Nobuhiko Akizuki, both implanted with Kingstones as children, participated in Gorgom, a movement advocating equal rights for kaijin. Alongside fellow activist Yukari Shinjo, they opposed a government agreement that would grant kaijin limited rights while placing them under government control. The agreement divides Gorgom, with one faction eventually establishing the Gorgom Party. Yukari plans to destroy the Creation King but is killed by Bilgenia, another member of the movement. Nobuhiko is subsequently imprisoned, while Kotaro withdraws from the conflict.\n\nIn the present, Prime Minister Shinichi Dounami maintains ties with the Gorgom Party and profits from the exploitation of kaijin. The party seeks the Kingstones to produce a successor to the Creation King, whose body supplies substances used to create and sustain kaijin. Meanwhile, Nobuhiko escapes captivity and establishes a resistance movement against Gorgom. Although he initially seeks equality between humans and kaijin, his experiences increasingly lead him to advocate kaijin supremacy.\n\nAoi is captured by Gorgom and forcibly transformed into a mantis kaijin. Kotaro joins Nobuhiko in an assault on the organization's headquarters to rescue her. During the attack, Kotaro confronts the Creation King and removes its heart, but the creature remains alive. Aoi escapes alongside her childhood friend Shunsuke Komatsu, who is subsequently beaten to death by an anti-kaijin group. His death further intensifies Nobuhiko's hostility toward humanity. Nobuhiko transforms into Shadow Moon and seizes control of Gorgom, intending to establish a society ruled by kaijin.\n\nAfter recovering from injuries sustained in his confrontations with the Creation King and Nobuhiko, Kotaro prepares to stop his former friend. Meanwhile, Aoi obtains evidence of the government's involvement in the experiments that created kaijin and publicly reveals the findings in a speech to the United Nations.\n\nKotaro confronts Nobuhiko in a final battle and defeats him. Before dying, Nobuhiko entrusts his Kingstone to Kotaro, who uses both stones to destroy the original Creation King's surviving heart. However, their combined power transforms Kotaro into the new Creation King. Retaining enough of his consciousness to recognize Aoi, he asks her to kill him. She reluctantly complies, using the Satan Saber to end his life.\n\nDespite the exposure of the government's activities and a change in political leadership, discrimination against kaijin continues. Aoi subsequently organizes a new resistance movement, training young activists to fight against their persecution.",
   "premise_from": "section: plot",
   "premise_words": 464,
-  "opening_text": "is a Japanese tokusatsu web political drama reboot\nIn 2022, Japan is divided by tensions between humans and kaijin, people transformed through government-sponsored experiments who continue to face widespread discrimination.\nAoi Izumi, a young activist campaigning for kaijin rights, encounters Kotaro Minami, a reclusive kaijin known as Black Sun.\nInitially hired to assassinate her, Kotaro instead protects Aoi after discovering that her necklace contains a Kingstone, one of two objects needed to determine the successor to the dying Creation King.",
+  "opening_text": "is a Japanese tokusatsu web political drama reboot of the 1987 television series Kamen Rider Black.\nIn 2022, Japan is divided by tensions between humans and kaijin, people transformed through government-sponsored experiments who continue to face widespread discrimination.\nAoi Izumi, a young activist campaigning for kaijin rights, encounters Kotaro Minami, a reclusive kaijin known as Black Sun.\nInitially hired to assassinate her, Kotaro instead protects Aoi after discovering that her necklace contains a Kingstone, one of two objects needed to determine the successor to the dying Creation King.",
   "opening_parts": [
     {
       "source": "lead",
-      "words": 8,
-      "cut": true
+      "words": 16,
+      "cut": false
     },
     {
       "source": "section: plot",
@@ -56,7 +56,7 @@
       "cut": false
     }
   ],
-  "opening_words": 80,
+  "opening_words": 88,
   "opening_about": true,
   "opening_leaks": [],
   "lineage": [
@@ -97,6 +97,7 @@
       "target_is_show": true
     }
   ],
+  "inspired_by_unsourced": [],
   "related": [],
   "lineage_categories": [
     "Television series reboots"
@@ -214,6 +215,10 @@
       "tag": "fact",
       "reason": "Only links the infobox or lead states, or a footnoted 'inspired by' further down; each entry carries the words that state it."
     },
+    "inspired_by_unsourced": {
+      "tag": "fact",
+      "reason": "The lead says 'inspired by' without a footnote, so it is kept out of lineage."
+    },
     "related": {
       "tag": "fact",
       "reason": "Infobox 'related' and 'followed by': Wikipedia gives no direction, so these are not parents."
@@ -227,5 +232,7 @@
       "method": "A title from lineage appears in that text. Mask it before testing a parent finder."
     }
   },
-  "parent_named_in": []
+  "parent_named_in": [
+    "opening_text"
+  ]
 }

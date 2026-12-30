@@ -65,25 +65,9 @@
       "target_description": "1939 mystery novel by Agatha Christie",
       "title_from": null,
       "stated": "And Then There Were None by Agatha Christie",
-      "sentence": null,
-      "where": [
-        "infobox"
-      ],
-      "sourced": false,
-      "pool_id": null,
-      "target_is_show": false
-    },
-    {
-      "kind": "based_on",
-      "title": "Agatha Christie",
-      "wikipedia_url": null,
-      "by": null,
-      "target_type": null,
-      "target_description": null,
-      "title_from": null,
-      "stated": "based on Agatha Christie",
       "sentence": "The three-part programme was adapted by Sarah Phelps and directed by Craig Viveiros and is based on Agatha Christie's 1939 novel of the same name.",
       "where": [
+        "infobox",
         "lead"
       ],
       "sourced": true,
@@ -91,6 +75,7 @@
       "target_is_show": false
     }
   ],
+  "inspired_by_unsourced": [],
   "related": [],
   "lineage_categories": [
     "Television shows based on works by Agatha Christie",
@@ -207,6 +192,10 @@
     "lineage": {
       "tag": "fact",
       "reason": "Only links the infobox or lead states, or a footnoted 'inspired by' further down; each entry carries the words that state it."
+    },
+    "inspired_by_unsourced": {
+      "tag": "fact",
+      "reason": "The lead says 'inspired by' without a footnote, so it is kept out of lineage."
     },
     "related": {
       "tag": "fact",

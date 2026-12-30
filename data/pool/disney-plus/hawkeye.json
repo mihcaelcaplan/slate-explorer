@@ -32,11 +32,11 @@
   "premise_text": "A year after the events of Avengers: Endgame (2019), Clint Barton must partner with Kate Bishop to confront enemies from his past as the Ronin to get back to his family in time for Christmas.",
   "premise_from": "section: premise",
   "premise_words": 35,
-  "opening_text": "Hawkeye is an American television miniseries created by Jonathan Igla for the\nMarvel Studios was developing a limited series for Disney+ centered on Hawkeye by April 2019, with Renner returning.\nAdditional shooting took place in Atlanta, Georgia.",
+  "opening_text": "Hawkeye is an American television miniseries created by Jonathan Igla\nMarvel Studios was developing a limited series for Disney+ centered on Hawkeye by April 2019, with Renner returning.\nAdditional shooting took place in Atlanta, Georgia.",
   "opening_parts": [
     {
       "source": "lead",
-      "words": 12,
+      "words": 10,
       "cut": true
     },
     {
@@ -50,7 +50,7 @@
       "cut": false
     }
   ],
-  "opening_words": 37,
+  "opening_words": 35,
   "opening_about": true,
   "opening_leaks": [],
   "lineage": [
@@ -73,7 +73,7 @@
     },
     {
       "kind": "based_on",
-      "title": "Clint Barton / Hawkeye",
+      "title": "Hawkeye",
       "wikipedia_url": "https://en.wikipedia.org/wiki/Hawkeye_(Clint_Barton)",
       "by": null,
       "target_type": "comics",
@@ -104,8 +104,43 @@
       "sourced": false,
       "pool_id": null,
       "target_is_show": false
+    },
+    {
+      "kind": "part_of_franchise",
+      "title": "Marvel Cinematic Universe: Phase Four",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Marvel_Cinematic_Universe:_Phase_Four",
+      "by": null,
+      "target_type": "franchise",
+      "target_description": "2021–22 group of superhero media",
+      "title_from": null,
+      "stated": "part of Phase Four",
+      "sentence": "It is part of Phase Four of the MCU.",
+      "where": [
+        "lead"
+      ],
+      "sourced": false,
+      "pool_id": null,
+      "target_is_show": false
+    },
+    {
+      "kind": "part_of_franchise",
+      "title": "Marvel Cinematic Universe: Phase Five",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Marvel_Cinematic_Universe:_Phase_Five",
+      "by": null,
+      "target_type": "franchise",
+      "target_description": "2023–2025 group of superhero media",
+      "title_from": null,
+      "stated": "part of Phase Five",
+      "sentence": "A spin-off series, Echo, focusing on Cox's character Maya Lopez / Echo, was released on January 9, 2024, as part of Phase Five.",
+      "where": [
+        "lead"
+      ],
+      "sourced": false,
+      "pool_id": null,
+      "target_is_show": false
     }
   ],
+  "inspired_by_unsourced": [],
   "related": [
     {
       "title": "Echo",
@@ -240,6 +275,10 @@
     "lineage": {
       "tag": "fact",
       "reason": "Only links the infobox or lead states, or a footnoted 'inspired by' further down; each entry carries the words that state it."
+    },
+    "inspired_by_unsourced": {
+      "tag": "fact",
+      "reason": "The lead says 'inspired by' without a footnote, so it is kept out of lineage."
     },
     "related": {
       "tag": "fact",

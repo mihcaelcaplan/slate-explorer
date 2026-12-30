@@ -32,23 +32,35 @@
   "premise_text": "Set between 1993 and 1995, in between the opening sequence and main plot of Ted (2012), this spin-off series depicts the early life of a sentient teddy bear named Ted, as he lives with 16-year-old John Bennett and his family in Framingham, Massachusetts. In addition to John and Ted, the Bennett household includes John's father Matty, his mother Susan, and his cousin, Blaire, who is living with them while attending a college nearby. In the pilot episode, Ted is forced to attend school with John from then on, due to the trouble he causes while the rest of the family are at school and work.",
   "premise_from": "section: premise",
   "premise_words": 105,
-  "opening_text": "Ted (stylized as ted) is an American fantasy stoner comedy television series created and directed by Seth MacFarlane for Peacock.\nIn addition to John and Ted, the Bennett household includes John's father Matty, his mother Susan, and his cousin, Blaire, who is living with them while attending a college nearby.",
+  "opening_text": "Ted (stylized as ted) is an American fantasy stoner comedy television series created and directed by Seth MacFarlane for Peacock.",
   "opening_parts": [
     {
       "source": "lead",
       "words": 20,
       "cut": false
-    },
-    {
-      "source": "section: premise",
-      "words": 30,
-      "cut": false
     }
   ],
-  "opening_words": 50,
-  "opening_about": true,
+  "opening_words": 20,
+  "opening_about": false,
   "opening_leaks": [],
   "lineage": [
+    {
+      "kind": "prequel_to",
+      "title": "Ted",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Ted_(film)",
+      "by": null,
+      "target_type": null,
+      "target_description": "2012 film by Seth MacFarlane",
+      "title_from": null,
+      "stated": "prequel to the first film",
+      "sentence": "The third installment in the Ted franchise, it serves as a prequel to the first film and the sequel.",
+      "where": [
+        "lead"
+      ],
+      "sourced": false,
+      "pool_id": null,
+      "target_is_show": false
+    },
     {
       "kind": "part_of_franchise",
       "title": "Ted",
@@ -67,11 +79,12 @@
       "target_is_show": false
     }
   ],
+  "inspired_by_unsourced": [],
   "related": [
     {
       "title": "Ted",
-      "wikipedia_url": null,
-      "target_description": null,
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Ted_(film)",
+      "target_description": "2012 film by Seth MacFarlane",
       "note": null,
       "field": "related",
       "stated": "Ted",
@@ -202,6 +215,10 @@
     "lineage": {
       "tag": "fact",
       "reason": "Only links the infobox or lead states, or a footnoted 'inspired by' further down; each entry carries the words that state it."
+    },
+    "inspired_by_unsourced": {
+      "tag": "fact",
+      "reason": "The lead says 'inspired by' without a footnote, so it is kept out of lineage."
     },
     "related": {
       "tag": "fact",

@@ -60,10 +60,10 @@
     {
       "kind": "based_on",
       "title": "The Muppets",
-      "wikipedia_url": null,
+      "wikipedia_url": "https://en.wikipedia.org/wiki/The_Muppets",
       "by": null,
       "target_type": "franchise",
-      "target_description": null,
+      "target_description": "Puppet characters created by Jim Henson",
       "title_from": null,
       "stated": "based on The Muppets",
       "sentence": "Directed by Kirk Thatcher, the series is an improvisational comedy based on The Muppets franchise by Jim Henson.",
@@ -75,11 +75,12 @@
       "target_is_show": false
     }
   ],
+  "inspired_by_unsourced": [],
   "related": [
     {
       "title": "Muppet Babies",
-      "wikipedia_url": null,
-      "target_description": null,
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Muppet_Babies_(2018_TV_series)",
+      "target_description": "American animated television series (2018-2022)",
       "note": "2018–2022",
       "field": "related",
       "stated": "Muppet Babies (2018–2022)",
@@ -208,6 +209,10 @@
     "lineage": {
       "tag": "fact",
       "reason": "Only links the infobox or lead states, or a footnoted 'inspired by' further down; each entry carries the words that state it."
+    },
+    "inspired_by_unsourced": {
+      "tag": "fact",
+      "reason": "The lead says 'inspired by' without a footnote, so it is kept out of lineage."
     },
     "related": {
       "tag": "fact",

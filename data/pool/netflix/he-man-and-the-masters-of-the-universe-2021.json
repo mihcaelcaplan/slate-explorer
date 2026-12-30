@@ -31,12 +31,12 @@
   "premise_text": "On the planet Eternia, an amnesiac Prince Adam has been separated from his father King Randor during the treachery of his uncle Keldor. Upon being part of a Tiger Tribe with his best friend Krass'tine, Prince Adam later finds a Power Sword that transforms him into He-Man, the most powerful man in the universe.\n\nWith Cringer, Krass'tine, and their new allies Teela and Duncan, known as Man-At-Arms, they work to fight the forces of Keldor upon his transformation into the evil Skeletor, and his minions Evil-Lyn, Beast Man, and Trap Jaw.",
   "premise_from": "section: plot",
   "premise_words": 91,
-  "opening_text": "He-Man and the Masters of the Universe is an American animated superhero television series developed by Rob David and is a reimagining\nOn the planet Eternia, an amnesiac Prince Adam has been separated from his father King Randor during the treachery of his uncle Keldor.\nUpon being part of a Tiger Tribe with his best friend Krass'tine, Prince Adam later finds a Power Sword that transforms him into He-Man, the most powerful man in the universe.\nWith Cringer, Krass'tine, and their new allies Teela and Duncan, known as Man-At-Arms, they work to fight the forces of Keldor upon his transformation into the evil Skeletor, and his minions Evil-Lyn, Beast Man, and Trap Jaw.",
+  "opening_text": "He-Man and the Masters of the Universe is an American animated superhero television series developed by Rob David and is a reimagining of the 1983 animated series of the same name.\nOn the planet Eternia, an amnesiac Prince Adam has been separated from his father King Randor during the treachery of his uncle Keldor.\nUpon being part of a Tiger Tribe with his best friend Krass'tine, Prince Adam later finds a Power Sword that transforms him into He-Man, the most powerful man in the universe.",
   "opening_parts": [
     {
       "source": "lead",
-      "words": 22,
-      "cut": true
+      "words": 31,
+      "cut": false
     },
     {
       "source": "section: plot",
@@ -47,14 +47,9 @@
       "source": "section: plot",
       "words": 31,
       "cut": false
-    },
-    {
-      "source": "section: plot",
-      "words": 37,
-      "cut": false
     }
   ],
-  "opening_words": 113,
+  "opening_words": 85,
   "opening_about": true,
   "opening_leaks": [],
   "lineage": [
@@ -93,8 +88,26 @@
       "sourced": false,
       "pool_id": "_targets/he-man-and-the-masters-of-the-universe",
       "target_is_show": true
+    },
+    {
+      "kind": "part_of_franchise",
+      "title": "He-Man and the Masters of the Universe",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/He-Man_and_the_Masters_of_the_Universe",
+      "by": null,
+      "target_type": "franchise",
+      "target_description": "American animated television series",
+      "title_from": null,
+      "stated": "series of the same name",
+      "sentence": "He-Man and the Masters of the Universe is an American animated superhero television series developed by Rob David and is a reimagining of the 1983 animated series of the same name.",
+      "where": [
+        "lead"
+      ],
+      "sourced": false,
+      "pool_id": "_targets/he-man-and-the-masters-of-the-universe",
+      "target_is_show": true
     }
   ],
+  "inspired_by_unsourced": [],
   "related": [],
   "lineage_categories": [
     "Masters of the Universe television series",
@@ -211,6 +224,10 @@
     "lineage": {
       "tag": "fact",
       "reason": "Only links the infobox or lead states, or a footnoted 'inspired by' further down; each entry carries the words that state it."
+    },
+    "inspired_by_unsourced": {
+      "tag": "fact",
+      "reason": "The lead says 'inspired by' without a footnote, so it is kept out of lineage."
     },
     "related": {
       "tag": "fact",

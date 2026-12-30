@@ -52,15 +52,16 @@
   "opening_about": true,
   "opening_leaks": [],
   "lineage": [],
+  "inspired_by_unsourced": [],
   "related": [
     {
       "title": "Eleventh Hour",
-      "wikipedia_url": null,
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Eleventh_Hour_(American_TV_series)",
       "target_description": null,
       "note": null,
       "field": "related",
       "stated": "Eleventh Hour",
-      "pool_id": null
+      "pool_id": "cbs/eleventh-hour"
     }
   ],
   "lineage_categories": [],
@@ -174,6 +175,10 @@
     "lineage": {
       "tag": "fact",
       "reason": "Only links the infobox or lead states, or a footnoted 'inspired by' further down; each entry carries the words that state it."
+    },
+    "inspired_by_unsourced": {
+      "tag": "fact",
+      "reason": "The lead says 'inspired by' without a footnote, so it is kept out of lineage."
     },
     "related": {
       "tag": "fact",

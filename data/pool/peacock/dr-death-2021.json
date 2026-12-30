@@ -30,27 +30,34 @@
   "premise_text": "Season 1 dramatizes the story of Christopher Duntsch, an American neurosurgeon convicted after permanently mutilating his patients, killing two of them.\n\nSeason 2 dramatizes the story of Italian surgeon and medical researcher Paolo Macchiarini, who was convicted after experimenting on his patients.",
   "premise_from": "section: premise",
   "premise_words": 42,
-  "opening_text": "Dr. Death is an American true crime drama anthology television series created by Patrick Macmanus, based on the podcast of the same name.",
+  "opening_text": "Dr. Death is an American true crime drama anthology television series created by Patrick Macmanus, based on the podcast of the same name.\nSeason 1 dramatizes the story of Christopher Duntsch, an American neurosurgeon convicted after permanently mutilating his patients, killing two of them.",
   "opening_parts": [
     {
       "source": "lead",
       "words": 23,
       "cut": false
+    },
+    {
+      "source": "section: premise",
+      "words": 21,
+      "cut": false
     }
   ],
-  "opening_words": 23,
-  "opening_about": false,
-  "opening_leaks": [],
+  "opening_words": 44,
+  "opening_about": true,
+  "opening_leaks": [
+    "season"
+  ],
   "lineage": [
     {
       "kind": "based_on",
       "title": "Dr. Death",
-      "wikipedia_url": null,
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Dr._Death_(podcast)",
       "by": [
         "Wondery"
       ],
       "target_type": null,
-      "target_description": null,
+      "target_description": "American true crime podcast",
       "title_from": null,
       "stated": "Dr. Death by Wondery",
       "sentence": "Dr. Death is an American true crime drama anthology television series created by Patrick Macmanus, based on the podcast of the same name.",
@@ -63,6 +70,7 @@
       "target_is_show": false
     }
   ],
+  "inspired_by_unsourced": [],
   "related": [],
   "lineage_categories": [
     "Television shows based on podcasts"
@@ -177,6 +185,10 @@
     "lineage": {
       "tag": "fact",
       "reason": "Only links the infobox or lead states, or a footnoted 'inspired by' further down; each entry carries the words that state it."
+    },
+    "inspired_by_unsourced": {
+      "tag": "fact",
+      "reason": "The lead says 'inspired by' without a footnote, so it is kept out of lineage."
     },
     "related": {
       "tag": "fact",

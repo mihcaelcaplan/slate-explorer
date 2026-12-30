@@ -58,22 +58,40 @@
   "lineage": [
     {
       "kind": "based_on",
-      "title": "The Great",
-      "wikipedia_url": null,
+      "title": "Catherine the Great",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Catherine_the_Great",
       "by": null,
-      "target_type": "play",
-      "target_description": null,
-      "title_from": "the page says 'of the same name'",
-      "stated": "of the same name",
-      "sentence": "The Great was created, and mostly written, by Australian playwright and screenwriter Tony McNamara, based on his 2008 play of the same name.",
+      "target_type": "life of a person",
+      "target_description": "Empress of Russia from 1762 to 1796",
+      "title_from": null,
+      "stated": "loosely based on the rise to power of Empress Catherine the Great",
+      "sentence": "The Great (titled onscreen as The Great: An Occasionally True Story and in one episode as The Great: An Almost Entirely Untrue Story) is a British-American absurdist satirical dark comedy–drama historical fiction television series, very loosely based on the rise to power of Empress Catherine the Great of Russia.",
       "where": [
         "lead"
       ],
       "sourced": false,
       "pool_id": null,
       "target_is_show": false
+    },
+    {
+      "kind": "based_on",
+      "title": "The Great",
+      "wikipedia_url": null,
+      "by": null,
+      "target_type": null,
+      "target_description": null,
+      "title_from": "the page says 'of the same name'",
+      "stated": "based on his 2008 play of the same name",
+      "sentence": "The Great was created, and mostly written, by Australian playwright and screenwriter Tony McNamara, based on his 2008 play of the same name.",
+      "where": [
+        "lead"
+      ],
+      "sourced": true,
+      "pool_id": null,
+      "target_is_show": false
     }
   ],
+  "inspired_by_unsourced": [],
   "related": [],
   "lineage_categories": [],
   "page": {
@@ -187,6 +205,10 @@
       "tag": "fact",
       "reason": "Only links the infobox or lead states, or a footnoted 'inspired by' further down; each entry carries the words that state it."
     },
+    "inspired_by_unsourced": {
+      "tag": "fact",
+      "reason": "The lead says 'inspired by' without a footnote, so it is kept out of lineage."
+    },
     "related": {
       "tag": "fact",
       "reason": "Infobox 'related' and 'followed by': Wikipedia gives no direction, so these are not parents."
@@ -200,5 +222,8 @@
       "method": "A title from lineage appears in that text. Mask it before testing a parent finder."
     }
   },
-  "parent_named_in": []
+  "parent_named_in": [
+    "opening_text",
+    "premise_text"
+  ]
 }

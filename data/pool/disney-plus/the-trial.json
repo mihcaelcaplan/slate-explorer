@@ -27,10 +27,10 @@
   "animated": false,
   "non_english": true,
   "wikipedia_url": "https://en.wikipedia.org/wiki/The_Trial_(Indian_TV_series)",
-  "premise_text": "It is an adaptation of Robert King and Michelle King's The Good Wife and features Kajol in the lead role. The series is centered on a housewife who, after 10 years, starts working at a law firm to support her family when her husband gets imprisoned. The series was announced in July 2022 with principal photography commencing the following month.",
+  "premise_text": "It is an adaptation of Robert King and Michelle King's The Good Wife and features Kajol in the lead role. The series is centered on a housewife who, after 10 years, starts working at a law firm to support her family when her husband gets imprisoned.",
   "premise_from": "lead",
-  "premise_words": 60,
-  "opening_text": "The Trial: Pyaar Kaanoon Dhokha is an Indian legal drama television series\nIt is an adaptation of Robert King and Michelle King's The Good Wife and features Kajol in the lead role.\nThe series is centered on a housewife who, after 10 years, starts working at a law firm to support her family when her husband gets imprisoned.\nThe series was announced in July 2022 with principal photography commencing the following month.",
+  "premise_words": 46,
+  "opening_text": "The Trial: Pyaar Kaanoon Dhokha is an Indian legal drama television series\nIt is an adaptation of Robert King and Michelle King's The Good Wife and features Kajol in the lead role.\nThe series is centered on a housewife who, after 10 years, starts working at a law firm to support her family when her husband gets imprisoned.",
   "opening_parts": [
     {
       "source": "lead",
@@ -46,14 +46,9 @@
       "source": "lead",
       "words": 26,
       "cut": false
-    },
-    {
-      "source": "lead",
-      "words": 14,
-      "cut": false
     }
   ],
-  "opening_words": 72,
+  "opening_words": 58,
   "opening_about": true,
   "opening_leaks": [],
   "lineage": [
@@ -79,6 +74,7 @@
       "target_is_show": true
     }
   ],
+  "inspired_by_unsourced": [],
   "related": [],
   "lineage_categories": [
     "Indian television series based on American television series"
@@ -193,6 +189,10 @@
     "lineage": {
       "tag": "fact",
       "reason": "Only links the infobox or lead states, or a footnoted 'inspired by' further down; each entry carries the words that state it."
+    },
+    "inspired_by_unsourced": {
+      "tag": "fact",
+      "reason": "The lead says 'inspired by' without a footnote, so it is kept out of lineage."
     },
     "related": {
       "tag": "fact",

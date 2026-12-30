@@ -31,25 +31,37 @@
   "premise_text": "Picking up years after the original animated series, the new series follows Timmy Turner's cousin, Vivian \"Viv\" Turner, and her new stepbrother, Roy Raskin, as they navigate life in Dimmsdale with the help of their fairy godparents, Cosmo and Wanda, who are given to them by a now-adult Timmy when he leaves for college.",
   "premise_from": "section: premise",
   "premise_words": 54,
-  "opening_text": "The Fairly OddParents: Fairly Odder is an American live-action animated comedy television series developed by Christopher J. Nowak\nPicking up years after the original animated series, the new series follows Timmy Turner's cousin, Vivian \"Viv\" Turner, and her new stepbrother, Roy Raskin, as they navigate life in Dimmsdale with the help of their fairy godparents, Cosmo and Wanda, who are given to them by a now-adult Timmy when he leaves for college.",
+  "opening_text": "The Fairly OddParents: Fairly Odder is an American live-action animated comedy television series developed by Christopher J. Nowak",
   "opening_parts": [
     {
       "source": "lead",
       "words": 18,
       "cut": true
-    },
-    {
-      "source": "section: premise",
-      "words": 54,
-      "cut": false
     }
   ],
-  "opening_words": 72,
-  "opening_about": true,
-  "opening_leaks": [
-    "new series"
-  ],
+  "opening_words": 18,
+  "opening_about": false,
+  "opening_leaks": [],
   "lineage": [
+    {
+      "kind": "based_on",
+      "title": "The Fairly OddParents",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/The_Fairly_OddParents",
+      "by": [
+        "Butch Hartman"
+      ],
+      "target_type": "characters",
+      "target_description": "American animated television series",
+      "title_from": null,
+      "stated": "Characters from the series created by Butch Hartman",
+      "sentence": null,
+      "where": [
+        "infobox"
+      ],
+      "sourced": false,
+      "pool_id": "_targets/the-fairly-oddparents",
+      "target_is_show": true
+    },
     {
       "kind": "spin_off_of",
       "title": "The Fairly OddParents",
@@ -68,6 +80,7 @@
       "target_is_show": true
     }
   ],
+  "inspired_by_unsourced": [],
   "related": [
     {
       "title": "The Fairly OddParents",
@@ -205,6 +218,10 @@
     "lineage": {
       "tag": "fact",
       "reason": "Only links the infobox or lead states, or a footnoted 'inspired by' further down; each entry carries the words that state it."
+    },
+    "inspired_by_unsourced": {
+      "tag": "fact",
+      "reason": "The lead says 'inspired by' without a footnote, so it is kept out of lineage."
     },
     "related": {
       "tag": "fact",

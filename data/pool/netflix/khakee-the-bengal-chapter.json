@@ -57,7 +57,26 @@
   "opening_words": 94,
   "opening_about": true,
   "opening_leaks": [],
-  "lineage": [],
+  "lineage": [
+    {
+      "kind": "sequel_to",
+      "title": "Khakee: The Bihar Chapter",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Khakee:_The_Bihar_Chapter",
+      "by": null,
+      "target_type": "series",
+      "target_description": "Indian crime thriller series (2022)",
+      "title_from": null,
+      "stated": "sequel to Khakee: The Bihar Chapter",
+      "sentence": "A standalone sequel to Khakee: The Bihar Chapter, the series features a soundtrack composed by Jeet Gannguli, while Sanjoy Salil Chowdhury provided the background score.",
+      "where": [
+        "lead"
+      ],
+      "sourced": true,
+      "pool_id": "netflix/khakee-the-bihar-chapter",
+      "target_is_show": true
+    }
+  ],
+  "inspired_by_unsourced": [],
   "related": [
     {
       "title": "Khakee: The Bihar Chapter",
@@ -181,6 +200,10 @@
     "lineage": {
       "tag": "fact",
       "reason": "Only links the infobox or lead states, or a footnoted 'inspired by' further down; each entry carries the words that state it."
+    },
+    "inspired_by_unsourced": {
+      "tag": "fact",
+      "reason": "The lead says 'inspired by' without a footnote, so it is kept out of lineage."
     },
     "related": {
       "tag": "fact",

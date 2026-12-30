@@ -27,12 +27,12 @@
   "premise_text": "In 1917 Percy Toplis arrives at Étaples, the main depot and transit camp of the British Expeditionary Force in France. Instead of being a rest and recuperation area, weary troops are put through rigorous training drills in the \"Bull Ring\" overseen by brutal NCOs known as \"Canaries\" (because of the yellow sash they wear on their caps). The inhuman conditions begin to deeply affect the British, New Zealand, and Australian troops staying in the camp but their protests are rebuffed. A group of mutineers, including Toplis, take weapons from the camp arsenal, attack the NCOs and make their demands directly to the camp commander, General Thomson. Toplis begins wearing an officer's uniform and a monocle. After a three-day stand-off, the camp was retaken and the mutiny ringleaders were executed. Toplis switches disguises and returns to London where he meets Dorothy. Toplis and Dorothy live together for three years before he rejoins the Army under an assumed name in 1920. After he is recognised by someone who was at Étaples, he deserts again. Due to the ignominy the British government feels about the wartime mutiny, a Special Branch officer is assigned to the hunt. Toplis is killed by the officer. The matter at Étaples is judged closed.",
   "premise_from": "section: synopsis",
   "premise_words": 206,
-  "opening_text": "The Monocled Mutineer is a 1986 BBC four-part drama starring Paul McGann about the Étaples mutiny\nThe four-part serial, which was the first historical screenplay written by Alan Bleasdale, dramatised the life of British Army deserter Percy Toplis.",
+  "opening_text": "The Monocled Mutineer is a 1986 BBC four-part drama starring Paul McGann about the Étaples mutiny in 1917 during the First World War.\nThe four-part serial, which was the first historical screenplay written by Alan Bleasdale, dramatised the life of British Army deserter Percy Toplis.",
   "opening_parts": [
     {
       "source": "lead",
-      "words": 16,
-      "cut": true
+      "words": 23,
+      "cut": false
     },
     {
       "source": "lead",
@@ -40,7 +40,7 @@
       "cut": false
     }
   ],
-  "opening_words": 38,
+  "opening_words": 45,
   "opening_about": true,
   "opening_leaks": [],
   "lineage": [
@@ -48,11 +48,13 @@
       "kind": "based_on",
       "title": "The Monocled Mutineer",
       "wikipedia_url": null,
-      "by": null,
-      "target_type": "book",
+      "by": [
+        "John Fairley"
+      ],
+      "target_type": null,
       "target_description": null,
       "title_from": "the page says 'of the same name'",
-      "stated": "adapted from the 1978 book of the same name by William Allison and John Fairley",
+      "stated": "adapted from the 1978 book of the same name",
       "sentence": "It was adapted from the 1978 book of the same name by William Allison and John Fairley.",
       "where": [
         "lead"
@@ -62,6 +64,7 @@
       "target_is_show": false
     }
   ],
+  "inspired_by_unsourced": [],
   "related": [],
   "lineage_categories": [],
   "page": {
@@ -174,6 +177,10 @@
     "lineage": {
       "tag": "fact",
       "reason": "Only links the infobox or lead states, or a footnoted 'inspired by' further down; each entry carries the words that state it."
+    },
+    "inspired_by_unsourced": {
+      "tag": "fact",
+      "reason": "The lead says 'inspired by' without a footnote, so it is kept out of lineage."
     },
     "related": {
       "tag": "fact",

@@ -32,11 +32,11 @@
   "premise_text": "The first season sees lawyer-by-day Matt Murdock use his heightened senses from being blinded as a young boy to fight crime at night on the streets of New York City's Hell's Kitchen neighborhood as Daredevil while uncovering a conspiracy of the criminal underworld led by Wilson Fisk. In the second season, Murdock continues to balance life as a lawyer and Daredevil, while crossing paths with Frank Castle / Punisher, a vigilante with far deadlier methods, as well as the return of an ex-girlfriend—Elektra Natchios. In the third season, after Fisk is released from prison, Murdock, who has been missing for months following the events of The Defenders, reemerges as a broken man and must decide between hiding from the world as a criminal lawyer or embracing his life as a hero vigilante.",
   "premise_from": "section: premise",
   "premise_words": 132,
-  "opening_text": "Marvel's Daredevil is an American television series created by Drew Goddard for the\nIt is set in the Marvel Cinematic Universe (MCU), sharing continuity with the films of the franchise, and was the first Marvel Netflix series leading to the crossover miniseries The Defenders (2017).\nCharlie Cox stars as Matt Murdock / Daredevil, a blind lawyer-by-day who fights crime as a masked vigilante by night.\nThe series was intended to be darker than other Marvel projects, intentionally avoiding crossovers with the wider MCU and focusing on a crime fiction style that was inspired by 1970s films.",
+  "opening_text": "Marvel's Daredevil is an American television series created by Drew Goddard\nIt is set in the Marvel Cinematic Universe (MCU), sharing continuity with the films of the franchise, and was the first Marvel Netflix series leading to the crossover miniseries The Defenders (2017).\nCharlie Cox stars as Matt Murdock / Daredevil, a blind lawyer-by-day who fights crime as a masked vigilante by night.\nThe series was intended to be darker than other Marvel projects, intentionally avoiding crossovers with the wider MCU and focusing on a crime fiction style that was inspired by 1970s films.",
   "opening_parts": [
     {
       "source": "lead",
-      "words": 13,
+      "words": 11,
       "cut": true
     },
     {
@@ -55,25 +55,41 @@
       "cut": false
     }
   ],
-  "opening_words": 96,
+  "opening_words": 94,
   "opening_about": true,
   "opening_leaks": [],
   "lineage": [
     {
       "kind": "based_on",
       "title": "Daredevil",
-      "wikipedia_url": "https://en.wikipedia.org/wiki/Daredevil_(Marvel_Comics_character)",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Daredevil_(Marvel_Comics_series)",
       "by": [
         "Stan Lee",
         "Bill Everett"
       ],
+      "target_type": null,
+      "target_description": "Multiple comic book series",
+      "title_from": null,
+      "stated": "Daredevil by Stan Lee, Bill Everett",
+      "sentence": null,
+      "where": [
+        "infobox"
+      ],
+      "sourced": false,
+      "pool_id": null,
+      "target_is_show": false
+    },
+    {
+      "kind": "based_on",
+      "title": "Daredevil",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Daredevil_(Marvel_Comics_character)",
+      "by": null,
       "target_type": "comics",
       "target_description": "Marvel Comics superhero",
       "title_from": null,
-      "stated": "Daredevil by Stan Lee, Bill Everett",
+      "stated": "based on the Marvel Comics character Daredevil",
       "sentence": "Marvel's Daredevil is an American television series created by Drew Goddard for the streaming service Netflix, based on the Marvel Comics character Daredevil.",
       "where": [
-        "infobox",
         "lead"
       ],
       "sourced": false,
@@ -83,10 +99,10 @@
     {
       "kind": "same_universe_as",
       "title": "The Defenders",
-      "wikipedia_url": null,
+      "wikipedia_url": "https://en.wikipedia.org/wiki/The_Defenders_(miniseries)",
       "by": null,
       "target_type": "films",
-      "target_description": null,
+      "target_description": "2017 Marvel Television miniseries<!-- Per consensus at WP:MCU. -->",
       "title_from": null,
       "stated": "sharing continuity with the films of the franchise, and was the first Marvel Netflix series leading to the crossover miniseries The Defenders",
       "sentence": "It is set in the Marvel Cinematic Universe (MCU), sharing continuity with the films of the franchise, and was the first Marvel Netflix series leading to the crossover miniseries The Defenders (2017).",
@@ -94,8 +110,8 @@
         "lead"
       ],
       "sourced": false,
-      "pool_id": null,
-      "target_is_show": false
+      "pool_id": "netflix/the-defenders",
+      "target_is_show": true
     },
     {
       "kind": "part_of_franchise",
@@ -115,24 +131,25 @@
       "target_is_show": false
     }
   ],
+  "inspired_by_unsourced": [],
   "related": [
     {
       "title": "Marvel's Netflix television series",
-      "wikipedia_url": null,
-      "target_description": null,
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Marvel's_Netflix_television_series",
+      "target_description": "2015–2019 superhero streaming shows",
       "note": null,
       "field": "related",
       "stated": "Marvel's Netflix television series",
-      "pool_id": null
+      "pool_id": "netflix/marvels-netflix-television-series"
     },
     {
       "title": "The Punisher",
-      "wikipedia_url": null,
-      "target_description": null,
+      "wikipedia_url": "https://en.wikipedia.org/wiki/The_Punisher_(TV_series)",
+      "target_description": "2017–2019 Marvel Television series<!-- Per consensus at WP:MCU. -->",
       "note": null,
       "field": "related",
       "stated": "The Punisher",
-      "pool_id": null
+      "pool_id": "netflix/the-punisher"
     },
     {
       "title": "Daredevil: Born Again",
@@ -257,6 +274,10 @@
     "lineage": {
       "tag": "fact",
       "reason": "Only links the infobox or lead states, or a footnoted 'inspired by' further down; each entry carries the words that state it."
+    },
+    "inspired_by_unsourced": {
+      "tag": "fact",
+      "reason": "The lead says 'inspired by' without a footnote, so it is kept out of lineage."
     },
     "related": {
       "tag": "fact",

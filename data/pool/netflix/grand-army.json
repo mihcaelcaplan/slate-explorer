@@ -29,25 +29,30 @@
   "premise_text": "This series follows the lives of five teenagers who attend the largest high school in Brooklyn as they navigate a chaotic world, encountering such topics as racism, poverty, rape, drugs, sex, LGBT, and mental health.",
   "premise_from": "section: premise",
   "premise_words": 35,
-  "opening_text": "Grand Army is an American teen drama television series created by Katie Cappiello",
+  "opening_text": "Grand Army is an American teen drama television series created by Katie Cappiello\nThis series follows the lives of five teenagers who attend the largest high school in Brooklyn as they navigate a chaotic world, encountering such topics as racism, poverty, rape, drugs, sex, LGBT, and mental health.",
   "opening_parts": [
     {
       "source": "lead",
       "words": 13,
       "cut": true
+    },
+    {
+      "source": "section: premise",
+      "words": 35,
+      "cut": false
     }
   ],
-  "opening_words": 13,
-  "opening_about": false,
+  "opening_words": 48,
+  "opening_about": true,
   "opening_leaks": [],
   "lineage": [
     {
       "kind": "based_on",
       "title": "Slut: The Play",
-      "wikipedia_url": null,
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Slut:_The_Play",
       "by": null,
       "target_type": null,
-      "target_description": null,
+      "target_description": "2013 American play by Katie Cappiello",
       "title_from": null,
       "stated": "loosely based on Cappiello's Slut: The Play",
       "sentence": "It is loosely based on Cappiello's Slut: The Play.",
@@ -59,6 +64,7 @@
       "target_is_show": false
     }
   ],
+  "inspired_by_unsourced": [],
   "related": [],
   "lineage_categories": [
     "Television series based on plays"
@@ -174,6 +180,10 @@
     "lineage": {
       "tag": "fact",
       "reason": "Only links the infobox or lead states, or a footnoted 'inspired by' further down; each entry carries the words that state it."
+    },
+    "inspired_by_unsourced": {
+      "tag": "fact",
+      "reason": "The lead says 'inspired by' without a footnote, so it is kept out of lineage."
     },
     "related": {
       "tag": "fact",

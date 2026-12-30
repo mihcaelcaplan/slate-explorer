@@ -49,12 +49,12 @@
     {
       "kind": "based_on",
       "title": "The Invisible Man",
-      "wikipedia_url": null,
+      "wikipedia_url": "https://en.wikipedia.org/wiki/The_Invisible_Man",
       "by": [
         "H. G. Wells"
       ],
       "target_type": null,
-      "target_description": null,
+      "target_description": "1897 science fiction novel by H. G. Wells",
       "title_from": null,
       "stated": "The Invisible Man by H. G. Wells",
       "sentence": null,
@@ -64,25 +64,9 @@
       "sourced": false,
       "pool_id": null,
       "target_is_show": false
-    },
-    {
-      "kind": "based_on",
-      "title": null,
-      "wikipedia_url": null,
-      "by": null,
-      "target_type": "novella",
-      "target_description": null,
-      "title_from": null,
-      "stated": "based on the science fiction/fantasy novella by H. G. Wells",
-      "sentence": "The Invisible Man is a six-part television serial based on the science fiction/fantasy novella by H. G. Wells, screened by the BBC in the UK throughout September and October 1984.",
-      "where": [
-        "lead"
-      ],
-      "sourced": false,
-      "pool_id": null,
-      "target_is_show": false
     }
   ],
+  "inspired_by_unsourced": [],
   "related": [],
   "lineage_categories": [
     "Television shows based on British novels",
@@ -199,6 +183,10 @@
     "lineage": {
       "tag": "fact",
       "reason": "Only links the infobox or lead states, or a footnoted 'inspired by' further down; each entry carries the words that state it."
+    },
+    "inspired_by_unsourced": {
+      "tag": "fact",
+      "reason": "The lead says 'inspired by' without a footnote, so it is kept out of lineage."
     },
     "related": {
       "tag": "fact",

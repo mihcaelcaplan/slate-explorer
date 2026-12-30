@@ -55,12 +55,12 @@
     {
       "kind": "based_on",
       "title": "In Treatment",
-      "wikipedia_url": null,
+      "wikipedia_url": "https://en.wikipedia.org/wiki/In_Treatment",
       "by": [
         "Rodrigo Garcia"
       ],
       "target_type": null,
-      "target_description": null,
+      "target_description": "American drama television series",
       "title_from": null,
       "stated": "In Treatment by Rodrigo Garcia",
       "sentence": null,
@@ -68,27 +68,28 @@
         "infobox"
       ],
       "sourced": false,
-      "pool_id": null,
-      "target_is_show": false
+      "pool_id": "roster/hbo/in-treatment",
+      "target_is_show": true
     },
     {
       "kind": "remake_of",
-      "title": "BeTipul",
-      "wikipedia_url": null,
+      "title": "In Treatment",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/In_Treatment",
       "by": null,
-      "target_type": "series",
-      "target_description": null,
+      "target_type": "tv series",
+      "target_description": "American drama television series",
       "title_from": null,
-      "stated": "remake of the Israeli series BeTipul",
+      "stated": "remake of the HBO TV series of the same name",
       "sentence": "The series is a remake of the HBO TV series of the same name developed by Rodrigo Garcia, itself a remake of the Israeli series BeTipul, created by Hagai Levi.",
       "where": [
         "lead"
       ],
       "sourced": false,
-      "pool_id": null,
-      "target_is_show": false
+      "pool_id": "roster/hbo/in-treatment",
+      "target_is_show": true
     }
   ],
+  "inspired_by_unsourced": [],
   "related": [],
   "lineage_categories": [
     "Italian television series based on American television series",
@@ -205,6 +206,10 @@
     "lineage": {
       "tag": "fact",
       "reason": "Only links the infobox or lead states, or a footnoted 'inspired by' further down; each entry carries the words that state it."
+    },
+    "inspired_by_unsourced": {
+      "tag": "fact",
+      "reason": "The lead says 'inspired by' without a footnote, so it is kept out of lineage."
     },
     "related": {
       "tag": "fact",

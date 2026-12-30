@@ -29,7 +29,7 @@
   "premise_text": "Chris Bevan (Stephen Tompkinson) encounters his first love, Marian Walsh (Kelly Harrison), fifteen years after her abrupt disappearance. Although he had accepted her loss and moved on, he—now a married father of three daughters—is intrigued, confused, and eager to know why she suddenly left. What he doesn't know is that she was abducted by Bernie (Owen Teale), a creepy regular at her father's D.I.Y. store. After years of physical and mental torture at Bernie's hands, Marian is a shadow of her former self and has been convinced by Bernie that she's someone named Susie. Chris must now fight to save the woman he loved, but it's more difficult than he had anticipated.",
   "premise_from": "section: plot",
   "premise_words": 112,
-  "opening_text": "Marian, Again is a two-part British psychological thriller serial, written by Ben Court and Caroline Ip and directed by David Drury\nAlso taking inspiration from the cases of Marc Dutroux and Natascha Kampusch, Marian, Again follows married father of three Chris Bevan (Stephen Tompkinson), who whilst taking his daughter to school exam, seemingly catches sight of his first girlfriend, Marian Walsh (Kelly Harrison), who mysteriously disappeared fifteen years ago and has not been seen or heard from since.",
+  "opening_text": "Marian, Again is a two-part British psychological thriller serial, written by Ben Court and Caroline Ip and directed by David Drury\nChris Bevan (Stephen Tompkinson) encounters his first love, Marian Walsh (Kelly Harrison), fifteen years after her abrupt disappearance.\nAlthough he had accepted her loss and moved on, he—now a married father of three daughters—is intrigued, confused, and eager to know why she suddenly left.\nWhat he doesn't know is that she was abducted by Bernie (Owen Teale), a creepy regular at her father's D.I.Y. store.",
   "opening_parts": [
     {
       "source": "lead",
@@ -37,12 +37,22 @@
       "cut": true
     },
     {
-      "source": "lead",
-      "words": 57,
+      "source": "section: plot",
+      "words": 18,
+      "cut": false
+    },
+    {
+      "source": "section: plot",
+      "words": 26,
+      "cut": false
+    },
+    {
+      "source": "section: plot",
+      "words": 21,
       "cut": false
     }
   ],
-  "opening_words": 78,
+  "opening_words": 86,
   "opening_about": true,
   "opening_leaks": [],
   "lineage": [
@@ -64,6 +74,7 @@
       "target_is_show": false
     }
   ],
+  "inspired_by_unsourced": [],
   "related": [],
   "lineage_categories": [],
   "page": {
@@ -176,6 +187,10 @@
     "lineage": {
       "tag": "fact",
       "reason": "Only links the infobox or lead states, or a footnoted 'inspired by' further down; each entry carries the words that state it."
+    },
+    "inspired_by_unsourced": {
+      "tag": "fact",
+      "reason": "The lead says 'inspired by' without a footnote, so it is kept out of lineage."
     },
     "related": {
       "tag": "fact",

@@ -73,10 +73,11 @@
         "lead"
       ],
       "sourced": false,
-      "pool_id": "_targets/leverage",
+      "pool_id": "tnt/leverage",
       "target_is_show": true
     }
   ],
+  "inspired_by_unsourced": [],
   "related": [
     {
       "title": "Leverage",
@@ -85,7 +86,7 @@
       "note": null,
       "field": "related",
       "stated": "Leverage",
-      "pool_id": null
+      "pool_id": "tnt/leverage"
     }
   ],
   "lineage_categories": [
@@ -201,6 +202,10 @@
     "lineage": {
       "tag": "fact",
       "reason": "Only links the infobox or lead states, or a footnoted 'inspired by' further down; each entry carries the words that state it."
+    },
+    "inspired_by_unsourced": {
+      "tag": "fact",
+      "reason": "The lead says 'inspired by' without a footnote, so it is kept out of lineage."
     },
     "related": {
       "tag": "fact",

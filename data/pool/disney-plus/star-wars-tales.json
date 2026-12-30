@@ -31,17 +31,12 @@
   "premise_text": "Tales of the Jedi tells short stories featuring Jedi from the Star Wars prequel trilogy era. Its six episodes are split into two \"paths\": the first following Ahsoka Tano across various points in her life, and the other depicting a young Count Dooku before his fall to the dark side of the Force. The second installment, Tales of the Empire, is set in different eras of the Star Wars timeline, with one path following a young Morgan Elsbeth and the other following former Jedi Barriss Offee. The third installment, Tales of the Underworld, is focused on bounty hunters. One story follows Asajj Ventress on the run with a new ally, and the other follows Cad Bane as he confronts an old friend who is on the other side of the law.",
   "premise_from": "section: premise",
   "premise_words": 131,
-  "opening_text": "Tales, also known as Star Wars Tales, is a collection of American animated anthology television series created by Dave Filoni for the\nHe revealed the first official details in May 2022.\nIt explores Jedi from the prequel trilogy era and follows two \"paths\", one focused on Ahsoka Tano (voiced by Ashley Eckstein) and the other on Count Dooku (voiced by Corey Burton).\nIt explores characters related to the Galactic Empire and is again split into two arcs: one follows Morgan Elsbeth (voiced by Diana Lee Inosanto) and the other follows former Jedi Barriss Offee (voiced by Meredith Salenger).",
+  "opening_text": "Tales, also known as Star Wars Tales, is a collection of American animated anthology television series created by Dave Filoni\nIt explores Jedi from the prequel trilogy era and follows two \"paths\", one focused on Ahsoka Tano (voiced by Ashley Eckstein) and the other on Count Dooku (voiced by Corey Burton).\nIt explores characters related to the Galactic Empire and is again split into two arcs: one follows Morgan Elsbeth (voiced by Diana Lee Inosanto) and the other follows former Jedi Barriss Offee (voiced by Meredith Salenger).\nLike its predecessors, it is split into two arcs: one following Asajj Ventress (voiced by Nika Futterman) and the other following Cad Bane (voiced by Corey Burton).",
   "opening_parts": [
     {
       "source": "lead",
-      "words": 22,
+      "words": 20,
       "cut": true
-    },
-    {
-      "source": "lead",
-      "words": 9,
-      "cut": false
     },
     {
       "source": "lead",
@@ -52,21 +47,26 @@
       "source": "lead",
       "words": 36,
       "cut": false
+    },
+    {
+      "source": "lead",
+      "words": 27,
+      "cut": false
     }
   ],
-  "opening_words": 98,
+  "opening_words": 114,
   "opening_about": true,
   "opening_leaks": [],
   "lineage": [
     {
       "kind": "based_on",
       "title": "Star Wars",
-      "wikipedia_url": null,
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Star_Wars",
       "by": [
         "George Lucas"
       ],
       "target_type": null,
-      "target_description": null,
+      "target_description": "American media franchise",
       "title_from": null,
       "stated": "Star Wars by George Lucas",
       "sentence": null,
@@ -78,6 +78,7 @@
       "target_is_show": false
     }
   ],
+  "inspired_by_unsourced": [],
   "related": [
     {
       "title": "Star Wars: The Clone Wars",
@@ -202,6 +203,10 @@
     "lineage": {
       "tag": "fact",
       "reason": "Only links the infobox or lead states, or a footnoted 'inspired by' further down; each entry carries the words that state it."
+    },
+    "inspired_by_unsourced": {
+      "tag": "fact",
+      "reason": "The lead says 'inspired by' without a footnote, so it is kept out of lineage."
     },
     "related": {
       "tag": "fact",

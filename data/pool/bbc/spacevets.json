@@ -31,18 +31,24 @@
   "premise_text": "They travel the cosmos in the spaceship Dispensable helping alien life forms in need, and transporting \"The Meeloue\" the rarest and most precious star in the universe, which when you place your hand on it will release a holographic string of words saying what you're thinking.",
   "premise_from": "section: premise",
   "premise_words": 46,
-  "opening_text": "Spacevets is a 39-episode children's sci-fi show about a motley crew of misfit intergalactic space vets",
+  "opening_text": "Spacevets is a 39-episode children's sci-fi show about a motley crew of misfit intergalactic space vets\nThey travel the cosmos in the spaceship Dispensable helping alien life forms in need, and transporting \"The Meeloue\" the rarest and most precious star in the universe, which when you place your hand on it will release a holographic string of words saying what you're thinking.",
   "opening_parts": [
     {
       "source": "lead",
       "words": 16,
       "cut": true
+    },
+    {
+      "source": "section: premise",
+      "words": 46,
+      "cut": false
     }
   ],
-  "opening_words": 16,
-  "opening_about": false,
+  "opening_words": 62,
+  "opening_about": true,
   "opening_leaks": [],
   "lineage": [],
+  "inspired_by_unsourced": [],
   "related": [],
   "lineage_categories": [],
   "page": {
@@ -155,6 +161,10 @@
     "lineage": {
       "tag": "fact",
       "reason": "Only links the infobox or lead states, or a footnoted 'inspired by' further down; each entry carries the words that state it."
+    },
+    "inspired_by_unsourced": {
+      "tag": "fact",
+      "reason": "The lead says 'inspired by' without a footnote, so it is kept out of lineage."
     },
     "related": {
       "tag": "fact",

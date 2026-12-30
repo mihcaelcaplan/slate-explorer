@@ -30,7 +30,7 @@
   "premise_text": "The miniseries explores themes of love, obsession, greed, and power depicting a mother, Laura's reaction to her son, Daniel's new girlfriend, Cherry and her perceived motivations.",
   "premise_from": "section: premise",
   "premise_words": 26,
-  "opening_text": "The Girlfriend is a psychological thriller television miniseries for Amazon Prime Video, directed by Robin Wright and Andrea Harkin.\nOn 11 June 2026, it was announced that a follow-up miniseries The Boyfriend was currently in development.",
+  "opening_text": "The Girlfriend is a psychological thriller television miniseries for Amazon Prime Video, directed by Robin Wright and Andrea Harkin.\nThe miniseries explores themes of love, obsession, greed, and power depicting a mother, Laura's reaction to her son, Daniel's new girlfriend, Cherry and her perceived motivations.",
   "opening_parts": [
     {
       "source": "lead",
@@ -38,12 +38,12 @@
       "cut": false
     },
     {
-      "source": "lead",
-      "words": 17,
+      "source": "section: premise",
+      "words": 26,
       "cut": false
     }
   ],
-  "opening_words": 36,
+  "opening_words": 45,
   "opening_about": true,
   "opening_leaks": [],
   "lineage": [
@@ -67,6 +67,7 @@
       "target_is_show": false
     }
   ],
+  "inspired_by_unsourced": [],
   "related": [],
   "lineage_categories": [],
   "page": {
@@ -180,6 +181,10 @@
     "lineage": {
       "tag": "fact",
       "reason": "Only links the infobox or lead states, or a footnoted 'inspired by' further down; each entry carries the words that state it."
+    },
+    "inspired_by_unsourced": {
+      "tag": "fact",
+      "reason": "The lead says 'inspired by' without a footnote, so it is kept out of lineage."
     },
     "related": {
       "tag": "fact",

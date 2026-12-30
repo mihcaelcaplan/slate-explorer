@@ -27,18 +27,27 @@
   "premise_text": "The show was set in the Salvation Army based in the fictional Yorkshire town of Brigthorpe during Series 1, and in the equally fictional Yorkshire place of Blackwick during Series 2. Thora Hird starred as Captain Emily Ridley, with Patsy Rowlands as her niece Alice Meredith and Rosamund Greenwood as Sister Dorothy Smith (who left after the first series and was later replaced by David Daker as Brother Benjamin in the second series).",
   "premise_from": "section: plot",
   "premise_words": 73,
-  "opening_text": "Hallelujah! is a British television sitcom produced by Yorkshire Television",
+  "opening_text": "Hallelujah! is a British television sitcom produced by Yorkshire Television\nThe show was set in the Salvation Army based in the fictional Yorkshire town of Brigthorpe during Series 1, and in the equally fictional Yorkshire place of Blackwick during Series 2.",
   "opening_parts": [
     {
       "source": "lead",
       "words": 10,
       "cut": true
+    },
+    {
+      "source": "section: plot",
+      "words": 31,
+      "cut": false
     }
   ],
-  "opening_words": 10,
-  "opening_about": false,
-  "opening_leaks": [],
+  "opening_words": 41,
+  "opening_about": true,
+  "opening_leaks": [
+    "series 1",
+    "series 2"
+  ],
   "lineage": [],
+  "inspired_by_unsourced": [],
   "related": [],
   "lineage_categories": [],
   "page": {
@@ -151,6 +160,10 @@
     "lineage": {
       "tag": "fact",
       "reason": "Only links the infobox or lead states, or a footnoted 'inspired by' further down; each entry carries the words that state it."
+    },
+    "inspired_by_unsourced": {
+      "tag": "fact",
+      "reason": "The lead says 'inspired by' without a footnote, so it is kept out of lineage."
     },
     "related": {
       "tag": "fact",

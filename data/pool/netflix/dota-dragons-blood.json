@@ -58,12 +58,12 @@
     {
       "kind": "based_on",
       "title": "Dota 2",
-      "wikipedia_url": null,
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Dota_2",
       "by": [
         "Valve"
       ],
       "target_type": "video game",
-      "target_description": null,
+      "target_description": "2013 video game",
       "title_from": null,
       "stated": "Dota 2 by Valve",
       "sentence": "It is based on the 2013 video game Dota 2 by Valve.",
@@ -76,6 +76,7 @@
       "target_is_show": false
     }
   ],
+  "inspired_by_unsourced": [],
   "related": [],
   "lineage_categories": [
     "Animated series based on video games"
@@ -190,6 +191,10 @@
     "lineage": {
       "tag": "fact",
       "reason": "Only links the infobox or lead states, or a footnoted 'inspired by' further down; each entry carries the words that state it."
+    },
+    "inspired_by_unsourced": {
+      "tag": "fact",
+      "reason": "The lead says 'inspired by' without a footnote, so it is kept out of lineage."
     },
     "related": {
       "tag": "fact",

@@ -59,10 +59,10 @@
       "title": "Chimera",
       "wikipedia_url": null,
       "by": null,
-      "target_type": "novel",
+      "target_type": null,
       "target_description": null,
       "title_from": "the page says 'of the same name'",
-      "stated": "of the same name",
+      "stated": "based on the 1982 novel of the same name",
       "sentence": "It is based on the 1982 novel of the same name about genetic engineering by Stephen Gallagher.",
       "where": [
         "lead"
@@ -72,6 +72,7 @@
       "target_is_show": false
     }
   ],
+  "inspired_by_unsourced": [],
   "related": [],
   "lineage_categories": [
     "Television shows based on British novels"
@@ -188,6 +189,10 @@
     "lineage": {
       "tag": "fact",
       "reason": "Only links the infobox or lead states, or a footnoted 'inspired by' further down; each entry carries the words that state it."
+    },
+    "inspired_by_unsourced": {
+      "tag": "fact",
+      "reason": "The lead says 'inspired by' without a footnote, so it is kept out of lineage."
     },
     "related": {
       "tag": "fact",

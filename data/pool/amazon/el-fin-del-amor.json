@@ -29,12 +29,12 @@
   "premise_text": "Tamara Tenenbaum (Lali Espósito) is a young woman born and raised in an Orthodox Jewish community who, after a sudden revelation about her education and culture, leaves her boyfriend to rebel against the concept of traditional romance just as she does with her religious life. The reason behind her abrupt change of direction is that she yearns for discovering and living new ways with different ideals or, actually, without them.",
   "premise_from": "section: plot",
   "premise_words": 70,
-  "opening_text": "El fin del amor is an Argentine comedy drama television series created by Tamara Tenenbaum and Erika Halvorsen, based\nThe plot follows the life of Tenenbaum, an Orthodox Jewish woman, as she leaves her traditional life behind to live new experiences that contrast sharply with her previous ideals of love and religion.",
+  "opening_text": "El fin del amor is an Argentine comedy drama television series created by Tamara Tenenbaum and Erika Halvorsen, based on the 2019 best seller essay \"El fin del amor, querer y coger\" by Tenenbaum.\nThe plot follows the life of Tenenbaum, an Orthodox Jewish woman, as she leaves her traditional life behind to live new experiences that contrast sharply with her previous ideals of love and religion.",
   "opening_parts": [
     {
       "source": "lead",
-      "words": 19,
-      "cut": true
+      "words": 34,
+      "cut": false
     },
     {
       "source": "lead",
@@ -42,7 +42,7 @@
       "cut": false
     }
   ],
-  "opening_words": 52,
+  "opening_words": 67,
   "opening_about": true,
   "opening_leaks": [],
   "lineage": [
@@ -83,6 +83,7 @@
       "target_is_show": false
     }
   ],
+  "inspired_by_unsourced": [],
   "related": [],
   "lineage_categories": [],
   "page": {
@@ -196,6 +197,10 @@
       "tag": "fact",
       "reason": "Only links the infobox or lead states, or a footnoted 'inspired by' further down; each entry carries the words that state it."
     },
+    "inspired_by_unsourced": {
+      "tag": "fact",
+      "reason": "The lead says 'inspired by' without a footnote, so it is kept out of lineage."
+    },
     "related": {
       "tag": "fact",
       "reason": "Infobox 'related' and 'followed by': Wikipedia gives no direction, so these are not parents."
@@ -209,5 +214,7 @@
       "method": "A title from lineage appears in that text. Mask it before testing a parent finder."
     }
   },
-  "parent_named_in": []
+  "parent_named_in": [
+    "opening_text"
+  ]
 }

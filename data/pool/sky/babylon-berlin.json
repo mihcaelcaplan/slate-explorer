@@ -1,0 +1,217 @@
+{
+  "id": "babylon-berlin",
+  "title": "Babylon Berlin",
+  "network": "sky",
+  "networks": [
+    "Sky 1"
+  ],
+  "elsewhere_first": false,
+  "first_release": "2017-10-13",
+  "last_release": "2022-11-12",
+  "running": false,
+  "seasons": 5,
+  "episodes": 48,
+  "genres": [
+    "Neo-noir",
+    "Thriller",
+    "Period drama"
+  ],
+  "format": "German neo-noir television series",
+  "short_description": "German neo-noir television series",
+  "country": [
+    "Germany"
+  ],
+  "language": [
+    "German",
+    "Russian",
+    "Yiddish",
+    "English"
+  ],
+  "childrens": false,
+  "animated": false,
+  "non_english": false,
+  "wikipedia_url": "https://en.wikipedia.org/wiki/Babylon_Berlin",
+  "premise_text": "The series is set in Berlin during the latter years of the Weimar Republic, beginning in 1929. It follows Gereon Rath, a police inspector on assignment from Cologne, who is on a secret mission to dismantle an extortion ring, and police clerk Charlotte Ritter, who aspires to become a police inspector.\n\nSeason 1 and 2 depict a conservative conspiracy against the Republic; season 3 depicts the slow rise of the Nazi Party in 1929 before the Great Depression; season 4 depicts internal conflicts within the Nazi Party in 1931; and season 5 centres on their rise to power in 1933.",
+  "premise_from": "section: synopsis",
+  "premise_words": 100,
+  "opening_text": "Babylon Berlin is a German neo-noir television series.\nThe series is set in Berlin during the latter years of the Weimar Republic, beginning in 1929.\nIt follows Gereon Rath, a police inspector on assignment from Cologne, who is on a secret mission to dismantle an extortion ring, and police clerk Charlotte Ritter, who aspires to become a police inspector.",
+  "opening_parts": [
+    {
+      "source": "lead",
+      "words": 8,
+      "cut": false
+    },
+    {
+      "source": "section: synopsis",
+      "words": 17,
+      "cut": false
+    },
+    {
+      "source": "section: synopsis",
+      "words": 34,
+      "cut": false
+    }
+  ],
+  "opening_words": 59,
+  "opening_about": true,
+  "opening_leaks": [],
+  "lineage": [
+    {
+      "kind": "based_on",
+      "title": "Gereon Rath",
+      "wikipedia_url": null,
+      "by": [
+        "Volker Kutscher"
+      ],
+      "target_type": "series",
+      "target_description": null,
+      "title_from": null,
+      "stated": "Gereon Rath series by Volker Kutscher",
+      "sentence": "Created, written, and directed by Tom Tykwer, Achim von Borries, and Hendrik Handloegten, it is loosely based on the Gereon Rath series of novels by Volker Kutscher.",
+      "where": [
+        "infobox",
+        "lead"
+      ],
+      "sourced": false,
+      "pool_id": null,
+      "target_is_show": false
+    }
+  ],
+  "inspired_by_unsourced": [],
+  "related": [],
+  "lineage_categories": [
+    "Television shows based on German novels"
+  ],
+  "page": {
+    "title": "Babylon Berlin",
+    "url": "https://en.wikipedia.org/w/index.php?oldid=1388770292",
+    "revid": 1388770292,
+    "revised": "2026-11-30T00:57:12Z",
+    "fetched": "2026-12-30",
+    "dump": "2026-12-01"
+  },
+  "licence": "CC BY-SA 4.0, by the contributors to the Wikipedia page listed",
+  "changes": "Markup, links and footnotes removed. Wording unchanged. Whole sentences, except where opening_parts says a sentence was cut short.",
+  "evidence": {
+    "page": {
+      "tag": "fact",
+      "source": "https://en.wikipedia.org/w/index.php?oldid=1388770292",
+      "date": "2026-12-30",
+      "reason": "The source of every field tagged fact, unless it names another."
+    },
+    "title": {
+      "tag": "fact"
+    },
+    "wikipedia_url": {
+      "tag": "fact"
+    },
+    "networks": {
+      "tag": "fact"
+    },
+    "network": {
+      "tag": "fact"
+    },
+    "seasons": {
+      "tag": "fact"
+    },
+    "episodes": {
+      "tag": "fact"
+    },
+    "genres": {
+      "tag": "fact"
+    },
+    "running": {
+      "tag": "fact"
+    },
+    "country": {
+      "tag": "fact"
+    },
+    "language": {
+      "tag": "fact"
+    },
+    "short_description": {
+      "tag": "fact"
+    },
+    "first_release": {
+      "tag": "fact"
+    },
+    "last_release": {
+      "tag": "fact"
+    },
+    "format": {
+      "tag": "fact",
+      "reason": "The words after 'is a' or 'was a' in the first sentence of the lead."
+    },
+    "childrens": {
+      "tag": "calculated",
+      "method": "A word in the page's own Wikipedia categories, genres, format or channel."
+    },
+    "animated": {
+      "tag": "calculated",
+      "method": "A word in the page's own Wikipedia categories, genres, format or channel."
+    },
+    "elsewhere_first": {
+      "tag": "calculated",
+      "method": "True when the infobox lists a network outside this pool before ours: a co-production, or a show that moved here."
+    },
+    "non_english": {
+      "tag": "calculated",
+      "method": "True when the infobox names languages and English is not one of them."
+    },
+    "premise_text": {
+      "tag": "fact"
+    },
+    "opening_text": {
+      "tag": "fact",
+      "reason": "Copied from the page; which sentences, and where the first is cut, is decided by the word rules in scripts/pool/b/parse.py."
+    },
+    "premise_from": {
+      "tag": "calculated",
+      "method": "Recorded by scripts/pool/b while copying the text."
+    },
+    "premise_words": {
+      "tag": "calculated",
+      "method": "Recorded by scripts/pool/b while copying the text."
+    },
+    "opening_parts": {
+      "tag": "calculated",
+      "method": "Recorded by scripts/pool/b while copying the text."
+    },
+    "opening_words": {
+      "tag": "calculated",
+      "method": "Recorded by scripts/pool/b while copying the text."
+    },
+    "opening_about": {
+      "tag": "calculated",
+      "method": "Recorded by scripts/pool/b while copying the text."
+    },
+    "opening_leaks": {
+      "tag": "calculated",
+      "method": "Recorded by scripts/pool/b while copying the text."
+    },
+    "lineage": {
+      "tag": "fact",
+      "reason": "Only links the infobox or lead states, or a footnoted 'inspired by' further down; each entry carries the words that state it."
+    },
+    "inspired_by_unsourced": {
+      "tag": "fact",
+      "reason": "The lead says 'inspired by' without a footnote, so it is kept out of lineage."
+    },
+    "related": {
+      "tag": "fact",
+      "reason": "Infobox 'related' and 'followed by': Wikipedia gives no direction, so these are not parents."
+    },
+    "lineage_categories": {
+      "tag": "fact",
+      "reason": "The page's own categories about where the show came from."
+    },
+    "parent_named_in": {
+      "tag": "calculated",
+      "method": "A title from lineage appears in that text. Mask it before testing a parent finder."
+    }
+  },
+  "parent_named_in": [
+    "opening_text",
+    "premise_text"
+  ]
+}

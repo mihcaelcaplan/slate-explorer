@@ -29,11 +29,11 @@
   "premise_text": "Lahela \"Doogie\" Kameāloha is a child prodigy juggling her teenage life and family with an early medical career, as well as having to deal with balancing her relationship with her mother, who is also her boss. Lahela has the nickname \"Doogie\" from the television show Doogie Howser, M.D..",
   "premise_from": "section: premise",
   "premise_words": 48,
-  "opening_text": "Doogie Kameāloha, M.D. is an American family medical comedy-drama television series developed by Kourtney Kang that is based\nIt stars Peyton Elizabeth Lee as the title character, Lahela \"Doogie\" Kameāloha, and Kathleen Rose Perkins, Jeffrey Bowyer-Chapman, Jason Scott Lee, and Ronny Chieng in supporting roles.",
+  "opening_text": "Doogie Kameāloha, M.D. is an American family medical comedy-drama television series developed by Kourtney Kang\nIt stars Peyton Elizabeth Lee as the title character, Lahela \"Doogie\" Kameāloha, and Kathleen Rose Perkins, Jeffrey Bowyer-Chapman, Jason Scott Lee, and Ronny Chieng in supporting roles.",
   "opening_parts": [
     {
       "source": "lead",
-      "words": 18,
+      "words": 15,
       "cut": true
     },
     {
@@ -42,30 +42,32 @@
       "cut": false
     }
   ],
-  "opening_words": 45,
+  "opening_words": 42,
   "opening_about": true,
   "opening_leaks": [],
   "lineage": [
     {
       "kind": "based_on",
-      "title": "Doogie Howser, M.D",
+      "title": "Doogie Howser, M.D.",
       "wikipedia_url": "https://en.wikipedia.org/wiki/Doogie_Howser,_M.D.",
       "by": [
         "Steven Bochco & David E. Kelley"
       ],
-      "target_type": null,
+      "target_type": "series",
       "target_description": "American medical comedy-drama (1989–1993)",
       "title_from": null,
       "stated": "Doogie Howser, M.D. by Steven Bochco & David E. Kelley",
-      "sentence": null,
+      "sentence": "Doogie Kameāloha, M.D. is an American family medical comedy-drama television series developed by Kourtney Kang that is based on the 1989–93 ABC series Doogie Howser, M.D..",
       "where": [
-        "infobox"
+        "infobox",
+        "lead"
       ],
       "sourced": false,
       "pool_id": "_targets/doogie-howser-m-d",
       "target_is_show": true
     }
   ],
+  "inspired_by_unsourced": [],
   "related": [],
   "lineage_categories": [
     "American television series reboots"
@@ -180,6 +182,10 @@
     "lineage": {
       "tag": "fact",
       "reason": "Only links the infobox or lead states, or a footnoted 'inspired by' further down; each entry carries the words that state it."
+    },
+    "inspired_by_unsourced": {
+      "tag": "fact",
+      "reason": "The lead says 'inspired by' without a footnote, so it is kept out of lineage."
     },
     "related": {
       "tag": "fact",

@@ -1,0 +1,209 @@
+{
+  "id": "the-body-farm",
+  "title": "The Body Farm",
+  "network": "bbc",
+  "networks": [
+    "BBC One"
+  ],
+  "elsewhere_first": false,
+  "first_release": "2011-09-13",
+  "last_release": "2011-10-18",
+  "running": false,
+  "seasons": 1,
+  "episodes": 6,
+  "genres": [
+    "Crime drama"
+  ],
+  "format": "British police procedural crime drama television series",
+  "short_description": "Television series",
+  "country": [
+    "United Kingdom"
+  ],
+  "language": [
+    "English"
+  ],
+  "childrens": false,
+  "animated": false,
+  "non_english": false,
+  "wikipedia_url": "https://en.wikipedia.org/wiki/The_Body_Farm_(TV_series)",
+  "premise_text": "The programme features a fictional private forensic pathology facility that conducts scientific research to help solve crimes, led by Dr. Eve Lockhart, played by Tara Fitzgerald.",
+  "premise_from": "section: premise",
+  "premise_words": 26,
+  "opening_text": "The Body Farm is a British police procedural crime drama television series for the BBC network\nThe programme features a fictional private forensic pathology facility that conducts scientific research to help solve crimes, led by Dr. Eve Lockhart, played by Tara Fitzgerald.",
+  "opening_parts": [
+    {
+      "source": "lead",
+      "words": 16,
+      "cut": true
+    },
+    {
+      "source": "section: premise",
+      "words": 26,
+      "cut": false
+    }
+  ],
+  "opening_words": 42,
+  "opening_about": true,
+  "opening_leaks": [],
+  "lineage": [
+    {
+      "kind": "spin_off_of",
+      "title": "Waking the Dead",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Waking_the_Dead_(TV_series)",
+      "by": null,
+      "target_type": null,
+      "target_description": "BBC television series",
+      "title_from": null,
+      "stated": "spin-off from the cold case police procedural drama Waking the Dead",
+      "sentence": "The Body Farm is a British police procedural crime drama television series for the BBC network from 13 September until 18 October 2011, which is a spin-off from the cold case police procedural drama Waking the Dead, and was commissioned following the series' closure.",
+      "where": [
+        "lead"
+      ],
+      "sourced": false,
+      "pool_id": "bbc/waking-the-dead",
+      "target_is_show": true
+    }
+  ],
+  "inspired_by_unsourced": [],
+  "related": [
+    {
+      "title": "Waking the Dead",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Waking_the_Dead_(TV_series)",
+      "target_description": "BBC television series",
+      "note": null,
+      "field": "related",
+      "stated": "Waking the Dead",
+      "pool_id": "bbc/waking-the-dead"
+    }
+  ],
+  "lineage_categories": [],
+  "page": {
+    "title": "The Body Farm (TV series)",
+    "url": "https://en.wikipedia.org/w/index.php?oldid=1387275669",
+    "revid": 1387275669,
+    "revised": "2026-11-23T07:06:22Z",
+    "fetched": "2026-12-30",
+    "dump": "2026-12-01"
+  },
+  "licence": "CC BY-SA 4.0, by the contributors to the Wikipedia page listed",
+  "changes": "Markup, links and footnotes removed. Wording unchanged. Whole sentences, except where opening_parts says a sentence was cut short.",
+  "evidence": {
+    "page": {
+      "tag": "fact",
+      "source": "https://en.wikipedia.org/w/index.php?oldid=1387275669",
+      "date": "2026-12-30",
+      "reason": "The source of every field tagged fact, unless it names another."
+    },
+    "title": {
+      "tag": "fact"
+    },
+    "wikipedia_url": {
+      "tag": "fact"
+    },
+    "networks": {
+      "tag": "fact"
+    },
+    "network": {
+      "tag": "fact"
+    },
+    "seasons": {
+      "tag": "fact"
+    },
+    "episodes": {
+      "tag": "fact"
+    },
+    "genres": {
+      "tag": "fact"
+    },
+    "running": {
+      "tag": "fact"
+    },
+    "country": {
+      "tag": "fact"
+    },
+    "language": {
+      "tag": "fact"
+    },
+    "short_description": {
+      "tag": "fact"
+    },
+    "first_release": {
+      "tag": "fact"
+    },
+    "last_release": {
+      "tag": "fact"
+    },
+    "format": {
+      "tag": "fact",
+      "reason": "The words after 'is a' or 'was a' in the first sentence of the lead."
+    },
+    "childrens": {
+      "tag": "calculated",
+      "method": "A word in the page's own Wikipedia categories, genres, format or channel."
+    },
+    "animated": {
+      "tag": "calculated",
+      "method": "A word in the page's own Wikipedia categories, genres, format or channel."
+    },
+    "elsewhere_first": {
+      "tag": "calculated",
+      "method": "True when the infobox lists a network outside this pool before ours: a co-production, or a show that moved here."
+    },
+    "non_english": {
+      "tag": "calculated",
+      "method": "True when the infobox names languages and English is not one of them."
+    },
+    "premise_text": {
+      "tag": "fact"
+    },
+    "opening_text": {
+      "tag": "fact",
+      "reason": "Copied from the page; which sentences, and where the first is cut, is decided by the word rules in scripts/pool/b/parse.py."
+    },
+    "premise_from": {
+      "tag": "calculated",
+      "method": "Recorded by scripts/pool/b while copying the text."
+    },
+    "premise_words": {
+      "tag": "calculated",
+      "method": "Recorded by scripts/pool/b while copying the text."
+    },
+    "opening_parts": {
+      "tag": "calculated",
+      "method": "Recorded by scripts/pool/b while copying the text."
+    },
+    "opening_words": {
+      "tag": "calculated",
+      "method": "Recorded by scripts/pool/b while copying the text."
+    },
+    "opening_about": {
+      "tag": "calculated",
+      "method": "Recorded by scripts/pool/b while copying the text."
+    },
+    "opening_leaks": {
+      "tag": "calculated",
+      "method": "Recorded by scripts/pool/b while copying the text."
+    },
+    "lineage": {
+      "tag": "fact",
+      "reason": "Only links the infobox or lead states, or a footnoted 'inspired by' further down; each entry carries the words that state it."
+    },
+    "inspired_by_unsourced": {
+      "tag": "fact",
+      "reason": "The lead says 'inspired by' without a footnote, so it is kept out of lineage."
+    },
+    "related": {
+      "tag": "fact",
+      "reason": "Infobox 'related' and 'followed by': Wikipedia gives no direction, so these are not parents."
+    },
+    "lineage_categories": {
+      "tag": "fact",
+      "reason": "The page's own categories about where the show came from."
+    },
+    "parent_named_in": {
+      "tag": "calculated",
+      "method": "A title from lineage appears in that text. Mask it before testing a parent finder."
+    }
+  },
+  "parent_named_in": []
+}

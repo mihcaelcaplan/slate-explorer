@@ -49,12 +49,12 @@
     {
       "kind": "based_on",
       "title": "El Cartel de los Sapos",
-      "wikipedia_url": null,
+      "wikipedia_url": "https://en.wikipedia.org/wiki/The_Snitch_Cartel",
       "by": [
         "Andrés López López"
       ],
       "target_type": "book",
-      "target_description": null,
+      "target_description": "2011 film",
       "title_from": null,
       "stated": "El Cartel de los Sapos by Andrés López López",
       "sentence": "It is based on the book El Cartel de los Sapos by Andrés López López, and focuses specifically on the lives of the Villegas brothers, better known as Los Caballeros de Cali.",
@@ -84,6 +84,7 @@
       "target_is_show": true
     }
   ],
+  "inspired_by_unsourced": [],
   "related": [
     {
       "title": "El cartel",
@@ -215,6 +216,10 @@
     "lineage": {
       "tag": "fact",
       "reason": "Only links the infobox or lead states, or a footnoted 'inspired by' further down; each entry carries the words that state it."
+    },
+    "inspired_by_unsourced": {
+      "tag": "fact",
+      "reason": "The lead says 'inspired by' without a footnote, so it is kept out of lineage."
     },
     "related": {
       "tag": "fact",

@@ -32,7 +32,7 @@
   "premise_text": "As the Berlin Wall falls, Stasi agents attempt to protect themselves from the fallout.\n\nThe character Martin Rauch is told, \"Do not imagine you can live a simple life. You now have three options: Either you are killed, you go to court, or you work in a secret service again.\"\n\nAnna Winger and Jörg Winger, creators and executive producers said: \"When the Berlin Wall came down, Germany reinvented itself for the fourth time in the 20th century. Deutschland 89 goes back to the so-called 'end of history'. Our heroes, spies in the national security apparatus of a country that has collapsed overnight, find themselves at a dramatic crossroads, personally and professionally.\"",
   "premise_from": "section: plot",
   "premise_words": 111,
-  "opening_text": "Deutschland 89 is a 2020 German spy thriller television series, starring Jonas Nay as Martin Rauch, an agent of East Germany following the Fall of the Berlin Wall\nAs the Berlin Wall falls, Stasi agents attempt to protect themselves from the fallout.\nThe character Martin Rauch is told, \"Do not imagine you can live a simple life.\nYou now have three options: Either you are killed, you go to court, or you work in a secret service again.\"",
+  "opening_text": "Deutschland 89 is a 2020 German spy thriller television series, starring Jonas Nay as Martin Rauch, an agent of East Germany following the Fall of the Berlin Wall\nAs the Berlin Wall falls, Stasi agents attempt to protect themselves from the fallout.",
   "opening_parts": [
     {
       "source": "lead",
@@ -43,19 +43,9 @@
       "source": "section: plot",
       "words": 14,
       "cut": false
-    },
-    {
-      "source": "section: plot",
-      "words": 15,
-      "cut": false
-    },
-    {
-      "source": "section: plot",
-      "words": 21,
-      "cut": false
     }
   ],
-  "opening_words": 78,
+  "opening_words": 42,
   "opening_about": true,
   "opening_leaks": [],
   "lineage": [
@@ -94,6 +84,7 @@
       "target_is_show": true
     }
   ],
+  "inspired_by_unsourced": [],
   "related": [
     {
       "title": "Deutschland 86",
@@ -220,6 +211,10 @@
     "lineage": {
       "tag": "fact",
       "reason": "Only links the infobox or lead states, or a footnoted 'inspired by' further down; each entry carries the words that state it."
+    },
+    "inspired_by_unsourced": {
+      "tag": "fact",
+      "reason": "The lead says 'inspired by' without a footnote, so it is kept out of lineage."
     },
     "related": {
       "tag": "fact",

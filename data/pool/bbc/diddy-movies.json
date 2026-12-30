@@ -62,15 +62,16 @@
       "target_is_show": true
     }
   ],
+  "inspired_by_unsourced": [],
   "related": [
     {
       "title": "Diddy TV",
-      "wikipedia_url": null,
-      "target_description": null,
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Diddy_TV",
+      "target_description": "British children's comedy series",
       "note": null,
       "field": "related",
       "stated": "Diddy TV",
-      "pool_id": null
+      "pool_id": "bbc/diddy-tv"
     }
   ],
   "lineage_categories": [],
@@ -184,6 +185,10 @@
     "lineage": {
       "tag": "fact",
       "reason": "Only links the infobox or lead states, or a footnoted 'inspired by' further down; each entry carries the words that state it."
+    },
+    "inspired_by_unsourced": {
+      "tag": "fact",
+      "reason": "The lead says 'inspired by' without a footnote, so it is kept out of lineage."
     },
     "related": {
       "tag": "fact",

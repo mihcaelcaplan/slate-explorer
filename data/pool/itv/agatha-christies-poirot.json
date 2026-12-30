@@ -54,12 +54,12 @@
     {
       "kind": "based_on",
       "title": "Hercule Poirot",
-      "wikipedia_url": null,
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Hercule_Poirot",
       "by": [
         "Agatha Christie"
       ],
       "target_type": null,
-      "target_description": null,
+      "target_description": "Fictional detective created by Agatha Christie",
       "title_from": null,
       "stated": "Hercule Poirot stories by Agatha Christie",
       "sentence": null,
@@ -72,39 +72,23 @@
     },
     {
       "kind": "based_on",
-      "title": "Agatha Christie",
+      "title": "Agatha Christie's Poirot",
       "wikipedia_url": null,
       "by": null,
       "target_type": null,
       "target_description": null,
-      "title_from": null,
-      "stated": "based on one of Agatha Christie",
-      "sentence": "The ITV show is based on one of Agatha Christie's famous crime fiction series, which revolves around the fictional private investigator Hercule Poirot.",
-      "where": [
-        "lead"
-      ],
-      "sourced": false,
-      "pool_id": null,
-      "target_is_show": false
-    },
-    {
-      "kind": "based_on",
-      "title": "Agatha Christie's Poirot",
-      "wikipedia_url": null,
-      "by": null,
-      "target_type": "novel",
-      "target_description": null,
       "title_from": "the page says 'of the same name'",
-      "stated": "of the same name",
+      "stated": "based on the 1975 novel of the same name",
       "sentence": "At the programme's conclusion, which finished with \"Curtain: Poirot's Last Case\", based on the 1975 novel of the same name, every major literary work by Christie that featured the title character had been adapted.",
       "where": [
         "lead"
       ],
-      "sourced": false,
+      "sourced": true,
       "pool_id": null,
       "target_is_show": false
     }
   ],
+  "inspired_by_unsourced": [],
   "related": [],
   "lineage_categories": [
     "Television shows based on works by Agatha Christie"
@@ -219,6 +203,10 @@
     "lineage": {
       "tag": "fact",
       "reason": "Only links the infobox or lead states, or a footnoted 'inspired by' further down; each entry carries the words that state it."
+    },
+    "inspired_by_unsourced": {
+      "tag": "fact",
+      "reason": "The lead says 'inspired by' without a footnote, so it is kept out of lineage."
     },
     "related": {
       "tag": "fact",

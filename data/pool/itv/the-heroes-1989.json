@@ -28,7 +28,7 @@
   "premise_text": "Ivan Lyon, a British Army officer who was promoted to major and decorated for bravery, planned a mission using a former fishing vessel to transport a selected team of commandos into Singapore Harbour to attack Japanese warships.\n\nWhen Lyon receives the awful news that his wife and young son have been killed on board a ship bombed by the Japanese, his superiors feel that he is unhinged and refuse to consider his foolhardy plan. He eventually wins them over and the dangerous mission is put into action. \"The Heroes\" tells the absorbing true story of Operation Jaywick.",
   "premise_from": "section: plot",
   "premise_words": 97,
-  "opening_text": "The Heroes is a 1989 British/Australian mini-series on Operation Jaywick, a World War II special forces raid on Japanese shipping in Singapore harbour by the Australian Z Special Unit, based on Ronald McKie's 1960 book The Heroes.\nIvan Lyon, a British Army officer who was promoted to major and decorated for bravery, planned a mission using a former fishing vessel to transport a selected team of commandos into Singapore Harbour to attack Japanese warships.\nWhen Lyon receives the awful news that his wife and young son have been killed on board a ship bombed by the Japanese, his superiors feel that he is unhinged and refuse to consider his foolhardy plan.",
+  "opening_text": "The Heroes is a 1989 British/Australian mini-series on Operation Jaywick, a World War II special forces raid on Japanese shipping in Singapore harbour by the Australian Z Special Unit, based on Ronald McKie's 1960 book The Heroes.\nIvan Lyon, a British Army officer who was promoted to major and decorated for bravery, planned a mission using a former fishing vessel to transport a selected team of commandos into Singapore Harbour to attack Japanese warships.",
   "opening_parts": [
     {
       "source": "lead",
@@ -39,14 +39,9 @@
       "source": "section: plot",
       "words": 37,
       "cut": false
-    },
-    {
-      "source": "section: plot",
-      "words": 37,
-      "cut": false
     }
   ],
-  "opening_words": 111,
+  "opening_words": 74,
   "opening_about": true,
   "opening_leaks": [],
   "lineage": [
@@ -68,27 +63,9 @@
       "sourced": false,
       "pool_id": null,
       "target_is_show": false
-    },
-    {
-      "kind": "based_on",
-      "title": null,
-      "wikipedia_url": null,
-      "by": [
-        "Ronald McKie"
-      ],
-      "target_type": null,
-      "target_description": null,
-      "title_from": null,
-      "stated": "based on Ronald McKie",
-      "sentence": "The Heroes is a 1989 British/Australian mini-series on Operation Jaywick, a World War II special forces raid on Japanese shipping in Singapore harbour by the Australian Z Special Unit, based on Ronald McKie's 1960 book The Heroes.",
-      "where": [
-        "lead"
-      ],
-      "sourced": true,
-      "pool_id": null,
-      "target_is_show": false
     }
   ],
+  "inspired_by_unsourced": [],
   "related": [
     {
       "title": "Heroes II: The Return",
@@ -212,6 +189,10 @@
     "lineage": {
       "tag": "fact",
       "reason": "Only links the infobox or lead states, or a footnoted 'inspired by' further down; each entry carries the words that state it."
+    },
+    "inspired_by_unsourced": {
+      "tag": "fact",
+      "reason": "The lead says 'inspired by' without a footnote, so it is kept out of lineage."
     },
     "related": {
       "tag": "fact",

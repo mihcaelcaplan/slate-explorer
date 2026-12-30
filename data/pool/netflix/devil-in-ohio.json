@@ -69,15 +69,17 @@
       "target_description": null,
       "title_from": null,
       "stated": "Devil in Ohio by Daria Polatin",
-      "sentence": null,
+      "sentence": "Devil in Ohio is an American suspense thriller television limited series created by Daria Polatin based on Polatin's book of the same name for Netflix.",
       "where": [
-        "infobox"
+        "infobox",
+        "lead"
       ],
       "sourced": false,
       "pool_id": null,
       "target_is_show": false
     }
   ],
+  "inspired_by_unsourced": [],
   "related": [],
   "lineage_categories": [
     "Television shows based on American novels"
@@ -194,6 +196,10 @@
     "lineage": {
       "tag": "fact",
       "reason": "Only links the infobox or lead states, or a footnoted 'inspired by' further down; each entry carries the words that state it."
+    },
+    "inspired_by_unsourced": {
+      "tag": "fact",
+      "reason": "The lead says 'inspired by' without a footnote, so it is kept out of lineage."
     },
     "related": {
       "tag": "fact",

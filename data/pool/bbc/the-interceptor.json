@@ -57,19 +57,20 @@
       "title": "The Interceptor",
       "wikipedia_url": null,
       "by": null,
-      "target_type": "series",
+      "target_type": null,
       "target_description": null,
       "title_from": "the page says 'of the same name'",
-      "stated": "of the same name",
+      "stated": "inspired by the book of the same name",
       "sentence": "The series is inspired by the book of the same name which details the career of former customs agent Cameron Addicott, co-written by Kris Hollington.",
       "where": [
         "lead"
       ],
-      "sourced": false,
+      "sourced": true,
       "pool_id": null,
       "target_is_show": false
     }
   ],
+  "inspired_by_unsourced": [],
   "related": [],
   "lineage_categories": [],
   "page": {
@@ -182,6 +183,10 @@
     "lineage": {
       "tag": "fact",
       "reason": "Only links the infobox or lead states, or a footnoted 'inspired by' further down; each entry carries the words that state it."
+    },
+    "inspired_by_unsourced": {
+      "tag": "fact",
+      "reason": "The lead says 'inspired by' without a footnote, so it is kept out of lineage."
     },
     "related": {
       "tag": "fact",

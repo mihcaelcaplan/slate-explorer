@@ -31,7 +31,7 @@
   "premise_text": "In 1348, as the Black Death ravages Florence, a group of nobles and their servants retreat to the countryside Villa Santa. As they attempt to wait out the plague in the hills of Tuscany with wine, merriment, and sex, the protagonists eventually must fight for their survival.",
   "premise_from": "section: premise",
   "premise_words": 47,
-  "opening_text": "The Decameron is a medieval black comedy television miniseries created by Kathleen Jordan.\nIn 1348, as the Black Death ravages Florence, a group of nobles and their servants retreat to the countryside Villa Santa.\nAs they attempt to wait out the plague in the hills of Tuscany with wine, merriment, and sex, the protagonists eventually must fight for their survival.",
+  "opening_text": "The Decameron is a medieval black comedy television miniseries created by Kathleen Jordan.\nIn 1348, as the Black Death ravages Florence, a group of nobles and their servants retreat to the countryside Villa Santa.",
   "opening_parts": [
     {
       "source": "lead",
@@ -42,26 +42,21 @@
       "source": "section: premise",
       "words": 21,
       "cut": false
-    },
-    {
-      "source": "section: premise",
-      "words": 26,
-      "cut": false
     }
   ],
-  "opening_words": 60,
+  "opening_words": 34,
   "opening_about": true,
   "opening_leaks": [],
   "lineage": [
     {
       "kind": "inspired_by",
       "title": "The Decameron",
-      "wikipedia_url": null,
+      "wikipedia_url": "https://en.wikipedia.org/wiki/The_Decameron",
       "by": [
         "Giovanni Boccaccio"
       ],
       "target_type": null,
-      "target_description": null,
+      "target_description": "14th-century collection of stories by Giovanni Boccaccio",
       "title_from": null,
       "stated": "The Decameron by Giovanni Boccaccio",
       "sentence": null,
@@ -71,6 +66,14 @@
       "sourced": false,
       "pool_id": null,
       "target_is_show": false
+    }
+  ],
+  "inspired_by_unsourced": [
+    {
+      "title": "The Decameron",
+      "sentence": "It was inspired by the 14th-century Italian short-story collection The Decameron by Giovanni Boccaccio.",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/The_Decameron",
+      "pool_id": null
     }
   ],
   "related": [],
@@ -190,6 +193,10 @@
     "lineage": {
       "tag": "fact",
       "reason": "Only links the infobox or lead states, or a footnoted 'inspired by' further down; each entry carries the words that state it."
+    },
+    "inspired_by_unsourced": {
+      "tag": "fact",
+      "reason": "The lead says 'inspired by' without a footnote, so it is kept out of lineage."
     },
     "related": {
       "tag": "fact",

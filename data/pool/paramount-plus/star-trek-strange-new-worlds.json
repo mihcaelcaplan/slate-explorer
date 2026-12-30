@@ -31,11 +31,11 @@
   "premise_text": "Star Trek: Strange New Worlds follows Captain Christopher Pike and the crew of the in the 23rd century as they explore new worlds and carry out missions throughout the galaxy during the decade before Star Trek: The Original Series (1966–1969). It has a contemporary take on The Original Series's episodic storytelling and 1960s designs, and is the first Star Trek series since Star Trek: The Next Generation (1987–1994) to feature the franchise's opening narration during its main credits: Space, the final frontier. These are the voyages of the starship Enterprise. Its five-year mission: to explore strange new worlds, to seek out new life and new civilizations, to boldly go where no one has gone before.",
   "premise_from": "section: premise",
   "premise_words": 115,
-  "opening_text": "Star Trek: Strange New Worlds is an American science fiction television series created by Akiva Goldsman, Alex Kurtzman, and Jenny Lumet for the\nStar Trek: Strange New Worlds follows Captain Christopher Pike and the crew of the in the 23rd century as they explore new worlds and carry out missions throughout the galaxy during the decade before Star Trek: The Original Series (1966–1969).\nIt has a contemporary take on The Original Series's episodic storytelling and 1960s designs, and is the first Star Trek series since Star Trek: The Next Generation (1987–1994) to feature the franchise's opening narration during its main credits: Space, the final frontier.",
+  "opening_text": "Star Trek: Strange New Worlds is an American science fiction television series created by Akiva Goldsman, Alex Kurtzman, and Jenny Lumet\nStar Trek: Strange New Worlds follows Captain Christopher Pike and the crew of the in the 23rd century as they explore new worlds and carry out missions throughout the galaxy during the decade before Star Trek: The Original Series (1966–1969).\nIt has a contemporary take on The Original Series's episodic storytelling and 1960s designs, and is the first Star Trek series since Star Trek: The Next Generation (1987–1994) to feature the franchise's opening narration during its main credits: Space, the final frontier.",
   "opening_parts": [
     {
       "source": "lead",
-      "words": 23,
+      "words": 21,
       "cut": true
     },
     {
@@ -49,22 +49,23 @@
       "cut": false
     }
   ],
-  "opening_words": 105,
+  "opening_words": 103,
   "opening_about": true,
   "opening_leaks": [
     "1966–1969",
-    "1987–1994"
+    "1987–1994",
+    "final"
   ],
   "lineage": [
     {
       "kind": "based_on",
       "title": "Star Trek",
-      "wikipedia_url": null,
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Star_Trek:_The_Original_Series",
       "by": [
         "Gene Roddenberry"
       ],
       "target_type": null,
-      "target_description": null,
+      "target_description": "American sci-fi TV series (1966–1969)",
       "title_from": null,
       "stated": "Star Trek by Gene Roddenberry",
       "sentence": null,
@@ -72,10 +73,11 @@
         "infobox"
       ],
       "sourced": false,
-      "pool_id": null,
-      "target_is_show": false
+      "pool_id": "nbc/star-trek-the-original-series",
+      "target_is_show": true
     }
   ],
+  "inspired_by_unsourced": [],
   "related": [
     {
       "title": "Star Trek",
@@ -88,12 +90,12 @@
     },
     {
       "title": "Star Trek: Discovery",
-      "wikipedia_url": null,
-      "target_description": null,
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Star_Trek:_Discovery",
+      "target_description": "American science fiction television series",
       "note": null,
       "field": "related",
       "stated": "Star Trek: Discovery",
-      "pool_id": null
+      "pool_id": "cbs/star-trek-discovery"
     },
     {
       "title": "Star Trek: Short Treks",
@@ -106,12 +108,12 @@
     },
     {
       "title": "Star Trek: Lower Decks",
-      "wikipedia_url": null,
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Star_Trek:_Lower_Decks",
       "target_description": null,
       "note": null,
       "field": "related",
       "stated": "Star Trek: Lower Decks",
-      "pool_id": null
+      "pool_id": "paramount-plus/star-trek-lower-decks"
     }
   ],
   "lineage_categories": [
@@ -230,6 +232,10 @@
     "lineage": {
       "tag": "fact",
       "reason": "Only links the infobox or lead states, or a footnoted 'inspired by' further down; each entry carries the words that state it."
+    },
+    "inspired_by_unsourced": {
+      "tag": "fact",
+      "reason": "The lead says 'inspired by' without a footnote, so it is kept out of lineage."
     },
     "related": {
       "tag": "fact",

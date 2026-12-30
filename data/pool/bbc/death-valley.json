@@ -32,18 +32,26 @@
   "premise_text": "Set in Mid Wales (although filmed in the Vale of Glamorgan), the murder mystery series follows the unlikely crime-solving partnership between eccentric national treasure John Chapel, a retired actor and star of hit long-running detective television show Caesar, and socially inept Detective Sergeant Janie Mallowan.",
   "premise_from": "section: premise",
   "premise_words": 45,
-  "opening_text": "Death Valley is a crime mystery television series starring Timothy Spall and Gwyneth Keyworth",
+  "opening_text": "Death Valley is a crime mystery television series starring Timothy Spall and Gwyneth Keyworth\nSet in Mid Wales (although filmed in the Vale of Glamorgan), the murder mystery series follows the unlikely crime-solving partnership between eccentric national treasure John Chapel, a retired actor and star of hit long-running detective television show Caesar, and socially inept Detective Sergeant Janie Mallowan.",
   "opening_parts": [
     {
       "source": "lead",
       "words": 14,
       "cut": true
+    },
+    {
+      "source": "section: premise",
+      "words": 45,
+      "cut": false
     }
   ],
-  "opening_words": 14,
-  "opening_about": false,
-  "opening_leaks": [],
+  "opening_words": 59,
+  "opening_about": true,
+  "opening_leaks": [
+    "long-running"
+  ],
   "lineage": [],
+  "inspired_by_unsourced": [],
   "related": [],
   "lineage_categories": [],
   "page": {
@@ -156,6 +164,10 @@
     "lineage": {
       "tag": "fact",
       "reason": "Only links the infobox or lead states, or a footnoted 'inspired by' further down; each entry carries the words that state it."
+    },
+    "inspired_by_unsourced": {
+      "tag": "fact",
+      "reason": "The lead says 'inspired by' without a footnote, so it is kept out of lineage."
     },
     "related": {
       "tag": "fact",

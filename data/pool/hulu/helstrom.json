@@ -31,11 +31,11 @@
   "premise_text": "Daimon and Ana Helstrom, the children of a serial killer, hunt the worst of humanity.",
   "premise_from": "section: premise",
   "premise_words": 15,
-  "opening_text": "Helstrom is an American television series created by Paul Zbyszewski for the\nTom Austen and Sydney Lemmon respectively star as Daimon and Ana Helstrom, the children of a powerful serial killer, who hunt the worst of humanity.\nUpon its release, Zbyszewski stated that Helstrom was not part of the MCU, telling a standalone story.",
+  "opening_text": "Helstrom is an American television series created by Paul Zbyszewski\nTom Austen and Sydney Lemmon respectively star as Daimon and Ana Helstrom, the children of a powerful serial killer, who hunt the worst of humanity.\nUpon its release, Zbyszewski stated that Helstrom was not part of the MCU, telling a standalone story.",
   "opening_parts": [
     {
       "source": "lead",
-      "words": 12,
+      "words": 10,
       "cut": true
     },
     {
@@ -49,7 +49,7 @@
       "cut": false
     }
   ],
-  "opening_words": 54,
+  "opening_words": 52,
   "opening_about": true,
   "opening_leaks": [],
   "lineage": [
@@ -63,19 +63,21 @@
         "Gary Friedrich",
         "Herb Trimpe"
       ],
-      "target_type": null,
+      "target_type": "comics",
       "target_description": "Character from Marvel Comics",
       "title_from": null,
       "stated": "Daimon Hellstrom and Satana by Roy Thomas, John Romita Sr., Gary Friedrich, Herb Trimpe",
-      "sentence": null,
+      "sentence": "Helstrom is an American television series created by Paul Zbyszewski for the streaming service Hulu, based on the Marvel Comics characters Daimon and Satana Hellstrom.",
       "where": [
-        "infobox"
+        "infobox",
+        "lead"
       ],
       "sourced": false,
       "pool_id": null,
       "target_is_show": false
     }
   ],
+  "inspired_by_unsourced": [],
   "related": [
     {
       "title": "Marvel Cinematic Universe television series",
@@ -201,6 +203,10 @@
     "lineage": {
       "tag": "fact",
       "reason": "Only links the infobox or lead states, or a footnoted 'inspired by' further down; each entry carries the words that state it."
+    },
+    "inspired_by_unsourced": {
+      "tag": "fact",
+      "reason": "The lead says 'inspired by' without a footnote, so it is kept out of lineage."
     },
     "related": {
       "tag": "fact",

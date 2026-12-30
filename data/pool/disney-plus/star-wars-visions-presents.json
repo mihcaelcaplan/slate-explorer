@@ -34,27 +34,27 @@
   "premise_text": null,
   "premise_from": null,
   "premise_words": 0,
-  "opening_text": "Star Wars: Visions Presents is a collection of American anime anthology television series created for the",
+  "opening_text": "Star Wars: Visions Presents is a collection of American anime anthology television series",
   "opening_parts": [
     {
       "source": "lead",
-      "words": 16,
+      "words": 13,
       "cut": true
     }
   ],
-  "opening_words": 16,
+  "opening_words": 13,
   "opening_about": false,
   "opening_leaks": [],
   "lineage": [
     {
       "kind": "based_on",
       "title": "Star Wars",
-      "wikipedia_url": null,
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Star_Wars",
       "by": [
         "George Lucas"
       ],
       "target_type": null,
-      "target_description": null,
+      "target_description": "American media franchise",
       "title_from": null,
       "stated": "Star Wars by George Lucas",
       "sentence": null,
@@ -66,12 +66,29 @@
       "target_is_show": false
     },
     {
+      "kind": "spin_off_of",
+      "title": "Star Wars: Visions",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Star_Wars:_Visions",
+      "by": null,
+      "target_type": null,
+      "target_description": "Animated anthology series",
+      "title_from": null,
+      "stated": "spinoff from Star Wars: Visions",
+      "sentence": "It is part of the Star Wars franchise, and serves as a spinoff from Star Wars: Visions.",
+      "where": [
+        "lead"
+      ],
+      "sourced": false,
+      "pool_id": "disney-plus/star-wars-visions",
+      "target_is_show": true
+    },
+    {
       "kind": "part_of_franchise",
       "title": "Star Wars",
-      "wikipedia_url": null,
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Star_Wars",
       "by": null,
       "target_type": "franchise",
-      "target_description": null,
+      "target_description": "American media franchise",
       "title_from": null,
       "stated": "part of the Star Wars franchise",
       "sentence": "It is part of the Star Wars franchise, and serves as a spinoff from Star Wars: Visions.",
@@ -83,6 +100,7 @@
       "target_is_show": false
     }
   ],
+  "inspired_by_unsourced": [],
   "related": [
     {
       "title": "Star Wars: Visions",
@@ -208,6 +226,10 @@
     "lineage": {
       "tag": "fact",
       "reason": "Only links the infobox or lead states, or a footnoted 'inspired by' further down; each entry carries the words that state it."
+    },
+    "inspired_by_unsourced": {
+      "tag": "fact",
+      "reason": "The lead says 'inspired by' without a footnote, so it is kept out of lineage."
     },
     "related": {
       "tag": "fact",

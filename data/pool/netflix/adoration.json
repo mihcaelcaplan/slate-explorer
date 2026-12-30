@@ -65,11 +65,13 @@
       "kind": "based_on",
       "title": "Adoration",
       "wikipedia_url": null,
-      "by": null,
-      "target_type": "novel",
+      "by": [
+        "Alice Urciuolo"
+      ],
+      "target_type": null,
       "target_description": null,
       "title_from": "the page says 'of the same name'",
-      "stated": "based on the novel of the same name by Alice Urciuolo",
+      "stated": "based on the novel of the same name",
       "sentence": "Adoration is an Italian teen drama television series directed by Stefano Mordini, based on the novel of the same name by Alice Urciuolo.",
       "where": [
         "lead"
@@ -79,6 +81,7 @@
       "target_is_show": false
     }
   ],
+  "inspired_by_unsourced": [],
   "related": [],
   "lineage_categories": [
     "Television shows based on Italian novels"
@@ -194,6 +197,10 @@
     "lineage": {
       "tag": "fact",
       "reason": "Only links the infobox or lead states, or a footnoted 'inspired by' further down; each entry carries the words that state it."
+    },
+    "inspired_by_unsourced": {
+      "tag": "fact",
+      "reason": "The lead says 'inspired by' without a footnote, so it is kept out of lineage."
     },
     "related": {
       "tag": "fact",

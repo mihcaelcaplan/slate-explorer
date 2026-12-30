@@ -73,10 +73,10 @@
     {
       "kind": "sequel_to",
       "title": "Trolls: The Beat Goes On!",
-      "wikipedia_url": null,
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Trolls:_The_Beat_Goes_On!",
       "by": null,
       "target_type": null,
-      "target_description": null,
+      "target_description": "2018 Netflix original TV series",
       "title_from": null,
       "stated": "sequel to Trolls: The Beat Goes On!",
       "sentence": "Trolls: TrollsTopia is an American animated series produced by DreamWorks Animation based on the 3D computer-animated comedy musical films Trolls and Trolls World Tour, and the sequel to Trolls: The Beat Goes On!, taking place between World Tour and Trolls Band Together.",
@@ -84,16 +84,16 @@
         "lead"
       ],
       "sourced": false,
-      "pool_id": null,
-      "target_is_show": false
+      "pool_id": "netflix/trolls-the-beat-goes-on",
+      "target_is_show": true
     },
     {
       "kind": "based_on",
       "title": "Trolls World Tour",
-      "wikipedia_url": null,
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Trolls_World_Tour",
       "by": null,
       "target_type": "musical",
-      "target_description": null,
+      "target_description": "2020 animated film directed by Walt Dohrn",
       "title_from": null,
       "stated": "based on the 3D computer-animated comedy musical films Trolls and Trolls World Tour",
       "sentence": "Trolls: TrollsTopia is an American animated series produced by DreamWorks Animation based on the 3D computer-animated comedy musical films Trolls and Trolls World Tour, and the sequel to Trolls: The Beat Goes On!, taking place between World Tour and Trolls Band Together.",
@@ -105,15 +105,16 @@
       "target_is_show": false
     }
   ],
+  "inspired_by_unsourced": [],
   "related": [
     {
       "title": "Trolls: The Beat Goes On!",
-      "wikipedia_url": null,
-      "target_description": null,
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Trolls:_The_Beat_Goes_On!",
+      "target_description": "2018 Netflix original TV series",
       "note": null,
       "field": "related",
       "stated": "Trolls: The Beat Goes On!",
-      "pool_id": null
+      "pool_id": "netflix/trolls-the-beat-goes-on"
     }
   ],
   "lineage_categories": [
@@ -230,6 +231,10 @@
     "lineage": {
       "tag": "fact",
       "reason": "Only links the infobox or lead states, or a footnoted 'inspired by' further down; each entry carries the words that state it."
+    },
+    "inspired_by_unsourced": {
+      "tag": "fact",
+      "reason": "The lead says 'inspired by' without a footnote, so it is kept out of lineage."
     },
     "related": {
       "tag": "fact",

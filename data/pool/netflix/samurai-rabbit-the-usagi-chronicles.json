@@ -31,7 +31,7 @@
   "premise_text": "Samurai Rabbit: The Usagi Chronicles takes place in Neo Edo and centers on rabbit teenager Yuichi, who is the descendant of Miyamoto Usagi, and his group of eccentric companions (Gen, Kitsune and Chizu) while defending Neo Edo from the menace of Kagehito and the Yokai.",
   "premise_from": "section: synopsis",
   "premise_words": 45,
-  "opening_text": "Samurai Rabbit: The Usagi Chronicles is an animated action comedy television series developed by Candie and Doug Langdale.\nUnlike its source material where the comics takes place in the past, the show takes place in the future and Miyamoto Usagi is not the lead protagonist, the character instead appearing in a minor role, with Yuki Matsuzaki reprising his role from the 2012 Teenage Mutant Ninja Turtles series.",
+  "opening_text": "Samurai Rabbit: The Usagi Chronicles is an animated action comedy television series developed by Candie and Doug Langdale.\nSamurai Rabbit: The Usagi Chronicles takes place in Neo Edo and centers on rabbit teenager Yuichi, who is the descendant of Miyamoto Usagi, and his group of eccentric companions (Gen, Kitsune and Chizu) while defending Neo Edo from the menace of Kagehito and the Yokai.",
   "opening_parts": [
     {
       "source": "lead",
@@ -39,12 +39,12 @@
       "cut": false
     },
     {
-      "source": "lead",
-      "words": 49,
+      "source": "section: synopsis",
+      "words": 45,
       "cut": false
     }
   ],
-  "opening_words": 67,
+  "opening_words": 63,
   "opening_about": true,
   "opening_leaks": [],
   "lineage": [
@@ -69,11 +69,12 @@
       "target_is_show": false
     }
   ],
+  "inspired_by_unsourced": [],
   "related": [
     {
       "title": "Teenage Mutant Ninja Turtles",
-      "wikipedia_url": null,
-      "target_description": null,
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Teenage_Mutant_Ninja_Turtles_(2012_TV_series)",
+      "target_description": "Animated series",
       "note": null,
       "field": "related",
       "stated": "Teenage Mutant Ninja Turtles",
@@ -194,6 +195,10 @@
     "lineage": {
       "tag": "fact",
       "reason": "Only links the infobox or lead states, or a footnoted 'inspired by' further down; each entry carries the words that state it."
+    },
+    "inspired_by_unsourced": {
+      "tag": "fact",
+      "reason": "The lead says 'inspired by' without a footnote, so it is kept out of lineage."
     },
     "related": {
       "tag": "fact",

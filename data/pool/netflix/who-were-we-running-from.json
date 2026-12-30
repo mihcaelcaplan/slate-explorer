@@ -45,25 +45,8 @@
   "opening_words": 45,
   "opening_about": true,
   "opening_leaks": [],
-  "lineage": [
-    {
-      "kind": "based_on",
-      "title": "Who Were We Running From?",
-      "wikipedia_url": null,
-      "by": null,
-      "target_type": "series",
-      "target_description": null,
-      "title_from": "the page says 'of the same name'",
-      "stated": "of the same name",
-      "sentence": "The series is based on a novel with the same name by author Perihan Mağden.",
-      "where": [
-        "lead"
-      ],
-      "sourced": false,
-      "pool_id": null,
-      "target_is_show": false
-    }
-  ],
+  "lineage": [],
+  "inspired_by_unsourced": [],
   "related": [],
   "lineage_categories": [],
   "page": {
@@ -177,6 +160,10 @@
     "lineage": {
       "tag": "fact",
       "reason": "Only links the infobox or lead states, or a footnoted 'inspired by' further down; each entry carries the words that state it."
+    },
+    "inspired_by_unsourced": {
+      "tag": "fact",
+      "reason": "The lead says 'inspired by' without a footnote, so it is kept out of lineage."
     },
     "related": {
       "tag": "fact",

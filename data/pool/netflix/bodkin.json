@@ -31,7 +31,7 @@
   "premise_text": "Gilbert Power, an American podcaster, travels to Bodkin, an Irish coastal town, to investigate a cold case involving the disappearance of three people during a Samhain celebration several decades prior. He is joined by Dublin-born Dubheasa \"Dove\" Maloney – an investigative journalist in London who is sent on assignment after the death of her source, a government whistleblower – and Emmy Sizergh, an aspiring journalist.",
   "premise_from": "section: premise",
   "premise_words": 65,
-  "opening_text": "Bodkin is a black comedy thriller television series\nGilbert Power, an American podcaster, travels to Bodkin, an Irish coastal town, to investigate a cold case involving the disappearance of three people during a Samhain celebration several decades prior.",
+  "opening_text": "Bodkin is a black comedy thriller television series\nGilbert Power, an American podcaster, travels to Bodkin, an Irish coastal town, to investigate a cold case involving the disappearance of three people during a Samhain celebration several decades prior.\nHe is joined by Dublin-born Dubheasa \"Dove\" Maloney – an investigative journalist in London who is sent on assignment after the death of her source, a government whistleblower – and Emmy Sizergh, an aspiring journalist.",
   "opening_parts": [
     {
       "source": "lead",
@@ -42,12 +42,18 @@
       "source": "section: premise",
       "words": 30,
       "cut": false
+    },
+    {
+      "source": "section: premise",
+      "words": 35,
+      "cut": false
     }
   ],
-  "opening_words": 38,
+  "opening_words": 73,
   "opening_about": true,
   "opening_leaks": [],
   "lineage": [],
+  "inspired_by_unsourced": [],
   "related": [],
   "lineage_categories": [],
   "page": {
@@ -161,6 +167,10 @@
     "lineage": {
       "tag": "fact",
       "reason": "Only links the infobox or lead states, or a footnoted 'inspired by' further down; each entry carries the words that state it."
+    },
+    "inspired_by_unsourced": {
+      "tag": "fact",
+      "reason": "The lead says 'inspired by' without a footnote, so it is kept out of lineage."
     },
     "related": {
       "tag": "fact",

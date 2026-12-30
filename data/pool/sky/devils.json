@@ -31,7 +31,7 @@
   "premise_text": "London, 2011. Italian trader Massimo Ruggero is the Head of Trading at the New York London Investment Bank (NYL). While the 2008 financial crisis affects Europe, Massimo is making hundreds of millions for NYL out of speculation.\n\nAs his mentor Dominic Morgan, the American CEO of NYL and the nearest to a father that Massimo has ever had, fully supports him, the talented trader seems to be the first choice in the run for vice-CEO. However, when Massimo is involved in a painful scandal that sees his estranged wife playing an escort, Dominic denies him the promotion, choosing the old-school banker Edward Stuart instead.\n\nMassimo is left astounded – his mentor turned his back on him. Convinced that the scandal was a set-up, Massimo is determined to seek the truth but when Edward suddenly dies, Massimo realizes that something bigger is at stake.\n\nWith the help of his trading team and a group of hacktivists, Massimo will discover the hidden agenda behind apparently unrelated events, such as the Strauss-Kahn scandal, the Libyan Civil War, and the crisis of the PIIGS.\n\nFacing the devils who pull the strings of the world, Massimo will have to choose whether to fight them or to join them.",
   "premise_from": "section: plot",
   "premise_words": 203,
-  "opening_text": "Devils is a financial thriller drama television series created by Alessandro Sermoneta, Mario Ruggeri, Elena Bucaccio, Guido Maria Brera, Daniele Cesarano, Barbara Petronio, and Ezio Abbate for Lux Vide and Sky Italy.\nItalian trader Massimo Ruggero is the Head of Trading at the New York London Investment Bank (NYL).\nWhile the 2008 financial crisis affects Europe, Massimo is making hundreds of millions for NYL out of speculation.\nAs his mentor Dominic Morgan, the American CEO of NYL and the nearest to a father that Massimo has ever had, fully supports him, the talented trader seems to be the first choice in the run for vice-CEO.",
+  "opening_text": "Devils is a financial thriller drama television series created by Alessandro Sermoneta, Mario Ruggeri, Elena Bucaccio, Guido Maria Brera, Daniele Cesarano, Barbara Petronio, and Ezio Abbate for Lux Vide and Sky Italy.\nItalian trader Massimo Ruggero is the Head of Trading at the New York London Investment Bank (NYL).\nWhile the 2008 financial crisis affects Europe, Massimo is making hundreds of millions for NYL out of speculation.",
   "opening_parts": [
     {
       "source": "lead",
@@ -47,14 +47,9 @@
       "source": "section: plot",
       "words": 18,
       "cut": false
-    },
-    {
-      "source": "section: plot",
-      "words": 38,
-      "cut": false
     }
   ],
-  "opening_words": 105,
+  "opening_words": 67,
   "opening_about": true,
   "opening_leaks": [],
   "lineage": [
@@ -76,8 +71,28 @@
       "sourced": false,
       "pool_id": null,
       "target_is_show": false
+    },
+    {
+      "kind": "based_on",
+      "title": "Devils",
+      "wikipedia_url": null,
+      "by": [
+        "Brera."
+      ],
+      "target_type": null,
+      "target_description": null,
+      "title_from": "the page says 'of the same name'",
+      "stated": "based on the 2014 novel of the same title",
+      "sentence": "It is based on the 2014 novel of the same title by Brera.",
+      "where": [
+        "lead"
+      ],
+      "sourced": true,
+      "pool_id": null,
+      "target_is_show": false
     }
   ],
+  "inspired_by_unsourced": [],
   "related": [],
   "lineage_categories": [
     "Television shows based on Italian novels"
@@ -192,6 +207,10 @@
     "lineage": {
       "tag": "fact",
       "reason": "Only links the infobox or lead states, or a footnoted 'inspired by' further down; each entry carries the words that state it."
+    },
+    "inspired_by_unsourced": {
+      "tag": "fact",
+      "reason": "The lead says 'inspired by' without a footnote, so it is kept out of lineage."
     },
     "related": {
       "tag": "fact",

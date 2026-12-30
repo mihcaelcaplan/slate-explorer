@@ -46,6 +46,14 @@
   "opening_about": true,
   "opening_leaks": [],
   "lineage": [],
+  "inspired_by_unsourced": [
+    {
+      "title": "1962 Sino-Indian war",
+      "sentence": "Inspired by the 1962 Sino-Indian war, the series features Abhay Deol, Sumeet Vyas, Rohan Gandotra, Mahie Gill and Akash Thosar in leading roles.",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Sino-Indian_War",
+      "pool_id": null
+    }
+  ],
   "related": [],
   "lineage_categories": [
     "Television series based on actual events"
@@ -160,6 +168,10 @@
     "lineage": {
       "tag": "fact",
       "reason": "Only links the infobox or lead states, or a footnoted 'inspired by' further down; each entry carries the words that state it."
+    },
+    "inspired_by_unsourced": {
+      "tag": "fact",
+      "reason": "The lead says 'inspired by' without a footnote, so it is kept out of lineage."
     },
     "related": {
       "tag": "fact",

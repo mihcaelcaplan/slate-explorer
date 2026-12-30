@@ -29,18 +29,24 @@
   "premise_text": "This comedy series follows an African-American working-class family from Indiana, struggling to make ends meet as they pursue the American dream without a clear path to get there.",
   "premise_from": "section: premise",
   "premise_words": 28,
-  "opening_text": "The Upshaws is an American television sitcom created by Regina Y. Hicks and Wanda Sykes.",
+  "opening_text": "The Upshaws is an American television sitcom created by Regina Y. Hicks and Wanda Sykes.\nThis comedy series follows an African-American working-class family from Indiana, struggling to make ends meet as they pursue the American dream without a clear path to get there.",
   "opening_parts": [
     {
       "source": "lead",
       "words": 15,
       "cut": false
+    },
+    {
+      "source": "section: premise",
+      "words": 28,
+      "cut": false
     }
   ],
-  "opening_words": 15,
-  "opening_about": false,
+  "opening_words": 43,
+  "opening_about": true,
   "opening_leaks": [],
   "lineage": [],
+  "inspired_by_unsourced": [],
   "related": [],
   "lineage_categories": [],
   "page": {
@@ -153,6 +159,10 @@
     "lineage": {
       "tag": "fact",
       "reason": "Only links the infobox or lead states, or a footnoted 'inspired by' further down; each entry carries the words that state it."
+    },
+    "inspired_by_unsourced": {
+      "tag": "fact",
+      "reason": "The lead says 'inspired by' without a footnote, so it is kept out of lineage."
     },
     "related": {
       "tag": "fact",

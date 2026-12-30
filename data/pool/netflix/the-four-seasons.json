@@ -29,21 +29,16 @@
   "premise_text": "Like the original film, the series follows a group of married friends and how life changes for the couples over the course of the seasonal trips they take together.",
   "premise_from": "lead",
   "premise_words": 29,
-  "opening_text": "The Four Seasons is an American comedy drama series created by Tina Fey, Lang Fisher, and Tracey Wigfield for Netflix, starring Fey, Steve Carell, Colman Domingo, and Will Forte.\nLike the original film, the series follows a group of married friends and how life changes for the couples over the course of the seasonal trips they take together.",
+  "opening_text": "The Four Seasons is an American comedy drama series created by Tina Fey, Lang Fisher, and Tracey Wigfield for Netflix, starring Fey, Steve Carell, Colman Domingo, and Will Forte.",
   "opening_parts": [
-    {
-      "source": "lead",
-      "words": 29,
-      "cut": false
-    },
     {
       "source": "lead",
       "words": 29,
       "cut": false
     }
   ],
-  "opening_words": 58,
-  "opening_about": true,
+  "opening_words": 29,
+  "opening_about": false,
   "opening_leaks": [
     "seasons"
   ],
@@ -69,6 +64,7 @@
       "target_is_show": false
     }
   ],
+  "inspired_by_unsourced": [],
   "related": [
     {
       "title": "Girls5eva",
@@ -193,6 +189,10 @@
     "lineage": {
       "tag": "fact",
       "reason": "Only links the infobox or lead states, or a footnoted 'inspired by' further down; each entry carries the words that state it."
+    },
+    "inspired_by_unsourced": {
+      "tag": "fact",
+      "reason": "The lead says 'inspired by' without a footnote, so it is kept out of lineage."
     },
     "related": {
       "tag": "fact",

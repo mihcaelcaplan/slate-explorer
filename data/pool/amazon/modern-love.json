@@ -58,15 +58,17 @@
       "target_description": "Column published in The New York Times",
       "title_from": null,
       "stated": "\"Modern Love\" by The New York Times",
-      "sentence": null,
+      "sentence": "Modern Love is an American romantic comedy anthology television series developed by John Carney, based on the weekly column of the same name published by The New York Times, that premiered on Amazon Prime Video on October 18, 2019.",
       "where": [
-        "infobox"
+        "infobox",
+        "lead"
       ],
-      "sourced": false,
+      "sourced": true,
       "pool_id": null,
       "target_is_show": false
     }
   ],
+  "inspired_by_unsourced": [],
   "related": [
     {
       "title": "Modern Love Mumbai",
@@ -88,30 +90,30 @@
     },
     {
       "title": "Modern Love Tokyo",
-      "wikipedia_url": null,
-      "target_description": null,
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Modern_Love_Tokyo",
+      "target_description": "Japanese anthology television series",
       "note": null,
       "field": "related",
       "stated": "Modern Love Tokyo",
-      "pool_id": null
+      "pool_id": "amazon/modern-love-tokyo"
     },
     {
       "title": "Modern Love Amsterdam",
-      "wikipedia_url": null,
-      "target_description": null,
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Modern_Love_Amsterdam",
+      "target_description": "Dutch anthology television series",
       "note": null,
       "field": "related",
       "stated": "Modern Love Amsterdam",
-      "pool_id": null
+      "pool_id": "amazon/modern-love-amsterdam"
     },
     {
       "title": "Modern Love Chennai",
-      "wikipedia_url": null,
-      "target_description": null,
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Modern_Love_Chennai",
+      "target_description": "2023 Indian anthology television series",
       "note": null,
       "field": "related",
       "stated": "Modern Love Chennai",
-      "pool_id": null
+      "pool_id": "amazon/modern-love-chennai"
     }
   ],
   "lineage_categories": [],
@@ -225,6 +227,10 @@
     "lineage": {
       "tag": "fact",
       "reason": "Only links the infobox or lead states, or a footnoted 'inspired by' further down; each entry carries the words that state it."
+    },
+    "inspired_by_unsourced": {
+      "tag": "fact",
+      "reason": "The lead says 'inspired by' without a footnote, so it is kept out of lineage."
     },
     "related": {
       "tag": "fact",

@@ -30,7 +30,7 @@
   "premise_text": "The series is set in a town called Lumb in West Yorkshire, some scenes are set in Halifax and follows Gemma Collinge who \"wants to be famous by the time she turns 21.\" It was filmed around Hebden Bridge and Heptonstall.",
   "premise_from": "section: overview",
   "premise_words": 41,
-  "opening_text": "The Gemma Factor is a BBC Three sitcom starring Anna Gilthorpe, Claire King and Gwyneth Powell.\nThe series is set in a town called Lumb in West Yorkshire, some scenes are set in Halifax and follows Gemma Collinge who \"wants to be famous by the time she turns 21.\"",
+  "opening_text": "The Gemma Factor is a BBC Three sitcom starring Anna Gilthorpe, Claire King and Gwyneth Powell.\nThe series is set in a town called Lumb in West Yorkshire, some scenes are set in Halifax and follows Gemma Collinge who \"wants to be famous by the time she turns 21.\"\nIt was filmed around Hebden Bridge and Heptonstall.",
   "opening_parts": [
     {
       "source": "lead",
@@ -41,12 +41,18 @@
       "source": "section: overview",
       "words": 33,
       "cut": false
+    },
+    {
+      "source": "section: overview",
+      "words": 8,
+      "cut": false
     }
   ],
-  "opening_words": 49,
+  "opening_words": 57,
   "opening_about": true,
   "opening_leaks": [],
   "lineage": [],
+  "inspired_by_unsourced": [],
   "related": [],
   "lineage_categories": [],
   "page": {
@@ -159,6 +165,10 @@
     "lineage": {
       "tag": "fact",
       "reason": "Only links the infobox or lead states, or a footnoted 'inspired by' further down; each entry carries the words that state it."
+    },
+    "inspired_by_unsourced": {
+      "tag": "fact",
+      "reason": "The lead says 'inspired by' without a footnote, so it is kept out of lineage."
     },
     "related": {
       "tag": "fact",

@@ -61,12 +61,12 @@
     {
       "kind": "based_on",
       "title": "Twenty Thousand Leagues Under the Seas",
-      "wikipedia_url": null,
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Twenty_Thousand_Leagues_Under_the_Seas",
       "by": [
         "Jules Verne"
       ],
       "target_type": null,
-      "target_description": null,
+      "target_description": "1870 science fiction novel by Jules Verne",
       "title_from": null,
       "stated": "Twenty Thousand Leagues Under the Seas by Jules Verne",
       "sentence": null,
@@ -80,10 +80,10 @@
     {
       "kind": "reboot_of",
       "title": "Twenty Thousand Leagues Under the Seas",
-      "wikipedia_url": null,
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Twenty_Thousand_Leagues_Under_the_Seas",
       "by": null,
       "target_type": "novel",
-      "target_description": null,
+      "target_description": "1870 science fiction novel by Jules Verne",
       "title_from": null,
       "stated": "reimagining of the 1870 novel Twenty Thousand Leagues Under the Seas",
       "sentence": "It is a reimagining of the 1870 novel Twenty Thousand Leagues Under the Seas by Jules Verne, presenting an origin story for Captain Nemo, an Indian prince-turned-crusading scientist.",
@@ -95,6 +95,7 @@
       "target_is_show": false
     }
   ],
+  "inspired_by_unsourced": [],
   "related": [],
   "lineage_categories": [
     "Television shows based on Twenty Thousand Leagues Under the Seas"
@@ -211,6 +212,10 @@
     "lineage": {
       "tag": "fact",
       "reason": "Only links the infobox or lead states, or a footnoted 'inspired by' further down; each entry carries the words that state it."
+    },
+    "inspired_by_unsourced": {
+      "tag": "fact",
+      "reason": "The lead says 'inspired by' without a footnote, so it is kept out of lineage."
     },
     "related": {
       "tag": "fact",

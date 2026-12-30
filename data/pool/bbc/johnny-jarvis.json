@@ -29,7 +29,7 @@
   "premise_text": "The story centres on Johnny Jarvis (Mark Farmer) and Alan Lipton (Ian Sears) who are two teenagers in their final year of secondary school at a comprehensive in Hackney. Energetic, anxious and occasionally naïve, the pair are on the brink of entering the adult world.\n\nJarvis has always been the class clown, and his unlikely friendship with ‘bookish’ Lipton - a boy with his head ‘stuck in the clouds’ as he considers what the future has in store for him, and considers the image of the father he has never known - is one of the more unusual unions in the story. The pair successfully leave school brimming with hope, but soon find that the harsh reality of Britain in the late 1970s has little to offer them - they are soon both unemployed school-leavers struggling to make progress in the world and the part they play in it.\n\nLife in the confines of school and life on the outside are two entirely different things, as Jarvis and Lipton discover the strongest elements of their school lives are reversed over the course of the series; Jarvis, once a popular ‘jack-the-lad’ character with the world as his oyster, is ultimately left poverty-stricken and relatively isolated, whilst Lipton, who starts the serial emerging from school and finding himself in a grotty squat existence, blossoms from a studious character into a popular new wave songwriter for a group called New Wastrels, the lyrics of songs for which were based on Johnny's downward spiral and terrible existence. This linear storyline has a thriller-esque sub-plot concerning a mysterious drug dealer, known as \"The Colonel\", holding Lipton to ransom in his mother's tower-block flat at the same time that Jarvis' fortunes are no better, minding his child in a bed-sit whilst his girlfriend, the complicated Stella (Johanna Hargreaves), brings in the sole wage in order to support them all.\n\nSchool associates of Jarvis and Lipton, skinhead Manning (Jamie Foreman) and black carpenter Paul Turner (Alrick Riley) provide an intertwined story of inner city racial conflict which highlights that period of street disturbances in British History (1981-1985).\n\nThe theme music and original songs were written by Gary Shail (Quadrophenia, Metal Mickey) and arranged by John Altman.\n\nThe series explores the conditions of schoolchildren under (then) Prime Minister of United Kingdom Margaret Thatcher and particularly the challenges faced by schoolchildren emerging from education to find limited employment opportunities and few prospects awaiting them.",
   "premise_from": "section: plot summary",
   "premise_words": 405,
-  "opening_text": "Johnny Jarvis is a 1983 British six-part television drama series created and written by Nigel Williams, adapted from his novel of the same title.\nThe story centres on Johnny Jarvis (Mark Farmer) and Alan Lipton (Ian Sears) who are two teenagers in their final year of secondary school at a comprehensive in Hackney.\nEnergetic, anxious and occasionally naïve, the pair are on the brink of entering the adult world.\nJarvis has always been the class clown, and his unlikely friendship with ‘bookish’ Lipton - a boy with his head ‘stuck in the clouds’ as he considers what the future has in store for him, and considers the image of the father he has never known - is one of the more unusual unions in the story.",
+  "opening_text": "Johnny Jarvis is a 1983 British six-part television drama series created and written by Nigel Williams, adapted from his novel of the same title.\nThe story centres on Johnny Jarvis (Mark Farmer) and Alan Lipton (Ian Sears) who are two teenagers in their final year of secondary school at a comprehensive in Hackney.\nEnergetic, anxious and occasionally naïve, the pair are on the brink of entering the adult world.",
   "opening_parts": [
     {
       "source": "lead",
@@ -45,17 +45,33 @@
       "source": "section: plot summary",
       "words": 16,
       "cut": false
-    },
-    {
-      "source": "section: plot summary",
-      "words": 57,
-      "cut": false
     }
   ],
-  "opening_words": 126,
+  "opening_words": 69,
   "opening_about": true,
-  "opening_leaks": [],
-  "lineage": [],
+  "opening_leaks": [
+    "final"
+  ],
+  "lineage": [
+    {
+      "kind": "based_on",
+      "title": "Johnny Jarvis",
+      "wikipedia_url": null,
+      "by": null,
+      "target_type": null,
+      "target_description": null,
+      "title_from": "the page says 'of the same name'",
+      "stated": "adapted from his novel of the same title",
+      "sentence": "Johnny Jarvis is a 1983 British six-part television drama series created and written by Nigel Williams, adapted from his novel of the same title.",
+      "where": [
+        "lead"
+      ],
+      "sourced": false,
+      "pool_id": null,
+      "target_is_show": false
+    }
+  ],
+  "inspired_by_unsourced": [],
   "related": [],
   "lineage_categories": [],
   "page": {
@@ -168,6 +184,10 @@
     "lineage": {
       "tag": "fact",
       "reason": "Only links the infobox or lead states, or a footnoted 'inspired by' further down; each entry carries the words that state it."
+    },
+    "inspired_by_unsourced": {
+      "tag": "fact",
+      "reason": "The lead says 'inspired by' without a footnote, so it is kept out of lineage."
     },
     "related": {
       "tag": "fact",

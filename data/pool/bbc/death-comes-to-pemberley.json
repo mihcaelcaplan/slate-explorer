@@ -63,7 +63,7 @@
       "by": [
         "P. D. James"
       ],
-      "target_type": "novel",
+      "target_type": null,
       "target_description": "2011 novel by P. D. James",
       "title_from": null,
       "stated": "Death Comes to Pemberley by P. D. James",
@@ -79,10 +79,10 @@
     {
       "kind": "based_on",
       "title": "Pride and Prejudice",
-      "wikipedia_url": null,
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Pride_and_Prejudice",
       "by": null,
       "target_type": "characters",
-      "target_description": null,
+      "target_description": "1813 novel by Jane Austen",
       "title_from": null,
       "stated": "based on the style and characters of Jane Austen's 1813 novel Pride and Prejudice.",
       "sentence": "Her murder mystery was based on the style and characters of Jane Austen's 1813 novel Pride and Prejudice.",
@@ -94,6 +94,7 @@
       "target_is_show": false
     }
   ],
+  "inspired_by_unsourced": [],
   "related": [],
   "lineage_categories": [
     "Television shows based on works by P. D. James",
@@ -209,6 +210,10 @@
     "lineage": {
       "tag": "fact",
       "reason": "Only links the infobox or lead states, or a footnoted 'inspired by' further down; each entry carries the words that state it."
+    },
+    "inspired_by_unsourced": {
+      "tag": "fact",
+      "reason": "The lead says 'inspired by' without a footnote, so it is kept out of lineage."
     },
     "related": {
       "tag": "fact",

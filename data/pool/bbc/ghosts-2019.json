@@ -46,6 +46,7 @@
   "opening_about": true,
   "opening_leaks": [],
   "lineage": [],
+  "inspired_by_unsourced": [],
   "related": [
     {
       "title": "(American TV series)",
@@ -58,8 +59,8 @@
     },
     {
       "title": "Ghosts (Australian TV series)",
-      "wikipedia_url": null,
-      "target_description": null,
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Ghosts_(Australian_TV_series)",
+      "target_description": "Australian sitcom (2025–present)",
       "note": "Australian TV series",
       "field": "related",
       "stated": "Ghosts (Australian TV series)",
@@ -186,6 +187,10 @@
     "lineage": {
       "tag": "fact",
       "reason": "Only links the infobox or lead states, or a footnoted 'inspired by' further down; each entry carries the words that state it."
+    },
+    "inspired_by_unsourced": {
+      "tag": "fact",
+      "reason": "The lead says 'inspired by' without a footnote, so it is kept out of lineage."
     },
     "related": {
       "tag": "fact",

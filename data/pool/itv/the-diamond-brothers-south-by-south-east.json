@@ -57,7 +57,26 @@
   "opening_words": 102,
   "opening_about": true,
   "opening_leaks": [],
-  "lineage": [],
+  "lineage": [
+    {
+      "kind": "sequel_to",
+      "title": "Just Ask for Diamond",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Just_Ask_for_Diamond",
+      "by": null,
+      "target_type": "film",
+      "target_description": "1988 British comedy crime film",
+      "title_from": null,
+      "stated": "sequel to the 1988 film Just Ask for Diamond",
+      "sentence": "A sequel to the 1988 film Just Ask for Diamond, which is also based on the book series The Diamond Brothers by Horowitz, the series was novelised by Horowitz as South by South East, also published in 1991.",
+      "where": [
+        "lead"
+      ],
+      "sourced": false,
+      "pool_id": null,
+      "target_is_show": false
+    }
+  ],
+  "inspired_by_unsourced": [],
   "related": [
     {
       "title": "The Diamond Brothers",
@@ -189,6 +208,10 @@
     "lineage": {
       "tag": "fact",
       "reason": "Only links the infobox or lead states, or a footnoted 'inspired by' further down; each entry carries the words that state it."
+    },
+    "inspired_by_unsourced": {
+      "tag": "fact",
+      "reason": "The lead says 'inspired by' without a footnote, so it is kept out of lineage."
     },
     "related": {
       "tag": "fact",

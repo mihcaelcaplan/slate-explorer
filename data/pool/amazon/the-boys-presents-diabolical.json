@@ -57,13 +57,14 @@
         "Garth Ennis",
         "Darick Robertson"
       ],
-      "target_type": null,
+      "target_type": "comic book",
       "target_description": "American superhero comic book series",
       "title_from": null,
       "stated": "The Boys by Garth Ennis, Darick Robertson",
-      "sentence": null,
+      "sentence": "It serves as a spin-off of the live action television series The Boys, and is similarly based on the comic book series of the same name by Garth Ennis and Darick Robertson.",
       "where": [
-        "infobox"
+        "infobox",
+        "lead"
       ],
       "sourced": false,
       "pool_id": null,
@@ -72,10 +73,10 @@
     {
       "kind": "spin_off_of",
       "title": "The Boys",
-      "wikipedia_url": null,
+      "wikipedia_url": "https://en.wikipedia.org/wiki/The_Boys_(TV_series)",
       "by": null,
       "target_type": "television series",
-      "target_description": null,
+      "target_description": "American satirical superhero series",
       "title_from": null,
       "stated": "spin-off of the live action television series The Boys",
       "sentence": "It serves as a spin-off of the live action television series The Boys, and is similarly based on the comic book series of the same name by Garth Ennis and Darick Robertson.",
@@ -83,10 +84,11 @@
         "lead"
       ],
       "sourced": false,
-      "pool_id": null,
-      "target_is_show": false
+      "pool_id": "amazon/the-boys",
+      "target_is_show": true
     }
   ],
+  "inspired_by_unsourced": [],
   "related": [
     {
       "title": "The Boys",
@@ -216,6 +218,10 @@
     "lineage": {
       "tag": "fact",
       "reason": "Only links the infobox or lead states, or a footnoted 'inspired by' further down; each entry carries the words that state it."
+    },
+    "inspired_by_unsourced": {
+      "tag": "fact",
+      "reason": "The lead says 'inspired by' without a footnote, so it is kept out of lineage."
     },
     "related": {
       "tag": "fact",

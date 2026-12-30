@@ -73,7 +73,7 @@
       "by": null,
       "target_type": "webtoon",
       "target_description": null,
-      "title_from": null,
+      "title_from": "the page says 'of the same name'",
       "stated": "based on the Kakao",
       "sentence": "It is based on the Kakao webtoon of the same Korean title by Lee Ra-ha, a former nurse, which highlights the author's real-life experiences.",
       "where": [
@@ -84,6 +84,7 @@
       "target_is_show": false
     }
   ],
+  "inspired_by_unsourced": [],
   "related": [],
   "lineage_categories": [
     "Television shows based on South Korean webtoons"
@@ -200,6 +201,10 @@
     "lineage": {
       "tag": "fact",
       "reason": "Only links the infobox or lead states, or a footnoted 'inspired by' further down; each entry carries the words that state it."
+    },
+    "inspired_by_unsourced": {
+      "tag": "fact",
+      "reason": "The lead says 'inspired by' without a footnote, so it is kept out of lineage."
     },
     "related": {
       "tag": "fact",

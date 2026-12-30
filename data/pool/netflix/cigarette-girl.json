@@ -76,11 +76,13 @@
       "kind": "based_on",
       "title": "Cigarette Girl",
       "wikipedia_url": null,
-      "by": null,
-      "target_type": "book",
+      "by": [
+        "Ratih Kumala"
+      ],
+      "target_type": null,
       "target_description": null,
       "title_from": "the page says 'of the same name'",
-      "stated": "of the same name",
+      "stated": "Based on the book of the same name",
       "sentence": "Based on the book of the same name by Ratih Kumala, it is set against the backdrop of Indonesia's tobacco industry, which is closely intertwined with the country's history.",
       "where": [
         "lead"
@@ -90,6 +92,7 @@
       "target_is_show": false
     }
   ],
+  "inspired_by_unsourced": [],
   "related": [],
   "lineage_categories": [],
   "page": {
@@ -204,6 +207,10 @@
     "lineage": {
       "tag": "fact",
       "reason": "Only links the infobox or lead states, or a footnoted 'inspired by' further down; each entry carries the words that state it."
+    },
+    "inspired_by_unsourced": {
+      "tag": "fact",
+      "reason": "The lead says 'inspired by' without a footnote, so it is kept out of lineage."
     },
     "related": {
       "tag": "fact",

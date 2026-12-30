@@ -27,7 +27,7 @@
   "premise_text": "Deepa Kaur is a British Sikh who has been elected for Romford as a UKIP MP, and her party win a slight majority to govern the country. Leader Nigel Farage becomes Prime Minister and makes Neil Hamilton his deputy, and the party makes changes in the country, such as bringing back smoking in pubs and using ex-soldiers to find illegal immigrants.\n\nKaur's brother loses his job at a factory when Britain leaves the European Union. Unrest begins on the street between those opposing and supporting the new government, to which UKIP responds by bringing in a new bank holiday to celebrate Britain and a new Festival of Britain. Kaur makes an abrupt decision against the government, after witnessing a raid searching for illegal immigrants which results in false charges being brought against an Asian teenager. Her change of heart ruins her chances of being promoted, but her brother praises her morality.",
   "premise_from": "section: plot",
   "premise_words": 151,
-  "opening_text": "UKIP: The First 100 Days is a 2015 mockumentary\nDetails of the programme with the working title 100 Days of UKIP were announced in October 2014.",
+  "opening_text": "UKIP: The First 100 Days is a 2015 mockumentary\nDeepa Kaur is a British Sikh who has been elected for Romford as a UKIP MP, and her party win a slight majority to govern the country.\nLeader Nigel Farage becomes Prime Minister and makes Neil Hamilton his deputy, and the party makes changes in the country, such as bringing back smoking in pubs and using ex-soldiers to find illegal immigrants.",
   "opening_parts": [
     {
       "source": "lead",
@@ -35,15 +35,21 @@
       "cut": true
     },
     {
-      "source": "lead",
-      "words": 17,
+      "source": "section: plot",
+      "words": 27,
+      "cut": false
+    },
+    {
+      "source": "section: plot",
+      "words": 34,
       "cut": false
     }
   ],
-  "opening_words": 26,
+  "opening_words": 70,
   "opening_about": true,
   "opening_leaks": [],
   "lineage": [],
+  "inspired_by_unsourced": [],
   "related": [],
   "lineage_categories": [],
   "page": {
@@ -158,6 +164,10 @@
     "lineage": {
       "tag": "fact",
       "reason": "Only links the infobox or lead states, or a footnoted 'inspired by' further down; each entry carries the words that state it."
+    },
+    "inspired_by_unsourced": {
+      "tag": "fact",
+      "reason": "The lead says 'inspired by' without a footnote, so it is kept out of lineage."
     },
     "related": {
       "tag": "fact",

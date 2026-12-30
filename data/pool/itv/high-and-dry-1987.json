@@ -57,6 +57,23 @@
   "opening_leaks": [],
   "lineage": [
     {
+      "kind": "sequel_to",
+      "title": "Dad's Army",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Dad's_Army",
+      "by": null,
+      "target_type": null,
+      "target_description": "British TV sitcom (1968–1977)",
+      "title_from": null,
+      "stated": "sequel to Dad's Army",
+      "sentence": "It was a television adaptation of the BBC radio series It Sticks Out Half a Mile, a sequel to Dad's Army.",
+      "where": [
+        "lead"
+      ],
+      "sourced": false,
+      "pool_id": "_targets/dads-army",
+      "target_is_show": true
+    },
+    {
       "kind": "based_on",
       "title": "It Sticks Out Half a Mile",
       "wikipedia_url": "https://en.wikipedia.org/wiki/It_Sticks_Out_Half_a_Mile",
@@ -74,6 +91,7 @@
       "target_is_show": false
     }
   ],
+  "inspired_by_unsourced": [],
   "related": [],
   "lineage_categories": [],
   "page": {
@@ -186,6 +204,10 @@
     "lineage": {
       "tag": "fact",
       "reason": "Only links the infobox or lead states, or a footnoted 'inspired by' further down; each entry carries the words that state it."
+    },
+    "inspired_by_unsourced": {
+      "tag": "fact",
+      "reason": "The lead says 'inspired by' without a footnote, so it is kept out of lineage."
     },
     "related": {
       "tag": "fact",

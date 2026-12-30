@@ -72,29 +72,30 @@
       "target_is_show": false
     }
   ],
+  "inspired_by_unsourced": [],
   "related": [
     {
       "title": "3Below: Tales of Arcadia",
-      "wikipedia_url": null,
-      "target_description": null,
+      "wikipedia_url": "https://en.wikipedia.org/wiki/3Below:_Tales_of_Arcadia",
+      "target_description": "2018 animated web series",
       "note": null,
       "field": "related",
       "stated": "3Below: Tales of Arcadia",
-      "pool_id": null
+      "pool_id": "netflix/3below-tales-of-arcadia"
     },
     {
       "title": "Wizards: Tales of Arcadia",
-      "wikipedia_url": null,
-      "target_description": null,
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Wizards:_Tales_of_Arcadia",
+      "target_description": "2020 animated television series",
       "note": null,
       "field": "related",
       "stated": "Wizards: Tales of Arcadia",
-      "pool_id": null
+      "pool_id": "netflix/wizards-tales-of-arcadia"
     },
     {
       "title": "Trollhunters: Rise of the Titans",
-      "wikipedia_url": null,
-      "target_description": null,
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Trollhunters:_Rise_of_the_Titans",
+      "target_description": "2021 film written by Guillermo del Toro",
       "note": null,
       "field": "related",
       "stated": "Trollhunters: Rise of the Titans",
@@ -214,6 +215,10 @@
     "lineage": {
       "tag": "fact",
       "reason": "Only links the infobox or lead states, or a footnoted 'inspired by' further down; each entry carries the words that state it."
+    },
+    "inspired_by_unsourced": {
+      "tag": "fact",
+      "reason": "The lead says 'inspired by' without a footnote, so it is kept out of lineage."
     },
     "related": {
       "tag": "fact",

@@ -27,7 +27,7 @@
   "premise_text": "It is 1812. General Wellesley is ready to invade Spain from Portugal but two formidable fortresses stand in the way. Ciudad Rodrigo is taken, but Colonel Lawford is severely wounded and forced to relinquish command of the South Essex Regiment, depriving Captain Sharpe of an influential friend.\n\nColonel Windham, the new commander, brings his own officers, so Sharpe is demoted to lieutenant and is humiliated by being put in charge of the baggage and losing command of his \"chosen men\" to an aristocratic officer who purchased the commission of the South Essex's Light Company. Worse, one of the reinforcements is Sergeant Obadiah Hakeswill, an old enemy from Sharpe's days in India.\n\nMeanwhile, Sharpe's lover, Teresa, tells him that he has a baby daughter living with her family in Badajoz, the second fortress town. Not knowing who she is, Hakeswill tries to rape her, but proves no match for her. Teresa then slips into Badajoz to spy on the French and to see her baby.\n\nTo cause trouble for Sharpe, Hakeswill steals from the officers and plants a picture frame belonging to Windham in the kit of Sharpe's right-hand man, Sergeant Harper. When it is found, the colonel has Harper flogged. Later, during a night skirmish, a turncoat French soldier escapes the besieged town, bearing a dispatch for Wellington and a letter from Teresa; he is shot and killed. Sharpe recovers the letter, which contains a map showing where she is staying, but on his way back Hakeswill tries to shoot Sharpe in the confusion, but he kills a young ensign instead.\n\nEventually the walls of Badajoz are breached, but the first assault falters. Sharpe rallies the men and leads them into the town. Hakeswill gets to Teresa first due to the letter he stole from Sharpe. Harry Price, one of Sharpe's officers, intervenes and is shot by Hakeswill while trying to protect Teresa. Sharpe is not far behind and stops Hakeswill, who is wounded in the process, but Hakeswill still manages to get away. Hakeswill then rapes and murders the widow of one of the company's soldiers, before retrieving his cache of stolen goods and deserting.\n\nFor his bravery and because many of the other officers have been killed, Sharpe is promoted back to captain and regains command of his Light Company. Harper is exonerated when he finds the missing portrait of Windham's wife hidden in Hakeswill's shako and returns it to the colonel.",
   "premise_from": "section: plot",
   "premise_words": 404,
-  "opening_text": "Sharpe's Company is a British television drama, the third of a series that follows the career of Richard Sharpe, a British soldier during the Napoleonic Wars.\nGeneral Wellesley is ready to invade Spain from Portugal but two formidable fortresses stand in the way.\nCiudad Rodrigo is taken, but Colonel Lawford is severely wounded and forced to relinquish command of the South Essex Regiment, depriving Captain Sharpe of an influential friend.\nColonel Windham, the new commander, brings his own officers, so Sharpe is demoted to lieutenant and is humiliated by being put in charge of the baggage and losing command of his \"chosen men\" to an aristocratic officer who purchased the commission of the South Essex's Light Company.",
+  "opening_text": "Sharpe's Company is a British television drama, the third of a series that follows the career of Richard Sharpe, a British soldier during the Napoleonic Wars.\nGeneral Wellesley is ready to invade Spain from Portugal but two formidable fortresses stand in the way.\nCiudad Rodrigo is taken, but Colonel Lawford is severely wounded and forced to relinquish command of the South Essex Regiment, depriving Captain Sharpe of an influential friend.",
   "opening_parts": [
     {
       "source": "lead",
@@ -43,16 +43,13 @@
       "source": "section: plot",
       "words": 27,
       "cut": false
-    },
-    {
-      "source": "section: plot",
-      "words": 47,
-      "cut": false
     }
   ],
-  "opening_words": 117,
+  "opening_words": 70,
   "opening_about": true,
-  "opening_leaks": [],
+  "opening_leaks": [
+    "influential"
+  ],
   "lineage": [
     {
       "kind": "based_on",
@@ -74,6 +71,7 @@
       "target_is_show": false
     }
   ],
+  "inspired_by_unsourced": [],
   "related": [
     {
       "title": "Sharpe's Eagle",
@@ -211,6 +209,10 @@
     "lineage": {
       "tag": "fact",
       "reason": "Only links the infobox or lead states, or a footnoted 'inspired by' further down; each entry carries the words that state it."
+    },
+    "inspired_by_unsourced": {
+      "tag": "fact",
+      "reason": "The lead says 'inspired by' without a footnote, so it is kept out of lineage."
     },
     "related": {
       "tag": "fact",

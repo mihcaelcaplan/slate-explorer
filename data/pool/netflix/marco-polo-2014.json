@@ -42,6 +42,14 @@
   "opening_about": false,
   "opening_leaks": [],
   "lineage": [],
+  "inspired_by_unsourced": [
+    {
+      "title": "Kublai Khan",
+      "sentence": "Marco Polo is an American drama television series inspired by Marco Polo's early years in the court of Kublai Khan, the Khagan of the Mongol Empire and the founder of the Yuan dynasty (1271–1368).",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Kublai_Khan",
+      "pool_id": null
+    }
+  ],
   "related": [],
   "lineage_categories": [],
   "page": {
@@ -155,6 +163,10 @@
     "lineage": {
       "tag": "fact",
       "reason": "Only links the infobox or lead states, or a footnoted 'inspired by' further down; each entry carries the words that state it."
+    },
+    "inspired_by_unsourced": {
+      "tag": "fact",
+      "reason": "The lead says 'inspired by' without a footnote, so it is kept out of lineage."
     },
     "related": {
       "tag": "fact",

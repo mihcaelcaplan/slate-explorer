@@ -49,10 +49,10 @@
     {
       "kind": "based_on",
       "title": "Call My Agent!",
-      "wikipedia_url": null,
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Call_My_Agent!",
       "by": null,
       "target_type": "tv series",
-      "target_description": null,
+      "target_description": "French comedy-drama television series",
       "title_from": null,
       "stated": "Call My Agent!",
       "sentence": "Produced by Sky Studios and Palomar, it is based on the French TV series Call My Agent!.",
@@ -61,10 +61,11 @@
         "lead"
       ],
       "sourced": false,
-      "pool_id": null,
-      "target_is_show": false
+      "pool_id": "netflix/call-my-agent",
+      "target_is_show": true
     }
   ],
+  "inspired_by_unsourced": [],
   "related": [],
   "lineage_categories": [
     "Italian television series based on French television series"
@@ -179,6 +180,10 @@
     "lineage": {
       "tag": "fact",
       "reason": "Only links the infobox or lead states, or a footnoted 'inspired by' further down; each entry carries the words that state it."
+    },
+    "inspired_by_unsourced": {
+      "tag": "fact",
+      "reason": "The lead says 'inspired by' without a footnote, so it is kept out of lineage."
     },
     "related": {
       "tag": "fact",

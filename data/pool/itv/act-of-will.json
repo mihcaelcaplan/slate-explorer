@@ -67,28 +67,11 @@
     },
     {
       "kind": "based_on",
-      "title": null,
-      "wikipedia_url": null,
-      "by": null,
-      "target_type": "novel",
-      "target_description": null,
-      "title_from": null,
-      "stated": "based on the 1986 novel by Barbara Taylor Bradford",
-      "sentence": "Act of Will is a 1989 miniseries directed by Don Sharp and based on the 1986 novel by Barbara Taylor Bradford.",
-      "where": [
-        "lead"
-      ],
-      "sourced": false,
-      "pool_id": null,
-      "target_is_show": false
-    },
-    {
-      "kind": "based_on",
       "title": "Elizabeth Hurley",
-      "wikipedia_url": null,
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Elizabeth_Hurley",
       "by": null,
-      "target_type": "novel",
-      "target_description": null,
+      "target_type": "life of a person",
+      "target_description": "English actress and model (born 1965)",
       "title_from": null,
       "stated": "based on a Bradford novel Sharp had directed and was an early lead role for Elizabeth Hurley",
       "sentence": "It the third miniseries based on a Bradford novel Sharp had directed and was an early lead role for Elizabeth Hurley.",
@@ -100,6 +83,7 @@
       "target_is_show": false
     }
   ],
+  "inspired_by_unsourced": [],
   "related": [],
   "lineage_categories": [
     "Television shows based on British novels"
@@ -214,6 +198,10 @@
     "lineage": {
       "tag": "fact",
       "reason": "Only links the infobox or lead states, or a footnoted 'inspired by' further down; each entry carries the words that state it."
+    },
+    "inspired_by_unsourced": {
+      "tag": "fact",
+      "reason": "The lead says 'inspired by' without a footnote, so it is kept out of lineage."
     },
     "related": {
       "tag": "fact",

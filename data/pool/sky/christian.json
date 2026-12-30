@@ -31,7 +31,7 @@
   "premise_text": "Christian works as a henchman in the suburbs of Rome. He is alarmed to find strange wounds on his hands, which are eventually revealed to be the stigmata. After reviving his neighbor Rachele with a single touch, he realizes that he now has the power to heal people.",
   "premise_from": "section: premise",
   "premise_words": 48,
-  "opening_text": "Christian is an Italian supernatural drama television series, loosely based on the graphic novel Stigmate by Claudio Piersanti and Lorenzo Mattotti.\nChristian works as a henchman in the suburbs of Rome.\nHe is alarmed to find strange wounds on his hands, which are eventually revealed to be the stigmata.\nAfter reviving his neighbor Rachele with a single touch, he realizes that he now has the power to heal people.",
+  "opening_text": "Christian is an Italian supernatural drama television series, loosely based on the graphic novel Stigmate by Claudio Piersanti and Lorenzo Mattotti.\nChristian works as a henchman in the suburbs of Rome.",
   "opening_parts": [
     {
       "source": "lead",
@@ -42,19 +42,9 @@
       "source": "section: premise",
       "words": 10,
       "cut": false
-    },
-    {
-      "source": "section: premise",
-      "words": 18,
-      "cut": false
-    },
-    {
-      "source": "section: premise",
-      "words": 20,
-      "cut": false
     }
   ],
-  "opening_words": 69,
+  "opening_words": 31,
   "opening_about": true,
   "opening_leaks": [],
   "lineage": [
@@ -79,6 +69,7 @@
       "target_is_show": false
     }
   ],
+  "inspired_by_unsourced": [],
   "related": [],
   "lineage_categories": [
     "Television shows based on Italian comics"
@@ -193,6 +184,10 @@
     "lineage": {
       "tag": "fact",
       "reason": "Only links the infobox or lead states, or a footnoted 'inspired by' further down; each entry carries the words that state it."
+    },
+    "inspired_by_unsourced": {
+      "tag": "fact",
+      "reason": "The lead says 'inspired by' without a footnote, so it is kept out of lineage."
     },
     "related": {
       "tag": "fact",

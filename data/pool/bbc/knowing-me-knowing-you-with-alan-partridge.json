@@ -30,11 +30,11 @@
   "premise_text": "In December 1992, BBC Radio 4 began broadcasting a six-episode spoof chat show, Knowing Me, Knowing You with Alan Partridge. The series saw Partridge irritate and offend his guests, and coined his catchphrase, \"Aha!\". In 1994, Knowing Me, Knowing You transferred to television. The series ends with Partridge accidentally shooting a guest. A Christmas special, Knowing Me, Knowing Yule, followed in December 1995, in which Partridge attacks a BBC commissioning editor, ending his television career.",
   "premise_from": "section: format",
   "premise_words": 75,
-  "opening_text": "Knowing Me, Knowing You with Alan Partridge (also known as Knowing Me, Knowing You) is a BBC Television comedy series of\nSteve Coogan plays the incompetent but self-satisfied Norwich-based talk show host Alan Partridge, who often insults his guests and humiliates himself in the process.",
+  "opening_text": "Knowing Me, Knowing You with Alan Partridge (also known as Knowing Me, Knowing You) is a BBC Television comedy series\nSteve Coogan plays the incompetent but self-satisfied Norwich-based talk show host Alan Partridge, who often insults his guests and humiliates himself in the process.",
   "opening_parts": [
     {
       "source": "lead",
-      "words": 21,
+      "words": 20,
       "cut": true
     },
     {
@@ -43,10 +43,11 @@
       "cut": false
     }
   ],
-  "opening_words": 45,
+  "opening_words": 44,
   "opening_about": true,
   "opening_leaks": [],
   "lineage": [],
+  "inspired_by_unsourced": [],
   "related": [
     {
       "title": "Knowing Me Knowing You with Alan Partridge",
@@ -181,6 +182,10 @@
     "lineage": {
       "tag": "fact",
       "reason": "Only links the infobox or lead states, or a footnoted 'inspired by' further down; each entry carries the words that state it."
+    },
+    "inspired_by_unsourced": {
+      "tag": "fact",
+      "reason": "The lead says 'inspired by' without a footnote, so it is kept out of lineage."
     },
     "related": {
       "tag": "fact",

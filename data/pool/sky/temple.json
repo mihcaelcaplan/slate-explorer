@@ -31,12 +31,12 @@
   "premise_text": "In a labyrinth of abandoned service tunnels below Temple Underground Station, Daniel Milton (Mark Strong), a highly respected surgeon, runs an illegal medical clinic that treats criminals and other desperate patients who cannot or will not seek help from regular medical facilities. Daniel sets up the clinic to find a cure for his wife, Beth (Catherine McCormack), who suffers from a terminal illness. Lee (Daniel Mays), a Temple station staff member, and Anna (Carice van Houten), a medical researcher, help him run the clinic. The series focuses on the secrecy, exits and issues of trust as the clinic treats its patients as well as Daniel's need for money to fund his research.",
   "premise_from": "section: premise",
   "premise_words": 112,
-  "opening_text": "Temple is a British medical crime drama television series created by Mark O'Rowe and based\nIn a labyrinth of abandoned service tunnels below Temple Underground Station, Daniel Milton (Mark Strong), a highly respected surgeon, runs an illegal medical clinic that treats criminals and other desperate patients who cannot or will not seek help from regular medical facilities.\nDaniel sets up the clinic to find a cure for his wife, Beth (Catherine McCormack), who suffers from a terminal illness.\nLee (Daniel Mays), a Temple station staff member, and Anna (Carice van Houten), a medical researcher, help him run the clinic.",
+  "opening_text": "Temple is a British medical crime drama television series created by Mark O'Rowe and based on the 2017 Norwegian series Valkyrien.\nIn a labyrinth of abandoned service tunnels below Temple Underground Station, Daniel Milton (Mark Strong), a highly respected surgeon, runs an illegal medical clinic that treats criminals and other desperate patients who cannot or will not seek help from regular medical facilities.\nDaniel sets up the clinic to find a cure for his wife, Beth (Catherine McCormack), who suffers from a terminal illness.\nLee (Daniel Mays), a Temple station staff member, and Anna (Carice van Houten), a medical researcher, help him run the clinic.",
   "opening_parts": [
     {
       "source": "lead",
-      "words": 15,
-      "cut": true
+      "words": 21,
+      "cut": false
     },
     {
       "source": "section: premise",
@@ -54,19 +54,19 @@
       "cut": false
     }
   ],
-  "opening_words": 99,
+  "opening_words": 105,
   "opening_about": true,
   "opening_leaks": [],
   "lineage": [
     {
       "kind": "based_on",
       "title": "Valkyrien",
-      "wikipedia_url": null,
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Valkyrien",
       "by": [
         "Erik Richter Strand"
       ],
       "target_type": "series",
-      "target_description": null,
+      "target_description": "Norwegian television series",
       "title_from": null,
       "stated": "Valkyrien by Erik Richter Strand",
       "sentence": "Temple is a British medical crime drama television series created by Mark O'Rowe and based on the 2017 Norwegian series Valkyrien.",
@@ -75,10 +75,11 @@
         "lead"
       ],
       "sourced": false,
-      "pool_id": null,
-      "target_is_show": false
+      "pool_id": "_targets/valkyrien",
+      "target_is_show": true
     }
   ],
+  "inspired_by_unsourced": [],
   "related": [],
   "lineage_categories": [],
   "page": {
@@ -192,6 +193,10 @@
       "tag": "fact",
       "reason": "Only links the infobox or lead states, or a footnoted 'inspired by' further down; each entry carries the words that state it."
     },
+    "inspired_by_unsourced": {
+      "tag": "fact",
+      "reason": "The lead says 'inspired by' without a footnote, so it is kept out of lineage."
+    },
     "related": {
       "tag": "fact",
       "reason": "Infobox 'related' and 'followed by': Wikipedia gives no direction, so these are not parents."
@@ -205,5 +210,7 @@
       "method": "A title from lineage appears in that text. Mask it before testing a parent finder."
     }
   },
-  "parent_named_in": []
+  "parent_named_in": [
+    "opening_text"
+  ]
 }

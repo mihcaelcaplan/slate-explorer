@@ -50,10 +50,10 @@
     {
       "kind": "same_universe_as",
       "title": "The Family Man",
-      "wikipedia_url": null,
+      "wikipedia_url": "https://en.wikipedia.org/wiki/The_Family_Man_(Indian_TV_series)",
       "by": null,
       "target_type": "series",
-      "target_description": null,
+      "target_description": "Indian spy thriller television series",
       "title_from": null,
       "stated": "shares continuity with Raj & DK's spy series The Family Man",
       "sentence": "The series shares continuity with Raj & DK's spy series The Family Man.",
@@ -61,19 +61,20 @@
         "lead"
       ],
       "sourced": false,
-      "pool_id": null,
-      "target_is_show": false
+      "pool_id": "amazon/the-family-man-2019",
+      "target_is_show": true
     }
   ],
+  "inspired_by_unsourced": [],
   "related": [
     {
       "title": "The Family Man",
-      "wikipedia_url": null,
-      "target_description": null,
+      "wikipedia_url": "https://en.wikipedia.org/wiki/The_Family_Man_(Indian_TV_series)",
+      "target_description": "Indian spy thriller television series",
       "note": null,
       "field": "related",
       "stated": "The Family Man",
-      "pool_id": null
+      "pool_id": "amazon/the-family-man-2019"
     }
   ],
   "lineage_categories": [],
@@ -187,6 +188,10 @@
     "lineage": {
       "tag": "fact",
       "reason": "Only links the infobox or lead states, or a footnoted 'inspired by' further down; each entry carries the words that state it."
+    },
+    "inspired_by_unsourced": {
+      "tag": "fact",
+      "reason": "The lead says 'inspired by' without a footnote, so it is kept out of lineage."
     },
     "related": {
       "tag": "fact",

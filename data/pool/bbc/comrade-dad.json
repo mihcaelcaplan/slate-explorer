@@ -27,18 +27,19 @@
   "premise_text": null,
   "premise_from": null,
   "premise_words": 0,
-  "opening_text": "Comrade Dad is a BBC satirical sitcom set",
+  "opening_text": "Comrade Dad is a BBC satirical sitcom set in 1999 in Londongrad, the capital of the USSR-GB, after the United Kingdom has been invaded by the Soviet Union and turned into a communist state.",
   "opening_parts": [
     {
       "source": "lead",
-      "words": 8,
-      "cut": true
+      "words": 34,
+      "cut": false
     }
   ],
-  "opening_words": 8,
-  "opening_about": false,
+  "opening_words": 34,
+  "opening_about": true,
   "opening_leaks": [],
   "lineage": [],
+  "inspired_by_unsourced": [],
   "related": [],
   "lineage_categories": [],
   "page": {
@@ -152,6 +153,10 @@
     "lineage": {
       "tag": "fact",
       "reason": "Only links the infobox or lead states, or a footnoted 'inspired by' further down; each entry carries the words that state it."
+    },
+    "inspired_by_unsourced": {
+      "tag": "fact",
+      "reason": "The lead says 'inspired by' without a footnote, so it is kept out of lineage."
     },
     "related": {
       "tag": "fact",

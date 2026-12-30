@@ -70,10 +70,10 @@
     {
       "kind": "sequel_to",
       "title": "The Boss Baby: Family Business",
-      "wikipedia_url": null,
+      "wikipedia_url": "https://en.wikipedia.org/wiki/The_Boss_Baby:_Family_Business",
       "by": null,
       "target_type": "film",
-      "target_description": null,
+      "target_description": "2021 animated film by Tom McGrath",
       "title_from": null,
       "stated": "follow-up to the 2021 film The Boss Baby: Family Business",
       "sentence": "Loosely based on the books by Marla Frazee, and serving as a follow-up to the 2021 film The Boss Baby: Family Business, the series focuses on Ted Templeton as he is forced to resume his old life as Boss Baby, working alongside his niece Tina, while contending with several issues that impede babies from receiving full attention and love from adults.",
@@ -85,11 +85,12 @@
       "target_is_show": false
     }
   ],
+  "inspired_by_unsourced": [],
   "related": [
     {
       "title": "The Boss Baby: Family Business",
-      "wikipedia_url": null,
-      "target_description": null,
+      "wikipedia_url": "https://en.wikipedia.org/wiki/The_Boss_Baby:_Family_Business",
+      "target_description": "2021 animated film by Tom McGrath",
       "note": "2021",
       "field": "related",
       "stated": "The Boss Baby: Family Business (2021)",
@@ -97,12 +98,12 @@
     },
     {
       "title": "The Boss Baby: Back in Business",
-      "wikipedia_url": null,
-      "target_description": null,
+      "wikipedia_url": "https://en.wikipedia.org/wiki/The_Boss_Baby:_Back_in_Business",
+      "target_description": "American animated television series (2018–2020)",
       "note": "2018–20",
       "field": "related",
       "stated": "The Boss Baby: Back in Business (2018–20)",
-      "pool_id": null
+      "pool_id": "netflix/the-boss-baby-back-in-business"
     }
   ],
   "lineage_categories": [
@@ -221,6 +222,10 @@
     "lineage": {
       "tag": "fact",
       "reason": "Only links the infobox or lead states, or a footnoted 'inspired by' further down; each entry carries the words that state it."
+    },
+    "inspired_by_unsourced": {
+      "tag": "fact",
+      "reason": "The lead says 'inspired by' without a footnote, so it is kept out of lineage."
     },
     "related": {
       "tag": "fact",

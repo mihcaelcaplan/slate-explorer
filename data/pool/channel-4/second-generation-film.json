@@ -47,6 +47,14 @@
   "opening_about": true,
   "opening_leaks": [],
   "lineage": [],
+  "inspired_by_unsourced": [
+    {
+      "title": "King Lear",
+      "sentence": "Inspired by the Jacobean tragedy King Lear by William Shakespeare, the drama revolves around two childhood sweet-hearts who find the passion is still there when their paths cross.",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/King_Lear",
+      "pool_id": null
+    }
+  ],
   "related": [],
   "lineage_categories": [
     "Films based on King Lear",
@@ -163,6 +171,10 @@
     "lineage": {
       "tag": "fact",
       "reason": "Only links the infobox or lead states, or a footnoted 'inspired by' further down; each entry carries the words that state it."
+    },
+    "inspired_by_unsourced": {
+      "tag": "fact",
+      "reason": "The lead says 'inspired by' without a footnote, so it is kept out of lineage."
     },
     "related": {
       "tag": "fact",

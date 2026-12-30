@@ -49,6 +49,25 @@
   "opening_leaks": [],
   "lineage": [
     {
+      "kind": "based_on",
+      "title": "The Story of Tracy Beaker",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/The_Story_of_Tracy_Beaker",
+      "by": [
+        "Jacqueline Wilson"
+      ],
+      "target_type": null,
+      "target_description": "1991 novel by Jacqueline Wilson",
+      "title_from": null,
+      "stated": "The Story of Tracy Beaker by Jacqueline Wilson",
+      "sentence": null,
+      "where": [
+        "infobox"
+      ],
+      "sourced": false,
+      "pool_id": null,
+      "target_is_show": false
+    },
+    {
       "kind": "revival_of",
       "title": "Tracy Beaker Returns",
       "wikipedia_url": "https://en.wikipedia.org/wiki/Tracy_Beaker_Returns",
@@ -64,25 +83,9 @@
       "sourced": false,
       "pool_id": "bbc/tracy-beaker-returns",
       "target_is_show": true
-    },
-    {
-      "kind": "part_of_franchise",
-      "title": "Tracy Beaker franchise",
-      "wikipedia_url": null,
-      "by": null,
-      "target_type": "franchise",
-      "target_description": null,
-      "title_from": null,
-      "stated": "series in the Tracy Beaker franchise",
-      "sentence": "It is the third television series in the Tracy Beaker franchise.",
-      "where": [
-        "lead"
-      ],
-      "sourced": false,
-      "pool_id": null,
-      "target_is_show": false
     }
   ],
+  "inspired_by_unsourced": [],
   "related": [
     {
       "title": "The Story of Tracy Beaker",
@@ -234,6 +237,10 @@
     "lineage": {
       "tag": "fact",
       "reason": "Only links the infobox or lead states, or a footnoted 'inspired by' further down; each entry carries the words that state it."
+    },
+    "inspired_by_unsourced": {
+      "tag": "fact",
+      "reason": "The lead says 'inspired by' without a footnote, so it is kept out of lineage."
     },
     "related": {
       "tag": "fact",

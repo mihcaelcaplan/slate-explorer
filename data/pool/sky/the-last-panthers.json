@@ -51,6 +51,14 @@
   "opening_about": true,
   "opening_leaks": [],
   "lineage": [],
+  "inspired_by_unsourced": [
+    {
+      "title": "Pink Panthers",
+      "sentence": "It is a fictional story inspired by the notorious Balkan jewel thieves the Pink Panthers.",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Pink_Panthers_(organized_crime_group)",
+      "pool_id": null
+    }
+  ],
   "related": [],
   "lineage_categories": [],
   "page": {
@@ -163,6 +171,10 @@
     "lineage": {
       "tag": "fact",
       "reason": "Only links the infobox or lead states, or a footnoted 'inspired by' further down; each entry carries the words that state it."
+    },
+    "inspired_by_unsourced": {
+      "tag": "fact",
+      "reason": "The lead says 'inspired by' without a footnote, so it is kept out of lineage."
     },
     "related": {
       "tag": "fact",

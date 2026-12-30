@@ -52,14 +52,14 @@
   "lineage": [
     {
       "kind": "based_on",
-      "title": null,
-      "wikipedia_url": null,
+      "title": "The Camomile Lawn",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/The_Camomile_Lawn",
       "by": null,
-      "target_type": "novel",
-      "target_description": null,
+      "target_type": null,
+      "target_description": "Novel by Mary Wesley",
       "title_from": null,
-      "stated": "adapted from Wesley's novel by Ken Taylor",
-      "sentence": "It was adapted from Wesley's novel by Ken Taylor and first broadcast in 1992.",
+      "stated": "adaptation of the 1984 book",
+      "sentence": "The Camomile Lawn is a television adaptation of the 1984 book of the same name by Mary Wesley, produced by Glenn Wilhide and Sophie Balhetchet at ZED Ltd for Channel 4, directed by Peter Hall.",
       "where": [
         "lead"
       ],
@@ -68,6 +68,7 @@
       "target_is_show": false
     }
   ],
+  "inspired_by_unsourced": [],
   "related": [],
   "lineage_categories": [
     "Films based on British novels"
@@ -185,6 +186,10 @@
     "lineage": {
       "tag": "fact",
       "reason": "Only links the infobox or lead states, or a footnoted 'inspired by' further down; each entry carries the words that state it."
+    },
+    "inspired_by_unsourced": {
+      "tag": "fact",
+      "reason": "The lead says 'inspired by' without a footnote, so it is kept out of lineage."
     },
     "related": {
       "tag": "fact",

@@ -24,10 +24,10 @@
   "animated": false,
   "non_english": false,
   "wikipedia_url": "https://en.wikipedia.org/wiki/Blood_Money_(TV_series)",
-  "premise_text": "Blood Money also reunited a number of former Secret Army cast members – Bernard Hepton played the Chief Superintendent of the anti terrorist squad with Daniel Hill as Insp.",
+  "premise_text": "Blood Money also reunited a number of former Secret Army cast members – Bernard Hepton played the Chief Superintendent of the anti terrorist squad with Daniel Hill as Insp. Danny Clark, a brilliant linguist.",
   "premise_from": "lead",
-  "premise_words": 29,
-  "opening_text": "Blood Money is a British television serial written by Arden Winch and produced by the BBC\nBlood Money also reunited a number of former Secret Army cast members – Bernard Hepton played the Chief Superintendent of the anti terrorist squad with Daniel Hill as Insp.",
+  "premise_words": 34,
+  "opening_text": "Blood Money is a British television serial written by Arden Winch and produced by the BBC\nBlood Money also reunited a number of former Secret Army cast members – Bernard Hepton played the Chief Superintendent of the anti terrorist squad with Daniel Hill as Insp. Danny Clark, a brilliant linguist.",
   "opening_parts": [
     {
       "source": "lead",
@@ -36,23 +36,24 @@
     },
     {
       "source": "lead",
-      "words": 29,
+      "words": 34,
       "cut": false
     }
   ],
-  "opening_words": 45,
+  "opening_words": 50,
   "opening_about": true,
   "opening_leaks": [],
   "lineage": [],
+  "inspired_by_unsourced": [],
   "related": [
     {
       "title": "Skorpion",
-      "wikipedia_url": null,
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Skorpion_(TV_series)",
       "target_description": null,
       "note": null,
       "field": "related",
       "stated": "Skorpion",
-      "pool_id": null
+      "pool_id": "bbc/skorpion"
     }
   ],
   "lineage_categories": [],
@@ -166,6 +167,10 @@
     "lineage": {
       "tag": "fact",
       "reason": "Only links the infobox or lead states, or a footnoted 'inspired by' further down; each entry carries the words that state it."
+    },
+    "inspired_by_unsourced": {
+      "tag": "fact",
+      "reason": "The lead says 'inspired by' without a footnote, so it is kept out of lineage."
     },
     "related": {
       "tag": "fact",

@@ -1,0 +1,206 @@
+{
+  "id": "red-dwarf",
+  "title": "Red Dwarf",
+  "network": "bbc",
+  "networks": [
+    "BBC Two"
+  ],
+  "elsewhere_first": false,
+  "first_release": "1988-02-15",
+  "last_release": "1999-04-05",
+  "running": false,
+  "seasons": 12,
+  "episodes": 74,
+  "genres": [
+    "Sitcom",
+    "Science fiction"
+  ],
+  "format": "British science fiction comedy programme",
+  "short_description": "British comedy science fiction programme",
+  "country": [
+    "United Kingdom"
+  ],
+  "language": [
+    "English"
+  ],
+  "childrens": false,
+  "animated": false,
+  "non_english": false,
+  "wikipedia_url": "https://en.wikipedia.org/wiki/Red_Dwarf",
+  "premise_text": "The main setting of the series is the eponymous mining spaceship Red Dwarf. In the first episode an on-board radiation leak kills everyone except lowest-ranking technician Dave Lister, who is in suspended animation at the time, as punishment for smuggling a cat aboard the ship. The cat, Frankenstein, who is revealed to be pregnant, is safe in the cargo hold. Following the accident, the ship's computer Holly keeps Lister in stasis until the radiation levels return to normal—a process that takes three million years. Lister therefore emerges as the last human being in the universe—but not alone on board the ship. His former bunkmate and immediate superior Arnold Judas Rimmer (a character plagued by failure) is resurrected by Holly as a hologram to keep Lister sane. They are joined by a creature known only as Cat, apparently the last member of a race of humanoid felines that evolved in the ship's hold from Lister's pregnant cat during the three million years that Lister was in stasis.\n\nThe series revolves around Lister being the last human alive, after three million years of travel from Earth, with his companions. The crew encounter phenomena such as time distortions, faster-than-light travel, mutant diseases and strange lifeforms (all evolved from Earth, because the series has no aliens) that had developed in the intervening millions of years.\n\nDespite the pastiche of science fiction used as a backdrop, Red Dwarf is primarily a character-driven comedy, with science fiction elements used as complementary plot devices. Especially in the early episodes, a recurring source of comedy was the Odd Couple-style relationship between the two central characters of the show, who have an intense dislike for each other yet are trapped together deep in space.",
+  "premise_from": "section: setting",
+  "premise_words": 285,
+  "opening_text": "Red Dwarf is a British science fiction comedy programme created by Rob Grant and Doug Naylor\nThe main setting of the series is the eponymous mining spaceship Red Dwarf.",
+  "opening_parts": [
+    {
+      "source": "lead",
+      "words": 16,
+      "cut": true
+    },
+    {
+      "source": "section: setting",
+      "words": 13,
+      "cut": false
+    }
+  ],
+  "opening_words": 29,
+  "opening_about": true,
+  "opening_leaks": [],
+  "lineage": [
+    {
+      "kind": "based_on",
+      "title": "Dave Hollins: Space Cadet",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Son_of_Cliché",
+      "by": [
+        "Rob Grant",
+        "Doug Naylor"
+      ],
+      "target_type": null,
+      "target_description": "Radio sketch comedy show",
+      "title_from": null,
+      "stated": "Dave Hollins: Space Cadet by Rob Grant, Doug Naylor",
+      "sentence": null,
+      "where": [
+        "infobox"
+      ],
+      "sourced": false,
+      "pool_id": null,
+      "target_is_show": false
+    }
+  ],
+  "inspired_by_unsourced": [],
+  "related": [],
+  "lineage_categories": [
+    "British television series revived after cancellation",
+    "Television series based on radio series"
+  ],
+  "page": {
+    "title": "Red Dwarf",
+    "url": "https://en.wikipedia.org/w/index.php?oldid=1388274163",
+    "revid": 1388274163,
+    "revised": "2026-11-27T10:56:03Z",
+    "fetched": "2026-12-30",
+    "dump": "2026-12-01"
+  },
+  "licence": "CC BY-SA 4.0, by the contributors to the Wikipedia page listed",
+  "changes": "Markup, links and footnotes removed. Wording unchanged. Whole sentences, except where opening_parts says a sentence was cut short.",
+  "evidence": {
+    "page": {
+      "tag": "fact",
+      "source": "https://en.wikipedia.org/w/index.php?oldid=1388274163",
+      "date": "2026-12-30",
+      "reason": "The source of every field tagged fact, unless it names another."
+    },
+    "title": {
+      "tag": "fact"
+    },
+    "wikipedia_url": {
+      "tag": "fact"
+    },
+    "networks": {
+      "tag": "fact"
+    },
+    "network": {
+      "tag": "fact"
+    },
+    "seasons": {
+      "tag": "fact"
+    },
+    "episodes": {
+      "tag": "fact"
+    },
+    "genres": {
+      "tag": "fact"
+    },
+    "running": {
+      "tag": "fact"
+    },
+    "country": {
+      "tag": "fact"
+    },
+    "language": {
+      "tag": "fact"
+    },
+    "short_description": {
+      "tag": "fact"
+    },
+    "first_release": {
+      "tag": "fact"
+    },
+    "last_release": {
+      "tag": "fact"
+    },
+    "format": {
+      "tag": "fact",
+      "reason": "The words after 'is a' or 'was a' in the first sentence of the lead."
+    },
+    "childrens": {
+      "tag": "calculated",
+      "method": "A word in the page's own Wikipedia categories, genres, format or channel."
+    },
+    "animated": {
+      "tag": "calculated",
+      "method": "A word in the page's own Wikipedia categories, genres, format or channel."
+    },
+    "elsewhere_first": {
+      "tag": "calculated",
+      "method": "True when the infobox lists a network outside this pool before ours: a co-production, or a show that moved here."
+    },
+    "non_english": {
+      "tag": "calculated",
+      "method": "True when the infobox names languages and English is not one of them."
+    },
+    "premise_text": {
+      "tag": "fact"
+    },
+    "opening_text": {
+      "tag": "fact",
+      "reason": "Copied from the page; which sentences, and where the first is cut, is decided by the word rules in scripts/pool/b/parse.py."
+    },
+    "premise_from": {
+      "tag": "calculated",
+      "method": "Recorded by scripts/pool/b while copying the text."
+    },
+    "premise_words": {
+      "tag": "calculated",
+      "method": "Recorded by scripts/pool/b while copying the text."
+    },
+    "opening_parts": {
+      "tag": "calculated",
+      "method": "Recorded by scripts/pool/b while copying the text."
+    },
+    "opening_words": {
+      "tag": "calculated",
+      "method": "Recorded by scripts/pool/b while copying the text."
+    },
+    "opening_about": {
+      "tag": "calculated",
+      "method": "Recorded by scripts/pool/b while copying the text."
+    },
+    "opening_leaks": {
+      "tag": "calculated",
+      "method": "Recorded by scripts/pool/b while copying the text."
+    },
+    "lineage": {
+      "tag": "fact",
+      "reason": "Only links the infobox or lead states, or a footnoted 'inspired by' further down; each entry carries the words that state it."
+    },
+    "inspired_by_unsourced": {
+      "tag": "fact",
+      "reason": "The lead says 'inspired by' without a footnote, so it is kept out of lineage."
+    },
+    "related": {
+      "tag": "fact",
+      "reason": "Infobox 'related' and 'followed by': Wikipedia gives no direction, so these are not parents."
+    },
+    "lineage_categories": {
+      "tag": "fact",
+      "reason": "The page's own categories about where the show came from."
+    },
+    "parent_named_in": {
+      "tag": "calculated",
+      "method": "A title from lineage appears in that text. Mask it before testing a parent finder."
+    }
+  },
+  "parent_named_in": []
+}

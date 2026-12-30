@@ -41,7 +41,7 @@
   "lineage": [
     {
       "kind": "sequel_to",
-      "title": "O.T.T",
+      "title": "O.T.T.",
       "wikipedia_url": "https://en.wikipedia.org/wiki/O.T.T._(TV_series)",
       "by": null,
       "target_type": null,
@@ -57,6 +57,7 @@
       "target_is_show": true
     }
   ],
+  "inspired_by_unsourced": [],
   "related": [
     {
       "title": "Tiswas",
@@ -68,7 +69,7 @@
       "pool_id": "itv/tiswas"
     },
     {
-      "title": "O.T.T",
+      "title": "O.T.T.",
       "wikipedia_url": "https://en.wikipedia.org/wiki/O.T.T._(TV_series)",
       "target_description": "1982 British television series",
       "note": null,
@@ -189,6 +190,10 @@
     "lineage": {
       "tag": "fact",
       "reason": "Only links the infobox or lead states, or a footnoted 'inspired by' further down; each entry carries the words that state it."
+    },
+    "inspired_by_unsourced": {
+      "tag": "fact",
+      "reason": "The lead says 'inspired by' without a footnote, so it is kept out of lineage."
     },
     "related": {
       "tag": "fact",

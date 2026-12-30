@@ -29,18 +29,24 @@
   "premise_text": "The programme was initially presented by David Dimbleby's younger brother, Jonathan Dimbleby, from its first episode on 18 September 1988 until its 178th one on 18 July 1993. It was later presented by John Humphrys from its 179th episode on 19 September 1993 until its last one on 15 December 2002. With the exceptions of the two special ones on 12 April 1992 and 18 November 2001, each edition ran for sixty minutes, most of them starting with a filmed piece about a major issue of the day before returning to the studio in which the presenter would \"grill\" a leading politician on the same issue. A long-running segment of the programme was a political sketch that would be presented by the late John Cole (1927-2013), and for its sixth series in 1993, its theme tune (which had been composed by George Fenton, but he was not credited) was revised in order to incorporate Cole's section within the programme with his own jingles.",
   "premise_from": "section: format",
   "premise_words": 163,
-  "opening_text": "On the Record is a BBC political television programme",
+  "opening_text": "On the Record is a BBC political television programme\nWith the exceptions of the two special ones on 12 April 1992 and 18 November 2001, each edition ran for sixty minutes, most of them starting with a filmed piece about a major issue of the day before returning to the studio in which the presenter would \"grill\" a leading politician on the same issue.",
   "opening_parts": [
     {
       "source": "lead",
       "words": 9,
       "cut": true
+    },
+    {
+      "source": "section: format",
+      "words": 55,
+      "cut": false
     }
   ],
-  "opening_words": 9,
-  "opening_about": false,
+  "opening_words": 64,
+  "opening_about": true,
   "opening_leaks": [],
   "lineage": [],
+  "inspired_by_unsourced": [],
   "related": [],
   "lineage_categories": [],
   "page": {
@@ -153,6 +159,10 @@
     "lineage": {
       "tag": "fact",
       "reason": "Only links the infobox or lead states, or a footnoted 'inspired by' further down; each entry carries the words that state it."
+    },
+    "inspired_by_unsourced": {
+      "tag": "fact",
+      "reason": "The lead says 'inspired by' without a footnote, so it is kept out of lineage."
     },
     "related": {
       "tag": "fact",

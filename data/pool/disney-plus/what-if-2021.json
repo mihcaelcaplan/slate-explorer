@@ -32,11 +32,11 @@
   "premise_text": "Following the establishment of the multiverse in the first-season finale of Loki, What If...? explores various alternate timelines across the multiverse in which major moments from the Marvel Cinematic Universe (MCU) films occur differently, as observed by the Watcher. In the second season, following the formation of the Guardians of the Multiverse, the Watcher continues to explore more strange worlds, meeting new heroes and keeping the multiverse safe.",
   "premise_from": "section: premise",
   "premise_words": 68,
-  "opening_text": "What If...? is an American animated anthology television series created by A. C. Bradley for the\nThe series explores alternate timelines in the multiverse that show what would happen if major moments from the MCU films occurred differently.\nJeffrey Wright stars as the Watcher, who narrates the series, alongside many MCU film actors reprising their roles.",
+  "opening_text": "What If...? is an American animated anthology television series created by A. C. Bradley\nThe series explores alternate timelines in the multiverse that show what would happen if major moments from the MCU films occurred differently.\nJeffrey Wright stars as the Watcher, who narrates the series, alongside many MCU film actors reprising their roles.",
   "opening_parts": [
     {
       "source": "lead",
-      "words": 16,
+      "words": 14,
       "cut": true
     },
     {
@@ -50,7 +50,7 @@
       "cut": false
     }
   ],
-  "opening_words": 56,
+  "opening_words": 54,
   "opening_about": true,
   "opening_leaks": [],
   "lineage": [
@@ -104,8 +104,26 @@
       "sourced": false,
       "pool_id": null,
       "target_is_show": false
+    },
+    {
+      "kind": "part_of_franchise",
+      "title": "Marvel Cinematic Universe: Phase Five",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Marvel_Cinematic_Universe:_Phase_Five",
+      "by": null,
+      "target_type": "franchise",
+      "target_description": "2023–2025 group of superhero media",
+      "title_from": null,
+      "stated": "part of Phase Five",
+      "sentence": "The second season was released daily from December 22 to 30, 2023, and the third and final season premiered on December 22, 2024, also released daily; both are part of Phase Five.",
+      "where": [
+        "lead"
+      ],
+      "sourced": false,
+      "pool_id": null,
+      "target_is_show": false
     }
   ],
+  "inspired_by_unsourced": [],
   "related": [
     {
       "title": "Marvel Zombies",
@@ -244,6 +262,10 @@
     "lineage": {
       "tag": "fact",
       "reason": "Only links the infobox or lead states, or a footnoted 'inspired by' further down; each entry carries the words that state it."
+    },
+    "inspired_by_unsourced": {
+      "tag": "fact",
+      "reason": "The lead says 'inspired by' without a footnote, so it is kept out of lineage."
     },
     "related": {
       "tag": "fact",

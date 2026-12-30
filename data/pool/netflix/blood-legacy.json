@@ -49,10 +49,10 @@
     {
       "kind": "based_on",
       "title": "Monarca",
-      "wikipedia_url": null,
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Monarca",
       "by": null,
       "target_type": "series",
-      "target_description": null,
+      "target_description": "2019 Spanish-language television series",
       "title_from": null,
       "stated": "Monarca",
       "sentence": "Adapted from the series Monarca, the show was produced by Gambit Films and premiered on September 20, 2024, with twenty episodes.",
@@ -61,10 +61,11 @@
         "lead"
       ],
       "sourced": false,
-      "pool_id": null,
-      "target_is_show": false
+      "pool_id": "netflix/monarca",
+      "target_is_show": true
     }
   ],
+  "inspired_by_unsourced": [],
   "related": [],
   "lineage_categories": [],
   "page": {
@@ -177,6 +178,10 @@
     "lineage": {
       "tag": "fact",
       "reason": "Only links the infobox or lead states, or a footnoted 'inspired by' further down; each entry carries the words that state it."
+    },
+    "inspired_by_unsourced": {
+      "tag": "fact",
+      "reason": "The lead says 'inspired by' without a footnote, so it is kept out of lineage."
     },
     "related": {
       "tag": "fact",

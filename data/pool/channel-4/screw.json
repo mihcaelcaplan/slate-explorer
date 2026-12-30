@@ -27,11 +27,16 @@
   "premise_text": "Series 1 follows two prison officers and their colleagues, working in C-Wing of men's prison Long Marsh. Leigh Henry struggles to maintain control of her wing. New recruit Rose Gill arrives and is soon caught up in a gun smuggling operation in order to save her brother from a ruthless gang to whom he owes a drug debt.\n\nSeries 2 continues in the aftermath of the dramatic events at the end of series 1. Officer Henry learns that an undercover police officer has been placed on the wing – but who is it, and why are they there?",
   "premise_from": "section: plot",
   "premise_words": 98,
-  "opening_text": "Screw is a British prison drama series starring Nina Sosanya and Jamie-Lee O'Donnell.\nLeigh Henry struggles to maintain control of her wing.\nNew recruit Rose Gill arrives and is soon caught up in a gun smuggling operation in order to save her brother from a ruthless gang to whom he owes a drug debt.",
+  "opening_text": "Screw is a British prison drama series starring Nina Sosanya and Jamie-Lee O'Donnell.\nSeries 1 follows two prison officers and their colleagues, working in C-Wing of men's prison Long Marsh.\nLeigh Henry struggles to maintain control of her wing.\nNew recruit Rose Gill arrives and is soon caught up in a gun smuggling operation in order to save her brother from a ruthless gang to whom he owes a drug debt.",
   "opening_parts": [
     {
       "source": "lead",
       "words": 13,
+      "cut": false
+    },
+    {
+      "source": "section: plot",
+      "words": 17,
       "cut": false
     },
     {
@@ -45,10 +50,13 @@
       "cut": false
     }
   ],
-  "opening_words": 54,
+  "opening_words": 71,
   "opening_about": true,
-  "opening_leaks": [],
+  "opening_leaks": [
+    "series 1"
+  ],
   "lineage": [],
+  "inspired_by_unsourced": [],
   "related": [],
   "lineage_categories": [],
   "page": {
@@ -161,6 +169,10 @@
     "lineage": {
       "tag": "fact",
       "reason": "Only links the infobox or lead states, or a footnoted 'inspired by' further down; each entry carries the words that state it."
+    },
+    "inspired_by_unsourced": {
+      "tag": "fact",
+      "reason": "The lead says 'inspired by' without a footnote, so it is kept out of lineage."
     },
     "related": {
       "tag": "fact",

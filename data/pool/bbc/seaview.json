@@ -20,21 +20,27 @@
   "animated": false,
   "non_english": false,
   "wikipedia_url": "https://en.wikipedia.org/wiki/Seaview_(TV_series)",
-  "premise_text": null,
-  "premise_from": null,
-  "premise_words": 0,
-  "opening_text": "Seaview is a British children's television series produced by the BBC",
+  "premise_text": "Written by Chris Barlas, the series was a light-hearted comedy drama centred on a teenage girl, Sandy Shelton (played by future Blue Peter and Most Haunted presenter Yvette Fielding), and her younger brother George (Aaron Brown) growing up living at their parents' guest house in Blackpool.",
+  "premise_from": "lead",
+  "premise_words": 46,
+  "opening_text": "Seaview is a British children's television series produced by the BBC\nWritten by Chris Barlas, the series was a light-hearted comedy drama centred on a teenage girl, Sandy Shelton (played by future Blue Peter and Most Haunted presenter Yvette Fielding), and her younger brother George (Aaron Brown) growing up living at their parents' guest house in Blackpool.",
   "opening_parts": [
     {
       "source": "lead",
       "words": 11,
       "cut": true
+    },
+    {
+      "source": "lead",
+      "words": 46,
+      "cut": false
     }
   ],
-  "opening_words": 11,
-  "opening_about": false,
+  "opening_words": 57,
+  "opening_about": true,
   "opening_leaks": [],
   "lineage": [],
+  "inspired_by_unsourced": [],
   "related": [],
   "lineage_categories": [],
   "page": {
@@ -115,8 +121,7 @@
       "method": "True when the infobox names languages and English is not one of them."
     },
     "premise_text": {
-      "tag": "fact",
-      "reason": "The page has no premise section and no lead sentence that says what the show is about."
+      "tag": "fact"
     },
     "opening_text": {
       "tag": "fact",
@@ -149,6 +154,10 @@
     "lineage": {
       "tag": "fact",
       "reason": "Only links the infobox or lead states, or a footnoted 'inspired by' further down; each entry carries the words that state it."
+    },
+    "inspired_by_unsourced": {
+      "tag": "fact",
+      "reason": "The lead says 'inspired by' without a footnote, so it is kept out of lineage."
     },
     "related": {
       "tag": "fact",

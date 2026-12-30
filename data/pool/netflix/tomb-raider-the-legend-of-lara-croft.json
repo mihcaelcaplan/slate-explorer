@@ -49,12 +49,12 @@
     {
       "kind": "based_on",
       "title": "Tomb Raider",
-      "wikipedia_url": null,
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Tomb_Raider",
       "by": [
         "Crystal Dynamics"
       ],
       "target_type": "video game series",
-      "target_description": null,
+      "target_description": "Video game franchise",
       "title_from": null,
       "stated": "Tomb Raider by Crystal Dynamics",
       "sentence": "Tomb Raider: The Legend of Lara Croft is an American adult animated action-adventure television series based on the Tomb Raider video game series by Crystal Dynamics, starring Hayley Atwell as the voice of Lara Croft.",
@@ -68,11 +68,11 @@
     },
     {
       "kind": "same_universe_as",
-      "title": "2013",
-      "wikipedia_url": null,
+      "title": "Tomb Raider",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Tomb_Raider_(2013_video_game)",
       "by": null,
       "target_type": "trilogy",
-      "target_description": null,
+      "target_description": "2013 video game",
       "title_from": null,
       "stated": "set in the same continuity as the  Survivor trilogy that started in 2013",
       "sentence": "The series is set in the same continuity as the  Survivor trilogy that started in 2013, and takes place after the events of the 2018 game Shadow of the Tomb Raider.",
@@ -84,6 +84,7 @@
       "target_is_show": false
     }
   ],
+  "inspired_by_unsourced": [],
   "related": [],
   "lineage_categories": [
     "American television shows based on video games",
@@ -199,6 +200,10 @@
     "lineage": {
       "tag": "fact",
       "reason": "Only links the infobox or lead states, or a footnoted 'inspired by' further down; each entry carries the words that state it."
+    },
+    "inspired_by_unsourced": {
+      "tag": "fact",
+      "reason": "The lead says 'inspired by' without a footnote, so it is kept out of lineage."
     },
     "related": {
       "tag": "fact",

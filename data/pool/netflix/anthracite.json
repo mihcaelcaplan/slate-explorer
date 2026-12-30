@@ -48,13 +48,11 @@
   "lineage": [
     {
       "kind": "based_on",
-      "title": null,
-      "wikipedia_url": null,
-      "by": [
-        "Order of the Solar Temple"
-      ],
-      "target_type": null,
-      "target_description": null,
+      "title": "Order of the Solar Temple",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Order_of_the_Solar_Temple",
+      "by": null,
+      "target_type": "life of a person",
+      "target_description": "Esoteric new religious movement (1984–1997)",
       "title_from": null,
       "stated": "loosely based on the Order of the Solar Temple",
       "sentence": "It is loosely based on the Order of the Solar Temple, a group which was tied to several mass suicides.",
@@ -66,6 +64,7 @@
       "target_is_show": false
     }
   ],
+  "inspired_by_unsourced": [],
   "related": [],
   "lineage_categories": [],
   "page": {
@@ -179,6 +178,10 @@
     "lineage": {
       "tag": "fact",
       "reason": "Only links the infobox or lead states, or a footnoted 'inspired by' further down; each entry carries the words that state it."
+    },
+    "inspired_by_unsourced": {
+      "tag": "fact",
+      "reason": "The lead says 'inspired by' without a footnote, so it is kept out of lineage."
     },
     "related": {
       "tag": "fact",

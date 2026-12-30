@@ -59,12 +59,12 @@
     {
       "kind": "inspired_by",
       "title": "Young Sherlock Holmes",
-      "wikipedia_url": null,
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Young_Sherlock_Holmes_(books)",
       "by": [
         "Andrew Lane"
       ],
       "target_type": null,
-      "target_description": null,
+      "target_description": "Series of young adult thriller novels by Andrew Lane",
       "title_from": null,
       "stated": "Young Sherlock Holmes by Andrew Lane",
       "sentence": null,
@@ -78,12 +78,12 @@
     {
       "kind": "inspired_by",
       "title": "Sherlock Holmes",
-      "wikipedia_url": null,
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Sherlock_Holmes",
       "by": [
         "Arthur Conan Doyle"
       ],
       "target_type": null,
-      "target_description": null,
+      "target_description": "Fictional character created by Sir Arthur Conan Doyle",
       "title_from": null,
       "stated": "Sherlock Holmes canon by Arthur Conan Doyle",
       "sentence": null,
@@ -93,6 +93,14 @@
       "sourced": false,
       "pool_id": null,
       "target_is_show": false
+    }
+  ],
+  "inspired_by_unsourced": [
+    {
+      "title": "Young Sherlock Holmes",
+      "sentence": "It is inspired by Andrew Lane's Young Sherlock Holmes book series, itself a pastiche of Arthur Conan Doyle's original Sherlock Holmes stories.",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Young_Sherlock_Holmes_(books)",
+      "pool_id": null
     }
   ],
   "related": [],
@@ -210,6 +218,10 @@
     "lineage": {
       "tag": "fact",
       "reason": "Only links the infobox or lead states, or a footnoted 'inspired by' further down; each entry carries the words that state it."
+    },
+    "inspired_by_unsourced": {
+      "tag": "fact",
+      "reason": "The lead says 'inspired by' without a footnote, so it is kept out of lineage."
     },
     "related": {
       "tag": "fact",

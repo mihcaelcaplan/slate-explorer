@@ -47,10 +47,10 @@
     {
       "kind": "based_on",
       "title": "Characters",
-      "wikipedia_url": null,
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Dennis_the_Menace_and_Gnasher",
       "by": null,
       "target_type": null,
-      "target_description": null,
+      "target_description": "Scottish comic strip",
       "title_from": null,
       "stated": "Characters",
       "sentence": null,
@@ -64,10 +64,10 @@
     {
       "kind": "based_on",
       "title": "The Beano",
-      "wikipedia_url": null,
+      "wikipedia_url": "https://en.wikipedia.org/wiki/The_Beano",
       "by": null,
       "target_type": "comics",
-      "target_description": null,
+      "target_description": "British weekly children's comic magazine",
       "title_from": null,
       "stated": "from The Beano comics",
       "sentence": "Dennis and Gnasher (or Dennis the Menace and Dennis the Menace and Gnasher) is a British animated television series based on characters from The Beano comic, which was broadcast on BBC from 2 April 1996 until 7 May 1998.",
@@ -80,6 +80,7 @@
       "target_is_show": false
     }
   ],
+  "inspired_by_unsourced": [],
   "related": [
     {
       "title": "Dennis the Menace and Gnasher",
@@ -92,16 +93,16 @@
     },
     {
       "title": "Dennis & Gnasher: Unleashed!",
-      "wikipedia_url": null,
-      "target_description": null,
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Dennis_&_Gnasher:_Unleashed!",
+      "target_description": "2017 British animated comedy TV series",
       "note": "2017–2021",
       "field": "related",
       "stated": "Dennis & Gnasher: Unleashed! (2017–2021)",
-      "pool_id": null
+      "pool_id": "bbc/dennis-and-gnasher-unleashed"
     },
     {
       "title": "The Beano's Dennis the Menace and Gnasher Show",
-      "wikipedia_url": null,
+      "wikipedia_url": "https://en.wikipedia.org/wiki/The_Beano's_Dennis_the_Menace_and_Gnasher_Show",
       "target_description": null,
       "note": "1990",
       "field": "related",
@@ -244,6 +245,10 @@
     "lineage": {
       "tag": "fact",
       "reason": "Only links the infobox or lead states, or a footnoted 'inspired by' further down; each entry carries the words that state it."
+    },
+    "inspired_by_unsourced": {
+      "tag": "fact",
+      "reason": "The lead says 'inspired by' without a footnote, so it is kept out of lineage."
     },
     "related": {
       "tag": "fact",

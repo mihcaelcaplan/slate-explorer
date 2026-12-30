@@ -47,10 +47,10 @@
     {
       "kind": "inspired_by",
       "title": "Atlanta",
-      "wikipedia_url": null,
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Atlanta_(TV_series)",
       "by": null,
       "target_type": null,
-      "target_description": null,
+      "target_description": "American surrealist comedy television series",
       "title_from": null,
       "stated": "inspired by Donald Glover's Atlanta",
       "sentence": "The show was inspired by Donald Glover's Atlanta, with Glover helping Staples with the creation.",
@@ -58,10 +58,11 @@
         "section: Production"
       ],
       "sourced": true,
-      "pool_id": null,
-      "target_is_show": false
+      "pool_id": "fx/atlanta",
+      "target_is_show": true
     }
   ],
+  "inspired_by_unsourced": [],
   "related": [],
   "lineage_categories": [],
   "page": {
@@ -175,6 +176,10 @@
     "lineage": {
       "tag": "fact",
       "reason": "Only links the infobox or lead states, or a footnoted 'inspired by' further down; each entry carries the words that state it."
+    },
+    "inspired_by_unsourced": {
+      "tag": "fact",
+      "reason": "The lead says 'inspired by' without a footnote, so it is kept out of lineage."
     },
     "related": {
       "tag": "fact",
