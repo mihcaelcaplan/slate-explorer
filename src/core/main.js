@@ -38,6 +38,8 @@ async function start() {
   ctx.menu.provide(showActions(ctx));
   ctx.notes = createNotes(ctx);
   ctx.forYou = createForYou(ctx);
+  // setup(ctx) of a tab runs once at the start, whichever tab is open: for what must work without it, such as lists carried in the notes export.
+  for (const t of tabs) try { t.setup?.(ctx); } catch (e) { console.error(e); }
 
   app.replaceChildren(
     h('header', {},
