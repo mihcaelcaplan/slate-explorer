@@ -1,0 +1,218 @@
+{
+  "id": "golden-axe",
+  "title": "Golden Axe",
+  "network": "paramount-plus",
+  "networks": [
+    "Paramount+"
+  ],
+  "elsewhere_first": false,
+  "first_release": "2026-09-16",
+  "last_release": "2026-09-16",
+  "running": false,
+  "seasons": 1,
+  "episodes": 10,
+  "genres": [
+    "Fantasy",
+    "Black comedy",
+    "Action comedy"
+  ],
+  "format": "American animated fantasy action black comedy television series",
+  "short_description": "American adult animated television series",
+  "country": [
+    "United States"
+  ],
+  "language": [
+    "English"
+  ],
+  "childrens": false,
+  "animated": true,
+  "non_english": false,
+  "wikipedia_url": "https://en.wikipedia.org/wiki/Golden_Axe_(TV_series)",
+  "premise_text": "Golden Axe is based on the 1989 arcade game of the same name. This follows a trio of warriors: Ax Battler, Tyris Flare, and Gilius Thunderhead. The warriors are battling to save Yuria from an evil giant known as Death Adder with the inexperienced and underprepared Hampton Squib by their side.",
+  "premise_from": "section: premise",
+  "premise_words": 51,
+  "opening_text": "Golden Axe is an American animated fantasy action black comedy television series created by Mike McMahan and Joe Chandler\nThe series features the voices of Matthew Rhys, Danny Pudi, Lisa Gilroy, Liam McIntyre and Carl Tart as the show's main characters.",
+  "opening_parts": [
+    {
+      "source": "lead",
+      "words": 19,
+      "cut": true
+    },
+    {
+      "source": "lead",
+      "words": 22,
+      "cut": false
+    }
+  ],
+  "opening_words": 41,
+  "opening_about": true,
+  "opening_leaks": [],
+  "lineage": [
+    {
+      "kind": "based_on",
+      "title": "Golden Axe",
+      "wikipedia_url": null,
+      "by": [
+        "Sega"
+      ],
+      "target_type": null,
+      "target_description": null,
+      "title_from": null,
+      "stated": "Golden Axe by Sega",
+      "sentence": null,
+      "where": [
+        "infobox"
+      ],
+      "sourced": false,
+      "pool_id": null,
+      "target_is_show": false
+    },
+    {
+      "kind": "based_on",
+      "title": null,
+      "wikipedia_url": null,
+      "by": null,
+      "target_type": null,
+      "target_description": null,
+      "title_from": null,
+      "stated": "based on the video game series",
+      "sentence": "It is based on the video game series developed and published by Sega.",
+      "where": [
+        "lead"
+      ],
+      "sourced": true,
+      "pool_id": null,
+      "target_is_show": false
+    }
+  ],
+  "related": [],
+  "lineage_categories": [
+    "Animated series based on video games",
+    "Works based on Sega video games"
+  ],
+  "page": {
+    "title": "Golden Axe (TV series)",
+    "url": "https://en.wikipedia.org/w/index.php?oldid=1389064109",
+    "revid": 1389064109,
+    "revised": "2026-12-01T16:35:29Z",
+    "fetched": "2026-12-30",
+    "dump": "2026-12-01"
+  },
+  "licence": "CC BY-SA 4.0, by the contributors to the Wikipedia page listed",
+  "changes": "Markup, links and footnotes removed. Wording unchanged. Whole sentences, except where opening_parts says a sentence was cut short.",
+  "evidence": {
+    "page": {
+      "tag": "fact",
+      "source": "https://en.wikipedia.org/w/index.php?oldid=1389064109",
+      "date": "2026-12-30",
+      "reason": "The source of every field tagged fact, unless it names another."
+    },
+    "title": {
+      "tag": "fact"
+    },
+    "wikipedia_url": {
+      "tag": "fact"
+    },
+    "networks": {
+      "tag": "fact"
+    },
+    "network": {
+      "tag": "fact"
+    },
+    "seasons": {
+      "tag": "fact"
+    },
+    "episodes": {
+      "tag": "fact"
+    },
+    "genres": {
+      "tag": "fact"
+    },
+    "running": {
+      "tag": "fact"
+    },
+    "country": {
+      "tag": "fact"
+    },
+    "language": {
+      "tag": "fact"
+    },
+    "short_description": {
+      "tag": "fact"
+    },
+    "first_release": {
+      "tag": "fact"
+    },
+    "last_release": {
+      "tag": "fact"
+    },
+    "format": {
+      "tag": "fact",
+      "reason": "The words after 'is a' or 'was a' in the first sentence of the lead."
+    },
+    "childrens": {
+      "tag": "calculated",
+      "method": "A word in the page's own Wikipedia categories, genres, format or channel."
+    },
+    "animated": {
+      "tag": "calculated",
+      "method": "A word in the page's own Wikipedia categories, genres, format or channel."
+    },
+    "elsewhere_first": {
+      "tag": "calculated",
+      "method": "True when the infobox lists a network outside this pool before ours: a co-production, or a show that moved here."
+    },
+    "non_english": {
+      "tag": "calculated",
+      "method": "True when the infobox names languages and English is not one of them."
+    },
+    "premise_text": {
+      "tag": "fact"
+    },
+    "opening_text": {
+      "tag": "fact",
+      "reason": "Copied from the page; which sentences, and where the first is cut, is decided by the word rules in scripts/pool/b/parse.py."
+    },
+    "premise_from": {
+      "tag": "calculated",
+      "method": "Recorded by scripts/pool/b while copying the text."
+    },
+    "premise_words": {
+      "tag": "calculated",
+      "method": "Recorded by scripts/pool/b while copying the text."
+    },
+    "opening_parts": {
+      "tag": "calculated",
+      "method": "Recorded by scripts/pool/b while copying the text."
+    },
+    "opening_words": {
+      "tag": "calculated",
+      "method": "Recorded by scripts/pool/b while copying the text."
+    },
+    "opening_about": {
+      "tag": "calculated",
+      "method": "Recorded by scripts/pool/b while copying the text."
+    },
+    "opening_leaks": {
+      "tag": "calculated",
+      "method": "Recorded by scripts/pool/b while copying the text."
+    },
+    "lineage": {
+      "tag": "fact",
+      "reason": "Only links the infobox or lead states, or a footnoted 'inspired by' further down; each entry carries the words that state it."
+    },
+    "related": {
+      "tag": "fact",
+      "reason": "Infobox 'related' and 'followed by': Wikipedia gives no direction, so these are not parents."
+    },
+    "lineage_categories": {
+      "tag": "fact",
+      "reason": "The page's own categories about where the show came from."
+    },
+    "parent_named_in": {
+      "tag": "calculated",
+      "method": "A title from lineage appears in that text. Mask it before testing a parent finder."
+    }
+  },
+  "parent_named_in": []
+}

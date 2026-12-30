@@ -1,0 +1,86 @@
+{
+  "id": "vikings",
+  "title": "Vikings",
+  "network": "_targets",
+  "networks": [
+    "History",
+    "Amazon Prime Video (s. 6B)"
+  ],
+  "first_release": "2013-03-03",
+  "genres": [
+    "Historical drama",
+    "Action",
+    "War"
+  ],
+  "format": "historical drama television series",
+  "wikipedia_url": "https://en.wikipedia.org/wiki/Vikings_(TV_series)",
+  "opening_text": "Vikings is a historical drama television series created and written by Michael Hirst.\nThe series's principal cast features Travis Fimmel as Lodbrok (\"Lothbrok\" in the series), alongside Katheryn Winnick, Clive Standen, Jessalyn Gilsig, Gustaf Skarsgård, Gabriel Byrne, George Blagden, Donal Logue, Alyssa Sutherland, Linus Roache, and Alexander Ludwig.",
+  "opening_parts": [
+    {
+      "source": "lead",
+      "words": 13,
+      "cut": false
+    },
+    {
+      "source": "lead",
+      "words": 35,
+      "cut": false
+    }
+  ],
+  "opening_leaks": [],
+  "named_by": [
+    "netflix/vikings-valhalla",
+    "netflix/vikings-valhalla"
+  ],
+  "page": {
+    "title": "Vikings (TV series)",
+    "url": "https://en.wikipedia.org/w/index.php?oldid=1386632435",
+    "revid": 1386632435,
+    "revised": "2026-11-19T16:31:14Z",
+    "fetched": "2026-12-30",
+    "dump": "2026-12-01"
+  },
+  "licence": "CC BY-SA 4.0, by the contributors to the Wikipedia page listed",
+  "changes": "Markup, links and footnotes removed. Wording unchanged. Whole sentences, except where opening_parts says a sentence was cut short.",
+  "evidence": {
+    "page": {
+      "tag": "fact",
+      "source": "https://en.wikipedia.org/w/index.php?oldid=1386632435",
+      "date": "2026-12-30",
+      "reason": "The source of every field tagged fact."
+    },
+    "title": {
+      "tag": "fact"
+    },
+    "networks": {
+      "tag": "fact"
+    },
+    "first_release": {
+      "tag": "fact"
+    },
+    "genres": {
+      "tag": "fact"
+    },
+    "format": {
+      "tag": "fact"
+    },
+    "wikipedia_url": {
+      "tag": "fact"
+    },
+    "opening_text": {
+      "tag": "fact"
+    },
+    "opening_parts": {
+      "tag": "calculated",
+      "method": "Recorded by scripts/pool/b while copying the text."
+    },
+    "opening_leaks": {
+      "tag": "calculated",
+      "method": "Word list in scripts/pool/b/parse.py."
+    },
+    "named_by": {
+      "tag": "calculated",
+      "method": "Records in this pool whose lineage names this show."
+    }
+  }
+}

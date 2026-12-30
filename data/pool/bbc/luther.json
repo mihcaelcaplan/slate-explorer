@@ -1,0 +1,200 @@
+{
+  "id": "luther",
+  "title": "Luther",
+  "network": "bbc",
+  "networks": [
+    "BBC One"
+  ],
+  "elsewhere_first": false,
+  "first_release": "2010-05-04",
+  "last_release": "2019-01-04",
+  "running": false,
+  "seasons": 5,
+  "episodes": 20,
+  "genres": [
+    "Crime drama",
+    "Police procedural",
+    "Psychological thriller"
+  ],
+  "format": "British psychological crime thriller television series",
+  "short_description": "British crime drama television series",
+  "country": [
+    "United Kingdom"
+  ],
+  "language": [
+    "English"
+  ],
+  "childrens": false,
+  "animated": false,
+  "non_english": false,
+  "wikipedia_url": "https://en.wikipedia.org/wiki/Luther_(TV_series)",
+  "premise_text": "John Luther is a Detective Chief Inspector (DCI) working for the Serious Crime Unit in series one, and the new \"Serious and Serial\" unit from series two. A dedicated police officer, Luther is obsessive, possessed, and sometimes violent. However, Luther has paid a heavy price for his dedication; he has never been able to prevent himself from being consumed by the darkness of the crimes with which he deals.\n\nFor Luther, the job always comes first. His dedication is a curse and a blessing, both for him and those close to him. In the first episode of the series, he investigates brilliant psychopath and murderer Alice Morgan. Ultimately, he is unable to arrest her due to lack of evidence, but as the series progresses, she becomes both his nemesis and unlikely companion. As she pursues her infatuation with him, he gradually relents as he is able to glean insight from her about some of the cunning criminals he pursues. After Alice helps Luther avenge the death of his estranged wife Zoe, Luther aids her escape from a secure facility and she flees the country. In Alice's absence, Luther's life is dominated by his police work once again, culminating in the murder of his partner and protégé Justin Ripley in the third series. Alice reappears following Ripley's death, and finally convinces Luther to leave London with her.\n\nWhen the fourth series begins, Luther is living a reclusive life on the English coast. After learning of Alice's apparent death in mysterious circumstances, he is persuaded to return to London and resume his role as a DCI. It ultimately transpires that Alice faked her own death after her life with Luther did not match their expectations. Two years later she returns to extort money from organised crime boss George Cornelius, who sabotaged her previous diamond exchange. Embroiled in her schemes again, Luther's relationship with Alice heads towards its destructive climax.",
+  "premise_from": "section: plot",
+  "premise_words": 317,
+  "opening_text": "Luther is a British psychological crime thriller television series starring Idris Elba as DCI John Luther and Ruth Wilson as Alice Morgan, written by Neil Cross.\nA dedicated police officer, Luther is obsessive, possessed, and sometimes violent.\nHowever, Luther has paid a heavy price for his dedication; he has never been able to prevent himself from being consumed by the darkness of the crimes with which he deals.\nFor Luther, the job always comes first.",
+  "opening_parts": [
+    {
+      "source": "lead",
+      "words": 26,
+      "cut": false
+    },
+    {
+      "source": "section: plot",
+      "words": 11,
+      "cut": false
+    },
+    {
+      "source": "section: plot",
+      "words": 31,
+      "cut": false
+    },
+    {
+      "source": "section: plot",
+      "words": 7,
+      "cut": false
+    }
+  ],
+  "opening_words": 75,
+  "opening_about": true,
+  "opening_leaks": [],
+  "lineage": [],
+  "related": [
+    {
+      "title": "Luther: The Fallen Sun",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Luther:_The_Fallen_Sun",
+      "target_description": "2023 film by Jamie Payne",
+      "note": null,
+      "field": "related",
+      "stated": "Luther: The Fallen Sun",
+      "pool_id": null
+    }
+  ],
+  "lineage_categories": [
+    "Television shows adapted into films"
+  ],
+  "page": {
+    "title": "Luther (TV series)",
+    "url": "https://en.wikipedia.org/w/index.php?oldid=1388429768",
+    "revid": 1388429768,
+    "revised": "2026-11-28T04:36:12Z",
+    "fetched": "2026-12-30",
+    "dump": "2026-12-01"
+  },
+  "licence": "CC BY-SA 4.0, by the contributors to the Wikipedia page listed",
+  "changes": "Markup, links and footnotes removed. Wording unchanged. Whole sentences, except where opening_parts says a sentence was cut short.",
+  "evidence": {
+    "page": {
+      "tag": "fact",
+      "source": "https://en.wikipedia.org/w/index.php?oldid=1388429768",
+      "date": "2026-12-30",
+      "reason": "The source of every field tagged fact, unless it names another."
+    },
+    "title": {
+      "tag": "fact"
+    },
+    "wikipedia_url": {
+      "tag": "fact"
+    },
+    "networks": {
+      "tag": "fact"
+    },
+    "network": {
+      "tag": "fact"
+    },
+    "seasons": {
+      "tag": "fact"
+    },
+    "episodes": {
+      "tag": "fact"
+    },
+    "genres": {
+      "tag": "fact"
+    },
+    "running": {
+      "tag": "fact"
+    },
+    "country": {
+      "tag": "fact"
+    },
+    "language": {
+      "tag": "fact"
+    },
+    "short_description": {
+      "tag": "fact"
+    },
+    "first_release": {
+      "tag": "fact"
+    },
+    "last_release": {
+      "tag": "fact"
+    },
+    "format": {
+      "tag": "fact",
+      "reason": "The words after 'is a' or 'was a' in the first sentence of the lead."
+    },
+    "childrens": {
+      "tag": "calculated",
+      "method": "A word in the page's own Wikipedia categories, genres, format or channel."
+    },
+    "animated": {
+      "tag": "calculated",
+      "method": "A word in the page's own Wikipedia categories, genres, format or channel."
+    },
+    "elsewhere_first": {
+      "tag": "calculated",
+      "method": "True when the infobox lists a network outside this pool before ours: a co-production, or a show that moved here."
+    },
+    "non_english": {
+      "tag": "calculated",
+      "method": "True when the infobox names languages and English is not one of them."
+    },
+    "premise_text": {
+      "tag": "fact"
+    },
+    "opening_text": {
+      "tag": "fact",
+      "reason": "Copied from the page; which sentences, and where the first is cut, is decided by the word rules in scripts/pool/b/parse.py."
+    },
+    "premise_from": {
+      "tag": "calculated",
+      "method": "Recorded by scripts/pool/b while copying the text."
+    },
+    "premise_words": {
+      "tag": "calculated",
+      "method": "Recorded by scripts/pool/b while copying the text."
+    },
+    "opening_parts": {
+      "tag": "calculated",
+      "method": "Recorded by scripts/pool/b while copying the text."
+    },
+    "opening_words": {
+      "tag": "calculated",
+      "method": "Recorded by scripts/pool/b while copying the text."
+    },
+    "opening_about": {
+      "tag": "calculated",
+      "method": "Recorded by scripts/pool/b while copying the text."
+    },
+    "opening_leaks": {
+      "tag": "calculated",
+      "method": "Recorded by scripts/pool/b while copying the text."
+    },
+    "lineage": {
+      "tag": "fact",
+      "reason": "Only links the infobox or lead states, or a footnoted 'inspired by' further down; each entry carries the words that state it."
+    },
+    "related": {
+      "tag": "fact",
+      "reason": "Infobox 'related' and 'followed by': Wikipedia gives no direction, so these are not parents."
+    },
+    "lineage_categories": {
+      "tag": "fact",
+      "reason": "The page's own categories about where the show came from."
+    },
+    "parent_named_in": {
+      "tag": "calculated",
+      "method": "A title from lineage appears in that text. Mask it before testing a parent finder."
+    }
+  },
+  "parent_named_in": []
+}

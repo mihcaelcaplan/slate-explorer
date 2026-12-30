@@ -1,0 +1,217 @@
+{
+  "id": "albert-the-fifth-musketeer",
+  "title": "Albert the Fifth Musketeer",
+  "network": "bbc",
+  "networks": [
+    "Children's BBC (UK)",
+    "Canal+ (France)",
+    "YTV (Canada)"
+  ],
+  "elsewhere_first": false,
+  "first_release": "1994-03-16",
+  "last_release": "1994-07-02",
+  "running": false,
+  "seasons": null,
+  "episodes": 26,
+  "genres": [
+    "Adventure",
+    "Comedy"
+  ],
+  "format": "animated television series",
+  "short_description": "Animated television series",
+  "country": [
+    "France",
+    "Germany",
+    "United Kingdom",
+    "Canada"
+  ],
+  "language": [
+    "English",
+    "French",
+    "German"
+  ],
+  "childrens": true,
+  "animated": true,
+  "non_english": false,
+  "wikipedia_url": "https://en.wikipedia.org/wiki/Albert_the_Fifth_Musketeer",
+  "premise_text": "The show centers around the antics of Albert de Parmagnan, a new member of the Musketeers (the series takes place after the Siege of La Rochelle, and therefore after D'Artagnan has become a musketeer, but before Milady de Winter's death). While the other four musketeers are portrayed as bumbling and incompetent, Albert is quick-witted and clever, creating many inventions to get the others out of trouble.\n\nHe and the other Musketeers have adventures as they fight with the guards of Cardinal Richelieu and attempt to thwart his plans to take over France.",
+  "premise_from": "section: plot",
+  "premise_words": 92,
+  "opening_text": "Albert the Fifth Musketeer is an animated television series based on the 1844 novel The Three Musketeers by Alexandre Dumas.\nThe show centers around the antics of Albert de Parmagnan, a new member of the Musketeers (the series takes place after the Siege of La Rochelle, and therefore after D'Artagnan has become a musketeer, but before Milady de Winter's death).\nWhile the other four musketeers are portrayed as bumbling and incompetent, Albert is quick-witted and clever, creating many inventions to get the others out of trouble.\nHe and the other Musketeers have adventures as they fight with the guards of Cardinal Richelieu and attempt to thwart his plans to take over France.",
+  "opening_parts": [
+    {
+      "source": "lead",
+      "words": 20,
+      "cut": false
+    },
+    {
+      "source": "section: plot",
+      "words": 40,
+      "cut": false
+    },
+    {
+      "source": "section: plot",
+      "words": 26,
+      "cut": false
+    },
+    {
+      "source": "section: plot",
+      "words": 26,
+      "cut": false
+    }
+  ],
+  "opening_words": 112,
+  "opening_about": true,
+  "opening_leaks": [],
+  "lineage": [
+    {
+      "kind": "based_on",
+      "title": "The Three Musketeers",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/The_Three_Musketeers",
+      "by": null,
+      "target_type": "novel",
+      "target_description": "1844 novel by Alexandre Dumas",
+      "title_from": null,
+      "stated": "based on the 1844 novel The Three Musketeers",
+      "sentence": "Albert the Fifth Musketeer is an animated television series based on the 1844 novel The Three Musketeers by Alexandre Dumas.",
+      "where": [
+        "lead"
+      ],
+      "sourced": false,
+      "pool_id": null,
+      "target_is_show": false
+    }
+  ],
+  "related": [],
+  "lineage_categories": [
+    "Television shows based on The Three Musketeers"
+  ],
+  "page": {
+    "title": "Albert the Fifth Musketeer",
+    "url": "https://en.wikipedia.org/w/index.php?oldid=1372426049",
+    "revid": 1372426049,
+    "revised": "2026-08-31T18:06:54Z",
+    "fetched": "2026-12-30",
+    "dump": "2026-12-01"
+  },
+  "licence": "CC BY-SA 4.0, by the contributors to the Wikipedia page listed",
+  "changes": "Markup, links and footnotes removed. Wording unchanged. Whole sentences, except where opening_parts says a sentence was cut short.",
+  "evidence": {
+    "page": {
+      "tag": "fact",
+      "source": "https://en.wikipedia.org/w/index.php?oldid=1372426049",
+      "date": "2026-12-30",
+      "reason": "The source of every field tagged fact, unless it names another."
+    },
+    "title": {
+      "tag": "fact"
+    },
+    "wikipedia_url": {
+      "tag": "fact"
+    },
+    "networks": {
+      "tag": "fact"
+    },
+    "network": {
+      "tag": "fact"
+    },
+    "seasons": {
+      "tag": "fact",
+      "reason": "Not stated in the infobox."
+    },
+    "episodes": {
+      "tag": "fact"
+    },
+    "genres": {
+      "tag": "fact"
+    },
+    "running": {
+      "tag": "fact"
+    },
+    "country": {
+      "tag": "fact"
+    },
+    "language": {
+      "tag": "fact"
+    },
+    "short_description": {
+      "tag": "fact"
+    },
+    "first_release": {
+      "tag": "fact"
+    },
+    "last_release": {
+      "tag": "fact"
+    },
+    "format": {
+      "tag": "fact",
+      "reason": "The words after 'is a' or 'was a' in the first sentence of the lead."
+    },
+    "childrens": {
+      "tag": "calculated",
+      "method": "A word in the page's own Wikipedia categories, genres, format or channel."
+    },
+    "animated": {
+      "tag": "calculated",
+      "method": "A word in the page's own Wikipedia categories, genres, format or channel."
+    },
+    "elsewhere_first": {
+      "tag": "calculated",
+      "method": "True when the infobox lists a network outside this pool before ours: a co-production, or a show that moved here."
+    },
+    "non_english": {
+      "tag": "calculated",
+      "method": "True when the infobox names languages and English is not one of them."
+    },
+    "premise_text": {
+      "tag": "fact"
+    },
+    "opening_text": {
+      "tag": "fact",
+      "reason": "Copied from the page; which sentences, and where the first is cut, is decided by the word rules in scripts/pool/b/parse.py."
+    },
+    "premise_from": {
+      "tag": "calculated",
+      "method": "Recorded by scripts/pool/b while copying the text."
+    },
+    "premise_words": {
+      "tag": "calculated",
+      "method": "Recorded by scripts/pool/b while copying the text."
+    },
+    "opening_parts": {
+      "tag": "calculated",
+      "method": "Recorded by scripts/pool/b while copying the text."
+    },
+    "opening_words": {
+      "tag": "calculated",
+      "method": "Recorded by scripts/pool/b while copying the text."
+    },
+    "opening_about": {
+      "tag": "calculated",
+      "method": "Recorded by scripts/pool/b while copying the text."
+    },
+    "opening_leaks": {
+      "tag": "calculated",
+      "method": "Recorded by scripts/pool/b while copying the text."
+    },
+    "lineage": {
+      "tag": "fact",
+      "reason": "Only links the infobox or lead states, or a footnoted 'inspired by' further down; each entry carries the words that state it."
+    },
+    "related": {
+      "tag": "fact",
+      "reason": "Infobox 'related' and 'followed by': Wikipedia gives no direction, so these are not parents."
+    },
+    "lineage_categories": {
+      "tag": "fact",
+      "reason": "The page's own categories about where the show came from."
+    },
+    "parent_named_in": {
+      "tag": "calculated",
+      "method": "A title from lineage appears in that text. Mask it before testing a parent finder."
+    }
+  },
+  "parent_named_in": [
+    "opening_text"
+  ]
+}

@@ -1,0 +1,95 @@
+{
+  "id": "adventure-time",
+  "title": "Adventure Time",
+  "network": "_targets",
+  "networks": [
+    "Cartoon Network"
+  ],
+  "first_release": "2010-04-05",
+  "genres": [
+    "Science fantasy",
+    "Adventure",
+    "Surreal comedy",
+    "Coming-of-age"
+  ],
+  "format": "American animated fantasy television series",
+  "wikipedia_url": "https://en.wikipedia.org/wiki/Adventure_Time",
+  "opening_text": "Adventure Time is an American animated fantasy television series created by Pendleton Ward for Cartoon Network.\nAdventure Time follows the adventures of a boy, named Finn the Human, and his best friend and adoptive brother, Jake the Dog, who has magical powers to change shape and size at will.\nPendleton Ward, the series' creator, describes Finn as a \"fiery little kid with strong morals\".\nJake, on the other hand, is based on Tripper Harrison, Bill Murray's character in Meatballs.",
+  "opening_parts": [
+    {
+      "source": "lead",
+      "words": 16,
+      "cut": false
+    },
+    {
+      "source": "section: premise",
+      "words": 33,
+      "cut": false
+    },
+    {
+      "source": "section: premise",
+      "words": 15,
+      "cut": false
+    },
+    {
+      "source": "section: premise",
+      "words": 15,
+      "cut": false
+    }
+  ],
+  "opening_leaks": [],
+  "named_by": [
+    "hulu/adventure-time-side-quests"
+  ],
+  "page": {
+    "title": "Adventure Time",
+    "url": "https://en.wikipedia.org/w/index.php?oldid=1388668699",
+    "revid": 1388668699,
+    "revised": "2026-11-29T09:16:28Z",
+    "fetched": "2026-12-30",
+    "dump": "2026-12-01"
+  },
+  "licence": "CC BY-SA 4.0, by the contributors to the Wikipedia page listed",
+  "changes": "Markup, links and footnotes removed. Wording unchanged. Whole sentences, except where opening_parts says a sentence was cut short.",
+  "evidence": {
+    "page": {
+      "tag": "fact",
+      "source": "https://en.wikipedia.org/w/index.php?oldid=1388668699",
+      "date": "2026-12-30",
+      "reason": "The source of every field tagged fact."
+    },
+    "title": {
+      "tag": "fact"
+    },
+    "networks": {
+      "tag": "fact"
+    },
+    "first_release": {
+      "tag": "fact"
+    },
+    "genres": {
+      "tag": "fact"
+    },
+    "format": {
+      "tag": "fact"
+    },
+    "wikipedia_url": {
+      "tag": "fact"
+    },
+    "opening_text": {
+      "tag": "fact"
+    },
+    "opening_parts": {
+      "tag": "calculated",
+      "method": "Recorded by scripts/pool/b while copying the text."
+    },
+    "opening_leaks": {
+      "tag": "calculated",
+      "method": "Word list in scripts/pool/b/parse.py."
+    },
+    "named_by": {
+      "tag": "calculated",
+      "method": "Records in this pool whose lineage names this show."
+    }
+  }
+}

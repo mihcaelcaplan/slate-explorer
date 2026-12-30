@@ -1,0 +1,87 @@
+{
+  "id": "cathedral-of-the-sea",
+  "title": "Cathedral of the Sea",
+  "network": "_targets",
+  "networks": [
+    "Antena 3"
+  ],
+  "first_release": "2018-05-23",
+  "genres": [
+    "Historical drama"
+  ],
+  "format": "Spanish historical drama television series",
+  "wikipedia_url": "https://en.wikipedia.org/wiki/Cathedral_of_the_Sea_(TV_series)",
+  "opening_text": "Cathedral of the Sea is a Spanish historical drama television series\nIt is an adaptation of Ildefonso Falcones's novel La catedral del mar, which centers around the construction of the church of Santa María del Mar in Barcelona.\nThe story is set in 14th century Barcelona (1319 to 1384), and tells of Arnau, a man of humble beginnings whose social ascent will lead him from misery to a comfortable life, which will awaken the envy of his enemies, who plot a conspiracy and will put his life in the hands of the Inquisition.",
+  "opening_parts": [
+    {
+      "source": "lead",
+      "words": 11,
+      "cut": true
+    },
+    {
+      "source": "lead",
+      "words": 27,
+      "cut": false
+    },
+    {
+      "source": "lead",
+      "words": 55,
+      "cut": false
+    }
+  ],
+  "opening_leaks": [],
+  "named_by": [
+    "netflix/heirs-to-the-land"
+  ],
+  "page": {
+    "title": "Cathedral of the Sea (TV series)",
+    "url": "https://en.wikipedia.org/w/index.php?oldid=1380426210",
+    "revid": 1380426210,
+    "revised": "2026-10-15T17:23:16Z",
+    "fetched": "2026-12-30",
+    "dump": "2026-12-01"
+  },
+  "licence": "CC BY-SA 4.0, by the contributors to the Wikipedia page listed",
+  "changes": "Markup, links and footnotes removed. Wording unchanged. Whole sentences, except where opening_parts says a sentence was cut short.",
+  "evidence": {
+    "page": {
+      "tag": "fact",
+      "source": "https://en.wikipedia.org/w/index.php?oldid=1380426210",
+      "date": "2026-12-30",
+      "reason": "The source of every field tagged fact."
+    },
+    "title": {
+      "tag": "fact"
+    },
+    "networks": {
+      "tag": "fact"
+    },
+    "first_release": {
+      "tag": "fact"
+    },
+    "genres": {
+      "tag": "fact"
+    },
+    "format": {
+      "tag": "fact"
+    },
+    "wikipedia_url": {
+      "tag": "fact"
+    },
+    "opening_text": {
+      "tag": "fact"
+    },
+    "opening_parts": {
+      "tag": "calculated",
+      "method": "Recorded by scripts/pool/b while copying the text."
+    },
+    "opening_leaks": {
+      "tag": "calculated",
+      "method": "Word list in scripts/pool/b/parse.py."
+    },
+    "named_by": {
+      "tag": "calculated",
+      "method": "Records in this pool whose lineage names this show."
+    }
+  }
+}

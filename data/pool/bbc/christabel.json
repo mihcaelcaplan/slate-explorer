@@ -1,0 +1,218 @@
+{
+  "id": "christabel",
+  "title": "Christabel",
+  "network": "bbc",
+  "networks": [
+    "BBC2"
+  ],
+  "elsewhere_first": false,
+  "first_release": "1988-11-16",
+  "last_release": "1988-12-07",
+  "running": false,
+  "seasons": null,
+  "episodes": 4,
+  "genres": [
+    "Drama"
+  ],
+  "format": "four-part British drama series first shown",
+  "short_description": "1988 BBC television drama directed by Adrian Shergold",
+  "country": [
+    "United Kingdom"
+  ],
+  "language": [
+    "English"
+  ],
+  "childrens": false,
+  "animated": false,
+  "non_english": false,
+  "wikipedia_url": "https://en.wikipedia.org/wiki/Christabel_(TV_series)",
+  "premise_text": "An Englishwoman's love for a German lawyer is at the heart of one of the most extraordinary stories of the Second World War. Christabel Burton's aspiration of living in harmony with her husband Peter Bielenberg is shattered when Germany slips into the full horror of the Nazi regime and war is declared. Life for Christabel and Peter becomes a fight to survive, a struggle to hold on to human decency.\n\nIn the first episode, as wedding bells peal out across the English countryside, the bride's father is begging her to change her mind. The village congregation is shocked when the bridegroom responds in German. But Christabel insists on making an \"impossible decision\" – a commitment to married life in a country soon to be at war with her own.",
+  "premise_from": "section: synopsis",
+  "premise_words": 129,
+  "opening_text": "Christabel is a four-part British drama series\nHer book, The Past is Myself depicted life in Germany during 1932 - 1945.",
+  "opening_parts": [
+    {
+      "source": "lead",
+      "words": 7,
+      "cut": true
+    },
+    {
+      "source": "lead",
+      "words": 14,
+      "cut": false
+    }
+  ],
+  "opening_words": 21,
+  "opening_about": true,
+  "opening_leaks": [
+    "1932 - 1945"
+  ],
+  "lineage": [
+    {
+      "kind": "based_on",
+      "title": "The Past Is Myself",
+      "wikipedia_url": null,
+      "by": [
+        "Christabel Bielenberg"
+      ],
+      "target_type": null,
+      "target_description": null,
+      "title_from": null,
+      "stated": "The Past Is Myself by Christabel Bielenberg",
+      "sentence": null,
+      "where": [
+        "infobox"
+      ],
+      "sourced": false,
+      "pool_id": null,
+      "target_is_show": false
+    },
+    {
+      "kind": "based_on",
+      "title": "Christabel Bielenberg",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Christabel_Bielenberg",
+      "by": null,
+      "target_type": "life of a person",
+      "target_description": "British writer (1909–2003)",
+      "title_from": null,
+      "stated": "based on the memoirs of Christabel Bielenberg",
+      "sentence": "It is based on the memoirs of Christabel Bielenberg, an English woman married to a German lawyer during World War II.",
+      "where": [
+        "lead"
+      ],
+      "sourced": false,
+      "pool_id": null,
+      "target_is_show": false
+    }
+  ],
+  "related": [],
+  "lineage_categories": [],
+  "page": {
+    "title": "Christabel (TV series)",
+    "url": "https://en.wikipedia.org/w/index.php?oldid=1387277927",
+    "revid": 1387277927,
+    "revised": "2026-11-23T07:20:07Z",
+    "fetched": "2026-12-30",
+    "dump": "2026-12-01"
+  },
+  "licence": "CC BY-SA 4.0, by the contributors to the Wikipedia page listed",
+  "changes": "Markup, links and footnotes removed. Wording unchanged. Whole sentences, except where opening_parts says a sentence was cut short.",
+  "evidence": {
+    "page": {
+      "tag": "fact",
+      "source": "https://en.wikipedia.org/w/index.php?oldid=1387277927",
+      "date": "2026-12-30",
+      "reason": "The source of every field tagged fact, unless it names another."
+    },
+    "title": {
+      "tag": "fact"
+    },
+    "wikipedia_url": {
+      "tag": "fact"
+    },
+    "networks": {
+      "tag": "fact"
+    },
+    "network": {
+      "tag": "fact"
+    },
+    "seasons": {
+      "tag": "fact",
+      "reason": "Not stated in the infobox."
+    },
+    "episodes": {
+      "tag": "fact"
+    },
+    "genres": {
+      "tag": "fact"
+    },
+    "running": {
+      "tag": "fact"
+    },
+    "country": {
+      "tag": "fact"
+    },
+    "language": {
+      "tag": "fact"
+    },
+    "short_description": {
+      "tag": "fact"
+    },
+    "first_release": {
+      "tag": "fact"
+    },
+    "last_release": {
+      "tag": "fact"
+    },
+    "format": {
+      "tag": "fact",
+      "reason": "The words after 'is a' or 'was a' in the first sentence of the lead."
+    },
+    "childrens": {
+      "tag": "calculated",
+      "method": "A word in the page's own Wikipedia categories, genres, format or channel."
+    },
+    "animated": {
+      "tag": "calculated",
+      "method": "A word in the page's own Wikipedia categories, genres, format or channel."
+    },
+    "elsewhere_first": {
+      "tag": "calculated",
+      "method": "True when the infobox lists a network outside this pool before ours: a co-production, or a show that moved here."
+    },
+    "non_english": {
+      "tag": "calculated",
+      "method": "True when the infobox names languages and English is not one of them."
+    },
+    "premise_text": {
+      "tag": "fact"
+    },
+    "opening_text": {
+      "tag": "fact",
+      "reason": "Copied from the page; which sentences, and where the first is cut, is decided by the word rules in scripts/pool/b/parse.py."
+    },
+    "premise_from": {
+      "tag": "calculated",
+      "method": "Recorded by scripts/pool/b while copying the text."
+    },
+    "premise_words": {
+      "tag": "calculated",
+      "method": "Recorded by scripts/pool/b while copying the text."
+    },
+    "opening_parts": {
+      "tag": "calculated",
+      "method": "Recorded by scripts/pool/b while copying the text."
+    },
+    "opening_words": {
+      "tag": "calculated",
+      "method": "Recorded by scripts/pool/b while copying the text."
+    },
+    "opening_about": {
+      "tag": "calculated",
+      "method": "Recorded by scripts/pool/b while copying the text."
+    },
+    "opening_leaks": {
+      "tag": "calculated",
+      "method": "Recorded by scripts/pool/b while copying the text."
+    },
+    "lineage": {
+      "tag": "fact",
+      "reason": "Only links the infobox or lead states, or a footnoted 'inspired by' further down; each entry carries the words that state it."
+    },
+    "related": {
+      "tag": "fact",
+      "reason": "Infobox 'related' and 'followed by': Wikipedia gives no direction, so these are not parents."
+    },
+    "lineage_categories": {
+      "tag": "fact",
+      "reason": "The page's own categories about where the show came from."
+    },
+    "parent_named_in": {
+      "tag": "calculated",
+      "method": "A title from lineage appears in that text. Mask it before testing a parent finder."
+    }
+  },
+  "parent_named_in": [
+    "opening_text"
+  ]
+}

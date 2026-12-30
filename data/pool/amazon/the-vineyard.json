@@ -1,0 +1,222 @@
+{
+  "id": "the-vineyard",
+  "title": "The Vineyard",
+  "network": "amazon",
+  "networks": [
+    "Amazon Prime Video"
+  ],
+  "elsewhere_first": false,
+  "first_release": "2021-03-26",
+  "last_release": "2021-03-26",
+  "running": false,
+  "seasons": 1,
+  "episodes": 10,
+  "genres": [
+    "Romantic drama",
+    "Period drama"
+  ],
+  "format": "Spanish romantic drama television limited series",
+  "short_description": "Spanish romantic drama television series",
+  "country": [
+    "Spain"
+  ],
+  "language": [
+    "Spanish",
+    "English"
+  ],
+  "childrens": false,
+  "animated": false,
+  "non_english": false,
+  "wikipedia_url": "https://en.wikipedia.org/wiki/The_Vineyard_(Spanish_TV_series)",
+  "premise_text": "Set in the 1860s, the fiction moves across different locations such as Cádiz, Mexico City, London, and Havana. The plot tracks the love story between Mauro Larrea (Rafael Novoa) and Soledad Montalvo (Leonor Watling), a refined woman belonging to a noted winemaking family from Jerez.",
+  "premise_from": "section: premise",
+  "premise_words": 45,
+  "opening_text": "The Vineyard is a Spanish romantic drama television limited series produced by Atresmedia Studios and Boomerang TV for Amazon Prime Video starring Leonor Watling, Rafael Novoa, Emilio Gutiérrez Caba and Juana Acosta.\nSet in the 1860s, the fiction moves across different locations such as Cádiz, Mexico City, London, and Havana.\nThe plot tracks the love story between Mauro Larrea (Rafael Novoa) and Soledad Montalvo (Leonor Watling), a refined woman belonging to a noted winemaking family from Jerez.",
+  "opening_parts": [
+    {
+      "source": "lead",
+      "words": 32,
+      "cut": false
+    },
+    {
+      "source": "section: premise",
+      "words": 18,
+      "cut": false
+    },
+    {
+      "source": "section: premise",
+      "words": 27,
+      "cut": false
+    }
+  ],
+  "opening_words": 77,
+  "opening_about": true,
+  "opening_leaks": [],
+  "lineage": [
+    {
+      "kind": "based_on",
+      "title": "La templanza",
+      "wikipedia_url": null,
+      "by": [
+        "María Dueñas"
+      ],
+      "target_type": null,
+      "target_description": null,
+      "title_from": null,
+      "stated": "La templanza by María Dueñas",
+      "sentence": null,
+      "where": [
+        "infobox"
+      ],
+      "sourced": false,
+      "pool_id": null,
+      "target_is_show": false
+    },
+    {
+      "kind": "based_on",
+      "title": "The Vineyard",
+      "wikipedia_url": null,
+      "by": null,
+      "target_type": "novel",
+      "target_description": null,
+      "title_from": "the page says 'of the same name'",
+      "stated": "adaptation of the novel of the same name by María Dueñas",
+      "sentence": "It is an adaptation of the novel of the same name by María Dueñas.",
+      "where": [
+        "lead"
+      ],
+      "sourced": false,
+      "pool_id": null,
+      "target_is_show": false
+    }
+  ],
+  "related": [],
+  "lineage_categories": [
+    "Television shows based on Spanish novels"
+  ],
+  "page": {
+    "title": "The Vineyard (Spanish TV series)",
+    "url": "https://en.wikipedia.org/w/index.php?oldid=1382726364",
+    "revid": 1382726364,
+    "revised": "2026-10-29T23:48:49Z",
+    "fetched": "2026-12-30",
+    "dump": "2026-12-01"
+  },
+  "licence": "CC BY-SA 4.0, by the contributors to the Wikipedia page listed",
+  "changes": "Markup, links and footnotes removed. Wording unchanged. Whole sentences, except where opening_parts says a sentence was cut short.",
+  "evidence": {
+    "page": {
+      "tag": "fact",
+      "source": "https://en.wikipedia.org/w/index.php?oldid=1382726364",
+      "date": "2026-12-30",
+      "reason": "The source of every field tagged fact, unless it names another."
+    },
+    "title": {
+      "tag": "fact"
+    },
+    "wikipedia_url": {
+      "tag": "fact"
+    },
+    "networks": {
+      "tag": "fact"
+    },
+    "network": {
+      "tag": "fact"
+    },
+    "seasons": {
+      "tag": "fact"
+    },
+    "episodes": {
+      "tag": "fact"
+    },
+    "genres": {
+      "tag": "fact"
+    },
+    "running": {
+      "tag": "fact"
+    },
+    "country": {
+      "tag": "fact"
+    },
+    "language": {
+      "tag": "fact"
+    },
+    "short_description": {
+      "tag": "fact"
+    },
+    "first_release": {
+      "tag": "fact"
+    },
+    "last_release": {
+      "tag": "fact"
+    },
+    "format": {
+      "tag": "fact",
+      "reason": "The words after 'is a' or 'was a' in the first sentence of the lead."
+    },
+    "childrens": {
+      "tag": "calculated",
+      "method": "A word in the page's own Wikipedia categories, genres, format or channel."
+    },
+    "animated": {
+      "tag": "calculated",
+      "method": "A word in the page's own Wikipedia categories, genres, format or channel."
+    },
+    "elsewhere_first": {
+      "tag": "calculated",
+      "method": "True when the infobox lists a network outside this pool before ours: a co-production, or a show that moved here."
+    },
+    "non_english": {
+      "tag": "calculated",
+      "method": "True when the infobox names languages and English is not one of them."
+    },
+    "premise_text": {
+      "tag": "fact"
+    },
+    "opening_text": {
+      "tag": "fact",
+      "reason": "Copied from the page; which sentences, and where the first is cut, is decided by the word rules in scripts/pool/b/parse.py."
+    },
+    "premise_from": {
+      "tag": "calculated",
+      "method": "Recorded by scripts/pool/b while copying the text."
+    },
+    "premise_words": {
+      "tag": "calculated",
+      "method": "Recorded by scripts/pool/b while copying the text."
+    },
+    "opening_parts": {
+      "tag": "calculated",
+      "method": "Recorded by scripts/pool/b while copying the text."
+    },
+    "opening_words": {
+      "tag": "calculated",
+      "method": "Recorded by scripts/pool/b while copying the text."
+    },
+    "opening_about": {
+      "tag": "calculated",
+      "method": "Recorded by scripts/pool/b while copying the text."
+    },
+    "opening_leaks": {
+      "tag": "calculated",
+      "method": "Recorded by scripts/pool/b while copying the text."
+    },
+    "lineage": {
+      "tag": "fact",
+      "reason": "Only links the infobox or lead states, or a footnoted 'inspired by' further down; each entry carries the words that state it."
+    },
+    "related": {
+      "tag": "fact",
+      "reason": "Infobox 'related' and 'followed by': Wikipedia gives no direction, so these are not parents."
+    },
+    "lineage_categories": {
+      "tag": "fact",
+      "reason": "The page's own categories about where the show came from."
+    },
+    "parent_named_in": {
+      "tag": "calculated",
+      "method": "A title from lineage appears in that text. Mask it before testing a parent finder."
+    }
+  },
+  "parent_named_in": []
+}

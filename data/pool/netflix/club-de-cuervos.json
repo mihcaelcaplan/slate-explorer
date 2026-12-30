@@ -1,0 +1,200 @@
+{
+  "id": "club-de-cuervos",
+  "title": "Club de Cuervos",
+  "network": "netflix",
+  "networks": [
+    "Netflix"
+  ],
+  "elsewhere_first": false,
+  "first_release": "2015-08-07",
+  "last_release": "2019-01-25",
+  "running": false,
+  "seasons": 4,
+  "episodes": 45,
+  "genres": [
+    "Comedy drama"
+  ],
+  "format": "Mexican comedy-drama television series",
+  "short_description": "Mexican TV series",
+  "country": [
+    "Mexico"
+  ],
+  "language": [
+    "Spanish"
+  ],
+  "childrens": false,
+  "animated": false,
+  "non_english": true,
+  "wikipedia_url": "https://en.wikipedia.org/wiki/Club_de_Cuervos",
+  "premise_text": "Set in the fictional city of Nuevo Toledo, Mexico, the series focuses on the Cuervos F.C., a football team that faces an identity crisis after the death of its owner, Salvador Iglesias Sr. Due to male-dominant cultural attitudes, his son, Chava, is quickly chosen to take on the role of new president, despite the fact that his sister, Isabel, is considered to be better suited to run the team. Isabel is resentful of Chava and his position as leader, and vows to do whatever possible to take his place as president. Chava, whose vision is to transform the team into the \"Real Madrid of Latin America\", soon proves to be a poor decision-maker and often angers his subordinates, especially Vice President Felix Domingo and Coach Goyo. The first season also explores the relationships between the players on the team, and how they are impacted by Chava's decisions.",
+  "premise_from": "section: premise",
+  "premise_words": 147,
+  "opening_text": "Club de Cuervos, also known as Club of Crows, is a Mexican comedy-drama television series created by Gary \"Gaz\" Alazraki and Michael Lam.\nThe story centers on the football club Cuervos FC, based in the fictional city of Nuevo Toledo, Mexico, and the power struggle that follows the death of its long-time owner and patriarch.\nClub de Cuervos stars Luis Gerardo Méndez and Mariana Treviño as two siblings who fight over ownership and direction of the team.",
+  "opening_parts": [
+    {
+      "source": "lead",
+      "words": 23,
+      "cut": false
+    },
+    {
+      "source": "lead",
+      "words": 32,
+      "cut": false
+    },
+    {
+      "source": "lead",
+      "words": 22,
+      "cut": false
+    }
+  ],
+  "opening_words": 77,
+  "opening_about": true,
+  "opening_leaks": [],
+  "lineage": [],
+  "related": [
+    {
+      "title": "The Ballad of Hugo Sánchez",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/The_Ballad_of_Hugo_Sánchez",
+      "target_description": "Mexican comedy-drama web television series",
+      "note": null,
+      "field": "related",
+      "stated": "The Ballad of Hugo Sánchez",
+      "pool_id": "netflix/the-ballad-of-hugo-sanchez"
+    },
+    {
+      "title": "Yo, Potro",
+      "wikipedia_url": null,
+      "target_description": null,
+      "note": null,
+      "field": "related",
+      "stated": "Yo, Potro",
+      "pool_id": null
+    }
+  ],
+  "lineage_categories": [],
+  "page": {
+    "title": "Club de Cuervos",
+    "url": "https://en.wikipedia.org/w/index.php?oldid=1388590036",
+    "revid": 1388590036,
+    "revised": "2026-11-28T23:08:58Z",
+    "fetched": "2026-12-30",
+    "dump": "2026-12-01"
+  },
+  "licence": "CC BY-SA 4.0, by the contributors to the Wikipedia page listed",
+  "changes": "Markup, links and footnotes removed. Wording unchanged. Whole sentences, except where opening_parts says a sentence was cut short.",
+  "evidence": {
+    "page": {
+      "tag": "fact",
+      "source": "https://en.wikipedia.org/w/index.php?oldid=1388590036",
+      "date": "2026-12-30",
+      "reason": "The source of every field tagged fact, unless it names another."
+    },
+    "title": {
+      "tag": "fact"
+    },
+    "wikipedia_url": {
+      "tag": "fact"
+    },
+    "networks": {
+      "tag": "fact"
+    },
+    "network": {
+      "tag": "fact"
+    },
+    "seasons": {
+      "tag": "fact"
+    },
+    "episodes": {
+      "tag": "fact"
+    },
+    "genres": {
+      "tag": "fact"
+    },
+    "running": {
+      "tag": "fact"
+    },
+    "country": {
+      "tag": "fact"
+    },
+    "language": {
+      "tag": "fact"
+    },
+    "short_description": {
+      "tag": "fact"
+    },
+    "first_release": {
+      "tag": "fact"
+    },
+    "last_release": {
+      "tag": "fact"
+    },
+    "format": {
+      "tag": "fact",
+      "reason": "The words after 'is a' or 'was a' in the first sentence of the lead."
+    },
+    "childrens": {
+      "tag": "calculated",
+      "method": "A word in the page's own Wikipedia categories, genres, format or channel."
+    },
+    "animated": {
+      "tag": "calculated",
+      "method": "A word in the page's own Wikipedia categories, genres, format or channel."
+    },
+    "elsewhere_first": {
+      "tag": "calculated",
+      "method": "True when the infobox lists a network outside this pool before ours: a co-production, or a show that moved here."
+    },
+    "non_english": {
+      "tag": "calculated",
+      "method": "True when the infobox names languages and English is not one of them."
+    },
+    "premise_text": {
+      "tag": "fact"
+    },
+    "opening_text": {
+      "tag": "fact",
+      "reason": "Copied from the page; which sentences, and where the first is cut, is decided by the word rules in scripts/pool/b/parse.py."
+    },
+    "premise_from": {
+      "tag": "calculated",
+      "method": "Recorded by scripts/pool/b while copying the text."
+    },
+    "premise_words": {
+      "tag": "calculated",
+      "method": "Recorded by scripts/pool/b while copying the text."
+    },
+    "opening_parts": {
+      "tag": "calculated",
+      "method": "Recorded by scripts/pool/b while copying the text."
+    },
+    "opening_words": {
+      "tag": "calculated",
+      "method": "Recorded by scripts/pool/b while copying the text."
+    },
+    "opening_about": {
+      "tag": "calculated",
+      "method": "Recorded by scripts/pool/b while copying the text."
+    },
+    "opening_leaks": {
+      "tag": "calculated",
+      "method": "Recorded by scripts/pool/b while copying the text."
+    },
+    "lineage": {
+      "tag": "fact",
+      "reason": "Only links the infobox or lead states, or a footnoted 'inspired by' further down; each entry carries the words that state it."
+    },
+    "related": {
+      "tag": "fact",
+      "reason": "Infobox 'related' and 'followed by': Wikipedia gives no direction, so these are not parents."
+    },
+    "lineage_categories": {
+      "tag": "fact",
+      "reason": "The page's own categories about where the show came from."
+    },
+    "parent_named_in": {
+      "tag": "calculated",
+      "method": "A title from lineage appears in that text. Mask it before testing a parent finder."
+    }
+  },
+  "parent_named_in": []
+}

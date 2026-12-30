@@ -1,0 +1,194 @@
+{
+  "id": "the-amazing-adventures-of-morph",
+  "title": "The Amazing Adventures of Morph",
+  "network": "bbc",
+  "networks": [
+    "BBC1"
+  ],
+  "elsewhere_first": false,
+  "first_release": "1980-10-13",
+  "last_release": "1981-05-18",
+  "running": false,
+  "seasons": null,
+  "episodes": 26,
+  "genres": [
+    "Animation",
+    "Family",
+    "Comedy"
+  ],
+  "format": "British stop-motion clay animation children's television series",
+  "short_description": "1980s British clay animation series",
+  "country": [
+    "United Kingdom"
+  ],
+  "language": [
+    "English"
+  ],
+  "childrens": true,
+  "animated": true,
+  "non_english": false,
+  "wikipedia_url": "https://en.wikipedia.org/wiki/The_Amazing_Adventures_of_Morph",
+  "premise_text": null,
+  "premise_from": null,
+  "premise_words": 0,
+  "opening_text": "The Amazing Adventures of Morph is a British stop-motion clay animation children's television series created by Aardman Animations",
+  "opening_parts": [
+    {
+      "source": "lead",
+      "words": 18,
+      "cut": true
+    }
+  ],
+  "opening_words": 18,
+  "opening_about": false,
+  "opening_leaks": [],
+  "lineage": [],
+  "related": [
+    {
+      "title": "The Morph Files",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/The_Morph_Files",
+      "target_description": "British stop-motion animated TV series (1996)",
+      "note": "1995",
+      "field": "related",
+      "stated": "The Morph Files (1995)",
+      "pool_id": "bbc/the-morph-files"
+    },
+    {
+      "title": "Take Hart",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Take_Hart",
+      "target_description": "British children's TV art series (1977–1983)",
+      "note": "1977",
+      "field": "related",
+      "stated": "spun off from Take Hart (1977)",
+      "pool_id": null
+    }
+  ],
+  "lineage_categories": [],
+  "page": {
+    "title": "The Amazing Adventures of Morph",
+    "url": "https://en.wikipedia.org/w/index.php?oldid=1387273179",
+    "revid": 1387273179,
+    "revised": "2026-11-23T06:48:28Z",
+    "fetched": "2026-12-30",
+    "dump": "2026-12-01"
+  },
+  "licence": "CC BY-SA 4.0, by the contributors to the Wikipedia page listed",
+  "changes": "Markup, links and footnotes removed. Wording unchanged. Whole sentences, except where opening_parts says a sentence was cut short.",
+  "evidence": {
+    "page": {
+      "tag": "fact",
+      "source": "https://en.wikipedia.org/w/index.php?oldid=1387273179",
+      "date": "2026-12-30",
+      "reason": "The source of every field tagged fact, unless it names another."
+    },
+    "title": {
+      "tag": "fact"
+    },
+    "wikipedia_url": {
+      "tag": "fact"
+    },
+    "networks": {
+      "tag": "fact"
+    },
+    "network": {
+      "tag": "fact"
+    },
+    "seasons": {
+      "tag": "fact",
+      "reason": "Not stated in the infobox."
+    },
+    "episodes": {
+      "tag": "fact"
+    },
+    "genres": {
+      "tag": "fact"
+    },
+    "running": {
+      "tag": "fact"
+    },
+    "country": {
+      "tag": "fact"
+    },
+    "language": {
+      "tag": "fact"
+    },
+    "short_description": {
+      "tag": "fact"
+    },
+    "first_release": {
+      "tag": "fact"
+    },
+    "last_release": {
+      "tag": "fact"
+    },
+    "format": {
+      "tag": "fact",
+      "reason": "The words after 'is a' or 'was a' in the first sentence of the lead."
+    },
+    "childrens": {
+      "tag": "calculated",
+      "method": "A word in the page's own Wikipedia categories, genres, format or channel."
+    },
+    "animated": {
+      "tag": "calculated",
+      "method": "A word in the page's own Wikipedia categories, genres, format or channel."
+    },
+    "elsewhere_first": {
+      "tag": "calculated",
+      "method": "True when the infobox lists a network outside this pool before ours: a co-production, or a show that moved here."
+    },
+    "non_english": {
+      "tag": "calculated",
+      "method": "True when the infobox names languages and English is not one of them."
+    },
+    "premise_text": {
+      "tag": "fact",
+      "reason": "The page has no premise section and no lead sentence that says what the show is about."
+    },
+    "opening_text": {
+      "tag": "fact",
+      "reason": "Copied from the page; which sentences, and where the first is cut, is decided by the word rules in scripts/pool/b/parse.py."
+    },
+    "premise_from": {
+      "tag": "calculated",
+      "method": "Recorded by scripts/pool/b while copying the text."
+    },
+    "premise_words": {
+      "tag": "calculated",
+      "method": "Recorded by scripts/pool/b while copying the text."
+    },
+    "opening_parts": {
+      "tag": "calculated",
+      "method": "Recorded by scripts/pool/b while copying the text."
+    },
+    "opening_words": {
+      "tag": "calculated",
+      "method": "Recorded by scripts/pool/b while copying the text."
+    },
+    "opening_about": {
+      "tag": "calculated",
+      "method": "Recorded by scripts/pool/b while copying the text."
+    },
+    "opening_leaks": {
+      "tag": "calculated",
+      "method": "Recorded by scripts/pool/b while copying the text."
+    },
+    "lineage": {
+      "tag": "fact",
+      "reason": "Only links the infobox or lead states, or a footnoted 'inspired by' further down; each entry carries the words that state it."
+    },
+    "related": {
+      "tag": "fact",
+      "reason": "Infobox 'related' and 'followed by': Wikipedia gives no direction, so these are not parents."
+    },
+    "lineage_categories": {
+      "tag": "fact",
+      "reason": "The page's own categories about where the show came from."
+    },
+    "parent_named_in": {
+      "tag": "calculated",
+      "method": "A title from lineage appears in that text. Mask it before testing a parent finder."
+    }
+  },
+  "parent_named_in": []
+}

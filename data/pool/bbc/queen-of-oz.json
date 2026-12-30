@@ -1,0 +1,184 @@
+{
+  "id": "queen-of-oz",
+  "title": "Queen of Oz",
+  "network": "bbc",
+  "networks": [
+    "BBC One"
+  ],
+  "elsewhere_first": false,
+  "first_release": "2023-06-16",
+  "last_release": "2023-07-21",
+  "running": false,
+  "seasons": 1,
+  "episodes": 6,
+  "genres": [
+    "Sitcom",
+    "Political satire",
+    "Cringe comedy"
+  ],
+  "format": "television sitcom",
+  "short_description": "British television series",
+  "country": [
+    "United Kingdom",
+    "Australia"
+  ],
+  "language": [
+    "English"
+  ],
+  "childrens": false,
+  "animated": false,
+  "non_english": false,
+  "wikipedia_url": "https://en.wikipedia.org/wiki/Queen_of_Oz",
+  "premise_text": "The sitcom follows Princess Georgiana (Catherine Tate), the black sheep of a fictional British royal family who has spent her spoilt life partying and being plastered all over the tabloids. In the wake of her latest scandal, her mother, the Queen, takes the unprecedented step of abdicating her Australian throne in favour of her daughter, hoping that some real responsibilities will make her come to her senses.",
+  "premise_from": "section: plot",
+  "premise_words": 67,
+  "opening_text": "Queen of Oz is a television sitcom developed by and starring Catherine Tate as the scandalous Queen Georgiana, a disgraced member of a fictional British royal family sent to rule Australia.\nThe sitcom follows Princess Georgiana (Catherine Tate), the black sheep of a fictional British royal family who has spent her spoilt life partying and being plastered all over the tabloids.\nIn the wake of her latest scandal, her mother, the Queen, takes the unprecedented step of abdicating her Australian throne in favour of her daughter, hoping that some real responsibilities will make her come to her senses.",
+  "opening_parts": [
+    {
+      "source": "lead",
+      "words": 31,
+      "cut": false
+    },
+    {
+      "source": "section: plot",
+      "words": 30,
+      "cut": false
+    },
+    {
+      "source": "section: plot",
+      "words": 37,
+      "cut": false
+    }
+  ],
+  "opening_words": 98,
+  "opening_about": true,
+  "opening_leaks": [],
+  "lineage": [],
+  "related": [],
+  "lineage_categories": [],
+  "page": {
+    "title": "Queen of Oz",
+    "url": "https://en.wikipedia.org/w/index.php?oldid=1388085862",
+    "revid": 1388085862,
+    "revised": "2026-11-26T14:43:15Z",
+    "fetched": "2026-12-30",
+    "dump": "2026-12-01"
+  },
+  "licence": "CC BY-SA 4.0, by the contributors to the Wikipedia page listed",
+  "changes": "Markup, links and footnotes removed. Wording unchanged. Whole sentences, except where opening_parts says a sentence was cut short.",
+  "evidence": {
+    "page": {
+      "tag": "fact",
+      "source": "https://en.wikipedia.org/w/index.php?oldid=1388085862",
+      "date": "2026-12-30",
+      "reason": "The source of every field tagged fact, unless it names another."
+    },
+    "title": {
+      "tag": "fact"
+    },
+    "wikipedia_url": {
+      "tag": "fact"
+    },
+    "networks": {
+      "tag": "fact"
+    },
+    "network": {
+      "tag": "fact"
+    },
+    "seasons": {
+      "tag": "fact"
+    },
+    "episodes": {
+      "tag": "fact"
+    },
+    "genres": {
+      "tag": "fact"
+    },
+    "running": {
+      "tag": "fact"
+    },
+    "country": {
+      "tag": "fact"
+    },
+    "language": {
+      "tag": "fact"
+    },
+    "short_description": {
+      "tag": "fact"
+    },
+    "first_release": {
+      "tag": "fact"
+    },
+    "last_release": {
+      "tag": "fact"
+    },
+    "format": {
+      "tag": "fact",
+      "reason": "The words after 'is a' or 'was a' in the first sentence of the lead."
+    },
+    "childrens": {
+      "tag": "calculated",
+      "method": "A word in the page's own Wikipedia categories, genres, format or channel."
+    },
+    "animated": {
+      "tag": "calculated",
+      "method": "A word in the page's own Wikipedia categories, genres, format or channel."
+    },
+    "elsewhere_first": {
+      "tag": "calculated",
+      "method": "True when the infobox lists a network outside this pool before ours: a co-production, or a show that moved here."
+    },
+    "non_english": {
+      "tag": "calculated",
+      "method": "True when the infobox names languages and English is not one of them."
+    },
+    "premise_text": {
+      "tag": "fact"
+    },
+    "opening_text": {
+      "tag": "fact",
+      "reason": "Copied from the page; which sentences, and where the first is cut, is decided by the word rules in scripts/pool/b/parse.py."
+    },
+    "premise_from": {
+      "tag": "calculated",
+      "method": "Recorded by scripts/pool/b while copying the text."
+    },
+    "premise_words": {
+      "tag": "calculated",
+      "method": "Recorded by scripts/pool/b while copying the text."
+    },
+    "opening_parts": {
+      "tag": "calculated",
+      "method": "Recorded by scripts/pool/b while copying the text."
+    },
+    "opening_words": {
+      "tag": "calculated",
+      "method": "Recorded by scripts/pool/b while copying the text."
+    },
+    "opening_about": {
+      "tag": "calculated",
+      "method": "Recorded by scripts/pool/b while copying the text."
+    },
+    "opening_leaks": {
+      "tag": "calculated",
+      "method": "Recorded by scripts/pool/b while copying the text."
+    },
+    "lineage": {
+      "tag": "fact",
+      "reason": "Only links the infobox or lead states, or a footnoted 'inspired by' further down; each entry carries the words that state it."
+    },
+    "related": {
+      "tag": "fact",
+      "reason": "Infobox 'related' and 'followed by': Wikipedia gives no direction, so these are not parents."
+    },
+    "lineage_categories": {
+      "tag": "fact",
+      "reason": "The page's own categories about where the show came from."
+    },
+    "parent_named_in": {
+      "tag": "calculated",
+      "method": "A title from lineage appears in that text. Mask it before testing a parent finder."
+    }
+  },
+  "parent_named_in": []
+}

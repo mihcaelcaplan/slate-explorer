@@ -1,0 +1,214 @@
+{
+  "id": "spooks-code-9",
+  "title": "Spooks: Code 9",
+  "network": "bbc",
+  "networks": [
+    "BBC Three"
+  ],
+  "elsewhere_first": false,
+  "first_release": "2008-09-10",
+  "last_release": "2008-10-07",
+  "running": false,
+  "seasons": 1,
+  "episodes": 6,
+  "genres": [
+    "Spy",
+    "Drama"
+  ],
+  "format": "counter-intelligence drama series",
+  "short_description": null,
+  "country": [
+    "United Kingdom"
+  ],
+  "language": [
+    "English"
+  ],
+  "childrens": false,
+  "animated": false,
+  "non_english": false,
+  "wikipedia_url": "https://en.wikipedia.org/wiki/Spooks:_Code_9",
+  "premise_text": "The series begins in 2012 (just after the 2012 Summer Olympics), when London and some of the south east has been evacuated in the wake of a nuclear attack during the opening ceremony of the Games. The government has relocated to Manchester; Thames House has been decommissioned, and MI5 is forced to set up offices across the UK in an attempt to help the country avoid new attacks.",
+  "premise_from": "section: plot",
+  "premise_words": 68,
+  "opening_text": "Spooks: Code 9 (working titles – Rogue Spooks and Spooks: Liberty) is a counter-intelligence drama series\nThe series follows a group of six new young MI5 recruits who \"follow a different rule book\".\nThere are no crossover characters or storylines and, most importantly, it is set in a completely new world.\"",
+  "opening_parts": [
+    {
+      "source": "lead",
+      "words": 16,
+      "cut": true
+    },
+    {
+      "source": "lead",
+      "words": 17,
+      "cut": false
+    },
+    {
+      "source": "lead",
+      "words": 18,
+      "cut": false
+    }
+  ],
+  "opening_words": 51,
+  "opening_about": true,
+  "opening_leaks": [],
+  "lineage": [
+    {
+      "kind": "spin_off_of",
+      "title": "Spooks",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Spooks_(TV_series)",
+      "by": null,
+      "target_type": null,
+      "target_description": "British television drama series (2002–2011)",
+      "title_from": null,
+      "stated": "spin-off of their long-running drama Spooks",
+      "sentence": "The series was commissioned by BBC Fiction's controller Jane Tranter as a spin-off of their long-running drama Spooks, offering a \"more maverick, younger perspective\" that would attract a 16–24-year-old audience.",
+      "where": [
+        "lead"
+      ],
+      "sourced": true,
+      "pool_id": "bbc/spooks",
+      "target_is_show": true
+    }
+  ],
+  "related": [
+    {
+      "title": "Spooks",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Spooks_(TV_series)",
+      "target_description": "British television drama series (2002–2011)",
+      "note": null,
+      "field": "related",
+      "stated": "Spooks",
+      "pool_id": "bbc/spooks"
+    }
+  ],
+  "lineage_categories": [
+    "British television spinoffs"
+  ],
+  "page": {
+    "title": "Spooks: Code 9",
+    "url": "https://en.wikipedia.org/w/index.php?oldid=1387235890",
+    "revid": 1387235890,
+    "revised": "2026-11-23T03:01:17Z",
+    "fetched": "2026-12-30",
+    "dump": "2026-12-01"
+  },
+  "licence": "CC BY-SA 4.0, by the contributors to the Wikipedia page listed",
+  "changes": "Markup, links and footnotes removed. Wording unchanged. Whole sentences, except where opening_parts says a sentence was cut short.",
+  "evidence": {
+    "page": {
+      "tag": "fact",
+      "source": "https://en.wikipedia.org/w/index.php?oldid=1387235890",
+      "date": "2026-12-30",
+      "reason": "The source of every field tagged fact, unless it names another."
+    },
+    "title": {
+      "tag": "fact"
+    },
+    "wikipedia_url": {
+      "tag": "fact"
+    },
+    "networks": {
+      "tag": "fact"
+    },
+    "network": {
+      "tag": "fact"
+    },
+    "seasons": {
+      "tag": "fact"
+    },
+    "episodes": {
+      "tag": "fact"
+    },
+    "genres": {
+      "tag": "fact"
+    },
+    "running": {
+      "tag": "fact"
+    },
+    "country": {
+      "tag": "fact"
+    },
+    "language": {
+      "tag": "fact"
+    },
+    "short_description": {
+      "tag": "fact"
+    },
+    "first_release": {
+      "tag": "fact"
+    },
+    "last_release": {
+      "tag": "fact"
+    },
+    "format": {
+      "tag": "fact",
+      "reason": "The words after 'is a' or 'was a' in the first sentence of the lead."
+    },
+    "childrens": {
+      "tag": "calculated",
+      "method": "A word in the page's own Wikipedia categories, genres, format or channel."
+    },
+    "animated": {
+      "tag": "calculated",
+      "method": "A word in the page's own Wikipedia categories, genres, format or channel."
+    },
+    "elsewhere_first": {
+      "tag": "calculated",
+      "method": "True when the infobox lists a network outside this pool before ours: a co-production, or a show that moved here."
+    },
+    "non_english": {
+      "tag": "calculated",
+      "method": "True when the infobox names languages and English is not one of them."
+    },
+    "premise_text": {
+      "tag": "fact"
+    },
+    "opening_text": {
+      "tag": "fact",
+      "reason": "Copied from the page; which sentences, and where the first is cut, is decided by the word rules in scripts/pool/b/parse.py."
+    },
+    "premise_from": {
+      "tag": "calculated",
+      "method": "Recorded by scripts/pool/b while copying the text."
+    },
+    "premise_words": {
+      "tag": "calculated",
+      "method": "Recorded by scripts/pool/b while copying the text."
+    },
+    "opening_parts": {
+      "tag": "calculated",
+      "method": "Recorded by scripts/pool/b while copying the text."
+    },
+    "opening_words": {
+      "tag": "calculated",
+      "method": "Recorded by scripts/pool/b while copying the text."
+    },
+    "opening_about": {
+      "tag": "calculated",
+      "method": "Recorded by scripts/pool/b while copying the text."
+    },
+    "opening_leaks": {
+      "tag": "calculated",
+      "method": "Recorded by scripts/pool/b while copying the text."
+    },
+    "lineage": {
+      "tag": "fact",
+      "reason": "Only links the infobox or lead states, or a footnoted 'inspired by' further down; each entry carries the words that state it."
+    },
+    "related": {
+      "tag": "fact",
+      "reason": "Infobox 'related' and 'followed by': Wikipedia gives no direction, so these are not parents."
+    },
+    "lineage_categories": {
+      "tag": "fact",
+      "reason": "The page's own categories about where the show came from."
+    },
+    "parent_named_in": {
+      "tag": "calculated",
+      "method": "A title from lineage appears in that text. Mask it before testing a parent finder."
+    }
+  },
+  "parent_named_in": [
+    "opening_text"
+  ]
+}

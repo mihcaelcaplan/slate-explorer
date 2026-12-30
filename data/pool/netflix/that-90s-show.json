@@ -1,0 +1,228 @@
+{
+  "id": "that-90s-show",
+  "title": "That '90s Show",
+  "network": "netflix",
+  "networks": [
+    "Netflix"
+  ],
+  "elsewhere_first": false,
+  "first_release": "2023-01-19",
+  "last_release": "2024-08-22",
+  "running": false,
+  "seasons": 3,
+  "episodes": 26,
+  "genres": [
+    "Teen sitcom"
+  ],
+  "format": "American teen sitcom",
+  "short_description": "2023 American television period sitcom",
+  "country": [
+    "United States"
+  ],
+  "language": [
+    "English"
+  ],
+  "childrens": false,
+  "animated": false,
+  "non_english": false,
+  "wikipedia_url": "https://en.wikipedia.org/wiki/That_'90s_Show",
+  "premise_text": "The show centers on Leia Forman, the teenage daughter of Eric Forman and Donna Pinciotti, forming bonds with other teenagers as she spends the summer of 1995 with her grandparents Red and Kitty in Point Place, Wisconsin.",
+  "premise_from": "section: premise",
+  "premise_words": 37,
+  "opening_text": "That '90s Show is an American teen sitcom that serves as the sequel to That '70s Show.\nThe show centers on Leia Forman, the teenage daughter of Eric Forman and Donna Pinciotti, forming bonds with other teenagers as she spends the summer of 1995 with her grandparents Red and Kitty in Point Place, Wisconsin.",
+  "opening_parts": [
+    {
+      "source": "lead",
+      "words": 17,
+      "cut": false
+    },
+    {
+      "source": "section: premise",
+      "words": 37,
+      "cut": false
+    }
+  ],
+  "opening_words": 54,
+  "opening_about": true,
+  "opening_leaks": [],
+  "lineage": [
+    {
+      "kind": "based_on",
+      "title": "That '70s Show",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/That_'70s_Show",
+      "by": [
+        "Bonnie and Terry Turner",
+        "Mark Brazill"
+      ],
+      "target_type": null,
+      "target_description": "American television sitcom (1998–2006)",
+      "title_from": null,
+      "stated": "That '70s Show by Bonnie and Terry Turner, Mark Brazill",
+      "sentence": null,
+      "where": [
+        "infobox"
+      ],
+      "sourced": false,
+      "pool_id": "_targets/that-70s-show",
+      "target_is_show": true
+    },
+    {
+      "kind": "sequel_to",
+      "title": "That '70s Show",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/That_'70s_Show",
+      "by": null,
+      "target_type": null,
+      "target_description": "American television sitcom (1998–2006)",
+      "title_from": null,
+      "stated": "sequel to That '70s Show.",
+      "sentence": "That '90s Show is an American teen sitcom that serves as the sequel to That '70s Show.",
+      "where": [
+        "lead"
+      ],
+      "sourced": false,
+      "pool_id": "_targets/that-70s-show",
+      "target_is_show": true
+    }
+  ],
+  "related": [
+    {
+      "title": "That '70s Show",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/That_'70s_Show",
+      "target_description": "American television sitcom (1998–2006)",
+      "note": null,
+      "field": "related",
+      "stated": "That '70s Show",
+      "pool_id": null
+    }
+  ],
+  "lineage_categories": [
+    "American sequel television series"
+  ],
+  "page": {
+    "title": "That '90s Show",
+    "url": "https://en.wikipedia.org/w/index.php?oldid=1387256075",
+    "revid": 1387256075,
+    "revised": "2026-11-23T04:52:28Z",
+    "fetched": "2026-12-30",
+    "dump": "2026-12-01"
+  },
+  "licence": "CC BY-SA 4.0, by the contributors to the Wikipedia page listed",
+  "changes": "Markup, links and footnotes removed. Wording unchanged. Whole sentences, except where opening_parts says a sentence was cut short.",
+  "evidence": {
+    "page": {
+      "tag": "fact",
+      "source": "https://en.wikipedia.org/w/index.php?oldid=1387256075",
+      "date": "2026-12-30",
+      "reason": "The source of every field tagged fact, unless it names another."
+    },
+    "title": {
+      "tag": "fact"
+    },
+    "wikipedia_url": {
+      "tag": "fact"
+    },
+    "networks": {
+      "tag": "fact"
+    },
+    "network": {
+      "tag": "fact"
+    },
+    "seasons": {
+      "tag": "fact"
+    },
+    "episodes": {
+      "tag": "fact"
+    },
+    "genres": {
+      "tag": "fact"
+    },
+    "running": {
+      "tag": "fact"
+    },
+    "country": {
+      "tag": "fact"
+    },
+    "language": {
+      "tag": "fact"
+    },
+    "short_description": {
+      "tag": "fact"
+    },
+    "first_release": {
+      "tag": "fact"
+    },
+    "last_release": {
+      "tag": "fact"
+    },
+    "format": {
+      "tag": "fact",
+      "reason": "The words after 'is a' or 'was a' in the first sentence of the lead."
+    },
+    "childrens": {
+      "tag": "calculated",
+      "method": "A word in the page's own Wikipedia categories, genres, format or channel."
+    },
+    "animated": {
+      "tag": "calculated",
+      "method": "A word in the page's own Wikipedia categories, genres, format or channel."
+    },
+    "elsewhere_first": {
+      "tag": "calculated",
+      "method": "True when the infobox lists a network outside this pool before ours: a co-production, or a show that moved here."
+    },
+    "non_english": {
+      "tag": "calculated",
+      "method": "True when the infobox names languages and English is not one of them."
+    },
+    "premise_text": {
+      "tag": "fact"
+    },
+    "opening_text": {
+      "tag": "fact",
+      "reason": "Copied from the page; which sentences, and where the first is cut, is decided by the word rules in scripts/pool/b/parse.py."
+    },
+    "premise_from": {
+      "tag": "calculated",
+      "method": "Recorded by scripts/pool/b while copying the text."
+    },
+    "premise_words": {
+      "tag": "calculated",
+      "method": "Recorded by scripts/pool/b while copying the text."
+    },
+    "opening_parts": {
+      "tag": "calculated",
+      "method": "Recorded by scripts/pool/b while copying the text."
+    },
+    "opening_words": {
+      "tag": "calculated",
+      "method": "Recorded by scripts/pool/b while copying the text."
+    },
+    "opening_about": {
+      "tag": "calculated",
+      "method": "Recorded by scripts/pool/b while copying the text."
+    },
+    "opening_leaks": {
+      "tag": "calculated",
+      "method": "Recorded by scripts/pool/b while copying the text."
+    },
+    "lineage": {
+      "tag": "fact",
+      "reason": "Only links the infobox or lead states, or a footnoted 'inspired by' further down; each entry carries the words that state it."
+    },
+    "related": {
+      "tag": "fact",
+      "reason": "Infobox 'related' and 'followed by': Wikipedia gives no direction, so these are not parents."
+    },
+    "lineage_categories": {
+      "tag": "fact",
+      "reason": "The page's own categories about where the show came from."
+    },
+    "parent_named_in": {
+      "tag": "calculated",
+      "method": "A title from lineage appears in that text. Mask it before testing a parent finder."
+    }
+  },
+  "parent_named_in": [
+    "opening_text"
+  ]
+}

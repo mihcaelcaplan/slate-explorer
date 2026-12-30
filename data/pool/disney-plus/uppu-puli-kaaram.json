@@ -1,0 +1,239 @@
+{
+  "id": "uppu-puli-kaaram",
+  "title": "Uppu Puli Kaaram",
+  "network": "disney-plus",
+  "networks": [
+    "Disney+ Hotstar"
+  ],
+  "elsewhere_first": false,
+  "first_release": "2024-05-30",
+  "last_release": "2025-01-02",
+  "running": false,
+  "seasons": 1,
+  "episodes": 128,
+  "genres": [
+    "Romantic",
+    "Family",
+    "Comedy",
+    "Drama"
+  ],
+  "format": "2024 Indian Tamil-language television series",
+  "short_description": null,
+  "country": [
+    "India"
+  ],
+  "language": [
+    "Tamil"
+  ],
+  "childrens": false,
+  "animated": false,
+  "non_english": true,
+  "wikipedia_url": "https://en.wikipedia.org/wiki/Uppu_Puli_Kaaram",
+  "premise_text": "The show revolves around modern love, with stories on relationships in the modern generation.",
+  "premise_from": "lead",
+  "premise_words": 14,
+  "opening_text": "Uppu Puli Kaaram is a 2024 Indian Tamil-language television series, which is an official remake of the South Korean series My Father Is Strange.\nThe show revolves around modern love, with stories on relationships in the modern generation.",
+  "opening_parts": [
+    {
+      "source": "lead",
+      "words": 24,
+      "cut": false
+    },
+    {
+      "source": "lead",
+      "words": 14,
+      "cut": false
+    }
+  ],
+  "opening_words": 38,
+  "opening_about": true,
+  "opening_leaks": [],
+  "lineage": [
+    {
+      "kind": "based_on",
+      "title": "My Father Is Strange",
+      "wikipedia_url": null,
+      "by": [
+        "Lee Jung Sun"
+      ],
+      "target_type": null,
+      "target_description": null,
+      "title_from": null,
+      "stated": "My Father Is Strange by Lee Jung Sun",
+      "sentence": null,
+      "where": [
+        "infobox"
+      ],
+      "sourced": false,
+      "pool_id": null,
+      "target_is_show": false
+    },
+    {
+      "kind": "remake_of",
+      "title": "My Father Is Strange",
+      "wikipedia_url": null,
+      "by": null,
+      "target_type": "series",
+      "target_description": null,
+      "title_from": null,
+      "stated": "remake of the South Korean series My Father Is Strange",
+      "sentence": "Uppu Puli Kaaram is a 2024 Indian Tamil-language television series, which is an official remake of the South Korean series My Father Is Strange.",
+      "where": [
+        "lead"
+      ],
+      "sourced": true,
+      "pool_id": null,
+      "target_is_show": false
+    }
+  ],
+  "related": [
+    {
+      "title": "My Father Is Strange",
+      "wikipedia_url": null,
+      "target_description": null,
+      "note": null,
+      "field": "related",
+      "stated": "My Father Is Strange",
+      "pool_id": null
+    },
+    {
+      "title": "Brothers and Sisters",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Brothers_and_Sisters_(2026_TV_series)",
+      "target_description": "Indian TV series",
+      "note": null,
+      "field": "related",
+      "stated": "Brothers and Sisters",
+      "pool_id": "disney-plus/brothers-and-sisters-2026"
+    }
+  ],
+  "lineage_categories": [
+    "Tamil-language television series based on South Korean television series"
+  ],
+  "page": {
+    "title": "Uppu Puli Kaaram",
+    "url": "https://en.wikipedia.org/w/index.php?oldid=1387453552",
+    "revid": 1387453552,
+    "revised": "2026-11-24T00:41:53Z",
+    "fetched": "2026-12-30",
+    "dump": "2026-12-01"
+  },
+  "licence": "CC BY-SA 4.0, by the contributors to the Wikipedia page listed",
+  "changes": "Markup, links and footnotes removed. Wording unchanged. Whole sentences, except where opening_parts says a sentence was cut short.",
+  "evidence": {
+    "page": {
+      "tag": "fact",
+      "source": "https://en.wikipedia.org/w/index.php?oldid=1387453552",
+      "date": "2026-12-30",
+      "reason": "The source of every field tagged fact, unless it names another."
+    },
+    "title": {
+      "tag": "fact"
+    },
+    "wikipedia_url": {
+      "tag": "fact"
+    },
+    "networks": {
+      "tag": "fact"
+    },
+    "network": {
+      "tag": "fact"
+    },
+    "seasons": {
+      "tag": "fact"
+    },
+    "episodes": {
+      "tag": "fact"
+    },
+    "genres": {
+      "tag": "fact"
+    },
+    "running": {
+      "tag": "fact"
+    },
+    "country": {
+      "tag": "fact"
+    },
+    "language": {
+      "tag": "fact"
+    },
+    "short_description": {
+      "tag": "fact"
+    },
+    "first_release": {
+      "tag": "fact"
+    },
+    "last_release": {
+      "tag": "fact"
+    },
+    "format": {
+      "tag": "fact",
+      "reason": "The words after 'is a' or 'was a' in the first sentence of the lead."
+    },
+    "childrens": {
+      "tag": "calculated",
+      "method": "A word in the page's own Wikipedia categories, genres, format or channel."
+    },
+    "animated": {
+      "tag": "calculated",
+      "method": "A word in the page's own Wikipedia categories, genres, format or channel."
+    },
+    "elsewhere_first": {
+      "tag": "calculated",
+      "method": "True when the infobox lists a network outside this pool before ours: a co-production, or a show that moved here."
+    },
+    "non_english": {
+      "tag": "calculated",
+      "method": "True when the infobox names languages and English is not one of them."
+    },
+    "premise_text": {
+      "tag": "fact"
+    },
+    "opening_text": {
+      "tag": "fact",
+      "reason": "Copied from the page; which sentences, and where the first is cut, is decided by the word rules in scripts/pool/b/parse.py."
+    },
+    "premise_from": {
+      "tag": "calculated",
+      "method": "Recorded by scripts/pool/b while copying the text."
+    },
+    "premise_words": {
+      "tag": "calculated",
+      "method": "Recorded by scripts/pool/b while copying the text."
+    },
+    "opening_parts": {
+      "tag": "calculated",
+      "method": "Recorded by scripts/pool/b while copying the text."
+    },
+    "opening_words": {
+      "tag": "calculated",
+      "method": "Recorded by scripts/pool/b while copying the text."
+    },
+    "opening_about": {
+      "tag": "calculated",
+      "method": "Recorded by scripts/pool/b while copying the text."
+    },
+    "opening_leaks": {
+      "tag": "calculated",
+      "method": "Recorded by scripts/pool/b while copying the text."
+    },
+    "lineage": {
+      "tag": "fact",
+      "reason": "Only links the infobox or lead states, or a footnoted 'inspired by' further down; each entry carries the words that state it."
+    },
+    "related": {
+      "tag": "fact",
+      "reason": "Infobox 'related' and 'followed by': Wikipedia gives no direction, so these are not parents."
+    },
+    "lineage_categories": {
+      "tag": "fact",
+      "reason": "The page's own categories about where the show came from."
+    },
+    "parent_named_in": {
+      "tag": "calculated",
+      "method": "A title from lineage appears in that text. Mask it before testing a parent finder."
+    }
+  },
+  "parent_named_in": [
+    "opening_text"
+  ]
+}

@@ -1,0 +1,223 @@
+{
+  "id": "star-wars-tales",
+  "title": "Star Wars Tales",
+  "network": "disney-plus",
+  "networks": [
+    "Disney+"
+  ],
+  "elsewhere_first": false,
+  "first_release": "2022-10-26",
+  "last_release": "2025-05-04",
+  "running": false,
+  "seasons": 3,
+  "episodes": 18,
+  "genres": [
+    "Action-adventure",
+    "Anthology",
+    "Science fiction"
+  ],
+  "format": "collection of American animated anthology television series",
+  "short_description": "Group of American animated television series",
+  "country": [
+    "United States"
+  ],
+  "language": [
+    "English"
+  ],
+  "childrens": false,
+  "animated": true,
+  "non_english": false,
+  "wikipedia_url": "https://en.wikipedia.org/wiki/Star_Wars_Tales_(TV_anthology)",
+  "premise_text": "Tales of the Jedi tells short stories featuring Jedi from the Star Wars prequel trilogy era. Its six episodes are split into two \"paths\": the first following Ahsoka Tano across various points in her life, and the other depicting a young Count Dooku before his fall to the dark side of the Force. The second installment, Tales of the Empire, is set in different eras of the Star Wars timeline, with one path following a young Morgan Elsbeth and the other following former Jedi Barriss Offee. The third installment, Tales of the Underworld, is focused on bounty hunters. One story follows Asajj Ventress on the run with a new ally, and the other follows Cad Bane as he confronts an old friend who is on the other side of the law.",
+  "premise_from": "section: premise",
+  "premise_words": 131,
+  "opening_text": "Tales, also known as Star Wars Tales, is a collection of American animated anthology television series created by Dave Filoni for the\nHe revealed the first official details in May 2022.\nIt explores Jedi from the prequel trilogy era and follows two \"paths\", one focused on Ahsoka Tano (voiced by Ashley Eckstein) and the other on Count Dooku (voiced by Corey Burton).\nIt explores characters related to the Galactic Empire and is again split into two arcs: one follows Morgan Elsbeth (voiced by Diana Lee Inosanto) and the other follows former Jedi Barriss Offee (voiced by Meredith Salenger).",
+  "opening_parts": [
+    {
+      "source": "lead",
+      "words": 22,
+      "cut": true
+    },
+    {
+      "source": "lead",
+      "words": 9,
+      "cut": false
+    },
+    {
+      "source": "lead",
+      "words": 31,
+      "cut": false
+    },
+    {
+      "source": "lead",
+      "words": 36,
+      "cut": false
+    }
+  ],
+  "opening_words": 98,
+  "opening_about": true,
+  "opening_leaks": [],
+  "lineage": [
+    {
+      "kind": "based_on",
+      "title": "Star Wars",
+      "wikipedia_url": null,
+      "by": [
+        "George Lucas"
+      ],
+      "target_type": null,
+      "target_description": null,
+      "title_from": null,
+      "stated": "Star Wars by George Lucas",
+      "sentence": null,
+      "where": [
+        "infobox"
+      ],
+      "sourced": false,
+      "pool_id": null,
+      "target_is_show": false
+    }
+  ],
+  "related": [
+    {
+      "title": "Star Wars: The Clone Wars",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Star_Wars:_The_Clone_Wars",
+      "target_description": "2008 American TV series",
+      "note": null,
+      "field": "related",
+      "stated": "Star Wars: The Clone Wars",
+      "pool_id": null
+    }
+  ],
+  "lineage_categories": [
+    "Animated television shows based on films"
+  ],
+  "page": {
+    "title": "Star Wars Tales (TV anthology)",
+    "url": "https://en.wikipedia.org/w/index.php?oldid=1386001835",
+    "revid": 1386001835,
+    "revised": "2026-11-16T09:20:57Z",
+    "fetched": "2026-12-30",
+    "dump": "2026-12-01"
+  },
+  "licence": "CC BY-SA 4.0, by the contributors to the Wikipedia page listed",
+  "changes": "Markup, links and footnotes removed. Wording unchanged. Whole sentences, except where opening_parts says a sentence was cut short.",
+  "evidence": {
+    "page": {
+      "tag": "fact",
+      "source": "https://en.wikipedia.org/w/index.php?oldid=1386001835",
+      "date": "2026-12-30",
+      "reason": "The source of every field tagged fact, unless it names another."
+    },
+    "title": {
+      "tag": "fact"
+    },
+    "wikipedia_url": {
+      "tag": "fact"
+    },
+    "networks": {
+      "tag": "fact"
+    },
+    "network": {
+      "tag": "fact"
+    },
+    "seasons": {
+      "tag": "fact"
+    },
+    "episodes": {
+      "tag": "fact"
+    },
+    "genres": {
+      "tag": "fact"
+    },
+    "running": {
+      "tag": "fact"
+    },
+    "country": {
+      "tag": "fact"
+    },
+    "language": {
+      "tag": "fact"
+    },
+    "short_description": {
+      "tag": "fact"
+    },
+    "first_release": {
+      "tag": "fact"
+    },
+    "last_release": {
+      "tag": "fact"
+    },
+    "format": {
+      "tag": "fact",
+      "reason": "The words after 'is a' or 'was a' in the first sentence of the lead."
+    },
+    "childrens": {
+      "tag": "calculated",
+      "method": "A word in the page's own Wikipedia categories, genres, format or channel."
+    },
+    "animated": {
+      "tag": "calculated",
+      "method": "A word in the page's own Wikipedia categories, genres, format or channel."
+    },
+    "elsewhere_first": {
+      "tag": "calculated",
+      "method": "True when the infobox lists a network outside this pool before ours: a co-production, or a show that moved here."
+    },
+    "non_english": {
+      "tag": "calculated",
+      "method": "True when the infobox names languages and English is not one of them."
+    },
+    "premise_text": {
+      "tag": "fact"
+    },
+    "opening_text": {
+      "tag": "fact",
+      "reason": "Copied from the page; which sentences, and where the first is cut, is decided by the word rules in scripts/pool/b/parse.py."
+    },
+    "premise_from": {
+      "tag": "calculated",
+      "method": "Recorded by scripts/pool/b while copying the text."
+    },
+    "premise_words": {
+      "tag": "calculated",
+      "method": "Recorded by scripts/pool/b while copying the text."
+    },
+    "opening_parts": {
+      "tag": "calculated",
+      "method": "Recorded by scripts/pool/b while copying the text."
+    },
+    "opening_words": {
+      "tag": "calculated",
+      "method": "Recorded by scripts/pool/b while copying the text."
+    },
+    "opening_about": {
+      "tag": "calculated",
+      "method": "Recorded by scripts/pool/b while copying the text."
+    },
+    "opening_leaks": {
+      "tag": "calculated",
+      "method": "Recorded by scripts/pool/b while copying the text."
+    },
+    "lineage": {
+      "tag": "fact",
+      "reason": "Only links the infobox or lead states, or a footnoted 'inspired by' further down; each entry carries the words that state it."
+    },
+    "related": {
+      "tag": "fact",
+      "reason": "Infobox 'related' and 'followed by': Wikipedia gives no direction, so these are not parents."
+    },
+    "lineage_categories": {
+      "tag": "fact",
+      "reason": "The page's own categories about where the show came from."
+    },
+    "parent_named_in": {
+      "tag": "calculated",
+      "method": "A title from lineage appears in that text. Mask it before testing a parent finder."
+    }
+  },
+  "parent_named_in": [
+    "opening_text",
+    "premise_text"
+  ]
+}

@@ -1,0 +1,207 @@
+{
+  "id": "punky-brewster-2021",
+  "title": "Punky Brewster",
+  "network": "peacock",
+  "networks": [
+    "Peacock"
+  ],
+  "elsewhere_first": false,
+  "first_release": "2021-02-25",
+  "last_release": "2021",
+  "running": false,
+  "seasons": 1,
+  "episodes": 10,
+  "genres": [
+    "Sitcom"
+  ],
+  "format": "American television sitcom",
+  "short_description": "American television sitcom",
+  "country": [
+    "United States"
+  ],
+  "language": [
+    "English"
+  ],
+  "childrens": true,
+  "animated": false,
+  "non_english": false,
+  "wikipedia_url": "https://en.wikipedia.org/wiki/Punky_Brewster_(2021_TV_series)",
+  "premise_text": "Punky Brewster is now a divorced mother raising three children: her teenage biological daughter Hannah, and her two adopted sons, Diego and Daniel. She lives in the same Chicago apartment where she grew up with her foster (later adoptive) father, Henry Warnimont, and even works as a photographer, just like he did. She encounters a girl at Fenster Hall named Izzy, who, like Punky, was abandoned by her mother. Punky is still best friends with Cherie, who works at Fenster and arranges to have Izzy live with a foster family, but after seeing the similarities in Izzy compared to when she was her age, Punky decides to take her in and raise her with her three children. Punky also has an on-off relationship with her ex-husband Travis and discovers that the mother who abandoned her in the grocery store as a child is still alive and has been looking for her for years.",
+  "premise_from": "section: premise",
+  "premise_words": 153,
+  "opening_text": "Punky Brewster is an American television sitcom\nPunky Brewster is now a divorced mother raising three children: her teenage biological daughter Hannah, and her two adopted sons, Diego and Daniel.\nShe lives in the same Chicago apartment where she grew up with her foster (later adoptive) father, Henry Warnimont, and even works as a photographer, just like he did.\nShe encounters a girl at Fenster Hall named Izzy, who, like Punky, was abandoned by her mother.",
+  "opening_parts": [
+    {
+      "source": "lead",
+      "words": 7,
+      "cut": true
+    },
+    {
+      "source": "section: premise",
+      "words": 23,
+      "cut": false
+    },
+    {
+      "source": "section: premise",
+      "words": 29,
+      "cut": false
+    },
+    {
+      "source": "section: premise",
+      "words": 17,
+      "cut": false
+    }
+  ],
+  "opening_words": 76,
+  "opening_about": true,
+  "opening_leaks": [],
+  "lineage": [
+    {
+      "kind": "sequel_to",
+      "title": "Punky Brewster",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Punky_Brewster",
+      "by": null,
+      "target_type": "show",
+      "target_description": "American sitcom television series (1984–1988)",
+      "title_from": null,
+      "stated": "sequel to the show of the same title",
+      "sentence": "Developed by Steve Armogida and Jim Armogida, it is a legacy sequel to the show of the same title created by David W. Duclon (who returned to serve as an executive producer) and stars Soleil Moon Frye and Cherie Johnson, with Quinn Copeland, Noah Cottrell, Oliver De Los Santos, Lauren Lindsey Donzis and Freddie Prinze Jr. In August 2021, the series was canceled after one season.",
+      "where": [
+        "lead"
+      ],
+      "sourced": true,
+      "pool_id": "_targets/punky-brewster",
+      "target_is_show": true
+    }
+  ],
+  "related": [],
+  "lineage_categories": [
+    "American sequel television series"
+  ],
+  "page": {
+    "title": "Punky Brewster (2021 TV series)",
+    "url": "https://en.wikipedia.org/w/index.php?oldid=1387245360",
+    "revid": 1387245360,
+    "revised": "2026-11-23T03:53:18Z",
+    "fetched": "2026-12-30",
+    "dump": "2026-12-01"
+  },
+  "licence": "CC BY-SA 4.0, by the contributors to the Wikipedia page listed",
+  "changes": "Markup, links and footnotes removed. Wording unchanged. Whole sentences, except where opening_parts says a sentence was cut short.",
+  "evidence": {
+    "page": {
+      "tag": "fact",
+      "source": "https://en.wikipedia.org/w/index.php?oldid=1387245360",
+      "date": "2026-12-30",
+      "reason": "The source of every field tagged fact, unless it names another."
+    },
+    "title": {
+      "tag": "fact"
+    },
+    "wikipedia_url": {
+      "tag": "fact"
+    },
+    "networks": {
+      "tag": "fact"
+    },
+    "network": {
+      "tag": "fact"
+    },
+    "seasons": {
+      "tag": "fact"
+    },
+    "episodes": {
+      "tag": "fact"
+    },
+    "genres": {
+      "tag": "fact"
+    },
+    "running": {
+      "tag": "fact"
+    },
+    "country": {
+      "tag": "fact"
+    },
+    "language": {
+      "tag": "fact"
+    },
+    "short_description": {
+      "tag": "fact"
+    },
+    "first_release": {
+      "tag": "fact"
+    },
+    "last_release": {
+      "tag": "fact",
+      "reason": "Year only, from the page's 'endings' category."
+    },
+    "format": {
+      "tag": "fact",
+      "reason": "The words after 'is a' or 'was a' in the first sentence of the lead."
+    },
+    "childrens": {
+      "tag": "calculated",
+      "method": "A word in the page's own Wikipedia categories, genres, format or channel."
+    },
+    "animated": {
+      "tag": "calculated",
+      "method": "A word in the page's own Wikipedia categories, genres, format or channel."
+    },
+    "elsewhere_first": {
+      "tag": "calculated",
+      "method": "True when the infobox lists a network outside this pool before ours: a co-production, or a show that moved here."
+    },
+    "non_english": {
+      "tag": "calculated",
+      "method": "True when the infobox names languages and English is not one of them."
+    },
+    "premise_text": {
+      "tag": "fact"
+    },
+    "opening_text": {
+      "tag": "fact",
+      "reason": "Copied from the page; which sentences, and where the first is cut, is decided by the word rules in scripts/pool/b/parse.py."
+    },
+    "premise_from": {
+      "tag": "calculated",
+      "method": "Recorded by scripts/pool/b while copying the text."
+    },
+    "premise_words": {
+      "tag": "calculated",
+      "method": "Recorded by scripts/pool/b while copying the text."
+    },
+    "opening_parts": {
+      "tag": "calculated",
+      "method": "Recorded by scripts/pool/b while copying the text."
+    },
+    "opening_words": {
+      "tag": "calculated",
+      "method": "Recorded by scripts/pool/b while copying the text."
+    },
+    "opening_about": {
+      "tag": "calculated",
+      "method": "Recorded by scripts/pool/b while copying the text."
+    },
+    "opening_leaks": {
+      "tag": "calculated",
+      "method": "Recorded by scripts/pool/b while copying the text."
+    },
+    "lineage": {
+      "tag": "fact",
+      "reason": "Only links the infobox or lead states, or a footnoted 'inspired by' further down; each entry carries the words that state it."
+    },
+    "related": {
+      "tag": "fact",
+      "reason": "Infobox 'related' and 'followed by': Wikipedia gives no direction, so these are not parents."
+    },
+    "lineage_categories": {
+      "tag": "fact",
+      "reason": "The page's own categories about where the show came from."
+    },
+    "parent_named_in": {
+      "tag": "calculated",
+      "method": "A title from lineage appears in that text. Mask it before testing a parent finder."
+    }
+  },
+  "parent_named_in": []
+}

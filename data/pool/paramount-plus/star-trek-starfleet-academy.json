@@ -1,0 +1,221 @@
+{
+  "id": "star-trek-starfleet-academy",
+  "title": "Star Trek: Starfleet Academy",
+  "network": "paramount-plus",
+  "networks": [
+    "Paramount+"
+  ],
+  "elsewhere_first": false,
+  "first_release": "2026-01-15",
+  "last_release": null,
+  "running": true,
+  "seasons": 1,
+  "episodes": 10,
+  "genres": [
+    "Drama",
+    "Science fiction"
+  ],
+  "format": "American television series",
+  "short_description": "American science fiction television series",
+  "country": [
+    "United States"
+  ],
+  "language": [
+    "English"
+  ],
+  "childrens": false,
+  "animated": false,
+  "non_english": false,
+  "wikipedia_url": "https://en.wikipedia.org/wiki/Star_Trek:_Starfleet_Academy",
+  "premise_text": "The series is set in the 32nd century, the far-future of the Star Trek franchise where Starfleet and the United Federation of Planets are recovering from a cataclysmic event, as depicted in Star Trek: Discovery (2017–2024). Starfleet Academy follows the first new class of Starfleet cadets in over a century as they come of age and train to be officers. They are taught aboard the USS Athena, a starship that docks at the Starfleet Academy campus in San Francisco but can also be deployed with the rest of the fleet.",
+  "premise_from": "section: premise",
+  "premise_words": 90,
+  "opening_text": "Star Trek: Starfleet Academy is an American television series created by Gaia Violo for the\nSandro Rosta, Karim Diané, Kerrice Brooks, George Hawkins, and Bella Shepard portray Starfleet Academy cadets, starring alongside Holly Hunter and Zoë Steiner, as well as Tig Notaro and Oded Fehr, who are reprising their roles from Discovery, and Robert Picardo returning as the character of the Doctor from Star Trek: Voyager.",
+  "opening_parts": [
+    {
+      "source": "lead",
+      "words": 15,
+      "cut": true
+    },
+    {
+      "source": "lead",
+      "words": 51,
+      "cut": false
+    }
+  ],
+  "opening_words": 66,
+  "opening_about": true,
+  "opening_leaks": [],
+  "lineage": [
+    {
+      "kind": "based_on",
+      "title": "Star Trek",
+      "wikipedia_url": null,
+      "by": [
+        "Gene Roddenberry"
+      ],
+      "target_type": null,
+      "target_description": null,
+      "title_from": null,
+      "stated": "Star Trek by Gene Roddenberry",
+      "sentence": null,
+      "where": [
+        "infobox"
+      ],
+      "sourced": false,
+      "pool_id": null,
+      "target_is_show": false
+    }
+  ],
+  "related": [
+    {
+      "title": "Star Trek",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/List_of_Star_Trek_television_series",
+      "target_description": "none",
+      "note": null,
+      "field": "related",
+      "stated": "Star Trek TV series",
+      "pool_id": null
+    },
+    {
+      "title": "Star Trek: Discovery",
+      "wikipedia_url": null,
+      "target_description": null,
+      "note": null,
+      "field": "related",
+      "stated": "Star Trek: Discovery",
+      "pool_id": null
+    }
+  ],
+  "lineage_categories": [
+    "Television shows based on works by Gene Roddenberry"
+  ],
+  "page": {
+    "title": "Star Trek: Starfleet Academy",
+    "url": "https://en.wikipedia.org/w/index.php?oldid=1387252740",
+    "revid": 1387252740,
+    "revised": "2026-11-23T04:35:20Z",
+    "fetched": "2026-12-30",
+    "dump": "2026-12-01"
+  },
+  "licence": "CC BY-SA 4.0, by the contributors to the Wikipedia page listed",
+  "changes": "Markup, links and footnotes removed. Wording unchanged. Whole sentences, except where opening_parts says a sentence was cut short.",
+  "evidence": {
+    "page": {
+      "tag": "fact",
+      "source": "https://en.wikipedia.org/w/index.php?oldid=1387252740",
+      "date": "2026-12-30",
+      "reason": "The source of every field tagged fact, unless it names another."
+    },
+    "title": {
+      "tag": "fact"
+    },
+    "wikipedia_url": {
+      "tag": "fact"
+    },
+    "networks": {
+      "tag": "fact"
+    },
+    "network": {
+      "tag": "fact"
+    },
+    "seasons": {
+      "tag": "fact"
+    },
+    "episodes": {
+      "tag": "fact"
+    },
+    "genres": {
+      "tag": "fact"
+    },
+    "running": {
+      "tag": "fact"
+    },
+    "country": {
+      "tag": "fact"
+    },
+    "language": {
+      "tag": "fact"
+    },
+    "short_description": {
+      "tag": "fact"
+    },
+    "first_release": {
+      "tag": "fact"
+    },
+    "last_release": {
+      "tag": "fact"
+    },
+    "format": {
+      "tag": "fact",
+      "reason": "The words after 'is a' or 'was a' in the first sentence of the lead."
+    },
+    "childrens": {
+      "tag": "calculated",
+      "method": "A word in the page's own Wikipedia categories, genres, format or channel."
+    },
+    "animated": {
+      "tag": "calculated",
+      "method": "A word in the page's own Wikipedia categories, genres, format or channel."
+    },
+    "elsewhere_first": {
+      "tag": "calculated",
+      "method": "True when the infobox lists a network outside this pool before ours: a co-production, or a show that moved here."
+    },
+    "non_english": {
+      "tag": "calculated",
+      "method": "True when the infobox names languages and English is not one of them."
+    },
+    "premise_text": {
+      "tag": "fact"
+    },
+    "opening_text": {
+      "tag": "fact",
+      "reason": "Copied from the page; which sentences, and where the first is cut, is decided by the word rules in scripts/pool/b/parse.py."
+    },
+    "premise_from": {
+      "tag": "calculated",
+      "method": "Recorded by scripts/pool/b while copying the text."
+    },
+    "premise_words": {
+      "tag": "calculated",
+      "method": "Recorded by scripts/pool/b while copying the text."
+    },
+    "opening_parts": {
+      "tag": "calculated",
+      "method": "Recorded by scripts/pool/b while copying the text."
+    },
+    "opening_words": {
+      "tag": "calculated",
+      "method": "Recorded by scripts/pool/b while copying the text."
+    },
+    "opening_about": {
+      "tag": "calculated",
+      "method": "Recorded by scripts/pool/b while copying the text."
+    },
+    "opening_leaks": {
+      "tag": "calculated",
+      "method": "Recorded by scripts/pool/b while copying the text."
+    },
+    "lineage": {
+      "tag": "fact",
+      "reason": "Only links the infobox or lead states, or a footnoted 'inspired by' further down; each entry carries the words that state it."
+    },
+    "related": {
+      "tag": "fact",
+      "reason": "Infobox 'related' and 'followed by': Wikipedia gives no direction, so these are not parents."
+    },
+    "lineage_categories": {
+      "tag": "fact",
+      "reason": "The page's own categories about where the show came from."
+    },
+    "parent_named_in": {
+      "tag": "calculated",
+      "method": "A title from lineage appears in that text. Mask it before testing a parent finder."
+    }
+  },
+  "parent_named_in": [
+    "opening_text",
+    "premise_text"
+  ]
+}

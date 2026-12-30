@@ -1,0 +1,223 @@
+{
+  "id": "the-lost-symbol",
+  "title": "The Lost Symbol",
+  "network": "peacock",
+  "networks": [
+    "Peacock"
+  ],
+  "elsewhere_first": false,
+  "first_release": "2021-09-16",
+  "last_release": "2021-11-18",
+  "running": false,
+  "seasons": 1,
+  "episodes": 10,
+  "genres": [
+    "Action adventure",
+    "Mystery",
+    "Thriller"
+  ],
+  "format": "American action adventure mystery thriller television series",
+  "short_description": "American action-adventure television series",
+  "country": [
+    "United States"
+  ],
+  "language": [
+    "English"
+  ],
+  "childrens": false,
+  "animated": false,
+  "non_english": false,
+  "wikipedia_url": "https://en.wikipedia.org/wiki/The_Lost_Symbol_(TV_series)",
+  "premise_text": "A young Robert Langdon is recruited by the CIA to help solve a number of deadly puzzles when his mentor goes missing.",
+  "premise_from": "section: plot",
+  "premise_words": 22,
+  "opening_text": "Dan Brown's The Lost Symbol, or simply The Lost Symbol, is an American action adventure mystery thriller television series based on the 2009 novel The Lost Symbol by Dan Brown.\nThe series is a prequel to the Robert Langdon film series and features Ashley Zukerman as symbologist Robert Langdon.",
+  "opening_parts": [
+    {
+      "source": "lead",
+      "words": 30,
+      "cut": false
+    },
+    {
+      "source": "lead",
+      "words": 19,
+      "cut": false
+    }
+  ],
+  "opening_words": 49,
+  "opening_about": true,
+  "opening_leaks": [],
+  "lineage": [
+    {
+      "kind": "based_on",
+      "title": "The Lost Symbol",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/The_Lost_Symbol",
+      "by": [
+        "Dan Brown"
+      ],
+      "target_type": "novel",
+      "target_description": "2009 novel by Dan Brown",
+      "title_from": null,
+      "stated": "The Lost Symbol by Dan Brown",
+      "sentence": "Dan Brown's The Lost Symbol, or simply The Lost Symbol, is an American action adventure mystery thriller television series based on the 2009 novel The Lost Symbol by Dan Brown.",
+      "where": [
+        "infobox",
+        "lead"
+      ],
+      "sourced": false,
+      "pool_id": null,
+      "target_is_show": false
+    },
+    {
+      "kind": "prequel_to",
+      "title": "Robert Langdon",
+      "wikipedia_url": null,
+      "by": null,
+      "target_type": "series",
+      "target_description": null,
+      "title_from": null,
+      "stated": "prequel to the Robert Langdon",
+      "sentence": "The series is a prequel to the Robert Langdon film series and features Ashley Zukerman as symbologist Robert Langdon.",
+      "where": [
+        "lead"
+      ],
+      "sourced": false,
+      "pool_id": null,
+      "target_is_show": false
+    }
+  ],
+  "related": [],
+  "lineage_categories": [
+    "American prequel television series",
+    "Robert Langdon (franchise)",
+    "Television shows based on American novels"
+  ],
+  "page": {
+    "title": "The Lost Symbol (TV series)",
+    "url": "https://en.wikipedia.org/w/index.php?oldid=1387232338",
+    "revid": 1387232338,
+    "revised": "2026-11-23T02:46:51Z",
+    "fetched": "2026-12-30",
+    "dump": "2026-12-01"
+  },
+  "licence": "CC BY-SA 4.0, by the contributors to the Wikipedia page listed",
+  "changes": "Markup, links and footnotes removed. Wording unchanged. Whole sentences, except where opening_parts says a sentence was cut short.",
+  "evidence": {
+    "page": {
+      "tag": "fact",
+      "source": "https://en.wikipedia.org/w/index.php?oldid=1387232338",
+      "date": "2026-12-30",
+      "reason": "The source of every field tagged fact, unless it names another."
+    },
+    "title": {
+      "tag": "fact"
+    },
+    "wikipedia_url": {
+      "tag": "fact"
+    },
+    "networks": {
+      "tag": "fact"
+    },
+    "network": {
+      "tag": "fact"
+    },
+    "seasons": {
+      "tag": "fact"
+    },
+    "episodes": {
+      "tag": "fact"
+    },
+    "genres": {
+      "tag": "fact"
+    },
+    "running": {
+      "tag": "fact"
+    },
+    "country": {
+      "tag": "fact"
+    },
+    "language": {
+      "tag": "fact"
+    },
+    "short_description": {
+      "tag": "fact"
+    },
+    "first_release": {
+      "tag": "fact"
+    },
+    "last_release": {
+      "tag": "fact"
+    },
+    "format": {
+      "tag": "fact",
+      "reason": "The words after 'is a' or 'was a' in the first sentence of the lead."
+    },
+    "childrens": {
+      "tag": "calculated",
+      "method": "A word in the page's own Wikipedia categories, genres, format or channel."
+    },
+    "animated": {
+      "tag": "calculated",
+      "method": "A word in the page's own Wikipedia categories, genres, format or channel."
+    },
+    "elsewhere_first": {
+      "tag": "calculated",
+      "method": "True when the infobox lists a network outside this pool before ours: a co-production, or a show that moved here."
+    },
+    "non_english": {
+      "tag": "calculated",
+      "method": "True when the infobox names languages and English is not one of them."
+    },
+    "premise_text": {
+      "tag": "fact"
+    },
+    "opening_text": {
+      "tag": "fact",
+      "reason": "Copied from the page; which sentences, and where the first is cut, is decided by the word rules in scripts/pool/b/parse.py."
+    },
+    "premise_from": {
+      "tag": "calculated",
+      "method": "Recorded by scripts/pool/b while copying the text."
+    },
+    "premise_words": {
+      "tag": "calculated",
+      "method": "Recorded by scripts/pool/b while copying the text."
+    },
+    "opening_parts": {
+      "tag": "calculated",
+      "method": "Recorded by scripts/pool/b while copying the text."
+    },
+    "opening_words": {
+      "tag": "calculated",
+      "method": "Recorded by scripts/pool/b while copying the text."
+    },
+    "opening_about": {
+      "tag": "calculated",
+      "method": "Recorded by scripts/pool/b while copying the text."
+    },
+    "opening_leaks": {
+      "tag": "calculated",
+      "method": "Recorded by scripts/pool/b while copying the text."
+    },
+    "lineage": {
+      "tag": "fact",
+      "reason": "Only links the infobox or lead states, or a footnoted 'inspired by' further down; each entry carries the words that state it."
+    },
+    "related": {
+      "tag": "fact",
+      "reason": "Infobox 'related' and 'followed by': Wikipedia gives no direction, so these are not parents."
+    },
+    "lineage_categories": {
+      "tag": "fact",
+      "reason": "The page's own categories about where the show came from."
+    },
+    "parent_named_in": {
+      "tag": "calculated",
+      "method": "A title from lineage appears in that text. Mask it before testing a parent finder."
+    }
+  },
+  "parent_named_in": [
+    "opening_text",
+    "premise_text"
+  ]
+}
