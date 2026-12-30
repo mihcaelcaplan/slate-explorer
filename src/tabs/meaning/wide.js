@@ -150,7 +150,7 @@ export function mount(el, ctx) {
   }
   function mythCard(my) {
     const r = my.regions[region], t = r?.myths[tale], link = m => h('a', { href: m.url, target: '_blank', rel: 'noopener' }, m.title);
-    if (!r) return [h('h2', {}, 'Regions of myth'), h('p', {}, `${my.count} old stories in eight loose groups, each among the shows nearest to it. Tap one. `, tag(my.evidence)),
+    if (!r) return [h('h2', {}, 'Regions of myth'), h('p', {}, `${my.count} old stories in ${my.regions.length} loose groups, each among the shows nearest to it. Tap one. `, tag(my.evidence)),
       h('ul', {}, my.regions.map((x, j) => h('li', {}, h('button', { type: 'button', style: small, onclick: () => { region = j; tale = null; draw(); } }, x.name)))),
       h('p', { class: 'muted' }, 'Closeness in words, not proof that a show comes from a myth.')];
     return [h('h2', {}, r.name), h('p', {}, r.drives, ' ', tag(r.evidence)), t ? h('p', {}, link(t), ` (${t.tradition}): ${t.opening}`) : null,
