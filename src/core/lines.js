@@ -83,10 +83,10 @@ function poolLines(pool, x) {
   return [
     { label: 'Title', parts: [{ text: join(x.title, spanOf(x), seasonsOf(x)), ev: fact, strong: true }, { text: join(networkName(x.network), (x.genres || []).join(', ')) || 'network not recorded', ev: fact }] },
     { label: 'Opening', parts: [x.opening ? { text: x.opening, ev: fact } : none('no opening recorded')] },
-    { label: 'Nearest', parts: [n ? { text: pool.find(n.id).title, ev: { tag: 'calculated', method: `Closest text vector of ${pool.loaded().shows.length} shows, cosine ${n.score.toFixed(2)}.` } } : none('none')] },
+    { label: 'Nearest', parts: [n ? { text: pool.find(n.id).title, ev: { tag: 'calculated', method: `Closest of ${pool.loaded().shows.length} shows by text and shared genres, ${n.score.toFixed(2)} of 1.` } } : none('none')] },
   ];
 }
-const NETWORKS = { apple: 'Apple TV', hbo: 'HBO', syndication: 'Syndication', usa: 'USA', 'disney-plus': 'Disney+', 'paramount-plus': 'Paramount+', 'channel-4': 'Channel 4', 'the-cw': 'The CW', 'the-wb': 'The WB', 'comedy-central': 'Comedy Central' };
+const NETWORKS = { sky: 'Sky', hulu: 'Hulu', apple: 'Apple TV', hbo: 'HBO', syndication: 'Syndication', usa: 'USA', 'disney-plus': 'Disney+', 'paramount-plus': 'Paramount+', 'channel-4': 'Channel 4', 'the-cw': 'The CW', 'the-wb': 'The WB', 'comedy-central': 'Comedy Central' };
 export const networkName = n => NETWORKS[n] || (/^[a-z0-9]{2,4}$/.test(n || '') ? n.toUpperCase() : /^[a-z]/.test(n || '') ? n[0].toUpperCase() + n.slice(1) : n || '');
 
 function showLines(ctx, st, id) {
