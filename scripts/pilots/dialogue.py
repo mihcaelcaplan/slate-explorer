@@ -44,7 +44,7 @@ def gap(y, g, X, rng, n=5000):
 
 
 def main():
-    subs = {x["id"]: x for x in json.load(open(os.path.join(OUT, "subtitles.json")))["episodes"] if x["usable"]}; scripts = {x["id"]: x for x in json.load(open(os.path.join(OUT, "parse.json")))["scripts"]}
+    subs = {x["id"]: x for f in ("subtitles_api.json", "subtitles.json") if os.path.exists(os.path.join(OUT, f)) for x in json.load(open(os.path.join(OUT, f)))["episodes"] if x["usable"]}; scripts = {x["id"]: x for x in json.load(open(os.path.join(OUT, "parse.json")))["scripts"]}
     with cf.ProcessPoolExecutor(os.cpu_count() or 1) as ex: R = {(r["text_from"], r["id"]): r for r in ex.map(work, [("script", i) for i in scripts] + [("subtitles", i) for i in subs], chunksize=2)}
     both = [i for i in scripts if i in subs and R["script", i]["paths"] and R["subtitles", i]["paths"]]; cmp = {}
     for m in (0, 1):
