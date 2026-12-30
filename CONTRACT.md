@@ -148,3 +148,12 @@ export function mount(el, ctx) { /* draw */ return () => { /* clean up */ }; }
 
 The maps lane builds against this interface with a local stub until `lane/app` has pushed the real one; the app lane
 pushes `src/core` first for that reason.
+
+## Added after round one: unsupervised patterns
+
+- `data/corpus/<source>/`: text we did not write, many passages per show (first source: Wikipedia episode
+  summaries, with page revision, fetch date and licence). See `scripts/corpus/README.md`. `npm run corpus`.
+- `data/clusters/` and `public/data/clusters.json`: groups found across all passages without titles, platforms or
+  our labels, with the tests each group passed. See `scripts/clusters/README.md`. `npm run clusters`.
+- Tab `patterns` reads them. Group names are `judged`; shares and tests are `calculated`.
+- The hand-scored feelings in `data/feelings/` stay as the comparison.
