@@ -81,11 +81,11 @@ export function createStars(el, { label, onpick, onhover }) {
     if (has && drawn?.look !== look) {
       if (fly && !quick && drawn && sc.flat && sc.under?.length) { const z = v.zoom / drawn.zoom, [x, y] = project(...drawn.C); back.style.transformOrigin = '0 0'; back.style.transform = `translate(${x - (W / 2 + drawn.ox) * z}px, ${y - (H / 2 + drawn.oy) * z}px) scale(${z})`; }
       else if (!fly || quick || !drawn || now - drawn.t > 180) {
-        place(); fresh = true; back.style.transform = ''; gb.setTransform(dpr, 0, 0, dpr, 0, 0); gb.globalAlpha = 1; gb.clearRect(0, 0, W, H); if (th.bg) { gb.fillStyle = th.bg; gb.fillRect(0, 0, W, H); }
+        place(); fresh = inked = true; back.style.transform = ''; gb.setTransform(dpr, 0, 0, dpr, 0, 0); gb.globalAlpha = 1; gb.clearRect(0, 0, W, H); if (th.bg) { gb.fillStyle = th.bg; gb.fillRect(0, 0, W, H); }
         areas = (sc.under || []).flatMap(f => f(gb, { W, H, zoom: v.zoom, X, Y, K, visible, alive, project, gain: sc.gain ?? 1 }) || []); gb.setLineDash([]); if (!gl) dots2d(gb);
         drawn = { look, t: now, zoom: v.zoom, C: [...v.C], ox: v.ox, oy: v.oy };
       }
-    } else if (!has && drawn) { back.style.transform = ''; gb.setTransform(1, 0, 0, 1, 0, 0); gb.clearRect(0, 0, back.width, back.height); drawn = null; areas = []; }
+    } else if (!has && inked) { inked = false; back.style.transform = ''; gb.setTransform(1, 0, 0, 1, 0, 0); gb.clearRect(0, 0, back.width, back.height); drawn = null; areas = []; }
     gl?.render({ ...v, W, H, R: scale(), asp: wide(), flat: sc.flat, year, grow: G, dpr, glow: !!th.glow, mix: sc.other ? t_ : 0, fade: sc.fade ? sc.fade(v.zoom) : 1, gain: sc.bundled?.(v.zoom) ? 0 : sc.gain ?? 1, cut: Math.max(0, .62 - .26 * Math.log2(Math.max(.6, v.zoom)) - .5 * (sc.gain ?? 0)) });
 
     // In front: marks, own lines, shapes, names.
@@ -116,6 +116,7 @@ export function createStars(el, { label, onpick, onhover }) {
     for (const t of tags) { const s = of(t.i); t.box = [s[0] + t.dx - 3, s[1] + t.dy - 8, s[0] + t.dx + t.w + 3, s[1] + t.dy + 8]; if (alive(t.i)) stamp(g, t, s[0] + t.dx, s[1] + t.dy, ink, halo); }
   }
   const queue = () => { frame ||= requestAnimationFrame(paint); };
+  let inked = false;      // something stands on the sheet behind; only wiping it resets this
   let kept = false;      // a zoom is under way that must keep the held show in the frame
   function stir() { moving = true; clearTimeout(rest); rest = setTimeout(() => { if (fingers.size) return stir(); moving = false; if (kept && !glide) { kept = false; if (held != null) centre(held); } queue(); }, REST); queue(); }
 
