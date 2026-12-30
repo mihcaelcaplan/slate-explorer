@@ -49,10 +49,12 @@ export function mount(el, ctx) {
     return i => { const x = p.shows[i]; return (!of || map.tier[i] <= (of === '24' ? 0 : 1)) && (!net || x.network === net) && (!dec || Math.floor(x.year / 10) * 10 === dec) && (fam < 0 || (map.family[i] >> fam) & 1); };
   }
 
+  let byRank = null;
   function start() {
+    byRank = p.shows.map((_, i) => i).sort((a, b) => map.rank[a] - map.rank[b]);
     sky = createStars(stage, { label: 'Map of shows by meaning. Search and the lists below say the same in words.',
       onpick: q => {
-        if (q.i != null) return tooltip.pin('show', idOf(q.i));
+        if (q.i != null) { tooltip.pin('show', idOf(q.i)); return setTimeout(() => sky.reveal(q.i), 80); }      // once the card is up
         if (q.shape < myths.regions.length) { region = region === q.shape ? null : q.shape; tale = null; } else [region, tale] = singles[q.shape - myths.regions.length];
         draw();
       },
@@ -61,7 +63,7 @@ export function mount(el, ctx) {
 
     const search = h('input', { type: 'search', placeholder: 'Find a show', 'aria-label': 'Find a show', style: 'min-height:34px;padding:4px 8px;width:min(100%,220px)' }), hits = h('div');
     search.addEventListener('input', () => { word = search.value; found(); });
-    const open = i => { search.value = word = ''; found(); if (!store.get().sel.includes(idOf(i))) tooltip.pin('show', idOf(i)); if (!places[layerNow()]?.gone.has(i)) sky.goto(i); if (innerWidth < 760) stage.scrollIntoView({ block: 'start' }); };
+    const open = i => { search.value = word = ''; found(); if (!store.get().sel.includes(idOf(i))) tooltip.pin('show', idOf(i)); if (innerWidth < 760) stage.scrollIntoView({ block: 'start' }); if (!places[layerNow()]?.gone.has(i)) setTimeout(() => sky.goto(i), 80); };
     function found() {
       const q = plain(word), parts = q.split(' '); if (q.length < 2) return hits.replaceChildren();
       const rank = i => { const t = plain(name(i)); return t === q ? 0 : t.startsWith(q) ? 1 : t.includes(q) ? 2 : 3; };
@@ -80,12 +82,13 @@ export function mount(el, ctx) {
         picker('Layer', SPACES.filter(([l]) => l === 'whole' || map.layers.includes(l)), layerNow(), v => store.set({ layer: v })),
         picker('Colour by', CHOICES, f('by'), v => put('by', v)),
         h('button', { type: 'button', 'aria-pressed': String(store.get().flat), onclick: () => store.set({ flat: !store.get().flat }) }, store.get().flat ? 'Show in 3D' : 'Show flat'),
-        h('button', { type: 'button', onclick: () => sky.reset() }, 'Whole map'), tick('Years', 'time'), tick('Myths', 'myths'));
+        h('button', { type: 'button', onclick: () => sky.fit(p.shows.flatMap((_, i) => (now?.keep(i) ? [i] : []))) }, 'Reset view'), tick('Years', 'time'), tick('Myths', 'myths'));
       more.replaceChildren(h('details', { open: !folded, ontoggle: e => { folded = !e.target.open; } }, h('summary', {}, `Filters${set ? ` (${set} on)` : ''}`), h('div', { class: 'controls map-filters' },
         picker('Shows', [['', 'all'], ['24', 'only the 24'], ['two', 'Apple and HBO']], f('of'), v => put('of', v)),
         picker('Network', [['', 'all'], ...nets.map(([n, c]) => [n, `${networkName(n)} (${c})`])], f('net'), v => put('net', v)),
         picker('Decade', [['', 'all'], ...decs.map(([d, c]) => [d, `${d}s (${c})`])], f('decade'), v => put('decade', v)),
-        picker('Genre', [['', 'all'], ...fams.map(([g, c]) => [g, `${g} (${c})`])], f('genre'), v => put('genre', v)))));
+        picker('Genre', [['', 'all'], ...fams.map(([g, c]) => [g, `${g} (${c})`])], f('genre'), v => put('genre', v)),
+        tick('Keep the others faintly', 'rest'))));
     };
     stops.push(store.subscribe((_, ch) => { if (ch.some(k => ['sel', 'flat', 'filters', 'layer', 'year'].includes(k))) draw(); }), taste.subscribe(draw));
     if (tooltip.extend) stops.push(tooltip.extend(id => cardFor(row(id))));
@@ -151,7 +154,7 @@ export function mount(el, ctx) {
     const { st, layer, at, pic, dim, ax, keep, nearest, ev } = now, by = f('by'), y = yearNow(); yearBar(y);
     const sel = st.sel.map(row).filter(i => i != null), cur = sel.at(-1), lost = cur != null && at.gone.has(cur), liked = taste.list().map(id => p.index.get(id)).filter(i => i != null);
     const nbs = cur == null || lost ? [] : nearest([cur], 12), recs = liked.length ? nearest(liked, 20, taste.seen.list()) : [], kin = cur == null || lost ? [] : map.edges.filter(e => (e[0] === cur || e[1] === cur) && !at.gone.has(e[0]) && !at.gone.has(e[1]));
-    const shown = Uint8Array.from(p.shows, (_, i) => (keep(i) ? 1 : 0)); let total = 0; for (const v of shown) total += v;
+    const shown = Uint8Array.from(p.shows, (_, i) => (keep(i) ? 1 : 0)), pass = shown.slice(); let total = 0; for (const v of shown) total += v;
     for (const i of [...sel, ...kin.flatMap(e => e.slice(0, 2))]) if (!at.gone.has(i)) shown[i] = 1;
     const my = wantMyths(), lit = my && region != null ? my.regions[region].near.filter(i => shown[i]) : [];
     const middle = nearby => { const n = nearby.slice(0, 20).filter(i => !at.gone.has(i)); return Array.from({ length: dim }, (_, k) => n.reduce((a, i) => a + at[ax][i * dim + k], 0) / (1000 * at.radius[ax] * (n.length || 1))); };
@@ -164,13 +167,20 @@ export function mount(el, ctx) {
       const of = (t, r) => p.shows.flatMap((x, i) => (map.tier[i] === t && (!r || slateOf(x) === r) ? [i] : []));
       base = [{ color: POOL, size: 1.7, alpha: .5, points: of(2) }, ...slates.map(r => ({ color: r.color, size: 3, alpha: .75, points: of(1, r) })), ...slates.map(r => ({ color: r.color, size: 5.5, alpha: 1, points: of(0, r) }))];
     }
+    const more = total < 350 ? 1.6 : total < 1000 ? 1.25 : 1;      // fewer shows, larger and stronger dots
+    if (more > 1) base = base.map(q => (q.size < 3 ? { ...q, size: q.size * more, alpha: Math.min(1, q.alpha * more) } : q));
+    if (f('rest') === 'on' && total < p.shows.length) {      // what the filters leave out, still there but faint
+      const rest = p.shows.flatMap((_, i) => (pass[i] || at.gone.has(i) ? [] : [i])); base = [{ color: POOL, size: 1.4, alpha: .12, points: rest }, ...base.map(q => ({ ...q, points: q.points.filter(i => pass[i]) }))]; for (const i of rest) shown[i] = 1;
+    }
     if (y != null) base = [{ color: POOL, size: 1.4, alpha: .13, points: p.shows.flatMap((_, i) => (out(i) ? [] : [i])) }, ...base.map(q => ({ ...q, points: q.points.filter(out) }))];
     const paths = y == null ? [] : cur != null && p.shows[cur].network ? [trail(p.shows.flatMap((x, i) => (x.network === p.shows[cur].network ? [i] : [])), y, at, ax, dim, slateOf(p.shows[cur])?.color || LINE)]
       : slates.map(r => trail(p.shows.flatMap((x, i) => (map.tier[i] < 2 && slateOf(x) === r ? [i] : [])), y, at, ax, dim, r.color));
 
     const meets = ['engine', 'character_question', 'theme', 'story'].includes(layer) ? layer : null;      // the layers on which single myths sit among shows
     singles = my && meets ? my.regions.flatMap((r, k) => (region == null || region === k ? r.myths.flatMap((m, j) => (m.near[meets] ? [[k, j]] : [])) : [])) : [];
-    const short = innerWidth < 760 ? 26 : 60, cut = t => (t.length > short ? `${t.slice(0, short).replace(/ \S*$/, '')} …` : t), big = p.shows.flatMap((_, i) => (map.tier[i] === 0 && shown[i] && out(i) ? [i] : []));
+    const first = [...sel, ...kin.flatMap(e => e.slice(0, 2)), ...nbs, ...(my && region != null ? lit.slice(0, 12) : []), ...liked, ...recs], had = new Set();      // whose name comes first; then by how well known
+    const order = [...first, ...(my && region == null ? byRank.slice(24) : byRank)].filter(i => (pass[i] || first.includes(i)) && shown[i] && out(i) && !had.has(i) && had.add(i));
+    const short = innerWidth < 760 ? 26 : 60, cut = t => (t.length > short ? `${t.slice(0, short).replace(/ \S*$/, '')} …` : t);
     flowers.draw(flowered, by);
     sky.draw({ flat: st.flat, pos: at[ax], radius: at.radius[ax], shown, paths, onview: flowers.move,
       groups: [...base, { color: MYTH, size: 3.6, alpha: .85, points: lit }, { color: NEXT, size: 4, alpha: 1, points: recs }, { color: LIKE, size: 5.5, alpha: 1, points: liked }],
@@ -178,10 +188,7 @@ export function mount(el, ctx) {
       marks: lost ? [] : [...nbs.map(i => ({ i, ring: 6, width: 1, color: '#555' })), ...sel.filter(i => !at.gone.has(i)).map(i => ({ i, ring: by && map.tier[i] === 0 ? 17 : 9 }))],
       shapes: my ? [...my.regions.map((r, j) => ({ xyz: middle(r.near), color: MYTH, r: region == null || j === region ? 8 : 4, on: j === region, fill: j === region ? MYTH : '#fff', text: region == null || j === region ? cut(r.name) : '' })),
         ...singles.map(([r, j]) => ({ xyz: middle(my.regions[r].myths[j].near[meets]), color: MYTH, r: 3, on: r === region && j === tale }))] : [],
-      names: () => {
-        const first = [...kin.flatMap(e => e.slice(0, 2)), ...nbs.slice(0, 6), ...(cur == null ? [...lit.slice(0, 10), ...liked, ...recs.slice(0, 5), ...(my ? [] : big)] : [])], close = sky.zoomed() > 3 ? sky.inView().slice(-60) : [], seen = new Set(sel);
-        const off = i => (by && map.tier[i] === 0 ? 9 : 0); return [...sel.filter(i => !at.gone.has(i)).map(i => [i, name(i), true, off(i)]), ...[...first, ...close].filter(i => !seen.has(i) && seen.add(i)).map(i => [i, name(i), false, off(i)])];
-      } });
+labels: { order, name, bold: new Set(sel.filter(i => !at.gone.has(i))), off: i => (by && map.tier[i] === 0 ? 11 : 0) } });
 
     key.replaceChildren(legend([...(by ? feelingLegend(by) : [...slates.map(r => [swatch(r.color), `${r.name}: large if one of the 24`]), [swatch(POOL), 'other shows']]),
       liked.length ? [swatch(LIKE), 'liked; pale: the 20 nearest you have not marked'] : null, cur != null ? 'circles: nearest to the pinned show' : null, kin.length ? 'line: parent or child on Wikipedia; dashed: a guess' : null,

@@ -9,16 +9,12 @@ R = source.records(); T = {u: source.shown(d) for u, d in R.items()}; out, many,
 load = lambda f: json.load(open(os.path.join(source.ROOT, f)))
 done = {u for f in glob.glob(os.path.join(source.ROOT, "data/layers/*.json")) for d in [json.load(open(f))] if "shows" in d and "evidence" in d for u in d["shows"]}
 detailed = {os.path.basename(f)[:-5] for f in glob.glob(os.path.join(source.ROOT, "data/shows/*.json"))}
-parent = collections.Counter(e["parent"] for e in load("data/twists/graph.json")["edges"] if e.get("parent") and (e["how"] == "stated" or (e["how"] == "read" and (e.get("confidence") or 0) >= 1)))
-named = collections.Counter(q["title"] for p in load("data/reviews/parents.json")["pairs"] for q in p["parents"])
-twice = collections.Counter(d.get("title") for d in R.values()); roster = lambda d: d["_net"] in ("apple", "hbo")
+roster = lambda d: d["_net"] in ("apple", "hbo")
 asked = {t.strip() for l in open(os.path.join(source.HERE, 'well-known.txt')) if l[0] != '#' for t in l.split(';')}; bare = lambda t: re.sub(r'\s*\(.*?\)$', '', t)
 decade = lambda d: str(d.get("first_release") or "?")[:3]
 
 
-def known(u):
-    d = R[u]; s = d["seasons"] if isinstance(d.get("seasons"), int) else 1
-    return min(12, s) + 3 * min(5, parent[u]) + (3 * min(4, named[d["title"]]) if twice[d["title"]] == 1 else 0) + 2 * math.log2(1 + len((d.get("premise_text") or "").split()) / 60) + (4 if roster(d) else 0) + (30 if bare(d['title']) in asked else 0)
+score = source.known(R); known = score.get
 
 
 only = set(sys.argv[4].split(",")) if len(sys.argv) > 4 else None

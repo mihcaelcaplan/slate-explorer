@@ -1,6 +1,6 @@
 """What the writer of the layer texts is shown: a show's Wikipedia opening and premise, without its title and its credits.
 The writer never sees who made a show, so two shows by one maker cannot be written alike for that reason. Nothing here is committed output."""
-import collections, glob, json, os, re
+import collections, glob, json, math, os, re
 HERE = os.path.dirname(os.path.abspath(__file__)); ROOT = os.path.abspath(os.path.join(HERE, "..", ".."))
 NAME = r"[A-Z][\w'’-]+(?: (?:[A-Z]\.|de|van|von|of|[A-Z][\w'’-]+)){1,3}"
 CREDIT = re.compile(r"\b(?:created|written|co-created|devised|developed)(?:(?:,? and|,) (?:written|directed|produced|co-written|executive produced|developed|created))* by ((?:" + NAME + r")(?:(?:, and |, | and )" + NAME + r"){0,3})")
@@ -54,3 +54,16 @@ def _shown(d, most, drop):
         if n > most and out: break
         out.append(s)
     return " ".join(out)
+
+
+def known(R):
+    """How well known each show probably is, highest first: seasons run, being named as another show's parent by Wikipedia or critics, a long
+    page, the Apple or HBO roster, and the judged list well-known.txt. Used for the order of writing and for whose name the map shows first."""
+    load = lambda f: json.load(open(os.path.join(ROOT, f))); bare = lambda t: re.sub(r"\s*\(.*?\)$", "", t or "")
+    parent = collections.Counter(e["parent"] for e in load("data/twists/graph.json")["edges"] if e.get("parent") and (e["how"] == "stated" or (e["how"] == "read" and (e.get("confidence") or 0) >= 1)))
+    named = collections.Counter(q["title"] for p in load("data/reviews/parents.json")["pairs"] for q in p["parents"]); twice = collections.Counter(d.get("title") for d in R.values())
+    asked = {t.strip() for l in open(os.path.join(HERE, "well-known.txt")) if l[0] != "#" for t in l.split(";")}
+    def score(u):
+        d = R[u]; s = d["seasons"] if isinstance(d.get("seasons"), int) else 1
+        return min(12, s) + 3 * min(5, parent[u]) + (3 * min(4, named[d.get("title")]) if twice[d.get("title")] == 1 else 0) + 2 * math.log2(1 + len((d.get("premise_text") or "").split()) / 60) + (4 if d["_net"] in ("apple", "hbo") else 0) + (30 if bare(d.get("title")) in asked else 0)
+    return {u: score(u) for u in R}

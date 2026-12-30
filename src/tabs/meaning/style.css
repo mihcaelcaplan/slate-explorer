@@ -1,5 +1,7 @@
+.tab-meaning { --map-height: calc(100dvh - 330px); }
 .map-filters { margin: 4px 0; }
 @media (max-width: 760px) {
+  .tab-meaning { --map-height: 62dvh; }
   .map-filters { display: grid; grid-template-columns: 1fr 1fr; gap: 6px 8px; }
   .map-filters .picker { flex-direction: column; align-items: stretch; gap: 0; min-width: 0; } .map-filters select { max-width: 100%; }
 }
