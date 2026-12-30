@@ -28,8 +28,9 @@
       },
       "views_asked": true,
       "views_before": {
-        "monthly_mean": 19536,
-        "months": 12,
+        "monthly_mean": 15512,
+        "hours_sampled": 12,
+        "readers_counted": 255,
         "start": "2024-11-01",
         "end": "2025-11-01"
       },
@@ -49,10 +50,9 @@
           "reason": "Words from the page's first sentence as it stands today, so they may describe later fame."
         },
         "views_before": {
-          "tag": "fact",
-          "source": "https://wikimedia.org/api/rest_v1/",
-          "date": "2026-12-30",
-          "reason": "Mean monthly readers of the English page before the premiere."
+          "tag": "calculated",
+          "source": "https://dumps.wikimedia.org/other/pageviews/",
+          "method": "Readers of the English page in one sampled hour of each month of the year that ends two months before the premiere, times 730. An estimate, good for the wide bands only."
         },
         "kind": {
           "tag": "judged",
@@ -81,8 +81,9 @@
       },
       "views_asked": true,
       "views_before": {
-        "monthly_mean": 15406,
-        "months": 12,
+        "monthly_mean": 12167,
+        "hours_sampled": 12,
+        "readers_counted": 200,
         "start": "2024-11-01",
         "end": "2025-11-01"
       },
@@ -102,10 +103,9 @@
           "reason": "Words from the page's first sentence as it stands today, so they may describe later fame."
         },
         "views_before": {
-          "tag": "fact",
-          "source": "https://wikimedia.org/api/rest_v1/",
-          "date": "2026-12-30",
-          "reason": "Mean monthly readers of the English page before the premiere."
+          "tag": "calculated",
+          "source": "https://dumps.wikimedia.org/other/pageviews/",
+          "method": "Readers of the English page in one sampled hour of each month of the year that ends two months before the premiere, times 730. An estimate, good for the wide bands only."
         },
         "kind": {
           "tag": "judged",

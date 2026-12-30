@@ -123,7 +123,7 @@ def fame(x):
     v = x["views_before"]
     if v: return next(n for top, n in FAME if v["monthly_mean"] < top)
     if x["page"] is None: return "little known"
-    if x["views_asked"] and x["before"] and x["before"]["films"] + x["before"]["series"] <= 12: return "little known"      # no page under this title yet, and little work
+    if x["views_asked"] and x["before"] and x["before"]["films"] + x["before"]["series"] <= 30: return "little known"      # no reader in any sampled hour: no page yet. With more work than this the page may have been renamed
     return None
 
 
