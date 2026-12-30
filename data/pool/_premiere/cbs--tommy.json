@@ -1,0 +1,59 @@
+{
+  "id": "cbs--tommy",
+  "wikipedia_url": "https://en.wikipedia.org/wiki/Tommy_(TV_series)",
+  "pool_id": "cbs/tommy",
+  "first_release": "2020-02-06",
+  "seasons": 1,
+  "page_then": "article",
+  "as_of_premiere": true,
+  "revision": {
+    "revid": 938958708,
+    "date": "2020-02-03T12:45:25Z",
+    "when": "before",
+    "url": "https://en.wikipedia.org/w/index.php?oldid=938958708"
+  },
+  "premise_text": "The series centers around Abigail \"Tommy\" Thomas, played by Edie Falco, who becomes the first female Chief of Police for the LAPD.",
+  "premise_from": "section: premise",
+  "premise_words": 22,
+  "opening_text": "Tommy is an upcoming American drama television series created by Paul Attanasio\nThe series centers around Abigail \"Tommy\" Thomas, played by Edie Falco, who becomes the first female Chief of Police for the LAPD.",
+  "opening_parts": [
+    {
+      "source": "lead",
+      "words": 12,
+      "cut": true
+    },
+    {
+      "source": "section: premise",
+      "words": 22,
+      "cut": false
+    }
+  ],
+  "opening_words": 34,
+  "opening_leaks": [],
+  "page_words": 251,
+  "licence": "CC BY-SA 4.0, by the contributors to the Wikipedia page listed",
+  "changes": "Markup, links and footnotes removed. Wording unchanged. Whole sentences, except where opening_parts says a sentence was cut short.",
+  "evidence": {
+    "page": {
+      "tag": "fact",
+      "source": "https://en.wikipedia.org/w/index.php?oldid=938958708",
+      "date": "2026-12-30",
+      "reason": "The text as it stood at that revision."
+    },
+    "opening_text": {
+      "tag": "fact"
+    },
+    "premise_text": {
+      "tag": "fact"
+    },
+    "seasons": {
+      "tag": "fact",
+      "source": "https://en.wikipedia.org/wiki/Tommy_(TV_series)",
+      "reason": "From the pool record, as the page stands in December 2026."
+    },
+    "page_then": {
+      "tag": "calculated",
+      "method": "From the page's revision history. A page created later, or moved over from a draft, reads as 'no page yet'."
+    }
+  }
+}

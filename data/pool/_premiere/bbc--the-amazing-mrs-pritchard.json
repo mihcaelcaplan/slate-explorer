@@ -1,0 +1,59 @@
+{
+  "id": "bbc--the-amazing-mrs-pritchard",
+  "wikipedia_url": "https://en.wikipedia.org/wiki/The_Amazing_Mrs_Pritchard",
+  "pool_id": "bbc/the-amazing-mrs-pritchard",
+  "first_release": "2006-10-03",
+  "seasons": 1,
+  "page_then": "article",
+  "as_of_premiere": true,
+  "revision": {
+    "revid": 78891644,
+    "date": "2006-10-01T16:32:55Z",
+    "when": "before",
+    "url": "https://en.wikipedia.org/w/index.php?oldid=78891644"
+  },
+  "premise_text": "The plot revolves around supermarket manager Mrs Pritchard, who, angry with the state of British politics, stands for election as an independent candidate. When several significant politicians back her campaign, she gains national attention.",
+  "premise_from": "section: plot",
+  "premise_words": 34,
+  "opening_text": "The Amazing Mrs Pritchard is a British television programme produced by Kudos for BBC One.\nIt was written by Sally Wainwright (ShakespeaRe-Told: The Taming of the Shrew) and will star Jane Horrocks in the title role.",
+  "opening_parts": [
+    {
+      "source": "lead",
+      "words": 15,
+      "cut": false
+    },
+    {
+      "source": "lead",
+      "words": 21,
+      "cut": false
+    }
+  ],
+  "opening_words": 36,
+  "opening_leaks": [],
+  "page_words": 277,
+  "licence": "CC BY-SA 4.0, by the contributors to the Wikipedia page listed",
+  "changes": "Markup, links and footnotes removed. Wording unchanged. Whole sentences, except where opening_parts says a sentence was cut short.",
+  "evidence": {
+    "page": {
+      "tag": "fact",
+      "source": "https://en.wikipedia.org/w/index.php?oldid=78891644",
+      "date": "2026-12-30",
+      "reason": "The text as it stood at that revision."
+    },
+    "opening_text": {
+      "tag": "fact"
+    },
+    "premise_text": {
+      "tag": "fact"
+    },
+    "seasons": {
+      "tag": "fact",
+      "source": "https://en.wikipedia.org/wiki/The_Amazing_Mrs_Pritchard",
+      "reason": "From the pool record, as the page stands in December 2026."
+    },
+    "page_then": {
+      "tag": "calculated",
+      "method": "From the page's revision history. A page created later, or moved over from a draft, reads as 'no page yet'."
+    }
+  }
+}
