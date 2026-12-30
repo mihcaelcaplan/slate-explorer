@@ -21,6 +21,8 @@ KINDS = [("comedy", r"comed|sitcom|satir|parod"), ("crime", r"crime|police|detec
 load = lambda f: json.load(open(os.path.join(ROOT, f)))
 year = lambda v: int(str(v)[:4]) if re.match(r"\d{4}", str(v or "")) else None
 whole = lambda t: " ".join(t[l].strip() for l in M.LAYERS if t[l].strip())
+MEET = ["engine", "character_question", "theme"]     # setting keeps myths and shows apart; on these layers they meet (data/myths/map-check.json)
+story = lambda t: " ".join(t[l].strip() for l in MEET if t[l].strip())
 
 
 def record(u, d, slug=None):
@@ -55,7 +57,7 @@ def main():
     say(f"{len(order)} shows by tier {collections.Counter(tier)}, {len(texts)} with layer texts, left out for fewer than three layers {len([u for u in texts if u not in own]) - len(rest)}")
 
     said = [hand[i]["layer_texts"] for i in ids] + [texts[u] for u in rest]; n24 = len(ids); emb = lambda t: vectors.embed("minilm", t, MODEL_DIR, 4).astype(float); unit = lambda X: X / np.linalg.norm(X, axis=1, keepdims=True)
-    spaces = {"whole": [whole(t) for t in said]} | {l: [t[l].strip() for t in said] for l in M.LAYERS}; X = None; jobs = {}
+    spaces = {"whole": [whole(t) for t in said]} | {l: [t[l].strip() for t in said] for l in M.LAYERS} | {"story": [story(t) for t in said]}; X = None; jobs = {}
     for name, t in spaces.items():
         has = np.array([bool(x) for x in t]); V = unit(emb([x for x in t if x])); jobs[name] = (has, V)
         if name == "whole": X = V
@@ -67,7 +69,8 @@ def main():
     for name, (has, V) in jobs.items():
         at24 = np.flatnonzero(has[:n24]); assert len(at24) == n24, name; W = V[:n24]; mu = W.mean(0); _, _, U = np.linalg.svd(W - mu, full_matrices=False); mid = V.mean(0); _, s, U2 = np.linalg.svd(V - mid, full_matrices=False); total = float(((V - mid) ** 2).sum()); pos, sh = {}, {}
         for d in (3, 2):
-            P = np.array([L["spaces"][name][f"pca{d}"][i] for i in ids]); base = (W - mu) @ U[:d].T; A = np.linalg.lstsq(base, P, rcond=None)[0]; off = max(off, float(np.abs(base @ A - P).max()))
+            base = (W - mu) @ U[:d].T; P = np.array([L["spaces"][name][f"pca{d}"][i] for i in ids]) if name in L["spaces"] else base / np.linalg.norm(base, axis=1).max()     # story has no committed picture to match
+            A = np.linalg.lstsq(base, P, rcond=None)[0]; off = max(off, float(np.abs(base @ A - P).max()))
             pos[f"fixed{d}"] = (V - mu) @ U[:d].T @ A; pos[f"fixed{d}"][:n24] = P; sh[f"fixed{d}"] = float((((V - mid) @ U[:d].T) ** 2).sum()) / total
             pos[f"refit{d}"] = M.turn_to((V - mid) @ U2[:d].T, pos[f"fixed{d}"]); sh[f"refit{d}"] = float((s[:d] ** 2).sum()) / total
             Z = flat[name, d]; pos[f"umap{d}"] = M.turn_to(Z / np.quantile(np.linalg.norm(Z, axis=1), .98), pos[f"refit{d}"])
@@ -79,8 +82,8 @@ def main():
     B = np.round(X * 127 / np.abs(X).max(1, keepdims=True)).astype(np.int8)
     g = [" ".join(map(str, R[u].get("genres") or [])).lower() + " " + str(R[u].get("format") or "").lower() + (" anim" if R[u].get("animated") else "") for u in order]
     ev = dict(tag="calculated", method=f"Five layer texts per show joined and embedded with {vectors.MODELS['minilm']['id']}. The texts are judged: by hand for the 24, by {' and '.join(sorted(by))} from the Wikipedia opening and premise for the rest.")
-    res = dict(evidence=ev, families=[n for n, _ in KINDS], family=[sum(1 << k for k, (_, p) in enumerate(KINDS) if re.search(p, t)) for t in g], tier=tier, umap=UMAP, layers=M.LAYERS, edges=lineage(order), tone=tone(R, order))
-    dump(dict(evidence=ev, dims=X.shape[1], shows=shows), "pool-shows.json"); B.tofile(os.path.join(OUT, "pool-vectors.bin")); dump(res, "map.json"); my = myths(X); of = my.pop("of"); dump(my, "map-myths.json"); dump(cards(R, order) | dict(regions=[dict(name=r["name"], evidence=r["evidence"]) for r in my["regions"]], region=of), "map-cards.json")
+    res = dict(evidence=ev, families=[n for n, _ in KINDS], family=[sum(1 << k for k, (_, p) in enumerate(KINDS) if re.search(p, t)) for t in g], tier=tier, umap=UMAP, layers=[*M.LAYERS, "story"], edges=lineage(order), tone=tone(R, order))
+    dump(dict(evidence=ev, dims=X.shape[1], shows=shows), "pool-shows.json"); B.tofile(os.path.join(OUT, "pool-vectors.bin")); dump(res, "map.json"); my = myths(jobs); of = my.pop("of"); dump(my, "map-myths.json"); dump(cards(R, order) | dict(regions=[dict(name=r["name"], evidence=r["evidence"]) for r in my["regions"]], region=of), "map-cards.json")
     say(f"{len(res['edges'])} lineage edges; " + ", ".join(f"{f} {os.path.getsize(os.path.join(OUT, f)) // 1024} KB" for f in sorted(x for x in os.listdir(OUT) if x.startswith(("pool-", "map")))))
 
 
@@ -94,36 +97,30 @@ def tone(R, order):
 
 
 def cards(R, order):
-    """what the pinned card adds: makers as the Wikipedia page credits them, and the kind of lead (kinds only, no performers' names)"""
+    """what the pinned card adds: makers as the Wikipedia page credits them"""
     by = collections.defaultdict(list)
     for n, us in source.makers(R).items():
         for u in us: by[u].append(n)
-    cast = {}
-    for f in glob.glob(os.path.join(ROOT, "data/cast/*.json")):
-        d = json.load(open(f))
-        if isinstance(d, dict) and d.get("profile"): cast[d["show"]] = d["profile"]
-    slug = {u: d["id"] for u, d in R.items() if d["_net"] in ("apple", "hbo")}; out = []
-    for u in order:
-        c = cast.get(slug.get(u)); x = dict(makers=sorted(by[u]) or None, lead=[c["first_lead"], c["first_lead_known"], c["shape"]] if c else None); out.append({k: v for k, v in x.items() if v} or 0)
-    return dict(evidence=dict(makers=dict(tag="fact", source="the show's Wikipedia page", reason="Read from “created by”, “written by” or “developed by” in its text."), lead=dict(tag="judged", reason="A kind of casting read off the leads before the premiere, by the rules in scripts/reviews/cast.py. Kinds only.")), shows=out)
+    out = [dict(makers=sorted(by[u])) if by[u] else 0 for u in order]
+    return dict(evidence=dict(makers=dict(tag="fact", source="the show's Wikipedia page", reason="Read from “created by”, “written by” or “developed by” in its text.")), shows=out)
 
 
-def myths(X):
-    """Regions of myth (data/myths/regions.json), each put where the shows nearest to it are.
-    Laid on the axes directly, the myths fall into one heap: the axes are made of what tells shows apart. So nearness is taken in the full
-    vectors, shows and myths each measured from their own middle because they are told in different registers, and a region or a myth is
-    drawn at the middle of its nearest shows (`near`), whichever picture is chosen. The 88 stories marked ask_first are left out."""
-    reg = load("data/myths/regions.json"); ask = {k.split("/", 1)[1] for k, v in load("data/myths/parents.json")["shows"].items() if v["myth"].get("ask_first")}; own = {m: x["region"] for x in reg["list"] for m in x["members"]}
-    R = [json.load(open(f)) for f in sorted(glob.glob(os.path.join(ROOT, "data/myths/*/*.json")))]; R = [m for m in R if isinstance(m, dict) and m.get("id") in own and m.get("pilot") and m["id"] not in ask]
-    Y = vectors.embed("minilm", [" ".join(m["pilot"]["masked"][k] for k in ("who", "where", "wants", "obstacle", "repeats")) for m in R], MODEL_DIR, 4).astype(float); Y /= np.linalg.norm(Y, axis=1, keepdims=True)
-    unit = lambda Z: Z / np.linalg.norm(Z, axis=-1, keepdims=True); S = unit(X - X.mean(0)); Y = unit(Y - Y.mean(0)); g = np.array([own[m["id"]] for m in R]); C = {k: unit(Y[g == k].mean(0)) for k in set(g)}
+def myths(jobs):
+    """Regions of myth (data/myths/map.json) and single myths, put among the shows nearest to them on what drives the story: engine, question
+    and theme. Laid straight on the axes they would fall into one heap, for their settings are unlike any show's. Shows and myths are each
+    measured from their own middle. The stories marked ask_first are left out."""
+    d = load("data/myths/map.json"); M_ = [m for m in d["myths"] if not m["ask_first"]]; ask = len(d["myths"]) - len(M_); reg = load("data/myths/regions.json"); unit = lambda Z: Z / np.linalg.norm(Z, axis=-1, keepdims=True)
+    told = {m["id"]: m for m in (json.load(open(f)) for f in sorted(glob.glob(os.path.join(ROOT, "data/myths/*/*.json")))) if isinstance(m, dict) and m.get("pilot")}; near = {}; of = None; C = None
+    for name in ("story", *MEET):
+        has, V = jobs[name]; rows = np.flatnonzero(has); t = [story(m) if name == "story" else m[name].strip() for m in M_]; ok = [i for i, x in enumerate(t) if x]
+        Y = vectors.embed("minilm", [t[i] for i in ok], MODEL_DIR, 4).astype(float); Y = unit(unit(Y) - unit(Y).mean(0)); S = unit(V - V.mean(0)); near[name] = {i: rows[np.argsort(-(S @ y))[:5]].tolist() for i, y in zip(ok, Y)}
+        if name == "story":
+            share = np.array([[M_[i]["regions"].get(str(x["id"]), 0) for x in d["regions"]] for i in ok]); C = unit(share.T @ Y); score = S @ C.T; of = np.full(len(has), -1); of[rows] = score.argmax(1); best = [rows[np.argsort(-score[:, k])[:40]].tolist() for k in range(len(d["regions"]))]; fit = {i: float(Y[j] @ C[[x["id"] for x in d["regions"]].index(M_[i]["region"])]) for j, i in enumerate(ok)}
     out = []
-    for x in reg["list"]:
-        k = x["region"]; near = np.argsort(-(S @ C[k]))[:40]; mine = np.flatnonzero(g == k); mine = mine[np.argsort(-(Y[mine] @ C[k]))]; n = reg["names"][str(k)]
-        out.append(dict(id=k, name=x["name"], drives=n["drives"], evidence=n["evidence"], state=x["state"], pull=x["pull"], pull_if_random=x["pull_if_random"], near=near.tolist(),
-                        myths=[dict(title=R[i]["title"], tradition=R[i]["tradition_name"], url=R[i]["wikipedia_url"], opening=R[i]["pilot"]["named"]["opening"], near=np.argsort(-(S @ Y[i]))[:10].tolist()) for i in mine]))
-    of = np.argmax(S @ np.array([C[x["region"]] for x in reg["list"]]).T, 1).tolist()
-    return dict(of=of, evidence=dict(tag="calculated", method="Masked opening situations of the myths and layer texts of the shows, one embedding model, each kind measured from its own middle; closeness in words, not proof of descent. The regions and their names are from data/myths/regions.json. The openings are judged: written by a language model from one Wikipedia page each."), count=len(R), left_out_ask_first=len(ask), regions=out)
+    for k, x in enumerate(d["regions"]):
+        mine = sorted((i for i, m in enumerate(M_) if m["region"] == x["id"]), key=lambda i: -fit.get(i, -1))
+        out.append(dict(id=x["id"], name=x["name"], drives=x["drives"], evidence=reg["names"][str(x["id"])]["evidence"], near=best[k], myths=[dict(title=M_[i]["title"], tradition=told[M_[i]["id"]]["tradition_name"], url=M_[i]["url"], opening=told[M_[i]["id"]]["pilot"]["named"]["opening"], near={n: v[i] for n, v in near.items() if i in v}) for i in mine]))
+    return dict(of=of.tolist(), evidence=dict(tag="calculated", method="Engine, question and theme texts of myths and shows, one embedding model, each kind measured from its own middle; closeness in words, not proof of descent. Texts and regions are from data/myths; the texts are judged, written by a language model from one Wikipedia page each."), count=len(M_), left_out_ask_first=ask, regions=out)
 
 
 def lineage(order):

@@ -4,7 +4,7 @@ import { human } from '../core/evidence.js';
 
 export const SPACES = [
   ['whole', 'Whole'], ['hook', 'Hook'], ['genre', 'Genre'], ['engine', 'Engine'],
-  ['character_question', 'Question'], ['theme', 'Theme'], ['feeling', 'Feeling'],
+  ['character_question', 'Question'], ['theme', 'Theme'], ['story', 'Engine, question and theme'], ['feeling', 'Feeling'],
 ];
 const PALETTE = ['var(--blue)', 'var(--orange)', '#3d8f4f', '#8a5cc7', '#8a6d3b'];
 const solid = c => (c.startsWith('var(') ? getComputedStyle(document.documentElement).getPropertyValue(c.slice(4, -1)).trim() : c);
