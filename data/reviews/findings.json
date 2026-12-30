@@ -18,29 +18,29 @@
  "ladder": [
   {
    "step": "As written",
-   "show_explains": 0.199,
-   "same_world": 0.736
+   "show_explains": 0.2,
+   "same_world": 0.741
   },
   {
    "step": "Names masked",
-   "show_explains": 0.109,
-   "same_world": 0.318
+   "show_explains": 0.108,
+   "same_world": 0.317
   },
   {
    "step": "Words of one show masked too",
-   "show_explains": 0.088,
-   "same_world": 0.217
+   "show_explains": 0.087,
+   "same_world": 0.218
   },
   {
    "step": "Verdict directions out too",
-   "show_explains": 0.087,
-   "same_world": 0.22
+   "show_explains": 0.086,
+   "same_world": 0.219
   }
  ],
  "explained_by": {
-  "show": 0.088,
+  "show": 0.087,
   "outlet": 0.018,
-  "review": 0.217,
+  "review": 0.213,
   "show_by_chance": 0.03,
   "outlet_by_chance": 0.009
  },
@@ -48,132 +48,132 @@
   {
    "k": 3,
    "holds": 1,
-   "covers": 0.421,
-   "second_model": 0.395
+   "covers": 0.41,
+   "second_model": 0.409
   },
   {
    "k": 4,
    "holds": 1,
-   "covers": 0.312,
-   "second_model": 0.406
+   "covers": 0.321,
+   "second_model": 0.416
   },
   {
    "k": 5,
-   "holds": 2,
-   "covers": 0.342,
-   "second_model": 0.438
+   "holds": 1,
+   "covers": 0.199,
+   "second_model": 0.424
   },
   {
    "k": 6,
-   "holds": 2,
-   "covers": 0.312,
-   "second_model": 0.374
+   "holds": 1,
+   "covers": 0.178,
+   "second_model": 0.394
   },
   {
    "k": 7,
-   "holds": 2,
-   "covers": 0.29,
-   "second_model": 0.386
+   "holds": 0,
+   "covers": 0.0,
+   "second_model": 0.331
   },
   {
    "k": 8,
    "holds": 1,
-   "covers": 0.127,
-   "second_model": 0.375
+   "covers": 0.149,
+   "second_model": 0.371
   },
   {
    "k": 10,
    "holds": 0,
    "covers": 0.0,
-   "second_model": 0.303
+   "second_model": 0.287
   }
  ],
  "sweep_with_verdict": [
   {
    "k": 3,
    "holds": 2,
-   "covers": 0.663,
-   "second_model": 0.478
+   "covers": 0.688,
+   "second_model": 0.546
   },
   {
    "k": 4,
    "holds": 1,
-   "covers": 0.343,
-   "second_model": 0.403
+   "covers": 0.316,
+   "second_model": 0.417
   },
   {
    "k": 5,
-   "holds": 1,
-   "covers": 0.25,
-   "second_model": 0.391
+   "holds": 2,
+   "covers": 0.497,
+   "second_model": 0.416
   },
   {
    "k": 6,
-   "holds": 0,
-   "covers": 0.0,
-   "second_model": 0.356
+   "holds": 1,
+   "covers": 0.206,
+   "second_model": 0.388
   },
   {
    "k": 7,
-   "holds": 0,
-   "covers": 0.0,
-   "second_model": 0.363
+   "holds": 1,
+   "covers": 0.159,
+   "second_model": 0.35
   },
   {
    "k": 8,
    "holds": 0,
    "covers": 0.0,
-   "second_model": 0.32
+   "second_model": 0.326
   },
   {
    "k": 10,
    "holds": 0,
    "covers": 0.0,
-   "second_model": 0.273
+   "second_model": 0.287
   }
  ],
  "sweep_show_removed": [
   {
    "k": 3,
    "holds": 1,
-   "covers": 0.439,
-   "second_model": 0.356
+   "covers": 0.427,
+   "second_model": 0.375
   },
   {
    "k": 4,
    "holds": 1,
-   "covers": 0.246,
-   "second_model": 0.391
+   "covers": 0.237,
+   "second_model": 0.394
   },
   {
    "k": 5,
-   "holds": 0,
-   "covers": 0.0,
-   "second_model": 0.374
+   "holds": 1,
+   "covers": 0.194,
+   "second_model": 0.408
   },
   {
    "k": 6,
    "holds": 1,
-   "covers": 0.183,
-   "second_model": 0.305
+   "covers": 0.177,
+   "second_model": 0.339
   },
   {
    "k": 7,
-   "holds": 1,
-   "covers": 0.163,
-   "second_model": 0.321
+   "holds": 0,
+   "covers": 0.0,
+   "second_model": 0.275
   },
   {
    "k": 8,
    "holds": 0,
    "covers": 0.0,
-   "second_model": 0.31
+   "second_model": 0.287
   },
   {
    "k": 10,
    "holds": 0,
    "covers": 0.0,
-   "second_model": 0.271
+   "second_model": 0.266
   }
  ],
  "shuffled": [
@@ -198,125 +198,125 @@
  "clusters": [
   {
    "id": 0,
-   "size": 321,
-   "holds": true,
+   "size": 141,
+   "holds": false,
    "words": [
-    "show",
-    "episode",
-    "season",
-    "first",
-    "episodes",
-    "story",
-    "viewers",
-    "opening",
-    "game",
-    "end",
-    "away",
-    "itself",
-    "one",
-    "back"
+    "instead",
+    "thriller",
+    "drama",
+    "people",
+    "ending",
+    "toward",
+    "did",
+    "course",
+    "space",
+    "work",
+    "dark",
+    "compelling",
+    "over",
+    "need"
    ],
-   "judging": 0.651,
+   "judging": 0.613,
    "about": {
-    "E": 0.316,
-    "C": 0.614,
-    "P": 0.069
+    "E": 0.189,
+    "C": 0.657,
+    "P": 0.154
    },
    "tests": {
-    "reseed": 0.884,
-    "second_model": 0.552,
-    "show_only": 0.296,
-    "quarter_dropped": 0.783,
-    "worlds": 14.033
+    "reseed": 0.625,
+    "second_model": 0.193,
+    "show_only": 0.169,
+    "quarter_dropped": 0.5,
+    "worlds": 12.901
    },
    "top_shows": [
-    "silo",
-    "for-all-mankind",
-    "industry",
-    "the-last-of-us",
-    "a-knight-of-the-seven-kingdoms"
+    "the-studio",
+    "star-city",
+    "house-of-the-dragon",
+    "the-pitt",
+    "industry"
    ]
   },
   {
    "id": 1,
-   "size": 326,
+   "size": 309,
    "holds": false,
    "words": [
     "plays",
-    "role",
-    "performance",
     "actor",
+    "performance",
     "star",
-    "comedy",
+    "role",
     "brings",
     "cast",
     "charm",
-    "characters",
     "despite",
-    "supporting",
-    "whose",
-    "features"
+    "whether",
+    "every",
+    "standout",
+    "sort",
+    "comedy"
    ],
-   "judging": 0.658,
+   "judging": 0.659,
    "about": {
     "E": 0.113,
-    "C": 0.407,
-    "P": 0.48
+    "C": 0.394,
+    "P": 0.493
    },
    "tests": {
-    "reseed": 0.924,
-    "second_model": 0.469,
-    "show_only": 0.277,
-    "quarter_dropped": 0.835,
-    "worlds": 19.012
+    "reseed": 0.867,
+    "second_model": 0.494,
+    "show_only": 0.284,
+    "quarter_dropped": 0.811,
+    "worlds": 18.689
    },
    "top_shows": [
     "somebody-somewhere",
     "ted-lasso",
-    "the-penguin",
     "the-idol",
+    "shrinking",
     "sunny"
    ]
   },
   {
    "id": 2,
-   "size": 116,
-   "holds": false,
+   "size": 313,
+   "holds": true,
    "words": [
-    "instead",
-    "thriller",
-    "did",
-    "perhaps",
-    "toward",
-    "plenty",
-    "action",
-    "your",
-    "course",
-    "space",
-    "people",
-    "lead",
-    "new",
-    "true"
+    "show",
+    "season",
+    "episode",
+    "episodes",
+    "story",
+    "game",
+    "first",
+    "viewers",
+    "opening",
+    "away",
+    "time",
+    "back",
+    "three",
+    "once"
    ],
-   "judging": 0.615,
+   "judging": 0.65,
    "about": {
-    "E": 0.199,
-    "C": 0.675,
-    "P": 0.125
+    "E": 0.304,
+    "C": 0.626,
+    "P": 0.07
    },
    "tests": {
-    "reseed": 0.751,
-    "second_model": 0.162,
-    "show_only": 0.146,
-    "quarter_dropped": 0.563,
-    "worlds": 11.327
+    "reseed": 0.82,
+    "second_model": 0.539,
+    "show_only": 0.296,
+    "quarter_dropped": 0.776,
+    "worlds": 13.863
    },
    "top_shows": [
-    "winning-time",
-    "the-pitt",
-    "constellation",
-    "house-of-the-dragon",
-    "star-city"
+    "silo",
+    "for-all-mankind",
+    "the-last-of-us",
+    "a-knight-of-the-seven-kingdoms",
+    "pachinko"
    ]
   }
  ],
@@ -335,161 +335,161 @@
   ],
   "rho": [
    [
-    -0.149,
-    -0.622,
-    0.56,
-    -0.027,
-    0.268,
-    0.309,
-    -0.328,
-    0.381,
-    0.299,
-    0.417
+    -0.428,
+    0.013,
+    0.347,
+    -0.256,
+    -0.237,
+    -0.26,
+    0.015,
+    0.107,
+    0.264,
+    0.366
    ],
    [
-    0.275,
-    0.548,
-    -0.701,
-    0.051,
-    -0.122,
-    -0.186,
-    0.366,
-    -0.258,
-    -0.354,
-    -0.486
-   ],
-   [
-    -0.368,
-    -0.06,
-    0.56,
-    -0.128,
-    -0.234,
+    0.338,
+    0.502,
+    -0.662,
+    0.141,
+    -0.056,
     -0.146,
-    -0.29,
-    0.028,
-    0.271,
-    0.272
+    0.32,
+    -0.288,
+    -0.441,
+    -0.6
+   ],
+   [
+    -0.058,
+    -0.651,
+    0.605,
+    0.007,
+    0.263,
+    0.387,
+    -0.412,
+    0.39,
+    0.388,
+    0.47
    ]
   ],
   "p": [
    [
+    0.562,
     1.0,
-    0.044,
-    0.125,
+    0.864,
+    0.992,
+    0.997,
+    0.99,
     1.0,
-    0.985,
-    0.943,
-    0.908,
-    0.743,
-    0.957,
-    0.599
+    1.0,
+    0.988,
+    0.802
    ],
    [
-    0.979,
-    0.151,
-    0.006,
+    0.885,
+    0.279,
+    0.014,
     1.0,
     1.0,
     1.0,
-    0.797,
-    0.991,
-    0.84,
-    0.324
-   ],
-   [
-    0.786,
-    1.0,
-    0.125,
-    1.0,
-    0.998,
-    1.0,
+    0.928,
     0.969,
+    0.508,
+    0.057
+   ],
+   [
     1.0,
-    0.984,
-    0.983
+    0.02,
+    0.052,
+    1.0,
+    0.988,
+    0.727,
+    0.626,
+    0.712,
+    0.725,
+    0.393
    ]
   ],
-  "whole_r": 0.238,
-  "whole_p": 0.011,
+  "whole_r": 0.297,
+  "whole_p": 0.004,
   "shows": 24
  },
  "direct_reading": {
   "minilm": {
    "rho": {
-    "warmth": 0.26,
-    "amusement": 0.781,
-    "wonder": 0.686,
-    "hope": 0.273,
-    "longing": 0.079,
-    "grief": 0.306,
-    "shame": 0.136,
-    "anger": 0.364,
-    "dread": 0.686,
-    "tension": 0.178
+    "warmth": 0.298,
+    "amusement": 0.779,
+    "wonder": 0.606,
+    "hope": 0.199,
+    "longing": 0.069,
+    "grief": 0.329,
+    "shame": 0.106,
+    "anger": 0.346,
+    "dread": 0.705,
+    "tension": 0.122
    },
-   "mean": 0.375,
+   "mean": 0.356,
    "p_mean": 0.0,
    "p_each": {
-    "warmth": 0.649,
+    "warmth": 0.535,
     "amusement": 0.0,
-    "wonder": 0.001,
-    "hope": 0.605,
-    "longing": 0.981,
-    "grief": 0.494,
-    "shame": 0.934,
-    "anger": 0.327,
-    "dread": 0.001,
-    "tension": 0.866
+    "wonder": 0.012,
+    "hope": 0.826,
+    "longing": 0.984,
+    "grief": 0.432,
+    "shame": 0.961,
+    "anger": 0.381,
+    "dread": 0.0,
+    "tension": 0.948
    }
   },
   "bge-small": {
    "rho": {
-    "warmth": 0.371,
-    "amusement": 0.807,
-    "wonder": 0.617,
-    "hope": 0.479,
-    "longing": 0.228,
-    "grief": 0.456,
-    "shame": 0.247,
-    "anger": 0.244,
-    "dread": 0.721,
-    "tension": 0.241
+    "warmth": 0.367,
+    "amusement": 0.8,
+    "wonder": 0.699,
+    "hope": 0.467,
+    "longing": 0.259,
+    "grief": 0.461,
+    "shame": 0.268,
+    "anger": 0.248,
+    "dread": 0.754,
+    "tension": 0.235
    },
-   "mean": 0.441,
+   "mean": 0.456,
    "p_mean": 0.0,
    "p_each": {
-    "warmth": 0.302,
+    "warmth": 0.306,
     "amusement": 0.0,
-    "wonder": 0.007,
-    "hope": 0.087,
-    "longing": 0.732,
-    "grief": 0.117,
-    "shame": 0.675,
-    "anger": 0.683,
+    "wonder": 0.001,
+    "hope": 0.096,
+    "longing": 0.648,
+    "grief": 0.104,
+    "shame": 0.619,
+    "anger": 0.685,
     "dread": 0.0,
-    "tension": 0.691
+    "tension": 0.719
    }
   }
  },
  "separation": {
   "evidence": {
    "tag": "calculated",
-   "method": "Trained on 459 labelled sentences, scored on 119 random ones it never saw. Labels were given by a language model, not a person."
+   "method": "Trained on 456 labelled sentences, scored on 116 random ones it never saw. Labels were given by a language model, not a person."
   },
   "held_out": {
    "topic": {
-    "right": 0.63,
-    "always_commonest": 0.403,
+    "right": 0.638,
+    "always_commonest": 0.405,
     "per_kind": {
      "B": {
-      "in_sample": 18,
-      "found": 11,
-      "called": 22
+      "in_sample": 16,
+      "found": 10,
+      "called": 20
      },
      "C": {
       "in_sample": 26,
       "found": 18,
-      "called": 36
+      "called": 33
      },
      "E": {
       "in_sample": 6,
@@ -503,13 +503,13 @@
      },
      "P": {
       "in_sample": 10,
-      "found": 9,
-      "called": 11
+      "found": 8,
+      "called": 10
      },
      "S": {
-      "in_sample": 48,
-      "found": 32,
-      "called": 35
+      "in_sample": 47,
+      "found": 33,
+      "called": 38
      },
      "V": {
       "in_sample": 7,
@@ -519,18 +519,18 @@
     }
    },
    "three groups": {
-    "right": 0.756,
-    "always_commonest": 0.588,
+    "right": 0.767,
+    "always_commonest": 0.578,
     "per_kind": {
      "experience, craft or performance": {
       "in_sample": 42,
-      "found": 34,
+      "found": 35,
       "called": 53
      },
      "story, background or furniture": {
-      "in_sample": 70,
-      "found": 55,
-      "called": 62
+      "in_sample": 67,
+      "found": 53,
+      "called": 59
      },
      "verdict": {
       "in_sample": 7,
@@ -540,18 +540,18 @@
     }
    },
    "judges": {
-    "right": 0.832,
-    "always_commonest": 0.706,
+    "right": 0.836,
+    "always_commonest": 0.698,
     "per_kind": {
      "False": {
-      "in_sample": 84,
-      "found": 69,
-      "called": 74
+      "in_sample": 81,
+      "found": 67,
+      "called": 72
      },
      "True": {
       "in_sample": 35,
       "found": 30,
-      "called": 45
+      "called": 44
      }
     }
    }

@@ -1,22 +1,22 @@
 {
  "evidence": {
   "tag": "calculated",
-  "method": "Trained on 459 labelled sentences, scored on 119 random ones it never saw. Labels were given by a language model, not a person."
+  "method": "Trained on 456 labelled sentences, scored on 116 random ones it never saw. Labels were given by a language model, not a person."
  },
  "held_out": {
   "topic": {
-   "right": 0.6302521008403361,
-   "always_commonest": 0.40336134453781514,
+   "right": 0.6379310344827587,
+   "always_commonest": 0.4051724137931034,
    "per_kind": {
     "B": {
-     "in_sample": 18,
-     "found": 11,
-     "called": 22
+     "in_sample": 16,
+     "found": 10,
+     "called": 20
     },
     "C": {
      "in_sample": 26,
      "found": 18,
-     "called": 36
+     "called": 33
     },
     "E": {
      "in_sample": 6,
@@ -30,13 +30,13 @@
     },
     "P": {
      "in_sample": 10,
-     "found": 9,
-     "called": 11
+     "found": 8,
+     "called": 10
     },
     "S": {
-     "in_sample": 48,
-     "found": 32,
-     "called": 35
+     "in_sample": 47,
+     "found": 33,
+     "called": 38
     },
     "V": {
      "in_sample": 7,
@@ -46,18 +46,18 @@
    }
   },
   "three groups": {
-   "right": 0.7563025210084033,
-   "always_commonest": 0.5882352941176471,
+   "right": 0.7672413793103449,
+   "always_commonest": 0.5775862068965517,
    "per_kind": {
     "experience, craft or performance": {
      "in_sample": 42,
-     "found": 34,
+     "found": 35,
      "called": 53
     },
     "story, background or furniture": {
-     "in_sample": 70,
-     "found": 55,
-     "called": 62
+     "in_sample": 67,
+     "found": 53,
+     "called": 59
     },
     "verdict": {
      "in_sample": 7,
@@ -67,18 +67,18 @@
    }
   },
   "judges": {
-   "right": 0.8319327731092437,
-   "always_commonest": 0.7058823529411765,
+   "right": 0.8362068965517241,
+   "always_commonest": 0.6982758620689655,
    "per_kind": {
     "False": {
-     "in_sample": 84,
-     "found": 69,
-     "called": 74
+     "in_sample": 81,
+     "found": 67,
+     "called": 72
     },
     "True": {
      "in_sample": 35,
      "found": 30,
-     "called": 45
+     "called": 44
     }
    }
   }

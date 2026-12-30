@@ -24,7 +24,7 @@ def reviews():
         o = OUTLET.get(d["host"], d["host"])
         why = ("undated" if gap is None else "outside 30 days before to 31 after" if not -F.BEFORE <= gap <= F.AFTER
                else "a later episode only" if ep and int(ep[1]) > 1 else "finale piece" if re.search("finale", head, re.I)
-               else "several shows at once" if re.search(r"TV Time|Apple TV Plus Reviews", head) else "not in English" if d["host"].endswith(".br")
+               else "report from a premiere party" if "/scene/" in x["url"] else "several shows at once" if re.search(r"TV Time|Apple TV Plus Reviews", head) else "not in English" if d["host"].endswith(".br")
                else "not a review" if not re.search(r"review|premiere|recap", head + x["url"], re.I) and x["via"] == "wikipedia" and not re.search(r"/reviews?/|criticism", x["url"]) else None)
         if not why and (x["show"], o) in seen: why = "second piece from the same outlet"
         if not why: seen.add((x["show"], o))
