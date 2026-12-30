@@ -34,6 +34,13 @@ export function mount(el, ctx) {
   }
 
   const f = k => store.get().filters[`wide.${k}`] || '', put = (k, v) => store.set({ filters: { [`wide.${k}`]: v || null } });
+  const linked = {};      // links by layer: { pairs, strength }, fetched when first wanted
+  function wantLinks(l) {
+    if (f('links') !== 'on') return null;
+    if (!(l in linked)) { linked[l] = null; fetch(`${import.meta.env.BASE_URL}data/map-${l}-links.bin`).then(r => r.arrayBuffer()).then(b => { const n = b.byteLength / 5; linked[l] = { pairs: new Uint16Array(b, 0, 2 * n), strength: Float32Array.from(new Uint8Array(b, 4 * n), x => x / 255) }; if (!dead) draw(); }); }
+    return linked[l];
+  }
+  const gainNow = () => (f('gain') === '' ? 0.4 : +f('gain') / 100);
   const layerNow = () => (map.layers.includes(store.get().layer) ? store.get().layer : 'whole'), layerName = l => SPACES.find(x => x[0] === l)[1].toLowerCase();
   const name = i => p.shows[i].title, idOf = i => p.shows[i].slug || p.shows[i].id, row = id => p.index.get(p.short.get(id) ?? id);
   const btn = i => tooltip.bind(h('button', { type: 'button', style: small }, name(i)), 'show', idOf(i));
@@ -78,6 +85,7 @@ export function mount(el, ctx) {
     const bar = h('div', { class: 'controls map-view' }), more = h('div'); head.replaceChildren(h('div', { class: 'controls map-top' }, search, h('button', { type: 'button', onclick: () => sky.fit(p.shows.flatMap((_, i) => (now?.keep(i) ? [i] : []))) }, 'Reset view'), narrow() ? h('details', {}, h('summary', {}, 'View'), bar) : bar), hits, more);
     let folded = !['of', 'net', 'decade', 'genre'].some(f) && innerWidth < 760;
     const tick = (label, k) => h('label', {}, h('input', { type: 'checkbox', checked: f(k) === 'on', onchange: e => put(k, e.target.checked ? 'on' : null) }), ` ${label}`);
+    const gain = () => { const el = h('input', { type: 'range', min: 0, max: 100, 'aria-label': 'How many links', style: 'width:90px;height:34px', oninput: e => sky.gain(e.target.value / 100), onchange: e => put('gain', e.target.value) }); el.value = gainNow() * 100; return el; };
     controls = () => {
       const set = ['of', 'net', 'decade', 'genre'].filter(f).length;
       bar.replaceChildren(
@@ -86,7 +94,8 @@ export function mount(el, ctx) {
         picker('Colour by', [CHOICES[0], ...EXTRA, ...CHOICES.slice(1)], f('by'), v => put('by', v)),
         picker('Theme', THEMES, f('theme'), v => put('theme', v)),
         h('button', { type: 'button', 'aria-pressed': String(store.get().flat), onclick: () => store.set({ flat: !store.get().flat }) }, store.get().flat ? 'Show in 3D' : 'Show flat'),
-        tick('Years', 'time'), tick('Myths', 'myths'));
+        tick('Years', 'time'), tick('Myths', 'myths'), tick('Links', 'links'),
+        f('links') === 'on' ? h('label', { class: 'picker' }, h('span', {}, 'Fewer'), gain(), h('span', {}, 'more links')) : '');
       more.replaceChildren(h('details', { open: !folded, ontoggle: e => { folded = !e.target.open; } }, h('summary', {}, `Filters${set ? ` (${set} on)` : ''}`), h('div', { class: 'controls map-filters' },
         picker('Shows', [['', 'all'], ['24', 'only the 24'], ['two', 'Apple and HBO']], f('of'), v => put('of', v)),
         picker('Network', [['', 'all'], ...nets.map(([n, c]) => [n, `${networkName(n)} (${c})`])], f('net'), v => put('net', v)),
@@ -191,9 +200,11 @@ export function mount(el, ctx) {
     const order = [...first, ...(my && region == null ? byRank.slice(24) : byRank)].filter(i => (pass[i] || first.includes(i)) && shown[i] && !had.has(i) && had.add(i));
     const short = innerWidth < 760 ? 26 : 60, cut = t => (t.length > short ? `${t.slice(0, short).replace(/ \S*$/, '')} …` : t);
     const rows = p.shows.flatMap((_, i) => (pass[i] ? [i] : [])); if (theme === 'density') base = base.map(q => ({ ...q, alpha: q.alpha * .6 }));
-    sky.draw({ flat: st.flat, pos: at[ax], radius: at.radius[ax], shown, years: born, paths, theme: theme === 'night' ? night : null, under: theme === 'density' ? [density(rows)] : theme === 'islands' ? [islands(rows, at.clusters)] : [],
+    const net = wantLinks(layer), tints = sort ? (a, b) => { const c = sort.of(a); return c >= 0 && c === sort.of(b) ? sort.classes[c].color : '#64748b'; } : null;      // a link inside one class has its colour
+    const own = []; if (net && sel.length) net.strength.forEach((t, k) => { const a = net.pairs[2 * k], b = net.pairs[2 * k + 1]; if ((sel.includes(a) || sel.includes(b)) && shown[a] && shown[b]) own.push({ from: a, to: b, color: '#0f766e', width: 1.2 + 2 * t, alpha: .45 + .5 * t }); });
+    sky.draw({ flat: st.flat, pos: at[ax], radius: at.radius[ax], shown, years: born, paths, gain: gainNow(), links: net && { ...net, quiet: cur != null, color: (a, b) => (tints ? tints(a, b) : '#64748b') }, theme: theme === 'night' ? night : null, under: theme === 'density' ? [density(rows)] : theme === 'islands' ? [islands(rows, at.clusters)] : [],
       groups: [...base, { color: MYTH, size: 3.6, alpha: .85, points: lit }, { color: NEXT, size: 4, alpha: 1, points: recs }, { color: LIKE, size: 5.5, alpha: 1, points: liked }],
-      lines: kin.map(([c, q, how, conf]) => ({ from: c, to: q, color: LINE, width: how === 0 ? 1.8 : 1, dash: how === 0 ? null : [4, 4], alpha: how === 0 ? .9 : conf >= 2 ? .6 : .3 })),
+      lines: [...own, ...kin.map(([c, q, how, conf]) => ({ from: c, to: q, color: LINE, width: how === 0 ? 1.8 : 1, dash: how === 0 ? null : [4, 4], alpha: how === 0 ? .9 : conf >= 2 ? .6 : .3 }))],
       marks: lost ? [] : [...nbs.map(i => ({ i, ring: 6, width: 1, color: '#555' })), ...sel.filter(i => !at.gone.has(i)).map(i => ({ i, ring: 9 }))],
       shapes: my ? [...my.regions.map((r, j) => ({ xyz: middle(r.near), color: MYTH, r: region == null || j === region ? 8 : 4, on: j === region, fill: j === region ? MYTH : '#fff', text: region == null || j === region ? cut(r.name) : '' })),
         ...singles.map(([r, j]) => ({ xyz: middle(my.regions[r].myths[j].near[meets]), color: MYTH, r: 3, on: r === region && j === tale }))] : [],
@@ -202,7 +213,7 @@ labels: { order, name, bold: new Set(sel.filter(i => !at.gone.has(i))), off: () 
     sky.year(y); filed = JSON.stringify({ ...st.filters, 'wide.year': 0 });
     key.replaceChildren(legend([theme === 'density' ? 'darker blue: more shows; lines: equal crowding' : theme === 'islands' ? 'shapes: groups found in the full texts, not in the picture; clearest on UMAP' : null, ...(felt ? feelingLegend(by) : sort ? sort.classes.map(c => [swatch(c.color), c.name]) : [...slates.map(r => [swatch(r.color), `${r.name}: large if one of the 24`]), [swatch(POOL), 'other shows']]),
       liked.length ? [swatch(LIKE), 'liked; pale: the 20 nearest you have not marked'] : null, cur != null ? 'circles: nearest to the pinned show' : null, kin.length ? 'line: parent or child on Wikipedia; dashed: a guess' : null,
-      y != null ? `faint: not out yet; path: the middle of the ${cur != null ? `${networkName(p.shows[cur].network)} shows` : 'two slates'} on air, year by year` : null, my ? (meets ? 'large diamonds: regions of myth; small: single myths' : 'diamonds: regions of myth (single myths show on the engine, question and theme layers)') : null].filter(Boolean)));
+      y != null ? `faint: not out yet; path: the middle of the ${cur != null ? `${networkName(p.shows[cur].network)} shows` : 'two slates'} on air, year by year` : null, net ? 'links: each show’s 4 nearest; the stronger, the darker' : null, my ? (meets ? 'large diamonds: regions of myth; small: single myths' : 'diamonds: regions of myth (single myths show on the engine, question and theme layers)') : null].filter(Boolean)));
     below.replaceChildren(...[
       h('p', {}, h('strong', {}, `${total} shows by ${layer === 'whole' ? 'the whole concept' : layerName(layer)}. `), h('span', { class: 'muted' },
         pic === 'umap' ? 'UMAP keeps near shows together; the distance between groups means nothing.' : `This picture holds ${pct(at.share[ax])} of the differences, so trust the lists more.`)),

@@ -1,6 +1,6 @@
 """The wide map: every show with layer texts, on the Meaning axes.
 -> public/data/map-myths.json (regions of myth among the shows nearest to them), pool-shows.json, pool-vectors.bin (read by src/core/pool.js) and map.json (families, lineage), all in one order;
-map-<whole or layer>.json (positions) and map-<layer>.bin (vectors for the lists by one layer), loaded when picked.
+map-<whole or layer>.json (positions, clusters), map-<whole or layer>-links.bin (pairs as two uint16 each, then a byte of strength per pair) and map-<layer>.bin (vectors for the lists by one layer), loaded when picked.
 
 Three pictures of all-MiniLM-L6-v2 vectors, for the five layer texts joined and for each layer alone:
   fixed   PCA, the axes Meaning already had, fitted on the 24 detailed shows. The 24 stay exactly where they were.
@@ -78,6 +78,12 @@ def main():
         share[name] = sh; dump(dict(radius={k: float(np.quantile(np.linalg.norm(p, axis=1), .98)) for k, p in pos.items()}, share=sh, without=np.flatnonzero(~has).tolist(), **{k: full(p) for k, p in pos.items()}, clusters=clusters(V, has, [spaces[name][i] for i in range(len(has))], [R[u].get("genres") or [] for u in order])), f"map-{name}.json")
         if name != "whole":     # for the lists by one layer: 128 numbers a show are enough
             Y = unit(V @ U2[:128].T + 0) if len(V) > 128 else V; Q = np.zeros((len(has), Y.shape[1]), np.int8); Q[has] = np.round(Y * 127 / np.abs(Y).max(1, keepdims=True)); Q.tofile(os.path.join(OUT, f"map-{name}.bin"))
+    for name, (has, V) in jobs.items():      # links: pairs of near neighbours, a byte of strength each
+        near, sim = neighbours(V); rows = np.flatnonzero(has); best = {}
+        for i in range(len(V)):
+            for j in near[i]: best[(min(i, j), max(i, j))] = float(sim[i, j]) + (0.04 if i in near[j] else 0)      # chosen by both: a little stronger
+        pairs = sorted(best, key=lambda q: -best[q]); x = np.array([best[q] for q in pairs]); order_ = np.arange(len(x))[::-1] / max(1, len(x) - 1)      # strength is the rank among all links, so every layer uses the whole scale
+        with open(os.path.join(OUT, f"map-{name}-links.bin"), "wb") as f: f.write(rows[np.array(pairs)].astype("<u2").tobytes()); f.write(np.round(order_ * 255).astype(np.uint8).tobytes())
     assert off < 0.01, f"the rebuilt axes miss the committed picture by {off}"
     B = np.round(X * 127 / np.abs(X).max(1, keepdims=True)).astype(np.int8)
     g = [" ".join(map(str, R[u].get("genres") or [])).lower() + " " + str(R[u].get("format") or "").lower() + (" anim" if R[u].get("animated") else "") for u in order]
@@ -85,6 +91,11 @@ def main():
     res = dict(evidence=ev, families=[n for n, _ in KINDS], family=[sum(1 << k for k, (_, p) in enumerate(KINDS) if re.search(p, t)) for t in g], tier=tier, umap=UMAP, layers=[*M.LAYERS, "story"], rank=ranks(R, order), edges=lineage(order), **tone(R, order))
     dump(dict(evidence=ev, dims=X.shape[1], shows=shows), "pool-shows.json"); B.tofile(os.path.join(OUT, "pool-vectors.bin")); dump(res, "map.json"); my = myths(jobs); of = my.pop("of"); dump(my, "map-myths.json"); dump(cards(R, order) | dict(regions=[dict(name=r["name"], evidence=r["evidence"]) for r in my["regions"]], region=of), "map-cards.json")
     say(f"{len(res['edges'])} lineage edges; " + ", ".join(f"{f} {os.path.getsize(os.path.join(OUT, f)) // 1024} KB" for f in sorted(x for x in os.listdir(OUT) if x.startswith(("pool-", "map")))))
+
+
+def neighbours(V, k=4):
+    """the k nearest of each show in the full vectors"""
+    sim = V @ V.T; np.fill_diagonal(sim, -1); return np.argsort(-sim, 1)[:, :k].tolist(), sim
 
 
 TOLD = set("comedy comedies drama dramas television story starts when main character characters question whether season seasons episode episodes each trouble comes from about asks tone series show shows their they them that this with have into while what more than must being other others where which only after before over does doing between both keep keeps still like will between can".split())

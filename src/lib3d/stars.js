@@ -3,7 +3,7 @@
 //   sky.draw({ flat, pos: Int16 values, radius, shown: Uint8 per point, years: Float32 per point, groups: [{ color, size, alpha, points: [i] }],
 //              marks: [{ i, ring, color }], lines: [{ from, to, color, dash, width }], paths: [{ color, pts: [[x, y, z, year]] }],
 //              shapes: [{ xyz, color, on, r, text }] (diamonds), labels: see labels.js,
-//              links: { pairs: Uint16 (a, b, a, b …), strength: 0 to 1 per pair, color(a, b), strong: Set of points }, gain: 0 to 1,
+//              links: { pairs: Uint16 (a, b, a, b …), strength: 0 to 1 per pair, color(a, b), quiet: fainter }, gain: 0 to 1,
 //              theme: { bg, ink, halo, glow, tone(color) }, under: [(g, view) => names of areas, see themes.js] })
 //   sky.fit(rows) shows them all; sky.goto(i, zoom) glides to one; sky.centre(i, share) moves the point the view turns around towards it;
 //   sky.reveal(i) moves the map only if the card or the edge hides it; sky.year(y) lets the years run (null: all).
@@ -54,8 +54,8 @@ export function createStars(el, { label, onpick, onhover }) {
     const L = sc.links, e = []; if (L) for (let k = 0; k < L.strength.length; k++) if (sc.shown[L.pairs[2 * k]] && sc.shown[L.pairs[2 * k + 1]]) e.push(k);
     const lp = new Float32Array(6 * e.length), lc = new Uint8Array(8 * e.length), lm = new Float32Array(4 * e.length);
     e.forEach((k, at) => {
-      const A = L.pairs[2 * k], B = L.pairs[2 * k + 1], own = L.strong.has(A) || L.strong.has(B), col = bytes(tone(L.color(A, B, own))), t = L.strength[k], when = Math.max(sc.years?.[A] ?? 0, sc.years?.[B] ?? 0);
-      [A, B].forEach((i, w) => { lp.set([P[3 * i], P[3 * i + 1], P[3 * i + 2]], 6 * at + 3 * w); lc.set([...col, own ? 255 : 30 + 170 * t * t], 8 * at + 4 * w); lm.set([own ? 2 : t, when], 4 * at + 2 * w); });
+      const A = L.pairs[2 * k], B = L.pairs[2 * k + 1], col = bytes(tone(L.color(A, B))), t = L.strength[k], when = Math.max(sc.years?.[A] ?? 0, sc.years?.[B] ?? 0);
+      [A, B].forEach((i, w) => { lp.set([P[3 * i], P[3 * i + 1], P[3 * i + 2]], 6 * at + 3 * w); lc.set([...col, (18 + 112 * t * t) * (L.quiet ? .4 : 1) * (sc.theme?.glow ? 1.5 : 1)], 8 * at + 4 * w); lm.set([t, when], 4 * at + 2 * w); });
     });
     gl.lines({ p: lp, c: lc, m: lm, n: 2 * e.length });
   }
