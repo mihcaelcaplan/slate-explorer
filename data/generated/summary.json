@@ -717,14 +717,14 @@
      0.038
     ],
     [
-     "court",
-     0.25,
-     0.004
-    ],
-    [
      "dead",
      0.25,
      0.026
+    ],
+    [
+     "court",
+     0.25,
+     0.004
     ],
     [
      "years",
@@ -1136,6 +1136,376 @@
     ]
    ],
    "kept_from_last_round": 0.511,
+   "collapsed_onto_itself": false,
+   "collapsed_onto_real": false
+  },
+  {
+   "batch": "r2-apple",
+   "round": 2,
+   "target": "apple",
+   "control": null,
+   "n": 16,
+   "intended": 1.0,
+   "apple_score": 0.751,
+   "apple_place": 0.939,
+   "nearest_real_judge": 0.564,
+   "onto_real_show": 0.0,
+   "nearest_real": 0.625,
+   "nearest_in_batch": 0.6,
+   "variety": 0.528,
+   "different_nearest_shows": 13,
+   "nearest_shows": [
+    [
+     "Shining Girls",
+     2
+    ],
+    [
+     "Lisey's Story",
+     2
+    ],
+    [
+     "Love & Death",
+     2
+    ],
+    [
+     "Surface",
+     1
+    ]
+   ],
+   "nearest_is_target_studio": 0.688,
+   "axis_mean": {
+    "axis1": 0.745,
+    "axis2": 0.116,
+    "axis3": 1.15,
+    "axis4": -0.075
+   },
+   "axis_spread": {
+    "axis1": 0.312,
+    "axis2": 0.555,
+    "axis3": 0.636,
+    "axis4": 0.627
+   },
+   "words": [
+    [
+     "husband",
+     0.438,
+     0.077
+    ],
+    [
+     "daughter",
+     0.312,
+     0.064
+    ],
+    [
+     "years",
+     0.312,
+     0.132
+    ],
+    [
+     "name",
+     0.312,
+     0.017
+    ],
+    [
+     "mother",
+     0.312,
+     0.047
+    ],
+    [
+     "house",
+     0.25,
+     0.017
+    ]
+   ],
+   "kept_from_last_round": 0.768,
+   "collapsed_onto_itself": true,
+   "collapsed_onto_real": false
+  },
+  {
+   "batch": "r2-hbo",
+   "round": 2,
+   "target": "hbo",
+   "control": null,
+   "n": 16,
+   "intended": 0.688,
+   "apple_score": 0.449,
+   "apple_place": 0.404,
+   "nearest_real_judge": 0.547,
+   "onto_real_show": 0.062,
+   "nearest_real": 0.613,
+   "nearest_in_batch": 0.589,
+   "variety": 0.553,
+   "different_nearest_shows": 15,
+   "nearest_shows": [
+    [
+     "Hacks",
+     2
+    ],
+    [
+     "Youth",
+     1
+    ],
+    [
+     "Loot",
+     1
+    ],
+    [
+     "Half Man",
+     1
+    ]
+   ],
+   "nearest_is_target_studio": 0.688,
+   "axis_mean": {
+    "axis1": 0.858,
+    "axis2": 0.313,
+    "axis3": 0.269,
+    "axis4": -0.106
+   },
+   "axis_spread": {
+    "axis1": 0.397,
+    "axis2": 0.721,
+    "axis3": 0.527,
+    "axis4": 0.651
+   },
+   "words": [
+    [
+     "time",
+     0.312,
+     0.255
+    ],
+    [
+     "former",
+     0.312,
+     0.043
+    ],
+    [
+     "moves",
+     0.25,
+     0.017
+    ],
+    [
+     "husband",
+     0.25,
+     0.077
+    ],
+    [
+     "years",
+     0.25,
+     0.132
+    ]
+   ],
+   "kept_from_last_round": 0.679,
+   "collapsed_onto_itself": true,
+   "collapsed_onto_real": false
+  },
+  {
+   "batch": "r2-neither",
+   "round": 2,
+   "target": "neither",
+   "control": null,
+   "n": 16,
+   "intended": 0.562,
+   "apple_score": 0.493,
+   "apple_place": 0.506,
+   "nearest_real_judge": 0.444,
+   "onto_real_show": 0.0,
+   "nearest_real": 0.502,
+   "nearest_in_batch": 0.506,
+   "variety": 0.656,
+   "different_nearest_shows": 14,
+   "nearest_shows": [
+    [
+     "Gentleman Jack",
+     3
+    ],
+    [
+     "High Maintenance",
+     1
+    ],
+    [
+     "The Eastern Gate",
+     1
+    ],
+    [
+     "Ten Year Old Tom",
+     1
+    ]
+   ],
+   "nearest_is_target_studio": null,
+   "axis_mean": {
+    "axis1": 0.308,
+    "axis2": -0.542,
+    "axis3": -0.129,
+    "axis4": 0.243
+   },
+   "axis_spread": {
+    "axis1": 0.46,
+    "axis2": 0.64,
+    "axis3": 0.342,
+    "axis4": 0.543
+   },
+   "words": [
+    [
+     "wants",
+     0.375,
+     0.013
+    ],
+    [
+     "lost",
+     0.25,
+     0.021
+    ],
+    [
+     "year",
+     0.25,
+     0.081
+    ]
+   ],
+   "kept_from_last_round": 0.535,
+   "collapsed_onto_itself": false,
+   "collapsed_onto_real": false
+  },
+  {
+   "batch": "r2-apple-no-verdict",
+   "round": 2,
+   "target": "apple",
+   "control": "no_verdict",
+   "n": 16,
+   "intended": 0.875,
+   "apple_score": 0.633,
+   "apple_place": 0.767,
+   "nearest_real_judge": 0.514,
+   "onto_real_show": 0.0,
+   "nearest_real": 0.529,
+   "nearest_in_batch": 0.494,
+   "variety": 0.649,
+   "different_nearest_shows": 11,
+   "nearest_shows": [
+    [
+     "Gentleman Jack",
+     5
+    ],
+    [
+     "Black Bird",
+     2
+    ],
+    [
+     "Bad Monkey",
+     1
+    ],
+    [
+     "Surface",
+     1
+    ]
+   ],
+   "nearest_is_target_studio": 0.562,
+   "axis_mean": {
+    "axis1": 0.584,
+    "axis2": -0.408,
+    "axis3": 0.37,
+    "axis4": -0.239
+   },
+   "axis_spread": {
+    "axis1": 0.406,
+    "axis2": 0.624,
+    "axis3": 0.456,
+    "axis4": 0.44
+   },
+   "words": [
+    [
+     "time",
+     0.438,
+     0.255
+    ],
+    [
+     "husband",
+     0.312,
+     0.077
+    ],
+    [
+     "will",
+     0.312,
+     0.06
+    ],
+    [
+     "whose",
+     0.25,
+     0.047
+    ],
+    [
+     "police",
+     0.25,
+     0.038
+    ]
+   ],
+   "kept_from_last_round": 0.514,
+   "collapsed_onto_itself": false,
+   "collapsed_onto_real": false
+  },
+  {
+   "batch": "r2-hbo-no-verdict",
+   "round": 2,
+   "target": "hbo",
+   "control": "no_verdict",
+   "n": 16,
+   "intended": 0.188,
+   "apple_score": 0.619,
+   "apple_place": 0.748,
+   "nearest_real_judge": 0.508,
+   "onto_real_show": 0.0,
+   "nearest_real": 0.553,
+   "nearest_in_batch": 0.519,
+   "variety": 0.622,
+   "different_nearest_shows": 15,
+   "nearest_shows": [
+    [
+     "The Staircase",
+     2
+    ],
+    [
+     "Loot",
+     1
+    ],
+    [
+     "Youth",
+     1
+    ],
+    [
+     "Lady in the Lake",
+     1
+    ]
+   ],
+   "nearest_is_target_studio": 0.625,
+   "axis_mean": {
+    "axis1": 0.561,
+    "axis2": -0.325,
+    "axis3": 0.622,
+    "axis4": -0.077
+   },
+   "axis_spread": {
+    "axis1": 0.364,
+    "axis2": 0.416,
+    "axis3": 0.663,
+    "axis4": 0.512
+   },
+   "words": [
+    [
+     "time",
+     0.312,
+     0.255
+    ],
+    [
+     "years",
+     0.25,
+     0.132
+    ],
+    [
+     "wife",
+     0.25,
+     0.047
+    ]
+   ],
+   "kept_from_last_round": 0.508,
    "collapsed_onto_itself": false,
    "collapsed_onto_real": false
   }
