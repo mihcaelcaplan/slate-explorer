@@ -101,3 +101,26 @@ the data needs anyway.
 - Refused: both Yahoo pages (Casey Bloys 2023; "Finding the next Succession").
 - Now readable and used: the Deadline Bloys interview and the Hollywood Reporter pages listed as unread.
 - The MacRumors cost piece names no speaker, so no claim was taken from it.
+
+## After round one: unsupervised passes, 30 December 2026
+
+Not a numbered round: the person steering redirected from hand labels to coordinates found in the data.
+
+- **Patterns (passage clusters).** 1,125 Wikipedia episode-summary passages from 22 shows. Four groups hold, but they
+  are kinds of event, not feelings, and mostly track the show: with each show's average removed, no group holds.
+- **Rosters.** 118 scripted Apple TV shows; 193 HBO and HBO Max shows since 2015, plus 53 from 2005 to 2014.
+  Premise text verbatim from Wikipedia.
+- **Discriminator** on 235 shows, scored on unseen pairs (coin 50%). Studio: premise 68%, but year, length, genre and
+  format alone 72%; 60% with those removed, 55% by a second model. Cancelled: nothing beyond plain facts. One season
+  against three-plus: 73%, but the text knew the outcome (premises grow while a show runs); on the opening 35 words it
+  falls to 53%. No signal to build on.
+- **Axes that hold:** group or one person; case or closeness; making it or murder. Together about 18% of the
+  differences between shows.
+- **Generator.** 560 pitches over round 0 and five feedback rounds. The generator has one voice: its pitches read as
+  Apple whatever it is told (0.72 to 0.87, against 0.61 for real Apple shows and 0.41 for real HBO shows). Neither the
+  studio's name nor its real premises moved it; only the judge's verdicts did. HBO pitches went from 12% to 94% judged
+  HBO by round 3 and collapsed from round 2 onto one type; some late pitches are real shows renamed.
+- **Lesson.** Position in an embedding of descriptions finds the show, plain facts and Wikipedia's editing history.
+  The literature (Toubia et al. 2021, Reagan et al. 2016) measures the shape of the full text over time instead.
+- **In progress:** pilot full text (authorised scripts, subtitles as second source) and premiere-time reviews with
+  casting facts. No script, subtitle or review text is committed: hashes, counts and derived numbers only.
