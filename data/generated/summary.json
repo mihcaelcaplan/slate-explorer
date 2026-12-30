@@ -798,6 +798,346 @@
    ],
    "collapsed_onto_itself": false,
    "collapsed_onto_real": false
+  },
+  {
+   "batch": "r1-apple",
+   "round": 1,
+   "target": "apple",
+   "control": null,
+   "n": 16,
+   "intended": 0.938,
+   "apple_score": 0.719,
+   "apple_place": 0.894,
+   "nearest_real_judge": 0.501,
+   "onto_real_show": 0.0,
+   "nearest_real": 0.557,
+   "nearest_in_batch": 0.556,
+   "variety": 0.619,
+   "different_nearest_shows": 15,
+   "nearest_shows": [
+    [
+     "Shining Girls",
+     2
+    ],
+    [
+     "Surface",
+     1
+    ],
+    [
+     "Black Bird",
+     1
+    ],
+    [
+     "Schmigadoon!",
+     1
+    ]
+   ],
+   "nearest_is_target_studio": 0.812,
+   "axis_mean": {
+    "axis1": 0.437,
+    "axis2": -0.467,
+    "axis3": 0.717,
+    "axis4": -0.089
+   },
+   "axis_spread": {
+    "axis1": 0.475,
+    "axis2": 0.43,
+    "axis3": 0.805,
+    "axis4": 0.59
+   },
+   "words": [
+    [
+     "time",
+     0.438,
+     0.255
+    ],
+    [
+     "years",
+     0.312,
+     0.132
+    ],
+    [
+     "four",
+     0.25,
+     0.038
+    ]
+   ],
+   "kept_from_last_round": 0.588,
+   "collapsed_onto_itself": false,
+   "collapsed_onto_real": false
+  },
+  {
+   "batch": "r1-hbo",
+   "round": 1,
+   "target": "hbo",
+   "control": null,
+   "n": 16,
+   "intended": 0.312,
+   "apple_score": 0.586,
+   "apple_place": 0.675,
+   "nearest_real_judge": 0.511,
+   "onto_real_show": 0.0,
+   "nearest_real": 0.569,
+   "nearest_in_batch": 0.576,
+   "variety": 0.575,
+   "different_nearest_shows": 14,
+   "nearest_shows": [
+    [
+     "Spy/Master",
+     2
+    ],
+    [
+     "The Staircase",
+     2
+    ],
+    [
+     "Your Friends & Neighbors",
+     1
+    ],
+    [
+     "Pachinko",
+     1
+    ]
+   ],
+   "nearest_is_target_studio": 0.625,
+   "axis_mean": {
+    "axis1": 0.571,
+    "axis2": -0.476,
+    "axis3": -0.048,
+    "axis4": -0.029
+   },
+   "axis_spread": {
+    "axis1": 0.49,
+    "axis2": 0.696,
+    "axis3": 0.506,
+    "axis4": 0.63
+   },
+   "words": [
+    [
+     "time",
+     0.312,
+     0.255
+    ],
+    [
+     "family",
+     0.25,
+     0.128
+    ],
+    [
+     "money",
+     0.25,
+     0.009
+    ]
+   ],
+   "kept_from_last_round": 0.556,
+   "collapsed_onto_itself": false,
+   "collapsed_onto_real": false
+  },
+  {
+   "batch": "r1-neither",
+   "round": 1,
+   "target": "neither",
+   "control": null,
+   "n": 16,
+   "intended": 0.625,
+   "apple_score": 0.557,
+   "apple_place": 0.628,
+   "nearest_real_judge": 0.474,
+   "onto_real_show": 0.0,
+   "nearest_real": 0.541,
+   "nearest_in_batch": 0.488,
+   "variety": 0.669,
+   "different_nearest_shows": 12,
+   "nearest_shows": [
+    [
+     "Where's Wanda?",
+     3
+    ],
+    [
+     "Scavengers Reign",
+     2
+    ],
+    [
+     "Gentleman Jack",
+     2
+    ],
+    [
+     "The Hunt",
+     1
+    ]
+   ],
+   "nearest_is_target_studio": null,
+   "axis_mean": {
+    "axis1": -0.105,
+    "axis2": -0.452,
+    "axis3": -0.177,
+    "axis4": -0.012
+   },
+   "axis_spread": {
+    "axis1": 0.711,
+    "axis2": 0.68,
+    "axis3": 0.473,
+    "axis4": 0.528
+   },
+   "words": [
+    [
+     "wants",
+     0.25,
+     0.013
+    ],
+    [
+     "former",
+     0.25,
+     0.043
+    ]
+   ],
+   "kept_from_last_round": 0.535,
+   "collapsed_onto_itself": false,
+   "collapsed_onto_real": false
+  },
+  {
+   "batch": "r1-apple-no-verdict",
+   "round": 1,
+   "target": "apple",
+   "control": "no_verdict",
+   "n": 16,
+   "intended": 0.875,
+   "apple_score": 0.605,
+   "apple_place": 0.717,
+   "nearest_real_judge": 0.497,
+   "onto_real_show": 0.0,
+   "nearest_real": 0.563,
+   "nearest_in_batch": 0.512,
+   "variety": 0.648,
+   "different_nearest_shows": 14,
+   "nearest_shows": [
+    [
+     "Berlin ER",
+     2
+    ],
+    [
+     "Gentleman Jack",
+     2
+    ],
+    [
+     "Dope Thief",
+     1
+    ],
+    [
+     "Hacks",
+     1
+    ]
+   ],
+   "nearest_is_target_studio": 0.562,
+   "axis_mean": {
+    "axis1": 0.384,
+    "axis2": -0.413,
+    "axis3": 0.478,
+    "axis4": -0.119
+   },
+   "axis_spread": {
+    "axis1": 0.431,
+    "axis2": 0.599,
+    "axis3": 0.563,
+    "axis4": 0.617
+   },
+   "words": [
+    [
+     "time",
+     0.5,
+     0.255
+    ],
+    [
+     "husband",
+     0.312,
+     0.077
+    ],
+    [
+     "years",
+     0.25,
+     0.132
+    ],
+    [
+     "there",
+     0.25,
+     0.026
+    ]
+   ],
+   "kept_from_last_round": 0.51,
+   "collapsed_onto_itself": false,
+   "collapsed_onto_real": false
+  },
+  {
+   "batch": "r1-hbo-no-verdict",
+   "round": 1,
+   "target": "hbo",
+   "control": "no_verdict",
+   "n": 16,
+   "intended": 0.188,
+   "apple_score": 0.658,
+   "apple_place": 0.792,
+   "nearest_real_judge": 0.482,
+   "onto_real_show": 0.0,
+   "nearest_real": 0.542,
+   "nearest_in_batch": 0.516,
+   "variety": 0.629,
+   "different_nearest_shows": 13,
+   "nearest_shows": [
+    [
+     "Gentleman Jack",
+     3
+    ],
+    [
+     "Lady in the Lake",
+     2
+    ],
+    [
+     "The Crowded Room",
+     1
+    ],
+    [
+     "Bad Sisters",
+     1
+    ]
+   ],
+   "nearest_is_target_studio": 0.438,
+   "axis_mean": {
+    "axis1": 0.353,
+    "axis2": -0.505,
+    "axis3": 0.385,
+    "axis4": -0.055
+   },
+   "axis_spread": {
+    "axis1": 0.487,
+    "axis2": 0.512,
+    "axis3": 0.576,
+    "axis4": 0.598
+   },
+   "words": [
+    [
+     "time",
+     0.312,
+     0.255
+    ],
+    [
+     "what",
+     0.25,
+     0.047
+    ],
+    [
+     "wife",
+     0.25,
+     0.047
+    ],
+    [
+     "keeps",
+     0.25,
+     0.004
+    ]
+   ],
+   "kept_from_last_round": 0.511,
+   "collapsed_onto_itself": false,
+   "collapsed_onto_real": false
   }
  ],
  "evidence": {
