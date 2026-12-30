@@ -47,6 +47,14 @@
   "opening_about": true,
   "opening_leaks": [],
   "lineage": [],
+  "inspired_by_unsourced": [
+    {
+      "title": "Chinese mythology",
+      "sentence": "Very loosely inspired by ancient Chinese myths and legends, the show follows Bo, her sister Jen, and fellow schoolchildren Vicky, Trix and Martin who, during a trip to a museum, are transported to a parallel spirit world.",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Chinese_mythology",
+      "pool_id": null
+    }
+  ],
   "related": [],
   "lineage_categories": [],
   "page": {
@@ -159,6 +167,10 @@
     "lineage": {
       "tag": "fact",
       "reason": "Only links the infobox or lead states, or a footnoted 'inspired by' further down; each entry carries the words that state it."
+    },
+    "inspired_by_unsourced": {
+      "tag": "fact",
+      "reason": "The lead says 'inspired by' without a footnote, so it is kept out of lineage."
     },
     "related": {
       "tag": "fact",

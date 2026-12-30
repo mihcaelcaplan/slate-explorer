@@ -44,7 +44,7 @@
   "lineage": [
     {
       "kind": "based_on",
-      "title": "The novels",
+      "title": "Harry Bosch",
       "wikipedia_url": "https://en.wikipedia.org/wiki/Harry_Bosch",
       "by": [
         "Michael Connelly"
@@ -60,8 +60,26 @@
       "sourced": false,
       "pool_id": null,
       "target_is_show": false
+    },
+    {
+      "kind": "sequel_to",
+      "title": "Bosch",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Bosch_(TV_series)",
+      "by": null,
+      "target_type": "series",
+      "target_description": "American drama television series",
+      "title_from": null,
+      "stated": "sequel to the Amazon Prime Video series Bosch",
+      "sentence": "A sequel to the Amazon Prime Video series Bosch (2014–2021), it stars Titus Welliver as former LAPD detective Harry Bosch, with Mimi Rogers and Madison Lintz also reprising their roles.",
+      "where": [
+        "lead"
+      ],
+      "sourced": false,
+      "pool_id": "amazon/bosch",
+      "target_is_show": true
     }
   ],
+  "inspired_by_unsourced": [],
   "related": [
     {
       "title": "Bosch",
@@ -198,6 +216,10 @@
       "tag": "fact",
       "reason": "Only links the infobox or lead states, or a footnoted 'inspired by' further down; each entry carries the words that state it."
     },
+    "inspired_by_unsourced": {
+      "tag": "fact",
+      "reason": "The lead says 'inspired by' without a footnote, so it is kept out of lineage."
+    },
     "related": {
       "tag": "fact",
       "reason": "Infobox 'related' and 'followed by': Wikipedia gives no direction, so these are not parents."
@@ -211,5 +233,7 @@
       "method": "A title from lineage appears in that text. Mask it before testing a parent finder."
     }
   },
-  "parent_named_in": []
+  "parent_named_in": [
+    "opening_text"
+  ]
 }

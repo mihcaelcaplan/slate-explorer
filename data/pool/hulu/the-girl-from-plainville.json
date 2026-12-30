@@ -30,7 +30,7 @@
   "premise_text": "The Girl from Plainville explores the events in Massachusetts leading to the death of Conrad Roy by suicide in 2014 and his girlfriend Michelle Carter's conviction in 2017 for the involuntary manslaughter of him.\n\nThe narrative follows a non-linear structure with two parallel storylines, one concerning Conrad and Michelle's relationship from their initial meeting in Florida in 2012 up until his death, and one concerning the events following his death. Conrad and Michelle's text messages to each other are frequently re-enacted as if they were having a live conversation. There are also a number of fantasy sequences, told from Michelle's point of view.",
   "premise_from": "section: premise",
   "premise_words": 103,
-  "opening_text": "The Girl from Plainville is an American biographical crime drama television miniseries created by Liz Hannah and Patrick Macmanus.\nThe Girl from Plainville explores the events in Massachusetts leading to the death of Conrad Roy by suicide in 2014 and his girlfriend Michelle Carter's conviction in 2017 for the involuntary manslaughter of him.\nThe narrative follows a non-linear structure with two parallel storylines, one concerning Conrad and Michelle's relationship from their initial meeting in Florida in 2012 up until his death, and one concerning the events following his death.\nConrad and Michelle's text messages to each other are frequently re-enacted as if they were having a live conversation.",
+  "opening_text": "The Girl from Plainville is an American biographical crime drama television miniseries created by Liz Hannah and Patrick Macmanus.\nThe Girl from Plainville explores the events in Massachusetts leading to the death of Conrad Roy by suicide in 2014 and his girlfriend Michelle Carter's conviction in 2017 for the involuntary manslaughter of him.",
   "opening_parts": [
     {
       "source": "lead",
@@ -41,19 +41,9 @@
       "source": "section: premise",
       "words": 34,
       "cut": false
-    },
-    {
-      "source": "section: premise",
-      "words": 36,
-      "cut": false
-    },
-    {
-      "source": "section: premise",
-      "words": 19,
-      "cut": false
     }
   ],
-  "opening_words": 108,
+  "opening_words": 53,
   "opening_about": true,
   "opening_leaks": [],
   "lineage": [
@@ -79,10 +69,10 @@
     {
       "kind": "based_on",
       "title": "death of Conrad Roy",
-      "wikipedia_url": null,
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Death_of_Conrad_Roy",
       "by": null,
-      "target_type": null,
-      "target_description": null,
+      "target_type": "real events",
+      "target_description": "2014 manslaughter in Fairhaven, Massachusetts, U.S.",
       "title_from": null,
       "stated": "dramatization of the events leading to the death of Conrad Roy",
       "sentence": "The series is a dramatization of the events leading to the death of Conrad Roy and his girlfriend Michelle Carter's conviction for involuntary manslaughter.",
@@ -94,6 +84,7 @@
       "target_is_show": false
     }
   ],
+  "inspired_by_unsourced": [],
   "related": [],
   "lineage_categories": [],
   "page": {
@@ -207,6 +198,10 @@
     "lineage": {
       "tag": "fact",
       "reason": "Only links the infobox or lead states, or a footnoted 'inspired by' further down; each entry carries the words that state it."
+    },
+    "inspired_by_unsourced": {
+      "tag": "fact",
+      "reason": "The lead says 'inspired by' without a footnote, so it is kept out of lineage."
     },
     "related": {
       "tag": "fact",

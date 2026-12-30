@@ -10,6 +10,7 @@ import parse_a as A
 
 ORD = r"(?:first|second|third|fourth|fifth|sixth|seventh|eighth|ninth|tenth|eleventh|twelfth|last|final|next|new|new|another|each|every|both|further|one|two|three|four|five|six|seven|eight|nine|ten|eleven|twelve|thirteen|1st|2nd|3rd|\d+(?:st|nd|rd|th)?)"
 UK_RUN = rf"{ORD} (?:\w+ )?series(?! of\b)|{ORD} (?:one-hour|half-hour|[\w-]+-part|\d+-minute) \w+|series (?:one|two|three|four|five|six|seven|eight|\d+)\b|transmi\w+|BAFTAs?|repeated|commission\w*|Comic Relief|Children in Need|Christmas specials?|specials?|screened|shown on|televised|recorded (?:in|at|before)|Radio Times|British Comedy Award\w*|National Television Award\w*|iPlayer|available|recommission\w*|axed|shelved|(?:19[5-9]|20[0-3])\d[–-](?:\d\d|(?:19|20)\d\d)"
+UK_ONLY = rf"{ORD} series(?! of\b)|series (?:one|two|three|four|five|six|\d+)\b|BAFTAs?|transmitted|broadcast (?:on|in|by|from|between)"
 A.NOT_ABOUT = NOT_ABOUT = A.NOT_ABOUT[:-3] + "|" + UK_RUN + r")\b"
 A.STOP = re.compile(A.STOP.pattern.replace(r"\b(?:aired|airs", r"\b(?:transmitted|commissioned|first-run|shot|filmed|recorded|repeated|aired|airs").replace(r"|\bnow in its", rf"|\b(?:over|across|with|for|in) {ORD} series\b|\bnow in its"), re.I)
 A.STOP = re.compile(A.STOP.pattern[:-1] + rf"|\b(?:between|from|for|on|in) (?:\d{{1,2}} (?:{MON})|(?:the )?(?:first|last|second|third) (?:two|three|four|\w+)? ?series\b|series \d)|\(series \d)", re.I)
@@ -46,32 +47,9 @@ def body_inspired(text, name, me, log):
     return out
 
 
-# ---- opening: pool A's, except inside a premise section -----------------------------------------------------------------
-# There "later", "run" or "final" is usually plot, not news about the run, and skipping the first sentence leaves a
-# fragment that starts in the middle. So a narrower list applies there, and the text never starts on a pronoun.
-A.NOT_ABOUT = NOT_ABOUT = NOT_ABOUT[:-3] + r"|returned|guest[- ]star\w*|guest stars|cameos?|opening titles|title sequence|opening credits|co-?stars)\b"
-RUN_ONLY = rf"\b(premiered|renewed|cancel\w*|critic\w*|acclaim\w*|awards?|nominat\w*|Emmys?|rating|ratings|viewers?|viewership|audiences?|directed by|theme (?:song|tune|music)|debuted|syndicat\w*|spawned|spin-?offs?|reboot|remake|DVD|aired|airs|broadcast(?:s|ed)?|pilot episode|seasons?|episodes?|finale|sequel|showrunner|filmed|filming|(?:first|second|third|fourth|fifth|sixth|last|final|next|later|each|every|\d+(?:st|nd|rd|th)) series|series (?:one|two|three|four|five|six|\d+)|BBC|ITV|Channel 4|Netflix|Amazon Prime|the actor|the actress|cast members?)\b"
-DANGLING = r"^\W*(?:They|He|She|This|These|Those|However|But|Then|After (?:this|that)|Later|Meanwhile|Unbeknownst|Also|Her|His|Their|Eventually|Soon|Now|Another|Other|Additionally|Furthermore|As a result|The two|Both)\b"
-
-
-def opening(paras, sec, name):
-    parts, _ = A.opening(paras, (None, []), name)
-    if not any(i or p["source"] != "lead" or not first_is_identity(paras, p) for i, p in enumerate(parts)) and sec[1]:
-        got, words = [], sum(len(p["text"].split()) for p in parts)
-        for s in [s for p in sec[1][:2] for s in sentences(p)][:6]:
-            t = s.text
-            if len(got) >= 3 or words >= 90: break
-            if len(t.split()) < 5 or re.search(RUN_ONLY, t, re.I) or not re.search(r"[.!?][\"”')\]]*$", t):
-                if got: break
-                continue
-            if not got and re.search(DANGLING, t): continue
-            got.append(dict(text=t, source=f"section: {sec[0]}", cut=False)); words += len(t.split())
-        parts += got
-    return parts, "\n".join(p["text"] for p in parts) or None
-
-
-def first_is_identity(paras, p):
-    f = identity(paras); return f is not None and f.text.startswith(p["text"][:40])
+# ---- openings and leaks: pool A's rules, plus the British words ----------------------------------------------------------
+A.NOT_ABOUT = NOT_ABOUT = NOT_ABOUT[:-3] + r"|returned|announced|in development|development of the|shifted its focus|official details|guest[- ]star\w*|cameos?|opening titles|title sequence|opening credits)\b"
+A.ABOUT_RUN = A.ABOUT_RUN.replace(r"\b(premiere[sd]?", rf"\b(BBC|ITV|Channel 4|Netflix|Amazon Prime|{UK_ONLY}|premiere[sd]?")
 
 
 def form(paras):
@@ -79,5 +57,12 @@ def form(paras):
     return (re.sub(r"(?:,? (?:first|originally|initially|also|and|was|which|a|an|co))+$", "", t) or None) if t else None
 
 
-LEAK = rf"\b(?:short-lived|long-running|longest-running|hit (?:series|show|sitcom|drama|comedy)|award-winning|critically|cult|popular|ratings|seasons?|{ORD} series|series \d+|(?:six|five|four|three|two|seven|eight|nine|ten|\d+)[- ](?:season|series|year run)|premier\w+|renewed|cancell?ed|revived|revival|returned|ended|spawned|(?:19|20)\d\d ?[–-] ?(?:19|20)?\d\d)\b"
-def leaks(t): return sorted({m[0].lower() for m in re.finditer(LEAK, t or "", re.I)})
+A.LEAK = LEAK = A.LEAK.replace(r"\b(?:short-lived", rf"\b(?:{ORD} series(?! of\b)|series \d+|(?:19|20)\d\d ?[–-] ?(?:19|20)?\d\d|short-lived")
+
+_later = A.works_named_after
+def works_named_after(s, at, me):
+    """'a sequel to a television play titled Y': with no other title before it, Y is the parent after all."""
+    t = re.search(r"\b(?:titled|entitled|called|named)\s+", s.text[at:at + 90])
+    if t and (not re.search(r"[A-Z]", s.text[at:at + t.start()]) or re.search(r"\b(?:novels?|books?|series of|pilot|play|film)\b", s.text[at:at + t.start()])): return False
+    return _later(s, at, me)
+A.works_named_after = works_named_after

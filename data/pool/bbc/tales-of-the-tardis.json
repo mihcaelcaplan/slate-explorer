@@ -58,15 +58,16 @@
   "opening_about": true,
   "opening_leaks": [],
   "lineage": [],
+  "inspired_by_unsourced": [],
   "related": [
     {
       "title": "Doctor Who",
-      "wikipedia_url": null,
-      "target_description": null,
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Doctor_Who",
+      "target_description": "British science fiction TV series (1963–2025)",
       "note": null,
       "field": "related",
       "stated": "Doctor Who",
-      "pool_id": null
+      "pool_id": "bbc/doctor-who"
     },
     {
       "title": "Whoniverse",
@@ -191,6 +192,10 @@
     "lineage": {
       "tag": "fact",
       "reason": "Only links the infobox or lead states, or a footnoted 'inspired by' further down; each entry carries the words that state it."
+    },
+    "inspired_by_unsourced": {
+      "tag": "fact",
+      "reason": "The lead says 'inspired by' without a footnote, so it is kept out of lineage."
     },
     "related": {
       "tag": "fact",

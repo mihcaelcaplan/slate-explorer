@@ -30,15 +30,15 @@
   "premise_text": null,
   "premise_from": null,
   "premise_words": 0,
-  "opening_text": "Des is a British three-part television drama miniseries, based",
+  "opening_text": "Des is a British three-part television drama miniseries, based on the 1983 arrest of Scottish serial killer Dennis Nilsen, after the discovery of human remains causing the blockage of a drain near his home.",
   "opening_parts": [
     {
       "source": "lead",
-      "words": 9,
-      "cut": true
+      "words": 34,
+      "cut": false
     }
   ],
-  "opening_words": 9,
+  "opening_words": 34,
   "opening_about": false,
   "opening_leaks": [],
   "lineage": [
@@ -79,6 +79,7 @@
       "target_is_show": false
     }
   ],
+  "inspired_by_unsourced": [],
   "related": [],
   "lineage_categories": [],
   "page": {
@@ -193,6 +194,10 @@
       "tag": "fact",
       "reason": "Only links the infobox or lead states, or a footnoted 'inspired by' further down; each entry carries the words that state it."
     },
+    "inspired_by_unsourced": {
+      "tag": "fact",
+      "reason": "The lead says 'inspired by' without a footnote, so it is kept out of lineage."
+    },
     "related": {
       "tag": "fact",
       "reason": "Infobox 'related' and 'followed by': Wikipedia gives no direction, so these are not parents."
@@ -206,5 +211,7 @@
       "method": "A title from lineage appears in that text. Mask it before testing a parent finder."
     }
   },
-  "parent_named_in": []
+  "parent_named_in": [
+    "opening_text"
+  ]
 }

@@ -53,15 +53,16 @@
   "opening_about": true,
   "opening_leaks": [],
   "lineage": [],
+  "inspired_by_unsourced": [],
   "related": [
     {
       "title": "Becoming Human",
-      "wikipedia_url": null,
-      "target_description": null,
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Becoming_Human",
+      "target_description": "2011 British TV comedy-drama series",
       "note": "Spin-off",
       "field": "related",
       "stated": "Becoming Human (Spin-off)",
-      "pool_id": null
+      "pool_id": "bbc/becoming-human"
     },
     {
       "title": "Being Human",
@@ -184,6 +185,10 @@
     "lineage": {
       "tag": "fact",
       "reason": "Only links the infobox or lead states, or a footnoted 'inspired by' further down; each entry carries the words that state it."
+    },
+    "inspired_by_unsourced": {
+      "tag": "fact",
+      "reason": "The lead says 'inspired by' without a footnote, so it is kept out of lineage."
     },
     "related": {
       "tag": "fact",

@@ -46,10 +46,10 @@
     {
       "kind": "based_on",
       "title": "Who Was...?",
-      "wikipedia_url": null,
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Who_Was...?",
       "by": null,
       "target_type": "series",
-      "target_description": null,
+      "target_description": "Series of children's books",
       "title_from": null,
       "stated": "based on the Who Was...?",
       "sentence": "The show is based on the Who Was...? book series, published since 2002, and premiered on May 11, 2018.",
@@ -61,6 +61,7 @@
       "target_is_show": false
     }
   ],
+  "inspired_by_unsourced": [],
   "related": [],
   "lineage_categories": [
     "American television shows based on children's books"
@@ -177,6 +178,10 @@
     "lineage": {
       "tag": "fact",
       "reason": "Only links the infobox or lead states, or a footnoted 'inspired by' further down; each entry carries the words that state it."
+    },
+    "inspired_by_unsourced": {
+      "tag": "fact",
+      "reason": "The lead says 'inspired by' without a footnote, so it is kept out of lineage."
     },
     "related": {
       "tag": "fact",

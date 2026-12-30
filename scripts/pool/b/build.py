@@ -67,6 +67,8 @@ def read(page):
     how = None
     if byname and byname[0] == "roster": return out("HBO or Apple TV first: covered by data/roster")
     if byname and byname[0]: net = byname[0]
+    elif networks and re.search(US, networks[0]) and [k for k in bycat if k not in ("bbc", "itv", "channel-4", "sky") or k in byname]:
+        net = next((k for k in byname if k in bycat), bycat[0]); how = f"The infobox names {networks[0]} first; the page's categories file it as an original of this network. Kept because pool A does not hold it."
     elif networks and re.search(US, networks[0]): return out("pool A: first network in the infobox is a US channel")
     elif networks:
         listed = [k for k in byname if k and k != "roster"]
@@ -104,11 +106,20 @@ def read(page):
 
     rev = f"https://en.wikipedia.org/w/index.php?oldid={page['revid']}"
     fact = lambda **k: dict(tag="fact", **k)            # the source of every fact is evidence["page"]
-    me = dict(page=page["title"], names={P.norm(title), P.norm(P.text_of(box.get("show_name") or box.get("name") or title))}); log = []
+    me = dict(page=page["title"], title=title, names={P.norm(title), P.norm(P.text_of(box.get("show_name") or box.get("name") or title))}); log = []
     boxed, related = P.from_box(box, me)
     lin = boxed + P.from_lead(paras, me, log) + P.franchises(paras, me, log) + P.body_inspired(text, title, me, log)
     for y in [y for y in log if y["why"] == "only says 'of the same name'"]:
         log.remove(y); lin.append(dict(kind=y["kind"], title=None, link=None, target_type=(re.search(P.MEDIA, y["sentence"], re.I) or [None, ""])[1].lower() or None, stated="of the same name", sentence=y["sentence"], where="lead", sourced=False))
+    linked = {}                                                    # a title in italics here may carry its link elsewhere in the lead or infobox
+    for y in [y for q in paras for y in P.title_spans(q) if y[4]]:
+        if y[3] and not P.is_self(y[2], y[3], me): linked.setdefault(P.norm(y[2]), y[3])
+    for y in lin + related:
+        if y["link"] and y["title"]: linked.setdefault(P.norm(y["title"]), y["link"])
+    for y in lin:
+        if y["title"] and not y["link"]: y["link"] = linked.get(P.norm(y["title"]))
+    unsourced = [dict(title=t, link=l, sentence=y["sentence"]) for y in log if y["why"].startswith("inspired by") for t, l in y.get("titles", [])]
+    for y in log: y.pop("titles", None)
     sec = P.premise_section(text); lp = P.lead_premise(paras)
     premise, pfrom = ("\n\n".join(p.text for p in sec[1]), f"section: {sec[0]}") if sec[1] else (lp, "lead" if lp else None)
     parts, op = P.opening(paras, sec, title); lang = P.plain_items(box.get("language") or ""); country = P.plain_items(box.get("country") or "")
@@ -119,7 +130,7 @@ def read(page):
                premise_text=premise, premise_from=pfrom, premise_words=len(premise.split()) if premise else 0,
                opening_text=op, opening_parts=[dict(source=p["source"], words=len(p["text"].split()), cut=p["cut"]) for p in parts], opening_words=len(op.split()) if op else 0,
                opening_about=any(not i == 0 or not p["cut"] and re.search(P.ABOUT, p["text"], re.I) or p["source"] != "lead" for i, p in enumerate(parts)),
-               opening_leaks=P.leaks(op), lineage=lin, related=related, lineage_categories=[c for c in cats if KINCAT.search(c)],
+               opening_leaks=P.leaks(op), lineage=lin, inspired_by_unsourced=unsourced, related=related, lineage_categories=[c for c in cats if KINCAT.search(c)],
                page=dict(title=page["title"], url=rev, revid=page["revid"], revised=page["timestamp"], fetched=TODAY, dump=DUMPED), licence=LICENCE, changes=CHANGES)
     other = [n for n in networks if re.search(US, n)]
     if other: rec["pool_overlap"] = other
@@ -138,6 +149,7 @@ def read(page):
     ev["opening_text"] = fact(reason="Copied from the page; which sentences, and where the first is cut, is decided by the word rules in scripts/pool/b/parse.py.")
     for k in ("premise_from", "premise_words", "opening_parts", "opening_words", "opening_about", "opening_leaks"): ev[k] = calc("Recorded by scripts/pool/b while copying the text.")
     ev["lineage"] = fact(reason="Only links the infobox or lead states, or a footnoted 'inspired by' further down; each entry carries the words that state it.")
+    ev["inspired_by_unsourced"] = fact(reason="The lead says 'inspired by' without a footnote, so it is kept out of lineage.")
     ev["related"] = fact(reason="Infobox 'related' and 'followed by': Wikipedia gives no direction, so these are not parents.")
     ev["lineage_categories"] = fact(reason="The page's own categories about where the show came from.")
     if other: ev["pool_overlap"] = calc("US networks in the infobox, which pool A covers.")
@@ -180,9 +192,9 @@ def _scan(f):
     return out
 
 
-WORKS = r"\b(novels?|novellas?|series|films?|movies?|sitcoms?|plays?|books?|comics?|comic strip|characters?|video games?|games?|franchise|programmes?|programs?|soap|shows?|podcasts?|operas?|musicals?|stor(?:y|ies)|manga|manhwa|webtoon|legends?|folklore|myth\w*|superhero\w*|supervillain|serials?|telenovela|memoirs?|poems?|poetry|trilogy|tetralogy|anthology|anime|sketch|universe|detective|biography|autobiography|diary|epic|fairy tale|fable|toys?|dolls?|cartoons?|written by|by [A-Z])\b"
-PERSON = r"\((?:born|b\.|c\.|died|\d{3,4}\s*[–-])|\b(?:novelist|author|writer|playwright|journalist|comedian|actor|actress|cartoonist|poet|politician|screenwriter|writers)\b"
-NOT_WORK = r"\b(?:city|town|country|county|village|borough|region|state|suburb|island|district|profession|occupation|genre|subgenre|channel|network|broadcaster|broadcasting|company|publisher|language|decade|year|century|war|term|concept|type of|form of|branch of|street|building|newspaper|magazine|website|platform|organi[sz]ation|festival|award|agency|police force)\b"
+WORKS = r"\b(novels?|novellas?|series|films?|movies?|sitcoms?|plays?|books?|comics?|comic strip|characters?|video games?|games?|franchise|programmes?|programs?|soap|shows?|podcasts?|operas?|musicals?|stor(?:y|ies)|manga|manhwa|webtoon|legends?|folklore|myth\w*|superhero\w*|supervillain|serials?|telenovela|memoirs?|poems?|poetry|trilogy|tetralogy|anthology|anime|sketch|universe|detective|miniseries|mini-series|dramas?|tragedy|comedy|guidebook|literature|column|biography|autobiography|diary|epic|fairy tale|fable|toys?|dolls?|cartoons?|written by|by [A-Z]\w*)\b"
+PERSON = r"\b(?:empress|emperor|king|queen|president|prime minister|serial killer|criminal|murderer|spy|footballer|singer|activist)\b(?! by)|\((?:born|b\.|c\.|died|\d{3,4}\s*[–-])|\b(?:novelist|author|writer|playwright|journalist|comedian|actor|actress|cartoonist|poet|politician|screenwriter|writers)\b"
+NOT_WORK = r"\b(?:city|town|country|county|village|borough|region|state|suburb|island|district|profession|occupation|genre|subgenre|channel|network|broadcaster|broadcasting|company|publisher|language|concept|type of|form of|branch of|street|building|newspaper|magazine|website|platform|organi[sz]ation|festival|award|agency|police force)\b"
 BARE = r"(?:the |an? |his |her |their )?(?:\d{4} )?(?:[a-z][\w'-]* ?)+$|\d{4} [A-Z]?\w+(?: \w+)?$|.*\b(?:same|similar) (?:name|title)|.*\beponymous"
 
 
@@ -192,13 +204,14 @@ CREDIT = r"\b(?:original |an? )?(?:idea|concept|characters?|story|format|scripts
 def settle(x, page, desc, rec):
     """What a link in running text points at. Wikipedia's own short description of the target decides; nothing is guessed.
     Returns False when the target is not a work, a character or a life the show could come from."""
+    desc = desc[:1].lower() + desc[1:] if desc else desc                    # "Novel by Ruth Rendell"
     s = x.get("sentence") or x["stated"]; t = x["title"]; same = re.search(r"\b(?:of|with|by) the same (?:\w+ )?(?:name|title)|\beponymous|\bsame-titled|\bsame[- ]named", s, re.I)
     if re.search(r"\b(?:appear\w*|seem\w*|thought|believed|rumou?red|said) to (?:be|have been) (?:\w+ )?(?:based|inspired)", s) and not re.match(r"\W*(?:The|This) (?:series|show|programme|drama|sitcom)", s): return False
     if x["where"] == "lead" and x["kind"] in ("based_on", "remake_of") and re.search(r"\b(?:with|unlike|like|against|than|as|to|rivalry) an? (?:\w+ )?adaptation of|\b(?:feature film|film|movie|stage|radio|American|US|U\.S\.) (?:adaptation|version|remake) of", s) and not re.search(r"^[^.]{0,60}\b(?:is|was) an?\b", s): return False
-    if x["kind"] == "based_on" and (t is None or re.search(r"^(?:an? |the )?(?:original )?(?:idea|concept|characters?|format|story|series|creation)s?\b", t, re.I)) and re.search(CREDIT, x["stated"] + " | " + s, re.I): return False
+    if x["kind"] == "based_on" and (t is None or re.search(r"^(?:an? |the )?(?:original )?(?:idea|concept|characters?|format|story|stories|series|creation)s?(?: created)?(?: and (?:characters|stories))?$", t, re.I)) and re.search(CREDIT, x["stated"], re.I): return False
     at = s.find(x["stated"][:40]); before = s[:at] if at > 0 else ""
     if x["where"] == "lead" and re.search(r"\bwho (?:had |has |have |also |previously )[^,]*$|\bfirst adaptation\b", before + (s if "first adaptation" in s else "")): return False
-    if desc and re.search(r"\b(?:platform|magazine|publisher|publishing|company|newspaper|website|channel|network|broadcaster|studio)s?\b(?! (?:series|by))", desc, re.I) and not re.search(r"\b(?:novel|film|television series|sitcom|play|book|character)s?\b", desc):
+    if desc and re.search(r"\b(?:platform|magazine|publisher|publishing|company|newspaper|website|channel|network|broadcaster|studio)s?\b(?! (?:series|by))", desc, re.I) and not re.search(r"\b(?:novel|film|series|miniseries|sitcom|play|book|character|comic|podcast|programme|show|webcomic)s?\b", desc):
         if x["kind"] != "based_on" or x["where"] != "lead": return False
         x["title"], x["link"] = rec["title"] if same else None, None; return True
     if x.get("target_type") == "short": x["target_type"] = None
@@ -211,10 +224,11 @@ def settle(x, page, desc, rec):
     if desc and re.search(PERSON, desc) and not re.search(r"\b(?:novels?|novella|films?|series|sitcom|serial|programme|program|play|books?|show|drama|soap|comics?|character|video game|miniseries|podcast|musical|opera|manga|telenovela|memoir|story|anime)\b(?! (?:writer|artist|creator|author|producer|director|actor|actress))", desc):
         life = re.search(r"\b(?:life|lives|true|real|biograph\w+|experiences?|crimes?|murders?|career|events|case|diaries|exploits|story|memoirs?)\b", x["stated"], re.I)
         if x["kind"] not in ("based_on", "inspired_by"): return False
+        if page and up(x["link"]) != page and P.norm(t) != P.norm(page) and not P.norm(t) in P.norm(page): x["link"] = None; return True     # the work's title leads to its author's page
         poss = re.search(re.escape(t) + r"['’]", s)
         if same: x.update(title=rec["title"], title_from="the page says 'of the same name'", by=x.get("by") or [t]); x["link"] = None
         elif poss or not life and re.search(re.escape(t) + r" (?:\w+ ){0,3}(?:novels?|books?|stor|series|play)", s): x.update(title=None, by=x.get("by") or [t]); x["link"] = None
-        elif life: x["target_type"] = "life of a person"
+        elif life or not re.search(r"writer|author|novelist|playwright|journalist|poet|cartoonist|columnist|director|screenwriter", desc): x["target_type"] = "life of a person"
         elif x["where"] != "infobox": x.update(title=None, by=x.get("by") or [t]); x["link"] = None
         return True
     if re.match(BARE, t) and page:                          # "[[Beau Geste|1924 novel]]": the name is the linked page's
@@ -222,7 +236,9 @@ def settle(x, page, desc, rec):
             x["title"] = re.sub(r"\s*\([^)]*\)$", "", page); return True
         return False
     if re.match(BARE, t): x["title"], x["link"] = rec["title"] if same else None, None; return x["kind"] == "based_on"
+    if x["kind"] in ("based_on", "inspired_by") and desc and re.search(r"^(?:\d{4}s? )?(?:\w+ )?(?:murder|killing|scandal|kidnapping|disappearance|manslaughter|terrorist|robbery|heist|hijacking|disaster|trial|historical event|battle|miscarriage)", desc): x["target_type"] = "real events"; return True
     if x["where"] != "infobox" and desc and re.search(NOT_WORK, desc, re.I) and not re.search(WORKS, desc): return False
+    if x["kind"] == "parody_of" and re.match(r"parodies of|various|parodies television", x["stated"], re.I): return False
     if x["kind"] == "parody_of" and not (desc and re.search(WORKS, desc)): return False
     if x["where"] != "infobox" and desc and not re.search(WORKS, desc) and x["kind"] != "part_of_franchise" and not x.get("italic") and not re.search(r"\b(?:event|case|true|real|life|murder|scandal|history)\w*\b", x["stated"], re.I): return False
     return True
@@ -292,7 +308,13 @@ def tidy_links(rec, true, ids, dropped):
             if page and not d["wikipedia_url"]: d.update(wikipedia_url=url(page), pool_id=ids.get(page), target_description=desc)
             continue
         done[key] = dict(kind=x["kind"], title=name, wikipedia_url=url(page), by=x.get("by"), target_type=x.get("target_type"), target_description=desc, title_from=x.get("title_from"), stated=x["stated"], sentence=x.get("sentence"), where=[x["where"]], sourced=bool(x.get("sourced")), pool_id=ids.get(page) if page else None)
-    rec["lineage"] = list(done.values()); rel = []
+    named = [d for d in done.values() if d["title"] and d["kind"] in ("based_on", "inspired_by")]
+    rec["lineage"] = [d for d in done.values() if d["title"] or not named]      # "a novel by X" adds nothing once the novel is named
+    for d in rec["lineage"]:
+        if d["title"] == rec["title"] and not d["wikipedia_url"] and d["where"] == ["lead"]: d["title_from"] = d["title_from"] or "the page says 'of the same name'"
+    for x in rec["inspired_by_unsourced"]:
+        page, desc, real = target(x); x.pop("link", None); x["wikipedia_url"] = url(page); x["pool_id"] = ids.get(page) if page else None
+    rel = []
     for x in rec["related"]:
         page, desc, real = target(x)
         if page and page == rec["page"]["title"]: continue
@@ -317,17 +339,19 @@ def main():
     with multiprocessing.Pool(4) as pool: got = [x for l in pool.imap_unordered(work, files, chunksize=1) for x in l]
     roster = {json.load(open(f)).get("wikipedia_url"): f for f in glob.glob(os.path.join(ROOT, "data", "roster", "*", "*.json"))}
     recs, outs, logs = [], [x[1] for x in got if x[0] == "out"], []
+    elsewhere = other_pools()
     for x in got:
         if x[0] != "keep": continue
         if x[1]["wikipedia_url"] in roster: outs.append(dict(title=x[1]["page"]["title"], networks=x[1]["networks"], first=x[1]["first_release"], why="already in data/roster")); continue
+        if x[1]["elsewhere_first"] and re.search(US, x[1]["networks"][0]) and x[1]["wikipedia_url"] in elsewhere: outs.append(dict(title=x[1]["page"]["title"], networks=x[1]["networks"], first=x[1]["first_release"], why="US channel first, and pool A holds it")); continue
         recs.append(x[1]); logs += x[2]
     recs.sort(key=lambda r: (r["first_release"], r["page"]["title"])); used = set()
     for r in recs:                          # ids are unique across all our networks, not only within one folder
         if r["id"] in used and not r["id"].endswith(r["first_release"][:4]): r["id"] += "-" + r["first_release"][:4]
         while r["id"] in used: r["id"] += "-b"
         used.add(r["id"])
-    true = resolve({up(x["link"]) for r in recs for x in r["lineage"] + r["related"] if x["link"]})
-    ids = {u.split("/wiki/")[1].replace("_", " "): v for u, v in other_pools().items()}
+    true = resolve({up(x["link"]) for r in recs for x in r["lineage"] + r["related"] + r["inspired_by_unsourced"] if x["link"]})
+    ids = {u.split("/wiki/")[1].replace("_", " "): v for u, v in elsewhere.items()}
     ids.update({r["page"]["title"]: f"{r['network']}/{r['id']}" for r in recs})
     for r in recs: tidy_links(r, true, ids, logs)
     # shows named as a parent that no pool holds get a stub, so a declared parent can always be found

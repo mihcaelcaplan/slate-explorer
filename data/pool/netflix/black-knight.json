@@ -59,15 +59,17 @@
       "target_description": null,
       "title_from": null,
       "stated": "Black Knight by Lee Yun-kyun",
-      "sentence": null,
+      "sentence": "Based on the webtoon of the same title by Lee Yun-kyun, it depicts a dystopian future where extensive air pollution has become a huge problem after a comet destroyed most of the world and forced survivors to depend on oxygen tanks and masks dropped off by a cadre of elite delivery drivers.",
       "where": [
-        "infobox"
+        "infobox",
+        "lead"
       ],
       "sourced": true,
       "pool_id": null,
       "target_is_show": false
     }
   ],
+  "inspired_by_unsourced": [],
   "related": [],
   "lineage_categories": [
     "Television shows based on South Korean webtoons"
@@ -184,6 +186,10 @@
     "lineage": {
       "tag": "fact",
       "reason": "Only links the infobox or lead states, or a footnoted 'inspired by' further down; each entry carries the words that state it."
+    },
+    "inspired_by_unsourced": {
+      "tag": "fact",
+      "reason": "The lead says 'inspired by' without a footnote, so it is kept out of lineage."
     },
     "related": {
       "tag": "fact",

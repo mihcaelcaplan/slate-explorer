@@ -47,7 +47,26 @@
   "opening_words": 66,
   "opening_about": true,
   "opening_leaks": [],
-  "lineage": [],
+  "lineage": [
+    {
+      "kind": "based_on",
+      "title": "Let Me Start the Argument",
+      "wikipedia_url": null,
+      "by": null,
+      "target_type": "book",
+      "target_description": null,
+      "title_from": null,
+      "stated": "adaptation of the book \"Let Me Start the Argument",
+      "sentence": "This drama is an adaptation of the book \"Let Me Start the Argument\" by Jeong Hye-jin, a lawyer who specializes in public defenders and has been defending the socially disadvantaged, and features vivid stories of real-life cases from the book.",
+      "where": [
+        "lead"
+      ],
+      "sourced": true,
+      "pool_id": null,
+      "target_is_show": false
+    }
+  ],
+  "inspired_by_unsourced": [],
   "related": [],
   "lineage_categories": [],
   "page": {
@@ -162,6 +181,10 @@
       "tag": "fact",
       "reason": "Only links the infobox or lead states, or a footnoted 'inspired by' further down; each entry carries the words that state it."
     },
+    "inspired_by_unsourced": {
+      "tag": "fact",
+      "reason": "The lead says 'inspired by' without a footnote, so it is kept out of lineage."
+    },
     "related": {
       "tag": "fact",
       "reason": "Infobox 'related' and 'followed by': Wikipedia gives no direction, so these are not parents."
@@ -175,5 +198,7 @@
       "method": "A title from lineage appears in that text. Mask it before testing a parent finder."
     }
   },
-  "parent_named_in": []
+  "parent_named_in": [
+    "opening_text"
+  ]
 }

@@ -51,6 +51,7 @@
   "opening_about": true,
   "opening_leaks": [],
   "lineage": [],
+  "inspired_by_unsourced": [],
   "related": [
     {
       "title": "Little Britain USA",
@@ -72,12 +73,12 @@
     },
     {
       "title": "Come Fly with Me",
-      "wikipedia_url": null,
-      "target_description": null,
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Come_Fly_with_Me_(2010_TV_series)",
+      "target_description": "British comedy mockumentary television series",
       "note": null,
       "field": "related",
       "stated": "Come Fly with Me",
-      "pool_id": null
+      "pool_id": "bbc/come-fly-with-me-2010"
     }
   ],
   "lineage_categories": [
@@ -195,6 +196,10 @@
     "lineage": {
       "tag": "fact",
       "reason": "Only links the infobox or lead states, or a footnoted 'inspired by' further down; each entry carries the words that state it."
+    },
+    "inspired_by_unsourced": {
+      "tag": "fact",
+      "reason": "The lead says 'inspired by' without a footnote, so it is kept out of lineage."
     },
     "related": {
       "tag": "fact",

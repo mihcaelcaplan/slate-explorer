@@ -51,10 +51,10 @@
     {
       "kind": "based_on",
       "title": "Palestinian refugee",
-      "wikipedia_url": null,
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Palestinian_refugees",
       "by": null,
       "target_type": null,
-      "target_description": null,
+      "target_description": "Displaced persons and refugees",
       "title_from": null,
       "stated": "loosely based on Amer's own life as a Palestinian refugee",
       "sentence": "The series is loosely based on Amer's own life as a Palestinian refugee living in Houston, Texas.",
@@ -66,6 +66,7 @@
       "target_is_show": false
     }
   ],
+  "inspired_by_unsourced": [],
   "related": [],
   "lineage_categories": [],
   "page": {
@@ -178,6 +179,10 @@
     "lineage": {
       "tag": "fact",
       "reason": "Only links the infobox or lead states, or a footnoted 'inspired by' further down; each entry carries the words that state it."
+    },
+    "inspired_by_unsourced": {
+      "tag": "fact",
+      "reason": "The lead says 'inspired by' without a footnote, so it is kept out of lineage."
     },
     "related": {
       "tag": "fact",

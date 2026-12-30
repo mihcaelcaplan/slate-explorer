@@ -27,23 +27,19 @@
   "premise_text": "Also featured in Mid Life Christmas was The Mid Life Olympics 2009, a series of sketches that include events such as the \"4 by 400 Hedge Trimming\" and \"Ladies Outdoor Parking\", featuring Wood and Bob Cryer as the presenters.",
   "premise_from": "lead",
   "premise_words": 39,
-  "opening_text": "Victoria Wood's Mid Life Christmas is a comedy sketch show written by and starring comedian Victoria Wood\nAlso featured in Mid Life Christmas was The Mid Life Olympics 2009, a series of sketches that include events such as the \"4 by 400 Hedge Trimming\" and \"Ladies Outdoor Parking\", featuring Wood and Bob Cryer as the presenters.",
+  "opening_text": "Victoria Wood's Mid Life Christmas is a comedy sketch show written by and starring comedian Victoria Wood",
   "opening_parts": [
     {
       "source": "lead",
       "words": 17,
       "cut": true
-    },
-    {
-      "source": "lead",
-      "words": 39,
-      "cut": false
     }
   ],
-  "opening_words": 56,
-  "opening_about": true,
+  "opening_words": 17,
+  "opening_about": false,
   "opening_leaks": [],
   "lineage": [],
+  "inspired_by_unsourced": [],
   "related": [
     {
       "title": "Victoria Wood: What Larks! Or... What I Did on My Holidays",
@@ -56,12 +52,12 @@
     },
     {
       "title": "Victoria Wood As Seen On TV",
-      "wikipedia_url": null,
-      "target_description": null,
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Victoria_Wood:_As_Seen_on_TV",
+      "target_description": "British television comedy sketch series (1985–1987)",
       "note": null,
       "field": "related",
       "stated": "Victoria Wood As Seen On TV",
-      "pool_id": null
+      "pool_id": "bbc/victoria-wood-as-seen-on-tv"
     }
   ],
   "lineage_categories": [],
@@ -177,6 +173,10 @@
     "lineage": {
       "tag": "fact",
       "reason": "Only links the infobox or lead states, or a footnoted 'inspired by' further down; each entry carries the words that state it."
+    },
+    "inspired_by_unsourced": {
+      "tag": "fact",
+      "reason": "The lead says 'inspired by' without a footnote, so it is kept out of lineage."
     },
     "related": {
       "tag": "fact",

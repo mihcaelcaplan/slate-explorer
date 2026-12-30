@@ -39,7 +39,26 @@
   "opening_words": 19,
   "opening_about": false,
   "opening_leaks": [],
-  "lineage": [],
+  "lineage": [
+    {
+      "kind": "spin_off_of",
+      "title": "Peter Kay's Phoenix Nights",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Phoenix_Nights",
+      "by": null,
+      "target_type": "series",
+      "target_description": "British TV sitcom (2001–2002)",
+      "title_from": null,
+      "stated": "spin-off from Peter Kay's Phoenix Nights",
+      "sentence": "A spin-off from Peter Kay's Phoenix Nights, the series follows the two Bolton doormen/bouncers Maxwell \"Max\" Bygraves (Kay) and Patrick \"Paddy\" O'Shea (McGuinness) as they tour around the UK in their campervan.",
+      "where": [
+        "lead"
+      ],
+      "sourced": false,
+      "pool_id": "channel-4/phoenix-nights",
+      "target_is_show": true
+    }
+  ],
+  "inspired_by_unsourced": [],
   "related": [
     {
       "title": "Phoenix Nights",
@@ -165,6 +184,10 @@
     "lineage": {
       "tag": "fact",
       "reason": "Only links the infobox or lead states, or a footnoted 'inspired by' further down; each entry carries the words that state it."
+    },
+    "inspired_by_unsourced": {
+      "tag": "fact",
+      "reason": "The lead says 'inspired by' without a footnote, so it is kept out of lineage."
     },
     "related": {
       "tag": "fact",

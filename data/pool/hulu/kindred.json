@@ -29,7 +29,7 @@
   "premise_text": "Dana has just moved to Los Angeles to establish a life close to her only remaining family, her Aunt Denise, when she gets pulled back in time to the 19th century plantation in Maryland.\n\nThe modern setting is 2016.",
   "premise_from": "section: premise",
   "premise_words": 39,
-  "opening_text": "Kindred is an American science fiction television series developed by Branden Jacobs-Jenkins and based on the 1979 novel of the same name written by Octavia E. Butler.\nDana has just moved to Los Angeles to establish a life close to her only remaining family, her Aunt Denise, when she gets pulled back in time to the 19th century plantation in Maryland.\nThe modern setting is 2016.",
+  "opening_text": "Kindred is an American science fiction television series developed by Branden Jacobs-Jenkins and based on the 1979 novel of the same name written by Octavia E. Butler.\nDana has just moved to Los Angeles to establish a life close to her only remaining family, her Aunt Denise, when she gets pulled back in time to the 19th century plantation in Maryland.",
   "opening_parts": [
     {
       "source": "lead",
@@ -40,14 +40,9 @@
       "source": "section: premise",
       "words": 34,
       "cut": false
-    },
-    {
-      "source": "section: premise",
-      "words": 5,
-      "cut": false
     }
   ],
-  "opening_words": 66,
+  "opening_words": 61,
   "opening_about": true,
   "opening_leaks": [],
   "lineage": [
@@ -72,6 +67,7 @@
       "target_is_show": false
     }
   ],
+  "inspired_by_unsourced": [],
   "related": [],
   "lineage_categories": [
     "Television shows based on American novels"
@@ -190,6 +186,10 @@
     "lineage": {
       "tag": "fact",
       "reason": "Only links the infobox or lead states, or a footnoted 'inspired by' further down; each entry carries the words that state it."
+    },
+    "inspired_by_unsourced": {
+      "tag": "fact",
+      "reason": "The lead says 'inspired by' without a footnote, so it is kept out of lineage."
     },
     "related": {
       "tag": "fact",

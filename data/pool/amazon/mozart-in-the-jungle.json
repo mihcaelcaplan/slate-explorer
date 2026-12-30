@@ -84,13 +84,11 @@
     },
     {
       "kind": "based_on",
-      "title": null,
-      "wikipedia_url": null,
-      "by": [
-        "Gustavo Dudamel"
-      ],
-      "target_type": null,
-      "target_description": null,
+      "title": "Gustavo Dudamel",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Gustavo_Dudamel",
+      "by": null,
+      "target_type": "life of a person",
+      "target_description": "Venezuelan conductor and violinist (born 1981)",
       "title_from": null,
       "stated": "based on conductor Gustavo Dudamel",
       "sentence": "The series stars Gael García Bernal as Rodrigo, a character based on conductor Gustavo Dudamel, alongside Lola Kirke, Malcolm McDowell, Saffron Burrows, Hannah Dunne, Peter Vack, and Bernadette Peters.",
@@ -102,6 +100,7 @@
       "target_is_show": false
     }
   ],
+  "inspired_by_unsourced": [],
   "related": [],
   "lineage_categories": [
     "Television series based on singers and musicians"
@@ -217,6 +216,10 @@
       "tag": "fact",
       "reason": "Only links the infobox or lead states, or a footnoted 'inspired by' further down; each entry carries the words that state it."
     },
+    "inspired_by_unsourced": {
+      "tag": "fact",
+      "reason": "The lead says 'inspired by' without a footnote, so it is kept out of lineage."
+    },
     "related": {
       "tag": "fact",
       "reason": "Infobox 'related' and 'followed by': Wikipedia gives no direction, so these are not parents."
@@ -230,5 +233,8 @@
       "method": "A title from lineage appears in that text. Mask it before testing a parent finder."
     }
   },
-  "parent_named_in": []
+  "parent_named_in": [
+    "opening_text",
+    "premise_text"
+  ]
 }

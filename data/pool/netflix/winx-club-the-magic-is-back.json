@@ -70,8 +70,26 @@
       "sourced": false,
       "pool_id": "_targets/winx-club",
       "target_is_show": true
+    },
+    {
+      "kind": "reboot_of",
+      "title": "Winx Club",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Winx_Club",
+      "by": null,
+      "target_type": "series",
+      "target_description": "Animated television series",
+      "title_from": null,
+      "stated": "reboot of the 2004 series Winx Club",
+      "sentence": "A reboot of the 2004 series Winx Club, the series is set in a magical universe and tells the story of Bloom, a teenage girl from planet Earth who discovers she is a fairy.",
+      "where": [
+        "lead"
+      ],
+      "sourced": false,
+      "pool_id": "_targets/winx-club",
+      "target_is_show": true
     }
   ],
+  "inspired_by_unsourced": [],
   "related": [
     {
       "title": "Winx Club",
@@ -93,21 +111,21 @@
     },
     {
       "title": "World of Winx",
-      "wikipedia_url": null,
-      "target_description": null,
+      "wikipedia_url": "https://en.wikipedia.org/wiki/World_of_Winx",
+      "target_description": "Italian animated TV series",
       "note": null,
       "field": "related",
       "stated": "World of Winx",
-      "pool_id": null
+      "pool_id": "netflix/world-of-winx"
     },
     {
       "title": "Fate: The Winx Saga",
-      "wikipedia_url": null,
-      "target_description": null,
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Fate:_The_Winx_Saga",
+      "target_description": "2021 teen drama television series",
       "note": null,
       "field": "related",
       "stated": "Fate: The Winx Saga",
-      "pool_id": null
+      "pool_id": "netflix/fate-the-winx-saga"
     }
   ],
   "lineage_categories": [
@@ -224,6 +242,10 @@
     "lineage": {
       "tag": "fact",
       "reason": "Only links the infobox or lead states, or a footnoted 'inspired by' further down; each entry carries the words that state it."
+    },
+    "inspired_by_unsourced": {
+      "tag": "fact",
+      "reason": "The lead says 'inspired by' without a footnote, so it is kept out of lineage."
     },
     "related": {
       "tag": "fact",

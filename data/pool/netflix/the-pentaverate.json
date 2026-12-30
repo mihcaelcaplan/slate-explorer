@@ -55,6 +55,14 @@
   "opening_about": true,
   "opening_leaks": [],
   "lineage": [],
+  "inspired_by_unsourced": [
+    {
+      "title": "So I Married an Axe Murderer",
+      "sentence": "The Pentaverate is a 2022 comedy television miniseries created by Mike Myers for Netflix, inspired by conspiracy theories from his 1993 film So I Married an Axe Murderer.",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/So_I_Married_an_Axe_Murderer",
+      "pool_id": null
+    }
+  ],
   "related": [],
   "lineage_categories": [
     "Live action television shows based on films"
@@ -171,6 +179,10 @@
     "lineage": {
       "tag": "fact",
       "reason": "Only links the infobox or lead states, or a footnoted 'inspired by' further down; each entry carries the words that state it."
+    },
+    "inspired_by_unsourced": {
+      "tag": "fact",
+      "reason": "The lead says 'inspired by' without a footnote, so it is kept out of lineage."
     },
     "related": {
       "tag": "fact",

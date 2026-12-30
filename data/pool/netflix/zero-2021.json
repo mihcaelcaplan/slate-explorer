@@ -29,7 +29,7 @@
   "premise_text": "Omar is a second generation Italian boy of Senegalese descent who lives in public housing within a suburb of Milan. Shy to the point of feeling invisible, this turns into an extraordinary superpower, which makes him actually invisible when feeling strong emotion.\n\nHis story is intertwined with that of other kids from the estate who want to preserve their homes and the neighbourhood in which they grew up that is threatened by building developers.",
   "premise_from": "section: premise",
   "premise_words": 74,
-  "opening_text": "Zero is a 2021 Italian television series starring Giuseppe Dave Seke, Haroun Fall and Beatrice Grannò, based on the novel Non ho mai avuto la mia età by Antonio Dikele Distefano.\nOmar is a second generation Italian boy of Senegalese descent who lives in public housing within a suburb of Milan.\nShy to the point of feeling invisible, this turns into an extraordinary superpower, which makes him actually invisible when feeling strong emotion.\nHis story is intertwined with that of other kids from the estate who want to preserve their homes and the neighbourhood in which they grew up that is threatened by building developers.",
+  "opening_text": "Zero is a 2021 Italian television series starring Giuseppe Dave Seke, Haroun Fall and Beatrice Grannò, based on the novel Non ho mai avuto la mia età by Antonio Dikele Distefano.\nOmar is a second generation Italian boy of Senegalese descent who lives in public housing within a suburb of Milan.\nShy to the point of feeling invisible, this turns into an extraordinary superpower, which makes him actually invisible when feeling strong emotion.",
   "opening_parts": [
     {
       "source": "lead",
@@ -45,14 +45,9 @@
       "source": "section: premise",
       "words": 22,
       "cut": false
-    },
-    {
-      "source": "section: premise",
-      "words": 32,
-      "cut": false
     }
   ],
-  "opening_words": 105,
+  "opening_words": 73,
   "opening_about": true,
   "opening_leaks": [],
   "lineage": [
@@ -77,6 +72,7 @@
       "target_is_show": false
     }
   ],
+  "inspired_by_unsourced": [],
   "related": [],
   "lineage_categories": [],
   "page": {
@@ -191,6 +187,10 @@
     "lineage": {
       "tag": "fact",
       "reason": "Only links the infobox or lead states, or a footnoted 'inspired by' further down; each entry carries the words that state it."
+    },
+    "inspired_by_unsourced": {
+      "tag": "fact",
+      "reason": "The lead says 'inspired by' without a footnote, so it is kept out of lineage."
     },
     "related": {
       "tag": "fact",

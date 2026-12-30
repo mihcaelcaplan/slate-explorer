@@ -47,15 +47,13 @@
   "lineage": [
     {
       "kind": "based_on",
-      "title": null,
-      "wikipedia_url": null,
-      "by": [
-        "Ricky Martin"
-      ],
+      "title": "Livin' la Vida Loca",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Livin'_la_Vida_Loca",
+      "by": null,
       "target_type": null,
-      "target_description": null,
+      "target_description": "1999 single by Ricky Martin",
       "title_from": null,
-      "stated": "derived from Ricky Martin",
+      "stated": "derived from Ricky Martin's 1999 hit single, \"Livin' la Vida Loca",
       "sentence": "The show's title is derived from Ricky Martin's 1999 hit single, \"Livin' la Vida Loca\".",
       "where": [
         "lead"
@@ -65,11 +63,12 @@
       "target_is_show": false
     }
   ],
+  "inspired_by_unsourced": [],
   "related": [
     {
       "title": "Celebrity Juice",
-      "wikipedia_url": null,
-      "target_description": null,
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Celebrity_Juice",
+      "target_description": "British television comedy panel game",
       "note": null,
       "field": "related",
       "stated": "Celebrity Juice",
@@ -77,8 +76,8 @@
     },
     {
       "title": "Keith Lemon's LemonAid",
-      "wikipedia_url": null,
-      "target_description": null,
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Keith_Lemon's_LemonAid",
+      "target_description": "Television series",
       "note": null,
       "field": "related",
       "stated": "Keith Lemon's LemonAid",
@@ -207,6 +206,10 @@
     "lineage": {
       "tag": "fact",
       "reason": "Only links the infobox or lead states, or a footnoted 'inspired by' further down; each entry carries the words that state it."
+    },
+    "inspired_by_unsourced": {
+      "tag": "fact",
+      "reason": "The lead says 'inspired by' without a footnote, so it is kept out of lineage."
     },
     "related": {
       "tag": "fact",

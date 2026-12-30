@@ -49,10 +49,27 @@
     {
       "kind": "based_on",
       "title": "Follow the Angels, Follow the Doves",
-      "wikipedia_url": "https://en.wikipedia.org/wiki/Sidney_Thompson",
+      "wikipedia_url": null,
       "by": null,
       "target_type": null,
-      "target_description": "American poet",
+      "target_description": null,
+      "title_from": null,
+      "stated": "Follow the Angels, Follow the Doves and Hell on the Border by Sidney Thompson",
+      "sentence": null,
+      "where": [
+        "infobox"
+      ],
+      "sourced": false,
+      "pool_id": null,
+      "target_is_show": false
+    },
+    {
+      "kind": "based_on",
+      "title": "Hell on the Border",
+      "wikipedia_url": null,
+      "by": null,
+      "target_type": null,
+      "target_description": null,
       "title_from": null,
       "stated": "Follow the Angels, Follow the Doves and Hell on the Border by Sidney Thompson",
       "sentence": null,
@@ -81,6 +98,7 @@
       "target_is_show": false
     }
   ],
+  "inspired_by_unsourced": [],
   "related": [],
   "lineage_categories": [],
   "page": {
@@ -194,6 +212,10 @@
     "lineage": {
       "tag": "fact",
       "reason": "Only links the infobox or lead states, or a footnoted 'inspired by' further down; each entry carries the words that state it."
+    },
+    "inspired_by_unsourced": {
+      "tag": "fact",
+      "reason": "The lead says 'inspired by' without a footnote, so it is kept out of lineage."
     },
     "related": {
       "tag": "fact",

@@ -51,12 +51,12 @@
     {
       "kind": "based_on",
       "title": "Star Trek",
-      "wikipedia_url": null,
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Star_Trek:_The_Original_Series",
       "by": [
         "Gene Roddenberry"
       ],
       "target_type": null,
-      "target_description": null,
+      "target_description": "American sci-fi TV series (1966–1969)",
       "title_from": null,
       "stated": "Star Trek by Gene Roddenberry",
       "sentence": null,
@@ -64,10 +64,11 @@
         "infobox"
       ],
       "sourced": false,
-      "pool_id": null,
-      "target_is_show": false
+      "pool_id": "nbc/star-trek-the-original-series",
+      "target_is_show": true
     }
   ],
+  "inspired_by_unsourced": [],
   "related": [
     {
       "title": "Star Trek",
@@ -193,6 +194,10 @@
     "lineage": {
       "tag": "fact",
       "reason": "Only links the infobox or lead states, or a footnoted 'inspired by' further down; each entry carries the words that state it."
+    },
+    "inspired_by_unsourced": {
+      "tag": "fact",
+      "reason": "The lead says 'inspired by' without a footnote, so it is kept out of lineage."
     },
     "related": {
       "tag": "fact",

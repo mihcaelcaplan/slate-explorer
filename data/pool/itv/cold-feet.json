@@ -50,11 +50,11 @@
   "lineage": [
     {
       "kind": "sequel_to",
-      "title": "Comedy Premiere",
-      "wikipedia_url": null,
+      "title": "Comedy Premieres",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Comedy_Premieres",
       "by": null,
       "target_type": null,
-      "target_description": null,
+      "target_description": "1997 series of television comedies",
       "title_from": null,
       "stated": "follow-up to his 1997 Comedy Premiere",
       "sentence": "The series was created and principally written by Mike Bullen as a follow-up to his 1997 Comedy Premiere special of the same name.",
@@ -66,6 +66,7 @@
       "target_is_show": false
     }
   ],
+  "inspired_by_unsourced": [],
   "related": [
     {
       "title": "Cold Feet",
@@ -87,7 +88,7 @@
     },
     {
       "title": "Usta usta",
-      "wikipedia_url": null,
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Usta_usta",
       "target_description": null,
       "note": null,
       "field": "related",
@@ -217,6 +218,10 @@
     "lineage": {
       "tag": "fact",
       "reason": "Only links the infobox or lead states, or a footnoted 'inspired by' further down; each entry carries the words that state it."
+    },
+    "inspired_by_unsourced": {
+      "tag": "fact",
+      "reason": "The lead says 'inspired by' without a footnote, so it is kept out of lineage."
     },
     "related": {
       "tag": "fact",

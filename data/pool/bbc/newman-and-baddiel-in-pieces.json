@@ -40,7 +40,26 @@
   "opening_words": 25,
   "opening_about": false,
   "opening_leaks": [],
-  "lineage": [],
+  "lineage": [
+    {
+      "kind": "spin_off_of",
+      "title": "The Mary Whitehouse Experience",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/The_Mary_Whitehouse_Experience",
+      "by": null,
+      "target_type": "show",
+      "target_description": "British television series",
+      "title_from": null,
+      "stated": "spin-off from The Mary Whitehouse Experience",
+      "sentence": "A spin-off from The Mary Whitehouse Experience, the show combined monologues and observational routines from each of the two comedians (often with very dark themes) and character comedy.",
+      "where": [
+        "lead"
+      ],
+      "sourced": false,
+      "pool_id": "bbc/the-mary-whitehouse-experience",
+      "target_is_show": true
+    }
+  ],
+  "inspired_by_unsourced": [],
   "related": [],
   "lineage_categories": [],
   "page": {
@@ -154,6 +173,10 @@
     "lineage": {
       "tag": "fact",
       "reason": "Only links the infobox or lead states, or a footnoted 'inspired by' further down; each entry carries the words that state it."
+    },
+    "inspired_by_unsourced": {
+      "tag": "fact",
+      "reason": "The lead says 'inspired by' without a footnote, so it is kept out of lineage."
     },
     "related": {
       "tag": "fact",

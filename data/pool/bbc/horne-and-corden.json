@@ -39,15 +39,16 @@
   "opening_about": false,
   "opening_leaks": [],
   "lineage": [],
+  "inspired_by_unsourced": [],
   "related": [
     {
       "title": "Gavin & Stacey",
-      "wikipedia_url": null,
-      "target_description": null,
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Gavin_&_Stacey",
+      "target_description": "British television sitcom (2007–2024)",
       "note": null,
       "field": "related",
       "stated": "Gavin & Stacey",
-      "pool_id": null
+      "pool_id": "bbc/gavin-and-stacey"
     }
   ],
   "lineage_categories": [],
@@ -162,6 +163,10 @@
     "lineage": {
       "tag": "fact",
       "reason": "Only links the infobox or lead states, or a footnoted 'inspired by' further down; each entry carries the words that state it."
+    },
+    "inspired_by_unsourced": {
+      "tag": "fact",
+      "reason": "The lead says 'inspired by' without a footnote, so it is kept out of lineage."
     },
     "related": {
       "tag": "fact",

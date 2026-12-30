@@ -33,12 +33,12 @@
   "premise_text": "Waller-Bridge stars as the title character, a free-spirited but angry and confused young woman living in London.",
   "premise_from": "lead",
   "premise_words": 17,
-  "opening_text": "Fleabag is a British tragicomedy television series created and written by Phoebe Waller-Bridge, based on her one-woman show first performed\nWaller-Bridge stars as the title character, a free-spirited but angry and confused young woman living in London.",
+  "opening_text": "Fleabag is a British tragicomedy television series created and written by Phoebe Waller-Bridge, based on her one-woman show first performed in 2013 at the Edinburgh Festival Fringe.\nWaller-Bridge stars as the title character, a free-spirited but angry and confused young woman living in London.",
   "opening_parts": [
     {
       "source": "lead",
-      "words": 20,
-      "cut": true
+      "words": 27,
+      "cut": false
     },
     {
       "source": "lead",
@@ -46,7 +46,7 @@
       "cut": false
     }
   ],
-  "opening_words": 37,
+  "opening_words": 44,
   "opening_about": true,
   "opening_leaks": [],
   "lineage": [
@@ -61,21 +61,22 @@
       "target_description": null,
       "title_from": null,
       "stated": "Fleabag by Phoebe Waller-Bridge",
-      "sentence": null,
+      "sentence": "The show is adapted from Waller-Bridge's 2013 Edinburgh Festival Fringe one-woman play of the same name, which previewed at Soho Theatre before its Edinburgh debut and won a Fringe First Award.",
       "where": [
-        "infobox"
+        "infobox",
+        "lead"
       ],
-      "sourced": false,
+      "sourced": true,
       "pool_id": null,
       "target_is_show": false
     },
     {
       "kind": "based_on",
-      "title": null,
-      "wikipedia_url": null,
+      "title": "Solo performance",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Solo_performance",
       "by": null,
       "target_type": null,
-      "target_description": null,
+      "target_description": "Single person telling a story to entertain an audience",
       "title_from": null,
       "stated": "based on her one-woman show",
       "sentence": "Fleabag is a British tragicomedy television series created and written by Phoebe Waller-Bridge, based on her one-woman show first performed in 2013 at the Edinburgh Festival Fringe.",
@@ -87,6 +88,7 @@
       "target_is_show": false
     }
   ],
+  "inspired_by_unsourced": [],
   "related": [],
   "lineage_categories": [
     "Television series based on plays"
@@ -201,6 +203,10 @@
     "lineage": {
       "tag": "fact",
       "reason": "Only links the infobox or lead states, or a footnoted 'inspired by' further down; each entry carries the words that state it."
+    },
+    "inspired_by_unsourced": {
+      "tag": "fact",
+      "reason": "The lead says 'inspired by' without a footnote, so it is kept out of lineage."
     },
     "related": {
       "tag": "fact",

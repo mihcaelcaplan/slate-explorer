@@ -29,12 +29,12 @@
   "premise_text": "Joe is saved by Sandor from committing suicide in front of an oncoming tube train. Sandor now demands his absolute loyalty and teaches Joe that he is now a 'gallowglass', a servant of a chief. So deep is Joe's gratitude that he helps with the kidnapping of a young wealthy married woman, Nina, whom Sandor is obsessed with. His adoptive sister Tilly is also involved in the plot, which also involves the abduction of the daughter of Nina's bodyguard.\n\nNina and the child are both released when the ransom is paid, and soon after this Sandor jumps to his death into the path of a train as Joe watches. Nina is then lured to her death by Gianni, a former gay partner of Sandor, and her body is found buried in woodland a few days later. Sandor's mother, who had no other children, then accepts Joe as her second son, and he begins a relationship with Tilly.",
   "premise_from": "section: plot",
   "premise_words": 157,
-  "opening_text": "Gallowglass is a 1993 British television mystery serial adaptation\nJoe is saved by Sandor from committing suicide in front of an oncoming tube train.\nSandor now demands his absolute loyalty and teaches Joe that he is now a 'gallowglass', a servant of a chief.\nSo deep is Joe's gratitude that he helps with the kidnapping of a young wealthy married woman, Nina, whom Sandor is obsessed with.",
+  "opening_text": "Gallowglass is a 1993 British television mystery serial adaptation of the 1990 Ruth Rendell novel of the same name.\nJoe is saved by Sandor from committing suicide in front of an oncoming tube train.\nSandor now demands his absolute loyalty and teaches Joe that he is now a 'gallowglass', a servant of a chief.\nSo deep is Joe's gratitude that he helps with the kidnapping of a young wealthy married woman, Nina, whom Sandor is obsessed with.",
   "opening_parts": [
     {
       "source": "lead",
-      "words": 9,
-      "cut": true
+      "words": 19,
+      "cut": false
     },
     {
       "source": "section: plot",
@@ -52,21 +52,19 @@
       "cut": false
     }
   ],
-  "opening_words": 67,
+  "opening_words": 77,
   "opening_about": true,
   "opening_leaks": [],
   "lineage": [
     {
       "kind": "based_on",
       "title": "Gallowglass",
-      "wikipedia_url": null,
-      "by": [
-        "Ruth Rendell"
-      ],
-      "target_type": "novel",
-      "target_description": null,
-      "title_from": "the page says 'of the same name'",
-      "stated": "adaptation of the 1990 Ruth Rendell",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Gallowglass_(novel)",
+      "by": null,
+      "target_type": null,
+      "target_description": "1990 novel by Ruth Rendell",
+      "title_from": null,
+      "stated": "adaptation of the 1990 Ruth Rendell novel of the same name",
       "sentence": "Gallowglass is a 1993 British television mystery serial adaptation of the 1990 Ruth Rendell novel of the same name.",
       "where": [
         "lead"
@@ -76,6 +74,7 @@
       "target_is_show": false
     }
   ],
+  "inspired_by_unsourced": [],
   "related": [],
   "lineage_categories": [
     "Television shows based on British novels"
@@ -190,6 +189,10 @@
     "lineage": {
       "tag": "fact",
       "reason": "Only links the infobox or lead states, or a footnoted 'inspired by' further down; each entry carries the words that state it."
+    },
+    "inspired_by_unsourced": {
+      "tag": "fact",
+      "reason": "The lead says 'inspired by' without a footnote, so it is kept out of lineage."
     },
     "related": {
       "tag": "fact",

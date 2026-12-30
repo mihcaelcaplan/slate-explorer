@@ -57,12 +57,12 @@
     {
       "kind": "based_on",
       "title": "Do Androids Dream of Electric Sheep?",
-      "wikipedia_url": null,
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Do_Androids_Dream_of_Electric_Sheep?",
       "by": [
         "Philip K. Dick"
       ],
       "target_type": "characters",
-      "target_description": null,
+      "target_description": "1968 science fiction novel by Philip K. Dick",
       "title_from": null,
       "stated": "Characters from Do Androids Dream of Electric Sheep? by Philip K. Dick",
       "sentence": "The franchise is based on Philip K. Dick's 1968 novel Do Androids Dream of Electric Sheep?.",
@@ -77,10 +77,10 @@
     {
       "kind": "part_of_franchise",
       "title": "Blade Runner",
-      "wikipedia_url": null,
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Blade_Runner_(franchise)",
       "by": null,
       "target_type": "franchise",
-      "target_description": null,
+      "target_description": "American science fiction media franchise",
       "title_from": null,
       "stated": "installment in the Blade Runner franchise",
       "sentence": "It is an installment in the Blade Runner franchise, serving as a sequel to the films Blade Runner (1982) and Blade Runner 2049 (2017).",
@@ -92,6 +92,7 @@
       "target_is_show": false
     }
   ],
+  "inspired_by_unsourced": [],
   "related": [],
   "lineage_categories": [
     "Blade Runner (franchise) television series",
@@ -209,6 +210,10 @@
     "lineage": {
       "tag": "fact",
       "reason": "Only links the infobox or lead states, or a footnoted 'inspired by' further down; each entry carries the words that state it."
+    },
+    "inspired_by_unsourced": {
+      "tag": "fact",
+      "reason": "The lead says 'inspired by' without a footnote, so it is kept out of lineage."
     },
     "related": {
       "tag": "fact",

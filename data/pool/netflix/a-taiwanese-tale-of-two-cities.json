@@ -34,11 +34,11 @@
   "premise_text": "The plot revolves around a Taipei doctor and a San Francisco engineer who swap homes with each other in a pact, and its consequences. From two perspectives, they depict contemporary people's attitudes and life perspective, presenting sparks of different cultures.",
   "premise_from": "lead",
   "premise_words": 40,
-  "opening_text": "A Taiwanese Tale of Two Cities is a 2018 Mandarin-language TV series of\nThe plot revolves around a Taipei doctor and a San Francisco engineer who swap homes with each other in a pact, and its consequences.\nFrom two perspectives, they depict contemporary people's attitudes and life perspective, presenting sparks of different cultures.",
+  "opening_text": "A Taiwanese Tale of Two Cities is a 2018 Mandarin-language TV series\nThe plot revolves around a Taipei doctor and a San Francisco engineer who swap homes with each other in a pact, and its consequences.\nFrom two perspectives, they depict contemporary people's attitudes and life perspective, presenting sparks of different cultures.",
   "opening_parts": [
     {
       "source": "lead",
-      "words": 13,
+      "words": 12,
       "cut": true
     },
     {
@@ -52,10 +52,11 @@
       "cut": false
     }
   ],
-  "opening_words": 53,
+  "opening_words": 52,
   "opening_about": true,
   "opening_leaks": [],
   "lineage": [],
+  "inspired_by_unsourced": [],
   "related": [],
   "lineage_categories": [],
   "page": {
@@ -168,6 +169,10 @@
     "lineage": {
       "tag": "fact",
       "reason": "Only links the infobox or lead states, or a footnoted 'inspired by' further down; each entry carries the words that state it."
+    },
+    "inspired_by_unsourced": {
+      "tag": "fact",
+      "reason": "The lead says 'inspired by' without a footnote, so it is kept out of lineage."
     },
     "related": {
       "tag": "fact",

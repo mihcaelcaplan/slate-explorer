@@ -46,7 +46,26 @@
   "opening_words": 54,
   "opening_about": true,
   "opening_leaks": [],
-  "lineage": [],
+  "lineage": [
+    {
+      "kind": "sequel_to",
+      "title": "Arlo the Alligator Boy",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Arlo_the_Alligator_Boy",
+      "by": null,
+      "target_type": "film",
+      "target_description": "2021 American animated film by Ryan Crego",
+      "title_from": null,
+      "stated": "follow-up to the 2021 film Arlo the Alligator Boy",
+      "sentence": "A follow-up to the 2021 film Arlo the Alligator Boy, the series premiered on August 27, 2021.",
+      "where": [
+        "lead"
+      ],
+      "sourced": true,
+      "pool_id": null,
+      "target_is_show": false
+    }
+  ],
+  "inspired_by_unsourced": [],
   "related": [
     {
       "title": "Arlo the Alligator Boy",
@@ -173,6 +192,10 @@
       "tag": "fact",
       "reason": "Only links the infobox or lead states, or a footnoted 'inspired by' further down; each entry carries the words that state it."
     },
+    "inspired_by_unsourced": {
+      "tag": "fact",
+      "reason": "The lead says 'inspired by' without a footnote, so it is kept out of lineage."
+    },
     "related": {
       "tag": "fact",
       "reason": "Infobox 'related' and 'followed by': Wikipedia gives no direction, so these are not parents."
@@ -186,5 +209,8 @@
       "method": "A title from lineage appears in that text. Mask it before testing a parent finder."
     }
   },
-  "parent_named_in": []
+  "parent_named_in": [
+    "opening_text",
+    "premise_text"
+  ]
 }

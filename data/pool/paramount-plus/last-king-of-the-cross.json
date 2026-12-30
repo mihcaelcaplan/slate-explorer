@@ -29,7 +29,7 @@
   "premise_text": "The series follows John Ibrahim's (Lincoln Younes) journey from early poverty amid a Lebanese immigrant family to later success. Despite a lack of prospects, he becomes a nightclub mogul of Sydney's Kings Cross, known as much for entertainment as for crime and vice.\n\nOnce established in King's Cross, Ibrahim sets his sights on 1990s Oxford Street in Sydney.",
   "premise_from": "section: premise",
   "premise_words": 58,
-  "opening_text": "Last King of the Cross is an Australian crime thriller television series on Paramount+\nThe series follows John Ibrahim's (Lincoln Younes) journey from early poverty amid a Lebanese immigrant family to later success.\nDespite a lack of prospects, he becomes a nightclub mogul of Sydney's Kings Cross, known as much for entertainment as for crime and vice.\nOnce established in King's Cross, Ibrahim sets his sights on 1990s Oxford Street in Sydney.",
+  "opening_text": "Last King of the Cross is an Australian crime thriller television series on Paramount+\nThe series follows John Ibrahim's (Lincoln Younes) journey from early poverty amid a Lebanese immigrant family to later success.\nDespite a lack of prospects, he becomes a nightclub mogul of Sydney's Kings Cross, known as much for entertainment as for crime and vice.",
   "opening_parts": [
     {
       "source": "lead",
@@ -45,14 +45,9 @@
       "source": "section: premise",
       "words": 24,
       "cut": false
-    },
-    {
-      "source": "section: premise",
-      "words": 15,
-      "cut": false
     }
   ],
-  "opening_words": 72,
+  "opening_words": 57,
   "opening_about": true,
   "opening_leaks": [],
   "lineage": [
@@ -74,6 +69,14 @@
       "sourced": false,
       "pool_id": null,
       "target_is_show": false
+    }
+  ],
+  "inspired_by_unsourced": [
+    {
+      "title": "John Ibrahim",
+      "sentence": "The series is inspired by the autobiography of nightclub owner John Ibrahim and his experiences in Sydney's Kings Cross and Oxford Street.",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/John_Ibrahim",
+      "pool_id": null
     }
   ],
   "related": [],
@@ -188,6 +191,10 @@
     "lineage": {
       "tag": "fact",
       "reason": "Only links the infobox or lead states, or a footnoted 'inspired by' further down; each entry carries the words that state it."
+    },
+    "inspired_by_unsourced": {
+      "tag": "fact",
+      "reason": "The lead says 'inspired by' without a footnote, so it is kept out of lineage."
     },
     "related": {
       "tag": "fact",

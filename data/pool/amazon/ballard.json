@@ -76,8 +76,43 @@
       "sourced": false,
       "pool_id": null,
       "target_is_show": false
+    },
+    {
+      "kind": "spin_off_of",
+      "title": "Bosch",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Bosch_(TV_series)",
+      "by": null,
+      "target_type": null,
+      "target_description": "American drama television series",
+      "title_from": null,
+      "stated": "spinoff of Bosch (2014–21) and Bosch: Legacy",
+      "sentence": "A spinoff of Bosch (2014–21) and Bosch: Legacy (2022–25), the show premiered on July 9, 2025, on Amazon Prime Video.",
+      "where": [
+        "lead"
+      ],
+      "sourced": false,
+      "pool_id": "amazon/bosch",
+      "target_is_show": true
+    },
+    {
+      "kind": "spin_off_of",
+      "title": "Bosch: Legacy",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Bosch:_Legacy",
+      "by": null,
+      "target_type": null,
+      "target_description": "American drama television series (2022–2025)",
+      "title_from": null,
+      "stated": "spinoff of Bosch (2014–21) and Bosch: Legacy",
+      "sentence": "A spinoff of Bosch (2014–21) and Bosch: Legacy (2022–25), the show premiered on July 9, 2025, on Amazon Prime Video.",
+      "where": [
+        "lead"
+      ],
+      "sourced": false,
+      "pool_id": "amazon/bosch-legacy",
+      "target_is_show": true
     }
   ],
+  "inspired_by_unsourced": [],
   "related": [
     {
       "title": "Bosch",
@@ -211,6 +246,10 @@
     "lineage": {
       "tag": "fact",
       "reason": "Only links the infobox or lead states, or a footnoted 'inspired by' further down; each entry carries the words that state it."
+    },
+    "inspired_by_unsourced": {
+      "tag": "fact",
+      "reason": "The lead says 'inspired by' without a footnote, so it is kept out of lineage."
     },
     "related": {
       "tag": "fact",

@@ -76,10 +76,10 @@
     {
       "kind": "based_on",
       "title": "Critical Role",
-      "wikipedia_url": null,
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Critical_Role",
       "by": null,
       "target_type": null,
-      "target_description": null,
+      "target_description": "American Dungeons & Dragons web series",
       "title_from": null,
       "stated": "based on campaign two of Critical Role",
       "sentence": "The show is based on campaign two of Critical Role and is set 20 years after the events of the previous Critical Role animated series The Legend of Vox Machina.",
@@ -87,10 +87,11 @@
         "lead"
       ],
       "sourced": false,
-      "pool_id": null,
-      "target_is_show": false
+      "pool_id": "_targets/critical-role",
+      "target_is_show": true
     }
   ],
+  "inspired_by_unsourced": [],
   "related": [
     {
       "title": "The Legend of Vox Machina",
@@ -216,6 +217,10 @@
     "lineage": {
       "tag": "fact",
       "reason": "Only links the infobox or lead states, or a footnoted 'inspired by' further down; each entry carries the words that state it."
+    },
+    "inspired_by_unsourced": {
+      "tag": "fact",
+      "reason": "The lead says 'inspired by' without a footnote, so it is kept out of lineage."
     },
     "related": {
       "tag": "fact",

@@ -42,10 +42,10 @@
     {
       "kind": "based_on",
       "title": "The Chronicles of Narnia",
-      "wikipedia_url": null,
+      "wikipedia_url": "https://en.wikipedia.org/wiki/The_Chronicles_of_Narnia",
       "by": null,
       "target_type": "books",
-      "target_description": null,
+      "target_description": "Series of children's novels by C. S. Lewis",
       "title_from": null,
       "stated": "based on four books of C. S. Lewis's The Chronicles of Narnia",
       "sentence": "The Chronicles of Narnia is a British live-action-animated BBC-produced television series that was aired from 13 November 1988 to 23 December 1990 and is based on four books of C. S. Lewis's The Chronicles of Narnia series.",
@@ -57,6 +57,7 @@
       "target_is_show": false
     }
   ],
+  "inspired_by_unsourced": [],
   "related": [],
   "lineage_categories": [
     "Adaptations of The Chronicles of Narnia",
@@ -173,6 +174,10 @@
     "lineage": {
       "tag": "fact",
       "reason": "Only links the infobox or lead states, or a footnoted 'inspired by' further down; each entry carries the words that state it."
+    },
+    "inspired_by_unsourced": {
+      "tag": "fact",
+      "reason": "The lead says 'inspired by' without a footnote, so it is kept out of lineage."
     },
     "related": {
       "tag": "fact",

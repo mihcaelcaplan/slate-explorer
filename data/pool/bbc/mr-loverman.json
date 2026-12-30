@@ -49,12 +49,12 @@
     {
       "kind": "based_on",
       "title": "Mr Loverman",
-      "wikipedia_url": null,
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Mr_Loverman",
       "by": [
         "Bernardine Evaristo"
       ],
       "target_type": "novel",
-      "target_description": null,
+      "target_description": "2013 novel by Bernardine Evaristo",
       "title_from": null,
       "stated": "Mr Loverman by Bernardine Evaristo",
       "sentence": "Mr Loverman is a British television drama series based on the novel of the same name by Bernardine Evaristo and stars Lennie James in the lead role.",
@@ -67,6 +67,7 @@
       "target_is_show": false
     }
   ],
+  "inspired_by_unsourced": [],
   "related": [],
   "lineage_categories": [
     "Television shows based on British novels"
@@ -181,6 +182,10 @@
     "lineage": {
       "tag": "fact",
       "reason": "Only links the infobox or lead states, or a footnoted 'inspired by' further down; each entry carries the words that state it."
+    },
+    "inspired_by_unsourced": {
+      "tag": "fact",
+      "reason": "The lead says 'inspired by' without a footnote, so it is kept out of lineage."
     },
     "related": {
       "tag": "fact",

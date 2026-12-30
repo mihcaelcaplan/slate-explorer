@@ -39,10 +39,10 @@
     {
       "kind": "based_on",
       "title": "Bad Cop - kriminell gut",
-      "wikipedia_url": null,
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Bad_Cop_-_kriminell_gut",
       "by": null,
       "target_type": "television series",
-      "target_description": null,
+      "target_description": "German television series",
       "title_from": null,
       "stated": "Bad Cop - kriminell gut",
       "sentence": "The series was adapted from the German television series Bad Cop - kriminell gut.",
@@ -51,10 +51,11 @@
         "lead"
       ],
       "sourced": true,
-      "pool_id": null,
-      "target_is_show": false
+      "pool_id": "_targets/bad-cop-kriminell-gut",
+      "target_is_show": true
     }
   ],
+  "inspired_by_unsourced": [],
   "related": [],
   "lineage_categories": [
     "Indian television series based on non-Indian television series"
@@ -171,6 +172,10 @@
     "lineage": {
       "tag": "fact",
       "reason": "Only links the infobox or lead states, or a footnoted 'inspired by' further down; each entry carries the words that state it."
+    },
+    "inspired_by_unsourced": {
+      "tag": "fact",
+      "reason": "The lead says 'inspired by' without a footnote, so it is kept out of lineage."
     },
     "related": {
       "tag": "fact",

@@ -32,11 +32,11 @@
   "premise_text": "Jessica Jones is a superpowered woman who had a brief superhero career until an incident in which the villainous Kilgrave caused her to kill someone. After that incident, she becomes a private investigator. When Kilgrave resurfaces, Jessica must stop him.\n\nIn the second season, Jessica Jones discovers that her mother is still alive due to the experiments done by Karl Malus.\n\nIn the third season, Jessica Jones faces off against Gregory Sallinger, an enemy who is determined to prove that she is a fraud, as well as her adoptive sister turned murderous vigilante Trish Walker.",
   "premise_from": "section: plot",
   "premise_words": 95,
-  "opening_text": "Marvel's Jessica Jones is an American television series created by Melissa Rosenberg for the\nIt is set in the Marvel Cinematic Universe (MCU), sharing continuity with the franchise's films, and was the second Marvel Netflix series leading to the crossover miniseries The Defenders (2017).\nKrysten Ritter stars as Jessica Jones, an ex-superhero turned private investigator who opens her own detective agency, Alias Investigations.",
+  "opening_text": "Marvel's Jessica Jones is an American television series created by Melissa Rosenberg\nIt is set in the Marvel Cinematic Universe (MCU), sharing continuity with the franchise's films, and was the second Marvel Netflix series leading to the crossover miniseries The Defenders (2017).\nKrysten Ritter stars as Jessica Jones, an ex-superhero turned private investigator who opens her own detective agency, Alias Investigations.",
   "opening_parts": [
     {
       "source": "lead",
-      "words": 14,
+      "words": 12,
       "cut": true
     },
     {
@@ -50,7 +50,7 @@
       "cut": false
     }
   ],
-  "opening_words": 63,
+  "opening_words": 61,
   "opening_about": true,
   "opening_leaks": [],
   "lineage": [
@@ -78,10 +78,10 @@
     {
       "kind": "same_universe_as",
       "title": "The Defenders",
-      "wikipedia_url": null,
+      "wikipedia_url": "https://en.wikipedia.org/wiki/The_Defenders_(miniseries)",
       "by": null,
       "target_type": "franchise",
-      "target_description": null,
+      "target_description": "2017 Marvel Television miniseries<!-- Per consensus at WP:MCU. -->",
       "title_from": null,
       "stated": "sharing continuity with the franchise's films, and was the second Marvel Netflix series leading to the crossover miniseries The Defenders",
       "sentence": "It is set in the Marvel Cinematic Universe (MCU), sharing continuity with the franchise's films, and was the second Marvel Netflix series leading to the crossover miniseries The Defenders (2017).",
@@ -89,8 +89,8 @@
         "lead"
       ],
       "sourced": false,
-      "pool_id": null,
-      "target_is_show": false
+      "pool_id": "netflix/the-defenders",
+      "target_is_show": true
     },
     {
       "kind": "part_of_franchise",
@@ -110,15 +110,16 @@
       "target_is_show": false
     }
   ],
+  "inspired_by_unsourced": [],
   "related": [
     {
       "title": "Marvel's Netflix television series",
-      "wikipedia_url": null,
-      "target_description": null,
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Marvel's_Netflix_television_series",
+      "target_description": "2015–2019 superhero streaming shows",
       "note": null,
       "field": "related",
       "stated": "Marvel's Netflix television series",
-      "pool_id": null
+      "pool_id": "netflix/marvels-netflix-television-series"
     }
   ],
   "lineage_categories": [
@@ -235,6 +236,10 @@
     "lineage": {
       "tag": "fact",
       "reason": "Only links the infobox or lead states, or a footnoted 'inspired by' further down; each entry carries the words that state it."
+    },
+    "inspired_by_unsourced": {
+      "tag": "fact",
+      "reason": "The lead says 'inspired by' without a footnote, so it is kept out of lineage."
     },
     "related": {
       "tag": "fact",

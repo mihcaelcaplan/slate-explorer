@@ -46,10 +46,10 @@
     {
       "kind": "based_on",
       "title": "The Bridge",
-      "wikipedia_url": null,
+      "wikipedia_url": "https://en.wikipedia.org/wiki/The_Bridge_(2011_TV_series)",
       "by": null,
       "target_type": "series",
-      "target_description": null,
+      "target_description": "Danish-Swedish Nordic noir crime TV series by Hans Rosenfeldt (2011–2018)",
       "title_from": null,
       "stated": "The Bridge",
       "sentence": "The Tunnel is a British–French crime drama television series adapted from the 2011 Danish–Swedish crime series The Bridge (Bron/Broen).",
@@ -58,8 +58,8 @@
         "lead"
       ],
       "sourced": false,
-      "pool_id": null,
-      "target_is_show": false
+      "pool_id": "_targets/the-bridge-2011",
+      "target_is_show": true
     },
     {
       "kind": "based_on",
@@ -79,6 +79,7 @@
       "target_is_show": false
     }
   ],
+  "inspired_by_unsourced": [],
   "related": [],
   "lineage_categories": [
     "British television series based on non-British television series",
@@ -195,6 +196,10 @@
     "lineage": {
       "tag": "fact",
       "reason": "Only links the infobox or lead states, or a footnoted 'inspired by' further down; each entry carries the words that state it."
+    },
+    "inspired_by_unsourced": {
+      "tag": "fact",
+      "reason": "The lead says 'inspired by' without a footnote, so it is kept out of lineage."
     },
     "related": {
       "tag": "fact",

@@ -74,25 +74,9 @@
       "sourced": false,
       "pool_id": null,
       "target_is_show": false
-    },
-    {
-      "kind": "based_on",
-      "title": "Liverpool",
-      "wikipedia_url": null,
-      "by": null,
-      "target_type": null,
-      "target_description": null,
-      "title_from": null,
-      "stated": "based on the John Adams opera Pleasureland and was filmed on location in Liverpool",
-      "sentence": "The drama was based on the John Adams opera Pleasureland and was filmed on location in Liverpool as part of the Channel 4's Adult at 14 season.",
-      "where": [
-        "lead"
-      ],
-      "sourced": false,
-      "pool_id": null,
-      "target_is_show": false
     }
   ],
+  "inspired_by_unsourced": [],
   "related": [],
   "lineage_categories": [],
   "page": {
@@ -208,6 +192,10 @@
       "tag": "fact",
       "reason": "Only links the infobox or lead states, or a footnoted 'inspired by' further down; each entry carries the words that state it."
     },
+    "inspired_by_unsourced": {
+      "tag": "fact",
+      "reason": "The lead says 'inspired by' without a footnote, so it is kept out of lineage."
+    },
     "related": {
       "tag": "fact",
       "reason": "Infobox 'related' and 'followed by': Wikipedia gives no direction, so these are not parents."
@@ -221,7 +209,5 @@
       "method": "A title from lineage appears in that text. Mask it before testing a parent finder."
     }
   },
-  "parent_named_in": [
-    "opening_text"
-  ]
+  "parent_named_in": []
 }

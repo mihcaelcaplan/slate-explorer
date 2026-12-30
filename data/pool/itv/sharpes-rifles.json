@@ -52,14 +52,12 @@
     {
       "kind": "based_on",
       "title": "Sharpe's Rifles",
-      "wikipedia_url": null,
-      "by": [
-        "Bernard Cornwell"
-      ],
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Sharpe's_Rifles",
+      "by": null,
       "target_type": null,
-      "target_description": null,
-      "title_from": "the page says 'of the same name'",
-      "stated": "based on Bernard Cornwell",
+      "target_description": "1988 historical novel by Bernard Cornwell",
+      "title_from": null,
+      "stated": "based on Bernard Cornwell's 1988 novel of the same name",
       "sentence": "Sharpe's Rifles is the first of the Sharpe television dramas, based on Bernard Cornwell's 1988 novel of the same name.",
       "where": [
         "lead"
@@ -69,6 +67,7 @@
       "target_is_show": false
     }
   ],
+  "inspired_by_unsourced": [],
   "related": [
     {
       "title": "Sharpe's Eagle",
@@ -198,6 +197,10 @@
     "lineage": {
       "tag": "fact",
       "reason": "Only links the infobox or lead states, or a footnoted 'inspired by' further down; each entry carries the words that state it."
+    },
+    "inspired_by_unsourced": {
+      "tag": "fact",
+      "reason": "The lead says 'inspired by' without a footnote, so it is kept out of lineage."
     },
     "related": {
       "tag": "fact",

@@ -70,27 +70,9 @@
       "sourced": false,
       "pool_id": null,
       "target_is_show": false
-    },
-    {
-      "kind": "based_on",
-      "title": null,
-      "wikipedia_url": null,
-      "by": [
-        "Peter Lovesey"
-      ],
-      "target_type": null,
-      "target_description": null,
-      "title_from": null,
-      "stated": "Adapted from Peter Lovesey",
-      "sentence": "Adapted from Peter Lovesey's Sergeant Cribb historical mystery novels and set in Victorian London around the time of the Jack the Ripper murders in 1888, Alan Dobie starred as the tough Detective Sergeant who worked for the newly formed Criminal Investigation Department (CID), determined to remove crime from the streets of London using the latest detection methods.",
-      "where": [
-        "lead"
-      ],
-      "sourced": true,
-      "pool_id": null,
-      "target_is_show": false
     }
   ],
+  "inspired_by_unsourced": [],
   "related": [],
   "lineage_categories": [],
   "page": {
@@ -203,6 +185,10 @@
     "lineage": {
       "tag": "fact",
       "reason": "Only links the infobox or lead states, or a footnoted 'inspired by' further down; each entry carries the words that state it."
+    },
+    "inspired_by_unsourced": {
+      "tag": "fact",
+      "reason": "The lead says 'inspired by' without a footnote, so it is kept out of lineage."
     },
     "related": {
       "tag": "fact",

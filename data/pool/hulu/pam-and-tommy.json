@@ -32,15 +32,20 @@
   "premise_text": "Pam & Tommy depicts the turbulent 3-year marriage between Pamela Anderson and Tommy Lee, with particular emphasis on personal home videos of Anderson and Lee filmed on a houseboat on Lake Mead that were stolen, spliced together, and sold as a sex tape.",
   "premise_from": "section: premise",
   "premise_words": 43,
-  "opening_text": "Pam & Tommy is a 2022 American biographical drama television miniseries chronicling the marriage between actress and model Pamela Anderson and Mötley Crüe drummer Tommy Lee, played by Lily James and Sebastian Stan, respectively, during the period their unauthorised sex tape was made public.",
+  "opening_text": "Pam & Tommy is a 2022 American biographical drama television miniseries chronicling the marriage between actress and model Pamela Anderson and Mötley Crüe drummer Tommy Lee, played by Lily James and Sebastian Stan, respectively, during the period their unauthorised sex tape was made public.\nPam & Tommy depicts the turbulent 3-year marriage between Pamela Anderson and Tommy Lee, with particular emphasis on personal home videos of Anderson and Lee filmed on a houseboat on Lake Mead that were stolen, spliced together, and sold as a sex tape.",
   "opening_parts": [
     {
       "source": "lead",
       "words": 44,
       "cut": false
+    },
+    {
+      "source": "section: premise",
+      "words": 43,
+      "cut": false
     }
   ],
-  "opening_words": 44,
+  "opening_words": 87,
   "opening_about": true,
   "opening_leaks": [],
   "lineage": [
@@ -62,25 +67,9 @@
       "sourced": true,
       "pool_id": null,
       "target_is_show": false
-    },
-    {
-      "kind": "based_on",
-      "title": "Rolling Stone",
-      "wikipedia_url": null,
-      "by": null,
-      "target_type": "article",
-      "target_description": null,
-      "title_from": null,
-      "stated": "Based on the 2014 Rolling Stone",
-      "sentence": "Based on the 2014 Rolling Stone article \"Pam and Tommy: The Untold Story of the World's Most Infamous Sex Tape\" by Amanda Chicago Lewis, the series was created for Hulu by Robert Siegel, and is produced by Point Grey Pictures and Annapurna Television.",
-      "where": [
-        "lead"
-      ],
-      "sourced": true,
-      "pool_id": null,
-      "target_is_show": false
     }
   ],
+  "inspired_by_unsourced": [],
   "related": [],
   "lineage_categories": [
     "Television series based on actual events",
@@ -197,6 +186,10 @@
     "lineage": {
       "tag": "fact",
       "reason": "Only links the infobox or lead states, or a footnoted 'inspired by' further down; each entry carries the words that state it."
+    },
+    "inspired_by_unsourced": {
+      "tag": "fact",
+      "reason": "The lead says 'inspired by' without a footnote, so it is kept out of lineage."
     },
     "related": {
       "tag": "fact",

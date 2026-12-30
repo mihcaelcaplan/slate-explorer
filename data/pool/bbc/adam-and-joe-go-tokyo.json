@@ -25,11 +25,11 @@
   "premise_text": "The aim of the show is to offer an alternative insight into the lives of Tokyo's citizens, with the obligatory look at a number of gadgets and toys along the way.",
   "premise_from": "lead",
   "premise_words": 31,
-  "opening_text": "Adam and Joe Go Tokyo is a series of\nThe aim of the show is to offer an alternative insight into the lives of Tokyo's citizens, with the obligatory look at a number of gadgets and toys along the way.",
+  "opening_text": "Adam and Joe Go Tokyo is a series\nThe aim of the show is to offer an alternative insight into the lives of Tokyo's citizens, with the obligatory look at a number of gadgets and toys along the way.",
   "opening_parts": [
     {
       "source": "lead",
-      "words": 9,
+      "words": 8,
       "cut": true
     },
     {
@@ -38,10 +38,11 @@
       "cut": false
     }
   ],
-  "opening_words": 40,
+  "opening_words": 39,
   "opening_about": true,
   "opening_leaks": [],
   "lineage": [],
+  "inspired_by_unsourced": [],
   "related": [],
   "lineage_categories": [],
   "page": {
@@ -155,6 +156,10 @@
     "lineage": {
       "tag": "fact",
       "reason": "Only links the infobox or lead states, or a footnoted 'inspired by' further down; each entry carries the words that state it."
+    },
+    "inspired_by_unsourced": {
+      "tag": "fact",
+      "reason": "The lead says 'inspired by' without a footnote, so it is kept out of lineage."
     },
     "related": {
       "tag": "fact",

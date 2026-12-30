@@ -50,7 +50,28 @@
   "opening_words": 82,
   "opening_about": true,
   "opening_leaks": [],
-  "lineage": [],
+  "lineage": [
+    {
+      "kind": "based_on",
+      "title": "Amar y vivir",
+      "wikipedia_url": null,
+      "by": [
+        "Germán Escallón"
+      ],
+      "target_type": null,
+      "target_description": null,
+      "title_from": "the page says 'of the same name'",
+      "stated": "based on the 1988 telenovela of the same name",
+      "sentence": "The series is created by Nubia Barreto based on the 1988 telenovela of the same name written by Germán Escallón and Carlos Duplat.",
+      "where": [
+        "lead"
+      ],
+      "sourced": true,
+      "pool_id": null,
+      "target_is_show": false
+    }
+  ],
+  "inspired_by_unsourced": [],
   "related": [],
   "lineage_categories": [],
   "page": {
@@ -164,6 +185,10 @@
     "lineage": {
       "tag": "fact",
       "reason": "Only links the infobox or lead states, or a footnoted 'inspired by' further down; each entry carries the words that state it."
+    },
+    "inspired_by_unsourced": {
+      "tag": "fact",
+      "reason": "The lead says 'inspired by' without a footnote, so it is kept out of lineage."
     },
     "related": {
       "tag": "fact",

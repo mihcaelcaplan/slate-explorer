@@ -31,12 +31,12 @@
   "premise_text": "Small-time crook Johnny Bolt recruits a team of eight super-villains to perform a super-powered heist.",
   "premise_from": "section: premise",
   "premise_words": 15,
-  "opening_text": "Super Crooks is an adult animated superhero original net animation series based\nSmall-time crook Johnny Bolt recruits a team of eight super-villains to perform a super-powered heist.",
+  "opening_text": "Super Crooks is an adult animated superhero original net animation series based on the 2012 Marvel comic book series of the same name by Mark Millar and Leinil Francis Yu.\nSmall-time crook Johnny Bolt recruits a team of eight super-villains to perform a super-powered heist.",
   "opening_parts": [
     {
       "source": "lead",
-      "words": 12,
-      "cut": true
+      "words": 30,
+      "cut": false
     },
     {
       "source": "section: premise",
@@ -44,7 +44,7 @@
       "cut": false
     }
   ],
-  "opening_words": 27,
+  "opening_words": 45,
   "opening_about": true,
   "opening_leaks": [],
   "lineage": [
@@ -72,10 +72,10 @@
     {
       "kind": "spin_off_of",
       "title": "Jupiter's Legacy",
-      "wikipedia_url": null,
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Jupiter's_Legacy_(TV_series)",
       "by": null,
       "target_type": null,
-      "target_description": null,
+      "target_description": "2021 superhero television series",
       "title_from": null,
       "stated": "spin-off to Jupiter's Legacy",
       "sentence": "The series serves as a spin-off to Jupiter's Legacy (2021).",
@@ -83,19 +83,20 @@
         "lead"
       ],
       "sourced": true,
-      "pool_id": null,
-      "target_is_show": false
+      "pool_id": "netflix/jupiters-legacy",
+      "target_is_show": true
     }
   ],
+  "inspired_by_unsourced": [],
   "related": [
     {
       "title": "Jupiter's Legacy",
-      "wikipedia_url": null,
-      "target_description": null,
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Jupiter's_Legacy_(TV_series)",
+      "target_description": "2021 superhero television series",
       "note": null,
       "field": "related",
       "stated": "Jupiter's Legacy",
-      "pool_id": null
+      "pool_id": "netflix/jupiters-legacy"
     }
   ],
   "lineage_categories": [
@@ -214,6 +215,10 @@
     "lineage": {
       "tag": "fact",
       "reason": "Only links the infobox or lead states, or a footnoted 'inspired by' further down; each entry carries the words that state it."
+    },
+    "inspired_by_unsourced": {
+      "tag": "fact",
+      "reason": "The lead says 'inspired by' without a footnote, so it is kept out of lineage."
     },
     "related": {
       "tag": "fact",

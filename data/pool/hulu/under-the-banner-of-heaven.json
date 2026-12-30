@@ -30,20 +30,20 @@
   "premise_text": "The faith of police detective Jeb Pyre is shaken when investigating the murder of a Latter-day Saint mother and her baby daughter that seems to involve the LDS Church.",
   "premise_from": "section: premise",
   "premise_words": 29,
-  "opening_text": "Under the Banner of Heaven is an American true crime drama television miniseries created by Dustin Lance Black, based\nHowever, it also reignited controversy about depictions of the LDS Church, and while the victims' relatives and police involved in the case acknowledged that it was not meant to be a documentary series, they did note areas where the fictionalized series deviated from the specific facts.",
+  "opening_text": "Under the Banner of Heaven is an American true crime drama television miniseries created by Dustin Lance Black, based on the 2003 non-fiction book by Jon Krakauer about the case of brothers Ron and Dan Lafferty who killed their sister-in-law and her young daughter\nThe faith of police detective Jeb Pyre is shaken when investigating the murder of a Latter-day Saint mother and her baby daughter that seems to involve the LDS Church.",
   "opening_parts": [
     {
       "source": "lead",
-      "words": 19,
+      "words": 44,
       "cut": true
     },
     {
-      "source": "lead",
-      "words": 46,
+      "source": "section: premise",
+      "words": 29,
       "cut": false
     }
   ],
-  "opening_words": 65,
+  "opening_words": 73,
   "opening_about": true,
   "opening_leaks": [],
   "lineage": [
@@ -68,6 +68,7 @@
       "target_is_show": false
     }
   ],
+  "inspired_by_unsourced": [],
   "related": [],
   "lineage_categories": [
     "Television shows based on non-fiction books"
@@ -186,6 +187,10 @@
     "lineage": {
       "tag": "fact",
       "reason": "Only links the infobox or lead states, or a footnoted 'inspired by' further down; each entry carries the words that state it."
+    },
+    "inspired_by_unsourced": {
+      "tag": "fact",
+      "reason": "The lead says 'inspired by' without a footnote, so it is kept out of lineage."
     },
     "related": {
       "tag": "fact",

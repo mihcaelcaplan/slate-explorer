@@ -33,7 +33,7 @@
   "premise_text": "A community of comic book fans believe the graphic novel The Utopia Experiments predicted several disastrous epidemics, such as mad cow disease (BSE). A rumoured unpublished sequel supposedly contains further information on future world events. When one Utopia enthusiast procures the manuscript, he invites four of his friends from an online forum to meet in real life before he gets killed. However, after getting their hands on the manuscript, the four – Ian, Becky, Wilson, and Grant – find themselves in over their heads, as a secret organization only known as \"The Network\" is after it. They find their lives systematically dismantled, while The Network operatives kill anyone in their way as they hunt for the manuscript and someone named Jessica Hyde.\n\nJessica, who has been on the run from The Network her entire life, meets with the group and helps them evade capture. Meanwhile, other characters find themselves ensnared in The Network's orbit, and through their interactions with its agents, the organization's purpose and secret plot come into focus. The closer people come to understanding what's truly going on, the more dangerous things become. As rumours of \"Russian flu\" proliferate worldwide and a variety of groups and individuals close in on the protagonists, they try to solve the web of mysteries and conspiracies around them.",
   "premise_from": "section: synopsis",
   "premise_words": 216,
-  "opening_text": "Utopia is a British conspiracy thriller television series\nA community of comic book fans believe the graphic novel The Utopia Experiments predicted several disastrous epidemics, such as mad cow disease (BSE).",
+  "opening_text": "Utopia is a British conspiracy thriller television series\nA community of comic book fans believe the graphic novel The Utopia Experiments predicted several disastrous epidemics, such as mad cow disease (BSE).\nA rumoured unpublished sequel supposedly contains further information on future world events.\nWhen one Utopia enthusiast procures the manuscript, he invites four of his friends from an online forum to meet in real life before he gets killed.",
   "opening_parts": [
     {
       "source": "lead",
@@ -44,12 +44,23 @@
       "source": "section: synopsis",
       "words": 23,
       "cut": false
+    },
+    {
+      "source": "section: synopsis",
+      "words": 12,
+      "cut": false
+    },
+    {
+      "source": "section: synopsis",
+      "words": 26,
+      "cut": false
     }
   ],
-  "opening_words": 31,
+  "opening_words": 69,
   "opening_about": true,
   "opening_leaks": [],
   "lineage": [],
+  "inspired_by_unsourced": [],
   "related": [],
   "lineage_categories": [],
   "page": {
@@ -162,6 +173,10 @@
     "lineage": {
       "tag": "fact",
       "reason": "Only links the infobox or lead states, or a footnoted 'inspired by' further down; each entry carries the words that state it."
+    },
+    "inspired_by_unsourced": {
+      "tag": "fact",
+      "reason": "The lead says 'inspired by' without a footnote, so it is kept out of lineage."
     },
     "related": {
       "tag": "fact",

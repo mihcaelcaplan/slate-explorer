@@ -1,0 +1,225 @@
+{
+  "id": "shadow-and-bone",
+  "title": "Shadow and Bone",
+  "network": "netflix",
+  "networks": [
+    "Netflix"
+  ],
+  "elsewhere_first": false,
+  "first_release": "2021-04-23",
+  "last_release": "2023-03-16",
+  "running": false,
+  "seasons": 2,
+  "episodes": 16,
+  "genres": [
+    "Fantasy",
+    "Drama",
+    "Mystery"
+  ],
+  "format": "American fantasy television series",
+  "short_description": "2021 American fantasy television series",
+  "country": [
+    "United States"
+  ],
+  "language": [
+    "English"
+  ],
+  "childrens": false,
+  "animated": false,
+  "non_english": false,
+  "wikipedia_url": "https://en.wikipedia.org/wiki/Shadow_and_Bone_(TV_series)",
+  "premise_text": "Based on the works of Leigh Bardugo, the series takes place in the Grishaverse fantasy setting and follows Alina Starkov (Li), an orphan and cartographer who discovers she is a Grisha, someone with magical abilities, and the key to saving her war-torn world.",
+  "premise_from": "lead",
+  "premise_words": 43,
+  "opening_text": "Shadow and Bone is an American fantasy television series developed by Eric Heisserer for Netflix, starring Jessie Mei Li, Ben Barnes and Archie Renaux, with Freddy Carter, Amita Suman, and Kit Young in supporting roles.\nBased on the works of Leigh Bardugo, the series takes place in the Grishaverse fantasy setting and follows Alina Starkov (Li), an orphan and cartographer who discovers she is a Grisha, someone with magical abilities, and the key to saving her war-torn world.",
+  "opening_parts": [
+    {
+      "source": "lead",
+      "words": 35,
+      "cut": false
+    },
+    {
+      "source": "lead",
+      "words": 43,
+      "cut": false
+    }
+  ],
+  "opening_words": 78,
+  "opening_about": true,
+  "opening_leaks": [],
+  "lineage": [
+    {
+      "kind": "based_on",
+      "title": "Shadow and Bone",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Shadow_and_Bone",
+      "by": [
+        "Leigh Bardugo"
+      ],
+      "target_type": "novel",
+      "target_description": "2012 fantasy novel by Leigh Bardugo",
+      "title_from": null,
+      "stated": "Shadow and Bone and Six of Crows by Leigh Bardugo",
+      "sentence": "The first season, which adapts Bardugo's novel Shadow and Bone (2012), premiered on April 23, 2021, and also features an original storyline involving the Crows, a criminal gang from Bardugo's Six of Crows duology.",
+      "where": [
+        "infobox",
+        "lead"
+      ],
+      "sourced": false,
+      "pool_id": null,
+      "target_is_show": false
+    },
+    {
+      "kind": "based_on",
+      "title": "Six of Crows",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Six_of_Crows",
+      "by": [
+        "Leigh Bardugo"
+      ],
+      "target_type": null,
+      "target_description": "2015 fantasy novel by Leigh Bardugo",
+      "title_from": null,
+      "stated": "Shadow and Bone and Six of Crows by Leigh Bardugo",
+      "sentence": null,
+      "where": [
+        "infobox"
+      ],
+      "sourced": false,
+      "pool_id": null,
+      "target_is_show": false
+    }
+  ],
+  "inspired_by_unsourced": [],
+  "related": [],
+  "lineage_categories": [
+    "Television shows based on American novels"
+  ],
+  "page": {
+    "title": "Shadow and Bone (TV series)",
+    "url": "https://en.wikipedia.org/w/index.php?oldid=1388743802",
+    "revid": 1388743802,
+    "revised": "2026-11-29T22:04:10Z",
+    "fetched": "2026-12-30",
+    "dump": "2026-12-01"
+  },
+  "licence": "CC BY-SA 4.0, by the contributors to the Wikipedia page listed",
+  "changes": "Markup, links and footnotes removed. Wording unchanged. Whole sentences, except where opening_parts says a sentence was cut short.",
+  "evidence": {
+    "page": {
+      "tag": "fact",
+      "source": "https://en.wikipedia.org/w/index.php?oldid=1388743802",
+      "date": "2026-12-30",
+      "reason": "The source of every field tagged fact, unless it names another."
+    },
+    "title": {
+      "tag": "fact"
+    },
+    "wikipedia_url": {
+      "tag": "fact"
+    },
+    "networks": {
+      "tag": "fact"
+    },
+    "network": {
+      "tag": "fact"
+    },
+    "seasons": {
+      "tag": "fact"
+    },
+    "episodes": {
+      "tag": "fact"
+    },
+    "genres": {
+      "tag": "fact"
+    },
+    "running": {
+      "tag": "fact"
+    },
+    "country": {
+      "tag": "fact"
+    },
+    "language": {
+      "tag": "fact"
+    },
+    "short_description": {
+      "tag": "fact"
+    },
+    "first_release": {
+      "tag": "fact"
+    },
+    "last_release": {
+      "tag": "fact"
+    },
+    "format": {
+      "tag": "fact",
+      "reason": "The words after 'is a' or 'was a' in the first sentence of the lead."
+    },
+    "childrens": {
+      "tag": "calculated",
+      "method": "A word in the page's own Wikipedia categories, genres, format or channel."
+    },
+    "animated": {
+      "tag": "calculated",
+      "method": "A word in the page's own Wikipedia categories, genres, format or channel."
+    },
+    "elsewhere_first": {
+      "tag": "calculated",
+      "method": "True when the infobox lists a network outside this pool before ours: a co-production, or a show that moved here."
+    },
+    "non_english": {
+      "tag": "calculated",
+      "method": "True when the infobox names languages and English is not one of them."
+    },
+    "premise_text": {
+      "tag": "fact"
+    },
+    "opening_text": {
+      "tag": "fact",
+      "reason": "Copied from the page; which sentences, and where the first is cut, is decided by the word rules in scripts/pool/b/parse.py."
+    },
+    "premise_from": {
+      "tag": "calculated",
+      "method": "Recorded by scripts/pool/b while copying the text."
+    },
+    "premise_words": {
+      "tag": "calculated",
+      "method": "Recorded by scripts/pool/b while copying the text."
+    },
+    "opening_parts": {
+      "tag": "calculated",
+      "method": "Recorded by scripts/pool/b while copying the text."
+    },
+    "opening_words": {
+      "tag": "calculated",
+      "method": "Recorded by scripts/pool/b while copying the text."
+    },
+    "opening_about": {
+      "tag": "calculated",
+      "method": "Recorded by scripts/pool/b while copying the text."
+    },
+    "opening_leaks": {
+      "tag": "calculated",
+      "method": "Recorded by scripts/pool/b while copying the text."
+    },
+    "lineage": {
+      "tag": "fact",
+      "reason": "Only links the infobox or lead states, or a footnoted 'inspired by' further down; each entry carries the words that state it."
+    },
+    "inspired_by_unsourced": {
+      "tag": "fact",
+      "reason": "The lead says 'inspired by' without a footnote, so it is kept out of lineage."
+    },
+    "related": {
+      "tag": "fact",
+      "reason": "Infobox 'related' and 'followed by': Wikipedia gives no direction, so these are not parents."
+    },
+    "lineage_categories": {
+      "tag": "fact",
+      "reason": "The page's own categories about where the show came from."
+    },
+    "parent_named_in": {
+      "tag": "calculated",
+      "method": "A title from lineage appears in that text. Mask it before testing a parent finder."
+    }
+  },
+  "parent_named_in": []
+}

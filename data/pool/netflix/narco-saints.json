@@ -50,14 +50,14 @@
     {
       "kind": "inspired_by",
       "title": "Narcos",
-      "wikipedia_url": null,
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Narcos",
       "by": [
         "Chris Brancato",
         "Carlo Bernard",
         "Doug Miro"
       ],
       "target_type": null,
-      "target_description": null,
+      "target_description": "American crime drama series",
       "title_from": null,
       "stated": "Narcos by Chris Brancato, Carlo Bernard, Doug Miro",
       "sentence": null,
@@ -65,10 +65,11 @@
         "infobox"
       ],
       "sourced": false,
-      "pool_id": null,
-      "target_is_show": false
+      "pool_id": "netflix/narcos",
+      "target_is_show": true
     }
   ],
+  "inspired_by_unsourced": [],
   "related": [],
   "lineage_categories": [
     "Television series based on actual events"
@@ -185,6 +186,10 @@
     "lineage": {
       "tag": "fact",
       "reason": "Only links the infobox or lead states, or a footnoted 'inspired by' further down; each entry carries the words that state it."
+    },
+    "inspired_by_unsourced": {
+      "tag": "fact",
+      "reason": "The lead says 'inspired by' without a footnote, so it is kept out of lineage."
     },
     "related": {
       "tag": "fact",

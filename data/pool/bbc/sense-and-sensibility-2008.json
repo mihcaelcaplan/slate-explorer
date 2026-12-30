@@ -54,12 +54,12 @@
     {
       "kind": "based_on",
       "title": "Sense and Sensibility",
-      "wikipedia_url": null,
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Sense_and_Sensibility",
       "by": [
         "Jane Austen"
       ],
       "target_type": "novel",
-      "target_description": null,
+      "target_description": "1811 novel by Jane Austen",
       "title_from": null,
       "stated": "Sense and Sensibility by Jane Austen",
       "sentence": "Sense and Sensibility is a 2008 British television drama adaptation of Jane Austen's 1811 novel Sense and Sensibility.",
@@ -72,6 +72,7 @@
       "target_is_show": false
     }
   ],
+  "inspired_by_unsourced": [],
   "related": [],
   "lineage_categories": [
     "Television series based on Sense and Sensibility"
@@ -187,6 +188,10 @@
     "lineage": {
       "tag": "fact",
       "reason": "Only links the infobox or lead states, or a footnoted 'inspired by' further down; each entry carries the words that state it."
+    },
+    "inspired_by_unsourced": {
+      "tag": "fact",
+      "reason": "The lead says 'inspired by' without a footnote, so it is kept out of lineage."
     },
     "related": {
       "tag": "fact",

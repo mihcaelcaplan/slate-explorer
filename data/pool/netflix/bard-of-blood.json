@@ -31,12 +31,12 @@
   "premise_text": "Kabir Anand is a former Indian Intelligence Wing (IIW) agent who has fallen out after an operation that resulted in his partner's death. He is now a literature teacher who looks after his deceased friend's wife and son. When four Indian intelligence officers are captured by the Taliban in Quetta, secret service director Sadiq Sheikh summons a reluctant Kabir to rescue them. He refuses at first, but when he finally decides to undertake the mission, he arrives at Sadiq's house to find him dead. He is suspected of the murder and is interrogated by intelligence head Arun Joshi, who later allows him to walk free. Upon noticing a man clicking pictures during the cremation of Sadiq, Kabir chases him and instead ends up meeting with analyst Isha Khanna. Decoding a message left by Sadiq before his death, Kabir comes to the conclusion his mission in Balochistan would be unsanctioned, and would involve him, Isha and another agent named Veer Singh who has been working undercover for a long time and wants to go home. Teaming up to complete the mission once they meet, Kabir and team face a lot of challenges on their way to Quetta while Arun learns of the unsanctioned mission and starts tracking them.",
   "premise_from": "section: overview",
   "premise_words": 207,
-  "opening_text": "Bard of Blood is a 2019 Indian spy thriller television series based\nKabir Anand is a former Indian Intelligence Wing (IIW) agent who has fallen out after an operation that resulted in his partner's death.\nHe is now a literature teacher who looks after his deceased friend's wife and son.\nWhen four Indian intelligence officers are captured by the Taliban in Quetta, secret service director Sadiq Sheikh summons a reluctant Kabir to rescue them.",
+  "opening_text": "Bard of Blood is a 2019 Indian spy thriller television series based on the 2015 espionage novel of the same name by Bilal Siddiqi.\nKabir Anand is a former Indian Intelligence Wing (IIW) agent who has fallen out after an operation that resulted in his partner's death.\nHe is now a literature teacher who looks after his deceased friend's wife and son.\nWhen four Indian intelligence officers are captured by the Taliban in Quetta, secret service director Sadiq Sheikh summons a reluctant Kabir to rescue them.",
   "opening_parts": [
     {
       "source": "lead",
-      "words": 12,
-      "cut": true
+      "words": 24,
+      "cut": false
     },
     {
       "source": "section: overview",
@@ -54,40 +54,24 @@
       "cut": false
     }
   ],
-  "opening_words": 74,
+  "opening_words": 86,
   "opening_about": true,
   "opening_leaks": [],
   "lineage": [
     {
       "kind": "based_on",
       "title": "The Bard of Blood",
-      "wikipedia_url": null,
+      "wikipedia_url": "https://en.wikipedia.org/wiki/The_Bard_of_Blood",
       "by": [
         "Bilal Siddiqi"
       ],
       "target_type": null,
-      "target_description": null,
+      "target_description": "2015 novel by Bilal Siddiqi",
       "title_from": null,
       "stated": "The Bard of Blood by Bilal Siddiqi",
-      "sentence": null,
-      "where": [
-        "infobox"
-      ],
-      "sourced": false,
-      "pool_id": null,
-      "target_is_show": false
-    },
-    {
-      "kind": "based_on",
-      "title": "Bard of Blood",
-      "wikipedia_url": null,
-      "by": null,
-      "target_type": null,
-      "target_description": null,
-      "title_from": null,
-      "stated": "based on the 2015 espionage novel of the same name",
       "sentence": "Bard of Blood is a 2019 Indian spy thriller television series based on the 2015 espionage novel of the same name by Bilal Siddiqi.",
       "where": [
+        "infobox",
         "lead"
       ],
       "sourced": true,
@@ -95,6 +79,7 @@
       "target_is_show": false
     }
   ],
+  "inspired_by_unsourced": [],
   "related": [],
   "lineage_categories": [
     "Television shows based on Indian novels"
@@ -210,6 +195,10 @@
     "lineage": {
       "tag": "fact",
       "reason": "Only links the infobox or lead states, or a footnoted 'inspired by' further down; each entry carries the words that state it."
+    },
+    "inspired_by_unsourced": {
+      "tag": "fact",
+      "reason": "The lead says 'inspired by' without a footnote, so it is kept out of lineage."
     },
     "related": {
       "tag": "fact",

@@ -30,7 +30,7 @@ def index():
     files = json.loads(get("dumpstatus.json"))["jobs"]["articlesmultistreamdump"]["files"]
     for f in sorted(k for k in files if "-index" in k and re.search(r"index\d+\.txt", k)):
         if c.execute("select 1 from done where file=?", (f,)).fetchone(): continue
-        rows = [l.split(":", 2) for l in bz2.decompress(get(f)).decode().splitlines()]; starts = sorted({int(r[0]) for r in rows})
+        rows = [l.split(":", 2) for l in bz2.decompress(get(f)).decode().split("\n") if l]; starts = sorted({int(r[0]) for r in rows})
         data = re.sub(r"-index(\d+)\.txt", r"\1.xml", f); end = dict(zip(starts, starts[1:] + [files[data]["size"]]))
         c.executemany("insert or replace into at values(?,?,?,?)", ((html.unescape(r[2]), data, int(r[0]), end[int(r[0])] - 1) for r in rows if not re.match(r"(?:Wikipedia|Template|Category|Portal|File|Draft|Module|Help|MediaWiki):", r[2])))
         c.execute("insert into done values(?)", (f,)); c.commit(); print("index", f, file=sys.stderr)

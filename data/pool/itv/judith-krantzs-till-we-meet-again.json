@@ -29,12 +29,12 @@
   "premise_text": "The story revolves around Eve, Delphine and Frederique (Freddy), three young women who are looking to get themselves set up in a world that changes quickly.",
   "premise_from": "lead",
   "premise_words": 26,
-  "opening_text": "Judith Krantz's Till We Meet Again is a 1989 two-episode television miniseries based\nThe story revolves around Eve, Delphine and Frederique (Freddy), three young women who are looking to get themselves set up in a world that changes quickly.",
+  "opening_text": "Judith Krantz's Till We Meet Again is a 1989 two-episode television miniseries based on the 1988 Judith Krantz novel, Till We Meet Again.\nThe story revolves around Eve, Delphine and Frederique (Freddy), three young women who are looking to get themselves set up in a world that changes quickly.",
   "opening_parts": [
     {
       "source": "lead",
-      "words": 13,
-      "cut": true
+      "words": 23,
+      "cut": false
     },
     {
       "source": "lead",
@@ -42,17 +42,15 @@
       "cut": false
     }
   ],
-  "opening_words": 39,
+  "opening_words": 49,
   "opening_about": true,
   "opening_leaks": [],
   "lineage": [
     {
       "kind": "based_on",
-      "title": null,
+      "title": "Till We Meet Again",
       "wikipedia_url": null,
-      "by": [
-        "Till We Meet Again"
-      ],
+      "by": null,
       "target_type": "novel",
       "target_description": null,
       "title_from": null,
@@ -66,6 +64,7 @@
       "target_is_show": false
     }
   ],
+  "inspired_by_unsourced": [],
   "related": [],
   "lineage_categories": [
     "Films based on American novels",
@@ -187,6 +186,10 @@
       "tag": "fact",
       "reason": "Only links the infobox or lead states, or a footnoted 'inspired by' further down; each entry carries the words that state it."
     },
+    "inspired_by_unsourced": {
+      "tag": "fact",
+      "reason": "The lead says 'inspired by' without a footnote, so it is kept out of lineage."
+    },
     "related": {
       "tag": "fact",
       "reason": "Infobox 'related' and 'followed by': Wikipedia gives no direction, so these are not parents."
@@ -204,5 +207,7 @@
       "method": "A title from lineage appears in that text. Mask it before testing a parent finder."
     }
   },
-  "parent_named_in": []
+  "parent_named_in": [
+    "opening_text"
+  ]
 }

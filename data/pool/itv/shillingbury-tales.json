@@ -40,25 +40,8 @@
   "opening_words": 13,
   "opening_about": false,
   "opening_leaks": [],
-  "lineage": [
-    {
-      "kind": "based_on",
-      "title": "Kirkby-In-Ashfield",
-      "wikipedia_url": null,
-      "by": null,
-      "target_type": null,
-      "target_description": null,
-      "title_from": null,
-      "stated": "based on the town Kirkby-In-Ashfield",
-      "sentence": "However, the idea of the show was based on the town Kirkby-In-Ashfield, Nottinghamshire",
-      "where": [
-        "lead"
-      ],
-      "sourced": false,
-      "pool_id": null,
-      "target_is_show": false
-    }
-  ],
+  "lineage": [],
+  "inspired_by_unsourced": [],
   "related": [],
   "lineage_categories": [],
   "page": {
@@ -172,6 +155,10 @@
     "lineage": {
       "tag": "fact",
       "reason": "Only links the infobox or lead states, or a footnoted 'inspired by' further down; each entry carries the words that state it."
+    },
+    "inspired_by_unsourced": {
+      "tag": "fact",
+      "reason": "The lead says 'inspired by' without a footnote, so it is kept out of lineage."
     },
     "related": {
       "tag": "fact",

@@ -56,15 +56,17 @@
   ],
   "opening_words": 98,
   "opening_about": true,
-  "opening_leaks": [],
+  "opening_leaks": [
+    "classic"
+  ],
   "lineage": [
     {
       "kind": "based_on",
       "title": "Gulong ng Palad (1949-1956 radio series)",
-      "wikipedia_url": null,
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Gulong_ng_Palad",
       "by": null,
       "target_type": null,
-      "target_description": null,
+      "target_description": "2006 Philippine television drama series",
       "title_from": null,
       "stated": "Gulong ng Palad (1949-1956 radio series)",
       "sentence": null,
@@ -72,10 +74,11 @@
         "infobox"
       ],
       "sourced": false,
-      "pool_id": null,
-      "target_is_show": false
+      "pool_id": "_targets/gulong-ng-palad",
+      "target_is_show": true
     }
   ],
+  "inspired_by_unsourced": [],
   "related": [
     {
       "title": "Gulong ng Palad",
@@ -200,6 +203,10 @@
     "lineage": {
       "tag": "fact",
       "reason": "Only links the infobox or lead states, or a footnoted 'inspired by' further down; each entry carries the words that state it."
+    },
+    "inspired_by_unsourced": {
+      "tag": "fact",
+      "reason": "The lead says 'inspired by' without a footnote, so it is kept out of lineage."
     },
     "related": {
       "tag": "fact",

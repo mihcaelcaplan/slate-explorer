@@ -47,12 +47,12 @@
     {
       "kind": "based_on",
       "title": "The Terminal List",
-      "wikipedia_url": null,
+      "wikipedia_url": "https://en.wikipedia.org/wiki/The_Terminal_List",
       "by": [
         "Jack Carr"
       ],
       "target_type": "characters",
-      "target_description": null,
+      "target_description": "American action thriller television series",
       "title_from": null,
       "stated": "The Terminal List by Jack Carr",
       "sentence": "The Terminal List: Dark Wolf is an American action thriller television series based on characters from the 2018 novel The Terminal List by Jack Carr.",
@@ -61,8 +61,8 @@
         "lead"
       ],
       "sourced": false,
-      "pool_id": null,
-      "target_is_show": false
+      "pool_id": "amazon/the-terminal-list",
+      "target_is_show": true
     },
     {
       "kind": "prequel_to",
@@ -82,6 +82,7 @@
       "target_is_show": true
     }
   ],
+  "inspired_by_unsourced": [],
   "related": [
     {
       "title": "The Terminal List",
@@ -208,6 +209,10 @@
     "lineage": {
       "tag": "fact",
       "reason": "Only links the infobox or lead states, or a footnoted 'inspired by' further down; each entry carries the words that state it."
+    },
+    "inspired_by_unsourced": {
+      "tag": "fact",
+      "reason": "The lead says 'inspired by' without a footnote, so it is kept out of lineage."
     },
     "related": {
       "tag": "fact",

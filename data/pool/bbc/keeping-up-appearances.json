@@ -46,15 +46,16 @@
   "opening_about": true,
   "opening_leaks": [],
   "lineage": [],
+  "inspired_by_unsourced": [],
   "related": [
     {
       "title": "Young Hyacinth",
-      "wikipedia_url": null,
-      "target_description": null,
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Young_Hyacinth",
+      "target_description": "British sitcom",
       "note": null,
       "field": "related",
       "stated": "Young Hyacinth",
-      "pool_id": null
+      "pool_id": "bbc/young-hyacinth"
     }
   ],
   "lineage_categories": [
@@ -171,6 +172,10 @@
     "lineage": {
       "tag": "fact",
       "reason": "Only links the infobox or lead states, or a footnoted 'inspired by' further down; each entry carries the words that state it."
+    },
+    "inspired_by_unsourced": {
+      "tag": "fact",
+      "reason": "The lead says 'inspired by' without a footnote, so it is kept out of lineage."
     },
     "related": {
       "tag": "fact",

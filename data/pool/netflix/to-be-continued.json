@@ -31,7 +31,7 @@
   "premise_text": "Achi has been secretly in love with Ji since high school. After the two begin a relationship, a misunderstanding separates them, prompting Achi to leave Thailand to study abroad.\n\nTen years later, Achi returns as a famous actor while Ji has become an orthopaedic surgeon. Reunited after years apart, the two must confront their unresolved feelings and decide whether they are ready to begin again.",
   "premise_from": "section: synopsis",
   "premise_words": 65,
-  "opening_text": "To Be Continued (th:คุณได้ไปต่อ) is a 2024 Thai boys' love romantic drama television series directed by Kla Nathawat Piyanonpong and produced by Mandee Work for Channel 3.\nAchi has been secretly in love with Ji since high school.\nAfter the two begin a relationship, a misunderstanding separates them, prompting Achi to leave Thailand to study abroad.\nTen years later, Achi returns as a famous actor while Ji has become an orthopaedic surgeon.",
+  "opening_text": "To Be Continued (th:คุณได้ไปต่อ) is a 2024 Thai boys' love romantic drama television series directed by Kla Nathawat Piyanonpong and produced by Mandee Work for Channel 3.\nAchi has been secretly in love with Ji since high school.\nAfter the two begin a relationship, a misunderstanding separates them, prompting Achi to leave Thailand to study abroad.",
   "opening_parts": [
     {
       "source": "lead",
@@ -47,14 +47,9 @@
       "source": "section: synopsis",
       "words": 18,
       "cut": false
-    },
-    {
-      "source": "section: synopsis",
-      "words": 16,
-      "cut": false
     }
   ],
-  "opening_words": 72,
+  "opening_words": 56,
   "opening_about": true,
   "opening_leaks": [],
   "lineage": [
@@ -65,7 +60,7 @@
       "by": [
         "Nottakorn"
       ],
-      "target_type": "novel",
+      "target_type": null,
       "target_description": null,
       "title_from": null,
       "stated": "To Be Continued by Nottakorn",
@@ -74,11 +69,12 @@
         "infobox",
         "lead"
       ],
-      "sourced": false,
+      "sourced": true,
       "pool_id": null,
       "target_is_show": false
     }
   ],
+  "inspired_by_unsourced": [],
   "related": [],
   "lineage_categories": [],
   "page": {
@@ -192,6 +188,10 @@
     "lineage": {
       "tag": "fact",
       "reason": "Only links the infobox or lead states, or a footnoted 'inspired by' further down; each entry carries the words that state it."
+    },
+    "inspired_by_unsourced": {
+      "tag": "fact",
+      "reason": "The lead says 'inspired by' without a footnote, so it is kept out of lineage."
     },
     "related": {
       "tag": "fact",

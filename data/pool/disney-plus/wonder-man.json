@@ -30,11 +30,11 @@
   "premise_text": "In the Marvel Cinematic Universe (MCU), superpowered individuals are banned from working in Hollywood by the Doorman Clause. Struggling actor Simon Williams, who secretly has powers, forms an unlikely friendship with Trevor Slattery as the pair attempt to land roles in a remake of the in-universe superhero film Wonder Man.",
   "premise_from": "section: premise",
   "premise_words": 50,
-  "opening_text": "Wonder Man is an American television series created by Destin Daniel Cretton and Andrew Guest for the\nSharing continuity with the films of the MCU, the series follows actors Simon Williams and Trevor Slattery.",
+  "opening_text": "Wonder Man is an American television series created by Destin Daniel Cretton and Andrew Guest\nSharing continuity with the films of the MCU, the series follows actors Simon Williams and Trevor Slattery.",
   "opening_parts": [
     {
       "source": "lead",
-      "words": 17,
+      "words": 15,
       "cut": true
     },
     {
@@ -43,7 +43,7 @@
       "cut": false
     }
   ],
-  "opening_words": 34,
+  "opening_words": 32,
   "opening_about": true,
   "opening_leaks": [],
   "lineage": [
@@ -66,7 +66,7 @@
     },
     {
       "kind": "based_on",
-      "title": "Simon Williams / Wonder Man",
+      "title": "Wonder Man",
       "wikipedia_url": "https://en.wikipedia.org/wiki/Wonder_Man",
       "by": null,
       "target_type": "comics",
@@ -97,8 +97,26 @@
       "sourced": false,
       "pool_id": null,
       "target_is_show": false
+    },
+    {
+      "kind": "part_of_franchise",
+      "title": "Marvel Cinematic Universe: Phase Six",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Marvel_Cinematic_Universe:_Phase_Six",
+      "by": null,
+      "target_type": "franchise",
+      "target_description": "2025–2027 group of superhero media",
+      "title_from": null,
+      "stated": "part of Phase Six",
+      "sentence": "The series is part of Phase Six of the MCU and was released under the \"Marvel Spotlight\" banner.",
+      "where": [
+        "lead"
+      ],
+      "sourced": false,
+      "pool_id": null,
+      "target_is_show": false
     }
   ],
+  "inspired_by_unsourced": [],
   "related": [
     {
       "title": "Marvel Cinematic Universe television series",
@@ -226,6 +244,10 @@
     "lineage": {
       "tag": "fact",
       "reason": "Only links the infobox or lead states, or a footnoted 'inspired by' further down; each entry carries the words that state it."
+    },
+    "inspired_by_unsourced": {
+      "tag": "fact",
+      "reason": "The lead says 'inspired by' without a footnote, so it is kept out of lineage."
     },
     "related": {
       "tag": "fact",

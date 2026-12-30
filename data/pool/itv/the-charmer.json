@@ -44,12 +44,12 @@
     {
       "kind": "based_on",
       "title": "Mr. Stimpson and Mr. Gorse",
-      "wikipedia_url": null,
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Mr._Stimpson_and_Mr._Gorse",
       "by": [
         "Patrick Hamilton"
       ],
       "target_type": "novel",
-      "target_description": null,
+      "target_description": "Novel by Patrick Hamilton",
       "title_from": null,
       "stated": "Mr. Stimpson and Mr. Gorse by Patrick Hamilton",
       "sentence": "It was made by London Weekend Television (LWT) for ITV, and loosely based on the 1953 novel Mr. Stimpson and Mr. Gorse by Patrick Hamilton, the second work in the Gorse Trilogy.",
@@ -62,6 +62,7 @@
       "target_is_show": false
     }
   ],
+  "inspired_by_unsourced": [],
   "related": [],
   "lineage_categories": [],
   "page": {
@@ -175,6 +176,10 @@
     "lineage": {
       "tag": "fact",
       "reason": "Only links the infobox or lead states, or a footnoted 'inspired by' further down; each entry carries the words that state it."
+    },
+    "inspired_by_unsourced": {
+      "tag": "fact",
+      "reason": "The lead says 'inspired by' without a footnote, so it is kept out of lineage."
     },
     "related": {
       "tag": "fact",

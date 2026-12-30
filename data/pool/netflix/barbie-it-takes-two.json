@@ -31,12 +31,12 @@
   "premise_text": "Following on from the end of their screen debut in Barbie: Big City, Big Dreams, the Barbie from Malibu and Barbie from Brooklyn have fun, share the spotlight and pursue their music dreams in New York City while also learning about each other's polar opposite families, friends and cultures.",
   "premise_from": "section: premise",
   "premise_words": 49,
-  "opening_text": "Barbie: It Takes Two is an American CGI-animated television series serving as the television adaptation of and based\nFollowing on from the end of their screen debut in Barbie: Big City, Big Dreams, the Barbie from Malibu and Barbie from Brooklyn have fun, share the spotlight and pursue their music dreams in New York City while also learning about each other's polar opposite families, friends and cultures.",
+  "opening_text": "Barbie: It Takes Two is an American CGI-animated television series serving as the television adaptation of and based on the 2021 television film, Barbie: Big City, Big Dreams.\nFollowing on from the end of their screen debut in Barbie: Big City, Big Dreams, the Barbie from Malibu and Barbie from Brooklyn have fun, share the spotlight and pursue their music dreams in New York City while also learning about each other's polar opposite families, friends and cultures.",
   "opening_parts": [
     {
       "source": "lead",
-      "words": 18,
-      "cut": true
+      "words": 28,
+      "cut": false
     },
     {
       "source": "section: premise",
@@ -44,7 +44,7 @@
       "cut": false
     }
   ],
-  "opening_words": 67,
+  "opening_words": 77,
   "opening_about": true,
   "opening_leaks": [],
   "lineage": [
@@ -84,25 +84,9 @@
       "sourced": false,
       "pool_id": null,
       "target_is_show": false
-    },
-    {
-      "kind": "part_of_franchise",
-      "title": "Barbie media franchise",
-      "wikipedia_url": "https://en.wikipedia.org/wiki/Barbie_(media_franchise)",
-      "by": null,
-      "target_type": "franchise",
-      "target_description": "Multimedia franchise featuring Barbie",
-      "title_from": null,
-      "stated": "series in the Barbie media franchise",
-      "sentence": "Unveiled by Mattel Television on 1 February 2022 on its website and later picked up by news sources, this is the second full-length TV series in the Barbie media franchise after Barbie: Dreamhouse Adventures.",
-      "where": [
-        "lead"
-      ],
-      "sourced": false,
-      "pool_id": null,
-      "target_is_show": false
     }
   ],
+  "inspired_by_unsourced": [],
   "related": [
     {
       "title": "Barbie: Big City, Big Dreams",
@@ -225,6 +209,10 @@
     "lineage": {
       "tag": "fact",
       "reason": "Only links the infobox or lead states, or a footnoted 'inspired by' further down; each entry carries the words that state it."
+    },
+    "inspired_by_unsourced": {
+      "tag": "fact",
+      "reason": "The lead says 'inspired by' without a footnote, so it is kept out of lineage."
     },
     "related": {
       "tag": "fact",

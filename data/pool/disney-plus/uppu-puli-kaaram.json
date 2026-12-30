@@ -52,12 +52,12 @@
     {
       "kind": "based_on",
       "title": "My Father Is Strange",
-      "wikipedia_url": null,
+      "wikipedia_url": "https://en.wikipedia.org/wiki/My_Father_Is_Strange",
       "by": [
         "Lee Jung Sun"
       ],
       "target_type": null,
-      "target_description": null,
+      "target_description": "2017 South Korean television series",
       "title_from": null,
       "stated": "My Father Is Strange by Lee Jung Sun",
       "sentence": null,
@@ -65,16 +65,16 @@
         "infobox"
       ],
       "sourced": false,
-      "pool_id": null,
-      "target_is_show": false
+      "pool_id": "_targets/my-father-is-strange",
+      "target_is_show": true
     },
     {
       "kind": "remake_of",
       "title": "My Father Is Strange",
-      "wikipedia_url": null,
+      "wikipedia_url": "https://en.wikipedia.org/wiki/My_Father_Is_Strange",
       "by": null,
       "target_type": "series",
-      "target_description": null,
+      "target_description": "2017 South Korean television series",
       "title_from": null,
       "stated": "remake of the South Korean series My Father Is Strange",
       "sentence": "Uppu Puli Kaaram is a 2024 Indian Tamil-language television series, which is an official remake of the South Korean series My Father Is Strange.",
@@ -82,15 +82,16 @@
         "lead"
       ],
       "sourced": true,
-      "pool_id": null,
-      "target_is_show": false
+      "pool_id": "_targets/my-father-is-strange",
+      "target_is_show": true
     }
   ],
+  "inspired_by_unsourced": [],
   "related": [
     {
       "title": "My Father Is Strange",
-      "wikipedia_url": null,
-      "target_description": null,
+      "wikipedia_url": "https://en.wikipedia.org/wiki/My_Father_Is_Strange",
+      "target_description": "2017 South Korean television series",
       "note": null,
       "field": "related",
       "stated": "My Father Is Strange",
@@ -219,6 +220,10 @@
     "lineage": {
       "tag": "fact",
       "reason": "Only links the infobox or lead states, or a footnoted 'inspired by' further down; each entry carries the words that state it."
+    },
+    "inspired_by_unsourced": {
+      "tag": "fact",
+      "reason": "The lead says 'inspired by' without a footnote, so it is kept out of lineage."
     },
     "related": {
       "tag": "fact",

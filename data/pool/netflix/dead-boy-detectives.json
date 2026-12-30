@@ -56,15 +56,16 @@
         "Neil Gaiman",
         "Matt Wagner"
       ],
-      "target_type": null,
+      "target_type": "comics",
       "target_description": "Comic book supernatural detective duo",
       "title_from": null,
       "stated": "Dead Boy Detectives by Neil Gaiman, Matt Wagner",
-      "sentence": null,
+      "sentence": "Dead Boy Detectives is an American supernatural horror detective comedy-drama television series developed by Steve Yockey based on the DC Comics characters of the same name by Neil Gaiman and Matt Wagner.",
       "where": [
-        "infobox"
+        "infobox",
+        "lead"
       ],
-      "sourced": false,
+      "sourced": true,
       "pool_id": null,
       "target_is_show": false
     },
@@ -86,6 +87,7 @@
       "target_is_show": true
     }
   ],
+  "inspired_by_unsourced": [],
   "related": [
     {
       "title": "The Sandman",
@@ -213,6 +215,10 @@
     "lineage": {
       "tag": "fact",
       "reason": "Only links the infobox or lead states, or a footnoted 'inspired by' further down; each entry carries the words that state it."
+    },
+    "inspired_by_unsourced": {
+      "tag": "fact",
+      "reason": "The lead says 'inspired by' without a footnote, so it is kept out of lineage."
     },
     "related": {
       "tag": "fact",

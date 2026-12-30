@@ -29,11 +29,16 @@
   "premise_text": "This Is England '90 looks at rave culture and the 1990 FIFA World Cup. It features Shaun, Kelly, Trev, Harvey and Gadget who are involved in the rave scene. Combo is released from prison after serving his sentence for the manslaughter of Mick in This Is England '86. Flip and Higgy from the moped gang in This Is England '86 are more prominently featured in the cast in this series.\n\nSimilar to the film and the two previous series, 90 featured a montage of the era at the beginning of the first episode, featuring the resignation of Margaret Thatcher in November 1990 which is set to the 1988 song \"There She Goes\" by The La's (which was re-released in October 1990). The music of The Stone Roses was also featured prominently.\n\nEach episode is set against a different season of the year, starting with Spring, and having significant time pass between each episode.",
   "premise_from": "section: overview",
   "premise_words": 153,
-  "opening_text": "This Is England '90 is a 2015 British television miniseries written by Shane Meadows and Jack Thorne and produced by Warp Films.\nIt features Shaun, Kelly, Trev, Harvey and Gadget who are involved in the rave scene.\nCombo is released from prison after serving his sentence for the manslaughter of Mick in This Is England '86.\nFlip and Higgy from the moped gang in This Is England '86 are more prominently featured in the cast in this series.",
+  "opening_text": "This Is England '90 is a 2015 British television miniseries written by Shane Meadows and Jack Thorne and produced by Warp Films.\nThis Is England '90 looks at rave culture and the 1990 FIFA World Cup.\nIt features Shaun, Kelly, Trev, Harvey and Gadget who are involved in the rave scene.\nCombo is released from prison after serving his sentence for the manslaughter of Mick in This Is England '86.",
   "opening_parts": [
     {
       "source": "lead",
       "words": 22,
+      "cut": false
+    },
+    {
+      "source": "section: overview",
+      "words": 14,
       "cut": false
     },
     {
@@ -45,17 +50,13 @@
       "source": "section: overview",
       "words": 19,
       "cut": false
-    },
-    {
-      "source": "section: overview",
-      "words": 22,
-      "cut": false
     }
   ],
-  "opening_words": 78,
+  "opening_words": 70,
   "opening_about": true,
   "opening_leaks": [],
   "lineage": [],
+  "inspired_by_unsourced": [],
   "related": [
     {
       "title": "This Is England",
@@ -68,12 +69,12 @@
     },
     {
       "title": "This Is England '86",
-      "wikipedia_url": null,
-      "target_description": null,
+      "wikipedia_url": "https://en.wikipedia.org/wiki/This_Is_England_'86",
+      "target_description": "2010 British drama mini-series",
       "note": null,
       "field": "related",
       "stated": "This Is England '86",
-      "pool_id": null
+      "pool_id": "channel-4/this-is-england-86"
     },
     {
       "title": "This Is England '88",
@@ -199,6 +200,10 @@
     "lineage": {
       "tag": "fact",
       "reason": "Only links the infobox or lead states, or a footnoted 'inspired by' further down; each entry carries the words that state it."
+    },
+    "inspired_by_unsourced": {
+      "tag": "fact",
+      "reason": "The lead says 'inspired by' without a footnote, so it is kept out of lineage."
     },
     "related": {
       "tag": "fact",

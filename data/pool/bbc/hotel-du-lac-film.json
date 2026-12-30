@@ -27,7 +27,7 @@
   "premise_text": "A romance novelist, Edith Hope (who writes under the name Vanessa Wilde), goes to stay at a Swiss hotel on a lakeside in order to get away from an ill-fated romance with David, a married auctioneer – after having jilted another man on the steps of the wedding venue, to the disgust of her friends.\n\nAt the hotel she writes letters to her ex-lover, David, which tell the story of their relationship – but they are never sent.\n\nAlso staying at the hotel are the gauche, flamboyantly wealthy, but vulgar Iris Pusey and her middle-aged daughter, Jennifer, who seduces the hotel staff and fellow guest Mr. Neville.\n\nEdith is befriended by Monica, the wife of a British diplomat serving at the EC, who is there for health reasons.\n\nSpurning Jennifer's attentions, Mr. Neville woos Edith and proposes marriage. Edith turns him down when she realises he is still sleeping with Jennifer. She writes again to David to tell him that she is returning to London – and unlike the other letters, she posts this one.",
   "premise_from": "section: plot synopsis",
   "premise_words": 175,
-  "opening_text": "Hotel du Lac is a television adaptation of the 1984 Booker Prize–winning novel of the same title by Anita Brookner.\nA romance novelist, Edith Hope (who writes under the name Vanessa Wilde), goes to stay at a Swiss hotel on a lakeside in order to get away from an ill-fated romance with David, a married auctioneer – after having jilted another man on the steps of the wedding venue, to the disgust of her friends.\nAt the hotel she writes letters to her ex-lover, David, which tell the story of their relationship – but they are never sent.",
+  "opening_text": "Hotel du Lac is a television adaptation of the 1984 Booker Prize–winning novel of the same title by Anita Brookner.\nA romance novelist, Edith Hope (who writes under the name Vanessa Wilde), goes to stay at a Swiss hotel on a lakeside in order to get away from an ill-fated romance with David, a married auctioneer – after having jilted another man on the steps of the wedding venue, to the disgust of her friends.",
   "opening_parts": [
     {
       "source": "lead",
@@ -38,14 +38,9 @@
       "source": "section: plot synopsis",
       "words": 55,
       "cut": false
-    },
-    {
-      "source": "section: plot synopsis",
-      "words": 23,
-      "cut": false
     }
   ],
-  "opening_words": 98,
+  "opening_words": 75,
   "opening_about": true,
   "opening_leaks": [],
   "lineage": [
@@ -67,25 +62,9 @@
       "sourced": false,
       "pool_id": null,
       "target_is_show": false
-    },
-    {
-      "kind": "based_on",
-      "title": "Booker Prize",
-      "wikipedia_url": null,
-      "by": null,
-      "target_type": "novel",
-      "target_description": null,
-      "title_from": null,
-      "stated": "adaptation of the 1984 Booker Prize",
-      "sentence": "Hotel du Lac is a television adaptation of the 1984 Booker Prize–winning novel of the same title by Anita Brookner.",
-      "where": [
-        "lead"
-      ],
-      "sourced": false,
-      "pool_id": null,
-      "target_is_show": false
     }
   ],
+  "inspired_by_unsourced": [],
   "related": [],
   "lineage_categories": [
     "Films based on British novels"
@@ -202,6 +181,10 @@
     "lineage": {
       "tag": "fact",
       "reason": "Only links the infobox or lead states, or a footnoted 'inspired by' further down; each entry carries the words that state it."
+    },
+    "inspired_by_unsourced": {
+      "tag": "fact",
+      "reason": "The lead says 'inspired by' without a footnote, so it is kept out of lineage."
     },
     "related": {
       "tag": "fact",

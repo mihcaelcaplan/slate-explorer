@@ -52,6 +52,14 @@
   "opening_about": true,
   "opening_leaks": [],
   "lineage": [],
+  "inspired_by_unsourced": [
+    {
+      "title": "Greek myth",
+      "sentence": "Doctor Foster is a British psychological thriller television series inspired by the ancient Greek myth of Medea which debuted on BBC One on 9 September 2015.",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Greek_mythology",
+      "pool_id": null
+    }
+  ],
   "related": [
     {
       "title": "Life",
@@ -174,6 +182,10 @@
     "lineage": {
       "tag": "fact",
       "reason": "Only links the infobox or lead states, or a footnoted 'inspired by' further down; each entry carries the words that state it."
+    },
+    "inspired_by_unsourced": {
+      "tag": "fact",
+      "reason": "The lead says 'inspired by' without a footnote, so it is kept out of lineage."
     },
     "related": {
       "tag": "fact",

@@ -30,27 +30,27 @@
   "premise_text": "Each episode of Star Trek: Short Treks tells a stand-alone story that explores key characters and ideas from Star Trek: Discovery and other Star Trek series.",
   "premise_from": "section: premise",
   "premise_words": 26,
-  "opening_text": "Star Trek: Short Treks is an American science fiction anthology television series created by Bryan Fuller and Alex Kurtzman for the",
+  "opening_text": "Star Trek: Short Treks is an American science fiction anthology television series created by Bryan Fuller and Alex Kurtzman",
   "opening_parts": [
     {
       "source": "lead",
-      "words": 21,
+      "words": 19,
       "cut": true
     }
   ],
-  "opening_words": 21,
+  "opening_words": 19,
   "opening_about": false,
   "opening_leaks": [],
   "lineage": [
     {
       "kind": "based_on",
       "title": "Star Trek",
-      "wikipedia_url": null,
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Star_Trek:_The_Original_Series",
       "by": [
         "Gene Roddenberry"
       ],
       "target_type": null,
-      "target_description": null,
+      "target_description": "American sci-fi TV series (1966–1969)",
       "title_from": null,
       "stated": "Star Trek by Gene Roddenberry",
       "sentence": null,
@@ -58,10 +58,11 @@
         "infobox"
       ],
       "sourced": false,
-      "pool_id": null,
-      "target_is_show": false
+      "pool_id": "nbc/star-trek-the-original-series",
+      "target_is_show": true
     }
   ],
+  "inspired_by_unsourced": [],
   "related": [
     {
       "title": "Star Trek",
@@ -74,12 +75,12 @@
     },
     {
       "title": "Star Trek: Discovery",
-      "wikipedia_url": null,
-      "target_description": null,
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Star_Trek:_Discovery",
+      "target_description": "American science fiction television series",
       "note": null,
       "field": "related",
       "stated": "Star Trek: Discovery",
-      "pool_id": null
+      "pool_id": "cbs/star-trek-discovery"
     },
     {
       "title": "Star Trek: Picard",
@@ -202,6 +203,10 @@
     "lineage": {
       "tag": "fact",
       "reason": "Only links the infobox or lead states, or a footnoted 'inspired by' further down; each entry carries the words that state it."
+    },
+    "inspired_by_unsourced": {
+      "tag": "fact",
+      "reason": "The lead says 'inspired by' without a footnote, so it is kept out of lineage."
     },
     "related": {
       "tag": "fact",

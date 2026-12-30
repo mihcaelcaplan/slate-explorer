@@ -46,6 +46,7 @@
   "opening_about": true,
   "opening_leaks": [],
   "lineage": [],
+  "inspired_by_unsourced": [],
   "related": [
     {
       "title": "Low Winter Sun",
@@ -54,7 +55,7 @@
       "note": "2013",
       "field": "related",
       "stated": "Low Winter Sun (2013)",
-      "pool_id": null
+      "pool_id": "amc/low-winter-sun"
     }
   ],
   "lineage_categories": [],
@@ -168,6 +169,10 @@
     "lineage": {
       "tag": "fact",
       "reason": "Only links the infobox or lead states, or a footnoted 'inspired by' further down; each entry carries the words that state it."
+    },
+    "inspired_by_unsourced": {
+      "tag": "fact",
+      "reason": "The lead says 'inspired by' without a footnote, so it is kept out of lineage."
     },
     "related": {
       "tag": "fact",

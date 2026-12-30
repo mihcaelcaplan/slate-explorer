@@ -32,12 +32,12 @@
   "premise_text": "Harriet Manners is a teenage girl who is both physically and socially awkward; unsure of herself, she is an easy target for the group of school bullies led by Lexi. She finds support in her best friend Nat, her neighbor and fellow eccentric Toby, her father Richard and stepmother Annabel.\n\nWhen her class wins a contest to attend London Fashion Week, Harriet accidentally draws the attention of modeling agents Wilbur and Betty. Wilbur offers Harriet a chance at working with Infinity Models, though she refuses unless Nat, who has dreamed of becoming a model, also gets a shot. They skip school and defy Harriet's parents to go to London for the trial.\n\nAfter coaching and encouragement from supermodel Nick, his aunt, fashion designer Yuji, decides that Harriet has what she is looking for and places her in the top spot in her new show, earning Harriet some unpleasant attention from Poppy, Nick's fake girlfriend and the former headliner. Harriet does her best to keep all this a secret from Nat, who is not selected for modeling work.\n\nHarriet and Richard sneak off to the first show in Ottawa, Canada without Annabel's knowledge. They hit some snags and Richard loses his job in the chaos, but Harriet pulls through and becomes a success, though Nat and Annabel are both upset when they learn what has been kept from them. Outside of that, things seem to be going smoothly, and Nick and Harriet begin dating. This draws further attacks from Poppy, whose interference leads to things going so wrong during and after a perfume shoot that Harriet decides to quit modeling.\n\nThe CEO of Infinity Models, Jude, quickly moves Poppy into Harriet's place for the next event. Wilbur does his best to smooth things over with his coworkers, but eventually resigns from the agency in protest. Back at school, Harriet is again harassed and bullied by the bullies, but with support from Toby and Nat she finally stands up for herself. Thanks to the efforts of Nick and Wilbur, Yuji is convinced to rehire Harriet, who, with the full support of her friends and family now behind her, decides to give modeling another try. The show is a great success, despite some hiccups, and Harriet at last learns to be comfortable in herself as both a fashion model and a girl geek.",
   "premise_from": "section: plot",
   "premise_words": 390,
-  "opening_text": "Geek Girl is a teen drama television series directed by Declan O'Dwyer, based\nGeek Girl is about an awkward teenager who unexpectedly becomes a model.",
+  "opening_text": "Geek Girl is a teen drama television series directed by Declan O'Dwyer, based on the 2013 young adult novel of the same name by Holly Smale.\nGeek Girl is about an awkward teenager who unexpectedly becomes a model.",
   "opening_parts": [
     {
       "source": "lead",
-      "words": 13,
-      "cut": true
+      "words": 26,
+      "cut": false
     },
     {
       "source": "lead",
@@ -45,19 +45,19 @@
       "cut": false
     }
   ],
-  "opening_words": 25,
+  "opening_words": 38,
   "opening_about": true,
   "opening_leaks": [],
   "lineage": [
     {
       "kind": "based_on",
       "title": "Geek Girl",
-      "wikipedia_url": null,
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Geek_Girl",
       "by": [
         "Holly Smale"
       ],
       "target_type": null,
-      "target_description": null,
+      "target_description": "2013 debut novel of Holly Smale",
       "title_from": null,
       "stated": "Geek Girl by Holly Smale",
       "sentence": "Geek Girl is a teen drama television series directed by Declan O'Dwyer, based on the 2013 young adult novel of the same name by Holly Smale.",
@@ -70,6 +70,7 @@
       "target_is_show": false
     }
   ],
+  "inspired_by_unsourced": [],
   "related": [],
   "lineage_categories": [
     "Television shows based on British novels"
@@ -184,6 +185,10 @@
     "lineage": {
       "tag": "fact",
       "reason": "Only links the infobox or lead states, or a footnoted 'inspired by' further down; each entry carries the words that state it."
+    },
+    "inspired_by_unsourced": {
+      "tag": "fact",
+      "reason": "The lead says 'inspired by' without a footnote, so it is kept out of lineage."
     },
     "related": {
       "tag": "fact",

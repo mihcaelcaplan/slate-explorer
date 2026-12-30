@@ -51,7 +51,43 @@
   "opening_words": 79,
   "opening_about": true,
   "opening_leaks": [],
-  "lineage": [],
+  "lineage": [
+    {
+      "kind": "sequel_to",
+      "title": "Willow",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Willow_(1988_film)",
+      "by": null,
+      "target_type": "film",
+      "target_description": "Film by Ron Howard",
+      "title_from": null,
+      "stated": "sequel to the 1988 film Willow",
+      "sentence": "Willow is an American fantasy adventure television series based on and serving as a sequel to the 1988 film Willow.",
+      "where": [
+        "lead"
+      ],
+      "sourced": false,
+      "pool_id": null,
+      "target_is_show": false
+    },
+    {
+      "kind": "based_on",
+      "title": "Willow",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Willow_(1988_film)",
+      "by": null,
+      "target_type": "film",
+      "target_description": "Film by Ron Howard",
+      "title_from": null,
+      "stated": "based on and serving as a sequel to the 1988 film Willow",
+      "sentence": "Willow is an American fantasy adventure television series based on and serving as a sequel to the 1988 film Willow.",
+      "where": [
+        "lead"
+      ],
+      "sourced": false,
+      "pool_id": null,
+      "target_is_show": false
+    }
+  ],
+  "inspired_by_unsourced": [],
   "related": [],
   "lineage_categories": [
     "Adaptations of works by George Lucas",
@@ -168,6 +204,10 @@
     "lineage": {
       "tag": "fact",
       "reason": "Only links the infobox or lead states, or a footnoted 'inspired by' further down; each entry carries the words that state it."
+    },
+    "inspired_by_unsourced": {
+      "tag": "fact",
+      "reason": "The lead says 'inspired by' without a footnote, so it is kept out of lineage."
     },
     "related": {
       "tag": "fact",

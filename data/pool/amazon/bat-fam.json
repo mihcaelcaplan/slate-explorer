@@ -51,13 +51,13 @@
     {
       "kind": "based_on",
       "title": "Batman",
-      "wikipedia_url": null,
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Batman",
       "by": [
         "Bill Finger",
         "Bob Kane"
       ],
       "target_type": "comics",
-      "target_description": null,
+      "target_description": "DC Comics superhero",
       "title_from": null,
       "stated": "Batman by Bill Finger, Bob Kane",
       "sentence": "Bat-Fam is an American animated comedy superhero sitcom television series created by Mike Roth (a writer on Regular Show) and Jase Ricci, based on the DC Comics character Batman and produced by Warner Bros. Animation.",
@@ -72,10 +72,10 @@
     {
       "kind": "sequel_to",
       "title": "Merry Little Batman",
-      "wikipedia_url": null,
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Merry_Little_Batman",
       "by": null,
       "target_type": "film",
-      "target_description": null,
+      "target_description": "2023 animated superhero film",
       "title_from": null,
       "stated": "follow-up to the film Merry Little Batman",
       "sentence": "The series is a follow-up to the film Merry Little Batman (2023).",
@@ -87,11 +87,12 @@
       "target_is_show": false
     }
   ],
+  "inspired_by_unsourced": [],
   "related": [
     {
       "title": "Merry Little Batman",
-      "wikipedia_url": null,
-      "target_description": null,
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Merry_Little_Batman",
+      "target_description": "2023 animated superhero film",
       "note": "2023",
       "field": "related",
       "stated": "Merry Little Batman (2023)",
@@ -214,6 +215,10 @@
     "lineage": {
       "tag": "fact",
       "reason": "Only links the infobox or lead states, or a footnoted 'inspired by' further down; each entry carries the words that state it."
+    },
+    "inspired_by_unsourced": {
+      "tag": "fact",
+      "reason": "The lead says 'inspired by' without a footnote, so it is kept out of lineage."
     },
     "related": {
       "tag": "fact",

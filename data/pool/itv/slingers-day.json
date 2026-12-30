@@ -54,10 +54,10 @@
     {
       "kind": "revival_of",
       "title": "Tripper's Day",
-      "wikipedia_url": null,
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Tripper's_Day",
       "by": null,
       "target_type": null,
-      "target_description": null,
+      "target_description": "1984 British TV sitcom",
       "title_from": null,
       "stated": "continuation of Tripper's Day",
       "sentence": "It was a continuation of Tripper's Day, which had originally come to a natural end after Leonard Rossiter's death, and, despite the overwhelmingly negative response it had drawn from reviewers and a section of the viewing public, was revived this time with Bruce Forsyth as a different character to Rossiter but fulfilling the same role, that of the manager of a London supermarket with largely incompetent staff.",
@@ -65,19 +65,20 @@
         "lead"
       ],
       "sourced": false,
-      "pool_id": null,
-      "target_is_show": false
+      "pool_id": "itv/trippers-day",
+      "target_is_show": true
     }
   ],
+  "inspired_by_unsourced": [],
   "related": [
     {
       "title": "Tripper's Day",
-      "wikipedia_url": null,
-      "target_description": null,
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Tripper's_Day",
+      "target_description": "1984 British TV sitcom",
       "note": null,
       "field": "related",
       "stated": "Tripper's Day",
-      "pool_id": null
+      "pool_id": "itv/trippers-day"
     },
     {
       "title": "Check It Out!",
@@ -90,7 +91,7 @@
     },
     {
       "title": "Full Frys",
-      "wikipedia_url": null,
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Full_Frys",
       "target_description": null,
       "note": null,
       "field": "related",
@@ -209,6 +210,10 @@
     "lineage": {
       "tag": "fact",
       "reason": "Only links the infobox or lead states, or a footnoted 'inspired by' further down; each entry carries the words that state it."
+    },
+    "inspired_by_unsourced": {
+      "tag": "fact",
+      "reason": "The lead says 'inspired by' without a footnote, so it is kept out of lineage."
     },
     "related": {
       "tag": "fact",

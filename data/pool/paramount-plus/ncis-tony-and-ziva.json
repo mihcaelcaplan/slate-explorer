@@ -76,6 +76,7 @@
       "target_is_show": true
     }
   ],
+  "inspired_by_unsourced": [],
   "related": [
     {
       "title": "NCIS",
@@ -93,7 +94,7 @@
       "note": null,
       "field": "related",
       "stated": "NCIS: Los Angeles",
-      "pool_id": null
+      "pool_id": "cbs/ncis-los-angeles"
     },
     {
       "title": "NCIS: New Orleans",
@@ -111,7 +112,7 @@
       "note": null,
       "field": "related",
       "stated": "NCIS: Hawaiʻi",
-      "pool_id": null
+      "pool_id": "cbs/ncis-hawaii"
     },
     {
       "title": "NCIS: Origins",
@@ -138,7 +139,7 @@
       "note": null,
       "field": "related",
       "stated": "NCIS: New York",
-      "pool_id": null
+      "pool_id": "cbs/ncis-new-york"
     }
   ],
   "lineage_categories": [
@@ -255,6 +256,10 @@
     "lineage": {
       "tag": "fact",
       "reason": "Only links the infobox or lead states, or a footnoted 'inspired by' further down; each entry carries the words that state it."
+    },
+    "inspired_by_unsourced": {
+      "tag": "fact",
+      "reason": "The lead says 'inspired by' without a footnote, so it is kept out of lineage."
     },
     "related": {
       "tag": "fact",

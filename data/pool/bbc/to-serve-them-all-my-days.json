@@ -29,7 +29,7 @@
   "premise_text": "David Powlett-Jones, a coal miner's son from South Wales, has risen from the ranks and been commissioned as a Second Lieutenant in the First World War. In 1918, after being injured and shell-shocked, he is hired to teach modern history at Bamfylde School, a fictional public school in North Devon, in the southwest of England, where he wins the respect and acclaim of colleagues and pupils. He serves under headmaster Algy Herries, forms a friendship with Ian Howarth and marries Beth. He engages in a long bitter rivalry with the jingoistic science master Carter but the two of them later become friends. Powlett-Jones is eventually appointed headmaster.",
   "premise_from": "section: plot",
   "premise_words": 107,
-  "opening_text": "To Serve Them All My Days is a British television drama series, adapted by Andrew Davies from R. F. Delderfield's 1972 novel of the same name.\nDavid Powlett-Jones, a coal miner's son from South Wales, has risen from the ranks and been commissioned as a Second Lieutenant in the First World War.",
+  "opening_text": "To Serve Them All My Days is a British television drama series, adapted by Andrew Davies from R. F. Delderfield's 1972 novel of the same name.\nDavid Powlett-Jones, a coal miner's son from South Wales, has risen from the ranks and been commissioned as a Second Lieutenant in the First World War.\nIn 1918, after being injured and shell-shocked, he is hired to teach modern history at Bamfylde School, a fictional public school in North Devon, in the southwest of England, where he wins the respect and acclaim of colleagues and pupils.",
   "opening_parts": [
     {
       "source": "lead",
@@ -40,9 +40,14 @@
       "source": "section: plot",
       "words": 26,
       "cut": false
+    },
+    {
+      "source": "section: plot",
+      "words": 40,
+      "cut": false
     }
   ],
-  "opening_words": 52,
+  "opening_words": 92,
   "opening_about": true,
   "opening_leaks": [],
   "lineage": [
@@ -66,6 +71,7 @@
       "target_is_show": false
     }
   ],
+  "inspired_by_unsourced": [],
   "related": [],
   "lineage_categories": [
     "Television shows based on British novels"
@@ -180,6 +186,10 @@
     "lineage": {
       "tag": "fact",
       "reason": "Only links the infobox or lead states, or a footnoted 'inspired by' further down; each entry carries the words that state it."
+    },
+    "inspired_by_unsourced": {
+      "tag": "fact",
+      "reason": "The lead says 'inspired by' without a footnote, so it is kept out of lineage."
     },
     "related": {
       "tag": "fact",

@@ -52,7 +52,7 @@
     {
       "kind": "based_on",
       "title": "Big Mouth",
-      "wikipedia_url": null,
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Big_Mouth_(American_TV_series)",
       "by": [
         "Nick Kroll",
         "Andrew Goldberg",
@@ -60,7 +60,7 @@
         "Jennifer Flackett"
       ],
       "target_type": null,
-      "target_description": null,
+      "target_description": "American animated sitcom",
       "title_from": null,
       "stated": "Big Mouth by Nick Kroll, Andrew Goldberg, Mark Levin, Jennifer Flackett",
       "sentence": null,
@@ -68,19 +68,20 @@
         "infobox"
       ],
       "sourced": false,
-      "pool_id": null,
-      "target_is_show": false
+      "pool_id": "netflix/big-mouth",
+      "target_is_show": true
     }
   ],
+  "inspired_by_unsourced": [],
   "related": [
     {
       "title": "Big Mouth",
-      "wikipedia_url": null,
-      "target_description": null,
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Big_Mouth_(American_TV_series)",
+      "target_description": "American animated sitcom",
       "note": null,
       "field": "related",
       "stated": "Big Mouth",
-      "pool_id": null
+      "pool_id": "netflix/big-mouth"
     }
   ],
   "lineage_categories": [
@@ -196,6 +197,10 @@
     "lineage": {
       "tag": "fact",
       "reason": "Only links the infobox or lead states, or a footnoted 'inspired by' further down; each entry carries the words that state it."
+    },
+    "inspired_by_unsourced": {
+      "tag": "fact",
+      "reason": "The lead says 'inspired by' without a footnote, so it is kept out of lineage."
     },
     "related": {
       "tag": "fact",

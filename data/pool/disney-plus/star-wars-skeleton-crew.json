@@ -31,11 +31,11 @@
   "premise_text": "Roughly five years after the fall of the Galactic Empire, four children end up on an adventure to make their way home after being lost in the galaxy following a discovery they make on their home planet At Attin while befriending a Force-user.",
   "premise_from": "section: premise",
   "premise_words": 43,
-  "opening_text": "Star Wars: Skeleton Crew is an American television miniseries created by Jon Watts and Christopher Ford for the\nSkeleton Crew tells the story of four children searching for their home planet after getting lost in the galaxy, and the strange aliens and dangerous places they encounter on their adventure.\nWatts approached Lucasfilm about telling an Amblin Entertainment-style coming-of-age story set in the Star Wars universe, and he was developing the series with Ford by early 2022.",
+  "opening_text": "Star Wars: Skeleton Crew is an American television miniseries created by Jon Watts and Christopher Ford\nSkeleton Crew tells the story of four children searching for their home planet after getting lost in the galaxy, and the strange aliens and dangerous places they encounter on their adventure.\nWatts approached Lucasfilm about telling an Amblin Entertainment-style coming-of-age story set in the Star Wars universe, and he was developing the series with Ford by early 2022.",
   "opening_parts": [
     {
       "source": "lead",
-      "words": 18,
+      "words": 16,
       "cut": true
     },
     {
@@ -49,19 +49,19 @@
       "cut": false
     }
   ],
-  "opening_words": 76,
+  "opening_words": 74,
   "opening_about": true,
   "opening_leaks": [],
   "lineage": [
     {
       "kind": "based_on",
       "title": "Star Wars",
-      "wikipedia_url": null,
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Star_Wars",
       "by": [
         "George Lucas"
       ],
       "target_type": null,
-      "target_description": null,
+      "target_description": "American media franchise",
       "title_from": null,
       "stated": "Star Wars by George Lucas",
       "sentence": null,
@@ -75,10 +75,10 @@
     {
       "kind": "part_of_franchise",
       "title": "Star Wars",
-      "wikipedia_url": null,
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Star_Wars",
       "by": null,
       "target_type": "franchise",
-      "target_description": null,
+      "target_description": "American media franchise",
       "title_from": null,
       "stated": "part of the Star Wars franchise",
       "sentence": "It is part of the Star Wars franchise, taking place in the same timeframe as The Mandalorian and its other interconnected spin-offs after the events of the film Return of the Jedi (1983).",
@@ -90,6 +90,7 @@
       "target_is_show": false
     }
   ],
+  "inspired_by_unsourced": [],
   "related": [
     {
       "title": "The Mandalorian",
@@ -248,6 +249,10 @@
     "lineage": {
       "tag": "fact",
       "reason": "Only links the infobox or lead states, or a footnoted 'inspired by' further down; each entry carries the words that state it."
+    },
+    "inspired_by_unsourced": {
+      "tag": "fact",
+      "reason": "The lead says 'inspired by' without a footnote, so it is kept out of lineage."
     },
     "related": {
       "tag": "fact",

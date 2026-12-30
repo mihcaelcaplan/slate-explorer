@@ -44,10 +44,10 @@
     {
       "kind": "remake_of",
       "title": "Married... with Children",
-      "wikipedia_url": null,
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Married..._with_Children",
       "by": null,
       "target_type": "sitcom",
-      "target_description": null,
+      "target_description": "American television sitcom (1987–1997)",
       "title_from": null,
       "stated": "remake of the American sitcom Married... with Children",
       "sentence": "It was produced by Central Television and Columbia TriStar Central Productions and is a remake of the American sitcom Married... with Children.",
@@ -55,19 +55,20 @@
         "lead"
       ],
       "sourced": true,
-      "pool_id": null,
-      "target_is_show": false
+      "pool_id": "fox/married-with-children",
+      "target_is_show": true
     }
   ],
+  "inspired_by_unsourced": [],
   "related": [
     {
       "title": "Married... with Children",
-      "wikipedia_url": null,
-      "target_description": null,
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Married..._with_Children",
+      "target_description": "American television sitcom (1987–1997)",
       "note": null,
       "field": "related",
       "stated": "Married... with Children",
-      "pool_id": null
+      "pool_id": "fox/married-with-children"
     }
   ],
   "lineage_categories": [
@@ -185,6 +186,10 @@
     "lineage": {
       "tag": "fact",
       "reason": "Only links the infobox or lead states, or a footnoted 'inspired by' further down; each entry carries the words that state it."
+    },
+    "inspired_by_unsourced": {
+      "tag": "fact",
+      "reason": "The lead says 'inspired by' without a footnote, so it is kept out of lineage."
     },
     "related": {
       "tag": "fact",

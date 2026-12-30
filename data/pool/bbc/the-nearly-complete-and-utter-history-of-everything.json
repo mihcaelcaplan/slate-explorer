@@ -27,15 +27,15 @@
   "premise_text": null,
   "premise_from": null,
   "premise_words": 0,
-  "opening_text": "The Nearly Complete and Utter History of Everything is a collection of television comedy sketches, produced",
+  "opening_text": "The Nearly Complete and Utter History of Everything is a collection of television comedy sketches",
   "opening_parts": [
     {
       "source": "lead",
-      "words": 16,
+      "words": 15,
       "cut": true
     }
   ],
-  "opening_words": 16,
+  "opening_words": 15,
   "opening_about": false,
   "opening_leaks": [],
   "lineage": [
@@ -57,6 +57,7 @@
       "target_is_show": true
     }
   ],
+  "inspired_by_unsourced": [],
   "related": [],
   "lineage_categories": [],
   "page": {
@@ -172,6 +173,10 @@
     "lineage": {
       "tag": "fact",
       "reason": "Only links the infobox or lead states, or a footnoted 'inspired by' further down; each entry carries the words that state it."
+    },
+    "inspired_by_unsourced": {
+      "tag": "fact",
+      "reason": "The lead says 'inspired by' without a footnote, so it is kept out of lineage."
     },
     "related": {
       "tag": "fact",

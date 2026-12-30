@@ -52,38 +52,22 @@
     {
       "kind": "based_on",
       "title": "Money Heist",
-      "wikipedia_url": null,
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Money_Heist",
       "by": [
         "Álex Pina"
       ],
-      "target_type": null,
-      "target_description": null,
+      "target_type": "real events",
+      "target_description": "Spanish heist crime drama television series",
       "title_from": null,
       "stated": "Money Heist by Álex Pina",
-      "sentence": null,
-      "where": [
-        "infobox"
-      ],
-      "sourced": false,
-      "pool_id": null,
-      "target_is_show": false
-    },
-    {
-      "kind": "based_on",
-      "title": "original Spanish series",
-      "wikipedia_url": null,
-      "by": null,
-      "target_type": null,
-      "target_description": null,
-      "title_from": null,
-      "stated": "based on the original Spanish series",
       "sentence": "Money Heist: Korea – Joint Economic Area (종이의 집: 공동경제구역) is a South Korean television series and second series in the Money Heist franchise, based on the original Spanish series.",
       "where": [
+        "infobox",
         "lead"
       ],
       "sourced": false,
-      "pool_id": null,
-      "target_is_show": false
+      "pool_id": "netflix/money-heist",
+      "target_is_show": true
     },
     {
       "kind": "part_of_franchise",
@@ -103,15 +87,16 @@
       "target_is_show": false
     }
   ],
+  "inspired_by_unsourced": [],
   "related": [
     {
       "title": "Money Heist",
-      "wikipedia_url": null,
-      "target_description": null,
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Money_Heist",
+      "target_description": "Spanish heist crime drama television series",
       "note": null,
       "field": "related",
       "stated": "Money Heist",
-      "pool_id": null
+      "pool_id": "netflix/money-heist"
     }
   ],
   "lineage_categories": [
@@ -230,6 +215,10 @@
       "tag": "fact",
       "reason": "Only links the infobox or lead states, or a footnoted 'inspired by' further down; each entry carries the words that state it."
     },
+    "inspired_by_unsourced": {
+      "tag": "fact",
+      "reason": "The lead says 'inspired by' without a footnote, so it is kept out of lineage."
+    },
     "related": {
       "tag": "fact",
       "reason": "Infobox 'related' and 'followed by': Wikipedia gives no direction, so these are not parents."
@@ -244,7 +233,6 @@
     }
   },
   "parent_named_in": [
-    "opening_text",
-    "premise_text"
+    "opening_text"
   ]
 }

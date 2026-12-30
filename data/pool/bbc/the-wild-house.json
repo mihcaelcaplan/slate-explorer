@@ -27,11 +27,11 @@
   "premise_text": "It follows the life of Natalie Wild (played by Ellie Beaven) and the other members of the Wild family.",
   "premise_from": "lead",
   "premise_words": 19,
-  "opening_text": "The Wild House is a serialised children's programme produced\nIt follows the life of Natalie Wild (played by Ellie Beaven) and the other members of the Wild family.",
+  "opening_text": "The Wild House is a serialised children's programme\nIt follows the life of Natalie Wild (played by Ellie Beaven) and the other members of the Wild family.",
   "opening_parts": [
     {
       "source": "lead",
-      "words": 9,
+      "words": 8,
       "cut": true
     },
     {
@@ -40,10 +40,11 @@
       "cut": false
     }
   ],
-  "opening_words": 28,
+  "opening_words": 27,
   "opening_about": true,
   "opening_leaks": [],
   "lineage": [],
+  "inspired_by_unsourced": [],
   "related": [],
   "lineage_categories": [],
   "page": {
@@ -156,6 +157,10 @@
     "lineage": {
       "tag": "fact",
       "reason": "Only links the infobox or lead states, or a footnoted 'inspired by' further down; each entry carries the words that state it."
+    },
+    "inspired_by_unsourced": {
+      "tag": "fact",
+      "reason": "The lead says 'inspired by' without a footnote, so it is kept out of lineage."
     },
     "related": {
       "tag": "fact",

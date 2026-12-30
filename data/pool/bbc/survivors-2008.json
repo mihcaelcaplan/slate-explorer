@@ -46,7 +46,26 @@
   "opening_words": 38,
   "opening_about": true,
   "opening_leaks": [],
-  "lineage": [],
+  "lineage": [
+    {
+      "kind": "based_on",
+      "title": "Survivors",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Survivors_(1975_TV_series)",
+      "by": null,
+      "target_type": null,
+      "target_description": "British TV drama series (1975–1977)",
+      "title_from": null,
+      "stated": "loosely based on the novel of the same name",
+      "sentence": "According to the producers, the series is not a remake of the 1970s BBC television series Survivors (1975–1977), created by Terry Nation, but rather is loosely based on the novel of the same name that Nation wrote following the first series of the 1970s programme.",
+      "where": [
+        "lead"
+      ],
+      "sourced": false,
+      "pool_id": "_targets/survivors-1975",
+      "target_is_show": true
+    }
+  ],
+  "inspired_by_unsourced": [],
   "related": [
     {
       "title": "Survivors",
@@ -169,6 +188,10 @@
     "lineage": {
       "tag": "fact",
       "reason": "Only links the infobox or lead states, or a footnoted 'inspired by' further down; each entry carries the words that state it."
+    },
+    "inspired_by_unsourced": {
+      "tag": "fact",
+      "reason": "The lead says 'inspired by' without a footnote, so it is kept out of lineage."
     },
     "related": {
       "tag": "fact",

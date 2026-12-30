@@ -30,16 +30,26 @@
   "premise_text": "Furious follows FBI agent Alice Black (Emmy Rossum) as she investigates Catherine Grace (Lola Petticrew), a calculating female serial killer targeting powerful men connected to a web of abuse. Both Alice and Catherine walk their own paths toward justice, and as their lives start to intertwine, the line between right and wrong begins to blur.",
   "premise_from": "section: premise",
   "premise_words": 55,
-  "opening_text": "Furious is an American crime drama television series created by Elizabeth Meriwether and loosely inspired by the 1987 film Black Widow by Ronald Bass.",
+  "opening_text": "Furious is an American crime drama television series created by Elizabeth Meriwether and loosely inspired by the 1987 film Black Widow by Ronald Bass.\nFurious follows FBI agent Alice Black (Emmy Rossum) as she investigates Catherine Grace (Lola Petticrew), a calculating female serial killer targeting powerful men connected to a web of abuse.\nBoth Alice and Catherine walk their own paths toward justice, and as their lives start to intertwine, the line between right and wrong begins to blur.",
   "opening_parts": [
     {
       "source": "lead",
       "words": 24,
       "cut": false
+    },
+    {
+      "source": "section: premise",
+      "words": 29,
+      "cut": false
+    },
+    {
+      "source": "section: premise",
+      "words": 26,
+      "cut": false
     }
   ],
-  "opening_words": 24,
-  "opening_about": false,
+  "opening_words": 79,
+  "opening_about": true,
   "opening_leaks": [],
   "lineage": [
     {
@@ -60,6 +70,14 @@
       "sourced": false,
       "pool_id": null,
       "target_is_show": false
+    }
+  ],
+  "inspired_by_unsourced": [
+    {
+      "title": "Black Widow",
+      "sentence": "Furious is an American crime drama television series created by Elizabeth Meriwether and loosely inspired by the 1987 film Black Widow by Ronald Bass.",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Black_Widow_(1987_film)",
+      "pool_id": null
     }
   ],
   "related": [],
@@ -176,6 +194,10 @@
     "lineage": {
       "tag": "fact",
       "reason": "Only links the infobox or lead states, or a footnoted 'inspired by' further down; each entry carries the words that state it."
+    },
+    "inspired_by_unsourced": {
+      "tag": "fact",
+      "reason": "The lead says 'inspired by' without a footnote, so it is kept out of lineage."
     },
     "related": {
       "tag": "fact",

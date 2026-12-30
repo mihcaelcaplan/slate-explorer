@@ -29,21 +29,16 @@
   "premise_text": "In addition to the tensions involved in solving murder cases, the series is built on clashes of personality, gender and class: Lynley is a polished man and a peer of the realm, and Havers is an untidy woman from a working-class background.",
   "premise_from": "lead",
   "premise_words": 42,
-  "opening_text": "The Inspector Lynley Mysteries is a British crime drama television series\nIn addition to the tensions involved in solving murder cases, the series is built on clashes of personality, gender and class: Lynley is a polished man and a peer of the realm, and Havers is an untidy woman from a working-class background.",
+  "opening_text": "The Inspector Lynley Mysteries is a British crime drama television series",
   "opening_parts": [
     {
       "source": "lead",
       "words": 11,
       "cut": true
-    },
-    {
-      "source": "lead",
-      "words": 42,
-      "cut": false
     }
   ],
-  "opening_words": 53,
-  "opening_about": true,
+  "opening_words": 11,
+  "opening_about": false,
   "opening_leaks": [],
   "lineage": [
     {
@@ -64,6 +59,7 @@
       "target_is_show": false
     }
   ],
+  "inspired_by_unsourced": [],
   "related": [],
   "lineage_categories": [
     "Television shows based on American novels"
@@ -178,6 +174,10 @@
     "lineage": {
       "tag": "fact",
       "reason": "Only links the infobox or lead states, or a footnoted 'inspired by' further down; each entry carries the words that state it."
+    },
+    "inspired_by_unsourced": {
+      "tag": "fact",
+      "reason": "The lead says 'inspired by' without a footnote, so it is kept out of lineage."
     },
     "related": {
       "tag": "fact",

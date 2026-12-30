@@ -56,10 +56,10 @@
       "title": "Comics",
       "wikipedia_url": null,
       "by": null,
-      "target_type": "novel",
+      "target_type": "series",
       "target_description": null,
       "title_from": "the page says 'of the same name'",
-      "stated": "of the same name",
+      "stated": "Adapted from La Plante's novel of the same name",
       "sentence": "Adapted from La Plante's novel of the same name, the series stars Tim Guinee as Johnny Lazar, a down-and-out American comedian who tries to regain his status as an international superstar by embarking on a tour of working men's clubs and universities in England.",
       "where": [
         "lead"
@@ -69,6 +69,7 @@
       "target_is_show": false
     }
   ],
+  "inspired_by_unsourced": [],
   "related": [],
   "lineage_categories": [],
   "page": {
@@ -181,6 +182,10 @@
     "lineage": {
       "tag": "fact",
       "reason": "Only links the infobox or lead states, or a footnoted 'inspired by' further down; each entry carries the words that state it."
+    },
+    "inspired_by_unsourced": {
+      "tag": "fact",
+      "reason": "The lead says 'inspired by' without a footnote, so it is kept out of lineage."
     },
     "related": {
       "tag": "fact",

@@ -45,17 +45,19 @@
   ],
   "opening_words": 61,
   "opening_about": true,
-  "opening_leaks": [],
+  "opening_leaks": [
+    "classic"
+  ],
   "lineage": [
     {
       "kind": "based_on",
       "title": "The Letter for the King",
-      "wikipedia_url": null,
+      "wikipedia_url": "https://en.wikipedia.org/wiki/The_Letter_for_the_King",
       "by": [
         "Tonke Dragt"
       ],
       "target_type": null,
-      "target_description": null,
+      "target_description": "Dutch literary work",
       "title_from": null,
       "stated": "The Letter for the King by Tonke Dragt",
       "sentence": null,
@@ -65,6 +67,14 @@
       "sourced": false,
       "pool_id": null,
       "target_is_show": false
+    }
+  ],
+  "inspired_by_unsourced": [
+    {
+      "title": "The Letter for the King",
+      "sentence": "The Letter for the King is a coming-of-age fantasy adventure television series developed by Will Davies and FilmWave for Netflix inspired by the classic 1962 Dutch novel of the same name by Tonke Dragt.",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/The_Letter_for_the_King",
+      "pool_id": null
     }
   ],
   "related": [],
@@ -182,6 +192,10 @@
     "lineage": {
       "tag": "fact",
       "reason": "Only links the infobox or lead states, or a footnoted 'inspired by' further down; each entry carries the words that state it."
+    },
+    "inspired_by_unsourced": {
+      "tag": "fact",
+      "reason": "The lead says 'inspired by' without a footnote, so it is kept out of lineage."
     },
     "related": {
       "tag": "fact",

@@ -18,7 +18,7 @@ MINE = {"nbc": r"^NBC$|^National Broadcasting", "abc": r"^ABC$|^American Broadca
 CATS = {"nbc": r"NBC (?!News|Sports|SN|[Rr]adio|Blue|Red)", "abc": r"American Broadcasting Company ", "cbs": r"CBS (?!News|Sports|[Rr]adio|Radio)", "fox": r"Fox Broadcasting Company ", "the-cw": r"The CW ", "fx": r"FXX? (?:Networks )?",
         "amc": r"AMC \(TV c", "showtime": r"Showtime \(TV n", "starz": r"Starz ", "usa": r"USA Network ", "tnt": r"TNT \(American", "hbo": r"HBO (?!\(|Max|Films|documentary|Sports|Shows)",
         "the-wb": r"The WB ", "upn": r"UPN ", "syfy": r"(?:Syfy|Sci[- ]Fi Channel) ", "comedy-central": r"Comedy Central (?!\(|Records)", "syndication": r"First-run syndicated (?!game)"}
-STREAM_UK = r"Netflix|Amazon|Prime Video|Apple TV|Disney\+|Peacock|^Paramount\+$|HBO Max|^Max$|Hulu|YouTube|Crackle|^BBC|^ITV|Channel 4|Channel 5|^Sky\b|Freevee|Tubi|Roku|Britbox|CBS All Access"
+STREAM_UK = r"Netflix|Amazon|Prime Video|Apple TV|Disney\+|Peacock|^Paramount\+$|HBO Max|^Max$|Hulu|YouTube|Crackle|^BBC|^ITV|Channel 4|Channel 5|^Sky\b|Freevee|Tubi|Roku|Britbox|CBS All Access|Comedy Central UK"
 SCRIPTED = r"sitcom|drama|comed|soap|animat|science[- ]fiction|sci-?fi|fantasy|horror|western|crime|procedural|legal|medical|thriller|action|adventure|superhero|anthology|spy|espionage|mystery|sketch|teen|supernatural|satire|romance|musical|detective|family|period|histor|biograph|paranormal|noir|mockumentary|war|military|political|cartoon|puppet|telenovela|dystop|apocalyp|slapstick|parody|suspense|slice of life|serial|fiction|gothic"
 UNSCRIPTED = r"\breality|game show|quiz|panel show|talk|news|documentar(?!y[- ]style)|docu-?series|sports?\b|award|infotainment|variety|competition|current affairs|religio|infomercial|makeover|cooking|dating|music (?:show|program|television|video)|hidden camera|stand-?up|magazine|clip show|interstitial|educational(?! comedy)|improvis|lifestyle|court show|blooper|prank|human interest|travel|docu-?reality|unscripted|professional wrestling|telethon|factual|instruction"
 KINCAT = re.compile(r"spin-?off|based on|remake|reboot|revived|revival|sequel|prequel|adapted|adaptation|crossover|franchise|universe", re.I)
@@ -69,8 +69,13 @@ def read(job):
     cs = [c for c in kc if re.search(r"sitcom|drama|comedy|soap opera|miniseries|animated|science fiction|fantasy|horror|Western|crime|police|legal|medical|thriller|action|adventure|superhero|anthology|mystery|sketch", c) and not re.search(UNSCRIPTED, c, re.I)]
     cu = [c for c in kc if re.search(r"reality|game shows|talk shows|news|documentary|variety|sports|quiz|court shows|dating", c)]
     sketch = re.search(r"sketch|docudrama|mockumentary", head + catline, re.I)
-    if form and re.search(r"talk (?:show|and)|unscripted|\bdocumentary|docuseries|\breality\b|\bnews\b|game show|video clip|educational program|stand-?up|quiz", form, re.I): return out("not scripted: " + form)
+    if form and re.search(r"talk (?:show|and)|unscripted|\bdocumentary|docuseries|\breality\b|\bnews\b|game show|video clip|competition|panel show|storytelling (?:series|show|television)|\bhosted\b|country music|comedy and music show|educational program|stand-?up|quiz", form, re.I): return out("not scripted: " + form)
     if genres and all(re.fullmatch(r"true crime|legal|crime", x, re.I) for x in genres) and re.search("true crime", g, re.I) and not re.search(r"drama|anthology|scripted", f"{form} {catline}", re.I): return out("not scripted: " + g)
+    vague = all(re.fullmatch(r"comedy|action|adventure|paranormal|satire|crime|mystery|horror|educat\w+|black comedy|dark humou?r|entertainment|family|music|docudrama|kids", x, re.I) for x in genres)
+    told = [c for c in kc if re.search(r"drama|sitcom|miniseries|anthology|animated|sketch|soap|puppet|web series|science fiction", c)]
+    if vague and not told and not re.search(r"drama|sitcom|sketch|animated|puppet|miniseries|scripted|satirical|parody|fantasy|fiction|adventure|soap|children", form or "", re.I):
+        said = cu + [c for c in cats if re.search(r"paranormal television|reality|stand-up|hosted|documentary|talk show|non-fiction|clip show|music television|late-night", c)] + gu
+        if said: return out("not scripted: " + said[0])
     if gu and not sketch and (not gs or cu or (form and re.search(UNSCRIPTED, form, re.I))): return out("not scripted: " + ", ".join(gu))
     if not gs and form and re.search(UNSCRIPTED, form, re.I) and not sketch: return out("not scripted: " + form)
     kf = any(re.search(r"\bfilms\b", c) for c in cats)

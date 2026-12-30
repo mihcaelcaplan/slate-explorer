@@ -41,6 +41,7 @@
   "opening_about": false,
   "opening_leaks": [],
   "lineage": [],
+  "inspired_by_unsourced": [],
   "related": [
     {
       "title": "VeggieTales",
@@ -53,12 +54,12 @@
     },
     {
       "title": "VeggieTales in the City",
-      "wikipedia_url": null,
-      "target_description": null,
+      "wikipedia_url": "https://en.wikipedia.org/wiki/VeggieTales_in_the_City",
+      "target_description": "2017 American television series",
       "note": null,
       "field": "related",
       "stated": "VeggieTales in the City",
-      "pool_id": null
+      "pool_id": "netflix/veggietales-in-the-city"
     }
   ],
   "lineage_categories": [
@@ -175,6 +176,10 @@
     "lineage": {
       "tag": "fact",
       "reason": "Only links the infobox or lead states, or a footnoted 'inspired by' further down; each entry carries the words that state it."
+    },
+    "inspired_by_unsourced": {
+      "tag": "fact",
+      "reason": "The lead says 'inspired by' without a footnote, so it is kept out of lineage."
     },
     "related": {
       "tag": "fact",

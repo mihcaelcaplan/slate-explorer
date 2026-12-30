@@ -29,7 +29,7 @@
   "premise_text": "The Book Group revolved around the life of American Clare Pettengill (Anne Dudek) who at the start of the series had recently moved from Cincinnati, Ohio to Glasgow, Scotland. She starts a book club to try find friends with similar interests. Those she encounters are not what she expected; a drug-addled, egotistical postgraduate student (and subsequently his neurotic and ever-worrying brother), an easy-going disabled man who aims to be a writer, three discontented footballers' wives, and a straggler who hides his homosexuality with an obsession for football. All of the members are brought together not so much by the books that they read (if they read them at all) but their own longings for companionship, and ambitions to better their lives. Some episodes are titled for the book that is discussed in the group.",
   "premise_from": "section: plot",
   "premise_words": 134,
-  "opening_text": "The Book Group is a British comedy drama\nIn January 2006, it was announced that screenwriter Andrew Davies would make a feature film adaptation of The Book Group for Film 4, but the project was never started.",
+  "opening_text": "The Book Group is a British comedy drama\nThe Book Group revolved around the life of American Clare Pettengill (Anne Dudek) who at the start of the series had recently moved from Cincinnati, Ohio to Glasgow, Scotland.\nShe starts a book club to try find friends with similar interests.\nThose she encounters are not what she expected; a drug-addled, egotistical postgraduate student (and subsequently his neurotic and ever-worrying brother), an easy-going disabled man who aims to be a writer, three discontented footballers' wives, and a straggler who hides his homosexuality with an obsession for football.",
   "opening_parts": [
     {
       "source": "lead",
@@ -37,15 +37,26 @@
       "cut": true
     },
     {
-      "source": "lead",
+      "source": "section: plot",
       "words": 29,
+      "cut": false
+    },
+    {
+      "source": "section: plot",
+      "words": 12,
+      "cut": false
+    },
+    {
+      "source": "section: plot",
+      "words": 46,
       "cut": false
     }
   ],
-  "opening_words": 37,
+  "opening_words": 95,
   "opening_about": true,
   "opening_leaks": [],
   "lineage": [],
+  "inspired_by_unsourced": [],
   "related": [],
   "lineage_categories": [],
   "page": {
@@ -158,6 +169,10 @@
     "lineage": {
       "tag": "fact",
       "reason": "Only links the infobox or lead states, or a footnoted 'inspired by' further down; each entry carries the words that state it."
+    },
+    "inspired_by_unsourced": {
+      "tag": "fact",
+      "reason": "The lead says 'inspired by' without a footnote, so it is kept out of lineage."
     },
     "related": {
       "tag": "fact",

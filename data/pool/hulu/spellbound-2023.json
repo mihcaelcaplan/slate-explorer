@@ -42,15 +42,16 @@
   "opening_about": false,
   "opening_leaks": [],
   "lineage": [],
+  "inspired_by_unsourced": [],
   "related": [
     {
       "title": "Find Me in Paris",
-      "wikipedia_url": null,
-      "target_description": null,
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Find_Me_in_Paris",
+      "target_description": "English-language television series",
       "note": null,
       "field": "related",
       "stated": "Find Me in Paris",
-      "pool_id": null
+      "pool_id": "hulu/find-me-in-paris"
     }
   ],
   "lineage_categories": [],
@@ -166,6 +167,10 @@
     "lineage": {
       "tag": "fact",
       "reason": "Only links the infobox or lead states, or a footnoted 'inspired by' further down; each entry carries the words that state it."
+    },
+    "inspired_by_unsourced": {
+      "tag": "fact",
+      "reason": "The lead says 'inspired by' without a footnote, so it is kept out of lineage."
     },
     "related": {
       "tag": "fact",

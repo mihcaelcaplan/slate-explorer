@@ -61,20 +61,20 @@
       "by": [
         "G. K. Chesterton"
       ],
-      "target_type": "short stories",
+      "target_type": null,
       "target_description": "Character created by G. K. Chesterton",
       "title_from": null,
       "stated": "Father Brown by G. K. Chesterton",
-      "sentence": "Father Brown is a British period detective television series loosely based on the Father Brown short stories by G. K. Chesterton, starring Mark Williams as the titular crime-solving Catholic priest.",
+      "sentence": null,
       "where": [
-        "infobox",
-        "lead"
+        "infobox"
       ],
       "sourced": false,
       "pool_id": null,
       "target_is_show": false
     }
   ],
+  "inspired_by_unsourced": [],
   "related": [
     {
       "title": "Sister Boniface Mysteries",
@@ -199,6 +199,10 @@
     "lineage": {
       "tag": "fact",
       "reason": "Only links the infobox or lead states, or a footnoted 'inspired by' further down; each entry carries the words that state it."
+    },
+    "inspired_by_unsourced": {
+      "tag": "fact",
+      "reason": "The lead says 'inspired by' without a footnote, so it is kept out of lineage."
     },
     "related": {
       "tag": "fact",

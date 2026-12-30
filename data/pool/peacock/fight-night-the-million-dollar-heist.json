@@ -30,11 +30,11 @@
   "premise_text": "The infamous story of how an armed robbery on the night of Muhammad Ali's historic 1970 comeback fight transformed Atlanta into the \"Black Mecca.\"",
   "premise_from": "section: premise",
   "premise_words": 24,
-  "opening_text": "Fight Night: The Million Dollar Heist is an American crime drama television miniseries created by Shaye Ogbonna, based\nThe infamous story of how an armed robbery on the night of Muhammad Ali's historic 1970 comeback fight transformed Atlanta into the \"Black Mecca.\"",
+  "opening_text": "Fight Night: The Million Dollar Heist is an American crime drama television miniseries created by Shaye Ogbonna, based on the 2020 podcast of the same name fictionalizing an actual armed robbery, at an Atlanta party, on the night of Muhammad Ali's October 1970 comeback fight, after being stripped of his boxing license\nThe infamous story of how an armed robbery on the night of Muhammad Ali's historic 1970 comeback fight transformed Atlanta into the \"Black Mecca.\"",
   "opening_parts": [
     {
       "source": "lead",
-      "words": 18,
+      "words": 52,
       "cut": true
     },
     {
@@ -43,7 +43,7 @@
       "cut": false
     }
   ],
-  "opening_words": 42,
+  "opening_words": 76,
   "opening_about": true,
   "opening_leaks": [],
   "lineage": [
@@ -66,25 +66,9 @@
       "sourced": false,
       "pool_id": null,
       "target_is_show": false
-    },
-    {
-      "kind": "based_on",
-      "title": "Fight Night: The Million Dollar Heist",
-      "wikipedia_url": null,
-      "by": null,
-      "target_type": "podcast",
-      "target_description": null,
-      "title_from": null,
-      "stated": "based on the 2020 podcast of the same name fictionalizing an actual armed robbery",
-      "sentence": "Fight Night: The Million Dollar Heist is an American crime drama television miniseries created by Shaye Ogbonna, based on the 2020 podcast of the same name fictionalizing an actual armed robbery, at an Atlanta party, on the night of Muhammad Ali's October 1970 comeback fight, after being stripped of his boxing license in 1967 for being a conscientious objector to fighting in the Vietnam War.",
-      "where": [
-        "lead"
-      ],
-      "sourced": true,
-      "pool_id": null,
-      "target_is_show": false
     }
   ],
+  "inspired_by_unsourced": [],
   "related": [],
   "lineage_categories": [
     "Television shows based on podcasts"
@@ -200,6 +184,10 @@
     "lineage": {
       "tag": "fact",
       "reason": "Only links the infobox or lead states, or a footnoted 'inspired by' further down; each entry carries the words that state it."
+    },
+    "inspired_by_unsourced": {
+      "tag": "fact",
+      "reason": "The lead says 'inspired by' without a footnote, so it is kept out of lineage."
     },
     "related": {
       "tag": "fact",

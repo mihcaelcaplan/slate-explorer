@@ -54,11 +54,12 @@
   "opening_about": true,
   "opening_leaks": [],
   "lineage": [],
+  "inspired_by_unsourced": [],
   "related": [
     {
       "title": "Prince Caspian and The Voyage of the Dawn Treader",
-      "wikipedia_url": null,
-      "target_description": null,
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Prince_Caspian_and_The_Voyage_of_the_Dawn_Treader",
+      "target_description": "1989 British children's television series",
       "note": null,
       "field": "related",
       "stated": "Prince Caspian and The Voyage of the Dawn Treader",
@@ -191,6 +192,10 @@
     "lineage": {
       "tag": "fact",
       "reason": "Only links the infobox or lead states, or a footnoted 'inspired by' further down; each entry carries the words that state it."
+    },
+    "inspired_by_unsourced": {
+      "tag": "fact",
+      "reason": "The lead says 'inspired by' without a footnote, so it is kept out of lineage."
     },
     "related": {
       "tag": "fact",

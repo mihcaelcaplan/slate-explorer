@@ -51,33 +51,17 @@
     {
       "kind": "based_on",
       "title": "Golden Axe",
-      "wikipedia_url": null,
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Golden_Axe",
       "by": [
         "Sega"
       ],
       "target_type": null,
-      "target_description": null,
+      "target_description": "Video game series",
       "title_from": null,
       "stated": "Golden Axe by Sega",
-      "sentence": null,
-      "where": [
-        "infobox"
-      ],
-      "sourced": false,
-      "pool_id": null,
-      "target_is_show": false
-    },
-    {
-      "kind": "based_on",
-      "title": null,
-      "wikipedia_url": null,
-      "by": null,
-      "target_type": null,
-      "target_description": null,
-      "title_from": null,
-      "stated": "based on the video game series",
       "sentence": "It is based on the video game series developed and published by Sega.",
       "where": [
+        "infobox",
         "lead"
       ],
       "sourced": true,
@@ -85,6 +69,7 @@
       "target_is_show": false
     }
   ],
+  "inspired_by_unsourced": [],
   "related": [],
   "lineage_categories": [
     "Animated series based on video games",
@@ -200,6 +185,10 @@
     "lineage": {
       "tag": "fact",
       "reason": "Only links the infobox or lead states, or a footnoted 'inspired by' further down; each entry carries the words that state it."
+    },
+    "inspired_by_unsourced": {
+      "tag": "fact",
+      "reason": "The lead says 'inspired by' without a footnote, so it is kept out of lineage."
     },
     "related": {
       "tag": "fact",

@@ -27,18 +27,24 @@
   "premise_text": "Facing her parents, a bad love life and her inner critic, a woman ditches her life to pursue stand-up comedy.",
   "premise_from": "section: premise",
   "premise_words": 20,
-  "opening_text": "Bhaag Beanie Bhaag is an Indian romantic comedy series featuring Swara Bhasker in the lead role.",
+  "opening_text": "Bhaag Beanie Bhaag is an Indian romantic comedy series featuring Swara Bhasker in the lead role.\nFacing her parents, a bad love life and her inner critic, a woman ditches her life to pursue stand-up comedy.",
   "opening_parts": [
     {
       "source": "lead",
       "words": 16,
       "cut": false
+    },
+    {
+      "source": "section: premise",
+      "words": 20,
+      "cut": false
     }
   ],
-  "opening_words": 16,
-  "opening_about": false,
+  "opening_words": 36,
+  "opening_about": true,
   "opening_leaks": [],
   "lineage": [],
+  "inspired_by_unsourced": [],
   "related": [],
   "lineage_categories": [],
   "page": {
@@ -151,6 +157,10 @@
     "lineage": {
       "tag": "fact",
       "reason": "Only links the infobox or lead states, or a footnoted 'inspired by' further down; each entry carries the words that state it."
+    },
+    "inspired_by_unsourced": {
+      "tag": "fact",
+      "reason": "The lead says 'inspired by' without a footnote, so it is kept out of lineage."
     },
     "related": {
       "tag": "fact",

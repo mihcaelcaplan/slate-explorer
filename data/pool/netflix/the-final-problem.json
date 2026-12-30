@@ -51,7 +51,9 @@
   ],
   "opening_words": 80,
   "opening_about": true,
-  "opening_leaks": [],
+  "opening_leaks": [
+    "final"
+  ],
   "lineage": [
     {
       "kind": "based_on",
@@ -79,7 +81,7 @@
       "by": null,
       "target_type": "novel",
       "target_description": null,
-      "title_from": null,
+      "title_from": "the page says 'of the same name'",
       "stated": "based on the 2023 novel The Final Problem",
       "sentence": "The Final Problem (Spanish: El problema final) is a 2026 Spanish murder mystery television miniseries based on the 2023 novel The Final Problem by Arturo Pérez-Reverte.",
       "where": [
@@ -90,6 +92,7 @@
       "target_is_show": false
     }
   ],
+  "inspired_by_unsourced": [],
   "related": [],
   "lineage_categories": [
     "Television shows based on Spanish novels",
@@ -208,6 +211,10 @@
     "lineage": {
       "tag": "fact",
       "reason": "Only links the infobox or lead states, or a footnoted 'inspired by' further down; each entry carries the words that state it."
+    },
+    "inspired_by_unsourced": {
+      "tag": "fact",
+      "reason": "The lead says 'inspired by' without a footnote, so it is kept out of lineage."
     },
     "related": {
       "tag": "fact",

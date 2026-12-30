@@ -74,11 +74,13 @@
       "kind": "based_on",
       "title": "Heirs to the Land",
       "wikipedia_url": null,
-      "by": null,
-      "target_type": "novel",
+      "by": [
+        "Ildefonso Falcones"
+      ],
+      "target_type": null,
       "target_description": null,
       "title_from": "the page says 'of the same name'",
-      "stated": "based on the novel of the same name by Ildefonso Falcones",
+      "stated": "based on the novel of the same name",
       "sentence": "Heirs to the Land is a 2022 Spanish television series based on the novel of the same name by Ildefonso Falcones.",
       "where": [
         "lead"
@@ -105,6 +107,7 @@
       "target_is_show": true
     }
   ],
+  "inspired_by_unsourced": [],
   "related": [
     {
       "title": "Cathedral of the Sea",
@@ -230,6 +233,10 @@
     "lineage": {
       "tag": "fact",
       "reason": "Only links the infobox or lead states, or a footnoted 'inspired by' further down; each entry carries the words that state it."
+    },
+    "inspired_by_unsourced": {
+      "tag": "fact",
+      "reason": "The lead says 'inspired by' without a footnote, so it is kept out of lineage."
     },
     "related": {
       "tag": "fact",

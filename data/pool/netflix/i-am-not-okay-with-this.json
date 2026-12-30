@@ -31,12 +31,12 @@
   "premise_text": "The series stars Sophia Lillis, Wyatt Oleff, Sofia Bryant, and Kathleen Rose Perkins, and follows the story of an emotionally turbulent teenage girl, Sydney Novak (Lillis), who discovers that she has psychokinetic powers that are triggered by strong emotions.",
   "premise_from": "lead",
   "premise_words": 39,
-  "opening_text": "I Am Not Okay with This is an American coming-of-age black comedy television series based\nThe series stars Sophia Lillis, Wyatt Oleff, Sofia Bryant, and Kathleen Rose Perkins, and follows the story of an emotionally turbulent teenage girl, Sydney Novak (Lillis), who discovers that she has psychokinetic powers that are triggered by strong emotions.",
+  "opening_text": "I Am Not Okay with This is an American coming-of-age black comedy television series based on the 2017 graphic novel of the same name by Charles Forsman.\nThe series stars Sophia Lillis, Wyatt Oleff, Sofia Bryant, and Kathleen Rose Perkins, and follows the story of an emotionally turbulent teenage girl, Sydney Novak (Lillis), who discovers that she has psychokinetic powers that are triggered by strong emotions.",
   "opening_parts": [
     {
       "source": "lead",
-      "words": 15,
-      "cut": true
+      "words": 27,
+      "cut": false
     },
     {
       "source": "lead",
@@ -44,7 +44,7 @@
       "cut": false
     }
   ],
-  "opening_words": 54,
+  "opening_words": 66,
   "opening_about": true,
   "opening_leaks": [],
   "lineage": [
@@ -55,7 +55,7 @@
       "by": [
         "Charles Forsman"
       ],
-      "target_type": "graphic novel",
+      "target_type": null,
       "target_description": null,
       "title_from": null,
       "stated": "I Am Not Okay with This by Charles Forsman",
@@ -69,6 +69,7 @@
       "target_is_show": false
     }
   ],
+  "inspired_by_unsourced": [],
   "related": [],
   "lineage_categories": [
     "Television shows based on American comics"
@@ -184,6 +185,10 @@
     "lineage": {
       "tag": "fact",
       "reason": "Only links the infobox or lead states, or a footnoted 'inspired by' further down; each entry carries the words that state it."
+    },
+    "inspired_by_unsourced": {
+      "tag": "fact",
+      "reason": "The lead says 'inspired by' without a footnote, so it is kept out of lineage."
     },
     "related": {
       "tag": "fact",

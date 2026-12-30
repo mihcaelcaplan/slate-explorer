@@ -52,34 +52,18 @@
     {
       "kind": "based_on",
       "title": "Kakegurui",
-      "wikipedia_url": null,
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Kakegurui",
       "by": [
         "Homura Kawamoto",
         "Tōru Naomura"
       ],
-      "target_type": null,
-      "target_description": null,
+      "target_type": "manga",
+      "target_description": "Japanese manga series by Homura Kawamoto",
       "title_from": null,
       "stated": "Kakegurui by Homura Kawamoto, Tōru Naomura",
-      "sentence": null,
-      "where": [
-        "infobox"
-      ],
-      "sourced": false,
-      "pool_id": null,
-      "target_is_show": false
-    },
-    {
-      "kind": "based_on",
-      "title": "Kakegurui – Compulsive Gambler",
-      "wikipedia_url": null,
-      "by": null,
-      "target_type": "manga",
-      "target_description": null,
-      "title_from": null,
-      "stated": "adaptation of the Japanese manga Kakegurui – Compulsive Gambler",
       "sentence": "The series is a loose adaptation of the Japanese manga Kakegurui – Compulsive Gambler by Homura Kawamoto and Tōru Naomura.",
       "where": [
+        "infobox",
         "lead"
       ],
       "sourced": false,
@@ -87,6 +71,7 @@
       "target_is_show": false
     }
   ],
+  "inspired_by_unsourced": [],
   "related": [],
   "lineage_categories": [
     "Television shows based on manga"
@@ -201,6 +186,10 @@
     "lineage": {
       "tag": "fact",
       "reason": "Only links the infobox or lead states, or a footnoted 'inspired by' further down; each entry carries the words that state it."
+    },
+    "inspired_by_unsourced": {
+      "tag": "fact",
+      "reason": "The lead says 'inspired by' without a footnote, so it is kept out of lineage."
     },
     "related": {
       "tag": "fact",

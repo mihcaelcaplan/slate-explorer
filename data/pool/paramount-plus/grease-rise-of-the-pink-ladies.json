@@ -56,13 +56,14 @@
         "Jim Jacobs",
         "Warren Casey"
       ],
-      "target_type": null,
+      "target_type": "musical",
       "target_description": "1972 musical",
       "title_from": null,
       "stated": "Grease by Jim Jacobs, Warren Casey",
-      "sentence": null,
+      "sentence": "The series is a prequel to the film Grease (1978), based on the stage musical of the same name by Jim Jacobs and Warren Casey.",
       "where": [
-        "infobox"
+        "infobox",
+        "lead"
       ],
       "sourced": false,
       "pool_id": null,
@@ -86,6 +87,7 @@
       "target_is_show": false
     }
   ],
+  "inspired_by_unsourced": [],
   "related": [],
   "lineage_categories": [
     "American prequel television series",
@@ -202,6 +204,10 @@
     "lineage": {
       "tag": "fact",
       "reason": "Only links the infobox or lead states, or a footnoted 'inspired by' further down; each entry carries the words that state it."
+    },
+    "inspired_by_unsourced": {
+      "tag": "fact",
+      "reason": "The lead says 'inspired by' without a footnote, so it is kept out of lineage."
     },
     "related": {
       "tag": "fact",

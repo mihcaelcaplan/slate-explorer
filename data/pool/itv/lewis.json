@@ -44,10 +44,10 @@
     {
       "kind": "spin_off_of",
       "title": "Inspector Morse",
-      "wikipedia_url": null,
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Inspector_Morse_(TV_series)",
       "by": null,
       "target_type": null,
-      "target_description": null,
+      "target_description": "British television detective series (1987–2000)",
       "title_from": null,
       "stated": "spin-off from Inspector Morse",
       "sentence": "It is a spin-off from Inspector Morse and, like that series, it is set in Oxford.",
@@ -55,19 +55,20 @@
         "lead"
       ],
       "sourced": false,
-      "pool_id": null,
-      "target_is_show": false
+      "pool_id": "itv/inspector-morse",
+      "target_is_show": true
     }
   ],
+  "inspired_by_unsourced": [],
   "related": [
     {
       "title": "Inspector Morse",
-      "wikipedia_url": null,
-      "target_description": null,
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Inspector_Morse_(TV_series)",
+      "target_description": "British television detective series (1987–2000)",
       "note": null,
       "field": "related",
       "stated": "Inspector Morse",
-      "pool_id": null
+      "pool_id": "itv/inspector-morse"
     },
     {
       "title": "Endeavour",
@@ -194,6 +195,10 @@
     "lineage": {
       "tag": "fact",
       "reason": "Only links the infobox or lead states, or a footnoted 'inspired by' further down; each entry carries the words that state it."
+    },
+    "inspired_by_unsourced": {
+      "tag": "fact",
+      "reason": "The lead says 'inspired by' without a footnote, so it is kept out of lineage."
     },
     "related": {
       "tag": "fact",

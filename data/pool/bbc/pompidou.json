@@ -44,10 +44,10 @@
     {
       "kind": "inspired_by",
       "title": "Charlie Chaplin",
-      "wikipedia_url": null,
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Charlie_Chaplin",
       "by": null,
-      "target_type": null,
-      "target_description": null,
+      "target_type": "life of a person",
+      "target_description": "English actor and filmmaker (1889–1977)",
       "title_from": null,
       "stated": "Inspired by Charlie Chaplin",
       "sentence": "Inspired by Charlie Chaplin, Morph, Laurel and Hardy, Pingu, Buster Keaton, Jacques Tati, and Marty Feldman, Pompidou aimed to reinvent visual comedy for the 21st century and create an international series for a global audience.",
@@ -59,6 +59,7 @@
       "target_is_show": false
     }
   ],
+  "inspired_by_unsourced": [],
   "related": [
     {
       "title": "Little Britain",
@@ -182,6 +183,10 @@
     "lineage": {
       "tag": "fact",
       "reason": "Only links the infobox or lead states, or a footnoted 'inspired by' further down; each entry carries the words that state it."
+    },
+    "inspired_by_unsourced": {
+      "tag": "fact",
+      "reason": "The lead says 'inspired by' without a footnote, so it is kept out of lineage."
     },
     "related": {
       "tag": "fact",

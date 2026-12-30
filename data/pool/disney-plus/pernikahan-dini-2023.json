@@ -60,21 +60,22 @@
     {
       "kind": "based_on",
       "title": "Pernikahan Dini",
-      "wikipedia_url": null,
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Pernikahan_Dini",
       "by": null,
-      "target_type": "television series",
+      "target_type": null,
       "target_description": null,
-      "title_from": "the page says 'of the same name'",
-      "stated": "of the same name",
+      "title_from": null,
+      "stated": "based on the film of the same name",
       "sentence": "Pernikahan Dini is an Indonesian television series produced by MD Entertainment that premiered 23 September 2023 on Disney+ Hotstar based on the film of the same name.",
       "where": [
         "lead"
       ],
-      "sourced": false,
-      "pool_id": null,
-      "target_is_show": false
+      "sourced": true,
+      "pool_id": "_targets/pernikahan-dini",
+      "target_is_show": true
     }
   ],
+  "inspired_by_unsourced": [],
   "related": [
     {
       "title": "Pernikahan Dini",
@@ -87,8 +88,8 @@
     },
     {
       "title": "Pernikahan Dini Gen Z",
-      "wikipedia_url": null,
-      "target_description": null,
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Pernikahan_Dini_Gen_Z",
+      "target_description": "2025 Indonesian romantic-drama television series",
       "note": null,
       "field": "related",
       "stated": "Pernikahan Dini Gen Z",
@@ -206,6 +207,10 @@
     "lineage": {
       "tag": "fact",
       "reason": "Only links the infobox or lead states, or a footnoted 'inspired by' further down; each entry carries the words that state it."
+    },
+    "inspired_by_unsourced": {
+      "tag": "fact",
+      "reason": "The lead says 'inspired by' without a footnote, so it is kept out of lineage."
     },
     "related": {
       "tag": "fact",

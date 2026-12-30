@@ -52,10 +52,10 @@
     {
       "kind": "based_on",
       "title": "The Beano",
-      "wikipedia_url": null,
+      "wikipedia_url": "https://en.wikipedia.org/wiki/The_Beano",
       "by": null,
       "target_type": "comic strips",
-      "target_description": null,
+      "target_description": "British weekly children's comic magazine",
       "title_from": null,
       "stated": "Based on the original comic strips from The Beano",
       "sentence": "Based on the original comic strips from The Beano, it features the adventures of the rebellious schoolboy Dennis the Menace and his dog Gnasher. and commenced on 7 September 2009 and ended on 26 February 2010 after 52 episodes.",
@@ -67,24 +67,25 @@
       "target_is_show": false
     }
   ],
+  "inspired_by_unsourced": [],
   "related": [
     {
       "title": "Dennis the Menace and Gnasher",
-      "wikipedia_url": null,
-      "target_description": null,
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Dennis_and_Gnasher_(1996_TV_series)",
+      "target_description": "1996 British animated television series",
       "note": "1996–1998",
       "field": "related",
       "stated": "Dennis the Menace and Gnasher (1996–1998)",
-      "pool_id": null
+      "pool_id": "bbc/dennis-and-gnasher-1996"
     },
     {
       "title": "Dennis & Gnasher: Unleashed!",
-      "wikipedia_url": null,
-      "target_description": null,
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Dennis_&_Gnasher:_Unleashed!",
+      "target_description": "2017 British animated comedy TV series",
       "note": "2017–2021",
       "field": "related",
       "stated": "Dennis & Gnasher: Unleashed! (2017–2021)",
-      "pool_id": null
+      "pool_id": "bbc/dennis-and-gnasher-unleashed"
     }
   ],
   "lineage_categories": [
@@ -205,6 +206,10 @@
     "lineage": {
       "tag": "fact",
       "reason": "Only links the infobox or lead states, or a footnoted 'inspired by' further down; each entry carries the words that state it."
+    },
+    "inspired_by_unsourced": {
+      "tag": "fact",
+      "reason": "The lead says 'inspired by' without a footnote, so it is kept out of lineage."
     },
     "related": {
       "tag": "fact",

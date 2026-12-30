@@ -1,0 +1,82 @@
+{
+  "id": "kindly-leave-the-kerb",
+  "title": "Kindly Leave the Kerb",
+  "network": "_targets",
+  "networks": [
+    "ITV"
+  ],
+  "first_release": "1971-05-21",
+  "genres": [
+    "Sitcom"
+  ],
+  "format": "1971 British television sitcom",
+  "wikipedia_url": "https://en.wikipedia.org/wiki/Kindly_Leave_the_Kerb",
+  "opening_text": "Kindly Leave the Kerb is a 1971 British television sitcom\nIt features Peter Butterworth as a second-rate escapologist, who busks around the streets of London with his companion played by Peter Jones.",
+  "opening_parts": [
+    {
+      "source": "lead",
+      "words": 10,
+      "cut": true
+    },
+    {
+      "source": "lead",
+      "words": 22,
+      "cut": false
+    }
+  ],
+  "opening_leaks": [],
+  "named_by": [
+    "itv/the-incredible-mr-tanner"
+  ],
+  "page": {
+    "title": "Kindly Leave the Kerb",
+    "url": "https://en.wikipedia.org/w/index.php?oldid=1387290960",
+    "revid": 1387290960,
+    "revised": "2026-11-23T08:32:09Z",
+    "fetched": "2026-12-30",
+    "dump": "2026-12-01"
+  },
+  "licence": "CC BY-SA 4.0, by the contributors to the Wikipedia page listed",
+  "changes": "Markup, links and footnotes removed. Wording unchanged. Whole sentences, except where opening_parts says a sentence was cut short.",
+  "evidence": {
+    "page": {
+      "tag": "fact",
+      "source": "https://en.wikipedia.org/w/index.php?oldid=1387290960",
+      "date": "2026-12-30",
+      "reason": "The source of every field tagged fact."
+    },
+    "title": {
+      "tag": "fact"
+    },
+    "networks": {
+      "tag": "fact"
+    },
+    "first_release": {
+      "tag": "fact"
+    },
+    "genres": {
+      "tag": "fact"
+    },
+    "format": {
+      "tag": "fact"
+    },
+    "wikipedia_url": {
+      "tag": "fact"
+    },
+    "opening_text": {
+      "tag": "fact"
+    },
+    "opening_parts": {
+      "tag": "calculated",
+      "method": "Recorded by scripts/pool/b while copying the text."
+    },
+    "opening_leaks": {
+      "tag": "calculated",
+      "method": "Word list in scripts/pool/b/parse.py."
+    },
+    "named_by": {
+      "tag": "calculated",
+      "method": "Records in this pool whose lineage names this show."
+    }
+  }
+}

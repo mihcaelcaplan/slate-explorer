@@ -46,11 +46,30 @@
   "opening_words": 47,
   "opening_about": true,
   "opening_leaks": [],
-  "lineage": [],
+  "lineage": [
+    {
+      "kind": "reboot_of",
+      "title": "Kana Kaanum Kaalangal",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Kana_Kaanum_Kaalangal",
+      "by": null,
+      "target_type": "television series",
+      "target_description": null,
+      "title_from": null,
+      "stated": "reboot of the 2006 television series of the same name",
+      "sentence": "It is a reboot of the 2006 television series of the same name, which aired on Star Vijay.",
+      "where": [
+        "lead"
+      ],
+      "sourced": false,
+      "pool_id": "_targets/kana-kaanum-kaalangal",
+      "target_is_show": true
+    }
+  ],
+  "inspired_by_unsourced": [],
   "related": [
     {
       "title": "Kana Kaanum Kaalangal",
-      "wikipedia_url": null,
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Kana_Kaanum_Kaalangal",
       "target_description": null,
       "note": null,
       "field": "related",
@@ -169,6 +188,10 @@
     "lineage": {
       "tag": "fact",
       "reason": "Only links the infobox or lead states, or a footnoted 'inspired by' further down; each entry carries the words that state it."
+    },
+    "inspired_by_unsourced": {
+      "tag": "fact",
+      "reason": "The lead says 'inspired by' without a footnote, so it is kept out of lineage."
     },
     "related": {
       "tag": "fact",

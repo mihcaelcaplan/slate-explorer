@@ -58,10 +58,11 @@
         "lead"
       ],
       "sourced": false,
-      "pool_id": "_targets/ray-donovan",
+      "pool_id": "showtime/ray-donovan",
       "target_is_show": true
     }
   ],
+  "inspired_by_unsourced": [],
   "related": [],
   "lineage_categories": [
     "Indian television series based on American television series"
@@ -177,6 +178,10 @@
     "lineage": {
       "tag": "fact",
       "reason": "Only links the infobox or lead states, or a footnoted 'inspired by' further down; each entry carries the words that state it."
+    },
+    "inspired_by_unsourced": {
+      "tag": "fact",
+      "reason": "The lead says 'inspired by' without a footnote, so it is kept out of lineage."
     },
     "related": {
       "tag": "fact",

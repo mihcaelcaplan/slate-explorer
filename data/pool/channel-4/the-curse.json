@@ -29,7 +29,7 @@
   "premise_text": "The Curse is a comedy crime drama series. Series 1 is set in London in the early 1980s, following a gang of hopeless small-time crooks who, through their own stupidity and poor judgement, find themselves embroiled in one of the biggest gold heists in history. The theme alludes to \"The Curse of the Brink's-Mat millions\", referring to a series of deaths related to the 1983 Brink's-Mat robbery.",
   "premise_from": "section: synopsis",
   "premise_words": 67,
-  "opening_text": "The Curse is a British comedy crime drama series\nThe Curse is a comedy crime drama series.",
+  "opening_text": "The Curse is a British comedy crime drama series\nThe Curse is a comedy crime drama series.\nSeries 1 is set in London in the early 1980s, following a gang of hopeless small-time crooks who, through their own stupidity and poor judgement, find themselves embroiled in one of the biggest gold heists in history.\nThe theme alludes to \"The Curse of the Brink's-Mat millions\", referring to a series of deaths related to the 1983 Brink's-Mat robbery.",
   "opening_parts": [
     {
       "source": "lead",
@@ -40,12 +40,25 @@
       "source": "section: synopsis",
       "words": 8,
       "cut": false
+    },
+    {
+      "source": "section: synopsis",
+      "words": 37,
+      "cut": false
+    },
+    {
+      "source": "section: synopsis",
+      "words": 22,
+      "cut": false
     }
   ],
-  "opening_words": 17,
+  "opening_words": 76,
   "opening_about": true,
-  "opening_leaks": [],
+  "opening_leaks": [
+    "series 1"
+  ],
   "lineage": [],
+  "inspired_by_unsourced": [],
   "related": [],
   "lineage_categories": [],
   "page": {
@@ -158,6 +171,10 @@
     "lineage": {
       "tag": "fact",
       "reason": "Only links the infobox or lead states, or a footnoted 'inspired by' further down; each entry carries the words that state it."
+    },
+    "inspired_by_unsourced": {
+      "tag": "fact",
+      "reason": "The lead says 'inspired by' without a footnote, so it is kept out of lineage."
     },
     "related": {
       "tag": "fact",

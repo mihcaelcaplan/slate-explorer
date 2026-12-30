@@ -42,12 +42,12 @@
     {
       "kind": "based_on",
       "title": "The Confessions of Frannie Langton",
-      "wikipedia_url": "https://en.wikipedia.org/wiki/Sara_Collins",
+      "wikipedia_url": null,
       "by": [
         "Sara Collins"
       ],
       "target_type": null,
-      "target_description": "Jamaican-born novelist",
+      "target_description": null,
       "title_from": null,
       "stated": "The Confessions of Frannie Langton by Sara Collins",
       "sentence": null,
@@ -57,25 +57,9 @@
       "sourced": false,
       "pool_id": null,
       "target_is_show": false
-    },
-    {
-      "kind": "based_on",
-      "title": null,
-      "wikipedia_url": null,
-      "by": null,
-      "target_type": "novel",
-      "target_description": null,
-      "title_from": null,
-      "stated": "based on the novel by Sara Collins",
-      "sentence": "The Confessions of Frannie Langton is a four-part British period drama television series based on the novel by Sara Collins, adapted by Collins herself and produced by Drama Republic for ITV.",
-      "where": [
-        "lead"
-      ],
-      "sourced": false,
-      "pool_id": null,
-      "target_is_show": false
     }
   ],
+  "inspired_by_unsourced": [],
   "related": [],
   "lineage_categories": [
     "Television shows based on British novels"
@@ -192,6 +176,10 @@
     "lineage": {
       "tag": "fact",
       "reason": "Only links the infobox or lead states, or a footnoted 'inspired by' further down; each entry carries the words that state it."
+    },
+    "inspired_by_unsourced": {
+      "tag": "fact",
+      "reason": "The lead says 'inspired by' without a footnote, so it is kept out of lineage."
     },
     "related": {
       "tag": "fact",

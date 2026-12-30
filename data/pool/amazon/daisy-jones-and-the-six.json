@@ -54,12 +54,12 @@
     {
       "kind": "based_on",
       "title": "Daisy Jones & the Six",
-      "wikipedia_url": null,
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Daisy_Jones_&_the_Six_(novel)",
       "by": [
         "Taylor Jenkins Reid"
       ],
       "target_type": null,
-      "target_description": null,
+      "target_description": "2019 novel by Taylor Jenkins Reid",
       "title_from": null,
       "stated": "Daisy Jones & the Six by Taylor Jenkins Reid",
       "sentence": "Daisy Jones & the Six is an American musical drama television miniseries developed by Scott Neustadter and Michael H. Weber, based on the 2019 novel of the same name by Taylor Jenkins Reid.",
@@ -70,25 +70,9 @@
       "sourced": true,
       "pool_id": null,
       "target_is_show": false
-    },
-    {
-      "kind": "inspired_by",
-      "title": "Fleetwood Mac",
-      "wikipedia_url": null,
-      "by": null,
-      "target_type": null,
-      "target_description": null,
-      "title_from": null,
-      "stated": "partly inspired by her experiences growing up and watching Fleetwood Mac",
-      "sentence": "Reid was partly inspired by her experiences growing up and watching Fleetwood Mac performances on television.",
-      "where": [
-        "lead"
-      ],
-      "sourced": true,
-      "pool_id": null,
-      "target_is_show": false
     }
   ],
+  "inspired_by_unsourced": [],
   "related": [],
   "lineage_categories": [
     "Television shows based on American novels"
@@ -204,6 +188,10 @@
     "lineage": {
       "tag": "fact",
       "reason": "Only links the infobox or lead states, or a footnoted 'inspired by' further down; each entry carries the words that state it."
+    },
+    "inspired_by_unsourced": {
+      "tag": "fact",
+      "reason": "The lead says 'inspired by' without a footnote, so it is kept out of lineage."
     },
     "related": {
       "tag": "fact",

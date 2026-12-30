@@ -1,0 +1,209 @@
+{
+  "id": "the-inmate",
+  "title": "The Inmate",
+  "network": "netflix",
+  "networks": [
+    "Telemundo"
+  ],
+  "elsewhere_first": true,
+  "first_release": "2018-09-25",
+  "last_release": "2018-10-11",
+  "running": false,
+  "seasons": 1,
+  "episodes": 13,
+  "genres": [
+    "Thriller drama"
+  ],
+  "format": "American television series",
+  "short_description": "American television series",
+  "country": [
+    "United States"
+  ],
+  "language": [
+    "Spanish"
+  ],
+  "childrens": false,
+  "animated": false,
+  "non_english": true,
+  "wikipedia_url": "https://en.wikipedia.org/wiki/The_Inmate",
+  "premise_text": "An American ex-marine, Lázaro Mendoza (Ignacio Serricchio) enters a maximum security prison in Mexico (La Rotunda), under a false identity and accused of an alleged triple homicide. Now as Dante Pardo, his mission is to infiltrate a dangerous gang of prisoners and guards that operates inside and outside the prison. They are the main suspects in the kidnapping of the teenage daughter of an American judge named John Morris (Guy Ecker). Within La Rotunda, Lázaro has to discover who is the mastermind of the kidnapping and discover the whereabouts of the girl.",
+  "premise_from": "section: plot",
+  "premise_words": 92,
+  "opening_text": "The Inmate (Spanish: El Recluso) is an American television series produced by Telemundo Internacional Studios\nThe series tells the story of an ex-marine who enters a maximum security prison on the border between Mexico and the United States to investigate the kidnapping of the daughter of a prominent US judge.",
+  "opening_parts": [
+    {
+      "source": "lead",
+      "words": 15,
+      "cut": true
+    },
+    {
+      "source": "lead",
+      "words": 35,
+      "cut": false
+    }
+  ],
+  "opening_words": 50,
+  "opening_about": true,
+  "opening_leaks": [],
+  "lineage": [
+    {
+      "kind": "based_on",
+      "title": "El Marginal",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/El_marginal",
+      "by": [
+        "Sebastián Ortega and Adrián Caetano"
+      ],
+      "target_type": null,
+      "target_description": "Argentine crime drama television series",
+      "title_from": null,
+      "stated": "El Marginal by Sebastián Ortega and Adrián Caetano",
+      "sentence": null,
+      "where": [
+        "infobox"
+      ],
+      "sourced": false,
+      "pool_id": "netflix/el-marginal",
+      "target_is_show": true
+    }
+  ],
+  "inspired_by_unsourced": [],
+  "related": [],
+  "lineage_categories": [],
+  "page": {
+    "title": "The Inmate",
+    "url": "https://en.wikipedia.org/w/index.php?oldid=1375327077",
+    "revid": 1375327077,
+    "revised": "2026-09-17T03:39:25Z",
+    "fetched": "2026-12-30",
+    "dump": "2026-12-01"
+  },
+  "licence": "CC BY-SA 4.0, by the contributors to the Wikipedia page listed",
+  "changes": "Markup, links and footnotes removed. Wording unchanged. Whole sentences, except where opening_parts says a sentence was cut short.",
+  "pool_overlap": [
+    "Telemundo"
+  ],
+  "evidence": {
+    "page": {
+      "tag": "fact",
+      "source": "https://en.wikipedia.org/w/index.php?oldid=1375327077",
+      "date": "2026-12-30",
+      "reason": "The source of every field tagged fact, unless it names another."
+    },
+    "title": {
+      "tag": "fact"
+    },
+    "wikipedia_url": {
+      "tag": "fact"
+    },
+    "networks": {
+      "tag": "fact"
+    },
+    "network": {
+      "tag": "fact",
+      "reason": "The infobox names Telemundo first; the page's categories file it as an original of this network. Kept because pool A does not hold it."
+    },
+    "seasons": {
+      "tag": "fact"
+    },
+    "episodes": {
+      "tag": "fact"
+    },
+    "genres": {
+      "tag": "fact"
+    },
+    "running": {
+      "tag": "fact"
+    },
+    "country": {
+      "tag": "fact"
+    },
+    "language": {
+      "tag": "fact"
+    },
+    "short_description": {
+      "tag": "fact"
+    },
+    "first_release": {
+      "tag": "fact"
+    },
+    "last_release": {
+      "tag": "fact"
+    },
+    "format": {
+      "tag": "fact",
+      "reason": "The words after 'is a' or 'was a' in the first sentence of the lead."
+    },
+    "childrens": {
+      "tag": "calculated",
+      "method": "A word in the page's own Wikipedia categories, genres, format or channel."
+    },
+    "animated": {
+      "tag": "calculated",
+      "method": "A word in the page's own Wikipedia categories, genres, format or channel."
+    },
+    "elsewhere_first": {
+      "tag": "calculated",
+      "method": "True when the infobox lists a network outside this pool before ours: a co-production, or a show that moved here."
+    },
+    "non_english": {
+      "tag": "calculated",
+      "method": "True when the infobox names languages and English is not one of them."
+    },
+    "premise_text": {
+      "tag": "fact"
+    },
+    "opening_text": {
+      "tag": "fact",
+      "reason": "Copied from the page; which sentences, and where the first is cut, is decided by the word rules in scripts/pool/b/parse.py."
+    },
+    "premise_from": {
+      "tag": "calculated",
+      "method": "Recorded by scripts/pool/b while copying the text."
+    },
+    "premise_words": {
+      "tag": "calculated",
+      "method": "Recorded by scripts/pool/b while copying the text."
+    },
+    "opening_parts": {
+      "tag": "calculated",
+      "method": "Recorded by scripts/pool/b while copying the text."
+    },
+    "opening_words": {
+      "tag": "calculated",
+      "method": "Recorded by scripts/pool/b while copying the text."
+    },
+    "opening_about": {
+      "tag": "calculated",
+      "method": "Recorded by scripts/pool/b while copying the text."
+    },
+    "opening_leaks": {
+      "tag": "calculated",
+      "method": "Recorded by scripts/pool/b while copying the text."
+    },
+    "lineage": {
+      "tag": "fact",
+      "reason": "Only links the infobox or lead states, or a footnoted 'inspired by' further down; each entry carries the words that state it."
+    },
+    "inspired_by_unsourced": {
+      "tag": "fact",
+      "reason": "The lead says 'inspired by' without a footnote, so it is kept out of lineage."
+    },
+    "related": {
+      "tag": "fact",
+      "reason": "Infobox 'related' and 'followed by': Wikipedia gives no direction, so these are not parents."
+    },
+    "lineage_categories": {
+      "tag": "fact",
+      "reason": "The page's own categories about where the show came from."
+    },
+    "pool_overlap": {
+      "tag": "calculated",
+      "method": "US networks in the infobox, which pool A covers."
+    },
+    "parent_named_in": {
+      "tag": "calculated",
+      "method": "A title from lineage appears in that text. Mask it before testing a parent finder."
+    }
+  },
+  "parent_named_in": []
+}

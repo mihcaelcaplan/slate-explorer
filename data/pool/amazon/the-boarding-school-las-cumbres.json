@@ -61,10 +61,10 @@
     {
       "kind": "reboot_of",
       "title": "El Internado",
-      "wikipedia_url": null,
+      "wikipedia_url": "https://en.wikipedia.org/wiki/El_Internado",
       "by": null,
       "target_type": "series",
-      "target_description": null,
+      "target_description": "Spanish teen drama thriller television series",
       "title_from": null,
       "stated": "reboot of the popular series El Internado",
       "sentence": "Produced by Atresmedia Studios and Globomedia (The Mediapro Studio), it is a reboot of the popular series El Internado, which originally aired from 2007 to 2010.",
@@ -72,15 +72,16 @@
         "lead"
       ],
       "sourced": false,
-      "pool_id": null,
-      "target_is_show": false
+      "pool_id": "_targets/el-internado",
+      "target_is_show": true
     }
   ],
+  "inspired_by_unsourced": [],
   "related": [
     {
       "title": "El Internado",
-      "wikipedia_url": null,
-      "target_description": null,
+      "wikipedia_url": "https://en.wikipedia.org/wiki/El_Internado",
+      "target_description": "Spanish teen drama thriller television series",
       "note": null,
       "field": "related",
       "stated": "El Internado",
@@ -200,6 +201,10 @@
     "lineage": {
       "tag": "fact",
       "reason": "Only links the infobox or lead states, or a footnoted 'inspired by' further down; each entry carries the words that state it."
+    },
+    "inspired_by_unsourced": {
+      "tag": "fact",
+      "reason": "The lead says 'inspired by' without a footnote, so it is kept out of lineage."
     },
     "related": {
       "tag": "fact",

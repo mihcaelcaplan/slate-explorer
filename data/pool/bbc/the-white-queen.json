@@ -124,15 +124,16 @@
       "target_is_show": false
     }
   ],
+  "inspired_by_unsourced": [],
   "related": [
     {
       "title": "The White Princess",
-      "wikipedia_url": null,
-      "target_description": null,
+      "wikipedia_url": "https://en.wikipedia.org/wiki/The_White_Princess_(miniseries)",
+      "target_description": "2017 British-American television series",
       "note": null,
       "field": "related",
       "stated": "The White Princess",
-      "pool_id": null
+      "pool_id": "starz/the-white-princess"
     },
     {
       "title": "The Spanish Princess",
@@ -141,7 +142,7 @@
       "note": null,
       "field": "related",
       "stated": "The Spanish Princess",
-      "pool_id": null
+      "pool_id": "starz/the-spanish-princess"
     },
     {
       "title": "The Real White Queen and Her Rivals",
@@ -267,6 +268,10 @@
     "lineage": {
       "tag": "fact",
       "reason": "Only links the infobox or lead states, or a footnoted 'inspired by' further down; each entry carries the words that state it."
+    },
+    "inspired_by_unsourced": {
+      "tag": "fact",
+      "reason": "The lead says 'inspired by' without a footnote, so it is kept out of lineage."
     },
     "related": {
       "tag": "fact",

@@ -1,0 +1,76 @@
+{
+  "id": "till-death-us-do-part",
+  "title": "Till Death Us Do Part",
+  "network": "_targets",
+  "networks": [
+    "BBC1"
+  ],
+  "first_release": "1965-07-22",
+  "genres": [],
+  "format": "British television sitcom",
+  "wikipedia_url": "https://en.wikipedia.org/wiki/Till_Death_Us_Do_Part",
+  "opening_text": "Till Death Us Do Part is a British television sitcom",
+  "opening_parts": [
+    {
+      "source": "lead",
+      "words": 10,
+      "cut": true
+    }
+  ],
+  "opening_leaks": [],
+  "named_by": [
+    "itv/till-death",
+    "bbc/in-sickness-and-in-health"
+  ],
+  "page": {
+    "title": "Till Death Us Do Part",
+    "url": "https://en.wikipedia.org/w/index.php?oldid=1387307283",
+    "revid": 1387307283,
+    "revised": "2026-11-23T10:05:45Z",
+    "fetched": "2026-12-30",
+    "dump": "2026-12-01"
+  },
+  "licence": "CC BY-SA 4.0, by the contributors to the Wikipedia page listed",
+  "changes": "Markup, links and footnotes removed. Wording unchanged. Whole sentences, except where opening_parts says a sentence was cut short.",
+  "evidence": {
+    "page": {
+      "tag": "fact",
+      "source": "https://en.wikipedia.org/w/index.php?oldid=1387307283",
+      "date": "2026-12-30",
+      "reason": "The source of every field tagged fact."
+    },
+    "title": {
+      "tag": "fact"
+    },
+    "networks": {
+      "tag": "fact"
+    },
+    "first_release": {
+      "tag": "fact"
+    },
+    "genres": {
+      "tag": "fact"
+    },
+    "format": {
+      "tag": "fact"
+    },
+    "wikipedia_url": {
+      "tag": "fact"
+    },
+    "opening_text": {
+      "tag": "fact"
+    },
+    "opening_parts": {
+      "tag": "calculated",
+      "method": "Recorded by scripts/pool/b while copying the text."
+    },
+    "opening_leaks": {
+      "tag": "calculated",
+      "method": "Word list in scripts/pool/b/parse.py."
+    },
+    "named_by": {
+      "tag": "calculated",
+      "method": "Records in this pool whose lineage names this show."
+    }
+  }
+}

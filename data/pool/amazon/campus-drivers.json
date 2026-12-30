@@ -29,7 +29,7 @@
   "premise_text": "Scholarship student Loïs Hogan arrives at Belrose University expecting to move in with her longtime boyfriend, Max, only for him to break up with her and kick her out on her first night. With nowhere to stay, she meets Lane O'Neal, the founder of the campus ride-sharing service, Campus Drivers.\n\nLane agrees to let Loïs stay with him temporarily while she looks for housing and tries to win Max back. Living together, the two develop feelings for each other as Loïs deals with the pressure of keeping her scholarship and learns more about Lane's past, before Max's sudden return complicates their relationship.",
   "premise_from": "section: plot",
   "premise_words": 102,
-  "opening_text": "Campus Drivers is a French romantic drama television series created by Thomas Boullé and based on the novel series of the same name by C. S. Quill.\nScholarship student Loïs Hogan arrives at Belrose University expecting to move in with her longtime boyfriend, Max, only for him to break up with her and kick her out on her first night.\nWith nowhere to stay, she meets Lane O'Neal, the founder of the campus ride-sharing service, Campus Drivers.\nLane agrees to let Loïs stay with him temporarily while she looks for housing and tries to win Max back.",
+  "opening_text": "Campus Drivers is a French romantic drama television series created by Thomas Boullé and based on the novel series of the same name by C. S. Quill.\nScholarship student Loïs Hogan arrives at Belrose University expecting to move in with her longtime boyfriend, Max, only for him to break up with her and kick her out on her first night.\nWith nowhere to stay, she meets Lane O'Neal, the founder of the campus ride-sharing service, Campus Drivers.",
   "opening_parts": [
     {
       "source": "lead",
@@ -45,17 +45,33 @@
       "source": "section: plot",
       "words": 17,
       "cut": false
-    },
-    {
-      "source": "section: plot",
-      "words": 20,
-      "cut": false
     }
   ],
-  "opening_words": 97,
+  "opening_words": 77,
   "opening_about": true,
   "opening_leaks": [],
-  "lineage": [],
+  "lineage": [
+    {
+      "kind": "based_on",
+      "title": "Campus Drivers",
+      "wikipedia_url": null,
+      "by": [
+        "C. S. Quill."
+      ],
+      "target_type": null,
+      "target_description": null,
+      "title_from": "the page says 'of the same name'",
+      "stated": "based on the novel series of the same name",
+      "sentence": "Campus Drivers is a French romantic drama television series created by Thomas Boullé and based on the novel series of the same name by C. S. Quill.",
+      "where": [
+        "lead"
+      ],
+      "sourced": false,
+      "pool_id": null,
+      "target_is_show": false
+    }
+  ],
+  "inspired_by_unsourced": [],
   "related": [],
   "lineage_categories": [
     "Television shows based on French novels"
@@ -170,6 +186,10 @@
     "lineage": {
       "tag": "fact",
       "reason": "Only links the infobox or lead states, or a footnoted 'inspired by' further down; each entry carries the words that state it."
+    },
+    "inspired_by_unsourced": {
+      "tag": "fact",
+      "reason": "The lead says 'inspired by' without a footnote, so it is kept out of lineage."
     },
     "related": {
       "tag": "fact",

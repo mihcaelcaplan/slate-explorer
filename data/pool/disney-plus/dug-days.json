@@ -30,7 +30,7 @@
   "premise_text": "After the events of Up, Golden Retriever Dug and his owner, Carl Fredricksen, move to a new house in the suburb after Carl sells the Spirit of Adventure dirigible to afford it. The miniseries revolves around the adventures of Dug and Carl experienced in their house and neighborhood.",
   "premise_from": "section: premise",
   "premise_words": 48,
-  "opening_text": "Dug Days (also known as Up: Dug Days) is an American animated series of shorts created, written, and directed by Bob Peterson and produced by Pixar Animation Studios initially for Disney+.\nThe series was announced in December 2020, during Disney's Investor Day, with Peterson pitched the series centering on Dug following his work on Forky Asks a Question.",
+  "opening_text": "Dug Days (also known as Up: Dug Days) is an American animated series of shorts created, written, and directed by Bob Peterson and produced by Pixar Animation Studios initially for Disney+.\nAfter the events of Up, Golden Retriever Dug and his owner, Carl Fredricksen, move to a new house in the suburb after Carl sells the Spirit of Adventure dirigible to afford it.\nThe miniseries revolves around the adventures of Dug and Carl experienced in their house and neighborhood.",
   "opening_parts": [
     {
       "source": "lead",
@@ -38,15 +38,21 @@
       "cut": false
     },
     {
-      "source": "lead",
-      "words": 27,
+      "source": "section: premise",
+      "words": 32,
+      "cut": false
+    },
+    {
+      "source": "section: premise",
+      "words": 16,
       "cut": false
     }
   ],
-  "opening_words": 58,
+  "opening_words": 79,
   "opening_about": true,
   "opening_leaks": [],
   "lineage": [],
+  "inspired_by_unsourced": [],
   "related": [],
   "lineage_categories": [
     "American sequel television series",
@@ -164,6 +170,10 @@
     "lineage": {
       "tag": "fact",
       "reason": "Only links the infobox or lead states, or a footnoted 'inspired by' further down; each entry carries the words that state it."
+    },
+    "inspired_by_unsourced": {
+      "tag": "fact",
+      "reason": "The lead says 'inspired by' without a footnote, so it is kept out of lineage."
     },
     "related": {
       "tag": "fact",

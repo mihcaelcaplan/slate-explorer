@@ -30,12 +30,12 @@
   "premise_text": "The Rising tells the story of Neve Kelly, a young woman who finds out that she is dead. After realising that she has been murdered, she determines to find her killer and get justice. As she begins her investigation, Neve discovers that she has the ability to interfere in the world around her as well as interact with certain individuals, one of whom she grows close to.",
   "premise_from": "section: premise",
   "premise_words": 67,
-  "opening_text": "The Rising is a British supernatural crime drama television series based\nThe Rising tells the story of Neve Kelly, a young woman who finds out that she is dead.\nAfter realising that she has been murdered, she determines to find her killer and get justice.\nAs she begins her investigation, Neve discovers that she has the ability to interfere in the world around her as well as interact with certain individuals, one of whom she grows close to.",
+  "opening_text": "The Rising is a British supernatural crime drama television series based on the 2017 Belgian series Hotel Beau Séjour, created by Bert Van Dael and Sanne Nuyens.\nThe Rising tells the story of Neve Kelly, a young woman who finds out that she is dead.\nAfter realising that she has been murdered, she determines to find her killer and get justice.\nAs she begins her investigation, Neve discovers that she has the ability to interfere in the world around her as well as interact with certain individuals, one of whom she grows close to.",
   "opening_parts": [
     {
       "source": "lead",
-      "words": 11,
-      "cut": true
+      "words": 27,
+      "cut": false
     },
     {
       "source": "section: premise",
@@ -53,20 +53,20 @@
       "cut": false
     }
   ],
-  "opening_words": 78,
+  "opening_words": 94,
   "opening_about": true,
   "opening_leaks": [],
   "lineage": [
     {
       "kind": "based_on",
       "title": "Hotel Beau Séjour",
-      "wikipedia_url": null,
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Hotel_Beau_Séjour",
       "by": [
         "Bert Van Dael",
         "Sanne Nuyens"
       ],
       "target_type": "series",
-      "target_description": null,
+      "target_description": "Belgian supernatural crime drama television series",
       "title_from": null,
       "stated": "Hotel Beau Séjour by Bert Van Dael, Sanne Nuyens",
       "sentence": "The Rising is a British supernatural crime drama television series based on the 2017 Belgian series Hotel Beau Séjour, created by Bert Van Dael and Sanne Nuyens.",
@@ -75,10 +75,11 @@
         "lead"
       ],
       "sourced": false,
-      "pool_id": null,
-      "target_is_show": false
+      "pool_id": "_targets/hotel-beau-sejour",
+      "target_is_show": true
     }
   ],
+  "inspired_by_unsourced": [],
   "related": [],
   "lineage_categories": [
     "British television series based on non-British television series"
@@ -195,6 +196,10 @@
       "tag": "fact",
       "reason": "Only links the infobox or lead states, or a footnoted 'inspired by' further down; each entry carries the words that state it."
     },
+    "inspired_by_unsourced": {
+      "tag": "fact",
+      "reason": "The lead says 'inspired by' without a footnote, so it is kept out of lineage."
+    },
     "related": {
       "tag": "fact",
       "reason": "Infobox 'related' and 'followed by': Wikipedia gives no direction, so these are not parents."
@@ -208,5 +213,7 @@
       "method": "A title from lineage appears in that text. Mask it before testing a parent finder."
     }
   },
-  "parent_named_in": []
+  "parent_named_in": [
+    "opening_text"
+  ]
 }

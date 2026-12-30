@@ -57,27 +57,9 @@
       "target_description": "2014 novel by Anthony Doerr",
       "title_from": null,
       "stated": "All the Light We Cannot See by Anthony Doerr",
-      "sentence": null,
-      "where": [
-        "infobox"
-      ],
-      "sourced": false,
-      "pool_id": null,
-      "target_is_show": false
-    },
-    {
-      "kind": "based_on",
-      "title": null,
-      "wikipedia_url": null,
-      "by": [
-        "Anthony Doerr"
-      ],
-      "target_type": null,
-      "target_description": null,
-      "title_from": null,
-      "stated": "Based on Anthony Doerr",
       "sentence": "Based on Anthony Doerr's 2014 novel, it stars Aria Mia Loberti, Louis Hofmann, Mark Ruffalo and Hugh Laurie.",
       "where": [
+        "infobox",
         "lead"
       ],
       "sourced": true,
@@ -85,6 +67,7 @@
       "target_is_show": false
     }
   ],
+  "inspired_by_unsourced": [],
   "related": [],
   "lineage_categories": [
     "Television shows based on American novels"
@@ -201,6 +184,10 @@
     "lineage": {
       "tag": "fact",
       "reason": "Only links the infobox or lead states, or a footnoted 'inspired by' further down; each entry carries the words that state it."
+    },
+    "inspired_by_unsourced": {
+      "tag": "fact",
+      "reason": "The lead says 'inspired by' without a footnote, so it is kept out of lineage."
     },
     "related": {
       "tag": "fact",

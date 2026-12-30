@@ -47,33 +47,17 @@
     {
       "kind": "based_on",
       "title": "Vanity Fair",
-      "wikipedia_url": null,
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Vanity_Fair_(novel)",
       "by": [
         "William Makepeace Thackeray"
       ],
-      "target_type": null,
-      "target_description": null,
+      "target_type": "novel",
+      "target_description": "1847–1848 novel by William Makepeace Thackeray",
       "title_from": null,
       "stated": "Vanity Fair by William Makepeace Thackeray",
-      "sentence": null,
-      "where": [
-        "infobox"
-      ],
-      "sourced": false,
-      "pool_id": null,
-      "target_is_show": false
-    },
-    {
-      "kind": "based_on",
-      "title": "William Makepeace Thackeray",
-      "wikipedia_url": null,
-      "by": null,
-      "target_type": null,
-      "target_description": null,
-      "title_from": null,
-      "stated": "adaptation of William Makepeace Thackeray",
       "sentence": "Vanity Fair is a BBC television drama serial adaptation of William Makepeace Thackeray's 1848 novel of the same name broadcast in 1998.",
       "where": [
+        "infobox",
         "lead"
       ],
       "sourced": true,
@@ -81,6 +65,7 @@
       "target_is_show": false
     }
   ],
+  "inspired_by_unsourced": [],
   "related": [],
   "lineage_categories": [
     "Television shows based on Vanity Fair (novel)"
@@ -197,6 +182,10 @@
       "tag": "fact",
       "reason": "Only links the infobox or lead states, or a footnoted 'inspired by' further down; each entry carries the words that state it."
     },
+    "inspired_by_unsourced": {
+      "tag": "fact",
+      "reason": "The lead says 'inspired by' without a footnote, so it is kept out of lineage."
+    },
     "related": {
       "tag": "fact",
       "reason": "Infobox 'related' and 'followed by': Wikipedia gives no direction, so these are not parents."
@@ -210,7 +199,5 @@
       "method": "A title from lineage appears in that text. Mask it before testing a parent finder."
     }
   },
-  "parent_named_in": [
-    "opening_text"
-  ]
+  "parent_named_in": []
 }

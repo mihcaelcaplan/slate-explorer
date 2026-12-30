@@ -59,25 +59,9 @@
       "target_description": "1847 novel by Charlotte Brontë",
       "title_from": null,
       "stated": "Jane Eyre by Charlotte Brontë",
-      "sentence": null,
-      "where": [
-        "infobox"
-      ],
-      "sourced": false,
-      "pool_id": null,
-      "target_is_show": false
-    },
-    {
-      "kind": "based_on",
-      "title": "Charlotte Brontë",
-      "wikipedia_url": null,
-      "by": null,
-      "target_type": null,
-      "target_description": null,
-      "title_from": null,
-      "stated": "adaptation of Charlotte Brontë",
       "sentence": "Jane Eyre is a 2006 television adaptation of Charlotte Brontë's 1847 novel of the same name.",
       "where": [
+        "infobox",
         "lead"
       ],
       "sourced": false,
@@ -85,6 +69,7 @@
       "target_is_show": false
     }
   ],
+  "inspired_by_unsourced": [],
   "related": [],
   "lineage_categories": [
     "Television shows based on Jane Eyre"
@@ -200,6 +185,10 @@
       "tag": "fact",
       "reason": "Only links the infobox or lead states, or a footnoted 'inspired by' further down; each entry carries the words that state it."
     },
+    "inspired_by_unsourced": {
+      "tag": "fact",
+      "reason": "The lead says 'inspired by' without a footnote, so it is kept out of lineage."
+    },
     "related": {
       "tag": "fact",
       "reason": "Infobox 'related' and 'followed by': Wikipedia gives no direction, so these are not parents."
@@ -213,8 +202,5 @@
       "method": "A title from lineage appears in that text. Mask it before testing a parent finder."
     }
   },
-  "parent_named_in": [
-    "opening_text",
-    "premise_text"
-  ]
+  "parent_named_in": []
 }

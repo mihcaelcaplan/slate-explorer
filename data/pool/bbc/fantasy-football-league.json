@@ -47,6 +47,14 @@
   "opening_about": true,
   "opening_leaks": [],
   "lineage": [],
+  "inspired_by_unsourced": [
+    {
+      "title": "Fantasy football",
+      "sentence": "It was inspired by the Fantasy Football phenomenon which started in the early 1990s and followed on from a BBC Radio 5 programme hosted by Dominik Diamond, although the radio and TV versions overlapped by several months.",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Fantasy_football_(association)",
+      "pool_id": null
+    }
+  ],
   "related": [
     {
       "title": "Baddiel and Skinner Unplanned",
@@ -171,6 +179,10 @@
     "lineage": {
       "tag": "fact",
       "reason": "Only links the infobox or lead states, or a footnoted 'inspired by' further down; each entry carries the words that state it."
+    },
+    "inspired_by_unsourced": {
+      "tag": "fact",
+      "reason": "The lead says 'inspired by' without a footnote, so it is kept out of lineage."
     },
     "related": {
       "tag": "fact",

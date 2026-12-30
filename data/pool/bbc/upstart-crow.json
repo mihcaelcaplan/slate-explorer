@@ -1,0 +1,202 @@
+{
+  "id": "upstart-crow",
+  "title": "Upstart Crow",
+  "network": "bbc",
+  "networks": [
+    "BBC Two"
+  ],
+  "elsewhere_first": false,
+  "first_release": "2016-05-09",
+  "last_release": "2020-12-21",
+  "running": false,
+  "seasons": 3,
+  "episodes": 21,
+  "genres": [
+    "Sitcom",
+    "Period piece"
+  ],
+  "format": "British sitcom",
+  "short_description": "British TV sitcom (2016–2020)",
+  "country": [
+    "United Kingdom"
+  ],
+  "language": [
+    "English"
+  ],
+  "childrens": false,
+  "animated": false,
+  "non_english": false,
+  "wikipedia_url": "https://en.wikipedia.org/wiki/Upstart_Crow",
+  "premise_text": "The first series follows the writing and preparation to stage Romeo and Juliet after William has gained some early career recognition for his poetry, as well as his plays Henry VI and Richard III. Events in each episode allude to one or more Shakespeare plays and usually end with Will discussing the events with Anne and either being inspired to use, or dissuaded from using, them in a future work. Along with the many Shakespearean references (including the use of asides and soliloquies) there are also several ‘nods’ to the television shows Blackadder and The Office. There are running gags in many episodes: the casual sexism towards attempts by Kate, his landlady's daughter, to become an actress; Shakespeare's troublesome coach journeys between London and Stratford mocking those taken on modern motorways and railways; and Shakespeare frequently claiming credit for common turns of phrase that predate Elizabethan times (many of them now commonly misattributed to Shakespeare).\n\nThe second and third six-episode series were broadcast in 2017 and 2018, as well as two Christmas Day specials.\n\nA 2020 Christmas special, \"Lockdown Christmas 1603\", depicted William and Kate during the plague of 1603, making references to the COVID-19 pandemic lockdowns in Britain during the year of broadcast.",
+  "premise_from": "section: synopsis",
+  "premise_words": 204,
+  "opening_text": "Upstart Crow is a British sitcom based on the life of William Shakespeare written by Ben Elton.\nAlong with the many Shakespearean references (including the use of asides and soliloquies) there are also several ‘nods’ to the television shows Blackadder and The Office.",
+  "opening_parts": [
+    {
+      "source": "lead",
+      "words": 17,
+      "cut": false
+    },
+    {
+      "source": "section: synopsis",
+      "words": 26,
+      "cut": false
+    }
+  ],
+  "opening_words": 43,
+  "opening_about": true,
+  "opening_leaks": [],
+  "lineage": [
+    {
+      "kind": "based_on",
+      "title": "life of William Shakespeare",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Life_of_William_Shakespeare",
+      "by": null,
+      "target_type": null,
+      "target_description": "none",
+      "title_from": null,
+      "stated": "based on the life of William Shakespeare",
+      "sentence": "Upstart Crow is a British sitcom based on the life of William Shakespeare written by Ben Elton.",
+      "where": [
+        "lead"
+      ],
+      "sourced": false,
+      "pool_id": null,
+      "target_is_show": false
+    }
+  ],
+  "inspired_by_unsourced": [],
+  "related": [],
+  "lineage_categories": [],
+  "page": {
+    "title": "Upstart Crow",
+    "url": "https://en.wikipedia.org/w/index.php?oldid=1387309370",
+    "revid": 1387309370,
+    "revised": "2026-11-23T10:17:25Z",
+    "fetched": "2026-12-30",
+    "dump": "2026-12-01"
+  },
+  "licence": "CC BY-SA 4.0, by the contributors to the Wikipedia page listed",
+  "changes": "Markup, links and footnotes removed. Wording unchanged. Whole sentences, except where opening_parts says a sentence was cut short.",
+  "evidence": {
+    "page": {
+      "tag": "fact",
+      "source": "https://en.wikipedia.org/w/index.php?oldid=1387309370",
+      "date": "2026-12-30",
+      "reason": "The source of every field tagged fact, unless it names another."
+    },
+    "title": {
+      "tag": "fact"
+    },
+    "wikipedia_url": {
+      "tag": "fact"
+    },
+    "networks": {
+      "tag": "fact"
+    },
+    "network": {
+      "tag": "fact"
+    },
+    "seasons": {
+      "tag": "fact"
+    },
+    "episodes": {
+      "tag": "fact"
+    },
+    "genres": {
+      "tag": "fact"
+    },
+    "running": {
+      "tag": "fact"
+    },
+    "country": {
+      "tag": "fact"
+    },
+    "language": {
+      "tag": "fact"
+    },
+    "short_description": {
+      "tag": "fact"
+    },
+    "first_release": {
+      "tag": "fact"
+    },
+    "last_release": {
+      "tag": "fact"
+    },
+    "format": {
+      "tag": "fact",
+      "reason": "The words after 'is a' or 'was a' in the first sentence of the lead."
+    },
+    "childrens": {
+      "tag": "calculated",
+      "method": "A word in the page's own Wikipedia categories, genres, format or channel."
+    },
+    "animated": {
+      "tag": "calculated",
+      "method": "A word in the page's own Wikipedia categories, genres, format or channel."
+    },
+    "elsewhere_first": {
+      "tag": "calculated",
+      "method": "True when the infobox lists a network outside this pool before ours: a co-production, or a show that moved here."
+    },
+    "non_english": {
+      "tag": "calculated",
+      "method": "True when the infobox names languages and English is not one of them."
+    },
+    "premise_text": {
+      "tag": "fact"
+    },
+    "opening_text": {
+      "tag": "fact",
+      "reason": "Copied from the page; which sentences, and where the first is cut, is decided by the word rules in scripts/pool/b/parse.py."
+    },
+    "premise_from": {
+      "tag": "calculated",
+      "method": "Recorded by scripts/pool/b while copying the text."
+    },
+    "premise_words": {
+      "tag": "calculated",
+      "method": "Recorded by scripts/pool/b while copying the text."
+    },
+    "opening_parts": {
+      "tag": "calculated",
+      "method": "Recorded by scripts/pool/b while copying the text."
+    },
+    "opening_words": {
+      "tag": "calculated",
+      "method": "Recorded by scripts/pool/b while copying the text."
+    },
+    "opening_about": {
+      "tag": "calculated",
+      "method": "Recorded by scripts/pool/b while copying the text."
+    },
+    "opening_leaks": {
+      "tag": "calculated",
+      "method": "Recorded by scripts/pool/b while copying the text."
+    },
+    "lineage": {
+      "tag": "fact",
+      "reason": "Only links the infobox or lead states, or a footnoted 'inspired by' further down; each entry carries the words that state it."
+    },
+    "inspired_by_unsourced": {
+      "tag": "fact",
+      "reason": "The lead says 'inspired by' without a footnote, so it is kept out of lineage."
+    },
+    "related": {
+      "tag": "fact",
+      "reason": "Infobox 'related' and 'followed by': Wikipedia gives no direction, so these are not parents."
+    },
+    "lineage_categories": {
+      "tag": "fact",
+      "reason": "The page's own categories about where the show came from."
+    },
+    "parent_named_in": {
+      "tag": "calculated",
+      "method": "A title from lineage appears in that text. Mask it before testing a parent finder."
+    }
+  },
+  "parent_named_in": [
+    "opening_text"
+  ]
+}

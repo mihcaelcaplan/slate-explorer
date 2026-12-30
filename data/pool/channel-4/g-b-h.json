@@ -43,13 +43,11 @@
   "lineage": [
     {
       "kind": "based_on",
-      "title": null,
-      "wikipedia_url": null,
-      "by": [
-        "Derek Hatton"
-      ],
-      "target_type": null,
-      "target_description": null,
+      "title": "Derek Hatton",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Derek_Hatton",
+      "by": null,
+      "target_type": "life of a person",
+      "target_description": "British politician (born 1948)",
       "title_from": null,
       "stated": "based on Derek Hatton",
       "sentence": "The series was controversial partly because Murray appeared to be based on Derek Hatton, former Deputy Leader of Liverpool City Council.",
@@ -61,6 +59,7 @@
       "target_is_show": false
     }
   ],
+  "inspired_by_unsourced": [],
   "related": [],
   "lineage_categories": [],
   "page": {
@@ -174,6 +173,10 @@
     "lineage": {
       "tag": "fact",
       "reason": "Only links the infobox or lead states, or a footnoted 'inspired by' further down; each entry carries the words that state it."
+    },
+    "inspired_by_unsourced": {
+      "tag": "fact",
+      "reason": "The lead says 'inspired by' without a footnote, so it is kept out of lineage."
     },
     "related": {
       "tag": "fact",

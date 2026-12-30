@@ -49,12 +49,12 @@
     {
       "kind": "based_on",
       "title": "Victorious",
-      "wikipedia_url": null,
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Victorious",
       "by": [
         "Dan Schneider"
       ],
       "target_type": null,
-      "target_description": null,
+      "target_description": "2010 American teen sitcom",
       "title_from": null,
       "stated": "Victorious by Dan Schneider",
       "sentence": null,
@@ -62,16 +62,16 @@
         "infobox"
       ],
       "sourced": false,
-      "pool_id": null,
-      "target_is_show": false
+      "pool_id": "_targets/victorious",
+      "target_is_show": true
     },
     {
       "kind": "spin_off_of",
       "title": "Victorious",
-      "wikipedia_url": null,
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Victorious",
       "by": null,
       "target_type": "series",
-      "target_description": null,
+      "target_description": "2010 American teen sitcom",
       "title_from": null,
       "stated": "spin-off to the Nickelodeon series Victorious",
       "sentence": "It is a sequel and spin-off to the Nickelodeon series Victorious (2010–2013).",
@@ -79,15 +79,16 @@
         "lead"
       ],
       "sourced": false,
-      "pool_id": null,
-      "target_is_show": false
+      "pool_id": "_targets/victorious",
+      "target_is_show": true
     }
   ],
+  "inspired_by_unsourced": [],
   "related": [
     {
       "title": "Victorious",
-      "wikipedia_url": null,
-      "target_description": null,
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Victorious",
+      "target_description": "2010 American teen sitcom",
       "note": "2010–2013",
       "field": "related",
       "stated": "Victorious (2010–2013)",
@@ -216,6 +217,10 @@
     "lineage": {
       "tag": "fact",
       "reason": "Only links the infobox or lead states, or a footnoted 'inspired by' further down; each entry carries the words that state it."
+    },
+    "inspired_by_unsourced": {
+      "tag": "fact",
+      "reason": "The lead says 'inspired by' without a footnote, so it is kept out of lineage."
     },
     "related": {
       "tag": "fact",

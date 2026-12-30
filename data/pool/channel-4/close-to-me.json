@@ -27,7 +27,7 @@
   "premise_text": "Danish language interpreter Jo Harding (Connie Nielsen) suffers head trauma after a fall in her home, causing her to lose her memory of the past year. Harding works to piece her memories together along with her husband Rob (Christopher Eccleston) to understand what happened to her, and in doing so learns that her life was not as perfect as she thought it was.",
   "premise_from": "section: synopsis",
   "premise_words": 63,
-  "opening_text": "Close to Me is a British television psychological drama based on the book of the same name by Amanda Reynolds.\nDanish language interpreter Jo Harding (Connie Nielsen) suffers head trauma after a fall in her home, causing her to lose her memory of the past year.\nHarding works to piece her memories together along with her husband Rob (Christopher Eccleston) to understand what happened to her, and in doing so learns that her life was not as perfect as she thought it was.",
+  "opening_text": "Close to Me is a British television psychological drama based on the book of the same name by Amanda Reynolds.\nHarding works to piece her memories together along with her husband Rob (Christopher Eccleston) to understand what happened to her, and in doing so learns that her life was not as perfect as she thought it was.",
   "opening_parts": [
     {
       "source": "lead",
@@ -36,16 +36,11 @@
     },
     {
       "source": "section: synopsis",
-      "words": 26,
-      "cut": false
-    },
-    {
-      "source": "section: synopsis",
       "words": 37,
       "cut": false
     }
   ],
-  "opening_words": 83,
+  "opening_words": 57,
   "opening_about": true,
   "opening_leaks": [],
   "lineage": [
@@ -56,7 +51,7 @@
       "by": [
         "Amanda Reynolds"
       ],
-      "target_type": "book",
+      "target_type": null,
       "target_description": null,
       "title_from": null,
       "stated": "Close to Me by Amanda Reynolds",
@@ -70,6 +65,7 @@
       "target_is_show": false
     }
   ],
+  "inspired_by_unsourced": [],
   "related": [],
   "lineage_categories": [],
   "page": {
@@ -182,6 +178,10 @@
     "lineage": {
       "tag": "fact",
       "reason": "Only links the infobox or lead states, or a footnoted 'inspired by' further down; each entry carries the words that state it."
+    },
+    "inspired_by_unsourced": {
+      "tag": "fact",
+      "reason": "The lead says 'inspired by' without a footnote, so it is kept out of lineage."
     },
     "related": {
       "tag": "fact",

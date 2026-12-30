@@ -54,12 +54,12 @@
     {
       "kind": "based_on",
       "title": "Professor T",
-      "wikipedia_url": null,
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Professor_T._(Belgian_TV_series)",
       "by": [
         "Paul Piedfort"
       ],
       "target_type": null,
-      "target_description": null,
+      "target_description": "Belgian Dutch-language crime drama TV series",
       "title_from": null,
       "stated": "Professor T. by Paul Piedfort",
       "sentence": null,
@@ -67,15 +67,16 @@
         "infobox"
       ],
       "sourced": false,
-      "pool_id": null,
-      "target_is_show": false
+      "pool_id": "_targets/professor-t",
+      "target_is_show": true
     }
   ],
+  "inspired_by_unsourced": [],
   "related": [
     {
       "title": "Professor T. (Belgian TV series)",
-      "wikipedia_url": null,
-      "target_description": null,
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Professor_T._(Belgian_TV_series)",
+      "target_description": "Belgian Dutch-language crime drama TV series",
       "note": "Belgian TV series",
       "field": "related",
       "stated": "Professor T. (Belgian TV series)",
@@ -83,7 +84,7 @@
     },
     {
       "title": "Professor T. (German TV series)",
-      "wikipedia_url": null,
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Professor_T._(German_TV_series)",
       "target_description": null,
       "note": "German TV series",
       "field": "related",
@@ -220,6 +221,10 @@
     "lineage": {
       "tag": "fact",
       "reason": "Only links the infobox or lead states, or a footnoted 'inspired by' further down; each entry carries the words that state it."
+    },
+    "inspired_by_unsourced": {
+      "tag": "fact",
+      "reason": "The lead says 'inspired by' without a footnote, so it is kept out of lineage."
     },
     "related": {
       "tag": "fact",

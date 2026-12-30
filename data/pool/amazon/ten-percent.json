@@ -49,24 +49,24 @@
     {
       "kind": "based_on",
       "title": "Call My Agent!",
-      "wikipedia_url": null,
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Call_My_Agent!",
       "by": [
         "Fanny Herrero"
       ],
-      "target_type": "series",
-      "target_description": null,
+      "target_type": null,
+      "target_description": "French comedy-drama television series",
       "title_from": null,
       "stated": "Call My Agent! by Fanny Herrero",
-      "sentence": "Ten Percent is a British comedy television series based on the French series Call My Agent! (titled Dix pour cent in French, which translates as 'ten per cent'); both are set in talent agencies that see turbulence when their founder unexpectedly dies.",
+      "sentence": null,
       "where": [
-        "infobox",
-        "lead"
+        "infobox"
       ],
       "sourced": false,
-      "pool_id": null,
-      "target_is_show": false
+      "pool_id": "netflix/call-my-agent",
+      "target_is_show": true
     }
   ],
+  "inspired_by_unsourced": [],
   "related": [],
   "lineage_categories": [
     "British television series based on French television series"
@@ -182,6 +182,10 @@
     "lineage": {
       "tag": "fact",
       "reason": "Only links the infobox or lead states, or a footnoted 'inspired by' further down; each entry carries the words that state it."
+    },
+    "inspired_by_unsourced": {
+      "tag": "fact",
+      "reason": "The lead says 'inspired by' without a footnote, so it is kept out of lineage."
     },
     "related": {
       "tag": "fact",

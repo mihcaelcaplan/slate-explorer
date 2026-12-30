@@ -52,7 +52,26 @@
   "opening_words": 76,
   "opening_about": true,
   "opening_leaks": [],
-  "lineage": [],
+  "lineage": [
+    {
+      "kind": "based_on",
+      "title": "Peaky Blinders",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Peaky_Blinders_(gang)",
+      "by": null,
+      "target_type": "life of a person",
+      "target_description": "Criminal gang in Birmingham, England (1880s – 1920s)",
+      "title_from": null,
+      "stated": "loosely based on an urban youth gang",
+      "sentence": "The fictional gang is loosely based on an urban youth gang active in the city from the 1880s to the 1920s.",
+      "where": [
+        "lead"
+      ],
+      "sourced": false,
+      "pool_id": null,
+      "target_is_show": false
+    }
+  ],
+  "inspired_by_unsourced": [],
   "related": [
     {
       "title": "Peaky Blinders: The Immortal Man",
@@ -178,6 +197,10 @@
     "lineage": {
       "tag": "fact",
       "reason": "Only links the infobox or lead states, or a footnoted 'inspired by' further down; each entry carries the words that state it."
+    },
+    "inspired_by_unsourced": {
+      "tag": "fact",
+      "reason": "The lead says 'inspired by' without a footnote, so it is kept out of lineage."
     },
     "related": {
       "tag": "fact",

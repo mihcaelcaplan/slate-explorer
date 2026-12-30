@@ -32,11 +32,11 @@
   "premise_text": "The Hatut Zaraze, Wakandan warriors, carry out dangerous missions around the world to retrieve vibranium artifacts throughout history.",
   "premise_from": "section: premise",
   "premise_words": 18,
-  "opening_text": "Eyes of Wakanda is an American animated anthology television miniseries created by Todd Harris for the\nIt follows the Hatut Zaraze, Wakandan warriors who carry out dangerous missions throughout history.\nAn animated series about Wakanda was in development by March 2023, and was officially announced as Eyes of Wakanda that December.\nUnlike Marvel Animation's other series to that point, Eyes of Wakanda is set in the MCU's \"Sacred Timeline\" and has greater connections with the franchise's films.",
+  "opening_text": "Eyes of Wakanda is an American animated anthology television miniseries created by Todd Harris\nIt follows the Hatut Zaraze, Wakandan warriors who carry out dangerous missions throughout history.\nUnlike Marvel Animation's other series to that point, Eyes of Wakanda is set in the MCU's \"Sacred Timeline\" and has greater connections with the franchise's films.",
   "opening_parts": [
     {
       "source": "lead",
-      "words": 16,
+      "words": 14,
       "cut": true
     },
     {
@@ -46,16 +46,11 @@
     },
     {
       "source": "lead",
-      "words": 21,
-      "cut": false
-    },
-    {
-      "source": "lead",
       "words": 26,
       "cut": false
     }
   ],
-  "opening_words": 77,
+  "opening_words": 54,
   "opening_about": true,
   "opening_leaks": [],
   "lineage": [
@@ -92,6 +87,14 @@
       "sourced": false,
       "pool_id": null,
       "target_is_show": false
+    }
+  ],
+  "inspired_by_unsourced": [
+    {
+      "title": "Ernie Barnes",
+      "sentence": "Animation for the series is provided by Axis Animation in a hand-painted style inspired by contemporary African-American artists such as Ernie Barnes, as well as illustrator Dean Cornwell.",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Ernie_Barnes",
+      "pool_id": null
     }
   ],
   "related": [
@@ -224,6 +227,10 @@
     "lineage": {
       "tag": "fact",
       "reason": "Only links the infobox or lead states, or a footnoted 'inspired by' further down; each entry carries the words that state it."
+    },
+    "inspired_by_unsourced": {
+      "tag": "fact",
+      "reason": "The lead says 'inspired by' without a footnote, so it is kept out of lineage."
     },
     "related": {
       "tag": "fact",

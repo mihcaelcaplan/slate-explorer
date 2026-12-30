@@ -56,14 +56,14 @@
     {
       "kind": "based_on",
       "title": "Frasier",
-      "wikipedia_url": null,
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Frasier",
       "by": [
         "David Angell",
         "Peter Casey",
         "David Lee"
       ],
       "target_type": null,
-      "target_description": null,
+      "target_description": "American television sitcom (1993–2004)",
       "title_from": null,
       "stated": "Frasier by David Angell, Peter Casey, David Lee",
       "sentence": null,
@@ -71,8 +71,8 @@
         "infobox"
       ],
       "sourced": false,
-      "pool_id": null,
-      "target_is_show": false
+      "pool_id": "nbc/frasier",
+      "target_is_show": true
     },
     {
       "kind": "based_on",
@@ -94,10 +94,10 @@
     {
       "kind": "sequel_to",
       "title": "Cheers",
-      "wikipedia_url": null,
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Cheers",
       "by": null,
       "target_type": "sitcom",
-      "target_description": null,
+      "target_description": "American television sitcom (1982–1993)",
       "title_from": null,
       "stated": "sequel to the 1993–2004 sitcom of the same name (a spin-off sequel to the sitcom Cheers",
       "sentence": "Developed by Chris Harris and Joe Cristalli, it is a sequel to the 1993–2004 sitcom of the same name (a spin-off sequel to the sitcom Cheers) featuring the character Frasier Crane, played by Kelsey Grammer.",
@@ -105,28 +105,29 @@
         "lead"
       ],
       "sourced": false,
-      "pool_id": null,
-      "target_is_show": false
+      "pool_id": "nbc/cheers",
+      "target_is_show": true
     }
   ],
+  "inspired_by_unsourced": [],
   "related": [
     {
       "title": "Cheers",
-      "wikipedia_url": null,
-      "target_description": null,
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Cheers",
+      "target_description": "American television sitcom (1982–1993)",
       "note": "1982–1993",
       "field": "related",
       "stated": "Cheers (1982–1993)",
-      "pool_id": null
+      "pool_id": "nbc/cheers"
     },
     {
       "title": "Frasier",
-      "wikipedia_url": null,
-      "target_description": null,
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Frasier",
+      "target_description": "American television sitcom (1993–2004)",
       "note": "1993–2004",
       "field": "related",
       "stated": "Frasier (1993–2004)",
-      "pool_id": null
+      "pool_id": "nbc/frasier"
     }
   ],
   "lineage_categories": [
@@ -243,6 +244,10 @@
     "lineage": {
       "tag": "fact",
       "reason": "Only links the infobox or lead states, or a footnoted 'inspired by' further down; each entry carries the words that state it."
+    },
+    "inspired_by_unsourced": {
+      "tag": "fact",
+      "reason": "The lead says 'inspired by' without a footnote, so it is kept out of lineage."
     },
     "related": {
       "tag": "fact",

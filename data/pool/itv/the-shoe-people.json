@@ -32,23 +32,19 @@
   "premise_text": "He then wondered what stories these shoes could tell about themselves when they were new and when they had gradually worn out.",
   "premise_from": "lead",
   "premise_words": 22,
-  "opening_text": "The Shoe People is a British animated television series\nHe then wondered what stories these shoes could tell about themselves when they were new and when they had gradually worn out.",
+  "opening_text": "The Shoe People is a British animated television series",
   "opening_parts": [
     {
       "source": "lead",
       "words": 9,
       "cut": true
-    },
-    {
-      "source": "lead",
-      "words": 22,
-      "cut": false
     }
   ],
-  "opening_words": 31,
-  "opening_about": true,
+  "opening_words": 9,
+  "opening_about": false,
   "opening_leaks": [],
   "lineage": [],
+  "inspired_by_unsourced": [],
   "related": [],
   "lineage_categories": [],
   "page": {
@@ -162,6 +158,10 @@
     "lineage": {
       "tag": "fact",
       "reason": "Only links the infobox or lead states, or a footnoted 'inspired by' further down; each entry carries the words that state it."
+    },
+    "inspired_by_unsourced": {
+      "tag": "fact",
+      "reason": "The lead says 'inspired by' without a footnote, so it is kept out of lineage."
     },
     "related": {
       "tag": "fact",

@@ -46,7 +46,26 @@
   "opening_words": 65,
   "opening_about": true,
   "opening_leaks": [],
-  "lineage": [],
+  "lineage": [
+    {
+      "kind": "sequel_to",
+      "title": "Crocodile Shoes",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Crocodile_Shoes",
+      "by": null,
+      "target_type": null,
+      "target_description": "1994 British miniseries starring Jimmy Nail",
+      "title_from": null,
+      "stated": "follow-up to Crocodile Shoes",
+      "sentence": "The follow-up to Crocodile Shoes, it was written by Jimmy Nail with Nick Mead as script associate.",
+      "where": [
+        "lead"
+      ],
+      "sourced": false,
+      "pool_id": "bbc/crocodile-shoes",
+      "target_is_show": true
+    }
+  ],
+  "inspired_by_unsourced": [],
   "related": [
     {
       "title": "Crocodile Shoes",
@@ -170,6 +189,10 @@
       "tag": "fact",
       "reason": "Only links the infobox or lead states, or a footnoted 'inspired by' further down; each entry carries the words that state it."
     },
+    "inspired_by_unsourced": {
+      "tag": "fact",
+      "reason": "The lead says 'inspired by' without a footnote, so it is kept out of lineage."
+    },
     "related": {
       "tag": "fact",
       "reason": "Infobox 'related' and 'followed by': Wikipedia gives no direction, so these are not parents."
@@ -183,5 +206,8 @@
       "method": "A title from lineage appears in that text. Mask it before testing a parent finder."
     }
   },
-  "parent_named_in": []
+  "parent_named_in": [
+    "opening_text",
+    "premise_text"
+  ]
 }

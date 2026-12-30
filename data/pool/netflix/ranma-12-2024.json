@@ -46,12 +46,12 @@
     {
       "kind": "based_on",
       "title": "Ranma ½",
-      "wikipedia_url": null,
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Ranma_½",
       "by": [
         "Rumiko Takahashi"
       ],
       "target_type": "manga",
-      "target_description": null,
+      "target_description": "Japanese manga series",
       "title_from": null,
       "stated": "Ranma ½ by Rumiko Takahashi",
       "sentence": "is the second anime television series adaptation of the manga series Ranma ½ by Rumiko Takahashi.",
@@ -64,6 +64,7 @@
       "target_is_show": false
     }
   ],
+  "inspired_by_unsourced": [],
   "related": [
     {
       "title": "Ranma ½",
@@ -191,6 +192,10 @@
     "lineage": {
       "tag": "fact",
       "reason": "Only links the infobox or lead states, or a footnoted 'inspired by' further down; each entry carries the words that state it."
+    },
+    "inspired_by_unsourced": {
+      "tag": "fact",
+      "reason": "The lead says 'inspired by' without a footnote, so it is kept out of lineage."
     },
     "related": {
       "tag": "fact",

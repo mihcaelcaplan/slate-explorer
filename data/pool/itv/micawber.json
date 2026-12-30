@@ -47,10 +47,10 @@
     {
       "kind": "based_on",
       "title": "David Copperfield",
-      "wikipedia_url": null,
+      "wikipedia_url": "https://en.wikipedia.org/wiki/David_Copperfield",
       "by": null,
       "target_type": "character",
-      "target_description": null,
+      "target_description": "1849–1850 novel by Charles Dickens",
       "title_from": null,
       "stated": "based upon the character of Wilkins Micawber from Charles Dickens' 1850 novel David Copperfield",
       "sentence": "It was written by John Sullivan, based upon the character of Wilkins Micawber from Charles Dickens' 1850 novel David Copperfield, although the storylines were original.",
@@ -62,6 +62,7 @@
       "target_is_show": false
     }
   ],
+  "inspired_by_unsourced": [],
   "related": [],
   "lineage_categories": [
     "Television shows based on David Copperfield"
@@ -176,6 +177,10 @@
     "lineage": {
       "tag": "fact",
       "reason": "Only links the infobox or lead states, or a footnoted 'inspired by' further down; each entry carries the words that state it."
+    },
+    "inspired_by_unsourced": {
+      "tag": "fact",
+      "reason": "The lead says 'inspired by' without a footnote, so it is kept out of lineage."
     },
     "related": {
       "tag": "fact",

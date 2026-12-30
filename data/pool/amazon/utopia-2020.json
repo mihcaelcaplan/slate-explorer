@@ -31,12 +31,12 @@
   "premise_text": "A group of young adults and a boy get hold of Utopia, a cult underground comic book, which not only pins them as the target of a shadowy organization, but also burdens them with the dangerous task of saving the world. The titular comic is the conclusion of Dystopia, of which the group members are fans and believe it to contain clairvoyant information about diseases that have already struck the world.",
   "premise_from": "section: premise",
   "premise_words": 71,
-  "opening_text": "Utopia is an American science fiction drama television series created by Gillian Flynn based\nA group of young adults and a boy get hold of Utopia, a cult underground comic book, which not only pins them as the target of a shadowy organization, but also burdens them with the dangerous task of saving the world.\nThe titular comic is the conclusion of Dystopia, of which the group members are fans and believe it to contain clairvoyant information about diseases that have already struck the world.",
+  "opening_text": "Utopia is an American science fiction drama television series created by Gillian Flynn based on the 2013 British original series of the same name.\nA group of young adults and a boy get hold of Utopia, a cult underground comic book, which not only pins them as the target of a shadowy organization, but also burdens them with the dangerous task of saving the world.\nThe titular comic is the conclusion of Dystopia, of which the group members are fans and believe it to contain clairvoyant information about diseases that have already struck the world.",
   "opening_parts": [
     {
       "source": "lead",
-      "words": 14,
-      "cut": true
+      "words": 24,
+      "cut": false
     },
     {
       "source": "section: premise",
@@ -49,7 +49,7 @@
       "cut": false
     }
   ],
-  "opening_words": 85,
+  "opening_words": 95,
   "opening_about": true,
   "opening_leaks": [
     "cult"
@@ -66,16 +66,16 @@
       "target_description": "British television conspiracy thriller",
       "title_from": null,
       "stated": "Utopia by Dennis Kelly",
-      "sentence": "Utopia is an American science fiction drama television series created by Gillian Flynn based on the 2013 British original series of the same name.",
+      "sentence": null,
       "where": [
-        "infobox",
-        "lead"
+        "infobox"
       ],
       "sourced": false,
       "pool_id": "channel-4/utopia",
       "target_is_show": true
     }
   ],
+  "inspired_by_unsourced": [],
   "related": [],
   "lineage_categories": [
     "American television series based on British television series"
@@ -191,6 +191,10 @@
     "lineage": {
       "tag": "fact",
       "reason": "Only links the infobox or lead states, or a footnoted 'inspired by' further down; each entry carries the words that state it."
+    },
+    "inspired_by_unsourced": {
+      "tag": "fact",
+      "reason": "The lead says 'inspired by' without a footnote, so it is kept out of lineage."
     },
     "related": {
       "tag": "fact",

@@ -49,10 +49,10 @@
     {
       "kind": "spin_off_of",
       "title": "Motherland",
-      "wikipedia_url": null,
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Motherland_(British_TV_series)",
       "by": null,
       "target_type": null,
-      "target_description": null,
+      "target_description": "British TV sitcom",
       "title_from": null,
       "stated": "spin-off from Motherland",
       "sentence": "Amandaland is a British sitcom television series which is a spin-off from Motherland (2016–2022) with Lucy Punch reprising the role of Amanda.",
@@ -60,10 +60,11 @@
         "lead"
       ],
       "sourced": false,
-      "pool_id": null,
-      "target_is_show": false
+      "pool_id": "bbc/motherland",
+      "target_is_show": true
     }
   ],
+  "inspired_by_unsourced": [],
   "related": [],
   "lineage_categories": [],
   "page": {
@@ -176,6 +177,10 @@
     "lineage": {
       "tag": "fact",
       "reason": "Only links the infobox or lead states, or a footnoted 'inspired by' further down; each entry carries the words that state it."
+    },
+    "inspired_by_unsourced": {
+      "tag": "fact",
+      "reason": "The lead says 'inspired by' without a footnote, so it is kept out of lineage."
     },
     "related": {
       "tag": "fact",

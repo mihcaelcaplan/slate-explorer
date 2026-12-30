@@ -45,12 +45,12 @@
     {
       "kind": "based_on",
       "title": "Vanity Fair",
-      "wikipedia_url": null,
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Vanity_Fair_(novel)",
       "by": [
         "William Makepeace Thackeray"
       ],
       "target_type": "novel",
-      "target_description": null,
+      "target_description": "1847–1848 novel by William Makepeace Thackeray",
       "title_from": null,
       "stated": "Vanity Fair by William Makepeace Thackeray",
       "sentence": "It is an adaptation of the 1848 novel Vanity Fair by William Makepeace Thackeray.",
@@ -63,6 +63,7 @@
       "target_is_show": false
     }
   ],
+  "inspired_by_unsourced": [],
   "related": [],
   "lineage_categories": [
     "Television shows based on Vanity Fair (novel)"
@@ -178,6 +179,10 @@
     "lineage": {
       "tag": "fact",
       "reason": "Only links the infobox or lead states, or a footnoted 'inspired by' further down; each entry carries the words that state it."
+    },
+    "inspired_by_unsourced": {
+      "tag": "fact",
+      "reason": "The lead says 'inspired by' without a footnote, so it is kept out of lineage."
     },
     "related": {
       "tag": "fact",

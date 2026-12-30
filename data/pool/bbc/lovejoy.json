@@ -73,11 +73,11 @@
     },
     {
       "kind": "based_on",
-      "title": null,
-      "wikipedia_url": null,
+      "title": "Lovejoy",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Lovejoy_(novel_series)",
       "by": null,
       "target_type": null,
-      "target_description": null,
+      "target_description": "Series of novels by Jonathan Gash",
       "title_from": null,
       "stated": "based on the novel",
       "sentence": "Lovejoy is a British television comedy-drama mystery series, based on the novels by John Grant under the pen name Jonathan Gash.",
@@ -89,6 +89,7 @@
       "target_is_show": false
     }
   ],
+  "inspired_by_unsourced": [],
   "related": [],
   "lineage_categories": [
     "Television shows based on British novels"
@@ -203,6 +204,10 @@
     "lineage": {
       "tag": "fact",
       "reason": "Only links the infobox or lead states, or a footnoted 'inspired by' further down; each entry carries the words that state it."
+    },
+    "inspired_by_unsourced": {
+      "tag": "fact",
+      "reason": "The lead says 'inspired by' without a footnote, so it is kept out of lineage."
     },
     "related": {
       "tag": "fact",

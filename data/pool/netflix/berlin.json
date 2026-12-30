@@ -53,16 +53,35 @@
   "opening_words": 79,
   "opening_about": true,
   "opening_leaks": [],
-  "lineage": [],
+  "lineage": [
+    {
+      "kind": "prequel_to",
+      "title": "Money Heist",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Money_Heist",
+      "by": null,
+      "target_type": null,
+      "target_description": "Spanish heist crime drama television series",
+      "title_from": null,
+      "stated": "prequel to Money Heist",
+      "sentence": "A prequel to Money Heist, it focuses on the life of Andrés de Fonollosa, aka \"Berlin\", before the events of the first two seasons of the original series.",
+      "where": [
+        "lead"
+      ],
+      "sourced": false,
+      "pool_id": "netflix/money-heist",
+      "target_is_show": true
+    }
+  ],
+  "inspired_by_unsourced": [],
   "related": [
     {
       "title": "Money Heist",
-      "wikipedia_url": null,
-      "target_description": null,
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Money_Heist",
+      "target_description": "Spanish heist crime drama television series",
       "note": null,
       "field": "related",
       "stated": "Money Heist",
-      "pool_id": null
+      "pool_id": "netflix/money-heist"
     }
   ],
   "lineage_categories": [
@@ -179,6 +198,10 @@
       "tag": "fact",
       "reason": "Only links the infobox or lead states, or a footnoted 'inspired by' further down; each entry carries the words that state it."
     },
+    "inspired_by_unsourced": {
+      "tag": "fact",
+      "reason": "The lead says 'inspired by' without a footnote, so it is kept out of lineage."
+    },
     "related": {
       "tag": "fact",
       "reason": "Infobox 'related' and 'followed by': Wikipedia gives no direction, so these are not parents."
@@ -192,5 +215,8 @@
       "method": "A title from lineage appears in that text. Mask it before testing a parent finder."
     }
   },
-  "parent_named_in": []
+  "parent_named_in": [
+    "opening_text",
+    "premise_text"
+  ]
 }

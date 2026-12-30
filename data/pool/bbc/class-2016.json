@@ -1,0 +1,225 @@
+{
+  "id": "class-2016",
+  "title": "Class",
+  "network": "bbc",
+  "networks": [
+    "BBC Three"
+  ],
+  "elsewhere_first": false,
+  "first_release": "2016-10-22",
+  "last_release": "2016-12-03",
+  "running": false,
+  "seasons": 1,
+  "episodes": 8,
+  "genres": [
+    "Science fiction",
+    "Drama"
+  ],
+  "format": "British science fiction drama programme",
+  "short_description": "2016 British science fiction television series",
+  "country": [
+    "United Kingdom"
+  ],
+  "language": [
+    "English"
+  ],
+  "childrens": false,
+  "animated": false,
+  "non_english": false,
+  "wikipedia_url": "https://en.wikipedia.org/wiki/Class_(2016_TV_series)",
+  "premise_text": "The programme is set in Coal Hill Academy, a fictional school that has been featured in Doctor Who since the 1963 serial, An Unearthly Child, and focuses on six of its students and staff members.\n\nThe sixth formers of Coal Hill Academy all have their own secrets and desires. They have to deal with the stresses of everyday life, including friends, parents, school work, sex, and sorrow, but also the horrors that come from time travel. The Doctor and his time-travelling have made the walls of space and time stretch thin, and monsters are planning to break through and wreak havoc upon the Earth.",
+  "premise_from": "section: premise",
+  "premise_words": 104,
+  "opening_text": "Class is a British science fiction drama programme and a spin-off of the long\nThe story focuses on five of the students and staff at Coal Hill Academy, a longtime recurrent location of Doctor Who, who are tasked by the Doctor to deal with alien threats while trying to deal with their personal lives.",
+  "opening_parts": [
+    {
+      "source": "lead",
+      "words": 14,
+      "cut": true
+    },
+    {
+      "source": "lead",
+      "words": 40,
+      "cut": false
+    }
+  ],
+  "opening_words": 54,
+  "opening_about": true,
+  "opening_leaks": [],
+  "lineage": [
+    {
+      "kind": "spin_off_of",
+      "title": "Doctor Who",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Doctor_Who",
+      "by": null,
+      "target_type": "programme",
+      "target_description": "British science fiction TV series (1963–2025)",
+      "title_from": null,
+      "stated": "spin-off of the long-running programme Doctor Who",
+      "sentence": "Class is a British science fiction drama programme and a spin-off of the long-running programme Doctor Who.",
+      "where": [
+        "lead"
+      ],
+      "sourced": false,
+      "pool_id": "bbc/doctor-who",
+      "target_is_show": true
+    }
+  ],
+  "inspired_by_unsourced": [],
+  "related": [
+    {
+      "title": "Whoniverse",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Whoniverse",
+      "target_description": "Media franchise and shared fictional universe (1963–present)",
+      "note": null,
+      "field": "related",
+      "stated": "Whoniverse",
+      "pool_id": null
+    },
+    {
+      "title": "Doctor Who",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Doctor_Who",
+      "target_description": "British science fiction TV series (1963–2025)",
+      "note": null,
+      "field": "related",
+      "stated": "Doctor Who",
+      "pool_id": "bbc/doctor-who"
+    }
+  ],
+  "lineage_categories": [
+    "Doctor Who spinoffs",
+    "Audio plays based on Doctor Who"
+  ],
+  "page": {
+    "title": "Class (2016 TV series)",
+    "url": "https://en.wikipedia.org/w/index.php?oldid=1387278093",
+    "revid": 1387278093,
+    "revised": "2026-11-23T07:21:14Z",
+    "fetched": "2026-12-30",
+    "dump": "2026-12-01"
+  },
+  "licence": "CC BY-SA 4.0, by the contributors to the Wikipedia page listed",
+  "changes": "Markup, links and footnotes removed. Wording unchanged. Whole sentences, except where opening_parts says a sentence was cut short.",
+  "evidence": {
+    "page": {
+      "tag": "fact",
+      "source": "https://en.wikipedia.org/w/index.php?oldid=1387278093",
+      "date": "2026-12-30",
+      "reason": "The source of every field tagged fact, unless it names another."
+    },
+    "title": {
+      "tag": "fact"
+    },
+    "wikipedia_url": {
+      "tag": "fact"
+    },
+    "networks": {
+      "tag": "fact"
+    },
+    "network": {
+      "tag": "fact"
+    },
+    "seasons": {
+      "tag": "fact"
+    },
+    "episodes": {
+      "tag": "fact"
+    },
+    "genres": {
+      "tag": "fact"
+    },
+    "running": {
+      "tag": "fact"
+    },
+    "country": {
+      "tag": "fact"
+    },
+    "language": {
+      "tag": "fact"
+    },
+    "short_description": {
+      "tag": "fact"
+    },
+    "first_release": {
+      "tag": "fact"
+    },
+    "last_release": {
+      "tag": "fact"
+    },
+    "format": {
+      "tag": "fact",
+      "reason": "The words after 'is a' or 'was a' in the first sentence of the lead."
+    },
+    "childrens": {
+      "tag": "calculated",
+      "method": "A word in the page's own Wikipedia categories, genres, format or channel."
+    },
+    "animated": {
+      "tag": "calculated",
+      "method": "A word in the page's own Wikipedia categories, genres, format or channel."
+    },
+    "elsewhere_first": {
+      "tag": "calculated",
+      "method": "True when the infobox lists a network outside this pool before ours: a co-production, or a show that moved here."
+    },
+    "non_english": {
+      "tag": "calculated",
+      "method": "True when the infobox names languages and English is not one of them."
+    },
+    "premise_text": {
+      "tag": "fact"
+    },
+    "opening_text": {
+      "tag": "fact",
+      "reason": "Copied from the page; which sentences, and where the first is cut, is decided by the word rules in scripts/pool/b/parse.py."
+    },
+    "premise_from": {
+      "tag": "calculated",
+      "method": "Recorded by scripts/pool/b while copying the text."
+    },
+    "premise_words": {
+      "tag": "calculated",
+      "method": "Recorded by scripts/pool/b while copying the text."
+    },
+    "opening_parts": {
+      "tag": "calculated",
+      "method": "Recorded by scripts/pool/b while copying the text."
+    },
+    "opening_words": {
+      "tag": "calculated",
+      "method": "Recorded by scripts/pool/b while copying the text."
+    },
+    "opening_about": {
+      "tag": "calculated",
+      "method": "Recorded by scripts/pool/b while copying the text."
+    },
+    "opening_leaks": {
+      "tag": "calculated",
+      "method": "Recorded by scripts/pool/b while copying the text."
+    },
+    "lineage": {
+      "tag": "fact",
+      "reason": "Only links the infobox or lead states, or a footnoted 'inspired by' further down; each entry carries the words that state it."
+    },
+    "inspired_by_unsourced": {
+      "tag": "fact",
+      "reason": "The lead says 'inspired by' without a footnote, so it is kept out of lineage."
+    },
+    "related": {
+      "tag": "fact",
+      "reason": "Infobox 'related' and 'followed by': Wikipedia gives no direction, so these are not parents."
+    },
+    "lineage_categories": {
+      "tag": "fact",
+      "reason": "The page's own categories about where the show came from."
+    },
+    "parent_named_in": {
+      "tag": "calculated",
+      "method": "A title from lineage appears in that text. Mask it before testing a parent finder."
+    }
+  },
+  "parent_named_in": [
+    "opening_text",
+    "premise_text"
+  ]
+}

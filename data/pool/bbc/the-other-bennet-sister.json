@@ -68,10 +68,10 @@
     {
       "kind": "revival_of",
       "title": "Pride and Prejudice",
-      "wikipedia_url": null,
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Pride_and_Prejudice",
       "by": null,
       "target_type": null,
-      "target_description": null,
+      "target_description": "1813 novel by Jane Austen",
       "title_from": null,
       "stated": "continuation of Jane Austen's Pride and Prejudice",
       "sentence": "It is an adaptation of the novel of the same name by Janice Hadlow, a continuation of Jane Austen's Pride and Prejudice, and follows Ella Bruccoleri as Mary Bennet, Dónal Finn as Mr Hayward and Laurie Davidson as Mr Ryder.",
@@ -85,10 +85,10 @@
     {
       "kind": "based_on",
       "title": "Pride and Prejudice",
-      "wikipedia_url": null,
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Pride_and_Prejudice",
       "by": null,
       "target_type": "novel",
-      "target_description": null,
+      "target_description": "1813 novel by Jane Austen",
       "title_from": null,
       "stated": "adaptation of the novel of the same name by Janice Hadlow, a continuation of Jane Austen's Pride and Prejudice",
       "sentence": "It is an adaptation of the novel of the same name by Janice Hadlow, a continuation of Jane Austen's Pride and Prejudice, and follows Ella Bruccoleri as Mary Bennet, Dónal Finn as Mr Hayward and Laurie Davidson as Mr Ryder.",
@@ -100,6 +100,7 @@
       "target_is_show": false
     }
   ],
+  "inspired_by_unsourced": [],
   "related": [],
   "lineage_categories": [
     "Television shows based on British novels"
@@ -214,6 +215,10 @@
     "lineage": {
       "tag": "fact",
       "reason": "Only links the infobox or lead states, or a footnoted 'inspired by' further down; each entry carries the words that state it."
+    },
+    "inspired_by_unsourced": {
+      "tag": "fact",
+      "reason": "The lead says 'inspired by' without a footnote, so it is kept out of lineage."
     },
     "related": {
       "tag": "fact",

@@ -57,33 +57,17 @@
     {
       "kind": "based_on",
       "title": "Zastrozzi",
-      "wikipedia_url": null,
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Zastrozzi",
       "by": [
         "Percy Bysshe Shelley"
       ],
       "target_type": null,
-      "target_description": null,
+      "target_description": "1810 novella by Percy Bysshe Shelley",
       "title_from": null,
       "stated": "Zastrozzi by Percy Bysshe Shelley",
-      "sentence": null,
-      "where": [
-        "infobox"
-      ],
-      "sourced": false,
-      "pool_id": null,
-      "target_is_show": false
-    },
-    {
-      "kind": "based_on",
-      "title": "Percy Bysshe Shelley",
-      "wikipedia_url": null,
-      "by": null,
-      "target_type": null,
-      "target_description": null,
-      "title_from": null,
-      "stated": "based on Percy Bysshe Shelley",
       "sentence": "Zastrozzi, A Romance is a 1986 four-part British television miniseries starring Tilda Swinton, Mark McGann, and Max Wall based on Percy Bysshe Shelley's 1810 eponymous Gothic horror novel.",
       "where": [
+        "infobox",
         "lead"
       ],
       "sourced": false,
@@ -91,6 +75,7 @@
       "target_is_show": false
     }
   ],
+  "inspired_by_unsourced": [],
   "related": [],
   "lineage_categories": [],
   "page": {
@@ -203,6 +188,10 @@
     "lineage": {
       "tag": "fact",
       "reason": "Only links the infobox or lead states, or a footnoted 'inspired by' further down; each entry carries the words that state it."
+    },
+    "inspired_by_unsourced": {
+      "tag": "fact",
+      "reason": "The lead says 'inspired by' without a footnote, so it is kept out of lineage."
     },
     "related": {
       "tag": "fact",

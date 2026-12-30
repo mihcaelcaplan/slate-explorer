@@ -53,40 +53,24 @@
   "opening_leaks": [],
   "lineage": [
     {
-      "kind": "spin_off_of",
-      "title": "The Heartbreak Kid",
-      "wikipedia_url": "https://en.wikipedia.org/wiki/The_Heartbreak_Kid_(1993_film)",
-      "by": null,
-      "target_type": "feature film",
-      "target_description": "1993 Australian film",
-      "title_from": null,
-      "stated": "spin-off of the 1993 feature film The Heartbreak Kid",
-      "sentence": "It is a soft reboot of the 1994 series (itself a spin-off of the 1993 feature film The Heartbreak Kid), which first screened on Network Ten.",
-      "where": [
-        "lead"
-      ],
-      "sourced": false,
-      "pool_id": null,
-      "target_is_show": false
-    },
-    {
       "kind": "reboot_of",
-      "title": "The Heartbreak Kid",
-      "wikipedia_url": "https://en.wikipedia.org/wiki/The_Heartbreak_Kid_(1993_film)",
+      "title": "Heartbreak High",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Heartbreak_High",
       "by": null,
-      "target_type": "series",
-      "target_description": "1993 Australian film",
+      "target_type": null,
+      "target_description": "Australian television series (1994–1999)",
       "title_from": null,
-      "stated": "reboot of the 1994 series (itself a spin-off of the 1993 feature film The Heartbreak Kid",
+      "stated": "reboot of the 1994 series",
       "sentence": "It is a soft reboot of the 1994 series (itself a spin-off of the 1993 feature film The Heartbreak Kid), which first screened on Network Ten.",
       "where": [
         "lead"
       ],
       "sourced": false,
-      "pool_id": null,
-      "target_is_show": false
+      "pool_id": "_targets/heartbreak-high",
+      "target_is_show": true
     }
   ],
+  "inspired_by_unsourced": [],
   "related": [
     {
       "title": "Heartbreak High",
@@ -220,6 +204,10 @@
     "lineage": {
       "tag": "fact",
       "reason": "Only links the infobox or lead states, or a footnoted 'inspired by' further down; each entry carries the words that state it."
+    },
+    "inspired_by_unsourced": {
+      "tag": "fact",
+      "reason": "The lead says 'inspired by' without a footnote, so it is kept out of lineage."
     },
     "related": {
       "tag": "fact",

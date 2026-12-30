@@ -1,0 +1,94 @@
+{
+  "id": "the-one-show",
+  "title": "The One Show",
+  "network": "_targets",
+  "networks": [
+    "BBC One (2006–present)",
+    "BBC Two (occasionally",
+    "see below)"
+  ],
+  "first_release": "2006-08-14",
+  "genres": [
+    "News magazine"
+  ],
+  "format": "British television magazine and chat show programme",
+  "wikipedia_url": "https://en.wikipedia.org/wiki/The_One_Show",
+  "opening_text": "The One Show is a British television magazine and chat show programme.\nAs a topical magazine programme, The One Show covers a variety of stories, ranging from light-hearted humour to serious issues or tragic current events.\nThe broadcast features a mix of in-studio presenting, outside live broadcasting, and pre-recorded segments.\nReporters and other experts are included to provide contributions on various topics, both in the studio and as part of segments.",
+  "opening_parts": [
+    {
+      "source": "lead",
+      "words": 12,
+      "cut": false
+    },
+    {
+      "source": "section: format",
+      "words": 24,
+      "cut": false
+    },
+    {
+      "source": "section: format",
+      "words": 14,
+      "cut": false
+    },
+    {
+      "source": "section: format",
+      "words": 21,
+      "cut": false
+    }
+  ],
+  "opening_leaks": [],
+  "named_by": [
+    "bbc/this-time-with-alan-partridge"
+  ],
+  "page": {
+    "title": "The One Show",
+    "url": "https://en.wikipedia.org/w/index.php?oldid=1388101502",
+    "revid": 1388101502,
+    "revised": "2026-11-26T16:21:18Z",
+    "fetched": "2026-12-30",
+    "dump": "2026-12-01"
+  },
+  "licence": "CC BY-SA 4.0, by the contributors to the Wikipedia page listed",
+  "changes": "Markup, links and footnotes removed. Wording unchanged. Whole sentences, except where opening_parts says a sentence was cut short.",
+  "evidence": {
+    "page": {
+      "tag": "fact",
+      "source": "https://en.wikipedia.org/w/index.php?oldid=1388101502",
+      "date": "2026-12-30",
+      "reason": "The source of every field tagged fact."
+    },
+    "title": {
+      "tag": "fact"
+    },
+    "networks": {
+      "tag": "fact"
+    },
+    "first_release": {
+      "tag": "fact"
+    },
+    "genres": {
+      "tag": "fact"
+    },
+    "format": {
+      "tag": "fact"
+    },
+    "wikipedia_url": {
+      "tag": "fact"
+    },
+    "opening_text": {
+      "tag": "fact"
+    },
+    "opening_parts": {
+      "tag": "calculated",
+      "method": "Recorded by scripts/pool/b while copying the text."
+    },
+    "opening_leaks": {
+      "tag": "calculated",
+      "method": "Word list in scripts/pool/b/parse.py."
+    },
+    "named_by": {
+      "tag": "calculated",
+      "method": "Records in this pool whose lineage names this show."
+    }
+  }
+}

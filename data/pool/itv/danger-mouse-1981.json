@@ -67,6 +67,7 @@
       "target_is_show": true
     }
   ],
+  "inspired_by_unsourced": [],
   "related": [
     {
       "title": "Count Duckula",
@@ -79,12 +80,12 @@
     },
     {
       "title": "Danger Mouse",
-      "wikipedia_url": null,
-      "target_description": null,
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Danger_Mouse_(2015_TV_series)",
+      "target_description": "British-Irish-Canadian animated series",
       "note": "reboot",
       "field": "related",
       "stated": "Danger Mouse (reboot)",
-      "pool_id": null
+      "pool_id": "bbc/danger-mouse-2015"
     }
   ],
   "lineage_categories": [
@@ -203,6 +204,10 @@
     "lineage": {
       "tag": "fact",
       "reason": "Only links the infobox or lead states, or a footnoted 'inspired by' further down; each entry carries the words that state it."
+    },
+    "inspired_by_unsourced": {
+      "tag": "fact",
+      "reason": "The lead says 'inspired by' without a footnote, so it is kept out of lineage."
     },
     "related": {
       "tag": "fact",

@@ -72,8 +72,26 @@
       "sourced": false,
       "pool_id": "_targets/the-story-of-tracy-beaker",
       "target_is_show": true
+    },
+    {
+      "kind": "based_on",
+      "title": "The Story of Tracy Beaker",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/The_Story_of_Tracy_Beaker_(TV_series)",
+      "by": null,
+      "target_type": "novels",
+      "target_description": "British television series",
+      "title_from": null,
+      "stated": "Based upon the novels by Jacqueline Wilson, it is the sequel series to The Story of Tracy Beaker",
+      "sentence": "Based upon the novels by Jacqueline Wilson, it is the sequel series to The Story of Tracy Beaker.",
+      "where": [
+        "lead"
+      ],
+      "sourced": false,
+      "pool_id": "_targets/the-story-of-tracy-beaker",
+      "target_is_show": true
     }
   ],
+  "inspired_by_unsourced": [],
   "related": [
     {
       "title": "The Story of Tracy Beaker",
@@ -207,6 +225,10 @@
     "lineage": {
       "tag": "fact",
       "reason": "Only links the infobox or lead states, or a footnoted 'inspired by' further down; each entry carries the words that state it."
+    },
+    "inspired_by_unsourced": {
+      "tag": "fact",
+      "reason": "The lead says 'inspired by' without a footnote, so it is kept out of lineage."
     },
     "related": {
       "tag": "fact",

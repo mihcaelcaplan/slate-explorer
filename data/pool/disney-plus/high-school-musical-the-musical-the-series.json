@@ -31,7 +31,7 @@
   "premise_text": "At a fictionalized version of East High School in Salt Lake City, Utah, Miss Jenn begins work as the new drama teacher. The school holds significance as it is where the High School Musical films, a series of Disney Channel original movies, were filmed. Miss Jenn was a former background cast member in the film, and the teacher decides to stage a performance of High School Musical: The Musical for her first winter theater production to celebrate the school's affiliation with the original film. The club members cast in High School Musical: The Musical learn to navigate their interpersonal relationships while overcoming the challenges of the rehearsal process.\n\nDuring the second season, the theater students of East High stage a production of Beauty and the Beast for the spring musical. Miss Jenn leads the cast in an attempt to win a prestigious local student theater competition while facing off against their rival school, North High. The third season is set outside of the school year and features the students attending a summer theater camp in California, called Camp Shallow Lake. The campers prepare a stage production of Frozen while a documentary series about the rehearsal process is filmed over the summer. The theater students return to East High in the fourth and final season to stage a production based on the film High School Musical 3: Senior Year. They later learn that a fictionalized film sequel entitled High School Musical 4: The Reunion is being filmed at the school, and that they will become extras in the film.",
   "premise_from": "section: premise",
   "premise_words": 258,
-  "opening_text": "High School Musical: The Musical: The Series is an American mockumentary musical drama television series created for Disney+ by Tim Federle, inspired by the High School Musical film series.\nAt a fictionalized version of East High School in Salt Lake City, Utah, Miss Jenn begins work as the new drama teacher.",
+  "opening_text": "High School Musical: The Musical: The Series is an American mockumentary musical drama television series created for Disney+ by Tim Federle, inspired by the High School Musical film series.\nAt a fictionalized version of East High School in Salt Lake City, Utah, Miss Jenn begins work as the new drama teacher.\nThe school holds significance as it is where the High School Musical films, a series of Disney Channel original movies, were filmed.\nMiss Jenn was a former background cast member in the film, and the teacher decides to stage a performance of High School Musical: The Musical for her first winter theater production to celebrate the school's affiliation with the original film.",
   "opening_parts": [
     {
       "source": "lead",
@@ -42,21 +42,31 @@
       "source": "section: premise",
       "words": 22,
       "cut": false
+    },
+    {
+      "source": "section: premise",
+      "words": 22,
+      "cut": false
+    },
+    {
+      "source": "section: premise",
+      "words": 40,
+      "cut": false
     }
   ],
-  "opening_words": 51,
+  "opening_words": 113,
   "opening_about": true,
   "opening_leaks": [],
   "lineage": [
     {
       "kind": "based_on",
       "title": "High School Musical",
-      "wikipedia_url": null,
+      "wikipedia_url": "https://en.wikipedia.org/wiki/High_School_Musical_(franchise)",
       "by": [
         "Peter Barsocchini"
       ],
       "target_type": null,
-      "target_description": null,
+      "target_description": "Disney franchise",
       "title_from": null,
       "stated": "High School Musical by Peter Barsocchini",
       "sentence": null,
@@ -66,6 +76,14 @@
       "sourced": false,
       "pool_id": null,
       "target_is_show": false
+    }
+  ],
+  "inspired_by_unsourced": [
+    {
+      "title": "High School Musical",
+      "sentence": "High School Musical: The Musical: The Series is an American mockumentary musical drama television series created for Disney+ by Tim Federle, inspired by the High School Musical film series.",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/High_School_Musical_(franchise)",
+      "pool_id": null
     }
   ],
   "related": [],
@@ -183,6 +201,10 @@
     "lineage": {
       "tag": "fact",
       "reason": "Only links the infobox or lead states, or a footnoted 'inspired by' further down; each entry carries the words that state it."
+    },
+    "inspired_by_unsourced": {
+      "tag": "fact",
+      "reason": "The lead says 'inspired by' without a footnote, so it is kept out of lineage."
     },
     "related": {
       "tag": "fact",

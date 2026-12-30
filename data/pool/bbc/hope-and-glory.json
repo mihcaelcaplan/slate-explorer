@@ -45,7 +45,26 @@
   "opening_words": 39,
   "opening_about": true,
   "opening_leaks": [],
-  "lineage": [],
+  "lineage": [
+    {
+      "kind": "inspired_by",
+      "title": "William Atkinson",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/William_Atkinson_(teacher)",
+      "by": null,
+      "target_type": "life of a person",
+      "target_description": "British head teacher (born 1950)",
+      "title_from": null,
+      "stated": "inspired by a real head teacher named William Atkinson",
+      "sentence": "It was created by Lucy Gannon, who had previously created Soldier Soldier, and was inspired by a real head teacher named William Atkinson, who had turned around a secondary school in London which had been placed into special measures.",
+      "where": [
+        "lead"
+      ],
+      "sourced": true,
+      "pool_id": null,
+      "target_is_show": false
+    }
+  ],
+  "inspired_by_unsourced": [],
   "related": [],
   "lineage_categories": [],
   "page": {
@@ -158,6 +177,10 @@
     "lineage": {
       "tag": "fact",
       "reason": "Only links the infobox or lead states, or a footnoted 'inspired by' further down; each entry carries the words that state it."
+    },
+    "inspired_by_unsourced": {
+      "tag": "fact",
+      "reason": "The lead says 'inspired by' without a footnote, so it is kept out of lineage."
     },
     "related": {
       "tag": "fact",

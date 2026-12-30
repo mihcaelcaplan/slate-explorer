@@ -54,10 +54,10 @@
     {
       "kind": "spin_off_of",
       "title": "EastEnders",
-      "wikipedia_url": null,
+      "wikipedia_url": "https://en.wikipedia.org/wiki/EastEnders",
       "by": null,
       "target_type": null,
-      "target_description": null,
+      "target_description": "British television soap opera (1985–present)",
       "title_from": null,
       "stated": "spin-off of the popular BBC soap opera EastEnders",
       "sentence": "Kat & Alfie: Redwater (also called Redwater in Ireland), is a neo-noir spin-off of the popular BBC soap opera EastEnders.",
@@ -65,16 +65,16 @@
         "lead"
       ],
       "sourced": false,
-      "pool_id": null,
-      "target_is_show": false
+      "pool_id": "bbc/eastenders",
+      "target_is_show": true
     },
     {
       "kind": "based_on",
       "title": "EastEnders",
-      "wikipedia_url": null,
+      "wikipedia_url": "https://en.wikipedia.org/wiki/EastEnders",
       "by": null,
       "target_type": "characters",
-      "target_description": null,
+      "target_description": "British television soap opera (1985–present)",
       "title_from": null,
       "stated": "based on the characters Kat Moon, played by Jessie Wallace, and Alfie Moon, played by Shane Richie, from the soap opera EastEnders",
       "sentence": "It was created by Dominic Treadwell-Collins as a six-part series based on the characters Kat Moon, played by Jessie Wallace, and Alfie Moon, played by Shane Richie, from the soap opera EastEnders.",
@@ -82,19 +82,20 @@
         "lead"
       ],
       "sourced": false,
-      "pool_id": null,
-      "target_is_show": false
+      "pool_id": "bbc/eastenders",
+      "target_is_show": true
     }
   ],
+  "inspired_by_unsourced": [],
   "related": [
     {
       "title": "EastEnders",
-      "wikipedia_url": null,
-      "target_description": null,
+      "wikipedia_url": "https://en.wikipedia.org/wiki/EastEnders",
+      "target_description": "British television soap opera (1985–present)",
       "note": null,
       "field": "related",
       "stated": "EastEnders",
-      "pool_id": null
+      "pool_id": "bbc/eastenders"
     }
   ],
   "lineage_categories": [
@@ -211,6 +212,10 @@
     "lineage": {
       "tag": "fact",
       "reason": "Only links the infobox or lead states, or a footnoted 'inspired by' further down; each entry carries the words that state it."
+    },
+    "inspired_by_unsourced": {
+      "tag": "fact",
+      "reason": "The lead says 'inspired by' without a footnote, so it is kept out of lineage."
     },
     "related": {
       "tag": "fact",

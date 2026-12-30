@@ -29,11 +29,11 @@
   "premise_text": "A woman is found in a shallow grave in a cemetery. The postmortem reveals that she has been stabbed 21 times, self inflicted. Asked by the police for his advice on the crime, Joe O'Loughlin a clinical psychologist, reveals that the woman was a former patient and following a series of apparent coincidences and circumstantial evidence he becomes suspected of the murder.",
   "premise_from": "section: synopsis",
   "premise_words": 62,
-  "opening_text": "The Suspect is a British police procedural television series in\nA woman is found in a shallow grave in a cemetery.\nThe postmortem reveals that she has been stabbed 21 times, self inflicted.\nAsked by the police for his advice on the crime, Joe O'Loughlin a clinical psychologist, reveals that the woman was a former patient and following a series of apparent coincidences and circumstantial evidence he becomes suspected of the murder.",
+  "opening_text": "The Suspect is a British police procedural television series\nA woman is found in a shallow grave in a cemetery.\nThe postmortem reveals that she has been stabbed 21 times, self inflicted.\nAsked by the police for his advice on the crime, Joe O'Loughlin a clinical psychologist, reveals that the woman was a former patient and following a series of apparent coincidences and circumstantial evidence he becomes suspected of the murder.",
   "opening_parts": [
     {
       "source": "lead",
-      "words": 10,
+      "words": 9,
       "cut": true
     },
     {
@@ -52,13 +52,13 @@
       "cut": false
     }
   ],
-  "opening_words": 72,
+  "opening_words": 71,
   "opening_about": true,
   "opening_leaks": [],
   "lineage": [
     {
       "kind": "based_on",
-      "title": "Michael Robotham",
+      "title": null,
       "wikipedia_url": null,
       "by": null,
       "target_type": null,
@@ -74,6 +74,7 @@
       "target_is_show": false
     }
   ],
+  "inspired_by_unsourced": [],
   "related": [],
   "lineage_categories": [],
   "page": {
@@ -186,6 +187,10 @@
     "lineage": {
       "tag": "fact",
       "reason": "Only links the infobox or lead states, or a footnoted 'inspired by' further down; each entry carries the words that state it."
+    },
+    "inspired_by_unsourced": {
+      "tag": "fact",
+      "reason": "The lead says 'inspired by' without a footnote, so it is kept out of lineage."
     },
     "related": {
       "tag": "fact",

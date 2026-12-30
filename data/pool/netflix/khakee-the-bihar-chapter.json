@@ -31,11 +31,16 @@
   "premise_text": "This series is based in Sheikhpura district, Nalanda district and Patna district. Chandan Mahato, who was actually Pintu Mahato in real life, is a member of Ashok Mahto gang, which has been active in Nalanda and Sheikhpura for many years. The story is about how Sheikhpura SP Amit Lodha brings the Ashok Mahto gang to justice, while navigating his personal issues.",
   "premise_from": "section: plot",
   "premise_words": 61,
-  "opening_text": "Khakee: The Bihar Chapter is an Indian action thriller television series created by Neeraj Pandey and written by Umashankar Singh.\nChandan Mahato, who was actually Pintu Mahato in real life, is a member of Ashok Mahto gang, which has been active in Nalanda and Sheikhpura for many years.\nThe story is about how Sheikhpura SP Amit Lodha brings the Ashok Mahto gang to justice, while navigating his personal issues.",
+  "opening_text": "Khakee: The Bihar Chapter is an Indian action thriller television series created by Neeraj Pandey and written by Umashankar Singh.\nThis series is based in Sheikhpura district, Nalanda district and Patna district.\nChandan Mahato, who was actually Pintu Mahato in real life, is a member of Ashok Mahto gang, which has been active in Nalanda and Sheikhpura for many years.\nThe story is about how Sheikhpura SP Amit Lodha brings the Ashok Mahto gang to justice, while navigating his personal issues.",
   "opening_parts": [
     {
       "source": "lead",
       "words": 20,
+      "cut": false
+    },
+    {
+      "source": "section: plot",
+      "words": 12,
       "cut": false
     },
     {
@@ -49,10 +54,11 @@
       "cut": false
     }
   ],
-  "opening_words": 69,
+  "opening_words": 81,
   "opening_about": true,
   "opening_leaks": [],
   "lineage": [],
+  "inspired_by_unsourced": [],
   "related": [
     {
       "title": "Khakee: The Bengal Chapter",
@@ -179,6 +185,10 @@
     "lineage": {
       "tag": "fact",
       "reason": "Only links the infobox or lead states, or a footnoted 'inspired by' further down; each entry carries the words that state it."
+    },
+    "inspired_by_unsourced": {
+      "tag": "fact",
+      "reason": "The lead says 'inspired by' without a footnote, so it is kept out of lineage."
     },
     "related": {
       "tag": "fact",

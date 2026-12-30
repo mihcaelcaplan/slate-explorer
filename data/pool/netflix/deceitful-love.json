@@ -44,19 +44,21 @@
       "title": "Gold Digger",
       "wikipedia_url": "https://en.wikipedia.org/wiki/Gold_Digger_(TV_series)",
       "by": null,
-      "target_type": null,
+      "target_type": "miniseries",
       "target_description": "2019 British TV miniseries",
       "title_from": null,
       "stated": "Gold Digger",
-      "sentence": null,
+      "sentence": "Deceitful Love is a 2024 Italian romantic drama television miniseries directed by Pappi Corsicato, based on the British miniseries Gold Digger.",
       "where": [
-        "infobox"
+        "infobox",
+        "lead"
       ],
       "sourced": false,
       "pool_id": "bbc/gold-digger",
       "target_is_show": true
     }
   ],
+  "inspired_by_unsourced": [],
   "related": [],
   "lineage_categories": [
     "Italian television series based on British television series"
@@ -173,6 +175,10 @@
     "lineage": {
       "tag": "fact",
       "reason": "Only links the infobox or lead states, or a footnoted 'inspired by' further down; each entry carries the words that state it."
+    },
+    "inspired_by_unsourced": {
+      "tag": "fact",
+      "reason": "The lead says 'inspired by' without a footnote, so it is kept out of lineage."
     },
     "related": {
       "tag": "fact",

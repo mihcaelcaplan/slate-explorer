@@ -33,12 +33,12 @@
   "premise_text": "At the Incirlik Air Base in Turkey, a lieutenant called Hatice reports unusual solar waves. Then, we are introduced to Arman, a freespirited scuba diver and a submarine engineer. Arman reluctantly embarks on a submarine research trip near Incirlik. They become aware of a global catastrophe: the Sun has become lethal to humans without thick shielding such as deep water. They arrive at Kos where a military submarine, the Yakamoz S-245, has surfaced, and the two crews join forces. They search for survivors but none are found and some of the crew die. Before dawn breaks the surviving crew return to the submarine where tensions come to a head. Following an explosion the submarine is damaged and two, including Arman, go outside to fix it. The Yakamoz crew then discover an intruder: it is Hatice, who has stowed away to hide from the Sun. After further events they decide to head for a seed vault in Norway, tying the program into its sister series Into the Night.",
   "premise_from": "section: plot summary",
   "premise_words": 167,
-  "opening_text": "Yakamoz S-245 is a Turkish apocalyptic science fiction drama thriller television series created by Jason George, inspired\nAt the Incirlik Air Base in Turkey, a lieutenant called Hatice reports unusual solar waves.\nThen, we are introduced to Arman, a freespirited scuba diver and a submarine engineer.\nArman reluctantly embarks on a submarine research trip near Incirlik.",
+  "opening_text": "Yakamoz S-245 is a Turkish apocalyptic science fiction drama thriller television series created by Jason George, inspired by the 2015 Polish science fiction novel The Old Axolotl by Jacek Dukaj.\nAt the Incirlik Air Base in Turkey, a lieutenant called Hatice reports unusual solar waves.\nThen, we are introduced to Arman, a freespirited scuba diver and a submarine engineer.\nArman reluctantly embarks on a submarine research trip near Incirlik.",
   "opening_parts": [
     {
       "source": "lead",
-      "words": 17,
-      "cut": true
+      "words": 30,
+      "cut": false
     },
     {
       "source": "section: plot summary",
@@ -56,19 +56,19 @@
       "cut": false
     }
   ],
-  "opening_words": 56,
+  "opening_words": 69,
   "opening_about": true,
   "opening_leaks": [],
   "lineage": [
     {
       "kind": "based_on",
       "title": "The Old Axolotl",
-      "wikipedia_url": null,
+      "wikipedia_url": "https://en.wikipedia.org/wiki/The_Old_Axolotl",
       "by": [
         "Jacek Dukaj"
       ],
       "target_type": null,
-      "target_description": null,
+      "target_description": "2015 novel by Jacek Dukaj",
       "title_from": null,
       "stated": "The Old Axolotl by Jacek Dukaj",
       "sentence": null,
@@ -82,10 +82,10 @@
     {
       "kind": "inspired_by",
       "title": "The Old Axolotl",
-      "wikipedia_url": null,
+      "wikipedia_url": "https://en.wikipedia.org/wiki/The_Old_Axolotl",
       "by": null,
       "target_type": "novel",
-      "target_description": null,
+      "target_description": "2015 novel by Jacek Dukaj",
       "title_from": null,
       "stated": "inspired by the 2015 Polish science fiction novel The Old Axolotl",
       "sentence": "Yakamoz S-245 is a Turkish apocalyptic science fiction drama thriller television series created by Jason George, inspired by the 2015 Polish science fiction novel The Old Axolotl by Jacek Dukaj.",
@@ -114,6 +114,7 @@
       "target_is_show": true
     }
   ],
+  "inspired_by_unsourced": [],
   "related": [
     {
       "title": "Into the Night",
@@ -240,6 +241,10 @@
       "tag": "fact",
       "reason": "Only links the infobox or lead states, or a footnoted 'inspired by' further down; each entry carries the words that state it."
     },
+    "inspired_by_unsourced": {
+      "tag": "fact",
+      "reason": "The lead says 'inspired by' without a footnote, so it is kept out of lineage."
+    },
     "related": {
       "tag": "fact",
       "reason": "Infobox 'related' and 'followed by': Wikipedia gives no direction, so these are not parents."
@@ -254,6 +259,7 @@
     }
   },
   "parent_named_in": [
+    "opening_text",
     "premise_text"
   ]
 }

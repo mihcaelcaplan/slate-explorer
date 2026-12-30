@@ -29,7 +29,7 @@
   "premise_text": "The series centres on the character of Thomas Cromwell, a lawyer who has risen from humble beginnings. The action in Series 1 opens at a point in Cromwell's career where his master, Cardinal Thomas Wolsey, is about to fall from power because of his failure to secure a marriage annulment for King Henry VIII of England. It proceeds through Cromwell's own rise to political power, and ends with the execution of Anne Boleyn. Series 2 picks up after Anne's execution, following Cromwell's continued rise and Henry's marriage to his third and fourth queens, Jane Seymour and Anne of Cleves, the latter of which will ultimately lead to Cromwell's fall from power and execution.",
   "premise_from": "section: plot",
   "premise_words": 113,
-  "opening_text": "Wolf Hall is a British television series adaptation of the book trilogy of the same name by Hilary Mantel, a fictionalised biography documenting the life of Thomas Cromwell.\nThe series centres on the character of Thomas Cromwell, a lawyer who has risen from humble beginnings.",
+  "opening_text": "Wolf Hall is a British television series adaptation of the book trilogy of the same name by Hilary Mantel, a fictionalised biography documenting the life of Thomas Cromwell.\nThe series centres on the character of Thomas Cromwell, a lawyer who has risen from humble beginnings.\nThe action in Series 1 opens at a point in Cromwell's career where his master, Cardinal Thomas Wolsey, is about to fall from power because of his failure to secure a marriage annulment for King Henry VIII of England.\nIt proceeds through Cromwell's own rise to political power, and ends with the execution of Anne Boleyn.",
   "opening_parts": [
     {
       "source": "lead",
@@ -40,18 +40,32 @@
       "source": "section: plot",
       "words": 17,
       "cut": false
+    },
+    {
+      "source": "section: plot",
+      "words": 39,
+      "cut": false
+    },
+    {
+      "source": "section: plot",
+      "words": 17,
+      "cut": false
     }
   ],
-  "opening_words": 45,
+  "opening_words": 101,
   "opening_about": true,
-  "opening_leaks": [],
+  "opening_leaks": [
+    "series 1"
+  ],
   "lineage": [
     {
       "kind": "based_on",
       "title": "Wolf Hall",
       "wikipedia_url": "https://en.wikipedia.org/wiki/Wolf_Hall",
-      "by": null,
-      "target_type": "book",
+      "by": [
+        "Hilary Mantel"
+      ],
+      "target_type": "novels",
       "target_description": "2009 historical novel by Hilary Mantel",
       "title_from": null,
       "stated": "Wolf Hall and Bring Up the Bodies",
@@ -81,8 +95,26 @@
       "sourced": true,
       "pool_id": null,
       "target_is_show": false
+    },
+    {
+      "kind": "based_on",
+      "title": "The Mirror & the Light",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/The_Mirror_&_the_Light",
+      "by": null,
+      "target_type": null,
+      "target_description": "Book by Hilary Mantel",
+      "title_from": null,
+      "stated": "adapted from The Mirror & the Light",
+      "sentence": "The second series, adapted from The Mirror & the Light, the final novel in the trilogy, featured Mark Rylance, director Peter Kosminsky, and writer Peter Straughan returning; it was filmed between November 2023 and April 2024 and was first broadcast on 10 November 2024.",
+      "where": [
+        "lead"
+      ],
+      "sourced": true,
+      "pool_id": null,
+      "target_is_show": false
     }
   ],
+  "inspired_by_unsourced": [],
   "related": [],
   "lineage_categories": [
     "Works based on Wolf Hall"
@@ -197,6 +229,10 @@
     "lineage": {
       "tag": "fact",
       "reason": "Only links the infobox or lead states, or a footnoted 'inspired by' further down; each entry carries the words that state it."
+    },
+    "inspired_by_unsourced": {
+      "tag": "fact",
+      "reason": "The lead says 'inspired by' without a footnote, so it is kept out of lineage."
     },
     "related": {
       "tag": "fact",

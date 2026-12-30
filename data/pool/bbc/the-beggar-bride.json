@@ -53,13 +53,11 @@
       "kind": "based_on",
       "title": "The Beggar Bride",
       "wikipedia_url": null,
-      "by": [
-        "Gillian White"
-      ],
-      "target_type": "novel",
+      "by": null,
+      "target_type": null,
       "target_description": null,
       "title_from": "the page says 'of the same name'",
-      "stated": "adapted from the Gillian White",
+      "stated": "adapted from the Gillian White novel of the same name",
       "sentence": "The Beggar Bride is a 1997 British two-part television programme adapted from the Gillian White novel of the same name.",
       "where": [
         "lead"
@@ -69,6 +67,7 @@
       "target_is_show": false
     }
   ],
+  "inspired_by_unsourced": [],
   "related": [],
   "lineage_categories": [],
   "page": {
@@ -181,6 +180,10 @@
     "lineage": {
       "tag": "fact",
       "reason": "Only links the infobox or lead states, or a footnoted 'inspired by' further down; each entry carries the words that state it."
+    },
+    "inspired_by_unsourced": {
+      "tag": "fact",
+      "reason": "The lead says 'inspired by' without a footnote, so it is kept out of lineage."
     },
     "related": {
       "tag": "fact",

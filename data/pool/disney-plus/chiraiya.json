@@ -54,10 +54,10 @@
     {
       "kind": "based_on",
       "title": "Sampurna",
-      "wikipedia_url": null,
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Sampurna_(TV_series)",
       "by": null,
       "target_type": "web series",
-      "target_description": null,
+      "target_description": "Indian Bengali social drama series",
       "title_from": null,
       "stated": "Sampurna",
       "sentence": "It is an adaptation of the Bengali web series Sampurna.",
@@ -66,10 +66,11 @@
         "lead"
       ],
       "sourced": false,
-      "pool_id": null,
-      "target_is_show": false
+      "pool_id": "_targets/sampurna",
+      "target_is_show": true
     }
   ],
+  "inspired_by_unsourced": [],
   "related": [],
   "lineage_categories": [
     "Remakes of Indian television series"
@@ -184,6 +185,10 @@
     "lineage": {
       "tag": "fact",
       "reason": "Only links the infobox or lead states, or a footnoted 'inspired by' further down; each entry carries the words that state it."
+    },
+    "inspired_by_unsourced": {
+      "tag": "fact",
+      "reason": "The lead says 'inspired by' without a footnote, so it is kept out of lineage."
     },
     "related": {
       "tag": "fact",

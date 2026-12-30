@@ -40,25 +40,8 @@
   "opening_words": 14,
   "opening_about": false,
   "opening_leaks": [],
-  "lineage": [
-    {
-      "kind": "based_on",
-      "title": "Over My Dead Body",
-      "wikipedia_url": "https://en.wikipedia.org/wiki/Over_My_Dead_Body_(podcast)",
-      "by": null,
-      "target_type": "podcast",
-      "target_description": "True crime podcast",
-      "title_from": null,
-      "stated": "based on the second season of Wondery's Over My Dead Body",
-      "sentence": "The series is based on the second season of Wondery's Over My Dead Body podcast, entitled Joe Exotic: Tiger King (before being retitled to Joe vs. Carole), which follows the criminal case of Joe Exotic, a zookeeper who has been convicted of murder-for-hire.",
-      "where": [
-        "lead"
-      ],
-      "sourced": true,
-      "pool_id": null,
-      "target_is_show": false
-    }
-  ],
+  "lineage": [],
+  "inspired_by_unsourced": [],
   "related": [],
   "lineage_categories": [
     "American television spinoffs",
@@ -176,6 +159,10 @@
     "lineage": {
       "tag": "fact",
       "reason": "Only links the infobox or lead states, or a footnoted 'inspired by' further down; each entry carries the words that state it."
+    },
+    "inspired_by_unsourced": {
+      "tag": "fact",
+      "reason": "The lead says 'inspired by' without a footnote, so it is kept out of lineage."
     },
     "related": {
       "tag": "fact",

@@ -46,7 +46,26 @@
   "opening_words": 53,
   "opening_about": true,
   "opening_leaks": [],
-  "lineage": [],
+  "lineage": [
+    {
+      "kind": "spin_off_of",
+      "title": "The Mrs Merton Show",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/The_Mrs_Merton_Show",
+      "by": null,
+      "target_type": "series",
+      "target_description": "British television chat show",
+      "title_from": null,
+      "stated": "spin-off from The Mrs Merton Show",
+      "sentence": "A spin-off from The Mrs Merton Show, the series is set in Heaton Norris, Stockport, and follows Mrs Merton and Malcolm’s tightly controlled daily routine, punctuated by visits from Capstick and Mrs Merton’s one-sided bedside conversations with her largely unseen, bedbound husband.",
+      "where": [
+        "lead"
+      ],
+      "sourced": false,
+      "pool_id": "_targets/the-mrs-merton-show",
+      "target_is_show": true
+    }
+  ],
+  "inspired_by_unsourced": [],
   "related": [
     {
       "title": "The Mrs Merton Show",
@@ -187,6 +206,10 @@
     "lineage": {
       "tag": "fact",
       "reason": "Only links the infobox or lead states, or a footnoted 'inspired by' further down; each entry carries the words that state it."
+    },
+    "inspired_by_unsourced": {
+      "tag": "fact",
+      "reason": "The lead says 'inspired by' without a footnote, so it is kept out of lineage."
     },
     "related": {
       "tag": "fact",

@@ -30,11 +30,11 @@
   "premise_text": "The series takes place between the events of the films Sonic the Hedgehog 2 (2022) and Sonic the Hedgehog 3 (2024), and follows Knuckles the Echidna as he trains deputy sheriff Wade Whipple in the ways of the Echidna warrior.",
   "premise_from": "lead",
   "premise_words": 40,
-  "opening_text": "is an American television miniseries created by John Whittington and Toby Ascher for the\nThe series takes place between the events of the films Sonic the Hedgehog 2 (2022) and Sonic the Hedgehog 3 (2024), and follows Knuckles the Echidna as he trains deputy sheriff Wade Whipple in the ways of the Echidna warrior.",
+  "opening_text": "is an American television miniseries created by John Whittington and Toby Ascher\nThe series takes place between the events of the films Sonic the Hedgehog 2 (2022) and Sonic the Hedgehog 3 (2024), and follows Knuckles the Echidna as he trains deputy sheriff Wade Whipple in the ways of the Echidna warrior.",
   "opening_parts": [
     {
       "source": "lead",
-      "words": 14,
+      "words": 12,
       "cut": true
     },
     {
@@ -43,7 +43,7 @@
       "cut": false
     }
   ],
-  "opening_words": 54,
+  "opening_words": 52,
   "opening_about": true,
   "opening_leaks": [],
   "lineage": [
@@ -85,6 +85,7 @@
       "target_is_show": false
     }
   ],
+  "inspired_by_unsourced": [],
   "related": [
     {
       "title": "Sonic the Hedgehog",
@@ -215,6 +216,10 @@
     "lineage": {
       "tag": "fact",
       "reason": "Only links the infobox or lead states, or a footnoted 'inspired by' further down; each entry carries the words that state it."
+    },
+    "inspired_by_unsourced": {
+      "tag": "fact",
+      "reason": "The lead says 'inspired by' without a footnote, so it is kept out of lineage."
     },
     "related": {
       "tag": "fact",

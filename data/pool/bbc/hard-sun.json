@@ -1,0 +1,213 @@
+{
+  "id": "hard-sun",
+  "title": "Hard Sun",
+  "network": "bbc",
+  "networks": [
+    "BBC One (UK)",
+    "Hulu (US)"
+  ],
+  "elsewhere_first": false,
+  "first_release": "2018-01-06",
+  "last_release": "2018-02-10",
+  "running": false,
+  "seasons": 1,
+  "episodes": 6,
+  "genres": [
+    "Drama",
+    "Crime drama",
+    "Science fiction"
+  ],
+  "format": "British six-part pre-apocalyptic crime drama television series",
+  "short_description": "2018 British crime drama TV series",
+  "country": [
+    "United Kingdom",
+    "United States"
+  ],
+  "language": [
+    "English"
+  ],
+  "childrens": false,
+  "animated": false,
+  "non_english": false,
+  "wikipedia_url": "https://en.wikipedia.org/wiki/Hard_Sun",
+  "premise_text": "Hard Sun is a pre-apocalyptic crime drama set in contemporary London. The protagonists are two mismatched police officers, Charlie Hicks and Elaine Renko, who stumble upon proof that a mysterious cosmic event will destroy the earth in five years, a fact the government is trying to keep secret to avoid complete anarchy. The duo is pursued by MI5 operatives who are trying to silence them for good.",
+  "premise_from": "section: premise",
+  "premise_words": 67,
+  "opening_text": "Hard Sun is a British six-part pre-apocalyptic crime drama television series, created and written by Neil Cross, starring Agyness Deyn and Jim Sturgess as the principal characters, DI Elaine Renko and DCI Charlie Hicks.\nHard Sun is a pre-apocalyptic crime drama set in contemporary London.\nThe protagonists are two mismatched police officers, Charlie Hicks and Elaine Renko, who stumble upon proof that a mysterious cosmic event will destroy the earth in five years, a fact the government is trying to keep secret to avoid complete anarchy.\nThe duo is pursued by MI5 operatives who are trying to silence them for good.",
+  "opening_parts": [
+    {
+      "source": "lead",
+      "words": 34,
+      "cut": false
+    },
+    {
+      "source": "section: premise",
+      "words": 11,
+      "cut": false
+    },
+    {
+      "source": "section: premise",
+      "words": 41,
+      "cut": false
+    },
+    {
+      "source": "section: premise",
+      "words": 15,
+      "cut": false
+    }
+  ],
+  "opening_words": 101,
+  "opening_about": true,
+  "opening_leaks": [],
+  "lineage": [
+    {
+      "kind": "inspired_by",
+      "title": "David Bowie",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/David_Bowie",
+      "by": null,
+      "target_type": "life of a person",
+      "target_description": "English musician and actor (1947–2016)",
+      "title_from": null,
+      "stated": "inspired by the David Bowie",
+      "sentence": "The show was inspired by the David Bowie song \"Five Years\".",
+      "where": [
+        "lead"
+      ],
+      "sourced": true,
+      "pool_id": null,
+      "target_is_show": false
+    }
+  ],
+  "inspired_by_unsourced": [],
+  "related": [],
+  "lineage_categories": [],
+  "page": {
+    "title": "Hard Sun",
+    "url": "https://en.wikipedia.org/w/index.php?oldid=1387285910",
+    "revid": 1387285910,
+    "revised": "2026-11-23T08:08:16Z",
+    "fetched": "2026-12-30",
+    "dump": "2026-12-01"
+  },
+  "licence": "CC BY-SA 4.0, by the contributors to the Wikipedia page listed",
+  "changes": "Markup, links and footnotes removed. Wording unchanged. Whole sentences, except where opening_parts says a sentence was cut short.",
+  "evidence": {
+    "page": {
+      "tag": "fact",
+      "source": "https://en.wikipedia.org/w/index.php?oldid=1387285910",
+      "date": "2026-12-30",
+      "reason": "The source of every field tagged fact, unless it names another."
+    },
+    "title": {
+      "tag": "fact"
+    },
+    "wikipedia_url": {
+      "tag": "fact"
+    },
+    "networks": {
+      "tag": "fact"
+    },
+    "network": {
+      "tag": "fact"
+    },
+    "seasons": {
+      "tag": "fact"
+    },
+    "episodes": {
+      "tag": "fact"
+    },
+    "genres": {
+      "tag": "fact"
+    },
+    "running": {
+      "tag": "fact"
+    },
+    "country": {
+      "tag": "fact"
+    },
+    "language": {
+      "tag": "fact"
+    },
+    "short_description": {
+      "tag": "fact"
+    },
+    "first_release": {
+      "tag": "fact"
+    },
+    "last_release": {
+      "tag": "fact"
+    },
+    "format": {
+      "tag": "fact",
+      "reason": "The words after 'is a' or 'was a' in the first sentence of the lead."
+    },
+    "childrens": {
+      "tag": "calculated",
+      "method": "A word in the page's own Wikipedia categories, genres, format or channel."
+    },
+    "animated": {
+      "tag": "calculated",
+      "method": "A word in the page's own Wikipedia categories, genres, format or channel."
+    },
+    "elsewhere_first": {
+      "tag": "calculated",
+      "method": "True when the infobox lists a network outside this pool before ours: a co-production, or a show that moved here."
+    },
+    "non_english": {
+      "tag": "calculated",
+      "method": "True when the infobox names languages and English is not one of them."
+    },
+    "premise_text": {
+      "tag": "fact"
+    },
+    "opening_text": {
+      "tag": "fact",
+      "reason": "Copied from the page; which sentences, and where the first is cut, is decided by the word rules in scripts/pool/b/parse.py."
+    },
+    "premise_from": {
+      "tag": "calculated",
+      "method": "Recorded by scripts/pool/b while copying the text."
+    },
+    "premise_words": {
+      "tag": "calculated",
+      "method": "Recorded by scripts/pool/b while copying the text."
+    },
+    "opening_parts": {
+      "tag": "calculated",
+      "method": "Recorded by scripts/pool/b while copying the text."
+    },
+    "opening_words": {
+      "tag": "calculated",
+      "method": "Recorded by scripts/pool/b while copying the text."
+    },
+    "opening_about": {
+      "tag": "calculated",
+      "method": "Recorded by scripts/pool/b while copying the text."
+    },
+    "opening_leaks": {
+      "tag": "calculated",
+      "method": "Recorded by scripts/pool/b while copying the text."
+    },
+    "lineage": {
+      "tag": "fact",
+      "reason": "Only links the infobox or lead states, or a footnoted 'inspired by' further down; each entry carries the words that state it."
+    },
+    "inspired_by_unsourced": {
+      "tag": "fact",
+      "reason": "The lead says 'inspired by' without a footnote, so it is kept out of lineage."
+    },
+    "related": {
+      "tag": "fact",
+      "reason": "Infobox 'related' and 'followed by': Wikipedia gives no direction, so these are not parents."
+    },
+    "lineage_categories": {
+      "tag": "fact",
+      "reason": "The page's own categories about where the show came from."
+    },
+    "parent_named_in": {
+      "tag": "calculated",
+      "method": "A title from lineage appears in that text. Mask it before testing a parent finder."
+    }
+  },
+  "parent_named_in": []
+}

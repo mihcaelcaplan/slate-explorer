@@ -44,7 +44,26 @@
   "opening_words": 11,
   "opening_about": false,
   "opening_leaks": [],
-  "lineage": [],
+  "lineage": [
+    {
+      "kind": "spin_off_of",
+      "title": "The Bletchley Circle",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/The_Bletchley_Circle",
+      "by": null,
+      "target_type": "miniseries",
+      "target_description": "British TV mystery drama series by Guy Burt (2012-2014)",
+      "title_from": null,
+      "stated": "spin-off of the miniseries The Bletchley Circle",
+      "sentence": "A spin-off of the miniseries The Bletchley Circle, the new series follows Millie (Rachael Stirling) and Jean (Julie Graham) as they travel to San Francisco and continue to use their code-breaking skills to solve murders.",
+      "where": [
+        "lead"
+      ],
+      "sourced": true,
+      "pool_id": "itv/the-bletchley-circle",
+      "target_is_show": true
+    }
+  ],
+  "inspired_by_unsourced": [],
   "related": [
     {
       "title": "The Bletchley Circle",
@@ -169,6 +188,10 @@
       "tag": "fact",
       "reason": "Only links the infobox or lead states, or a footnoted 'inspired by' further down; each entry carries the words that state it."
     },
+    "inspired_by_unsourced": {
+      "tag": "fact",
+      "reason": "The lead says 'inspired by' without a footnote, so it is kept out of lineage."
+    },
     "related": {
       "tag": "fact",
       "reason": "Infobox 'related' and 'followed by': Wikipedia gives no direction, so these are not parents."
@@ -182,5 +205,7 @@
       "method": "A title from lineage appears in that text. Mask it before testing a parent finder."
     }
   },
-  "parent_named_in": []
+  "parent_named_in": [
+    "opening_text"
+  ]
 }

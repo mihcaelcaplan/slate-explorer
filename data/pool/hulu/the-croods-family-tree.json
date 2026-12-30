@@ -29,16 +29,21 @@
   "premise_text": "After the events of the sequel, the Croods and Bettermans must learn to get along in the Betterman treehouse.",
   "premise_from": "section: premise",
   "premise_words": 19,
-  "opening_text": "The Croods: Family Tree is an American animated television series that is produced by DreamWorks Animation under DreamWorks Animation Television.",
+  "opening_text": "The Croods: Family Tree is an American animated television series that is produced by DreamWorks Animation under DreamWorks Animation Television.\nAfter the events of the sequel, the Croods and Bettermans must learn to get along in the Betterman treehouse.",
   "opening_parts": [
     {
       "source": "lead",
       "words": 20,
       "cut": false
+    },
+    {
+      "source": "section: premise",
+      "words": 19,
+      "cut": false
     }
   ],
-  "opening_words": 20,
-  "opening_about": false,
+  "opening_words": 39,
+  "opening_about": true,
   "opening_leaks": [],
   "lineage": [
     {
@@ -59,6 +64,7 @@
       "target_is_show": false
     }
   ],
+  "inspired_by_unsourced": [],
   "related": [
     {
       "title": "The Croods: A New Age",
@@ -71,12 +77,12 @@
     },
     {
       "title": "Dawn of the Croods",
-      "wikipedia_url": null,
-      "target_description": null,
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Dawn_of_the_Croods",
+      "target_description": "American animated TV series (2015–2017)",
       "note": null,
       "field": "related",
       "stated": "Dawn of the Croods",
-      "pool_id": null
+      "pool_id": "netflix/dawn-of-the-croods"
     }
   ],
   "lineage_categories": [
@@ -194,6 +200,10 @@
     "lineage": {
       "tag": "fact",
       "reason": "Only links the infobox or lead states, or a footnoted 'inspired by' further down; each entry carries the words that state it."
+    },
+    "inspired_by_unsourced": {
+      "tag": "fact",
+      "reason": "The lead says 'inspired by' without a footnote, so it is kept out of lineage."
     },
     "related": {
       "tag": "fact",

@@ -30,18 +30,24 @@
   "premise_text": "Detective Inspector Rebecca Flint (Tamzin Outhwaite), Detective Sergeant Ben Holt (Mark Bonnar) and Detective Constable Callum Gada (Chiké Okonkwo) investigate images being broadcast to an eminent astrophysicist Dr Christian King's (Emun Elliott) laboratory, which appear to show catastrophic events in the future.",
   "premise_from": "section: synopsis",
   "premise_words": 42,
-  "opening_text": "Paradox is a 2009 British science fiction police drama, starring Tamzin Outhwaite as Detective Inspector Rebecca Flint.",
+  "opening_text": "Paradox is a 2009 British science fiction police drama, starring Tamzin Outhwaite as Detective Inspector Rebecca Flint.\nDetective Inspector Rebecca Flint (Tamzin Outhwaite), Detective Sergeant Ben Holt (Mark Bonnar) and Detective Constable Callum Gada (Chiké Okonkwo) investigate images being broadcast to an eminent astrophysicist Dr Christian King's (Emun Elliott) laboratory, which appear to show catastrophic events in the future.",
   "opening_parts": [
     {
       "source": "lead",
       "words": 17,
       "cut": false
+    },
+    {
+      "source": "section: synopsis",
+      "words": 42,
+      "cut": false
     }
   ],
-  "opening_words": 17,
-  "opening_about": false,
+  "opening_words": 59,
+  "opening_about": true,
   "opening_leaks": [],
   "lineage": [],
+  "inspired_by_unsourced": [],
   "related": [],
   "lineage_categories": [],
   "page": {
@@ -154,6 +160,10 @@
     "lineage": {
       "tag": "fact",
       "reason": "Only links the infobox or lead states, or a footnoted 'inspired by' further down; each entry carries the words that state it."
+    },
+    "inspired_by_unsourced": {
+      "tag": "fact",
+      "reason": "The lead says 'inspired by' without a footnote, so it is kept out of lineage."
     },
     "related": {
       "tag": "fact",

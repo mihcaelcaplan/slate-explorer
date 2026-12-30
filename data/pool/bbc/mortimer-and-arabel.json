@@ -69,11 +69,13 @@
       "kind": "based_on",
       "title": "Mortimer and Arabel",
       "wikipedia_url": null,
-      "by": null,
-      "target_type": "book series",
+      "by": [
+        "Joan Aiken"
+      ],
+      "target_type": null,
       "target_description": null,
       "title_from": "the page says 'of the same name'",
-      "stated": "based on the book series of the same name by Joan Aiken",
+      "stated": "based on the book series of the same name",
       "sentence": "Mortimer and Arabel is a BBC puppet comedy-drama series based on the book series of the same name by Joan Aiken that was aired on BBC One as part of the Children's BBC strand (as it was known before 4 October 1997) from 15 November 1993 to 21 December 1994.",
       "where": [
         "lead"
@@ -83,6 +85,7 @@
       "target_is_show": false
     }
   ],
+  "inspired_by_unsourced": [],
   "related": [],
   "lineage_categories": [
     "Television shows based on British novels"
@@ -197,6 +200,10 @@
     "lineage": {
       "tag": "fact",
       "reason": "Only links the infobox or lead states, or a footnoted 'inspired by' further down; each entry carries the words that state it."
+    },
+    "inspired_by_unsourced": {
+      "tag": "fact",
+      "reason": "The lead says 'inspired by' without a footnote, so it is kept out of lineage."
     },
     "related": {
       "tag": "fact",

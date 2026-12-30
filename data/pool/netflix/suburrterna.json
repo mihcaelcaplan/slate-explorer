@@ -31,12 +31,12 @@
   "premise_text": "Spadino returns to Rome amid chaos and turmoil to retake control of the city.",
   "premise_from": "section: premise",
   "premise_words": 14,
-  "opening_text": "Suburræterna is an Italian television series based\nSpadino returns to Rome amid chaos and turmoil to retake control of the city.",
+  "opening_text": "Suburræterna is an Italian television series based on the 2015 neo-noir film Suburra and following the events of the 2017 crime drama series Suburra: Blood on Rome.\nSpadino returns to Rome amid chaos and turmoil to retake control of the city.",
   "opening_parts": [
     {
       "source": "lead",
-      "words": 7,
-      "cut": true
+      "words": 27,
+      "cut": false
     },
     {
       "source": "section: premise",
@@ -44,17 +44,17 @@
       "cut": false
     }
   ],
-  "opening_words": 21,
+  "opening_words": 41,
   "opening_about": true,
   "opening_leaks": [],
   "lineage": [
     {
       "kind": "based_on",
       "title": "Suburra",
-      "wikipedia_url": null,
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Suburra_(film)",
       "by": null,
       "target_type": "film",
-      "target_description": null,
+      "target_description": "2015 Italian neo-noir crime film",
       "title_from": null,
       "stated": "Suburra",
       "sentence": "Suburræterna is an Italian television series based on the 2015 neo-noir film Suburra and following the events of the 2017 crime drama series Suburra: Blood on Rome.",
@@ -67,11 +67,12 @@
       "target_is_show": false
     }
   ],
+  "inspired_by_unsourced": [],
   "related": [
     {
       "title": "Suburra",
-      "wikipedia_url": null,
-      "target_description": null,
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Suburra_(film)",
+      "target_description": "2015 Italian neo-noir crime film",
       "note": null,
       "field": "related",
       "stated": "Suburra",
@@ -79,12 +80,12 @@
     },
     {
       "title": "Suburra: Blood on Rome",
-      "wikipedia_url": null,
-      "target_description": null,
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Suburra:_Blood_on_Rome",
+      "target_description": "Italian crime drama television series",
       "note": null,
       "field": "related",
       "stated": "Suburra: Blood on Rome",
-      "pool_id": null
+      "pool_id": "netflix/suburra-blood-on-rome"
     }
   ],
   "lineage_categories": [],
@@ -200,6 +201,10 @@
       "tag": "fact",
       "reason": "Only links the infobox or lead states, or a footnoted 'inspired by' further down; each entry carries the words that state it."
     },
+    "inspired_by_unsourced": {
+      "tag": "fact",
+      "reason": "The lead says 'inspired by' without a footnote, so it is kept out of lineage."
+    },
     "related": {
       "tag": "fact",
       "reason": "Infobox 'related' and 'followed by': Wikipedia gives no direction, so these are not parents."
@@ -213,5 +218,7 @@
       "method": "A title from lineage appears in that text. Mask it before testing a parent finder."
     }
   },
-  "parent_named_in": []
+  "parent_named_in": [
+    "opening_text"
+  ]
 }

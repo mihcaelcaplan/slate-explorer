@@ -29,7 +29,7 @@
   "premise_text": "In 1963, spy chief Major Dalby gives small-time crook and black-marketeer Corporal Harry Palmer a way out of Military Prison at Colchester Garrison by offering him a job as an intelligence officer in his small but influential Whitehall security unit, WOOC(P).\n\nThe unit's investigation into a missing British nuclear scientist expands into a case of international espionage which is documented in the contents of the eponymous \"IPCRESS File\".\n\nWOOC(P) is a (fictional) civilian department of the British intelligence community, reporting directly to the Cabinet. In the novel it is described as \"one of the smallest and most important of the intelligence units\" but it is never stated exactly what the initials stand for, only that it is \"provisional\". In episode one of the series, Dalby states that the unit is called ‘War Office Operational Communications (Provisional)’ and enjoys the fact that both MI5 and MI6 are envious of it.",
   "premise_from": "section: premise",
   "premise_words": 149,
-  "opening_text": "The Ipcress File is a British six-part cold war spy thriller based on the 1962 novel of the same name by Len Deighton.\nIn 1963, spy chief Major Dalby gives small-time crook and black-marketeer Corporal Harry Palmer a way out of Military Prison at Colchester Garrison by offering him a job as an intelligence officer in his small but influential Whitehall security unit, WOOC(P).\nThe unit's investigation into a missing British nuclear scientist expands into a case of international espionage which is documented in the contents of the eponymous \"IPCRESS File\".",
+  "opening_text": "The Ipcress File is a British six-part cold war spy thriller based on the 1962 novel of the same name by Len Deighton.\nIn 1963, spy chief Major Dalby gives small-time crook and black-marketeer Corporal Harry Palmer a way out of Military Prison at Colchester Garrison by offering him a job as an intelligence officer in his small but influential Whitehall security unit, WOOC(P).",
   "opening_parts": [
     {
       "source": "lead",
@@ -40,16 +40,13 @@
       "source": "section: premise",
       "words": 41,
       "cut": false
-    },
-    {
-      "source": "section: premise",
-      "words": 27,
-      "cut": false
     }
   ],
-  "opening_words": 91,
+  "opening_words": 64,
   "opening_about": true,
-  "opening_leaks": [],
+  "opening_leaks": [
+    "influential"
+  ],
   "lineage": [
     {
       "kind": "based_on",
@@ -72,6 +69,7 @@
       "target_is_show": false
     }
   ],
+  "inspired_by_unsourced": [],
   "related": [],
   "lineage_categories": [
     "Television shows based on works by Len Deighton"
@@ -187,6 +185,10 @@
     "lineage": {
       "tag": "fact",
       "reason": "Only links the infobox or lead states, or a footnoted 'inspired by' further down; each entry carries the words that state it."
+    },
+    "inspired_by_unsourced": {
+      "tag": "fact",
+      "reason": "The lead says 'inspired by' without a footnote, so it is kept out of lineage."
     },
     "related": {
       "tag": "fact",

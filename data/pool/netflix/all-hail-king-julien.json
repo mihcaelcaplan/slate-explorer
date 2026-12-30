@@ -59,13 +59,30 @@
     {
       "kind": "based_on",
       "title": "Madagascar",
-      "wikipedia_url": "https://en.wikipedia.org/wiki/Madagascar_(2005_film)",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Madagascar_(franchise)",
       "by": null,
       "target_type": "franchise",
-      "target_description": "2005 film by Eric Darnell and Tom McGrath",
+      "target_description": "DreamWorks Animation media franchise",
       "title_from": null,
       "stated": "based on the Madagascar",
       "sentence": "It is the second DreamWorks Animation show to be based on the Madagascar franchise.",
+      "where": [
+        "lead"
+      ],
+      "sourced": false,
+      "pool_id": null,
+      "target_is_show": false
+    },
+    {
+      "kind": "based_on",
+      "title": "Madagascar",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Madagascar_(2005_film)",
+      "by": null,
+      "target_type": "characters",
+      "target_description": "2005 film by Eric Darnell and Tom McGrath",
+      "title_from": null,
+      "stated": "based on the characters from Madagascar",
+      "sentence": "The series is based on the characters from Madagascar, but is a prequel, set prior to the events of the film series.",
       "where": [
         "lead"
       ],
@@ -74,6 +91,7 @@
       "target_is_show": false
     }
   ],
+  "inspired_by_unsourced": [],
   "related": [],
   "lineage_categories": [
     "Madagascar (franchise)",
@@ -190,6 +208,10 @@
     "lineage": {
       "tag": "fact",
       "reason": "Only links the infobox or lead states, or a footnoted 'inspired by' further down; each entry carries the words that state it."
+    },
+    "inspired_by_unsourced": {
+      "tag": "fact",
+      "reason": "The lead says 'inspired by' without a footnote, so it is kept out of lineage."
     },
     "related": {
       "tag": "fact",

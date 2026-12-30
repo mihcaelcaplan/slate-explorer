@@ -29,20 +29,15 @@
   "premise_text": "Set in the late 2000s at a fictional Upstate New York school called Baird College, it chronicles the turbulent romance between college freshman Lucy Albright (Grace Van Patten) and college junior Stephen DeMarco (Jackson White) over the course of ten years.",
   "premise_from": "section: premise",
   "premise_words": 41,
-  "opening_text": "Tell Me Lies  is an American drama television series created by Meaghan Oppenheimer, based on the 2018 novel of the same name by Carola Lovering.\nSet in the late 2000s at a fictional Upstate New York school called Baird College, it chronicles the turbulent romance between college freshman Lucy Albright (Grace Van Patten) and college junior Stephen DeMarco (Jackson White) over the course of ten years.",
+  "opening_text": "Tell Me Lies  is an American drama television series created by Meaghan Oppenheimer, based on the 2018 novel of the same name by Carola Lovering.",
   "opening_parts": [
     {
       "source": "lead",
       "words": 25,
       "cut": false
-    },
-    {
-      "source": "section: premise",
-      "words": 41,
-      "cut": false
     }
   ],
-  "opening_words": 66,
+  "opening_words": 25,
   "opening_about": true,
   "opening_leaks": [],
   "lineage": [
@@ -57,15 +52,17 @@
       "target_description": null,
       "title_from": null,
       "stated": "Tell Me Lies by Carola Lovering",
-      "sentence": null,
+      "sentence": "Tell Me Lies  is an American drama television series created by Meaghan Oppenheimer, based on the 2018 novel of the same name by Carola Lovering.",
       "where": [
-        "infobox"
+        "infobox",
+        "lead"
       ],
-      "sourced": false,
+      "sourced": true,
       "pool_id": null,
       "target_is_show": false
     }
   ],
+  "inspired_by_unsourced": [],
   "related": [],
   "lineage_categories": [
     "Television shows based on American novels"
@@ -180,6 +177,10 @@
     "lineage": {
       "tag": "fact",
       "reason": "Only links the infobox or lead states, or a footnoted 'inspired by' further down; each entry carries the words that state it."
+    },
+    "inspired_by_unsourced": {
+      "tag": "fact",
+      "reason": "The lead says 'inspired by' without a footnote, so it is kept out of lineage."
     },
     "related": {
       "tag": "fact",

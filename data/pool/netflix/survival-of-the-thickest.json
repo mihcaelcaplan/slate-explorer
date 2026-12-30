@@ -57,15 +57,17 @@
       "target_description": null,
       "title_from": null,
       "stated": "Survival of the Thickest by Michelle Buteau",
-      "sentence": null,
+      "sentence": "Survival of the Thickest is a comedy-drama television series co-created by Michelle Buteau and Danielle Sanchez Witzel for Netflix, based on a memoir of the same name.",
       "where": [
-        "infobox"
+        "infobox",
+        "lead"
       ],
       "sourced": false,
       "pool_id": null,
       "target_is_show": false
     }
   ],
+  "inspired_by_unsourced": [],
   "related": [],
   "lineage_categories": [
     "Television series based on actual events",
@@ -181,6 +183,10 @@
     "lineage": {
       "tag": "fact",
       "reason": "Only links the infobox or lead states, or a footnoted 'inspired by' further down; each entry carries the words that state it."
+    },
+    "inspired_by_unsourced": {
+      "tag": "fact",
+      "reason": "The lead says 'inspired by' without a footnote, so it is kept out of lineage."
     },
     "related": {
       "tag": "fact",

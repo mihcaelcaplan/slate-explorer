@@ -56,10 +56,10 @@
     {
       "kind": "based_on",
       "title": "Kishiryu Sentai Ryusoulger",
-      "wikipedia_url": null,
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Kishiryu_Sentai_Ryusoulger",
       "by": null,
       "target_type": null,
-      "target_description": null,
+      "target_description": "Japanese television drama",
       "title_from": null,
       "stated": "Kishiryu Sentai Ryusoulger & Uchu Sentai Kyuranger",
       "sentence": null,
@@ -67,16 +67,16 @@
         "infobox"
       ],
       "sourced": false,
-      "pool_id": null,
-      "target_is_show": false
+      "pool_id": "_targets/kishiryu-sentai-ryusoulger",
+      "target_is_show": true
     },
     {
       "kind": "based_on",
       "title": "Uchu Sentai Kyuranger",
-      "wikipedia_url": null,
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Uchu_Sentai_Kyuranger",
       "by": null,
       "target_type": null,
-      "target_description": null,
+      "target_description": "Television series",
       "title_from": null,
       "stated": "Kishiryu Sentai Ryusoulger & Uchu Sentai Kyuranger",
       "sentence": null,
@@ -84,8 +84,8 @@
         "infobox"
       ],
       "sourced": false,
-      "pool_id": null,
-      "target_is_show": false
+      "pool_id": "_targets/uchu-sentai-kyuranger",
+      "target_is_show": true
     },
     {
       "kind": "sequel_to",
@@ -101,7 +101,7 @@
         "lead"
       ],
       "sourced": false,
-      "pool_id": "_targets/power-rangers-dino-fury",
+      "pool_id": "netflix/power-rangers-dino-fury",
       "target_is_show": true
     },
     {
@@ -122,6 +122,7 @@
       "target_is_show": false
     }
   ],
+  "inspired_by_unsourced": [],
   "related": [
     {
       "title": "Power Rangers",
@@ -245,6 +246,10 @@
     "lineage": {
       "tag": "fact",
       "reason": "Only links the infobox or lead states, or a footnoted 'inspired by' further down; each entry carries the words that state it."
+    },
+    "inspired_by_unsourced": {
+      "tag": "fact",
+      "reason": "The lead says 'inspired by' without a footnote, so it is kept out of lineage."
     },
     "related": {
       "tag": "fact",

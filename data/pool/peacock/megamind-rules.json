@@ -26,17 +26,24 @@
   "premise_text": "Picking up after the events of Megamind vs. the Doom Syndicate (2024), the series features Megamind defending Metro City with the help of his friends, Ol' Chum, Keiko, and newly elected mayor, Roxanne.",
   "premise_from": "section: premise",
   "premise_words": 33,
-  "opening_text": "Megamind Rules! is an American animated superhero comedy television series produced by DreamWorks Animation Television and based",
+  "opening_text": "Megamind Rules! is an American animated superhero comedy television series produced by DreamWorks Animation Television and based on the 2010 animated film Megamind.\nPicking up after the events of Megamind vs. the Doom Syndicate (2024), the series features Megamind defending Metro City with the help of his friends, Ol' Chum, Keiko, and newly elected mayor, Roxanne.",
   "opening_parts": [
     {
       "source": "lead",
-      "words": 17,
-      "cut": true
+      "words": 23,
+      "cut": false
+    },
+    {
+      "source": "section: premise",
+      "words": 33,
+      "cut": false
     }
   ],
-  "opening_words": 17,
-  "opening_about": false,
-  "opening_leaks": [],
+  "opening_words": 56,
+  "opening_about": true,
+  "opening_leaks": [
+    "syndicate"
+  ],
   "lineage": [
     {
       "kind": "based_on",
@@ -59,6 +66,7 @@
       "target_is_show": false
     }
   ],
+  "inspired_by_unsourced": [],
   "related": [
     {
       "title": "Megamind vs. the Doom Syndicate",
@@ -186,6 +194,10 @@
     "lineage": {
       "tag": "fact",
       "reason": "Only links the infobox or lead states, or a footnoted 'inspired by' further down; each entry carries the words that state it."
+    },
+    "inspired_by_unsourced": {
+      "tag": "fact",
+      "reason": "The lead says 'inspired by' without a footnote, so it is kept out of lineage."
     },
     "related": {
       "tag": "fact",

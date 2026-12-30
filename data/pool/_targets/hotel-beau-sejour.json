@@ -1,0 +1,82 @@
+{
+  "id": "hotel-beau-sejour",
+  "title": "Hotel Beau Séjour",
+  "network": "_targets",
+  "networks": [
+    "Eén",
+    "Netflix"
+  ],
+  "first_release": "2017-01-01",
+  "genres": [
+    "Supernatural drama",
+    "Crime drama",
+    "Neo-noir"
+  ],
+  "format": "Flemish-language Belgian supernatural crime drama television series",
+  "wikipedia_url": "https://en.wikipedia.org/wiki/Hotel_Beau_Séjour",
+  "opening_text": "Beau Séjour (the first season is internationally known as Hotel Beau Séjour) is a Flemish-language Belgian supernatural crime drama television series created by Bert Van Dael and Sanne Nuyens, and directed by Nathalie Basteyns and Kaat Beels.",
+  "opening_parts": [
+    {
+      "source": "lead",
+      "words": 37,
+      "cut": false
+    }
+  ],
+  "opening_leaks": [
+    "season"
+  ],
+  "named_by": [
+    "sky/the-rising"
+  ],
+  "page": {
+    "title": "Hotel Beau Séjour",
+    "url": "https://en.wikipedia.org/w/index.php?oldid=1389092673",
+    "revid": 1389092673,
+    "revised": "2026-12-01T19:49:48Z",
+    "fetched": "2026-12-30",
+    "dump": "2026-12-01"
+  },
+  "licence": "CC BY-SA 4.0, by the contributors to the Wikipedia page listed",
+  "changes": "Markup, links and footnotes removed. Wording unchanged. Whole sentences, except where opening_parts says a sentence was cut short.",
+  "evidence": {
+    "page": {
+      "tag": "fact",
+      "source": "https://en.wikipedia.org/w/index.php?oldid=1389092673",
+      "date": "2026-12-30",
+      "reason": "The source of every field tagged fact."
+    },
+    "title": {
+      "tag": "fact"
+    },
+    "networks": {
+      "tag": "fact"
+    },
+    "first_release": {
+      "tag": "fact"
+    },
+    "genres": {
+      "tag": "fact"
+    },
+    "format": {
+      "tag": "fact"
+    },
+    "wikipedia_url": {
+      "tag": "fact"
+    },
+    "opening_text": {
+      "tag": "fact"
+    },
+    "opening_parts": {
+      "tag": "calculated",
+      "method": "Recorded by scripts/pool/b while copying the text."
+    },
+    "opening_leaks": {
+      "tag": "calculated",
+      "method": "Word list in scripts/pool/b/parse.py."
+    },
+    "named_by": {
+      "tag": "calculated",
+      "method": "Records in this pool whose lineage names this show."
+    }
+  }
+}

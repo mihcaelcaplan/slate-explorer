@@ -29,7 +29,7 @@
   "premise_text": "An Englishwoman's love for a German lawyer is at the heart of one of the most extraordinary stories of the Second World War. Christabel Burton's aspiration of living in harmony with her husband Peter Bielenberg is shattered when Germany slips into the full horror of the Nazi regime and war is declared. Life for Christabel and Peter becomes a fight to survive, a struggle to hold on to human decency.\n\nIn the first episode, as wedding bells peal out across the English countryside, the bride's father is begging her to change her mind. The village congregation is shocked when the bridegroom responds in German. But Christabel insists on making an \"impossible decision\" – a commitment to married life in a country soon to be at war with her own.",
   "premise_from": "section: synopsis",
   "premise_words": 129,
-  "opening_text": "Christabel is a four-part British drama series\nHer book, The Past is Myself depicted life in Germany during 1932 - 1945.",
+  "opening_text": "Christabel is a four-part British drama series\nAn Englishwoman's love for a German lawyer is at the heart of one of the most extraordinary stories of the Second World War.\nChristabel Burton's aspiration of living in harmony with her husband Peter Bielenberg is shattered when Germany slips into the full horror of the Nazi regime and war is declared.\nLife for Christabel and Peter becomes a fight to survive, a struggle to hold on to human decency.",
   "opening_parts": [
     {
       "source": "lead",
@@ -37,16 +37,24 @@
       "cut": true
     },
     {
-      "source": "lead",
-      "words": 14,
+      "source": "section: synopsis",
+      "words": 23,
+      "cut": false
+    },
+    {
+      "source": "section: synopsis",
+      "words": 29,
+      "cut": false
+    },
+    {
+      "source": "section: synopsis",
+      "words": 18,
       "cut": false
     }
   ],
-  "opening_words": 21,
+  "opening_words": 77,
   "opening_about": true,
-  "opening_leaks": [
-    "1932 - 1945"
-  ],
+  "opening_leaks": [],
   "lineage": [
     {
       "kind": "based_on",
@@ -85,6 +93,7 @@
       "target_is_show": false
     }
   ],
+  "inspired_by_unsourced": [],
   "related": [],
   "lineage_categories": [],
   "page": {
@@ -199,6 +208,10 @@
       "tag": "fact",
       "reason": "Only links the infobox or lead states, or a footnoted 'inspired by' further down; each entry carries the words that state it."
     },
+    "inspired_by_unsourced": {
+      "tag": "fact",
+      "reason": "The lead says 'inspired by' without a footnote, so it is kept out of lineage."
+    },
     "related": {
       "tag": "fact",
       "reason": "Infobox 'related' and 'followed by': Wikipedia gives no direction, so these are not parents."
@@ -212,7 +225,5 @@
       "method": "A title from lineage appears in that text. Mask it before testing a parent finder."
     }
   },
-  "parent_named_in": [
-    "opening_text"
-  ]
+  "parent_named_in": []
 }

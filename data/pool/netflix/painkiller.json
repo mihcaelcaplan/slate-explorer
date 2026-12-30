@@ -81,25 +81,9 @@
       "sourced": false,
       "pool_id": null,
       "target_is_show": false
-    },
-    {
-      "kind": "based_on",
-      "title": "New Yorker",
-      "wikipedia_url": null,
-      "by": null,
-      "target_type": "article",
-      "target_description": null,
-      "title_from": null,
-      "stated": "Based on Patrick Radden Keefe's New Yorker",
-      "sentence": "Based on Patrick Radden Keefe's New Yorker article \"The Family That Built an Empire of Pain\" and Pain Killer: An Empire of Deceit and the Origin of America's Opioid Epidemic by Barry Meier, the series focuses on the birth of the opioid crisis, with an emphasis on Purdue Pharma, the company owned by Richard Sackler and his family.",
-      "where": [
-        "lead"
-      ],
-      "sourced": true,
-      "pool_id": null,
-      "target_is_show": false
     }
   ],
+  "inspired_by_unsourced": [],
   "related": [],
   "lineage_categories": [
     "Television shows based on non-fiction books",
@@ -217,6 +201,10 @@
     "lineage": {
       "tag": "fact",
       "reason": "Only links the infobox or lead states, or a footnoted 'inspired by' further down; each entry carries the words that state it."
+    },
+    "inspired_by_unsourced": {
+      "tag": "fact",
+      "reason": "The lead says 'inspired by' without a footnote, so it is kept out of lineage."
     },
     "related": {
       "tag": "fact",

@@ -30,11 +30,11 @@
   "premise_text": "It is about 10 miles away from Darlington, where Reeves grew up, and about 20 miles away from Middlesbrough, where Mortimer grew up.",
   "premise_from": "lead",
   "premise_words": 23,
-  "opening_text": "Catterick, aka Vic and Bob in Catterick, is a surreal 2004 BBC situation comedy in\nIt is about 10 miles away from Darlington, where Reeves grew up, and about 20 miles away from Middlesbrough, where Mortimer grew up.",
+  "opening_text": "Catterick, aka Vic and Bob in Catterick, is a surreal 2004 BBC situation comedy\nIt is about 10 miles away from Darlington, where Reeves grew up, and about 20 miles away from Middlesbrough, where Mortimer grew up.",
   "opening_parts": [
     {
       "source": "lead",
-      "words": 15,
+      "words": 14,
       "cut": true
     },
     {
@@ -43,10 +43,11 @@
       "cut": false
     }
   ],
-  "opening_words": 38,
+  "opening_words": 37,
   "opening_about": true,
   "opening_leaks": [],
   "lineage": [],
+  "inspired_by_unsourced": [],
   "related": [],
   "lineage_categories": [],
   "page": {
@@ -159,6 +160,10 @@
     "lineage": {
       "tag": "fact",
       "reason": "Only links the infobox or lead states, or a footnoted 'inspired by' further down; each entry carries the words that state it."
+    },
+    "inspired_by_unsourced": {
+      "tag": "fact",
+      "reason": "The lead says 'inspired by' without a footnote, so it is kept out of lineage."
     },
     "related": {
       "tag": "fact",

@@ -106,8 +106,26 @@
       "sourced": false,
       "pool_id": "_targets/dexter",
       "target_is_show": true
+    },
+    {
+      "kind": "sequel_to",
+      "title": "Dexter: New Blood",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Dexter:_New_Blood",
+      "by": null,
+      "target_type": null,
+      "target_description": "American crime drama mystery miniseries",
+      "title_from": null,
+      "stated": "sequel series to Dexter and Dexter: New Blood",
+      "sentence": "It is a sequel series to Dexter and Dexter: New Blood, and it features Michael C. Hall reprising his role as Dexter Morgan alongside Uma Thurman, Jack Alcott, David Zayas, Ntare Guma Mbaho Mwine, Kadia Saraf, Dominic Fumusa, Emilia Suárez, James Remar, and Peter Dinklage.",
+      "where": [
+        "lead"
+      ],
+      "sourced": false,
+      "pool_id": "_targets/dexter-new-blood",
+      "target_is_show": true
     }
   ],
+  "inspired_by_unsourced": [],
   "related": [
     {
       "title": "Dexter",
@@ -250,6 +268,10 @@
     "lineage": {
       "tag": "fact",
       "reason": "Only links the infobox or lead states, or a footnoted 'inspired by' further down; each entry carries the words that state it."
+    },
+    "inspired_by_unsourced": {
+      "tag": "fact",
+      "reason": "The lead says 'inspired by' without a footnote, so it is kept out of lineage."
     },
     "related": {
       "tag": "fact",

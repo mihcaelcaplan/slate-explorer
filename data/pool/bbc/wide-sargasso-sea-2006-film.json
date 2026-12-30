@@ -39,15 +39,13 @@
   "lineage": [
     {
       "kind": "based_on",
-      "title": "Wide Sargasso Sea (2006 film)",
-      "wikipedia_url": null,
-      "by": [
-        "Jean Rhys"
-      ],
+      "title": "Wide Sargasso Sea",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Wide_Sargasso_Sea",
+      "by": null,
       "target_type": null,
-      "target_description": null,
-      "title_from": "the page says 'of the same name'",
-      "stated": "adaptation of Jean Rhys",
+      "target_description": "1966 novel by Jean Rhys",
+      "title_from": null,
+      "stated": "adaptation of Jean Rhys's 1966 novel of the same name",
       "sentence": "Wide Sargasso Sea is a British television adaptation of Jean Rhys's 1966 novel of the same name.",
       "where": [
         "lead"
@@ -74,6 +72,7 @@
       "target_is_show": false
     }
   ],
+  "inspired_by_unsourced": [],
   "related": [],
   "lineage_categories": [
     "Television shows based on British novels",
@@ -192,6 +191,10 @@
     "lineage": {
       "tag": "fact",
       "reason": "Only links the infobox or lead states, or a footnoted 'inspired by' further down; each entry carries the words that state it."
+    },
+    "inspired_by_unsourced": {
+      "tag": "fact",
+      "reason": "The lead says 'inspired by' without a footnote, so it is kept out of lineage."
     },
     "related": {
       "tag": "fact",

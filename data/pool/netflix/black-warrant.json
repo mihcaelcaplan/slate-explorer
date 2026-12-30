@@ -45,33 +45,17 @@
     {
       "kind": "based_on",
       "title": "Black Warrant",
-      "wikipedia_url": null,
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Black_Warrant_(book)",
       "by": [
         "Sunetra Choudhury and Sunil Gupta"
       ],
-      "target_type": null,
-      "target_description": null,
+      "target_type": "book",
+      "target_description": "Book by Sunetra Choudhury",
       "title_from": null,
       "stated": "Black Warrant by Sunetra Choudhury and Sunil Gupta",
-      "sentence": null,
-      "where": [
-        "infobox"
-      ],
-      "sourced": false,
-      "pool_id": null,
-      "target_is_show": false
-    },
-    {
-      "kind": "based_on",
-      "title": "Black Warrant: Confessions of a Tihar Jailer",
-      "wikipedia_url": null,
-      "by": null,
-      "target_type": "book",
-      "target_description": null,
-      "title_from": null,
-      "stated": "based on the 2019 non-fiction book Black Warrant: Confessions of a Tihar Jailer",
       "sentence": "Black Warrant is 2025 Indian Hindi-language crime drama thriller television series based on the 2019 non-fiction book Black Warrant: Confessions of a Tihar Jailer by Sunil Gupta and Sunetra Choudhury, about Gupta's time as a jailer at Tihar Prisons.",
       "where": [
+        "infobox",
         "lead"
       ],
       "sourced": false,
@@ -79,6 +63,7 @@
       "target_is_show": false
     }
   ],
+  "inspired_by_unsourced": [],
   "related": [],
   "lineage_categories": [],
   "page": {
@@ -192,6 +177,10 @@
       "tag": "fact",
       "reason": "Only links the infobox or lead states, or a footnoted 'inspired by' further down; each entry carries the words that state it."
     },
+    "inspired_by_unsourced": {
+      "tag": "fact",
+      "reason": "The lead says 'inspired by' without a footnote, so it is kept out of lineage."
+    },
     "related": {
       "tag": "fact",
       "reason": "Infobox 'related' and 'followed by': Wikipedia gives no direction, so these are not parents."
@@ -205,7 +194,5 @@
       "method": "A title from lineage appears in that text. Mask it before testing a parent finder."
     }
   },
-  "parent_named_in": [
-    "opening_text"
-  ]
+  "parent_named_in": []
 }

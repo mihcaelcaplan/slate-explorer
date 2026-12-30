@@ -59,15 +59,31 @@
     {
       "kind": "based_on",
       "title": "Jane Harper",
-      "wikipedia_url": null,
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Jane_Harper",
       "by": null,
       "target_type": null,
-      "target_description": null,
+      "target_description": "British–Australian author (born 1980)",
       "title_from": null,
       "stated": "The Survivors by Jane Harper",
+      "sentence": null,
+      "where": [
+        "infobox"
+      ],
+      "sourced": false,
+      "pool_id": null,
+      "target_is_show": false
+    },
+    {
+      "kind": "based_on",
+      "title": "The Survivors",
+      "wikipedia_url": null,
+      "by": null,
+      "target_type": "series",
+      "target_description": null,
+      "title_from": "the page says 'of the same name'",
+      "stated": "Based on Jane Harper's 2020 novel of the same name",
       "sentence": "Based on Jane Harper's 2020 novel of the same name, the series was released on 6 June 2025.",
       "where": [
-        "infobox",
         "lead"
       ],
       "sourced": false,
@@ -75,6 +91,7 @@
       "target_is_show": false
     }
   ],
+  "inspired_by_unsourced": [],
   "related": [],
   "lineage_categories": [
     "Television shows based on Australian novels"
@@ -190,6 +207,10 @@
     "lineage": {
       "tag": "fact",
       "reason": "Only links the infobox or lead states, or a footnoted 'inspired by' further down; each entry carries the words that state it."
+    },
+    "inspired_by_unsourced": {
+      "tag": "fact",
+      "reason": "The lead says 'inspired by' without a footnote, so it is kept out of lineage."
     },
     "related": {
       "tag": "fact",

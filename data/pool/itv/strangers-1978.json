@@ -67,8 +67,28 @@
       "sourced": true,
       "pool_id": "_targets/the-xyy-man",
       "target_is_show": true
+    },
+    {
+      "kind": "based_on",
+      "title": null,
+      "wikipedia_url": null,
+      "by": [
+        "Kenneth Royce"
+      ],
+      "target_type": "novels",
+      "target_description": null,
+      "title_from": null,
+      "stated": "adapted from the novels of Kenneth Royce",
+      "sentence": "The series, featuring the characters of Detective Sergeant George Bulman (Don Henderson) and his assistant Detective Constable Derek Willis (Dennis Blanch), was a spin-off from the 1976 TV series The XYY Man, adapted from the novels of Kenneth Royce.",
+      "where": [
+        "lead"
+      ],
+      "sourced": true,
+      "pool_id": null,
+      "target_is_show": false
     }
   ],
+  "inspired_by_unsourced": [],
   "related": [
     {
       "title": "The XYY Man",
@@ -203,6 +223,10 @@
     "lineage": {
       "tag": "fact",
       "reason": "Only links the infobox or lead states, or a footnoted 'inspired by' further down; each entry carries the words that state it."
+    },
+    "inspired_by_unsourced": {
+      "tag": "fact",
+      "reason": "The lead says 'inspired by' without a footnote, so it is kept out of lineage."
     },
     "related": {
       "tag": "fact",

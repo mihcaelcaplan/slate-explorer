@@ -30,12 +30,12 @@
   "premise_text": "The Queen's Gambit follows the life of an orphan chess prodigy, Elizabeth Harmon, during her quest to become an elite chess player while struggling with emotional problems, drugs and alcohol dependency. The title of the series refers to a chess opening of the same name. The story is set in the mid-1950s and 1960s.\n\nIn the 1950s in Lexington, Kentucky, nine-year-old Beth, having lost her mother in a car crash, is taken to an orphanage where she is taught chess by the building's custodian, Mr. Shaibel. As was common at the time, the orphanage dispenses daily tranquilizer pills to the girls to \"balance their disposition\", which turns into an addiction for Beth. She quickly becomes a strong chess player due to her visualization skills. A few years later, Beth is adopted by childless suburban couple Alma and Allston Wheatley.\n\nAs she adjusts to her new home, Beth enters a chess tournament and wins despite having no prior experience in competitive chess. Alma is initially resistant to Beth's interest in chess, but after Beth wins a tournament with a substantial cash prize, Alma fully supports her adoptive daughter's sojourns to enter chess competitions. Beth develops friendships with several people, including former Kentucky State Champion Harry Beltik, United States National Champion Benny Watts, and journalist and fellow player D.L. Townes.\n\nAs Beth rises to the top of the chess world and reaps the financial benefits of her success, her drug and alcohol dependency worsens. With help from her oldest friend Jolene, with whom she grew up in the orphanage, she prepares for a major international chess tournament against the world's best players in Moscow.",
   "premise_from": "section: overview",
   "premise_words": 272,
-  "opening_text": "The Queen's Gambit is a 2020 American coming-of-age period drama television miniseries based\nBeginning in the mid-1950s and proceeding into the 1960s, the story follows the life of Beth Harmon (Anya Taylor-Joy), a fictional American chess prodigy on her rise to the top of the chess world while struggling with a drug and alcohol addiction.",
+  "opening_text": "The Queen's Gambit is a 2020 American coming-of-age period drama television miniseries based on the 1983 eponymous novel by Walter Tevis.\nBeginning in the mid-1950s and proceeding into the 1960s, the story follows the life of Beth Harmon (Anya Taylor-Joy), a fictional American chess prodigy on her rise to the top of the chess world while struggling with a drug and alcohol addiction.",
   "opening_parts": [
     {
       "source": "lead",
-      "words": 13,
-      "cut": true
+      "words": 21,
+      "cut": false
     },
     {
       "source": "lead",
@@ -43,19 +43,19 @@
       "cut": false
     }
   ],
-  "opening_words": 55,
+  "opening_words": 63,
   "opening_about": true,
   "opening_leaks": [],
   "lineage": [
     {
       "kind": "based_on",
       "title": "The Queen's Gambit",
-      "wikipedia_url": null,
+      "wikipedia_url": "https://en.wikipedia.org/wiki/The_Queen's_Gambit_(novel)",
       "by": [
         "Walter Tevis"
       ],
       "target_type": null,
-      "target_description": null,
+      "target_description": "1983 novel by Walter Tevis",
       "title_from": null,
       "stated": "The Queen's Gambit by Walter Tevis",
       "sentence": "The Queen's Gambit is a 2020 American coming-of-age period drama television miniseries based on the 1983 eponymous novel by Walter Tevis.",
@@ -68,6 +68,7 @@
       "target_is_show": false
     }
   ],
+  "inspired_by_unsourced": [],
   "related": [],
   "lineage_categories": [
     "Television shows based on American novels"
@@ -184,6 +185,10 @@
     "lineage": {
       "tag": "fact",
       "reason": "Only links the infobox or lead states, or a footnoted 'inspired by' further down; each entry carries the words that state it."
+    },
+    "inspired_by_unsourced": {
+      "tag": "fact",
+      "reason": "The lead says 'inspired by' without a footnote, so it is kept out of lineage."
     },
     "related": {
       "tag": "fact",

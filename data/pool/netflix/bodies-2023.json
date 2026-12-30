@@ -54,25 +54,9 @@
       "target_description": "Detective fiction comic book series by Si Spencer",
       "title_from": null,
       "stated": "Bodies by Si Spencer",
-      "sentence": null,
-      "where": [
-        "infobox"
-      ],
-      "sourced": false,
-      "pool_id": null,
-      "target_is_show": false
-    },
-    {
-      "kind": "based_on",
-      "title": "DC Vertigo",
-      "wikipedia_url": "https://en.wikipedia.org/wiki/Vertigo_Comics",
-      "by": null,
-      "target_type": "novel",
-      "target_description": "Imprint of comic-book publisher DC Comics",
-      "title_from": null,
-      "stated": "based on the 2014–15 DC Vertigo",
       "sentence": "It is based on the 2014–15 DC Vertigo graphic novel of the same name, written by Si Spencer and illustrated by Dean Ormston, Tula Lotay, Meghan Hetrick and Phil Winslade.",
       "where": [
+        "infobox",
         "lead"
       ],
       "sourced": false,
@@ -80,6 +64,7 @@
       "target_is_show": false
     }
   ],
+  "inspired_by_unsourced": [],
   "related": [],
   "lineage_categories": [
     "Television shows based on DC Comics"
@@ -197,6 +182,10 @@
     "lineage": {
       "tag": "fact",
       "reason": "Only links the infobox or lead states, or a footnoted 'inspired by' further down; each entry carries the words that state it."
+    },
+    "inspired_by_unsourced": {
+      "tag": "fact",
+      "reason": "The lead says 'inspired by' without a footnote, so it is kept out of lineage."
     },
     "related": {
       "tag": "fact",

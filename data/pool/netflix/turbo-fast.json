@@ -31,12 +31,12 @@
   "premise_text": "Five months after the events of Turbo (2013), Tito builds a city for all the snails along with Turbo, additionally building a race track for the snails to race. Turbo continues his racing adventures with the help of his older brother Chet, and his friends Whiplash, Burn, Skidmark, White Shadow, and Smoove Move. Together they decide to call themselves the Fast Action Stunt Team, or Team F.A.S.T.",
   "premise_from": "section: premise",
   "premise_words": 67,
-  "opening_text": "Turbo Fast is an American animated television series based\nSet five months after the events of the film, the series follows Turbo and his crew to Starlight City, where they master new stunts and compete with villains.",
+  "opening_text": "Turbo Fast is an American animated television series based on the 2013 animated film Turbo.\nSet five months after the events of the film, the series follows Turbo and his crew to Starlight City, where they master new stunts and compete with villains.",
   "opening_parts": [
     {
       "source": "lead",
-      "words": 9,
-      "cut": true
+      "words": 15,
+      "cut": false
     },
     {
       "source": "lead",
@@ -44,17 +44,17 @@
       "cut": false
     }
   ],
-  "opening_words": 37,
+  "opening_words": 43,
   "opening_about": true,
   "opening_leaks": [],
   "lineage": [
     {
       "kind": "based_on",
       "title": "Turbo",
-      "wikipedia_url": null,
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Turbo_(2013_film)",
       "by": null,
       "target_type": "film",
-      "target_description": null,
+      "target_description": "2013 animated film directed by David Soren",
       "title_from": null,
       "stated": "based on the 2013 animated film Turbo",
       "sentence": "Turbo Fast is an American animated television series based on the 2013 animated film Turbo.",
@@ -66,11 +66,12 @@
       "target_is_show": false
     }
   ],
+  "inspired_by_unsourced": [],
   "related": [
     {
       "title": "Turbo",
-      "wikipedia_url": null,
-      "target_description": null,
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Turbo_(2013_film)",
+      "target_description": "2013 animated film directed by David Soren",
       "note": null,
       "field": "related",
       "stated": "Turbo",
@@ -191,6 +192,10 @@
     "lineage": {
       "tag": "fact",
       "reason": "Only links the infobox or lead states, or a footnoted 'inspired by' further down; each entry carries the words that state it."
+    },
+    "inspired_by_unsourced": {
+      "tag": "fact",
+      "reason": "The lead says 'inspired by' without a footnote, so it is kept out of lineage."
     },
     "related": {
       "tag": "fact",

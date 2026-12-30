@@ -54,13 +54,13 @@
     {
       "kind": "based_on",
       "title": "Laid",
-      "wikipedia_url": null,
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Laid_(Australian_TV_series)",
       "by": [
         "Marieke Hardy",
         "Kirsty Fisher"
       ],
       "target_type": null,
-      "target_description": null,
+      "target_description": "Australian comedy television series",
       "title_from": null,
       "stated": "Laid by Marieke Hardy, Kirsty Fisher",
       "sentence": "It is based on the Australian television series of the same name.",
@@ -69,10 +69,11 @@
         "lead"
       ],
       "sourced": true,
-      "pool_id": null,
-      "target_is_show": false
+      "pool_id": "_targets/laid",
+      "target_is_show": true
     }
   ],
+  "inspired_by_unsourced": [],
   "related": [],
   "lineage_categories": [
     "American television series based on Australian television series"
@@ -188,6 +189,10 @@
     "lineage": {
       "tag": "fact",
       "reason": "Only links the infobox or lead states, or a footnoted 'inspired by' further down; each entry carries the words that state it."
+    },
+    "inspired_by_unsourced": {
+      "tag": "fact",
+      "reason": "The lead says 'inspired by' without a footnote, so it is kept out of lineage."
     },
     "related": {
       "tag": "fact",

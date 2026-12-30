@@ -34,11 +34,11 @@
   "premise_text": "Five months after the events of Hawkeye (2021), Maya Lopez is being pursued by Wilson Fisk's organization, leading her to return to her hometown in Oklahoma, where she must come to terms with her past, reconnect with her Native American roots, and embrace her family and community.",
   "premise_from": "section: premise",
   "premise_words": 47,
-  "opening_text": "Echo is an American television miniseries created for the\nFive months after the events of Hawkeye (2021), Maya Lopez is being pursued by Wilson Fisk's organization, leading her to return to her hometown in Oklahoma, where she must come to terms with her past, reconnect with her Native American roots, and embrace her family and community.",
+  "opening_text": "Echo is an American television miniseries\nFive months after the events of Hawkeye (2021), Maya Lopez is being pursued by Wilson Fisk's organization, leading her to return to her hometown in Oklahoma, where she must come to terms with her past, reconnect with her Native American roots, and embrace her family and community.",
   "opening_parts": [
     {
       "source": "lead",
-      "words": 9,
+      "words": 6,
       "cut": true
     },
     {
@@ -47,7 +47,7 @@
       "cut": false
     }
   ],
-  "opening_words": 56,
+  "opening_words": 53,
   "opening_about": true,
   "opening_leaks": [],
   "lineage": [
@@ -67,8 +67,60 @@
       "sourced": false,
       "pool_id": null,
       "target_is_show": false
+    },
+    {
+      "kind": "based_on",
+      "title": "Echo",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Echo_(Marvel_Comics)",
+      "by": null,
+      "target_type": "comics",
+      "target_description": "Marvel Comics fictional character",
+      "title_from": null,
+      "stated": "based on Marvel Comics featuring the character of the same name",
+      "sentence": "Echo is an American television miniseries created for the streaming service Disney+, based on Marvel Comics featuring the character of the same name.",
+      "where": [
+        "lead"
+      ],
+      "sourced": false,
+      "pool_id": null,
+      "target_is_show": false
+    },
+    {
+      "kind": "part_of_franchise",
+      "title": "Marvel Cinematic Universe",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Marvel_Cinematic_Universe",
+      "by": null,
+      "target_type": "franchise",
+      "target_description": "American superhero media franchise",
+      "title_from": null,
+      "stated": "series in the Marvel Cinematic Universe",
+      "sentence": "A spin-off from the series Hawkeye (2021), it is the 10th television series in the Marvel Cinematic Universe (MCU) produced by Marvel Studios, sharing continuity with the films of the franchise.",
+      "where": [
+        "lead"
+      ],
+      "sourced": false,
+      "pool_id": null,
+      "target_is_show": false
+    },
+    {
+      "kind": "part_of_franchise",
+      "title": "Marvel Cinematic Universe: Phase Five",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Marvel_Cinematic_Universe:_Phase_Five",
+      "by": null,
+      "target_type": "franchise",
+      "target_description": "2023–2025 group of superhero media",
+      "title_from": null,
+      "stated": "part of Phase Five",
+      "sentence": "It is part of Phase Five of the MCU and the first series under the \"Marvel Spotlight\" banner.",
+      "where": [
+        "lead"
+      ],
+      "sourced": false,
+      "pool_id": null,
+      "target_is_show": false
     }
   ],
+  "inspired_by_unsourced": [],
   "related": [
     {
       "title": "Hawkeye",
@@ -213,6 +265,10 @@
     "lineage": {
       "tag": "fact",
       "reason": "Only links the infobox or lead states, or a footnoted 'inspired by' further down; each entry carries the words that state it."
+    },
+    "inspired_by_unsourced": {
+      "tag": "fact",
+      "reason": "The lead says 'inspired by' without a footnote, so it is kept out of lineage."
     },
     "related": {
       "tag": "fact",

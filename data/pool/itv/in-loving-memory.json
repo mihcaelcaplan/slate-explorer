@@ -27,11 +27,16 @@
   "premise_text": "The year is 1929 and in the opening episode Jeremiah Unsworth (Freddie Jones), the proprietor of the undertakers, dies. This leaves his widow Ivy (Thora Hird) and gormless nephew Billy (Christopher Beeny) to take over the business. As might be expected, the accident-prone Ivy and Billy have numerous mishaps, and hardly a funeral goes by without something untoward occurring. A running subplot is Billy's pursuit of romance, often at the encouragement of Ernie Hadfield; this later ends with Billy's marriage to old schoolfriend Mary Braithwaite - who had originally been set to marry Ernie.",
   "premise_from": "section: plot",
   "premise_words": 94,
-  "opening_text": "In Loving Memory is a British period sitcom set in an undertakers business that starred Thora Hird and Christopher Beeny.\nAs might be expected, the accident-prone Ivy and Billy have numerous mishaps, and hardly a funeral goes by without something untoward occurring.\nA running subplot is Billy's pursuit of romance, often at the encouragement of Ernie Hadfield; this later ends with Billy's marriage to old schoolfriend Mary Braithwaite - who had originally been set to marry Ernie.",
+  "opening_text": "In Loving Memory is a British period sitcom set in an undertakers business that starred Thora Hird and Christopher Beeny.\nThis leaves his widow Ivy (Thora Hird) and gormless nephew Billy (Christopher Beeny) to take over the business.\nAs might be expected, the accident-prone Ivy and Billy have numerous mishaps, and hardly a funeral goes by without something untoward occurring.\nA running subplot is Billy's pursuit of romance, often at the encouragement of Ernie Hadfield; this later ends with Billy's marriage to old schoolfriend Mary Braithwaite - who had originally been set to marry Ernie.",
   "opening_parts": [
     {
       "source": "lead",
       "words": 20,
+      "cut": false
+    },
+    {
+      "source": "section: plot",
+      "words": 18,
       "cut": false
     },
     {
@@ -45,10 +50,11 @@
       "cut": false
     }
   ],
-  "opening_words": 77,
+  "opening_words": 95,
   "opening_about": true,
   "opening_leaks": [],
   "lineage": [],
+  "inspired_by_unsourced": [],
   "related": [],
   "lineage_categories": [],
   "page": {
@@ -162,6 +168,10 @@
     "lineage": {
       "tag": "fact",
       "reason": "Only links the infobox or lead states, or a footnoted 'inspired by' further down; each entry carries the words that state it."
+    },
+    "inspired_by_unsourced": {
+      "tag": "fact",
+      "reason": "The lead says 'inspired by' without a footnote, so it is kept out of lineage."
     },
     "related": {
       "tag": "fact",

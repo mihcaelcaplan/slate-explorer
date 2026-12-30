@@ -47,10 +47,10 @@
     {
       "kind": "spin_off_of",
       "title": "Dani's House",
-      "wikipedia_url": null,
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Dani's_House",
       "by": null,
       "target_type": null,
-      "target_description": null,
+      "target_description": "British children's television series",
       "title_from": null,
       "stated": "spin-off series to Dani's House",
       "sentence": "It is the spin-off series to Dani's House.",
@@ -58,19 +58,20 @@
         "lead"
       ],
       "sourced": false,
-      "pool_id": null,
-      "target_is_show": false
+      "pool_id": "bbc/danis-house",
+      "target_is_show": true
     }
   ],
+  "inspired_by_unsourced": [],
   "related": [
     {
       "title": "Dani's House",
-      "wikipedia_url": null,
-      "target_description": null,
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Dani's_House",
+      "target_description": "British children's television series",
       "note": "2008–2012",
       "field": "related",
       "stated": "Dani's House (2008–2012)",
-      "pool_id": null
+      "pool_id": "bbc/danis-house"
     }
   ],
   "lineage_categories": [
@@ -187,6 +188,10 @@
     "lineage": {
       "tag": "fact",
       "reason": "Only links the infobox or lead states, or a footnoted 'inspired by' further down; each entry carries the words that state it."
+    },
+    "inspired_by_unsourced": {
+      "tag": "fact",
+      "reason": "The lead says 'inspired by' without a footnote, so it is kept out of lineage."
     },
     "related": {
       "tag": "fact",

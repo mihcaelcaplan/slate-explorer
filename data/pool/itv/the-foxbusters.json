@@ -30,12 +30,12 @@
   "premise_text": "The show is primarily set on Foxearth Farm, a fictional farm based in the English countryside in the West Midlands, which is dominated by a variety of animals, such as horses, cows, donkeys, cats, dogs, ducks, and particularly the chickens. The Foxbusters are three chickens, Ransome, Sims, and Jeffries (named after the British agricultural machinery maker of the same name), who have the unlikely ability to fly. Each has a different personality; Ransome is the best flyer, Sims is the smartest and Jeffries is the comic relief. The Foxbusters also have the ability to fly chase the foxes and spit grit like machine guns, and drop hard-boiled eggs like they were bombs - and these are used to effect among the other methods to keep the hungry pack of foxes in Foxearth Forest at bay.\n\nThe arguments and conversations between the chickens make an effective comedy. The foxes have the attempts to get better of the chickens but are usually unsuccessful, but they add a lot of humor to the show, as much as the chickens do, and nonetheless incredibly creative. The show itself is laden with gags and action, and is of quality.",
   "premise_from": "section: plot",
   "premise_words": 194,
-  "opening_text": "The Foxbusters is a British animated TV series that is loosely based\nThe show is primarily set on Foxearth Farm, a fictional farm based in the English countryside in the West Midlands, which is dominated by a variety of animals, such as horses, cows, donkeys, cats, dogs, ducks, and particularly the chickens.\nThe Foxbusters are three chickens, Ransome, Sims, and Jeffries (named after the British agricultural machinery maker of the same name), who have the unlikely ability to fly.\nEach has a different personality; Ransome is the best flyer, Sims is the smartest and Jeffries is the comic relief.",
+  "opening_text": "The Foxbusters is a British animated TV series that is loosely based on the 1978 Dick King-Smith book The Fox Busters.\nThe show is primarily set on Foxearth Farm, a fictional farm based in the English countryside in the West Midlands, which is dominated by a variety of animals, such as horses, cows, donkeys, cats, dogs, ducks, and particularly the chickens.\nThe Foxbusters are three chickens, Ransome, Sims, and Jeffries (named after the British agricultural machinery maker of the same name), who have the unlikely ability to fly.\nEach has a different personality; Ransome is the best flyer, Sims is the smartest and Jeffries is the comic relief.",
   "opening_parts": [
     {
       "source": "lead",
-      "words": 12,
-      "cut": true
+      "words": 21,
+      "cut": false
     },
     {
       "source": "section: plot",
@@ -53,7 +53,7 @@
       "cut": false
     }
   ],
-  "opening_words": 99,
+  "opening_words": 108,
   "opening_about": true,
   "opening_leaks": [],
   "lineage": [
@@ -75,6 +75,7 @@
       "target_is_show": false
     }
   ],
+  "inspired_by_unsourced": [],
   "related": [],
   "lineage_categories": [
     "British television shows based on children's books"
@@ -190,6 +191,10 @@
       "tag": "fact",
       "reason": "Only links the infobox or lead states, or a footnoted 'inspired by' further down; each entry carries the words that state it."
     },
+    "inspired_by_unsourced": {
+      "tag": "fact",
+      "reason": "The lead says 'inspired by' without a footnote, so it is kept out of lineage."
+    },
     "related": {
       "tag": "fact",
       "reason": "Infobox 'related' and 'followed by': Wikipedia gives no direction, so these are not parents."
@@ -203,5 +208,7 @@
       "method": "A title from lineage appears in that text. Mask it before testing a parent finder."
     }
   },
-  "parent_named_in": []
+  "parent_named_in": [
+    "opening_text"
+  ]
 }

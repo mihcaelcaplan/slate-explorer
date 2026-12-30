@@ -28,7 +28,7 @@
   "premise_text": "This adaptation of Sir Walter Scott's novel is set in 1192 AD and depicts a disinherited knight who is accused of treachery. He returns anonymously to his home in England, to clear his name and win his lady love. Richard I of England had been a prisoner in an Austrian dungeon, but is now returning to an England ruled by Prince John. The production claims realism, mainly through a depiction of a very rough and poverty-stricken time; the producers claim this is in contrast to earlier, \"sanitised\" versions. People wear layers of often old, sometimes ragged clothing to keep the cold out, are sometimes dirty, and have long, shaggy hair and beards.",
   "premise_from": "section: plot",
   "premise_words": 112,
-  "opening_text": "Ivanhoe is a 1997 American/British six-part television historical drama based on the 1819 novel Ivanhoe by Sir Walter Scott.\nRichard I of England had been a prisoner in an Austrian dungeon, but is now returning to an England ruled by Prince John.\nThe production claims realism, mainly through a depiction of a very rough and poverty-stricken time; the producers claim this is in contrast to earlier, \"sanitised\" versions.\nPeople wear layers of often old, sometimes ragged clothing to keep the cold out, are sometimes dirty, and have long, shaggy hair and beards.",
+  "opening_text": "Ivanhoe is a 1997 American/British six-part television historical drama based on the 1819 novel Ivanhoe by Sir Walter Scott.\nThis adaptation of Sir Walter Scott's novel is set in 1192 AD and depicts a disinherited knight who is accused of treachery.\nHe returns anonymously to his home in England, to clear his name and win his lady love.\nRichard I of England had been a prisoner in an Austrian dungeon, but is now returning to an England ruled by Prince John.",
   "opening_parts": [
     {
       "source": "lead",
@@ -37,31 +37,31 @@
     },
     {
       "source": "section: plot",
+      "words": 22,
+      "cut": false
+    },
+    {
+      "source": "section: plot",
+      "words": 17,
+      "cut": false
+    },
+    {
+      "source": "section: plot",
       "words": 23,
-      "cut": false
-    },
-    {
-      "source": "section: plot",
-      "words": 26,
-      "cut": false
-    },
-    {
-      "source": "section: plot",
-      "words": 24,
       "cut": false
     }
   ],
-  "opening_words": 92,
+  "opening_words": 81,
   "opening_about": true,
   "opening_leaks": [],
   "lineage": [
     {
       "kind": "based_on",
       "title": "Ivanhoe",
-      "wikipedia_url": null,
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Ivanhoe",
       "by": null,
       "target_type": "novel",
-      "target_description": null,
+      "target_description": "1820 novel by Walter Scott",
       "title_from": null,
       "stated": "based on the 1819 novel Ivanhoe",
       "sentence": "Ivanhoe is a 1997 American/British six-part television historical drama based on the 1819 novel Ivanhoe by Sir Walter Scott.",
@@ -73,6 +73,7 @@
       "target_is_show": false
     }
   ],
+  "inspired_by_unsourced": [],
   "related": [],
   "lineage_categories": [
     "Television shows based on Ivanhoe"
@@ -187,6 +188,10 @@
     "lineage": {
       "tag": "fact",
       "reason": "Only links the infobox or lead states, or a footnoted 'inspired by' further down; each entry carries the words that state it."
+    },
+    "inspired_by_unsourced": {
+      "tag": "fact",
+      "reason": "The lead says 'inspired by' without a footnote, so it is kept out of lineage."
     },
     "related": {
       "tag": "fact",

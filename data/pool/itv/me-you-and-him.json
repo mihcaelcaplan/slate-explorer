@@ -24,21 +24,27 @@
   "animated": false,
   "non_english": false,
   "wikipedia_url": "https://en.wikipedia.org/wiki/Me,_You_and_Him",
-  "premise_text": null,
-  "premise_from": null,
-  "premise_words": 0,
-  "opening_text": "Me, You and Him is a British television sitcom",
+  "premise_text": "The plot centred on Hancock's character, John Hanley, a teacher of physical education who lived happily and lazily alone in a flat in the fictional area of Southbridge, London, until his old school friend, ambitious and obnoxious businessman Harry Dunstan (played by Dennis), returns from working in France and moves in with him.",
+  "premise_from": "lead",
+  "premise_words": 53,
+  "opening_text": "Me, You and Him is a British television sitcom\nThe plot centred on Hancock's character, John Hanley, a teacher of physical education who lived happily and lazily alone in a flat in the fictional area of Southbridge, London, until his old school friend, ambitious and obnoxious businessman Harry Dunstan (played by Dennis), returns from working in France and moves in with him.",
   "opening_parts": [
     {
       "source": "lead",
       "words": 9,
       "cut": true
+    },
+    {
+      "source": "lead",
+      "words": 53,
+      "cut": false
     }
   ],
-  "opening_words": 9,
-  "opening_about": false,
+  "opening_words": 62,
+  "opening_about": true,
   "opening_leaks": [],
   "lineage": [],
+  "inspired_by_unsourced": [],
   "related": [],
   "lineage_categories": [],
   "page": {
@@ -118,8 +124,7 @@
       "method": "True when the infobox names languages and English is not one of them."
     },
     "premise_text": {
-      "tag": "fact",
-      "reason": "The page has no premise section and no lead sentence that says what the show is about."
+      "tag": "fact"
     },
     "opening_text": {
       "tag": "fact",
@@ -152,6 +157,10 @@
     "lineage": {
       "tag": "fact",
       "reason": "Only links the infobox or lead states, or a footnoted 'inspired by' further down; each entry carries the words that state it."
+    },
+    "inspired_by_unsourced": {
+      "tag": "fact",
+      "reason": "The lead says 'inspired by' without a footnote, so it is kept out of lineage."
     },
     "related": {
       "tag": "fact",

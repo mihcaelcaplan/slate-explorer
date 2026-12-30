@@ -47,10 +47,11 @@
   "opening_about": true,
   "opening_leaks": [],
   "lineage": [],
+  "inspired_by_unsourced": [],
   "related": [
     {
       "title": "As If",
-      "wikipedia_url": null,
+      "wikipedia_url": "https://en.wikipedia.org/wiki/As_If_(American_TV_series)",
       "target_description": null,
       "note": "American TV series",
       "field": "related",
@@ -169,6 +170,10 @@
     "lineage": {
       "tag": "fact",
       "reason": "Only links the infobox or lead states, or a footnoted 'inspired by' further down; each entry carries the words that state it."
+    },
+    "inspired_by_unsourced": {
+      "tag": "fact",
+      "reason": "The lead says 'inspired by' without a footnote, so it is kept out of lineage."
     },
     "related": {
       "tag": "fact",

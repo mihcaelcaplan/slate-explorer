@@ -29,7 +29,7 @@
   "premise_text": "The series mixes fiction with fact following the fortunes of the famous novelist Henry Fielding (Ian McDiarmid) and his brother John (Iain Glen). Henry and John Fielding were magistrates of Westminster and the men who created the modern police force in Britain through the Bow Street Runners. The series was written by Clive Bradley and Peter Harness, whose scripts were nominated for a Writers' Guild of Great Britain Award for Best Series, 2008. It was directed by Justin Hardy and Dan Reed. The historical consultant was Hallie Rubenhold.",
   "premise_from": "section: premise",
   "premise_words": 88,
-  "opening_text": "City of Vice is a British historical crime drama television series set in Georgian London\nThe series mixes fiction with fact following the fortunes of the famous novelist Henry Fielding (Ian McDiarmid) and his brother John (Iain Glen).\nHenry and John Fielding were magistrates of Westminster and the men who created the modern police force in Britain through the Bow Street Runners.",
+  "opening_text": "City of Vice is a British historical crime drama television series set in Georgian London\nThe series mixes fiction with fact following the fortunes of the famous novelist Henry Fielding (Ian McDiarmid) and his brother John (Iain Glen).\nHenry and John Fielding were magistrates of Westminster and the men who created the modern police force in Britain through the Bow Street Runners.\nThe series was written by Clive Bradley and Peter Harness, whose scripts were nominated for a Writers' Guild of Great Britain Award for Best Series, 2008.",
   "opening_parts": [
     {
       "source": "lead",
@@ -45,12 +45,18 @@
       "source": "section: premise",
       "words": 24,
       "cut": false
+    },
+    {
+      "source": "section: premise",
+      "words": 26,
+      "cut": false
     }
   ],
-  "opening_words": 62,
+  "opening_words": 88,
   "opening_about": true,
   "opening_leaks": [],
   "lineage": [],
+  "inspired_by_unsourced": [],
   "related": [],
   "lineage_categories": [],
   "page": {
@@ -163,6 +169,10 @@
     "lineage": {
       "tag": "fact",
       "reason": "Only links the infobox or lead states, or a footnoted 'inspired by' further down; each entry carries the words that state it."
+    },
+    "inspired_by_unsourced": {
+      "tag": "fact",
+      "reason": "The lead says 'inspired by' without a footnote, so it is kept out of lineage."
     },
     "related": {
       "tag": "fact",

@@ -29,12 +29,12 @@
   "premise_text": "Four Weddings and a Funeral follows \"four American friends — Maya, Craig, Ainsley, and Duffy — who reunite for a fabulous London wedding. But after a bombshell at the altar throws their lives into turmoil, they must weather a tumultuous year of romance and heartbreak. Relationships are forged and broken, political scandals exposed, London social life lampooned, love affairs ignited and doused, and of course, there are four weddings...and a funeral.\"",
   "premise_from": "section: premise",
   "premise_words": 71,
-  "opening_text": "Four Weddings and a Funeral is an American romantic comedy television miniseries, based\nFour Weddings and a Funeral follows \"four American friends — Maya, Craig, Ainsley, and Duffy — who reunite for a fabulous London wedding.\nBut after a bombshell at the altar throws their lives into turmoil, they must weather a tumultuous year of romance and heartbreak.\nRelationships are forged and broken, political scandals exposed, London social life lampooned, love affairs ignited and doused, and of course, there are four weddings...and a funeral.\"",
+  "opening_text": "Four Weddings and a Funeral is an American romantic comedy television miniseries, based on the 1994 British film of the same name written by Richard Curtis.\nFour Weddings and a Funeral follows \"four American friends — Maya, Craig, Ainsley, and Duffy — who reunite for a fabulous London wedding.\nBut after a bombshell at the altar throws their lives into turmoil, they must weather a tumultuous year of romance and heartbreak.\nRelationships are forged and broken, political scandals exposed, London social life lampooned, love affairs ignited and doused, and of course, there are four weddings...and a funeral.\"",
   "opening_parts": [
     {
       "source": "lead",
-      "words": 13,
-      "cut": true
+      "words": 26,
+      "cut": false
     },
     {
       "source": "section: premise",
@@ -52,19 +52,19 @@
       "cut": false
     }
   ],
-  "opening_words": 84,
+  "opening_words": 97,
   "opening_about": true,
   "opening_leaks": [],
   "lineage": [
     {
       "kind": "based_on",
       "title": "Four Weddings and a Funeral",
-      "wikipedia_url": null,
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Four_Weddings_and_a_Funeral",
       "by": [
         "Richard Curtis"
       ],
       "target_type": null,
-      "target_description": null,
+      "target_description": "1994 British film by Mike Newell",
       "title_from": null,
       "stated": "Four Weddings and a Funeral by Richard Curtis",
       "sentence": "Four Weddings and a Funeral is an American romantic comedy television miniseries, based on the 1994 British film of the same name written by Richard Curtis.",
@@ -77,6 +77,7 @@
       "target_is_show": false
     }
   ],
+  "inspired_by_unsourced": [],
   "related": [],
   "lineage_categories": [
     "Live action television shows based on films"
@@ -192,6 +193,10 @@
     "lineage": {
       "tag": "fact",
       "reason": "Only links the infobox or lead states, or a footnoted 'inspired by' further down; each entry carries the words that state it."
+    },
+    "inspired_by_unsourced": {
+      "tag": "fact",
+      "reason": "The lead says 'inspired by' without a footnote, so it is kept out of lineage."
     },
     "related": {
       "tag": "fact",

@@ -46,7 +46,26 @@
   "opening_words": 48,
   "opening_about": true,
   "opening_leaks": [],
-  "lineage": [],
+  "lineage": [
+    {
+      "kind": "based_on",
+      "title": "Dalziel and Pascoe",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Dalziel_and_Pascoe",
+      "by": null,
+      "target_type": null,
+      "target_description": "Fictional detectives created by Reginald Hill",
+      "title_from": null,
+      "stated": "based on the mystery novels of the same name",
+      "sentence": "Dalziel and Pascoe is a British television crime drama based on the mystery novels of the same name, written by Reginald Hill.",
+      "where": [
+        "lead"
+      ],
+      "sourced": false,
+      "pool_id": null,
+      "target_is_show": false
+    }
+  ],
+  "inspired_by_unsourced": [],
   "related": [],
   "lineage_categories": [
     "Television shows based on British novels"
@@ -161,6 +180,10 @@
     "lineage": {
       "tag": "fact",
       "reason": "Only links the infobox or lead states, or a footnoted 'inspired by' further down; each entry carries the words that state it."
+    },
+    "inspired_by_unsourced": {
+      "tag": "fact",
+      "reason": "The lead says 'inspired by' without a footnote, so it is kept out of lineage."
     },
     "related": {
       "tag": "fact",

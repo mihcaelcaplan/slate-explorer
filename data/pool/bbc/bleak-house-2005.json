@@ -67,25 +67,9 @@
       "target_description": "1852–1853 novel by Charles Dickens",
       "title_from": null,
       "stated": "Bleak House by Charles Dickens",
-      "sentence": null,
-      "where": [
-        "infobox"
-      ],
-      "sourced": false,
-      "pool_id": null,
-      "target_is_show": false
-    },
-    {
-      "kind": "based_on",
-      "title": "Charles Dickens",
-      "wikipedia_url": null,
-      "by": null,
-      "target_type": "novel",
-      "target_description": null,
-      "title_from": null,
-      "stated": "adaptation of the Charles Dickens",
       "sentence": "Bleak House is a fifteen-part BBC television drama serial adaptation of the Charles Dickens novel of the same name, which was originally published in 1852–53 as itself a print serialisation over 20 months.",
       "where": [
+        "infobox",
         "lead"
       ],
       "sourced": false,
@@ -93,6 +77,7 @@
       "target_is_show": false
     }
   ],
+  "inspired_by_unsourced": [],
   "related": [
     {
       "title": "Bleak House",
@@ -220,6 +205,10 @@
       "tag": "fact",
       "reason": "Only links the infobox or lead states, or a footnoted 'inspired by' further down; each entry carries the words that state it."
     },
+    "inspired_by_unsourced": {
+      "tag": "fact",
+      "reason": "The lead says 'inspired by' without a footnote, so it is kept out of lineage."
+    },
     "related": {
       "tag": "fact",
       "reason": "Infobox 'related' and 'followed by': Wikipedia gives no direction, so these are not parents."
@@ -233,7 +222,5 @@
       "method": "A title from lineage appears in that text. Mask it before testing a parent finder."
     }
   },
-  "parent_named_in": [
-    "opening_text"
-  ]
+  "parent_named_in": []
 }

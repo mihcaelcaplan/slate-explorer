@@ -76,8 +76,26 @@
       "sourced": false,
       "pool_id": null,
       "target_is_show": false
+    },
+    {
+      "kind": "inspired_by",
+      "title": "Arsène Lupin",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Arsène_Lupin",
+      "by": null,
+      "target_type": "character",
+      "target_description": "Fictional gentleman thief created by Maurice Leblanc",
+      "title_from": null,
+      "stated": "inspired by the adventures of master thief Arsène Lupin",
+      "sentence": "The show stars Omar Sy in the role of Assane Diop, a man who is inspired by the adventures of master thief Arsène Lupin, a character created by Maurice Leblanc in the early 1900s.",
+      "where": [
+        "lead"
+      ],
+      "sourced": true,
+      "pool_id": null,
+      "target_is_show": false
     }
   ],
+  "inspired_by_unsourced": [],
   "related": [],
   "lineage_categories": [
     "Television shows based on Arsène Lupin"
@@ -192,6 +210,10 @@
     "lineage": {
       "tag": "fact",
       "reason": "Only links the infobox or lead states, or a footnoted 'inspired by' further down; each entry carries the words that state it."
+    },
+    "inspired_by_unsourced": {
+      "tag": "fact",
+      "reason": "The lead says 'inspired by' without a footnote, so it is kept out of lineage."
     },
     "related": {
       "tag": "fact",

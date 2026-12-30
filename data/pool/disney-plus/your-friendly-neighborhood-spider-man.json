@@ -30,11 +30,11 @@
   "premise_text": "Your Friendly Neighborhood Spider-Man explores Peter Parker's origin story and early days using the Spider-Man persona. The series is set in an alternate timeline to the Marvel Cinematic Universe's (MCU) main timeline, within the multiverse, where Peter gains his abilities through a temporal paradox caused by Dr. Stephen Strange time-traveling while he is fighting a symbiotic alien. Another change in this universe is that Norman Osborn becomes Peter's mentor instead of Tony Stark, as happens in the main MCU timeline.",
   "premise_from": "section: premise",
   "premise_words": 80,
-  "opening_text": "Your Friendly Neighborhood Spider-Man is an American animated television series created by Jeff Trammell for the\nThe series explores Peter Parker's origin story and early days as Spider-Man, and is set in an alternate timeline from the main films and television series of the MCU where Norman Osborn becomes Peter's mentor instead of Tony Stark.",
+  "opening_text": "Your Friendly Neighborhood Spider-Man is an American animated television series created by Jeff Trammell\nThe series explores Peter Parker's origin story and early days as Spider-Man, and is set in an alternate timeline from the main films and television series of the MCU where Norman Osborn becomes Peter's mentor instead of Tony Stark.",
   "opening_parts": [
     {
       "source": "lead",
-      "words": 16,
+      "words": 14,
       "cut": true
     },
     {
@@ -43,7 +43,7 @@
       "cut": false
     }
   ],
-  "opening_words": 55,
+  "opening_words": 53,
   "opening_about": true,
   "opening_leaks": [],
   "lineage": [
@@ -67,10 +67,10 @@
     {
       "kind": "based_on",
       "title": "Spider-Man",
-      "wikipedia_url": null,
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Spider-Man",
       "by": null,
       "target_type": "comics",
-      "target_description": null,
+      "target_description": "Marvel Comics superhero",
       "title_from": null,
       "stated": "based on Marvel Comics featuring the character Spider-Man",
       "sentence": "Your Friendly Neighborhood Spider-Man is an American animated television series created by Jeff Trammell for the streaming service Disney+, based on Marvel Comics featuring the character Spider-Man.",
@@ -97,8 +97,26 @@
       "sourced": false,
       "pool_id": null,
       "target_is_show": false
+    },
+    {
+      "kind": "part_of_franchise",
+      "title": "Marvel Cinematic Universe: Phase Six",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Marvel_Cinematic_Universe:_Phase_Six",
+      "by": null,
+      "target_type": "franchise",
+      "target_description": "2025–2027 group of superhero media",
+      "title_from": null,
+      "stated": "part of Phase Six",
+      "sentence": "The second season is scheduled to premiere on January 13, 2027, as part of Phase Six.",
+      "where": [
+        "lead"
+      ],
+      "sourced": false,
+      "pool_id": null,
+      "target_is_show": false
     }
   ],
+  "inspired_by_unsourced": [],
   "related": [
     {
       "title": "Marvel Cinematic Universe television series",
@@ -223,6 +241,10 @@
     "lineage": {
       "tag": "fact",
       "reason": "Only links the infobox or lead states, or a footnoted 'inspired by' further down; each entry carries the words that state it."
+    },
+    "inspired_by_unsourced": {
+      "tag": "fact",
+      "reason": "The lead says 'inspired by' without a footnote, so it is kept out of lineage."
     },
     "related": {
       "tag": "fact",
