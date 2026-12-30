@@ -64,8 +64,8 @@ export function mount(el, ctx) {
     born = Float32Array.from(p.shows, x => x.year || 9999);
     byRank = p.shows.map((_, i) => i).sort((a, b) => map.rank[a] - map.rank[b]);
     sky = createStars(stage, { label: 'Map of shows by meaning. Search and the lists below say the same in words.',
-      onpick: (q, deep) => {      // the view then turns around a point nearer to that show; a double tap goes all the way
-        if (q.i != null) { if (!deep || !store.get().sel.includes(idOf(q.i))) tooltip.pin('show', idOf(q.i)); return setTimeout(() => (narrow() && stage.scrollIntoView({ block: 'start' }), store.get().sel.includes(idOf(q.i)) ? sky.centre(q.i, deep ? 1 : 2 / 3) : null), 80); }
+      onpick: (q, deep) => {      // the view then turns so that the show just stays in the frame; a double tap turns around the show itself
+        if (q.i != null) { if (!deep || !store.get().sel.includes(idOf(q.i))) tooltip.pin('show', idOf(q.i)); return setTimeout(() => (narrow() && stage.scrollIntoView({ block: 'start' }), store.get().sel.includes(idOf(q.i)) ? sky.centre(q.i, deep) : sky.release()), 80); }
         if (q.shape < myths.regions.length) { region = region === q.shape ? null : q.shape; tale = null; } else [region, tale] = singles[q.shape - myths.regions.length];
         draw();
       },
@@ -160,7 +160,7 @@ export function mount(el, ctx) {
   function cardFor(i) {
     if (i == null || !now) return null;
     const lost = now.at.gone.has(i);
-    return card(ctx, { i, centre: lost ? null : () => sky.centre(i, 1), slug: p.shows[i].slug, extra, tone: map.tone, btn, evidence: now.ev, near: lost ? [] : now.nearest([i], 8), kin: map.edges.filter(e => e[0] === i || e[1] === i), region: extra.regions[extra.region[i]] });
+    return card(ctx, { i, centre: lost ? null : () => sky.centre(i, true), slug: p.shows[i].slug, extra, tone: map.tone, btn, evidence: now.ev, near: lost ? [] : now.nearest([i], 8), kin: map.edges.filter(e => e[0] === i || e[1] === i), region: extra.regions[extra.region[i]] });
   }
 
   function draw() {
@@ -169,6 +169,7 @@ export function mount(el, ctx) {
     if (!now) { const l = layerNow(); return place(l).then(() => { if (!dead && layerNow() === l) draw(); }); }      // drawn when the layer's file is here
     const { st, layer, at, pic, dim, ax, keep, nearest, ev } = now, theme = f('theme'), by = f('by') || (theme === 'islands' ? 'cluster' : ''), sorted = EXTRA.some(x => x[0] === by), felt = !!by && !sorted, y = yearNow(); yearBar(y);
     const sel = st.sel.map(row).filter(i => i != null), cur = sel.at(-1), lost = cur != null && at.gone.has(cur), liked = taste.list().map(id => p.index.get(id)).filter(i => i != null);
+    if (cur == null || lost) sky.release();
     const nbs = cur == null || lost ? [] : nearest([cur], 12), recs = liked.length ? nearest(liked, 20, taste.seen.list()) : [], kin = cur == null || lost ? [] : map.edges.filter(e => (e[0] === cur || e[1] === cur) && !at.gone.has(e[0]) && !at.gone.has(e[1]));
     const shown = Uint8Array.from(p.shows, (_, i) => (keep(i) ? 1 : 0)), pass = shown.slice(); let total = 0; for (const v of shown) total += v;
     for (const i of [...sel, ...kin.flatMap(e => e.slice(0, 2))]) if (!at.gone.has(i)) shown[i] = 1;
