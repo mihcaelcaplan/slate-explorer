@@ -10,7 +10,7 @@ go through too, in one shuffled pile: they show how often the wanted move is rea
 Unlike the twist lane, the writer sees up to 110 words of each text, not 35: the longer pitches reach their change later.
 """
 import collections, json, os, random, subprocess, sys, tempfile
-ROOT = os.path.abspath(os.path.join(os.path.dirname(__file__), "..", "..")); OUT = os.environ.get("PROPOSALS_DIR") or os.path.join(ROOT, "data", "proposals")
+ROOT = os.path.abspath(os.path.join(os.path.dirname(__file__), "..", "..")); OUT = os.environ.get("PROPOSALS_DIR") or os.path.join(ROOT, "data", "proposals", "wide")
 sys.path[:0] = [os.path.join(ROOT, "scripts", "twists")]
 read = lambda f: json.load(open(os.path.join(OUT, f))); step = sys.argv[1]; PER = 50
 P = [p for p in read("pitches.json")["pitches"] if p["parent"]]

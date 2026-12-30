@@ -6,7 +6,7 @@ Reads data/cast/profiles.json only: kinds, no names.
 """
 import json, os
 import numpy as np
-ROOT = os.path.abspath(os.path.join(os.path.dirname(__file__), "..", "..")); OUT = os.path.join(ROOT, "data", "proposals")
+ROOT = os.path.abspath(os.path.join(os.path.dirname(__file__), "..", "..")); OUT = os.path.join(ROOT, "data", "proposals", "wide")
 cast = json.load(open(os.path.join(ROOT, "data/cast/profiles.json")))["shows"]
 UNKNOWN = {None, "no page of their own", "work before not listed", "working actor, earlier main parts not stated"}
 m = np.load(os.path.join(ROOT, "scripts/twists/model.npz")); ids = [r["id"] for r in json.loads(str(m["meta"]))["shows"]]; S = 0
