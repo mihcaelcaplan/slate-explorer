@@ -75,23 +75,30 @@ def match(F, G):
     return np.abs(np.corrcoef(F.T, G.T)[:F.shape[1], F.shape[1]:]).max(1)
 
 
-def evaluate(name, y, R, groups, views, boring, year, shuffled):
+def evaluate(name, y, R, groups, views, boring, year, footing, shuffled):
     """Every representation of one target, each through the same held-out test."""
     close = np.abs(year[:, None] - year[None]) <= 1
-    B_all = zb(*boring.values())
-    jobs = {f"text_{k}": (engine.linear(X), None) for k, X in views.items()}
-    jobs.update({f"only_{k}": (engine.linear(z(b)), None) for k, b in boring.items()})
-    jobs["only_all_boring"] = (engine.linear(B_all), None)
+    facts = {k: b for k, b in boring.items() if k != "wording"}       # year, length, genre, format, and studio where it is not the question
+    wide = lambda d, m=slice(None): np.hstack([b[m] for b in d.values()])
     main, second = views["masked"], views["second_model"]
-    # Neither step sees labels: what year, length, genre and wording can predict of the vectors is removed for all shows at once.
-    jobs["text_minus_boring"] = (engine.take_out(engine.linear(main), np.hstack([z(b) for b in boring.values()])), None)
-    jobs["second_minus_boring"] = (engine.take_out(engine.linear(second), np.hstack([z(b) for b in boring.values()])), None)
-    jobs["text_same_years"] = (engine.linear(main), close)
-    jobs["year_same_years"] = (engine.linear(z(boring["year"])), close)
-    jobs["boring_plus_text"] = (engine.linear(B_all) + engine.linear(main), None)
+    # name -> kernel, comparable pairs only, facts to take out (learned from the training shows alone)
+    jobs = {f"text_{k}": (engine.linear(X), None, None) for k, X in views.items()}
+    jobs.update({f"only_{k}": (engine.linear(z(b)), None, None) for k, b in boring.items()})
+    jobs["only_all_facts"] = (engine.linear(zb(*facts.values())), None, None)
+    jobs["text_minus_facts"] = (engine.linear(main), None, wide(facts))
+    jobs["second_minus_facts"] = (engine.linear(second), None, wide(facts))
+    jobs["text_minus_facts_and_wording"] = (engine.linear(main), None, wide(boring))
+    jobs["text_same_years"] = (engine.linear(main), close, None)
+    jobs["facts_plus_text"] = (engine.linear(zb(*facts.values())) + engine.linear(main), None, None)
     out = {}
-    for k, (K, near) in jobs.items():
-        out[k] = engine.test(K, y, groups, shuffled, near=near, strata=year // 2 if near is not None else None)
+    for k, (K, near, B) in jobs.items():
+        out[k] = engine.test(K, y, groups, shuffled, near=near, strata=year // 2 if near is not None else None, B=B)
+    # The strict sample, trained and tested on its own: English, live action, first released once both were in the game.
+    f = footing
+    if min((y[f] > 0).sum(), (y[f] < 0).sum()) >= 15:
+        for k, K, B in (("strict", engine.linear(main[f]), None), ("strict_second", engine.linear(second[f]), None), ("strict_facts", engine.linear(zb(*[b[f] for b in facts.values()])), None),
+                        ("strict_minus_facts", engine.linear(main[f]), wide(facts, f)), ("strict_second_minus_facts", engine.linear(second[f]), wide(facts, f))):
+            out[k] = engine.test(K, y[f], groups[f], shuffled, B=B)
     return name, out
 
 
@@ -121,21 +128,25 @@ def main():
     gnames, G = genre_table(R)
     words = np.array([[np.log(len(r["raw"].split())), np.log(len(t.split()))] for r, t in zip(R, text)])
     bands = np.stack([year - 2020, (year - 2020) ** 2 / 10, year <= 2018, year >= 2024], 1).astype(float)
-    boring = {"year": bands, "length": words, "genre": G if G.shape[1] else np.zeros((len(R), 1)), "wording": style(text)}
+    boring = {"year": bands, "length": words, "genre": G if G.shape[1] else np.zeros((len(R), 1)), "wording": style(text),
+              "format": np.array([[r["animated"], r["non_english"], str(r["status"]) == "limited", r["from"] == "lead", r["from"] == "plot"] for r in R], float)}
+    footing = np.array([not r["animated"] and not r["non_english"] and r["year"] >= 2019 for r in R])
 
     status = [str(r["status"] or "") for r in R]
     targets = {"studio": (studio, np.ones(len(R), bool), "Apple", "HBO", boring)}
     more = dict(boring, studio=studio[:, None].astype(float))
-    lost = np.array([s == "cancelled" for s in status]); fine = np.array([s in ("running", "ended") for s in status])
-    targets["cancelled"] = (np.where(lost, 1, -1), lost | fine, "cancelled", "renewed or ended by its makers", more)
-    n = np.array([r["seasons"] or 0 for r in R]); lim = np.array([s == "limited" for s in status])
+    lost = np.array([s == "cancelled" for s in status]); seasons = np.array([r["seasons"] or 0 for r in R])
+    # Undecided shows count on neither side: running or merely "ended" with one season, and no renewal on record.
+    fine = np.array([s in ("ended", "running") and (k >= 2 or (s == "running" and "renew" in str(r["record"].get("status")).lower())) for s, k, r in zip(status, seasons, R)])
+    targets["cancelled"] = (np.where(lost, 1, -1), lost | fine, "cancelled", "came back at least once and was not cancelled", more)
+    n = seasons; lim = np.array([s == "limited" for s in status])
     # Only shows old enough to have had three seasons, and never the ones made to be short.
     one, long = (n == 1) & ~lim & (year <= 2022), (n >= 3) & ~lim
     targets["one_season"] = (np.where(one, 1, -1), one | long, "one season", "three seasons or more", more)
     jobs = []
     for t, (y, use, pos, neg, bore) in targets.items():
         if min((y[use] > 0).sum(), (y[use] < 0).sum()) >= 8:
-            jobs.append(delayed(evaluate)(t, y[use], [r for r, u in zip(R, use) if u], groups[use], {k: v[use] for k, v in views.items()}, {k: v[use] for k, v in bore.items()}, year[use], a.shuffles))
+            jobs.append(delayed(evaluate)(t, y[use], [r for r, u in zip(R, use) if u], groups[use], {k: v[use] for k, v in views.items()}, {k: v[use] for k, v in bore.items()}, year[use], footing[use], a.shuffles))
     done = dict(Parallel(min(4, len(jobs) or 1))(jobs)) if jobs else {}
     say("tested")
 
@@ -158,7 +169,7 @@ def main():
     cal = LogisticRegression(class_weight="balanced", C=1.0).fit(((held - mean) / sd)[:, None], studio > 0)
 
     # facts each axis might really be about
-    facts = {"year": year, "words in the premise": words[:, 0], "share of masked words": boring["wording"][:, -1], **{f"genre: {g}": G[:, i] for i, g in enumerate(gnames)}}
+    facts = {"year": year, "words in the premise": words[:, 0], "share of masked words": boring["wording"][:, -1], "animated": boring["format"][:, 0], "not in English": boring["format"][:, 1], **{f"genre: {g}": G[:, i] for i, g in enumerate(gnames)}}
     named = os.path.join(ROOT, "data/axes/names.json"); given = json.load(open(named)) if os.path.exists(named) else {"axes": []}
 
     P = {}
@@ -209,23 +220,30 @@ def main():
             nul = [np.corrcoef(rk(T), rk(Q[np.ix_(p, p)][iu]))[0, 1] for p in (rng.permutation(len(both)) for _ in range(2000))]
             agree = dict(shows=len(both), correlation=real, p=(1 + sum(x >= real for x in nul)) / 2001)
 
+    # The direction behind each other question, for reading only: whether it means anything is for the tests to say.
+    lines = {}
+    for t, (y, use, *_ ) in targets.items():
+        if t in done and t != "studio":
+            v = direction(X[use], y[use].astype(float)); score = np.where(use, (X - mu) @ v, np.nan); o = [i for i in np.argsort(score) if use[i]]
+            lines[t] = dict(low=[ids[i] for i in o[:8]], high=[ids[i] for i in o[::-1][:8]], goes_with=[[k, r] for k, r in sorted(((k, float(np.corrcoef(score[use], np.asarray(f)[use])[0, 1])) for k, f in facts.items() if np.std(np.asarray(f)[use]) > 0), key=lambda q: -abs(q[1])) if abs(r) >= .25][:4])
+
     strip = lambda d: {k: {x: v for x, v in r.items() if x != "scores"} for k, r in d.items()}
     prob = cal.predict_proba(((held - mean) / sd)[:, None])[:, 1]
     out = dict(draft=bool(a.draft), evidence=dict(tag="calculated", method=f"Premise text of {len(R)} shows, production sentences, names, brands and years masked, embedded with {vectors.MODELS['minilm']['id']}; ridge classifier tested on shows it never saw."),
                counts=dict(shows=len(R), apple=int((studio > 0).sum()), hbo=int((studio < 0).sum()), left_out=left_out),
-               targets={t: dict(positive=targets[t][2], negative=targets[t][3], results=strip(d)) for t, d in done.items()},
+               targets={t: dict(positive=targets[t][2], negative=targets[t][3], results=strip(d), **lines.get(t, {})) for t, d in done.items()},
                studio_axis=dict(found_again=float(np.mean(wa)), goes_with=about((X - mu) @ w), **ends((X - mu) @ w, w)), axes=axes,
                rules=dict(found_again=HOLD_AGAIN, second_model=HOLD_SECOND), views_agree=agree,
                closest=dict(median=float(np.median(closest)), p95=float(np.quantile(closest, .95)), p5=float(np.quantile(closest, .05))),
-               shows={r["id"]: dict(title=r["title"], studio=r["studio"], year=r["year"], status=r["status"], seasons=r["seasons"], genres=r["genres"], world=r["world"],
+               shows={r["id"]: dict(title=r["title"], studio=r["studio"], year=r["year"], animated=r["animated"], non_english=r["non_english"], status=r["status"], seasons=r["seasons"], genres=r["genres"], world=r["world"],
                                     apple=prob[i], at=F[i], near=[[ids[j], S[i, j]] for j in near[i]], text=r["raw"], masked=text[i],
-                                    url=next((v for k, v in (("e", (r["record"].get("evidence") or {}).get("premise_text", {}).get("source")), ("s", r["record"].get("source_url")), ("p", r["record"].get("premise_source"))) if v), None)) for i, r in enumerate(R)})
+                                    url=r["url"]) for i, r in enumerate(R)})
     json.dump(tidy(out), open(os.path.join(ROOT, "public/data/axes.json"), "w"), ensure_ascii=False, separators=(",", ":"))
     T = done.get("studio", {}); pick = lambda k: {x: T[k][x] for x in ("auc", "chance_low", "chance_high", "p", "accuracy")} if k in T else None
     low = mask.lower_counts([" ".join(text)])
     np.savez_compressed(os.path.join(HERE, "model.npz"), X=X.astype(np.float32), mu=mu, w=w, V=V, F=F.astype(np.float32), held=held, closest=closest,
                         meta=json.dumps(tidy(dict(ids=ids, titles=[r["title"] for r in R], studio=[r["studio"] for r in R], low=dict(low), mean=mean, sd=sd, coef=cal.coef_[0, 0], intercept=cal.intercept_[0],
-                                             draft=bool(a.draft), text=pick("text_masked"), minus=pick("text_minus_boring"),
+                                             draft=bool(a.draft), text=pick("text_masked"), minus=pick("text_minus_facts"), second=pick("second_minus_facts"),
                                              axes=[{k: x[k] for k in ("id", "name", "low_name", "high_name", "holds")} for x in axes]))))
     say("written")
     for t, d in done.items():

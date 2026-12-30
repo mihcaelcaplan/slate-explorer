@@ -26,7 +26,8 @@ production are removed before judging, exactly as for the real shows.
 | `collapse.nearest_pitch` | The closest other pitch in the same file: shows a generator repeating itself. |
 | `notes` | Reasons to doubt the scores: too short, or unlike anything real. |
 
-**Read `trust` first.** If `studio_supported` is false, the studio score is not backed by held-out evidence, and a
+**Read `trust` first.** If `studio_supported` is false (it needs the premise to beat luck after the plain facts are taken out, by both language
+models), the studio score is not backed by held-out evidence, and a
 generator that climbs it is climbing noise. The nearest shows and collapse fields do not depend on the classifier.
 A generator can also learn to please the classifier without being more like the studio: high scores with a low
 `closer_than` deserve suspicion, not celebration.
@@ -42,7 +43,10 @@ procedure. The regularisation is chosen inside the training shows only.
 | `text_masked`, `text_second_model` | Can the masked premise tell? Does a second language model agree? |
 | `text_as_written`, `text_no_genre_words` | How much do names and brands give away? How much do genre words? |
 | `only_year`, `only_length`, `only_genre`, `only_wording` | Can a boring fact alone do it? Wording means small words and punctuation. |
-| `text_minus_boring`, `second_minus_boring` | Is anything left once all of those are taken out of the vectors? |
+| `only_format`, `only_all_facts` | Animated, not in English, miniseries, where on the page the premise came from; and all plain facts together. |
+| `text_minus_facts`, `second_minus_facts` | Is anything left once year, length, genre and format are taken out of the vectors? What they predict is learned from the training shows only. |
+| `text_minus_facts_and_wording` | The same with small words and punctuation taken out as well. |
+| `strict`, `strict_*` | The same tests on English, live-action shows from 2019 on only. |
 | `text_same_years` | Counting only pairs first released within a year of each other. |
 
 Two more targets run through the same tests: cancelled, and one season against three or more. For those, the studio is
@@ -51,3 +55,7 @@ one of the boring facts.
 **Axes** are the main directions left when the studio direction is taken out. One holds if it is found again when a
 quarter of the shows is dropped (0.8) and a second language model orders the shows alike (0.5). Names are `judged` and
 live in `data/axes/names.json` with the shows that were read; a name is dropped when those shows leave the ends.
+
+`python scripts/axes/check.py` runs the test on made-up shows where the answer is known. Taking the facts out of all
+shows at once, the tempting way, scores 0.45 where the truth is 0.50; the way used here scores 0.52 and still finds
+real signals.

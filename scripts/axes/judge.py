@@ -37,10 +37,10 @@ def main():
                     "collapse": {"closer_than": pct(best, closest), "onto_real_show": bool(best > np.quantile(closest, .95)),
                                  "nearest_pitch": None if len(pitches) < 2 else {"id": pitches[int(pair[i].argmax())]["id"], "sim": round(float(pair[i].max()), 3)}},
                     "notes": notes})
-    t, b = meta["text"], meta["minus"]
-    trust = "No held-out result for studio." if not t else f"Held-out AUC for studio {t['auc']:.2f} (0.5 is a coin; chance reaches {t['chance_high']:.2f}; p = {t['p']:.3f}). With year, length, genre and wording taken out: {b['auc']:.2f} (p = {b['p']:.3f})."
+    t, b, c = meta["text"], meta["minus"], meta["second"]
+    trust = "No held-out result for studio." if not t else f"Held-out AUC for studio {t['auc']:.2f} (0.5 is a coin; chance reaches {t['chance_high']:.2f}; p = {t['p']:.3f}). With year, length, genre and format taken out: {b['auc']:.2f} (p = {b['p']:.3f}), and {c['auc']:.2f} (p = {c['p']:.3f}) by a second language model."
     res = json.dumps({"draft": meta["draft"], "trained_on": {"shows": len(X), "apple": meta["studio"].count("apple"), "hbo": meta["studio"].count("hbo")}, "trust": trust,
-                      "studio_supported": bool(t and b and t["p"] < .05 and b["p"] < .05), "judged": out}, indent=2, ensure_ascii=False)
+                      "studio_supported": bool(t and all(x["p"] < .05 for x in (t, b, c))), "judged": out}, indent=2, ensure_ascii=False)
     if a.out: open(a.out, "w").write(res + "\n"); print(f"{len(out)} pitches judged -> {a.out}. {trust}")
     else: print(res)
 

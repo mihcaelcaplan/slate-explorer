@@ -46,6 +46,12 @@ def masked(texts, ids, low=None, titles=None):
     return mask.mask_names(t, ids, cached_ner(t), low)
 
 
+def place(x):
+    """Where on the page the premise came from: the two roster lanes write it differently."""
+    x = (x.get("section") or x.get("kind") or "") if isinstance(x, dict) else str(x or "")
+    return "lead" if "lead" in x.lower() else "plot" if re.search("plot|synopsis|summary", x, re.I) else "premise"
+
+
 def read(folder=None):
     """One dict per show: id, title, studio, text, year, status, seasons, genres, world."""
     folder = folder or os.path.join(ROOT, "data", "roster")
@@ -56,5 +62,6 @@ def read(folder=None):
             out.append(dict(id=d["id"], title=d.get("title", d["id"]), studio=studio, raw=(d.get("premise_text") or "").strip(),
                             year=int(d["first_release"][:4]) if d.get("first_release") else None, status=d.get("status_kind") or d.get("status"),
                             seasons=d.get("seasons") if isinstance(d.get("seasons"), int) else len(d["seasons"]) if d.get("seasons") else None,
-                            genres=[g] if isinstance(g, str) else g, world=d.get("world") or d["id"], record=d))
+                            genres=[g] if isinstance(g, str) else g, world=d.get("world") or d["id"], animated=bool(d.get("animated")), non_english=bool(d.get("non_english")),
+                            url=next((x["url"] for x in (d.get("pages") or [d.get("page")]) if x and x.get("url")), d.get("wikipedia_url")), record=d, **{"from": place(d.get("premise_from"))}))
     return out

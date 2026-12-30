@@ -42,8 +42,12 @@ def shuffles(groups, y, n, strata=None, seed=1):
     return Y
 
 
-def held_out(K, Y, folds_list, ridge=None):
-    """Scores for every show from models that never saw it. Y: shows x labelings. Returns repeats x shows x labelings."""
+def held_out(K, Y, folds_list, ridge=None, B=None):
+    """Scores for every show from models that never saw it. Y: shows x labelings. Returns repeats x shows x labelings.
+
+    B: plain facts to take out of the vectors first. What they predict is learned from the training shows only and then
+    subtracted from both sides. Doing it on all shows at once looks harmless and is not: it ties the held-out shows to the
+    training shows with the opposite sign, and pushes a real signal below a coin toss (see check.py)."""
     Y = Y.reshape(len(Y), -1); out = []
     for fold in folds_list:
         S = np.zeros(Y.shape)
@@ -51,6 +55,11 @@ def held_out(K, Y, folds_list, ridge=None):
             te, tr = fold == f, fold != f
             m = Y[tr].mean(0); T = Y[tr] - m
             Ktr, Kte = K[np.ix_(tr, tr)], K[np.ix_(te, tr)]
+            if B is not None:
+                b0 = B[tr].mean(0); sd = np.maximum(1e-9, B[tr].std(0)); Btr, Bte = (B[tr] - b0) / sd, (B[te] - b0) / sd
+                G = np.linalg.solve(Btr.T @ Btr + 3.0 * np.eye(B.shape[1]), Btr.T)       # training shows -> facts' weights
+                H = np.eye(len(Btr)) - Btr @ G
+                Kte = (Kte - (Bte @ G) @ Ktr) @ H.T; Ktr = H @ Ktr @ H.T
             c = Ktr.mean(0); Ktc = Ktr - c - c[:, None] + Ktr.mean(); Kec = Kte - c - Kte.mean(1, keepdims=True) + Ktr.mean()
             w, U = np.linalg.eigh(Ktc); w = np.maximum(w, 0); UT = U.T @ T
             best, err = None, None
@@ -86,15 +95,15 @@ def balanced(S, Y):
     return out
 
 
-def test(K, y, groups, shuffled=1000, repeats=6, near=None, strata=None, seed=0):
+def test(K, y, groups, shuffled=1000, repeats=6, near=None, strata=None, seed=0, B=None):
     """Held-out result of one representation, with a permutation p value."""
     F = splits(groups, y, repeats, seed=seed)
-    real = held_out(K, y.astype(float), F)[:, :, 0]
+    real = held_out(K, y.astype(float), F, B=B)[:, :, 0]
     a = np.array([auc(r[:, None], y[:, None], near)[0] for r in real]); b = np.array([balanced(r[:, None], y[:, None])[0] for r in real])
     out = dict(n=len(y), positive=int((y > 0).sum()), auc=float(a.mean()), auc_low=float(a.min()), auc_high=float(a.max()), accuracy=float(b.mean()), scores=real.mean(0))
     if shuffled:
         Y = shuffles(groups, y, shuffled, strata)
-        S = held_out(K, Y, F[:2])                                         # two splits are enough for the shape of chance
+        S = held_out(K, Y, F[:2], B=B)                                         # two splits are enough for the shape of chance
         null = np.mean([auc(s, Y, near) for s in S], 0)
         ref = float(a[:2].mean())
         out.update(chance_low=float(np.quantile(null, .025)), chance_high=float(np.quantile(null, .975)), p=float((1 + (null >= ref).sum()) / (1 + shuffled)))
@@ -102,7 +111,7 @@ def test(K, y, groups, shuffled=1000, repeats=6, near=None, strata=None, seed=0)
 
 
 def take_out(K, B):
-    """The part of the text that boring facts B cannot predict: residuals of a ridge on B, as a kernel (B never sees labels)."""
+    """The tempting way: facts taken out of all shows at once. Kept only so check.py can show why it is not used."""
     B = np.asarray(B, float); B = (B - B.mean(0)) / np.maximum(1e-9, B.std(0))
     H = np.eye(len(B)) - np.ones((len(B), len(B))) / len(B)
     R = H - B @ np.linalg.solve(B.T @ B + 1.0 * np.eye(B.shape[1]), B.T)
