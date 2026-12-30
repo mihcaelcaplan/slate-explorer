@@ -17,7 +17,7 @@ Run in this order, with Python and `scripts/embed/requirements.txt` plus `lxml`:
 | `coverage.py` | counts by studio side, outcome and year | `coverage.json` |
 | `parents.py` | checks and counts the earlier works critics name (`pairs.txt`) | `parents.json` |
 | `alike.py` | is a child nearer to its parent than to other shows, in their reviews? 23 links | `alike.json` |
-| `cast.py`, `credits.py` | what each lead had done before the premiere, and the kind of casting that makes. **Still being fetched:** shows and reader counts are missing, and nothing has been checked as a whole | `data/cast/` |
+| `cast.py`, `credits.py` | what each lead had done before the premiere, and the kind of casting that makes. 312 shows. **Reader counts are still arriving**, so most profiles cannot yet say how well known the cast was | `data/cast/` |
 
 **What is read.** Not paid outlets, not pages marked as not free, and not outlets whose robots file bars this script or
 `Claude-User`, or reserves text and data mining. One request at a time per outlet, 4 seconds apart. A refusal is remembered
@@ -41,6 +41,13 @@ themselves, often in the same outlets, which flatters the result; passages that 
 **Parents that critics name** (`parents.json`, 106 rows from 215 reviews). In the 24, 38% of reviews compare the show to an
 earlier work and 17% describe it as an earlier work with a change; in the 17 linked shows, 46% and 16%. Give the first set more
 weight, since the second was partly chosen because critics had named it. 17 parents were named by two or more outlets on their own.
+
+**Casting** (`data/cast/`). Pages come from Wikipedia's bulk dump of 1 December 2026 (`dump.py`), not the rate-limited API.
+`profiles.json` is the file for a proposer: a kind of casting per show, no names. It is judged by the rules in `cast.py`; the
+facts are in `<show>.json`. Limits: billing order is not always who leads (alphabetical billing is marked); a page that does
+not mark seasons can list later regulars; `calling` uses today's words; a main part is only counted where the page says so,
+or for 8 or more episodes a year, so "first main part" can miss an unlabelled miniseries; stage work is not counted.
+Seven shows, mostly anthologies, list no regular cast and have no file.
 
 **Known limits.** Labels were given by a language model and await a person. The held-out set was scored a few times as
 name matching was fixed; no setting was chosen on it. A sentence with a verdict in it usually also describes something, so

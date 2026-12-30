@@ -12,6 +12,71 @@
   },
   "leads": [
     {
+      "billing": 1,
+      "name": "Pedro Pascal",
+      "page": "Pedro Pascal",
+      "first_season": true,
+      "calling": [
+        "actor"
+      ],
+      "named_before": [
+        {
+          "title": "Game of Thrones",
+          "year": 2014
+        },
+        {
+          "title": "Narcos",
+          "year": 2015
+        },
+        {
+          "title": "Star Wars series The Mandalorian",
+          "year": 2019
+        },
+        {
+          "title": "Wonder Woman 1984",
+          "year": 2020
+        }
+      ],
+      "before": {
+        "films": 20,
+        "series": 36,
+        "main_parts_in_series": 3,
+        "first_year": 1996
+      },
+      "views_asked": false,
+      "views_before": null,
+      "fame": null,
+      "kind": "series regular before",
+      "marks": [],
+      "evidence": {
+        "before": {
+          "tag": "calculated",
+          "method": "Rows of the film and television tables or lists dated before the premiere year. A main part is one the page calls main, lead or regular, or 8 or more episodes a year.",
+          "source": "https://en.wikipedia.org/w/index.php?oldid=1385801047"
+        },
+        "calling": {
+          "tag": "fact",
+          "source": "https://en.wikipedia.org/w/index.php?oldid=1385801047",
+          "date": "2026-12-30",
+          "reason": "Words from the page's first sentence as it stands today, so they may describe later fame."
+        },
+        "views_before": {
+          "tag": "fact",
+          "source": "https://wikimedia.org/api/rest_v1/",
+          "date": "2026-12-30",
+          "reason": "Not asked yet."
+        },
+        "kind": {
+          "tag": "judged",
+          "reason": "Sorted by the rules in scripts/reviews/cast.py from the counts beside it."
+        },
+        "fame": {
+          "tag": "judged",
+          "reason": "Cut at 5,000, 30,000 and 100,000 readers a month; cut-offs chosen by hand."
+        }
+      }
+    },
+    {
       "billing": 2,
       "name": "Bella Ramsey",
       "page": "Bella Ramsey",
@@ -75,14 +140,14 @@
   ],
   "profile": {
     "shape": null,
-    "first_lead": "series regular many times over",
+    "first_lead": "series regular before",
     "first_lead_known": null,
     "new_to_screen": 0,
-    "leads": 1,
+    "leads": 2,
     "marks": [],
     "commonest_kind": null,
     "billing_alphabetical": false,
-    "text": "How well known they were cannot be told. First billed: series regular many times over."
+    "text": "How well known they were cannot be told. First billed: series regular before."
   },
   "evidence": {
     "leads": {
