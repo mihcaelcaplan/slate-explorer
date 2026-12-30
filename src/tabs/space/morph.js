@@ -88,7 +88,7 @@ export function morphScene(lab, A, B, i, a, b) {      // a, b: titles.state of e
 
   return {
     sets: { stay, leave, come }, scene: {
-      flat: true, order: A.rows.filter(j => B.has[j] && j !== i && !member.has(j)), trueS: ring, load: { P: L.P, Q: L.Q, size, streak: new Float32Array(lab.n).fill(.12), color: () => rgb(RANK.rest, .3), dist: [rA, rB], has: [A.has, B.has] },
+      flat: true, focus: [[na.rank, () => inA.length], [nb.rank, () => inB.length]], order: A.rows.filter(j => B.has[j] && j !== i && !member.has(j)), trueS: ring, load: { P: L.P, Q: L.Q, size, streak: new Float32Array(lab.n).fill(.12), color: () => rgb(RANK.rest, .9), dist: [rA, rB], has: [A.has, B.has] },
       at: t => { const s = cloud(t); return { ...L.at(s), S: ring, mix: s }; }, marks: draw,
       hit: (x, y) => { for (const p of [...placed].reverse()) if (x >= p.box[0] - 2 && x <= p.box[2] + 2 && y >= p.box[1] - 3 && y <= p.box[3] + 3) return p; return null; },
     },
