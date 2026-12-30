@@ -25,6 +25,7 @@ MEET = ["engine", "character_question", "theme"]     # setting keeps myths and s
 story = lambda t: " ".join(t[l].strip() for l in MEET if t[l].strip())
 
 
+OFF = {"https://en.wikipedia.org/wiki/Formula_1:_Drive_to_Survive"}      # a documentary among the pool records
 ENDS = load("data/layers/last-year.json")["dates"] if os.path.exists(os.path.join(ROOT, "data/layers/last-year.json")) else {}      # scripts/map/last.py
 
 
@@ -54,7 +55,7 @@ def main():
         if "shows" in d and "evidence" in d: texts |= {u: t for u, t in d["shows"].items() if u not in texts or sum(map(bool, t.values())) > sum(map(bool, texts[u].values()))}; by.add(d["evidence"]["by"])
     missing = [i for i in ids if i not in by_slug]; assert not missing, f"no roster record with a Wikipedia page for {missing}"
     slug = {u: i for i, u in by_slug.items()}; own = [by_slug[i] for i in ids]
-    rest = sorted(u for u in texts if u in R and u not in own and sum(bool(texts[u][l].strip()) for l in M.LAYERS) >= 3)      # two layers say too little
+    rest = sorted(u for u in texts if u in R and u not in own and u not in OFF and sum(bool(texts[u][l].strip()) for l in M.LAYERS) >= 3)      # two layers say too little
     order = own + rest; tier = [0] * len(own) + [1 if u in slug else 2 for u in rest]; shows = [record(u, R[u], slug.get(u)) for u in order]
     for x, i in zip(shows, ids): x["title"] = hand[i]["title"]
     say(f"{len(order)} shows by tier {collections.Counter(tier)}, {len(texts)} with layer texts, left out for fewer than three layers {len([u for u in texts if u not in own]) - len(rest)}")
