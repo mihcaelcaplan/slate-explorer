@@ -34,8 +34,8 @@ function strokes(g, p, cell) { g.beginPath(); for (let k = 0; k < p.length; k +=
 // The crowds of the shows given: a tint and four contour lines.
 export function density(rows) {
   const im = document.createElement('canvas'), CELL = 7;
-  return (g, { W, H, zoom, X, Y }) => {
-    const w = Math.ceil(W / CELL) + 1, h = Math.ceil(H / CELL) + 1, { v, top } = crowd(rows, X, Y, w, h, CELL, Math.max(1, Math.round(1.9 * Math.min(3, zoom ** .5)))); if (!top) return [];
+  return (g, { W, H, zoom, X, Y, alive }) => {
+    const w = Math.ceil(W / CELL) + 1, h = Math.ceil(H / CELL) + 1, { v, top } = crowd(rows.filter(alive), X, Y, w, h, CELL, Math.max(1, Math.round(1.9 * Math.min(3, zoom ** .5)))); if (!top) return [];
     im.width = w; im.height = h; const q = im.getContext('2d'), d = q.createImageData(w, h);
     for (let k = 0; k < v.length; k++) { const s = Math.min(1, v[k] / top) ** .7; d.data[4 * k] = 37 + 40 * (1 - s); d.data[4 * k + 1] = 100 + 60 * (1 - s); d.data[4 * k + 2] = 200 + 40 * (1 - s); d.data[4 * k + 3] = 165 * s; }
     q.putImageData(d, 0, 0); g.imageSmoothingEnabled = true; g.globalAlpha = 1; g.drawImage(im, 0, 0, w * CELL, h * CELL);
@@ -48,10 +48,10 @@ export function density(rows) {
 // clusters: { big: [per show], small: [per show], names: { big, small } }
 export function islands(rows, clusters) {
   const im = document.createElement('canvas'), by = k => { const m = new Map(); for (const i of rows) { const c = clusters[k][i]; if (c >= 0) { if (!m.has(c)) m.set(c, []); m.get(c).push(i); } } return [...m]; }, sets = { big: by('big'), small: by('small') };
-  return (g, { W, H, zoom, X, Y }) => {
+  return (g, { W, H, zoom, X, Y, alive }) => {
     const k = zoom < 1.9 ? 'big' : 'small', CELL = W > 700 ? 11 : 9, w = Math.ceil(W / CELL) + 1, h = Math.ceil(H / CELL) + 1, r = Math.max(1, Math.round(1.1 * Math.min(3, zoom ** .5))), first = new Float32Array(w * h), second = new Float32Array(w * h), who = new Int16Array(w * h).fill(-1), F = [], out = [];
     for (const [c, all] of sets[k]) {
-      const here = all.filter(i => X[i] > -40 && Y[i] > -40 && X[i] < W + 40 && Y[i] < H + 40); if (here.length < 4) continue;
+      const here = all.filter(i => alive(i) && X[i] > -40 && Y[i] > -40 && X[i] < W + 40 && Y[i] < H + 40); if (here.length < 4) continue;
       const f = crowd(here, X, Y, w, h, CELL, r), n = F.length, low = f.top * .14; F.push({ c, all: here, ...f, low });
       for (let j = 0; j < first.length; j++) { const x = f.v[j]; if (x > first[j]) { second[j] = first[j]; first[j] = x; who[j] = x > low ? n : -1; } else if (x > second[j]) second[j] = x; }
     }

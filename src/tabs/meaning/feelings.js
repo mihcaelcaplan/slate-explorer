@@ -1,45 +1,27 @@
-// Feelings on the map. The 24 have ten judged scores and are drawn as the feeling lane's flowers; other shows have at most a reading
-// of wonder and dread from their opening, and stay grey for everything else.
+// Colour by feeling, one gradient at a time. Wonder and dread: how far the reading of a show's opening lies above or below most shows
+// (data/tone). The other eight feelings and the lead feeling are judged for the 24 only; every other show is then small and grey.
 import { h } from '../../core/dom.js';
 import { ELEMENTS } from '../../core/evidence.js';
 import { mainPeriod, currentYear } from '../../core/lines.js';
-import { glyph } from '../feeling/glyph.js';
-import { COLOR, vec } from '../feeling/model.js';
+import { COLOR } from '../feeling/model.js';
 
 export const CHOICES = [['', 'network'], ['lead', 'lead feeling'], ...ELEMENTS.map(e => [e, e])];
-export const READ = ['wonder', 'dread'], NOT = '#b9b9b9', LOW = '#8fb4d9';
+export const READ = ['wonder', 'dread'], NOT = '#b4b4b4', ENDS = ['#1757ac', '#c2410c'], END = 1.6;      // blue against orange stays apart for colour-blind readers
+const STOPS = [ENDS[0], '#5a9ae6', '#d8d8d8', '#f09a62', ENDS[1]];
+const mix = (a, b, t) => `#${[1, 3, 5].map(k => Math.round(parseInt(a.slice(k, k + 2), 16) * (1 - t) + parseInt(b.slice(k, k + 2), 16) * t).toString(16).padStart(2, '0')).join('')}`;
+export const shade = x => { const t = Math.min(3.999, Math.max(0, (x / END + 1) * 2)), k = Math.floor(t); return mix(STOPS[k], STOPS[k + 1], t - k); };
 
-// Dots for everything that is not a flower: [{ color, size, alpha, points }]
-export function dots(map, by, flowers) {
-  const rest = map.tier.flatMap((t, i) => (flowers.has(i) ? [] : [i])), r = map.tone[by];
-  if (!r) return [{ color: NOT, size: 1.7, alpha: .5, points: rest }];
-  const says = v => rest.filter(i => r[i] === v);
-  return [{ color: NOT, size: 1.7, alpha: .5, points: rest.filter(i => !r[i]) }, { color: LOW, size: 2.4, alpha: .9, points: says(-1) }, { color: COLOR[by], size: 3.2, alpha: 1, points: says(1) }];
+export function dots(ctx, p, map, by) {
+  const all = p.shows.map((_, i) => i), grey = { color: NOT, size: 1.5, alpha: .4 };
+  if (READ.includes(by)) { const says = map.tone[by], x = map.feel[by]; return [{ ...grey, points: all.filter(i => !says[i]) }, { colors: i => shade(x[i] / 100), size: 2.9, alpha: .95, points: all.filter(i => says[i]) }]; }
+  const now = i => { const s = p.shows[i].slug; return s && ctx.data.feelings[s] && ctx.data.shows[s] ? mainPeriod(ctx.data, s, currentYear(ctx.data, ctx.store.get())) : null; }, has = all.filter(now);
+  return [{ ...grey, points: all.filter(i => !has.includes(i)) }, { colors: i => { const m = now(i); return by === 'lead' ? COLOR[m.lead] : mix('#dcdcdc', COLOR[by], (m.elements[by]?.score || 0) / 3); }, size: 7, alpha: 1, points: has }];
 }
 
 const dot = c => h('span', { 'aria-hidden': 'true', style: `display:inline-block;width:11px;height:11px;border-radius:50%;margin-right:5px;vertical-align:-1px;background:${c}` });
+const bar = (from, colors, to) => h('span', {}, from, h('span', { 'aria-hidden': 'true', style: `display:inline-block;width:110px;height:9px;border-radius:5px;margin:0 7px;background:linear-gradient(90deg,${colors.join(',')})` }), to);
 export function legend(by) {
-  if (READ.includes(by)) return ['flowers: the 24, judged on all ten', [dot(COLOR[by]), `more ${by} than most`], [dot(LOW), 'less than most'], [dot(NOT), 'cannot say, or not read']];
-  return [by === 'lead' ? 'flowers: the 24; the ring is the lead feeling' : `flowers: the 24; the fuller the ring, the more ${by}`, [dot(NOT), `other shows: nobody has scored ${by === 'lead' ? 'their feelings' : by}`]];
-}
-
-// Flowers as pictures laid over the canvas; the canvas underneath takes the taps.
-export function createFlowers(box, ctx) {
-  const layer = h('div', { style: 'position:absolute;inset:0;pointer-events:none;overflow:hidden' }); box.append(layer);
-  let put = [];
-  return {
-    // list: [[row, show id]]
-    draw(list, by) {
-      const size = innerWidth < 760 ? 32 : 44;
-      put = list.map(([i, id]) => {
-        const p = mainPeriod(ctx.data, id, currentYear(ctx.data, ctx.store.get())), scores = vec(p), n = ELEMENTS.indexOf(by), g = glyph(scores, { size, lead: p.lead, counter: p.counter, rings: false });
-        if (n >= 0) for (const x of g.querySelectorAll('.petal')) if (x.getAttribute('fill') !== COLOR[by]) x.setAttribute('opacity', .18);
-        const ring = n < 0 ? `2px solid ${COLOR[p.lead]}` : `${1 + (scores[n] || 0)}px solid ${scores[n] ? COLOR[by] : '#ccc'}`;
-        return [i, h('div', { style: `position:absolute;left:0;top:0;width:${size + 6}px;height:${size + 6}px;margin:${-size / 2 - 3}px;border-radius:50%;background:#fff;border:${ring};display:grid;place-items:center` }, g)];
-      });
-      layer.replaceChildren(...put.map(x => x[1]));
-    },
-    // smaller on the whole map, full size once zoomed in
-    move(zoom, where) { const k = Math.min(1, .5 + .16 * zoom); for (const [i, el] of put) { const [x, y] = where(i); el.style.transform = `translate(${x}px, ${y}px) scale(${k})`; } },
-  };
+  if (READ.includes(by)) return [bar(`less ${by} than most`, STOPS, `more ${by}`), [dot(NOT), 'small: cannot say']];
+  if (by === 'lead') return ['24 shows have this', ...ELEMENTS.map(e => [dot(COLOR[e]), e])];
+  return ['24 shows have this', bar(`no ${by}`, ['#dcdcdc', COLOR[by]], `strong ${by}`)];
 }

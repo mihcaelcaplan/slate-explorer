@@ -82,7 +82,7 @@ def main():
     B = np.round(X * 127 / np.abs(X).max(1, keepdims=True)).astype(np.int8)
     g = [" ".join(map(str, R[u].get("genres") or [])).lower() + " " + str(R[u].get("format") or "").lower() + (" anim" if R[u].get("animated") else "") for u in order]
     ev = dict(tag="calculated", method=f"Five layer texts per show joined and embedded with {vectors.MODELS['minilm']['id']}. The texts are judged: in an earlier round for the 24 (data/shows), by {' and '.join(sorted(by))} from the Wikipedia opening and premise for the rest.")
-    res = dict(evidence=ev, families=[n for n, _ in KINDS], family=[sum(1 << k for k, (_, p) in enumerate(KINDS) if re.search(p, t)) for t in g], tier=tier, umap=UMAP, layers=[*M.LAYERS, "story"], rank=ranks(R, order), edges=lineage(order), tone=tone(R, order))
+    res = dict(evidence=ev, families=[n for n, _ in KINDS], family=[sum(1 << k for k, (_, p) in enumerate(KINDS) if re.search(p, t)) for t in g], tier=tier, umap=UMAP, layers=[*M.LAYERS, "story"], rank=ranks(R, order), edges=lineage(order), **tone(R, order))
     dump(dict(evidence=ev, dims=X.shape[1], shows=shows), "pool-shows.json"); B.tofile(os.path.join(OUT, "pool-vectors.bin")); dump(res, "map.json"); my = myths(jobs); of = my.pop("of"); dump(my, "map-myths.json"); dump(cards(R, order) | dict(regions=[dict(name=r["name"], evidence=r["evidence"]) for r in my["regions"]], region=of), "map-cards.json")
     say(f"{len(res['edges'])} lineage edges; " + ", ".join(f"{f} {os.path.getsize(os.path.join(OUT, f)) // 1024} KB" for f in sorted(x for x in os.listdir(OUT) if x.startswith(("pool-", "map")))))
 
@@ -113,12 +113,14 @@ def ranks(R, order):
 
 
 def tone(R, order):
-    """wonder and dread as data/tone/shows.json reads them from a show's opening: -1 low, 1 high, 0 cannot say, null not read"""
+    """wonder and dread as data/tone/shows.json reads them from a show's opening. tone: -1 low, 1 high, 0 cannot say, null not read; feel: the
+    likely value in hundredths, 0 being the middle of the Apple and HBO rosters"""
     d = load("data/tone/shows.json")["shows"]; at = {}
     for u, x in R.items():
         t = d.get(f"{x['_net']}/{x['id']}") or (d.get(x["id"]) if x["_net"] in ("apple", "hbo") else None)
         if t and t.get("title") == x["title"] and t.get("from_opening"): at[u] = t["from_opening"]
-    return {f: [{"low": -1, "high": 1}.get(at[u][f]["says"], 0) if u in at else None for u in order] for f in ("wonder", "dread")}
+    each = lambda get: {f: [get(at[u][f]) if u in at else None for u in order] for f in ("wonder", "dread")}
+    return dict(tone=each(lambda x: {"low": -1, "high": 1}.get(x["says"], 0)), feel=each(lambda x: round(100 * x["likely"])))
 
 
 def cards(R, order):

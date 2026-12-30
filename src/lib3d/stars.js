@@ -1,133 +1,188 @@
-// Thousands of points on one canvas. Drag turns (3D) or moves (flat), pinch or wheel zooms, tap picks. Nothing per point in the page.
-//   const sky = createStars(el, { label, onpick(i), onhover(i | null, event) })
-//   sky.draw({ flat, pos: Int16 values, radius, shown: Uint8 per point, groups: [{ color, size, alpha, points: [i] }],
-//              marks: [{ i, ring, color }], lines: [{ from, to, color, dash, width }], paths: [{ color, pts: [xyz] }],
-//              shapes: [{ xyz, color, on, r, text }] (diamonds), labels: see labels.js, onview(zoom, at),
+// Thousands of points. Drag turns (3D) or moves (flat), pinch or wheel zooms, tap picks. Nothing per point in the page.
+//   const sky = createStars(el, { label, onpick(q, deep), onhover(q | null) })      q: { i } or { shape }; deep: a double tap
+//   sky.draw({ flat, pos: Int16 values, radius, shown: Uint8 per point, years: Float32 per point, groups: [{ color, size, alpha, points: [i] }],
+//              marks: [{ i, ring, color }], lines: [{ from, to, color, dash, width }], paths: [{ color, pts: [[x, y, z, year]] }],
+//              shapes: [{ xyz, color, on, r, text }] (diamonds), labels: see labels.js,
+//              links: { pairs: Uint16 (a, b, a, b …), strength: 0 to 1 per pair, color(a, b), strong: Set of points }, gain: 0 to 1,
 //              theme: { bg, ink, halo, glow, tone(color) }, under: [(g, view) => names of areas, see themes.js] })
-//   sky.fit(rows) shows them all; sky.goto(i) glides to one; sky.reveal(i) moves the map only if the card or the edge hides it.
+//   sky.fit(rows) shows them all; sky.goto(i, zoom) glides to one; sky.centre(i, share) moves the point the view turns around towards it;
+//   sky.reveal(i) moves the map only if the card or the edge hides it; sky.year(y) lets the years run (null: all).
+//
+// Three sheets: areas behind (2D canvas), dots and links (gl.js), names, marks and shapes in front (2D canvas). It draws only on change. While
+// the map moves the names chosen last travel along; they are chosen again when it rests, or a few times a second while zooming.
 import { h } from '../core/dom.js';
-import { free, measure, names, write } from './labels.js';
+import { createGL } from './gl.js';
+import { free, measure, names, stamp, write } from './labels.js';
+
+const ALL = 1e4, REST = 130;
+const bytes = c => (/^#\w{3}$/.test(c) ? [1, 2, 3].map(k => parseInt(c[k] + c[k], 16)) : [1, 3, 5].map(k => parseInt(c.slice(k, k + 2), 16)));
 
 export function createStars(el, { label, onpick, onhover }) {
-  const canvas = h('canvas', { role: 'img', 'aria-label': label, style: 'display:block;width:100%;height:100%;touch-action:none' });
-  const box = h('div', { style: 'position:relative;height:var(--map-height,58vh);min-height:320px;border:1px solid var(--line);border-radius:4px;overflow:hidden' }, canvas);
-  el.append(box);
-  const g = canvas.getContext('2d'), css = n => getComputedStyle(document.documentElement).getPropertyValue(n).trim(), INK = css('--ink') || '#191919';
-  let sc = null, W = 0, H = 0, frame = 0, yaw = 0.5, pitch = 0.3, zoom = 1, px = 0, py = 0, X = new Float32Array(0), Y = X, K = X, size = new Float32Array(0), tags = [], glide = 0;
+  const sheet = 'position:absolute;inset:0;width:100%;height:100%', back = h('canvas', { 'aria-hidden': 'true', style: sheet }), mid = h('canvas', { 'aria-hidden': 'true', style: sheet });
+  const canvas = h('canvas', { role: 'img', 'aria-label': label, style: `${sheet};touch-action:none` });
+  const box = h('div', { style: 'position:relative;height:var(--map-height,58vh);min-height:320px;border:1px solid var(--line);border-radius:4px;overflow:hidden' }, back, mid, canvas); el.append(box);
+  const g = canvas.getContext('2d'), gb = back.getContext('2d'), INK = getComputedStyle(document.documentElement).getPropertyValue('--ink').trim() || '#191919';
+  let gl = createGL(mid), sc = null, W = 0, H = 0, frame = 0, rest = 0, moving = false, named = 0, tags = [], areas = [], drawn = null, grid = null, glide = 0;
+  let X = new Float32Array(0), Y = X, K = X, size = X, P = X;      // P: where the points are, in units of the picture's radius
+  // The view: how it is turned, how near, C the point it turns around, and where on the screen that point sits.
+  let v = { yaw: 0.5, pitch: 0.3, zoom: 1, C: [0, 0, 0], ox: 0, oy: 0 }, year = ALL, running = 0;
 
-  const put = (x, y, z) => {
-    const R = Math.min(W, H) / 2 * 0.92 * zoom;
-    if (sc.flat) return [W / 2 + px + x * R * Math.min(1.5, Math.max(1, W / H)), H / 2 + py - y * R, 1];
-    const cx = Math.cos(yaw), sx = Math.sin(yaw), cy = Math.cos(pitch), sy = Math.sin(pitch), a = x * cx + z * sx, b = -x * sx + z * cx, k = 3.2 / Math.max(0.6, 3.2 - (y * sy + b * cy));
-    return [W / 2 + px + a * R * k, H / 2 + py - (y * cy - b * sy) * R * k, k];
-  };
-  function place() {
-    const d = sc.flat ? 2 : 3, n = sc.pos.length / d, s = 1 / (1000 * sc.radius);
-    if (X.length !== n) { X = new Float32Array(n); Y = new Float32Array(n); K = new Float32Array(n); }
-    for (let i = 0, j = 0; i < n; i++, j += d) { const p = put(sc.pos[j] * s, sc.pos[j + 1] * s, d === 3 ? sc.pos[j + 2] * s : 0); X[i] = p[0]; Y[i] = p[1]; K[i] = p[2]; }
+  const scale = () => Math.min(W, H) / 2 * 0.92 * v.zoom, wide = () => Math.min(1.5, Math.max(1, W / H)), grow = () => Math.min(2.6, Math.max(.8, v.zoom ** .45));
+  function project(x, y, z = 0) {
+    const R = scale(); x -= v.C[0]; y -= v.C[1]; z -= v.C[2];
+    if (sc.flat) return [W / 2 + v.ox + x * wide() * R, H / 2 + v.oy - y * R, 1];
+    const cx = Math.cos(v.yaw), sx = Math.sin(v.yaw), cy = Math.cos(v.pitch), sy = Math.sin(v.pitch), a = x * cx + z * sx, b = -x * sx + z * cx, k = 3.2 / Math.max(0.6, 3.2 - (y * sy + b * cy));
+    return [W / 2 + v.ox + a * R * k, H / 2 + v.oy - (y * cy - b * sy) * R * k, k];
   }
-  const growth = () => Math.min(2.6, Math.max(.8, zoom ** .45));
-  const visible = i => sc.shown[i] && X[i] > -9 && Y[i] > -9 && X[i] < W + 9 && Y[i] < H + 9;
-  function paint() {
-    frame = 0;
-    if (!W || !sc) return;
-    place(); g.setTransform(devicePixelRatio, 0, 0, devicePixelRatio, 0, 0); const th = sc.theme || {}, tone = th.tone || (c => c), ink = th.ink || INK, halo = th.halo || '#fff';
-    g.globalAlpha = 1; g.clearRect(0, 0, W, H); if (th.bg) { g.fillStyle = th.bg; g.fillRect(0, 0, W, H); }
-    const areas = (sc.under || []).flatMap(f => f(g, { W, H, zoom, X, Y, K, visible, put }) || []); g.setLineDash([]);
-    const grow = growth();
-    if (size.length !== X.length) size = new Float32Array(X.length); size.fill(0);
-    for (const q of sc.groups) {
-      for (const i of q.points) if (q.size > size[i]) size[i] = q.size;
-      g.fillStyle = tone(q.color); g.globalAlpha = q.alpha;
-      if (th.glow) {
-        const im = glow(tone(q.color)); g.globalCompositeOperation = 'lighter';
-        for (const i of q.points) if (visible(i)) { const r = (q.size * 2.2 + 1.5) * K[i] * grow; g.drawImage(im, X[i] - r, Y[i] - r, 2 * r, 2 * r); }
-        g.globalCompositeOperation = 'source-over'; g.globalAlpha = Math.min(1, q.alpha * 1.3);
+  // A step across the screen (right, down; in units of the radius) as a step in the picture.
+  function across(a, d) { if (sc.flat) return [a / wide(), -d, 0]; const cx = Math.cos(v.yaw), sx = Math.sin(v.yaw), y = -d * Math.cos(v.pitch), b = d * Math.sin(v.pitch); return [a * cx - b * sx, y, a * sx + b * cx]; }
+  function pan(dx, dy) { const R = scale(), s = across(-dx / R, -dy / R); v.C = v.C.map((c, k) => c + s[k]); }
+  const of = i => project(P[3 * i], P[3 * i + 1], P[3 * i + 2]);
+  function place() { const n = P.length / 3; if (X.length !== n) [X, Y, K] = [0, 1, 2].map(() => new Float32Array(n)); for (let i = 0; i < n; i++) { const q = of(i); X[i] = q[0]; Y[i] = q[1]; K[i] = q[2]; } }
+  const alive = i => !sc.years || year >= sc.years[i], visible = i => sc.shown[i] && alive(i) && X[i] > -9 && Y[i] > -9 && X[i] < W + 9 && Y[i] < H + 9;
+
+  // ---- data to the graphics card: once per draw(), not per frame ----
+  function load() {
+    const d = sc.flat ? 2 : 3, n = sc.pos.length / d, s = 1 / (1000 * sc.radius), tone = sc.theme?.tone || (c => c);
+    if (P.length !== 3 * n) { P = new Float32Array(3 * n); size = new Float32Array(n); } size.fill(0);
+    for (let i = 0; i < n; i++) { P[3 * i] = sc.pos[i * d] * s; P[3 * i + 1] = sc.pos[i * d + 1] * s; P[3 * i + 2] = d === 3 ? sc.pos[i * d + 2] * s : 0; }
+    let m = 0; for (const q of sc.groups) { q.live = q.points.filter(i => sc.shown[i]); m += q.live.length; for (const i of q.live) size[i] = Math.max(size[i], q.size); }
+    if (!gl) return;
+    const p = new Float32Array(3 * m), c = new Uint8Array(4 * m), a = new Float32Array(2 * m); let j = 0;
+    for (const q of sc.groups) { const base = q.colors ? null : bytes(tone(q.color)); q.live.forEach((i, at) => { const col = base || bytes(tone(q.colors(i))); p[3 * j] = P[3 * i]; p[3 * j + 1] = P[3 * i + 1]; p[3 * j + 2] = P[3 * i + 2]; c.set(col, 4 * j); c[4 * j + 3] = 255 * q.alpha; a[2 * j] = q.size; a[2 * j + 1] = sc.years?.[i] ?? 0; j++; }); }
+    gl.dots({ p, c, m: a, n: m });
+    const L = sc.links, e = []; if (L) for (let k = 0; k < L.strength.length; k++) if (sc.shown[L.pairs[2 * k]] && sc.shown[L.pairs[2 * k + 1]]) e.push(k);
+    const lp = new Float32Array(6 * e.length), lc = new Uint8Array(8 * e.length), lm = new Float32Array(4 * e.length);
+    e.forEach((k, at) => {
+      const A = L.pairs[2 * k], B = L.pairs[2 * k + 1], own = L.strong.has(A) || L.strong.has(B), col = bytes(tone(L.color(A, B, own))), t = L.strength[k], when = Math.max(sc.years?.[A] ?? 0, sc.years?.[B] ?? 0);
+      [A, B].forEach((i, w) => { lp.set([P[3 * i], P[3 * i + 1], P[3 * i + 2]], 6 * at + 3 * w); lc.set([...col, own ? 255 : 30 + 170 * t * t], 8 * at + 4 * w); lm.set([own ? 2 : t, when], 4 * at + 2 * w); });
+    });
+    gl.lines({ p: lp, c: lc, m: lm, n: 2 * e.length });
+  }
+
+  function dots2d(c) {      // without WebGL: the dots on the sheet behind, as before
+    const tone = sc.theme?.tone || (x => x), G = grow();
+    for (const q of sc.groups) { c.globalAlpha = q.alpha; c.fillStyle = q.colors ? '' : tone(q.color); for (const i of q.live) if (visible(i)) { if (q.colors) c.fillStyle = tone(q.colors(i)); const r = q.size * K[i] * G; c.fillRect(X[i] - r, Y[i] - r, 2 * r, 2 * r); } }
+    c.globalAlpha = 1;
+  }
+
+  function paint(now) {
+    frame = 0; if (!W || !sc) return;
+    if (gl?.lost()) { gl = null; mid.remove(); }
+    const th = sc.theme || {}, tone = th.tone || (c => c), ink = th.ink || INK, halo = th.halo || '#fff', G = grow(), dpr = devicePixelRatio, fly = moving && !!gl, look = [v.zoom, v.yaw, v.pitch, ...v.C, v.ox, v.oy, Math.floor(year)].join();
+    // Behind: areas. Flat, the sheet just slides along until the map rests; in 3D it is redrawn a few times a second.
+    const has = sc.under?.length || th.bg || !gl; let fresh = false;
+    if (has && drawn?.look !== look) {
+      if (fly && drawn && sc.flat && sc.under?.length) { const z = v.zoom / drawn.zoom, [x, y] = project(...drawn.C); back.style.transformOrigin = '0 0'; back.style.transform = `translate(${x - (W / 2 + drawn.ox) * z}px, ${y - (H / 2 + drawn.oy) * z}px) scale(${z})`; }
+      else if (!fly || !drawn || now - drawn.t > 180) {
+        place(); fresh = true; back.style.transform = ''; gb.setTransform(dpr, 0, 0, dpr, 0, 0); gb.globalAlpha = 1; gb.clearRect(0, 0, W, H); if (th.bg) { gb.fillStyle = th.bg; gb.fillRect(0, 0, W, H); }
+        areas = (sc.under || []).flatMap(f => f(gb, { W, H, zoom: v.zoom, X, Y, K, visible, alive, project }) || []); gb.setLineDash([]); if (!gl) dots2d(gb);
+        drawn = { look, t: now, zoom: v.zoom, C: [...v.C], ox: v.ox, oy: v.oy };
       }
-      if (q.size < 3) for (const i of q.points) { if (!visible(i)) continue; const r = q.size * K[i] * grow; g.fillRect(X[i] - r, Y[i] - r, 2 * r, 2 * r); }
-      else for (const i of q.points) if (visible(i)) { g.beginPath(); g.arc(X[i], Y[i], q.size * K[i] * grow, 0, 7); g.fill(); }
-    }
-    for (const l of sc.lines || []) { g.globalAlpha = l.alpha ?? 1; g.strokeStyle = tone(l.color); g.lineWidth = l.width || 1; g.setLineDash(l.dash || []); g.beginPath(); g.moveTo(X[l.from], Y[l.from]); g.lineTo(X[l.to], Y[l.to]); g.stroke(); }
+    } else if (!has && drawn) { back.style.transform = ''; gb.setTransform(1, 0, 0, 1, 0, 0); gb.clearRect(0, 0, back.width, back.height); drawn = null; areas = []; }
+    gl?.render({ ...v, W, H, R: scale(), asp: wide(), flat: sc.flat, year, grow: G, dpr, glow: !!th.glow, gain: sc.gain ?? 1, cut: Math.max(0, .62 - .26 * Math.log2(Math.max(.6, v.zoom)) - .5 * (sc.gain ?? 0)) });
+
+    // In front: marks, own lines, shapes, names.
+    g.setTransform(dpr, 0, 0, dpr, 0, 0); g.globalAlpha = 1; g.clearRect(0, 0, W, H);
+    for (const l of sc.lines || []) { const a = of(l.from), b = of(l.to); g.globalAlpha = l.alpha ?? 1; g.strokeStyle = tone(l.color); g.lineWidth = l.width || 1; g.setLineDash(l.dash || []); g.beginPath(); g.moveTo(a[0], a[1]); g.lineTo(b[0], b[1]); g.stroke(); }
     g.setLineDash([]); g.globalAlpha = 1;
     for (const q of sc.paths || []) {      // a line that thickens towards now, with a square at its end
-      const P = q.pts.map(v => put(v[0], v[1], v[2] || 0)); g.strokeStyle = g.fillStyle = tone(q.color);
-      for (let k = 1; k < P.length; k++) { g.lineWidth = 1 + 2 * k / P.length; g.beginPath(); g.moveTo(P[k - 1][0], P[k - 1][1]); g.lineTo(P[k][0], P[k][1]); g.stroke(); }
-      if (P.length) { const [x, y] = P.at(-1); g.fillRect(x - 6, y - 6, 12, 12); g.strokeStyle = '#fff'; g.lineWidth = 1.5; g.strokeRect(x - 6, y - 6, 12, 12); }
+      const T = q.pts.filter(x => x[3] <= year).map(x => project(x[0], x[1], x[2])); g.strokeStyle = g.fillStyle = tone(q.color);
+      for (let k = 1; k < T.length; k++) { g.lineWidth = 1 + 2 * k / T.length; g.beginPath(); g.moveTo(T[k - 1][0], T[k - 1][1]); g.lineTo(T[k][0], T[k][1]); g.stroke(); }
+      if (T.length) { const [x, y] = T.at(-1); g.fillRect(x - 6, y - 6, 12, 12); g.strokeStyle = halo; g.lineWidth = 1.5; g.strokeRect(x - 6, y - 6, 12, 12); }
     }
-    sc.at = (sc.shapes || []).map(q => { const p = put(q.xyz[0], q.xyz[1], q.xyz[2] || 0), r = (q.r || 5) * p[2] * grow; g.beginPath(); g.moveTo(p[0], p[1] - r); g.lineTo(p[0] + r, p[1]); g.lineTo(p[0], p[1] + r); g.lineTo(p[0] - r, p[1]); g.closePath(); g.fillStyle = q.fill ? tone(q.fill) : halo; g.fill(); g.strokeStyle = tone(q.color); g.lineWidth = q.on ? 2.5 : 1.5; g.stroke(); return p; });
-    for (const m of sc.marks || []) { g.strokeStyle = m.color ? tone(m.color) : ink; g.lineWidth = m.width || 2; g.beginPath(); g.arc(X[m.i], Y[m.i], m.ring * grow, 0, 7); g.stroke(); }
-    const taken = []; g.textBaseline = 'middle';
-    for (const a of areas) {      // names of areas, largest first; those that do not fit wait for a closer look
-      const font = `700 ${a.px || 14}px system-ui, sans-serif`, w = measure(g, font, a.text), b = [a.x - w / 2 - 4, a.y - 10, a.x + w / 2 + 4, a.y + 10];
-      if (free(taken, b, W, H)) { taken.push(b); g.font = font; g.globalAlpha = .95; write(g, a.text, a.x - w / 2, a.y, tone(a.color), halo, 5); g.globalAlpha = 1; }
-    }
-    sc.shapes?.forEach((q, j) => {      // their names come first, kept inside the frame
-      if (!q.text) return;
-      const font = '600 13px system-ui, sans-serif', w = measure(g, font, q.text), [px0, py0] = sc.at[j], x = Math.max(4, Math.min(W - w - 4, px0 - w / 2)); g.font = font;
-      for (const y of [py0 - 16, py0 + 17, py0 - 32, py0 + 33]) { const b = [x - 2, y - 8, x + w + 2, y + 8]; if (free(taken, b, W, H)) { taken.push(b); write(g, q.text, x, y, tone(q.color), halo, 4); break; } }
+    sc.at = (sc.shapes || []).map(q => { const s = project(q.xyz[0], q.xyz[1], q.xyz[2] || 0), r = (q.r || 5) * s[2] * G; g.beginPath(); g.moveTo(s[0], s[1] - r); g.lineTo(s[0] + r, s[1]); g.lineTo(s[0], s[1] + r); g.lineTo(s[0] - r, s[1]); g.closePath(); g.fillStyle = q.fill ? tone(q.fill) : halo; g.fill(); g.strokeStyle = tone(q.color); g.lineWidth = q.on ? 2.5 : 1.5; g.stroke(); return s; });
+    for (const m of sc.marks || []) { const s = of(m.i); g.strokeStyle = m.color ? tone(m.color) : ink; g.lineWidth = m.width || 2; g.beginPath(); g.arc(s[0], s[1], m.ring * G, 0, 7); g.stroke(); }
+
+    const taken = [], title = (text, font, x, y, c, w) => stamp(g, { text, font, w }, x, y, c, halo);
+    if (!fly || fresh) for (const a of areas) { a.font = `700 ${a.px || 14}px system-ui, sans-serif`; a.w = measure(g, a.font, a.text); const b = [a.x - a.w / 2 - 4, a.y - 10, a.x + a.w / 2 + 4, a.y + 10]; a.fits = free(taken, b, W, H); if (a.fits) taken.push(b); }
+    const slip = drawn && back.style.transform ? new DOMMatrix(back.style.transform) : null;
+    for (const a of areas) if (a.fits) { const q = slip ? slip.transformPoint({ x: a.x, y: a.y }) : a; title(a.text, a.font, q.x - a.w / 2, q.y, tone(a.color), a.w); }
+    sc.shapes?.forEach((q, j) => {      // their names are kept inside the frame
+      if (!q.text) return; const font = '600 13px system-ui, sans-serif', w = measure(g, font, q.text), [x0, y0] = sc.at[j], x = Math.max(4, Math.min(W - w - 4, x0 - w / 2));
+      for (const y of [y0 - 16, y0 + 17, y0 - 32, y0 + 33]) { const b = [x - 2, y - 8, x + w + 2, y + 8]; if (free(taken, b, W, H)) { taken.push(b); title(q.text, font, x, y, tone(q.color), w); break; } }
     });
-    tags = sc.labels ? names(g, sc.labels, { X, Y, K, visible, dot: i => size[i] * K[i] * grow }, { W, H, zoom, flat: sc.flat, taken, before: new Set(tags.map(t => t.i)), ink, halo }) : [];
-    sc.onview?.(zoom, i => (visible(i) ? [X[i], Y[i]] : [-99, -99]));
-  }
-  const glows = new Map();
-  function glow(c) {
-    if (!glows.has(c)) { const im = document.createElement('canvas'), n = 32; im.width = im.height = n; const q = im.getContext('2d'), r = q.createRadialGradient(n / 2, n / 2, 0, n / 2, n / 2, n / 2); r.addColorStop(0, c); r.addColorStop(.35, `${c}66`); r.addColorStop(1, `${c}00`); q.globalAlpha = .3; q.fillStyle = r; q.fillRect(0, 0, n, n); glows.set(c, im); }
-    return glows.get(c);
+    if (!sc.labels) tags = [];
+    else if (!fly || (!fingers.size && !running && now - named > 260)) { named = now; place(); grid = null; tags = names(g, sc.labels, { X, Y, K, visible, dot: i => size[i] * K[i] * G }, { W, H, zoom: v.zoom, flat: sc.flat, taken, before: new Set(tags.map(t => t.i)) }); }
+    for (const t of tags) { const s = of(t.i); t.box = [s[0] + t.dx - 3, s[1] + t.dy - 8, s[0] + t.dx + t.w + 3, s[1] + t.dy + 8]; if (alive(t.i)) stamp(g, t, s[0] + t.dx, s[1] + t.dy, ink, halo); }
   }
   const queue = () => { frame ||= requestAnimationFrame(paint); };
+  function stir() { moving = true; clearTimeout(rest); rest = setTimeout(() => { if (fingers.size) return stir(); moving = false; queue(); }, REST); queue(); }
 
+  // ---- picking: points sorted into squares of the screen, made when the map rests ----
+  const CELL = 24;
+  function squares() { place(); const w = Math.ceil(W / CELL) + 1, m = new Map(); for (let i = 0; i < X.length; i++) if (size[i] && visible(i)) { const k = Math.floor(Y[i] / CELL) * w + Math.floor(X[i] / CELL); if (!m.has(k)) m.set(k, []); m.get(k).push(i); } return { w, m }; }
   function pick(e, reach) {
-    const r = canvas.getBoundingClientRect(), x = e.clientX - r.left, y = e.clientY - r.top; let best = null, far = reach; const named = tags.find(t => x >= t.box[0] && x <= t.box[2] && y >= t.box[1] && y <= t.box[3]);
-    (sc.at || []).forEach((p, j) => { const d = Math.hypot(p[0] - x, p[1] - y); if (d < far) { far = d; best = { shape: j }; } });
-    for (const q of [...sc.groups].reverse()) { const near = q.size >= 3 ? 4 : 0; for (const i of q.points) { if (!visible(i)) continue; const d = Math.hypot(X[i] - x, Y[i] - y) - near; if (d < far) { far = d; best = { i }; } } }      // the larger dots are easier to hit
-    return named && far > 5 ? { i: named.i } : best;
+    const r = canvas.getBoundingClientRect(), x = e.clientX - r.left, y = e.clientY - r.top; let best = null, far = reach; const tagged = tags.find(t => x >= t.box?.[0] && x <= t.box[2] && y >= t.box[1] && y <= t.box[3]);
+    (sc?.at || []).forEach((q, j) => { const d = Math.hypot(q[0] - x, q[1] - y); if (d < far) { far = d; best = { shape: j }; } });
+    grid ||= squares(); const cx = Math.floor(x / CELL), cy = Math.floor(y / CELL);
+    for (let a = cy - 1; a <= cy + 1; a++) for (let b = cx - 1; b <= cx + 1; b++) for (const i of grid.m.get(a * grid.w + b) || []) { const d = Math.hypot(X[i] - x, Y[i] - y) - (size[i] >= 3 ? 4 : 0); if (d < far) { far = d; best = { i }; } }      // the larger dots are easier to hit
+    return tagged && far > 5 ? { i: tagged.i } : best;
   }
-  const fingers = new Map(); let moved = 0, spread = 0, mid = null, slide = false;      // slide: shift or the right button moves the map in 3D
-  function zoomAt(f, x, y) { const z = Math.min(30, Math.max(0.5, zoom * f)), k = z / zoom; px = (x - W / 2) - ((x - W / 2) - px) * k; py = (y - H / 2) - ((y - H / 2) - py) * k; zoom = z; }
+
+  // ---- moving ----
+  const fingers = new Map(); let moved = 0, spread = 0, middle = null, slide = false, tapped = { t: 0 };      // slide: shift or the right button moves the map in 3D
+  function zoomAt(f, x, y) { const z = Math.min(40, Math.max(0.4, v.zoom * f)), k = z / v.zoom, R = scale(), a = (x - W / 2 - v.ox) / R, d = (y - H / 2 - v.oy) / R, s = across(a - a / k, d - d / k); v.zoom = z; v.C = v.C.map((c, n) => c + s[n]); }
+  const halt = () => { cancelAnimationFrame(glide); glide = 0; };
   canvas.addEventListener('contextmenu', e => e.preventDefault());
-  canvas.addEventListener('pointerdown', e => { cancelAnimationFrame(glide); slide = e.shiftKey || e.button === 2; fingers.set(e.pointerId, [e.clientX, e.clientY]); canvas.setPointerCapture(e.pointerId); if (fingers.size === 1) moved = 0; else { moved = 99; spread = 0; } });
+  canvas.addEventListener('pointerdown', e => { halt(); slide = e.shiftKey || e.button === 2; fingers.set(e.pointerId, [e.clientX, e.clientY]); canvas.setPointerCapture(e.pointerId); if (fingers.size === 1) moved = 0; else { moved = 99; spread = 0; } });
+  let over = 0;
   canvas.addEventListener('pointermove', e => {
     const last = fingers.get(e.pointerId);
-    if (!last) { if (e.pointerType === 'mouse') { const p = pick(e, 9); canvas.style.cursor = p ? 'pointer' : 'grab'; onhover?.(p, e); } return; }
+    if (!last) { if (e.pointerType === 'mouse' && !moving && sc) { cancelAnimationFrame(over); over = requestAnimationFrame(() => { const q = pick(e, 9); canvas.style.cursor = q ? 'pointer' : 'grab'; onhover?.(q, e); }); } return; }
     const dx = e.clientX - last[0], dy = e.clientY - last[1]; fingers.set(e.pointerId, [e.clientX, e.clientY]); moved += Math.hypot(dx, dy);
     if (fingers.size === 2) {
       const [a, b] = [...fingers.values()], s = Math.hypot(a[0] - b[0], a[1] - b[1]), r = canvas.getBoundingClientRect(), m = [(a[0] + b[0]) / 2 - r.left, (a[1] + b[1]) / 2 - r.top];
-      if (spread) { zoomAt(s / spread, ...m); px += m[0] - mid[0]; py += m[1] - mid[1]; } spread = s; mid = m;
-    } else if (moved > 5) { onhover?.(null); if (sc.flat || slide) { px += dx; py += dy; } else { yaw += dx * 0.008; pitch = Math.min(1.5, Math.max(-1.5, pitch + dy * 0.008)); } }
-    queue();
+      if (spread) { zoomAt(s / spread, ...m); pan(m[0] - middle[0], m[1] - middle[1]); } spread = s; middle = m; stir();
+    } else if (moved > 5) { onhover?.(null); if (sc.flat || slide) pan(dx, dy); else { v.yaw += dx * 0.008; v.pitch = Math.min(1.5, Math.max(-1.5, v.pitch + dy * 0.008)); } stir(); }
   });
-  const lift = e => { if (!fingers.delete(e.pointerId)) return; spread = 0; if (e.type === 'pointerup' && moved < 6) { const p = pick(e, e.pointerType === 'mouse' ? 9 : 20); if (p) onpick(p); } };
+  const lift = e => {
+    if (!fingers.delete(e.pointerId)) return; spread = 0; if (e.type !== 'pointerup' || moved >= 6) return;
+    const q = pick(e, e.pointerType === 'mouse' ? 9 : 20), twice = q?.i != null && tapped.i === q.i && e.timeStamp - tapped.t < 400; tapped = { i: q?.i, t: e.timeStamp }; if (q) onpick(q, twice);
+  };
   canvas.addEventListener('pointerup', lift); canvas.addEventListener('pointercancel', lift);
-  canvas.addEventListener('pointerleave', () => { if (!fingers.size) onhover?.(null); });
-  canvas.addEventListener('wheel', e => { e.preventDefault(); cancelAnimationFrame(glide); const r = canvas.getBoundingClientRect(); zoomAt(Math.exp(-e.deltaY * 0.0014), e.clientX - r.left, e.clientY - r.top); queue(); }, { passive: false });
-  const watch = new ResizeObserver(() => { W = box.clientWidth; H = box.clientHeight; canvas.width = W * devicePixelRatio; canvas.height = H * devicePixelRatio; queue(); }); watch.observe(box);
+  canvas.addEventListener('pointerleave', () => { cancelAnimationFrame(over); if (!fingers.size) onhover?.(null); });
+  canvas.addEventListener('wheel', e => { e.preventDefault(); if (!sc) return; halt(); const r = canvas.getBoundingClientRect(); zoomAt(Math.exp(-e.deltaY * 0.0014), e.clientX - r.left, e.clientY - r.top); stir(); }, { passive: false });
+  const watch = new ResizeObserver(() => { W = box.clientWidth; H = box.clientHeight; const d = devicePixelRatio; for (const c of [canvas, back]) { c.width = W * d; c.height = H * d; } gl?.size(W * d, H * d); drawn = null; grid = null; queue(); }); watch.observe(box);
 
   // The part of the map one can see: not what is scrolled away or under the card.
   function room() {
     const r = canvas.getBoundingClientRect(), t = (canvas.closest('#tab') || document.documentElement).getBoundingClientRect(), a = [Math.max(0, t.left - r.left), Math.max(0, t.top - r.top), Math.min(W, t.right - r.left), Math.min(H, t.bottom - r.top)];
     return a[2] - a[0] > 80 && a[3] - a[1] > 80 ? a : [0, 0, W, H];
   }
-  function glideTo(z, x, y, turn) {
-    cancelAnimationFrame(glide); const from = [zoom, px, py, yaw, pitch], to = [z, x, y, ...(turn || [yaw, pitch])], t0 = performance.now(), still = matchMedia('(prefers-reduced-motion: reduce)').matches;
-    const step = t => { const k = still ? 1 : Math.min(1, Math.max(0, (t - t0) / 380)), e = k * k * (3 - 2 * k), f = from.map((v, n) => v + (to[n] - v) * e); zoom = from[0] * (to[0] / from[0]) ** e; [, px, py, yaw, pitch] = f; queue(); if (k < 1) glide = requestAnimationFrame(step); };
+  function glideTo(to) {
+    halt(); const from = { ...v, C: [...v.C] }, t0 = performance.now(), still = matchMedia('(prefers-reduced-motion: reduce)').matches; to = { ...from, ...to };
+    const step = t => {
+      const k = still ? 1 : Math.min(1, Math.max(0, (t - t0) / 420)), e = k * k * (3 - 2 * k), mix = (a, b) => a + (b - a) * e;
+      v = { yaw: mix(from.yaw, to.yaw), pitch: mix(from.pitch, to.pitch), zoom: from.zoom * (to.zoom / from.zoom) ** e, C: from.C.map((c, n) => mix(c, to.C[n])), ox: mix(from.ox, to.ox), oy: mix(from.oy, to.oy) }; stir(); glide = k < 1 ? requestAnimationFrame(step) : 0;
+    };
     glide = requestAnimationFrame(step);
   }
-  // Where things would be with no zoom and no shift, after turning to the given angle.
-  function flatOut(rows, turn, use) { const keep = [zoom, px, py, yaw, pitch]; zoom = 1; px = py = 0; if (turn) [yaw, pitch] = turn; place(); const out = use(rows.filter(i => sc.shown[i])); [zoom, px, py, yaw, pitch] = keep; place(); return out; }
-  const TURN = [0.5, 0.3];
+  const given = (to, use) => { const keep = v; v = { ...v, ...to }; const out = use(); v = keep; return out; };      // how things would look from there
+  // Moves the turning point part of the way to a show, and makes sure the show can be seen from there.
+  function centre(i, share = 2 / 3, zoom = v.zoom) {
+    if (!sc || !W) return; const C = v.C.map((c, k) => c + (P[3 * i + k] - c) * share), r = room(), to = { C, zoom, ox: (r[0] + r[2]) / 2 - W / 2, oy: (r[1] + r[3]) / 2 - H / 2 }, m = 40;
+    const [x, y] = given(to, () => of(i)); to.ox += Math.min(r[2] - m, Math.max(r[0] + m, x)) - x; to.oy += Math.min(r[3] - m, Math.max(r[1] + m, y)) - y; glideTo(to);
+  }
 
   return {
-    box, draw(next) { if (sc && sc.flat !== next.flat) { px = py = 0; zoom = 1; } sc = next; queue(); }, again: queue, zoomed: () => zoom,
-    fit(rows) {
-      if (!sc || !W) return;
-      const q = (l, p) => l[Math.min(l.length - 1, Math.floor(p * l.length))], b = flatOut(rows, TURN, r => { const xs = r.map(i => X[i]).sort((a, c) => a - c), ys = r.map(i => Y[i]).sort((a, c) => a - c); return r.length ? [q(xs, .01), q(ys, .01), q(xs, .99), q(ys, .99)] : null; });
-      if (!b) return; const z = Math.min(12, Math.max(.6, Math.min(W * .88 / Math.max(20, b[2] - b[0]), H * .88 / Math.max(20, b[3] - b[1]))));
-      glideTo(z, -z * ((b[0] + b[2]) / 2 - W / 2), -z * ((b[1] + b[3]) / 2 - H / 2), TURN);
+    box, zoomed: () => v.zoom, gl: () => !!gl, view: () => ({ ...v }), centre, goto: (i, z = 4) => centre(i, 2 / 3, Math.max(v.zoom, z)),
+    draw(next) { if (sc && sc.flat !== next.flat) v = { ...v, zoom: 1, C: [0, 0, 0], ox: 0, oy: 0 }; sc = next; load(); drawn = null; grid = null; queue(); }, again: queue,
+    gain(x) { if (sc) { sc.gain = x; queue(); } },
+    year(y, ms = 600) {      // the shader does the fading; the names wait until the years pause
+      if (y == null) { cancelAnimationFrame(running); running = 0; year = ALL; return queue(); }
+      if (year === ALL) { year = y; return queue(); } const from = year, t0 = performance.now(); cancelAnimationFrame(running);
+      const step = t => { const k = Math.min(1, (t - t0) / ms); year = from + (y - from) * k; running = k < 1 ? requestAnimationFrame(step) : 0; stir(); }; running = requestAnimationFrame(step);
     },
-    goto(i, z = 4) { if (!sc || !W) return; const to = Math.max(zoom, z), [x, y] = flatOut([i], null, () => [X[i], Y[i]]), r = room(); glideTo(to, (r[0] + r[2]) / 2 - W / 2 - to * (x - W / 2), (r[1] + r[3]) / 2 - H / 2 - to * (y - H / 2)); },
-    reveal(i) { if (!sc || !W) return; place(); const r = room(), m = 36, x = Math.min(r[2] - m, Math.max(r[0] + m, X[i])), y = Math.min(r[3] - m, Math.max(r[1] + m, Y[i])); if (Math.abs(x - X[i]) + Math.abs(y - Y[i]) > 1) glideTo(zoom, px + x - X[i], py + y - Y[i]); },
+    fit(rows) {
+      rows = rows.filter(i => sc?.shown[i]); if (!W || !rows.length) return; const C = [0, 1, 2].map(k => rows.reduce((a, i) => a + P[3 * i + k], 0) / rows.length), start = { yaw: 0.5, pitch: 0.3, zoom: 1, C, ox: 0, oy: 0 }, q = (l, p) => l[Math.min(l.length - 1, Math.floor(p * l.length))];
+      given(start, () => { const S = rows.map(of), xs = S.map(s => s[0]).sort((a, b) => a - b), ys = S.map(s => s[1]).sort((a, b) => a - b), b = [q(xs, .01), q(ys, .01), q(xs, .99), q(ys, .99)], R = scale(), s = across(((b[0] + b[2]) / 2 - W / 2) / R, ((b[1] + b[3]) / 2 - H / 2) / R);
+        start.C = C.map((c, k) => c + s[k]); start.zoom = Math.min(12, Math.max(.6, Math.min(W * .88 / Math.max(20, b[2] - b[0]), H * .88 / Math.max(20, b[3] - b[1])))); });
+      glideTo(start);
+    },
+    reveal(i) { if (!sc || !W) return; const r = room(), m = 36, [x, y] = of(i), dx = Math.min(r[2] - m, Math.max(r[0] + m, x)) - x, dy = Math.min(r[3] - m, Math.max(r[1] + m, y)) - y; if (Math.abs(dx) + Math.abs(dy) > 1) glideTo({ ox: v.ox + dx, oy: v.oy + dy }); },
     named: () => tags.map(t => t.i),
-    where: i => { const r = canvas.getBoundingClientRect(); return { x: r.left + X[i], y: r.top + Y[i] }; }, whereShape: j => { const r = canvas.getBoundingClientRect(), p = sc.at[j]; return { x: r.left + p[0], y: r.top + p[1] }; },
-    destroy() { cancelAnimationFrame(frame); cancelAnimationFrame(glide); watch.disconnect(); box.remove(); },
+    where: i => { const r = canvas.getBoundingClientRect(), s = of(i); return { x: r.left + s[0], y: r.top + s[1] }; }, whereShape: j => { const r = canvas.getBoundingClientRect(), s = sc.at[j]; return { x: r.left + s[0], y: r.top + s[1] }; },
+    destroy() { cancelAnimationFrame(frame); cancelAnimationFrame(running); halt(); clearTimeout(rest); watch.disconnect(); box.remove(); },
   };
 }

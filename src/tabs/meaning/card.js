@@ -8,7 +8,7 @@ import { vec } from '../feeling/model.js';
 const line = (label, ...kids) => h('div', { class: 'line' }, h('span', { class: 'label' }, label), ...kids);
 const SURE = ['a stray likeness', 'a loose likeness', 'that show with a change', 'as close as a remake or spin-off'];
 
-export function card(ctx, { i, slug, extra, kin, btn, near, region, tone, evidence }) {
+export function card(ctx, { i, slug, centre, extra, kin, btn, near, region, tone, evidence }) {
   const { data, store } = ctx, x = extra.shows[i] || {}, file = data.feelings[slug], p = file && mainPeriod(data, slug, currentYear(data, store.get()));
   const known = !!data.shows[slug];      // the card already says who made it
   const family = (side, how) => kin.filter(e => e[side] === i && (how ? e[2] === 0 : e[2] !== 0));
@@ -25,6 +25,7 @@ export function card(ctx, { i, slug, extra, kin, btn, near, region, tone, eviden
       h('div', { style: 'flex:1 1 180px;min-width:0' }, h('div', {}, `Leads with ${p.lead}, countered by ${p.counter} (${periodName(p)}) `, tag(periodEvidence(file, p, 'lead'))),
         LINES.map(([label, f]) => p[f] && h('div', {}, h('span', { class: 'label' }, label), p[f], ' ', tag(periodEvidence(file, p, f)))))))
       : said?.length ? line('Feeling', said.map(([f, t]) => `${f}: ${t}`).join('; '), ' ', tag({ tag: 'calculated', method: 'Read from the first 35 words of the story. The other eight feelings cannot be read this way.' })) : null,
+    centre ? h('div', { class: 'line' }, h('button', { type: 'button', onclick: centre }, 'Centre the map here')) : null,
     line('Nearest', near.length ? near.map(btn) : h('span', { class: 'muted' }, 'none with these filters'), tag(evidence)),
     region ? line('Nearest myths', region.name, ' ', tag(region.evidence)) : null,
   ].filter(Boolean));
