@@ -41,8 +41,8 @@ without a fifth of the stories agrees 0.56 (dealt-out numbers 0.39), and two of 
 
 **c. Labels against the moves: they cut across.** On the rebuilt list of 33 moves, 240 changes from a myth to a show: Booker's plot, Thompson's
 chapter and the journey shape say nothing about the move (p 0.17 to 0.87). Weak test: the two sorters agree only 32% of the time (8% by
-chance), which leaves 60 pairs. The earlier 21-move list gave the same answer (p 0.43 to 0.94, 82 pairs). Both sorters find no move for 12% of
-changes now, against about 45% on the old list. The labels do describe stories: nearest stories share one more often than chance
+chance), which leaves 60 pairs. The earlier 21-move list gave the same answer (p 0.43 to 0.94, 82 pairs). The sorters find no move for 12% and 37% of
+changes now, against 45% and 59% on the old list. The labels do describe stories: nearest stories share one more often than chance
 (Booker 0.29 against 0.18). Tale types cannot be tested: 72 records have one and 58 of those are tales of magic.
 
 **d. Pilot** (dropped from the brief after it was written; kept as a record). 12 pitches from myths, 12 from shows, same writer model, moves of the same list. Not more varied (0.65 both; real shows 0.65). **Voice is no better:** 0.089 from
