@@ -40,18 +40,25 @@ export function format(st) {
 export function createStore() {
   let state = parse(location.hash);
   const fns = new Set();
+  // Back undoes one step: another tab, layer or pinned show, or one of these filters. Everything else replaces the address.
+  // steps(['space.do']) -> stop adds a filter. What a tab sets in answer to a change (tidying up) is part of that change, not a step.
+  const stepping = new Set(['wide.vs']);
+  const isStep = (a, b, changed) => ['tab', 'layer', 'sel'].some(k => changed.includes(k)) || [...stepping].some(k => (a.filters[k] ?? '') !== (b.filters[k] ?? ''));
+  let answering = 0;
 
   // Subscribers get (state, changedKeys).
-  function apply(next, write) {
+  function apply(next, write, quiet = false) {
     const changed = Object.keys(DEFAULTS).filter(k => JSON.stringify(state[k]) !== JSON.stringify(next[k]));
     if (!changed.length) return;
+    const step = !quiet && !answering && isStep(state, next, changed);
     state = next;
     if (write && changed.some(k => k !== 'hover')) {
       const url = format(state);
-      if (changed.includes('tab')) history.pushState(null, '', url);
+      if (step) history.pushState(null, '', url);
       else history.replaceState(null, '', url);
     }
-    for (const f of [...fns]) if (fns.has(f)) f(state, changed);
+    answering++;
+    try { for (const f of [...fns]) if (fns.has(f)) f(state, changed); } finally { answering--; }
   }
 
   // Tabs say which values their filters may take: allow({ 'wide.by': ['', 'genre'], 'wide.year': v => /^\d{4}$/.test(v) }) -> stop.
@@ -61,7 +68,7 @@ export function createStore() {
   const cleaned = st => (Object.entries(st.filters).every(([k, v]) => fits(k, v)) ? st : { ...st, filters: Object.fromEntries(Object.entries(st.filters).filter(([k, v]) => fits(k, v))) });
   function allow(more) {
     for (const [k, r] of Object.entries(more)) rules.set(k, r);
-    apply(cleaned(state), true);
+    apply(cleaned(state), true, true);
     return () => { for (const [k, r] of Object.entries(more)) if (rules.get(k) === r) rules.delete(k); };
   }
 
@@ -72,7 +79,8 @@ export function createStore() {
   return {
     get: () => state,
     // filters are merged key by key; set a key to null to drop it.
-    set(patch) {
+    // quiet: never a step for Back.
+    set(patch, { quiet = false } = {}) {
       const next = { ...state, ...patch };
       if (patch.filters) {
         next.filters = { ...state.filters, ...patch.filters };
@@ -80,9 +88,10 @@ export function createStore() {
       }
       if (patch.sel) next.sel = [...new Set(patch.sel)].slice(-2);
       if (patch.who) next.who = [...new Set(patch.who)].slice(-2);
-      apply(cleaned(next), true);
+      apply(cleaned(next), true, quiet);
     },
     allow,
+    steps(keys) { for (const k of keys) stepping.add(k); return () => { for (const k of keys) stepping.delete(k); }; },
     subscribe(fn) { fns.add(fn); return () => fns.delete(fn); },
   };
 }
