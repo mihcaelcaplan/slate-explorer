@@ -13,7 +13,7 @@ export function cards(ctx, st, items, skip = []) {
 }
 
 export function createTooltip(ctx, dock) {
-  const { store, data, taste, pool, menu } = ctx;
+  const { store, data, taste, pool, menu } = ctx, shown = () => dispatchEvent(new Event('slate:card'));
   const titleOf = id => data.shows[id]?.title || data.more?.[id]?.title || pool.find(id)?.title || decodeURIComponent(id.split('/').at(-1)).replaceAll('_', ' ');
   // One tap: like a show, tap again to take it back.
   const like = id => h('button', { type: 'button', class: 'like', 'aria-pressed': String(taste.has(id)), 'aria-label': `Like ${titleOf(id)}`, onclick: () => taste.toggle(id) }, taste.has(id) ? '♥ Liked' : '♡ Like');
@@ -41,7 +41,7 @@ export function createTooltip(ctx, dock) {
     hide();
     const st = store.get();
     const toggle = (l, v) => (l.includes(v) ? l.filter(x => x !== v) : [...l, v]);
-    if (kind === 'show') { open = true; store.set({ sel: toggle(st.sel, id) }); }
+    if (kind === 'show') { open = true; store.set({ sel: toggle(st.sel, id) }); if (store.get().sel.includes(id)) shown(); }
     else store.set({ tab: 'people', who: toggle(st.who.filter(w => w.startsWith(kind)), `${kind}:${id}`) });
   }
 
@@ -72,7 +72,7 @@ export function createTooltip(ctx, dock) {
   function openCard(card) {
     const old = about; about = card; aboutFirst = true; open = true; hide();
     if (old && old !== card && !same(old, card)) old.onclose?.();
-    drawDock(); dock.scrollTop = 0;
+    drawDock(); dock.scrollTop = 0; shown();
     return () => { if (about === card) closeCard(); };
   }
   function closeCard() { const old = about; if (!old) return; about = null; drawDock(); old.onclose?.(); }
@@ -84,6 +84,10 @@ export function createTooltip(ctx, dock) {
       h('div', { class: 'cards n1' }, h('div', { class: 'line' }, body)));
   }
 
+  // The same show and layer in the other view, and back.
+  const elsewhere = st => { const [tab, text] = st.tab === 'space' ? ['meaning', 'Open in Meaning'] : ['space', 'Open in Space'];
+    return h('div', { class: `cards n${st.sel.length} elsewhere` }, st.sel.map(id => h('div', {}, h('button', { type: 'button', 'data-k': `${tab}:${id}`, 'aria-label': `${text}: ${titleOf(id)}`, onclick: () => ctx.open(tab, id) }, text)))); };
+
   function drawDock() {
     const st = store.get();
     dock.hidden = !st.sel.length && !about;
@@ -94,7 +98,7 @@ export function createTooltip(ctx, dock) {
           h('button', { type: 'button', 'aria-label': `Unpin ${titleOf(id)}`, onclick: () => pin('show', id) }, '×'))),
         st.sel.length < 2 ? h('span', { class: 'hint' }, 'pick another to compare') : null,
         h('button', { type: 'button', class: 'fold', 'aria-expanded': String(open), 'data-k': 'fold', onclick: () => { open = !open; drawDock(); } }, open ? 'Fold' : 'Details')),
-      open ? [addedRow(st.sel, 'top'), cards(ctx, st, st.sel.map(id => ['show', id]), [...extra.values()].flatMap(o => o.without)), addedRow(st.sel, 'end')] : null);
+      open ? [elsewhere(st), addedRow(st.sel, 'top'), cards(ctx, st, st.sel.map(id => ['show', id]), [...extra.values()].flatMap(o => o.without)), addedRow(st.sel, 'end')] : null);
     const card = about && aboutCard();
     redraw(dock, aboutFirst ? [card, pins] : [pins, card]);
   }

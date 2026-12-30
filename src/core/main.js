@@ -8,7 +8,7 @@ import { createPool } from './pool.js';
 import { createForYou } from './for-you.js';
 import { createMenu } from './menu.js';
 import { showActions } from './show-actions.js';
-import { tabs, ARCHIVE, FRONT, YEAR } from '../tabs/index.js';
+import { tabs, ARCHIVE, FRONT, HOME, YEAR } from '../tabs/index.js';
 
 const app = document.getElementById('app');
 
@@ -70,6 +70,7 @@ async function start() {
       const el = h('div', { class: `tab tab-${tab.meta.id}` });
       main.replaceChildren(el);
       main.scrollTop = 0;
+      question.hidden = mounted === HOME; // the map needs the room
       question.replaceChildren(h('strong', {}, tab.meta.question), ` Status: ${tab.meta.status}.`);
       // One broken tab must not take the others down.
       try { clean = tab.mount(el, ctx); } catch (e) {
