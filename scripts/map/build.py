@@ -1,12 +1,14 @@
 """The wide map: every show with layer texts, on the Meaning axes.
--> public/data/map-myths.json (regions of myth among the shows nearest to them), pool-shows.json, pool-vectors.bin (read by src/core/pool.js) and map.json (positions, lineage), all in one order.
+-> public/data/map-myths.json (regions of myth among the shows nearest to them), pool-shows.json, pool-vectors.bin (read by src/core/pool.js) and map.json (families, lineage), all in one order;
+map-<whole or layer>.json (positions) and map-<layer>.bin (vectors for the lists by one layer), loaded when picked.
 
-Two sets of axes, both PCA of all-MiniLM-L6-v2 vectors of the five layer texts joined:
-  fixed   the axes Meaning already had, fitted on the 24 detailed shows. The 24 stay exactly where they were.
-  refit   axes fitted on every show here.
+Three pictures of all-MiniLM-L6-v2 vectors, for the five layer texts joined and for each layer alone:
+  fixed   PCA, the axes Meaning already had, fitted on the 24 detailed shows. The 24 stay exactly where they were.
+  refit   PCA axes fitted on every show here.
+  umap    keeps near neighbours together; fixed seed. Distances between groups mean nothing.
 Texts of the 24 were written by hand for them; the rest by a model from Wikipedia (data/layers/). Closeness never uses the map.
 """
-import collections, glob, json, os, re, sys, time, warnings
+import collections, concurrent.futures, glob, json, os, re, sys, time, warnings
 os.environ.setdefault("OMP_NUM_THREADS", "4"); warnings.filterwarnings("ignore")
 import numpy as np
 HERE = os.path.dirname(os.path.abspath(__file__)); ROOT = os.path.abspath(os.path.join(HERE, "..", "..")); OUT = os.path.join(ROOT, "public", "data")
@@ -30,6 +32,14 @@ def record(u, d, slug=None):
     return {k: v for k, v in x.items() if v not in (None, "", [])}
 
 
+UMAP = dict(n_neighbors=15, min_dist=0.15, metric="cosine", random_state=7)
+
+
+def umap_of(job):
+    import umap
+    V, d = job; return (lambda Z: Z - Z.mean(0))(umap.UMAP(n_components=d, **UMAP).fit_transform(V))
+
+
 def main():
     t0 = time.time(); say = lambda m: print(f"{time.time() - t0:4.0f}s {m}", flush=True); R = source.records(); by_slug = {d["id"]: u for u, d in R.items() if os.path.exists(os.path.join(ROOT, "data/roster", d["_net"], d["id"] + ".json"))}
     L = load("public/data/layouts.json"); ids = L["shows"]; hand = {i: load(f"data/shows/{i}.json") for i in ids}
@@ -44,46 +54,50 @@ def main():
     for x, i in zip(shows, ids): x["title"] = hand[i]["title"]
     say(f"{len(order)} shows by tier {collections.Counter(tier)}, {len(texts)} with layer texts, left out for fewer than three layers {len([u for u in texts if u not in own]) - len(rest)}")
 
-    joined = [whole(hand[i]["layer_texts"]) for i in ids] + [whole(texts[u]) for u in rest]; e = M.Embedder(M.MODELS[0]); W = np.stack([e(t) for t in joined[:len(ids)]]); X = np.concatenate([W, vectors.embed("minilm", joined[len(ids):], MODEL_DIR, 4).astype(float)]); X /= np.linalg.norm(X, axis=1, keepdims=True); n24 = len(ids)
-    say(f"embedded; the two embedders agree to {float((vectors.embed('minilm', joined[:n24], MODEL_DIR, 4) * W).sum(1).min()):.4f}")
-    # ---- the axes Meaning has now, rebuilt and checked against the committed picture ----
-    mu = W.mean(0); _, _, V = np.linalg.svd(W - mu, full_matrices=False); mid = X.mean(0); _, s, V2 = np.linalg.svd(X - mid, full_matrices=False); total = float(((X - mid) ** 2).sum()); pos, share, off = {}, {}, 0
-    for d in (3, 2):
-        P = np.array([L["spaces"]["whole"][f"pca{d}"][i] for i in ids]); base = (W - mu) @ V[:d].T; A = np.linalg.lstsq(base, P, rcond=None)[0]; off = max(off, float(np.abs(base @ A - P).max()))
-        pos[f"fixed{d}"] = (X - mu) @ V[:d].T @ A; pos[f"fixed{d}"][:n24] = P; share[f"fixed{d}"] = float((((X - mid) @ V[:d].T) ** 2).sum()) / total
-        Z = (X - mid) @ V2[:d].T; pos[f"refit{d}"] = M.turn_to(Z, pos[f"fixed{d}"]); share[f"refit{d}"] = float((s[:d] ** 2).sum()) / total
+    said = [hand[i]["layer_texts"] for i in ids] + [texts[u] for u in rest]; n24 = len(ids); emb = lambda t: vectors.embed("minilm", t, MODEL_DIR, 4).astype(float); unit = lambda X: X / np.linalg.norm(X, axis=1, keepdims=True)
+    spaces = {"whole": [whole(t) for t in said]} | {l: [t[l].strip() for t in said] for l in M.LAYERS}; X = None; jobs = {}
+    for name, t in spaces.items():
+        has = np.array([bool(x) for x in t]); V = unit(emb([x for x in t if x])); jobs[name] = (has, V)
+        if name == "whole": X = V
+    say("embedded"); dump = lambda o, f: json.dump(M.tidy(o), open(os.path.join(OUT, f), "w"), ensure_ascii=False, separators=(",", ":")); r3 = lambda P: np.round(np.asarray(P) * 1000).astype(int)
+    for f in glob.glob(os.path.join(OUT, "map-*")): os.remove(f)
+    share, off = {}, 0
+    with concurrent.futures.ProcessPoolExecutor(4) as pool: flat = {k: v for k, v in zip([(n, d) for n in jobs for d in (3, 2)], pool.map(umap_of, [(jobs[n][1], d) for n in jobs for d in (3, 2)]))}
+    say("UMAP done")
+    for name, (has, V) in jobs.items():
+        at24 = np.flatnonzero(has[:n24]); assert len(at24) == n24, name; W = V[:n24]; mu = W.mean(0); _, _, U = np.linalg.svd(W - mu, full_matrices=False); mid = V.mean(0); _, s, U2 = np.linalg.svd(V - mid, full_matrices=False); total = float(((V - mid) ** 2).sum()); pos, sh = {}, {}
+        for d in (3, 2):
+            P = np.array([L["spaces"][name][f"pca{d}"][i] for i in ids]); base = (W - mu) @ U[:d].T; A = np.linalg.lstsq(base, P, rcond=None)[0]; off = max(off, float(np.abs(base @ A - P).max()))
+            pos[f"fixed{d}"] = (V - mu) @ U[:d].T @ A; pos[f"fixed{d}"][:n24] = P; sh[f"fixed{d}"] = float((((V - mid) @ U[:d].T) ** 2).sum()) / total
+            pos[f"refit{d}"] = M.turn_to((V - mid) @ U2[:d].T, pos[f"fixed{d}"]); sh[f"refit{d}"] = float((s[:d] ** 2).sum()) / total
+            Z = flat[name, d]; pos[f"umap{d}"] = M.turn_to(Z / np.quantile(np.linalg.norm(Z, axis=1), .98), pos[f"refit{d}"])
+        def full(p): q = np.zeros((len(has), p.shape[1])); q[has] = p; return r3(q).ravel().tolist()
+        share[name] = sh; dump(dict(radius={k: float(np.quantile(np.linalg.norm(p, axis=1), .98)) for k, p in pos.items()}, share=sh, without=np.flatnonzero(~has).tolist(), **{k: full(p) for k, p in pos.items()}), f"map-{name}.json")
+        if name != "whole":     # for the lists by one layer: 128 numbers a show are enough
+            Y = unit(V @ U2[:128].T + 0) if len(V) > 128 else V; Q = np.zeros((len(has), Y.shape[1]), np.int8); Q[has] = np.round(Y * 127 / np.abs(Y).max(1, keepdims=True)); Q.tofile(os.path.join(OUT, f"map-{name}.bin"))
     assert off < 0.01, f"the rebuilt axes miss the committed picture by {off}"
-    radius = {k: float(np.quantile(np.linalg.norm(p, axis=1), .98)) for k, p in pos.items()}; r3 = lambda P: np.round(np.asarray(P) * 1000).astype(int)
-
-    B = np.round(X * 127 / np.abs(X).max(1, keepdims=True)).astype(np.int8); Y = B / np.linalg.norm(B.astype(float), axis=1, keepdims=True); near = lambda Z: np.argsort(-(Z @ Z.T), 1)[:, 1:11]; a = near(X); overlap = lambda b: float(np.mean([len(set(p) & set(q)) / 10 for p, q in zip(a, b)]))
-    keeps = {k: overlap(np.argsort(((p[:, None] - p[None]) ** 2).sum(-1), 1)[:, 1:11]) for k, p in pos.items()} if len(order) < 2500 else {}
-    check = dict(axes_rebuilt_within=off, bytes_keep=overlap(near(Y)), picture_keeps=keeps, chance=10 / len(order)); own_twice = [k for k, u in enumerate(own) if u in texts and whole(texts[u])]
-    if own_twice:   # the 24 written a second time by the model: does the new text land by the old one?
-        T = vectors.embed("minilm", [whole(texts[own[k]]) for k in own_twice], MODEL_DIR, 4); sim = T @ X.T; check["second_text_rank"] = dict(of=len(order), shows=len(own_twice), median=float(np.median([(sim[j] > sim[j, k]).sum() + 1 for j, k in enumerate(own_twice)])), first=int(sum((sim[j] > sim[j, k]).sum() == 0 for j, k in enumerate(own_twice))))
-    say(json.dumps(check))
+    B = np.round(X * 127 / np.abs(X).max(1, keepdims=True)).astype(np.int8)
     g = [" ".join(map(str, R[u].get("genres") or [])).lower() + " " + str(R[u].get("format") or "").lower() + (" anim" if R[u].get("animated") else "") for u in order]
     ev = dict(tag="calculated", method=f"Five layer texts per show joined and embedded with {vectors.MODELS['minilm']['id']}. The texts are judged: by hand for the 24, by {' and '.join(sorted(by))} from the Wikipedia opening and premise for the rest.")
-    res = dict(evidence=ev, families=[n for n, _ in KINDS], family=[sum(1 << k for k, (_, p) in enumerate(KINDS) if re.search(p, t)) for t in g], tier=tier, share=share, radius=radius, check=check, edges=lineage(order), **{k: r3(p).ravel().tolist() for k, p in pos.items()})
-    dump = lambda o, f: json.dump(M.tidy(o), open(os.path.join(OUT, f), "w"), ensure_ascii=False, separators=(",", ":"))
-    dump(dict(evidence=ev, dims=X.shape[1], shows=shows), "pool-shows.json"); B.tofile(os.path.join(OUT, "pool-vectors.bin")); dump(res, "map.json"); my = myths(X, pos); dump(my, "map-myths.json"); say(f"{my['count']} myths; how gathered each region's shows are " + ", ".join(f"{r['gathered']:.2f}" for r in my["regions"]))
-    say(f"{len(res['edges'])} lineage edges; " + ", ".join(f"{f} {os.path.getsize(os.path.join(OUT, f)) // 1024} KB" for f in ("pool-shows.json", "pool-vectors.bin", "map.json", "map-myths.json")))
+    res = dict(evidence=ev, families=[n for n, _ in KINDS], family=[sum(1 << k for k, (_, p) in enumerate(KINDS) if re.search(p, t)) for t in g], tier=tier, umap=UMAP, layers=M.LAYERS, edges=lineage(order))
+    dump(dict(evidence=ev, dims=X.shape[1], shows=shows), "pool-shows.json"); B.tofile(os.path.join(OUT, "pool-vectors.bin")); dump(res, "map.json"); dump(myths(X), "map-myths.json")
+    say(f"{len(res['edges'])} lineage edges; " + ", ".join(f"{f} {os.path.getsize(os.path.join(OUT, f)) // 1024} KB" for f in sorted(x for x in os.listdir(OUT) if x.startswith(("pool-", "map")))))
 
 
-def myths(X, pos):
+def myths(X):
     """Regions of myth (data/myths/regions.json), each put where the shows nearest to it are.
     Laid on the axes directly, the myths fall into one heap: the axes are made of what tells shows apart. So nearness is taken in the full
     vectors, shows and myths each measured from their own middle because they are told in different registers, and a region or a myth is
-    drawn at the middle of its nearest shows. `gathered`: how close together those shows are on the map beside as many drawn at random
-    (1 = no closer). The 88 stories marked ask_first are left out."""
+    drawn at the middle of its nearest shows (`near`), whichever picture is chosen. The 88 stories marked ask_first are left out."""
     reg = load("data/myths/regions.json"); ask = {k.split("/", 1)[1] for k, v in load("data/myths/parents.json")["shows"].items() if v["myth"].get("ask_first")}; own = {m: x["region"] for x in reg["list"] for m in x["members"]}
     R = [json.load(open(f)) for f in sorted(glob.glob(os.path.join(ROOT, "data/myths/*/*.json")))]; R = [m for m in R if isinstance(m, dict) and m.get("id") in own and m.get("pilot") and m["id"] not in ask]
     Y = vectors.embed("minilm", [" ".join(m["pilot"]["masked"][k] for k in ("who", "where", "wants", "obstacle", "repeats")) for m in R], MODEL_DIR, 4).astype(float); Y /= np.linalg.norm(Y, axis=1, keepdims=True)
     unit = lambda Z: Z / np.linalg.norm(Z, axis=-1, keepdims=True); S = unit(X - X.mean(0)); Y = unit(Y - Y.mean(0)); g = np.array([own[m["id"]] for m in R]); C = {k: unit(Y[g == k].mean(0)) for k in set(g)}
-    at = lambda near: {k: np.round(p[near].mean(0) * 1000).astype(int).tolist() for k, p in pos.items()}; rng = np.random.default_rng(0); wide = lambda n: float(np.linalg.norm(pos["refit3"][n] - pos["refit3"][n].mean(0), axis=1).mean()); usual = float(np.mean([wide(rng.choice(len(X), 40, replace=False)) for _ in range(200)])); out = []
+    out = []
     for x in reg["list"]:
         k = x["region"]; near = np.argsort(-(S @ C[k]))[:40]; mine = np.flatnonzero(g == k); mine = mine[np.argsort(-(Y[mine] @ C[k]))]; n = reg["names"][str(k)]
-        out.append(dict(id=k, name=x["name"], drives=n["drives"], evidence=n["evidence"], state=x["state"], pull=x["pull"], pull_if_random=x["pull_if_random"], near=near.tolist(), gathered=wide(near) / usual, **at(near[:20]),
-                        myths=[dict(title=R[i]["title"], tradition=R[i]["tradition_name"], url=R[i]["wikipedia_url"], opening=R[i]["pilot"]["named"]["opening"], **at(np.argsort(-(S @ Y[i]))[:10])) for i in mine]))
+        out.append(dict(id=k, name=x["name"], drives=n["drives"], evidence=n["evidence"], state=x["state"], pull=x["pull"], pull_if_random=x["pull_if_random"], near=near.tolist(),
+                        myths=[dict(title=R[i]["title"], tradition=R[i]["tradition_name"], url=R[i]["wikipedia_url"], opening=R[i]["pilot"]["named"]["opening"], near=np.argsort(-(S @ Y[i]))[:10].tolist()) for i in mine]))
     return dict(evidence=dict(tag="calculated", method="Masked opening situations of the myths and layer texts of the shows, one embedding model, each kind measured from its own middle; closeness in words, not proof of descent. The regions and their names are from data/myths/regions.json. The openings are judged: written by a language model from one Wikipedia page each."), count=len(R), left_out_ask_first=len(ask), regions=out)
 
 
