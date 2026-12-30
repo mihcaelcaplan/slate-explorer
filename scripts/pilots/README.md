@@ -54,9 +54,10 @@ http://www.opensubtitles.org/ . No key needed. Its card gives ODC-BY for the col
 the texts, so they are treated like the scripts: cache only, never committed. 182 of 311 pilots are usable, 16 of the 24.
 Nothing after about 2023 is in it.
 
-- **OpenSubtitles API** (30 December 2026): `/infos/user` answers 401 "No token in request", so the saved `Authorization`
-  secret does not reach `api.opensubtitles.com`; `/subtitles` answers 403 "You cannot consume this service". Its docs say
-  that an `Api-Key` header is always required and `Authorization` as well for downloads. Both must be saved for that host.
+- **OpenSubtitles API** (`opensubtitles.py`): fills what the open copy lacks. The environment adds `Api-Key` and
+  `Authorization: Bearer <login token>` for host `api.opensubtitles.com`; both are needed to download. The account allows
+  20 a day, renewed at midnight UTC. Run it again on another day and it goes on where it stopped. First day: 20 pilots,
+  18 usable, with all 8 core shows that were missing.
 - **Assrt** (assrt.net, China): official API, free for personal use with credit to the site, 20 calls a minute, one key as
   `Authorization: Bearer ...` on `api.assrt.net`. Not used yet: it needs an account. It may fill 2024-2026.
 
@@ -64,5 +65,8 @@ Nothing after about 2023 is in it.
 0.89), average mood and circuitousness fairly well, **speed not at all**, volume weakly. With about a dozen windows of
 dialogue an episode, do not mix the two sources for speed or volume.
 
-**Across 181 pilots:** a smooth mood shape beats random order in 13 with both word lists. No measure separates Apple from
-HBO or cancelled from other shows once the number of tests is counted (lowest q 0.12 and 0.66).
+**Across 199 pilots:** a smooth mood shape beats random order in 15 with both word lists. Cancelled shows do not differ
+from others on anything. Apple's pilots use somewhat more positive words than HBO's (0.46 of a standard deviation with
+VADER, q 0.048; 0.35 with labMT, q 0.064). HBO swears more (8.3 against 5.3 words in 1,000), which explains part of it:
+without swear words, and with the share of comedies held equal, 0.40 and 0.32 remain (`mood_check.py`). One result just
+under the line after many tests, on pilots only, so treat it as something to test again and not as a finding.

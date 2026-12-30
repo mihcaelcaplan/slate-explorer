@@ -49,16 +49,22 @@ def lines(xml):
     t = xml.decode("utf8", "replace"); out = []; sec = lambda s: sum(float(a) * b for a, b in zip(re.split("[:]", s.replace(",", ".")), (3600, 60, 1)))
     for s in re.findall(r"<s\b[^>]*>(.*?)</s>", t, re.S):
         times = [sec(x) for x in re.findall(r'value="(\d+:\d+:\d+[,.]\d+)"', s)]
-        x = html.unescape(re.sub(r"<[^>]+>", " ", s)); x = re.sub(r"\[[^\]]*\]|\([^)]*\)|\{[^}]*\}|[♪#*]+", " ", x); x = re.sub(r"^\s*-?\s*[A-Z][A-Z .']{2,}:\s*", "", x); x = re.sub(r"\s+", " ", x).strip(" -")
-        if not re.search("[A-Za-z]", x) or re.search(r"opensubtitles|subtitles? by|synced|www\.|https?:|addic7ed|sync(?:hronized)? and correct|encoded by|captioned", x, re.I): continue
-        out.append((times[0] if times else None, times[-1] if times else None, x))
+        x = clean(s)
+        if x: out.append((times[0] if times else None, times[-1] if times else None, x))
     return out
 
 
-def main():
-    a = argparse.ArgumentParser(); a.add_argument("--hbo-roster", default=os.path.join(D, "roster", "hbo")); a = a.parse_args()
+def clean(s):
+    """Spoken words of one subtitle, or None for sound notes, song marks and adverts."""
+    x = html.unescape(re.sub(r"<[^>]+>", " ", s)); x = re.sub(r"\[[^\]]*\]|\([^)]*\)|\{[^}]*\}|[♪#*]+", " ", x); x = re.sub(r"^\s*-?\s*[A-Z][A-Z .']{2,}:\s*", "", x); x = re.sub(r"\s+", " ", x).strip(" -")
+    if not re.search("[A-Za-z]", x) or re.search(r"opensubtitles|subtitles? by|synced|www\.|https?:|addic7ed|sync(?:hronized)? and correct|encoded by|captioned", x, re.I): return None
+    return x
+
+
+def matched(hbo_roster):
+    """Shows, IMDb series number -> show, titles that fit two series equally well, path of the episode list."""
     S = {}
-    for studio, p in (("Apple TV", os.path.join(D, "roster", "apple")), ("HBO + HBO Max", a.hbo_roster)):
+    for studio, p in (("Apple TV", os.path.join(D, "roster", "apple")), ("HBO + HBO Max", hbo_roster)):
         for x in load(p): S.setdefault(x["id"], dict(studio=studio, title=x["title"], year=int(x["first_release"][:4]), status_kind=x["status_kind"], non_english=x["non_english"]))
     for x in load(os.path.join(D, "shows")): S.setdefault(x["id"], dict(studio="Apple TV" if "Apple" in x["platform"] else "HBO + HBO Max", title=x["title"], year=int(x["first_release"][:4]), status_kind=x["status_kind"], non_english=False))
     basics, episodes = (cached(f"imdb/title.{n}.tsv.gz", lambda n=n: get(IMDB + f"title.{n}.tsv.gz")) for n in ("basics", "episode"))
@@ -75,6 +81,12 @@ def main():
         c = sorted(c)
         if len(c) > 1 and c[0][0] == c[1][0]: unclear.append(i)
         else: series[c[0][1]] = i
+    return S, series, unclear, episodes
+
+
+def main():
+    a = argparse.ArgumentParser(); a.add_argument("--hbo-roster", default=os.path.join(D, "roster", "hbo")); a = a.parse_args()
+    S, series, unclear, episodes = matched(a.hbo_roster)
     ep = {}
     for l in gzip.open(episodes, "rt"):
         p = l.rstrip().split("\t")
