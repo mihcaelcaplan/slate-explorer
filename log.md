@@ -161,3 +161,18 @@ Merged twists, tone, pilots (subtitles) and the proposer. Propose is a tab; Time
 - **Pilots.** 182 from the Helsinki research copy of OpenSubtitles (16 of the 24, nothing after 2023); no studio or
   outcome difference in pace, shape or mood. The OpenSubtitles secret is still refused: host must be api.opensubtitles.com.
 - **Pools.** A 195, B 934 records from the 1 December 2026 dump, both still reading it. Not merged yet.
+
+### 03:25 UTC: orchestration moved to a cloud session
+The orchestrator now runs in the cloud beside the workers, so lanes can report to it directly. Merged data-apple, maps
+and data-hbo; pools and twists are still filling and stay unmerged.
+- **Pools.** A 643 records from 29 of 71 dump files; B 3,937 from 43 of 71 (BBC 1,204, Netflix 802, ITV 726, Amazon 296,
+  Channel 4 242, Disney+ 235). In B, 34% have a stated origin and 220 links run from one show to another.
+- **Parents (twists, not merged).** A blind reader finds the stated parent nearly twice as often as closeness does, on
+  139 shows with a stated parent. Full pass waits for pool A to pass 1,000 records.
+- **Tone (maps).** 1,487 shows read, pool included; two in three readings are "cannot say". Parent and child: 29 pairs,
+  too few for a rate (about 160 needed for wonder, 260 for dread). Most stated origins are books or films.
+- **Pilots (data-apple).** OpenSubtitles works for search; downloads need the login token and count 20 a day, not 100.
+  All 24 core shows now have pilot text, 200 usable pilots in all, 52 English-language shows left. Apple pilots use
+  slightly more positive words than HBO's; passes on one word list, misses on the other. Retest when the 52 are in.
+- **Reviews and cast (data-hbo).** Critic-named parents for 17 linked shows, 106 pairs. Casting is a partial build of
+  22 shows while pages are read from the dump.
