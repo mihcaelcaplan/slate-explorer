@@ -20,6 +20,7 @@ const TESTS = [
   ['strict', 'Premise'], ['strict_second', 'Premise, second model'], ['strict_facts', 'Facts together'], ['strict_minus_facts', 'Premise with the facts taken out'], ['strict_second_minus_facts', 'The same, by the second model'],
 ];
 const kind = k => (k.startsWith('only_') ? 'facts' : k.startsWith('strict') ? 'strict' : 'premise');
+const pv = p => (p < 0.01 ? 'p < 0.01' : `p = ${p.toFixed(2)}`);
 const TARGET = { studio: 'Apple or HBO', cancelled: 'Cancelled or not', one_season: 'One season or three and more' };
 
 export function mount(el, ctx) {
@@ -74,13 +75,13 @@ function drawAxes(el, { data, store, tooltip }, ax, gen) {
     if (!r) return null;
     const a = r.text_masked, m = r.text_minus_facts, m2 = r.second_minus_facts, plain = r.only_all_facts, o = r.opening_minus_facts, o2 = r.opening_second_minus_facts;
     const beyond = good(m) && good(m2), early = good(o) && good(o2);
-    const head = !good(a) ? 'No. The premise does no better than luck.'
+    const head = !good(a) ? (a.p < 0.1 ? 'Not clearly. The premise is at the edge of luck.' : 'No. The premise does no better than luck.')
       : beyond && early ? 'Yes, and beyond plain facts.'
         : beyond ? 'Not fairly. The signal comes from text written after the outcome was known.'
         : plain.auc >= a.auc ? 'Yes, but plain facts do it better.'
           : 'Yes, but we cannot show that it goes beyond plain facts.';
     return h('li', {}, h('strong', {}, `${TARGET[t]}? ${head} `), `Given one show of each kind that it has never seen, it picks the right one ${pct(a.auc)} of the time. A coin gets 50%, luck can reach ${pct(a.chance_high)}, and year, length, genre and format alone get ${pct(plain.auc)}. `,
-      `With those taken out, the premise keeps ${pct(m.auc)} (p = ${m.p.toFixed(2)}); a second language model gets ${pct(m2.auc)} (p = ${m2.p.toFixed(2)}). From the opening words alone, with nothing about seasons or later events, ${pct(o.auc)} and ${pct(o2.auc)} are left. `,
+      `With those taken out, the premise keeps ${pct(m.auc)} (${pv(m.p)}); a second language model gets ${pct(m2.auc)} (${pv(m2.p)}). From the opening words alone, with nothing about seasons or later events, ${pct(o.auc)} and ${pct(o2.auc)} are left. `,
       h('span', { class: 'muted' }, `${a.positive} ${T.positive}, ${a.n - a.positive} ${T.negative}.`));
   }
   put(verdict,
