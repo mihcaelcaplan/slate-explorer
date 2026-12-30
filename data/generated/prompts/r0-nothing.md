@@ -2,7 +2,7 @@ Invent 16 new scripted television series.
 
 Write each text the way a Wikipedia article writes the "Premise" section of a television series:
 - one plain paragraph in the third person and present tense, about the story only;
-- mostly 35 to 90 words. Vary it: a few of 30 words, one or two of 120;
+- of about these lengths in words, one pitch for each, in any order: 24, 28, 32, 35, 39, 43, 47, 51, 56, 62, 69, 78, 88, 100, 120, 145. Count them;
 - flat and factual. Who the people are, where and when, what happens to them, what stands in the way. No praise, no
   selling, no themes explained, no question at the end;
 - invented names for people, places and companies. Never use the name of a real person. No title, no studio, no channel,
