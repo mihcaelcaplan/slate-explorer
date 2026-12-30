@@ -10,8 +10,7 @@ const app = document.getElementById('app');
 async function start() {
   const store = createStore();
   const { data, layouts, missing } = await load();
-  // An old address may name a show that is gone.
-  if (!missing.bundle) store.set({ sel: store.get().sel.filter(id => data.shows[id]) });
+  // An address may name a show from the full rosters, which only Patterns loads; the tooltip says so.
 
   const nav = h('nav', { 'aria-label': 'Tabs' });
   const question = h('p', { class: 'question' });

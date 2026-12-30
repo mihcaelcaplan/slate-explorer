@@ -35,10 +35,14 @@ def ner(texts, models):
     return out
 
 
-def mask_names(texts, shows, hits):
+def lower_counts(texts):
+    return collections.Counter(w for t in texts for w in WORD.findall(t) if w[0].islower())
+
+
+def mask_names(texts, shows, hits, low=None):
     """Names from the recogniser, plus every word with a capital inside a sentence, plus the same words at a start."""
     starts = [{m.end() for m in re.finditer(r"(?:^|[.!?:][\"”')]*\s+|[\"“(])", t)} for t in texts]
-    low = collections.Counter(w for t in texts for w in WORD.findall(t) if w[0].islower())
+    low = low or lower_counts(texts)     # words also seen in lower case are not names; a new text brings its own list
     names = collections.defaultdict(set)
     for t, s, h, sh in zip(texts, starts, hits, shows):
         for m in WORD.finditer(t):

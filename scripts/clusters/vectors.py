@@ -11,7 +11,7 @@ MODELS = {
     "mpnet": dict(id="sentence-transformers/all-mpnet-base-v2", revision="e8c3b32edf5434bc2275fc9bab85f82640a19130", pool="mean"),
     "bge-base": dict(id="BAAI/bge-base-en-v1.5", revision="a5beb1e3e68b9ab74eb54cfd186867f64f240e1a", pool="cls"),
 }
-BATCH = 16
+BATCH, LONGEST = 16, 384
 
 
 def embed(name, texts, models, threads=2):
@@ -34,7 +34,8 @@ def embed(name, texts, models, threads=2):
         want = {i.name for i in net.get_inputs()}
         for i in range(0, len(todo), BATCH):          # similar lengths together, so little is wasted on padding
             ids = [tok.encode(t).ids for _, t in todo[i:i + BATCH]]
-            n = max(map(len, ids)); assert n <= 384, "passage too long for the model"
+            ids = [x if len(x) <= LONGEST else x[:LONGEST - 1] + x[-1:] for x in ids]        # the rest of a very long text is not read
+            n = max(map(len, ids))
             a = np.array([x + [pad] * (n - len(x)) for x in ids], dtype=np.int64)
             m = np.array([[1] * len(x) + [0] * (n - len(x)) for x in ids], dtype=np.int64)
             feed = {"input_ids": a, "attention_mask": m, "token_type_ids": np.zeros_like(a)}

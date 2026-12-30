@@ -11,7 +11,9 @@
     "check": "node scripts/check-data.mjs",
     "embed": "node scripts/embed/index.mjs",
     "corpus": "node scripts/corpus/index.mjs",
-    "clusters": "node scripts/clusters/index.mjs"
+    "clusters": "node scripts/clusters/index.mjs",
+    "axes": "node scripts/axes/index.mjs",
+    "judge": "node scripts/axes/judge.mjs"
   },
   "dependencies": {
     "three": "^0.188.0"

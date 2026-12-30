@@ -1,0 +1,92 @@
+{
+  "note": "Names given after the directions were found, by a model that read the masked premises of the shows listed. A name is dropped automatically when those shows leave the ends. A direction that fails its tests gets no name.",
+  "axes": [
+    {
+      "name": "Group or one person",
+      "low_name": "A group swept up in something big",
+      "high_name": "One person starting over",
+      "read_low": [
+        "creature-commandos",
+        "the-nevers",
+        "winning-time",
+        "animals",
+        "house-of-the-dragon",
+        "12-12-12",
+        "masters-of-the-air",
+        "the-morning-show"
+      ],
+      "read_high": [
+        "little-voice",
+        "stick",
+        "hacks",
+        "barry",
+        "your-friends-and-neighbors",
+        "crashing",
+        "sally4ever",
+        "high-desert"
+      ],
+      "evidence": {
+        "tag": "judged",
+        "reason": "At one end teams, armies, dynasties and heists; at the other a golfer, a comic, a hitman and an addict each trying for a second chance. Some shows at the group end are there partly because their premise describes the series and not a person."
+      }
+    },
+    {
+      "name": "Case or closeness",
+      "low_name": "A case, a plot, a manhunt",
+      "high_name": "Love, family and women's lives",
+      "read_low": [
+        "task",
+        "the-chair-company",
+        "watchmen",
+        "white-house-plumbers",
+        "careme",
+        "manhunt",
+        "bad-monkey",
+        "hijack"
+      ],
+      "read_high": [
+        "mrs-fletcher",
+        "and-just-like-that",
+        "rain-dogs",
+        "velma",
+        "the-baby",
+        "the-time-travelers-wife",
+        "roar",
+        "love-life"
+      ],
+      "evidence": {
+        "tag": "judged",
+        "reason": "At one end agents and detectives chasing crimes and conspiracies, nearly all men; at the other romances, motherhood and friendships between women."
+      }
+    },
+    {
+      "name": "Making it or murder",
+      "low_name": "Making a place in the world",
+      "high_name": "A murder and those around it",
+      "read_low": [
+        "industry",
+        "palm-royale",
+        "barry",
+        "the-plot-against-america",
+        "stick",
+        "vinyl",
+        "ballers",
+        "the-mosquito-coast"
+      ],
+      "read_high": [
+        "the-thaw",
+        "criminal-record",
+        "imperfect-women",
+        "sharp-objects",
+        "truth-be-told",
+        "love-and-death",
+        "defending-jacob",
+        "smoke"
+      ],
+      "evidence": {
+        "tag": "judged",
+        "reason": "At one end people after status, money or a new life; at the other almost every premise has a murder and someone looking into it."
+      }
+    }
+  ]
+}

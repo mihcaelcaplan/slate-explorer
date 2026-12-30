@@ -1,196 +1,183 @@
-// What keeps happening across the shows, found in episode summaries we did not write. Built by scripts/clusters.
-import { h, tag } from '../../core/dom.js';
+// Which studio would make this show, and what else tells shows apart. Axes from scripts/axes, events from scripts/clusters.
+import { h, picker, tag } from '../../core/dom.js';
 import { json } from '../../core/data.js';
-import { ELEMENTS } from '../../core/evidence.js';
+import { css, pct, put } from './util.js';
+import { drawEvents } from './events.js';
 
 export const meta = {
   id: 'patterns', title: 'Patterns',
-  question: 'What keeps happening across these shows, if nobody picks the labels first?',
-  guess: 'Plot summaries will sort by what happens, not by how it feels.',
-  status: 'sketch', verdict: null, covers: ['show', 'season'],
+  question: 'Can a program tell who made a show from its premise alone, and what else tells shows apart?',
+  guess: 'Release year and genre will explain most of whatever it finds.',
+  status: 'sketch', verdict: null, covers: ['show'],
 };
 
-const COLORS = ['#008a17', '#ee7fac', '#f2a600', '#6a4ce2', '#00b894', '#ec4647', '#257de0', '#f47230'];
-const DARK = new Set(['#008a17', '#6a4ce2', '#ec4647', '#257de0']);
-const FEW = 8;                 // a season with fewer passages than this is too thin to read
-const put = (node, ...kids) => node.replaceChildren(...kids.flat(Infinity).filter(k => k != null && k !== false && k !== ''));
-const pct = x => `${Math.round(x * 100)}%`;
-const css = `
-.pt-pick { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 250px), 1fr)); gap: 8px; }
-.pt-pick > div { border: 1px solid var(--line); border-top: 5px solid var(--c); border-radius: 4px; padding: 8px 10px; }
-.pt-pick > div.on { border-color: var(--ink); border-top-color: var(--c); }
-.pt-pick button.name { border: 0; padding: 6px 0; font-weight: 600; text-align: left; min-height: 36px; }
-.pt-bar { display: flex; gap: 2px; height: 22px; min-width: 0; } .pt-bar span { font-size: 12px; line-height: 22px; text-align: center; overflow: hidden; white-space: nowrap; }
-.pt-bar.thin { opacity: .45; } .pt-bar span:first-child { border-radius: 4px 0 0 4px; } .pt-bar span:last-child { border-radius: 0 4px 4px 0; }
-.pt-row { display: grid; grid-template-columns: minmax(96px, 190px) 1fr; gap: 8px; align-items: center; margin: 3px 0; font-size: 14px; }
-.pt-row > button { text-align: left; padding: 4px 6px; border-color: transparent; overflow-wrap: anywhere; } .pt-row > button[aria-pressed=true] { border-color: var(--ink); }
-.pt-key { display: inline-block; width: 11px; height: 11px; border-radius: 2px; margin-right: 5px; }
-.pt-legend { display: flex; flex-wrap: wrap; gap: 2px 14px; font-size: 13px; }
-.pt-map { position: relative; height: clamp(260px, 46vh, 520px); border: 1px solid var(--line); border-radius: 4px; } .pt-map canvas { width: 100%; height: 100%; display: block; }
-.pt-wide { overflow-x: auto; } .pt-wide table { border-collapse: collapse; font-size: 13px; } .pt-wide th, .pt-wide td { padding: 4px 8px; text-align: right; border-bottom: 1px solid var(--line); font-weight: 400; } .pt-wide th:first-child { text-align: left; }
-.pt-passages li { margin: 0 0 10px; max-width: 75ch; }`;
+const TESTS = [
+  ['text_masked', 'Premise, names and brands hidden'], ['text_second_model', 'The same, by a second language model'],
+  ['text_same_years', 'Comparing only shows from about the same year'], ['text_no_genre_words', 'Genre words hidden too'], ['text_as_written', 'Premise as written, names and all'],
+  ['text_minus_facts', 'What is left once year, length, genre and format are taken out'], ['second_minus_facts', 'The same, by the second model'], ['text_minus_facts_and_wording', 'Small words and punctuation taken out as well'],
+  ['text_opening', 'Opening words only, nothing about seasons or what came later'], ['text_opening_second', 'The same, by the second model'], ['opening_minus_facts', 'Opening words with the facts taken out'], ['opening_second_minus_facts', 'The same, by the second model'],
+  ['only_year', 'Release year alone'], ['only_length', 'Length of the premise alone'], ['only_genre', 'Listed genres alone'], ['only_format', 'Format alone: animated, not in English, miniseries, where on the page the premise stood'], ['only_studio', 'Which studio alone'], ['only_wording', 'Small words and punctuation alone'], ['only_all_facts', 'All facts together, wording left out'],
+  ['strict', 'Premise'], ['strict_second', 'Premise, second model'], ['strict_facts', 'Facts together'], ['strict_minus_facts', 'Premise with the facts taken out'], ['strict_second_minus_facts', 'The same, by the second model'],
+];
+const kind = k => (k.startsWith('only_') ? 'facts' : k.startsWith('strict') ? 'strict' : 'premise');
+const pv = p => (p < 0.01 ? 'p < 0.01' : `p = ${p.toFixed(2)}`);
+const TARGET = { studio: 'Apple or HBO', cancelled: 'Cancelled or not', one_season: 'One season or three and more' };
 
 export function mount(el, ctx) {
-  let clean = () => {}, gone = false;
-  el.append(h('p', {}, 'Loading the passages…'));
-  json('clusters.json').then(cl => {
+  let stops = [], gone = false;
+  el.append(h('p', {}, 'Loading the rosters…'));
+  Promise.all(['axes.json', 'clusters.json', 'generated.json'].map(f => json(f).catch(() => null))).then(([ax, cl, gen]) => {
     if (gone) return;
-    el.replaceChildren();
-    if (!cl) el.append(h('p', { class: 'error' }, 'No clusters yet. Run “npm run corpus”, then “npm run clusters”.'));
-    else clean = draw(el, ctx, cl);
+    el.replaceChildren(h('style', {}, css));
+    if (ax) { ctx.data.more = ax.shows; ctx.tooltip.refresh(); stops.push(drawAxes(el, ctx, ax, gen)); }
+    else el.append(h('p', { class: 'error' }, 'No axes yet. Run “npm run axes”.'));
+    if (cl) {
+      const body = h('div'), fold = h('details', { open: ctx.store.get().filters['patterns.c'] != null }, h('summary', { style: 'font-size:17px;font-weight:600;padding:10px 0' }, 'What happens in the episodes: four kinds of event'), body);
+      el.append(fold); stops.push(drawEvents(body, ctx, cl));
+    }
   }).catch(e => { console.error(e); if (!gone) el.replaceChildren(h('p', { class: 'error' }, `This tab failed to draw: ${e.message}`)); });
-  return () => { gone = true; clean(); };
+  return () => { gone = true; stops.forEach(f => f()); };
 }
 
-function draw(el, { data, store, tooltip }, cl) {
-  const color = c => COLORS[c % COLORS.length], ink = c => (DARK.has(color(c)) ? '#fff' : '#191919');
-  const nameOf = c => cl.clusters[c].name || `“${cl.clusters[c].words.slice(0, 3).join(', ')}”`;
-  const title = id => data.shows[id]?.title || id;
-  const key = c => h('span', { class: 'pt-key', style: `background:${color(c)}`, 'aria-hidden': 'true' });
-  const by = {};
-  for (const p of cl.passages) { [p.show, p.season] = p.id.split('/'); p.season = +p.season; by[p.id] = p; }
-  const picked = () => { const c = store.get().filters['patterns.c']; return c != null && cl.clusters[c] ? +c : null; };
-  const pick = c => store.set({ filters: { 'patterns.c': picked() === c ? null : String(c) } });
+// generated.json comes from another program. Take any list of judged pitches in it, whatever wraps the list.
+function pitchesIn(gen, axes) {
+  const out = [];
+  const walk = (x, round) => {
+    if (Array.isArray(x)) x.forEach(v => walk(v, round));
+    else if (x && typeof x === 'object') {
+      const v = x.verdict || x;           // the generator files the judge's answer under "verdict"
+      if (typeof x.text === 'string' && v.studio?.apple != null && v.axes) out.push({ id: String(x.id), title: x.title || String(x.id), text: x.text, apple: v.studio.apple, at: axes.map(a => v.axes[a.id]?.at ?? null), near: v.nearest || [], onto: v.collapse?.onto_real_show, round: x.round ?? round ?? null, aim: x.target || null, control: x.control || null });
+      else for (const [k, v] of Object.entries(x)) if (v && typeof v === 'object') walk(v, x.round ?? x.n ?? round);
+    }
+  };
+  walk(gen, null);
+  return out;
+}
 
-  const bar = (share, n) => h('div', { class: `pt-bar${n < FEW ? ' thin' : ''}`, role: 'img', 'aria-label': share.map((x, c) => `${nameOf(c)} ${pct(x)}`).join(', ') },
-    share.map((x, c) => (x > 0 ? h('span', { style: `flex:${x} 1 0;background:${color(c)};color:${ink(c)}`, title: `${nameOf(c)}: ${pct(x)} of ${n} passages` }, x >= 0.14 ? pct(x) : '') : null)));
-  const legend = () => h('p', { class: 'pt-legend' }, cl.clusters.map(c => h('span', {}, key(c.id), nameOf(c.id))));
-  const showName = id => tooltip.bind(h('button', { type: 'button', 'aria-pressed': String(store.get().sel.includes(id)) }, title(id)), 'show', id);
+function drawAxes(el, { data, store, tooltip }, ax, gen) {
+  const css1 = n => getComputedStyle(document.documentElement).getPropertyValue(n).trim();
+  const color = { apple: css1('--blue'), hbo: css1('--orange') }, studioName = { apple: 'Apple', hbo: 'HBO' };
+  const shows = Object.entries(ax.shows).map(([id, s]) => ({ id, ...s })), pitches = pitchesIn(gen, ax.axes);
+  const S = ax.targets.studio?.results, good = r => r && r.p < 0.05;
+  const axisName = a => a.name || `Unnamed direction ${a.id.replace('axis', '')}`;
+  const coords = [{ id: 'studio', name: 'Studio score', low: 'more like HBO', high: 'more like Apple', of: s => s.apple, ok: good(S?.text_minus_facts) && good(S?.second_minus_facts) },
+    ...ax.axes.map((a, i) => ({ id: a.id, name: axisName(a), low: a.low_name || 'one end', high: a.high_name || 'other end', of: s => s.at[i], ok: a.holds })),
+    { id: 'year', name: 'First release', low: 'earlier', high: 'later', of: s => s.year ?? null, ok: true }];
+  const chosen = (k, d) => coords.find(c => c.id === store.get().filters[k]) || coords.find(c => c.id === d) || coords[0];
+  const showButton = id => tooltip.bind(h('button', { type: 'button', style: `border-left:4px solid ${color[ax.shows[id].studio]}`, 'aria-pressed': String(store.get().sel.includes(id)) }, ax.shows[id].title), 'show', id);
 
-  // ---- one block per question ----
-  const cards = h('div', { class: 'pt-pick' }), detail = h('div'), chosen = h('div'), all = h('div'), mapBox = h('div', { class: 'pt-map' }), mapNote = h('p', { class: 'muted' });
-  const fixed = h('div');
-  el.append(h('style', {}, css),
-    h('p', {}, `${cl.corpus.passages} passages of Wikipedia plot summary from ${cl.corpus.shows} shows, sorted by a program that saw no titles, no platforms and none of our labels. `, tag(cl.evidence)),
-    h('p', {}, h('strong', {}, 'These are kinds of event, not feelings. '), `They were named afterwards. Only ${pct(cl.names_a_feeling)} of the passages use a feeling word at all.`),
-    cards, chosen, detail, all, h('h2', {}, 'Every passage as a dot'), mapBox, mapNote, fixed);
+  const verdict = h('div'), tests = h('div'), bar = h('div', { class: 'controls' }), box = h('div', { class: 'ax-map' }), key = h('div'), picked = h('div'), ends = h('div');
+  el.append(verdict, bar, box, key, picked, ends, tests);
 
-  function drawCards() {
-    put(cards, cl.clusters.map(c => h('div', { class: picked() === c.id ? 'on' : '', style: `--c:${color(c.id)}` },
-      h('button', { type: 'button', class: 'name', 'aria-pressed': String(picked() === c.id), onclick: () => pick(c.id) }, nameOf(c.id)), ' ', c.name ? tag(c.name_evidence) : null,
-      h('div', {}, c.summary || 'Not named yet.'),
-      h('div', { class: 'muted' }, 'Typical words: ', c.words.slice(0, 8).join(', '), '. ', c.holds ? '' : h('strong', {}, 'Does not hold: ignore it.')),
-      h('div', { class: 'muted' }, `${pct(c.size / cl.corpus.passages)} of passages`))));
+  // ---- the answer first ----
+  function sentence(t) {
+    const r = ax.targets[t]?.results, T = ax.targets[t];
+    if (!r) return null;
+    const a = r.text_masked, m = r.text_minus_facts, m2 = r.second_minus_facts, plain = r.only_all_facts, o = r.opening_minus_facts, o2 = r.opening_second_minus_facts;
+    const beyond = good(m) && good(m2), early = good(o) && good(o2);
+    const head = !good(a) ? (a.p < 0.1 ? 'Not clearly. The premise is at the edge of luck.' : 'No. The premise does no better than luck.')
+      : beyond && early ? 'Yes, and beyond plain facts.'
+        : beyond ? 'Not fairly. The signal comes from text written after the outcome was known.'
+        : plain.auc >= a.auc ? 'Yes, but plain facts do it better.'
+          : 'Yes, but we cannot show that it goes beyond plain facts.';
+    return h('li', {}, h('strong', {}, `${TARGET[t]}? ${head} `), `Given one show of each kind that it has never seen, it picks the right one ${pct(a.auc)} of the time. A coin gets 50%, luck can reach ${pct(a.chance_high)}, and year, length, genre and format alone get ${pct(plain.auc)}. `,
+      `With those taken out, the premise keeps ${pct(m.auc)} (${pv(m.p)}); a second language model gets ${pct(m2.auc)} (${pv(m2.p)}). From the opening words alone, with nothing about seasons or later events, ${pct(o.auc)} and ${pct(o2.auc)} are left. `,
+      h('span', { class: 'muted' }, `${a.positive} ${T.positive}, ${a.n - a.positive} ${T.negative}.`));
+  }
+  put(verdict,
+    ax.draft ? h('p', { class: 'error', style: 'padding:0' }, 'Draft on the 24 detailed shows only. Nothing below counts until the full rosters are in.') : null,
+    h('p', {}, `${ax.counts.shows} scripted shows: ${ax.counts.apple} Apple, ${ax.counts.hbo} HBO from 2015 on. `, tag(ax.evidence)),
+    h('ul', {}, Object.keys(TARGET).map(sentence)),
+    h('p', { class: 'muted' }, `Left out because Wikipedia has no premise, or too little story in it: ${ax.counts.left_out.apple.length} Apple, ${ax.counts.left_out.hbo.length} HBO.${ax.older_hbo ? ` The last two questions also use ${ax.older_hbo.shows} HBO shows from 2005 to 2014. Pages of long-running shows keep growing, which is why the opening words are tested on their own.` : ''}`));
+
+  // ---- every check, on one scale ----
+  function drawTests() {
+    const have = Object.keys(TARGET).filter(t => ax.targets[t]), t = have.includes(store.get().filters['patterns.t']) ? store.get().filters['patterns.t'] : have[0];
+    if (!t) return put(tests, h('p', {}, 'Too few shows to test anything.'));
+    const at = x => `${Math.min(100, Math.max(0, (x - 0.2) / 0.6 * 100))}%`;
+    const row = ([k, name]) => { const r = ax.targets[t].results[k]; return r ? h('div', { class: 'ax-test', title: `Chance ${r.chance_low.toFixed(2)} to ${r.chance_high.toFixed(2)}, p = ${r.p.toFixed(3)}` }, h('span', {}, name),
+      h('div', { class: 'ax-line' }, h('i', { style: `left:${at(r.chance_low)};right:calc(100% - ${at(r.chance_high)})` }), h('b', { class: good(r) ? 'yes' : '', style: `left:${at(r.auc)}` })), h('span', {}, pct(r.auc))) : null; };
+    put(tests, h('h2', {}, 'How each check came out ', tag(ax.evidence)), h('div', { class: 'controls' }, picker('Telling apart', have.map(x => [x, TARGET[x]]), t, v => store.set({ filters: { 'patterns.t': v } }))),
+      h('p', { class: 'muted' }, 'How often the right show of a pair is picked. The line in the middle is a coin; the grey band is what luck gives. Filled dot: beyond luck (p < 0.05, not corrected for the number of checks).'),
+      [['premise', 'The premise'], ['facts', 'Plain facts'], ['strict', 'The same on a stricter sample: English, live action, 2019 or later']].map(([g, name]) => {
+        const rows = TESTS.filter(([k]) => kind(k) === g).map(row).filter(Boolean);
+        return rows.length ? [h('h3', {}, name), h('div', { class: 'ax-tests' }, rows)] : null;
+      }));
   }
 
-  function passage(p, blind) {   // names masked first, so the cluster can be judged blind and nothing is given away by accident
-    const ep = `${title(p.show)}, season ${p.season}, episode ${p.id.split('/')[2]}`;
-    return h('li', {}, p.masked, p.unclear ? h('span', { class: 'muted' }, ' (could as well be in another group)') : null,
-      h('details', {}, h('summary', { class: 'muted' }, blind ? 'Which show? (gives away part of the plot)' : 'Original text'),
-        h('p', {}, h('strong', {}, ep), ' ', tag({ tag: 'fact', source: p.url, reason: 'Wikipedia text, CC BY-SA 4.0; split, wording unchanged' })), h('p', {}, p.text)));
-  }
-
-  function drawDetail() {
-    const c = picked(), st = store.get();
-    if (c == null) return put(detail, h('p', { class: 'muted' }, 'Tap a name to read its passages.'));
-    const cur = st.sel.at(-1), own = cur && cl.shows[cur];
-    const list = own ? cl.passages.filter(p => p.show === cur && p.c === c) : cl.clusters[c].typical.map(id => by[id]);
-    const rows = Object.entries(cl.shows).sort((a, b) => b[1].share[c] - a[1].share[c]), t = cl.clusters[c].tests;
-    put(detail, 
-      h('h2', {}, key(c), nameOf(c), own ? ` in ${title(cur)}` : ': the most typical passages'),
-      !list.length ? h('p', {}, 'No passage of this show is here.')
-        : !own ? h('ul', { class: 'pt-passages' }, list.map(p => passage(p, true)))
-          // The show is known here, so a masked passage still gives things away: folded until that season is marked as seen.
-          : [...new Set(list.map(p => p.season))].map(n => { const l = list.filter(p => p.season === n);
-            return h('details', { open: n <= st.spoilers }, h('summary', {}, `Season ${n}: ${l.length} passage${l.length > 1 ? 's' : ''} (gives away season ${n})`), h('ul', { class: 'pt-passages' }, l.map(p => passage(p, false)))); }),
-      h('h3', {}, 'How much of each show is this ', tag(cl.evidence)),
-      rows.map(([id, s]) => h('div', { class: 'pt-row' }, showName(id), h('div', { style: 'display:flex;align-items:center;gap:6px' },
-        h('span', { style: `width:${s.share[c] * 85}%;height:12px;border-radius:0 4px 4px 0;background:${color(c)}` }), h('span', {}, pct(s.share[c]))))),
-      h('h3', {}, 'Does it hold?'),
-      h('p', {}, `Found again at ${pct(t.reseed)} overlap from other random starts, ${pct(t.second_model)} by a second model (${pct(t.show_only)} is what knowing the show alone would give) and ${pct(t.quarter_dropped)} with a quarter of the shows gone. `,
-        `Two larger models, not used to choose anything, find it at ${Object.values(t.witnesses).map(pct).join(' and ')}. `,
-        Math.min(...Object.values(t.witnesses)) < 0.4 ? h('strong', {}, 'One of them draws this line somewhere else.') : ''));
-  }
-
-  function drawChosen() {
-    const st = store.get();
-    if (!st.sel.length) return put(chosen);
-    put(chosen, st.sel.flatMap(id => {
-      const s = cl.shows[id];
-      if (!s) return [h('h2', {}, title(id)), h('p', {}, `Wikipedia has no episode summaries for ${title(id)}, so it is not here. We did not write any to fill the gap.`)];
-      const cover = cl.corpus.coverage[id].wikipedia, felt = data.feelings[id]?.periods || [];
-      return [h('h2', {}, `${title(id)}, season by season `, tag(cl.evidence)),
-        h('p', {}, 'Mostly ', h('strong', {}, nameOf(s.lead)), ', then ', h('strong', {}, nameOf(s.counter)), '.'),
-        ...Object.entries(cover).map(([n, c]) => h('div', { class: 'pt-row' },
-          h('span', {}, `Season ${n}`, h('span', { class: 'muted' }, c.with_text < c.episodes ? ` (${c.with_text} of ${c.episodes} episodes)` : '')),
-          s.seasons[n] ? bar(s.seasons[n].share, s.seasons[n].n) : h('span', { class: 'muted' }, 'no summaries'))),
-        h('p', { class: 'muted' }, `Each season is ${Math.min(...Object.values(s.seasons).map(x => x.n))} to ${Math.max(...Object.values(s.seasons).map(x => x.n))} passages, so a change of 10 or 20 points can be chance. Pale: fewer than ${FEW}.`),
-        felt.length ? h('p', {}, 'Scored by hand: ', felt.map(p => `${p.seasons === 'all' ? '' : `season ${p.seasons} `}${p.lead}, countered by ${p.counter}`).join('; '), '. ', tag({ tag: 'judged', reason: 'Hand-scored feelings from data/feelings, for comparison only.' })) : ''];
-    }));
-  }
-
-  function drawAll() {
-    const rosters = data.meta.rosters.map(r => ({ ...r, s: cl.slates[r.id] })).filter(r => r.s);
-    put(all, h('h2', {}, 'Every show ', tag(cl.evidence)), legend(),
-      ...rosters.flatMap(r => [
-        h('h3', {}, r.name), h('div', { class: 'pt-row' }, h('strong', {}, 'Average show'), bar(r.s.share, 99)),
-        ...[...r.s.shows].sort((a, b) => cl.shows[a].lead - cl.shows[b].lead || Math.max(...cl.shows[b].share) - Math.max(...cl.shows[a].share)).map(id => h('div', { class: 'pt-row' }, showName(id), bar(cl.shows[id].share, cl.shows[id].n)))]),
-      h('p', { class: 'muted' }, `Not here, because Wikipedia has no episode summaries: ${cl.corpus.missing.map(title).join(', ')}.`));
-  }
-
-  // ---- the map: flat only, one dot per passage, and a path through a picked show's seasons ----
-  const canvas = h('canvas', { role: 'img', 'aria-label': 'Map of all passages. The bars above say the same in numbers.' }); mapBox.append(canvas);
-  let at = [], hover = null;
+  // ---- the map: two chosen directions, real shows as circles, generated pitches as diamonds ----
+  const canvas = h('canvas', { role: 'img', 'aria-label': 'Shows placed on the two chosen directions. The lists below name the shows at each end.' }); box.append(canvas);
+  let at = [], hover = null, openPitch = null;
   function drawMap() {
-    const W = mapBox.clientWidth, H = mapBox.clientHeight, g = canvas.getContext('2d'), st = store.get(), c = picked();
+    const W = box.clientWidth, H = box.clientHeight, g = canvas.getContext('2d'), st = store.get(), X = chosen('patterns.x', 'studio'), Y = chosen('patterns.y', 'axis1');
     if (!W) return;
     canvas.width = W * devicePixelRatio; canvas.height = H * devicePixelRatio; g.setTransform(devicePixelRatio, 0, 0, devicePixelRatio, 0, 0);
-    const X = p => W / 2 + p[0] * (W / 2 - 14), Y = p => H / 2 - p[1] * (H / 2 - 14), shown = st.sel.filter(id => cl.shows[id]);
-    at = cl.passages.map(p => ({ p, x: X(p.xy), y: Y(p.xy), on: shown.length ? shown.includes(p.show) : c == null || p.c === c }));
-    for (const d of [...at].sort((a, b) => a.on - b.on)) {
-      g.globalAlpha = d.on ? 0.85 : 0.13; g.fillStyle = color(d.p.c); g.beginPath(); g.arc(d.x, d.y, d.on ? 4 : 3, 0, 7); g.fill();
-      if (d.p === hover) { g.globalAlpha = 1; g.strokeStyle = '#191919'; g.lineWidth = 2; g.stroke(); }
+    const gen1 = st.filters['patterns.g'] === 'off' ? [] : pitches, all = [...shows, ...gen1.map(p => ({ ...p, pitch: true }))].filter(s => X.of(s) != null && Y.of(s) != null);
+    const span = (c, a, b) => { const v = all.map(c.of).sort((p, q) => p - q), lo = v[0], hi = v.at(-1); return s => a + (hi > lo ? (c.of(s) - lo) / (hi - lo) : 0.5) * (b - a); };
+    const px = span(X, 22, W - 22), py = span(Y, H - 34, 30);
+    at = all.map(s => ({ s, x: px(s), y: py(s) + (Y.id === 'year' ? 0 : 0) }));
+    const any = st.sel.some(id => ax.shows[id]);
+    for (const { s, x, y } of [...at].sort((a, b) => st.sel.includes(a.s.id) - st.sel.includes(b.s.id))) {
+      const on = !s.pitch && st.sel.includes(s.id), hot = hover === s || (hover && hover.id === s.id);
+      g.globalAlpha = on || hot || !any ? 0.9 : 0.35;
+      g.beginPath();
+      if (s.pitch) { const r = pitches.length > 40 ? 5 : 7; g.moveTo(x, y - r); g.lineTo(x + r, y); g.lineTo(x, y + r); g.lineTo(x - r, y); g.closePath(); g.fillStyle = '#fff'; g.fill(); g.strokeStyle = hot ? '#191919' : color[s.aim] || '#666'; g.lineWidth = 2; g.setLineDash(s.onto ? [2, 2] : []); g.stroke(); g.setLineDash([]); }
+      else { g.arc(x, y, on ? 7 : 5, 0, 7); g.fillStyle = color[s.studio]; g.fill(); g.strokeStyle = on || hot ? '#191919' : '#fff'; g.lineWidth = on ? 2.5 : 1; g.stroke(); }
     }
-    g.globalAlpha = 1; g.font = '600 12px system-ui, sans-serif'; g.textBaseline = 'middle';
-    for (const id of shown) {
-      const pts = Object.entries(cl.shows[id].seasons).filter(([, s]) => s.n >= FEW).map(([n]) => { const l = cl.passages.filter(p => p.show === id && p.season === +n); return [n, [0, 1].map(i => l.reduce((a, p) => a + p.xy[i], 0) / l.length)]; });
-      g.strokeStyle = '#191919'; g.lineWidth = 2; g.beginPath(); pts.forEach(([, p], i) => (i ? g.lineTo(X(p), Y(p)) : g.moveTo(X(p), Y(p)))); g.stroke();
-      for (const [n, p] of pts) {
-        g.fillStyle = '#fff'; g.beginPath(); g.arc(X(p), Y(p), 9, 0, 7); g.fill(); g.stroke();
-        g.fillStyle = '#191919'; g.textAlign = 'center'; g.fillText(n, X(p), Y(p)); g.textAlign = 'left';
-      }
+    g.globalAlpha = 1; g.textBaseline = 'middle'; g.fillStyle = '#666'; g.font = '12px system-ui, sans-serif';
+    g.fillText(`← ${X.low}`, 8, H - 12); g.textAlign = 'right'; g.fillText(`${X.high} →`, W - 8, H - 12); g.textAlign = 'left';
+    g.fillText(`↑ ${Y.high}`, 8, 12); g.fillText(`↓ ${Y.low}`, 8, H - 28);
+    const taken = at.map(d => [d.x - 5, d.y - 5, d.x + 5, d.y + 5]).concat([[0, H - 38, W, H], [0, 0, W, 20]]);
+    // Names where there is room: picked shows first, then those furthest from the middle, which define the ends.
+    for (const d of [...at].filter(d => !d.s.pitch || d.s === hover).sort((a, b) => st.sel.includes(b.s.id) - st.sel.includes(a.s.id) || Math.hypot(b.x - W / 2, b.y - H / 2) - Math.hypot(a.x - W / 2, a.y - H / 2))) {
+      const must = st.sel.includes(d.s.id); g.font = `${must ? 600 : 400} 12px system-ui, sans-serif`;
+      const w = g.measureText(d.s.title).width, spots = [[d.x + 9, d.y], [d.x - 9 - w, d.y]].filter(([x]) => x > 2 && x + w < W - 2);
+      const spot = spots.find(([x, y]) => !taken.some(t => x < t[2] && x + w > t[0] && y - 7 < t[3] && y + 7 > t[1])) || (must && spots[0]);
+      if (!spot) continue;
+      taken.push([spot[0], spot[1] - 7, spot[0] + w, spot[1] + 7]);
+      g.lineWidth = 3; g.strokeStyle = '#fff'; g.strokeText(d.s.title, ...spot); g.fillStyle = '#191919'; g.fillText(d.s.title, ...spot);
     }
-    mapNote.textContent = `${shown.length ? `Bright: ${shown.map(title).join(' and ')}. Numbered circles are the middle of each season. ` : ''}`
-      + `The picture keeps ${pct(cl.map_keeps)} of true neighbours side by side, so use it to get a feel, not to measure. There are no clear gaps between the groups: ${pct(cl.unclear_share)} of passages could as well be next door.`;
+    const weak = [X, Y].filter(c => !c.ok);
+    put(key, h('p', { class: 'pt-legend muted' }, h('span', {}, h('span', { class: 'pt-key', style: `border-radius:50%;background:${color.apple}` }), 'Apple'), h('span', {}, h('span', { class: 'pt-key', style: `border-radius:50%;background:${color.hbo}` }), 'HBO'),
+      pitches.length ? h('span', {}, `◇ generated pitch (${pitches.length}), coloured by the studio it was aimed at, grey for neither; dashed when nearly an existing show`) : h('span', {}, 'No generated pitches yet')),
+      pitches.length ? h('p', {}, h('strong', {}, 'Do pitches land where they were aimed? '), ['apple', 'hbo'].map(k => { const l = pitches.filter(p => p.aim === k && !p.control); return l.length ? `Aimed at ${studioName[k]}: read as ${pct(l.reduce((n, p) => n + p.apple, 0) / l.length)} Apple (${l.length}). ` : ''; }), tag({ tag: 'calculated', method: 'Average studio score from the judge, pitches written as controls left out.' })) : null,
+      weak.length ? h('p', {}, h('strong', {}, 'Do not trust: '), weak.map(c => (c.id === 'studio' ? 'the studio score, which has no firm support beyond plain facts such as year and format' : `“${c.name}”, which did not hold in the tests`)).join('; '), '.') : null,
+      [X, Y].some(c => c.id === 'studio') ? h('p', { class: 'muted' }, 'Each real show’s studio score comes from a program that had not seen that show.') : null);
   }
-  const near = e => { const r = canvas.getBoundingClientRect(); let b = null, m = 14; for (const d of at) { const far = Math.hypot(d.x - e.clientX + r.left, d.y - e.clientY + r.top) + (d.on ? 0 : 6); if (far < m) { b = d.p; m = far; } } return b; };
-  canvas.addEventListener('pointermove', e => { if (e.pointerType !== 'mouse') return; const p = near(e); if (p !== hover) { hover = p; drawMap(); if (p) tooltip.show('show', p.show, { x: e.clientX, y: e.clientY }); else tooltip.hide(); } });
+  function drawBar() {
+    const opts = coords.map(c => [c.id, c.name + (c.ok ? '' : ' (weak)')]);
+    put(bar, picker('Across', opts, chosen('patterns.x', 'studio').id, v => store.set({ filters: { 'patterns.x': v } })), picker('Up', opts, chosen('patterns.y', 'axis1').id, v => store.set({ filters: { 'patterns.y': v } })),
+      pitches.length ? h('label', {}, h('input', { type: 'checkbox', checked: store.get().filters['patterns.g'] !== 'off', onchange: e => store.set({ filters: { 'patterns.g': e.target.checked ? null : 'off' } }) }), ' Generated') : null);
+  }
+
+  function drawPicked() {
+    const p = openPitch, sel = store.get().sel.filter(id => ax.shows[id]);
+    put(picked, p ? [h('h2', {}, `Generated: ${p.title} `, tag({ tag: 'calculated', method: 'Written by the generator, scored by the judge. Not a real show.' })), h('p', {}, p.text),
+      h('p', { class: 'muted' }, `${p.aim ? `Aimed at ${studioName[p.aim] || p.aim}. ` : ''}${p.control ? `A control: ${String(p.control).replace(/[-_]/g, ' ')}. ` : ''}Reads ${pct(p.apple)} Apple. Nearest real show: `, p.near[0] ? (ax.shows[p.near[0].id] ? showButton(p.near[0].id) : p.near[0].title) : 'none', p.onto ? ' It is nearly that show.' : '')] : null,
+    sel.map(id => { const s = ax.shows[id]; return [h('h2', {}, `${s.title}: reads ${pct(Math.max(s.apple, 1 - s.apple))} ${s.apple >= 0.5 ? 'Apple' : 'HBO'}, and is ${studioName[s.studio]} `, tag(ax.evidence)),
+      h('p', {}, 'Closest premises: ', s.near.map(([n]) => showButton(n))), h('details', {}, h('summary', { class: 'muted' }, 'What the program read'), h('p', {}, s.masked))]; }));
+  }
+
+  function drawEnds() {
+    const block = (title, low, high, lowIds, highIds, note) => [h('h3', {}, title), note, h('div', { class: 'ax-ends' }, h('div', {}, h('div', { class: 'muted' }, low), lowIds.slice(0, 6).map(showButton)), h('div', {}, h('div', { class: 'muted' }, high), highIds.slice(0, 6).map(showButton)))];
+    const also = a => (a.goes_with.length ? ` Goes with ${a.goes_with.slice(0, 3).map(([k, v]) => `${k} (${v > 0 ? '+' : '−'}${Math.abs(v).toFixed(2)})`).join(', ')}.` : '');
+    const sa = ax.studio_axis;
+    put(ends, h('h2', {}, 'The directions, and the shows at each end ', tag(ax.evidence)),
+      block('Studio', 'Most like HBO', 'Most like Apple', sa.low, sa.high, h('p', { class: 'muted' }, `Found again at ${sa.found_again.toFixed(2)} with a quarter of the shows gone.${also(sa)}`)),
+      h('p', {}, `The rest is what tells shows apart once the studio direction is taken out. Together these carry ${pct(ax.axes.reduce((n, a) => n + a.share, 0))} of the differences between shows: most of what makes a show itself is not on this map.`),
+      ax.axes.map(a => block([axisName(a), ' ', a.name ? tag(a.evidence) : null, a.holds ? '' : ' (does not hold)'], a.low_name || 'One end', a.high_name || 'Other end', a.low, a.high,
+        h('p', { class: 'muted' }, `Carries ${pct(a.share)} of the differences between shows. Found again at ${a.found_again.toFixed(2)} with a quarter of the shows gone, by a second model at ${a.second_model.toFixed(2)}.${also(a)}`))));
+  }
+
+  const near = (e, reach) => { const r = canvas.getBoundingClientRect(); let b = null, m = reach; for (const d of at) { const f = Math.hypot(d.x - e.clientX + r.left, d.y - e.clientY + r.top); if (f < m) { b = d.s; m = f; } } return b; };
+  canvas.addEventListener('pointermove', e => { if (e.pointerType !== 'mouse') return; const s = near(e, 12); if (s?.id === hover?.id) return; hover = s; canvas.style.cursor = s ? 'pointer' : ''; drawMap(); if (s && !s.pitch) tooltip.show('show', s.id, { x: e.clientX, y: e.clientY }); else tooltip.hide(); });
   canvas.addEventListener('pointerleave', () => { if (hover) { hover = null; tooltip.hide(); drawMap(); } });
-  canvas.addEventListener('click', e => { const p = near(e); if (p) tooltip.pin('show', p.show); });
+  canvas.addEventListener('click', e => { const s = near(e, 22); if (!s) return; if (s.pitch) { openPitch = openPitch?.id === s.id ? null : s; drawPicked(); } else tooltip.pin('show', s.id); });
 
-  function drawFixed() {
-    const F = cl.feelings, gap = cl.slate_gap, L = cl.ladder, hbo = cl.slates.hbo, apple = cl.slates['apple-tv'];
-    const hits = F.rho.flatMap((r, c) => r.map((v, e) => ({ c, e, v, p: F.p[c][e] }))).filter(x => x.p < 0.05);
-    const never = [['Apple TV', apple], ['HBO', hbo]].flatMap(([n, s]) => s.share.map((x, c) => [n, c, s.touched_by[c]])).filter(x => !x[2]);
-    put(fixed, 
-      h('h2', {}, 'What each slate returns to ', tag(cl.evidence)),
-      h('ul', {}, cl.clusters.map(c => h('li', {}, h('strong', {}, nameOf(c.id)), `: ${pct(apple.share[c.id])} of the average Apple show, ${pct(hbo.share[c.id])} of the average HBO show. `,
-        `It leads ${apple.led_by[c.id]} of ${apple.shows.length} and ${hbo.led_by[c.id]} of ${hbo.shows.length}. `, gap.p[c.id] < 0.05 ? h('strong', {}, `More than chance (p = ${gap.p[c.id]}).`) : 'The gap could be chance.'))),
-      h('p', {}, never.length ? `Never touched: ${never.map(([n, c]) => `${nameOf(c)} by ${n}`).join('; ')}.` : 'Neither slate leaves any of these alone. With groups this broad, that says little.'),
-      h('p', { class: 'muted' }, 'We chose the shows by hand, so a gap may be our choice of shows and not the studio’s.'),
-      h('h2', {}, 'Do they match the ten hand-scored feelings? ', tag({ tag: 'calculated', method: `Rank correlation across ${F.shows} shows; the p values allow for looking at every pair. The scores themselves are judged.` })),
-      h('p', {}, `Mostly not. Of ${F.rho.flat().length} pairs, ${hits.length || 'none'} ${hits.length === 1 ? 'is' : 'are'} beyond chance${hits.length ? `${hits.every(x => x.p > 0.02) ? ', barely' : ''}: ${hits.map(x => `${nameOf(x.c)} with ${ELEMENTS[x.e]} (${x.v > 0 ? '+' : '−'}${Math.abs(x.v).toFixed(2)}, p = ${x.p})`).join('; ')}` : ''}. `,
-        `Shows with a similar mix are ${F.whole_p < 0.05 ? 'slightly' : 'not reliably'} closer in feeling too (correlation ${F.whole_r.toFixed(2)}).`),
-      h('div', { class: 'pt-wide' }, h('table', {}, h('tr', {}, h('th', {}, ''), ELEMENTS.map(e => h('th', {}, e))),
-        F.rho.map((r, c) => h('tr', {}, h('th', {}, key(c), nameOf(c)), r.map((v, e) => h('td', {}, F.p[c][e] < 0.05 ? h('strong', {}, v.toFixed(2)) : v.toFixed(2))))))),
-      h('h2', {}, 'How much of this is just “which show is it”?'),
-      h('p', {}, 'Share of a passage’s ten nearest passages that come from the same show or world. ', `Chance is ${pct(cl.chance_same_world)}.`),
-      L.map(s => h('div', { class: 'pt-row' }, h('span', {}, s.step), h('div', { style: 'display:flex;align-items:center;gap:6px' }, h('span', { style: `width:${s.same_world * 85}%;height:12px;border-radius:0 4px 4px 0;background:var(--ink2)` }), pct(s.same_world)))),
-      h('p', { class: 'muted' }, `The groups use the third step. Masked there: every name, and ${cl.masked.own_words} words that belong to one show or world, such as ${cl.masked.examples.slice(0, 8).join(', ')}.`),
-      h('h2', {}, 'What can be trusted here'),
-      h('ul', {},
-        h('li', {}, `${cl.clusters.filter(c => c.holds).length} broad groups hold. Cut finer, they come apart: ${cl.sweep.filter(s => s.k > cl.clusters.length).map(s => `${s.holds} of ${s.k}`).join(', ')} hold. Shuffled numbers gave ${Math.max(...cl.shuffled.map(s => s.holds))} in ${cl.shuffled.length} tries.`),
-        h('li', {}, h('strong', {}, `When each show’s own average is taken out, ${Math.max(...cl.sweep_show_removed.map(s => s.holds)) || 'none'} hold. `), 'So the groups are largely kinds of show. Inside a show, passages shade into each other without clear kinds.'),
-        h('li', {}, `Knowing only the show, you would guess a passage’s group right ${pct(cl.guess.from_show)} of the time, against ${pct(cl.guess.without)} without.`),
-        h('li', {}, 'Summaries are written by many volunteers, about plot, at different lengths. They leave out tone, jokes and silence.'),
-        h('li', {}, 'Shows with more episodes had more say in where the lines fell.')),
-      h('p', { class: 'muted' }, 'Passages: ', cl.corpus.licence.wikipedia, '. Each links to the exact revision.'));
-  }
-
-  const redraw = () => { drawCards(); drawDetail(); drawChosen(); drawAll(); drawMap(); };
-  redraw(); drawFixed();
-  const watch = new ResizeObserver(drawMap); watch.observe(mapBox);
-  const stop = store.subscribe((_, changed) => { if (changed.some(k => k === 'sel' || k === 'filters')) redraw(); });
-  if (import.meta.env?.DEV) window.__at = id => { const d = at.find(x => x.p.show === id), r = canvas.getBoundingClientRect(); return { x: r.left + d.x, y: r.top + d.y }; };
+  const redraw = () => { drawBar(); drawMap(); drawPicked(); drawEnds(); drawTests(); };
+  redraw();
+  const watch = new ResizeObserver(drawMap); watch.observe(box);
+  const stop = store.subscribe((_, c) => { if (c.some(k => k === 'sel' || k === 'filters')) redraw(); });
+  if (import.meta.env?.DEV) window.__ax = id => { const d = at.find(x => x.s.id === id), r = canvas.getBoundingClientRect(); return d && { x: r.left + d.x, y: r.top + d.y }; };
   return () => { stop(); watch.disconnect(); tooltip.hide(); };
 }
