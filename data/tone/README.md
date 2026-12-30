@@ -8,7 +8,8 @@ summaries (22 shows). The other seven feelings did not pass and are not publishe
 ## Files
 | File | What is in it |
 |---|---|
-| `shows.json` | `shows.<id>.from_opening.{wonder,dread}`, and `from_full_text` for the 22 |
+| `shows.json` | `shows.<id>.from_opening.{wonder,dread}`, and `from_full_text` for the 22. Pool shows are named `network/id` |
+| `lineage.json` | parent and child pairs, with the same-show yardstick; not enough pairs yet |
 | `tests.json` | every test behind the choice, and the rule in words |
 | `review_closeness.npz` | closeness numbers per review passage, no text; lets the tests run without the reviews |
 
@@ -17,6 +18,15 @@ A reading: `z` where the text falls on the roster's scale (mean 0, spread 1); `a
 in five; `sure` how sure the side is; `says` is `high`, `low` or `cannot say`.
 
 **Use `says`, not `z`.** Two openings in three come back `cannot say`, and that is the honest answer for 35 words.
+
+## Parents and children (`lineage.json`)
+**There is no base rate yet.** The pools state a parent that is also a readable show for only 29 pairs so far; about 160 to
+260 are needed before the share of tone a child keeps is known within 0.3. `enough` says whether that point is reached.
+Until then, do not feed the proposer a rate from this file. `python scripts/tone/lineage.py` reruns it as the pools grow
+(`POOL_DIRS` points it at pool folders that are not merged yet).
+
+Two different 35-word stretches about the **same** show agree at only 0.44 on wonder and 0.34 on dread. So one parent and
+one child that read differently may well have the same tone; only many pairs together can say.
 
 ## Reading a new text
 ```

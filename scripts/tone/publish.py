@@ -43,7 +43,10 @@ def everyone():
         for p in d if isinstance(d, list) else d.get("shows", [d]) if isinstance(d, dict) else []:
             # the pool names its records network/id, because two networks can have a show of the same name
             i = f"{os.path.basename(os.path.dirname(f))}/{p['id']}" if isinstance(p, dict) and p.get("id") else None
-            if i and p.get("opening_text") and i not in have: have.add(i); rows.append(dict(id=i, title=p.get("title"), text=p["opening_text"], where="pool", record=p))
+            # The premise first, as on the roster: a page's opening is often only "a British sitcom created by ...", which leaves no story.
+            if i and i not in have:
+                x = next((x for x in (p.get("premise_text"), p.get("opening_text")) if x and len(T.roster.opening(T.roster.story(x, p.get("title"))).split()) >= T.roster.SHORT), None)
+                if x: have.add(i); rows.append(dict(id=i, title=p.get("title"), text=x, where="pool", record=p))
     return rows
 
 
