@@ -20,15 +20,15 @@ in five; `sure` how sure the side is; `says` is `high`, `low` or `cannot say`.
 **Use `says`, not `z`.** Two openings in three come back `cannot say`, and that is the honest answer for 35 words.
 
 ## Parents and children (`lineage.json`)
-**A child usually keeps its parent's tone.** From 283 show-to-show pairs that Wikipedia states (225 families):
+**A child usually keeps its parent's tone.** From 279 show-to-show pairs that Wikipedia states (221 families):
 
 | | wonder | dread |
 |---|---|---|
-| Parent and child agree | 0.42 | 0.35 |
+| Parent and child agree | 0.43 | 0.34 |
 | Two stretches about the same show agree (the most this reading can find) | 0.48 | 0.37 |
-| Another show of the parent's genre and years, in the parent's place | 0.18 | 0.16 |
-| Share of the tone kept, 90% range | 87% (66% to 106%) | 94% (73% to 118%) |
-| Child on the other side of the middle from its parent, estimated | 17% (0% to 27%) | 11% (0% to 24%) |
+| Another show of the parent's genre and years, in the parent's place | 0.19 | 0.16 |
+| Share of the tone kept, 90% range | 90% (71% to 108%) | 91% (71% to 116%) |
+| Child on the other side of the middle from its parent, estimated | 15% (0% to 25%) | 13% (0% to 25%) |
 
 So "same parent, opposite tone" is the rare move for these two. The estimate in the last row assumes tone falls on a bell
 curve. The reading follows the subject, so a change of treatment ("the same dread, played for laughs") does not show here.
