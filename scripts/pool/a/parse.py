@@ -190,7 +190,10 @@ def paragraphs(raw):
     return out
 
 
-def lead(text): return paragraphs(re.split(r"^==[^=]", text, maxsplit=1, flags=re.M)[0])
+def lead(text):
+    top = re.split(r"^==[^=]", text, maxsplit=1, flags=re.M)[0]; ps = paragraphs(top)
+    bold = re.search(r"^[\"“]?\x27\x27\x27.*", top, flags=re.M | re.S)
+    return ps or (paragraphs(bold[0]) if bold else [])        # an infobox with a missing bracket swallows the lead
 
 
 HEADS = ["premise", "plot", "synopsis", "plot summary", "overview", "plot overview", "story", "summary", "premise and synopsis", "plot synopsis", "series overview",

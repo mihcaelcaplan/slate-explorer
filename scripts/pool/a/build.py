@@ -58,6 +58,7 @@ def read(job):
     if re.search(r"\([^()]*\b(?:film|movie|play|TV special)\)$", page["title"]): return out("television film, special or programming block")
     if form and re.match(r"(?:\w+ )?(?:set|group|collection|umbrella|shared universe|block|brand|banner|line)\b[^,]* (?:of|title|for)\b", form + " of"): return out("a group of shows or a brand, not one show")
     film = r"\b(?:television|TV|made-for-TV|made-for-television|cable|drama|comedy|biographical|animated|thriller|short) (?:film|movie)\b|\b(?:television|TV|Christmas|holiday|musical|variety|animated|Halloween|comedy|concert) special\b|\btelefilm\b|\bspecials?\b|\bfilms?\b|\bblock\b|\bmovies?\b"
+    if form and re.search(r"(?:television|TV|Christmas|Halloween|holiday) special\b", form, re.I): return out("television film, special or programming block")
     if form and re.search(film, form, re.I) and not re.search(r"series|sitcom|serial|soap", form, re.I): return out("television film, special or programming block")
     if form and re.search(r"\bpilot\b", form) or re.search(r"unsold|unaired (?:television )?pilot|television pilots not picked up", catline + " " + (form or ""), re.I): return out("pilot that was not picked up")
     if form and re.search(r"\b(?:book|novel|comic|comics|manga|magazine|video game|franchise|character|toys?|comedy troupe|band|play|album)s?\b", form, re.I) and not re.search(r"series|sitcom|television|program|show|soap|cartoon", form, re.I): return out("the page is about the source or a franchise, not the show: " + form)
