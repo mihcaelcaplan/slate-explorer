@@ -1,19 +1,21 @@
 """One light record per scripted series -> data/pool/<network>/<id>.json. Everything is copied from Wikipedia; see README.md.
 
-  python3 scripts/pool/a/find.py       lists the pages under each network's category
-  python3 scripts/pool/a/build.py --fetch     reads them (slow: Wikipedia lets us ask about once a minute)
-  python3 scripts/pool/a/build.py             writes records from whatever is in the cache, using all processors
+  bash scripts/pool/a/dump.sh          reads Wikipedia's bulk dump once (about half an hour), keeps the television pages in .cache
+  python3 scripts/pool/a/build.py      writes the records from .cache, using all processors (about a minute)
 """
-import argparse, collections, json, multiprocessing, os, re, sys, unicodedata
-import parse as P, wiki
-from find import NETWORKS, deep
+import collections, glob, gzip, json, multiprocessing, os, re, sys, time, unicodedata
+import parse as P
 
 OUT = os.path.join(P.ROOT, "data", "pool")
-TODAY = "2026-12-30"
+DUMPS = os.path.join(P.HERE, ".cache", "dump")
+TODAY, DUMP, FETCHED = "2026-12-30", "enwiki-20261201", "2026-12-30"
+WORDS = r".*\b(?:programming|series|sitcoms|dramas|comedies|soap operas|programs|shows)$"
 LICENCE = "CC BY-SA 4.0, by the contributors to the Wikipedia page listed"
 CHANGES = "Markup, links and footnotes removed. Wording unchanged. Whole sentences, except where opening_parts says a sentence was cut short."
 MINE = {"nbc": r"^NBC$|^National Broadcasting", "abc": r"^ABC$|^American Broadcasting", "cbs": r"^CBS$", "fox": r"^Fox$|^Fox Broadcasting|^Fox Network", "the-cw": r"^The CW|^CW$", "fx": r"^FXX?$|^FX on Hulu|^FX Networks?",
         "amc": r"^AMC\b", "showtime": r"^Showtime|^Paramount\+ with Showtime", "starz": r"^Starz", "usa": r"^USA", "tnt": r"^TNT", "hbo": r"^HBO$"}
+CATS = {"nbc": r"NBC (?!News|Sports|SN|[Rr]adio|Blue|Red)", "abc": r"American Broadcasting Company ", "cbs": r"CBS (?!News|Sports|[Rr]adio|Radio)", "fox": r"Fox Broadcasting Company ", "the-cw": r"The CW ", "fx": r"FXX? (?:Networks )?",
+        "amc": r"AMC \(TV c", "showtime": r"Showtime \(TV n", "starz": r"Starz ", "usa": r"USA Network ", "tnt": r"TNT \(American", "hbo": r"HBO (?!\(|Max|Films|documentary|Sports|Shows)"}
 STREAM_UK = r"Netflix|Amazon|Prime Video|Apple TV|Disney\+|Peacock|^Paramount\+$|HBO Max|^Max$|Hulu|YouTube|Crackle|^BBC|^ITV|Channel 4|Channel 5|^Sky\b|Freevee|Tubi|Roku|Britbox|CBS All Access"
 SCRIPTED = r"sitcom|drama|comed|soap|animat|science[- ]fiction|sci-?fi|fantasy|horror|western|crime|procedural|legal|medical|thriller|action|adventure|superhero|anthology|spy|espionage|mystery|sketch|teen|supernatural|satire|romance|musical|detective|family|period|histor|biograph|paranormal|noir|mockumentary|war|military|political|cartoon|puppet|telenovela|dystop|apocalyp|slapstick|parody|suspense|slice of life|serial|fiction|gothic"
 UNSCRIPTED = r"\breality|game show|quiz|panel show|talk|news|documentar(?!y[- ]style)|docu-?series|sports?\b|award|infotainment|variety|competition|current affairs|religio|infomercial|makeover|cooking|dating|music (?:show|program|television|video)|hidden camera|stand-?up|magazine|clip show|interstitial|educational(?! comedy)|improvis|lifestyle|court show|blooper|prank|human interest|travel|docu-?reality|unscripted|professional wrestling|telethon|factual|instruction"
@@ -53,9 +55,10 @@ def read(job):
         if not la and "released" in box and not box.get("last_aired"): la, last_from = max((d for d in P.dates(box["released"]) if d != "present"), default=None), "infobox"
     head = f"{form or ''} | {g}"
     out = lambda why: ("out", page["title"], nets, why, fr)
-    film = r"\b(?:television|TV|made-for-TV|made-for-television|cable|drama|comedy|biographical|animated|thriller|short) (?:film|movie)\b|\b(?:television|TV|Christmas|holiday|musical|variety|animated|Halloween|comedy|concert) special\b|\btelefilm\b|\bspecial\b|\bfilm\b|\bblock\b|\bmovie\b"
+    film = r"\b(?:television|TV|made-for-TV|made-for-television|cable|drama|comedy|biographical|animated|thriller|short) (?:film|movie)\b|\b(?:television|TV|Christmas|holiday|musical|variety|animated|Halloween|comedy|concert) special\b|\btelefilm\b|\bspecials?\b|\bfilms?\b|\bblock\b|\bmovies?\b"
     if form and re.search(film, form, re.I) and not re.search(r"series|sitcom|serial|soap", form, re.I): return out("television film, special or programming block")
     if form and re.search(r"\bpilot\b", form) or re.search(r"unsold|unaired (?:television )?pilot|television pilots not picked up", catline + " " + (form or ""), re.I): return out("pilot that was not picked up")
+    if form and re.search(r"\b(?:book|novel|comic|comics|manga|magazine|video game|franchise|character|toys?|comedy troupe|band|play|album)s?\b", form, re.I) and not re.search(r"series|sitcom|television|program|show|soap|cartoon", form, re.I): return out("the page is about the source or a franchise, not the show: " + form)
     gs = [x for x in genres if re.search(SCRIPTED, x, re.I) and not re.search(UNSCRIPTED, x, re.I)]; gu = [x for x in genres if re.search(UNSCRIPTED, x, re.I)]
     kc = [c for c in cats if re.search(r"television series|sitcoms|television shows|miniseries|soap operas|game shows|programs", c)]
     cs = [c for c in kc if re.search(r"sitcom|drama|comedy|soap opera|miniseries|animated|science fiction|fantasy|horror|Western|crime|police|legal|medical|thriller|action|adventure|superhero|anthology|mystery|sketch", c) and not re.search(UNSCRIPTED, c, re.I)]
@@ -67,7 +70,7 @@ def read(job):
     if cu and not gs and not cs: return out("not scripted: " + cu[0])
     if not fr: return out("no first broadcast date on the page (often never aired)")
     if fr > TODAY: return out("not released yet")
-    if (la or ("9999" if running else fr)) < "1980": return out("ended before 1980")
+    old = (la or ("9999" if running else fr)) < "1980"
     networks = P.plain_items(box.get("network") or box.get("channel") or "")
     where = next((k for n in networks for k, pat in MINE.items() if re.search(pat, n, re.I) and k in nets), None)
     foreign = networks and re.search(STREAM_UK, networks[0], re.I) and not re.search(MINE["fx"], networks[0], re.I)
@@ -96,7 +99,7 @@ def read(job):
                opening_text=op, opening_parts=[dict(source=p["source"], words=len(p["text"].split()), cut=p["cut"]) for p in parts], opening_words=len(op.split()) if op else 0,
                opening_about=any(not i == 0 or not p["cut"] and re.search(P.ABOUT, p["text"], re.I) or p["source"] != "lead" for i, p in enumerate(parts)),
                lineage=lin, related=related, lineage_categories=[c for c in cats if KINCAT.search(c)],
-               page=dict(title=page["title"], url=rev, revid=page["revid"], revised=page["timestamp"], fetched=page["fetched"]), licence=LICENCE, changes=CHANGES)
+               page=dict(title=page["title"], url=rev, revid=page["revid"], revised=page["timestamp"], fetched=page["fetched"], dump=DUMP), licence=LICENCE, changes=CHANGES)
     if foreign or any(re.search(STREAM_UK, n, re.I) for n in networks): rec["pool_overlap"] = [n for n in networks if re.search(STREAM_UK, n, re.I)]
     calc = lambda m: dict(tag="calculated", method=m)
     ev = {k: fact() for k in ("title", "wikipedia_url", "networks", "network", "seasons", "episodes", "genres", "running")}
@@ -115,6 +118,9 @@ def read(job):
     ev["related"] = fact(reason="Infobox 'related' and 'followed by': Wikipedia gives no direction, so these are not parents.")
     ev["lineage_categories"] = fact(reason="The page's own categories about where the show came from.")
     if rec.get("pool_overlap"): ev["pool_overlap"] = calc("Networks in the infobox that pool B covers.")
+    if networks and not any(re.search(p, networks[0], re.I) for p in MINE.values()):
+        rec["first_network_elsewhere"] = networks[0]; ev["first_network_elsewhere"] = calc("The first network in the infobox is not one of pool A's; ours came later or shared it.")
+    if old: rec["ended_before_1980"] = True; ev["ended_before_1980"] = calc("Kept only because another record's lineage names it.")
     rec["evidence"] = ev
     return "keep", rec, nets, log, page["title"]
 
@@ -138,7 +144,8 @@ def tidy_links(rec, true, ids):
             continue
         done[key] = dict(kind=x["kind"], title=name, wikipedia_url="https://en.wikipedia.org/wiki/" + page.replace(" ", "_") if page else None, by=x.get("by"), target_type=x.get("target_type"),
                          stated=x["stated"], sentence=x.get("sentence"), where=[x["where"]], sourced=bool(x.get("sourced")), pool_id=ids.get(page) if page else None)
-    rec["lineage"] = list(done.values())
+    named = [d for d in done.values() if d["title"] and d["kind"] in ("based_on", "inspired_by")]
+    rec["lineage"] = [d for d in done.values() if d["title"] or not named]      # "a novel by X" adds nothing once the novel is named
     rel = []
     for x in rec["related"]:
         page = target(x)
@@ -151,61 +158,71 @@ def tidy_links(rec, true, ids):
     rec["evidence"]["parent_named_in"] = dict(tag="calculated", method="A title from lineage appears in that text. Mask it before testing a parent finder.")
 
 
+def networks_of(text):
+    """Which of our networks a page belongs to: its own categories, or an American show whose infobox names the network first."""
+    cats = P.categories(text)
+    nets = [n for n, p in CATS.items() if any(re.match(p, c) and re.match(WORDS, c) and not re.search(r"\bradio\b", c) for c in cats)]
+    if not nets and any(re.search(r"\bAmerican\b", c) for c in cats):
+        named = P.plain_items(P.infobox(text).get("network"))
+        if named: nets = [n for n, p in MINE.items() if re.search(p, named[0], re.I)]
+    return nets
+
+
+def one_file(path):
+    out = []
+    for line in gzip.open(path, "rt"):
+        d = json.loads(line)
+        if re.search(r"^(?:Lists? of )|season \d+\b|\((?:film|character)\)$", d["title"]): continue
+        if not re.search(r"\bNBC\b|National Broadcasting|\bABC\b|American Broadcasting|\bCBS\b|\bFox\b|\bCW\b|\bFXX?\b|\bAMC\b|Showtime|Starz|\bUSA\b|\bTNT\b|\bHBO\b", d["text"]): continue
+        nets = networks_of(P.no_comments(d["text"]))
+        if nets: out.append(read((dict(d, fetched=FETCHED), nets)))
+    return out
+
+
+def targets_of(rows):
+    return {t[:1].upper() + t[1:] for r in rows for x in r["lineage"] + r["related"] if x["link"] for t in [x["link"].split("#")[0].strip()] if t}
+
+
+def one_redirect(job):
+    """Where the linked titles really lead: {title: page or itself}; titles that do not exist stay out."""
+    path, want = job; out = {}
+    for line in gzip.open(path, "rt"):
+        t, to = line.rstrip("\n").split("\t")
+        if t in want: out[t] = to or t
+    return out
+
+
 def main():
-    ap = argparse.ArgumentParser(); ap.add_argument("--fetch", action="store_true"); ap.add_argument("--resolve", action="store_true", help="ask Wikipedia where linked titles redirect"); a = ap.parse_args()
-    c = wiki.db(); nets = collections.defaultdict(list)
-    for n, cats in NETWORKS.items():
-        for k in cats:
-            if not a.fetch and not c.execute("select 1 from cat where name=?", ("deep:" + k,)).fetchone(): continue
-            for t in deep(k, c):
-                if n not in nets[t]: nets[t].append(n)
-    want = [t for t in nets if not re.match(r"(List of|Lists of|Category:|\w+ season \d)|.*\bseason \d+$|.*\((?:film|character|soundtrack|album|season \d+|.*episode)\)$", t)]
-    if a.fetch: wiki.fetch(want, c)
-    jobs, seen = [], {}
-    for t in want:
-        p = wiki.page(t, c)
-        if not p: continue
-        if p["title"] in seen: seen[p["title"]][1].extend(n for n in nets[t] if n not in seen[p["title"]][1]); continue
-        seen[p["title"]] = (p, list(nets[t])); jobs.append(seen[p["title"]])
-    with multiprocessing.Pool() as pool: got = pool.map(read, jobs, chunksize=20)
-    recs, outs, logs = [], [], []
-    for g in got:
-        if g[0] == "out": outs.append(dict(title=g[1], networks=g[2], why=g[3], first=g[4]))
-        else: recs.append(g[1]); logs += [dict(show=g[4], **x) for x in g[3]]
+    files = sorted(glob.glob(os.path.join(DUMPS, "*.tv.jsonl.gz"))); start = time.time()
+    whole = len(files) == 71
+    with multiprocessing.Pool() as pool:
+        got = [g for l in pool.imap_unordered(one_file, sorted(files, key=os.path.getsize, reverse=True), chunksize=1) for g in l]
+        recs, outs, logs = [], [], []
+        for g in got:
+            if g[0] == "out": outs.append(dict(title=g[1], networks=g[2], why=g[3], first=g[4]))
+            else: recs.append(g[1]); logs += [dict(show=g[4], **x) for x in g[3]]
+        linked = targets_of(recs); true = {}
+        for d in pool.imap_unordered(one_redirect, [(f.replace(".tv.jsonl", ".redir.tsv"), linked) for f in files]): true.update(d)
+    named = {true.get(t, t) for r in recs if not r.get("ended_before_1980") for x in r["lineage"] if x["link"] for t in [x["link"].split("#")[0].strip()] for t in [t[:1].upper() + t[1:]]}
+    for r in [r for r in recs if r.get("ended_before_1980") and r["page"]["title"] not in named]: outs.append(dict(title=r["page"]["title"], networks=[r["network"]], why="ended before 1980 and no record names it as its source", first=r["first_release"]))
+    gone = {o["title"] for o in outs}; recs = [r for r in recs if r["page"]["title"] not in gone]; logs = [l for l in logs if l["show"] not in gone]
     recs.sort(key=lambda r: (r["network"], r["first_release"], r["page"]["title"])); used = set()
     for r in recs:
         if (r["network"], r["id"]) in used and not r["id"].endswith(r["first_release"][:4]): r["id"] += "-" + r["first_release"][:4]
         while (r["network"], r["id"]) in used: r["id"] += "-b"
         used.add((r["network"], r["id"]))
-    c.execute("create table if not exists redirect(asked text primary key, title text)")
-    linked = {t[:1].upper() + t[1:] for r in recs for x in r["lineage"] + r["related"] if x["link"] for t in [x["link"].split("#")[0].strip()] if t}
-    if a.resolve: resolve(sorted(linked), c)
-    true = {k: v for k, v in c.execute("select asked,title from redirect") if v}
-    ids = {r["page"]["title"]: f"{r['network']}/{r['id']}" for r in recs}
-    for r in recs: tidy_links(r, true, ids)
-    keep = set()
+    ids = {r["page"]["title"]: f"{r['network']}/{r['id']}" for r in recs}; keep = set()
     for r in recs:
+        tidy_links(r, true, ids)
         d = os.path.join(OUT, r["network"]); os.makedirs(d, exist_ok=True); f = os.path.join(d, r["id"] + ".json"); keep.add(f)
         with open(f, "w") as h: h.write(json.dumps(r, indent=2, ensure_ascii=False) + "\n")
-    for n in NETWORKS:                                             # records this script wrote earlier under another name
+    for n in CATS:                                                 # records this script wrote earlier under another name
         d = os.path.join(OUT, n)
-        for f in os.listdir(d) if os.path.isdir(d) else []:
+        for f in os.listdir(d) if whole and os.path.isdir(d) else []:
             if os.path.join(d, f) not in keep: os.remove(os.path.join(d, f)); print("dropped", n, f)
-    json.dump(sorted(outs, key=lambda x: (x["networks"][0], x["title"])), open(os.path.join(wiki.HERE, "excluded.json"), "w"), indent=1, ensure_ascii=False)
-    json.dump(logs, open(os.path.join(wiki.HERE, "lineage_rejected.json"), "w"), indent=1, ensure_ascii=False)
-    print(len(want), "titles,", len(jobs), "read,", len(recs), "records,", len(outs), "excluded;", len(linked) - len([1 for t in linked if t in true]), "link targets unresolved")
-
-
-def resolve(titles, c):
-    have = {r[0] for r in c.execute("select asked from redirect")}; todo = [t for t in titles if t not in have]
-    for i in range(0, len(todo), 50):
-        b = todo[i:i + 50]; d = wiki.call({"action": "query", "titles": "|".join(b), "redirects": 1})["query"]
-        to = {m["from"]: m["to"] for m in d.get("normalized", []) + d.get("redirects", [])}; real = {p["title"] for p in d["pages"] if not p.get("missing")}
-        for t in b:
-            e, k = t, 0
-            while e in to and k < 5: e, k = to[e], k + 1
-            c.execute("insert or replace into redirect values(?,?)", (t, e if e in real else None))
-        c.commit(); print(f"  resolved {i + len(b)}/{len(todo)}", flush=True)
+    json.dump(sorted(outs, key=lambda x: (x["networks"][0], x["title"])), open(os.path.join(P.HERE, "excluded.json"), "w"), indent=1, ensure_ascii=False)
+    json.dump(sorted(logs, key=lambda x: (x["show"], x["kind"])), open(os.path.join(P.HERE, "lineage_rejected.json"), "w"), indent=1, ensure_ascii=False)
+    print(f"{len(files)} of 71 dump files, {len(recs)} records, {len(outs)} excluded, {len(linked) - len(true)} linked titles without a page, {time.time() - start:.0f}s")
 
 
 if __name__ == "__main__": main()

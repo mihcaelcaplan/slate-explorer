@@ -1,0 +1,215 @@
+{
+  "id": "humans",
+  "title": "Humans",
+  "network": "amc",
+  "networks": [
+    "Channel 4",
+    "AMC"
+  ],
+  "first_release": "2015-06-14",
+  "last_release": "2018-07-05",
+  "running": false,
+  "seasons": 3,
+  "episodes": 24,
+  "genres": [
+    "Science fiction"
+  ],
+  "format": "science fiction television series",
+  "childrens": false,
+  "animated": false,
+  "non_english": false,
+  "wikipedia_url": "https://en.wikipedia.org/wiki/Humans_(TV_series)",
+  "premise_text": "The series focuses on the social, cultural, and psychological impact of the invention of anthropomorphic robots called \"synths\". It explores a number of science fiction themes, including artificial intelligence, consciousness, human-robot interaction, superintelligence, mind uploading and the laws of robotics.",
+  "premise_from": "section: premise",
+  "premise_words": 40,
+  "opening_text": "Humans is a science fiction television series\nThe series focuses on the social, cultural, and psychological impact of the invention of anthropomorphic robots called \"synths\".\nIt explores a number of science fiction themes, including artificial intelligence, consciousness, human-robot interaction, superintelligence, mind uploading and the laws of robotics.",
+  "opening_parts": [
+    {
+      "source": "lead",
+      "words": 7,
+      "cut": true
+    },
+    {
+      "source": "section: premise",
+      "words": 18,
+      "cut": false
+    },
+    {
+      "source": "section: premise",
+      "words": 22,
+      "cut": false
+    }
+  ],
+  "opening_words": 47,
+  "opening_about": true,
+  "lineage": [
+    {
+      "kind": "based_on",
+      "title": "Real Humans",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Real_Humans",
+      "by": [
+        "Lars Lundström"
+      ],
+      "target_type": "series",
+      "stated": "Real Humans by Lars Lundström",
+      "sentence": "Created by Jonathan Brackley and Sam Vincent, based on the Swedish science fiction drama Real Humans, the series explores the themes of artificial intelligence, robotics, and their effects on the future of humanity, focusing on the social, cultural, and psychological impact of the invention and marketing of anthropomorphic robots called \"synths\".",
+      "where": [
+        "infobox",
+        "lead"
+      ],
+      "sourced": false,
+      "pool_id": null
+    }
+  ],
+  "related": [],
+  "lineage_categories": [
+    "American television series based on Swedish television series",
+    "British television series based on non-British television series"
+  ],
+  "page": {
+    "title": "Humans (TV series)",
+    "url": "https://en.wikipedia.org/w/index.php?oldid=1387668177",
+    "revid": 1387668177,
+    "revised": "2026-11-25T01:30:53Z",
+    "fetched": "2026-12-30",
+    "dump": "enwiki-20261201"
+  },
+  "licence": "CC BY-SA 4.0, by the contributors to the Wikipedia page listed",
+  "changes": "Markup, links and footnotes removed. Wording unchanged. Whole sentences, except where opening_parts says a sentence was cut short.",
+  "pool_overlap": [
+    "Channel 4"
+  ],
+  "first_network_elsewhere": "Channel 4",
+  "evidence": {
+    "title": {
+      "tag": "fact",
+      "source": "https://en.wikipedia.org/w/index.php?oldid=1387668177",
+      "date": "2026-12-30"
+    },
+    "wikipedia_url": {
+      "tag": "fact",
+      "source": "https://en.wikipedia.org/w/index.php?oldid=1387668177",
+      "date": "2026-12-30"
+    },
+    "networks": {
+      "tag": "fact",
+      "source": "https://en.wikipedia.org/w/index.php?oldid=1387668177",
+      "date": "2026-12-30"
+    },
+    "network": {
+      "tag": "fact",
+      "source": "https://en.wikipedia.org/w/index.php?oldid=1387668177",
+      "date": "2026-12-30"
+    },
+    "seasons": {
+      "tag": "fact",
+      "source": "https://en.wikipedia.org/w/index.php?oldid=1387668177",
+      "date": "2026-12-30"
+    },
+    "episodes": {
+      "tag": "fact",
+      "source": "https://en.wikipedia.org/w/index.php?oldid=1387668177",
+      "date": "2026-12-30"
+    },
+    "genres": {
+      "tag": "fact",
+      "source": "https://en.wikipedia.org/w/index.php?oldid=1387668177",
+      "date": "2026-12-30"
+    },
+    "running": {
+      "tag": "fact",
+      "source": "https://en.wikipedia.org/w/index.php?oldid=1387668177",
+      "date": "2026-12-30"
+    },
+    "first_release": {
+      "tag": "fact",
+      "source": "https://en.wikipedia.org/w/index.php?oldid=1387668177",
+      "date": "2026-12-30"
+    },
+    "last_release": {
+      "tag": "fact",
+      "source": "https://en.wikipedia.org/w/index.php?oldid=1387668177",
+      "date": "2026-12-30"
+    },
+    "format": {
+      "tag": "fact",
+      "source": "https://en.wikipedia.org/w/index.php?oldid=1387668177",
+      "date": "2026-12-30",
+      "reason": "The words after 'is a' or 'was a' in the first sentence of the lead."
+    },
+    "childrens": {
+      "tag": "calculated",
+      "method": "A word in the page's own Wikipedia categories, genres or format."
+    },
+    "animated": {
+      "tag": "calculated",
+      "method": "A word in the page's own Wikipedia categories, genres or format."
+    },
+    "non_english": {
+      "tag": "calculated",
+      "method": "True when the infobox names languages and English is not one of them."
+    },
+    "premise_text": {
+      "tag": "fact",
+      "source": "https://en.wikipedia.org/w/index.php?oldid=1387668177",
+      "date": "2026-12-30"
+    },
+    "opening_text": {
+      "tag": "fact",
+      "source": "https://en.wikipedia.org/w/index.php?oldid=1387668177",
+      "date": "2026-12-30",
+      "reason": "Copied from the page; which sentences, and where the first is cut, is decided by the word rules in scripts/pool/a/parse.py."
+    },
+    "premise_from": {
+      "tag": "calculated",
+      "method": "Recorded by scripts/pool/a while copying the text."
+    },
+    "premise_words": {
+      "tag": "calculated",
+      "method": "Recorded by scripts/pool/a while copying the text."
+    },
+    "opening_parts": {
+      "tag": "calculated",
+      "method": "Recorded by scripts/pool/a while copying the text."
+    },
+    "opening_words": {
+      "tag": "calculated",
+      "method": "Recorded by scripts/pool/a while copying the text."
+    },
+    "opening_about": {
+      "tag": "calculated",
+      "method": "Recorded by scripts/pool/a while copying the text."
+    },
+    "lineage": {
+      "tag": "fact",
+      "source": "https://en.wikipedia.org/w/index.php?oldid=1387668177",
+      "date": "2026-12-30",
+      "reason": "Only links the infobox or lead states; each entry carries the words that state it."
+    },
+    "related": {
+      "tag": "fact",
+      "source": "https://en.wikipedia.org/w/index.php?oldid=1387668177",
+      "date": "2026-12-30",
+      "reason": "Infobox 'related' and 'followed by': Wikipedia gives no direction, so these are not parents."
+    },
+    "lineage_categories": {
+      "tag": "fact",
+      "source": "https://en.wikipedia.org/w/index.php?oldid=1387668177",
+      "date": "2026-12-30",
+      "reason": "The page's own categories about where the show came from."
+    },
+    "pool_overlap": {
+      "tag": "calculated",
+      "method": "Networks in the infobox that pool B covers."
+    },
+    "first_network_elsewhere": {
+      "tag": "calculated",
+      "method": "The first network in the infobox is not one of pool A's; ours came later or shared it."
+    },
+    "parent_named_in": {
+      "tag": "calculated",
+      "method": "A title from lineage appears in that text. Mask it before testing a parent finder."
+    }
+  },
+  "parent_named_in": []
+}

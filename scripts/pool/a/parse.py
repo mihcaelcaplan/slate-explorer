@@ -2,7 +2,6 @@
 import os, re, sys, unicodedata
 HERE = os.path.dirname(os.path.abspath(__file__)); ROOT = os.path.abspath(os.path.join(HERE, "..", "..", ".."))
 sys.path.append(os.path.join(ROOT, "scripts", "corpus"))
-import wiki                       # this folder's client; scripts/corpus/fetch.py only needs its HERE
 import fetch as corpus            # the text cleaner every other dataset here uses, so all are cleaned alike
 
 MONTHS = {m: i + 1 for i, m in enumerate("January February March April May June July August September October November December".split())}
@@ -69,7 +68,7 @@ def rich(wt):
 def text_of(wt): return rich(wt).text.strip()
 
 
-ABBR = r"(?:\b[A-Z]|\b(?:Dr|Mr|Mrs|Ms|St|Jr|Sr|vs|No|Inc|Lt|Sgt|Capt|Gen|Prof|Bros|Col|Det|Rev|Ltd|Co|Vol|Mt|Ft))$"
+ABBR = r"(?:\b[A-Z]|\b(?:Dr|Mr|Mrs|Ms|St|Jr|Sr|vs|No|Inc|Lt|Sgt|Capt|Gen|Prof|Bros|Col|Det|Rev|Ltd|Co|Vol|Mt|Ft|Pfc|PFC|Pvt|Cpl|Maj|Adm|Sen|Gov|Cmdr|Cdr|Insp|Supt|Hon|Messrs|feat|approx))$"
 
 
 def sentences(r):
@@ -218,7 +217,7 @@ NOT_ABOUT = r"\b(premier\w*|renew\w*|cancel\w*|critic\w*|acclaim\w*|awards?|nomi
 # Where an identity sentence stops saying what the show is and starts saying how its run went.
 STOP = re.compile(rf"(?:,|;|\s[–—-])?\s*\(?(?:\b(?:and|that|which|who|it|as|where)\s+)*(?:\b(?:has|have|had|was|were|is|are|also|first|originally|initially|currently|formerly|previously|subsequently|then|later|has been|being)\s+)*"
                   rf"(?:\b(?:aired|airs|airing|air|ran|run|runs|running|premier\w+|debut\w*|broadcast|broadcasts|broadcasted|televised|shown|seen|lasted|lasting|cancel\w*|renewed|conclud\w+|ended|ending|consist\w*|compris\w*|spann\w+|syndicated|released|screened|distributed|originated|streamed|streaming)\b"
-                  rf"|\bfrom (?:the )?(?:(?:{MON})\b|\d{{4}}|early|late|mid|fall|spring|summer|\d{{1,2}} )|\b(?:on|in|since|until|beginning|starting|between|during|through|by|of) (?:the )?(?:(?:{MON})\b|\d{{4}}\b(?! film| novel| book| movie)|(?:fall|spring|summer|winter|autumn) (?:of )?\d{{4}}|\d{{4}}[–-])|\bfor (?:only |just |a total of |\w+ )?(?:one|two|three|four|five|six|seven|eight|nine|ten|eleven|twelve|\d+|a single|several) (?:\w+ )?(?:seasons?|episodes?|years?)|\bwith (?:a total of |only )?\d+|\b\d+ (?:half-hour |hour-long |one-hour )?(?:episodes|seasons)|\b(?:one|two|three|four|five|six|seven|eight|nine|ten|eleven|twelve|thirteen|\w+teen) (?:seasons|episodes)|\bseasons?\b|\bnow in its|\b\d{{4}}[–-](?:\d{{2,4}}|present))", re.I)
+                  rf"|\bfrom (?:the )?(?:(?:{MON})\b|\d{{4}}|early|late|mid|fall|spring|summer|\d{{1,2}} )|\b(?:on|in|since|until|beginning|starting|between|during|through|by|of) (?:the )?(?:(?:{MON})\b|\d{{4}}\b(?=\s*(?:[,.;)–-]|$|to\b|and\b|until|through|on\b|with\b|as\b|by\b|for\b))|(?:fall|spring|summer|winter|autumn) (?:of )?\d{{4}}|\d{{4}}[–-])|\bfor (?:only |just |a total of |\w+ )?(?:one|two|three|four|five|six|seven|eight|nine|ten|eleven|twelve|\d+|a single|several) (?:\w+ )?(?:seasons?|episodes?|years?)|\bwith (?:a total of |only )?\d+|\b\d+ (?:half-hour |hour-long |one-hour )?(?:episodes|seasons)|\b(?:one|two|three|four|five|six|seven|eight|nine|ten|eleven|twelve|thirteen|\w+teen) (?:seasons|episodes)|\bseasons?\b|\b(?:a |an )?mid-?season\b|\bnow in its|\b\d{{4}}[–-](?:\d{{2,4}}|present))", re.I)
 
 
 def norm(t):
@@ -243,6 +242,10 @@ def opening(paras, sec, name):
         # "a 1990 American sitcom": the year sits before the noun and is kept, it is no news about the run
         end = m.start() if m else len(first.text)
         piece = first.text[:end].rstrip(" ,;–—-(")
+        while m:                                         # words left hanging by the cut
+            t = re.sub(r"(?:[\s,;–—(-]+(?:and|or|but|that|which|who|it|is|was|has|have|had|been|being|are|were|based|loosely|the|an?|of|by|on|in|for|from|to|with|at|as|its|first|then|also|originally|where|when|exclusively|weekly|nightly|half-hour|created|produced|shown))$|[\s,;–—(-]+$", "", piece)
+            if t == piece: break
+            piece = t
         if len(piece.split()) - len(first.text[:k.end()].split()) >= 1:
             parts.append(dict(text=piece, source="lead", cut=bool(m)))
     words = sum(len(p["text"].split()) for p in parts); n = 0
@@ -255,6 +258,7 @@ def opening(paras, sec, name):
                 if n and source != "lead": return            # in a premise section, stop at the first sentence about the run
                 continue
             if source == "lead" and not re.search(ABOUT, s.text, re.I): continue
+            if not n and (source == "lead" or s is not sents[0]) and re.match(r"(?:There|He|She|They|His|Her|Their|Them|These|Those|However|But|Also|In addition|Additionally|Despite|Although|Unlike|Like|Other|Another|Both|Meanwhile|Soon|Afterwards?|Then)\b", s.text): continue
             parts.append(dict(text=s.text, source=source, cut=False)); words += len(s.text.split()); n += 1
     more([s for p in paras for s in sentences(p)], "lead")
     if not n and sec[1]: more([s for p in sec[1][:1] for s in sentences(p)][:4], f"section: {sec[0]}")
@@ -293,7 +297,7 @@ LINKS = [
 ]
 MEDIA = r"\b(graphic novels?|comic (?:book|strip)s?|comics?|webcomic|manga|novellas?|novels?|short stor(?:y|ies)|book series|books?|memoirs?|biograph(?:y|ies)|feature film|films?|movies?|telenovelas?|web series|television series|TV series|television show|miniseries|sitcoms?|series|show|video games?|stage play|plays?|musical|podcasts?|radio (?:program|show|series|drama)|toy line|toys?|characters?|stand-up(?: comedy)?|article|poems?|format|true (?:story|events)|real[- ]life|life of|sketch(?:es)?|board game|song|short|franchise|universe)\b"
 # Linked words that describe the source and do not name it.
-GENERIC = re.compile(r"^(?:(?:the )?(?:novel|book|film|movie|comic|comic book|comics|comic strip|manga|graphic novel|short story|memoir|television|television series|tv series|miniseries|sitcom|web series|telenovela|podcast|video game|play|musical|toy|toy line|radio|franchise|media franchise|character|fictional character|stand-up comedy|spin-off \(media\)|remake|sequel|prequel|reboot \(fiction\)|parody|satire|novella|trilogy|book series|novel series|film series|play \(theatre\)|biography|autobiography|animated series|animation|anime|science fiction|fantasy|western|western fiction|drama|comedy|crime|soap opera|cartoon|series|united states|united kingdom|british|israel|israeli|australia|australian|canada|canadian|colombia|spain|mexico|argentina|germany|sweden|denmark|norway|france|new zealand|england|the netherlands|netherlands|turkey|south korea|japan|dc comics|marvel comics|dark horse comics|image comics|vertigo \(comics\)|archie comics|nbc|abc|cbs|fox|hbo|bbc|bbc one|bbc two|itv|channel 4|bbc three|the cw|showtime|fx|usa network|american broadcasting company|fox broadcasting company|fictional universe|shared universe|continuity \(fiction\)|canon \(fiction\)|series fiction|film|feature film|horror film|animated film|television show|television program|television sitcom|television film|british sitcom|british television|television in \w+|true crime|column|magazine|short film|non-fiction|true story|list of .*|.* language|.* people|\d{4} in .*)(?: \((?:tv network|network|tv channel|tv|genre|film|literature|broadcast)\))?)$", re.I)
+GENERIC = re.compile(r"^(?:(?:the )?(?:novel|book|film|movie|comic|comic book|comics|comic strip|manga|graphic novel|short story|memoir|television|television series|tv series|miniseries|sitcom|web series|telenovela|podcast|video game|play|musical|toy|toy line|radio|franchise|media franchise|character|fictional character|stand-up comedy|spin-off \(media\)|remake|sequel|prequel|reboot \(fiction\)|parody|satire|novella|trilogy|book series|novel series|film series|play \(theatre\)|biography|autobiography|animated series|animation|anime|science fiction|fantasy|western|western fiction|drama|comedy|crime|soap opera|cartoon|series|united states|united kingdom|british|israel|israeli|australia|australian|canada|canadian|colombia|spain|mexico|argentina|germany|sweden|denmark|norway|france|new zealand|england|the netherlands|netherlands|turkey|south korea|japan|dc comics|marvel comics|dark horse comics|image comics|vertigo \(comics\)|vertigo comics|dc vertigo|marvel|dc|wildstorm|disney|hanna-barbera|warner bros\.?|nintendo|hasbro|mattel|bible|character \(arts\)|book trilogy|web comic|webcomic|visual novel|light novel|syndicated|documentary|documentary film|the wb|upn|the wb television network|bbc america|netflix|archie comics|nbc|abc|cbs|fox|hbo|bbc|bbc one|bbc two|itv|channel 4|bbc three|the cw|showtime|fx|usa network|american broadcasting company|fox broadcasting company|fictional universe|shared universe|continuity \(fiction\)|canon \(fiction\)|series fiction|film|feature film|horror film|animated film|television show|television program|television sitcom|television film|british sitcom|british television|television in \w+|true crime|column|magazine|short film|non-fiction|true story|list of .*|.* language|.* people|\d{4} in .*)(?: \((?:tv network|network|tv channel|tv|genre|film|literature|broadcast)\))?)$", re.I)
 SELFWORD = r"\b(?:the|this|its|their) (?:original |same |main |parent )?(?:series|show|program|sitcom|title|name)\b"
 
 
@@ -307,7 +311,8 @@ def title_spans(s):
         out.append((a, b, t, link, True))
     for a, b, t in s.links:
         if any(x < b and y > a for x, y in s.ital): continue
-        out.append((a, b, s.text[a:b].strip(), t, False))
+        name = t.split("#")[0].strip() or t                    # "[[The Office (British TV series)|series of the same name]]" names The Office
+        out.append((a, b, re.sub(r"\s*\([^()]*\)$", "", name) or name, t, False))
     return sorted(out)
 
 
@@ -340,10 +345,12 @@ def from_lead(paras, me, log):
                     if re.search(r"\bnot\b(?: \w+){0,2}\s*$", before): why = "denied"
                     if ident and kind in ("based_on", "inspired_by") and re.search(r"\b(?:character|detective|doctor|lawyer|family|man|woman|person)\s*$", before): why = "a character is the subject"
                     after = s.text[m.end():]
-                    stop = re.search(r"\b(?:that (?:aired|ran|was|starred|had)|which|who|starring|created by|developed by|produced by|premier\w+|aired|broadcast|spawned|stars?|is set|follows?|centers?|focus\w*|about|tells|written|with|where|while|but|although|when|after|before)\b|[;:]", after)
+                    stop = re.search(r"\b(?:that (?:aired|ran|was|starred|had)|which|who|starring|created by|developed by|produced by|premier\w+|aired|broadcast|spawned|stars?|is set|follows?|centers?|focus\w*|about|tells|written|with|where|while|following|but|although|when|after|before)\b|[;:]", after)
                     end = m.end() + (stop.start() if stop else len(after))
                     by = re.search(r"\b(?:by|from)\b", s.text[m.end():end]); by_at = m.end() + by.start() if by else end
                     cand = [x for x in spans if m.end() <= x[0] < end and not is_self(x[2], x[3], me) and not (x[3] and GENERIC.match(x[3].split("#")[0].strip()))]
+                    writer = lambda x: not x[4] and re.match(r"(?:['’]s?)?\s+(?:(?:[\w-]+ ){0,3}(?:novels?|books?|novellas?|short stor(?:y|ies)|plays?|memoir|comics?|comic books?|characters?|series of|stories)\b)", s.text[x[1]:]) and re.fullmatch(r"(?!The )[A-Z][\w.’'-]*(?: [\w.’'-]+)+", x[2]) or not x[4] and re.match(r"['’]s?\s", s.text[x[1]:])
+                    authors = [x for x in cand if writer(x)]; cand = [x for x in cand if not writer(x)]
                     works = [x for x in cand if x[4]]
                     if not works: works = [x for x in cand if x[0] < by_at][:1 if kind != "same_universe_as" else 4]
                     if works:                                      # keep only titles joined to the first by commas, 'and', '&', or 'by Someone'
@@ -353,6 +360,7 @@ def from_lead(paras, me, log):
                             if len(gap) < 70 and re.fullmatch(r"[\s,&\"“”'()\d–-]*(?:(?:and|or|the|its|sequels?|as|well|also|novels?|films?|series|book|books|both|spin-offs?|television|comic|to a lesser extent)[\s,\"“”'(]*)*(?:\d{4}[\s\w]{0,20})?", gap): keep.append(x)
                             else: break
                         works = keep
+                    if not works and authors and kind in ("based_on", "inspired_by"): works = [(authors[0][0], authors[0][1], None, None, False)]
                     if not works and by and re.search(MEDIA, s.text[m.end():end], re.I) and kind in ("based_on", "inspired_by"):
                         who = next((x for x in cand if x[0] >= by_at), None)
                         if who: works = [(who[0], who[1], None, None, False)]
@@ -403,8 +411,9 @@ def from_box(box, me):
                 r = rich(piece); found = [x for x in title_spans(r) if not is_self(x[2], x[3], me) and not (x[3] and GENERIC.match(x[3].split("#")[0].strip()))]
                 works = [x for x in found if x[4]] or found[:1]
                 if not works and r.text.strip(): works = [(0, 0, r.text.strip(" '\"“”"), None, False)]
+                if works and not found and re.fullmatch(r"(?:the |a |original )?(?:novels?|books?|films?|characters?.*|comics?|stories|concept.*|works?|short stories)", works[0][2], re.I): works = [(0, 0, None, None, False)]
                 for x in works:
-                    if norm(x[2]) in me["names"] and x[3] is None and not by and not re.search(MEDIA, r.text, re.I): continue
+                    if x[2] and norm(x[2]) in me["names"] and x[3] is None and not by and not re.search(MEDIA, r.text, re.I): continue
                     med = re.search(MEDIA, r.text[:x[0]] + " " + r.text[x[1]:], re.I) if x[1] else None
                     out.append(dict(kind=kind, title=x[2], link=x[3], by=by or None, target_type=med[1].lower() if med else None, stated=r.text.strip() + (" by " + ", ".join(by) if by else ""), where="infobox", field=field, sourced=sourced))
         if not used:
@@ -416,7 +425,7 @@ def from_box(box, me):
                 if not works:
                     if cutoff and cutoff.start() < 3: continue
                     t = r.text[:lim].strip(" '\"“”,")
-                    if not t or norm(t) in ("novel", "book", "film", "a true story"): continue
+                    if not t or re.fullmatch(r"(?:the |a )?(?:novels?|books?|films?|true story|characters?.*|comics?|original (?:series|concept|format).*|an? .*)", t, re.I): continue
                     works = [(0, 0, t, None, False)]
                 for x in works:
                     med = re.search(MEDIA, r.text[:x[0]] + " " + r.text[x[1]:], re.I) if x[1] else None
