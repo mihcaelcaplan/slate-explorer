@@ -64,3 +64,4 @@ nav button[aria-current] { border-color: transparent transparent var(--ink); bor
 .menu button { display: block; width: 100%; border: 0; text-align: left; min-height: 36px; overflow-wrap: anywhere; } .menu button:hover, .menu button:focus { background: #eef2f8; } .menu hr { border: 0; border-top: 1px solid var(--line); margin: 4px 0; }
 .menu-title { font-weight: 600; font-size: 13px; padding: 4px 10px; } .menu-tick { display: inline-block; width: 1.3em; } .has-menu { -webkit-touch-callout: none; -webkit-user-select: none; user-select: none; }
 @media (pointer: coarse) { .menu button { min-height: 44px; } }
+.about { border-bottom: 1px solid var(--axis); } .top > button { white-space: nowrap; }

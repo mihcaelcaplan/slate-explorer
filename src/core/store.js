@@ -54,7 +54,18 @@ export function createStore() {
     for (const f of [...fns]) if (fns.has(f)) f(state, changed);
   }
 
-  const fromAddress = () => apply({ ...parse(location.hash), hover: null }, false);
+  // Tabs say which values their filters may take: allow({ 'wide.by': ['', 'genre'], 'wide.year': v => /^\d{4}$/.test(v) }) -> stop.
+  // Any other value, from an old or mistyped address, reads as not set and leaves the address.
+  const rules = new Map();
+  const fits = (k, v) => { const r = rules.get(k); return !r || (typeof r === 'function' ? r(v) : r.map(String).includes(String(v))); };
+  const cleaned = st => (Object.entries(st.filters).every(([k, v]) => fits(k, v)) ? st : { ...st, filters: Object.fromEntries(Object.entries(st.filters).filter(([k, v]) => fits(k, v))) });
+  function allow(more) {
+    for (const [k, r] of Object.entries(more)) rules.set(k, r);
+    apply(cleaned(state), true);
+    return () => { for (const [k, r] of Object.entries(more)) if (rules.get(k) === r) rules.delete(k); };
+  }
+
+  const fromAddress = () => { const st = { ...parse(location.hash), hover: null }, ok = cleaned(st); apply(ok, false); if (ok !== st) history.replaceState(null, '', format(ok)); };
   addEventListener('popstate', fromAddress);
   addEventListener('hashchange', fromAddress);
 
@@ -69,8 +80,9 @@ export function createStore() {
       }
       if (patch.sel) next.sel = [...new Set(patch.sel)].slice(-2);
       if (patch.who) next.who = [...new Set(patch.who)].slice(-2);
-      apply(next, true);
+      apply(cleaned(next), true);
     },
+    allow,
     subscribe(fn) { fns.add(fn); return () => fns.delete(fn); },
   };
 }
