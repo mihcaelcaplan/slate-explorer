@@ -62,7 +62,9 @@ def main():
         has = np.array([bool(x) for x in t]); V = unit(emb([x for x in t if x])); jobs[name] = (has, V)
         if name == "whole": X = V
     say("embedded"); dump = lambda o, f: json.dump(M.tidy(o), open(os.path.join(OUT, f), "w"), ensure_ascii=False, separators=(",", ":")); r3 = lambda P: np.round(np.asarray(P) * 1000).astype(int)
-    for f in glob.glob(os.path.join(OUT, "map-*")): os.remove(f)
+    for f in glob.glob(os.path.join(OUT, "map-*")):
+        if not f.endswith("map-layers.json"): os.remove(f)
+    for l in M.LAYERS: dump([t[l].strip() for t in said], f"map-{l}-texts.json")      # what placed each show, for the cards
     share, off = {}, 0
     with concurrent.futures.ProcessPoolExecutor(4) as pool: flat = {k: v for k, v in zip([(n, d) for n in jobs for d in (3, 2)], pool.map(umap_of, [(jobs[n][1], d) for n in jobs for d in (3, 2)]))}
     say("UMAP done")
@@ -180,22 +182,27 @@ def myths(jobs, order):
     and theme. Laid straight on the axes they would fall into one heap, for their settings are unlike any show's. Shows and myths are each
     measured from their own middle. The stories marked ask_first are left out."""
     d = load("data/myths/map.json"); M_ = [m for m in d["myths"] if not m["ask_first"]]; ask = len(d["myths"]) - len(M_); reg = load("data/myths/regions.json"); unit = lambda Z: Z / np.linalg.norm(Z, axis=-1, keepdims=True)
-    told = {m["id"]: m for m in (json.load(open(f)) for f in sorted(glob.glob(os.path.join(ROOT, "data/myths/*/*.json")))) if isinstance(m, dict) and m.get("pilot")}; near = {}; of = None; C = None
+    told = {m["id"]: m for m in (json.load(open(f)) for f in sorted(glob.glob(os.path.join(ROOT, "data/myths/*/*.json")))) if isinstance(m, dict) and m.get("pilot")}; near = {}; of = None; C = None; own = None
     for name in ("story", *MEET):
         has, V = jobs[name]; rows = np.flatnonzero(has); t = [story(m) if name == "story" else m[name].strip() for m in M_]; ok = [i for i, x in enumerate(t) if x]
         Y = vectors.embed("minilm", [t[i] for i in ok], MODEL_DIR, 4).astype(float); Y = unit(unit(Y) - unit(Y).mean(0)); S = unit(V - V.mean(0)); near[name] = {i: rows[np.argsort(-(S @ y))[:5]].tolist() for i, y in zip(ok, Y)}
         if name == "story":
             drawn = [[k for k, v in M_[i]["motifs"].items() if v == 2] or list(M_[i]["motifs"]) for i in ok]; F = np.array([unit(Y[[str(k) in q for q in drawn]].mean(0)) for k in range(len(d["families"]))]); fits = np.full((len(has), len(F)), -1.0); fits[rows] = S @ F.T      # how close each show lies to the middle of each motif's stories
-            share = np.array([[M_[i]["regions"].get(str(x["id"]), 0) for x in d["regions"]] for i in ok]); C = unit(share.T @ Y); score = S @ C.T; of = np.full(len(has), -1); of[rows] = score.argmax(1); best = [rows[np.argsort(-score[:, k])[:40]].tolist() for k in range(len(d["regions"]))]; fit = {i: float(Y[j] @ C[[x["id"] for x in d["regions"]].index(M_[i]["region"])]) for j, i in enumerate(ok)}
-    shows = load("data/myths/motif-shows.json"); assert shows["first"] == [order[0], order[-1]] and shows["count"] == len(order), "motif-shows.json was made for another order of shows"
-    close = [sorted((k for k in x if fits[i, k] >= CLOSE), key=lambda k: -fits[i, k])[:2] for i, x in enumerate(shows["of"])]; here = {m["id"]: i for i, m in enumerate(M_)}; pairs = [x for x in load("data/myths/links.json")["links"] if x["show"] and x["a"] in here and x["b"] in here]
+            told_of = [f"It is about {x['name'][0].lower() + x['name'][1:]}. {x['description']}" for x in d["families"]]; T_ = unit(vectors.embed("minilm", told_of, MODEL_DIR, 4).astype(float)); by_story = np.array([[M_[i]["motifs"].get(str(k), 0) for k in range(len(F))] for i in ok]); z = lambda A: (A - A.mean(0)) / A.std(0)
+            Z_ = z(S @ unit(by_story.T @ Y).T) + z(S @ unit(T_ - T_.mean(0)).T); Z_ = z(Z_ - Z_.mean(1, keepdims=True))      # as scripts/myths/backbone.py does it: what lies near everything is taken out
+            own = rows; share = np.array([[M_[i]["regions"].get(str(x["id"]), 0) for x in d["regions"]] for i in ok]); C = unit(share.T @ Y); score = S @ C.T; of = np.full(len(has), -1); of[rows] = score.argmax(1); best = [rows[np.argsort(-score[:, k])[:40]].tolist() for k in range(len(d["regions"]))]; fit = {i: float(Y[j] @ C[[x["id"] for x in d["regions"]].index(M_[i]["region"])]) for j, i in enumerate(ok)}
+    shows = load("data/myths/motif-shows.json"); on_cards = {k for x in shows["of"] if x for k in x}      # families about how the world came to be are kept off the cards; made here again because that file follows one order of shows
+    rows = own; reach = [rows[np.argsort(-Z_[:, k])[:24]].tolist() for k in range(len(F))]; of3 = [[]] * len(has)
+    for r, z_ in zip(rows, Z_): of3[r] = [k for k in np.argsort(-z_).tolist() if k in on_cards and z_[k] > 1.5][:3]
+    close = [sorted((k for k in x if fits[i, k] >= CLOSE), key=lambda k: -fits[i, k])[:2] for i, x in enumerate(of3)]; here = {m["id"]: i for i, m in enumerate(M_)}; pairs = [x for x in load("data/myths/links.json")["links"] if x["show"] and x["a"] in here and x["b"] in here]
     lens = load("data/myths/lenses.json")
     out = []
     for k, x in enumerate(d["regions"]):
         mine = sorted((i for i, m in enumerate(M_) if m["region"] == x["id"]), key=lambda i: -fit.get(i, -1))
         out.append(dict(id=x["id"], name=x["name"], drives=x["drives"], evidence=reg["names"][str(x["id"])]["evidence"], near=best[k], myths=[dict(id=M_[i]["id"], gist=M_[i]["gist"], motifs={int(a): b for a, b in M_[i]["motifs"].items()}, lenses=M_[i]["lenses"], title=M_[i]["title"], tradition=told[M_[i]["id"]]["tradition_name"], url=M_[i]["url"], opening=told[M_[i]["id"]]["pilot"]["named"]["opening"], near={n: v[i] for n, v in near.items() if i in v}) for i in mine]))
+    if os.environ.get("CHECK"): json.dump(dict(order=order, of=of3, reach=reach), open(os.environ["CHECK"], "w"))
     return dict(of=of.tolist(), evidence=dict(tag="calculated", method="Engine, question and theme texts of myths and shows, one embedding model, each kind measured from its own middle; closeness in words, not proof of descent. Texts and regions are from data/myths; the texts are judged, written by a language model from one Wikipedia page each."), count=len(M_), left_out_ask_first=ask, regions=out, motif_of=close, motif_evidence=shows["evidence"],
-                families=[dict(name=x["name"], description=x["description"], near=s["near"]) for x, s in zip(d["families"], shows["families"])], links=[dict(a=x["a"], b=x["b"], stated=x["how"] == "stated", kind=x["kind"], says=x["says"], source=(x.get("sources") or [None])[0]) for x in pairs], link_evidence=load("data/myths/links.json")["evidence"],
+                families=[dict(name=x["name"], description=x["description"], near=n) for x, n in zip(d["families"], reach)], links=[dict(a=x["a"], b=x["b"], stated=x["how"] == "stated", kind=x["kind"], says=x["says"], source=(x.get("sources") or [None])[0]) for x in pairs], link_evidence=load("data/myths/links.json")["evidence"],
                 lenses=[{k: x.get(k) for k in ("id", "name", "who", "says", "objection", "source", "parts")} for x in lens["lenses"] if x["used"].startswith("scored")], lens_evidence=lens["evidence"])
 
 

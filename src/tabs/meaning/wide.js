@@ -12,6 +12,7 @@ import { density, EIGHT, night, THEMES } from '../../lib3d/themes.js';
 import { sits, word as pole } from '../../lib3d/axes.js';
 import { boundaries, regions } from '../../lib3d/svm.js';
 import { classesOf, EXTRA, layerOf, menu, ramp } from './classes.js';
+import { LAYERS, PARTS, PICTURES } from './explain.js';
 import { CHOICES, dots, legend as feelingLegend, READ, shade } from './feelings.js';
 
 const LIKE = '#b3204d', NEXT = '#e3a5b8', POOL = '#7a7a7a', LINE = '#191919', MYTH = '#7a48bd';
@@ -44,13 +45,20 @@ export function mount(el, ctx) {
     if (!(l in linked)) { linked[l] = null; fetch(`${import.meta.env.BASE_URL}data/map-${l}-links.bin`).then(r => r.arrayBuffer()).then(b => { const n = b.byteLength / 5; linked[l] = { pairs: new Uint16Array(b, 0, 2 * n), strength: Float32Array.from(new Uint8Array(b, 4 * n), x => x / 255) }; if (!dead) draw(); }); }
     return linked[l];
   }
+  // The texts that placed the shows, one file per layer, fetched when first read.
+  const words = {}, JUDGED = { tag: 'judged', by: 'a language model', reason: 'Written from the show’s Wikipedia opening and genres (data/layers), or for the 24 in an earlier round. The map is made from these words.' };
+  function textOf(i) {
+    const parts = PARTS[layerNow()] || [layerNow()], miss = parts.filter(l => !(l in words)); for (const l of miss) { words[l] = null; json(`map-${l}-texts.json`).then(t => { words[l] = t || []; if (!dead && parts.every(x => words[x])) draw(); }); }
+    return parts.every(l => words[l]) ? parts.map(l => words[l][i]).filter(Boolean).join(' ') : null;
+  }
+  const why = i => { const t = textOf(i); return t ? h('div', { class: 'why' }, t) : null; };
   const gainNow = () => (f('gain') === '' ? 0.4 : +f('gain') / 100);
   const layerNow = () => (map.layers.includes(store.get().layer) ? store.get().layer : 'whole'), layerName = l => SPACES.find(x => x[0] === l)[1].toLowerCase();
   const name = i => p.shows[i].title, idOf = i => p.shows[i].slug || p.shows[i].id, row = id => p.index.get(p.short.get(id) ?? id);
   const btn = i => tooltip.bind(h('button', { type: 'button', style: small }, name(i)), 'show', idOf(i));
   const heart = i => { const on = taste.has(p.shows[i].id); return h('button', { type: 'button', 'aria-pressed': String(on), 'aria-label': `Like ${name(i)}`, style: small, onclick: () => taste.toggle(p.shows[i].id) }, on ? '♥' : '♡'); };
   const about = i => h('span', { class: 'muted' }, [networkName(p.shows[i].network), p.shows[i].year].filter(Boolean).join(', '));
-  const list = rows => h('ol', {}, rows.map(i => h('li', {}, btn(i), heart(i), about(i))));
+  const list = (rows, told) => h('ol', {}, rows.map(i => h('li', {}, btn(i), heart(i), about(i), told ? why(i) : null)));
 
   const narrow = () => innerWidth < 760;
   const slates = rosters(data), slateOf = x => slates.find(r => (x.slug && r.shows.includes(x.slug)) || r.name.toLowerCase().startsWith(x.network === 'apple' ? 'apple' : x.network === 'hbo' ? 'hbo' : '?'));
@@ -94,12 +102,15 @@ export function mount(el, ctx) {
     }
     const tally = fn => { const m = new Map(); p.shows.forEach((x, i) => { for (const v of fn(x, i)) m.set(v, (m.get(v) || 0) + 1); }); return [...m].sort((a, b) => b[1] - a[1]); };
     const nets = tally(x => (x.network ? [x.network] : [])), decs = tally(x => (x.year ? [Math.floor(x.year / 10) * 10] : [])).sort((a, b) => b[0] - a[0]), fams = tally((_, i) => map.families.filter((_, k) => (map.family[i] >> k) & 1));
-    const bar = h('div', { class: 'controls map-view' }), more = h('div'); head.replaceChildren(h('div', { class: 'controls map-top' }, search, h('button', { type: 'button', onclick: () => sky.fit(p.shows.flatMap((_, i) => (now?.keep(i) ? [i] : []))) }, 'Reset view'), narrow() ? h('details', {}, h('summary', {}, 'View'), bar) : bar), hits, more);
+    const bar = h('div', { class: 'controls map-view' }), more = h('div'), tells = h('div'); let asking = false; head.replaceChildren(h('div', { class: 'controls map-top' }, search, h('button', { type: 'button', onclick: () => sky.fit(p.shows.flatMap((_, i) => (now?.keep(i) ? [i] : []))) }, 'Reset view'), narrow() ? h('details', {}, h('summary', {}, 'View'), bar) : bar), hits, more, tells);
     let folded = !['of', 'net', 'decade', 'genre', 'only'].some(f);
     const tick = (label, k) => h('label', {}, h('input', { type: 'checkbox', checked: f(k) === 'on', onchange: e => put(k, e.target.checked ? 'on' : null) }), ` ${label}`);
     const gain = () => { const el = h('input', { type: 'range', min: 0, max: 100, 'aria-label': 'How many links', style: 'width:90px;height:34px', oninput: e => sky.gain(e.target.value / 100), onchange: e => put('gain', e.target.value) }); el.value = gainNow() * 100; return el; };
     controls = () => {
       const set = ['of', 'net', 'decade', 'genre', 'only'].filter(f).length, kl = klass(), kinds = kl && (kl.each || kl.classes.map(c => c.name)), count = kinds?.map(() => 0); if (kl) p.shows.forEach((_, i) => { const c = (kl.exact || kl.of)(i); if (c >= 0) count[c]++; });
+      const [what, near_] = LAYERS[layerNow()], at = places[layerNow()], share = at?.share[picNow() + (store.get().flat ? 2 : 3)];
+      tells.replaceChildren(h('p', { class: 'tells' }, h('strong', {}, `${SPACES.find(x => x[0] === layerNow())[1]}. `), what, h('span', { class: 'muted' }, ' Near means: '), near_, ' ', h('button', { type: 'button', class: 'ask', 'aria-expanded': String(asking), 'aria-label': 'What am I looking at?', onclick: () => { asking = !asking; controls(); } }, '?')),
+        asking ? h('ul', { class: 'tells' }, PICTURES(picNow() !== 'umap' && share ? pct(share) : '').map(([t, x]) => h('li', {}, h('strong', {}, `${t} `), x))) : '');
       bar.replaceChildren(
         picker('Picture', [['', 'PCA'], ['pca24', 'PCA of the 24'], ['umap', 'UMAP']], f('pic'), v => put('pic', v)),
         picker('Layer', SPACES.filter(([l]) => l === 'whole' || map.layers.includes(l)), layerNow(), v => store.set({ layer: v })),
@@ -205,7 +216,7 @@ export function mount(el, ctx) {
   }
   function poleCard(axes) {
     const a = end && axes?.[end[0]]; if (!a?.low) return null; const [k, high] = end;
-    return [h('h2', {}, pole(k, high, high ? a.high : a.low)), h('p', {}, `Named from these shows, far out at this end. The other end is “${high ? a.low : a.high}”. Told only the two words, a second model put ${a.right} of ${a.of} other shows from the outer tenths on the right side. `, tag({ tag: 'judged', by: 'a language model', reason: 'Words proposed from the shows at each end of the axis; the axis itself is calculated.' })), list(a.shows[high]), h('button', { type: 'button', onclick: () => { end = null; draw(); } }, 'Close')];
+    return [h('h2', {}, pole(k, high, high ? a.high : a.low)), h('p', {}, `Named from these shows, far out at this end. The other end is “${high ? a.low : a.high}”. Told only the two words, a second model put ${a.right} of ${a.of} other shows from the outer tenths on the right side. `, tag({ tag: 'judged', by: 'a language model', reason: 'Words proposed from the shows at each end of the axis; the axis itself is calculated.' })), list(a.shows[high], true), h('button', { type: 'button', onclick: () => { end = null; draw(); } }, 'Close')];
   }
 
   // ---- groups and what changes between two states of the map (lib3d/pyramid.js) ----
@@ -265,7 +276,8 @@ export function mount(el, ctx) {
   function cardFor(i) {
     if (i == null || !now) return null;
     const lost = now.at.gone.has(i);
-    return card(ctx, { i, centre: lost ? null : () => sky.centre(i, true), sits: lost ? null : signature(i), slug: p.shows[i].slug, extra, tone: map.tone, btn, evidence: now.ev, near: lost ? [] : now.nearest([i], 8), kin: map.edges.filter(e => e[0] === i || e[1] === i), region: extra.regions[extra.region[i]], motifs: extra.motif[i].map(k => extra.motifs[k]) });
+    const nearby = lost ? [] : now.nearest([i], 8);
+    return card(ctx, { i, why: lost || !textOf(i) ? null : [textOf(i), ' ', tag(JUDGED)], because: nearby.length && textOf(nearby[0]) ? h('details', {}, h('summary', {}, 'Read why they are near'), h('ul', {}, nearby.map(j => h('li', {}, h('strong', {}, name(j)), why(j))))) : null, layer: SPACES.find(x => x[0] === now.layer)[1], centre: lost ? null : () => sky.centre(i, true), sits: lost ? null : signature(i), slug: p.shows[i].slug, extra, tone: map.tone, btn, evidence: now.ev, near: nearby, kin: map.edges.filter(e => e[0] === i || e[1] === i), region: extra.regions[extra.region[i]], motifs: extra.motif[i].map(k => extra.motifs[k]) });
   }
 
   const scaleBar = x => { const r = ramp(x); return h('span', {}, `${x.ends[0]} (${r.at(.05)})`, h('span', { 'aria-hidden': 'true', style: `display:inline-block;width:110px;height:9px;border-radius:5px;margin:0 7px;background:linear-gradient(90deg,${r.color(0)},${r.color(1)})` }), `${x.ends[1]} (${r.at(.95)}); half lie above ${r.at(.5)}`); };
@@ -336,7 +348,7 @@ labels: { order, name, bold: new Set(sel.filter(i => !at.gone.has(i))), off: () 
       my ? mythCard(my) : null,
       cur != null && !tooltip.extend ? [h('h2', {}, name(cur)), cardFor(cur)] : null,
       lost ? h('p', { class: 'muted' }, `${name(cur)} has no text for this layer.`) : null,
-      nbs.length ? [h('h2', {}, `Nearest to ${name(cur)}${layer === 'whole' ? '' : ` by ${layerName(layer)}`} `, tag(ev)), list(nbs)] : null,
+      nbs.length ? [h('h2', {}, `Nearest to ${name(cur)}${layer === 'whole' ? '' : ` by ${layerName(layer)}`} `, tag(ev)), textOf(cur) ? h('p', {}, h('strong', {}, `${name(cur)}: `), textOf(cur), ' ', tag(JUDGED)) : null, list(nbs, true)] : null,
       liked.length ? [h('h2', {}, 'Nearest to what you like, not yet marked ', tag(ev)), list(recs)] : h('p', { class: 'muted' }, cur == null ? 'Tap a dot, or find a show by name. ♡ marks a show you like: the nearest ones you have not marked are then listed here.' : '♡ marks a show you like.'),
     ].flat(Infinity).filter(Boolean));
     if (tooltip.extend) tooltip.refresh();
