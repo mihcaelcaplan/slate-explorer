@@ -17,7 +17,8 @@
     "propose": "node scripts/propose/build.mjs",
     "shapes": "node scripts/shapes/index.mjs",
     "twists": "node scripts/twists/run.mjs",
-    "twist": "node scripts/twists/run.mjs ask"
+    "twist": "node scripts/twists/run.mjs ask",
+    "tone": "node scripts/tone/index.mjs"
   },
   "dependencies": {
     "three": "^0.188.0"
