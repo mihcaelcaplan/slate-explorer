@@ -45,7 +45,7 @@ export function createMenu() {
     const { offsetWidth: w, offsetHeight: t } = box;
     x = Math.max(0, Math.min(x, innerWidth)); y = Math.max(0, Math.min(y, innerHeight));
     box.style.left = `${Math.max(4, Math.min(x, innerWidth - w - 4))}px`;
-    box.style.top = `${Math.max(4, y + t + 4 > innerHeight && y - t > 4 ? y - t : Math.min(y, innerHeight - t - 4))}px`;
+    box.style.top = `${Math.max(4, Math.min(y + t + 4 > innerHeight && y - t > 4 ? y - t : y, innerHeight - t - 4))}px`;
     all[0].focus({ preventScroll: true });
     return true;
   }
