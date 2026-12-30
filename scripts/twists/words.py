@@ -11,7 +11,7 @@ import numpy as np
 import pool
 
 ASKED = os.path.join(pool.OUT, "asked"); ANSWERS = os.path.join(pool.CACHE, "answers"); STORE = os.path.join(pool.OUT, "statements.json")
-PER = 50
+PER = 80
 PROMPT = """Below are {n} pairs of television shows. In each pair, A came first and B came later. The texts are the opening words of a
 description, cut off after a fixed length; names were replaced by "someone", "somewhere", "a group" and "something".
 

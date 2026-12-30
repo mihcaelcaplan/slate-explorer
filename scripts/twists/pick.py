@@ -9,7 +9,7 @@ import json, os, sys
 import numpy as np
 import coding, pairs, parents, pool, words
 
-LIST, PER = 15, 35; PICKS = os.path.join(pool.OUT, "picks.json")
+LIST, PER = 15, 60; PICKS = os.path.join(pool.OUT, "picks.json")
 PROMPT = """Below are {n} television shows (B), each with {k} earlier shows (1 to {k}). The texts are the opening words of a description,
 cut off after a fixed length; names were replaced by "someone", "somewhere", "a group" and "something".
 

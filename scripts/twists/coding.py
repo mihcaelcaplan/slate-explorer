@@ -16,7 +16,7 @@ read = lambda f: json.load(open(f)) if os.path.exists(f) else {}
 BOOK = """Below are {n} one-sentence descriptions of how one television show differs from an earlier one. Draw up a list of the moves
 they are made of: a vocabulary of twists.
 
-- 12 to 18 moves. Each must fit many shows of any genre; none may name a genre, setting, job or period.
+- 18 to 26 moves. Each must fit many shows of any genre; none may name a genre, setting, job or period.
 - A move has a direction ("one lead becomes a group" and "a group becomes one lead" are two moves, unless one of them is rare).
 - The moves should not overlap: a stranger must be able to pick one for almost every sentence. Together they should cover at least
   nine in ten of the sentences.
@@ -45,10 +45,11 @@ def everything():
     return [(k, v["move"]) for k, v in words.store().items()] + [(k + "/2", v["move"]) for k, v in read(AGAIN).items()]
 
 
-def book(which):
-    k = sorted(words.store().items()); o = np.random.default_rng(5).permutation(len(k)); half = o[::2] if which == "A" else o[1::2]
-    half = half[:260]; rows = [k[i][1]["move"] for i in half]
-    open(os.path.join(ASKED, f"book-{which}.md"), "w").write(BOOK.format(n=len(rows), rows="\n".join("- " + r for r in rows))); print(len(rows), "moves")
+def book(which, per=380):
+    """Only moves against a real parent: on the roster, with random pairs mixed in, the list missed three in ten of the real ones."""
+    real = {x["key"] for f in glob.glob(os.path.join(ASKED, "w*-key.json")) for v in read(f).values() for x in v if x["sort"] == "real"}
+    k = sorted((q, v) for q, v in words.store().items() if q in real); o = np.random.default_rng(5).permutation(len(k)); half = (o[::2] if which == "A" else o[1::2])[:per]
+    rows = [k[i][1]["move"] for i in half]; open(os.path.join(ASKED, f"book-{which}.md"), "w").write(BOOK.format(n=len(rows), rows="\n".join("- " + r for r in rows))); print(len(rows), "moves")
 
 
 def sort(run, which, per=350):
