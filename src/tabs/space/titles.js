@@ -1,7 +1,7 @@
 // Titles for every show within a radius of the pinned one, gathered into small knots. Who is inside and which knot a show is in come from the full vectors;
 // only where a title stands comes from the picture. Who is inside is worked out again only when the pin, the layer or the radius changes (between two shows: a few
 // times a second while the point slides); titles choose their places when the view rests and about three times a second while it moves, and ride along in between.
-import { blob, drawNames, gather, hull, LOOSE, neighbours, placeNames, SECOND, within } from './neighbours.js';
+import { drawNames, gather, LOOSE, neighbours, placeNames, SECOND, within } from './neighbours.js';
 
 
 export function createTitles(lab, { onchange }) {
@@ -26,17 +26,9 @@ export function createTitles(lab, { onchange }) {
 
   // ---- drawing ----
   let seen = null;
-  function under(k) {      // the radius, the knots' tints and the dots, below the names
-    const { g } = k, q = now(k.t); seen = q; shades = new Map(); const dots = new Map(), centre = q.main.i == null ? k.shot(k.turned(sc.inside.spot(k.t)).map(x => x * k.S)) : k.place(q.main.i);
+  function under(k) {      // the dots, below the names. No outlines and no tinted shapes: they were tried and were too busy
+    const { g } = k, q = now(k.t); seen = q; shades = new Map(); const dots = new Map();
     for (const [s, w] of q.parts) for (const m of s.members) { const d = dots.get(m.i); if (d) d.w = Math.min(1, d.w + w); else dots.set(m.i, { w }); } for (const [i, d] of dots) d.at = k.place(i); shades = dots;
-    const edge = (rows, c, R, color) => {      // at true distance the radius is a ball; in a projection, the outline of the shows inside it
-      const ball = q.main.i != null && k.near > .98; g.save(); g.lineWidth = 1.5; g.strokeStyle = color; g.fillStyle = color; g.setLineDash([5, 5]); g.beginPath();
-      if (ball) { const d = Math.max(.7, 3.2 - (c[2] ? 3.2 - 3.2 / c[2] : 0)), a = R * k.S; g.arc(c[0], c[1], a * 3.2 / Math.sqrt(Math.max(.3, d * d - a * a)) * k.R, 0, 7); }
-      else { const h = hull([...rows, c]); if (h.length > 2) { const mx = h.reduce((s, p) => s + p[0], 0) / h.length, my = h.reduce((s, p) => s + p[1], 0) / h.length, o = h.map(p => { const l = Math.hypot(p[0] - mx, p[1] - my) || 1, f = 1 + 16 / l; return [mx + (p[0] - mx) * f, my + (p[1] - my) * f]; }); o.forEach((p, n) => { const e = o[(n + 1) % o.length], m = [(p[0] + e[0]) / 2, (p[1] + e[1]) / 2]; if (!n) { const z = o.at(-1); g.moveTo((z[0] + p[0]) / 2, (z[1] + p[1]) / 2); } g.quadraticCurveTo(p[0], p[1], m[0], m[1]); }); g.closePath(); } }
-      g.globalAlpha = .035; g.fill(); g.globalAlpha = .5; g.stroke(); g.restore();
-    };
-    edge([...dots.values()].filter(d => d.w > .5).map(d => d.at), centre, q.main.R, '#191919'); if (q.other) edge(q.other.members.map(m => k.place(m.i)), k.place(q.other.i), q.other.R, SECOND);
-    for (const [s, w] of q.parts) if (w > .02) for (const G of s.groups) { const far = open != null && s === q.main && open !== G.id; blob(g, G.rows.map(i => dots.get(i).at), { color: G.color, alpha: (far ? .05 : .13) * w }); }
     for (const [i, d] of dots) { const G = q.main.of.get(i), c = d.at; g.globalAlpha = Math.max(.15, d.w); g.fillStyle = G?.color || LOOSE; const stays = q.parts.length === 2 && q.parts[0][0].S !== q.parts[1][0].S && q.parts.every(x => x[0].at.has(i)); g.beginPath(); g.arc(c[0], c[1], (stays ? 6.5 : 4.2) * Math.min(1.5, c[2]), 0, 7); g.fill(); if (stays) { g.strokeStyle = '#191919'; g.lineWidth = 1.5; g.stroke(); } }
     if (q.other) for (const m of q.other.members) { const c = dots.get(m.i)?.at || k.place(m.i), both = q.main.at.has(m.i); g.globalAlpha = both ? 1 : .7; g.strokeStyle = both ? '#191919' : SECOND; g.lineWidth = both ? 2 : 1.3; g.beginPath(); g.arc(c[0], c[1], both ? 7.5 : 4.5, 0, 7); g.stroke(); }
     g.globalAlpha = 1; tell(q);

@@ -12,11 +12,11 @@ void main() {
   ${rows('b', 'N', 1)}
   a.z *= 1. - uFlat; b.z *= 1. - uFlat;
   a *= mix(1., uS.x * mix(d.x, d.y, uT.x) / max(1e-4, length(a)), uTrue); b *= mix(1., uS.y * mix(d.x, d.y, uT.y) / max(1e-4, length(b)), uTrue);
-  float w = uLine > .5 ? m.y : uW, there = mix(d.z, d.w, mix(uT.x, uT.y, w)), fade = 1.;
+  float w = uLine > .5 ? m.y : uW, there = mix(d.z, d.w, mix(uT.x, uT.y, w)), fade = 1.;      // there: also how near the show truly is, see focus.js
   if (uFlow > .5 && uLine < .5) { float t = fract(uTime + m.z); w = t * t * (3. - 2. * t); fade = smoothstep(0., .12, t) * (1. - smoothstep(.88, 1., t)); there = min(d.z, d.w); }
-  vec3 s = mix(a, b, w); float z = min(s.z, 2.6), k = 3.2 / (3.2 - z), fog = mix(1., clamp(.62 + .5 * s.z, .22, 1.), uFog) * (1. - smoothstep(1.5, 2.3, s.z));
+  vec3 s = mix(a, b, w); float z = min(s.z, 2.6), k = 3.2 / (3.2 - z), fog = mix(1., mix(clamp(.8 + .4 * s.z, .5, 1.), 1., there * there), uFog) * (1. - smoothstep(1.5, 2.3, s.z));
   vec2 px = uView.xy * .5 + uShift + vec2(s.x, -s.y) * k * uView.z; gl_Position = vec4(px.x / uView.x * 2. - 1., 1. - px.y / uView.y * 2., 0., 1.);
-  r = m.x * k * uGrow * uDpr; gl_PointSize = 2. * r + 1.; v = vec4(c.rgb, c.a * fog * fade * there);
+  r = m.x * mix(.8, 1., there) * k * uGrow * uDpr; gl_PointSize = 2. * r + 1.; v = vec4(c.rgb, c.a * fog * fade * there);
   if (uLine > .5) v.a *= m.w * (uFlow > .5 ? .25 + .75 * m.y : m.y);
 }`;
 const FS = `precision highp float; varying vec4 v; varying float r; uniform float uLine;
@@ -35,7 +35,7 @@ export function createGL(canvas) {
     load(order, s) {
       n = order.length; const f = new Float32Array(2 * n * WIDE), b = new Uint8Array(f.buffer);
       order.forEach((i, j) => { const col = s.color(i); for (let e = 0; e < 2; e++) { const o = (2 * j + e) * WIDE; for (let k = 0; k < 12; k++) { f[o + k] = s.P[12 * i + k]; if (s.Q) f[o + 12 + k] = s.Q[12 * i + k]; }
-        f[o + 24] = s.size[i]; f[o + 25] = e; f[o + 26] = s.phase ? s.phase[i] : 0; f[o + 27] = s.streak ? s.streak[i] : 1; for (let k = 0; k < 2; k++) { f[o + 28 + k] = s.dist[k] ? s.dist[k][i] : 1; f[o + 30 + k] = s.has[k] ? s.has[k][i] : 1; } b.set(col, 4 * (o + 32)); } });
+        f[o + 24] = s.size[i]; f[o + 25] = e; f[o + 26] = s.phase ? s.phase[i] : 0; f[o + 27] = s.streak ? s.streak[i] : 1; for (let k = 0; k < 2; k++) { f[o + 28 + k] = s.dist[k] ? s.dist[k][i] : 1; f[o + 30 + k] = (s.has[k] ? s.has[k][i] : 1) * (s.dim ? s.dim[k][i] : 1); } b.set(col, 4 * (o + 32)); } });
       g.bindBuffer(g.ARRAY_BUFFER, buf); g.bufferData(g.ARRAY_BUFFER, f, g.STATIC_DRAW);
       const d = new Float32Array(n * WIDE); for (let j = 0; j < n; j++) d.set(f.subarray(2 * j * WIDE, (2 * j + 1) * WIDE), j * WIDE); g.bindBuffer(g.ARRAY_BUFFER, one); g.bufferData(g.ARRAY_BUFFER, d, g.STATIC_DRAW);
     },

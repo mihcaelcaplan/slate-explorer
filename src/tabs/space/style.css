@@ -16,3 +16,5 @@
 .tab-space.says { --space-height: calc(100dvh - 385px); }
 @media (max-width: 760px) { .tab-space.says { --space-height: calc(100dvh - 455px); } .space-caption { font-size: 14.5px; min-height: 4.1em; } }
 .space-box.stale { opacity: .15; pointer-events: none; }
+.space-ring label { display: inline-flex; align-items: center; gap: 6px; color: var(--ink2); } .space-ring .space-focus input { width: 110px; }
+@media (max-width: 760px) { .space-ring label { flex: 1 1 130px; font-size: 13px; } .space-ring input, .space-ring .space-focus input { width: 0; min-width: 50px; flex: 1; } }

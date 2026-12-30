@@ -12,7 +12,7 @@ const FONT = 'system-ui, sans-serif', INK = '#191919', still = () => matchMedia(
 const spin = (O, x, y) => { const c = Math.cos(x), s = Math.sin(x), d = Math.cos(y), e = Math.sin(y), Y = [[c, 0, s], [0, 1, 0], [-s, 0, c]], X = [[1, 0, 0], [0, d, -e], [0, e, d]], mul = (A, B) => A.map(r => [0, 1, 2].map(j => r[0] * B[0][j] + r[1] * B[1][j] + r[2] * B[2][j])); return mul(X, mul(Y, O)); };
 const START = spin([[1, 0, 0], [0, 1, 0], [0, 0, 1]], .45, .3);
 
-export function createStage(el, { label, onpick, titles, onradius, onhover, onplay, onrest }) {
+export function createStage(el, { label, onpick, titles, onradius, dim, onhover, onplay, onrest }) {
   const sheet = 'position:absolute;inset:0;width:100%;height:100%', mid = h('canvas', { 'aria-hidden': 'true', style: sheet }), canvas = h('canvas', { role: 'img', 'aria-label': label, style: `${sheet};touch-action:none;cursor:grab` }), box = h('div', { class: 'space-box' }, mid, canvas); el.append(box);
   const g = canvas.getContext('2d'), gl = createGL(mid); if (!gl) { box.remove(); throw new Error('This view needs WebGL, which this browser does not offer.'); }
   let sc = null, W = 0, H = 0, frame = 0, last = 0, t = 0, O = START, zoom = 1, ox = 0, oy = 0, near = 0, wantNear = 0, idle = !still(), trails = true, run = null, spinX = 0, spinY = 0, quiet = 0, past = [], tags = new Map(), time = 0, now_ = null, held = null, resting = 0, back = null;
@@ -34,7 +34,7 @@ export function createStage(el, { label, onpick, titles, onradius, onhover, onpl
   const there = i => { const a = L().has; return a[0] ? a[0][i] + (a[1][i] - a[0][i]) * t : 1; };
 
   function paint(at) {
-    frame = 0; if (!W || !sc) return; const dt = Math.min(.05, last ? (at - last) / 1000 : .016); if (last && at - last < 400) { frames.push(at - last); if (frames.length > 90) frames.shift(); } last = at; let busy = false;
+    frame = 0; if (!W || !sc) return; if (stale) fill(); const dt = Math.min(.05, last ? (at - last) / 1000 : .016); if (last && at - last < 400) { frames.push(at - last); if (frames.length > 90) frames.shift(); } last = at; let busy = false;
     if (run) { run.k = Math.min(1, run.k + dt * 1000 / run.ms); t = run.from + (run.to - run.from) * ease(run.k); busy = true; if (run.k >= 1) { const done = run; run = null; onplay?.(t, false); done.then?.(); } else onplay?.(t, true); }
     if (near !== wantNear) { near += Math.sign(wantNear - near) * Math.min(Math.abs(wantNear - near), dt * 1.4); busy = true; }
     if (back) { const k = Math.min(1, dt * 7); zoom += (back.zoom - zoom) * k; ox += (back.ox - ox) * k; oy += (back.oy - oy) * k; if (Math.abs(zoom - back.zoom) + Math.abs(ox - back.ox) / 200 + Math.abs(oy - back.oy) / 200 < .002) { ({ zoom, ox, oy } = back); back = null; } busy = true; }
@@ -48,6 +48,8 @@ export function createStage(el, { label, onpick, titles, onradius, onhover, onpl
     front(p, at, busy || !!titles?.moving()); if (titles?.moving()) busy = true; if (busy) { clearTimeout(resting); resting = 0; ask(); } else { past = [{ at, p }]; last = 0; if (!resting) resting = setTimeout(() => { resting = 0; onrest?.(); }, 150); }
   }
 
+  // scene.focus: for each state, [rank per show, how many count as inside]; how strongly each dot shows follows from it (focus.js).
+  let stale = false; const fill = () => { stale = false; if (sc.focus && dim) { const [a, b] = sc.focus.map(f => dim(f[0], f[1]())); sc.load.dim = [a, b || a]; } gl.load(sc.order, sc.load); };
   let said = [];
   function front(p, at_ = 0, busy_ = false) {
     said = [];
@@ -57,7 +59,7 @@ export function createStage(el, { label, onpick, titles, onradius, onhover, onpl
       const d = turned(a.d), l = Math.hypot(d[0], d[1]); if (Math.hypot(...a.d) < .04) continue; const ends = [-1, 1].map(s => shot(d.map(x => x * s * 1.02 / zoom))); g.globalAlpha = .15 + .4 * Math.hypot(...a.d); g.strokeStyle = a.color; g.lineWidth = 1.3; g.beginPath(); g.moveTo(...ends[0].slice(0, 2)); g.lineTo(...ends[1].slice(0, 2)); g.stroke(); g.globalAlpha = 1;
       if (l > .22) [a.low, a.high].forEach((w, e) => { if (w) { g.globalAlpha = Math.min(1, (Math.hypot(...a.d) - .04) * 2); for (const f of [1.06, .94, .82, .7]) { const s = shot(d.map(x => x * (e ? 1 : -1) * f / zoom)); if (kit.text(w, s[0], s[1], { color: a.color, bold: 700 })) break; } g.globalAlpha = 1; } });
     }
-    const inside = titles?.on(sc);      // titles.js: names, knots and outlines of the shows within the radius
+    const inside = titles?.on(sc);      // titles.js: names and knots of the shows within the radius
     if (!inside) for (const q of sc.ties || []) { const a = there(q.i) * (q.fade ? q.fade(t) : 1); if (a < .05) continue; const s = kit.place(q.i); g.globalAlpha = .5 * a; g.strokeStyle = q.color; g.lineWidth = 1.2; g.beginPath(); g.moveTo(zero[0], zero[1]); g.lineTo(s[0], s[1]); g.stroke(); } g.globalAlpha = 1;
     sc.marks?.({ ...kit, R: R() }, t, at_);
     if (inside) titles.under({ ...kit, zero, near, t, P: p.S, R: R() });
@@ -108,9 +110,10 @@ export function createStage(el, { label, onpick, titles, onradius, onhover, onpl
   return {
     box,
     // A flat scene is seen face on and always at true distance; the turn and the choice made elsewhere come back after it.
-    show(scene, at = 0) { if (!!scene.flat !== !!sc?.flat) { if (scene.flat) { held = [O, wantNear]; O = [[1, 0, 0], [0, 1, 0], [0, 0, 1]]; near = wantNear = 1; } else if (held) { O = held[0]; near = wantNear = held[1]; } spinX = spinY = 0; } sc = scene; titles?.scene(scene); run = null; t = at; past = []; gl.load(scene.order, scene.load); if (scene.trueS == null) near = wantNear = 0; onplay?.(t, false); ask(); },
+    show(scene, at = 0) { if (!!scene.flat !== !!sc?.flat) { if (scene.flat) { held = [O, wantNear]; O = [[1, 0, 0], [0, 1, 0], [0, 0, 1]]; near = wantNear = 1; } else if (held) { O = held[0]; near = wantNear = held[1]; } spinX = spinY = 0; } sc = scene; titles?.scene(scene); run = null; t = at; past = []; fill(); if (scene.trueS == null) near = wantNear = 0; onplay?.(t, false); ask(); },
     scene: () => sc,
-    recolour() { gl.load(sc.order, sc.load); ask(); },
+    // The focus or the radius changed: the dots' strengths are worked out again, once per frame at most.
+    refocus() { if (sc?.focus && !stale) { stale = true; ask(); } },
     // Runs the playhead to a place; then is called when it gets there and nothing else was started meanwhile.
     play(to, ms = 1600, then) { if (still()) ms = 1; run = { from: t, to, ms: Math.max(1, ms * Math.abs(to - t)), k: 0, then }; ask(); },
     stop() { run = null; onplay?.(t, false); }, seek(x) { run = null; t = x; onplay?.(t, false); ask(); }, playing: () => !!run, t: () => t, ask,

@@ -7,6 +7,7 @@ import { between } from './between.js';
 import { closeup } from './closeup.js';
 import { flows } from './flows.js';
 import { layers } from './layers.js';
+import { falloff, START } from './focus.js';
 import { createStage } from './stage.js';
 import { openSpaces, RANK } from './spaces.js';
 import { createTitles } from './titles.js';
@@ -41,18 +42,19 @@ export function mount(el, ctx) {
     };
     // ---- the radius: every show inside it gets its title ----
     const rad = h('input', { type: 'range', min: 0, max: 1000, 'aria-label': 'Radius', oninput: e => widen(span[0] + (span[1] - span[0]) * e.target.value / 1000) }), show = h('button', { type: 'button', onclick: () => { titles.set(!titles.wanted()); put('titles', titles.wanted() ? null : 'off'); ringed(); draw([]).catch(fail); } }, 'Titles'), counts = h('span'); let span = [0, 1], layerIn = 'whole';
-    ring.append(show, rad, counts);
-    const widen = r => { const x = Math.max(span[0], Math.min(span[1], r)); titles.radius(x, layerIn); exp?.resize?.(); clearTimeout(widen.t); widen.t = setTimeout(() => put('radius', `${layerIn}:${x.toFixed(3)}`), 300); stage.ask(); };
-    function ringed() { const on = titles.wanted(); show.setAttribute('aria-pressed', String(on)); rad.hidden = counts.hidden = !on; if (!on) knotList.replaceChildren(); }
+    let focus = get('focus') === '' ? START : +get('focus') / 100; const sharp = h('input', { type: 'range', min: 0, max: 100, title: 'How quickly the dots fade with true distance', 'aria-label': 'Focus: how quickly the dots fade with true distance', oninput: e => { focus = e.target.value / 100; stage.refocus(); }, onchange: e => put('focus', +e.target.value === 100 * START ? null : e.target.value) }); sharp.value = 100 * focus; const sharpBox = h('label', { class: 'space-focus' }, 'Focus', sharp);
+    ring.append(show, h('label', {}, 'Radius', rad), sharpBox, counts); lab.inside = (S, i) => (titles.wanted() ? titles.state(S, i).members.length : 12);
+    const widen = r => { const x = Math.max(span[0], Math.min(span[1], r)); titles.radius(x, layerIn); exp?.resize?.(); stage.refocus(); clearTimeout(widen.t); widen.t = setTimeout(() => put('radius', `${layerIn}:${x.toFixed(3)}`), 300); stage.ask(); };
+    function ringed() { const on = titles.wanted(); show.setAttribute('aria-pressed', String(on)); rad.parentNode.hidden = counts.hidden = !on; if (!on) knotList.replaceChildren(); }
     const titles = lab.titles = createTitles(lab, { onchange(q, { open, name: say, slider }) {
       const m = q.main, S = m.S, who = m.i == null ? 'the point on the line' : say(m.i), d = m.R.toFixed(2), first = m.i == null ? null : S.near(m.i); span = slider; layerIn = S.id; if (document.activeElement !== rad || !rad.matches(':active')) rad.value = 1000 * (m.R - span[0]) / (span[1] - span[0]);
       const both = q.other ? q.other.members.filter(x => m.at.has(x.i)).length : 0, two = q.parts?.length === 2 && q.parts[0][0].S !== q.parts[1][0].S;
       counts.replaceChildren(h('b', {}, `${m.members.length} show${m.members.length === 1 ? '' : 's'} within ${d}`), ` of ${who}`, two ? ` in ${layerName(S.id).toLowerCase()}` : '', m.members.length || !first ? '' : `; the nearest is at ${first.dist[first.order[0]].toFixed(2)}`, q.other ? `; ${q.other.members.length} of ${say(q.other.i)}, ${both} in both (ringed black)` : '');
       const row = l => l.map(button); knotList.replaceChildren(...(m.members.length ? [h('h2', {}, `Inside the radius of ${who}`), ...m.groups.map(G => h('p', {}, h('button', { type: 'button', style: `border-color:${G.color};color:${G.color};font-weight:700`, 'aria-pressed': String(open === G.id), onclick: () => { if (open === G.id) titles.close(); else titles.press(G); stage.ask(); } }, G.text), row(G.rows))), m.loose.length ? h('p', {}, h('span', { class: 'muted' }, 'In no knot: '), row(m.loose)) : null,
-        h('p', { class: 'muted' }, 'The knots are handy slices of one cloud, not islands: they stand no further apart than slices of a shapeless cloud would. ', stage.near() ? '' : 'The dashed line goes round the shows inside the radius; other dots within it only look near. ', two ? 'Each layer has its own distances, so the radius takes in the same number of shows in both. ' : '', tag({ tag: 'calculated', method: `Distance and knots from the full vectors of this layer (${S.dims} numbers a show): Ward’s method, cut where the groups stand apart most clearly. A name is the words or genres that at least two in five of a knot’s shows have and the others mostly do not.` }))].filter(Boolean) : [])); } });
+        h('p', { class: 'muted' }, 'The knots are handy slices of one cloud, not islands: they stand no further apart than slices of a shapeless cloud would. ', two ? 'Each layer has its own distances, so the radius takes in the same number of shows in both. ' : '', tag({ tag: 'calculated', method: `Distance and knots from the full vectors of this layer (${S.dims} numbers a show): Ward’s method, cut where the groups stand apart most clearly. A name is the words or genres that at least two in five of a knot’s shows have and the others mostly do not.` }))].filter(Boolean) : [])); } });
     const play = h('button', { type: 'button', onclick: () => (stage.playing() ? (exp.halt?.(), exp.touch?.(), stage.stop()) : (exp.replay || (() => stage.play(stage.t() > .5 ? 0 : 1)))()) }, 'Play'), bar = h('input', { type: 'range', min: 0, max: 1000, value: 0, 'aria-label': 'By hand: from the first state to the second', oninput: e => { exp.touch?.(); stage.seek(e.target.value / 1000); } });
     playbar.append(play, bar);
-    stage = lab.stage = createStage(hold, { label: 'Shows around the pinned one. The lists below say the same in words.', onpick: i => lab.pick(i), titles, onradius: d => { const n = titles.now(); if (n) widen(n.main.R - Math.sign(d) * .01); },
+    stage = lab.stage = createStage(hold, { label: 'Shows around the pinned one. The lists below say the same in words.', onpick: i => lab.pick(i), titles, dim: (rank, n) => falloff(rank, n, focus), onradius: d => { const n = titles.now(); if (n) widen(n.main.R - Math.sign(d) * .01); },
       onhover: i => (i == null ? tooltip.hide() : tooltip.show('show', idOf(i), stage.where(i))),
       onplay: (t, on) => { bar.value = Math.round(t * 1000); const w = on ? 'Pause' : 'Play'; if (play.textContent !== w) play.textContent = w; exp?.tick?.(t, on); if (on) honest.replaceChildren('…'); else later(); },
       onrest: () => check() });
@@ -96,11 +98,11 @@ export function mount(el, ctx) {
       drawTop(); const need = exp.layers?.() || [layerOf(store.get().layer)], got = await Promise.all(need.map(sp.layer)); if (dead || mine !== turn) return;
       const i = pinned(), gone = got.find(S => !S.has[i]); if (gone) { said.replaceChildren(`${lab.name(i)} has no text for ${layerName(gone.id).toLowerCase()}, so it has no place there. Pin another show or choose another layer.`); exp.bare?.(got[0].id); stage.box.classList.add('stale'); honest.replaceChildren(); knotList.replaceChildren(); counts.replaceChildren(); below.replaceChildren(); return; }
       stage.box.classList.remove('stale');
-      space = got; if (exp.colours !== false) keyOf(); if (!exp.lists) nearList(got[0]); exp.pose(got, i, changed); drawTop(); later();
+      space = got; if (exp.colours !== false) keyOf(); if (!exp.lists) nearList(got[0]); exp.pose(got, i, changed); sharpBox.hidden = id === 'flows'; drawTop(); later();
     }
     { const [l, r] = get('radius').split(':'); if (+r > 0) titles.radius(+r, l); titles.set(get('titles') !== 'off'); ringed(); }
     const fail = e => { console.error(e); said.replaceChildren(h('span', { class: 'error' }, e.message)); };
-    const sign = st => JSON.stringify([st.sel, st.layer, Object.entries(st.filters).filter(([k]) => /^space\./.test(k) && !['space.axes', 'space.radius', 'space.titles', 'space.idle'].includes(k)).sort()]); let seen = sign(store.get());      // what the picture depends on; the axes save themselves
+    const sign = st => JSON.stringify([st.sel, st.layer, Object.entries(st.filters).filter(([k]) => /^space\./.test(k) && !['space.axes', 'space.radius', 'space.titles', 'space.idle', 'space.focus'].includes(k)).sort()]); let seen = sign(store.get());      // what the picture depends on; the axes save themselves
     stop = store.subscribe((st, ch) => { if (st.tab === 'space' && ch.some(k => k === 'sel' || k === 'layer' || k === 'filters')) { const s = sign(st); if (s !== seen) { seen = s; draw(ch).catch(fail); } } });
     draw([]).catch(fail);
   }
