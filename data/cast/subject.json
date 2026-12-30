@@ -1,0 +1,5324 @@
+{
+ "evidence": {
+  "tag": "calculated",
+  "method": "scripts/reviews/PLAN_subject.md, fixed before labelling. Labels are judged by Claude Sonnet from premise and genres, without title or network."
+ },
+ "check": {
+  "hand_labelled": 40,
+  "leads_same": 36,
+  "young_or_not_same": 38,
+  "family_same": 39,
+  "differ": [
+   {
+    "n": 5,
+    "title": "Sterling Point",
+    "hand": [
+     "college",
+     "other drama"
+    ],
+    "model": [
+     "unclear",
+     "other drama"
+    ]
+   },
+   {
+    "n": 452,
+    "title": "Silo",
+    "hand": [
+     "adult",
+     "science fiction, fantasy and horror"
+    ],
+    "model": [
+     "unclear",
+     "science fiction, fantasy and horror"
+    ]
+   },
+   {
+    "n": 464,
+    "title": "East of Eden",
+    "hand": [
+     "adult",
+     "period and war"
+    ],
+    "model": [
+     "mixed",
+     "period and war"
+    ]
+   },
+   {
+    "n": 477,
+    "title": "Jungle",
+    "hand": [
+     "adult",
+     "science fiction, fantasy and horror"
+    ],
+    "model": [
+     "adult",
+     "other drama"
+    ]
+   },
+   {
+    "n": 532,
+    "title": "Warrior Nun",
+    "hand": [
+     "college",
+     "science fiction, fantasy and horror"
+    ],
+    "model": [
+     "teen",
+     "science fiction, fantasy and horror"
+    ]
+   }
+  ],
+  "word_rule": {
+   "teen_or_mixed_and_word": 46,
+   "teen_or_mixed": 76,
+   "word_only": 15
+  }
+ },
+ "tests": [
+  {
+   "measure": "A little-known ensemble",
+   "among": "adult-led",
+   "difference": -0.068,
+   "p": 0.028098595070246486,
+   "shows": [
+    90,
+    354
+   ],
+   "hits": [
+    1,
+    28
+   ],
+   "p_holm": 0.061196940152992346,
+   "share_of_gap_left": 0.62
+  },
+  {
+   "measure": "A little-known ensemble",
+   "among": "adult-led, inside genre family",
+   "difference": -0.063,
+   "p": 0.04214789260536973,
+   "shows": [
+    90,
+    354
+   ],
+   "hits": [
+    1,
+    28
+   ],
+   "p_holm": 0.061196940152992346,
+   "share_of_gap_left": 0.58
+  },
+  {
+   "measure": "B a well-known lead",
+   "among": "adult-led",
+   "difference": 0.094,
+   "p": 0.00814959252037398,
+   "shows": [
+    90,
+    354
+   ],
+   "hits": [
+    88,
+    313
+   ],
+   "p_holm": 0.03259837008149592,
+   "share_of_gap_left": 0.66
+  },
+  {
+   "measure": "B a well-known lead",
+   "among": "adult-led, inside genre family",
+   "difference": 0.084,
+   "p": 0.02039898005099745,
+   "shows": [
+    90,
+    354
+   ],
+   "hits": [
+    88,
+    313
+   ],
+   "p_holm": 0.061196940152992346,
+   "share_of_gap_left": 0.59
+  }
+ ],
+ "also": [
+  {
+   "measure": "A little-known ensemble",
+   "among": "all shows",
+   "difference": -0.109,
+   "p": 0.0007998400319936012,
+   "shows": [
+    98,
+    438
+   ],
+   "hits": [
+    1,
+    52
+   ],
+   "share_of_gap_left": 1.0
+  },
+  {
+   "measure": "A little-known ensemble",
+   "among": "all shows, inside leads and family",
+   "difference": -0.074,
+   "p": 0.008398320335932814,
+   "shows": [
+    97,
+    378
+   ],
+   "hits": [
+    1,
+    35
+   ],
+   "share_of_gap_left": 0.68
+  },
+  {
+   "measure": "A little-known ensemble",
+   "among": "adult-led, inside family and US or not",
+   "difference": -0.054,
+   "p": 0.057788442311537694,
+   "shows": [
+    90,
+    333
+   ],
+   "hits": [
+    1,
+    25
+   ],
+   "share_of_gap_left": 0.5
+  },
+  {
+   "measure": "A little-known ensemble",
+   "among": "adult only, unclear left out",
+   "difference": -0.053,
+   "p": 0.08378324335132974,
+   "shows": [
+    79,
+    275
+   ],
+   "hits": [
+    1,
+    18
+   ],
+   "share_of_gap_left": 0.49
+  },
+  {
+   "measure": "A little-known ensemble",
+   "among": "all but teen",
+   "difference": -0.081,
+   "p": 0.007598480303939212,
+   "shows": [
+    97,
+    396
+   ],
+   "hits": [
+    1,
+    36
+   ],
+   "share_of_gap_left": 0.74
+  },
+  {
+   "measure": "A little-known ensemble",
+   "among": "led by the young",
+   "difference": -0.286,
+   "p": 0.11177764447110577,
+   "shows": [
+    8,
+    84
+   ],
+   "hits": [
+    0,
+    24
+   ],
+   "share_of_gap_left": 2.62
+  },
+  {
+   "measure": "B a well-known lead",
+   "among": "all shows",
+   "difference": 0.142,
+   "p": 0.0003999200159968006,
+   "shows": [
+    98,
+    438
+   ],
+   "hits": [
+    96,
+    367
+   ],
+   "share_of_gap_left": 1.0
+  },
+  {
+   "measure": "B a well-known lead",
+   "among": "all shows, inside leads and family",
+   "difference": 0.097,
+   "p": 0.00639872025594881,
+   "shows": [
+    97,
+    378
+   ],
+   "hits": [
+    95,
+    328
+   ],
+   "share_of_gap_left": 0.68
+  },
+  {
+   "measure": "B a well-known lead",
+   "among": "adult-led, inside family and US or not",
+   "difference": 0.071,
+   "p": 0.04239152169566087,
+   "shows": [
+    90,
+    333
+   ],
+   "hits": [
+    88,
+    296
+   ],
+   "share_of_gap_left": 0.5
+  },
+  {
+   "measure": "B a well-known lead",
+   "among": "adult only, unclear left out",
+   "difference": 0.073,
+   "p": 0.0639872025594881,
+   "shows": [
+    79,
+    275
+   ],
+   "hits": [
+    77,
+    248
+   ],
+   "share_of_gap_left": 0.51
+  },
+  {
+   "measure": "B a well-known lead",
+   "among": "all but teen",
+   "difference": 0.113,
+   "p": 0.001999600079984003,
+   "shows": [
+    97,
+    396
+   ],
+   "hits": [
+    95,
+    343
+   ],
+   "share_of_gap_left": 0.8
+  },
+  {
+   "measure": "B a well-known lead",
+   "among": "led by the young",
+   "difference": 0.357,
+   "p": 0.051989602079584085,
+   "shows": [
+    8,
+    84
+   ],
+   "hits": [
+    8,
+    54
+   ],
+   "share_of_gap_left": 2.51
+  }
+ ],
+ "young_leads_apple_against_others": {
+  "difference": -0.11,
+  "p": 0.009949502524873756,
+  "shows": [
+   98,
+   438
+  ],
+  "hits": [
+   8,
+   84
+  ]
+ },
+ "apple": {
+  "shows": 98,
+  "teen": {
+   "shows": 1,
+   "share": 0.01,
+   "little_known": 0,
+   "well_known_lead": 1
+  },
+  "college": {
+   "shows": 1,
+   "share": 0.01,
+   "little_known": 0,
+   "well_known_lead": 1
+  },
+  "mixed": {
+   "shows": 6,
+   "share": 0.061,
+   "little_known": 0,
+   "well_known_lead": 6
+  },
+  "adult": {
+   "shows": 79,
+   "share": 0.806,
+   "little_known": 1,
+   "well_known_lead": 77
+  },
+  "unclear": {
+   "shows": 11,
+   "share": 0.112,
+   "little_known": 0,
+   "well_known_lead": 11
+  },
+  "family": {
+   "comedy": {
+    "shows": 27,
+    "share": 0.276,
+    "little_known": 0
+   },
+   "crime and thriller": {
+    "shows": 36,
+    "share": 0.367,
+    "little_known": 0
+   },
+   "science fiction, fantasy and horror": {
+    "shows": 19,
+    "share": 0.194,
+    "little_known": 0
+   },
+   "period and war": {
+    "shows": 9,
+    "share": 0.092,
+    "little_known": 0
+   },
+   "other drama": {
+    "shows": 7,
+    "share": 0.071,
+    "little_known": 1
+   }
+  },
+  "us": {
+   "True": 88,
+   "False": 10
+  }
+ },
+ "other_streamers": {
+  "shows": 438,
+  "teen": {
+   "shows": 42,
+   "share": 0.096,
+   "little_known": 16,
+   "well_known_lead": 24
+  },
+  "college": {
+   "shows": 15,
+   "share": 0.034,
+   "little_known": 4,
+   "well_known_lead": 9
+  },
+  "mixed": {
+   "shows": 27,
+   "share": 0.062,
+   "little_known": 4,
+   "well_known_lead": 21
+  },
+  "adult": {
+   "shows": 275,
+   "share": 0.628,
+   "little_known": 18,
+   "well_known_lead": 248
+  },
+  "unclear": {
+   "shows": 79,
+   "share": 0.18,
+   "little_known": 10,
+   "well_known_lead": 65
+  },
+  "family": {
+   "comedy": {
+    "shows": 131,
+    "share": 0.299,
+    "little_known": 17
+   },
+   "crime and thriller": {
+    "shows": 133,
+    "share": 0.304,
+    "little_known": 10
+   },
+   "science fiction, fantasy and horror": {
+    "shows": 80,
+    "share": 0.183,
+    "little_known": 9
+   },
+   "period and war": {
+    "shows": 28,
+    "share": 0.064,
+    "little_known": 3
+   },
+   "other drama": {
+    "shows": 66,
+    "share": 0.151,
+    "little_known": 13
+   }
+  },
+  "us": {
+   "True": 334,
+   "False": 96,
+   "None": 8
+  }
+ },
+ "by_network": {
+  "apple": {
+   "shows": 98,
+   "led_by_the_young": 8
+  },
+  "netflix": {
+   "shows": 96,
+   "led_by_the_young": 21
+  },
+  "amazon": {
+   "shows": 99,
+   "led_by_the_young": 18
+  },
+  "disney-plus": {
+   "shows": 50,
+   "led_by_the_young": 13
+  },
+  "hulu": {
+   "shows": 78,
+   "led_by_the_young": 15
+  },
+  "peacock": {
+   "shows": 51,
+   "led_by_the_young": 9
+  },
+  "paramount-plus": {
+   "shows": 64,
+   "led_by_the_young": 8
+  }
+ },
+ "shows": [
+  {
+   "network": "amazon",
+   "wikipedia_url": "https://en.wikipedia.org/wiki/56_Days",
+   "leads": "adult",
+   "family": "crime and thriller",
+   "us": true,
+   "shape": "a few well-known names among lesser-known players",
+   "well_known_lead": true
+  },
+  {
+   "network": "amazon",
+   "wikipedia_url": "https://en.wikipedia.org/wiki/A_League_of_Their_Own_(2022_TV_series)",
+   "leads": "adult",
+   "family": "comedy",
+   "us": true,
+   "shape": "a few well-known names among lesser-known players",
+   "well_known_lead": true
+  },
+  {
+   "network": "amazon",
+   "wikipedia_url": "https://en.wikipedia.org/wiki/A_Very_Royal_Scandal",
+   "leads": "adult",
+   "family": "other drama",
+   "us": false,
+   "shape": "ensemble of well-known faces",
+   "well_known_lead": true
+  },
+  {
+   "network": "amazon",
+   "wikipedia_url": "https://en.wikipedia.org/wiki/Alex_Rider_(TV_series)",
+   "leads": "teen",
+   "family": "crime and thriller",
+   "us": false,
+   "shape": "a few well-known names among lesser-known players",
+   "well_known_lead": true
+  },
+  {
+   "network": "amazon",
+   "wikipedia_url": "https://en.wikipedia.org/wiki/Back_to_the_Rafters",
+   "leads": "mixed",
+   "family": "comedy",
+   "us": false,
+   "shape": "familiar faces, no big name",
+   "well_known_lead": false
+  },
+  {
+   "network": "amazon",
+   "wikipedia_url": "https://en.wikipedia.org/wiki/Bait_(TV_series)",
+   "leads": "adult",
+   "family": "comedy",
+   "us": true,
+   "shape": "one well-known name among lesser-known players",
+   "well_known_lead": true
+  },
+  {
+   "network": "amazon",
+   "wikipedia_url": "https://en.wikipedia.org/wiki/Big_Dogs",
+   "leads": "unclear",
+   "family": "crime and thriller",
+   "us": true,
+   "shape": "one well-known name among lesser-known players",
+   "well_known_lead": true
+  },
+  {
+   "network": "amazon",
+   "wikipedia_url": "https://en.wikipedia.org/wiki/Bosch:_Legacy",
+   "leads": "unclear",
+   "family": "crime and thriller",
+   "us": true,
+   "shape": "a few well-known names among lesser-known players",
+   "well_known_lead": true
+  },
+  {
+   "network": "amazon",
+   "wikipedia_url": "https://en.wikipedia.org/wiki/Butterfly_(2025_TV_series)",
+   "leads": "adult",
+   "family": "crime and thriller",
+   "us": true,
+   "shape": "a few well-known names among lesser-known players",
+   "well_known_lead": true
+  },
+  {
+   "network": "amazon",
+   "wikipedia_url": "https://en.wikipedia.org/wiki/Carnival_Row",
+   "leads": "unclear",
+   "family": "science fiction, fantasy and horror",
+   "us": true,
+   "shape": "a few well-known names among lesser-known players",
+   "well_known_lead": true
+  },
+  {
+   "network": "amazon",
+   "wikipedia_url": "https://en.wikipedia.org/wiki/Carrie_(TV_series)",
+   "leads": "teen",
+   "family": "science fiction, fantasy and horror",
+   "us": true,
+   "shape": "a few well-known names among lesser-known players",
+   "well_known_lead": true
+  },
+  {
+   "network": "amazon",
+   "wikipedia_url": "https://en.wikipedia.org/wiki/Class_of_'07",
+   "leads": "adult",
+   "family": "comedy",
+   "us": false,
+   "shape": "a few well-known names among lesser-known players",
+   "well_known_lead": true
+  },
+  {
+   "network": "amazon",
+   "wikipedia_url": "https://en.wikipedia.org/wiki/Clean_Slate_(TV_series)",
+   "leads": "adult",
+   "family": "comedy",
+   "us": true,
+   "shape": "one well-known name among lesser-known players",
+   "well_known_lead": true
+  },
+  {
+   "network": "amazon",
+   "wikipedia_url": "https://en.wikipedia.org/wiki/Countdown_(American_TV_series)",
+   "leads": "adult",
+   "family": "crime and thriller",
+   "us": true,
+   "shape": "a few well-known names among lesser-known players",
+   "well_known_lead": true
+  },
+  {
+   "network": "amazon",
+   "wikipedia_url": "https://en.wikipedia.org/wiki/Cross_(American_TV_series)",
+   "leads": "adult",
+   "family": "crime and thriller",
+   "us": true,
+   "shape": "a few well-known names among lesser-known players",
+   "well_known_lead": true
+  },
+  {
+   "network": "amazon",
+   "wikipedia_url": "https://en.wikipedia.org/wiki/Cruel_Intentions_(TV_series)",
+   "leads": "college",
+   "family": "other drama",
+   "us": true,
+   "shape": "little-known ensemble",
+   "well_known_lead": false
+  },
+  {
+   "network": "amazon",
+   "wikipedia_url": "https://en.wikipedia.org/wiki/Dead_Hot",
+   "leads": "adult",
+   "family": "comedy",
+   "us": false,
+   "shape": "a few well-known names among lesser-known players",
+   "well_known_lead": true
+  },
+  {
+   "network": "amazon",
+   "wikipedia_url": "https://en.wikipedia.org/wiki/Deadloch",
+   "leads": "adult",
+   "family": "crime and thriller",
+   "us": false,
+   "shape": "little-known ensemble",
+   "well_known_lead": false
+  },
+  {
+   "network": "amazon",
+   "wikipedia_url": "https://en.wikipedia.org/wiki/Dinner_with_the_Parents",
+   "leads": "adult",
+   "family": "comedy",
+   "us": true,
+   "shape": "one well-known name among lesser-known players",
+   "well_known_lead": true
+  },
+  {
+   "network": "amazon",
+   "wikipedia_url": "https://en.wikipedia.org/wiki/Elle_(TV_series)",
+   "leads": "teen",
+   "family": "comedy",
+   "us": true,
+   "shape": "a few well-known names among lesser-known players",
+   "well_known_lead": true
+  },
+  {
+   "network": "amazon",
+   "wikipedia_url": "https://en.wikipedia.org/wiki/Every_Year_After",
+   "leads": "adult",
+   "family": "other drama",
+   "us": true,
+   "shape": "familiar faces, no big name",
+   "well_known_lead": false
+  },
+  {
+   "network": "amazon",
+   "wikipedia_url": "https://en.wikipedia.org/wiki/Expats_(miniseries)",
+   "leads": "adult",
+   "family": "other drama",
+   "us": true,
+   "shape": "one well-known name among lesser-known players",
+   "well_known_lead": true
+  },
+  {
+   "network": "amazon",
+   "wikipedia_url": "https://en.wikipedia.org/wiki/Fallout_(American_TV_series)",
+   "leads": "adult",
+   "family": "science fiction, fantasy and horror",
+   "us": true,
+   "shape": "ensemble of well-known faces",
+   "well_known_lead": true
+  },
+  {
+   "network": "amazon",
+   "wikipedia_url": "https://en.wikipedia.org/wiki/Fear_(2025_TV_series)",
+   "leads": "unclear",
+   "family": "crime and thriller",
+   "us": false,
+   "shape": "a few well-known names among lesser-known players",
+   "well_known_lead": true
+  },
+  {
+   "network": "amazon",
+   "wikipedia_url": "https://en.wikipedia.org/wiki/Fifteen-Love",
+   "leads": "adult",
+   "family": "other drama",
+   "us": null,
+   "shape": "one well-known name among lesser-known players",
+   "well_known_lead": true
+  },
+  {
+   "network": "amazon",
+   "wikipedia_url": "https://en.wikipedia.org/wiki/Gen_V",
+   "leads": "college",
+   "family": "science fiction, fantasy and horror",
+   "us": true,
+   "shape": "familiar faces, no big name",
+   "well_known_lead": false
+  },
+  {
+   "network": "amazon",
+   "wikipedia_url": "https://en.wikipedia.org/wiki/Good_Omens_(TV_series)",
+   "leads": "adult",
+   "family": "science fiction, fantasy and horror",
+   "us": true,
+   "shape": "ensemble of well-known faces",
+   "well_known_lead": true
+  },
+  {
+   "network": "amazon",
+   "wikipedia_url": "https://en.wikipedia.org/wiki/Hanna_(TV_series)",
+   "leads": "teen",
+   "family": "crime and thriller",
+   "us": true,
+   "shape": "ensemble of well-known faces",
+   "well_known_lead": true
+  },
+  {
+   "network": "amazon",
+   "wikipedia_url": "https://en.wikipedia.org/wiki/Hapless",
+   "leads": "adult",
+   "family": "comedy",
+   "us": false,
+   "shape": "little-known ensemble",
+   "well_known_lead": false
+  },
+  {
+   "network": "amazon",
+   "wikipedia_url": "https://en.wikipedia.org/wiki/Harlan_Coben's_Shelter",
+   "leads": "teen",
+   "family": "crime and thriller",
+   "us": true,
+   "shape": "little-known ensemble",
+   "well_known_lead": false
+  },
+  {
+   "network": "amazon",
+   "wikipedia_url": "https://en.wikipedia.org/wiki/Harlem_(TV_series)",
+   "leads": "adult",
+   "family": "comedy",
+   "us": true,
+   "shape": "one well-known name among lesser-known players",
+   "well_known_lead": true
+  },
+  {
+   "network": "amazon",
+   "wikipedia_url": "https://en.wikipedia.org/wiki/High_School_(American_TV_series)",
+   "leads": "unclear",
+   "family": "other drama",
+   "us": true,
+   "shape": "one well-known name among lesser-known players",
+   "well_known_lead": true
+  },
+  {
+   "network": "amazon",
+   "wikipedia_url": "https://en.wikipedia.org/wiki/Hunters_(2020_TV_series)",
+   "leads": "adult",
+   "family": "crime and thriller",
+   "us": true,
+   "shape": "ensemble of well-known faces",
+   "well_known_lead": true
+  },
+  {
+   "network": "amazon",
+   "wikipedia_url": "https://en.wikipedia.org/wiki/I'm_a_Virgo",
+   "leads": "college",
+   "family": "comedy",
+   "us": true,
+   "shape": "a few well-known names among lesser-known players",
+   "well_known_lead": true
+  },
+  {
+   "network": "amazon",
+   "wikipedia_url": "https://en.wikipedia.org/wiki/Jungle_(British_TV_series)",
+   "leads": "adult",
+   "family": "other drama",
+   "us": false,
+   "shape": "little-known ensemble",
+   "well_known_lead": false
+  },
+  {
+   "network": "amazon",
+   "wikipedia_url": "https://en.wikipedia.org/wiki/Kill_Jackie",
+   "leads": "adult",
+   "family": "crime and thriller",
+   "us": false,
+   "shape": "one well-known name among lesser-known players",
+   "well_known_lead": true
+  },
+  {
+   "network": "amazon",
+   "wikipedia_url": "https://en.wikipedia.org/wiki/Lazarus_(British_TV_series)",
+   "leads": "adult",
+   "family": "crime and thriller",
+   "us": false,
+   "shape": "ensemble of well-known faces",
+   "well_known_lead": true
+  },
+  {
+   "network": "amazon",
+   "wikipedia_url": "https://en.wikipedia.org/wiki/Lego_Dreamzzz",
+   "leads": "unclear",
+   "family": "science fiction, fantasy and horror",
+   "us": true,
+   "shape": "little-known ensemble",
+   "well_known_lead": false
+  },
+  {
+   "network": "amazon",
+   "wikipedia_url": "https://en.wikipedia.org/wiki/Leverage:_Redemption",
+   "leads": "adult",
+   "family": "crime and thriller",
+   "us": true,
+   "shape": "a few well-known names among lesser-known players",
+   "well_known_lead": true
+  },
+  {
+   "network": "amazon",
+   "wikipedia_url": "https://en.wikipedia.org/wiki/Mammals_(TV_series)",
+   "leads": "adult",
+   "family": "comedy",
+   "us": false,
+   "shape": "ensemble of well-known faces",
+   "well_known_lead": true
+  },
+  {
+   "network": "amazon",
+   "wikipedia_url": "https://en.wikipedia.org/wiki/Modern_Love_(TV_series)",
+   "leads": "adult",
+   "family": "comedy",
+   "us": true,
+   "shape": "a few well-known names among lesser-known players",
+   "well_known_lead": true
+  },
+  {
+   "network": "amazon",
+   "wikipedia_url": "https://en.wikipedia.org/wiki/Motorheads",
+   "leads": "unclear",
+   "family": "other drama",
+   "us": true,
+   "shape": "one well-known name among lesser-known players",
+   "well_known_lead": true
+  },
+  {
+   "network": "amazon",
+   "wikipedia_url": "https://en.wikipedia.org/wiki/Mr._&_Mrs._Smith_(2024_TV_series)",
+   "leads": "adult",
+   "family": "crime and thriller",
+   "us": true,
+   "shape": "a few well-known names among lesser-known players",
+   "well_known_lead": true
+  },
+  {
+   "network": "amazon",
+   "wikipedia_url": "https://en.wikipedia.org/wiki/My_Lady_Jane",
+   "leads": "unclear",
+   "family": "science fiction, fantasy and horror",
+   "us": true,
+   "shape": "one well-known name among lesser-known players",
+   "well_known_lead": true
+  },
+  {
+   "network": "amazon",
+   "wikipedia_url": "https://en.wikipedia.org/wiki/Nautilus_(TV_series)",
+   "leads": "adult",
+   "family": "period and war",
+   "us": false,
+   "shape": "one well-known name among lesser-known players",
+   "well_known_lead": true
+  },
+  {
+   "network": "amazon",
+   "wikipedia_url": "https://en.wikipedia.org/wiki/Neagley",
+   "leads": "adult",
+   "family": "crime and thriller",
+   "us": true,
+   "shape": "a few well-known names among lesser-known players",
+   "well_known_lead": true
+  },
+  {
+   "network": "amazon",
+   "wikipedia_url": "https://en.wikipedia.org/wiki/Night_Sky_(TV_series)",
+   "leads": "adult",
+   "family": "science fiction, fantasy and horror",
+   "us": true,
+   "shape": "a few well-known names among lesser-known players",
+   "well_known_lead": true
+  },
+  {
+   "network": "amazon",
+   "wikipedia_url": "https://en.wikipedia.org/wiki/Off_Campus",
+   "leads": "college",
+   "family": "other drama",
+   "us": true,
+   "shape": "familiar faces, no big name",
+   "well_known_lead": false
+  },
+  {
+   "network": "amazon",
+   "wikipedia_url": "https://en.wikipedia.org/wiki/Outer_Range",
+   "leads": "adult",
+   "family": "science fiction, fantasy and horror",
+   "us": true,
+   "shape": "ensemble of well-known faces",
+   "well_known_lead": true
+  },
+  {
+   "network": "amazon",
+   "wikipedia_url": "https://en.wikipedia.org/wiki/Overcompensating_(TV_series)",
+   "leads": "college",
+   "family": "comedy",
+   "us": true,
+   "shape": "little-known ensemble",
+   "well_known_lead": false
+  },
+  {
+   "network": "amazon",
+   "wikipedia_url": "https://en.wikipedia.org/wiki/Panic_(TV_series)",
+   "leads": "teen",
+   "family": "other drama",
+   "us": true,
+   "shape": "little-known ensemble",
+   "well_known_lead": false
+  },
+  {
+   "network": "amazon",
+   "wikipedia_url": "https://en.wikipedia.org/wiki/Paper_Girls_(TV_series)",
+   "leads": "teen",
+   "family": "science fiction, fantasy and horror",
+   "us": true,
+   "shape": "little-known ensemble",
+   "well_known_lead": false
+  },
+  {
+   "network": "amazon",
+   "wikipedia_url": "https://en.wikipedia.org/wiki/Paradise_City_(2021_TV_series)",
+   "leads": "unclear",
+   "family": "other drama",
+   "us": true,
+   "shape": "a few well-known names among lesser-known players",
+   "well_known_lead": true
+  },
+  {
+   "network": "amazon",
+   "wikipedia_url": "https://en.wikipedia.org/wiki/Primo_(TV_series)",
+   "leads": "teen",
+   "family": "comedy",
+   "us": true,
+   "shape": "little-known ensemble",
+   "well_known_lead": false
+  },
+  {
+   "network": "amazon",
+   "wikipedia_url": "https://en.wikipedia.org/wiki/Reacher_(TV_series)",
+   "leads": "adult",
+   "family": "crime and thriller",
+   "us": true,
+   "shape": "a few well-known names among lesser-known players",
+   "well_known_lead": true
+  },
+  {
+   "network": "amazon",
+   "wikipedia_url": "https://en.wikipedia.org/wiki/Ride_or_Die_(2026_TV_series)",
+   "leads": "adult",
+   "family": "comedy",
+   "us": true,
+   "shape": "a few well-known names among lesser-known players",
+   "well_known_lead": true
+  },
+  {
+   "network": "amazon",
+   "wikipedia_url": "https://en.wikipedia.org/wiki/Scarpetta_(TV_series)",
+   "leads": "adult",
+   "family": "crime and thriller",
+   "us": true,
+   "shape": "ensemble of well-known faces",
+   "well_known_lead": true
+  },
+  {
+   "network": "amazon",
+   "wikipedia_url": "https://en.wikipedia.org/wiki/Solos_(TV_series)",
+   "leads": "unclear",
+   "family": "science fiction, fantasy and horror",
+   "us": true,
+   "shape": "ensemble of well-known faces",
+   "well_known_lead": true
+  },
+  {
+   "network": "amazon",
+   "wikipedia_url": "https://en.wikipedia.org/wiki/Sprung_(TV_series)",
+   "leads": "adult",
+   "family": "comedy",
+   "us": true,
+   "shape": "a few well-known names among lesser-known players",
+   "well_known_lead": true
+  },
+  {
+   "network": "amazon",
+   "wikipedia_url": "https://en.wikipedia.org/wiki/Sterling_Point",
+   "leads": "unclear",
+   "family": "other drama",
+   "us": true,
+   "shape": "a few well-known names among lesser-known players",
+   "well_known_lead": true
+  },
+  {
+   "network": "amazon",
+   "wikipedia_url": "https://en.wikipedia.org/wiki/Swarm_(TV_series)",
+   "leads": "adult",
+   "family": "science fiction, fantasy and horror",
+   "us": true,
+   "shape": "one lead",
+   "well_known_lead": false
+  },
+  {
+   "network": "amazon",
+   "wikipedia_url": "https://en.wikipedia.org/wiki/Tales_from_the_Loop",
+   "leads": "unclear",
+   "family": "science fiction, fantasy and horror",
+   "us": true,
+   "shape": "a few well-known names among lesser-known players",
+   "well_known_lead": true
+  },
+  {
+   "network": "amazon",
+   "wikipedia_url": "https://en.wikipedia.org/wiki/Tell_Me_Your_Secrets",
+   "leads": "adult",
+   "family": "crime and thriller",
+   "us": true,
+   "shape": "a few well-known names among lesser-known players",
+   "well_known_lead": true
+  },
+  {
+   "network": "amazon",
+   "wikipedia_url": "https://en.wikipedia.org/wiki/Ten_Percent_(TV_series)",
+   "leads": "adult",
+   "family": "comedy",
+   "us": false,
+   "shape": "one well-known name among lesser-known players",
+   "well_known_lead": true
+  },
+  {
+   "network": "amazon",
+   "wikipedia_url": "https://en.wikipedia.org/wiki/The_Assassin_(TV_series)",
+   "leads": "adult",
+   "family": "crime and thriller",
+   "us": false,
+   "shape": "a few well-known names among lesser-known players",
+   "well_known_lead": true
+  },
+  {
+   "network": "amazon",
+   "wikipedia_url": "https://en.wikipedia.org/wiki/The_Better_Sister",
+   "leads": "adult",
+   "family": "crime and thriller",
+   "us": true,
+   "shape": "ensemble of well-known faces",
+   "well_known_lead": true
+  },
+  {
+   "network": "amazon",
+   "wikipedia_url": "https://en.wikipedia.org/wiki/The_Bondsman",
+   "leads": "adult",
+   "family": "science fiction, fantasy and horror",
+   "us": true,
+   "shape": "one well-known name among lesser-known players",
+   "well_known_lead": true
+  },
+  {
+   "network": "amazon",
+   "wikipedia_url": "https://en.wikipedia.org/wiki/The_Boys_(TV_series)",
+   "leads": "adult",
+   "family": "science fiction, fantasy and horror",
+   "us": true,
+   "shape": "a few well-known names among lesser-known players",
+   "well_known_lead": true
+  },
+  {
+   "network": "amazon",
+   "wikipedia_url": "https://en.wikipedia.org/wiki/The_Devil's_Hour",
+   "leads": "adult",
+   "family": "science fiction, fantasy and horror",
+   "us": false,
+   "shape": "a few well-known names among lesser-known players",
+   "well_known_lead": true
+  },
+  {
+   "network": "amazon",
+   "wikipedia_url": "https://en.wikipedia.org/wiki/The_Girlfriend_(TV_series)",
+   "leads": "adult",
+   "family": "crime and thriller",
+   "us": true,
+   "shape": "a few well-known names among lesser-known players",
+   "well_known_lead": true
+  },
+  {
+   "network": "amazon",
+   "wikipedia_url": "https://en.wikipedia.org/wiki/The_Gray_House_(TV_series)",
+   "leads": "adult",
+   "family": "period and war",
+   "us": true,
+   "shape": "a few well-known names among lesser-known players",
+   "well_known_lead": true
+  },
+  {
+   "network": "amazon",
+   "wikipedia_url": "https://en.wikipedia.org/wiki/The_Great_Escapists",
+   "leads": "adult",
+   "family": "other drama",
+   "us": true,
+   "shape": "one well-known name among lesser-known players",
+   "well_known_lead": true
+  },
+  {
+   "network": "amazon",
+   "wikipedia_url": "https://en.wikipedia.org/wiki/The_Greatest_(2026_TV_series)",
+   "leads": "adult",
+   "family": "other drama",
+   "us": true,
+   "shape": "a few well-known names among lesser-known players",
+   "well_known_lead": true
+  },
+  {
+   "network": "amazon",
+   "wikipedia_url": "https://en.wikipedia.org/wiki/The_Lake_(TV_series)",
+   "leads": "adult",
+   "family": "comedy",
+   "us": false,
+   "shape": "one well-known name among lesser-known players",
+   "well_known_lead": true
+  },
+  {
+   "network": "amazon",
+   "wikipedia_url": "https://en.wikipedia.org/wiki/The_Lord_of_the_Rings:_The_Rings_of_Power",
+   "leads": "adult",
+   "family": "science fiction, fantasy and horror",
+   "us": true,
+   "shape": "a few well-known names among lesser-known players",
+   "well_known_lead": true
+  },
+  {
+   "network": "amazon",
+   "wikipedia_url": "https://en.wikipedia.org/wiki/The_Narrow_Road_to_the_Deep_North_(miniseries)",
+   "leads": "adult",
+   "family": "period and war",
+   "us": false,
+   "shape": "a few well-known names among lesser-known players",
+   "well_known_lead": true
+  },
+  {
+   "network": "amazon",
+   "wikipedia_url": "https://en.wikipedia.org/wiki/The_Office_(Australian_TV_series)",
+   "leads": "adult",
+   "family": "comedy",
+   "us": false,
+   "shape": "little-known ensemble",
+   "well_known_lead": false
+  },
+  {
+   "network": "amazon",
+   "wikipedia_url": "https://en.wikipedia.org/wiki/The_Outlaws_(2021_TV_series)",
+   "leads": "adult",
+   "family": "crime and thriller",
+   "us": false,
+   "shape": "one well-known name among lesser-known players",
+   "well_known_lead": true
+  },
+  {
+   "network": "amazon",
+   "wikipedia_url": "https://en.wikipedia.org/wiki/The_Peripheral_(TV_series)",
+   "leads": "unclear",
+   "family": "science fiction, fantasy and horror",
+   "us": true,
+   "shape": "one well-known name among lesser-known players",
+   "well_known_lead": true
+  },
+  {
+   "network": "amazon",
+   "wikipedia_url": "https://en.wikipedia.org/wiki/The_Power_(TV_series)",
+   "leads": "mixed",
+   "family": "science fiction, fantasy and horror",
+   "us": true,
+   "shape": "a few well-known names among lesser-known players",
+   "well_known_lead": true
+  },
+  {
+   "network": "amazon",
+   "wikipedia_url": "https://en.wikipedia.org/wiki/The_Rig_(TV_series)",
+   "leads": "adult",
+   "family": "science fiction, fantasy and horror",
+   "us": false,
+   "shape": "ensemble of well-known faces",
+   "well_known_lead": true
+  },
+  {
+   "network": "amazon",
+   "wikipedia_url": "https://en.wikipedia.org/wiki/The_Sticky",
+   "leads": "adult",
+   "family": "crime and thriller",
+   "us": true,
+   "shape": "a few well-known names among lesser-known players",
+   "well_known_lead": true
+  },
+  {
+   "network": "amazon",
+   "wikipedia_url": "https://en.wikipedia.org/wiki/The_Summer_I_Turned_Pretty_(TV_series)",
+   "leads": "teen",
+   "family": "other drama",
+   "us": true,
+   "shape": "one well-known name among lesser-known players",
+   "well_known_lead": true
+  },
+  {
+   "network": "amazon",
+   "wikipedia_url": "https://en.wikipedia.org/wiki/The_Terminal_List",
+   "leads": "adult",
+   "family": "crime and thriller",
+   "us": true,
+   "shape": "ensemble of well-known faces",
+   "well_known_lead": true
+  },
+  {
+   "network": "amazon",
+   "wikipedia_url": "https://en.wikipedia.org/wiki/The_Terminal_List:_Dark_Wolf",
+   "leads": "unclear",
+   "family": "crime and thriller",
+   "us": true,
+   "shape": "ensemble of well-known faces",
+   "well_known_lead": true
+  },
+  {
+   "network": "amazon",
+   "wikipedia_url": "https://en.wikipedia.org/wiki/The_Underground_Railroad_(miniseries)",
+   "leads": "adult",
+   "family": "period and war",
+   "us": true,
+   "shape": "a few well-known names among lesser-known players",
+   "well_known_lead": true
+  },
+  {
+   "network": "amazon",
+   "wikipedia_url": "https://en.wikipedia.org/wiki/The_Wheel_of_Time_(TV_series)",
+   "leads": "unclear",
+   "family": "science fiction, fantasy and horror",
+   "us": true,
+   "shape": "one well-known name among lesser-known players",
+   "well_known_lead": true
+  },
+  {
+   "network": "amazon",
+   "wikipedia_url": "https://en.wikipedia.org/wiki/The_Widow_(TV_series)",
+   "leads": "adult",
+   "family": "crime and thriller",
+   "us": false,
+   "shape": "one well-known name among lesser-known players",
+   "well_known_lead": true
+  },
+  {
+   "network": "amazon",
+   "wikipedia_url": "https://en.wikipedia.org/wiki/The_Wilds_(TV_series)",
+   "leads": "teen",
+   "family": "other drama",
+   "us": true,
+   "shape": "little-known ensemble",
+   "well_known_lead": false
+  },
+  {
+   "network": "amazon",
+   "wikipedia_url": "https://en.wikipedia.org/wiki/Them_(TV_series)",
+   "leads": "adult",
+   "family": "science fiction, fantasy and horror",
+   "us": true,
+   "shape": "a few well-known names among lesser-known players",
+   "well_known_lead": true
+  },
+  {
+   "network": "amazon",
+   "wikipedia_url": "https://en.wikipedia.org/wiki/Three_Pines",
+   "leads": "adult",
+   "family": "crime and thriller",
+   "us": false,
+   "shape": "one well-known name among lesser-known players",
+   "well_known_lead": true
+  },
+  {
+   "network": "amazon",
+   "wikipedia_url": "https://en.wikipedia.org/wiki/Too_Old_to_Die_Young",
+   "leads": "adult",
+   "family": "crime and thriller",
+   "us": true,
+   "shape": "a few well-known names among lesser-known players",
+   "well_known_lead": true
+  },
+  {
+   "network": "amazon",
+   "wikipedia_url": "https://en.wikipedia.org/wiki/Top_End_Bub",
+   "leads": "adult",
+   "family": "comedy",
+   "us": false,
+   "shape": "one well-known name among lesser-known players",
+   "well_known_lead": true
+  },
+  {
+   "network": "amazon",
+   "wikipedia_url": "https://en.wikipedia.org/wiki/Truth_Seekers",
+   "leads": "adult",
+   "family": "comedy",
+   "us": false,
+   "shape": "ensemble of well-known faces",
+   "well_known_lead": true
+  },
+  {
+   "network": "amazon",
+   "wikipedia_url": "https://en.wikipedia.org/wiki/Utopia_(2020_TV_series)",
+   "leads": "college",
+   "family": "science fiction, fantasy and horror",
+   "us": true,
+   "shape": "a few well-known names among lesser-known players",
+   "well_known_lead": true
+  },
+  {
+   "network": "amazon",
+   "wikipedia_url": "https://en.wikipedia.org/wiki/We_Were_Liars_(TV_series)",
+   "leads": "unclear",
+   "family": "crime and thriller",
+   "us": true,
+   "shape": "ensemble of well-known faces",
+   "well_known_lead": true
+  },
+  {
+   "network": "amazon",
+   "wikipedia_url": "https://en.wikipedia.org/wiki/Wilderness_(2023_TV_series)",
+   "leads": "adult",
+   "family": "crime and thriller",
+   "us": false,
+   "shape": "ensemble of well-known faces",
+   "well_known_lead": true
+  },
+  {
+   "network": "amazon",
+   "wikipedia_url": "https://en.wikipedia.org/wiki/With_Love_(TV_series)",
+   "leads": "unclear",
+   "family": "comedy",
+   "us": true,
+   "shape": "a few well-known names among lesser-known players",
+   "well_known_lead": true
+  },
+  {
+   "network": "amazon",
+   "wikipedia_url": "https://en.wikipedia.org/wiki/Étoile_(TV_series)",
+   "leads": "adult",
+   "family": "comedy",
+   "us": true,
+   "shape": "one well-known name among lesser-known players",
+   "well_known_lead": true
+  },
+  {
+   "network": "apple",
+   "wikipedia_url": "https://en.wikipedia.org/wiki/12_12_12",
+   "leads": "adult",
+   "family": "crime and thriller",
+   "us": true,
+   "shape": "a few well-known names among lesser-known players",
+   "well_known_lead": true
+  },
+  {
+   "network": "apple",
+   "wikipedia_url": "https://en.wikipedia.org/wiki/Acapulco_(2021_TV_series)",
+   "leads": "unclear",
+   "family": "comedy",
+   "us": true,
+   "shape": "one well-known name among lesser-known players",
+   "well_known_lead": true
+  },
+  {
+   "network": "apple",
+   "wikipedia_url": "https://en.wikipedia.org/wiki/Bad_Monkey_(TV_series)",
+   "leads": "adult",
+   "family": "crime and thriller",
+   "us": true,
+   "shape": "a few well-known names among lesser-known players",
+   "well_known_lead": true
+  },
+  {
+   "network": "apple",
+   "wikipedia_url": "https://en.wikipedia.org/wiki/Bad_Sisters",
+   "leads": "adult",
+   "family": "comedy",
+   "us": false,
+   "shape": "a few well-known names among lesser-known players",
+   "well_known_lead": true
+  },
+  {
+   "network": "apple",
+   "wikipedia_url": "https://en.wikipedia.org/wiki/Before_(TV_series)",
+   "leads": "mixed",
+   "family": "science fiction, fantasy and horror",
+   "us": true,
+   "shape": "a few well-known names among lesser-known players",
+   "well_known_lead": true
+  },
+  {
+   "network": "apple",
+   "wikipedia_url": "https://en.wikipedia.org/wiki/Black_Bird_(miniseries)",
+   "leads": "adult",
+   "family": "crime and thriller",
+   "us": true,
+   "shape": "ensemble of well-known faces",
+   "well_known_lead": true
+  },
+  {
+   "network": "apple",
+   "wikipedia_url": "https://en.wikipedia.org/wiki/Brothers_(2026_TV_series)",
+   "leads": "adult",
+   "family": "comedy",
+   "us": true,
+   "shape": "a few well-known names among lesser-known players",
+   "well_known_lead": true
+  },
+  {
+   "network": "apple",
+   "wikipedia_url": "https://en.wikipedia.org/wiki/Calls_(TV_series)",
+   "leads": "unclear",
+   "family": "crime and thriller",
+   "us": true,
+   "shape": "ensemble of well-known faces",
+   "well_known_lead": true
+  },
+  {
+   "network": "apple",
+   "wikipedia_url": "https://en.wikipedia.org/wiki/Cape_Fear_(TV_series)",
+   "leads": "adult",
+   "family": "crime and thriller",
+   "us": true,
+   "shape": "ensemble of well-known faces",
+   "well_known_lead": true
+  },
+  {
+   "network": "apple",
+   "wikipedia_url": "https://en.wikipedia.org/wiki/Chief_of_War",
+   "leads": "adult",
+   "family": "period and war",
+   "us": true,
+   "shape": "one well-known name among lesser-known players",
+   "well_known_lead": true
+  },
+  {
+   "network": "apple",
+   "wikipedia_url": "https://en.wikipedia.org/wiki/City_on_Fire_(TV_series)",
+   "leads": "adult",
+   "family": "crime and thriller",
+   "us": true,
+   "shape": "a few well-known names among lesser-known players",
+   "well_known_lead": true
+  },
+  {
+   "network": "apple",
+   "wikipedia_url": "https://en.wikipedia.org/wiki/Constellation_(TV_series)",
+   "leads": "adult",
+   "family": "science fiction, fantasy and horror",
+   "us": true,
+   "shape": "a few well-known names among lesser-known players",
+   "well_known_lead": true
+  },
+  {
+   "network": "apple",
+   "wikipedia_url": "https://en.wikipedia.org/wiki/Criminal_Record_(TV_series)",
+   "leads": "adult",
+   "family": "crime and thriller",
+   "us": false,
+   "shape": "a few well-known names among lesser-known players",
+   "well_known_lead": true
+  },
+  {
+   "network": "apple",
+   "wikipedia_url": "https://en.wikipedia.org/wiki/Dark_Matter_(2024_TV_series)",
+   "leads": "adult",
+   "family": "science fiction, fantasy and horror",
+   "us": true,
+   "shape": "ensemble of well-known faces",
+   "well_known_lead": true
+  },
+  {
+   "network": "apple",
+   "wikipedia_url": "https://en.wikipedia.org/wiki/Dear_Edward_(TV_series)",
+   "leads": "mixed",
+   "family": "other drama",
+   "us": true,
+   "shape": "a few well-known names among lesser-known players",
+   "well_known_lead": true
+  },
+  {
+   "network": "apple",
+   "wikipedia_url": "https://en.wikipedia.org/wiki/Defending_Jacob_(miniseries)",
+   "leads": "adult",
+   "family": "crime and thriller",
+   "us": true,
+   "shape": "ensemble of well-known faces",
+   "well_known_lead": true
+  },
+  {
+   "network": "apple",
+   "wikipedia_url": "https://en.wikipedia.org/wiki/Dickinson_(TV_series)",
+   "leads": "unclear",
+   "family": "comedy",
+   "us": true,
+   "shape": "one well-known name among lesser-known players",
+   "well_known_lead": true
+  },
+  {
+   "network": "apple",
+   "wikipedia_url": "https://en.wikipedia.org/wiki/Disclaimer_(TV_series)",
+   "leads": "adult",
+   "family": "crime and thriller",
+   "us": true,
+   "shape": "ensemble of well-known faces",
+   "well_known_lead": true
+  },
+  {
+   "network": "apple",
+   "wikipedia_url": "https://en.wikipedia.org/wiki/Dope_Thief",
+   "leads": "adult",
+   "family": "crime and thriller",
+   "us": true,
+   "shape": "a few well-known names among lesser-known players",
+   "well_known_lead": true
+  },
+  {
+   "network": "apple",
+   "wikipedia_url": "https://en.wikipedia.org/wiki/Down_Cemetery_Road",
+   "leads": "adult",
+   "family": "crime and thriller",
+   "us": false,
+   "shape": "one well-known name among lesser-known players",
+   "well_known_lead": true
+  },
+  {
+   "network": "apple",
+   "wikipedia_url": "https://en.wikipedia.org/wiki/Echo_3",
+   "leads": "adult",
+   "family": "crime and thriller",
+   "us": true,
+   "shape": "ensemble of well-known faces",
+   "well_known_lead": true
+  },
+  {
+   "network": "apple",
+   "wikipedia_url": "https://en.wikipedia.org/wiki/Extrapolations_(TV_series)",
+   "leads": "unclear",
+   "family": "science fiction, fantasy and horror",
+   "us": true,
+   "shape": "ensemble of well-known faces",
+   "well_known_lead": true
+  },
+  {
+   "network": "apple",
+   "wikipedia_url": "https://en.wikipedia.org/wiki/Five_Days_at_Memorial_(miniseries)",
+   "leads": "adult",
+   "family": "other drama",
+   "us": true,
+   "shape": "a few well-known names among lesser-known players",
+   "well_known_lead": true
+  },
+  {
+   "network": "apple",
+   "wikipedia_url": "https://en.wikipedia.org/wiki/For_All_Mankind_(TV_series)",
+   "leads": "adult",
+   "family": "science fiction, fantasy and horror",
+   "us": true,
+   "shape": "a few well-known names among lesser-known players",
+   "well_known_lead": true
+  },
+  {
+   "network": "apple",
+   "wikipedia_url": "https://en.wikipedia.org/wiki/Foundation_(TV_series)",
+   "leads": "adult",
+   "family": "science fiction, fantasy and horror",
+   "us": true,
+   "shape": "a few well-known names among lesser-known players",
+   "well_known_lead": true
+  },
+  {
+   "network": "apple",
+   "wikipedia_url": "https://en.wikipedia.org/wiki/Franklin_(miniseries)",
+   "leads": "adult",
+   "family": "period and war",
+   "us": true,
+   "shape": "one well-known name among lesser-known players",
+   "well_known_lead": true
+  },
+  {
+   "network": "apple",
+   "wikipedia_url": "https://en.wikipedia.org/wiki/Government_Cheese_(TV_series)",
+   "leads": "adult",
+   "family": "comedy",
+   "us": true,
+   "shape": "a few well-known names among lesser-known players",
+   "well_known_lead": true
+  },
+  {
+   "network": "apple",
+   "wikipedia_url": "https://en.wikipedia.org/wiki/Hello_Tomorrow!",
+   "leads": "adult",
+   "family": "comedy",
+   "us": true,
+   "shape": "a few well-known names among lesser-known players",
+   "well_known_lead": true
+  },
+  {
+   "network": "apple",
+   "wikipedia_url": "https://en.wikipedia.org/wiki/High_Desert_(TV_series)",
+   "leads": "adult",
+   "family": "comedy",
+   "us": true,
+   "shape": "ensemble of well-known faces",
+   "well_known_lead": true
+  },
+  {
+   "network": "apple",
+   "wikipedia_url": "https://en.wikipedia.org/wiki/Hijack_(TV_series)",
+   "leads": "adult",
+   "family": "crime and thriller",
+   "us": true,
+   "shape": "one well-known name among lesser-known players",
+   "well_known_lead": true
+  },
+  {
+   "network": "apple",
+   "wikipedia_url": "https://en.wikipedia.org/wiki/Home_Before_Dark_(TV_series)",
+   "leads": "teen",
+   "family": "crime and thriller",
+   "us": true,
+   "shape": "a few well-known names among lesser-known players",
+   "well_known_lead": true
+  },
+  {
+   "network": "apple",
+   "wikipedia_url": "https://en.wikipedia.org/wiki/Imperfect_Women",
+   "leads": "adult",
+   "family": "crime and thriller",
+   "us": true,
+   "shape": "ensemble of well-known faces",
+   "well_known_lead": true
+  },
+  {
+   "network": "apple",
+   "wikipedia_url": "https://en.wikipedia.org/wiki/Invasion_(2021_TV_series)",
+   "leads": "adult",
+   "family": "science fiction, fantasy and horror",
+   "us": true,
+   "shape": "a few well-known names among lesser-known players",
+   "well_known_lead": true
+  },
+  {
+   "network": "apple",
+   "wikipedia_url": "https://en.wikipedia.org/wiki/Lady_in_the_Lake_(TV_series)",
+   "leads": "adult",
+   "family": "crime and thriller",
+   "us": true,
+   "shape": "one well-known name among lesser-known players",
+   "well_known_lead": true
+  },
+  {
+   "network": "apple",
+   "wikipedia_url": "https://en.wikipedia.org/wiki/Land_of_Women",
+   "leads": "adult",
+   "family": "crime and thriller",
+   "us": true,
+   "shape": "one well-known name among lesser-known players",
+   "well_known_lead": true
+  },
+  {
+   "network": "apple",
+   "wikipedia_url": "https://en.wikipedia.org/wiki/Last_Seen",
+   "leads": "adult",
+   "family": "crime and thriller",
+   "us": false,
+   "shape": "a few well-known names among lesser-known players",
+   "well_known_lead": true
+  },
+  {
+   "network": "apple",
+   "wikipedia_url": "https://en.wikipedia.org/wiki/Lessons_in_Chemistry_(miniseries)",
+   "leads": "adult",
+   "family": "period and war",
+   "us": true,
+   "shape": "a few well-known names among lesser-known players",
+   "well_known_lead": true
+  },
+  {
+   "network": "apple",
+   "wikipedia_url": "https://en.wikipedia.org/wiki/Lisey's_Story_(miniseries)",
+   "leads": "adult",
+   "family": "science fiction, fantasy and horror",
+   "us": true,
+   "shape": "ensemble of well-known faces",
+   "well_known_lead": true
+  },
+  {
+   "network": "apple",
+   "wikipedia_url": "https://en.wikipedia.org/wiki/Little_America_(TV_series)",
+   "leads": "unclear",
+   "family": "other drama",
+   "us": true,
+   "shape": "a few well-known names among lesser-known players",
+   "well_known_lead": true
+  },
+  {
+   "network": "apple",
+   "wikipedia_url": "https://en.wikipedia.org/wiki/Little_Voice_(TV_series)",
+   "leads": "adult",
+   "family": "other drama",
+   "us": true,
+   "shape": "little-known ensemble",
+   "well_known_lead": false
+  },
+  {
+   "network": "apple",
+   "wikipedia_url": "https://en.wikipedia.org/wiki/Loot_(TV_series)",
+   "leads": "adult",
+   "family": "comedy",
+   "us": true,
+   "shape": "one well-known name among lesser-known players",
+   "well_known_lead": true
+  },
+  {
+   "network": "apple",
+   "wikipedia_url": "https://en.wikipedia.org/wiki/Lucky_(miniseries)",
+   "leads": "adult",
+   "family": "crime and thriller",
+   "us": true,
+   "shape": "ensemble of well-known faces",
+   "well_known_lead": true
+  },
+  {
+   "network": "apple",
+   "wikipedia_url": "https://en.wikipedia.org/wiki/Manhunt_(miniseries)",
+   "leads": "adult",
+   "family": "period and war",
+   "us": true,
+   "shape": "a few well-known names among lesser-known players",
+   "well_known_lead": true
+  },
+  {
+   "network": "apple",
+   "wikipedia_url": "https://en.wikipedia.org/wiki/Margo's_Got_Money_Troubles",
+   "leads": "adult",
+   "family": "comedy",
+   "us": true,
+   "shape": "ensemble of well-known faces",
+   "well_known_lead": true
+  },
+  {
+   "network": "apple",
+   "wikipedia_url": "https://en.wikipedia.org/wiki/Masters_of_the_Air",
+   "leads": "adult",
+   "family": "period and war",
+   "us": true,
+   "shape": "ensemble of well-known faces",
+   "well_known_lead": true
+  },
+  {
+   "network": "apple",
+   "wikipedia_url": "https://en.wikipedia.org/wiki/Maximum_Pleasure_Guaranteed",
+   "leads": "adult",
+   "family": "crime and thriller",
+   "us": true,
+   "shape": "a few well-known names among lesser-known players",
+   "well_known_lead": true
+  },
+  {
+   "network": "apple",
+   "wikipedia_url": "https://en.wikipedia.org/wiki/Monarch:_Legacy_of_Monsters",
+   "leads": "adult",
+   "family": "science fiction, fantasy and horror",
+   "us": true,
+   "shape": "a few well-known names among lesser-known players",
+   "well_known_lead": true
+  },
+  {
+   "network": "apple",
+   "wikipedia_url": "https://en.wikipedia.org/wiki/Mr._Corman",
+   "leads": "adult",
+   "family": "comedy",
+   "us": true,
+   "shape": "one well-known name among lesser-known players",
+   "well_known_lead": true
+  },
+  {
+   "network": "apple",
+   "wikipedia_url": "https://en.wikipedia.org/wiki/Murderbot_(TV_series)",
+   "leads": "adult",
+   "family": "science fiction, fantasy and horror",
+   "us": true,
+   "shape": "a few well-known names among lesser-known players",
+   "well_known_lead": true
+  },
+  {
+   "network": "apple",
+   "wikipedia_url": "https://en.wikipedia.org/wiki/Mythic_Quest",
+   "leads": "adult",
+   "family": "comedy",
+   "us": true,
+   "shape": "a few well-known names among lesser-known players",
+   "well_known_lead": true
+  },
+  {
+   "network": "apple",
+   "wikipedia_url": "https://en.wikipedia.org/wiki/Nocturne_(TV_series)",
+   "leads": "adult",
+   "family": "crime and thriller",
+   "us": true,
+   "shape": "ensemble of well-known faces",
+   "well_known_lead": true
+  },
+  {
+   "network": "apple",
+   "wikipedia_url": "https://en.wikipedia.org/wiki/Pachinko_(TV_series)",
+   "leads": "mixed",
+   "family": "period and war",
+   "us": true,
+   "shape": "one well-known name among lesser-known players",
+   "well_known_lead": true
+  },
+  {
+   "network": "apple",
+   "wikipedia_url": "https://en.wikipedia.org/wiki/Palm_Royale",
+   "leads": "adult",
+   "family": "comedy",
+   "us": true,
+   "shape": "ensemble of well-known faces",
+   "well_known_lead": true
+  },
+  {
+   "network": "apple",
+   "wikipedia_url": "https://en.wikipedia.org/wiki/Physical_(TV_series)",
+   "leads": "adult",
+   "family": "comedy",
+   "us": true,
+   "shape": "one well-known name among lesser-known players",
+   "well_known_lead": true
+  },
+  {
+   "network": "apple",
+   "wikipedia_url": "https://en.wikipedia.org/wiki/Platonic_(TV_series)",
+   "leads": "unclear",
+   "family": "comedy",
+   "us": true,
+   "shape": "ensemble of well-known faces",
+   "well_known_lead": true
+  },
+  {
+   "network": "apple",
+   "wikipedia_url": "https://en.wikipedia.org/wiki/Presumed_Innocent_(TV_series)",
+   "leads": "adult",
+   "family": "crime and thriller",
+   "us": true,
+   "shape": "a few well-known names among lesser-known players",
+   "well_known_lead": true
+  },
+  {
+   "network": "apple",
+   "wikipedia_url": "https://en.wikipedia.org/wiki/Prime_Target_(TV_series)",
+   "leads": "adult",
+   "family": "crime and thriller",
+   "us": true,
+   "shape": "a few well-known names among lesser-known players",
+   "well_known_lead": true
+  },
+  {
+   "network": "apple",
+   "wikipedia_url": "https://en.wikipedia.org/wiki/Schmigadoon!",
+   "leads": "adult",
+   "family": "comedy",
+   "us": true,
+   "shape": "ensemble of well-known faces",
+   "well_known_lead": true
+  },
+  {
+   "network": "apple",
+   "wikipedia_url": "https://en.wikipedia.org/wiki/See_(TV_series)",
+   "leads": "unclear",
+   "family": "science fiction, fantasy and horror",
+   "us": true,
+   "shape": "one well-known name among lesser-known players",
+   "well_known_lead": true
+  },
+  {
+   "network": "apple",
+   "wikipedia_url": "https://en.wikipedia.org/wiki/Servant_(TV_series)",
+   "leads": "adult",
+   "family": "science fiction, fantasy and horror",
+   "us": true,
+   "shape": "one well-known name among lesser-known players",
+   "well_known_lead": true
+  },
+  {
+   "network": "apple",
+   "wikipedia_url": "https://en.wikipedia.org/wiki/Severance_(TV_series)",
+   "leads": "adult",
+   "family": "science fiction, fantasy and horror",
+   "us": true,
+   "shape": "a few well-known names among lesser-known players",
+   "well_known_lead": true
+  },
+  {
+   "network": "apple",
+   "wikipedia_url": "https://en.wikipedia.org/wiki/Shantaram_(TV_series)",
+   "leads": "adult",
+   "family": "crime and thriller",
+   "us": true,
+   "shape": "one well-known name among lesser-known players",
+   "well_known_lead": true
+  },
+  {
+   "network": "apple",
+   "wikipedia_url": "https://en.wikipedia.org/wiki/Shining_Girls",
+   "leads": "adult",
+   "family": "crime and thriller",
+   "us": true,
+   "shape": "ensemble of well-known faces",
+   "well_known_lead": true
+  },
+  {
+   "network": "apple",
+   "wikipedia_url": "https://en.wikipedia.org/wiki/Shrinking",
+   "leads": "adult",
+   "family": "comedy",
+   "us": true,
+   "shape": "a few well-known names among lesser-known players",
+   "well_known_lead": true
+  },
+  {
+   "network": "apple",
+   "wikipedia_url": "https://en.wikipedia.org/wiki/Silo_(TV_series)",
+   "leads": "unclear",
+   "family": "science fiction, fantasy and horror",
+   "us": true,
+   "shape": "ensemble of well-known faces",
+   "well_known_lead": true
+  },
+  {
+   "network": "apple",
+   "wikipedia_url": "https://en.wikipedia.org/wiki/Slow_Horses",
+   "leads": "adult",
+   "family": "crime and thriller",
+   "us": false,
+   "shape": "one well-known name among lesser-known players",
+   "well_known_lead": true
+  },
+  {
+   "network": "apple",
+   "wikipedia_url": "https://en.wikipedia.org/wiki/Smoke_(TV_series)",
+   "leads": "adult",
+   "family": "crime and thriller",
+   "us": true,
+   "shape": "ensemble of well-known faces",
+   "well_known_lead": true
+  },
+  {
+   "network": "apple",
+   "wikipedia_url": "https://en.wikipedia.org/wiki/Star_City_(TV_series)",
+   "leads": "unclear",
+   "family": "science fiction, fantasy and horror",
+   "us": true,
+   "shape": "a few well-known names among lesser-known players",
+   "well_known_lead": true
+  },
+  {
+   "network": "apple",
+   "wikipedia_url": "https://en.wikipedia.org/wiki/Stick_(TV_series)",
+   "leads": "mixed",
+   "family": "comedy",
+   "us": true,
+   "shape": "one well-known name among lesser-known players",
+   "well_known_lead": true
+  },
+  {
+   "network": "apple",
+   "wikipedia_url": "https://en.wikipedia.org/wiki/Still_Up",
+   "leads": "adult",
+   "family": "comedy",
+   "us": false,
+   "shape": "familiar faces, no big name",
+   "well_known_lead": false
+  },
+  {
+   "network": "apple",
+   "wikipedia_url": "https://en.wikipedia.org/wiki/Sugar_(2024_TV_series)",
+   "leads": "adult",
+   "family": "crime and thriller",
+   "us": true,
+   "shape": "a few well-known names among lesser-known players",
+   "well_known_lead": true
+  },
+  {
+   "network": "apple",
+   "wikipedia_url": "https://en.wikipedia.org/wiki/Sunny_(TV_series)",
+   "leads": "adult",
+   "family": "science fiction, fantasy and horror",
+   "us": true,
+   "shape": "one well-known name among lesser-known players",
+   "well_known_lead": true
+  },
+  {
+   "network": "apple",
+   "wikipedia_url": "https://en.wikipedia.org/wiki/Surface_(2022_TV_series)",
+   "leads": "adult",
+   "family": "crime and thriller",
+   "us": true,
+   "shape": "one well-known name among lesser-known players",
+   "well_known_lead": true
+  },
+  {
+   "network": "apple",
+   "wikipedia_url": "https://en.wikipedia.org/wiki/Suspicion_(2022_TV_series)",
+   "leads": "adult",
+   "family": "crime and thriller",
+   "us": false,
+   "shape": "a few well-known names among lesser-known players",
+   "well_known_lead": true
+  },
+  {
+   "network": "apple",
+   "wikipedia_url": "https://en.wikipedia.org/wiki/Swagger_(TV_series)",
+   "leads": "mixed",
+   "family": "other drama",
+   "us": true,
+   "shape": "a few well-known names among lesser-known players",
+   "well_known_lead": true
+  },
+  {
+   "network": "apple",
+   "wikipedia_url": "https://en.wikipedia.org/wiki/Ted_Lasso",
+   "leads": "adult",
+   "family": "comedy",
+   "us": true,
+   "shape": "a few well-known names among lesser-known players",
+   "well_known_lead": true
+  },
+  {
+   "network": "apple",
+   "wikipedia_url": "https://en.wikipedia.org/wiki/The_Afterparty_(TV_series)",
+   "leads": "adult",
+   "family": "comedy",
+   "us": true,
+   "shape": "ensemble of well-known faces",
+   "well_known_lead": true
+  },
+  {
+   "network": "apple",
+   "wikipedia_url": "https://en.wikipedia.org/wiki/The_Big_Cigar",
+   "leads": "adult",
+   "family": "crime and thriller",
+   "us": true,
+   "shape": "a few well-known names among lesser-known players",
+   "well_known_lead": true
+  },
+  {
+   "network": "apple",
+   "wikipedia_url": "https://en.wikipedia.org/wiki/The_Big_Door_Prize",
+   "leads": "unclear",
+   "family": "comedy",
+   "us": true,
+   "shape": "a few well-known names among lesser-known players",
+   "well_known_lead": true
+  },
+  {
+   "network": "apple",
+   "wikipedia_url": "https://en.wikipedia.org/wiki/The_Buccaneers_(2023_TV_series)",
+   "leads": "college",
+   "family": "period and war",
+   "us": true,
+   "shape": "a few well-known names among lesser-known players",
+   "well_known_lead": true
+  },
+  {
+   "network": "apple",
+   "wikipedia_url": "https://en.wikipedia.org/wiki/The_Changeling_(TV_series)",
+   "leads": "adult",
+   "family": "science fiction, fantasy and horror",
+   "us": true,
+   "shape": "a few well-known names among lesser-known players",
+   "well_known_lead": true
+  },
+  {
+   "network": "apple",
+   "wikipedia_url": "https://en.wikipedia.org/wiki/The_Completely_Made-Up_Adventures_of_Dick_Turpin",
+   "leads": "unclear",
+   "family": "comedy",
+   "us": false,
+   "shape": "one well-known name among lesser-known players",
+   "well_known_lead": true
+  },
+  {
+   "network": "apple",
+   "wikipedia_url": "https://en.wikipedia.org/wiki/The_Crowded_Room",
+   "leads": "adult",
+   "family": "crime and thriller",
+   "us": true,
+   "shape": "a few well-known names among lesser-known players",
+   "well_known_lead": true
+  },
+  {
+   "network": "apple",
+   "wikipedia_url": "https://en.wikipedia.org/wiki/The_Essex_Serpent_(TV_series)",
+   "leads": "adult",
+   "family": "period and war",
+   "us": false,
+   "shape": "a few well-known names among lesser-known players",
+   "well_known_lead": true
+  },
+  {
+   "network": "apple",
+   "wikipedia_url": "https://en.wikipedia.org/wiki/The_Last_Days_of_Ptolemy_Grey",
+   "leads": "adult",
+   "family": "other drama",
+   "us": true,
+   "shape": "one well-known name among lesser-known players",
+   "well_known_lead": true
+  },
+  {
+   "network": "apple",
+   "wikipedia_url": "https://en.wikipedia.org/wiki/The_Last_Frontier_(2025_TV_series)",
+   "leads": "adult",
+   "family": "crime and thriller",
+   "us": true,
+   "shape": "a few well-known names among lesser-known players",
+   "well_known_lead": true
+  },
+  {
+   "network": "apple",
+   "wikipedia_url": "https://en.wikipedia.org/wiki/The_Last_Thing_He_Told_Me_(TV_series)",
+   "leads": "adult",
+   "family": "crime and thriller",
+   "us": true,
+   "shape": "ensemble of well-known faces",
+   "well_known_lead": true
+  },
+  {
+   "network": "apple",
+   "wikipedia_url": "https://en.wikipedia.org/wiki/The_Morning_Show_(American_TV_series)",
+   "leads": "adult",
+   "family": "other drama",
+   "us": true,
+   "shape": "ensemble of well-known faces",
+   "well_known_lead": true
+  },
+  {
+   "network": "apple",
+   "wikipedia_url": "https://en.wikipedia.org/wiki/The_Mosquito_Coast_(TV_series)",
+   "leads": "adult",
+   "family": "crime and thriller",
+   "us": true,
+   "shape": "ensemble of well-known faces",
+   "well_known_lead": true
+  },
+  {
+   "network": "apple",
+   "wikipedia_url": "https://en.wikipedia.org/wiki/The_New_Look_(TV_series)",
+   "leads": "adult",
+   "family": "period and war",
+   "us": true,
+   "shape": "ensemble of well-known faces",
+   "well_known_lead": true
+  },
+  {
+   "network": "apple",
+   "wikipedia_url": "https://en.wikipedia.org/wiki/The_Shrink_Next_Door_(miniseries)",
+   "leads": "adult",
+   "family": "comedy",
+   "us": true,
+   "shape": "ensemble of well-known faces",
+   "well_known_lead": true
+  },
+  {
+   "network": "apple",
+   "wikipedia_url": "https://en.wikipedia.org/wiki/The_Studio_(TV_series)",
+   "leads": "adult",
+   "family": "comedy",
+   "us": true,
+   "shape": "ensemble of well-known faces",
+   "well_known_lead": true
+  },
+  {
+   "network": "apple",
+   "wikipedia_url": "https://en.wikipedia.org/wiki/Time_Bandits_(TV_series)",
+   "leads": "mixed",
+   "family": "science fiction, fantasy and horror",
+   "us": true,
+   "shape": "one well-known name among lesser-known players",
+   "well_known_lead": true
+  },
+  {
+   "network": "apple",
+   "wikipedia_url": "https://en.wikipedia.org/wiki/Truth_Be_Told_(2019_TV_series)",
+   "leads": "adult",
+   "family": "crime and thriller",
+   "us": true,
+   "shape": "a few well-known names among lesser-known players",
+   "well_known_lead": true
+  },
+  {
+   "network": "apple",
+   "wikipedia_url": "https://en.wikipedia.org/wiki/Trying_(TV_series)",
+   "leads": "adult",
+   "family": "comedy",
+   "us": false,
+   "shape": "one well-known name among lesser-known players",
+   "well_known_lead": true
+  },
+  {
+   "network": "apple",
+   "wikipedia_url": "https://en.wikipedia.org/wiki/WeCrashed",
+   "leads": "adult",
+   "family": "comedy",
+   "us": true,
+   "shape": "a few well-known names among lesser-known players",
+   "well_known_lead": true
+  },
+  {
+   "network": "apple",
+   "wikipedia_url": "https://en.wikipedia.org/wiki/Widow's_Bay",
+   "leads": "adult",
+   "family": "science fiction, fantasy and horror",
+   "us": true,
+   "shape": "a few well-known names among lesser-known players",
+   "well_known_lead": true
+  },
+  {
+   "network": "apple",
+   "wikipedia_url": "https://en.wikipedia.org/wiki/Your_Friends_&_Neighbors_(TV_series)",
+   "leads": "adult",
+   "family": "comedy",
+   "us": true,
+   "shape": "a few well-known names among lesser-known players",
+   "well_known_lead": true
+  },
+  {
+   "network": "disney-plus",
+   "wikipedia_url": "https://en.wikipedia.org/wiki/A_Thousand_Blows",
+   "leads": "adult",
+   "family": "period and war",
+   "us": false,
+   "shape": "little-known ensemble",
+   "well_known_lead": false
+  },
+  {
+   "network": "disney-plus",
+   "wikipedia_url": "https://en.wikipedia.org/wiki/Agatha_All_Along",
+   "leads": "mixed",
+   "family": "science fiction, fantasy and horror",
+   "us": true,
+   "shape": "a few well-known names among lesser-known players",
+   "well_known_lead": true
+  },
+  {
+   "network": "disney-plus",
+   "wikipedia_url": "https://en.wikipedia.org/wiki/Alice_and_Steve",
+   "leads": "adult",
+   "family": "comedy",
+   "us": false,
+   "shape": "ensemble of well-known faces",
+   "well_known_lead": true
+  },
+  {
+   "network": "disney-plus",
+   "wikipedia_url": "https://en.wikipedia.org/wiki/American_Born_Chinese_(TV_series)",
+   "leads": "teen",
+   "family": "science fiction, fantasy and horror",
+   "us": true,
+   "shape": "a few well-known names among lesser-known players",
+   "well_known_lead": true
+  },
+  {
+   "network": "disney-plus",
+   "wikipedia_url": "https://en.wikipedia.org/wiki/Andor",
+   "leads": "adult",
+   "family": "science fiction, fantasy and horror",
+   "us": true,
+   "shape": "a few well-known names among lesser-known players",
+   "well_known_lead": true
+  },
+  {
+   "network": "disney-plus",
+   "wikipedia_url": "https://en.wikipedia.org/wiki/Big_Shot_(TV_series)",
+   "leads": "mixed",
+   "family": "comedy",
+   "us": true,
+   "shape": "a few well-known names among lesser-known players",
+   "well_known_lead": true
+  },
+  {
+   "network": "disney-plus",
+   "wikipedia_url": "https://en.wikipedia.org/wiki/Culprits_(TV_series)",
+   "leads": "adult",
+   "family": "crime and thriller",
+   "us": false,
+   "shape": "a few well-known names among lesser-known players",
+   "well_known_lead": true
+  },
+  {
+   "network": "disney-plus",
+   "wikipedia_url": "https://en.wikipedia.org/wiki/Daredevil:_Born_Again",
+   "leads": "adult",
+   "family": "crime and thriller",
+   "us": true,
+   "shape": "ensemble of well-known faces",
+   "well_known_lead": true
+  },
+  {
+   "network": "disney-plus",
+   "wikipedia_url": "https://en.wikipedia.org/wiki/Diary_of_a_Future_President",
+   "leads": "teen",
+   "family": "comedy",
+   "us": true,
+   "shape": "one well-known name among lesser-known players",
+   "well_known_lead": true
+  },
+  {
+   "network": "disney-plus",
+   "wikipedia_url": "https://en.wikipedia.org/wiki/Doogie_Kameāloha,_M.D.",
+   "leads": "teen",
+   "family": "comedy",
+   "us": true,
+   "shape": "a few well-known names among lesser-known players",
+   "well_known_lead": true
+  },
+  {
+   "network": "disney-plus",
+   "wikipedia_url": "https://en.wikipedia.org/wiki/Echo_(miniseries)",
+   "leads": "adult",
+   "family": "science fiction, fantasy and horror",
+   "us": true,
+   "shape": "a few well-known names among lesser-known players",
+   "well_known_lead": true
+  },
+  {
+   "network": "disney-plus",
+   "wikipedia_url": "https://en.wikipedia.org/wiki/Extraordinary_(TV_series)",
+   "leads": "adult",
+   "family": "comedy",
+   "us": false,
+   "shape": "little-known ensemble",
+   "well_known_lead": false
+  },
+  {
+   "network": "disney-plus",
+   "wikipedia_url": "https://en.wikipedia.org/wiki/Goosebumps_(2023_TV_series)",
+   "leads": "teen",
+   "family": "science fiction, fantasy and horror",
+   "us": true,
+   "shape": "a few well-known names among lesser-known players",
+   "well_known_lead": true
+  },
+  {
+   "network": "disney-plus",
+   "wikipedia_url": "https://en.wikipedia.org/wiki/Hannah_Montana_20th_Anniversary_Special",
+   "leads": "unclear",
+   "family": "other drama",
+   "us": true,
+   "shape": "ensemble of well-known faces",
+   "well_known_lead": true
+  },
+  {
+   "network": "disney-plus",
+   "wikipedia_url": "https://en.wikipedia.org/wiki/Hawkeye_(miniseries)",
+   "leads": "adult",
+   "family": "science fiction, fantasy and horror",
+   "us": true,
+   "shape": "a few well-known names among lesser-known players",
+   "well_known_lead": true
+  },
+  {
+   "network": "disney-plus",
+   "wikipedia_url": "https://en.wikipedia.org/wiki/High_School_Musical:_The_Musical:_The_Series",
+   "leads": "mixed",
+   "family": "comedy",
+   "us": true,
+   "shape": "little-known ensemble",
+   "well_known_lead": false
+  },
+  {
+   "network": "disney-plus",
+   "wikipedia_url": "https://en.wikipedia.org/wiki/Ironheart_(miniseries)",
+   "leads": "college",
+   "family": "science fiction, fantasy and horror",
+   "us": true,
+   "shape": "a few well-known names among lesser-known players",
+   "well_known_lead": true
+  },
+  {
+   "network": "disney-plus",
+   "wikipedia_url": "https://en.wikipedia.org/wiki/Just_Beyond",
+   "leads": "unclear",
+   "family": "science fiction, fantasy and horror",
+   "us": true,
+   "shape": "ensemble of well-known faces",
+   "well_known_lead": true
+  },
+  {
+   "network": "disney-plus",
+   "wikipedia_url": "https://en.wikipedia.org/wiki/Last_Days_of_the_Space_Age",
+   "leads": "unclear",
+   "family": "other drama",
+   "us": false,
+   "shape": "a few well-known names among lesser-known players",
+   "well_known_lead": true
+  },
+  {
+   "network": "disney-plus",
+   "wikipedia_url": "https://en.wikipedia.org/wiki/Loki_(TV_series)",
+   "leads": "adult",
+   "family": "science fiction, fantasy and horror",
+   "us": true,
+   "shape": "ensemble of well-known faces",
+   "well_known_lead": true
+  },
+  {
+   "network": "disney-plus",
+   "wikipedia_url": "https://en.wikipedia.org/wiki/Marvel's_Special_Presentations",
+   "leads": "unclear",
+   "family": "science fiction, fantasy and horror",
+   "us": true,
+   "shape": "little-known ensemble",
+   "well_known_lead": false
+  },
+  {
+   "network": "disney-plus",
+   "wikipedia_url": "https://en.wikipedia.org/wiki/Moon_Knight_(miniseries)",
+   "leads": "adult",
+   "family": "science fiction, fantasy and horror",
+   "us": true,
+   "shape": "a few well-known names among lesser-known players",
+   "well_known_lead": true
+  },
+  {
+   "network": "disney-plus",
+   "wikipedia_url": "https://en.wikipedia.org/wiki/Ms._Marvel_(miniseries)",
+   "leads": "teen",
+   "family": "science fiction, fantasy and horror",
+   "us": true,
+   "shape": "one well-known name among lesser-known players",
+   "well_known_lead": true
+  },
+  {
+   "network": "disney-plus",
+   "wikipedia_url": "https://en.wikipedia.org/wiki/National_Treasure:_Edge_of_History",
+   "leads": "unclear",
+   "family": "crime and thriller",
+   "us": true,
+   "shape": "one well-known name among lesser-known players",
+   "well_known_lead": true
+  },
+  {
+   "network": "disney-plus",
+   "wikipedia_url": "https://en.wikipedia.org/wiki/Obi-Wan_Kenobi_(miniseries)",
+   "leads": "adult",
+   "family": "science fiction, fantasy and horror",
+   "us": true,
+   "shape": "one lead",
+   "well_known_lead": true
+  },
+  {
+   "network": "disney-plus",
+   "wikipedia_url": "https://en.wikipedia.org/wiki/Pistol_(miniseries)",
+   "leads": "college",
+   "family": "other drama",
+   "us": true,
+   "shape": "little-known ensemble",
+   "well_known_lead": false
+  },
+  {
+   "network": "disney-plus",
+   "wikipedia_url": "https://en.wikipedia.org/wiki/Renegade_Nell",
+   "leads": "unclear",
+   "family": "period and war",
+   "us": false,
+   "shape": "little-known ensemble",
+   "well_known_lead": false
+  },
+  {
+   "network": "disney-plus",
+   "wikipedia_url": "https://en.wikipedia.org/wiki/Rivals_(TV_series)",
+   "leads": "adult",
+   "family": "period and war",
+   "us": false,
+   "shape": "a few well-known names among lesser-known players",
+   "well_known_lead": true
+  },
+  {
+   "network": "disney-plus",
+   "wikipedia_url": "https://en.wikipedia.org/wiki/Secret_Invasion_(miniseries)",
+   "leads": "adult",
+   "family": "science fiction, fantasy and horror",
+   "us": true,
+   "shape": "a few well-known names among lesser-known players",
+   "well_known_lead": true
+  },
+  {
+   "network": "disney-plus",
+   "wikipedia_url": "https://en.wikipedia.org/wiki/Shardlake_(TV_series)",
+   "leads": "adult",
+   "family": "crime and thriller",
+   "us": false,
+   "shape": "one well-known name among lesser-known players",
+   "well_known_lead": true
+  },
+  {
+   "network": "disney-plus",
+   "wikipedia_url": "https://en.wikipedia.org/wiki/She-Hulk:_Attorney_at_Law",
+   "leads": "adult",
+   "family": "comedy",
+   "us": true,
+   "shape": "a few well-known names among lesser-known players",
+   "well_known_lead": true
+  },
+  {
+   "network": "disney-plus",
+   "wikipedia_url": "https://en.wikipedia.org/wiki/Star_Wars:_Ahsoka",
+   "leads": "adult",
+   "family": "science fiction, fantasy and horror",
+   "us": true,
+   "shape": "ensemble of well-known faces",
+   "well_known_lead": true
+  },
+  {
+   "network": "disney-plus",
+   "wikipedia_url": "https://en.wikipedia.org/wiki/Star_Wars:_The_Acolyte",
+   "leads": "adult",
+   "family": "science fiction, fantasy and horror",
+   "us": true,
+   "shape": "ensemble of well-known faces",
+   "well_known_lead": true
+  },
+  {
+   "network": "disney-plus",
+   "wikipedia_url": "https://en.wikipedia.org/wiki/Suspect:_The_Shooting_of_Jean_Charles_de_Menezes",
+   "leads": "unclear",
+   "family": "other drama",
+   "us": false,
+   "shape": "a few well-known names among lesser-known players",
+   "well_known_lead": true
+  },
+  {
+   "network": "disney-plus",
+   "wikipedia_url": "https://en.wikipedia.org/wiki/The_Artful_Dodger_(2023_TV_series)",
+   "leads": "adult",
+   "family": "period and war",
+   "us": false,
+   "shape": "ensemble of well-known faces",
+   "well_known_lead": true
+  },
+  {
+   "network": "disney-plus",
+   "wikipedia_url": "https://en.wikipedia.org/wiki/The_Book_of_Boba_Fett",
+   "leads": "adult",
+   "family": "science fiction, fantasy and horror",
+   "us": true,
+   "shape": "ensemble of well-known faces",
+   "well_known_lead": true
+  },
+  {
+   "network": "disney-plus",
+   "wikipedia_url": "https://en.wikipedia.org/wiki/The_Clearing_(TV_series)",
+   "leads": "adult",
+   "family": "crime and thriller",
+   "us": false,
+   "shape": "ensemble of well-known faces",
+   "well_known_lead": true
+  },
+  {
+   "network": "disney-plus",
+   "wikipedia_url": "https://en.wikipedia.org/wiki/The_Crossover_(TV_series)",
+   "leads": "mixed",
+   "family": "other drama",
+   "us": true,
+   "shape": "little-known ensemble",
+   "well_known_lead": false
+  },
+  {
+   "network": "disney-plus",
+   "wikipedia_url": "https://en.wikipedia.org/wiki/The_Falcon_and_the_Winter_Soldier",
+   "leads": "adult",
+   "family": "science fiction, fantasy and horror",
+   "us": true,
+   "shape": "ensemble of well-known faces",
+   "well_known_lead": true
+  },
+  {
+   "network": "disney-plus",
+   "wikipedia_url": "https://en.wikipedia.org/wiki/The_Full_Monty_(TV_series)",
+   "leads": "unclear",
+   "family": "comedy",
+   "us": true,
+   "shape": "a few well-known names among lesser-known players",
+   "well_known_lead": true
+  },
+  {
+   "network": "disney-plus",
+   "wikipedia_url": "https://en.wikipedia.org/wiki/The_Mandalorian",
+   "leads": "adult",
+   "family": "science fiction, fantasy and horror",
+   "us": true,
+   "shape": "one lead",
+   "well_known_lead": true
+  },
+  {
+   "network": "disney-plus",
+   "wikipedia_url": "https://en.wikipedia.org/wiki/The_Mighty_Ducks:_Game_Changers",
+   "leads": "teen",
+   "family": "comedy",
+   "us": true,
+   "shape": "one well-known name among lesser-known players",
+   "well_known_lead": true
+  },
+  {
+   "network": "disney-plus",
+   "wikipedia_url": "https://en.wikipedia.org/wiki/The_Right_Stuff_(TV_series)",
+   "leads": "adult",
+   "family": "period and war",
+   "us": true,
+   "shape": "one well-known name among lesser-known players",
+   "well_known_lead": true
+  },
+  {
+   "network": "disney-plus",
+   "wikipedia_url": "https://en.wikipedia.org/wiki/The_Stolen_Girl",
+   "leads": "adult",
+   "family": "crime and thriller",
+   "us": false,
+   "shape": "a few well-known names among lesser-known players",
+   "well_known_lead": true
+  },
+  {
+   "network": "disney-plus",
+   "wikipedia_url": "https://en.wikipedia.org/wiki/Turner_&_Hooch_(TV_series)",
+   "leads": "adult",
+   "family": "comedy",
+   "us": true,
+   "shape": "a few well-known names among lesser-known players",
+   "well_known_lead": true
+  },
+  {
+   "network": "disney-plus",
+   "wikipedia_url": "https://en.wikipedia.org/wiki/VisionQuest",
+   "leads": "mixed",
+   "family": "science fiction, fantasy and horror",
+   "us": true,
+   "shape": "a few well-known names among lesser-known players",
+   "well_known_lead": true
+  },
+  {
+   "network": "disney-plus",
+   "wikipedia_url": "https://en.wikipedia.org/wiki/WandaVision",
+   "leads": "adult",
+   "family": "science fiction, fantasy and horror",
+   "us": true,
+   "shape": "ensemble of well-known faces",
+   "well_known_lead": true
+  },
+  {
+   "network": "disney-plus",
+   "wikipedia_url": "https://en.wikipedia.org/wiki/Wedding_Season_(TV_series)",
+   "leads": "adult",
+   "family": "crime and thriller",
+   "us": false,
+   "shape": "one well-known name among lesser-known players",
+   "well_known_lead": true
+  },
+  {
+   "network": "disney-plus",
+   "wikipedia_url": "https://en.wikipedia.org/wiki/Willow_(TV_series)",
+   "leads": "unclear",
+   "family": "science fiction, fantasy and horror",
+   "us": true,
+   "shape": "a few well-known names among lesser-known players",
+   "well_known_lead": true
+  },
+  {
+   "network": "disney-plus",
+   "wikipedia_url": "https://en.wikipedia.org/wiki/Wonder_Man_(TV_series)",
+   "leads": "adult",
+   "family": "comedy",
+   "us": true,
+   "shape": "a few well-known names among lesser-known players",
+   "well_known_lead": true
+  },
+  {
+   "network": "hulu",
+   "wikipedia_url": "https://en.wikipedia.org/wiki/A_Murder_at_the_End_of_the_World",
+   "leads": "adult",
+   "family": "crime and thriller",
+   "us": true,
+   "shape": "a few well-known names among lesser-known players",
+   "well_known_lead": true
+  },
+  {
+   "network": "hulu",
+   "wikipedia_url": "https://en.wikipedia.org/wiki/A_Teacher_(miniseries)",
+   "leads": "adult",
+   "family": "other drama",
+   "us": true,
+   "shape": "one well-known name among lesser-known players",
+   "well_known_lead": true
+  },
+  {
+   "network": "hulu",
+   "wikipedia_url": "https://en.wikipedia.org/wiki/All's_Fair_(2025_TV_series)",
+   "leads": "adult",
+   "family": "other drama",
+   "us": true,
+   "shape": "ensemble of well-known faces",
+   "well_known_lead": true
+  },
+  {
+   "network": "hulu",
+   "wikipedia_url": "https://en.wikipedia.org/wiki/Black_Cake_(TV_series)",
+   "leads": "unclear",
+   "family": "other drama",
+   "us": null,
+   "shape": "a few well-known names among lesser-known players",
+   "well_known_lead": true
+  },
+  {
+   "network": "hulu",
+   "wikipedia_url": "https://en.wikipedia.org/wiki/Candy_(miniseries)",
+   "leads": "adult",
+   "family": "crime and thriller",
+   "us": true,
+   "shape": "ensemble of well-known faces",
+   "well_known_lead": true
+  },
+  {
+   "network": "hulu",
+   "wikipedia_url": "https://en.wikipedia.org/wiki/Catch-22_(miniseries)",
+   "leads": "adult",
+   "family": "period and war",
+   "us": true,
+   "shape": "a few well-known names among lesser-known players",
+   "well_known_lead": true
+  },
+  {
+   "network": "hulu",
+   "wikipedia_url": "https://en.wikipedia.org/wiki/Chad_Powers",
+   "leads": "unclear",
+   "family": "comedy",
+   "us": true,
+   "shape": "one well-known name among lesser-known players",
+   "well_known_lead": true
+  },
+  {
+   "network": "hulu",
+   "wikipedia_url": "https://en.wikipedia.org/wiki/Class_of_'09",
+   "leads": "adult",
+   "family": "crime and thriller",
+   "us": true,
+   "shape": "a few well-known names among lesser-known players",
+   "well_known_lead": true
+  },
+  {
+   "network": "hulu",
+   "wikipedia_url": "https://en.wikipedia.org/wiki/Clipped_(miniseries)",
+   "leads": "adult",
+   "family": "other drama",
+   "us": true,
+   "shape": "ensemble of well-known faces",
+   "well_known_lead": true
+  },
+  {
+   "network": "hulu",
+   "wikipedia_url": "https://en.wikipedia.org/wiki/Death_and_Other_Details",
+   "leads": "adult",
+   "family": "crime and thriller",
+   "us": true,
+   "shape": "one well-known name among lesser-known players",
+   "well_known_lead": true
+  },
+  {
+   "network": "hulu",
+   "wikipedia_url": "https://en.wikipedia.org/wiki/Deli_Boys",
+   "leads": "adult",
+   "family": "comedy",
+   "us": true,
+   "shape": "a few well-known names among lesser-known players",
+   "well_known_lead": true
+  },
+  {
+   "network": "hulu",
+   "wikipedia_url": "https://en.wikipedia.org/wiki/Devs_(TV_series)",
+   "leads": "adult",
+   "family": "science fiction, fantasy and horror",
+   "us": true,
+   "shape": "ensemble of well-known faces",
+   "well_known_lead": true
+  },
+  {
+   "network": "hulu",
+   "wikipedia_url": "https://en.wikipedia.org/wiki/Dollface",
+   "leads": "adult",
+   "family": "comedy",
+   "us": true,
+   "shape": "ensemble of well-known faces",
+   "well_known_lead": true
+  },
+  {
+   "network": "hulu",
+   "wikipedia_url": "https://en.wikipedia.org/wiki/Dopesick_(miniseries)",
+   "leads": "adult",
+   "family": "other drama",
+   "us": true,
+   "shape": "ensemble of well-known faces",
+   "well_known_lead": true
+  },
+  {
+   "network": "hulu",
+   "wikipedia_url": "https://en.wikipedia.org/wiki/Dying_for_Sex",
+   "leads": "adult",
+   "family": "comedy",
+   "us": true,
+   "shape": "ensemble of well-known faces",
+   "well_known_lead": true
+  },
+  {
+   "network": "hulu",
+   "wikipedia_url": "https://en.wikipedia.org/wiki/Everyone_Is_Doing_Great",
+   "leads": "adult",
+   "family": "comedy",
+   "us": true,
+   "shape": "a few well-known names among lesser-known players",
+   "well_known_lead": true
+  },
+  {
+   "network": "hulu",
+   "wikipedia_url": "https://en.wikipedia.org/wiki/Fleishman_Is_in_Trouble_(miniseries)",
+   "leads": "adult",
+   "family": "other drama",
+   "us": true,
+   "shape": "ensemble of well-known faces",
+   "well_known_lead": true
+  },
+  {
+   "network": "hulu",
+   "wikipedia_url": "https://en.wikipedia.org/wiki/Four_Weddings_and_a_Funeral_(miniseries)",
+   "leads": "adult",
+   "family": "comedy",
+   "us": true,
+   "shape": "one well-known name among lesser-known players",
+   "well_known_lead": true
+  },
+  {
+   "network": "hulu",
+   "wikipedia_url": "https://en.wikipedia.org/wiki/Furious_(TV_series)",
+   "leads": "adult",
+   "family": "crime and thriller",
+   "us": true,
+   "shape": "ensemble of well-known faces",
+   "well_known_lead": true
+  },
+  {
+   "network": "hulu",
+   "wikipedia_url": "https://en.wikipedia.org/wiki/Good_American_Family",
+   "leads": "mixed",
+   "family": "crime and thriller",
+   "us": true,
+   "shape": "ensemble of well-known faces",
+   "well_known_lead": true
+  },
+  {
+   "network": "hulu",
+   "wikipedia_url": "https://en.wikipedia.org/wiki/Helstrom_(TV_series)",
+   "leads": "adult",
+   "family": "science fiction, fantasy and horror",
+   "us": true,
+   "shape": "a few well-known names among lesser-known players",
+   "well_known_lead": true
+  },
+  {
+   "network": "hulu",
+   "wikipedia_url": "https://en.wikipedia.org/wiki/High_Fidelity_(TV_series)",
+   "leads": "adult",
+   "family": "comedy",
+   "us": true,
+   "shape": "one well-known name among lesser-known players",
+   "well_known_lead": true
+  },
+  {
+   "network": "hulu",
+   "wikipedia_url": "https://en.wikipedia.org/wiki/History_of_the_World,_Part_II",
+   "leads": "unclear",
+   "family": "comedy",
+   "us": true,
+   "shape": "ensemble of well-known faces",
+   "well_known_lead": true
+  },
+  {
+   "network": "hulu",
+   "wikipedia_url": "https://en.wikipedia.org/wiki/How_I_Met_Your_Father",
+   "leads": "adult",
+   "family": "comedy",
+   "us": true,
+   "shape": "a few well-known names among lesser-known players",
+   "well_known_lead": true
+  },
+  {
+   "network": "hulu",
+   "wikipedia_url": "https://en.wikipedia.org/wiki/How_to_Die_Alone",
+   "leads": "adult",
+   "family": "comedy",
+   "us": true,
+   "shape": "a few well-known names among lesser-known players",
+   "well_known_lead": true
+  },
+  {
+   "network": "hulu",
+   "wikipedia_url": "https://en.wikipedia.org/wiki/Interior_Chinatown_(TV_series)",
+   "leads": "adult",
+   "family": "comedy",
+   "us": true,
+   "shape": "a few well-known names among lesser-known players",
+   "well_known_lead": true
+  },
+  {
+   "network": "hulu",
+   "wikipedia_url": "https://en.wikipedia.org/wiki/Kindred_(TV_series)",
+   "leads": "adult",
+   "family": "science fiction, fantasy and horror",
+   "us": true,
+   "shape": "little-known ensemble",
+   "well_known_lead": false
+  },
+  {
+   "network": "hulu",
+   "wikipedia_url": "https://en.wikipedia.org/wiki/Life_&_Beth",
+   "leads": "adult",
+   "family": "comedy",
+   "us": true,
+   "shape": "a few well-known names among lesser-known players",
+   "well_known_lead": true
+  },
+  {
+   "network": "hulu",
+   "wikipedia_url": "https://en.wikipedia.org/wiki/Little_Fires_Everywhere_(miniseries)",
+   "leads": "mixed",
+   "family": "other drama",
+   "us": true,
+   "shape": "one well-known name among lesser-known players",
+   "well_known_lead": true
+  },
+  {
+   "network": "hulu",
+   "wikipedia_url": "https://en.wikipedia.org/wiki/Looking_for_Alaska_(miniseries)",
+   "leads": "teen",
+   "family": "other drama",
+   "us": true,
+   "shape": "a few well-known names among lesser-known players",
+   "well_known_lead": true
+  },
+  {
+   "network": "hulu",
+   "wikipedia_url": "https://en.wikipedia.org/wiki/Love,_Victor",
+   "leads": "teen",
+   "family": "other drama",
+   "us": true,
+   "shape": "little-known ensemble",
+   "well_known_lead": false
+  },
+  {
+   "network": "hulu",
+   "wikipedia_url": "https://en.wikipedia.org/wiki/Maggie_(2022_TV_series)",
+   "leads": "unclear",
+   "family": "comedy",
+   "us": true,
+   "shape": "a few well-known names among lesser-known players",
+   "well_known_lead": true
+  },
+  {
+   "network": "hulu",
+   "wikipedia_url": "https://en.wikipedia.org/wiki/Malcolm_in_the_Middle:_Life's_Still_Unfair",
+   "leads": "adult",
+   "family": "comedy",
+   "us": true,
+   "shape": "a few well-known names among lesser-known players",
+   "well_known_lead": true
+  },
+  {
+   "network": "hulu",
+   "wikipedia_url": "https://en.wikipedia.org/wiki/Mid-Century_Modern_(TV_series)",
+   "leads": "adult",
+   "family": "comedy",
+   "us": true,
+   "shape": "a few well-known names among lesser-known players",
+   "well_known_lead": true
+  },
+  {
+   "network": "hulu",
+   "wikipedia_url": "https://en.wikipedia.org/wiki/Mike_(miniseries)",
+   "leads": "unclear",
+   "family": "other drama",
+   "us": true,
+   "shape": "familiar faces, no big name",
+   "well_known_lead": false
+  },
+  {
+   "network": "hulu",
+   "wikipedia_url": "https://en.wikipedia.org/wiki/Mrs._America_(miniseries)",
+   "leads": "adult",
+   "family": "period and war",
+   "us": true,
+   "shape": "ensemble of well-known faces",
+   "well_known_lead": true
+  },
+  {
+   "network": "hulu",
+   "wikipedia_url": "https://en.wikipedia.org/wiki/Murdaugh:_Death_in_the_Family",
+   "leads": "adult",
+   "family": "crime and thriller",
+   "us": true,
+   "shape": "one well-known name among lesser-known players",
+   "well_known_lead": true
+  },
+  {
+   "network": "hulu",
+   "wikipedia_url": "https://en.wikipedia.org/wiki/Nine_Perfect_Strangers_(TV_series)",
+   "leads": "adult",
+   "family": "other drama",
+   "us": true,
+   "shape": "ensemble of well-known faces",
+   "well_known_lead": true
+  },
+  {
+   "network": "hulu",
+   "wikipedia_url": "https://en.wikipedia.org/wiki/Not_Suitable_for_Work",
+   "leads": "adult",
+   "family": "comedy",
+   "us": true,
+   "shape": "a few well-known names among lesser-known players",
+   "well_known_lead": true
+  },
+  {
+   "network": "hulu",
+   "wikipedia_url": "https://en.wikipedia.org/wiki/Only_Murders_in_the_Building",
+   "leads": "unclear",
+   "family": "comedy",
+   "us": true,
+   "shape": "ensemble of well-known faces",
+   "well_known_lead": true
+  },
+  {
+   "network": "hulu",
+   "wikipedia_url": "https://en.wikipedia.org/wiki/Pam_&_Tommy",
+   "leads": "adult",
+   "family": "other drama",
+   "us": true,
+   "shape": "ensemble of well-known faces",
+   "well_known_lead": true
+  },
+  {
+   "network": "hulu",
+   "wikipedia_url": "https://en.wikipedia.org/wiki/Paradise_(2025_TV_series)",
+   "leads": "adult",
+   "family": "crime and thriller",
+   "us": true,
+   "shape": "a few well-known names among lesser-known players",
+   "well_known_lead": true
+  },
+  {
+   "network": "hulu",
+   "wikipedia_url": "https://en.wikipedia.org/wiki/Pen15",
+   "leads": "unclear",
+   "family": "comedy",
+   "us": true,
+   "shape": "little-known ensemble",
+   "well_known_lead": false
+  },
+  {
+   "network": "hulu",
+   "wikipedia_url": "https://en.wikipedia.org/wiki/Phony_(TV_series)",
+   "leads": "teen",
+   "family": "comedy",
+   "us": true,
+   "shape": "a few well-known names among lesser-known players",
+   "well_known_lead": true
+  },
+  {
+   "network": "hulu",
+   "wikipedia_url": "https://en.wikipedia.org/wiki/Ramy_(TV_series)",
+   "leads": "adult",
+   "family": "comedy",
+   "us": true,
+   "shape": "little-known ensemble",
+   "well_known_lead": false
+  },
+  {
+   "network": "hulu",
+   "wikipedia_url": "https://en.wikipedia.org/wiki/Reasonable_Doubt_(TV_series)",
+   "leads": "adult",
+   "family": "other drama",
+   "us": true,
+   "shape": "one well-known name among lesser-known players",
+   "well_known_lead": true
+  },
+  {
+   "network": "hulu",
+   "wikipedia_url": "https://en.wikipedia.org/wiki/Reboot_(2022_TV_series)",
+   "leads": "unclear",
+   "family": "comedy",
+   "us": true,
+   "shape": "ensemble of well-known faces",
+   "well_known_lead": true
+  },
+  {
+   "network": "hulu",
+   "wikipedia_url": "https://en.wikipedia.org/wiki/Reprisal_(TV_series)",
+   "leads": "unclear",
+   "family": "other drama",
+   "us": true,
+   "shape": "ensemble of well-known faces",
+   "well_known_lead": true
+  },
+  {
+   "network": "hulu",
+   "wikipedia_url": "https://en.wikipedia.org/wiki/Reservation_Dogs",
+   "leads": "teen",
+   "family": "comedy",
+   "us": true,
+   "shape": "little-known ensemble",
+   "well_known_lead": false
+  },
+  {
+   "network": "hulu",
+   "wikipedia_url": "https://en.wikipedia.org/wiki/Saint_X",
+   "leads": "adult",
+   "family": "crime and thriller",
+   "us": true,
+   "shape": "little-known ensemble",
+   "well_known_lead": false
+  },
+  {
+   "network": "hulu",
+   "wikipedia_url": "https://en.wikipedia.org/wiki/Say_Nothing_(TV_series)",
+   "leads": "mixed",
+   "family": "period and war",
+   "us": true,
+   "shape": "one well-known name among lesser-known players",
+   "well_known_lead": true
+  },
+  {
+   "network": "hulu",
+   "wikipedia_url": "https://en.wikipedia.org/wiki/Shrill_(TV_series)",
+   "leads": "adult",
+   "family": "comedy",
+   "us": true,
+   "shape": "a few well-known names among lesser-known players",
+   "well_known_lead": true
+  },
+  {
+   "network": "hulu",
+   "wikipedia_url": "https://en.wikipedia.org/wiki/Shōgun_(2024_TV_series)",
+   "leads": "adult",
+   "family": "period and war",
+   "us": true,
+   "shape": "a few well-known names among lesser-known players",
+   "well_known_lead": true
+  },
+  {
+   "network": "hulu",
+   "wikipedia_url": "https://en.wikipedia.org/wiki/Tell_Me_Lies_(TV_series)",
+   "leads": "college",
+   "family": "other drama",
+   "us": true,
+   "shape": "one well-known name among lesser-known players",
+   "well_known_lead": true
+  },
+  {
+   "network": "hulu",
+   "wikipedia_url": "https://en.wikipedia.org/wiki/The_Act_(TV_series)",
+   "leads": "mixed",
+   "family": "crime and thriller",
+   "us": true,
+   "shape": "ensemble of well-known faces",
+   "well_known_lead": true
+  },
+  {
+   "network": "hulu",
+   "wikipedia_url": "https://en.wikipedia.org/wiki/The_Bear_(TV_series)",
+   "leads": "adult",
+   "family": "other drama",
+   "us": true,
+   "shape": "a few well-known names among lesser-known players",
+   "well_known_lead": true
+  },
+  {
+   "network": "hulu",
+   "wikipedia_url": "https://en.wikipedia.org/wiki/The_Dropout",
+   "leads": "adult",
+   "family": "other drama",
+   "us": true,
+   "shape": "ensemble of well-known faces",
+   "well_known_lead": true
+  },
+  {
+   "network": "hulu",
+   "wikipedia_url": "https://en.wikipedia.org/wiki/The_Girl_from_Plainville",
+   "leads": "teen",
+   "family": "crime and thriller",
+   "us": true,
+   "shape": "a few well-known names among lesser-known players",
+   "well_known_lead": true
+  },
+  {
+   "network": "hulu",
+   "wikipedia_url": "https://en.wikipedia.org/wiki/The_Great_(TV_series)",
+   "leads": "adult",
+   "family": "period and war",
+   "us": true,
+   "shape": "a few well-known names among lesser-known players",
+   "well_known_lead": true
+  },
+  {
+   "network": "hulu",
+   "wikipedia_url": "https://en.wikipedia.org/wiki/The_Hardy_Boys_(2020_TV_series)",
+   "leads": "teen",
+   "family": "science fiction, fantasy and horror",
+   "us": true,
+   "shape": "little-known ensemble",
+   "well_known_lead": false
+  },
+  {
+   "network": "hulu",
+   "wikipedia_url": "https://en.wikipedia.org/wiki/The_Other_Black_Girl_(TV_series)",
+   "leads": "adult",
+   "family": "crime and thriller",
+   "us": true,
+   "shape": "a few well-known names among lesser-known players",
+   "well_known_lead": true
+  },
+  {
+   "network": "hulu",
+   "wikipedia_url": "https://en.wikipedia.org/wiki/The_Patient",
+   "leads": "adult",
+   "family": "crime and thriller",
+   "us": true,
+   "shape": "a few well-known names among lesser-known players",
+   "well_known_lead": true
+  },
+  {
+   "network": "hulu",
+   "wikipedia_url": "https://en.wikipedia.org/wiki/The_Season",
+   "leads": "unclear",
+   "family": "crime and thriller",
+   "us": true,
+   "shape": "one well-known name among lesser-known players",
+   "well_known_lead": true
+  },
+  {
+   "network": "hulu",
+   "wikipedia_url": "https://en.wikipedia.org/wiki/The_Testaments_(TV_series)",
+   "leads": "teen",
+   "family": "science fiction, fantasy and horror",
+   "us": true,
+   "shape": "one well-known name among lesser-known players",
+   "well_known_lead": true
+  },
+  {
+   "network": "hulu",
+   "wikipedia_url": "https://en.wikipedia.org/wiki/The_Twisted_Tale_of_Amanda_Knox",
+   "leads": "college",
+   "family": "crime and thriller",
+   "us": true,
+   "shape": "a few well-known names among lesser-known players",
+   "well_known_lead": true
+  },
+  {
+   "network": "hulu",
+   "wikipedia_url": "https://en.wikipedia.org/wiki/The_Veil_(miniseries)",
+   "leads": "adult",
+   "family": "crime and thriller",
+   "us": true,
+   "shape": "one well-known name among lesser-known players",
+   "well_known_lead": true
+  },
+  {
+   "network": "hulu",
+   "wikipedia_url": "https://en.wikipedia.org/wiki/This_Fool",
+   "leads": "adult",
+   "family": "comedy",
+   "us": true,
+   "shape": "one well-known name among lesser-known players",
+   "well_known_lead": true
+  },
+  {
+   "network": "hulu",
+   "wikipedia_url": "https://en.wikipedia.org/wiki/Tiny_Beautiful_Things_(miniseries)",
+   "leads": "adult",
+   "family": "comedy",
+   "us": true,
+   "shape": "one well-known name among lesser-known players",
+   "well_known_lead": true
+  },
+  {
+   "network": "hulu",
+   "wikipedia_url": "https://en.wikipedia.org/wiki/Under_the_Banner_of_Heaven_(miniseries)",
+   "leads": "adult",
+   "family": "crime and thriller",
+   "us": true,
+   "shape": "ensemble of well-known faces",
+   "well_known_lead": true
+  },
+  {
+   "network": "hulu",
+   "wikipedia_url": "https://en.wikipedia.org/wiki/Under_the_Bridge_(TV_series)",
+   "leads": "mixed",
+   "family": "crime and thriller",
+   "us": true,
+   "shape": "a few well-known names among lesser-known players",
+   "well_known_lead": true
+  },
+  {
+   "network": "hulu",
+   "wikipedia_url": "https://en.wikipedia.org/wiki/Unprisoned",
+   "leads": "unclear",
+   "family": "comedy",
+   "us": true,
+   "shape": "a few well-known names among lesser-known players",
+   "well_known_lead": true
+  },
+  {
+   "network": "hulu",
+   "wikipedia_url": "https://en.wikipedia.org/wiki/Up_Here_(TV_series)",
+   "leads": "unclear",
+   "family": "comedy",
+   "us": true,
+   "shape": "one well-known name among lesser-known players",
+   "well_known_lead": true
+  },
+  {
+   "network": "hulu",
+   "wikipedia_url": "https://en.wikipedia.org/wiki/Washington_Black_(TV_series)",
+   "leads": "mixed",
+   "family": "period and war",
+   "us": true,
+   "shape": "a few well-known names among lesser-known players",
+   "well_known_lead": true
+  },
+  {
+   "network": "hulu",
+   "wikipedia_url": "https://en.wikipedia.org/wiki/We_Were_the_Lucky_Ones",
+   "leads": "adult",
+   "family": "period and war",
+   "us": true,
+   "shape": "a few well-known names among lesser-known players",
+   "well_known_lead": true
+  },
+  {
+   "network": "hulu",
+   "wikipedia_url": "https://en.wikipedia.org/wiki/Welcome_to_Chippendales",
+   "leads": "adult",
+   "family": "crime and thriller",
+   "us": true,
+   "shape": "ensemble of well-known faces",
+   "well_known_lead": true
+  },
+  {
+   "network": "hulu",
+   "wikipedia_url": "https://en.wikipedia.org/wiki/Woke_(TV_series)",
+   "leads": "adult",
+   "family": "comedy",
+   "us": true,
+   "shape": "a few well-known names among lesser-known players",
+   "well_known_lead": true
+  },
+  {
+   "network": "hulu",
+   "wikipedia_url": "https://en.wikipedia.org/wiki/Wu-Tang:_An_American_Saga",
+   "leads": "adult",
+   "family": "other drama",
+   "us": true,
+   "shape": "a few well-known names among lesser-known players",
+   "well_known_lead": true
+  },
+  {
+   "network": "hulu",
+   "wikipedia_url": "https://en.wikipedia.org/wiki/Y:_The_Last_Man_(TV_series)",
+   "leads": "adult",
+   "family": "science fiction, fantasy and horror",
+   "us": true,
+   "shape": "a few well-known names among lesser-known players",
+   "well_known_lead": true
+  },
+  {
+   "network": "netflix",
+   "wikipedia_url": "https://en.wikipedia.org/wiki/AJ_and_the_Queen",
+   "leads": "mixed",
+   "family": "comedy",
+   "us": true,
+   "shape": "one well-known name among lesser-known players",
+   "well_known_lead": true
+  },
+  {
+   "network": "netflix",
+   "wikipedia_url": "https://en.wikipedia.org/wiki/A_Different_World_(2026_TV_series)",
+   "leads": "college",
+   "family": "comedy",
+   "us": true,
+   "shape": "little-known ensemble",
+   "well_known_lead": false
+  },
+  {
+   "network": "netflix",
+   "wikipedia_url": "https://en.wikipedia.org/wiki/A_Man_in_Full_(miniseries)",
+   "leads": "adult",
+   "family": "other drama",
+   "us": true,
+   "shape": "a few well-known names among lesser-known players",
+   "well_known_lead": true
+  },
+  {
+   "network": "netflix",
+   "wikipedia_url": "https://en.wikipedia.org/wiki/After_Life_(TV_series)",
+   "leads": "adult",
+   "family": "comedy",
+   "us": false,
+   "shape": "one well-known name among lesser-known players",
+   "well_known_lead": true
+  },
+  {
+   "network": "netflix",
+   "wikipedia_url": "https://en.wikipedia.org/wiki/Agatha_Christie's_Seven_Dials",
+   "leads": "unclear",
+   "family": "period and war",
+   "us": false,
+   "shape": "a few well-known names among lesser-known players",
+   "well_known_lead": true
+  },
+  {
+   "network": "netflix",
+   "wikipedia_url": "https://en.wikipedia.org/wiki/Apple_Cider_Vinegar_(TV_series)",
+   "leads": "adult",
+   "family": "crime and thriller",
+   "us": false,
+   "shape": "a few well-known names among lesser-known players",
+   "well_known_lead": true
+  },
+  {
+   "network": "netflix",
+   "wikipedia_url": "https://en.wikipedia.org/wiki/Beef_(TV_series)",
+   "leads": "unclear",
+   "family": "comedy",
+   "us": true,
+   "shape": "one well-known name among lesser-known players",
+   "well_known_lead": true
+  },
+  {
+   "network": "netflix",
+   "wikipedia_url": "https://en.wikipedia.org/wiki/Bet_(TV_series)",
+   "leads": "teen",
+   "family": "crime and thriller",
+   "us": false,
+   "shape": "little-known ensemble",
+   "well_known_lead": false
+  },
+  {
+   "network": "netflix",
+   "wikipedia_url": "https://en.wikipedia.org/wiki/Big_Mistakes",
+   "leads": "adult",
+   "family": "comedy",
+   "us": true,
+   "shape": "a few well-known names among lesser-known players",
+   "well_known_lead": true
+  },
+  {
+   "network": "netflix",
+   "wikipedia_url": "https://en.wikipedia.org/wiki/BlackAF",
+   "leads": "adult",
+   "family": "comedy",
+   "us": true,
+   "shape": "one well-known name among lesser-known players",
+   "well_known_lead": true
+  },
+  {
+   "network": "netflix",
+   "wikipedia_url": "https://en.wikipedia.org/wiki/Black_Doves",
+   "leads": "adult",
+   "family": "crime and thriller",
+   "us": false,
+   "shape": "ensemble of well-known faces",
+   "well_known_lead": true
+  },
+  {
+   "network": "netflix",
+   "wikipedia_url": "https://en.wikipedia.org/wiki/Bodies_(2023_TV_series)",
+   "leads": "unclear",
+   "family": "science fiction, fantasy and horror",
+   "us": false,
+   "shape": "one well-known name among lesser-known players",
+   "well_known_lead": true
+  },
+  {
+   "network": "netflix",
+   "wikipedia_url": "https://en.wikipedia.org/wiki/Bridgerton",
+   "leads": "adult",
+   "family": "period and war",
+   "us": true,
+   "shape": "little-known ensemble",
+   "well_known_lead": false
+  },
+  {
+   "network": "netflix",
+   "wikipedia_url": "https://en.wikipedia.org/wiki/Clickbait_(miniseries)",
+   "leads": "unclear",
+   "family": "crime and thriller",
+   "us": true,
+   "shape": "a few well-known names among lesser-known players",
+   "well_known_lead": true
+  },
+  {
+   "network": "netflix",
+   "wikipedia_url": "https://en.wikipedia.org/wiki/Crew_Girl",
+   "leads": "teen",
+   "family": "other drama",
+   "us": false,
+   "shape": "a few well-known names among lesser-known players",
+   "well_known_lead": true
+  },
+  {
+   "network": "netflix",
+   "wikipedia_url": "https://en.wikipedia.org/wiki/Criminal:_UK",
+   "leads": "adult",
+   "family": "crime and thriller",
+   "us": false,
+   "shape": "familiar faces, no big name",
+   "well_known_lead": false
+  },
+  {
+   "network": "netflix",
+   "wikipedia_url": "https://en.wikipedia.org/wiki/Death_by_Lightning",
+   "leads": "adult",
+   "family": "period and war",
+   "us": true,
+   "shape": "ensemble of well-known faces",
+   "well_known_lead": true
+  },
+  {
+   "network": "netflix",
+   "wikipedia_url": "https://en.wikipedia.org/wiki/Dept._Q",
+   "leads": "adult",
+   "family": "crime and thriller",
+   "us": false,
+   "shape": "a few well-known names among lesser-known players",
+   "well_known_lead": true
+  },
+  {
+   "network": "netflix",
+   "wikipedia_url": "https://en.wikipedia.org/wiki/East_of_Eden_(2026_miniseries)",
+   "leads": "mixed",
+   "family": "period and war",
+   "us": true,
+   "shape": "a few well-known names among lesser-known players",
+   "well_known_lead": true
+  },
+  {
+   "network": "netflix",
+   "wikipedia_url": "https://en.wikipedia.org/wiki/Echoes_(miniseries)",
+   "leads": "adult",
+   "family": "crime and thriller",
+   "us": false,
+   "shape": "a few well-known names among lesser-known players",
+   "well_known_lead": true
+  },
+  {
+   "network": "netflix",
+   "wikipedia_url": "https://en.wikipedia.org/wiki/Eric_(TV_series)",
+   "leads": "adult",
+   "family": "crime and thriller",
+   "us": false,
+   "shape": "ensemble of well-known faces",
+   "well_known_lead": true
+  },
+  {
+   "network": "netflix",
+   "wikipedia_url": "https://en.wikipedia.org/wiki/FUBAR_(TV_series)",
+   "leads": "adult",
+   "family": "comedy",
+   "us": true,
+   "shape": "ensemble of well-known faces",
+   "well_known_lead": true
+  },
+  {
+   "network": "netflix",
+   "wikipedia_url": "https://en.wikipedia.org/wiki/Florida_Man_(TV_series)",
+   "leads": "adult",
+   "family": "crime and thriller",
+   "us": true,
+   "shape": "a few well-known names among lesser-known players",
+   "well_known_lead": true
+  },
+  {
+   "network": "netflix",
+   "wikipedia_url": "https://en.wikipedia.org/wiki/Free_Bert",
+   "leads": "adult",
+   "family": "comedy",
+   "us": true,
+   "shape": "one well-known name among lesser-known players",
+   "well_known_lead": true
+  },
+  {
+   "network": "netflix",
+   "wikipedia_url": "https://en.wikipedia.org/wiki/From_Scratch_(TV_series)",
+   "leads": "unclear",
+   "family": "other drama",
+   "us": true,
+   "shape": "one well-known name among lesser-known players",
+   "well_known_lead": true
+  },
+  {
+   "network": "netflix",
+   "wikipedia_url": "https://en.wikipedia.org/wiki/Game_On:_A_Comedy_Crossover_Event",
+   "leads": "unclear",
+   "family": "comedy",
+   "us": true,
+   "shape": "a few well-known names among lesser-known players",
+   "well_known_lead": true
+  },
+  {
+   "network": "netflix",
+   "wikipedia_url": "https://en.wikipedia.org/wiki/God's_Favorite_Idiot",
+   "leads": "adult",
+   "family": "comedy",
+   "us": true,
+   "shape": "ensemble of well-known faces",
+   "well_known_lead": true
+  },
+  {
+   "network": "netflix",
+   "wikipedia_url": "https://en.wikipedia.org/wiki/Halston_(miniseries)",
+   "leads": "adult",
+   "family": "other drama",
+   "us": true,
+   "shape": "a few well-known names among lesser-known players",
+   "well_known_lead": true
+  },
+  {
+   "network": "netflix",
+   "wikipedia_url": "https://en.wikipedia.org/wiki/Heist_(2021_TV_series)",
+   "leads": "unclear",
+   "family": "crime and thriller",
+   "us": true,
+   "shape": "little-known ensemble",
+   "well_known_lead": false
+  },
+  {
+   "network": "netflix",
+   "wikipedia_url": "https://en.wikipedia.org/wiki/Hostage_(TV_series)",
+   "leads": "adult",
+   "family": "crime and thriller",
+   "us": false,
+   "shape": "a few well-known names among lesser-known players",
+   "well_known_lead": true
+  },
+  {
+   "network": "netflix",
+   "wikipedia_url": "https://en.wikipedia.org/wiki/House_of_Guinness",
+   "leads": "adult",
+   "family": "period and war",
+   "us": false,
+   "shape": "a few well-known names among lesser-known players",
+   "well_known_lead": true
+  },
+  {
+   "network": "netflix",
+   "wikipedia_url": "https://en.wikipedia.org/wiki/How_to_Get_to_Heaven_from_Belfast",
+   "leads": "adult",
+   "family": "crime and thriller",
+   "us": false,
+   "shape": "little-known ensemble",
+   "well_known_lead": false
+  },
+  {
+   "network": "netflix",
+   "wikipedia_url": "https://en.wikipedia.org/wiki/I_Am_Not_Okay_with_This",
+   "leads": "teen",
+   "family": "science fiction, fantasy and horror",
+   "us": true,
+   "shape": "one well-known name among lesser-known players",
+   "well_known_lead": true
+  },
+  {
+   "network": "netflix",
+   "wikipedia_url": "https://en.wikipedia.org/wiki/Jo_Nesbo's_Detective_Hole",
+   "leads": "adult",
+   "family": "crime and thriller",
+   "us": false,
+   "shape": "one well-known name among lesser-known players",
+   "well_known_lead": true
+  },
+  {
+   "network": "netflix",
+   "wikipedia_url": "https://en.wikipedia.org/wiki/Kaos_(TV_series)",
+   "leads": "adult",
+   "family": "comedy",
+   "us": false,
+   "shape": "a few well-known names among lesser-known players",
+   "well_known_lead": true
+  },
+  {
+   "network": "netflix",
+   "wikipedia_url": "https://en.wikipedia.org/wiki/Keep_Breathing_(TV_series)",
+   "leads": "adult",
+   "family": "other drama",
+   "us": true,
+   "shape": "little-known ensemble",
+   "well_known_lead": false
+  },
+  {
+   "network": "netflix",
+   "wikipedia_url": "https://en.wikipedia.org/wiki/Leanne_(TV_series)",
+   "leads": "unclear",
+   "family": "comedy",
+   "us": true,
+   "shape": "a few well-known names among lesser-known players",
+   "well_known_lead": true
+  },
+  {
+   "network": "netflix",
+   "wikipedia_url": "https://en.wikipedia.org/wiki/Lockwood_&_Co._(TV_series)",
+   "leads": "teen",
+   "family": "science fiction, fantasy and horror",
+   "us": false,
+   "shape": "little-known ensemble",
+   "well_known_lead": false
+  },
+  {
+   "network": "netflix",
+   "wikipedia_url": "https://en.wikipedia.org/wiki/Man_vs_Baby",
+   "leads": "adult",
+   "family": "comedy",
+   "us": false,
+   "shape": "one lead",
+   "well_known_lead": true
+  },
+  {
+   "network": "netflix",
+   "wikipedia_url": "https://en.wikipedia.org/wiki/Midnight_Mass_(miniseries)",
+   "leads": "adult",
+   "family": "science fiction, fantasy and horror",
+   "us": true,
+   "shape": "a few well-known names among lesser-known players",
+   "well_known_lead": true
+  },
+  {
+   "network": "netflix",
+   "wikipedia_url": "https://en.wikipedia.org/wiki/Mo_(TV_series)",
+   "leads": "adult",
+   "family": "comedy",
+   "us": true,
+   "shape": "familiar faces, no big name",
+   "well_known_lead": false
+  },
+  {
+   "network": "netflix",
+   "wikipedia_url": "https://en.wikipedia.org/wiki/Monster_(American_TV_series)",
+   "leads": "adult",
+   "family": "crime and thriller",
+   "us": true,
+   "shape": "ensemble of well-known faces",
+   "well_known_lead": true
+  },
+  {
+   "network": "netflix",
+   "wikipedia_url": "https://en.wikipedia.org/wiki/Mr._Iglesias",
+   "leads": "adult",
+   "family": "comedy",
+   "us": true,
+   "shape": "one well-known name among lesser-known players",
+   "well_known_lead": true
+  },
+  {
+   "network": "netflix",
+   "wikipedia_url": "https://en.wikipedia.org/wiki/Mr._Midnight:_Beware_the_Monsters",
+   "leads": "unclear",
+   "family": "comedy",
+   "us": null,
+   "shape": "little-known ensemble",
+   "well_known_lead": false
+  },
+  {
+   "network": "netflix",
+   "wikipedia_url": "https://en.wikipedia.org/wiki/Murderville",
+   "leads": "adult",
+   "family": "comedy",
+   "us": true,
+   "shape": "one well-known name among lesser-known players",
+   "well_known_lead": true
+  },
+  {
+   "network": "netflix",
+   "wikipedia_url": "https://en.wikipedia.org/wiki/Nemesis_(2026_TV_series)",
+   "leads": "adult",
+   "family": "crime and thriller",
+   "us": true,
+   "shape": "one well-known name among lesser-known players",
+   "well_known_lead": true
+  },
+  {
+   "network": "netflix",
+   "wikipedia_url": "https://en.wikipedia.org/wiki/Never_Have_I_Ever_(TV_series)",
+   "leads": "teen",
+   "family": "comedy",
+   "us": true,
+   "shape": "one well-known name among lesser-known players",
+   "well_known_lead": true
+  },
+  {
+   "network": "netflix",
+   "wikipedia_url": "https://en.wikipedia.org/wiki/No_Good_Deed_(TV_series)",
+   "leads": "adult",
+   "family": "comedy",
+   "us": true,
+   "shape": "ensemble of well-known faces",
+   "well_known_lead": true
+  },
+  {
+   "network": "netflix",
+   "wikipedia_url": "https://en.wikipedia.org/wiki/Nobody_Wants_This",
+   "leads": "adult",
+   "family": "comedy",
+   "us": true,
+   "shape": "a few well-known names among lesser-known players",
+   "well_known_lead": true
+  },
+  {
+   "network": "netflix",
+   "wikipedia_url": "https://en.wikipedia.org/wiki/Obsession_(2023_TV_series)",
+   "leads": "adult",
+   "family": "crime and thriller",
+   "us": false,
+   "shape": "a few well-known names among lesser-known players",
+   "well_known_lead": true
+  },
+  {
+   "network": "netflix",
+   "wikipedia_url": "https://en.wikipedia.org/wiki/October_Faction_(TV_series)",
+   "leads": "mixed",
+   "family": "science fiction, fantasy and horror",
+   "us": true,
+   "shape": "familiar faces, no big name",
+   "well_known_lead": false
+  },
+  {
+   "network": "netflix",
+   "wikipedia_url": "https://en.wikipedia.org/wiki/One_Day_(TV_series)",
+   "leads": "adult",
+   "family": "other drama",
+   "us": false,
+   "shape": "one well-known name among lesser-known players",
+   "well_known_lead": true
+  },
+  {
+   "network": "netflix",
+   "wikipedia_url": "https://en.wikipedia.org/wiki/Queen_Charlotte:_A_Bridgerton_Story",
+   "leads": "adult",
+   "family": "period and war",
+   "us": true,
+   "shape": "a few well-known names among lesser-known players",
+   "well_known_lead": true
+  },
+  {
+   "network": "netflix",
+   "wikipedia_url": "https://en.wikipedia.org/wiki/Raising_Dion",
+   "leads": "unclear",
+   "family": "science fiction, fantasy and horror",
+   "us": true,
+   "shape": "one well-known name among lesser-known players",
+   "well_known_lead": true
+  },
+  {
+   "network": "netflix",
+   "wikipedia_url": "https://en.wikipedia.org/wiki/Self_Made_(miniseries)",
+   "leads": "adult",
+   "family": "period and war",
+   "us": true,
+   "shape": "one well-known name among lesser-known players",
+   "well_known_lead": true
+  },
+  {
+   "network": "netflix",
+   "wikipedia_url": "https://en.wikipedia.org/wiki/Shadow_and_Bone_(TV_series)",
+   "leads": "unclear",
+   "family": "science fiction, fantasy and horror",
+   "us": true,
+   "shape": "a few well-known names among lesser-known players",
+   "well_known_lead": true
+  },
+  {
+   "network": "netflix",
+   "wikipedia_url": "https://en.wikipedia.org/wiki/Something_Very_Bad_Is_Going_to_Happen",
+   "leads": "adult",
+   "family": "science fiction, fantasy and horror",
+   "us": true,
+   "shape": "ensemble of well-known faces",
+   "well_known_lead": true
+  },
+  {
+   "network": "netflix",
+   "wikipedia_url": "https://en.wikipedia.org/wiki/Soundtrack_(TV_series)",
+   "leads": "unclear",
+   "family": "other drama",
+   "us": true,
+   "shape": "a few well-known names among lesser-known players",
+   "well_known_lead": true
+  },
+  {
+   "network": "netflix",
+   "wikipedia_url": "https://en.wikipedia.org/wiki/Space_Force_(TV_series)",
+   "leads": "adult",
+   "family": "comedy",
+   "us": true,
+   "shape": "ensemble of well-known faces",
+   "well_known_lead": true
+  },
+  {
+   "network": "netflix",
+   "wikipedia_url": "https://en.wikipedia.org/wiki/Special_(TV_series)",
+   "leads": "adult",
+   "family": "comedy",
+   "us": true,
+   "shape": "little-known ensemble",
+   "well_known_lead": false
+  },
+  {
+   "network": "netflix",
+   "wikipedia_url": "https://en.wikipedia.org/wiki/Sprint_(TV_series)",
+   "leads": "adult",
+   "family": "other drama",
+   "us": null,
+   "shape": "a few well-known names among lesser-known players",
+   "well_known_lead": true
+  },
+  {
+   "network": "netflix",
+   "wikipedia_url": "https://en.wikipedia.org/wiki/Sweet_Magnolias",
+   "leads": "adult",
+   "family": "other drama",
+   "us": true,
+   "shape": "a few well-known names among lesser-known players",
+   "well_known_lead": true
+  },
+  {
+   "network": "netflix",
+   "wikipedia_url": "https://en.wikipedia.org/wiki/Teenage_Bounty_Hunters",
+   "leads": "teen",
+   "family": "comedy",
+   "us": true,
+   "shape": "familiar faces, no big name",
+   "well_known_lead": false
+  },
+  {
+   "network": "netflix",
+   "wikipedia_url": "https://en.wikipedia.org/wiki/Thai_Cave_Rescue",
+   "leads": "mixed",
+   "family": "other drama",
+   "us": true,
+   "shape": "little-known ensemble",
+   "well_known_lead": false
+  },
+  {
+   "network": "netflix",
+   "wikipedia_url": "https://en.wikipedia.org/wiki/That_'90s_Show",
+   "leads": "teen",
+   "family": "comedy",
+   "us": true,
+   "shape": "a few well-known names among lesser-known players",
+   "well_known_lead": true
+  },
+  {
+   "network": "netflix",
+   "wikipedia_url": "https://en.wikipedia.org/wiki/The_Big_Show_Show",
+   "leads": "mixed",
+   "family": "comedy",
+   "us": true,
+   "shape": "one well-known name among lesser-known players",
+   "well_known_lead": true
+  },
+  {
+   "network": "netflix",
+   "wikipedia_url": "https://en.wikipedia.org/wiki/The_Chair_(2021_TV_series)",
+   "leads": "adult",
+   "family": "comedy",
+   "us": true,
+   "shape": "a few well-known names among lesser-known players",
+   "well_known_lead": true
+  },
+  {
+   "network": "netflix",
+   "wikipedia_url": "https://en.wikipedia.org/wiki/The_Chosen_One_(2023_TV_series)",
+   "leads": "unclear",
+   "family": "science fiction, fantasy and horror",
+   "us": true,
+   "shape": "one well-known name among lesser-known players",
+   "well_known_lead": true
+  },
+  {
+   "network": "netflix",
+   "wikipedia_url": "https://en.wikipedia.org/wiki/The_Crew_(2021_TV_series)",
+   "leads": "adult",
+   "family": "comedy",
+   "us": true,
+   "shape": "one well-known name among lesser-known players",
+   "well_known_lead": true
+  },
+  {
+   "network": "netflix",
+   "wikipedia_url": "https://en.wikipedia.org/wiki/The_Duchess_(TV_series)",
+   "leads": "unclear",
+   "family": "comedy",
+   "us": false,
+   "shape": "one well-known name among lesser-known players",
+   "well_known_lead": true
+  },
+  {
+   "network": "netflix",
+   "wikipedia_url": "https://en.wikipedia.org/wiki/The_Four_Seasons_(TV_series)",
+   "leads": "adult",
+   "family": "comedy",
+   "us": true,
+   "shape": "a few well-known names among lesser-known players",
+   "well_known_lead": true
+  },
+  {
+   "network": "netflix",
+   "wikipedia_url": "https://en.wikipedia.org/wiki/The_Iliza_Shlesinger_Sketch_Show",
+   "leads": "unclear",
+   "family": "comedy",
+   "us": true,
+   "shape": "one lead",
+   "well_known_lead": true
+  },
+  {
+   "network": "netflix",
+   "wikipedia_url": "https://en.wikipedia.org/wiki/The_Letter_for_the_King_(TV_series)",
+   "leads": "teen",
+   "family": "science fiction, fantasy and horror",
+   "us": false,
+   "shape": "little-known ensemble",
+   "well_known_lead": false
+  },
+  {
+   "network": "netflix",
+   "wikipedia_url": "https://en.wikipedia.org/wiki/The_Order_(TV_series)",
+   "leads": "college",
+   "family": "science fiction, fantasy and horror",
+   "us": true,
+   "shape": "a few well-known names among lesser-known players",
+   "well_known_lead": true
+  },
+  {
+   "network": "netflix",
+   "wikipedia_url": "https://en.wikipedia.org/wiki/The_Pentaverate",
+   "leads": "adult",
+   "family": "comedy",
+   "us": null,
+   "shape": "ensemble of well-known faces",
+   "well_known_lead": true
+  },
+  {
+   "network": "netflix",
+   "wikipedia_url": "https://en.wikipedia.org/wiki/The_Recruit_(American_TV_series)",
+   "leads": "adult",
+   "family": "crime and thriller",
+   "us": true,
+   "shape": "a few well-known names among lesser-known players",
+   "well_known_lead": true
+  },
+  {
+   "network": "netflix",
+   "wikipedia_url": "https://en.wikipedia.org/wiki/The_Society_(TV_series)",
+   "leads": "teen",
+   "family": "science fiction, fantasy and horror",
+   "us": true,
+   "shape": "a few well-known names among lesser-known players",
+   "well_known_lead": true
+  },
+  {
+   "network": "netflix",
+   "wikipedia_url": "https://en.wikipedia.org/wiki/The_Stranger_(British_TV_series)",
+   "leads": "adult",
+   "family": "crime and thriller",
+   "us": false,
+   "shape": "a few well-known names among lesser-known players",
+   "well_known_lead": true
+  },
+  {
+   "network": "netflix",
+   "wikipedia_url": "https://en.wikipedia.org/wiki/The_Survivors_(Australian_TV_series)",
+   "leads": "adult",
+   "family": "crime and thriller",
+   "us": false,
+   "shape": "a few well-known names among lesser-known players",
+   "well_known_lead": true
+  },
+  {
+   "network": "netflix",
+   "wikipedia_url": "https://en.wikipedia.org/wiki/The_Upshaws",
+   "leads": "adult",
+   "family": "comedy",
+   "us": true,
+   "shape": "a few well-known names among lesser-known players",
+   "well_known_lead": true
+  },
+  {
+   "network": "netflix",
+   "wikipedia_url": "https://en.wikipedia.org/wiki/The_Watcher_(2022_TV_series)",
+   "leads": "adult",
+   "family": "crime and thriller",
+   "us": null,
+   "shape": "ensemble of well-known faces",
+   "well_known_lead": true
+  },
+  {
+   "network": "netflix",
+   "wikipedia_url": "https://en.wikipedia.org/wiki/The_Witcher_(TV_series)",
+   "leads": "mixed",
+   "family": "science fiction, fantasy and horror",
+   "us": true,
+   "shape": "one well-known name among lesser-known players",
+   "well_known_lead": true
+  },
+  {
+   "network": "netflix",
+   "wikipedia_url": "https://en.wikipedia.org/wiki/The_Woman_in_the_House_Across_the_Street_from_the_Girl_in_the_Window",
+   "leads": "adult",
+   "family": "crime and thriller",
+   "us": true,
+   "shape": "one well-known name among lesser-known players",
+   "well_known_lead": true
+  },
+  {
+   "network": "netflix",
+   "wikipedia_url": "https://en.wikipedia.org/wiki/Tiny_Pretty_Things",
+   "leads": "mixed",
+   "family": "other drama",
+   "us": true,
+   "shape": "little-known ensemble",
+   "well_known_lead": false
+  },
+  {
+   "network": "netflix",
+   "wikipedia_url": "https://en.wikipedia.org/wiki/Tires_(TV_series)",
+   "leads": "adult",
+   "family": "comedy",
+   "us": true,
+   "shape": "one well-known name among lesser-known players",
+   "well_known_lead": true
+  },
+  {
+   "network": "netflix",
+   "wikipedia_url": "https://en.wikipedia.org/wiki/True_Story_(miniseries)",
+   "leads": "adult",
+   "family": "crime and thriller",
+   "us": null,
+   "shape": "ensemble of well-known faces",
+   "well_known_lead": true
+  },
+  {
+   "network": "netflix",
+   "wikipedia_url": "https://en.wikipedia.org/wiki/Turn_Up_Charlie",
+   "leads": "adult",
+   "family": "comedy",
+   "us": false,
+   "shape": "ensemble of well-known faces",
+   "well_known_lead": true
+  },
+  {
+   "network": "netflix",
+   "wikipedia_url": "https://en.wikipedia.org/wiki/Uncoupled",
+   "leads": "adult",
+   "family": "comedy",
+   "us": true,
+   "shape": "a few well-known names among lesser-known players",
+   "well_known_lead": true
+  },
+  {
+   "network": "netflix",
+   "wikipedia_url": "https://en.wikipedia.org/wiki/Untamed_(TV_series)",
+   "leads": "adult",
+   "family": "crime and thriller",
+   "us": true,
+   "shape": "a few well-known names among lesser-known players",
+   "well_known_lead": true
+  },
+  {
+   "network": "netflix",
+   "wikipedia_url": "https://en.wikipedia.org/wiki/Warrior_Nun_(TV_series)",
+   "leads": "teen",
+   "family": "science fiction, fantasy and horror",
+   "us": true,
+   "shape": "little-known ensemble",
+   "well_known_lead": false
+  },
+  {
+   "network": "netflix",
+   "wikipedia_url": "https://en.wikipedia.org/wiki/Wednesday_(TV_series)",
+   "leads": "teen",
+   "family": "science fiction, fantasy and horror",
+   "us": true,
+   "shape": "one well-known name among lesser-known players",
+   "well_known_lead": true
+  },
+  {
+   "network": "netflix",
+   "wikipedia_url": "https://en.wikipedia.org/wiki/Wellmania",
+   "leads": "adult",
+   "family": "comedy",
+   "us": false,
+   "shape": "little-known ensemble",
+   "well_known_lead": false
+  },
+  {
+   "network": "netflix",
+   "wikipedia_url": "https://en.wikipedia.org/wiki/When_They_See_Us",
+   "leads": "teen",
+   "family": "crime and thriller",
+   "us": true,
+   "shape": "little-known ensemble",
+   "well_known_lead": false
+  },
+  {
+   "network": "netflix",
+   "wikipedia_url": "https://en.wikipedia.org/wiki/White_Lines_(TV_series)",
+   "leads": "adult",
+   "family": "crime and thriller",
+   "us": false,
+   "shape": "a few well-known names among lesser-known players",
+   "well_known_lead": true
+  },
+  {
+   "network": "netflix",
+   "wikipedia_url": "https://en.wikipedia.org/wiki/Who_Is_Erin_Carter?",
+   "leads": "adult",
+   "family": "crime and thriller",
+   "us": true,
+   "shape": "a few well-known names among lesser-known players",
+   "well_known_lead": true
+  },
+  {
+   "network": "netflix",
+   "wikipedia_url": "https://en.wikipedia.org/wiki/Young_Wallander",
+   "leads": "unclear",
+   "family": "crime and thriller",
+   "us": false,
+   "shape": "one lead",
+   "well_known_lead": false
+  },
+  {
+   "network": "paramount-plus",
+   "wikipedia_url": "https://en.wikipedia.org/wiki/1883_(TV_series)",
+   "leads": "unclear",
+   "family": "period and war",
+   "us": true,
+   "shape": "one well-known name among lesser-known players",
+   "well_known_lead": true
+  },
+  {
+   "network": "paramount-plus",
+   "wikipedia_url": "https://en.wikipedia.org/wiki/1923_(TV_series)",
+   "leads": "unclear",
+   "family": "period and war",
+   "us": true,
+   "shape": "a few well-known names among lesser-known players",
+   "well_known_lead": true
+  },
+  {
+   "network": "paramount-plus",
+   "wikipedia_url": "https://en.wikipedia.org/wiki/A_Gentleman_in_Moscow_(TV_series)",
+   "leads": "adult",
+   "family": "period and war",
+   "us": false,
+   "shape": "one lead",
+   "well_known_lead": true
+  },
+  {
+   "network": "paramount-plus",
+   "wikipedia_url": "https://en.wikipedia.org/wiki/Coyote_(TV_series)",
+   "leads": "unclear",
+   "family": "crime and thriller",
+   "us": true,
+   "shape": "one lead",
+   "well_known_lead": true
+  },
+  {
+   "network": "paramount-plus",
+   "wikipedia_url": "https://en.wikipedia.org/wiki/Crutch_(TV_series)",
+   "leads": "adult",
+   "family": "comedy",
+   "us": true,
+   "shape": "one well-known name among lesser-known players",
+   "well_known_lead": true
+  },
+  {
+   "network": "paramount-plus",
+   "wikipedia_url": "https://en.wikipedia.org/wiki/Curfew_(2024_TV_series)",
+   "leads": "adult",
+   "family": "crime and thriller",
+   "us": false,
+   "shape": "a few well-known names among lesser-known players",
+   "well_known_lead": true
+  },
+  {
+   "network": "paramount-plus",
+   "wikipedia_url": "https://en.wikipedia.org/wiki/Dalliance_(TV_series)",
+   "leads": "adult",
+   "family": "other drama",
+   "us": false,
+   "shape": "a few well-known names among lesser-known players",
+   "well_known_lead": true
+  },
+  {
+   "network": "paramount-plus",
+   "wikipedia_url": "https://en.wikipedia.org/wiki/Dexter:_Resurrection",
+   "leads": "adult",
+   "family": "crime and thriller",
+   "us": true,
+   "shape": "a few well-known names among lesser-known players",
+   "well_known_lead": true
+  },
+  {
+   "network": "paramount-plus",
+   "wikipedia_url": "https://en.wikipedia.org/wiki/Dutton_Ranch",
+   "leads": "adult",
+   "family": "other drama",
+   "us": true,
+   "shape": "a few well-known names among lesser-known players",
+   "well_known_lead": true
+  },
+  {
+   "network": "paramount-plus",
+   "wikipedia_url": "https://en.wikipedia.org/wiki/Fake_(TV_series)",
+   "leads": "adult",
+   "family": "crime and thriller",
+   "us": false,
+   "shape": "one well-known name among lesser-known players",
+   "well_known_lead": true
+  },
+  {
+   "network": "paramount-plus",
+   "wikipedia_url": "https://en.wikipedia.org/wiki/Fatal_Attraction_(2023_TV_series)",
+   "leads": "adult",
+   "family": "crime and thriller",
+   "us": true,
+   "shape": "a few well-known names among lesser-known players",
+   "well_known_lead": true
+  },
+  {
+   "network": "paramount-plus",
+   "wikipedia_url": "https://en.wikipedia.org/wiki/Frasier_(2023_TV_series)",
+   "leads": "adult",
+   "family": "comedy",
+   "us": true,
+   "shape": "ensemble of well-known faces",
+   "well_known_lead": true
+  },
+  {
+   "network": "paramount-plus",
+   "wikipedia_url": "https://en.wikipedia.org/wiki/Girl_Taken",
+   "leads": "mixed",
+   "family": "crime and thriller",
+   "us": false,
+   "shape": "a few well-known names among lesser-known players",
+   "well_known_lead": true
+  },
+  {
+   "network": "paramount-plus",
+   "wikipedia_url": "https://en.wikipedia.org/wiki/Grease:_Rise_of_the_Pink_Ladies",
+   "leads": "teen",
+   "family": "comedy",
+   "us": true,
+   "shape": "little-known ensemble",
+   "well_known_lead": false
+  },
+  {
+   "network": "paramount-plus",
+   "wikipedia_url": "https://en.wikipedia.org/wiki/Guilty_Party_(TV_series)",
+   "leads": "adult",
+   "family": "comedy",
+   "us": true,
+   "shape": "one well-known name among lesser-known players",
+   "well_known_lead": true
+  },
+  {
+   "network": "paramount-plus",
+   "wikipedia_url": "https://en.wikipedia.org/wiki/Halo_(TV_series)",
+   "leads": "adult",
+   "family": "science fiction, fantasy and horror",
+   "us": true,
+   "shape": "a few well-known names among lesser-known players",
+   "well_known_lead": true
+  },
+  {
+   "network": "paramount-plus",
+   "wikipedia_url": "https://en.wikipedia.org/wiki/Happy_Face_(TV_series)",
+   "leads": "unclear",
+   "family": "crime and thriller",
+   "us": true,
+   "shape": "one well-known name among lesser-known players",
+   "well_known_lead": true
+  },
+  {
+   "network": "paramount-plus",
+   "wikipedia_url": "https://en.wikipedia.org/wiki/ICarly_(2021_TV_series)",
+   "leads": "adult",
+   "family": "comedy",
+   "us": true,
+   "shape": "ensemble of well-known faces",
+   "well_known_lead": true
+  },
+  {
+   "network": "paramount-plus",
+   "wikipedia_url": "https://en.wikipedia.org/wiki/Insomnia_(TV_series)",
+   "leads": "adult",
+   "family": "crime and thriller",
+   "us": false,
+   "shape": "a few well-known names among lesser-known players",
+   "well_known_lead": true
+  },
+  {
+   "network": "paramount-plus",
+   "wikipedia_url": "https://en.wikipedia.org/wiki/Interrogation_(TV_series)",
+   "leads": "unclear",
+   "family": "crime and thriller",
+   "us": true,
+   "shape": "ensemble of well-known faces",
+   "well_known_lead": true
+  },
+  {
+   "network": "paramount-plus",
+   "wikipedia_url": "https://en.wikipedia.org/wiki/Knuckles_(TV_series)",
+   "leads": "unclear",
+   "family": "comedy",
+   "us": true,
+   "shape": "one well-known name among lesser-known players",
+   "well_known_lead": true
+  },
+  {
+   "network": "paramount-plus",
+   "wikipedia_url": "https://en.wikipedia.org/wiki/Landman_(TV_series)",
+   "leads": "adult",
+   "family": "other drama",
+   "us": true,
+   "shape": "a few well-known names among lesser-known players",
+   "well_known_lead": true
+  },
+  {
+   "network": "paramount-plus",
+   "wikipedia_url": "https://en.wikipedia.org/wiki/Last_King_of_the_Cross",
+   "leads": "adult",
+   "family": "crime and thriller",
+   "us": false,
+   "shape": "one well-known name among lesser-known players",
+   "well_known_lead": true
+  },
+  {
+   "network": "paramount-plus",
+   "wikipedia_url": "https://en.wikipedia.org/wiki/Lawmen:_Bass_Reeves",
+   "leads": "adult",
+   "family": "period and war",
+   "us": true,
+   "shape": "a few well-known names among lesser-known players",
+   "well_known_lead": true
+  },
+  {
+   "network": "paramount-plus",
+   "wikipedia_url": "https://en.wikipedia.org/wiki/Lioness_(American_TV_series)",
+   "leads": "adult",
+   "family": "crime and thriller",
+   "us": true,
+   "shape": "one well-known name among lesser-known players",
+   "well_known_lead": true
+  },
+  {
+   "network": "paramount-plus",
+   "wikipedia_url": "https://en.wikipedia.org/wiki/Little_Disasters",
+   "leads": "adult",
+   "family": "crime and thriller",
+   "us": false,
+   "shape": "a few well-known names among lesser-known players",
+   "well_known_lead": true
+  },
+  {
+   "network": "paramount-plus",
+   "wikipedia_url": "https://en.wikipedia.org/wiki/Mayor_of_Kingstown",
+   "leads": "adult",
+   "family": "crime and thriller",
+   "us": true,
+   "shape": "a few well-known names among lesser-known players",
+   "well_known_lead": true
+  },
+  {
+   "network": "paramount-plus",
+   "wikipedia_url": "https://en.wikipedia.org/wiki/MobLand",
+   "leads": "adult",
+   "family": "crime and thriller",
+   "us": true,
+   "shape": "a few well-known names among lesser-known players",
+   "well_known_lead": true
+  },
+  {
+   "network": "paramount-plus",
+   "wikipedia_url": "https://en.wikipedia.org/wiki/More_than_This_(TV_series)",
+   "leads": "teen",
+   "family": "other drama",
+   "us": false,
+   "shape": "one lead",
+   "well_known_lead": false
+  },
+  {
+   "network": "paramount-plus",
+   "wikipedia_url": "https://en.wikipedia.org/wiki/NCIS:_Sydney",
+   "leads": "adult",
+   "family": "crime and thriller",
+   "us": false,
+   "shape": "little-known ensemble",
+   "well_known_lead": false
+  },
+  {
+   "network": "paramount-plus",
+   "wikipedia_url": "https://en.wikipedia.org/wiki/NCIS:_Tony_&_Ziva",
+   "leads": "adult",
+   "family": "crime and thriller",
+   "us": true,
+   "shape": "a few well-known names among lesser-known players",
+   "well_known_lead": true
+  },
+  {
+   "network": "paramount-plus",
+   "wikipedia_url": "https://en.wikipedia.org/wiki/No_Escape_(TV_series)",
+   "leads": "unclear",
+   "family": "other drama",
+   "us": false,
+   "shape": "familiar faces, no big name",
+   "well_known_lead": false
+  },
+  {
+   "network": "paramount-plus",
+   "wikipedia_url": "https://en.wikipedia.org/wiki/One_Night_(Australian_TV_series)",
+   "leads": "adult",
+   "family": "other drama",
+   "us": false,
+   "shape": "one well-known name among lesser-known players",
+   "well_known_lead": true
+  },
+  {
+   "network": "paramount-plus",
+   "wikipedia_url": "https://en.wikipedia.org/wiki/Paper_Dolls_(Australian_TV_series)",
+   "leads": "unclear",
+   "family": "other drama",
+   "us": false,
+   "shape": "little-known ensemble",
+   "well_known_lead": false
+  },
+  {
+   "network": "paramount-plus",
+   "wikipedia_url": "https://en.wikipedia.org/wiki/Players_(2022_TV_series)",
+   "leads": "unclear",
+   "family": "comedy",
+   "us": true,
+   "shape": "little-known ensemble",
+   "well_known_lead": false
+  },
+  {
+   "network": "paramount-plus",
+   "wikipedia_url": "https://en.wikipedia.org/wiki/Playing_Gracie_Darling",
+   "leads": "adult",
+   "family": "science fiction, fantasy and horror",
+   "us": false,
+   "shape": "one well-known name among lesser-known players",
+   "well_known_lead": true
+  },
+  {
+   "network": "paramount-plus",
+   "wikipedia_url": "https://en.wikipedia.org/wiki/Rabbit_Hole_(TV_series)",
+   "leads": "adult",
+   "family": "crime and thriller",
+   "us": true,
+   "shape": "a few well-known names among lesser-known players",
+   "well_known_lead": true
+  },
+  {
+   "network": "paramount-plus",
+   "wikipedia_url": "https://en.wikipedia.org/wiki/School_Spirits_(2023_TV_series)",
+   "leads": "teen",
+   "family": "science fiction, fantasy and horror",
+   "us": true,
+   "shape": "a few well-known names among lesser-known players",
+   "well_known_lead": true
+  },
+  {
+   "network": "paramount-plus",
+   "wikipedia_url": "https://en.wikipedia.org/wiki/Sexy_Beast_(TV_series)",
+   "leads": "adult",
+   "family": "crime and thriller",
+   "us": false,
+   "shape": "familiar faces, no big name",
+   "well_known_lead": false
+  },
+  {
+   "network": "paramount-plus",
+   "wikipedia_url": "https://en.wikipedia.org/wiki/Spreadsheet_(TV_series)",
+   "leads": "adult",
+   "family": "comedy",
+   "us": false,
+   "shape": "one well-known name among lesser-known players",
+   "well_known_lead": true
+  },
+  {
+   "network": "paramount-plus",
+   "wikipedia_url": "https://en.wikipedia.org/wiki/Stags_(TV_series)",
+   "leads": "adult",
+   "family": "crime and thriller",
+   "us": false,
+   "shape": "a few well-known names among lesser-known players",
+   "well_known_lead": true
+  },
+  {
+   "network": "paramount-plus",
+   "wikipedia_url": "https://en.wikipedia.org/wiki/Star_Trek:_Picard",
+   "leads": "adult",
+   "family": "science fiction, fantasy and horror",
+   "us": true,
+   "shape": "a few well-known names among lesser-known players",
+   "well_known_lead": true
+  },
+  {
+   "network": "paramount-plus",
+   "wikipedia_url": "https://en.wikipedia.org/wiki/Star_Trek:_Starfleet_Academy",
+   "leads": "college",
+   "family": "science fiction, fantasy and horror",
+   "us": true,
+   "shape": "a few well-known names among lesser-known players",
+   "well_known_lead": true
+  },
+  {
+   "network": "paramount-plus",
+   "wikipedia_url": "https://en.wikipedia.org/wiki/Star_Trek:_Strange_New_Worlds",
+   "leads": "adult",
+   "family": "science fiction, fantasy and horror",
+   "us": true,
+   "shape": "a few well-known names among lesser-known players",
+   "well_known_lead": true
+  },
+  {
+   "network": "paramount-plus",
+   "wikipedia_url": "https://en.wikipedia.org/wiki/The_Burning_Girls",
+   "leads": "mixed",
+   "family": "science fiction, fantasy and horror",
+   "us": false,
+   "shape": "one well-known name among lesser-known players",
+   "well_known_lead": true
+  },
+  {
+   "network": "paramount-plus",
+   "wikipedia_url": "https://en.wikipedia.org/wiki/The_Castaways_(British_TV_series)",
+   "leads": "adult",
+   "family": "crime and thriller",
+   "us": null,
+   "shape": "one well-known name among lesser-known players",
+   "well_known_lead": true
+  },
+  {
+   "network": "paramount-plus",
+   "wikipedia_url": "https://en.wikipedia.org/wiki/The_Chemistry_of_Death_(TV_series)",
+   "leads": "adult",
+   "family": "crime and thriller",
+   "us": false,
+   "shape": "a few well-known names among lesser-known players",
+   "well_known_lead": true
+  },
+  {
+   "network": "paramount-plus",
+   "wikipedia_url": "https://en.wikipedia.org/wiki/The_Crow_Girl",
+   "leads": "adult",
+   "family": "crime and thriller",
+   "us": false,
+   "shape": "one well-known name among lesser-known players",
+   "well_known_lead": true
+  },
+  {
+   "network": "paramount-plus",
+   "wikipedia_url": "https://en.wikipedia.org/wiki/The_Doll_Factory_(TV_series)",
+   "leads": "unclear",
+   "family": "crime and thriller",
+   "us": false,
+   "shape": "a few well-known names among lesser-known players",
+   "well_known_lead": true
+  },
+  {
+   "network": "paramount-plus",
+   "wikipedia_url": "https://en.wikipedia.org/wiki/The_Ex-Wife",
+   "leads": "adult",
+   "family": "crime and thriller",
+   "us": false,
+   "shape": "a few well-known names among lesser-known players",
+   "well_known_lead": true
+  },
+  {
+   "network": "paramount-plus",
+   "wikipedia_url": "https://en.wikipedia.org/wiki/The_Flatshare_(TV_series)",
+   "leads": "unclear",
+   "family": "comedy",
+   "us": false,
+   "shape": "a few well-known names among lesser-known players",
+   "well_known_lead": true
+  },
+  {
+   "network": "paramount-plus",
+   "wikipedia_url": "https://en.wikipedia.org/wiki/The_Game_(2021_TV_series)",
+   "leads": "adult",
+   "family": "other drama",
+   "us": true,
+   "shape": "little-known ensemble",
+   "well_known_lead": false
+  },
+  {
+   "network": "paramount-plus",
+   "wikipedia_url": "https://en.wikipedia.org/wiki/The_Killing_Kind_(TV_series)",
+   "leads": "adult",
+   "family": "crime and thriller",
+   "us": false,
+   "shape": "one well-known name among lesser-known players",
+   "well_known_lead": true
+  },
+  {
+   "network": "paramount-plus",
+   "wikipedia_url": "https://en.wikipedia.org/wiki/The_Madison_(TV_series)",
+   "leads": "mixed",
+   "family": "other drama",
+   "us": true,
+   "shape": "a few well-known names among lesser-known players",
+   "well_known_lead": true
+  },
+  {
+   "network": "paramount-plus",
+   "wikipedia_url": "https://en.wikipedia.org/wiki/The_Offer",
+   "leads": "adult",
+   "family": "other drama",
+   "us": true,
+   "shape": "ensemble of well-known faces",
+   "well_known_lead": true
+  },
+  {
+   "network": "paramount-plus",
+   "wikipedia_url": "https://en.wikipedia.org/wiki/The_Revenge_Club",
+   "leads": "adult",
+   "family": "crime and thriller",
+   "us": false,
+   "shape": "a few well-known names among lesser-known players",
+   "well_known_lead": true
+  },
+  {
+   "network": "paramount-plus",
+   "wikipedia_url": "https://en.wikipedia.org/wiki/The_Road_Trip_(TV_series)",
+   "leads": "adult",
+   "family": "comedy",
+   "us": false,
+   "shape": "familiar faces, no big name",
+   "well_known_lead": false
+  },
+  {
+   "network": "paramount-plus",
+   "wikipedia_url": "https://en.wikipedia.org/wiki/The_Serial_Killer's_Wife",
+   "leads": "adult",
+   "family": "crime and thriller",
+   "us": false,
+   "shape": "a few well-known names among lesser-known players",
+   "well_known_lead": true
+  },
+  {
+   "network": "paramount-plus",
+   "wikipedia_url": "https://en.wikipedia.org/wiki/The_Stand_(2020_miniseries)",
+   "leads": "adult",
+   "family": "science fiction, fantasy and horror",
+   "us": true,
+   "shape": "a few well-known names among lesser-known players",
+   "well_known_lead": true
+  },
+  {
+   "network": "paramount-plus",
+   "wikipedia_url": "https://en.wikipedia.org/wiki/The_Turkish_Detective",
+   "leads": "adult",
+   "family": "crime and thriller",
+   "us": true,
+   "shape": "little-known ensemble",
+   "well_known_lead": false
+  },
+  {
+   "network": "paramount-plus",
+   "wikipedia_url": "https://en.wikipedia.org/wiki/Tulsa_King",
+   "leads": "adult",
+   "family": "crime and thriller",
+   "us": true,
+   "shape": "one well-known name among lesser-known players",
+   "well_known_lead": true
+  },
+  {
+   "network": "paramount-plus",
+   "wikipedia_url": "https://en.wikipedia.org/wiki/Two_Years_Later",
+   "leads": "adult",
+   "family": "comedy",
+   "us": false,
+   "shape": "a few well-known names among lesser-known players",
+   "well_known_lead": true
+  },
+  {
+   "network": "paramount-plus",
+   "wikipedia_url": "https://en.wikipedia.org/wiki/Why_Women_Kill",
+   "leads": "adult",
+   "family": "crime and thriller",
+   "us": true,
+   "shape": "ensemble of well-known faces",
+   "well_known_lead": true
+  },
+  {
+   "network": "paramount-plus",
+   "wikipedia_url": "https://en.wikipedia.org/wiki/Wolf_Pack_(TV_series)",
+   "leads": "teen",
+   "family": "science fiction, fantasy and horror",
+   "us": true,
+   "shape": "one well-known name among lesser-known players",
+   "well_known_lead": true
+  },
+  {
+   "network": "peacock",
+   "wikipedia_url": "https://en.wikipedia.org/wiki/A_Friend_of_the_Family_(miniseries)",
+   "leads": "mixed",
+   "family": "crime and thriller",
+   "us": true,
+   "shape": "ensemble of well-known faces",
+   "well_known_lead": true
+  },
+  {
+   "network": "peacock",
+   "wikipedia_url": "https://en.wikipedia.org/wiki/All_Her_Fault",
+   "leads": "adult",
+   "family": "crime and thriller",
+   "us": true,
+   "shape": "ensemble of well-known faces",
+   "well_known_lead": true
+  },
+  {
+   "network": "peacock",
+   "wikipedia_url": "https://en.wikipedia.org/wiki/Angelyne_(miniseries)",
+   "leads": "adult",
+   "family": "other drama",
+   "us": true,
+   "shape": "a few well-known names among lesser-known players",
+   "well_known_lead": true
+  },
+  {
+   "network": "peacock",
+   "wikipedia_url": "https://en.wikipedia.org/wiki/Apples_Never_Fall",
+   "leads": "adult",
+   "family": "crime and thriller",
+   "us": true,
+   "shape": "a few well-known names among lesser-known players",
+   "well_known_lead": true
+  },
+  {
+   "network": "peacock",
+   "wikipedia_url": "https://en.wikipedia.org/wiki/Based_on_a_True_Story_(TV_series)",
+   "leads": "unclear",
+   "family": "crime and thriller",
+   "us": true,
+   "shape": "ensemble of well-known faces",
+   "well_known_lead": true
+  },
+  {
+   "network": "peacock",
+   "wikipedia_url": "https://en.wikipedia.org/wiki/Bel-Air_(TV_series)",
+   "leads": "unclear",
+   "family": "other drama",
+   "us": true,
+   "shape": "little-known ensemble",
+   "well_known_lead": false
+  },
+  {
+   "network": "peacock",
+   "wikipedia_url": "https://en.wikipedia.org/wiki/Brave_New_World_(American_TV_series)",
+   "leads": "unclear",
+   "family": "science fiction, fantasy and horror",
+   "us": true,
+   "shape": "ensemble of well-known faces",
+   "well_known_lead": true
+  },
+  {
+   "network": "peacock",
+   "wikipedia_url": "https://en.wikipedia.org/wiki/Bupkis_(TV_series)",
+   "leads": "adult",
+   "family": "comedy",
+   "us": true,
+   "shape": "ensemble of well-known faces",
+   "well_known_lead": true
+  },
+  {
+   "network": "peacock",
+   "wikipedia_url": "https://en.wikipedia.org/wiki/Bust_Down",
+   "leads": "adult",
+   "family": "comedy",
+   "us": true,
+   "shape": "familiar faces, no big name",
+   "well_known_lead": false
+  },
+  {
+   "network": "peacock",
+   "wikipedia_url": "https://en.wikipedia.org/wiki/Crystal_Lake_(TV_series)",
+   "leads": "mixed",
+   "family": "crime and thriller",
+   "us": true,
+   "shape": "one well-known name among lesser-known players",
+   "well_known_lead": true
+  },
+  {
+   "network": "peacock",
+   "wikipedia_url": "https://en.wikipedia.org/wiki/Days_of_Our_Lives:_Beyond_Salem",
+   "leads": "unclear",
+   "family": "other drama",
+   "us": true,
+   "shape": "a few well-known names among lesser-known players",
+   "well_known_lead": true
+  },
+  {
+   "network": "peacock",
+   "wikipedia_url": "https://en.wikipedia.org/wiki/Devil_in_Disguise:_John_Wayne_Gacy",
+   "leads": "adult",
+   "family": "crime and thriller",
+   "us": true,
+   "shape": "ensemble of well-known faces",
+   "well_known_lead": true
+  },
+  {
+   "network": "peacock",
+   "wikipedia_url": "https://en.wikipedia.org/wiki/Dig_(2026_TV_series)",
+   "leads": "adult",
+   "family": "comedy",
+   "us": true,
+   "shape": "a few well-known names among lesser-known players",
+   "well_known_lead": true
+  },
+  {
+   "network": "peacock",
+   "wikipedia_url": "https://en.wikipedia.org/wiki/Dr._Death_(2021_TV_series)",
+   "leads": "adult",
+   "family": "crime and thriller",
+   "us": true,
+   "shape": "ensemble of well-known faces",
+   "well_known_lead": true
+  },
+  {
+   "network": "peacock",
+   "wikipedia_url": "https://en.wikipedia.org/wiki/Fight_Night:_The_Million_Dollar_Heist",
+   "leads": "unclear",
+   "family": "crime and thriller",
+   "us": true,
+   "shape": "ensemble of well-known faces",
+   "well_known_lead": true
+  },
+  {
+   "network": "peacock",
+   "wikipedia_url": "https://en.wikipedia.org/wiki/Girls5eva",
+   "leads": "adult",
+   "family": "comedy",
+   "us": true,
+   "shape": "ensemble of well-known faces",
+   "well_known_lead": true
+  },
+  {
+   "network": "peacock",
+   "wikipedia_url": "https://en.wikipedia.org/wiki/Hysteria!",
+   "leads": "teen",
+   "family": "comedy",
+   "us": true,
+   "shape": "a few well-known names among lesser-known players",
+   "well_known_lead": true
+  },
+  {
+   "network": "peacock",
+   "wikipedia_url": "https://en.wikipedia.org/wiki/Irreverent",
+   "leads": "adult",
+   "family": "comedy",
+   "us": false,
+   "shape": "little-known ensemble",
+   "well_known_lead": false
+  },
+  {
+   "network": "peacock",
+   "wikipedia_url": "https://en.wikipedia.org/wiki/Joe_vs._Carole",
+   "leads": "unclear",
+   "family": "other drama",
+   "us": true,
+   "shape": "ensemble of well-known faces",
+   "well_known_lead": true
+  },
+  {
+   "network": "peacock",
+   "wikipedia_url": "https://en.wikipedia.org/wiki/Killing_It",
+   "leads": "unclear",
+   "family": "comedy",
+   "us": true,
+   "shape": "one well-known name among lesser-known players",
+   "well_known_lead": true
+  },
+  {
+   "network": "peacock",
+   "wikipedia_url": "https://en.wikipedia.org/wiki/Laid_(American_TV_series)",
+   "leads": "adult",
+   "family": "comedy",
+   "us": true,
+   "shape": "ensemble of well-known faces",
+   "well_known_lead": true
+  },
+  {
+   "network": "peacock",
+   "wikipedia_url": "https://en.wikipedia.org/wiki/Long_Bright_River_(TV_series)",
+   "leads": "adult",
+   "family": "crime and thriller",
+   "us": true,
+   "shape": "one well-known name among lesser-known players",
+   "well_known_lead": true
+  },
+  {
+   "network": "peacock",
+   "wikipedia_url": "https://en.wikipedia.org/wiki/M.I.A._(TV_series)",
+   "leads": "college",
+   "family": "crime and thriller",
+   "us": true,
+   "shape": "one well-known name among lesser-known players",
+   "well_known_lead": true
+  },
+  {
+   "network": "peacock",
+   "wikipedia_url": "https://en.wikipedia.org/wiki/MacGruber_(TV_series)",
+   "leads": "unclear",
+   "family": "comedy",
+   "us": true,
+   "shape": "ensemble of well-known faces",
+   "well_known_lead": true
+  },
+  {
+   "network": "peacock",
+   "wikipedia_url": "https://en.wikipedia.org/wiki/Mr._Throwback",
+   "leads": "unclear",
+   "family": "comedy",
+   "us": true,
+   "shape": "one well-known name among lesser-known players",
+   "well_known_lead": true
+  },
+  {
+   "network": "peacock",
+   "wikipedia_url": "https://en.wikipedia.org/wiki/Mrs._Davis",
+   "leads": "adult",
+   "family": "science fiction, fantasy and horror",
+   "us": true,
+   "shape": "one well-known name among lesser-known players",
+   "well_known_lead": true
+  },
+  {
+   "network": "peacock",
+   "wikipedia_url": "https://en.wikipedia.org/wiki/One_of_Us_Is_Lying_(TV_series)",
+   "leads": "teen",
+   "family": "crime and thriller",
+   "us": true,
+   "shape": "little-known ensemble",
+   "well_known_lead": false
+  },
+  {
+   "network": "peacock",
+   "wikipedia_url": "https://en.wikipedia.org/wiki/Pitch_Perfect:_Bumper_in_Berlin",
+   "leads": "unclear",
+   "family": "comedy",
+   "us": true,
+   "shape": "a few well-known names among lesser-known players",
+   "well_known_lead": true
+  },
+  {
+   "network": "peacock",
+   "wikipedia_url": "https://en.wikipedia.org/wiki/Poker_Face_(TV_series)",
+   "leads": "adult",
+   "family": "crime and thriller",
+   "us": true,
+   "shape": "one lead",
+   "well_known_lead": true
+  },
+  {
+   "network": "peacock",
+   "wikipedia_url": "https://en.wikipedia.org/wiki/Ponies_(TV_series)",
+   "leads": "adult",
+   "family": "crime and thriller",
+   "us": true,
+   "shape": "a few well-known names among lesser-known players",
+   "well_known_lead": true
+  },
+  {
+   "network": "peacock",
+   "wikipedia_url": "https://en.wikipedia.org/wiki/Queer_as_Folk_(2022_TV_series)",
+   "leads": "adult",
+   "family": "other drama",
+   "us": true,
+   "shape": "familiar faces, no big name",
+   "well_known_lead": false
+  },
+  {
+   "network": "peacock",
+   "wikipedia_url": "https://en.wikipedia.org/wiki/Rutherford_Falls",
+   "leads": "adult",
+   "family": "comedy",
+   "us": true,
+   "shape": "a few well-known names among lesser-known players",
+   "well_known_lead": true
+  },
+  {
+   "network": "peacock",
+   "wikipedia_url": "https://en.wikipedia.org/wiki/Saved_by_the_Bell_(2020_TV_series)",
+   "leads": "mixed",
+   "family": "comedy",
+   "us": true,
+   "shape": "a few well-known names among lesser-known players",
+   "well_known_lead": true
+  },
+  {
+   "network": "peacock",
+   "wikipedia_url": "https://en.wikipedia.org/wiki/Take_Note",
+   "leads": "unclear",
+   "family": "comedy",
+   "us": true,
+   "shape": "little-known ensemble",
+   "well_known_lead": false
+  },
+  {
+   "network": "peacock",
+   "wikipedia_url": "https://en.wikipedia.org/wiki/Teacup_(TV_series)",
+   "leads": "unclear",
+   "family": "science fiction, fantasy and horror",
+   "us": true,
+   "shape": "a few well-known names among lesser-known players",
+   "well_known_lead": true
+  },
+  {
+   "network": "peacock",
+   "wikipedia_url": "https://en.wikipedia.org/wiki/Ted_(TV_series)",
+   "leads": "mixed",
+   "family": "comedy",
+   "us": true,
+   "shape": "a few well-known names among lesser-known players",
+   "well_known_lead": true
+  },
+  {
+   "network": "peacock",
+   "wikipedia_url": "https://en.wikipedia.org/wiki/The_'Burbs_(TV_series)",
+   "leads": "adult",
+   "family": "comedy",
+   "us": true,
+   "shape": "a few well-known names among lesser-known players",
+   "well_known_lead": true
+  },
+  {
+   "network": "peacock",
+   "wikipedia_url": "https://en.wikipedia.org/wiki/The_Best_Man:_The_Final_Chapters",
+   "leads": "unclear",
+   "family": "comedy",
+   "us": true,
+   "shape": "ensemble of well-known faces",
+   "well_known_lead": true
+  },
+  {
+   "network": "peacock",
+   "wikipedia_url": "https://en.wikipedia.org/wiki/The_Calling_(TV_series)",
+   "leads": "adult",
+   "family": "crime and thriller",
+   "us": true,
+   "shape": "familiar faces, no big name",
+   "well_known_lead": false
+  },
+  {
+   "network": "peacock",
+   "wikipedia_url": "https://en.wikipedia.org/wiki/The_Continental:_From_the_World_of_John_Wick",
+   "leads": "adult",
+   "family": "crime and thriller",
+   "us": true,
+   "shape": "one well-known name among lesser-known players",
+   "well_known_lead": true
+  },
+  {
+   "network": "peacock",
+   "wikipedia_url": "https://en.wikipedia.org/wiki/The_Copenhagen_Test",
+   "leads": "adult",
+   "family": "crime and thriller",
+   "us": true,
+   "shape": "a few well-known names among lesser-known players",
+   "well_known_lead": true
+  },
+  {
+   "network": "peacock",
+   "wikipedia_url": "https://en.wikipedia.org/wiki/The_Five-Star_Weekend_(TV_series)",
+   "leads": "adult",
+   "family": "other drama",
+   "us": true,
+   "shape": "ensemble of well-known faces",
+   "well_known_lead": true
+  },
+  {
+   "network": "peacock",
+   "wikipedia_url": "https://en.wikipedia.org/wiki/The_Girl_in_the_Woods",
+   "leads": "unclear",
+   "family": "science fiction, fantasy and horror",
+   "us": true,
+   "shape": "familiar faces, no big name",
+   "well_known_lead": false
+  },
+  {
+   "network": "peacock",
+   "wikipedia_url": "https://en.wikipedia.org/wiki/The_Good_Daughter_(American_TV_series)",
+   "leads": "adult",
+   "family": "crime and thriller",
+   "us": true,
+   "shape": "a few well-known names among lesser-known players",
+   "well_known_lead": true
+  },
+  {
+   "network": "peacock",
+   "wikipedia_url": "https://en.wikipedia.org/wiki/The_Lost_Symbol_(TV_series)",
+   "leads": "college",
+   "family": "crime and thriller",
+   "us": true,
+   "shape": "one well-known name among lesser-known players",
+   "well_known_lead": true
+  },
+  {
+   "network": "peacock",
+   "wikipedia_url": "https://en.wikipedia.org/wiki/The_Miniature_Wife",
+   "leads": "adult",
+   "family": "comedy",
+   "us": true,
+   "shape": "a few well-known names among lesser-known players",
+   "well_known_lead": true
+  },
+  {
+   "network": "peacock",
+   "wikipedia_url": "https://en.wikipedia.org/wiki/The_Paper_(2025_TV_series)",
+   "leads": "adult",
+   "family": "comedy",
+   "us": true,
+   "shape": "a few well-known names among lesser-known players",
+   "well_known_lead": true
+  },
+  {
+   "network": "peacock",
+   "wikipedia_url": "https://en.wikipedia.org/wiki/The_Resort_(TV_series)",
+   "leads": "adult",
+   "family": "comedy",
+   "us": true,
+   "shape": "a few well-known names among lesser-known players",
+   "well_known_lead": true
+  },
+  {
+   "network": "peacock",
+   "wikipedia_url": "https://en.wikipedia.org/wiki/Those_About_to_Die",
+   "leads": "adult",
+   "family": "period and war",
+   "us": true,
+   "shape": "a few well-known names among lesser-known players",
+   "well_known_lead": true
+  },
+  {
+   "network": "peacock",
+   "wikipedia_url": "https://en.wikipedia.org/wiki/Twisted_Metal_(TV_series)",
+   "leads": "adult",
+   "family": "comedy",
+   "us": true,
+   "shape": "ensemble of well-known faces",
+   "well_known_lead": true
+  },
+  {
+   "network": "peacock",
+   "wikipedia_url": "https://en.wikipedia.org/wiki/Vampire_Academy_(TV_series)",
+   "leads": "teen",
+   "family": "science fiction, fantasy and horror",
+   "us": true,
+   "shape": "little-known ensemble",
+   "well_known_lead": false
+  }
+ ]
+}
