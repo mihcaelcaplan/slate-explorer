@@ -71,3 +71,4 @@ nav button[aria-current] { border-color: transparent transparent var(--ink); bor
   #dock { max-height: 32%; } #dock.tall { max-height: 65%; }
   #dock-grip:not([hidden]) { display: block; flex-shrink: 0; border: 0; border-top: 1px solid var(--axis); border-radius: 0; background: var(--plane); color: var(--ink2); font-size: 13px; min-height: 32px; padding: 0; touch-action: none; } #dock-grip:not([hidden]) + #dock { border-top: 0; }
 }
+@media (max-width: 760px) { .top { flex-wrap: wrap; } }
