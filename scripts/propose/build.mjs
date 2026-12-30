@@ -52,10 +52,25 @@ const cast = JSON.parse(readFileSync(join(ROOT, 'data/cast/profiles.json'), 'utf
 const VAGUE = ['no page of their own', 'work before not listed', 'working actor, earlier main parts not stated'];
 const kindOf = id => { const c = cast[id]; return !c || c.billing_alphabetical || !c.first_lead || VAGUE.includes(c.first_lead) ? null : c.first_lead; };
 const casting = (p, where = found) => {
-  const near = where.found[p.id].nearest.map(n => ({ id: n.id, title: n.title, kind: kindOf(n.id) })), known = near.filter(n => n.kind);
-  return { film: known.filter(n => /film/.test(n.kind)).length, known: known.length, usual_film: held.share_film, parent: kindOf(p.parent), examples: known,
-    evidence: { tag: 'judged', by: 'fixed rules', reason: `The kind of work the first-billed lead had done before the premiere (data/cast/profiles.json). First billing is not always the lead. Shows with close stories agree on film or not ${Math.round(100 * held.film_or_not_with_comedy_held_fixed.same_kind)}% of the time, against ${Math.round(100 * held.film_or_not_with_comedy_held_fixed.by_chance)}% by chance; the finer kinds are no closer than chance.` } };
+  const near = where.found[p.id].nearest.map(n => ({ id: n.id, title: n.title, kind: kindOf(n.id), shape: cast[n.id]?.shape || null })), known = near.filter(n => n.kind);
+  return { film: known.filter(n => /film/.test(n.kind)).length, known: known.length, usual_film: held.share_film, parent: kindOf(p.parent), parent_shape: cast[p.parent]?.shape || null, examples: known,
+    evidence: { tag: 'judged', by: 'fixed rules', reason: `The kind of work the first-billed lead had done before the premiere (data/cast/profiles.json). First billing is not always the lead. Shows with close stories agree on film or not ${Math.round(100 * held.film_or_not_with_comedy_held_fixed.same_kind)}% of the time, against ${Math.round(100 * held.film_or_not_with_comedy_held_fixed.by_chance)}% by chance; the finer kinds are no closer than chance. The shape of the cast (how well known it was, before the premiere) agrees ${Math.round(100 * held.shape_of_cast.same_kind)}% of the time, against ${Math.round(100 * held.shape_of_cast.by_chance)}% by chance.` } };
 };
+
+// A lead for slate fit, not a finding: who uses casts of little-known players. English-language live action only, because players in a
+// Polish or Spanish series look little known to a count that reads English.
+const ENSEMBLE = 'little-known ensemble', SINCE = 2019;
+const ensembles = Object.fromEntries([['apple', 'apple-tv'], ['hbo', 'hbo']].map(([dir, id]) => {
+  const l = readdirSync(join(ROOT, 'data/roster', dir)).filter(f => f.endsWith('.json')).map(f => JSON.parse(readFileSync(join(ROOT, 'data/roster', dir, f), 'utf8')))
+    .filter(r => !r.non_english && !r.language && !r.animated && !/animat/i.test(`${r.genres} ${r.list_genre || ''}`)).map(r => cast[r.id]).filter(c => c?.shape && c.year >= SINCE);
+  return [id, { of: l.length, n: l.filter(c => c.shape === ENSEMBLE).length }];
+}));
+report.casting_lead = { ...ensembles, since: SINCE, evidence: { tag: 'judged', by: 'fixed rules', reason: `Counts of data/cast/profiles.json, first seasons from ${SINCE}, English-language live action. How well known a cast was is judged by rule. One difference picked out of many, so a lead to follow, not a finding.` } };
+// What the maps lane says about tone from parent to child, once its file says there is enough of it.
+const lineageTone = existsSync(join(ROOT, 'data/tone/lineage.json')) ? JSON.parse(readFileSync(join(ROOT, 'data/tone/lineage.json'), 'utf8')) : null;
+const enough = !!lineageTone && (lineageTone.enough === true || ['wonder', 'dread'].every(f => lineageTone.feelings?.[f]?.clear_pairs >= 20));
+report.tone_change = { enough, wonder: enough ? lineageTone.feelings.wonder : null, dread: enough ? lineageTone.feelings.dread : null,
+  evidence: enough ? lineageTone.evidence : { tag: 'judged', by: 'the maps lane', reason: 'Reported from 287 pairs of a show and its stated parent. The numbers are not in data/tone/lineage.json yet, so none are shown here.' } };
 
 const count = (l, f) => ({ n: l.length, yes: l.filter(f).length }), arm = a => P.filter(p => a.includes(p.arm)), ours = arm(['cell', 'other_tone']);
 report.parent = Object.fromEntries(['cell', 'other_tone', 'wrong_twist', 'no_twist'].map(a => [a, { ...count(arm([a]), p => checks[p.id].readback.by_finder), named_by_reader: checks[arm([a])[0].id].copy ? arm([a]).filter(p => checks[p.id].readback.by_reader).length : null }]));
@@ -143,6 +158,6 @@ const proposals = rank(done.filter(p => ['cell', 'other_tone'].includes(p.arm)).
 const now = new Set(proposals.map(p => p.id)), archive = existsSync(join(OUT, 'archive')) ? readdirSync(join(OUT, 'archive')).filter(f => f.endsWith('.json')).map(f => read(`archive/${f}`)) : [];
 const archived = archive.flatMap(a => a.proposals.filter(p => !now.has(p.id)).map(p => ({ ...p, set: a.name })));
 const kinds = src.kinds, twists = src.twists;
-writeFileSync(join(ROOT, 'public/data/proposals.json'), JSON.stringify({ vocabulary: src.source, pool: src.pool, evidence: src.evidence, kinds, twists, tones: TONES, cells: src.cells, match: read('match.json').cells.filter(c => !c.parent).map(c => `${c.kind}/${c.twist}`), report: { ...report, readers: undefined, voice: undefined }, shows: Object.fromEntries(Object.entries(src.shows).map(([id, { cast, ...x }]) => [id, x])), shortlist: report.rewrite?.shortlist || [], proposals, archived }, null, 1) + '\n');
+writeFileSync(join(ROOT, 'public/data/proposals.json'), JSON.stringify({ vocabulary: src.source, pool: src.pool, evidence: src.evidence, kinds, twists, tones: TONES, cells: src.cells, match: read('match.json').cells.filter(c => !c.parent).map(c => `${c.kind}/${c.twist}`), report: { casting_lead: report.casting_lead, tone_change: report.tone_change, second: report.second, rewrite: report.rewrite }, shows: Object.fromEntries(Object.entries(src.shows).map(([id, { cast, ...x }]) => [id, x])), shortlist: report.rewrite?.shortlist || [], proposals, archived }, null, 1) + '\n');
 console.log(JSON.stringify(report, (k, v) => (k === 'each' || k === 'voice' ? undefined : v), 1));
 console.log(`${proposals.length} proposals, ${proposals.filter(p => standing(p).checks.copy?.is_copy).length} copies among the versions that stand`);

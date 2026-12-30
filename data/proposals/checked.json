@@ -1445,32 +1445,37 @@
      "known": 4,
      "usual_film": 0.38,
      "parent": "film actor who has had main parts in series",
+     "parent_shape": null,
      "examples": [
       {
        "id": "bookie",
        "title": "Bookie",
-       "kind": "series regular before"
+       "kind": "series regular before",
+       "shape": "a few well-known names among lesser-known players"
       },
       {
        "id": "bad-monkey",
        "title": "Bad Monkey",
-       "kind": "film actor who has had main parts in series"
+       "kind": "film actor who has had main parts in series",
+       "shape": "a few well-known names among lesser-known players"
       },
       {
        "id": "the-regime",
        "title": "The Regime",
-       "kind": "film actor in a first main part in a series"
+       "kind": "film actor in a first main part in a series",
+       "shape": "ensemble of well-known faces"
       },
       {
        "id": "widows-bay",
        "title": "Widow's Bay",
-       "kind": "series regular many times over"
+       "kind": "series regular many times over",
+       "shape": "a few well-known names among lesser-known players"
       }
      ],
      "evidence": {
       "tag": "judged",
       "by": "fixed rules",
-      "reason": "The kind of work the first-billed lead had done before the premiere (data/cast/profiles.json). First billing is not always the lead. Shows with close stories agree on film or not 59% of the time, against 53% by chance; the finer kinds are no closer than chance."
+      "reason": "The kind of work the first-billed lead had done before the premiere (data/cast/profiles.json). First billing is not always the lead. Shows with close stories agree on film or not 59% of the time, against 53% by chance; the finer kinds are no closer than chance. The shape of the cast (how well known it was, before the premiere) agrees 29% of the time, against 27% by chance."
      }
     }
    },
@@ -1682,37 +1687,43 @@
      "known": 5,
      "usual_film": 0.38,
      "parent": "film actor who has had main parts in series",
+     "parent_shape": "ensemble of well-known faces",
      "examples": [
       {
        "id": "silo",
        "title": "Silo",
-       "kind": "film actor who has had main parts in series"
+       "kind": "film actor who has had main parts in series",
+       "shape": "ensemble of well-known faces"
       },
       {
        "id": "five-days-at-memorial",
        "title": "Five Days at Memorial",
-       "kind": "film actor who has had main parts in series"
+       "kind": "film actor who has had main parts in series",
+       "shape": "a few well-known names among lesser-known players"
       },
       {
        "id": "see",
        "title": "See",
-       "kind": "series regular many times over"
+       "kind": "series regular many times over",
+       "shape": "one well-known name among lesser-known players"
       },
       {
        "id": "avenue-5",
        "title": "Avenue 5",
-       "kind": "series regular before"
+       "kind": "series regular before",
+       "shape": "a few well-known names among lesser-known players"
       },
       {
        "id": "the-leftovers",
        "title": "The Leftovers",
-       "kind": "film actor who has had main parts in series"
+       "kind": "film actor who has had main parts in series",
+       "shape": null
       }
      ],
      "evidence": {
       "tag": "judged",
       "by": "fixed rules",
-      "reason": "The kind of work the first-billed lead had done before the premiere (data/cast/profiles.json). First billing is not always the lead. Shows with close stories agree on film or not 59% of the time, against 53% by chance; the finer kinds are no closer than chance."
+      "reason": "The kind of work the first-billed lead had done before the premiere (data/cast/profiles.json). First billing is not always the lead. Shows with close stories agree on film or not 59% of the time, against 53% by chance; the finer kinds are no closer than chance. The shape of the cast (how well known it was, before the premiere) agrees 29% of the time, against 27% by chance."
      }
     }
    },
@@ -1924,32 +1935,37 @@
      "known": 4,
      "usual_film": 0.38,
      "parent": "series regular before",
+     "parent_shape": "ensemble of well-known faces",
      "examples": [
       {
        "id": "lovecraft-country",
        "title": "Lovecraft Country",
-       "kind": "series regular many times over"
+       "kind": "series regular many times over",
+       "shape": "a few well-known names among lesser-known players"
       },
       {
        "id": "the-last-days-of-ptolemy-grey",
        "title": "The Last Days of Ptolemy Grey",
-       "kind": "film actor in a first main part in a series"
+       "kind": "film actor in a first main part in a series",
+       "shape": "one well-known name among lesser-known players"
       },
       {
        "id": "the-changeling",
        "title": "The Changeling",
-       "kind": "film actor in a first main part in a series"
+       "kind": "film actor in a first main part in a series",
+       "shape": "a few well-known names among lesser-known players"
       },
       {
        "id": "the-staircase",
        "title": "The Staircase",
-       "kind": "film actor in a first main part in a series"
+       "kind": "film actor in a first main part in a series",
+       "shape": "ensemble of well-known faces"
       }
      ],
      "evidence": {
       "tag": "judged",
       "by": "fixed rules",
-      "reason": "The kind of work the first-billed lead had done before the premiere (data/cast/profiles.json). First billing is not always the lead. Shows with close stories agree on film or not 59% of the time, against 53% by chance; the finer kinds are no closer than chance."
+      "reason": "The kind of work the first-billed lead had done before the premiere (data/cast/profiles.json). First billing is not always the lead. Shows with close stories agree on film or not 59% of the time, against 53% by chance; the finer kinds are no closer than chance. The shape of the cast (how well known it was, before the premiere) agrees 29% of the time, against 27% by chance."
      }
     }
    },
@@ -2161,37 +2177,43 @@
      "known": 5,
      "usual_film": 0.38,
      "parent": null,
+     "parent_shape": "little-known ensemble",
      "examples": [
       {
        "id": "lady-in-the-lake",
        "title": "Lady in the Lake",
-       "kind": "film actor in a first main part in a series"
+       "kind": "film actor in a first main part in a series",
+       "shape": "one well-known name among lesser-known players"
       },
       {
        "id": "mare-of-easttown",
        "title": "Mare of Easttown",
-       "kind": "film actor in a first main part in a series"
+       "kind": "film actor in a first main part in a series",
+       "shape": "ensemble of well-known faces"
       },
       {
        "id": "the-essex-serpent",
        "title": "The Essex Serpent",
-       "kind": "film actor who has had main parts in series"
+       "kind": "film actor who has had main parts in series",
+       "shape": "a few well-known names among lesser-known players"
       },
       {
        "id": "slow-horses",
        "title": "Slow Horses",
-       "kind": "film actor in a first main part in a series"
+       "kind": "film actor in a first main part in a series",
+       "shape": "one well-known name among lesser-known players"
       },
       {
        "id": "westworld",
        "title": "Westworld",
-       "kind": "series regular before"
+       "kind": "series regular before",
+       "shape": "a few well-known names among lesser-known players"
       }
      ],
      "evidence": {
       "tag": "judged",
       "by": "fixed rules",
-      "reason": "The kind of work the first-billed lead had done before the premiere (data/cast/profiles.json). First billing is not always the lead. Shows with close stories agree on film or not 59% of the time, against 53% by chance; the finer kinds are no closer than chance."
+      "reason": "The kind of work the first-billed lead had done before the premiere (data/cast/profiles.json). First billing is not always the lead. Shows with close stories agree on film or not 59% of the time, against 53% by chance; the finer kinds are no closer than chance. The shape of the cast (how well known it was, before the premiere) agrees 29% of the time, against 27% by chance."
      }
     }
    },
@@ -2403,32 +2425,37 @@
      "known": 4,
      "usual_film": 0.38,
      "parent": "series regular before",
+     "parent_shape": "little-known ensemble",
      "examples": [
       {
        "id": "its-a-sin",
        "title": "It's a Sin",
-       "kind": "series regular before"
+       "kind": "series regular before",
+       "shape": "little-known ensemble"
       },
       {
        "id": "rain-dogs",
        "title": "Rain Dogs",
-       "kind": "supporting player in a first main part in a series"
+       "kind": "supporting player in a first main part in a series",
+       "shape": "a few well-known names among lesser-known players"
       },
       {
        "id": "proud",
        "title": "Proud",
-       "kind": "series regular before"
+       "kind": "series regular before",
+       "shape": "little-known ensemble"
       },
       {
        "id": "vinyl",
        "title": "Vinyl",
-       "kind": "series regular many times over"
+       "kind": "series regular many times over",
+       "shape": "one well-known name among lesser-known players"
       }
      ],
      "evidence": {
       "tag": "judged",
       "by": "fixed rules",
-      "reason": "The kind of work the first-billed lead had done before the premiere (data/cast/profiles.json). First billing is not always the lead. Shows with close stories agree on film or not 59% of the time, against 53% by chance; the finer kinds are no closer than chance."
+      "reason": "The kind of work the first-billed lead had done before the premiere (data/cast/profiles.json). First billing is not always the lead. Shows with close stories agree on film or not 59% of the time, against 53% by chance; the finer kinds are no closer than chance. The shape of the cast (how well known it was, before the premiere) agrees 29% of the time, against 27% by chance."
      }
     }
    },
@@ -2640,27 +2667,31 @@
      "known": 3,
      "usual_film": 0.38,
      "parent": null,
+     "parent_shape": "a few well-known names among lesser-known players",
      "examples": [
       {
        "id": "fantasmas",
        "title": "Fantasmas",
-       "kind": "series regular before"
+       "kind": "series regular before",
+       "shape": "little-known ensemble"
       },
       {
        "id": "calls",
        "title": "Calls",
-       "kind": "series regular before"
+       "kind": "series regular before",
+       "shape": "ensemble of well-known faces"
       },
       {
        "id": "central-park",
        "title": "Central Park",
-       "kind": "series regular many times over"
+       "kind": "series regular many times over",
+       "shape": "ensemble of well-known faces"
       }
      ],
      "evidence": {
       "tag": "judged",
       "by": "fixed rules",
-      "reason": "The kind of work the first-billed lead had done before the premiere (data/cast/profiles.json). First billing is not always the lead. Shows with close stories agree on film or not 59% of the time, against 53% by chance; the finer kinds are no closer than chance."
+      "reason": "The kind of work the first-billed lead had done before the premiere (data/cast/profiles.json). First billing is not always the lead. Shows with close stories agree on film or not 59% of the time, against 53% by chance; the finer kinds are no closer than chance. The shape of the cast (how well known it was, before the premiere) agrees 29% of the time, against 27% by chance."
      }
     }
    },
@@ -2872,27 +2903,31 @@
      "known": 3,
      "usual_film": 0.38,
      "parent": null,
+     "parent_shape": "one well-known name among lesser-known players",
      "examples": [
       {
        "id": "gentleman-jack",
        "title": "Gentleman Jack",
-       "kind": "series regular many times over"
+       "kind": "series regular many times over",
+       "shape": "ensemble of well-known faces"
       },
       {
        "id": "land-of-women",
        "title": "Land of Women",
-       "kind": "series regular many times over"
+       "kind": "series regular many times over",
+       "shape": "one well-known name among lesser-known players"
       },
       {
        "id": "hello-tomorrow",
        "title": "Hello Tomorrow!",
-       "kind": "film actor who has had main parts in series"
+       "kind": "film actor who has had main parts in series",
+       "shape": "a few well-known names among lesser-known players"
       }
      ],
      "evidence": {
       "tag": "judged",
       "by": "fixed rules",
-      "reason": "The kind of work the first-billed lead had done before the premiere (data/cast/profiles.json). First billing is not always the lead. Shows with close stories agree on film or not 59% of the time, against 53% by chance; the finer kinds are no closer than chance."
+      "reason": "The kind of work the first-billed lead had done before the premiere (data/cast/profiles.json). First billing is not always the lead. Shows with close stories agree on film or not 59% of the time, against 53% by chance; the finer kinds are no closer than chance. The shape of the cast (how well known it was, before the premiere) agrees 29% of the time, against 27% by chance."
      }
     }
    },
@@ -3104,37 +3139,43 @@
      "known": 5,
      "usual_film": 0.38,
      "parent": "series regular many times over",
+     "parent_shape": "ensemble of well-known faces",
      "examples": [
       {
        "id": "santa-inc",
        "title": "Santa Inc.",
-       "kind": "series regular many times over"
+       "kind": "series regular many times over",
+       "shape": "ensemble of well-known faces"
       },
       {
        "id": "sunny",
        "title": "Sunny",
-       "kind": "series regular many times over"
+       "kind": "series regular many times over",
+       "shape": "one well-known name among lesser-known players"
       },
       {
        "id": "trying",
        "title": "Trying",
-       "kind": "series regular before"
+       "kind": "series regular before",
+       "shape": "one well-known name among lesser-known players"
       },
       {
        "id": "gentleman-jack",
        "title": "Gentleman Jack",
-       "kind": "series regular many times over"
+       "kind": "series regular many times over",
+       "shape": "ensemble of well-known faces"
       },
       {
        "id": "duster",
        "title": "Duster",
-       "kind": "series regular before"
+       "kind": "series regular before",
+       "shape": "one well-known name among lesser-known players"
       }
      ],
      "evidence": {
       "tag": "judged",
       "by": "fixed rules",
-      "reason": "The kind of work the first-billed lead had done before the premiere (data/cast/profiles.json). First billing is not always the lead. Shows with close stories agree on film or not 59% of the time, against 53% by chance; the finer kinds are no closer than chance."
+      "reason": "The kind of work the first-billed lead had done before the premiere (data/cast/profiles.json). First billing is not always the lead. Shows with close stories agree on film or not 59% of the time, against 53% by chance; the finer kinds are no closer than chance. The shape of the cast (how well known it was, before the premiere) agrees 29% of the time, against 27% by chance."
      }
     }
    },
@@ -3346,32 +3387,37 @@
      "known": 4,
      "usual_film": 0.38,
      "parent": "series regular before",
+     "parent_shape": "one well-known name among lesser-known players",
      "examples": [
       {
        "id": "servant",
        "title": "Servant",
-       "kind": "series regular before"
+       "kind": "series regular before",
+       "shape": "one well-known name among lesser-known players"
       },
       {
        "id": "before",
        "title": "Before",
-       "kind": "series regular before"
+       "kind": "series regular before",
+       "shape": "a few well-known names among lesser-known players"
       },
       {
        "id": "shrinking",
        "title": "Shrinking",
-       "kind": "film actor who has had main parts in series"
+       "kind": "film actor who has had main parts in series",
+       "shape": "a few well-known names among lesser-known players"
       },
       {
        "id": "i-know-this-much-is-true",
        "title": "I Know This Much Is True",
-       "kind": "film actor who has had main parts in series"
+       "kind": "film actor who has had main parts in series",
+       "shape": "a few well-known names among lesser-known players"
       }
      ],
      "evidence": {
       "tag": "judged",
       "by": "fixed rules",
-      "reason": "The kind of work the first-billed lead had done before the premiere (data/cast/profiles.json). First billing is not always the lead. Shows with close stories agree on film or not 59% of the time, against 53% by chance; the finer kinds are no closer than chance."
+      "reason": "The kind of work the first-billed lead had done before the premiere (data/cast/profiles.json). First billing is not always the lead. Shows with close stories agree on film or not 59% of the time, against 53% by chance; the finer kinds are no closer than chance. The shape of the cast (how well known it was, before the premiere) agrees 29% of the time, against 27% by chance."
      }
     }
    },
@@ -3585,27 +3631,31 @@
      "known": 3,
      "usual_film": 0.38,
      "parent": null,
+     "parent_shape": "little-known ensemble",
      "examples": [
       {
        "id": "duster",
        "title": "Duster",
-       "kind": "series regular before"
+       "kind": "series regular before",
+       "shape": "one well-known name among lesser-known players"
       },
       {
        "id": "criminal-record",
        "title": "Criminal Record",
-       "kind": "supporting player in a first main part in a series"
+       "kind": "supporting player in a first main part in a series",
+       "shape": "a few well-known names among lesser-known players"
       },
       {
        "id": "when-no-one-sees-us",
        "title": "When No One Sees Us",
-       "kind": "series regular before"
+       "kind": "series regular before",
+       "shape": "little-known ensemble"
       }
      ],
      "evidence": {
       "tag": "judged",
       "by": "fixed rules",
-      "reason": "The kind of work the first-billed lead had done before the premiere (data/cast/profiles.json). First billing is not always the lead. Shows with close stories agree on film or not 59% of the time, against 53% by chance; the finer kinds are no closer than chance."
+      "reason": "The kind of work the first-billed lead had done before the premiere (data/cast/profiles.json). First billing is not always the lead. Shows with close stories agree on film or not 59% of the time, against 53% by chance; the finer kinds are no closer than chance. The shape of the cast (how well known it was, before the premiere) agrees 29% of the time, against 27% by chance."
      }
     }
    },
@@ -3821,32 +3871,37 @@
      "known": 4,
      "usual_film": 0.38,
      "parent": "film actor who has had main parts in series",
+     "parent_shape": "a few well-known names among lesser-known players",
      "examples": [
       {
        "id": "shrinking",
        "title": "Shrinking",
-       "kind": "film actor who has had main parts in series"
+       "kind": "film actor who has had main parts in series",
+       "shape": "a few well-known names among lesser-known players"
       },
       {
        "id": "liseys-story",
        "title": "Lisey's Story",
-       "kind": "film actor who has had main parts in series"
+       "kind": "film actor who has had main parts in series",
+       "shape": "ensemble of well-known faces"
       },
       {
        "id": "the-staircase",
        "title": "The Staircase",
-       "kind": "film actor in a first main part in a series"
+       "kind": "film actor in a first main part in a series",
+       "shape": "ensemble of well-known faces"
       },
       {
        "id": "the-seduction",
        "title": "The Seduction",
-       "kind": "film actor in a first main part in a series"
+       "kind": "film actor in a first main part in a series",
+       "shape": "ensemble of well-known faces"
       }
      ],
      "evidence": {
       "tag": "judged",
       "by": "fixed rules",
-      "reason": "The kind of work the first-billed lead had done before the premiere (data/cast/profiles.json). First billing is not always the lead. Shows with close stories agree on film or not 59% of the time, against 53% by chance; the finer kinds are no closer than chance."
+      "reason": "The kind of work the first-billed lead had done before the premiere (data/cast/profiles.json). First billing is not always the lead. Shows with close stories agree on film or not 59% of the time, against 53% by chance; the finer kinds are no closer than chance. The shape of the cast (how well known it was, before the premiere) agrees 29% of the time, against 27% by chance."
      }
     }
    },
@@ -4062,32 +4117,37 @@
      "known": 4,
      "usual_film": 0.38,
      "parent": "film actor who has had main parts in series",
+     "parent_shape": "a few well-known names among lesser-known players",
      "examples": [
       {
        "id": "dmz",
        "title": "DMZ",
-       "kind": "film actor who has had main parts in series"
+       "kind": "film actor who has had main parts in series",
+       "shape": "a few well-known names among lesser-known players"
       },
       {
        "id": "five-days-at-memorial",
        "title": "Five Days at Memorial",
-       "kind": "film actor who has had main parts in series"
+       "kind": "film actor who has had main parts in series",
+       "shape": "a few well-known names among lesser-known players"
       },
       {
        "id": "the-pitt",
        "title": "The Pitt",
-       "kind": "series regular many times over"
+       "kind": "series regular many times over",
+       "shape": "a few well-known names among lesser-known players"
       },
       {
        "id": "getting-on",
        "title": "Getting On",
-       "kind": "series regular many times over"
+       "kind": "series regular many times over",
+       "shape": null
       }
      ],
      "evidence": {
       "tag": "judged",
       "by": "fixed rules",
-      "reason": "The kind of work the first-billed lead had done before the premiere (data/cast/profiles.json). First billing is not always the lead. Shows with close stories agree on film or not 59% of the time, against 53% by chance; the finer kinds are no closer than chance."
+      "reason": "The kind of work the first-billed lead had done before the premiere (data/cast/profiles.json). First billing is not always the lead. Shows with close stories agree on film or not 59% of the time, against 53% by chance; the finer kinds are no closer than chance. The shape of the cast (how well known it was, before the premiere) agrees 29% of the time, against 27% by chance."
      }
     }
    },
@@ -4301,37 +4361,43 @@
      "known": 5,
      "usual_film": 0.38,
      "parent": "film actor who has had main parts in series",
+     "parent_shape": "a few well-known names among lesser-known players",
      "examples": [
       {
        "id": "masters-of-the-air",
        "title": "Masters of the Air",
-       "kind": "series regular many times over"
+       "kind": "series regular many times over",
+       "shape": "ensemble of well-known faces"
       },
       {
        "id": "avenue-5",
        "title": "Avenue 5",
-       "kind": "series regular before"
+       "kind": "series regular before",
+       "shape": "a few well-known names among lesser-known players"
       },
       {
        "id": "dope-thief",
        "title": "Dope Thief",
-       "kind": "series regular before"
+       "kind": "series regular before",
+       "shape": "a few well-known names among lesser-known players"
       },
       {
        "id": "hijack",
        "title": "Hijack",
-       "kind": "series regular many times over"
+       "kind": "series regular many times over",
+       "shape": "one well-known name among lesser-known players"
       },
       {
        "id": "the-deuce",
        "title": "The Deuce",
-       "kind": "film actor who has had main parts in series"
+       "kind": "film actor who has had main parts in series",
+       "shape": "one well-known name among lesser-known players"
       }
      ],
      "evidence": {
       "tag": "judged",
       "by": "fixed rules",
-      "reason": "The kind of work the first-billed lead had done before the premiere (data/cast/profiles.json). First billing is not always the lead. Shows with close stories agree on film or not 59% of the time, against 53% by chance; the finer kinds are no closer than chance."
+      "reason": "The kind of work the first-billed lead had done before the premiere (data/cast/profiles.json). First billing is not always the lead. Shows with close stories agree on film or not 59% of the time, against 53% by chance; the finer kinds are no closer than chance. The shape of the cast (how well known it was, before the premiere) agrees 29% of the time, against 27% by chance."
      }
     }
    },
@@ -4543,37 +4609,43 @@
      "known": 5,
      "usual_film": 0.38,
      "parent": "series regular many times over",
+     "parent_shape": "a few well-known names among lesser-known players",
      "examples": [
       {
        "id": "the-seduction",
        "title": "The Seduction",
-       "kind": "film actor in a first main part in a series"
+       "kind": "film actor in a first main part in a series",
+       "shape": "ensemble of well-known faces"
       },
       {
        "id": "the-afterparty",
        "title": "The Afterparty",
-       "kind": "series regular many times over"
+       "kind": "series regular many times over",
+       "shape": "ensemble of well-known faces"
       },
       {
        "id": "elizabeth-i",
        "title": "Elizabeth I",
-       "kind": "film actor who has had main parts in series"
+       "kind": "film actor who has had main parts in series",
+       "shape": null
       },
       {
        "id": "land-of-women",
        "title": "Land of Women",
-       "kind": "series regular many times over"
+       "kind": "series regular many times over",
+       "shape": "one well-known name among lesser-known players"
       },
       {
        "id": "close-enough",
        "title": "Close Enough",
-       "kind": "supporting player in a first main part in a series"
+       "kind": "supporting player in a first main part in a series",
+       "shape": "a few well-known names among lesser-known players"
       }
      ],
      "evidence": {
       "tag": "judged",
       "by": "fixed rules",
-      "reason": "The kind of work the first-billed lead had done before the premiere (data/cast/profiles.json). First billing is not always the lead. Shows with close stories agree on film or not 59% of the time, against 53% by chance; the finer kinds are no closer than chance."
+      "reason": "The kind of work the first-billed lead had done before the premiere (data/cast/profiles.json). First billing is not always the lead. Shows with close stories agree on film or not 59% of the time, against 53% by chance; the finer kinds are no closer than chance. The shape of the cast (how well known it was, before the premiere) agrees 29% of the time, against 27% by chance."
      }
     }
    },
@@ -4787,37 +4859,43 @@
      "known": 5,
      "usual_film": 0.38,
      "parent": "series regular before",
+     "parent_shape": "one well-known name among lesser-known players",
      "examples": [
       {
        "id": "tsunami-the-aftermath",
        "title": "Tsunami: The Aftermath",
-       "kind": "film actor in a first main part in a series"
+       "kind": "film actor in a first main part in a series",
+       "shape": null
       },
       {
        "id": "full-circle",
        "title": "Full Circle",
-       "kind": "film actor who has had main parts in series"
+       "kind": "film actor who has had main parts in series",
+       "shape": "ensemble of well-known faces"
       },
       {
        "id": "extrapolations",
        "title": "Extrapolations",
-       "kind": "film actor who has had main parts in series"
+       "kind": "film actor who has had main parts in series",
+       "shape": "ensemble of well-known faces"
       },
       {
        "id": "chernobyl",
        "title": "Chernobyl",
-       "kind": "film actor who has had main parts in series"
+       "kind": "film actor who has had main parts in series",
+       "shape": "a few well-known names among lesser-known players"
       },
       {
        "id": "invasion",
        "title": "Invasion",
-       "kind": "film actor in a first main part in a series"
+       "kind": "film actor in a first main part in a series",
+       "shape": "a few well-known names among lesser-known players"
       }
      ],
      "evidence": {
       "tag": "judged",
       "by": "fixed rules",
-      "reason": "The kind of work the first-billed lead had done before the premiere (data/cast/profiles.json). First billing is not always the lead. Shows with close stories agree on film or not 59% of the time, against 53% by chance; the finer kinds are no closer than chance."
+      "reason": "The kind of work the first-billed lead had done before the premiere (data/cast/profiles.json). First billing is not always the lead. Shows with close stories agree on film or not 59% of the time, against 53% by chance; the finer kinds are no closer than chance. The shape of the cast (how well known it was, before the premiere) agrees 29% of the time, against 27% by chance."
      }
     }
    },
@@ -5033,32 +5111,37 @@
      "known": 4,
      "usual_film": 0.38,
      "parent": "film actor in a first main part in a series",
+     "parent_shape": null,
      "examples": [
       {
        "id": "criminal-record",
        "title": "Criminal Record",
-       "kind": "supporting player in a first main part in a series"
+       "kind": "supporting player in a first main part in a series",
+       "shape": "a few well-known names among lesser-known players"
       },
       {
        "id": "black-bird",
        "title": "Black Bird",
-       "kind": "film actor in a first main part in a series"
+       "kind": "film actor in a first main part in a series",
+       "shape": "ensemble of well-known faces"
       },
       {
        "id": "smoke",
        "title": "Smoke",
-       "kind": "film actor in a first main part in a series"
+       "kind": "film actor in a first main part in a series",
+       "shape": "ensemble of well-known faces"
       },
       {
        "id": "nocturne",
        "title": "Nocturne",
-       "kind": "film actor who has had main parts in series"
+       "kind": "film actor who has had main parts in series",
+       "shape": "ensemble of well-known faces"
       }
      ],
      "evidence": {
       "tag": "judged",
       "by": "fixed rules",
-      "reason": "The kind of work the first-billed lead had done before the premiere (data/cast/profiles.json). First billing is not always the lead. Shows with close stories agree on film or not 59% of the time, against 53% by chance; the finer kinds are no closer than chance."
+      "reason": "The kind of work the first-billed lead had done before the premiere (data/cast/profiles.json). First billing is not always the lead. Shows with close stories agree on film or not 59% of the time, against 53% by chance; the finer kinds are no closer than chance. The shape of the cast (how well known it was, before the premiere) agrees 29% of the time, against 27% by chance."
      }
     }
    },
@@ -8632,37 +8715,43 @@
      "known": 5,
      "usual_film": 0.38,
      "parent": "film actor who has had main parts in series",
+     "parent_shape": null,
      "examples": [
       {
        "id": "stick",
        "title": "Stick",
-       "kind": "film actor who has had main parts in series"
+       "kind": "film actor who has had main parts in series",
+       "shape": "one well-known name among lesser-known players"
       },
       {
        "id": "the-life-and-times-of-tim",
        "title": "The Life & Times of Tim",
-       "kind": "supporting player in a first main part in a series"
+       "kind": "supporting player in a first main part in a series",
+       "shape": null
       },
       {
        "id": "crashing",
        "title": "Crashing",
-       "kind": "supporting player in a first main part in a series"
+       "kind": "supporting player in a first main part in a series",
+       "shape": "one lead"
       },
       {
        "id": "high-maintenance",
        "title": "High Maintenance",
-       "kind": "supporting player in a first main part in a series"
+       "kind": "supporting player in a first main part in a series",
+       "shape": "one lead"
       },
       {
        "id": "hello-tomorrow",
        "title": "Hello Tomorrow!",
-       "kind": "film actor who has had main parts in series"
+       "kind": "film actor who has had main parts in series",
+       "shape": "a few well-known names among lesser-known players"
       }
      ],
      "evidence": {
       "tag": "judged",
       "by": "fixed rules",
-      "reason": "The kind of work the first-billed lead had done before the premiere (data/cast/profiles.json). First billing is not always the lead. Shows with close stories agree on film or not 59% of the time, against 53% by chance; the finer kinds are no closer than chance."
+      "reason": "The kind of work the first-billed lead had done before the premiere (data/cast/profiles.json). First billing is not always the lead. Shows with close stories agree on film or not 59% of the time, against 53% by chance; the finer kinds are no closer than chance. The shape of the cast (how well known it was, before the premiere) agrees 29% of the time, against 27% by chance."
      }
     }
    },
@@ -8874,32 +8963,37 @@
      "known": 4,
      "usual_film": 0.38,
      "parent": "film actor who has had main parts in series",
+     "parent_shape": "ensemble of well-known faces",
      "examples": [
       {
        "id": "the-leftovers",
        "title": "The Leftovers",
-       "kind": "film actor who has had main parts in series"
+       "kind": "film actor who has had main parts in series",
+       "shape": null
       },
       {
        "id": "see",
        "title": "See",
-       "kind": "series regular many times over"
+       "kind": "series regular many times over",
+       "shape": "one well-known name among lesser-known players"
       },
       {
        "id": "silo",
        "title": "Silo",
-       "kind": "film actor who has had main parts in series"
+       "kind": "film actor who has had main parts in series",
+       "shape": "ensemble of well-known faces"
       },
       {
        "id": "for-all-mankind",
        "title": "For All Mankind",
-       "kind": "film actor who has had main parts in series"
+       "kind": "film actor who has had main parts in series",
+       "shape": "a few well-known names among lesser-known players"
       }
      ],
      "evidence": {
       "tag": "judged",
       "by": "fixed rules",
-      "reason": "The kind of work the first-billed lead had done before the premiere (data/cast/profiles.json). First billing is not always the lead. Shows with close stories agree on film or not 59% of the time, against 53% by chance; the finer kinds are no closer than chance."
+      "reason": "The kind of work the first-billed lead had done before the premiere (data/cast/profiles.json). First billing is not always the lead. Shows with close stories agree on film or not 59% of the time, against 53% by chance; the finer kinds are no closer than chance. The shape of the cast (how well known it was, before the premiere) agrees 29% of the time, against 27% by chance."
      }
     }
    },
@@ -9111,32 +9205,37 @@
      "known": 4,
      "usual_film": 0.38,
      "parent": "series regular before",
+     "parent_shape": "ensemble of well-known faces",
      "examples": [
       {
        "id": "surface",
        "title": "Surface",
-       "kind": "series regular many times over"
+       "kind": "series regular many times over",
+       "shape": "one well-known name among lesser-known players"
       },
       {
        "id": "the-staircase",
        "title": "The Staircase",
-       "kind": "film actor in a first main part in a series"
+       "kind": "film actor in a first main part in a series",
+       "shape": "ensemble of well-known faces"
       },
       {
        "id": "the-seduction",
        "title": "The Seduction",
-       "kind": "film actor in a first main part in a series"
+       "kind": "film actor in a first main part in a series",
+       "shape": "ensemble of well-known faces"
       },
       {
        "id": "love-and-death",
        "title": "Love & Death",
-       "kind": "film actor who has had main parts in series"
+       "kind": "film actor who has had main parts in series",
+       "shape": "ensemble of well-known faces"
       }
      ],
      "evidence": {
       "tag": "judged",
       "by": "fixed rules",
-      "reason": "The kind of work the first-billed lead had done before the premiere (data/cast/profiles.json). First billing is not always the lead. Shows with close stories agree on film or not 59% of the time, against 53% by chance; the finer kinds are no closer than chance."
+      "reason": "The kind of work the first-billed lead had done before the premiere (data/cast/profiles.json). First billing is not always the lead. Shows with close stories agree on film or not 59% of the time, against 53% by chance; the finer kinds are no closer than chance. The shape of the cast (how well known it was, before the premiere) agrees 29% of the time, against 27% by chance."
      }
     }
    },
@@ -9348,37 +9447,43 @@
      "known": 5,
      "usual_film": 0.38,
      "parent": null,
+     "parent_shape": "little-known ensemble",
      "examples": [
       {
        "id": "hello-tomorrow",
        "title": "Hello Tomorrow!",
-       "kind": "film actor who has had main parts in series"
+       "kind": "film actor who has had main parts in series",
+       "shape": "a few well-known names among lesser-known players"
       },
       {
        "id": "stick",
        "title": "Stick",
-       "kind": "film actor who has had main parts in series"
+       "kind": "film actor who has had main parts in series",
+       "shape": "one well-known name among lesser-known players"
       },
       {
        "id": "bookie",
        "title": "Bookie",
-       "kind": "series regular before"
+       "kind": "series regular before",
+       "shape": "a few well-known names among lesser-known players"
       },
       {
        "id": "dope-thief",
        "title": "Dope Thief",
-       "kind": "series regular before"
+       "kind": "series regular before",
+       "shape": "a few well-known names among lesser-known players"
       },
       {
        "id": "bad-monkey",
        "title": "Bad Monkey",
-       "kind": "film actor who has had main parts in series"
+       "kind": "film actor who has had main parts in series",
+       "shape": "a few well-known names among lesser-known players"
       }
      ],
      "evidence": {
       "tag": "judged",
       "by": "fixed rules",
-      "reason": "The kind of work the first-billed lead had done before the premiere (data/cast/profiles.json). First billing is not always the lead. Shows with close stories agree on film or not 59% of the time, against 53% by chance; the finer kinds are no closer than chance."
+      "reason": "The kind of work the first-billed lead had done before the premiere (data/cast/profiles.json). First billing is not always the lead. Shows with close stories agree on film or not 59% of the time, against 53% by chance; the finer kinds are no closer than chance. The shape of the cast (how well known it was, before the premiere) agrees 29% of the time, against 27% by chance."
      }
     }
    },
@@ -9590,32 +9695,37 @@
      "known": 4,
      "usual_film": 0.38,
      "parent": "series regular before",
+     "parent_shape": "little-known ensemble",
      "examples": [
       {
        "id": "its-a-sin",
        "title": "It's a Sin",
-       "kind": "series regular before"
+       "kind": "series regular before",
+       "shape": "little-known ensemble"
       },
       {
        "id": "the-sex-lives-of-college-girls",
        "title": "The Sex Lives of College Girls",
-       "kind": "newcomer"
+       "kind": "newcomer",
+       "shape": "one well-known name among lesser-known players"
       },
       {
        "id": "vinyl",
        "title": "Vinyl",
-       "kind": "series regular many times over"
+       "kind": "series regular many times over",
+       "shape": "one well-known name among lesser-known players"
       },
       {
        "id": "rain-dogs",
        "title": "Rain Dogs",
-       "kind": "supporting player in a first main part in a series"
+       "kind": "supporting player in a first main part in a series",
+       "shape": "a few well-known names among lesser-known players"
       }
      ],
      "evidence": {
       "tag": "judged",
       "by": "fixed rules",
-      "reason": "The kind of work the first-billed lead had done before the premiere (data/cast/profiles.json). First billing is not always the lead. Shows with close stories agree on film or not 59% of the time, against 53% by chance; the finer kinds are no closer than chance."
+      "reason": "The kind of work the first-billed lead had done before the premiere (data/cast/profiles.json). First billing is not always the lead. Shows with close stories agree on film or not 59% of the time, against 53% by chance; the finer kinds are no closer than chance. The shape of the cast (how well known it was, before the premiere) agrees 29% of the time, against 27% by chance."
      }
     }
    },
@@ -9827,27 +9937,31 @@
      "known": 3,
      "usual_film": 0.38,
      "parent": null,
+     "parent_shape": "a few well-known names among lesser-known players",
      "examples": [
       {
        "id": "hello-tomorrow",
        "title": "Hello Tomorrow!",
-       "kind": "film actor who has had main parts in series"
+       "kind": "film actor who has had main parts in series",
+       "shape": "a few well-known names among lesser-known players"
       },
       {
        "id": "franklin",
        "title": "Franklin",
-       "kind": "film actor who has had main parts in series"
+       "kind": "film actor who has had main parts in series",
+       "shape": "one well-known name among lesser-known players"
       },
       {
        "id": "stick",
        "title": "Stick",
-       "kind": "film actor who has had main parts in series"
+       "kind": "film actor who has had main parts in series",
+       "shape": "one well-known name among lesser-known players"
       }
      ],
      "evidence": {
       "tag": "judged",
       "by": "fixed rules",
-      "reason": "The kind of work the first-billed lead had done before the premiere (data/cast/profiles.json). First billing is not always the lead. Shows with close stories agree on film or not 59% of the time, against 53% by chance; the finer kinds are no closer than chance."
+      "reason": "The kind of work the first-billed lead had done before the premiere (data/cast/profiles.json). First billing is not always the lead. Shows with close stories agree on film or not 59% of the time, against 53% by chance; the finer kinds are no closer than chance. The shape of the cast (how well known it was, before the premiere) agrees 29% of the time, against 27% by chance."
      }
     }
    },
@@ -10059,32 +10173,37 @@
      "known": 4,
      "usual_film": 0.38,
      "parent": null,
+     "parent_shape": "one well-known name among lesser-known players",
      "examples": [
       {
        "id": "liseys-story",
        "title": "Lisey's Story",
-       "kind": "film actor who has had main parts in series"
+       "kind": "film actor who has had main parts in series",
+       "shape": "ensemble of well-known faces"
       },
       {
        "id": "city-on-fire",
        "title": "City on Fire",
-       "kind": "series regular before"
+       "kind": "series regular before",
+       "shape": "a few well-known names among lesser-known players"
       },
       {
        "id": "schmigadoon",
        "title": "Schmigadoon!",
-       "kind": "series regular many times over"
+       "kind": "series regular many times over",
+       "shape": "ensemble of well-known faces"
       },
       {
        "id": "the-last-thing-he-told-me",
        "title": "The Last Thing He Told Me",
-       "kind": "series regular many times over"
+       "kind": "series regular many times over",
+       "shape": "ensemble of well-known faces"
       }
      ],
      "evidence": {
       "tag": "judged",
       "by": "fixed rules",
-      "reason": "The kind of work the first-billed lead had done before the premiere (data/cast/profiles.json). First billing is not always the lead. Shows with close stories agree on film or not 59% of the time, against 53% by chance; the finer kinds are no closer than chance."
+      "reason": "The kind of work the first-billed lead had done before the premiere (data/cast/profiles.json). First billing is not always the lead. Shows with close stories agree on film or not 59% of the time, against 53% by chance; the finer kinds are no closer than chance. The shape of the cast (how well known it was, before the premiere) agrees 29% of the time, against 27% by chance."
      }
     }
    },
@@ -10298,32 +10417,37 @@
      "known": 4,
      "usual_film": 0.38,
      "parent": "series regular many times over",
+     "parent_shape": "ensemble of well-known faces",
      "examples": [
       {
        "id": "rome",
        "title": "Rome",
-       "kind": "film actor who has had main parts in series"
+       "kind": "film actor who has had main parts in series",
+       "shape": null
       },
       {
        "id": "santa-inc",
        "title": "Santa Inc.",
-       "kind": "series regular many times over"
+       "kind": "series regular many times over",
+       "shape": "ensemble of well-known faces"
       },
       {
        "id": "the-afterparty",
        "title": "The Afterparty",
-       "kind": "series regular many times over"
+       "kind": "series regular many times over",
+       "shape": "ensemble of well-known faces"
       },
       {
        "id": "rage",
        "title": "Rage",
-       "kind": "film actor who has had main parts in series"
+       "kind": "film actor who has had main parts in series",
+       "shape": "little-known ensemble"
       }
      ],
      "evidence": {
       "tag": "judged",
       "by": "fixed rules",
-      "reason": "The kind of work the first-billed lead had done before the premiere (data/cast/profiles.json). First billing is not always the lead. Shows with close stories agree on film or not 59% of the time, against 53% by chance; the finer kinds are no closer than chance."
+      "reason": "The kind of work the first-billed lead had done before the premiere (data/cast/profiles.json). First billing is not always the lead. Shows with close stories agree on film or not 59% of the time, against 53% by chance; the finer kinds are no closer than chance. The shape of the cast (how well known it was, before the premiere) agrees 29% of the time, against 27% by chance."
      }
     }
    },
@@ -10537,32 +10661,37 @@
      "known": 4,
      "usual_film": 0.38,
      "parent": "series regular before",
+     "parent_shape": "one well-known name among lesser-known players",
      "examples": [
       {
        "id": "servant",
        "title": "Servant",
-       "kind": "series regular before"
+       "kind": "series regular before",
+       "shape": "one well-known name among lesser-known players"
       },
       {
        "id": "the-baby",
        "title": "The Baby",
-       "kind": "newcomer"
+       "kind": "newcomer",
+       "shape": "little-known ensemble"
       },
       {
        "id": "trying",
        "title": "Trying",
-       "kind": "series regular before"
+       "kind": "series regular before",
+       "shape": "one well-known name among lesser-known players"
       },
       {
        "id": "the-prince",
        "title": "The Prince",
-       "kind": "supporting player in a first main part in a series"
+       "kind": "supporting player in a first main part in a series",
+       "shape": "ensemble of well-known faces"
       }
      ],
      "evidence": {
       "tag": "judged",
       "by": "fixed rules",
-      "reason": "The kind of work the first-billed lead had done before the premiere (data/cast/profiles.json). First billing is not always the lead. Shows with close stories agree on film or not 59% of the time, against 53% by chance; the finer kinds are no closer than chance."
+      "reason": "The kind of work the first-billed lead had done before the premiere (data/cast/profiles.json). First billing is not always the lead. Shows with close stories agree on film or not 59% of the time, against 53% by chance; the finer kinds are no closer than chance. The shape of the cast (how well known it was, before the premiere) agrees 29% of the time, against 27% by chance."
      }
     }
    },
@@ -10776,22 +10905,25 @@
      "known": 2,
      "usual_film": 0.38,
      "parent": null,
+     "parent_shape": "little-known ensemble",
      "examples": [
       {
        "id": "mare-of-easttown",
        "title": "Mare of Easttown",
-       "kind": "film actor in a first main part in a series"
+       "kind": "film actor in a first main part in a series",
+       "shape": "ensemble of well-known faces"
       },
       {
        "id": "imperfect-women",
        "title": "Imperfect Women",
-       "kind": "series regular before"
+       "kind": "series regular before",
+       "shape": "ensemble of well-known faces"
       }
      ],
      "evidence": {
       "tag": "judged",
       "by": "fixed rules",
-      "reason": "The kind of work the first-billed lead had done before the premiere (data/cast/profiles.json). First billing is not always the lead. Shows with close stories agree on film or not 59% of the time, against 53% by chance; the finer kinds are no closer than chance."
+      "reason": "The kind of work the first-billed lead had done before the premiere (data/cast/profiles.json). First billing is not always the lead. Shows with close stories agree on film or not 59% of the time, against 53% by chance; the finer kinds are no closer than chance. The shape of the cast (how well known it was, before the premiere) agrees 29% of the time, against 27% by chance."
      }
     }
    },
@@ -11007,32 +11139,37 @@
      "known": 4,
      "usual_film": 0.38,
      "parent": "film actor who has had main parts in series",
+     "parent_shape": "a few well-known names among lesser-known players",
      "examples": [
       {
        "id": "shrinking",
        "title": "Shrinking",
-       "kind": "film actor who has had main parts in series"
+       "kind": "film actor who has had main parts in series",
+       "shape": "a few well-known names among lesser-known players"
       },
       {
        "id": "the-shrink-next-door",
        "title": "The Shrink Next Door",
-       "kind": "series regular before"
+       "kind": "series regular before",
+       "shape": "ensemble of well-known faces"
       },
       {
        "id": "in-treatment",
        "title": "In Treatment",
-       "kind": "film actor who has had main parts in series"
+       "kind": "film actor who has had main parts in series",
+       "shape": null
       },
       {
        "id": "the-staircase",
        "title": "The Staircase",
-       "kind": "film actor in a first main part in a series"
+       "kind": "film actor in a first main part in a series",
+       "shape": "ensemble of well-known faces"
       }
      ],
      "evidence": {
       "tag": "judged",
       "by": "fixed rules",
-      "reason": "The kind of work the first-billed lead had done before the premiere (data/cast/profiles.json). First billing is not always the lead. Shows with close stories agree on film or not 59% of the time, against 53% by chance; the finer kinds are no closer than chance."
+      "reason": "The kind of work the first-billed lead had done before the premiere (data/cast/profiles.json). First billing is not always the lead. Shows with close stories agree on film or not 59% of the time, against 53% by chance; the finer kinds are no closer than chance. The shape of the cast (how well known it was, before the premiere) agrees 29% of the time, against 27% by chance."
      }
     }
    },
@@ -11246,37 +11383,43 @@
      "known": 5,
      "usual_film": 0.38,
      "parent": "film actor who has had main parts in series",
+     "parent_shape": "a few well-known names among lesser-known players",
      "examples": [
       {
        "id": "dmz",
        "title": "DMZ",
-       "kind": "film actor who has had main parts in series"
+       "kind": "film actor who has had main parts in series",
+       "shape": "a few well-known names among lesser-known players"
       },
       {
        "id": "land-of-women",
        "title": "Land of Women",
-       "kind": "series regular many times over"
+       "kind": "series regular many times over",
+       "shape": "one well-known name among lesser-known players"
       },
       {
        "id": "five-days-at-memorial",
        "title": "Five Days at Memorial",
-       "kind": "film actor who has had main parts in series"
+       "kind": "film actor who has had main parts in series",
+       "shape": "a few well-known names among lesser-known players"
       },
       {
        "id": "the-changeling",
        "title": "The Changeling",
-       "kind": "film actor in a first main part in a series"
+       "kind": "film actor in a first main part in a series",
+       "shape": "a few well-known names among lesser-known players"
       },
       {
        "id": "the-passion",
        "title": "The Passion",
-       "kind": "supporting player in a first main part in a series"
+       "kind": "supporting player in a first main part in a series",
+       "shape": null
       }
      ],
      "evidence": {
       "tag": "judged",
       "by": "fixed rules",
-      "reason": "The kind of work the first-billed lead had done before the premiere (data/cast/profiles.json). First billing is not always the lead. Shows with close stories agree on film or not 59% of the time, against 53% by chance; the finer kinds are no closer than chance."
+      "reason": "The kind of work the first-billed lead had done before the premiere (data/cast/profiles.json). First billing is not always the lead. Shows with close stories agree on film or not 59% of the time, against 53% by chance; the finer kinds are no closer than chance. The shape of the cast (how well known it was, before the premiere) agrees 29% of the time, against 27% by chance."
      }
     }
    },
@@ -11490,37 +11633,43 @@
      "known": 5,
      "usual_film": 0.38,
      "parent": "film actor who has had main parts in series",
+     "parent_shape": "a few well-known names among lesser-known players",
      "examples": [
       {
        "id": "dope-thief",
        "title": "Dope Thief",
-       "kind": "series regular before"
+       "kind": "series regular before",
+       "shape": "a few well-known names among lesser-known players"
       },
       {
        "id": "the-deuce",
        "title": "The Deuce",
-       "kind": "film actor who has had main parts in series"
+       "kind": "film actor who has had main parts in series",
+       "shape": "one well-known name among lesser-known players"
       },
       {
        "id": "lucky",
        "title": "Lucky",
-       "kind": "film actor who has had main parts in series"
+       "kind": "film actor who has had main parts in series",
+       "shape": "ensemble of well-known faces"
       },
       {
        "id": "hello-tomorrow",
        "title": "Hello Tomorrow!",
-       "kind": "film actor who has had main parts in series"
+       "kind": "film actor who has had main parts in series",
+       "shape": "a few well-known names among lesser-known players"
       },
       {
        "id": "bad-monkey",
        "title": "Bad Monkey",
-       "kind": "film actor who has had main parts in series"
+       "kind": "film actor who has had main parts in series",
+       "shape": "a few well-known names among lesser-known players"
       }
      ],
      "evidence": {
       "tag": "judged",
       "by": "fixed rules",
-      "reason": "The kind of work the first-billed lead had done before the premiere (data/cast/profiles.json). First billing is not always the lead. Shows with close stories agree on film or not 59% of the time, against 53% by chance; the finer kinds are no closer than chance."
+      "reason": "The kind of work the first-billed lead had done before the premiere (data/cast/profiles.json). First billing is not always the lead. Shows with close stories agree on film or not 59% of the time, against 53% by chance; the finer kinds are no closer than chance. The shape of the cast (how well known it was, before the premiere) agrees 29% of the time, against 27% by chance."
      }
     }
    },
@@ -11736,22 +11885,25 @@
      "known": 2,
      "usual_film": 0.38,
      "parent": "series regular many times over",
+     "parent_shape": "a few well-known names among lesser-known players",
      "examples": [
       {
        "id": "gentleman-jack",
        "title": "Gentleman Jack",
-       "kind": "series regular many times over"
+       "kind": "series regular many times over",
+       "shape": "ensemble of well-known faces"
       },
       {
        "id": "tehran",
        "title": "Tehran",
-       "kind": "series regular many times over"
+       "kind": "series regular many times over",
+       "shape": "a few well-known names among lesser-known players"
       }
      ],
      "evidence": {
       "tag": "judged",
       "by": "fixed rules",
-      "reason": "The kind of work the first-billed lead had done before the premiere (data/cast/profiles.json). First billing is not always the lead. Shows with close stories agree on film or not 59% of the time, against 53% by chance; the finer kinds are no closer than chance."
+      "reason": "The kind of work the first-billed lead had done before the premiere (data/cast/profiles.json). First billing is not always the lead. Shows with close stories agree on film or not 59% of the time, against 53% by chance; the finer kinds are no closer than chance. The shape of the cast (how well known it was, before the premiere) agrees 29% of the time, against 27% by chance."
      }
     }
    },
@@ -11965,37 +12117,43 @@
      "known": 5,
      "usual_film": 0.38,
      "parent": "series regular before",
+     "parent_shape": "one well-known name among lesser-known players",
      "examples": [
       {
        "id": "full-circle",
        "title": "Full Circle",
-       "kind": "film actor who has had main parts in series"
+       "kind": "film actor who has had main parts in series",
+       "shape": "ensemble of well-known faces"
       },
       {
        "id": "the-mosquito-coast",
        "title": "The Mosquito Coast",
-       "kind": "film actor who has had main parts in series"
+       "kind": "film actor who has had main parts in series",
+       "shape": "ensemble of well-known faces"
       },
       {
        "id": "dark-matter",
        "title": "Dark Matter",
-       "kind": "film actor who has had main parts in series"
+       "kind": "film actor who has had main parts in series",
+       "shape": "ensemble of well-known faces"
       },
       {
        "id": "the-big-door-prize",
        "title": "The Big Door Prize",
-       "kind": "series regular many times over"
+       "kind": "series regular many times over",
+       "shape": "a few well-known names among lesser-known players"
       },
       {
        "id": "disclaimer",
        "title": "Disclaimer",
-       "kind": "film actor who has had main parts in series"
+       "kind": "film actor who has had main parts in series",
+       "shape": "ensemble of well-known faces"
       }
      ],
      "evidence": {
       "tag": "judged",
       "by": "fixed rules",
-      "reason": "The kind of work the first-billed lead had done before the premiere (data/cast/profiles.json). First billing is not always the lead. Shows with close stories agree on film or not 59% of the time, against 53% by chance; the finer kinds are no closer than chance."
+      "reason": "The kind of work the first-billed lead had done before the premiere (data/cast/profiles.json). First billing is not always the lead. Shows with close stories agree on film or not 59% of the time, against 53% by chance; the finer kinds are no closer than chance. The shape of the cast (how well known it was, before the premiere) agrees 29% of the time, against 27% by chance."
      }
     }
    },
@@ -12207,37 +12365,43 @@
      "known": 5,
      "usual_film": 0.38,
      "parent": "film actor in a first main part in a series",
+     "parent_shape": null,
      "examples": [
       {
        "id": "criminal-record",
        "title": "Criminal Record",
-       "kind": "supporting player in a first main part in a series"
+       "kind": "supporting player in a first main part in a series",
+       "shape": "a few well-known names among lesser-known players"
       },
       {
        "id": "smoke",
        "title": "Smoke",
-       "kind": "film actor in a first main part in a series"
+       "kind": "film actor in a first main part in a series",
+       "shape": "ensemble of well-known faces"
       },
       {
        "id": "time-bandits",
        "title": "Time Bandits",
-       "kind": "series regular many times over"
+       "kind": "series regular many times over",
+       "shape": "one well-known name among lesser-known players"
       },
       {
        "id": "full-circle",
        "title": "Full Circle",
-       "kind": "film actor who has had main parts in series"
+       "kind": "film actor who has had main parts in series",
+       "shape": "ensemble of well-known faces"
       },
       {
        "id": "imperfect-women",
        "title": "Imperfect Women",
-       "kind": "series regular before"
+       "kind": "series regular before",
+       "shape": "ensemble of well-known faces"
       }
      ],
      "evidence": {
       "tag": "judged",
       "by": "fixed rules",
-      "reason": "The kind of work the first-billed lead had done before the premiere (data/cast/profiles.json). First billing is not always the lead. Shows with close stories agree on film or not 59% of the time, against 53% by chance; the finer kinds are no closer than chance."
+      "reason": "The kind of work the first-billed lead had done before the premiere (data/cast/profiles.json). First billing is not always the lead. Shows with close stories agree on film or not 59% of the time, against 53% by chance; the finer kinds are no closer than chance. The shape of the cast (how well known it was, before the premiere) agrees 29% of the time, against 27% by chance."
      }
     }
    },
@@ -15811,37 +15975,43 @@
      "known": 5,
      "usual_film": 0.38,
      "parent": "film actor who has had main parts in series",
+     "parent_shape": null,
      "examples": [
       {
        "id": "silo",
        "title": "Silo",
-       "kind": "film actor who has had main parts in series"
+       "kind": "film actor who has had main parts in series",
+       "shape": "ensemble of well-known faces"
       },
       {
        "id": "vice-principals",
        "title": "Vice Principals",
-       "kind": "film actor in a first main part in a series"
+       "kind": "film actor in a first main part in a series",
+       "shape": "a few well-known names among lesser-known players"
       },
       {
        "id": "widows-bay",
        "title": "Widow's Bay",
-       "kind": "series regular many times over"
+       "kind": "series regular many times over",
+       "shape": "a few well-known names among lesser-known players"
       },
       {
        "id": "slow-horses",
        "title": "Slow Horses",
-       "kind": "film actor in a first main part in a series"
+       "kind": "film actor in a first main part in a series",
+       "shape": "one well-known name among lesser-known players"
       },
       {
        "id": "white-house-plumbers",
        "title": "White House Plumbers",
-       "kind": "film actor who has had main parts in series"
+       "kind": "film actor who has had main parts in series",
+       "shape": "ensemble of well-known faces"
       }
      ],
      "evidence": {
       "tag": "judged",
       "by": "fixed rules",
-      "reason": "The kind of work the first-billed lead had done before the premiere (data/cast/profiles.json). First billing is not always the lead. Shows with close stories agree on film or not 59% of the time, against 53% by chance; the finer kinds are no closer than chance."
+      "reason": "The kind of work the first-billed lead had done before the premiere (data/cast/profiles.json). First billing is not always the lead. Shows with close stories agree on film or not 59% of the time, against 53% by chance; the finer kinds are no closer than chance. The shape of the cast (how well known it was, before the premiere) agrees 29% of the time, against 27% by chance."
      }
     }
    },
@@ -16057,32 +16227,37 @@
      "known": 4,
      "usual_film": 0.38,
      "parent": "film actor who has had main parts in series",
+     "parent_shape": "ensemble of well-known faces",
      "examples": [
       {
        "id": "silo",
        "title": "Silo",
-       "kind": "film actor who has had main parts in series"
+       "kind": "film actor who has had main parts in series",
+       "shape": "ensemble of well-known faces"
       },
       {
        "id": "five-days-at-memorial",
        "title": "Five Days at Memorial",
-       "kind": "film actor who has had main parts in series"
+       "kind": "film actor who has had main parts in series",
+       "shape": "a few well-known names among lesser-known players"
       },
       {
        "id": "getting-on",
        "title": "Getting On",
-       "kind": "series regular many times over"
+       "kind": "series regular many times over",
+       "shape": null
       },
       {
        "id": "the-flight-attendant",
        "title": "The Flight Attendant",
-       "kind": "series regular many times over"
+       "kind": "series regular many times over",
+       "shape": "ensemble of well-known faces"
       }
      ],
      "evidence": {
       "tag": "judged",
       "by": "fixed rules",
-      "reason": "The kind of work the first-billed lead had done before the premiere (data/cast/profiles.json). First billing is not always the lead. Shows with close stories agree on film or not 59% of the time, against 53% by chance; the finer kinds are no closer than chance."
+      "reason": "The kind of work the first-billed lead had done before the premiere (data/cast/profiles.json). First billing is not always the lead. Shows with close stories agree on film or not 59% of the time, against 53% by chance; the finer kinds are no closer than chance. The shape of the cast (how well known it was, before the premiere) agrees 29% of the time, against 27% by chance."
      }
     }
    },
@@ -16296,32 +16471,37 @@
      "known": 4,
      "usual_film": 0.38,
      "parent": "series regular before",
+     "parent_shape": "ensemble of well-known faces",
      "examples": [
       {
        "id": "the-hunt",
        "title": "The Hunt",
-       "kind": "film actor who has had main parts in series"
+       "kind": "film actor who has had main parts in series",
+       "shape": "one well-known name among lesser-known players"
       },
       {
        "id": "bad-monkey",
        "title": "Bad Monkey",
-       "kind": "film actor who has had main parts in series"
+       "kind": "film actor who has had main parts in series",
+       "shape": "a few well-known names among lesser-known players"
       },
       {
        "id": "the-changeling",
        "title": "The Changeling",
-       "kind": "film actor in a first main part in a series"
+       "kind": "film actor in a first main part in a series",
+       "shape": "a few well-known names among lesser-known players"
       },
       {
        "id": "fantasmas",
        "title": "Fantasmas",
-       "kind": "series regular before"
+       "kind": "series regular before",
+       "shape": "little-known ensemble"
       }
      ],
      "evidence": {
       "tag": "judged",
       "by": "fixed rules",
-      "reason": "The kind of work the first-billed lead had done before the premiere (data/cast/profiles.json). First billing is not always the lead. Shows with close stories agree on film or not 59% of the time, against 53% by chance; the finer kinds are no closer than chance."
+      "reason": "The kind of work the first-billed lead had done before the premiere (data/cast/profiles.json). First billing is not always the lead. Shows with close stories agree on film or not 59% of the time, against 53% by chance; the finer kinds are no closer than chance. The shape of the cast (how well known it was, before the premiere) agrees 29% of the time, against 27% by chance."
      }
     }
    },
@@ -16533,37 +16713,43 @@
      "known": 5,
      "usual_film": 0.38,
      "parent": null,
+     "parent_shape": "little-known ensemble",
      "examples": [
       {
        "id": "high-maintenance",
        "title": "High Maintenance",
-       "kind": "supporting player in a first main part in a series"
+       "kind": "supporting player in a first main part in a series",
+       "shape": "one lead"
       },
       {
        "id": "bad-monkey",
        "title": "Bad Monkey",
-       "kind": "film actor who has had main parts in series"
+       "kind": "film actor who has had main parts in series",
+       "shape": "a few well-known names among lesser-known players"
       },
       {
        "id": "getting-on",
        "title": "Getting On",
-       "kind": "series regular many times over"
+       "kind": "series regular many times over",
+       "shape": null
       },
       {
        "id": "sharp-objects",
        "title": "Sharp Objects",
-       "kind": "film actor in a first main part in a series"
+       "kind": "film actor in a first main part in a series",
+       "shape": "one well-known name among lesser-known players"
       },
       {
        "id": "task",
        "title": "Task",
-       "kind": "film actor who has had main parts in series"
+       "kind": "film actor who has had main parts in series",
+       "shape": "ensemble of well-known faces"
       }
      ],
      "evidence": {
       "tag": "judged",
       "by": "fixed rules",
-      "reason": "The kind of work the first-billed lead had done before the premiere (data/cast/profiles.json). First billing is not always the lead. Shows with close stories agree on film or not 59% of the time, against 53% by chance; the finer kinds are no closer than chance."
+      "reason": "The kind of work the first-billed lead had done before the premiere (data/cast/profiles.json). First billing is not always the lead. Shows with close stories agree on film or not 59% of the time, against 53% by chance; the finer kinds are no closer than chance. The shape of the cast (how well known it was, before the premiere) agrees 29% of the time, against 27% by chance."
      }
     }
    },
@@ -16775,37 +16961,43 @@
      "known": 5,
      "usual_film": 0.38,
      "parent": "series regular before",
+     "parent_shape": "little-known ensemble",
      "examples": [
       {
        "id": "its-a-sin",
        "title": "It's a Sin",
-       "kind": "series regular before"
+       "kind": "series regular before",
+       "shape": "little-known ensemble"
       },
       {
        "id": "rage",
        "title": "Rage",
-       "kind": "film actor who has had main parts in series"
+       "kind": "film actor who has had main parts in series",
+       "shape": "little-known ensemble"
       },
       {
        "id": "slow-horses",
        "title": "Slow Horses",
-       "kind": "film actor in a first main part in a series"
+       "kind": "film actor in a first main part in a series",
+       "shape": "one well-known name among lesser-known players"
       },
       {
        "id": "the-pacific",
        "title": "The Pacific",
-       "kind": "series regular before"
+       "kind": "series regular before",
+       "shape": null
       },
       {
        "id": "vinyl",
        "title": "Vinyl",
-       "kind": "series regular many times over"
+       "kind": "series regular many times over",
+       "shape": "one well-known name among lesser-known players"
       }
      ],
      "evidence": {
       "tag": "judged",
       "by": "fixed rules",
-      "reason": "The kind of work the first-billed lead had done before the premiere (data/cast/profiles.json). First billing is not always the lead. Shows with close stories agree on film or not 59% of the time, against 53% by chance; the finer kinds are no closer than chance."
+      "reason": "The kind of work the first-billed lead had done before the premiere (data/cast/profiles.json). First billing is not always the lead. Shows with close stories agree on film or not 59% of the time, against 53% by chance; the finer kinds are no closer than chance. The shape of the cast (how well known it was, before the premiere) agrees 29% of the time, against 27% by chance."
      }
     }
    },
@@ -17017,27 +17209,31 @@
      "known": 3,
      "usual_film": 0.38,
      "parent": null,
+     "parent_shape": "a few well-known names among lesser-known players",
      "examples": [
       {
        "id": "gentleman-jack",
        "title": "Gentleman Jack",
-       "kind": "series regular many times over"
+       "kind": "series regular many times over",
+       "shape": "ensemble of well-known faces"
       },
       {
        "id": "close-enough",
        "title": "Close Enough",
-       "kind": "supporting player in a first main part in a series"
+       "kind": "supporting player in a first main part in a series",
+       "shape": "a few well-known names among lesser-known players"
       },
       {
        "id": "defending-jacob",
        "title": "Defending Jacob",
-       "kind": "series regular before"
+       "kind": "series regular before",
+       "shape": "ensemble of well-known faces"
       }
      ],
      "evidence": {
       "tag": "judged",
       "by": "fixed rules",
-      "reason": "The kind of work the first-billed lead had done before the premiere (data/cast/profiles.json). First billing is not always the lead. Shows with close stories agree on film or not 59% of the time, against 53% by chance; the finer kinds are no closer than chance."
+      "reason": "The kind of work the first-billed lead had done before the premiere (data/cast/profiles.json). First billing is not always the lead. Shows with close stories agree on film or not 59% of the time, against 53% by chance; the finer kinds are no closer than chance. The shape of the cast (how well known it was, before the premiere) agrees 29% of the time, against 27% by chance."
      }
     }
    },
@@ -17249,27 +17445,31 @@
      "known": 3,
      "usual_film": 0.38,
      "parent": null,
+     "parent_shape": "one well-known name among lesser-known players",
      "examples": [
       {
        "id": "somebody-somewhere",
        "title": "Somebody Somewhere",
-       "kind": "series regular before"
+       "kind": "series regular before",
+       "shape": "little-known ensemble"
       },
       {
        "id": "home-before-dark",
        "title": "Home Before Dark",
-       "kind": "supporting player in a first main part in a series"
+       "kind": "supporting player in a first main part in a series",
+       "shape": "a few well-known names among lesser-known players"
       },
       {
        "id": "land-of-women",
        "title": "Land of Women",
-       "kind": "series regular many times over"
+       "kind": "series regular many times over",
+       "shape": "one well-known name among lesser-known players"
       }
      ],
      "evidence": {
       "tag": "judged",
       "by": "fixed rules",
-      "reason": "The kind of work the first-billed lead had done before the premiere (data/cast/profiles.json). First billing is not always the lead. Shows with close stories agree on film or not 59% of the time, against 53% by chance; the finer kinds are no closer than chance."
+      "reason": "The kind of work the first-billed lead had done before the premiere (data/cast/profiles.json). First billing is not always the lead. Shows with close stories agree on film or not 59% of the time, against 53% by chance; the finer kinds are no closer than chance. The shape of the cast (how well known it was, before the premiere) agrees 29% of the time, against 27% by chance."
      }
     }
    },
@@ -17483,32 +17683,37 @@
      "known": 4,
      "usual_film": 0.38,
      "parent": "series regular many times over",
+     "parent_shape": "ensemble of well-known faces",
      "examples": [
       {
        "id": "slow-horses",
        "title": "Slow Horses",
-       "kind": "film actor in a first main part in a series"
+       "kind": "film actor in a first main part in a series",
+       "shape": "one well-known name among lesser-known players"
       },
       {
        "id": "the-young-pope",
        "title": "The Young Pope",
-       "kind": "film actor who has had main parts in series"
+       "kind": "film actor who has had main parts in series",
+       "shape": "a few well-known names among lesser-known players"
       },
       {
        "id": "the-afterparty",
        "title": "The Afterparty",
-       "kind": "series regular many times over"
+       "kind": "series regular many times over",
+       "shape": "ensemble of well-known faces"
       },
       {
        "id": "funny-or-die-presents",
        "title": "Funny or Die Presents",
-       "kind": "supporting player in a first main part in a series"
+       "kind": "supporting player in a first main part in a series",
+       "shape": null
       }
      ],
      "evidence": {
       "tag": "judged",
       "by": "fixed rules",
-      "reason": "The kind of work the first-billed lead had done before the premiere (data/cast/profiles.json). First billing is not always the lead. Shows with close stories agree on film or not 59% of the time, against 53% by chance; the finer kinds are no closer than chance."
+      "reason": "The kind of work the first-billed lead had done before the premiere (data/cast/profiles.json). First billing is not always the lead. Shows with close stories agree on film or not 59% of the time, against 53% by chance; the finer kinds are no closer than chance. The shape of the cast (how well known it was, before the premiere) agrees 29% of the time, against 27% by chance."
      }
     }
    },
@@ -17722,37 +17927,43 @@
      "known": 5,
      "usual_film": 0.38,
      "parent": "series regular before",
+     "parent_shape": "one well-known name among lesser-known players",
      "examples": [
       {
        "id": "the-baby",
        "title": "The Baby",
-       "kind": "newcomer"
+       "kind": "newcomer",
+       "shape": "little-known ensemble"
       },
       {
        "id": "servant",
        "title": "Servant",
-       "kind": "series regular before"
+       "kind": "series regular before",
+       "shape": "one well-known name among lesser-known players"
       },
       {
        "id": "the-passion",
        "title": "The Passion",
-       "kind": "supporting player in a first main part in a series"
+       "kind": "supporting player in a first main part in a series",
+       "shape": null
       },
       {
        "id": "trying",
        "title": "Trying",
-       "kind": "series regular before"
+       "kind": "series regular before",
+       "shape": "one well-known name among lesser-known players"
       },
       {
        "id": "the-regime",
        "title": "The Regime",
-       "kind": "film actor in a first main part in a series"
+       "kind": "film actor in a first main part in a series",
+       "shape": "ensemble of well-known faces"
       }
      ],
      "evidence": {
       "tag": "judged",
       "by": "fixed rules",
-      "reason": "The kind of work the first-billed lead had done before the premiere (data/cast/profiles.json). First billing is not always the lead. Shows with close stories agree on film or not 59% of the time, against 53% by chance; the finer kinds are no closer than chance."
+      "reason": "The kind of work the first-billed lead had done before the premiere (data/cast/profiles.json). First billing is not always the lead. Shows with close stories agree on film or not 59% of the time, against 53% by chance; the finer kinds are no closer than chance. The shape of the cast (how well known it was, before the premiere) agrees 29% of the time, against 27% by chance."
      }
     }
    },
@@ -17966,27 +18177,31 @@
      "known": 3,
      "usual_film": 0.38,
      "parent": null,
+     "parent_shape": "little-known ensemble",
      "examples": [
       {
        "id": "last-seen",
        "title": "Last Seen",
-       "kind": "series regular many times over"
+       "kind": "series regular many times over",
+       "shape": "a few well-known names among lesser-known players"
       },
       {
        "id": "criminal-record",
        "title": "Criminal Record",
-       "kind": "supporting player in a first main part in a series"
+       "kind": "supporting player in a first main part in a series",
+       "shape": "a few well-known names among lesser-known players"
       },
       {
        "id": "camping",
        "title": "Camping",
-       "kind": "series regular before"
+       "kind": "series regular before",
+       "shape": "a few well-known names among lesser-known players"
       }
      ],
      "evidence": {
       "tag": "judged",
       "by": "fixed rules",
-      "reason": "The kind of work the first-billed lead had done before the premiere (data/cast/profiles.json). First billing is not always the lead. Shows with close stories agree on film or not 59% of the time, against 53% by chance; the finer kinds are no closer than chance."
+      "reason": "The kind of work the first-billed lead had done before the premiere (data/cast/profiles.json). First billing is not always the lead. Shows with close stories agree on film or not 59% of the time, against 53% by chance; the finer kinds are no closer than chance. The shape of the cast (how well known it was, before the premiere) agrees 29% of the time, against 27% by chance."
      }
     }
    },
@@ -18202,32 +18417,37 @@
      "known": 4,
      "usual_film": 0.38,
      "parent": "film actor who has had main parts in series",
+     "parent_shape": "a few well-known names among lesser-known players",
      "examples": [
       {
        "id": "shrinking",
        "title": "Shrinking",
-       "kind": "film actor who has had main parts in series"
+       "kind": "film actor who has had main parts in series",
+       "shape": "a few well-known names among lesser-known players"
       },
       {
        "id": "the-seduction",
        "title": "The Seduction",
-       "kind": "film actor in a first main part in a series"
+       "kind": "film actor in a first main part in a series",
+       "shape": "ensemble of well-known faces"
       },
       {
        "id": "loot",
        "title": "Loot",
-       "kind": "series regular many times over"
+       "kind": "series regular many times over",
+       "shape": "one well-known name among lesser-known players"
       },
       {
        "id": "in-treatment",
        "title": "In Treatment",
-       "kind": "film actor who has had main parts in series"
+       "kind": "film actor who has had main parts in series",
+       "shape": null
       }
      ],
      "evidence": {
       "tag": "judged",
       "by": "fixed rules",
-      "reason": "The kind of work the first-billed lead had done before the premiere (data/cast/profiles.json). First billing is not always the lead. Shows with close stories agree on film or not 59% of the time, against 53% by chance; the finer kinds are no closer than chance."
+      "reason": "The kind of work the first-billed lead had done before the premiere (data/cast/profiles.json). First billing is not always the lead. Shows with close stories agree on film or not 59% of the time, against 53% by chance; the finer kinds are no closer than chance. The shape of the cast (how well known it was, before the premiere) agrees 29% of the time, against 27% by chance."
      }
     }
    },
@@ -18441,37 +18661,43 @@
      "known": 5,
      "usual_film": 0.38,
      "parent": "film actor who has had main parts in series",
+     "parent_shape": "a few well-known names among lesser-known players",
      "examples": [
       {
        "id": "five-days-at-memorial",
        "title": "Five Days at Memorial",
-       "kind": "film actor who has had main parts in series"
+       "kind": "film actor who has had main parts in series",
+       "shape": "a few well-known names among lesser-known players"
       },
       {
        "id": "gentleman-jack",
        "title": "Gentleman Jack",
-       "kind": "series regular many times over"
+       "kind": "series regular many times over",
+       "shape": "ensemble of well-known faces"
       },
       {
        "id": "close-enough",
        "title": "Close Enough",
-       "kind": "supporting player in a first main part in a series"
+       "kind": "supporting player in a first main part in a series",
+       "shape": "a few well-known names among lesser-known players"
       },
       {
        "id": "parades-end",
        "title": "Parade's End",
-       "kind": "supporting player in a first main part in a series"
+       "kind": "supporting player in a first main part in a series",
+       "shape": null
       },
       {
        "id": "getting-on",
        "title": "Getting On",
-       "kind": "series regular many times over"
+       "kind": "series regular many times over",
+       "shape": null
       }
      ],
      "evidence": {
       "tag": "judged",
       "by": "fixed rules",
-      "reason": "The kind of work the first-billed lead had done before the premiere (data/cast/profiles.json). First billing is not always the lead. Shows with close stories agree on film or not 59% of the time, against 53% by chance; the finer kinds are no closer than chance."
+      "reason": "The kind of work the first-billed lead had done before the premiere (data/cast/profiles.json). First billing is not always the lead. Shows with close stories agree on film or not 59% of the time, against 53% by chance; the finer kinds are no closer than chance. The shape of the cast (how well known it was, before the premiere) agrees 29% of the time, against 27% by chance."
      }
     }
    },
@@ -18683,32 +18909,37 @@
      "known": 4,
      "usual_film": 0.38,
      "parent": "film actor who has had main parts in series",
+     "parent_shape": "a few well-known names among lesser-known players",
      "examples": [
       {
        "id": "we-are-who-we-are",
        "title": "We Are Who We Are",
-       "kind": "film actor who has had main parts in series"
+       "kind": "film actor who has had main parts in series",
+       "shape": "a few well-known names among lesser-known players"
       },
       {
        "id": "when-no-one-sees-us",
        "title": "When No One Sees Us",
-       "kind": "series regular before"
+       "kind": "series regular before",
+       "shape": "little-known ensemble"
       },
       {
        "id": "john-adams",
        "title": "John Adams",
-       "kind": "film actor in a first main part in a series"
+       "kind": "film actor in a first main part in a series",
+       "shape": null
       },
       {
        "id": "lanterns",
        "title": "Lanterns",
-       "kind": "series regular many times over"
+       "kind": "series regular many times over",
+       "shape": "ensemble of well-known faces"
       }
      ],
      "evidence": {
       "tag": "judged",
       "by": "fixed rules",
-      "reason": "The kind of work the first-billed lead had done before the premiere (data/cast/profiles.json). First billing is not always the lead. Shows with close stories agree on film or not 59% of the time, against 53% by chance; the finer kinds are no closer than chance."
+      "reason": "The kind of work the first-billed lead had done before the premiere (data/cast/profiles.json). First billing is not always the lead. Shows with close stories agree on film or not 59% of the time, against 53% by chance; the finer kinds are no closer than chance. The shape of the cast (how well known it was, before the premiere) agrees 29% of the time, against 27% by chance."
      }
     }
    },
@@ -18922,32 +19153,37 @@
      "known": 4,
      "usual_film": 0.38,
      "parent": "series regular many times over",
+     "parent_shape": "a few well-known names among lesser-known players",
      "examples": [
       {
        "id": "gentleman-jack",
        "title": "Gentleman Jack",
-       "kind": "series regular many times over"
+       "kind": "series regular many times over",
+       "shape": "ensemble of well-known faces"
       },
       {
        "id": "land-of-women",
        "title": "Land of Women",
-       "kind": "series regular many times over"
+       "kind": "series regular many times over",
+       "shape": "one well-known name among lesser-known players"
       },
       {
        "id": "i-may-destroy-you",
        "title": "I May Destroy You",
-       "kind": "series regular before"
+       "kind": "series regular before",
+       "shape": "little-known ensemble"
       },
       {
        "id": "camping",
        "title": "Camping",
-       "kind": "series regular before"
+       "kind": "series regular before",
+       "shape": "a few well-known names among lesser-known players"
       }
      ],
      "evidence": {
       "tag": "judged",
       "by": "fixed rules",
-      "reason": "The kind of work the first-billed lead had done before the premiere (data/cast/profiles.json). First billing is not always the lead. Shows with close stories agree on film or not 59% of the time, against 53% by chance; the finer kinds are no closer than chance."
+      "reason": "The kind of work the first-billed lead had done before the premiere (data/cast/profiles.json). First billing is not always the lead. Shows with close stories agree on film or not 59% of the time, against 53% by chance; the finer kinds are no closer than chance. The shape of the cast (how well known it was, before the premiere) agrees 29% of the time, against 27% by chance."
      }
     }
    },
@@ -19163,37 +19399,43 @@
      "known": 5,
      "usual_film": 0.38,
      "parent": "series regular before",
+     "parent_shape": "one well-known name among lesser-known players",
      "examples": [
       {
        "id": "tokyo-vice",
        "title": "Tokyo Vice",
-       "kind": "film actor in a first main part in a series"
+       "kind": "film actor in a first main part in a series",
+       "shape": "one well-known name among lesser-known players"
       },
       {
        "id": "full-circle",
        "title": "Full Circle",
-       "kind": "film actor who has had main parts in series"
+       "kind": "film actor who has had main parts in series",
+       "shape": "ensemble of well-known faces"
       },
       {
        "id": "the-sympathizer",
        "title": "The Sympathizer",
-       "kind": "series regular before"
+       "kind": "series regular before",
+       "shape": "one well-known name among lesser-known players"
       },
       {
        "id": "barry",
        "title": "Barry",
-       "kind": "series regular before"
+       "kind": "series regular before",
+       "shape": "a few well-known names among lesser-known players"
       },
       {
        "id": "pluribus",
        "title": "Pluribus",
-       "kind": "series regular many times over"
+       "kind": "series regular many times over",
+       "shape": null
       }
      ],
      "evidence": {
       "tag": "judged",
       "by": "fixed rules",
-      "reason": "The kind of work the first-billed lead had done before the premiere (data/cast/profiles.json). First billing is not always the lead. Shows with close stories agree on film or not 59% of the time, against 53% by chance; the finer kinds are no closer than chance."
+      "reason": "The kind of work the first-billed lead had done before the premiere (data/cast/profiles.json). First billing is not always the lead. Shows with close stories agree on film or not 59% of the time, against 53% by chance; the finer kinds are no closer than chance. The shape of the cast (how well known it was, before the premiere) agrees 29% of the time, against 27% by chance."
      }
     }
    },
@@ -19407,32 +19649,37 @@
      "known": 4,
      "usual_film": 0.38,
      "parent": "film actor in a first main part in a series",
+     "parent_shape": null,
      "examples": [
       {
        "id": "criminal-record",
        "title": "Criminal Record",
-       "kind": "supporting player in a first main part in a series"
+       "kind": "supporting player in a first main part in a series",
+       "shape": "a few well-known names among lesser-known players"
       },
       {
        "id": "imperfect-women",
        "title": "Imperfect Women",
-       "kind": "series regular before"
+       "kind": "series regular before",
+       "shape": "ensemble of well-known faces"
       },
       {
        "id": "smoke",
        "title": "Smoke",
-       "kind": "film actor in a first main part in a series"
+       "kind": "film actor in a first main part in a series",
+       "shape": "ensemble of well-known faces"
       },
       {
        "id": "bad-monkey",
        "title": "Bad Monkey",
-       "kind": "film actor who has had main parts in series"
+       "kind": "film actor who has had main parts in series",
+       "shape": "a few well-known names among lesser-known players"
       }
      ],
      "evidence": {
       "tag": "judged",
       "by": "fixed rules",
-      "reason": "The kind of work the first-billed lead had done before the premiere (data/cast/profiles.json). First billing is not always the lead. Shows with close stories agree on film or not 59% of the time, against 53% by chance; the finer kinds are no closer than chance."
+      "reason": "The kind of work the first-billed lead had done before the premiere (data/cast/profiles.json). First billing is not always the lead. Shows with close stories agree on film or not 59% of the time, against 53% by chance; the finer kinds are no closer than chance. The shape of the cast (how well known it was, before the premiere) agrees 29% of the time, against 27% by chance."
      }
     }
    },
@@ -19644,37 +19891,43 @@
      "known": 5,
      "usual_film": 0.38,
      "parent": null,
+     "parent_shape": "little-known ensemble",
      "examples": [
       {
        "id": "last-seen",
        "title": "Last Seen",
-       "kind": "series regular many times over"
+       "kind": "series regular many times over",
+       "shape": "a few well-known names among lesser-known players"
       },
       {
        "id": "before",
        "title": "Before",
-       "kind": "series regular before"
+       "kind": "series regular before",
+       "shape": "a few well-known names among lesser-known players"
       },
       {
        "id": "the-last-days-of-ptolemy-grey",
        "title": "The Last Days of Ptolemy Grey",
-       "kind": "film actor in a first main part in a series"
+       "kind": "film actor in a first main part in a series",
+       "shape": "one well-known name among lesser-known players"
       },
       {
        "id": "high-desert",
        "title": "High Desert",
-       "kind": "film actor who has had main parts in series"
+       "kind": "film actor who has had main parts in series",
+       "shape": "ensemble of well-known faces"
       },
       {
        "id": "liseys-story",
        "title": "Lisey's Story",
-       "kind": "film actor who has had main parts in series"
+       "kind": "film actor who has had main parts in series",
+       "shape": "ensemble of well-known faces"
       }
      ],
      "evidence": {
       "tag": "judged",
       "by": "fixed rules",
-      "reason": "The kind of work the first-billed lead had done before the premiere (data/cast/profiles.json). First billing is not always the lead. Shows with close stories agree on film or not 59% of the time, against 53% by chance; the finer kinds are no closer than chance."
+      "reason": "The kind of work the first-billed lead had done before the premiere (data/cast/profiles.json). First billing is not always the lead. Shows with close stories agree on film or not 59% of the time, against 53% by chance; the finer kinds are no closer than chance. The shape of the cast (how well known it was, before the premiere) agrees 29% of the time, against 27% by chance."
      }
     }
    },
@@ -19985,32 +20238,37 @@
      "known": 4,
      "usual_film": 0.38,
      "parent": "series regular before",
+     "parent_shape": "a few well-known names among lesser-known players",
      "examples": [
       {
        "id": "vice-principals",
        "title": "Vice Principals",
-       "kind": "film actor in a first main part in a series"
+       "kind": "film actor in a first main part in a series",
+       "shape": "a few well-known names among lesser-known players"
       },
       {
        "id": "stick",
        "title": "Stick",
-       "kind": "film actor who has had main parts in series"
+       "kind": "film actor who has had main parts in series",
+       "shape": "one well-known name among lesser-known players"
       },
       {
        "id": "portobello",
        "title": "Portobello",
-       "kind": "film actor who has had main parts in series"
+       "kind": "film actor who has had main parts in series",
+       "shape": "little-known ensemble"
       },
       {
        "id": "your-friends-and-neighbors",
        "title": "Your Friends & Neighbors",
-       "kind": "series regular many times over"
+       "kind": "series regular many times over",
+       "shape": "a few well-known names among lesser-known players"
       }
      ],
      "evidence": {
       "tag": "judged",
       "by": "fixed rules",
-      "reason": "The kind of work the first-billed lead had done before the premiere (data/cast/profiles.json). First billing is not always the lead. Shows with close stories agree on film or not 59% of the time, against 53% by chance; the finer kinds are no closer than chance."
+      "reason": "The kind of work the first-billed lead had done before the premiere (data/cast/profiles.json). First billing is not always the lead. Shows with close stories agree on film or not 59% of the time, against 53% by chance; the finer kinds are no closer than chance. The shape of the cast (how well known it was, before the premiere) agrees 29% of the time, against 27% by chance."
      }
     }
    },
@@ -20222,32 +20480,37 @@
      "known": 4,
      "usual_film": 0.38,
      "parent": "series regular before",
+     "parent_shape": "a few well-known names among lesser-known players",
      "examples": [
       {
        "id": "avenue-5",
        "title": "Avenue 5",
-       "kind": "series regular before"
+       "kind": "series regular before",
+       "shape": "a few well-known names among lesser-known players"
       },
       {
        "id": "five-days-at-memorial",
        "title": "Five Days at Memorial",
-       "kind": "film actor who has had main parts in series"
+       "kind": "film actor who has had main parts in series",
+       "shape": "a few well-known names among lesser-known players"
       },
       {
        "id": "the-flight-attendant",
        "title": "The Flight Attendant",
-       "kind": "series regular many times over"
+       "kind": "series regular many times over",
+       "shape": "ensemble of well-known faces"
       },
       {
        "id": "slow-horses",
        "title": "Slow Horses",
-       "kind": "film actor in a first main part in a series"
+       "kind": "film actor in a first main part in a series",
+       "shape": "one well-known name among lesser-known players"
       }
      ],
      "evidence": {
       "tag": "judged",
       "by": "fixed rules",
-      "reason": "The kind of work the first-billed lead had done before the premiere (data/cast/profiles.json). First billing is not always the lead. Shows with close stories agree on film or not 59% of the time, against 53% by chance; the finer kinds are no closer than chance."
+      "reason": "The kind of work the first-billed lead had done before the premiere (data/cast/profiles.json). First billing is not always the lead. Shows with close stories agree on film or not 59% of the time, against 53% by chance; the finer kinds are no closer than chance. The shape of the cast (how well known it was, before the premiere) agrees 29% of the time, against 27% by chance."
      }
     }
    },
@@ -20459,37 +20722,43 @@
      "known": 5,
      "usual_film": 0.38,
      "parent": "film actor in a first main part in a series",
+     "parent_shape": "one well-known name among lesser-known players",
      "examples": [
       {
        "id": "down-cemetery-road",
        "title": "Down Cemetery Road",
-       "kind": "film actor in a first main part in a series"
+       "kind": "film actor in a first main part in a series",
+       "shape": "one well-known name among lesser-known players"
       },
       {
        "id": "mare-of-easttown",
        "title": "Mare of Easttown",
-       "kind": "film actor in a first main part in a series"
+       "kind": "film actor in a first main part in a series",
+       "shape": "ensemble of well-known faces"
       },
       {
        "id": "smoke",
        "title": "Smoke",
-       "kind": "film actor in a first main part in a series"
+       "kind": "film actor in a first main part in a series",
+       "shape": "ensemble of well-known faces"
       },
       {
        "id": "love-and-death",
        "title": "Love & Death",
-       "kind": "film actor who has had main parts in series"
+       "kind": "film actor who has had main parts in series",
+       "shape": "ensemble of well-known faces"
       },
       {
        "id": "the-baby",
        "title": "The Baby",
-       "kind": "newcomer"
+       "kind": "newcomer",
+       "shape": "little-known ensemble"
       }
      ],
      "evidence": {
       "tag": "judged",
       "by": "fixed rules",
-      "reason": "The kind of work the first-billed lead had done before the premiere (data/cast/profiles.json). First billing is not always the lead. Shows with close stories agree on film or not 59% of the time, against 53% by chance; the finer kinds are no closer than chance."
+      "reason": "The kind of work the first-billed lead had done before the premiere (data/cast/profiles.json). First billing is not always the lead. Shows with close stories agree on film or not 59% of the time, against 53% by chance; the finer kinds are no closer than chance. The shape of the cast (how well known it was, before the premiere) agrees 29% of the time, against 27% by chance."
      }
     }
    },
@@ -20701,22 +20970,25 @@
      "known": 2,
      "usual_film": 0.38,
      "parent": "film actor who has had main parts in series",
+     "parent_shape": "a few well-known names among lesser-known players",
      "examples": [
       {
        "id": "lessons-in-chemistry",
        "title": "Lessons in Chemistry",
-       "kind": "film actor who has had main parts in series"
+       "kind": "film actor who has had main parts in series",
+       "shape": "a few well-known names among lesser-known players"
       },
       {
        "id": "the-girls-on-the-bus",
        "title": "The Girls on the Bus",
-       "kind": "series regular before"
+       "kind": "series regular before",
+       "shape": "a few well-known names among lesser-known players"
       }
      ],
      "evidence": {
       "tag": "judged",
       "by": "fixed rules",
-      "reason": "The kind of work the first-billed lead had done before the premiere (data/cast/profiles.json). First billing is not always the lead. Shows with close stories agree on film or not 59% of the time, against 53% by chance; the finer kinds are no closer than chance."
+      "reason": "The kind of work the first-billed lead had done before the premiere (data/cast/profiles.json). First billing is not always the lead. Shows with close stories agree on film or not 59% of the time, against 53% by chance; the finer kinds are no closer than chance. The shape of the cast (how well known it was, before the premiere) agrees 29% of the time, against 27% by chance."
      }
     }
    },
@@ -20930,37 +21202,43 @@
      "known": 5,
      "usual_film": 0.38,
      "parent": "series regular before",
+     "parent_shape": "a few well-known names among lesser-known players",
      "examples": [
       {
        "id": "elizabeth-i",
        "title": "Elizabeth I",
-       "kind": "film actor who has had main parts in series"
+       "kind": "film actor who has had main parts in series",
+       "shape": null
       },
       {
        "id": "the-seduction",
        "title": "The Seduction",
-       "kind": "film actor in a first main part in a series"
+       "kind": "film actor in a first main part in a series",
+       "shape": "ensemble of well-known faces"
       },
       {
        "id": "made-for-love",
        "title": "Made for Love",
-       "kind": "series regular before"
+       "kind": "series regular before",
+       "shape": "a few well-known names among lesser-known players"
       },
       {
        "id": "love-and-death",
        "title": "Love & Death",
-       "kind": "film actor who has had main parts in series"
+       "kind": "film actor who has had main parts in series",
+       "shape": "ensemble of well-known faces"
       },
       {
        "id": "the-staircase",
        "title": "The Staircase",
-       "kind": "film actor in a first main part in a series"
+       "kind": "film actor in a first main part in a series",
+       "shape": "ensemble of well-known faces"
       }
      ],
      "evidence": {
       "tag": "judged",
       "by": "fixed rules",
-      "reason": "The kind of work the first-billed lead had done before the premiere (data/cast/profiles.json). First billing is not always the lead. Shows with close stories agree on film or not 59% of the time, against 53% by chance; the finer kinds are no closer than chance."
+      "reason": "The kind of work the first-billed lead had done before the premiere (data/cast/profiles.json). First billing is not always the lead. Shows with close stories agree on film or not 59% of the time, against 53% by chance; the finer kinds are no closer than chance. The shape of the cast (how well known it was, before the premiere) agrees 29% of the time, against 27% by chance."
      }
     }
    },
@@ -21174,37 +21452,43 @@
      "known": 5,
      "usual_film": 0.38,
      "parent": "supporting player in a first main part in a series",
+     "parent_shape": null,
      "examples": [
       {
        "id": "chief-of-war",
        "title": "Chief of War",
-       "kind": "series regular many times over"
+       "kind": "series regular many times over",
+       "shape": "one well-known name among lesser-known players"
       },
       {
        "id": "the-last-frontier",
        "title": "The Last Frontier",
-       "kind": "series regular before"
+       "kind": "series regular before",
+       "shape": "a few well-known names among lesser-known players"
       },
       {
        "id": "the-young-pope",
        "title": "The Young Pope",
-       "kind": "film actor who has had main parts in series"
+       "kind": "film actor who has had main parts in series",
+       "shape": "a few well-known names among lesser-known players"
       },
       {
        "id": "john-adams",
        "title": "John Adams",
-       "kind": "film actor in a first main part in a series"
+       "kind": "film actor in a first main part in a series",
+       "shape": null
       },
       {
        "id": "the-new-pope",
        "title": "The New Pope",
-       "kind": "film actor who has had main parts in series"
+       "kind": "film actor who has had main parts in series",
+       "shape": "a few well-known names among lesser-known players"
       }
      ],
      "evidence": {
       "tag": "judged",
       "by": "fixed rules",
-      "reason": "The kind of work the first-billed lead had done before the premiere (data/cast/profiles.json). First billing is not always the lead. Shows with close stories agree on film or not 59% of the time, against 53% by chance; the finer kinds are no closer than chance."
+      "reason": "The kind of work the first-billed lead had done before the premiere (data/cast/profiles.json). First billing is not always the lead. Shows with close stories agree on film or not 59% of the time, against 53% by chance; the finer kinds are no closer than chance. The shape of the cast (how well known it was, before the premiere) agrees 29% of the time, against 27% by chance."
      }
     }
    },
@@ -21515,32 +21799,37 @@
      "known": 4,
      "usual_film": 0.38,
      "parent": "supporting player in a first main part in a series",
+     "parent_shape": null,
      "examples": [
       {
        "id": "chief-of-war",
        "title": "Chief of War",
-       "kind": "series regular many times over"
+       "kind": "series regular many times over",
+       "shape": "one well-known name among lesser-known players"
       },
       {
        "id": "land-of-women",
        "title": "Land of Women",
-       "kind": "series regular many times over"
+       "kind": "series regular many times over",
+       "shape": "one well-known name among lesser-known players"
       },
       {
        "id": "game-of-thrones",
        "title": "Game of Thrones",
-       "kind": "supporting player in a first main part in a series"
+       "kind": "supporting player in a first main part in a series",
+       "shape": null
       },
       {
        "id": "gentleman-jack",
        "title": "Gentleman Jack",
-       "kind": "series regular many times over"
+       "kind": "series regular many times over",
+       "shape": "ensemble of well-known faces"
       }
      ],
      "evidence": {
       "tag": "judged",
       "by": "fixed rules",
-      "reason": "The kind of work the first-billed lead had done before the premiere (data/cast/profiles.json). First billing is not always the lead. Shows with close stories agree on film or not 59% of the time, against 53% by chance; the finer kinds are no closer than chance."
+      "reason": "The kind of work the first-billed lead had done before the premiere (data/cast/profiles.json). First billing is not always the lead. Shows with close stories agree on film or not 59% of the time, against 53% by chance; the finer kinds are no closer than chance. The shape of the cast (how well known it was, before the premiere) agrees 29% of the time, against 27% by chance."
      }
     }
    },
@@ -21754,27 +22043,31 @@
      "known": 3,
      "usual_film": 0.38,
      "parent": "film actor who has had main parts in series",
+     "parent_shape": "a few well-known names among lesser-known players",
      "examples": [
       {
        "id": "sugar",
        "title": "Sugar",
-       "kind": "film actor who has had main parts in series"
+       "kind": "film actor who has had main parts in series",
+       "shape": "a few well-known names among lesser-known players"
       },
       {
        "id": "get-millie-black",
        "title": "Get Millie Black",
-       "kind": "series regular before"
+       "kind": "series regular before",
+       "shape": "little-known ensemble"
       },
       {
        "id": "made-for-love",
        "title": "Made for Love",
-       "kind": "series regular before"
+       "kind": "series regular before",
+       "shape": "a few well-known names among lesser-known players"
       }
      ],
      "evidence": {
       "tag": "judged",
       "by": "fixed rules",
-      "reason": "The kind of work the first-billed lead had done before the premiere (data/cast/profiles.json). First billing is not always the lead. Shows with close stories agree on film or not 59% of the time, against 53% by chance; the finer kinds are no closer than chance."
+      "reason": "The kind of work the first-billed lead had done before the premiere (data/cast/profiles.json). First billing is not always the lead. Shows with close stories agree on film or not 59% of the time, against 53% by chance; the finer kinds are no closer than chance. The shape of the cast (how well known it was, before the premiere) agrees 29% of the time, against 27% by chance."
      }
     }
    },
@@ -21988,32 +22281,37 @@
      "known": 4,
      "usual_film": 0.38,
      "parent": "film actor in a first main part in a series",
+     "parent_shape": "ensemble of well-known faces",
      "examples": [
       {
        "id": "mare-of-easttown",
        "title": "Mare of Easttown",
-       "kind": "film actor in a first main part in a series"
+       "kind": "film actor in a first main part in a series",
+       "shape": "ensemble of well-known faces"
       },
       {
        "id": "city-on-fire",
        "title": "City on Fire",
-       "kind": "series regular before"
+       "kind": "series regular before",
+       "shape": "a few well-known names among lesser-known players"
       },
       {
        "id": "nocturne",
        "title": "Nocturne",
-       "kind": "film actor who has had main parts in series"
+       "kind": "film actor who has had main parts in series",
+       "shape": "ensemble of well-known faces"
       },
       {
        "id": "get-millie-black",
        "title": "Get Millie Black",
-       "kind": "series regular before"
+       "kind": "series regular before",
+       "shape": "little-known ensemble"
       }
      ],
      "evidence": {
       "tag": "judged",
       "by": "fixed rules",
-      "reason": "The kind of work the first-billed lead had done before the premiere (data/cast/profiles.json). First billing is not always the lead. Shows with close stories agree on film or not 59% of the time, against 53% by chance; the finer kinds are no closer than chance."
+      "reason": "The kind of work the first-billed lead had done before the premiere (data/cast/profiles.json). First billing is not always the lead. Shows with close stories agree on film or not 59% of the time, against 53% by chance; the finer kinds are no closer than chance. The shape of the cast (how well known it was, before the premiere) agrees 29% of the time, against 27% by chance."
      }
     }
    },
@@ -22228,32 +22526,37 @@
      "known": 4,
      "usual_film": 0.38,
      "parent": "series regular before",
+     "parent_shape": "ensemble of well-known faces",
      "examples": [
       {
        "id": "calls",
        "title": "Calls",
-       "kind": "series regular before"
+       "kind": "series regular before",
+       "shape": "ensemble of well-known faces"
       },
       {
        "id": "run",
        "title": "Run",
-       "kind": "series regular before"
+       "kind": "series regular before",
+       "shape": "ensemble of well-known faces"
       },
       {
        "id": "gentleman-jack",
        "title": "Gentleman Jack",
-       "kind": "series regular many times over"
+       "kind": "series regular many times over",
+       "shape": "ensemble of well-known faces"
       },
       {
        "id": "tsunami-the-aftermath",
        "title": "Tsunami: The Aftermath",
-       "kind": "film actor in a first main part in a series"
+       "kind": "film actor in a first main part in a series",
+       "shape": null
       }
      ],
      "evidence": {
       "tag": "judged",
       "by": "fixed rules",
-      "reason": "The kind of work the first-billed lead had done before the premiere (data/cast/profiles.json). First billing is not always the lead. Shows with close stories agree on film or not 59% of the time, against 53% by chance; the finer kinds are no closer than chance."
+      "reason": "The kind of work the first-billed lead had done before the premiere (data/cast/profiles.json). First billing is not always the lead. Shows with close stories agree on film or not 59% of the time, against 53% by chance; the finer kinds are no closer than chance. The shape of the cast (how well known it was, before the premiere) agrees 29% of the time, against 27% by chance."
      }
     }
    },
@@ -22468,22 +22771,25 @@
      "known": 2,
      "usual_film": 0.38,
      "parent": "first screen role",
+     "parent_shape": "ensemble of well-known faces",
      "examples": [
       {
        "id": "home-before-dark",
        "title": "Home Before Dark",
-       "kind": "supporting player in a first main part in a series"
+       "kind": "supporting player in a first main part in a series",
+       "shape": "a few well-known names among lesser-known players"
       },
       {
        "id": "jamie-private-school-girl",
        "title": "Ja'mie: Private School Girl",
-       "kind": "supporting player in a first main part in a series"
+       "kind": "supporting player in a first main part in a series",
+       "shape": null
       }
      ],
      "evidence": {
       "tag": "judged",
       "by": "fixed rules",
-      "reason": "The kind of work the first-billed lead had done before the premiere (data/cast/profiles.json). First billing is not always the lead. Shows with close stories agree on film or not 59% of the time, against 53% by chance; the finer kinds are no closer than chance."
+      "reason": "The kind of work the first-billed lead had done before the premiere (data/cast/profiles.json). First billing is not always the lead. Shows with close stories agree on film or not 59% of the time, against 53% by chance; the finer kinds are no closer than chance. The shape of the cast (how well known it was, before the premiere) agrees 29% of the time, against 27% by chance."
      }
     }
    },
@@ -22697,32 +23003,37 @@
      "known": 4,
      "usual_film": 0.38,
      "parent": null,
+     "parent_shape": null,
      "examples": [
       {
        "id": "liseys-story",
        "title": "Lisey's Story",
-       "kind": "film actor who has had main parts in series"
+       "kind": "film actor who has had main parts in series",
+       "shape": "ensemble of well-known faces"
       },
       {
        "id": "gentleman-jack",
        "title": "Gentleman Jack",
-       "kind": "series regular many times over"
+       "kind": "series regular many times over",
+       "shape": "ensemble of well-known faces"
       },
       {
        "id": "bookie",
        "title": "Bookie",
-       "kind": "series regular before"
+       "kind": "series regular before",
+       "shape": "a few well-known names among lesser-known players"
       },
       {
        "id": "fantasmas",
        "title": "Fantasmas",
-       "kind": "series regular before"
+       "kind": "series regular before",
+       "shape": "little-known ensemble"
       }
      ],
      "evidence": {
       "tag": "judged",
       "by": "fixed rules",
-      "reason": "The kind of work the first-billed lead had done before the premiere (data/cast/profiles.json). First billing is not always the lead. Shows with close stories agree on film or not 59% of the time, against 53% by chance; the finer kinds are no closer than chance."
+      "reason": "The kind of work the first-billed lead had done before the premiere (data/cast/profiles.json). First billing is not always the lead. Shows with close stories agree on film or not 59% of the time, against 53% by chance; the finer kinds are no closer than chance. The shape of the cast (how well known it was, before the premiere) agrees 29% of the time, against 27% by chance."
      }
     }
    },
@@ -22936,27 +23247,31 @@
      "known": 3,
      "usual_film": 0.38,
      "parent": "series regular before",
+     "parent_shape": "a few well-known names among lesser-known players",
      "examples": [
       {
        "id": "years-and-years",
        "title": "Years and Years",
-       "kind": "series regular before"
+       "kind": "series regular before",
+       "shape": "one well-known name among lesser-known players"
       },
       {
        "id": "close-enough",
        "title": "Close Enough",
-       "kind": "supporting player in a first main part in a series"
+       "kind": "supporting player in a first main part in a series",
+       "shape": "a few well-known names among lesser-known players"
       },
       {
        "id": "half-man",
        "title": "Half Man",
-       "kind": "film actor who has had main parts in series"
+       "kind": "film actor who has had main parts in series",
+       "shape": "one well-known name among lesser-known players"
       }
      ],
      "evidence": {
       "tag": "judged",
       "by": "fixed rules",
-      "reason": "The kind of work the first-billed lead had done before the premiere (data/cast/profiles.json). First billing is not always the lead. Shows with close stories agree on film or not 59% of the time, against 53% by chance; the finer kinds are no closer than chance."
+      "reason": "The kind of work the first-billed lead had done before the premiere (data/cast/profiles.json). First billing is not always the lead. Shows with close stories agree on film or not 59% of the time, against 53% by chance; the finer kinds are no closer than chance. The shape of the cast (how well known it was, before the premiere) agrees 29% of the time, against 27% by chance."
      }
     }
    },
@@ -23171,27 +23486,31 @@
      "known": 3,
      "usual_film": 0.38,
      "parent": "newcomer",
+     "parent_shape": "little-known ensemble",
      "examples": [
       {
        "id": "home-before-dark",
        "title": "Home Before Dark",
-       "kind": "supporting player in a first main part in a series"
+       "kind": "supporting player in a first main part in a series",
+       "shape": "a few well-known names among lesser-known players"
       },
       {
        "id": "i-may-destroy-you",
        "title": "I May Destroy You",
-       "kind": "series regular before"
+       "kind": "series regular before",
+       "shape": "little-known ensemble"
       },
       {
        "id": "mare-of-easttown",
        "title": "Mare of Easttown",
-       "kind": "film actor in a first main part in a series"
+       "kind": "film actor in a first main part in a series",
+       "shape": "ensemble of well-known faces"
       }
      ],
      "evidence": {
       "tag": "judged",
       "by": "fixed rules",
-      "reason": "The kind of work the first-billed lead had done before the premiere (data/cast/profiles.json). First billing is not always the lead. Shows with close stories agree on film or not 59% of the time, against 53% by chance; the finer kinds are no closer than chance."
+      "reason": "The kind of work the first-billed lead had done before the premiere (data/cast/profiles.json). First billing is not always the lead. Shows with close stories agree on film or not 59% of the time, against 53% by chance; the finer kinds are no closer than chance. The shape of the cast (how well known it was, before the premiere) agrees 29% of the time, against 27% by chance."
      }
     }
    },
@@ -23408,32 +23727,37 @@
      "known": 4,
      "usual_film": 0.38,
      "parent": null,
+     "parent_shape": "a few well-known names among lesser-known players",
      "examples": [
       {
        "id": "the-last-days-of-ptolemy-grey",
        "title": "The Last Days of Ptolemy Grey",
-       "kind": "film actor in a first main part in a series"
+       "kind": "film actor in a first main part in a series",
+       "shape": "one well-known name among lesser-known players"
       },
       {
        "id": "in-treatment",
        "title": "In Treatment",
-       "kind": "film actor who has had main parts in series"
+       "kind": "film actor who has had main parts in series",
+       "shape": null
       },
       {
        "id": "made-for-love",
        "title": "Made for Love",
-       "kind": "series regular before"
+       "kind": "series regular before",
+       "shape": "a few well-known names among lesser-known players"
       },
       {
        "id": "the-last-of-us",
        "title": "The Last of Us",
-       "kind": "series regular before"
+       "kind": "series regular before",
+       "shape": "ensemble of well-known faces"
       }
      ],
      "evidence": {
       "tag": "judged",
       "by": "fixed rules",
-      "reason": "The kind of work the first-billed lead had done before the premiere (data/cast/profiles.json). First billing is not always the lead. Shows with close stories agree on film or not 59% of the time, against 53% by chance; the finer kinds are no closer than chance."
+      "reason": "The kind of work the first-billed lead had done before the premiere (data/cast/profiles.json). First billing is not always the lead. Shows with close stories agree on film or not 59% of the time, against 53% by chance; the finer kinds are no closer than chance. The shape of the cast (how well known it was, before the premiere) agrees 29% of the time, against 27% by chance."
      }
     }
    },
@@ -23647,37 +23971,43 @@
      "known": 5,
      "usual_film": 0.38,
      "parent": "series regular before",
+     "parent_shape": "a few well-known names among lesser-known players",
      "examples": [
       {
        "id": "hello-tomorrow",
        "title": "Hello Tomorrow!",
-       "kind": "film actor who has had main parts in series"
+       "kind": "film actor who has had main parts in series",
+       "shape": "a few well-known names among lesser-known players"
       },
       {
        "id": "barry",
        "title": "Barry",
-       "kind": "series regular before"
+       "kind": "series regular before",
+       "shape": "a few well-known names among lesser-known players"
       },
       {
        "id": "the-eastern-gate",
        "title": "The Eastern Gate",
-       "kind": "series regular before"
+       "kind": "series regular before",
+       "shape": null
       },
       {
        "id": "lucky-louie",
        "title": "Lucky Louie",
-       "kind": "series regular many times over"
+       "kind": "series regular many times over",
+       "shape": null
       },
       {
        "id": "bookie",
        "title": "Bookie",
-       "kind": "series regular before"
+       "kind": "series regular before",
+       "shape": "a few well-known names among lesser-known players"
       }
      ],
      "evidence": {
       "tag": "judged",
       "by": "fixed rules",
-      "reason": "The kind of work the first-billed lead had done before the premiere (data/cast/profiles.json). First billing is not always the lead. Shows with close stories agree on film or not 59% of the time, against 53% by chance; the finer kinds are no closer than chance."
+      "reason": "The kind of work the first-billed lead had done before the premiere (data/cast/profiles.json). First billing is not always the lead. Shows with close stories agree on film or not 59% of the time, against 53% by chance; the finer kinds are no closer than chance. The shape of the cast (how well known it was, before the premiere) agrees 29% of the time, against 27% by chance."
      }
     }
    },
@@ -23889,37 +24219,43 @@
      "known": 5,
      "usual_film": 0.38,
      "parent": null,
+     "parent_shape": "little-known ensemble",
      "examples": [
       {
        "id": "the-regime",
        "title": "The Regime",
-       "kind": "film actor in a first main part in a series"
+       "kind": "film actor in a first main part in a series",
+       "shape": "ensemble of well-known faces"
       },
       {
        "id": "full-circle",
        "title": "Full Circle",
-       "kind": "film actor who has had main parts in series"
+       "kind": "film actor who has had main parts in series",
+       "shape": "ensemble of well-known faces"
       },
       {
        "id": "the-mosquito-coast",
        "title": "The Mosquito Coast",
-       "kind": "film actor who has had main parts in series"
+       "kind": "film actor who has had main parts in series",
+       "shape": "ensemble of well-known faces"
       },
       {
        "id": "fantasmas",
        "title": "Fantasmas",
-       "kind": "series regular before"
+       "kind": "series regular before",
+       "shape": "little-known ensemble"
       },
       {
        "id": "vice-principals",
        "title": "Vice Principals",
-       "kind": "film actor in a first main part in a series"
+       "kind": "film actor in a first main part in a series",
+       "shape": "a few well-known names among lesser-known players"
       }
      ],
      "evidence": {
       "tag": "judged",
       "by": "fixed rules",
-      "reason": "The kind of work the first-billed lead had done before the premiere (data/cast/profiles.json). First billing is not always the lead. Shows with close stories agree on film or not 59% of the time, against 53% by chance; the finer kinds are no closer than chance."
+      "reason": "The kind of work the first-billed lead had done before the premiere (data/cast/profiles.json). First billing is not always the lead. Shows with close stories agree on film or not 59% of the time, against 53% by chance; the finer kinds are no closer than chance. The shape of the cast (how well known it was, before the premiere) agrees 29% of the time, against 27% by chance."
      }
     }
    },
@@ -24131,32 +24467,37 @@
      "known": 4,
      "usual_film": 0.38,
      "parent": "film actor in a first main part in a series",
+     "parent_shape": "one well-known name among lesser-known players",
      "examples": [
       {
        "id": "slow-horses",
        "title": "Slow Horses",
-       "kind": "film actor in a first main part in a series"
+       "kind": "film actor in a first main part in a series",
+       "shape": "one well-known name among lesser-known players"
       },
       {
        "id": "the-regime",
        "title": "The Regime",
-       "kind": "film actor in a first main part in a series"
+       "kind": "film actor in a first main part in a series",
+       "shape": "ensemble of well-known faces"
       },
       {
        "id": "five-days-at-memorial",
        "title": "Five Days at Memorial",
-       "kind": "film actor who has had main parts in series"
+       "kind": "film actor who has had main parts in series",
+       "shape": "a few well-known names among lesser-known players"
       },
       {
        "id": "chief-of-war",
        "title": "Chief of War",
-       "kind": "series regular many times over"
+       "kind": "series regular many times over",
+       "shape": "one well-known name among lesser-known players"
       }
      ],
      "evidence": {
       "tag": "judged",
       "by": "fixed rules",
-      "reason": "The kind of work the first-billed lead had done before the premiere (data/cast/profiles.json). First billing is not always the lead. Shows with close stories agree on film or not 59% of the time, against 53% by chance; the finer kinds are no closer than chance."
+      "reason": "The kind of work the first-billed lead had done before the premiere (data/cast/profiles.json). First billing is not always the lead. Shows with close stories agree on film or not 59% of the time, against 53% by chance; the finer kinds are no closer than chance. The shape of the cast (how well known it was, before the premiere) agrees 29% of the time, against 27% by chance."
      }
     }
    },
@@ -24368,37 +24709,43 @@
      "known": 5,
      "usual_film": 0.38,
      "parent": "series regular before",
+     "parent_shape": "a few well-known names among lesser-known players",
      "examples": [
       {
        "id": "the-last-days-of-ptolemy-grey",
        "title": "The Last Days of Ptolemy Grey",
-       "kind": "film actor in a first main part in a series"
+       "kind": "film actor in a first main part in a series",
+       "shape": "one well-known name among lesser-known players"
       },
       {
        "id": "government-cheese",
        "title": "Government Cheese",
-       "kind": "series regular before"
+       "kind": "series regular before",
+       "shape": "a few well-known names among lesser-known players"
       },
       {
        "id": "before",
        "title": "Before",
-       "kind": "series regular before"
+       "kind": "series regular before",
+       "shape": "a few well-known names among lesser-known players"
       },
       {
        "id": "lovecraft-country",
        "title": "Lovecraft Country",
-       "kind": "series regular many times over"
+       "kind": "series regular many times over",
+       "shape": "a few well-known names among lesser-known players"
       },
       {
        "id": "the-righteous-gemstones",
        "title": "The Righteous Gemstones",
-       "kind": "film actor who has had main parts in series"
+       "kind": "film actor who has had main parts in series",
+       "shape": "a few well-known names among lesser-known players"
       }
      ],
      "evidence": {
       "tag": "judged",
       "by": "fixed rules",
-      "reason": "The kind of work the first-billed lead had done before the premiere (data/cast/profiles.json). First billing is not always the lead. Shows with close stories agree on film or not 59% of the time, against 53% by chance; the finer kinds are no closer than chance."
+      "reason": "The kind of work the first-billed lead had done before the premiere (data/cast/profiles.json). First billing is not always the lead. Shows with close stories agree on film or not 59% of the time, against 53% by chance; the finer kinds are no closer than chance. The shape of the cast (how well known it was, before the premiere) agrees 29% of the time, against 27% by chance."
      }
     }
    },
@@ -24610,27 +24957,31 @@
      "known": 3,
      "usual_film": 0.38,
      "parent": "film actor in a first main part in a series",
+     "parent_shape": null,
      "examples": [
       {
        "id": "i-may-destroy-you",
        "title": "I May Destroy You",
-       "kind": "series regular before"
+       "kind": "series regular before",
+       "shape": "little-known ensemble"
       },
       {
        "id": "schmigadoon",
        "title": "Schmigadoon!",
-       "kind": "series regular many times over"
+       "kind": "series regular many times over",
+       "shape": "ensemble of well-known faces"
       },
       {
        "id": "run",
        "title": "Run",
-       "kind": "series regular before"
+       "kind": "series regular before",
+       "shape": "ensemble of well-known faces"
       }
      ],
      "evidence": {
       "tag": "judged",
       "by": "fixed rules",
-      "reason": "The kind of work the first-billed lead had done before the premiere (data/cast/profiles.json). First billing is not always the lead. Shows with close stories agree on film or not 59% of the time, against 53% by chance; the finer kinds are no closer than chance."
+      "reason": "The kind of work the first-billed lead had done before the premiere (data/cast/profiles.json). First billing is not always the lead. Shows with close stories agree on film or not 59% of the time, against 53% by chance; the finer kinds are no closer than chance. The shape of the cast (how well known it was, before the premiere) agrees 29% of the time, against 27% by chance."
      }
     }
    },
@@ -24842,32 +25193,37 @@
      "known": 4,
      "usual_film": 0.38,
      "parent": "series regular before",
+     "parent_shape": "a few well-known names among lesser-known players",
      "examples": [
       {
        "id": "loot",
        "title": "Loot",
-       "kind": "series regular many times over"
+       "kind": "series regular many times over",
+       "shape": "one well-known name among lesser-known players"
       },
       {
        "id": "gentleman-jack",
        "title": "Gentleman Jack",
-       "kind": "series regular many times over"
+       "kind": "series regular many times over",
+       "shape": "ensemble of well-known faces"
       },
       {
        "id": "love-and-death",
        "title": "Love & Death",
-       "kind": "film actor who has had main parts in series"
+       "kind": "film actor who has had main parts in series",
+       "shape": "ensemble of well-known faces"
       },
       {
        "id": "land-of-women",
        "title": "Land of Women",
-       "kind": "series regular many times over"
+       "kind": "series regular many times over",
+       "shape": "one well-known name among lesser-known players"
       }
      ],
      "evidence": {
       "tag": "judged",
       "by": "fixed rules",
-      "reason": "The kind of work the first-billed lead had done before the premiere (data/cast/profiles.json). First billing is not always the lead. Shows with close stories agree on film or not 59% of the time, against 53% by chance; the finer kinds are no closer than chance."
+      "reason": "The kind of work the first-billed lead had done before the premiere (data/cast/profiles.json). First billing is not always the lead. Shows with close stories agree on film or not 59% of the time, against 53% by chance; the finer kinds are no closer than chance. The shape of the cast (how well known it was, before the premiere) agrees 29% of the time, against 27% by chance."
      }
     }
    },
@@ -25082,27 +25438,31 @@
      "known": 3,
      "usual_film": 0.38,
      "parent": "film actor who has had main parts in series",
+     "parent_shape": "ensemble of well-known faces",
      "examples": [
       {
        "id": "gentleman-jack",
        "title": "Gentleman Jack",
-       "kind": "series regular many times over"
+       "kind": "series regular many times over",
+       "shape": "ensemble of well-known faces"
       },
       {
        "id": "five-days-at-memorial",
        "title": "Five Days at Memorial",
-       "kind": "film actor who has had main parts in series"
+       "kind": "film actor who has had main parts in series",
+       "shape": "a few well-known names among lesser-known players"
       },
       {
        "id": "franklin",
        "title": "Franklin",
-       "kind": "film actor who has had main parts in series"
+       "kind": "film actor who has had main parts in series",
+       "shape": "one well-known name among lesser-known players"
       }
      ],
      "evidence": {
       "tag": "judged",
       "by": "fixed rules",
-      "reason": "The kind of work the first-billed lead had done before the premiere (data/cast/profiles.json). First billing is not always the lead. Shows with close stories agree on film or not 59% of the time, against 53% by chance; the finer kinds are no closer than chance."
+      "reason": "The kind of work the first-billed lead had done before the premiere (data/cast/profiles.json). First billing is not always the lead. Shows with close stories agree on film or not 59% of the time, against 53% by chance; the finer kinds are no closer than chance. The shape of the cast (how well known it was, before the premiere) agrees 29% of the time, against 27% by chance."
      }
     }
    },
@@ -25317,37 +25677,43 @@
      "known": 5,
      "usual_film": 0.38,
      "parent": "film actor in a first main part in a series",
+     "parent_shape": "one well-known name among lesser-known players",
      "examples": [
       {
        "id": "sharp-objects",
        "title": "Sharp Objects",
-       "kind": "film actor in a first main part in a series"
+       "kind": "film actor in a first main part in a series",
+       "shape": "one well-known name among lesser-known players"
       },
       {
        "id": "the-staircase",
        "title": "The Staircase",
-       "kind": "film actor in a first main part in a series"
+       "kind": "film actor in a first main part in a series",
+       "shape": "ensemble of well-known faces"
       },
       {
        "id": "high-desert",
        "title": "High Desert",
-       "kind": "film actor who has had main parts in series"
+       "kind": "film actor who has had main parts in series",
+       "shape": "ensemble of well-known faces"
       },
       {
        "id": "i-may-destroy-you",
        "title": "I May Destroy You",
-       "kind": "series regular before"
+       "kind": "series regular before",
+       "shape": "little-known ensemble"
       },
       {
        "id": "love-and-death",
        "title": "Love & Death",
-       "kind": "film actor who has had main parts in series"
+       "kind": "film actor who has had main parts in series",
+       "shape": "ensemble of well-known faces"
       }
      ],
      "evidence": {
       "tag": "judged",
       "by": "fixed rules",
-      "reason": "The kind of work the first-billed lead had done before the premiere (data/cast/profiles.json). First billing is not always the lead. Shows with close stories agree on film or not 59% of the time, against 53% by chance; the finer kinds are no closer than chance."
+      "reason": "The kind of work the first-billed lead had done before the premiere (data/cast/profiles.json). First billing is not always the lead. Shows with close stories agree on film or not 59% of the time, against 53% by chance; the finer kinds are no closer than chance. The shape of the cast (how well known it was, before the premiere) agrees 29% of the time, against 27% by chance."
      }
     }
    },
@@ -25559,32 +25925,37 @@
      "known": 4,
      "usual_film": 0.38,
      "parent": "film actor who has had main parts in series",
+     "parent_shape": "a few well-known names among lesser-known players",
      "examples": [
       {
        "id": "funny-or-die-presents",
        "title": "Funny or Die Presents",
-       "kind": "supporting player in a first main part in a series"
+       "kind": "supporting player in a first main part in a series",
+       "shape": null
       },
       {
        "id": "dope-thief",
        "title": "Dope Thief",
-       "kind": "series regular before"
+       "kind": "series regular before",
+       "shape": "a few well-known names among lesser-known players"
       },
       {
        "id": "crashing",
        "title": "Crashing",
-       "kind": "supporting player in a first main part in a series"
+       "kind": "supporting player in a first main part in a series",
+       "shape": "one lead"
       },
       {
        "id": "a-black-lady-sketch-show",
        "title": "A Black Lady Sketch Show",
-       "kind": "series regular before"
+       "kind": "series regular before",
+       "shape": "one well-known name among lesser-known players"
       }
      ],
      "evidence": {
       "tag": "judged",
       "by": "fixed rules",
-      "reason": "The kind of work the first-billed lead had done before the premiere (data/cast/profiles.json). First billing is not always the lead. Shows with close stories agree on film or not 59% of the time, against 53% by chance; the finer kinds are no closer than chance."
+      "reason": "The kind of work the first-billed lead had done before the premiere (data/cast/profiles.json). First billing is not always the lead. Shows with close stories agree on film or not 59% of the time, against 53% by chance; the finer kinds are no closer than chance. The shape of the cast (how well known it was, before the premiere) agrees 29% of the time, against 27% by chance."
      }
     }
    },
@@ -25796,32 +26167,37 @@
      "known": 4,
      "usual_film": 0.38,
      "parent": "newcomer",
+     "parent_shape": "little-known ensemble",
      "examples": [
       {
        "id": "industry",
        "title": "Industry",
-       "kind": "newcomer"
+       "kind": "newcomer",
+       "shape": "little-known ensemble"
       },
       {
        "id": "silicon-valley",
        "title": "Silicon Valley",
-       "kind": "supporting player in a first main part in a series"
+       "kind": "supporting player in a first main part in a series",
+       "shape": null
       },
       {
        "id": "ballers",
        "title": "Ballers",
-       "kind": "film actor in a first main part in a series"
+       "kind": "film actor in a first main part in a series",
+       "shape": null
       },
       {
        "id": "hello-tomorrow",
        "title": "Hello Tomorrow!",
-       "kind": "film actor who has had main parts in series"
+       "kind": "film actor who has had main parts in series",
+       "shape": "a few well-known names among lesser-known players"
       }
      ],
      "evidence": {
       "tag": "judged",
       "by": "fixed rules",
-      "reason": "The kind of work the first-billed lead had done before the premiere (data/cast/profiles.json). First billing is not always the lead. Shows with close stories agree on film or not 59% of the time, against 53% by chance; the finer kinds are no closer than chance."
+      "reason": "The kind of work the first-billed lead had done before the premiere (data/cast/profiles.json). First billing is not always the lead. Shows with close stories agree on film or not 59% of the time, against 53% by chance; the finer kinds are no closer than chance. The shape of the cast (how well known it was, before the premiere) agrees 29% of the time, against 27% by chance."
      }
     }
    },
@@ -26036,32 +26412,37 @@
      "known": 4,
      "usual_film": 0.38,
      "parent": "film actor who has had main parts in series",
+     "parent_shape": null,
      "examples": [
       {
        "id": "extrapolations",
        "title": "Extrapolations",
-       "kind": "film actor who has had main parts in series"
+       "kind": "film actor who has had main parts in series",
+       "shape": "ensemble of well-known faces"
       },
       {
        "id": "close-enough",
        "title": "Close Enough",
-       "kind": "supporting player in a first main part in a series"
+       "kind": "supporting player in a first main part in a series",
+       "shape": "a few well-known names among lesser-known players"
       },
       {
        "id": "franklin",
        "title": "Franklin",
-       "kind": "film actor who has had main parts in series"
+       "kind": "film actor who has had main parts in series",
+       "shape": "one well-known name among lesser-known players"
       },
       {
        "id": "rome",
        "title": "Rome",
-       "kind": "film actor who has had main parts in series"
+       "kind": "film actor who has had main parts in series",
+       "shape": null
       }
      ],
      "evidence": {
       "tag": "judged",
       "by": "fixed rules",
-      "reason": "The kind of work the first-billed lead had done before the premiere (data/cast/profiles.json). First billing is not always the lead. Shows with close stories agree on film or not 59% of the time, against 53% by chance; the finer kinds are no closer than chance."
+      "reason": "The kind of work the first-billed lead had done before the premiere (data/cast/profiles.json). First billing is not always the lead. Shows with close stories agree on film or not 59% of the time, against 53% by chance; the finer kinds are no closer than chance. The shape of the cast (how well known it was, before the premiere) agrees 29% of the time, against 27% by chance."
      }
     }
    },
@@ -26279,27 +26660,31 @@
      "known": 3,
      "usual_film": 0.38,
      "parent": null,
+     "parent_shape": null,
      "examples": [
       {
        "id": "close-enough",
        "title": "Close Enough",
-       "kind": "supporting player in a first main part in a series"
+       "kind": "supporting player in a first main part in a series",
+       "shape": "a few well-known names among lesser-known players"
       },
       {
        "id": "dtf-st-louis",
        "title": "DTF St. Louis",
-       "kind": "series regular many times over"
+       "kind": "series regular many times over",
+       "shape": "ensemble of well-known faces"
       },
       {
        "id": "the-sex-lives-of-college-girls",
        "title": "The Sex Lives of College Girls",
-       "kind": "newcomer"
+       "kind": "newcomer",
+       "shape": "one well-known name among lesser-known players"
       }
      ],
      "evidence": {
       "tag": "judged",
       "by": "fixed rules",
-      "reason": "The kind of work the first-billed lead had done before the premiere (data/cast/profiles.json). First billing is not always the lead. Shows with close stories agree on film or not 59% of the time, against 53% by chance; the finer kinds are no closer than chance."
+      "reason": "The kind of work the first-billed lead had done before the premiere (data/cast/profiles.json). First billing is not always the lead. Shows with close stories agree on film or not 59% of the time, against 53% by chance; the finer kinds are no closer than chance. The shape of the cast (how well known it was, before the premiere) agrees 29% of the time, against 27% by chance."
      }
     }
    },
@@ -26516,37 +26901,43 @@
      "known": 5,
      "usual_film": 0.38,
      "parent": "film actor who has had main parts in series",
+     "parent_shape": "a few well-known names among lesser-known players",
      "examples": [
       {
        "id": "lessons-in-chemistry",
        "title": "Lessons in Chemistry",
-       "kind": "film actor who has had main parts in series"
+       "kind": "film actor who has had main parts in series",
+       "shape": "a few well-known names among lesser-known players"
       },
       {
        "id": "the-last-of-us",
        "title": "The Last of Us",
-       "kind": "series regular before"
+       "kind": "series regular before",
+       "shape": "ensemble of well-known faces"
       },
       {
        "id": "the-staircase",
        "title": "The Staircase",
-       "kind": "film actor in a first main part in a series"
+       "kind": "film actor in a first main part in a series",
+       "shape": "ensemble of well-known faces"
       },
       {
        "id": "love-and-death",
        "title": "Love & Death",
-       "kind": "film actor who has had main parts in series"
+       "kind": "film actor who has had main parts in series",
+       "shape": "ensemble of well-known faces"
       },
       {
        "id": "the-essex-serpent",
        "title": "The Essex Serpent",
-       "kind": "film actor who has had main parts in series"
+       "kind": "film actor who has had main parts in series",
+       "shape": "a few well-known names among lesser-known players"
       }
      ],
      "evidence": {
       "tag": "judged",
       "by": "fixed rules",
-      "reason": "The kind of work the first-billed lead had done before the premiere (data/cast/profiles.json). First billing is not always the lead. Shows with close stories agree on film or not 59% of the time, against 53% by chance; the finer kinds are no closer than chance."
+      "reason": "The kind of work the first-billed lead had done before the premiere (data/cast/profiles.json). First billing is not always the lead. Shows with close stories agree on film or not 59% of the time, against 53% by chance; the finer kinds are no closer than chance. The shape of the cast (how well known it was, before the premiere) agrees 29% of the time, against 27% by chance."
      }
     }
    },
@@ -26762,32 +27153,37 @@
      "known": 4,
      "usual_film": 0.38,
      "parent": "film actor who has had main parts in series",
+     "parent_shape": "ensemble of well-known faces",
      "examples": [
       {
        "id": "the-mosquito-coast",
        "title": "The Mosquito Coast",
-       "kind": "film actor who has had main parts in series"
+       "kind": "film actor who has had main parts in series",
+       "shape": "ensemble of well-known faces"
       },
       {
        "id": "game-of-thrones",
        "title": "Game of Thrones",
-       "kind": "supporting player in a first main part in a series"
+       "kind": "supporting player in a first main part in a series",
+       "shape": null
       },
       {
        "id": "gentleman-jack",
        "title": "Gentleman Jack",
-       "kind": "series regular many times over"
+       "kind": "series regular many times over",
+       "shape": "ensemble of well-known faces"
       },
       {
        "id": "the-third-day",
        "title": "The Third Day",
-       "kind": "film actor who has had main parts in series"
+       "kind": "film actor who has had main parts in series",
+       "shape": "a few well-known names among lesser-known players"
       }
      ],
      "evidence": {
       "tag": "judged",
       "by": "fixed rules",
-      "reason": "The kind of work the first-billed lead had done before the premiere (data/cast/profiles.json). First billing is not always the lead. Shows with close stories agree on film or not 59% of the time, against 53% by chance; the finer kinds are no closer than chance."
+      "reason": "The kind of work the first-billed lead had done before the premiere (data/cast/profiles.json). First billing is not always the lead. Shows with close stories agree on film or not 59% of the time, against 53% by chance; the finer kinds are no closer than chance. The shape of the cast (how well known it was, before the premiere) agrees 29% of the time, against 27% by chance."
      }
     }
    },
@@ -27059,6 +27455,32 @@
       "sure": 97
      }
     ]
+   }
+  },
+  "casting_lead": {
+   "apple-tv": {
+    "of": 97,
+    "n": 1
+   },
+   "hbo": {
+    "of": 97,
+    "n": 13
+   },
+   "since": 2019,
+   "evidence": {
+    "tag": "judged",
+    "by": "fixed rules",
+    "reason": "Counts of data/cast/profiles.json, first seasons from 2019, English-language live action. How well known a cast was is judged by rule. One difference picked out of many, so a lead to follow, not a finding."
+   }
+  },
+  "tone_change": {
+   "enough": false,
+   "wonder": null,
+   "dread": null,
+   "evidence": {
+    "tag": "judged",
+    "by": "the maps lane",
+    "reason": "Reported from 287 pairs of a show and its stated parent. The numbers are not in data/tone/lineage.json yet, so none are shown here."
    }
   },
   "parent": {

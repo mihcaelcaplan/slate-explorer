@@ -52,7 +52,14 @@ export function mount(el, ctx) {
           h('input', { name: 't', 'data-k': 'titles', 'aria-label': 'Titles on the slate, with commas between', placeholder: 'Titles, with commas between', value: st.filters['propose.titles'] || '' }), h('button', {}, 'Rank')) : null),
       sl ? h('p', { class: 'muted' }, sl.known.length ? `What ${sl.name} lacks rests on ${plural(sl.known.length, 'show')} whose parents and twist are recorded. ` : 'No show on this slate has its parents and twist recorded, so nothing can be ranked by it. ',
         sl.missing?.length ? `Not found: ${sl.missing.join(', ')}. ` : '',
-        tag({ tag: 'calculated', method: 'A proposal gets one point if the slate has no show from that kind of parent, and one if it has none with that twist. Counts only; it does not know what the slate wants.' })) : null);
+        tag({ tag: 'calculated', method: 'A proposal gets one point if the slate has no show from that kind of parent, and one if it has none with that twist. Counts only; it does not know what the slate wants.' })) : null, sl ? castLead(st.filters['propose.slate']) : null);
+  }
+
+  function castLead(which) {
+    const c = P.report?.casting_lead, me = c?.[which], other = c && Object.entries(c).find(([k, x]) => k !== which && x?.of);
+    if (!me?.of || !other) return null;
+    const nm = id => data.meta.rosters.find(r => r.id === id)?.name || id;
+    return h('p', { class: 'muted' }, h('strong', {}, 'A lead, not a finding: '), `since ${c.since}, ${nm(which)} cast a little-known ensemble in ${me.n} of ${me.of} English-language live-action shows, ${nm(other[0])} in ${other[1].n} of ${other[1].of}. It does not change the ranking. `, tag(c.evidence));
   }
 
   function grid(st) {
@@ -124,17 +131,24 @@ export function mount(el, ctx) {
       open && p.second ? [p.stands === 'first' ? h('p', {}, h('strong', {}, 'The rewrite was stopped: '), `${(p.braked || []).join(', and ')}. The first version stands.`) : null, versions(p)]
         : [h('p', {}, v.text, ' ', tag(v.evidence?.text)), h('p', { class: 'marks' }, marks(v), has ? h('span', { class: 'fit' }, ['has both the parent and the twist already', !has.kinds[p.kind]?.length ? 'new kind of parent for it' : 'new twist for it', 'new parent and new twist for it'][fit(p, has)]) : null)],
       !open && p.second && p.stands === 'second' ? h('p', { class: 'muted' }, `Rewritten once. The objection, “${p.checks.why_empty.text}”, is ${{ no: 'gone', partly: 'partly answered', yes: 'still there' }[c.objection.holds]}. `, tag(c.objection.evidence)) : null,
+      p.arm === 'other_tone' ? h('p', { class: 'muted' }, 'Written as an opposite-tone version of another proposal. ', rare()) : null,
       doubtList(doubts(p, v)),
       open ? [
         h('dl', {}, Object.entries(LAYER_NAMES).map(([k, n]) => v.layers?.[k] ? [h('dt', {}, n), h('dd', {}, v.layers[k])] : null)), tag(v.evidence?.layers),
         casting?.known ? h('div', {}, h('h4', {}, 'The kind of lead shows like it had'),
           h('p', {}, `Of the ${plural(casting.known, 'nearest show')} where it is known, ${casting.film} had a lead known from film. Usual: about ${Math.round(casting.usual_film * 10)} in 10. `, tag(casting.evidence)),
-          h('ul', {}, casting.examples.map(x => h('li', {}, show(x.id), x.kind))), casting.parent ? h('p', { class: 'muted' }, `Its parent, ${title(p.parent)}: ${casting.parent}.`) : null,
+          h('ul', {}, casting.examples.map(x => h('li', {}, show(x.id), x.kind, x.shape ? h('span', { class: 'muted' }, `; cast: ${x.shape}`) : null))), casting.parent || casting.parent_shape ? h('p', { class: 'muted' }, `Its parent, ${title(p.parent)}: ${[casting.parent, casting.parent_shape && `cast: ${casting.parent_shape}`].filter(Boolean).join('; ')}.`) : null,
           h('p', { class: 'muted' }, 'A description of what was done, not a suggestion of anyone.')) : null,
         c.nearest ? h('p', {}, 'Nearest existing show: ', show(c.nearest.id), ` closeness ${Number(c.nearest.sim).toFixed(2)} `, tag(c.nearest.evidence)) : null] : null,
       h('p', { class: 'controls' }, h('button', { type: 'button', onclick: () => { store.set({ filters: { 'propose.pick': p.id } }); notes.open({ about: `Proposal ${p.id}: ${v.lineage}` }); } }, 'Keep with a sentence'),
-        p.tone ? flip(p) ? h('button', { type: 'button', onclick: () => { const q = flip(p); set({ 'propose.kind': q.kind, 'propose.twist': q.twist, 'propose.tone': null, 'propose.pick': q.id }, true); } }, `Same parent, opposite tone${flip(p).twist === p.twist ? '' : ', another twist'}`) : h('span', { class: 'muted' }, 'No proposal yet with the opposite tone') : null,
+        p.tone ? flip(p) ? h('button', { type: 'button', onclick: () => { const q = flip(p); set({ 'propose.kind': q.kind, 'propose.twist': q.twist, 'propose.tone': null, 'propose.pick': q.id }, true); } }, `Same parent, opposite tone${flip(p).twist === p.twist ? '' : ', another twist'} (a rare move)`) : h('span', { class: 'muted' }, 'No proposal yet with the opposite tone') : null,
         open ? null : h('button', { type: 'button', onclick: () => store.set({ filters: { 'propose.pick': p.id } }) }, p.second ? 'Both versions' : 'More')));
+  }
+
+  // Turning a parent's tone round is not one of the common changes.
+  function rare() {
+    const r = P.report?.tone_change, f = x => `${x.clear_flips} of ${x.clear_pairs}`;
+    return r ? [r.enough ? `Rare in real descent: a clear flip in ${f(r.wonder)} for wonder and ${f(r.dread)} for dread. ` : 'Rare in real descent: real shows mostly keep the tone of the show they come from. ', tag(r.evidence)] : [];
   }
 
   const leadKind = p => { const c = standing(p).casting || p.casting; return c?.known ? `${c.film} of ${c.known} near shows had a lead known from film` : 'not known'; };

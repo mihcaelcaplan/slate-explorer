@@ -31,6 +31,11 @@ never mixed into `data/shows`, `data/roster` or `data/pool`, and no real person 
 from `data/cast/profiles.json`. Kinds only. The files with names are never read here, and nobody is attached to a proposal.
 Close stories share film-or-series a little more than chance (59% against 53%, comedy held fixed, p = 0.004); the finer kinds do not
 (24% against 22%, p = 0.11).
+The shape of the cast (how well known it was) is on the card too, judged; close stories share it 29% of the time against 27% by chance
+(p = 0.08). Slate fit shows one lead, not a finding: casts of little-known players at HBO and Apple since 2019, English-language live action
+only. Most of HBO's others are Polish, Spanish or Portuguese series, whose players look little known to a count that reads English.
+
+**Opposite tone** is marked as a rare move in real descent. The figures appear by themselves once `data/tone/lineage.json` has enough pairs.
 
 No combined score: the tab counts checks passed. Writers and readers are one family of model. They agree more easily with
 each other than with people, and a reader cannot recognise a show it has never heard of.
