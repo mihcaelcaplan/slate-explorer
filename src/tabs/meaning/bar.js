@@ -17,13 +17,20 @@ export function createBar(root, a) {
   search.addEventListener('input', found);
   const top = h('div', { class: 'bar' }, h('div', { class: 'find' }, search, hits), read, h('button', { type: 'button', class: 'fit', title: 'Bring all shows shown into the frame', onclick: a.fit }, 'Fit'));
 
+  function mine() {
+    const l = a.mineList(), on = l.filter(g => g.mode === 'o').length;
+    return [title('My groups'), l.map(g => h('div', { class: 'mine' }, a.label(h('button', { type: 'button', class: 'as-link', 'data-k': `mine:${g.id}`, title: 'Open its card', onclick: () => a.openMine(g.id) }, h('span', { class: 'dot', style: `background:${g.color}`, 'aria-hidden': 'true' }), `${g.name} (${g.n.toLocaleString('en')})`), 'mine', g.id),
+      h('select', { 'data-k': `mode:${g.id}`, 'aria-label': `Use ${g.name}`, onchange: e => a.setMode(g.id, e.target.value) }, [['', 'off'], ['o', 'only these'], ['h', 'hide these'], ['l', 'outline']].map(([v, t]) => h('option', { value: v, selected: v === g.mode }, t))))),
+      on > 1 ? tick('myall', 'Only shows in all of them', a.raw('myall') === 'on', v => a.put('myall', v ? 'on' : null)) : null, l.length ? null : note('None yet. Right-click a border region, a group, a knot or a line of the key and choose “Keep …”.'), a.lostSets() ? note('A group in this address was made on an older set of shows and cannot be read.') : null,
+      h('div', { class: 'seg' }, a.filters() ? h('button', { type: 'button', 'data-k': 'keepshown', onclick: a.keepShown }, 'Keep what is shown') : null, a.likes() ? h('button', { type: 'button', 'data-k': 'keepliked', onclick: a.keepLiked }, 'Keep my liked shows') : null)];
+  }
   const MENUS = {
     layer: () => [title('Placed by'), seg('layer', 'Placed by', a.layers().map(l => [l, NAMES[l]]), a.layer(), a.setLayer)],
     colour: () => a.colours().map(([g, l]) => [title(g), seg('by', g, l, a.by(), a.setBy)]),
     filters() {
       const k = a.kinds(), { nets, decs, fams } = a.lists;
       return [title('Show only'), pick('of', 'Shows', [['', 'all'], ['24', 'the 24 in detail'], ['two', 'Apple and HBO']], a.raw('of'), v => a.put('of', v)), pick('net', 'Network', [['', 'all'], ...nets], a.raw('net'), v => a.put('net', v)), pick('decade', 'Decade', [['', 'all'], ...decs], a.raw('decade'), v => a.put('decade', v)), pick('genre', 'Genre', [['', 'all'], ...fams], a.raw('genre'), v => a.put('genre', v)),
-        k ? pick('only', k.name[0].toUpperCase() + k.name.slice(1), [['', 'all'], ...k.options], a.raw('only'), v => a.put('only', v)) : null, k ? note('This last one follows the colour.') : null, tick('rest', 'Show the rest faintly', a.raw('rest') === 'on', v => a.put('rest', v ? 'on' : null))];
+        k ? pick('only', k.name[0].toUpperCase() + k.name.slice(1), [['', 'all'], ...k.options], a.raw('only'), v => a.put('only', v)) : null, k ? note('This last one follows the colour.') : null, tick('rest', 'Show the rest faintly', a.raw('rest') === 'on', v => a.put('rest', v ? 'on' : null)), mine()];
     },
     look: () => [title('Arrange by'), seg('pic', 'Arrange by', [['', 'main differences'], ['pca24', 'differences among the 24'], ['umap', 'neighbourhoods']], a.raw('pic'), a.setPic), note(PICTURES[a.raw('pic')](a.share())), seg('dim', 'Map', [['3d', '3D'], ['flat', 'Flat']], a.flat() ? 'flat' : '3d', v => a.setFlat(v === 'flat')), a.behind() === 'borders' ? note('Borders need the flat map: 3D turns them off.') : null, seg('night', 'Background', [['', 'Light'], ['on', 'Night']], a.raw('night'), v => a.put('night', v)), a.flat() ? note('The flat map does not turn.') : [tick('idle', 'Idle turn', a.idle(), v => a.idle(v)), note('Turns slowly while you leave it alone; pauses when you touch it.')]],
     add() {
@@ -52,7 +59,7 @@ export function createBar(root, a) {
   function draw() {
     const n = a.filters(), F = `Filters${n ? ` (${n})` : ''}`, on = a.chips(), [shown, all] = a.count();
     redraw(read, pick('layer', 'Placed by', a.layers().map(l => [l, NAMES[l]]), a.layer(), a.setLayer), pick('by', 'Colour', a.colours(), a.by(), a.setBy), opener('filters', F), h('span', { class: 'gap' }), opener('look', 'Look'), opener('add', 'Add'), opener('analyse', 'Analyse'));
-    redraw(chips, h('strong', { role: 'status' }, shown === all ? `${all.toLocaleString('en')} shows` : `${shown.toLocaleString('en')} of ${all.toLocaleString('en')}`), on.map(c => h('button', { type: 'button', class: `on-chip${c.waits ? ' waits' : ''}`, 'data-k': `chip:${c.k}`, 'aria-label': `Remove ${c.text}`, title: c.waits ? 'Waits while you compare' : null, onclick: c.off }, c.text, h('span', { 'aria-hidden': 'true' }, ' ×'))).map((b, n) => a.label(b, 'chip', on[n].k)), a.slot(), on.length > 1 ? h('button', { type: 'button', class: 'as-link', 'data-k': 'clear', onclick: a.clear }, 'Clear all') : null);
+    redraw(chips, h('strong', { role: 'status' }, shown === all ? `${all.toLocaleString('en')} shows` : `${shown.toLocaleString('en')} of ${all.toLocaleString('en')}`), on.map(c => h('button', { type: 'button', class: `on-chip${c.waits ? ' waits' : ''}`, 'data-k': `chip:${c.k}`, 'aria-label': `Remove ${c.text}`, title: c.waits ? 'Waits while you compare' : c.note || null, onclick: c.off }, c.text, h('span', { 'aria-hidden': 'true' }, ' ×'))).map((b, n) => a.label(b, 'chip', on[n].k)), a.slot(), on.length > 1 ? h('button', { type: 'button', class: 'as-link', 'data-k': 'clear', onclick: a.clear }, 'Clear all') : null);
     redraw(foot, opener('layer', 'Placed by', 'f1'), opener('colour', 'Colour', 'f2'), opener('filters', F, 'f3'), opener('more', 'More', 'f4'));
     pop.hidden = !menu; if (menu) { pop.className = `pop pop-${menu}`; const at = pop.scrollTop; redraw(pop, h('button', { type: 'button', class: 'shut', 'data-k': 'shut', 'aria-label': 'Close', onclick: () => close(true) }, '×'), MENUS[menu]()); pop.scrollTop = at; } else pop.replaceChildren();
   }
