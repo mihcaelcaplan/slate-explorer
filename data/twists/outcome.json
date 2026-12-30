@@ -1,0 +1,573 @@
+{
+ "evidence": {
+  "tag": "calculated",
+  "method": "Does a show's parent say anything about how long the show ran, beyond plain facts? Writes data/twists/outcome.json.  Shows first released 1980 to 2021; no limited series, animation, children's shows, or shows still on their first season. Outcome: three seasons or more. Expected: the share among other shows of the same network and five years (pulled towards the period's share where few). Everything is scored on shows held out of the fit, and against a RANDOM earlier show as parent. A second yardstick adds genre, because a parent mostly shares its child's genre and genre alone may carry the result."
+ },
+ "snapshot": {
+  "lane/pool-a": "c93d697eec80bae42a586ea9d4ed962560141a86",
+  "lane/pool-b": "c4351dd390a420c54df4eac6a13c6c70ccc69089"
+ },
+ "shows": 2461,
+ "ran_long": 0.31,
+ "tests": {
+  "finder": {
+   "shows": 2461,
+   "parents_with_known_run": 0.786,
+   "a_parent_run": {
+    "over_facts": {
+     "facts": 0.587,
+     "with_it": 0.617,
+     "adds": 0.029,
+     "by_chance_95": 0.018,
+     "p": 0.01
+    },
+    "over_facts_and_genre": {
+     "facts": 0.607,
+     "with_it": 0.623,
+     "adds": 0.017,
+     "by_chance_95": 0.006,
+     "p": 0.01
+    },
+    "groups": {
+     "parent ran 1-2": {
+      "shows": 1184,
+      "ran_long": 0.282,
+      "expected": 0.3,
+      "p": 0.013,
+      "p_all_groups": 0.029
+     },
+     "parent ran 3+": {
+      "shows": 751,
+      "ran_long": 0.373,
+      "expected": 0.31,
+      "p": 0.0,
+      "p_all_groups": 0.0
+     },
+     "parent's run unknown": {
+      "shows": 526,
+      "ran_long": 0.285,
+      "expected": 0.314,
+      "p": 0.094,
+      "p_all_groups": 0.206
+     }
+    },
+    "groups_with_genre": {
+     "parent ran 1-2": {
+      "shows": 1184,
+      "ran_long": 0.282,
+      "expected": 0.303,
+      "p": 0.017,
+      "p_all_groups": 0.041
+     },
+     "parent ran 3+": {
+      "shows": 751,
+      "ran_long": 0.373,
+      "expected": 0.321,
+      "p": 0.0,
+      "p_all_groups": 0.0
+     },
+     "parent's run unknown": {
+      "shows": 526,
+      "ran_long": 0.285,
+      "expected": 0.311,
+      "p": 0.162,
+      "p_all_groups": 0.338
+     }
+    }
+   },
+   "b_gap": {
+    "over_facts_and_genre": {
+     "facts": 0.607,
+     "with_it": 0.606,
+     "adds": -0.001,
+     "by_chance_95": 0.007,
+     "p": 0.554
+    },
+    "groups": {
+     "0-2 years": {
+      "shows": 487,
+      "ran_long": 0.283,
+      "expected": 0.311,
+      "p": 0.128,
+      "p_all_groups": 0.374
+     },
+     "3-7": {
+      "shows": 676,
+      "ran_long": 0.32,
+      "expected": 0.308,
+      "p": 0.494,
+      "p_all_groups": 0.898
+     },
+     "8-15": {
+      "shows": 619,
+      "ran_long": 0.292,
+      "expected": 0.306,
+      "p": 0.368,
+      "p_all_groups": 0.762
+     },
+     "16+": {
+      "shows": 679,
+      "ran_long": 0.337,
+      "expected": 0.315,
+      "p": 0.12,
+      "p_all_groups": 0.353
+     }
+    }
+   },
+   "d_crowded": {
+    "over_facts_and_genre": {
+     "facts": 0.607,
+     "with_it": 0.606,
+     "adds": -0.001,
+     "by_chance_95": 0.003,
+     "p": 0.693
+    },
+    "groups": {
+     "first child": {
+      "shows": 1220,
+      "ran_long": 0.311,
+      "expected": 0.312,
+      "p": 0.876,
+      "p_all_groups": 1.0
+     },
+     "1-2 before": {
+      "shows": 925,
+      "ran_long": 0.306,
+      "expected": 0.309,
+      "p": 0.762,
+      "p_all_groups": 0.99
+     },
+     "3-5 before": {
+      "shows": 268,
+      "ran_long": 0.343,
+      "expected": 0.305,
+      "p": 0.162,
+      "p_all_groups": 0.437
+     },
+     "6+ before": {
+      "shows": 48,
+      "ran_long": 0.208,
+      "expected": 0.305,
+      "p": 0.135,
+      "p_all_groups": 0.388
+     }
+    }
+   },
+   "e_same_network": {
+    "over_facts_and_genre": {
+     "facts": 0.607,
+     "with_it": 0.611,
+     "adds": 0.005,
+     "by_chance_95": 0.003,
+     "p": 0.03
+    },
+    "groups": {
+     "another network": {
+      "shows": 2016,
+      "ran_long": 0.302,
+      "expected": 0.311,
+      "p": 0.029,
+      "p_all_groups": 0.029
+     },
+     "same network": {
+      "shows": 445,
+      "ran_long": 0.348,
+      "expected": 0.304,
+      "p": 0.029,
+      "p_all_groups": 0.029
+     }
+    }
+   },
+   "all_together": {
+    "facts": 0.607,
+    "with_it": 0.626,
+    "adds": 0.019,
+    "by_chance_95": 0.008,
+    "p": 0.01
+   }
+  },
+  "random": {
+   "shows": 2461,
+   "parents_with_known_run": 0.711,
+   "a_parent_run": {
+    "over_facts": {
+     "facts": 0.587,
+     "with_it": 0.59,
+     "adds": 0.002,
+     "by_chance_95": 0.017,
+     "p": 0.98
+    },
+    "over_facts_and_genre": {
+     "facts": 0.607,
+     "with_it": 0.604,
+     "adds": -0.002,
+     "by_chance_95": 0.006,
+     "p": 0.871
+    },
+    "groups": {
+     "parent ran 1-2": {
+      "shows": 1115,
+      "ran_long": 0.312,
+      "expected": 0.304,
+      "p": 0.794,
+      "p_all_groups": 0.959
+     },
+     "parent ran 3+": {
+      "shows": 634,
+      "ran_long": 0.304,
+      "expected": 0.306,
+      "p": 0.701,
+      "p_all_groups": 0.919
+     },
+     "parent's run unknown": {
+      "shows": 712,
+      "ran_long": 0.313,
+      "expected": 0.309,
+      "p": 0.932,
+      "p_all_groups": 0.997
+     }
+    },
+    "groups_with_genre": {
+     "parent ran 1-2": {
+      "shows": 1115,
+      "ran_long": 0.312,
+      "expected": 0.312,
+      "p": 0.985,
+      "p_all_groups": 1.0
+     },
+     "parent ran 3+": {
+      "shows": 634,
+      "ran_long": 0.304,
+      "expected": 0.305,
+      "p": 0.906,
+      "p_all_groups": 0.993
+     },
+     "parent's run unknown": {
+      "shows": 712,
+      "ran_long": 0.313,
+      "expected": 0.311,
+      "p": 0.892,
+      "p_all_groups": 0.992
+     }
+    }
+   },
+   "b_gap": {
+    "over_facts_and_genre": {
+     "facts": 0.607,
+     "with_it": 0.608,
+     "adds": 0.002,
+     "by_chance_95": 0.005,
+     "p": 0.228
+    },
+    "groups": {
+     "0-2 years": {
+      "shows": 385,
+      "ran_long": 0.306,
+      "expected": 0.303,
+      "p": 0.933,
+      "p_all_groups": 1.0
+     },
+     "3-7": {
+      "shows": 580,
+      "ran_long": 0.31,
+      "expected": 0.3,
+      "p": 0.621,
+      "p_all_groups": 0.957
+     },
+     "8-15": {
+      "shows": 589,
+      "ran_long": 0.311,
+      "expected": 0.304,
+      "p": 0.788,
+      "p_all_groups": 0.994
+     },
+     "16+": {
+      "shows": 907,
+      "ran_long": 0.312,
+      "expected": 0.323,
+      "p": 0.454,
+      "p_all_groups": 0.835
+     }
+    }
+   },
+   "d_crowded": {
+    "over_facts_and_genre": {
+     "facts": 0.607,
+     "with_it": 0.605,
+     "adds": -0.001,
+     "by_chance_95": 0.004,
+     "p": 0.851
+    },
+    "groups": {
+     "first child": {
+      "shows": 1246,
+      "ran_long": 0.306,
+      "expected": 0.308,
+      "p": 0.692,
+      "p_all_groups": 0.979
+     },
+     "1-2 before": {
+      "shows": 914,
+      "ran_long": 0.332,
+      "expected": 0.313,
+      "p": 0.131,
+      "p_all_groups": 0.385
+     },
+     "3-5 before": {
+      "shows": 257,
+      "ran_long": 0.284,
+      "expected": 0.312,
+      "p": 0.34,
+      "p_all_groups": 0.749
+     },
+     "6+ before": {
+      "shows": 44,
+      "ran_long": 0.159,
+      "expected": 0.277,
+      "p": 0.063,
+      "p_all_groups": 0.205
+     }
+    }
+   },
+   "e_same_network": {
+    "over_facts_and_genre": {
+     "facts": 0.607,
+     "with_it": 0.606,
+     "adds": -0.001,
+     "by_chance_95": 0.003,
+     "p": 0.733
+    },
+    "groups": {
+     "another network": {
+      "shows": 2111,
+      "ran_long": 0.312,
+      "expected": 0.312,
+      "p": 0.996,
+      "p_all_groups": 0.996
+     },
+     "same network": {
+      "shows": 350,
+      "ran_long": 0.303,
+      "expected": 0.3,
+      "p": 0.996,
+      "p_all_groups": 0.996
+     }
+    }
+   },
+   "all_together": {
+    "facts": 0.607,
+    "with_it": 0.606,
+    "adds": -0.0,
+    "by_chance_95": 0.008,
+    "p": 0.485
+   }
+  },
+  "reader": {
+   "shows": 115,
+   "parents_with_known_run": 0.617,
+   "a_parent_run": {
+    "over_facts": {
+     "facts": 0.555,
+     "with_it": 0.588,
+     "adds": 0.033,
+     "by_chance_95": 0.055,
+     "p": 0.119
+    },
+    "over_facts_and_genre": {
+     "facts": 0.604,
+     "with_it": 0.604,
+     "adds": -0.0,
+     "by_chance_95": 0.027,
+     "p": 0.198
+    },
+    "groups": {
+     "parent ran 1-2": {
+      "shows": 18,
+      "ran_long": 0.278,
+      "expected": 0.284,
+      "p": 0.417,
+      "p_all_groups": 0.69
+     },
+     "parent ran 3+": {
+      "shows": 53,
+      "ran_long": 0.509,
+      "expected": 0.324,
+      "p": 0.048,
+      "p_all_groups": 0.118
+     },
+     "parent's run unknown": {
+      "shows": 44,
+      "ran_long": 0.318,
+      "expected": 0.324,
+      "p": 0.148,
+      "p_all_groups": 0.328
+     }
+    },
+    "groups_with_genre": {
+     "parent ran 1-2": {
+      "shows": 18,
+      "ran_long": 0.278,
+      "expected": 0.313,
+      "p": 0.332,
+      "p_all_groups": 0.635
+     },
+     "parent ran 3+": {
+      "shows": 53,
+      "ran_long": 0.509,
+      "expected": 0.333,
+      "p": 0.04,
+      "p_all_groups": 0.092
+     },
+     "parent's run unknown": {
+      "shows": 44,
+      "ran_long": 0.318,
+      "expected": 0.324,
+      "p": 0.146,
+      "p_all_groups": 0.293
+     }
+    }
+   },
+   "b_gap": {
+    "over_facts_and_genre": {
+     "facts": 0.604,
+     "with_it": 0.648,
+     "adds": 0.044,
+     "by_chance_95": 0.029,
+     "p": 0.02
+    },
+    "groups": {
+     "0-2 years": {
+      "shows": 18,
+      "ran_long": 0.167,
+      "expected": 0.314,
+      "p": 0.036,
+      "p_all_groups": 0.132
+     },
+     "3-7": {
+      "shows": 44,
+      "ran_long": 0.364,
+      "expected": 0.328,
+      "p": 0.468,
+      "p_all_groups": 0.899
+     },
+     "8-15": {
+      "shows": 20,
+      "ran_long": 0.5,
+      "expected": 0.322,
+      "p": 0.276,
+      "p_all_groups": 0.632
+     },
+     "16+": {
+      "shows": 33,
+      "ran_long": 0.515,
+      "expected": 0.333,
+      "p": 0.135,
+      "p_all_groups": 0.448
+     }
+    }
+   },
+   "d_crowded": {
+    "over_facts_and_genre": {
+     "facts": 0.604,
+     "with_it": 0.615,
+     "adds": 0.011,
+     "by_chance_95": 0.02,
+     "p": 0.089
+    },
+    "groups": {
+     "first child": {
+      "shows": 65,
+      "ran_long": 0.354,
+      "expected": 0.325,
+      "p": 0.263,
+      "p_all_groups": 0.698
+     },
+     "1-2 before": {
+      "shows": 28,
+      "ran_long": 0.357,
+      "expected": 0.32,
+      "p": 0.704,
+      "p_all_groups": 0.992
+     },
+     "3-5 before": {
+      "shows": 16,
+      "ran_long": 0.562,
+      "expected": 0.344,
+      "p": 0.197,
+      "p_all_groups": 0.646
+     },
+     "6+ before": {
+      "shows": 6,
+      "ran_long": 0.667,
+      "expected": 0.324,
+      "p": 0.166,
+      "p_all_groups": 0.464
+     }
+    }
+   },
+   "e_same_network": {
+    "over_facts_and_genre": {
+     "facts": 0.604,
+     "with_it": 0.57,
+     "adds": -0.035,
+     "by_chance_95": 0.028,
+     "p": 0.851
+    },
+    "groups": {
+     "another network": {
+      "shows": 69,
+      "ran_long": 0.377,
+      "expected": 0.315,
+      "p": 0.853,
+      "p_all_groups": 0.853
+     },
+     "same network": {
+      "shows": 46,
+      "ran_long": 0.435,
+      "expected": 0.343,
+      "p": 0.853,
+      "p_all_groups": 0.853
+     }
+    }
+   },
+   "all_together": {
+    "facts": 0.604,
+    "with_it": 0.626,
+    "adds": 0.022,
+    "by_chance_95": 0.026,
+    "p": 0.089
+   }
+  },
+  "ten nearest earlier shows": {
+   "over_facts": {
+    "facts": 0.587,
+    "with_it": 0.633,
+    "adds": 0.045,
+    "by_chance_95": 0.018,
+    "p": 0.01
+   },
+   "over_facts_and_genre": {
+    "facts": 0.607,
+    "with_it": 0.635,
+    "adds": 0.029,
+    "by_chance_95": 0.007,
+    "p": 0.01
+   }
+  },
+  "length of the opening text (a leak check)": {
+   "facts": 0.607,
+   "with_it": 0.607,
+   "adds": 0.0,
+   "by_chance_95": 0.003,
+   "p": 0.287
+  },
+  "the child's own text": {
+   "note": "50 main directions of the text vectors",
+   "facts": 0.607,
+   "with_it": 0.645,
+   "adds": 0.039,
+   "by_chance_95": 0.002,
+   "p": 0.024
+  }
+ }
+}
