@@ -53,9 +53,9 @@ def earlier(p, c):
     return p[0] < c[0] or (p[0] == c[0] and p[1] is not None and c[1] is not None and p[1] < c[1])
 
 
-def records():
+def records(roots=None):
     files = [(o, f, "roster") for o in ("apple", "hbo") for f in sorted(glob.glob(os.path.join(ROOT, "data/roster", o, "*.json")))]
-    roots = [os.path.join(CACHE, b.split("/")[1], "data/pool") for b in BRANCHES] + [os.path.join(ROOT, "data/pool")]
+    roots = roots or [os.path.join(CACHE, b.split("/")[1], "data/pool") for b in BRANCHES] + [os.path.join(ROOT, "data/pool")]
     files += [(os.path.basename(os.path.dirname(f)), f, "pool") for r in roots for f in sorted(glob.glob(os.path.join(r, "*", "*.json")))]
     out, seen, pages = [], {}, {}
     for owner, f, src in files:
@@ -106,6 +106,15 @@ def telling(t):
     return " ".join(out)
 
 
+BRACKETS = re.compile(r"\s*\((?:someone|something|somewhere|a group|[\s,&]|and|as)+\)")        # the cast in brackets, already masked
+
+
+def kinds(r):
+    k = [k for k, e in GRE.items() if any(e.search(str(g)) for g in r["genres"] + [r["list_genre"] or ""])] or ["other"]
+    if len(k) > 1 and "drama" in k: k.remove("drama")
+    return k
+
+
 def load():
     """Shows with a date and enough masked opening words. `text` is masked and cut; `named` is the same words unmasked."""
     R = [r for r in records() if r["when"] and (r["opening_raw"] or r["premise"])]
@@ -120,10 +129,9 @@ def load():
         r["text_from"] = "opening_text" if r["opening_raw"] else "premise_text, first words"
         if FIELD == "premise" and n: m = telling(n); r["text_from"] = "premise_text, first words"
         elif len(roster.opening(m, WORDS).split()) < 20 and n and len(telling(n).split()) > len(m.split()): m = telling(n); r["text_from"] = "premise_text, first words"
-        m = re.sub(r"\s*\((?:someone|something|somewhere|a group|[\s,&]|and|as)+\)", "", m)        # the cast in brackets, already masked
+        m = BRACKETS.sub("", m)
         r["text"] = roster.opening(m, WORDS); r["named"] = " ".join(w.split()[:WORDS])
-        r["kinds"] = [k for k, e in GRE.items() if any(e.search(str(g)) for g in r["genres"] + [r["list_genre"] or ""])] or ["other"]
-        if len(r["kinds"]) > 1 and "drama" in r["kinds"]: r["kinds"].remove("drama")
+        r["kinds"] = kinds(r)
         if len(r["text"].split()) >= roster.SHORT: keep.append(r)
     ids = [r["id"] for r in keep]; assert len(set(ids)) == len(ids), "an id appears twice"
     return keep
