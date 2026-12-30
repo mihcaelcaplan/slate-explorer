@@ -124,3 +124,26 @@ Not a numbered round: the person steering redirected from hand labels to coordin
   The literature (Toubia et al. 2021, Reagan et al. 2016) measures the shape of the full text over time instead.
 - **In progress:** pilot full text (authorised scripts, subtitles as second source) and premiere-time reviews with
   casting facts. No script, subtitle or review text is committed: hashes, counts and derived numbers only.
+
+## Parent plus twist: direction set 30 December 2026, about 02:40 UTC
+
+The person steering set the goal: a machine that proposes the show. Approach: each show is its parents (earlier shows it
+descends from) plus a twist (what changed); learn the twists across a wide pool; propose into the empty cells.
+
+Finished and merged before the swarm had data (main 4fe943c):
+- **Shapes (maps).** On episode summaries, seasons run 2 to 3% calmer than the same episodes shuffled (53 seasons, three
+  models), one effect, gone two episodes apart. No link to studio, cancellation or run length. Arcs and relationships
+  are too thin to measure on summaries. Parked until full text and many more shows.
+- **Pilots (data-apple).** Sites holding authorised pilots exclude the crawler: 15 scripts from 2 shows, none of the 24.
+  Whether the OpenSubtitles secret works is still not reported.
+- **Reviews (data-hbo).** 133 premiere-time reviews of the 24 shows, no text stored. After masking, the show explains
+  about 9% of review passages (39% for summaries). Read against a plain sentence per feeling, reviews track the hand
+  scores for amusement (0.78 to 0.80), dread (0.70 to 0.75) and wonder (0.61 to 0.70); plot text does as well or better
+  on wonder, grief, longing and shame. Caution: the hand scores came from language models that may have read the reviews.
+
+What that changed in the approach:
+- A twist has two parts, story and tone. Tone becomes a tested coordinate for every show (maps, `data/tone/`).
+- Format, length and decade changes are kept apart from story twists, since plain facts did most of the studio work.
+- No proposal score rests on order-based shape.
+- Casting enters as described profiles of leads from facts (data-hbo, `data/cast/`); never a real person on a proposal.
+- Critics' own "X meets Y" comparisons are collected as a second ground truth for parents.
