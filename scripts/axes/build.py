@@ -11,6 +11,7 @@ import engine, roster
 from roster import mask, vectors, ROOT, HERE, MODEL_DIR
 
 AXES = 4
+SINCE = 2015     # studio, axes and judge use shows from here on; the older HBO shows only join the other two questions
 HOLD_AGAIN, HOLD_SECOND = 0.8, 0.5
 FUNCTION = "the a an of to in and or but as by with for from on at into after before when while who whom whose which that this these it its his her their he she they is are was were be been has have had will must can not no".split()
 
@@ -116,11 +117,12 @@ def main():
     allR = roster.read(a.roster)
     M = roster.masked([r["raw"] for r in allR], [r["id"] for r in allR], titles=[r["title"] for r in allR])
     ok = [i for i, m in enumerate(M) if len(m.split()) >= roster.SHORT and allR[i]["year"]]
-    R, text = [allR[i] for i in ok], [M[i] for i in ok]
-    left_out = {s: sorted(r["id"] for i, r in enumerate(allR) if r["studio"] == s and i not in set(ok)) for s in ("apple", "hbo")}
+    ok.sort(key=lambda i: allR[i]["year"] < SINCE)                  # the older HBO shows go last
+    R, text = [allR[i] for i in ok], [M[i] for i in ok]; N = sum(r["year"] >= SINCE for r in R)
+    left_out = {s: sorted(r["id"] for i, r in enumerate(allR) if r["studio"] == s and i not in set(ok) and (r["year"] or 9999) >= SINCE) for s in ("apple", "hbo")}
     ids = [r["id"] for r in R]; assert len(set(ids)) == len(ids), "an id is on both rosters"
     studio = np.array([1 if r["studio"] == "apple" else -1 for r in R]); year = np.array([r["year"] for r in R]); groups = np.array([r["world"] for r in R])
-    say(f"{len(R)} shows with a usable premise ({(studio > 0).sum()} Apple, {(studio < 0).sum()} HBO); left out {[(k, len(v)) for k, v in left_out.items()]}")
+    say(f"{N} shows with a usable premise ({(studio[:N] > 0).sum()} Apple, {(studio[:N] < 0).sum()} HBO), and {len(R) - N} older HBO shows; left out {[(k, len(v)) for k, v in left_out.items()]}")
 
     views = {"masked": vectors.embed("minilm", text, MODEL_DIR, 4), "second_model": vectors.embed("bge-small", text, MODEL_DIR, 4),
              "as_written": vectors.embed("minilm", [r["raw"] for r in R], MODEL_DIR, 4), "no_genre_words": vectors.embed("minilm", genre_text(text), MODEL_DIR, 4)}
@@ -133,7 +135,7 @@ def main():
     footing = np.array([not r["animated"] and not r["non_english"] and r["year"] >= 2019 for r in R])
 
     status = [str(r["status"] or "") for r in R]
-    targets = {"studio": (studio, np.ones(len(R), bool), "Apple", "HBO", boring)}
+    targets = {"studio": (studio, year >= SINCE, "Apple", "HBO", boring)}
     more = dict(boring, studio=studio[:, None].astype(float))
     lost = np.array([s == "cancelled" for s in status]); seasons = np.array([r["seasons"] or 0 for r in R])
     # Undecided shows count on neither side: running or merely "ended" with one season, and no renewal on record.
@@ -149,6 +151,19 @@ def main():
             jobs.append(delayed(evaluate)(t, y[use], [r for r, u in zip(R, use) if u], groups[use], {k: v[use] for k, v in views.items()}, {k: v[use] for k, v in bore.items()}, year[use], footing[use], a.shuffles))
     done = dict(Parallel(min(4, len(jobs) or 1))(jobs)) if jobs else {}
     say("tested")
+
+    XA = views["masked"]
+    # The direction behind each other question, for reading only: whether it means anything is for the tests to say.
+    lines = {}
+    for t, (y, use, *_ ) in targets.items():
+        if t in done and t != "studio":
+            v = direction(XA[use], y[use].astype(float)); score = np.where(use, (XA - XA.mean(0)) @ v, np.nan); o = [i for i in np.argsort(score) if use[i] and i < N]
+            lines[t] = dict(low=[ids[i] for i in o[:8]], high=[ids[i] for i in o[::-1][:8]], goes_with=[[k, r] for k, r in sorted(((k, float(np.corrcoef(score[use], np.asarray(f)[use])[0, 1])) for k, f in {'year': year, 'words in the premise': words[:, 0], 'not in English': boring['format'][:, 1], **{f'genre: {g}': G[:, i] for i, g in enumerate(gnames)}}.items() if np.std(np.asarray(f)[use]) > 0), key=lambda q: -abs(q[1])) if abs(r) >= .25][:4])
+
+    # From here on only the shows from SINCE on.
+    old = XA[N:]
+    R, text, ids, studio, year, groups, words = R[:N], text[:N], ids[:N], studio[:N], year[:N], groups[:N], words[:N]
+    G = G[:N]; boring = {k: b[:N] for k, b in boring.items()}; views = {k: v[:N] for k, v in views.items()}
 
     # ---- the studio direction and what is left without it ----
     X, X2 = views["masked"], views["second_model"]
@@ -167,6 +182,12 @@ def main():
 
     from sklearn.linear_model import LogisticRegression
     cal = LogisticRegression(class_weight="balanced", C=1.0).fit(((held - mean) / sd)[:, None], studio > 0)
+
+    # Older HBO shows were never trained on. If the score were about HBO and not about its years, they would read as HBO about as often as recent ones.
+    older = None
+    if len(old):
+        q = cal.predict_proba((((old - mu) @ w - mean) / sd)[:, None])[:, 1]; h = cal.predict_proba(((held - mean) / sd)[:, None])[:, 1][studio < 0]
+        older = dict(shows=len(old), read_as_hbo=float((q < .5).mean()), recent_read_as_hbo=float((h < .5).mean()))
 
     # facts each axis might really be about
     facts = {"year": year, "words in the premise": words[:, 0], "share of masked words": boring["wording"][:, -1], "animated": boring["format"][:, 0], "not in English": boring["format"][:, 1], **{f"genre: {g}": G[:, i] for i, g in enumerate(gnames)}}
@@ -220,20 +241,13 @@ def main():
             nul = [np.corrcoef(rk(T), rk(Q[np.ix_(p, p)][iu]))[0, 1] for p in (rng.permutation(len(both)) for _ in range(2000))]
             agree = dict(shows=len(both), correlation=real, p=(1 + sum(x >= real for x in nul)) / 2001)
 
-    # The direction behind each other question, for reading only: whether it means anything is for the tests to say.
-    lines = {}
-    for t, (y, use, *_ ) in targets.items():
-        if t in done and t != "studio":
-            v = direction(X[use], y[use].astype(float)); score = np.where(use, (X - mu) @ v, np.nan); o = [i for i in np.argsort(score) if use[i]]
-            lines[t] = dict(low=[ids[i] for i in o[:8]], high=[ids[i] for i in o[::-1][:8]], goes_with=[[k, r] for k, r in sorted(((k, float(np.corrcoef(score[use], np.asarray(f)[use])[0, 1])) for k, f in facts.items() if np.std(np.asarray(f)[use]) > 0), key=lambda q: -abs(q[1])) if abs(r) >= .25][:4])
-
     strip = lambda d: {k: {x: v for x, v in r.items() if x != "scores"} for k, r in d.items()}
     prob = cal.predict_proba(((held - mean) / sd)[:, None])[:, 1]
     out = dict(draft=bool(a.draft), evidence=dict(tag="calculated", method=f"Premise text of {len(R)} shows, production sentences, names, brands and years masked, embedded with {vectors.MODELS['minilm']['id']}; ridge classifier tested on shows it never saw."),
                counts=dict(shows=len(R), apple=int((studio > 0).sum()), hbo=int((studio < 0).sum()), left_out=left_out),
                targets={t: dict(positive=targets[t][2], negative=targets[t][3], results=strip(d), **lines.get(t, {})) for t, d in done.items()},
                studio_axis=dict(found_again=float(np.mean(wa)), goes_with=about((X - mu) @ w), **ends((X - mu) @ w, w)), axes=axes,
-               rules=dict(found_again=HOLD_AGAIN, second_model=HOLD_SECOND), views_agree=agree,
+               rules=dict(found_again=HOLD_AGAIN, second_model=HOLD_SECOND), views_agree=agree, older_hbo=older,
                closest=dict(median=float(np.median(closest)), p95=float(np.quantile(closest, .95)), p5=float(np.quantile(closest, .05))),
                shows={r["id"]: dict(title=r["title"], studio=r["studio"], year=r["year"], animated=r["animated"], non_english=r["non_english"], status=r["status"], seasons=r["seasons"], genres=r["genres"], world=r["world"],
                                     apple=prob[i], at=F[i], near=[[ids[j], S[i, j]] for j in near[i]], text=r["raw"], masked=text[i],
@@ -252,6 +266,7 @@ def main():
     title = {r["id"]: r["title"] for r in R}
     print("\nstudio direction found again", round(float(np.mean(wa)), 2), "goes with", tidy(out["studio_axis"]["goes_with"]), "\n  HBO end:", [title[i] for i in out["studio_axis"]["low"]], "\n  Apple end:", [title[i] for i in out["studio_axis"]["high"]])
     for x in axes: print(f"\n{x['id']} {x['name']} share {x['share']:.3f} again {x['found_again']:.2f} second {x['second_model']:.2f} {'HOLDS' if x['holds'] else 'no'} goes with {tidy(x['goes_with'])}\n   low : {[title[i] for i in x['low']]}\n   high: {[title[i] for i in x['high']]}")
+    print("\nolder HBO", tidy(older))
     print("\npremise and episode views agree", tidy(agree), "closest", tidy(out["closest"]))
 
 
