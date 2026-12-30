@@ -1,0 +1,119 @@
+{
+ "real": {
+  "variety": {
+   "mean": 0.647,
+   "low": 0.592,
+   "high": 0.697
+  },
+  "voice": {
+   "mean": -0.03,
+   "low": -0.047,
+   "high": -0.013
+  },
+  "place_spread": {
+   "mean": 0.281,
+   "low": 0.226,
+   "high": 0.335
+  }
+ },
+ "batches": {
+  "answered:cell-1": {
+   "arm": "answered",
+   "variety": 0.609,
+   "voice": 0.076,
+   "nearest_real": 0.58,
+   "apple_place": 0.634,
+   "place_spread": 0.211,
+   "across": 0.598
+  },
+  "answered:cell-2": {
+   "arm": "answered",
+   "variety": 0.596,
+   "voice": 0.068,
+   "nearest_real": 0.582,
+   "apple_place": 0.695,
+   "place_spread": 0.187,
+   "across": 0.589
+  },
+  "answered:other-tone-1": {
+   "arm": "answered",
+   "variety": 0.577,
+   "voice": 0.073,
+   "nearest_real": 0.564,
+   "apple_place": 0.609,
+   "place_spread": 0.254,
+   "across": 0.589
+  },
+  "answered:fill-1": {
+   "arm": "answered",
+   "variety": 0.617,
+   "voice": 0.077,
+   "nearest_real": 0.571,
+   "apple_place": 0.696,
+   "place_spread": 0.202,
+   "across": 0.599
+  },
+  "answered:fill-2": {
+   "arm": "answered",
+   "variety": 0.603,
+   "voice": 0.071,
+   "nearest_real": 0.569,
+   "apple_place": 0.778,
+   "place_spread": 0.207,
+   "across": 0.597
+  },
+  "polished:cell-2": {
+   "arm": "polished",
+   "variety": 0.61,
+   "voice": 0.065,
+   "nearest_real": 0.567,
+   "apple_place": 0.667,
+   "place_spread": 0.178,
+   "across": 0.61
+  },
+  "polished:other-tone-1": {
+   "arm": "polished",
+   "variety": 0.615,
+   "voice": 0.072,
+   "nearest_real": 0.579,
+   "apple_place": 0.62,
+   "place_spread": 0.133,
+   "across": 0.627
+  },
+  "polished:cell-1": {
+   "arm": "polished",
+   "variety": 0.608,
+   "voice": 0.062,
+   "nearest_real": 0.588,
+   "apple_place": 0.663,
+   "place_spread": 0.249,
+   "across": 0.624
+  },
+  "polished:fill-2": {
+   "arm": "polished",
+   "variety": 0.703,
+   "voice": 0.057,
+   "nearest_real": 0.527,
+   "apple_place": 0.696,
+   "place_spread": 0.266,
+   "across": 0.654
+  },
+  "polished:fill-1": {
+   "arm": "polished",
+   "variety": 0.707,
+   "voice": 0.077,
+   "nearest_real": 0.545,
+   "apple_place": 0.689,
+   "place_spread": 0.168,
+   "across": 0.652
+  }
+ },
+ "same_cell_twice": {
+  "closeness": 0.511,
+  "pairs": 6
+ },
+ "evidence": {
+  "tag": "calculated",
+  "method": "all-mpnet-base-v2 vectors of masked text; real shows from the two rosters drawn 400 times, 16 at a time; judge from scripts/axes."
+ }
+}
