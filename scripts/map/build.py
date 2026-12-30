@@ -36,7 +36,7 @@ def main():
     texts, by = {}, set()
     for f in sorted(glob.glob(os.path.join(ROOT, "data/layers/*.json"))):
         d = json.load(open(f))
-        if "shows" in d and "evidence" in d: texts |= d["shows"]; by.add(d["evidence"]["by"])
+        if "shows" in d and "evidence" in d: texts |= {u: t for u, t in d["shows"].items() if u not in texts or sum(map(bool, t.values())) > sum(map(bool, texts[u].values()))}; by.add(d["evidence"]["by"])
     missing = [i for i in ids if i not in by_slug]; assert not missing, f"no roster record with a Wikipedia page for {missing}"
     slug = {u: i for i, u in by_slug.items()}; own = [by_slug[i] for i in ids]
     rest = sorted(u for u in texts if u in R and u not in own and sum(bool(texts[u][l].strip()) for l in M.LAYERS) >= 3)      # two layers say too little
