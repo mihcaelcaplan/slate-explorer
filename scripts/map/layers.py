@@ -69,6 +69,11 @@ scale("pilot", "Feeling", "mood of the pilot", [T.get(x.get("slug")) for x in P]
 eve = {r["wikipedia_url"]: {"article": "had an article", "no page yet": "no page yet", "redirect": "no page yet"}.get(r.get("page_then")) for r in map(json.load, map(open, glob.glob(os.path.join(ROOT, "data/pool/_premiere/*.json"))))}
 classes("eve", "Run", "page before the premiere", ["had an article", "no page yet"], [eve.get(u) for u in ids], "from a sample of 150, not all on this map", dict(tag="fact", reason="The last version of the Wikipedia page before the first episode, data/pool/_premiere."))
 
+# ---- myths: closeness in words, not descent ----
+Y = load("public/data/map-cards.json"); near = lambda names, of, rest: (lambda top: dict(families=[*[names[k] for k in top], rest], family=[top.index(k) if k in top else len(top) for k in range(len(names))]))([k for k, _ in collections.Counter(k for k in of if k >= 0).most_common(7)])
+r = [x["name"] for x in Y["regions"]]; classes("myths", "Myth", "nearest region of myth", r, [r[k] if k >= 0 else None for k in Y["region"]], "closeness in words, not descent; the seven commonest have a colour", dict(tag="calculated", method="Engine, question and theme texts of shows and myths, public/data/map-myths.json."), **near(r, Y["region"], "other regions"))
+m, of = Y["motifs"], [x[0] if x else -1 for x in Y["motif"]]; classes("motif", "Myth", "nearest motif", m, [m[k] if k >= 0 else None for k in of], "only where the words lie close; closeness in words, not descent", Y["motif_evidence"], **near(m, of, "other motifs"))
+
 json.dump(dict(layers=out), open(os.path.join(ROOT, "public/data/map-layers.json"), "w"), ensure_ascii=False, separators=(",", ":"))
 for k, x in out.items(): print(k, x["have"], dict(zip(x["classes"], [x["values"].count(i) for i in range(len(x["classes"]))])) if x["kind"] == "class" else sorted(v for v in x["values"] if v is not None)[:: max(1, x["have"] // 6)])
 print(os.path.getsize(os.path.join(ROOT, "public/data/map-layers.json")) // 1024, "KB")
