@@ -12,7 +12,7 @@ const FONT = 'system-ui, sans-serif', INK = '#191919', still = () => matchMedia(
 const spin = (O, x, y) => { const c = Math.cos(x), s = Math.sin(x), d = Math.cos(y), e = Math.sin(y), Y = [[c, 0, s], [0, 1, 0], [-s, 0, c]], X = [[1, 0, 0], [0, d, -e], [0, e, d]], mul = (A, B) => A.map(r => [0, 1, 2].map(j => r[0] * B[0][j] + r[1] * B[1][j] + r[2] * B[2][j])); return mul(X, mul(Y, O)); };
 const START = spin([[1, 0, 0], [0, 1, 0], [0, 0, 1]], .45, .3);
 
-export function createStage(el, { label, onpick, titles, onradius, onhover, onplay, onrest, onidle }) {
+export function createStage(el, { label, onpick, titles, onradius, onhover, onplay, onrest }) {
   const sheet = 'position:absolute;inset:0;width:100%;height:100%', mid = h('canvas', { 'aria-hidden': 'true', style: sheet }), canvas = h('canvas', { role: 'img', 'aria-label': label, style: `${sheet};touch-action:none;cursor:grab` }), box = h('div', { class: 'space-box' }, mid, canvas); el.append(box);
   const g = canvas.getContext('2d'), gl = createGL(mid); if (!gl) { box.remove(); throw new Error('This view needs WebGL, which this browser does not offer.'); }
   let sc = null, W = 0, H = 0, frame = 0, last = 0, t = 0, O = START, zoom = 1, ox = 0, oy = 0, near = 0, wantNear = 0, idle = !still(), trails = true, run = null, spinX = 0, spinY = 0, quiet = 0, past = [], tags = new Map(), time = 0, now_ = null, held = null, resting = 0, back = null;
@@ -39,7 +39,7 @@ export function createStage(el, { label, onpick, titles, onradius, onhover, onpl
     if (near !== wantNear) { near += Math.sign(wantNear - near) * Math.min(Math.abs(wantNear - near), dt * 1.4); busy = true; }
     if (back) { const k = Math.min(1, dt * 7); zoom += (back.zoom - zoom) * k; ox += (back.ox - ox) * k; oy += (back.oy - oy) * k; if (Math.abs(zoom - back.zoom) + Math.abs(ox - back.ox) / 200 + Math.abs(oy - back.oy) / 200 < .002) { ({ zoom, ox, oy } = back); back = null; } busy = true; }
     if (!fingers.size && Math.hypot(spinX, spinY) > .02) { O = spin(O, spinX * dt, spinY * dt); const f = Math.exp(-dt * 2.6); spinX *= f; spinY *= f; busy = true; } else if (!fingers.size) spinX = spinY = 0;
-    if (idle && !sc.flat && !sc.calm && !fingers.size) { O = spin(O, dt * .13, 0); busy = true; }
+    if (turns()) { if (free(at)) { pace = Math.min(1, pace + dt / 1.2); O = spin(O, dt * .13 * ease(pace), 0); busy = true; } else { pace = 0; watchful(); } } else pace = 0;
     if (sc.flow && flowing) { time += dt / 3.4; busy = true; }
     if (fingers.size) busy = true;
     if (!sc) return; const p = now_ = baked(t); past.push({ at, p }); while (past.length > 2 && at - past[1].at > 110) past.shift(); const old = past[0].p, grow = Math.min(2.4, Math.max(.8, zoom ** .45)) * (W < 500 ? .85 : 1);
@@ -70,6 +70,13 @@ export function createStage(el, { label, onpick, titles, onradius, onhover, onpl
     if (inside) titles.over({ ...kit, t, moving: busy_ }, at_);
     tags = seen; for (const i of [...boxes.keys()]) if (!seen.has(i)) boxes.delete(i);
   }
+  // The idle turn: wanted or not is the reader's choice; a hand on it, a menu or the card in use, or a hidden page only hold it. It goes on by itself, easing in from
+  // the angle it was left at, once nothing has moved for QUIET milliseconds.
+  const QUIET = 1500, turns = () => idle && !!sc && !sc.flat && !sc.calm; let pace = 0, handled = -1e9, down = false, chosen = null, waiting = 0, flipped = -1e9;
+  const inUse = () => { const f = document.activeElement; return document.hidden || !!document.querySelector('dialog[open], details.older[open]') || !!f && f !== chosen && (f.matches('select, input[type=search], input[type=text]') || !!f.closest('#dock')); };
+  const free = at => !down && !fingers.size && at - handled > QUIET && !inUse();
+  const watchful = () => { waiting ||= setTimeout(() => { waiting = 0; if (!turns()) return; if (free(performance.now())) ask(); else watchful(); }, 200); };      // held: looks again now and then, without drawing
+  const touched = () => { handled = performance.now(); pace = 0; if (turns()) watchful(); };
   const boxes = new Map(); let flowing = true;
   const ask = () => { frame ||= requestAnimationFrame(paint); };
 
@@ -83,17 +90,17 @@ export function createStage(el, { label, onpick, titles, onradius, onhover, onpl
   const caught = e => { const r = canvas.getBoundingClientRect(); if (sc?.hit) return sc.hit(e.clientX - r.left, e.clientY - r.top); return titles?.on(sc) ? titles.hit(e.clientX - r.left, e.clientY - r.top) : null; };
   const zoomBy = f => { back = null; zoom = Math.min(14, Math.max(.35, zoom * f)); };
   canvas.addEventListener('contextmenu', e => e.preventDefault());
-  canvas.addEventListener('pointerdown', e => { if (idle) { idle = false; onidle?.(false); } back = null; spinX = spinY = 0; slide = e.shiftKey || e.button === 2; fingers.set(e.pointerId, [e.clientX, e.clientY]); canvas.setPointerCapture(e.pointerId); moved = fingers.size === 1 ? 0 : 99; spread = 0; onhover?.(null); ask(); });
+  canvas.addEventListener('pointerdown', e => { touched(); back = null; spinX = spinY = 0; slide = e.shiftKey || e.button === 2; fingers.set(e.pointerId, [e.clientX, e.clientY]); canvas.setPointerCapture(e.pointerId); moved = fingers.size === 1 ? 0 : 99; spread = 0; onhover?.(null); ask(); });
   canvas.addEventListener('pointermove', e => {
-    const was = fingers.get(e.pointerId); if (!was) { if (e.pointerType === 'mouse' && !run && !idle) { cancelAnimationFrame(over); over = requestAnimationFrame(() => { const c = caught(e), i = c ? c.i ?? null : pick(e, 9); canvas.style.cursor = i == null && !c ? 'grab' : 'pointer'; onhover?.(i, e); }); } return; }
+    const was = fingers.get(e.pointerId); if (!was) { if (e.pointerType === 'mouse' && !run && !pace) { cancelAnimationFrame(over); over = requestAnimationFrame(() => { const c = caught(e), i = c ? c.i ?? null : pick(e, 9); canvas.style.cursor = i == null && !c ? 'grab' : 'pointer'; onhover?.(i, e); }); } return; }
     const dx = e.clientX - was[0], dy = e.clientY - was[1]; fingers.set(e.pointerId, [e.clientX, e.clientY]); moved += Math.hypot(dx, dy);
     if (fingers.size === 2) { const [a, b] = [...fingers.values()], s = Math.hypot(a[0] - b[0], a[1] - b[1]), m = [(a[0] + b[0]) / 2, (a[1] + b[1]) / 2]; if (spread) { zoomBy(s / spread); ox += m[0] - middle[0]; oy += m[1] - middle[1]; } spread = s; middle = m; }
     else if (moved > 5) { if (slide) { ox += dx; oy += dy; } else { const f = .0075; O = spin(O, dx * f, dy * f); const w = Math.max(8, e.timeStamp - quiet) / 1000; spinX = .6 * spinX + .4 * Math.max(-7, Math.min(7, dx * f / w)); spinY = .6 * spinY + .4 * Math.max(-7, Math.min(7, dy * f / w)); } }
-    quiet = e.timeStamp; ask();
+    quiet = e.timeStamp; touched(); ask();
   });
-  const lift = e => { if (!fingers.delete(e.pointerId)) return; spread = 0; if (e.timeStamp - quiet > 60 || still()) spinX = spinY = 0; ask(); if (e.type !== 'pointerup' || moved >= 6) return; spinX = spinY = 0; const c = caught(e); if (c) { if (c.i != null) onpick(c.i); else { titles.press(c.knot); ask(); } return; } const i = pick(e, e.pointerType === 'mouse' ? 9 : 20); if (i != null) onpick(i); };
+  const lift = e => { if (!fingers.delete(e.pointerId)) return; touched(); spread = 0; if (e.timeStamp - quiet > 60 || still()) spinX = spinY = 0; ask(); if (e.type !== 'pointerup' || moved >= 6) return; spinX = spinY = 0; const c = caught(e); if (c) { if (c.i != null) onpick(c.i); else { titles.press(c.knot); ask(); } return; } const i = pick(e, e.pointerType === 'mouse' ? 9 : 20); if (i != null) onpick(i); };
   canvas.addEventListener('pointerup', lift); canvas.addEventListener('pointercancel', lift); canvas.addEventListener('pointerleave', () => { cancelAnimationFrame(over); onhover?.(null); });
-  canvas.addEventListener('wheel', e => { e.preventDefault(); if (e.shiftKey && onradius) return onradius(e.deltaY || e.deltaX); zoomBy(Math.exp(-e.deltaY * .0014)); ask(); }, { passive: false });
+  canvas.addEventListener('wheel', e => { e.preventDefault(); touched(); if (e.shiftKey && onradius) return onradius(e.deltaY || e.deltaX); zoomBy(Math.exp(-e.deltaY * .0014)); ask(); }, { passive: false });
   const watch = new ResizeObserver(() => { W = box.clientWidth; H = box.clientHeight; canvas.width = W * devicePixelRatio; canvas.height = H * devicePixelRatio; gl.size(W * devicePixelRatio, H * devicePixelRatio); ask(); }); watch.observe(box);
 
   return {
@@ -105,12 +112,15 @@ export function createStage(el, { label, onpick, titles, onradius, onhover, onpl
     // Runs the playhead to a place; then is called when it gets there and nothing else was started meanwhile.
     play(to, ms = 1600, then) { if (still()) ms = 1; run = { from: t, to, ms: Math.max(1, ms * Math.abs(to - t)), k: 0, then }; ask(); },
     stop() { run = null; onplay?.(t, false); }, seek(x) { run = null; t = x; onplay?.(t, false); ask(); }, playing: () => !!run, t: () => t, ask,
-    idle(on) { if (on != null) { idle = on; ask(); } return idle; }, trails(on) { trails = on; ask(); }, near(on) { if (on != null) { wantNear = on ? 1 : 0; if (still()) near = wantNear; ask(); } return !!wantNear; }, flowing(on) { flowing = on; ask(); },
+    idle(on) { if (on != null) { idle = on; pace = 0; handled = -1e9; flipped = performance.now(); ask(); } return idle; }, turning: () => pace > 0, free: () => free(performance.now()),
+    // The rest of the tab says when a hand is on it (held: until let go), and when a menu has been answered.
+    touched, scrolled() { if (performance.now() - flipped > 400) touched(); },      // the page settling after the toggle was pressed is not a hand
+    held(on) { down = on; touched(); }, answered(f) { chosen = f; if (f) touched(); }, trails(on) { trails = on; ask(); }, near(on) { if (on != null) { wantNear = on ? 1 : 0; if (still()) near = wantNear; ask(); } return !!wantNear; }, flowing(on) { flowing = on; ask(); },
     home() { back = { zoom: 1, ox: 0, oy: 0 }; O = sc?.flat ? [[1, 0, 0], [0, 1, 0], [0, 0, 1]] : START; ask(); }, centre() { back = { zoom, ox: 0, oy: 0 }; ask(); }, zoomTo(z) { back = { zoom: z, ox: 0, oy: 0 }; ask(); },
     // The shows drawn nearest to row i, in the plane of the picture as seen now.
     around(i, n) { if (!sc || !now_) return []; const s = shot(place(i, now_)); return sc.order.filter(j => j !== i && there(j) > .25).map(j => { const q = shot(place(j, now_)); return [Math.hypot(q[0] - s[0], q[1] - s[1]), j]; }).sort((a, b) => a[0] - b[0]).slice(0, n).map(x => x[1]); },
     where: i => { const r = canvas.getBoundingClientRect(), s = shot(place(i, now_)); return { x: r.left + s[0], y: r.top + s[1] }; },
     speed: () => { const f = [...frames].sort((a, b) => a - b); return f.length ? 1000 / f[f.length >> 1] : 0; },
-    destroy() { cancelAnimationFrame(frame); cancelAnimationFrame(over); clearTimeout(resting); sc = null; watch.disconnect(); gl.end(); box.remove(); },
+    destroy() { cancelAnimationFrame(frame); cancelAnimationFrame(over); clearTimeout(resting); clearTimeout(waiting); sc = null; watch.disconnect(); gl.end(); box.remove(); },
   };
 }

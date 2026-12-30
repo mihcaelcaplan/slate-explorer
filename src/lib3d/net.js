@@ -41,6 +41,7 @@ export function neural(xy, y, n, group) {
   return {
     n, run, crowd, done: () => step >= STEPS, step: () => step,
     train(ms) { const t0 = performance.now(); do teach(); while (step < STEPS && performance.now() - t0 < ms); },
+    placed() { return Array.from({ length: N }, (_, i) => { const o = run(xy[2 * i], xy[2 * i + 1]); let b = 0; for (let c = 1; c < n; c++) if (o[c] > o[b]) b = c; return b; }); },
     right() { const hit = new Array(n).fill(0), all = new Array(n).fill(0); for (const i of held) { const o = run(xy[2 * i], xy[2 * i + 1]); let b = 0; for (let c = 1; c < n; c++) if (o[c] > o[b]) b = c; all[y[i]]++; if (b === y[i]) hit[y[i]]++; } const l = all.map((a, c) => (a ? hit[c] / a : null)).filter(x => x != null); return l.reduce((a, b) => a + b, 0) / l.length; },
   };
 }

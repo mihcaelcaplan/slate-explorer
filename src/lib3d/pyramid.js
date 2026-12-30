@@ -16,31 +16,31 @@ export function measureGroups(of, rows, X, Y) {
 }
 
 // One soft blob per group: area by count, shape by how its members lie, stronger where they lie close. tint(rows, step, c) -> colour.
-export function groups(rows, clusters, tint, tone = c => c) {
+export function groups(rows, clusters, tint, tone = c => c, named = true) {
   return (g, { W, H, zoom, X, Y, alive }) => {
     const live = rows.filter(alive), out = [], base = Math.min(W, H) / 2 * .8 * zoom;
     STEPS.forEach((s, n) => {
       const near = Math.log2(zoom), up = n ? Math.log2(AT[n - 1]) : -9, down = n < 2 ? Math.log2(AT[n]) : 99, show = Math.min(1, Math.max(0, (near - up) / .25 + .5)) * Math.min(1, Math.max(0, (down - near) / .25 + .5)); if (!show) return;      // two steps fade into each other
-      const m = [...measureGroups(clusters[s], live, X, Y).values()].filter(q => q.n > 3).sort((a, b) => b.n - a.n), thick = q => q.n / Math.sqrt(Math.max(1, q.a * q.d - q.b * q.b)), top = m.map(thick).sort((a, b) => b - a)[Math.floor(m.length * .1)] || 1;
+      const m = [...measureGroups(clusters[s], live, X, Y).values()].filter(q => q.n >= (n === 2 ? 4 : 5)).sort((a, b) => b.n - a.n), thick = q => q.n / Math.sqrt(Math.max(1, q.a * q.d - q.b * q.b)), top = m.map(thick).sort((a, b) => b - a)[Math.floor(m.length * .1)] || 1;
       for (const q of m) {
         const r = Math.min(base * Math.sqrt(q.n / live.length), 40 + 2.2 * Math.sqrt(q.a + q.d)), turn = Math.atan2(2 * q.b, q.a - q.d) / 2, mid = (q.a + q.d) / 2, off = Math.hypot((q.a - q.d) / 2, q.b), flat = Math.min(1.7, Math.sqrt(Math.sqrt((mid + off) / Math.max(1, mid - off)))); if (q.x < -2 * r || q.y < -2 * r || q.x > W + 2 * r || q.y > H + 2 * r) continue;
         const color = tone(tint?.(q.all, s, q.c) || EIGHT[clusters.big[q.all[0]] % 8]), a = show * (.22 + .4 * Math.min(1, thick(q) / top)); g.save(); g.translate(q.x, q.y); g.rotate(turn); g.scale(r * flat, r / flat);
         const f = g.createRadialGradient(0, 0, 0, 0, 0, 1); f.addColorStop(0, rgba(color, a)); f.addColorStop(.7, rgba(color, a * .7)); f.addColorStop(1, rgba(color, 0)); g.fillStyle = f; g.beginPath(); g.arc(0, 0, 1, 0, 7); g.fill(); g.restore();
-        if (show > .5 && q.n >= (n === 2 ? 4 : 6)) out.push({ text: clusters.names[s][q.c], x: q.x, y: q.y, color: '#191919', px: 15 - n, node: [s, q.c] });
+        if (named && show > .5 && q.n >= (n === 2 ? 4 : 6)) out.push({ text: clusters.names[s][q.c], x: q.x, y: q.y, color: '#191919', px: 15 - n, node: [s, q.c] });
       }
     });
     return out.slice(0, W < 500 ? 12 : 30);
   };
 }
 
-// From afar the links run group to group: one line per pair, thicker and darker the more and the stronger they are. gain: from the few strongest pairs to all, the weak ones clearer too.
+// From afar the links run group to group: one line per pair, thicker and darker the more and the stronger they are.
 export const bundled = zoom => zoom < AT[1];
 export function bundles(links, clusters, shown, color) {
   const made = {}; const of = s => (made[s] ||= (() => { const m = new Map(), c = clusters[s], N = clusters.names[s].length; links.strength.forEach((t, k) => { const i = links.pairs[2 * k], j = links.pairs[2 * k + 1]; if (!shown[i] || !shown[j]) return; const a = Math.min(c[i], c[j]), b = Math.max(c[i], c[j]); if (a < 0 || a === b) return; m.set(a * N + b, (m.get(a * N + b) || 0) + .3 + t); }); return [...m].sort((p, q) => q[1] - p[1]).slice(0, 700).map(([k, w]) => [Math.floor(k / N), k % N, w]); })());
   const rows = Array.from(shown.keys()).filter(i => shown[i]);
   return (g, { zoom, X, Y, alive, gain }) => {
-    if (!bundled(zoom)) return []; const s = zoom < AT[0] ? 'small' : 'tiny', L = of(s).slice(0, 8 + 400 * gain ** 1.5), at = measureGroups(clusters[s], rows.filter(alive), X, Y), top = L[0]?.[2] || 1; g.strokeStyle = color; g.lineCap = 'round';
-    for (const [a, b, w] of L) { const p = at.get(a), q = at.get(b); if (!p || !q) continue; const t = (w / top) ** (1.1 - .35 * gain); g.globalAlpha = .12 + .06 * gain + .42 * t; g.lineWidth = .7 + (6 - 2 * gain) * t; g.beginPath(); g.moveTo(p.x, p.y); g.lineTo(q.x, q.y); g.stroke(); }
+    if (!bundled(zoom)) return []; const s = zoom < AT[0] ? 'small' : 'tiny', L = of(s).slice(0, 20 + 650 * gain), at = measureGroups(clusters[s], rows.filter(alive), X, Y), top = L[0]?.[2] || 1; g.strokeStyle = color; g.lineCap = 'round';
+    for (const [a, b, w] of L) { const p = at.get(a), q = at.get(b); if (!p || !q) continue; const t = Math.sqrt(w / top); g.globalAlpha = Math.min(.9, (.06 + .5 * t * t) * (.4 + 1.5 * gain)); g.lineWidth = (.6 + 6 * t * t) * (.6 + gain); g.beginPath(); g.moveTo(p.x, p.y); g.lineTo(q.x, q.y); g.stroke(); }
     g.globalAlpha = 1; return [];
   };
 }

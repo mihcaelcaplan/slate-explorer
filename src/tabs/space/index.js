@@ -23,7 +23,7 @@ const EXPERIMENTS = [['axes', 'Turn the axes', axes], ['closeup', 'Its own frame
 const plain = t => t.toLowerCase().normalize('NFD').replace(/&/g, ' and ').replace(/[^a-z0-9 ]/g, '').replace(/\s+/g, ' ').trim().replace(/^the (?=.)/, '');
 
 export function mount(el, ctx) {
-  const { store, tooltip, pool } = ctx, wait = h('p', { class: 'muted' }, 'Loading the shows…'); let dead = false, stage = null, exp = null, stop = null; el.append(wait);
+  const { store, tooltip, pool } = ctx, wait = h('p', { class: 'muted' }, 'Loading the shows…'); let dead = false, stage = null, exp = null, stop = null; const offs = []; el.append(wait);
   openSpaces(pool).then(sp => { if (dead) return; wait.remove(); start(sp); }).catch(e => { console.error(e); if (!dead) wait.replaceWith(h('p', { class: 'error' }, e.message)); });
 
   function start(sp) {
@@ -55,7 +55,13 @@ export function mount(el, ctx) {
     stage = lab.stage = createStage(hold, { label: 'Shows around the pinned one. The lists below say the same in words.', onpick: i => lab.pick(i), titles, onradius: d => { const n = titles.now(); if (n) widen(n.main.R - Math.sign(d) * .01); },
       onhover: i => (i == null ? tooltip.hide() : tooltip.show('show', idOf(i), stage.where(i))),
       onplay: (t, on) => { bar.value = Math.round(t * 1000); const w = on ? 'Pause' : 'Play'; if (play.textContent !== w) play.textContent = w; exp?.tick?.(t, on); if (on) honest.replaceChildren('…'); else later(); },
-      onrest: () => check(), onidle: () => drawTop() });
+      onrest: () => check() });
+    // On unless the reader or the system says otherwise; kept in the address and on this device.
+    const calm = matchMedia('(prefers-reduced-motion: reduce)').matches, stored = (() => { try { return localStorage.getItem('slate-explorer.idle'); } catch { return null; } })(); stage.idle((get('idle') || stored || (calm ? 'off' : 'on')) === 'on');
+    const setIdle = on => { stage.idle(on); const v = on ? 'on' : 'off'; put('idle', v); try { localStorage.setItem('slate-explorer.idle', v); } catch { /* private window: the address keeps it */ } };
+    // A hand anywhere in the tab holds the turn; the picture says so for itself.
+    const on = (to, type, fn, o) => { to.addEventListener(type, fn, o); offs.push(() => to.removeEventListener(type, fn, o)); }; on(el, 'pointerdown', () => stage.held(true), true); for (const t of ['pointerup', 'pointercancel']) on(window, t, () => stage.held(false), true);
+    on(el, 'wheel', stage.touched, { passive: true, capture: true }); on(document.getElementById('tab') || el, 'scroll', stage.scrolled, { passive: true }); on(el, 'input', stage.touched); on(document, 'change', e => { if (e.target.matches?.('select')) stage.answered(e.target); }, true); on(document, 'focusout', () => stage.answered(null), true); on(document, 'pointerdown', e => { if (e.target.matches?.('select')) stage.answered(null); }, true); on(document, 'visibilitychange', stage.touched);
     if (import.meta.env?.DEV) window.__space = { stage, lab, get exp() { return exp; } };
     let soon = 0; const later = () => { clearTimeout(soon); soon = setTimeout(check, 200); };
     // How far the picture can be trusted right now: who is drawn nearest against who is nearest.
@@ -75,7 +81,7 @@ export function mount(el, ctx) {
     function drawTop() {
       search.placeholder = `Pinned: ${lab.name(pinned())}`;
       top.replaceChildren(search, ...(exp?.wants?.includes('layer') ? [picker('Layer', SPACES.filter(([l]) => sp.layers.includes(l)), layerOf(store.get().layer), v => store.set({ layer: v }))] : []), ...(exp?.extra?.() || []));
-      look.replaceChildren(exp?.nofar ? '' : toggle('True distance', stage.near(), on => stage.near(on), 'Put every show at its true distance from the pinned one'), exp?.plain ? '' : toggle('Idle turn', stage.idle(), on => stage.idle(on)), toggle('Trails', trails, on => { trails = on; stage.trails(on); }),
+      look.replaceChildren(exp?.nofar ? '' : toggle('True distance', stage.near(), on => stage.near(on), 'Put every show at its true distance from the pinned one'), exp?.plain ? '' : toggle('Idle turn', stage.idle(), setIdle, 'Turns slowly by itself. Waits while you move things, then goes on.'), toggle('Trails', trails, on => { trails = on; stage.trails(on); }),
         exp?.colours === false ? '' : picker('Colour', [['near', 'true nearness'], ['groups', 'groups of the layer']], lab.colour(), v => put('colour', v === 'near' ? null : v)), h('button', { type: 'button', onclick: () => stage.home() }, 'Reset view'));
     }
     function drawTabs() { const now = EXPERIMENTS.find(x => x[0] === get('do')) || EXPERIMENTS[0]; tabsBar.replaceChildren(...EXPERIMENTS.map(([id, text]) => h('button', { type: 'button', 'aria-pressed': String(id === now[0]), onclick: () => put('do', id === EXPERIMENTS[0][0] ? null : id) }, text))); return now; }
@@ -93,9 +99,9 @@ export function mount(el, ctx) {
     }
     { const [l, r] = get('radius').split(':'); if (+r > 0) titles.radius(+r, l); titles.set(get('titles') !== 'off'); ringed(); }
     const fail = e => { console.error(e); said.replaceChildren(h('span', { class: 'error' }, e.message)); };
-    const sign = st => JSON.stringify([st.sel, st.layer, Object.entries(st.filters).filter(([k]) => /^space\./.test(k) && !['space.axes', 'space.radius', 'space.titles'].includes(k)).sort()]); let seen = sign(store.get());      // what the picture depends on; the axes save themselves
+    const sign = st => JSON.stringify([st.sel, st.layer, Object.entries(st.filters).filter(([k]) => /^space\./.test(k) && !['space.axes', 'space.radius', 'space.titles', 'space.idle'].includes(k)).sort()]); let seen = sign(store.get());      // what the picture depends on; the axes save themselves
     stop = store.subscribe((st, ch) => { if (st.tab === 'space' && ch.some(k => k === 'sel' || k === 'layer' || k === 'filters')) { const s = sign(st); if (s !== seen) { seen = s; draw(ch).catch(fail); } } });
     draw([]).catch(fail);
   }
-  return () => { dead = true; stop?.(); exp?.end?.(); stage?.destroy(); };
+  return () => { dead = true; stop?.(); offs.forEach(f => f()); exp?.end?.(); stage?.destroy(); };
 }

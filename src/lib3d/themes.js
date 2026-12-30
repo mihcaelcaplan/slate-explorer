@@ -3,7 +3,6 @@ const NIGHT = { '#257de0': '#4f9ff2', '#f47230': '#f08a4b', '#00b894': '#1fc9a7'
   '#7a7a7a': '#8ea4c4', '#b9b9b9': '#5d6b80', '#8fb4d9': '#5f8fc4', '#191919': '#e8edf4', '#555': '#aebccd', '#0f766e': '#5eead4', '#64748b': '#7f93b2', '#7a48bd': '#b99cf7', '#b3204d': '#ff6a93', '#e3a5b8': '#c97f97', '#c2410c': '#fb9a6a', '#1d4ed8': '#8fb0ff', '#0d9488': '#4fd6c8' };
 export const EIGHT = ['#257de0', '#f47230', '#00b894', '#f2a600', '#ee7fac', '#008a17', '#6a4ce2', '#ec4647'];
 export const night = { bg: '#0d1320', ink: '#eef2f8', halo: '#0d1320', glow: true, tone: c => NIGHT[c] || c };
-export const THEMES = [['', 'Plain'], ['density', 'Density'], ['islands', 'Groups'], ['night', 'Night']];
 
 // Lines where a grid of values crosses a level (marching squares), as pairs of points in grid units.
 export function crossings(v, w, h, level) {

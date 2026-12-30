@@ -25,6 +25,7 @@ export function closeup(lab) {
   }
   const toggle = () => { stop(); show(pin, pin, local, !local, 2600, draw); };
   function step() { const next = S.near(pin).order.find(i => !been.includes(i)); if (next != null) lab.pick(next); }
+  const later = ms => { clearTimeout(timer); timer = setTimeout(() => (lab.stage.free() ? step() : later(300)), ms); };      // a hand on the picture holds the walk, it does not end it
   const stop = () => { walking = false; clearTimeout(timer); };
   function draw() {
     bar.replaceChildren(h('div', { class: 'controls' }, h('button', { type: 'button', class: 'go', onclick: toggle }, local ? 'Back to the map’s axes' : 'Glide into its own frame'), h('button', { type: 'button', disabled: !local, onclick: () => { stop(); step(); } }, 'Walk to the nearest'), h('button', { type: 'button', disabled: !local, 'aria-pressed': String(walking), onclick: () => { if (walking) { stop(); return draw(); } walking = true; step(); draw(); } }, walking ? 'Stop walking' : 'Keep walking'),
@@ -39,8 +40,8 @@ export function closeup(lab) {
     pose([space], i, changed) {
       const other = S !== space, was = pin; S = space; pin = i; clearTimeout(timer); if (other || was == null) { frame = null; been = [i]; return show(i, i, false, local, local ? 2600 : 1); }
       if (was === i) { frame = local ? near(i).dirs : frame; return show(i, i, local, local, 1); }
-      if (!been.includes(i)) been.push(i); show(was, i, local, local, 2200, () => { if (walking) timer = setTimeout(step, 1100); });
+      if (!been.includes(i)) been.push(i); show(was, i, local, local, 2200, () => { if (walking) later(1100); });
     },
-    replay: () => { lab.stage.seek(0); lab.stage.play(1, 2600); }, touch: stop, end: stop,
+    replay: () => { lab.stage.seek(0); lab.stage.play(1, 2600); }, touch() { if (walking) later(300); }, halt() { stop(); draw(); }, end: stop,
   };
 }

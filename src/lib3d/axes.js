@@ -3,7 +3,7 @@
 import { h } from '../core/dom.js';
 import { free, measure, stamp } from './labels.js';
 
-export const AXIS = ['#c2410c', '#1d4ed8', '#0f766e'];      // checked for colour-blind readers
+export const AXIS = ['#c2410c', '#1d4ed8', '#0f766e'];      // checked for colour-blind readers; dark enough for text
 // Ring and struck ring, wedge down and wedge up, line and cross; drawn in a box of 12 around the middle.
 export const SIGNS = [['M-4 0a4 4 0 1 0 8 0a4 4 0 1 0-8 0', 'M-4 0a4 4 0 1 0 8 0a4 4 0 1 0-8 0M0-6V6'], ['M-4.5-3L0 4L4.5-3', 'M-4.5 3L0-4L4.5 3'], ['M-5 0H5', 'M-5 0H5M0-5V5']];
 export const sign = (k, high) => { const s = document.createElementNS('http://www.w3.org/2000/svg', 'svg'), p = document.createElementNS('http://www.w3.org/2000/svg', 'path'); for (const [a, b] of [['viewBox', '-7 -7 14 14'], ['width', 14], ['height', 14], ['aria-hidden', 'true'], ['style', 'vertical-align:-2px;margin-right:3px']]) s.setAttribute(a, b); for (const [a, b] of [['d', SIGNS[k][+high]], ['fill', 'none'], ['stroke', AXIS[k]], ['stroke-width', 1.8]]) p.setAttribute(a, b); s.append(p); return s; };
@@ -29,8 +29,8 @@ export function poles(g, axes, { project, W, H, tone, halo, taken }) {
   return out;
 }
 // The same three lines small in the corner, turning with the view.
-export function triad(g, axes, { turn, H, tone, halo, taken }) {
-  const R = 27, x = R + 13, y = H - R - 13; taken.push([0, y - R - 12, x + R + 12, H]);
+export function triad(g, axes, { turn, W, H, tone, halo, taken }) {
+  const R = 27, x = W - R - 13, y = H - R - 13; taken.push([x - R - 12, y - R - 12, W, H]);
   axes.map((a, k) => ({ a, k, d: turn(...unit(k, 1)) })).sort((p, q) => Math.abs(q.d[2]) - Math.abs(p.d[2])).forEach(({ a, k, d }) => {
     const c = tone(AXIS[k]); g.strokeStyle = c; g.lineWidth = 1.6; g.globalAlpha = a.low ? 1 : .35; g.beginPath(); g.moveTo(x - d[0] * R, y - d[1] * R); g.lineTo(x + d[0] * R, y + d[1] * R); g.stroke();
     if (a.low) [-1, 1].forEach((s, n) => mark(g, k, n, x + s * d[0] * R, y + s * d[1] * R, c, halo)); g.globalAlpha = 1;
