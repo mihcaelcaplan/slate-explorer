@@ -29,9 +29,9 @@ is, the order comes from seasons, being named as a parent, page length and a jud
 `run-5`, `run-7`, `run-10` and `run-15` hold shows whose pool record says too little; they were written from longer sections of the dump of 1 December 2026.
 44 shows with fewer than three layers are left off. The checks below were made at 1,709 shows and not repeated since.
 
-**The same show written twice** (`the-24-again.json`). The 24 have hand-written texts, so the second writer wrote them again. 19 of 24 land nearest to
+**The same show written twice** (`the-24-again.json`). The 24 have texts from an earlier round, by another writer (model sessions too), so this run's writer wrote them again. 19 of 24 land nearest to
 their own first text among 1,709. The writer had seen three of the 24 as finished examples, so 19 is a little flattered.
-**Style shows.** On one of the three axes the hand-written texts sit 0.8 of a standard deviation from the rest; the same shows by the second
+**Style shows.** On one of the three axes the first writer's texts sit 0.8 of a standard deviation from the rest; the same shows by the second
 writer 0.3. So about half of that gap is the writing. The 24 are also nearer to each other for it: 0.6 of their nearest 10 are among the 24,
 0.2 with the second texts, 0.2 by chance.
 

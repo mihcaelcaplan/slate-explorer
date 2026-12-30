@@ -19,7 +19,7 @@ export function dots(map, by, flowers) {
 
 const dot = c => h('span', { 'aria-hidden': 'true', style: `display:inline-block;width:11px;height:11px;border-radius:50%;margin-right:5px;vertical-align:-1px;background:${c}` });
 export function legend(by) {
-  if (READ.includes(by)) return ['flowers: the 24, scored by hand', [dot(COLOR[by]), `more ${by} than most`], [dot(LOW), 'less than most'], [dot(NOT), 'cannot say, or not read']];
+  if (READ.includes(by)) return ['flowers: the 24, judged on all ten', [dot(COLOR[by]), `more ${by} than most`], [dot(LOW), 'less than most'], [dot(NOT), 'cannot say, or not read']];
   return [by === 'lead' ? 'flowers: the 24; the ring is the lead feeling' : `flowers: the 24; the fuller the ring, the more ${by}`, [dot(NOT), `other shows: nobody has scored ${by === 'lead' ? 'their feelings' : by}`]];
 }
 

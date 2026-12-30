@@ -6,7 +6,7 @@ Three pictures of all-MiniLM-L6-v2 vectors, for the five layer texts joined and 
   fixed   PCA, the axes Meaning already had, fitted on the 24 detailed shows. The 24 stay exactly where they were.
   refit   PCA axes fitted on every show here.
   umap    keeps near neighbours together; fixed seed. Distances between groups mean nothing.
-Texts of the 24 were written by hand for them; the rest by a model from Wikipedia (data/layers/). Closeness never uses the map.
+Texts of the 24 come from data/shows/, judged in an earlier round; the rest were written by a model from Wikipedia (data/layers/). Closeness never uses the map.
 """
 import collections, concurrent.futures, glob, json, os, re, sys, time, warnings
 os.environ.setdefault("OMP_NUM_THREADS", "4"); warnings.filterwarnings("ignore")
@@ -81,7 +81,7 @@ def main():
     assert off < 0.01, f"the rebuilt axes miss the committed picture by {off}"
     B = np.round(X * 127 / np.abs(X).max(1, keepdims=True)).astype(np.int8)
     g = [" ".join(map(str, R[u].get("genres") or [])).lower() + " " + str(R[u].get("format") or "").lower() + (" anim" if R[u].get("animated") else "") for u in order]
-    ev = dict(tag="calculated", method=f"Five layer texts per show joined and embedded with {vectors.MODELS['minilm']['id']}. The texts are judged: by hand for the 24, by {' and '.join(sorted(by))} from the Wikipedia opening and premise for the rest.")
+    ev = dict(tag="calculated", method=f"Five layer texts per show joined and embedded with {vectors.MODELS['minilm']['id']}. The texts are judged: in an earlier round for the 24 (data/shows), by {' and '.join(sorted(by))} from the Wikipedia opening and premise for the rest.")
     res = dict(evidence=ev, families=[n for n, _ in KINDS], family=[sum(1 << k for k, (_, p) in enumerate(KINDS) if re.search(p, t)) for t in g], tier=tier, umap=UMAP, layers=[*M.LAYERS, "story"], edges=lineage(order), tone=tone(R, order))
     dump(dict(evidence=ev, dims=X.shape[1], shows=shows), "pool-shows.json"); B.tofile(os.path.join(OUT, "pool-vectors.bin")); dump(res, "map.json"); my = myths(jobs); of = my.pop("of"); dump(my, "map-myths.json"); dump(cards(R, order) | dict(regions=[dict(name=r["name"], evidence=r["evidence"]) for r in my["regions"]], region=of), "map-cards.json")
     say(f"{len(res['edges'])} lineage edges; " + ", ".join(f"{f} {os.path.getsize(os.path.join(OUT, f)) // 1024} KB" for f in sorted(x for x in os.listdir(OUT) if x.startswith(("pool-", "map")))))
