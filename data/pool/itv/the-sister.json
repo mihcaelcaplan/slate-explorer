@@ -40,7 +40,25 @@
   "opening_words": 22,
   "opening_about": false,
   "opening_leaks": [],
-  "lineage": [],
+  "lineage": [
+    {
+      "kind": "based_on",
+      "title": "Burial",
+      "wikipedia_url": null,
+      "by": null,
+      "target_type": "novel",
+      "target_description": null,
+      "title_from": null,
+      "stated": "adapted by Neil Cross from his novel Burial",
+      "sentence": "The Sister is a British psychological thriller television series directed by Niall MacCormick, and adapted by Neil Cross from his novel Burial.",
+      "where": [
+        "lead"
+      ],
+      "sourced": true,
+      "pool_id": null,
+      "target_is_show": false
+    }
+  ],
   "inspired_by_unsourced": [],
   "related": [],
   "lineage_categories": [],
@@ -173,5 +191,7 @@
       "method": "A title from lineage appears in that text. Mask it before testing a parent finder."
     }
   },
-  "parent_named_in": []
+  "parent_named_in": [
+    "opening_text"
+  ]
 }

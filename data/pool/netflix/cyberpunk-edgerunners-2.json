@@ -66,6 +66,23 @@
       "sourced": false,
       "pool_id": null,
       "target_is_show": false
+    },
+    {
+      "kind": "sequel_to",
+      "title": "Cyberpunk: Edgerunners",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Cyberpunk:_Edgerunners",
+      "by": null,
+      "target_type": null,
+      "target_description": "2022 anime series",
+      "title_from": null,
+      "stated": "sequel to Cyberpunk: Edgerunners",
+      "sentence": "Set in the Cyberpunk universe created by Mike Pondsmith, it is a standalone sequel to Cyberpunk: Edgerunners and tie-in to the video game Cyberpunk 2077.",
+      "where": [
+        "lead"
+      ],
+      "sourced": false,
+      "pool_id": "netflix/cyberpunk-edgerunners",
+      "target_is_show": true
     }
   ],
   "inspired_by_unsourced": [],
@@ -212,5 +229,7 @@
       "method": "A title from lineage appears in that text. Mask it before testing a parent finder."
     }
   },
-  "parent_named_in": []
+  "parent_named_in": [
+    "premise_text"
+  ]
 }
