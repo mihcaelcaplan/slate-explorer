@@ -7,6 +7,7 @@ import numpy as np
 import reader as T, views
 
 OUT, SCALE = views.OUT, os.path.join(T.HERE, "scale.json"); FE = T.FEELINGS
+POOLS = os.environ.get("POOL_DIRS", os.path.join(T.ROOT, "data", "pool")).split(os.pathsep)      # the pool lanes' folders, before they are merged
 SURE = 0.8                       # say high or low only if the full reading would be on that side four times in five
 
 
@@ -37,7 +38,7 @@ def reading(each, z, i, f, e, r, ref):
 
 def everyone():
     rows = [dict(id=r["id"], title=r["title"], text=r["raw"], where="roster", record=r["record"]) for r in T.roster.read() if r["raw"]]; have = {r["id"] for r in rows}
-    for f in sorted(glob.glob(os.path.join(T.ROOT, "data/pool/**/*.json"), recursive=True)):
+    for f in sorted(f for p in POOLS for f in glob.glob(os.path.join(p, "**/*.json"), recursive=True)):
         d = json.load(open(f))
         for p in d if isinstance(d, list) else d.get("shows", [d]) if isinstance(d, dict) else []:
             # the pool names its records network/id, because two networks can have a show of the same name

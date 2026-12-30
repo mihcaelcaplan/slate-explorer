@@ -9,13 +9,23 @@ import numpy as np
 import reader as T, publish as P, views
 
 
+TV = {"spin_off_of", "sequel_to", "prequel_to", "remake_of", "reboot_of", "revival_of"}
+
+
 def parents_of(rows):
-    """(child, parent, kind) where both are shows with a readable opening"""
-    have = {r["id"]: i for i, r in enumerate(rows)}; out = {}
+    """(child, parent, kind) where both are shows with a readable opening. The parent is found by the pool's own id, else
+    by its Wikipedia page, else, for links that can only mean a series, by a title that one earlier show alone has."""
+    page = lambda u: (u or "").split("/wiki/")[-1].replace("_", " ").lower() or None; norm = lambda t: re.sub(r"[^a-z0-9]+", " ", re.sub(r"\((?:[^)]*(?:series|TV)[^)]*)\)", "", str(t or ""), flags=re.I).lower()).strip()
+    year = lambda r: str(r["record"].get("first_release") or "9999")[:4]
+    byid, bypage, bytitle = {r["id"]: i for i, r in enumerate(rows)}, {page(r["record"].get("wikipedia_url")): i for i, r in enumerate(rows)}, collections.defaultdict(list); out = {}
+    for i, r in enumerate(rows): bytitle[norm(r["title"])].append(i)
     for i, r in enumerate(rows):
-        for l in (r["record"].get("lineage") or []):
-            j = have.get(l.get("pool_id")) if isinstance(l, dict) else None
-            if j is not None and j != i: out.setdefault((i, j), l.get("kind"))
+        for l in (x for x in (r["record"].get("lineage") or []) if isinstance(x, dict)):
+            j = byid.get(l.get("pool_id"));
+            if j is None and page(l.get("wikipedia_url")): j = bypage.get(page(l["wikipedia_url"]))
+            if j is None and l.get("kind") in TV:
+                c = [x for x in bytitle.get(norm(l.get("title")), []) if x != i and year(rows[x]) <= year(r)]; j = c[0] if len(c) == 1 else None
+            if j is not None and j != i and year(rows[j]) <= year(r): out.setdefault((i, j), l.get("kind"))
     return [(a, b, k) for (a, b), k in out.items()]
 
 
