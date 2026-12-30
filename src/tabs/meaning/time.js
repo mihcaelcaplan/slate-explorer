@@ -1,13 +1,7 @@
+// Meaning, seen over time: the same cloud with a slider. Was the tab Time (4D) in round one.
 import { h, picker, tag } from '../../core/dom.js';
 import { createCloud } from '../../lib3d/cloud.js';
 import { controls, legend, NO_LAYOUT, rosters, showButton, swatch, view } from '../../lib3d/map.js';
-
-export const meta = {
-  id: 'time', title: 'Time (4D)',
-  question: 'How does the slate change shape?',
-  guess: 'The gaps between seasons will be plainer than any drift of the centre.',
-  status: 'sketch', verdict: null, covers: ['show', 'season'],
-};
 
 const BY = { year: 'Year', size: 'Size of the bet', strange: 'Strangeness', repeatable: 'Repeatability' };
 const FEW = 3;                  // a centre of fewer shows than this is those shows, not a slate

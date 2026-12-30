@@ -1,0 +1,151 @@
+import { h, tag, picker, redraw } from '../../core/dom.js';
+import { human } from '../../core/evidence.js';
+import { json } from '../../core/data.js';
+import { CHECKS, fit, passes, rank, slateHas } from './rank.js';
+import './style.css';
+
+export const meta = {
+  id: 'propose', title: 'Propose', question: 'What has nobody made yet?',
+  guess: 'A known kind of show with one change is easier to judge than a point on a map, and some empty cells are empty for no good reason.',
+  status: 'sketch', verdict: null, covers: ['show', 'proposal'],
+};
+
+const LAYER_NAMES = { hook: 'Hook', genre: 'Genre', engine: 'Engine', character_question: 'Character question', theme: 'Theme' };
+const plural = (n, w) => `${n} ${w}${n === 1 ? '' : 's'}`;
+
+export function mount(el, ctx) {
+  const { data, store, tooltip, notes } = ctx;
+  let P = null, gone = false, limit = 8;
+  el.append(h('p', { class: 'muted' }, 'Loading…'));
+  json('proposals.json').then(d => {
+    if (gone) return;
+    P = d;
+    if (!P) return el.replaceChildren(h('p', { class: 'error' }, 'No proposals yet. Run “npm run propose”.'));
+    // Shows outside the 24 detailed ones still get a tooltip.
+    data.more ??= {};
+    for (const [id, x] of Object.entries(P.shows)) if (!data.shows[id] && !data.more[id] && x.title) data.more[id] = { id, ...x };
+    tooltip.refresh?.();
+    draw();
+  }).catch(e => { console.error(e); if (!gone) el.replaceChildren(h('p', { class: 'error' }, `Proposals could not be drawn: ${e.message}`)); });
+
+  const set = (f, jump) => { limit = 8; store.set({ filters: f }); if (jump) el.querySelector('.proposals')?.scrollIntoView({ block: 'start' }); };
+  const name = (list, id) => P[list].find(x => x.id === id)?.name || human(id);
+  const title = id => data.shows[id]?.title || P.shows[id]?.title || data.more?.[id]?.title || human(id);
+  const show = id => tooltip.bind(h('button', { type: 'button', class: 'chip', 'data-k': `show-${id}`, 'data-show': id, 'aria-pressed': String(store.get().sel.includes(id)) }, title(id)), 'show', id);
+
+  // The slate to fit: one of the two rosters, or titles typed in.
+  function slate(st) {
+    const v = st.filters['propose.slate'];
+    if (!v) return null;
+    if (v !== 'typed') { const r = data.meta.rosters.find(r => r.id === v); const ids = Object.keys(P.shows).filter(id => ({ 'apple-tv': 'apple' }[v] || v) === P.shows[id].studio); return { name: r?.name || v, ...slateHas(P.shows, ids), typed: [] }; }
+    const typed = (st.filters['propose.titles'] || '').split(',').map(x => x.trim()).filter(Boolean), plain = t => String(t).toLowerCase().normalize('NFKD').replace(/[^a-z0-9 ]/g, '').replace(/^the /, '').trim();
+    const by = Object.fromEntries(Object.keys(P.shows).map(id => [plain(title(id)), id]));
+    const found = typed.map(t => by[plain(t)]);
+    return { name: 'your slate', ...slateHas(P.shows, found.filter(Boolean)), typed, missing: typed.filter((_, i) => !found[i]) };
+  }
+
+  function slateBox(st, sl) {
+    return h('div', {},
+      h('div', { class: 'controls' },
+        picker('Rank for', [['', 'no slate'], ...data.meta.rosters.map(r => [r.id, r.name]), ['typed', 'titles I type']], st.filters['propose.slate'] || '', v => set({ 'propose.slate': v || null })),
+        st.filters['propose.slate'] === 'typed' ? h('form', { class: 'titles', onsubmit: e => { e.preventDefault(); set({ 'propose.titles': e.target.elements.t.value || null }); } },
+          h('input', { name: 't', 'data-k': 'titles', 'aria-label': 'Titles on the slate, with commas between', placeholder: 'Titles, with commas between', value: st.filters['propose.titles'] || '' }), h('button', {}, 'Rank')) : null),
+      sl ? h('p', { class: 'muted' }, sl.known.length ? `What ${sl.name} lacks rests on ${plural(sl.known.length, 'show')} whose parents and twist are recorded. ` : 'No show on this slate has its parents and twist recorded, so nothing can be ranked by it. ',
+        sl.missing?.length ? `Not found: ${sl.missing.join(', ')}. ` : '',
+        tag({ tag: 'calculated', method: 'A proposal gets one point if the slate has no show from that kind of parent, and one if it has none with that twist. Counts only; it does not know what the slate wants.' })) : null);
+  }
+
+  function grid(st) {
+    const K = st.filters['propose.kind'], T = st.filters['propose.twist'];
+    const real = Object.fromEntries(Object.entries(P.cells).map(([k, c]) => [k, c.ids])), made = {}, never = new Set(P.match);
+    for (const p of P.proposals) (made[`${p.kind}/${p.twist}`] ??= []).push(p);
+    return [h('p', { class: 'muted' }, 'Rows: the kind of show it comes from. Columns: the one change. A number counts real shows. ', h('b', { class: 'cellkey new' }, '+'), ' nobody has made it, and there is a proposal. ', h('b', { class: 'cellkey' }, '·'), ' empty, no proposal yet. ', h('b', { class: 'cellkey' }, '×'), ' empty because no such show has what the change starts from. ',
+      'With this few shows, almost no gap is bigger than chance: an empty cell is a place to look, not a finding. ',
+      tag(P.evidence?.grid || { tag: 'judged', reason: 'Parents and twists were assigned by a model.' })),
+    h('div', { class: 'scroll gridbox' }, h('table', { class: 'cells' },
+      h('thead', {}, h('tr', {}, h('td'), P.twists.map(t => h('th', { scope: 'col', title: t.says, class: t.id === T ? 'on' : null }, h('button', { type: 'button', 'data-k': `t-${t.id}`, 'aria-pressed': String(t.id === T), onclick: () => set({ 'propose.twist': t.id === T ? null : t.id, 'propose.pick': null }) }, h('span', {}, t.name)))))),
+      h('tbody', {}, P.kinds.map(k => h('tr', {},
+        h('th', { scope: 'row', class: k.id === K ? 'on' : null }, h('button', { type: 'button', 'data-k': `k-${k.id}`, 'aria-pressed': String(k.id === K), onclick: () => set({ 'propose.kind': k.id === K ? null : k.id, 'propose.pick': null }) }, k.name)),
+        P.twists.map(t => {
+          const key = `${k.id}/${t.id}`, n = real[key]?.length || 0, m = made[key]?.length || 0, on = k.id === K && t.id === T, mine = (real[key] || []).some(id => st.sel.includes(id));
+          return h('td', {}, h('button', { type: 'button', 'data-k': key, class: `${n ? 'real' : m ? 'new' : 'none'}${mine ? ' mine' : ''}`, 'aria-pressed': String(on),
+            'aria-label': `${k.name}, ${t.name}: ${n ? plural(n, 'real show') : never.has(key) ? 'empty, nothing to change' : 'empty'}${m ? `, ${plural(m, 'proposal')}` : ''}`,
+            onclick: () => set(on ? { 'propose.kind': null, 'propose.twist': null, 'propose.pick': null } : { 'propose.kind': k.id, 'propose.twist': t.id, 'propose.pick': null }, !on) }, n || (m ? '+' : never.has(key) ? '×' : '·')));
+        }))))))];
+  }
+
+  function lineage(id) {
+    const x = P.shows[id];
+    if (!x?.parents?.length) return h('p', { class: 'muted' }, `${title(id)}: no parent recorded${x ? ', it is among the earliest shows here' : ''}.`);
+    const ps = x.parents;
+    return h('p', {}, h('strong', {}, title(id)), ': ', x.twist_text || 'no twist recorded.', ' ', x.twist ? `The change: ${name('twists', x.twist).toLowerCase()}. ` : 'The change is on no list. ', x.clear === false ? 'Two readers disagreed on it. ' : '', tag(x.evidence), h('br'), 'Parents, best first: ', ps.map(p => show(p.id)),
+      x.kind && x.twist ? h('button', { type: 'button', class: 'link', onclick: () => set({ 'propose.kind': x.kind, 'propose.twist': x.twist, 'propose.pick': null }) }, 'show its cell') : null);
+  }
+
+  const toneName = id => P.tones?.find(t => t.id === id)?.name || human(id);
+  function flip(p) { // same parent, opposite tone
+    const want = P.tones?.find(t => t.id === p.tone)?.opposite, l = P.proposals.filter(q => q.kind === p.kind && q.tone === want);
+    return l.find(q => q.twist === p.twist) || l[0];
+  }
+
+  function card(p, sl, open) {
+    const c = p.checks || {}, has = sl && sl.known.length ? sl : null;
+    const doubt = [
+      c.copy?.is_copy ? ['A copy: ', `a fresh reader, not told what it was, said “${c.copy.title}”, ${c.copy.sure}% sure.`, c.copy.evidence]
+        : c.copy?.title ? ['', `Reminds a fresh reader of ${c.copy.title} (${c.copy.sure}% sure it is that show).`, c.copy.evidence] : null,
+      c.nearest?.too_close ? ['Close to an existing show: ', `${c.nearest.title}${c.nearest.is_parent ? ', its own parent' : ''}.`, c.nearest.evidence] : null,
+      c.readback && !c.readback.twist_hit ? ['The twist does not come through: ', `read back as ${c.readback.twist ? name('twists', c.readback.twist).toLowerCase() : 'a change on no list'}.`, c.readback.evidence] : null,
+      c.readback && c.readback.parent_hit === false ? ['The parent does not come through: ', `a reader did not name ${title(p.parent)}, and the parent finder says ${c.readback.found[0]}.`, c.readback.evidence] : null,
+      c.tone && !c.tone.hit ? ['The tone does not come through: ', `asked for ${toneName(p.tone)}, read as ${c.tone.read}.`, c.tone.evidence] : null,
+      c.why_empty ? [c.why_empty.kind === 'none' ? 'Why nobody has made it: ' : 'Why it may be empty: ', c.why_empty.text, c.why_empty.evidence] : null,
+    ].filter(Boolean);
+    return h('article', { class: `proposal${open ? ' on' : ''}${c.copy?.is_copy ? ' copy' : ''}`, 'data-pick': p.id },
+      h('h3', {}, h('button', { type: 'button', class: 'plain', 'data-k': `p-${p.id}`, 'aria-expanded': String(open), onclick: () => store.set({ filters: { 'propose.pick': open ? null : p.id } }) }, p.lineage)),
+      h('p', { class: 'from' }, 'From ', show(p.parent), ` · ${name('twists', p.twist)} · ${toneName(p.tone)} `, tag(p.evidence?.lineage)),
+      h('p', {}, p.text, ' ', tag(p.evidence?.text)),
+      h('p', { class: 'marks' }, CHECKS.map(([, label, f]) => { const v = f(p); return h('span', { class: v == null ? 'na' : v ? 'yes' : 'no' }, `${v == null ? '?' : v ? '✓' : '✗'} ${label}`); }),
+        has ? h('span', { class: 'fit' }, ['has both the parent and the twist already', !has.kinds[p.kind]?.length ? 'new kind of parent for it' : 'new twist for it', 'new parent and new twist for it'][fit(p, has)]) : null),
+      doubt.length ? [h('h4', {}, 'Reasons to doubt it'), h('ul', {}, doubt.map(([a, b, ev]) => h('li', {}, h('strong', {}, a), b, ' ', ev ? tag(ev) : null)))] : null,
+      open ? [
+        h('dl', {}, Object.entries(LAYER_NAMES).map(([k, n]) => p.layers?.[k] ? [h('dt', {}, n), h('dd', {}, p.layers[k])] : null)), tag(p.evidence?.layers),
+        c.nearest ? h('p', {}, 'Nearest existing show: ', c.nearest.id && (P.shows[c.nearest.id] || data.shows[c.nearest.id]) ? show(c.nearest.id) : c.nearest.title, ` closeness ${Number(c.nearest.sim).toFixed(2)} `, tag(c.nearest.evidence)) : null] : null,
+      h('p', { class: 'controls' }, h('button', { type: 'button', onclick: () => { store.set({ filters: { 'propose.pick': p.id } }); notes.open({ about: `Proposal ${p.id}: ${p.lineage}` }); } }, 'Keep with a sentence'),
+        p.tone ? flip(p) ? h('button', { type: 'button', onclick: () => { const q = flip(p); set({ 'propose.kind': q.kind, 'propose.twist': q.twist, 'propose.tone': null, 'propose.pick': q.id }, true); } }, `Same parent, opposite tone${flip(p).twist === p.twist ? '' : ', another twist'}`) : h('span', { class: 'muted' }, 'No proposal yet with the opposite tone') : null,
+        open ? null : h('button', { type: 'button', onclick: () => store.set({ filters: { 'propose.pick': p.id } }) }, 'More')));
+  }
+
+  function list(st, sl) {
+    const K = st.filters['propose.kind'], T = st.filters['propose.twist'], pick = st.filters['propose.pick'];
+    const here = P.proposals.filter(p => (!K || p.kind === K) && (!T || p.twist === T) && (!st.filters['propose.tone'] || p.tone === st.filters['propose.tone'])), has = sl?.known.length ? sl : null;
+    let rows = rank(here, has);
+    const chosen = P.proposals.find(p => p.id === pick);
+    if (chosen) rows = [chosen, ...rows.filter(p => p !== chosen)]; // a reopened note shows its proposal first
+    const inCell = K || T ? Object.entries(P.cells).filter(([k]) => (!K || k.startsWith(`${K}/`)) && (!T || k.endsWith(`/${T}`))).flatMap(([, c]) => c.ids) : [];
+    const tw = P.twists.find(t => t.id === T), survivors = here.filter(p => !p.checks?.copy?.is_copy).length;
+    return [
+      h('h2', {}, K || T ? [K ? name('kinds', K) : 'Any parent', T ? `, but: ${name('twists', T).toLowerCase()}` : ''] : 'All proposals'),
+      tw ? h('p', {}, tw.says, tw.holds ? '' : ' Blind sorters do not agree well enough on this change, or it is rare: hold it loosely.') : null,
+      K || T ? h('p', {}, inCell.length ? ['Made already: ', inCell.slice(0, 14).map(show), inCell.length > 14 ? ` and ${inCell.length - 14} more` : ''] : K && T ? P.match.includes(`${K}/${T}`) ? 'Empty, and a reader found no such show that has what the change starts from.' : 'Nobody in this dataset has made it. That is a gap in what we recorded, not proof that it does not exist.' : 'No real show here.') : null,
+      here.length ? h('p', { class: 'muted' }, `${plural(here.length, 'proposal')}, ${survivors} not recognised as a renamed show. All are fiction. Order: copies last, ${has ? 'then what the slate lacks, ' : ''}then checks passed, then distance from existing shows.`)
+        : h('p', { class: 'muted' }, K && T ? 'No proposal has been written for this cell yet.' : 'No proposal here yet.'),
+      rows.slice(0, limit).map(p => card(p, sl, p.id === pick)),
+      rows.length > limit ? h('button', { type: 'button', onclick: () => { limit += 12; draw(); } }, `Show more (${rows.length - limit})`) : null,
+    ];
+  }
+
+  function draw() {
+    if (!P) return;
+    const st = store.get(), sl = slate(st);
+    redraw(el,
+      P.pool?.wide ? null : h('p', { class: 'standin' }, `Rests on ${P.pool?.shows} Apple and HBO shows only. A show’s parent here is the closest earlier one among them, so most real parents are missing.`),
+      h('div', { class: 'controls' },
+        picker('Kind of parent', [['', 'any'], ...P.kinds.map(k => [k.id, k.name])], st.filters['propose.kind'] || '', v => set({ 'propose.kind': v || null, 'propose.pick': null })),
+        picker('Twist', [['', 'any'], ...P.twists.map(t => [t.id, t.name])], st.filters['propose.twist'] || '', v => set({ 'propose.twist': v || null, 'propose.pick': null })),
+        P.tones ? picker('Tone', [['', 'any'], ...P.tones.map(t => [t.id, t.name])], st.filters['propose.tone'] || '', v => set({ 'propose.tone': v || null, 'propose.pick': null })) : null),
+      slateBox(st, sl), st.sel.map(lineage),
+      h('details', { class: 'gridwrap', open: st.filters['propose.grid'] !== 'off', ontoggle: e => { const off = !e.target.open; if (off !== (store.get().filters['propose.grid'] === 'off')) store.set({ filters: { 'propose.grid': off ? 'off' : null } }); } }, h('summary', {}, 'The grid: what has been made, and what has not'), grid(st)),
+      h('div', { class: 'proposals' }, list(st, sl)));
+  }
+  const stop = store.subscribe((_, changed) => { if (changed.some(k => ['sel', 'filters'].includes(k))) draw(); });
+  return () => { gone = true; stop(); };
+}
