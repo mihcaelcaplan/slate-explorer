@@ -9,13 +9,15 @@ import parse as P
 OUT = os.path.join(P.ROOT, "data", "pool")
 DUMPS = os.path.join(P.HERE, ".cache", "dump")
 TODAY, DUMP, FETCHED = "2026-12-30", "enwiki-20261201", "2026-12-30"
-WORDS = r".*\b(?:programming|series|sitcoms|dramas|comedies|soap operas|programs|shows)$"
+WORDS = r".*\b(?:programming|series|sitcoms|dramas|comedies|soap operas|programs|shows|Kids)(?: in the United States)?$"
 LICENCE = "CC BY-SA 4.0, by the contributors to the Wikipedia page listed"
 CHANGES = "Markup, links and footnotes removed. Wording unchanged. Whole sentences, except where opening_parts says a sentence was cut short."
 MINE = {"nbc": r"^NBC$|^National Broadcasting", "abc": r"^ABC$|^American Broadcasting", "cbs": r"^CBS$", "fox": r"^Fox$|^Fox Broadcasting|^Fox Network", "the-cw": r"^The CW|^CW$", "fx": r"^FXX?$|^FX on Hulu|^FX Networks?",
-        "amc": r"^AMC\b", "showtime": r"^Showtime|^Paramount\+ with Showtime", "starz": r"^Starz", "usa": r"^USA", "tnt": r"^TNT", "hbo": r"^HBO$"}
+        "amc": r"^AMC\b", "showtime": r"^Showtime|^Paramount\+ with Showtime", "starz": r"^Starz", "usa": r"^USA", "tnt": r"^TNT", "hbo": r"^HBO$",
+        "the-wb": r"^(?:The )?WB\b(?!Z|-)|^Kids.? WB", "upn": r"^UPN", "syfy": r"^Syfy|^(?:The )?Sci[- ]?Fi\b(?!\.com)", "comedy-central": r"^Comedy Central(?! \(?(?:UK|Brazil|Africa|Latin))", "syndication": r"syndicat"}
 CATS = {"nbc": r"NBC (?!News|Sports|SN|[Rr]adio|Blue|Red)", "abc": r"American Broadcasting Company ", "cbs": r"CBS (?!News|Sports|[Rr]adio|Radio)", "fox": r"Fox Broadcasting Company ", "the-cw": r"The CW ", "fx": r"FXX? (?:Networks )?",
-        "amc": r"AMC \(TV c", "showtime": r"Showtime \(TV n", "starz": r"Starz ", "usa": r"USA Network ", "tnt": r"TNT \(American", "hbo": r"HBO (?!\(|Max|Films|documentary|Sports|Shows)"}
+        "amc": r"AMC \(TV c", "showtime": r"Showtime \(TV n", "starz": r"Starz ", "usa": r"USA Network ", "tnt": r"TNT \(American", "hbo": r"HBO (?!\(|Max|Films|documentary|Sports|Shows)",
+        "the-wb": r"The WB ", "upn": r"UPN ", "syfy": r"(?:Syfy|Sci[- ]Fi Channel) ", "comedy-central": r"Comedy Central (?!\(|Records)", "syndication": r"First-run syndicated (?!game)"}
 STREAM_UK = r"Netflix|Amazon|Prime Video|Apple TV|Disney\+|Peacock|^Paramount\+$|HBO Max|^Max$|Hulu|YouTube|Crackle|^BBC|^ITV|Channel 4|Channel 5|^Sky\b|Freevee|Tubi|Roku|Britbox|CBS All Access"
 SCRIPTED = r"sitcom|drama|comed|soap|animat|science[- ]fiction|sci-?fi|fantasy|horror|western|crime|procedural|legal|medical|thriller|action|adventure|superhero|anthology|spy|espionage|mystery|sketch|teen|supernatural|satire|romance|musical|detective|family|period|histor|biograph|paranormal|noir|mockumentary|war|military|political|cartoon|puppet|telenovela|dystop|apocalyp|slapstick|parody|suspense|slice of life|serial|fiction|gothic"
 UNSCRIPTED = r"\breality|game show|quiz|panel show|talk|news|documentar(?!y[- ]style)|docu-?series|sports?\b|award|infotainment|variety|competition|current affairs|religio|infomercial|makeover|cooking|dating|music (?:show|program|television|video)|hidden camera|stand-?up|magazine|clip show|interstitial|educational(?! comedy)|improvis|lifestyle|court show|blooper|prank|human interest|travel|docu-?reality|unscripted|professional wrestling|telethon|factual|instruction"
@@ -193,7 +195,7 @@ def one_file(path):
     for line in gzip.open(path, "rt"):
         d = json.loads(line)
         if re.search(r"^(?:Lists? of )|season \d+\b|\((?:film|character)\)$", d["title"]): continue
-        if not re.search(r"\bNBC\b|National Broadcasting|\bABC\b|American Broadcasting|\bCBS\b|\bFox\b|\bCW\b|\bFXX?\b|\bAMC\b|Showtime|Starz|\bUSA\b|\bTNT\b|\bHBO\b", d["text"]): continue
+        if not re.search(r"\bNBC\b|National Broadcasting|\bABC\b|American Broadcasting|\bCBS\b|\bFox\b|\bCW\b|\bFXX?\b|\bAMC\b|Showtime|Starz|\bWB\b|\bUPN\b|Syfy|Sci[- ]?Fi Channel|Comedy Central|[Ss]yndicat|\bUSA\b|\bTNT\b|\bHBO\b", d["text"]): continue
         nets = networks_of(P.no_comments(d["text"]))
         if nets: out.append(read((dict(d, fetched=FETCHED), nets)))
     return out

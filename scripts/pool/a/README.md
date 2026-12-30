@@ -6,7 +6,8 @@
 **Why the dump and not the API.** The API's limit is per address, our address is shared, and in ten minutes not one request got
 through. The dump is Wikimedia's own route for bulk reading. It means text is as of **1 December 2026**; each record has its revision id.
 
-**In:** NBC, ABC, CBS, Fox, The CW, FX (with FXX), AMC, Showtime, Starz, USA, TNT, and HBO before 2005. A page belongs to a network by its own
+**In:** NBC, ABC, CBS, Fox, The CW, FX (with FXX), AMC, Showtime, Starz, USA, TNT, HBO before 2005, The WB, UPN,
+Syfy (and Sci Fi Channel), Comedy Central, and first-run syndication (`syndication`). A show is filed under the first of these its infobox names. A page belongs to a network by its own
 Wikipedia categories, or because it is American and its infobox names that network first. Series, miniseries, soaps, sketch and cartoons;
 `childrens` and `animated` let you leave some out. On air in 1980 or later; an older show is kept only when another record names it as its source (`ended_before_1980`).
 **Out:** everything in `excluded.json`, each with its reason.
