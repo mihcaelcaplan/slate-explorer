@@ -1,7 +1,8 @@
-.tab-meaning { --map-height: calc(100dvh - 255px); }
+.tab-meaning { --map-height: calc(100dvh - 285px); }
 .map-top { margin-bottom: 2px; } .map-view { margin: 0; } .map-filters { margin: 4px 0; }
+.tells { font-size: 13px; margin: 4px 0; max-width: none; } ul.tells { padding-left: 18px; } .ask { padding: 0; width: 24px; height: 24px; min-height: 0; border-radius: 50%; line-height: 1; } .why { font-size: 13px; color: var(--muted, #666); margin: 1px 0 6px; max-width: 68ch; }
 .map-legend { display: flex; gap: 14px; overflow-x: auto; white-space: nowrap; max-width: none; scrollbar-width: none; margin: 6px 0; }
-@media (min-width: 761px) { .map-view select { max-width: 140px; } .tab-meaning .duel, .tab-meaning.duel { --map-height: calc(100dvh - 345px); } }
+@media (min-width: 761px) { .map-view select { max-width: 140px; } .tab-meaning .duel, .tab-meaning.duel { --map-height: calc(100dvh - 375px); } }
 @media (max-width: 760px) {
   .tab-meaning { --map-height: calc(100dvh - 250px); } .tab-meaning .duel, .tab-meaning.duel { --map-height: calc(100dvh - 380px); }
   .map-top { gap: 6px; } .map-top > input { flex: 1; width: auto !important; min-width: 0; } .map-top > details { flex: 1 0 100%; }
