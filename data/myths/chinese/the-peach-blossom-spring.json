@@ -1,0 +1,119 @@
+{
+  "id": "the-peach-blossom-spring",
+  "title": "The Peach Blossom Spring",
+  "tradition": "chinese",
+  "tradition_name": "Chinese",
+  "region": "East Asia",
+  "people": "Chinese",
+  "period": "written by Tao Yuanming in 421",
+  "standing": "living folk tradition and historical literature",
+  "care": null,
+  "wikipedia_url": "https://en.wikipedia.org/wiki/The_Peach_Blossom_Spring",
+  "page": {
+    "title": "The Peach Blossom Spring",
+    "url": "https://en.wikipedia.org/w/index.php?oldid=1380833191",
+    "revid": 1380833191,
+    "revised": "2026-10-18T05:57:39Z",
+    "fetched": "2026-12-30",
+    "dump": "2026-12-01"
+  },
+  "licence": "Source page: CC BY-SA 4.0, by the contributors to the Wikipedia page listed. No wording of the page is kept here.",
+  "summary": "A fisherman from Wuling sails by chance up a river through a forest of blossoming peach trees. At its source he squeezes through a narrow grotto and finds a village. Its friendly people say their ancestors fled there from the turmoil of the Qin dynasty, and they have had no contact with the outside since, living happily and providing for themselves. He stays over a week. Leaving, he is told it is useless to reveal the place, yet he marks his route and tells others. They search again and again but never find it.",
+  "codes": [],
+  "labels": {
+    "booker": "voyage and return",
+    "thompson": [
+      "F"
+    ],
+    "journey": "yes"
+  },
+  "pilot": {
+    "named": {
+      "who": "A fisherman from Wuling and the villagers of a hidden land.",
+      "where": "China in an unsettled age, beyond a grotto in a peach forest.",
+      "wants": "The fisherman wants to share and find again what he saw.",
+      "obstacle": "The village is hidden, and its way cannot be found again.",
+      "repeats": "New searchers follow the marks and tales, and fail to arrive.",
+      "opening": "A fisherman from Wuling, who drifts through a forest of peach blossom into a village cut off from the world for centuries, and after leaving reveals it, though nobody can find the way back."
+    },
+    "masked": {
+      "who": "A fisherman from somewhere and the villagers of a hidden land.",
+      "where": "Somewhere in an unsettled age, beyond a grotto in a peach forest.",
+      "wants": "The fisherman wants to share and find again what he saw.",
+      "obstacle": "The village is hidden, and its way cannot be found again.",
+      "repeats": "New searchers follow the marks and tales, and fail to arrive.",
+      "opening": "A fisherman from somewhere, who drifts through a forest of peach blossom into a village cut off from the world for centuries, and after leaving reveals it, though nobody can find the way back."
+    }
+  },
+  "evidence": {
+    "page": {
+      "tag": "fact",
+      "source": "https://en.wikipedia.org/w/index.php?oldid=1380833191",
+      "date": "2026-12-30",
+      "reason": "The source of every field tagged fact."
+    },
+    "title": {
+      "tag": "fact"
+    },
+    "wikipedia_url": {
+      "tag": "fact"
+    },
+    "tradition": {
+      "tag": "judged",
+      "by": "Claude Sonnet, second pass, extra-6",
+      "reason": "The lane's grouping of the page, see scripts/myths/candidates.json."
+    },
+    "tradition_name": {
+      "tag": "judged",
+      "by": "Claude Sonnet, second pass, extra-6",
+      "reason": "As tradition."
+    },
+    "region": {
+      "tag": "judged",
+      "by": "Claude Sonnet, second pass, extra-6",
+      "reason": "As tradition."
+    },
+    "people": {
+      "tag": "judged",
+      "by": "Claude Sonnet, second pass, extra-6",
+      "reason": "Read off the page text by the writer; null when the text names none."
+    },
+    "period": {
+      "tag": "judged",
+      "by": "Claude Sonnet, second pass, extra-6",
+      "reason": "Only when the page text states it."
+    },
+    "standing": {
+      "tag": "judged",
+      "by": "Claude Sonnet, second pass, extra-6",
+      "reason": "The lane's note on whether the tradition is living; a caution, not a finding."
+    },
+    "care": {
+      "tag": "judged",
+      "by": "Claude Sonnet, second pass, extra-6",
+      "reason": "The lane's caution for the tradition, plus what the writer found the page to say about sacred or restricted material."
+    },
+    "licence": {
+      "tag": "fact"
+    },
+    "summary": {
+      "tag": "judged",
+      "by": "Claude Sonnet, second pass, extra-6",
+      "reason": "A writer's paraphrase of the page's lead and story sections, told to add nothing from elsewhere. Prompt: data/myths/asked/writer.md."
+    },
+    "codes": {
+      "tag": "fact",
+      "reason": "Tale-type and motif numbers the page itself states, each with the words that state it. A code Wikipedia gives is Wikipedia's claim about the index, not checked against the index."
+    },
+    "labels": {
+      "tag": "judged",
+      "by": "Claude Sonnet, second pass, extra-6",
+      "reason": "The writer's own sorting into Booker's seven plots, Thompson's chapters and a journey shape. Labels only."
+    },
+    "pilot": {
+      "tag": "judged",
+      "by": "Claude Sonnet, second pass, extra-6",
+      "reason": "The story restated as the opening situation of a series, and again with names masked, by the same writer from the same text."
+    }
+  }
+}

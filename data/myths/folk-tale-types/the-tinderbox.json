@@ -1,0 +1,128 @@
+{
+  "id": "the-tinderbox",
+  "title": "The Tinderbox",
+  "tradition": "folk-tale-types",
+  "tradition_name": "International folk tale types (mostly European collections)",
+  "region": "International",
+  "people": "Danish author's literary tale (Hans Christian Andersen)",
+  "period": null,
+  "standing": "folk tales in wide circulation",
+  "care": null,
+  "wikipedia_url": "https://en.wikipedia.org/wiki/The_Tinderbox",
+  "page": {
+    "title": "The Tinderbox",
+    "url": "https://en.wikipedia.org/w/index.php?oldid=1383371147",
+    "revid": 1383371147,
+    "revised": "2026-11-02T09:43:24Z",
+    "fetched": "2026-12-30",
+    "dump": "2026-12-01"
+  },
+  "licence": "Source page: CC BY-SA 4.0, by the contributors to the Wikipedia page listed. No wording of the page is kept here.",
+  "summary": "A poor soldier fetches a tinderbox from a hollow tree for a witch, takes coins from three vaults guarded by huge dogs, and kills her. After spending his money he finds that striking the tinderbox summons the dogs. He has one bring him a princess, kept in a tower because of a prophecy that she will marry a common soldier. He is caught and condemned. On the scaffold he asks for a last smoke, calls the dogs, who kill the judge, councillors, king and queen, and he and the princess are united.",
+  "codes": [
+    {
+      "system": "ATU",
+      "code": "560",
+      "stated": "English translation by Jean Hersholt. Category:1835 short stories Category:Animal tales Category:Danish fairy tales Category:Fictional objects Category:Fairy tales about magic Category:Fairy tales about princesses Category:Fictional soldier",
+      "where": "text",
+      "source": "https://en.wikipedia.org/w/index.php?oldid=1383371147"
+    }
+  ],
+  "labels": {
+    "booker": "rags to riches",
+    "thompson": [
+      "D",
+      "L"
+    ],
+    "journey": "no"
+  },
+  "pilot": {
+    "named": {
+      "who": "A poor soldier home from war gets three giant dogs at his command.",
+      "where": "He lives in a city ruled by a king and queen.",
+      "wants": "He wants money, comfort and the princess locked in a tower.",
+      "obstacle": "Her parents guard her against marrying a common soldier.",
+      "repeats": "Each wish granted by the dogs could draw new suspicion and danger.",
+      "opening": "A poor soldier, who comes home from war with a tinderbox that summons three enormous dogs, uses them to grow rich and to have a closely guarded princess carried to his rooms at night."
+    },
+    "masked": {
+      "who": "A poor soldier home from war gets three giant dogs at his command.",
+      "where": "He lives in a city ruled by a king and queen.",
+      "wants": "He wants money, comfort and the princess locked in a tower.",
+      "obstacle": "Her parents guard her against marrying a common soldier.",
+      "repeats": "Each wish granted by the dogs could draw new suspicion and danger.",
+      "opening": "A poor soldier, who comes home from war with a fire-lighting box that summons three enormous dogs, uses them to grow rich and to have a closely guarded princess carried to his rooms at night."
+    }
+  },
+  "evidence": {
+    "page": {
+      "tag": "fact",
+      "source": "https://en.wikipedia.org/w/index.php?oldid=1383371147",
+      "date": "2026-12-30",
+      "reason": "The source of every field tagged fact."
+    },
+    "title": {
+      "tag": "fact"
+    },
+    "wikipedia_url": {
+      "tag": "fact"
+    },
+    "tradition": {
+      "tag": "judged",
+      "by": "Claude Sonnet, second pass, extra-4",
+      "reason": "The lane's grouping of the page, see scripts/myths/candidates.json."
+    },
+    "tradition_name": {
+      "tag": "judged",
+      "by": "Claude Sonnet, second pass, extra-4",
+      "reason": "As tradition."
+    },
+    "region": {
+      "tag": "judged",
+      "by": "Claude Sonnet, second pass, extra-4",
+      "reason": "As tradition."
+    },
+    "people": {
+      "tag": "judged",
+      "by": "Claude Sonnet, second pass, extra-4",
+      "reason": "Read off the page text by the writer; null when the text names none."
+    },
+    "period": {
+      "tag": "judged",
+      "by": "Claude Sonnet, second pass, extra-4",
+      "reason": "Only when the page text states it."
+    },
+    "standing": {
+      "tag": "judged",
+      "by": "Claude Sonnet, second pass, extra-4",
+      "reason": "The lane's note on whether the tradition is living; a caution, not a finding."
+    },
+    "care": {
+      "tag": "judged",
+      "by": "Claude Sonnet, second pass, extra-4",
+      "reason": "The lane's caution for the tradition, plus what the writer found the page to say about sacred or restricted material."
+    },
+    "licence": {
+      "tag": "fact"
+    },
+    "summary": {
+      "tag": "judged",
+      "by": "Claude Sonnet, second pass, extra-4",
+      "reason": "A writer's paraphrase of the page's lead and story sections, told to add nothing from elsewhere. Prompt: data/myths/asked/writer.md."
+    },
+    "codes": {
+      "tag": "fact",
+      "reason": "Tale-type and motif numbers the page itself states, each with the words that state it. A code Wikipedia gives is Wikipedia's claim about the index, not checked against the index."
+    },
+    "labels": {
+      "tag": "judged",
+      "by": "Claude Sonnet, second pass, extra-4",
+      "reason": "The writer's own sorting into Booker's seven plots, Thompson's chapters and a journey shape. Labels only."
+    },
+    "pilot": {
+      "tag": "judged",
+      "by": "Claude Sonnet, second pass, extra-4",
+      "reason": "The story restated as the opening situation of a series, and again with names masked, by the same writer from the same text."
+    }
+  }
+}

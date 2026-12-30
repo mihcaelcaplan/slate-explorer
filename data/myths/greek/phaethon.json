@@ -1,0 +1,120 @@
+{
+  "id": "phaethon",
+  "title": "The fall of Phaethon",
+  "tradition": "greek",
+  "tradition_name": "Greek",
+  "region": "Mediterranean Europe",
+  "people": "Greek",
+  "period": null,
+  "standing": "historical; retold continuously",
+  "care": null,
+  "wikipedia_url": "https://en.wikipedia.org/wiki/Phaethon",
+  "page": {
+    "title": "Phaethon",
+    "url": "https://en.wikipedia.org/w/index.php?oldid=1380772515",
+    "revid": 1380772515,
+    "revised": "2026-10-17T19:55:28Z",
+    "fetched": "2026-12-30",
+    "dump": "2026-12-01"
+  },
+  "licence": "Source page: CC BY-SA 4.0, by the contributors to the Wikipedia page listed. No wording of the page is kept here.",
+  "summary": "Phaethon, son of Clymene and the sun god Helios, travels east to the sun's palace to have his parentage confirmed. Helios recognises him, and Phaethon asks to drive the sun chariot for one day. His father warns him that only he can control the horses, but the boy will not be moved. Phaethon loses his grip, scorching the earth when he flies too low and freezing it when too high. After complaints, Zeus kills him with a thunderbolt. He falls into the river Eridanus, and his sisters weep amber tears and become black poplars.",
+  "codes": [],
+  "labels": {
+    "booker": "tragedy",
+    "thompson": [
+      "A",
+      "L"
+    ],
+    "journey": "partly"
+  },
+  "pilot": {
+    "named": {
+      "who": "A young man and his father, the sun god who drives a chariot across the sky.",
+      "where": "The sun's palace in the far east, the sky and the earth below.",
+      "wants": "To have his parentage confirmed by driving his father's chariot for one day.",
+      "obstacle": "Only his father can control the horses, and the journey is full of dangers.",
+      "repeats": "The horses climb and plunge, freezing and burning the world, while the rider struggles to hold the reins.",
+      "opening": "Phaethon, a young man who travels to the palace of the sun god to prove he is his son, and demands to drive his father's chariot across the sky despite every warning."
+    },
+    "masked": {
+      "who": "A young man and his father, the sun god who drives a chariot across the sky.",
+      "where": "The sun's palace in the far east, the sky and the earth below.",
+      "wants": "To have his parentage confirmed by driving his father's chariot for one day.",
+      "obstacle": "Only his father can control the horses, and the journey is full of dangers.",
+      "repeats": "The horses climb and plunge, freezing and burning the world, while the rider struggles to hold the reins.",
+      "opening": "Someone, a young man who travels to the palace of the sun god to prove he is his son, and demands to drive his father's chariot across the sky despite every warning."
+    }
+  },
+  "evidence": {
+    "page": {
+      "tag": "fact",
+      "source": "https://en.wikipedia.org/w/index.php?oldid=1380772515",
+      "date": "2026-12-30",
+      "reason": "The source of every field tagged fact."
+    },
+    "title": {
+      "tag": "fact"
+    },
+    "wikipedia_url": {
+      "tag": "fact"
+    },
+    "tradition": {
+      "tag": "judged",
+      "by": "Claude Sonnet, second pass, extra-2",
+      "reason": "The lane's grouping of the page, see scripts/myths/candidates.json."
+    },
+    "tradition_name": {
+      "tag": "judged",
+      "by": "Claude Sonnet, second pass, extra-2",
+      "reason": "As tradition."
+    },
+    "region": {
+      "tag": "judged",
+      "by": "Claude Sonnet, second pass, extra-2",
+      "reason": "As tradition."
+    },
+    "people": {
+      "tag": "judged",
+      "by": "Claude Sonnet, second pass, extra-2",
+      "reason": "Read off the page text by the writer; null when the text names none."
+    },
+    "period": {
+      "tag": "judged",
+      "by": "Claude Sonnet, second pass, extra-2",
+      "reason": "Only when the page text states it."
+    },
+    "standing": {
+      "tag": "judged",
+      "by": "Claude Sonnet, second pass, extra-2",
+      "reason": "The lane's note on whether the tradition is living; a caution, not a finding."
+    },
+    "care": {
+      "tag": "judged",
+      "by": "Claude Sonnet, second pass, extra-2",
+      "reason": "The lane's caution for the tradition, plus what the writer found the page to say about sacred or restricted material."
+    },
+    "licence": {
+      "tag": "fact"
+    },
+    "summary": {
+      "tag": "judged",
+      "by": "Claude Sonnet, second pass, extra-2",
+      "reason": "A writer's paraphrase of the page's lead and story sections, told to add nothing from elsewhere. Prompt: data/myths/asked/writer.md."
+    },
+    "codes": {
+      "tag": "fact",
+      "reason": "Tale-type and motif numbers the page itself states, each with the words that state it. A code Wikipedia gives is Wikipedia's claim about the index, not checked against the index."
+    },
+    "labels": {
+      "tag": "judged",
+      "by": "Claude Sonnet, second pass, extra-2",
+      "reason": "The writer's own sorting into Booker's seven plots, Thompson's chapters and a journey shape. Labels only."
+    },
+    "pilot": {
+      "tag": "judged",
+      "by": "Claude Sonnet, second pass, extra-2",
+      "reason": "The story restated as the opening situation of a series, and again with names masked, by the same writer from the same text."
+    }
+  }
+}

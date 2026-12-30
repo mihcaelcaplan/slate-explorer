@@ -1,0 +1,120 @@
+{
+  "id": "sir-balin",
+  "title": "Sir Balin, the Knight with the Two Swords",
+  "tradition": "arthurian",
+  "tradition_name": "Arthurian",
+  "region": "Western Europe",
+  "people": null,
+  "period": "medieval, as told in Malory's Le Morte d'Arthur",
+  "standing": "historical literature",
+  "care": null,
+  "wikipedia_url": "https://en.wikipedia.org/wiki/Sir_Balin",
+  "page": {
+    "title": "Sir Balin",
+    "url": "https://en.wikipedia.org/w/index.php?oldid=1372335524",
+    "revid": 1372335524,
+    "revised": "2026-08-31T08:50:31Z",
+    "fetched": "2026-12-30",
+    "dump": "2026-12-01"
+  },
+  "licence": "Source page: CC BY-SA 4.0, by the contributors to the Wikipedia page listed. No wording of the page is kept here.",
+  "summary": "Balin, freed from King Arthur's prison, draws a sword a mysterious damsel brings, which only the most virtuous knight could draw, and so seals his fate. He kills a Lady of the Lake and departs. In his few remaining weeks this ill-fated knight strikes the Dolorous Stroke with the Holy Lance, the spear that pierced Christ, which sets the stage for the quest for the Grail. At last he meets his brother Balan in single combat; neither knows the other, and they kill each other, fulfilling the prophecy about the sword's bearer.",
+  "codes": [],
+  "labels": {
+    "booker": "tragedy",
+    "thompson": [
+      "M",
+      "N"
+    ],
+    "journey": "no"
+  },
+  "pilot": {
+    "named": {
+      "who": "Sir Balin, an ill-fated knight, and his brother Sir Balan.",
+      "where": "King Arthur's realm before the Round Table is formed.",
+      "wants": "Balin seeks adventure as the knight who drew the strange sword.",
+      "obstacle": "A prophecy of doom hangs over whoever bears that sword.",
+      "repeats": "Each adventure ends with a deed that brings grave harm.",
+      "opening": "Sir Balin, a knight just out of King Arthur's prison, who draws a sword meant for the most virtuous and rides into a few weeks of calamities that lead toward the fate foretold for its bearer."
+    },
+    "masked": {
+      "who": "Someone, an ill-fated knight, and his brother someone.",
+      "where": "A king's realm before his company of knights is formed.",
+      "wants": "Someone seeks adventure as the knight who drew the strange sword.",
+      "obstacle": "A prophecy of doom hangs over whoever bears that sword.",
+      "repeats": "Each adventure ends with a deed that brings grave harm.",
+      "opening": "Someone, a knight just out of a king's prison, who draws a sword meant for the most virtuous and rides into a few weeks of calamities that lead toward the fate foretold for its bearer."
+    }
+  },
+  "evidence": {
+    "page": {
+      "tag": "fact",
+      "source": "https://en.wikipedia.org/w/index.php?oldid=1372335524",
+      "date": "2026-12-30",
+      "reason": "The source of every field tagged fact."
+    },
+    "title": {
+      "tag": "fact"
+    },
+    "wikipedia_url": {
+      "tag": "fact"
+    },
+    "tradition": {
+      "tag": "judged",
+      "by": "Claude Sonnet, second pass, extra-6",
+      "reason": "The lane's grouping of the page, see scripts/myths/candidates.json."
+    },
+    "tradition_name": {
+      "tag": "judged",
+      "by": "Claude Sonnet, second pass, extra-6",
+      "reason": "As tradition."
+    },
+    "region": {
+      "tag": "judged",
+      "by": "Claude Sonnet, second pass, extra-6",
+      "reason": "As tradition."
+    },
+    "people": {
+      "tag": "judged",
+      "by": "Claude Sonnet, second pass, extra-6",
+      "reason": "Read off the page text by the writer; null when the text names none."
+    },
+    "period": {
+      "tag": "judged",
+      "by": "Claude Sonnet, second pass, extra-6",
+      "reason": "Only when the page text states it."
+    },
+    "standing": {
+      "tag": "judged",
+      "by": "Claude Sonnet, second pass, extra-6",
+      "reason": "The lane's note on whether the tradition is living; a caution, not a finding."
+    },
+    "care": {
+      "tag": "judged",
+      "by": "Claude Sonnet, second pass, extra-6",
+      "reason": "The lane's caution for the tradition, plus what the writer found the page to say about sacred or restricted material."
+    },
+    "licence": {
+      "tag": "fact"
+    },
+    "summary": {
+      "tag": "judged",
+      "by": "Claude Sonnet, second pass, extra-6",
+      "reason": "A writer's paraphrase of the page's lead and story sections, told to add nothing from elsewhere. Prompt: data/myths/asked/writer.md."
+    },
+    "codes": {
+      "tag": "fact",
+      "reason": "Tale-type and motif numbers the page itself states, each with the words that state it. A code Wikipedia gives is Wikipedia's claim about the index, not checked against the index."
+    },
+    "labels": {
+      "tag": "judged",
+      "by": "Claude Sonnet, second pass, extra-6",
+      "reason": "The writer's own sorting into Booker's seven plots, Thompson's chapters and a journey shape. Labels only."
+    },
+    "pilot": {
+      "tag": "judged",
+      "by": "Claude Sonnet, second pass, extra-6",
+      "reason": "The story restated as the opening situation of a series, and again with names masked, by the same writer from the same text."
+    }
+  }
+}

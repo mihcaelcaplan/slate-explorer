@@ -1,0 +1,120 @@
+{
+  "id": "sugungga",
+  "title": "Sugungga",
+  "tradition": "korean",
+  "tradition_name": "Korean",
+  "region": "East Asia",
+  "people": "Korean",
+  "period": null,
+  "standing": "living tradition; several are shamanic ritual narratives still performed",
+  "care": "The bonpuri and Bari narratives are sung in shamanic rites. Described from public encyclopaedic text only.",
+  "wikipedia_url": "https://en.wikipedia.org/wiki/Sugungga",
+  "page": {
+    "title": "Sugungga",
+    "url": "https://en.wikipedia.org/w/index.php?oldid=1341770771",
+    "revid": 1341770771,
+    "revised": "2026-03-04T23:42:23Z",
+    "fetched": "2026-12-30",
+    "dump": "2026-12-01"
+  },
+  "licence": "Source page: CC BY-SA 4.0, by the contributors to the Wikipedia page listed. No wording of the page is kept here.",
+  "summary": "The Dragon King of the Southern Sea is ill, and only a rabbit's liver can cure him. A loyal softshell turtle volunteers to fetch one. On land he meets a tiger and does not know what a rabbit looks like, but at last finds one and tempts it with promises of a luxurious life underwater. In the palace the rabbit learns it is to be killed. It persuades the king that others may steal the liver unless it is killed far away. Once safely distant, the rabbit mocks king and turtle and escapes, while admiring the turtle's loyalty.",
+  "codes": [],
+  "labels": {
+    "booker": "voyage and return",
+    "thompson": [
+      "K",
+      "B"
+    ],
+    "journey": "yes"
+  },
+  "pilot": {
+    "named": {
+      "who": "An ailing Dragon King, his loyal servant the softshell turtle, and a wily rabbit.",
+      "where": "An underwater kingdom in the Southern Sea and the land above it.",
+      "wants": "The turtle wants to bring a rabbit's liver to cure his king, and the rabbit wants to live.",
+      "obstacle": "The turtle does not know rabbits, faces a tiger on land, and seeks an animal that can outwit him.",
+      "repeats": "Trips between sea and land, smooth lures, narrow escapes and new tricks between hunter and hunted.",
+      "opening": "A loyal softshell turtle, who volunteers to fetch a rabbit's liver for his ailing Dragon King and lures a wily rabbit to the underwater palace with promises of a wonderful life."
+    },
+    "masked": {
+      "who": "An ailing ruler, someone, his loyal servant the turtle, and a wily rabbit.",
+      "where": "An underwater kingdom in a sea and the land above it.",
+      "wants": "The turtle wants to bring a rabbit's liver to cure his king, and the rabbit wants to live.",
+      "obstacle": "The turtle does not know rabbits, faces a tiger on land, and seeks an animal that can outwit him.",
+      "repeats": "Trips between sea and land, smooth lures, narrow escapes and new tricks between hunter and hunted.",
+      "opening": "A loyal turtle, who volunteers to fetch a rabbit's liver for his ailing sea king and lures a wily rabbit to the underwater palace with promises of a wonderful life."
+    }
+  },
+  "evidence": {
+    "page": {
+      "tag": "fact",
+      "source": "https://en.wikipedia.org/w/index.php?oldid=1341770771",
+      "date": "2026-12-30",
+      "reason": "The source of every field tagged fact."
+    },
+    "title": {
+      "tag": "fact"
+    },
+    "wikipedia_url": {
+      "tag": "fact"
+    },
+    "tradition": {
+      "tag": "judged",
+      "by": "Claude Sonnet, second pass, extra-1",
+      "reason": "The lane's grouping of the page, see scripts/myths/candidates.json."
+    },
+    "tradition_name": {
+      "tag": "judged",
+      "by": "Claude Sonnet, second pass, extra-1",
+      "reason": "As tradition."
+    },
+    "region": {
+      "tag": "judged",
+      "by": "Claude Sonnet, second pass, extra-1",
+      "reason": "As tradition."
+    },
+    "people": {
+      "tag": "judged",
+      "by": "Claude Sonnet, second pass, extra-1",
+      "reason": "Read off the page text by the writer; null when the text names none."
+    },
+    "period": {
+      "tag": "judged",
+      "by": "Claude Sonnet, second pass, extra-1",
+      "reason": "Only when the page text states it."
+    },
+    "standing": {
+      "tag": "judged",
+      "by": "Claude Sonnet, second pass, extra-1",
+      "reason": "The lane's note on whether the tradition is living; a caution, not a finding."
+    },
+    "care": {
+      "tag": "judged",
+      "by": "Claude Sonnet, second pass, extra-1",
+      "reason": "The lane's caution for the tradition, plus what the writer found the page to say about sacred or restricted material."
+    },
+    "licence": {
+      "tag": "fact"
+    },
+    "summary": {
+      "tag": "judged",
+      "by": "Claude Sonnet, second pass, extra-1",
+      "reason": "A writer's paraphrase of the page's lead and story sections, told to add nothing from elsewhere. Prompt: data/myths/asked/writer.md."
+    },
+    "codes": {
+      "tag": "fact",
+      "reason": "Tale-type and motif numbers the page itself states, each with the words that state it. A code Wikipedia gives is Wikipedia's claim about the index, not checked against the index."
+    },
+    "labels": {
+      "tag": "judged",
+      "by": "Claude Sonnet, second pass, extra-1",
+      "reason": "The writer's own sorting into Booker's seven plots, Thompson's chapters and a journey shape. Labels only."
+    },
+    "pilot": {
+      "tag": "judged",
+      "by": "Claude Sonnet, second pass, extra-1",
+      "reason": "The story restated as the opening situation of a series, and again with names masked, by the same writer from the same text."
+    }
+  }
+}

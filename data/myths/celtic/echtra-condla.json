@@ -1,0 +1,120 @@
+{
+  "id": "echtra-condla",
+  "title": "The Adventure of Connla",
+  "tradition": "celtic",
+  "tradition_name": "Celtic (Irish, Welsh, Scottish, Breton)",
+  "region": "Northwestern Europe",
+  "people": "Irish",
+  "period": "earliest manuscript 12th century, perhaps first written in the 8th",
+  "standing": "historical literature and living folk tradition",
+  "care": null,
+  "wikipedia_url": "https://en.wikipedia.org/wiki/Echtra_Condla",
+  "page": {
+    "title": "Echtra Condla",
+    "url": "https://en.wikipedia.org/w/index.php?oldid=1360651919",
+    "revid": 1360651919,
+    "revised": "2026-06-22T19:52:52Z",
+    "fetched": "2026-12-30",
+    "dump": "2026-12-01"
+  },
+  "licence": "Source page: CC BY-SA 4.0, by the contributors to the Wikipedia page listed. No wording of the page is kept here.",
+  "summary": "Connla sits with his father Conn on the Hill of Uisneach when a strange woman only he can see invites him to a deathless land of plenty. Conn's druid Corann chants a spell to shut her out, but she tosses Connla an apple. For a month he eats only that fruit, which stays whole, and longs for her. She returns, denounces druidry, and calls him again. Torn between his people and her, Connla leaps into her crystal boat, and they sail out of sight. His brother Art is left as Conn's only son.",
+  "codes": [],
+  "labels": {
+    "booker": "none of these",
+    "thompson": [
+      "F",
+      "D"
+    ],
+    "journey": "partly"
+  },
+  "pilot": {
+    "named": {
+      "who": "Connla, a king's son, his father Conn and a woman from another world.",
+      "where": "Ancient Ireland, close to a happy land beyond mortal reach.",
+      "wants": "The woman wants Connla to come away with her forever.",
+      "obstacle": "His father and a druid use spells to keep him home.",
+      "repeats": "She returns to call him while the court tries to block her.",
+      "opening": "Connla, a king's son, who alone can see a woman inviting him to a land without death, and who is torn between her and his people while his father turns to a druid to hold him."
+    },
+    "masked": {
+      "who": "Someone, a king's son, his father someone and a woman from another world.",
+      "where": "Somewhere in ancient times, close to a happy land beyond mortal reach.",
+      "wants": "The woman wants someone to come away with her forever.",
+      "obstacle": "His father and a priestly magician use spells to keep him home.",
+      "repeats": "She returns to call him while the court tries to block her.",
+      "opening": "Someone, a king's son, who alone can see a woman inviting him to a land without death, and who is torn between her and his people while his father turns to a magician to hold him."
+    }
+  },
+  "evidence": {
+    "page": {
+      "tag": "fact",
+      "source": "https://en.wikipedia.org/w/index.php?oldid=1360651919",
+      "date": "2026-12-30",
+      "reason": "The source of every field tagged fact."
+    },
+    "title": {
+      "tag": "fact"
+    },
+    "wikipedia_url": {
+      "tag": "fact"
+    },
+    "tradition": {
+      "tag": "judged",
+      "by": "Claude Sonnet, second pass, extra-6",
+      "reason": "The lane's grouping of the page, see scripts/myths/candidates.json."
+    },
+    "tradition_name": {
+      "tag": "judged",
+      "by": "Claude Sonnet, second pass, extra-6",
+      "reason": "As tradition."
+    },
+    "region": {
+      "tag": "judged",
+      "by": "Claude Sonnet, second pass, extra-6",
+      "reason": "As tradition."
+    },
+    "people": {
+      "tag": "judged",
+      "by": "Claude Sonnet, second pass, extra-6",
+      "reason": "Read off the page text by the writer; null when the text names none."
+    },
+    "period": {
+      "tag": "judged",
+      "by": "Claude Sonnet, second pass, extra-6",
+      "reason": "Only when the page text states it."
+    },
+    "standing": {
+      "tag": "judged",
+      "by": "Claude Sonnet, second pass, extra-6",
+      "reason": "The lane's note on whether the tradition is living; a caution, not a finding."
+    },
+    "care": {
+      "tag": "judged",
+      "by": "Claude Sonnet, second pass, extra-6",
+      "reason": "The lane's caution for the tradition, plus what the writer found the page to say about sacred or restricted material."
+    },
+    "licence": {
+      "tag": "fact"
+    },
+    "summary": {
+      "tag": "judged",
+      "by": "Claude Sonnet, second pass, extra-6",
+      "reason": "A writer's paraphrase of the page's lead and story sections, told to add nothing from elsewhere. Prompt: data/myths/asked/writer.md."
+    },
+    "codes": {
+      "tag": "fact",
+      "reason": "Tale-type and motif numbers the page itself states, each with the words that state it. A code Wikipedia gives is Wikipedia's claim about the index, not checked against the index."
+    },
+    "labels": {
+      "tag": "judged",
+      "by": "Claude Sonnet, second pass, extra-6",
+      "reason": "The writer's own sorting into Booker's seven plots, Thompson's chapters and a journey shape. Labels only."
+    },
+    "pilot": {
+      "tag": "judged",
+      "by": "Claude Sonnet, second pass, extra-6",
+      "reason": "The story restated as the opening situation of a series, and again with names masked, by the same writer from the same text."
+    }
+  }
+}

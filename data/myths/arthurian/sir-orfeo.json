@@ -1,0 +1,120 @@
+{
+  "id": "sir-orfeo",
+  "title": "Sir Orfeo",
+  "tradition": "arthurian",
+  "tradition_name": "Arthurian",
+  "region": "Western Europe",
+  "people": null,
+  "period": "late 13th or early 14th century",
+  "standing": "historical literature",
+  "care": null,
+  "wikipedia_url": "https://en.wikipedia.org/wiki/Sir_Orfeo",
+  "page": {
+    "title": "Sir Orfeo",
+    "url": "https://en.wikipedia.org/w/index.php?oldid=1380647592",
+    "revid": 1380647592,
+    "revised": "2026-10-17T01:30:10Z",
+    "fetched": "2026-12-30",
+    "dump": "2026-12-01"
+  },
+  "licence": "Source page: CC BY-SA 4.0, by the contributors to the Wikipedia page listed. No wording of the page is kept here.",
+  "summary": "The king of the Otherworld warns Queen Heurodis in a dream that he will take her, and despite armed guards she vanishes from an orchard. Her husband, King Orfeo, leaves his steward in charge and lives wild in the forest for ten years. Seeing her ride by among fairies, he follows through a cliff to a shining castle, plays his harp so well that the fairy king offers any reward, and claims her. He returns to Winchester with her, unrecognised, and lodges with a beggar.",
+  "codes": [],
+  "labels": {
+    "booker": "voyage and return",
+    "thompson": [
+      "F",
+      "R"
+    ],
+    "journey": "yes"
+  },
+  "pilot": {
+    "named": {
+      "who": "King Orfeo, a harper, and his wife, Queen Heurodis.",
+      "where": "England around Winchester, its forests, and a fairy kingdom inside a cliff.",
+      "wants": "Orfeo wants his stolen wife back.",
+      "obstacle": "The fairy king took her past all guards into a hidden realm.",
+      "repeats": "He survives season after season in the wild, watching for any sign of her.",
+      "opening": "Sir Orfeo, a king and harper in England, who abandons his throne to wander the forest after the fairy king steals his wife, and years later follows her into the Otherworld to win her back."
+    },
+    "masked": {
+      "who": "King someone, a harper, and his wife, Queen someone.",
+      "where": "Somewhere around somewhere, its forests, and an otherworld kingdom inside a cliff.",
+      "wants": "Someone wants his stolen wife back.",
+      "obstacle": "The otherworld king took her past all guards into a hidden realm.",
+      "repeats": "He survives season after season in the wild, watching for any sign of her.",
+      "opening": "Someone, a king and harper in somewhere, who abandons his throne to wander the forest after an otherworld king steals his wife, and years later follows her into that realm to win her back."
+    }
+  },
+  "evidence": {
+    "page": {
+      "tag": "fact",
+      "source": "https://en.wikipedia.org/w/index.php?oldid=1380647592",
+      "date": "2026-12-30",
+      "reason": "The source of every field tagged fact."
+    },
+    "title": {
+      "tag": "fact"
+    },
+    "wikipedia_url": {
+      "tag": "fact"
+    },
+    "tradition": {
+      "tag": "judged",
+      "by": "Claude Sonnet, second pass, extra-8",
+      "reason": "The lane's grouping of the page, see scripts/myths/candidates.json."
+    },
+    "tradition_name": {
+      "tag": "judged",
+      "by": "Claude Sonnet, second pass, extra-8",
+      "reason": "As tradition."
+    },
+    "region": {
+      "tag": "judged",
+      "by": "Claude Sonnet, second pass, extra-8",
+      "reason": "As tradition."
+    },
+    "people": {
+      "tag": "judged",
+      "by": "Claude Sonnet, second pass, extra-8",
+      "reason": "Read off the page text by the writer; null when the text names none."
+    },
+    "period": {
+      "tag": "judged",
+      "by": "Claude Sonnet, second pass, extra-8",
+      "reason": "Only when the page text states it."
+    },
+    "standing": {
+      "tag": "judged",
+      "by": "Claude Sonnet, second pass, extra-8",
+      "reason": "The lane's note on whether the tradition is living; a caution, not a finding."
+    },
+    "care": {
+      "tag": "judged",
+      "by": "Claude Sonnet, second pass, extra-8",
+      "reason": "The lane's caution for the tradition, plus what the writer found the page to say about sacred or restricted material."
+    },
+    "licence": {
+      "tag": "fact"
+    },
+    "summary": {
+      "tag": "judged",
+      "by": "Claude Sonnet, second pass, extra-8",
+      "reason": "A writer's paraphrase of the page's lead and story sections, told to add nothing from elsewhere. Prompt: data/myths/asked/writer.md."
+    },
+    "codes": {
+      "tag": "fact",
+      "reason": "Tale-type and motif numbers the page itself states, each with the words that state it. A code Wikipedia gives is Wikipedia's claim about the index, not checked against the index."
+    },
+    "labels": {
+      "tag": "judged",
+      "by": "Claude Sonnet, second pass, extra-8",
+      "reason": "The writer's own sorting into Booker's seven plots, Thompson's chapters and a journey shape. Labels only."
+    },
+    "pilot": {
+      "tag": "judged",
+      "by": "Claude Sonnet, second pass, extra-8",
+      "reason": "The story restated as the opening situation of a series, and again with names masked, by the same writer from the same text."
+    }
+  }
+}

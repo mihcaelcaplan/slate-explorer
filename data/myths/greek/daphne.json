@@ -1,0 +1,120 @@
+{
+  "id": "daphne",
+  "title": "Apollo and Daphne",
+  "tradition": "greek",
+  "tradition_name": "Greek",
+  "region": "Mediterranean Europe",
+  "people": "Greek",
+  "period": "Earliest written account is Hellenistic; retold by the Roman poet Ovid",
+  "standing": "historical; retold continuously",
+  "care": null,
+  "wikipedia_url": "https://en.wikipedia.org/wiki/Daphne",
+  "page": {
+    "title": "Daphne",
+    "url": "https://en.wikipedia.org/w/index.php?oldid=1379196335",
+    "revid": 1379196335,
+    "revised": "2026-10-08T14:00:02Z",
+    "fetched": "2026-12-30",
+    "dump": "2026-12-01"
+  },
+  "licence": "Source page: CC BY-SA 4.0, by the contributors to the Wikipedia page listed. No wording of the page is kept here.",
+  "summary": "In Ovid's telling, Apollo mocks Cupid's archery, and Cupid shoots him with an arrow that causes love and shoots Daphne, a river god's daughter, with one that causes flight. Apollo chases her relentlessly. As he catches her, she prays to her father, who turns her into a laurel tree. Apollo still embraces it and claims the laurel as his sacred tree. In an earlier account, a youth, Leucippus, joins her hunting band disguised as a girl; when the women bathe, he is found out and killed, and Apollo then pursues her until she is transformed.",
+  "codes": [],
+  "labels": {
+    "booker": "tragedy",
+    "thompson": [
+      "T",
+      "D"
+    ],
+    "journey": "no"
+  },
+  "pilot": {
+    "named": {
+      "who": "A young huntress or nymph, and a god who desires her.",
+      "where": "The rivers and wilds of ancient Greece.",
+      "wants": "She wants to stay free of him and keep herself unmarried.",
+      "obstacle": "A god in love will not give up the chase.",
+      "repeats": "Admirers find new ways to get close and she must escape.",
+      "opening": "Daphne, a river god's daughter who wants nothing to do with love, who is relentlessly pursued by the god Apollo after he becomes infatuated with her and will not accept her flight."
+    },
+    "masked": {
+      "who": "A young huntress or nature spirit, and a god who desires her.",
+      "where": "The rivers and wilds somewhere.",
+      "wants": "She wants to stay free of him and keep herself unmarried.",
+      "obstacle": "A god in love will not give up the chase.",
+      "repeats": "Admirers find new ways to get close and she must escape.",
+      "opening": "Someone, a river god's daughter who wants nothing to do with love, who is relentlessly pursued by the god someone after he becomes infatuated with her and will not accept her flight."
+    }
+  },
+  "evidence": {
+    "page": {
+      "tag": "fact",
+      "source": "https://en.wikipedia.org/w/index.php?oldid=1379196335",
+      "date": "2026-12-30",
+      "reason": "The source of every field tagged fact."
+    },
+    "title": {
+      "tag": "fact"
+    },
+    "wikipedia_url": {
+      "tag": "fact"
+    },
+    "tradition": {
+      "tag": "judged",
+      "by": "Claude Sonnet, second pass, extra-10",
+      "reason": "The lane's grouping of the page, see scripts/myths/candidates.json."
+    },
+    "tradition_name": {
+      "tag": "judged",
+      "by": "Claude Sonnet, second pass, extra-10",
+      "reason": "As tradition."
+    },
+    "region": {
+      "tag": "judged",
+      "by": "Claude Sonnet, second pass, extra-10",
+      "reason": "As tradition."
+    },
+    "people": {
+      "tag": "judged",
+      "by": "Claude Sonnet, second pass, extra-10",
+      "reason": "Read off the page text by the writer; null when the text names none."
+    },
+    "period": {
+      "tag": "judged",
+      "by": "Claude Sonnet, second pass, extra-10",
+      "reason": "Only when the page text states it."
+    },
+    "standing": {
+      "tag": "judged",
+      "by": "Claude Sonnet, second pass, extra-10",
+      "reason": "The lane's note on whether the tradition is living; a caution, not a finding."
+    },
+    "care": {
+      "tag": "judged",
+      "by": "Claude Sonnet, second pass, extra-10",
+      "reason": "The lane's caution for the tradition, plus what the writer found the page to say about sacred or restricted material."
+    },
+    "licence": {
+      "tag": "fact"
+    },
+    "summary": {
+      "tag": "judged",
+      "by": "Claude Sonnet, second pass, extra-10",
+      "reason": "A writer's paraphrase of the page's lead and story sections, told to add nothing from elsewhere. Prompt: data/myths/asked/writer.md."
+    },
+    "codes": {
+      "tag": "fact",
+      "reason": "Tale-type and motif numbers the page itself states, each with the words that state it. A code Wikipedia gives is Wikipedia's claim about the index, not checked against the index."
+    },
+    "labels": {
+      "tag": "judged",
+      "by": "Claude Sonnet, second pass, extra-10",
+      "reason": "The writer's own sorting into Booker's seven plots, Thompson's chapters and a journey shape. Labels only."
+    },
+    "pilot": {
+      "tag": "judged",
+      "by": "Claude Sonnet, second pass, extra-10",
+      "reason": "The story restated as the opening situation of a series, and again with names masked, by the same writer from the same text."
+    }
+  }
+}

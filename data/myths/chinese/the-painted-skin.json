@@ -1,0 +1,120 @@
+{
+  "id": "the-painted-skin",
+  "title": "The Painted Skin",
+  "tradition": "chinese",
+  "tradition_name": "Chinese",
+  "region": "East Asia",
+  "people": "Chinese",
+  "period": "short story by Pu Songling, published in 1740",
+  "standing": "living folk tradition and historical literature",
+  "care": null,
+  "wikipedia_url": "https://en.wikipedia.org/wiki/The_Painted_Skin",
+  "page": {
+    "title": "The Painted Skin",
+    "url": "https://en.wikipedia.org/w/index.php?oldid=1350894930",
+    "revid": 1350894930,
+    "revised": "2026-04-24T17:47:27Z",
+    "fetched": "2026-12-30",
+    "dump": "2026-12-01"
+  },
+  "licence": "Source page: CC BY-SA 4.0, by the contributors to the Wikipedia page listed. No wording of the page is kept here.",
+  "summary": "A scholar, Wang, takes in a beautiful homeless girl and makes her his lover, though his wife Chen objects. A Taoist priest warns him, but he doubts it until he peeps in and sees a fanged monster painting a human skin. A charm from the priest fails, and the demon tears out Wang's heart. The priest hunts it down, beheads it and stores away its remains and skin. Chen seeks help from a mad beggar, who makes her swallow his phlegm. At home it comes up as a beating heart, which she places in Wang's chest, restoring him.",
+  "codes": [],
+  "labels": {
+    "booker": "overcoming the monster",
+    "thompson": [
+      "G",
+      "E"
+    ],
+    "journey": "no"
+  },
+  "pilot": {
+    "named": {
+      "who": "A scholar, his wife and the beautiful stranger he takes in as his lover.",
+      "where": "A scholar's household and the town marketplace in old China.",
+      "wants": "The husband wants to keep the young woman, and the wife wants her marriage and husband safe.",
+      "obstacle": "The stranger is a demon wearing a painted human skin.",
+      "repeats": "The demon changes faces, warnings are ignored and a holy man is called to track it down.",
+      "opening": "Wang, a scholar who takes a beautiful homeless girl into his house as his lover, discovers that she is a monster wearing painted human skin, and his wronged wife must fight to save him."
+    },
+    "masked": {
+      "who": "A scholar, his wife and the beautiful stranger he takes in as his lover.",
+      "where": "A scholar's household and the town marketplace in an old land.",
+      "wants": "The husband wants to keep the young woman, and the wife wants her marriage and husband safe.",
+      "obstacle": "The stranger is a demon wearing a painted human skin.",
+      "repeats": "The demon changes faces, warnings are ignored and a holy man is called to track it down.",
+      "opening": "Someone, a scholar who takes a beautiful homeless girl into his house as his lover, discovers that she is a monster wearing painted human skin, and his wronged wife must fight to save him."
+    }
+  },
+  "evidence": {
+    "page": {
+      "tag": "fact",
+      "source": "https://en.wikipedia.org/w/index.php?oldid=1350894930",
+      "date": "2026-12-30",
+      "reason": "The source of every field tagged fact."
+    },
+    "title": {
+      "tag": "fact"
+    },
+    "wikipedia_url": {
+      "tag": "fact"
+    },
+    "tradition": {
+      "tag": "judged",
+      "by": "Claude Sonnet, second pass, extra-2",
+      "reason": "The lane's grouping of the page, see scripts/myths/candidates.json."
+    },
+    "tradition_name": {
+      "tag": "judged",
+      "by": "Claude Sonnet, second pass, extra-2",
+      "reason": "As tradition."
+    },
+    "region": {
+      "tag": "judged",
+      "by": "Claude Sonnet, second pass, extra-2",
+      "reason": "As tradition."
+    },
+    "people": {
+      "tag": "judged",
+      "by": "Claude Sonnet, second pass, extra-2",
+      "reason": "Read off the page text by the writer; null when the text names none."
+    },
+    "period": {
+      "tag": "judged",
+      "by": "Claude Sonnet, second pass, extra-2",
+      "reason": "Only when the page text states it."
+    },
+    "standing": {
+      "tag": "judged",
+      "by": "Claude Sonnet, second pass, extra-2",
+      "reason": "The lane's note on whether the tradition is living; a caution, not a finding."
+    },
+    "care": {
+      "tag": "judged",
+      "by": "Claude Sonnet, second pass, extra-2",
+      "reason": "The lane's caution for the tradition, plus what the writer found the page to say about sacred or restricted material."
+    },
+    "licence": {
+      "tag": "fact"
+    },
+    "summary": {
+      "tag": "judged",
+      "by": "Claude Sonnet, second pass, extra-2",
+      "reason": "A writer's paraphrase of the page's lead and story sections, told to add nothing from elsewhere. Prompt: data/myths/asked/writer.md."
+    },
+    "codes": {
+      "tag": "fact",
+      "reason": "Tale-type and motif numbers the page itself states, each with the words that state it. A code Wikipedia gives is Wikipedia's claim about the index, not checked against the index."
+    },
+    "labels": {
+      "tag": "judged",
+      "by": "Claude Sonnet, second pass, extra-2",
+      "reason": "The writer's own sorting into Booker's seven plots, Thompson's chapters and a journey shape. Labels only."
+    },
+    "pilot": {
+      "tag": "judged",
+      "by": "Claude Sonnet, second pass, extra-2",
+      "reason": "The story restated as the opening situation of a series, and again with names masked, by the same writer from the same text."
+    }
+  }
+}

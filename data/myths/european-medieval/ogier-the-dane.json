@@ -1,0 +1,120 @@
+{
+  "id": "ogier-the-dane",
+  "title": "Ogier the Dane",
+  "tradition": "european-medieval",
+  "tradition_name": "Germanic and other European epic and legend",
+  "region": "Europe",
+  "people": null,
+  "period": "Old French epics; a 13th-century poem gives a full life",
+  "standing": "historical literature and folk legend",
+  "care": null,
+  "wikipedia_url": "https://en.wikipedia.org/wiki/Ogier_the_Dane",
+  "page": {
+    "title": "Ogier the Dane",
+    "url": "https://en.wikipedia.org/w/index.php?oldid=1373087343",
+    "revid": 1373087343,
+    "revised": "2026-09-04T00:20:27Z",
+    "fetched": "2026-12-30",
+    "dump": "2026-12-01"
+  },
+  "licence": "Source page: CC BY-SA 4.0, by the contributors to the Wikipedia page listed. No wording of the page is kept here.",
+  "summary": "Ogier, a knight of Charlemagne, proves himself young against Saracen foes, winning the sword Cortain and the horse Broiefort. When Prince Charlot kills Ogier's son Baudouin over a game of chess, Ogier rebels, takes refuge with the king of Lombardy and wars with Charlemagne for years. A new invasion brings him out of confinement and to reconciliation, and he wins another horse in a duel. In later romances he becomes the lover of the fay Morgan in Avalon, returns centuries afterwards, and loses his youth when her ring's magic ends.",
+  "codes": [],
+  "labels": {
+    "booker": "none of these",
+    "thompson": [
+      "P",
+      "F"
+    ],
+    "journey": "partly"
+  },
+  "pilot": {
+    "named": {
+      "who": "Ogier, a Danish knight, and Charlemagne, the ruler he serves and then fights.",
+      "where": "Charlemagne's France, Lombardy and the battlefields of a legendary age of knights.",
+      "wants": "Ogier wants to win honour and later justice for his murdered son.",
+      "obstacle": "The killer is a prince, and enemy champions keep arriving to be fought.",
+      "repeats": "A challenger appears, and a duel wins or costs a sword or horse.",
+      "opening": "Ogier, a Danish knight in the service of Charlemagne, who wins fame fighting foreign champions, turns rebel after a prince murders his son, and is finally needed again to defend the realm."
+    },
+    "masked": {
+      "who": "Someone, a foreign-born knight, and someone, the ruler he serves and then fights.",
+      "where": "Someone's somewhere, somewhere else and the battlefields of a legendary age of knights.",
+      "wants": "Someone wants to win honour and later justice for his murdered son.",
+      "obstacle": "The killer is a prince, and enemy champions keep arriving to be fought.",
+      "repeats": "A challenger appears, and a duel wins or costs a sword or horse.",
+      "opening": "Someone, a foreign-born knight in the service of someone, who wins fame fighting foreign champions, turns rebel after a prince murders his son, and is finally needed again to defend the realm."
+    }
+  },
+  "evidence": {
+    "page": {
+      "tag": "fact",
+      "source": "https://en.wikipedia.org/w/index.php?oldid=1373087343",
+      "date": "2026-12-30",
+      "reason": "The source of every field tagged fact."
+    },
+    "title": {
+      "tag": "fact"
+    },
+    "wikipedia_url": {
+      "tag": "fact"
+    },
+    "tradition": {
+      "tag": "judged",
+      "by": "Claude Sonnet, second pass, extra-8",
+      "reason": "The lane's grouping of the page, see scripts/myths/candidates.json."
+    },
+    "tradition_name": {
+      "tag": "judged",
+      "by": "Claude Sonnet, second pass, extra-8",
+      "reason": "As tradition."
+    },
+    "region": {
+      "tag": "judged",
+      "by": "Claude Sonnet, second pass, extra-8",
+      "reason": "As tradition."
+    },
+    "people": {
+      "tag": "judged",
+      "by": "Claude Sonnet, second pass, extra-8",
+      "reason": "Read off the page text by the writer; null when the text names none."
+    },
+    "period": {
+      "tag": "judged",
+      "by": "Claude Sonnet, second pass, extra-8",
+      "reason": "Only when the page text states it."
+    },
+    "standing": {
+      "tag": "judged",
+      "by": "Claude Sonnet, second pass, extra-8",
+      "reason": "The lane's note on whether the tradition is living; a caution, not a finding."
+    },
+    "care": {
+      "tag": "judged",
+      "by": "Claude Sonnet, second pass, extra-8",
+      "reason": "The lane's caution for the tradition, plus what the writer found the page to say about sacred or restricted material."
+    },
+    "licence": {
+      "tag": "fact"
+    },
+    "summary": {
+      "tag": "judged",
+      "by": "Claude Sonnet, second pass, extra-8",
+      "reason": "A writer's paraphrase of the page's lead and story sections, told to add nothing from elsewhere. Prompt: data/myths/asked/writer.md."
+    },
+    "codes": {
+      "tag": "fact",
+      "reason": "Tale-type and motif numbers the page itself states, each with the words that state it. A code Wikipedia gives is Wikipedia's claim about the index, not checked against the index."
+    },
+    "labels": {
+      "tag": "judged",
+      "by": "Claude Sonnet, second pass, extra-8",
+      "reason": "The writer's own sorting into Booker's seven plots, Thompson's chapters and a journey shape. Labels only."
+    },
+    "pilot": {
+      "tag": "judged",
+      "by": "Claude Sonnet, second pass, extra-8",
+      "reason": "The story restated as the opening situation of a series, and again with names masked, by the same writer from the same text."
+    }
+  }
+}

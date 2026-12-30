@@ -1,0 +1,120 @@
+{
+  "id": "medea",
+  "title": "Medea and Jason",
+  "tradition": "greek",
+  "tradition_name": "Greek",
+  "region": "Mediterranean Europe",
+  "people": "Greeks",
+  "period": "first appears about 700 BC",
+  "standing": "historical; retold continuously",
+  "care": null,
+  "wikipedia_url": "https://en.wikipedia.org/wiki/Medea",
+  "page": {
+    "title": "Medea",
+    "url": "https://en.wikipedia.org/w/index.php?oldid=1386024452",
+    "revid": 1386024452,
+    "revised": "2026-11-16T12:54:33Z",
+    "fetched": "2026-12-30",
+    "dump": "2026-12-01"
+  },
+  "licence": "Source page: CC BY-SA 4.0, by the contributors to the Wikipedia page listed. No wording of the page is kept here.",
+  "summary": "Jason comes to Colchis for the Golden Fleece. Under a love spell, the sorceress Medea, the king's daughter, helps him yoke fire-breathing oxen, defeat soldiers sprung from dragon teeth and put the guardian dragon to sleep, on promise of marriage. They flee, and her brother is killed to cover the escape. Her aunt Circe cleanses her. On the voyage she brings down the bronze man Talos. After ten years of marriage in Corinth, Jason means to leave her for King Creon's daughter. Exiled, she is offered refuge in Athens; in some versions she kills her children and the bride.",
+  "codes": [],
+  "labels": {
+    "booker": "tragedy",
+    "thompson": [
+      "D",
+      "S"
+    ],
+    "journey": "no"
+  },
+  "pilot": {
+    "named": {
+      "who": "Medea, a sorceress and king's daughter, and Jason, the man she helps.",
+      "where": "A heroic Greek world of kingdoms, sea voyages and meddling gods.",
+      "wants": "She wants Jason as her husband, and he wants the fleece.",
+      "obstacle": "Her father sets deadly tasks, and later Jason turns elsewhere.",
+      "repeats": "Each new danger is met by her magic, at a rising price.",
+      "opening": "Medea, a king's daughter skilled in magic, who betrays her family to help the adventurer Jason win the Golden Fleece and marries him, only to find years later that he means to cast her aside."
+    },
+    "masked": {
+      "who": "Someone, a sorceress and king's daughter, and someone, the man she helps.",
+      "where": "A heroic ancient world of kingdoms, sea voyages and meddling gods.",
+      "wants": "She wants someone as her husband, and he wants something precious.",
+      "obstacle": "Her father sets deadly tasks, and later someone turns elsewhere.",
+      "repeats": "Each new danger is met by her magic, at a rising price.",
+      "opening": "Someone, a king's daughter skilled in magic, who betrays her family to help the adventurer someone win something precious and marries him, only to find years later that he means to cast her aside."
+    }
+  },
+  "evidence": {
+    "page": {
+      "tag": "fact",
+      "source": "https://en.wikipedia.org/w/index.php?oldid=1386024452",
+      "date": "2026-12-30",
+      "reason": "The source of every field tagged fact."
+    },
+    "title": {
+      "tag": "fact"
+    },
+    "wikipedia_url": {
+      "tag": "fact"
+    },
+    "tradition": {
+      "tag": "judged",
+      "by": "Claude Sonnet, second pass, extra-6",
+      "reason": "The lane's grouping of the page, see scripts/myths/candidates.json."
+    },
+    "tradition_name": {
+      "tag": "judged",
+      "by": "Claude Sonnet, second pass, extra-6",
+      "reason": "As tradition."
+    },
+    "region": {
+      "tag": "judged",
+      "by": "Claude Sonnet, second pass, extra-6",
+      "reason": "As tradition."
+    },
+    "people": {
+      "tag": "judged",
+      "by": "Claude Sonnet, second pass, extra-6",
+      "reason": "Read off the page text by the writer; null when the text names none."
+    },
+    "period": {
+      "tag": "judged",
+      "by": "Claude Sonnet, second pass, extra-6",
+      "reason": "Only when the page text states it."
+    },
+    "standing": {
+      "tag": "judged",
+      "by": "Claude Sonnet, second pass, extra-6",
+      "reason": "The lane's note on whether the tradition is living; a caution, not a finding."
+    },
+    "care": {
+      "tag": "judged",
+      "by": "Claude Sonnet, second pass, extra-6",
+      "reason": "The lane's caution for the tradition, plus what the writer found the page to say about sacred or restricted material."
+    },
+    "licence": {
+      "tag": "fact"
+    },
+    "summary": {
+      "tag": "judged",
+      "by": "Claude Sonnet, second pass, extra-6",
+      "reason": "A writer's paraphrase of the page's lead and story sections, told to add nothing from elsewhere. Prompt: data/myths/asked/writer.md."
+    },
+    "codes": {
+      "tag": "fact",
+      "reason": "Tale-type and motif numbers the page itself states, each with the words that state it. A code Wikipedia gives is Wikipedia's claim about the index, not checked against the index."
+    },
+    "labels": {
+      "tag": "judged",
+      "by": "Claude Sonnet, second pass, extra-6",
+      "reason": "The writer's own sorting into Booker's seven plots, Thompson's chapters and a journey shape. Labels only."
+    },
+    "pilot": {
+      "tag": "judged",
+      "by": "Claude Sonnet, second pass, extra-6",
+      "reason": "The story restated as the opening situation of a series, and again with names masked, by the same writer from the same text."
+    }
+  }
+}

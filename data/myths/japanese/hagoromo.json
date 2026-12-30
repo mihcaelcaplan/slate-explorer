@@ -1,0 +1,120 @@
+{
+  "id": "hagoromo",
+  "title": "Hagoromo (the feather mantle)",
+  "tradition": "japanese",
+  "tradition_name": "Japanese",
+  "region": "East Asia",
+  "people": "Japanese",
+  "period": "Legend first recorded in the eighth century; the Noh play is mentioned from 1524",
+  "standing": "living tradition (Shinto narratives) and folk tales",
+  "care": "Kojiki and Nihon Shoki narratives remain part of Shinto. Described from public encyclopaedic text only.",
+  "wikipedia_url": "https://en.wikipedia.org/wiki/Hagoromo_(play)",
+  "page": {
+    "title": "Hagoromo (play)",
+    "url": "https://en.wikipedia.org/w/index.php?oldid=1333644207",
+    "revid": 1333644207,
+    "revised": "2026-01-18T23:39:48Z",
+    "fetched": "2026-12-30",
+    "dump": "2026-12-01"
+  },
+  "licence": "Source page: CC BY-SA 4.0, by the contributors to the Wikipedia page listed. No wording of the page is kept here.",
+  "summary": "Walking at night with companions, a fisherman finds a magical feather mantle hanging on a bough and takes it. Its owner, a tennin, a celestial dancer, demands it back, for without it she cannot return to Heaven. The fisherman argues, then promises to give it back if she will show him some of her dance. She agrees and dances, in a way tied to the changing moon, and at the end vanishes like a mountain hidden by mist.",
+  "codes": [],
+  "labels": {
+    "booker": "none of these",
+    "thompson": [
+      "F",
+      "D"
+    ],
+    "journey": "no"
+  },
+  "pilot": {
+    "named": {
+      "who": "A fisherman meets a tennin, a celestial dancer whose feather mantle he has taken.",
+      "where": "They meet on a beach at night in old Japan.",
+      "wants": "She wants her mantle, and he wants to see her dance.",
+      "obstacle": "Without the mantle she cannot go back to Heaven.",
+      "repeats": "Each meeting could bring a new bargain between a mortal and a heavenly visitor.",
+      "opening": "A fisherman, who finds a magical feather mantle hanging from a tree and takes it, is confronted by the celestial dancer who needs it to return to Heaven and bargains to see her dance."
+    },
+    "masked": {
+      "who": "A fisherman meets a sky spirit, a celestial dancer whose feather mantle he has taken.",
+      "where": "They meet on a beach at night in old somewhere.",
+      "wants": "She wants her mantle, and he wants to see her dance.",
+      "obstacle": "Without the mantle she cannot go back to Heaven.",
+      "repeats": "Each meeting could bring a new bargain between a mortal and a heavenly visitor.",
+      "opening": "A fisherman, who finds a magical feather mantle hanging from a tree and takes it, is confronted by the celestial dancer who needs it to return to Heaven and bargains to see her dance."
+    }
+  },
+  "evidence": {
+    "page": {
+      "tag": "fact",
+      "source": "https://en.wikipedia.org/w/index.php?oldid=1333644207",
+      "date": "2026-12-30",
+      "reason": "The source of every field tagged fact."
+    },
+    "title": {
+      "tag": "fact"
+    },
+    "wikipedia_url": {
+      "tag": "fact"
+    },
+    "tradition": {
+      "tag": "judged",
+      "by": "Claude Sonnet, second pass, extra-4",
+      "reason": "The lane's grouping of the page, see scripts/myths/candidates.json."
+    },
+    "tradition_name": {
+      "tag": "judged",
+      "by": "Claude Sonnet, second pass, extra-4",
+      "reason": "As tradition."
+    },
+    "region": {
+      "tag": "judged",
+      "by": "Claude Sonnet, second pass, extra-4",
+      "reason": "As tradition."
+    },
+    "people": {
+      "tag": "judged",
+      "by": "Claude Sonnet, second pass, extra-4",
+      "reason": "Read off the page text by the writer; null when the text names none."
+    },
+    "period": {
+      "tag": "judged",
+      "by": "Claude Sonnet, second pass, extra-4",
+      "reason": "Only when the page text states it."
+    },
+    "standing": {
+      "tag": "judged",
+      "by": "Claude Sonnet, second pass, extra-4",
+      "reason": "The lane's note on whether the tradition is living; a caution, not a finding."
+    },
+    "care": {
+      "tag": "judged",
+      "by": "Claude Sonnet, second pass, extra-4",
+      "reason": "The lane's caution for the tradition, plus what the writer found the page to say about sacred or restricted material."
+    },
+    "licence": {
+      "tag": "fact"
+    },
+    "summary": {
+      "tag": "judged",
+      "by": "Claude Sonnet, second pass, extra-4",
+      "reason": "A writer's paraphrase of the page's lead and story sections, told to add nothing from elsewhere. Prompt: data/myths/asked/writer.md."
+    },
+    "codes": {
+      "tag": "fact",
+      "reason": "Tale-type and motif numbers the page itself states, each with the words that state it. A code Wikipedia gives is Wikipedia's claim about the index, not checked against the index."
+    },
+    "labels": {
+      "tag": "judged",
+      "by": "Claude Sonnet, second pass, extra-4",
+      "reason": "The writer's own sorting into Booker's seven plots, Thompson's chapters and a journey shape. Labels only."
+    },
+    "pilot": {
+      "tag": "judged",
+      "by": "Claude Sonnet, second pass, extra-4",
+      "reason": "The story restated as the opening situation of a series, and again with names masked, by the same writer from the same text."
+    }
+  }
+}

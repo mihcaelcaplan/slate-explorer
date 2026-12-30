@@ -1,0 +1,120 @@
+{
+  "id": "actaeon",
+  "title": "The death of Actaeon",
+  "tradition": "greek",
+  "tradition_name": "Greek",
+  "region": "Mediterranean Europe",
+  "people": "Greek",
+  "period": null,
+  "standing": "historical; retold continuously",
+  "care": null,
+  "wikipedia_url": "https://en.wikipedia.org/wiki/Actaeon",
+  "page": {
+    "title": "Actaeon",
+    "url": "https://en.wikipedia.org/w/index.php?oldid=1382281625",
+    "revid": 1382281625,
+    "revised": "2026-10-27T19:36:36Z",
+    "fetched": "2026-12-30",
+    "dump": "2026-12-01"
+  },
+  "licence": "Source page: CC BY-SA 4.0, by the contributors to the Wikipedia page listed. No wording of the page is kept here.",
+  "summary": "Actaeon, a Theban hunter trained by the centaur Chiron, stumbles on the goddess Artemis bathing in the woods and stares at her beauty. She forbids him to speak, on pain of becoming a stag. Hearing his hunting party, he calls out and is changed at once. He flees, sees his reflection in a pond, and is chased by his own hounds, which do not know him. The gods ignore his silent appeal and he is torn apart. Other versions give different offences.",
+  "codes": [],
+  "labels": {
+    "booker": "tragedy",
+    "thompson": [
+      "C",
+      "D"
+    ],
+    "journey": "no"
+  },
+  "pilot": {
+    "named": {
+      "who": "Actaeon, a young hunter of a ruling house, and Artemis, the goddess whom he offends.",
+      "where": "The woods and mountains of ancient Greece, near Thebes, where gods walk.",
+      "wants": "Actaeon wants to hunt, and then, once cursed, to survive and be recognised.",
+      "obstacle": "The goddess forbids him speech, and breaking that turns him into the prey of his own dogs.",
+      "repeats": "Hunter and hounds range the woods, where a single trespass on the divine can bring punishment.",
+      "opening": "Actaeon, a hunter who comes upon the goddess Artemis bathing, who is forbidden to speak on pain of becoming a stag, and who is hunted by his own hounds after he calls to friends."
+    },
+    "masked": {
+      "who": "Someone, a young hunter of a ruling house, and someone, the goddess whom he offends.",
+      "where": "The woods and mountains of an ancient land, near somewhere, where gods walk.",
+      "wants": "Someone wants to hunt, and then, once cursed, to survive and be recognised.",
+      "obstacle": "The goddess forbids him speech, and breaking that turns him into the prey of his own dogs.",
+      "repeats": "Hunter and hounds range the woods, where a single trespass on the divine can bring punishment.",
+      "opening": "Someone, a hunter who comes upon the goddess someone bathing, who is forbidden to speak on pain of becoming a stag, and who is hunted by his own hounds after he calls to friends."
+    }
+  },
+  "evidence": {
+    "page": {
+      "tag": "fact",
+      "source": "https://en.wikipedia.org/w/index.php?oldid=1382281625",
+      "date": "2026-12-30",
+      "reason": "The source of every field tagged fact."
+    },
+    "title": {
+      "tag": "fact"
+    },
+    "wikipedia_url": {
+      "tag": "fact"
+    },
+    "tradition": {
+      "tag": "judged",
+      "by": "Claude Sonnet, second pass, extra-3",
+      "reason": "The lane's grouping of the page, see scripts/myths/candidates.json."
+    },
+    "tradition_name": {
+      "tag": "judged",
+      "by": "Claude Sonnet, second pass, extra-3",
+      "reason": "As tradition."
+    },
+    "region": {
+      "tag": "judged",
+      "by": "Claude Sonnet, second pass, extra-3",
+      "reason": "As tradition."
+    },
+    "people": {
+      "tag": "judged",
+      "by": "Claude Sonnet, second pass, extra-3",
+      "reason": "Read off the page text by the writer; null when the text names none."
+    },
+    "period": {
+      "tag": "judged",
+      "by": "Claude Sonnet, second pass, extra-3",
+      "reason": "Only when the page text states it."
+    },
+    "standing": {
+      "tag": "judged",
+      "by": "Claude Sonnet, second pass, extra-3",
+      "reason": "The lane's note on whether the tradition is living; a caution, not a finding."
+    },
+    "care": {
+      "tag": "judged",
+      "by": "Claude Sonnet, second pass, extra-3",
+      "reason": "The lane's caution for the tradition, plus what the writer found the page to say about sacred or restricted material."
+    },
+    "licence": {
+      "tag": "fact"
+    },
+    "summary": {
+      "tag": "judged",
+      "by": "Claude Sonnet, second pass, extra-3",
+      "reason": "A writer's paraphrase of the page's lead and story sections, told to add nothing from elsewhere. Prompt: data/myths/asked/writer.md."
+    },
+    "codes": {
+      "tag": "fact",
+      "reason": "Tale-type and motif numbers the page itself states, each with the words that state it. A code Wikipedia gives is Wikipedia's claim about the index, not checked against the index."
+    },
+    "labels": {
+      "tag": "judged",
+      "by": "Claude Sonnet, second pass, extra-3",
+      "reason": "The writer's own sorting into Booker's seven plots, Thompson's chapters and a journey shape. Labels only."
+    },
+    "pilot": {
+      "tag": "judged",
+      "by": "Claude Sonnet, second pass, extra-3",
+      "reason": "The story restated as the opening situation of a series, and again with names masked, by the same writer from the same text."
+    }
+  }
+}

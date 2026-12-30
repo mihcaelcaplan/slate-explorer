@@ -1,0 +1,120 @@
+{
+  "id": "rip-van-winkle",
+  "title": "Rip Van Winkle",
+  "tradition": "folk-tale-types",
+  "tradition_name": "International folk tale types (mostly European collections)",
+  "region": "International",
+  "people": "American (a literary story by Washington Irving)",
+  "period": "first published in 1819",
+  "standing": "folk tales in wide circulation",
+  "care": null,
+  "wikipedia_url": "https://en.wikipedia.org/wiki/Rip_Van_Winkle",
+  "page": {
+    "title": "Rip Van Winkle",
+    "url": "https://en.wikipedia.org/w/index.php?oldid=1383516553",
+    "revid": 1383516553,
+    "revised": "2026-11-03T02:55:39Z",
+    "fetched": "2026-12-30",
+    "dump": "2026-12-01"
+  },
+  "licence": "Source page: CC BY-SA 4.0, by the contributors to the Wikipedia page listed. No wording of the page is kept here.",
+  "summary": "Rip Van Winkle, a work-shy villager in colonial America, goes hunting in the Catskills to escape his wife's irritation. He helps a stranger carry a keg to a group of bearded men playing ninepins, drinks with them and falls asleep. He wakes twenty years later with a long grey beard, finds his village grown and, unaware of the Revolution, declares loyalty to the king. His grown children recognise him, his wife has died, and his daughter takes him in. He resumes his idle ways and tells his story to strangers.",
+  "codes": [],
+  "labels": {
+    "booker": "voyage and return",
+    "thompson": [
+      "D",
+      "F"
+    ],
+    "journey": "partly"
+  },
+  "pilot": {
+    "named": {
+      "who": "Rip Van Winkle, an idle villager with a sharp-tongued wife and children.",
+      "where": "A village below the Catskill Mountains, before and after the American Revolution.",
+      "wants": "He wants to avoid useful work and escape his wife's irritation.",
+      "obstacle": "Twenty lost years leave him a stranger whom nobody at first recognises.",
+      "repeats": "He meets changes he does not understand and tells his strange tale to newcomers.",
+      "opening": "Rip Van Winkle, an easygoing villager who avoids work, who drinks with mysterious men in the mountains, sleeps for twenty years and returns to a home transformed by a revolution he missed."
+    },
+    "masked": {
+      "who": "Someone, an idle villager with a sharp-tongued wife and children.",
+      "where": "A village below some mountains, before and after a great revolution.",
+      "wants": "He wants to avoid useful work and escape his wife's irritation.",
+      "obstacle": "Twenty lost years leave him a stranger whom nobody at first recognises.",
+      "repeats": "He meets changes he does not understand and tells his strange tale to newcomers.",
+      "opening": "Someone, an easygoing villager who avoids work, who drinks with mysterious men in the mountains, sleeps for twenty years and returns to a home transformed by a revolution he missed."
+    }
+  },
+  "evidence": {
+    "page": {
+      "tag": "fact",
+      "source": "https://en.wikipedia.org/w/index.php?oldid=1383516553",
+      "date": "2026-12-30",
+      "reason": "The source of every field tagged fact."
+    },
+    "title": {
+      "tag": "fact"
+    },
+    "wikipedia_url": {
+      "tag": "fact"
+    },
+    "tradition": {
+      "tag": "judged",
+      "by": "Claude Sonnet, second pass, extra-9",
+      "reason": "The lane's grouping of the page, see scripts/myths/candidates.json."
+    },
+    "tradition_name": {
+      "tag": "judged",
+      "by": "Claude Sonnet, second pass, extra-9",
+      "reason": "As tradition."
+    },
+    "region": {
+      "tag": "judged",
+      "by": "Claude Sonnet, second pass, extra-9",
+      "reason": "As tradition."
+    },
+    "people": {
+      "tag": "judged",
+      "by": "Claude Sonnet, second pass, extra-9",
+      "reason": "Read off the page text by the writer; null when the text names none."
+    },
+    "period": {
+      "tag": "judged",
+      "by": "Claude Sonnet, second pass, extra-9",
+      "reason": "Only when the page text states it."
+    },
+    "standing": {
+      "tag": "judged",
+      "by": "Claude Sonnet, second pass, extra-9",
+      "reason": "The lane's note on whether the tradition is living; a caution, not a finding."
+    },
+    "care": {
+      "tag": "judged",
+      "by": "Claude Sonnet, second pass, extra-9",
+      "reason": "The lane's caution for the tradition, plus what the writer found the page to say about sacred or restricted material."
+    },
+    "licence": {
+      "tag": "fact"
+    },
+    "summary": {
+      "tag": "judged",
+      "by": "Claude Sonnet, second pass, extra-9",
+      "reason": "A writer's paraphrase of the page's lead and story sections, told to add nothing from elsewhere. Prompt: data/myths/asked/writer.md."
+    },
+    "codes": {
+      "tag": "fact",
+      "reason": "Tale-type and motif numbers the page itself states, each with the words that state it. A code Wikipedia gives is Wikipedia's claim about the index, not checked against the index."
+    },
+    "labels": {
+      "tag": "judged",
+      "by": "Claude Sonnet, second pass, extra-9",
+      "reason": "The writer's own sorting into Booker's seven plots, Thompson's chapters and a journey shape. Labels only."
+    },
+    "pilot": {
+      "tag": "judged",
+      "by": "Claude Sonnet, second pass, extra-9",
+      "reason": "The story restated as the opening situation of a series, and again with names masked, by the same writer from the same text."
+    }
+  }
+}

@@ -1,0 +1,128 @@
+{
+  "id": "bunbuku-chagama",
+  "title": "Bunbuku Chagama",
+  "tradition": "japanese",
+  "tradition_name": "Japanese",
+  "region": "East Asia",
+  "people": "Japanese",
+  "period": "English versions from 1871",
+  "standing": "living tradition (Shinto narratives) and folk tales",
+  "care": "Kojiki and Nihon Shoki narratives remain part of Shinto. Described from public encyclopaedic text only.",
+  "wikipedia_url": "https://en.wikipedia.org/wiki/Bunbuku_Chagama",
+  "page": {
+    "title": "Bunbuku Chagama",
+    "url": "https://en.wikipedia.org/w/index.php?oldid=1360815999",
+    "revid": 1360815999,
+    "revised": "2026-06-23T19:57:20Z",
+    "fetched": "2026-12-30",
+    "dump": "2026-12-01"
+  },
+  "licence": "Source page: CC BY-SA 4.0, by the contributors to the Wikipedia page listed. No wording of the page is kept here.",
+  "summary": "At a temple the head priest's tea kettle sprouts a head and tail when set on the hearth, becoming half raccoon dog. The priest and novices subdue it and sell it to a travelling peddler. It shows itself to him too, and they strike a bargain: it will perform acrobatics if he treats it well, keeps it off hot flames and out of stuffy boxes, and shares his food. The peddler opens a roadside show where the kettle creature walks a tightrope to music. He grows wealthy and returns the kettle to the temple.",
+  "codes": [
+    {
+      "system": "ATU",
+      "code": "325",
+      "stated": "One folktale Seki entitled \"The Good Fortune kettle\" is such a case, where the fox transforms into a kettle, girl, and horse. Seki also expressed opinion similar to Yanagita's, saying that tale types such as \"Bunbuku chagama\", \"The Fox and ",
+      "where": "text",
+      "source": "https://en.wikipedia.org/w/index.php?oldid=1360815999"
+    }
+  ],
+  "labels": {
+    "booker": "rags to riches",
+    "thompson": [
+      "B",
+      "D"
+    ],
+    "journey": "no"
+  },
+  "pilot": {
+    "named": {
+      "who": "A travelling peddler and Bunbuku, a tea kettle that is really a shape-changing raccoon dog.",
+      "where": "Japan, from the temple of Morin-ji to roadside show grounds.",
+      "wants": "The kettle wants good treatment, and the peddler wants to make a living.",
+      "obstacle": "The peddler is poor, and people take fright at such a creature.",
+      "repeats": "New crowds pay to watch the kettle dance and walk a tightrope.",
+      "opening": "A poor travelling peddler, who buys a temple tea kettle that turns out to be a raccoon dog, and agrees to treat it kindly while it performs acrobatics for paying crowds in his roadside show."
+    },
+    "masked": {
+      "who": "A travelling peddler and someone, a tea kettle that is really a shape-changing animal.",
+      "where": "Somewhere, from the temple of somewhere to roadside show grounds.",
+      "wants": "The kettle wants good treatment, and the peddler wants to make a living.",
+      "obstacle": "The peddler is poor, and people take fright at such a creature.",
+      "repeats": "New crowds pay to watch the kettle dance and walk a tightrope.",
+      "opening": "A poor travelling peddler, who buys a temple tea kettle that turns out to be a shape-changing animal, and agrees to treat it kindly while it performs acrobatics for paying crowds in his roadside show."
+    }
+  },
+  "evidence": {
+    "page": {
+      "tag": "fact",
+      "source": "https://en.wikipedia.org/w/index.php?oldid=1360815999",
+      "date": "2026-12-30",
+      "reason": "The source of every field tagged fact."
+    },
+    "title": {
+      "tag": "fact"
+    },
+    "wikipedia_url": {
+      "tag": "fact"
+    },
+    "tradition": {
+      "tag": "judged",
+      "by": "Claude Sonnet, second pass, extra-6",
+      "reason": "The lane's grouping of the page, see scripts/myths/candidates.json."
+    },
+    "tradition_name": {
+      "tag": "judged",
+      "by": "Claude Sonnet, second pass, extra-6",
+      "reason": "As tradition."
+    },
+    "region": {
+      "tag": "judged",
+      "by": "Claude Sonnet, second pass, extra-6",
+      "reason": "As tradition."
+    },
+    "people": {
+      "tag": "judged",
+      "by": "Claude Sonnet, second pass, extra-6",
+      "reason": "Read off the page text by the writer; null when the text names none."
+    },
+    "period": {
+      "tag": "judged",
+      "by": "Claude Sonnet, second pass, extra-6",
+      "reason": "Only when the page text states it."
+    },
+    "standing": {
+      "tag": "judged",
+      "by": "Claude Sonnet, second pass, extra-6",
+      "reason": "The lane's note on whether the tradition is living; a caution, not a finding."
+    },
+    "care": {
+      "tag": "judged",
+      "by": "Claude Sonnet, second pass, extra-6",
+      "reason": "The lane's caution for the tradition, plus what the writer found the page to say about sacred or restricted material."
+    },
+    "licence": {
+      "tag": "fact"
+    },
+    "summary": {
+      "tag": "judged",
+      "by": "Claude Sonnet, second pass, extra-6",
+      "reason": "A writer's paraphrase of the page's lead and story sections, told to add nothing from elsewhere. Prompt: data/myths/asked/writer.md."
+    },
+    "codes": {
+      "tag": "fact",
+      "reason": "Tale-type and motif numbers the page itself states, each with the words that state it. A code Wikipedia gives is Wikipedia's claim about the index, not checked against the index."
+    },
+    "labels": {
+      "tag": "judged",
+      "by": "Claude Sonnet, second pass, extra-6",
+      "reason": "The writer's own sorting into Booker's seven plots, Thompson's chapters and a journey shape. Labels only."
+    },
+    "pilot": {
+      "tag": "judged",
+      "by": "Claude Sonnet, second pass, extra-6",
+      "reason": "The story restated as the opening situation of a series, and again with names masked, by the same writer from the same text."
+    }
+  }
+}
