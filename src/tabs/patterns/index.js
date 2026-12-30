@@ -3,6 +3,7 @@ import { h, picker, tag } from '../../core/dom.js';
 import { json } from '../../core/data.js';
 import { css, pct, put } from './util.js';
 import { drawEvents } from './events.js';
+import { drawShapes } from './shapes.js';
 
 export const meta = {
   id: 'patterns', title: 'Patterns',
@@ -26,15 +27,22 @@ const TARGET = { studio: 'Apple or HBO', cancelled: 'Cancelled or not', one_seas
 export function mount(el, ctx) {
   let stops = [], gone = false;
   el.append(h('p', {}, 'Loading the rosters…'));
-  Promise.all(['axes.json', 'clusters.json', 'generated.json'].map(f => json(f).catch(() => null))).then(([ax, cl, gen]) => {
+  Promise.all(['axes.json', 'clusters.json', 'generated.json', 'shapes.json'].map(f => json(f).catch(() => null))).then(([ax, cl, gen, sh]) => {
     if (gone) return;
     el.replaceChildren(h('style', {}, css));
     if (ax) { ctx.data.more = ax.shows; ctx.tooltip.refresh(); stops.push(drawAxes(el, ctx, ax, gen)); }
     else el.append(h('p', { class: 'error' }, 'No axes yet. Run “npm run axes”.'));
-    if (cl) {
-      const body = h('div'), fold = h('details', { open: ctx.store.get().filters['patterns.c'] != null }, h('summary', { style: 'font-size:17px;font-weight:600;padding:10px 0' }, 'What happens in the episodes: four kinds of event'), body);
-      el.append(fold); stops.push(drawEvents(body, ctx, cl));
-    }
+    const { store } = ctx;
+    // Two more sections, folded. Which one is open is kept in the address, so a finding can be reopened.
+    const section = (id, name, draw, also = () => false) => {
+      const body = h('div'), chosen = () => store.get().filters['patterns.open'] === id;
+      const fold = h('details', { open: chosen() || also() }, h('summary', { style: 'font-size:17px;font-weight:600;padding:10px 0' }, name), body);
+      fold.addEventListener('toggle', () => { if (fold.open && !chosen() && !also()) store.set({ filters: { 'patterns.open': id } }); else if (!fold.open && chosen()) store.set({ filters: { 'patterns.open': null } }); });
+      stops.push(store.subscribe((_, c) => { if (c.includes('filters') && (chosen() || also())) fold.open = true; }));
+      el.append(fold); stops.push(draw(body));
+    };
+    if (sh) section('shapes', 'How a season moves from episode to episode', b => drawShapes(b, ctx, sh));
+    if (cl) section('events', 'What happens in the episodes: four kinds of event', b => drawEvents(b, ctx, cl), () => store.get().filters['patterns.c'] != null);
   }).catch(e => { console.error(e); if (!gone) el.replaceChildren(h('p', { class: 'error' }, `This tab failed to draw: ${e.message}`)); });
   return () => { gone = true; stops.forEach(f => f()); };
 }
