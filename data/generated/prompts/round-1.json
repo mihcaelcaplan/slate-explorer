@@ -1,0 +1,57 @@
+{
+  "r1-apple": {
+    "target": "apple",
+    "control": null,
+    "shown": {
+      "prompt": "prompts/r1-apple.md",
+      "studio_name": "Apple TV",
+      "premises": [],
+      "previous": "r0-apple",
+      "verdicts": true
+    }
+  },
+  "r1-hbo": {
+    "target": "hbo",
+    "control": null,
+    "shown": {
+      "prompt": "prompts/r1-hbo.md",
+      "studio_name": "HBO",
+      "premises": [],
+      "previous": "r0-hbo",
+      "verdicts": true
+    }
+  },
+  "r1-neither": {
+    "target": "neither",
+    "control": null,
+    "shown": {
+      "prompt": "prompts/r1-neither.md",
+      "studio_name": null,
+      "premises": [],
+      "previous": "r0-neither",
+      "verdicts": true
+    }
+  },
+  "r1-apple-no-verdict": {
+    "target": "apple",
+    "control": "no_verdict",
+    "shown": {
+      "prompt": "prompts/r1-apple-no-verdict.md",
+      "studio_name": "Apple TV",
+      "premises": [],
+      "previous": "r0-apple",
+      "verdicts": false
+    }
+  },
+  "r1-hbo-no-verdict": {
+    "target": "hbo",
+    "control": "no_verdict",
+    "shown": {
+      "prompt": "prompts/r1-hbo-no-verdict.md",
+      "studio_name": "HBO",
+      "premises": [],
+      "previous": "r0-hbo",
+      "verdicts": false
+    }
+  }
+}
