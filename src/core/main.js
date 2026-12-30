@@ -3,6 +3,9 @@ import { createStore } from './store.js';
 import { load } from './data.js';
 import { createTooltip } from './tooltip.js';
 import { createNotes } from './notes.js';
+import { createTaste } from './taste.js';
+import { createPool } from './pool.js';
+import { createForYou } from './for-you.js';
 import { tabs, ARCHIVE } from '../tabs/index.js';
 
 const app = document.getElementById('app');
@@ -21,12 +24,15 @@ async function start() {
   const main = h('main', { id: 'tab' });
   const dock = h('aside', { id: 'dock', 'aria-label': 'Pinned shows' });
   const ctx = { data, layouts, store };
+  ctx.taste = createTaste();
+  ctx.pool = createPool(ctx);
   ctx.tooltip = createTooltip(ctx, dock);
   ctx.notes = createNotes(ctx);
+  ctx.forYou = createForYou(ctx);
 
   app.replaceChildren(
     h('header', {},
-      h('div', { class: 'top' }, nav, yearBox, h('button', { type: 'button', onclick: () => ctx.notes.open() }, 'Note')),
+      h('div', { class: 'top' }, nav, yearBox, h('button', { type: 'button', onclick: () => ctx.forYou.open() }, 'For you'), h('button', { type: 'button', onclick: () => ctx.notes.open() }, 'Note')),
       question),
     h('div', { id: 'body' }, main, dock));
 

@@ -4,13 +4,15 @@
 
 | Step | Does |
 |---|---|
-| `pool` | fetches the pool branches into `.cache` and moves the snapshot; then update `data/twists/snapshot.json` |
+| `pool` | counts; with `--move` takes the pool branches as they are now and moves `snapshot.json`. Everything else reads the frozen commits |
 | `parents` | scores the finder on stated parents and our own `resembles` pairs |
 | `pick ask all`, `pick keep "<who>"`, `pick score` | the blind reader chooses among the finder's first fifteen |
 | `reader ask / keep` | the same reader for any child and any candidates |
 | `words ask <round>`, `words keep <round> "<who>"` | the change in words, real and random parents shuffled |
 | `coding book A`, `coding book B`, `coding sort s1 M`, `coding sort s2 M`, `coding keep` | the list of moves, and two blind sorters. Merging the two lists into `M` is done by hand |
 | `reliable`, `tests`, `tone`, `outcome`, `critics` | the tests |
+| `feel`, `feel ask`, `feel keep "<who>"` | a second finder by tone and treatment, and a reader asked about feel |
+| `premiere` | does the opening text of before the premiere predict the run? Waits for `data/pool/_premiere` |
 | `vocabulary`, `graph` | the files for others |
 | `ask` (`npm run twist`) | a new pitch |
 

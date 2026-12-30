@@ -13,7 +13,10 @@ export function cards(ctx, st, items) {
 }
 
 export function createTooltip(ctx, dock) {
-  const { store, data } = ctx;
+  const { store, data, taste, pool } = ctx;
+  const titleOf = id => data.shows[id]?.title || data.more?.[id]?.title || pool.find(id)?.title || decodeURIComponent(id.split('/').at(-1)).replaceAll('_', ' ');
+  // One tap: like a show, tap again to take it back.
+  const like = id => h('button', { type: 'button', class: 'like', 'aria-pressed': String(taste.has(id)), 'aria-label': `Like ${titleOf(id)}`, onclick: () => taste.toggle(id) }, taste.has(id) ? '♥ Liked' : '♡ Like');
   const float = h('div', { class: 'float', role: 'tooltip', hidden: true });
   document.body.append(float);
   const phone = () => matchMedia('(max-width: 760px)').matches;
@@ -59,8 +62,8 @@ export function createTooltip(ctx, dock) {
     if (dock.hidden) return dock.replaceChildren();
     dock.replaceChildren(
       h('div', { class: 'dock-bar' },
-        st.sel.map(id => h('span', { class: 'pin' }, data.shows[id]?.title || data.more?.[id]?.title || id,
-          h('button', { type: 'button', 'aria-label': `Unpin ${data.shows[id]?.title || data.more?.[id]?.title || id}`, onclick: () => pin('show', id) }, '×'))),
+        st.sel.map(id => h('span', { class: 'pin' }, titleOf(id), like(id),
+          h('button', { type: 'button', 'aria-label': `Unpin ${titleOf(id)}`, onclick: () => pin('show', id) }, '×'))),
         st.sel.length < 2 ? h('span', { class: 'hint' }, 'pick another to compare') : null,
         h('button', { type: 'button', class: 'fold', 'aria-expanded': String(open), onclick: () => { open = !open; drawDock(); } }, open ? 'Fold' : 'Details')),
       open ? cards(ctx, st, st.sel.map(id => ['show', id])) : '');
@@ -70,6 +73,11 @@ export function createTooltip(ctx, dock) {
     if (changed.includes('tab') && st.tab !== lastTab) { lastTab = st.tab; hide(); if (phone()) open = false; }
     if (changed.some(k => k !== 'hover' && k !== 'filters')) drawDock();
   });
+  taste.subscribe(drawDock);
+  // A pinned address needs the pool for its card.
+  const need = () => { if (!pool.loaded() && store.get().sel.some(id => /^https?:/.test(id))) pool.load().then(drawDock, () => {}); };
+  store.subscribe((_, changed) => { if (changed.includes('sel')) need(); });
+  need();
   drawDock();
   return { show, hide, pin, bind, refresh: drawDock };
 }
