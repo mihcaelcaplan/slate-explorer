@@ -19,7 +19,7 @@ LICENCE = "CC BY-SA 4.0, by the contributors to the Wikipedia page listed"
 CHANGES = "Markup, links and footnotes removed. Wording unchanged."
 HEAD = r"premise|plot|synopsis|overview|summary|story|storyline|plot summary|series overview|plot synopsis|premise and .*|plot and .*|setting"
 ABOUT = r"\b(follow(?:s|ing|ed)?|cent(?:er|re)(?:s|ed|ing)|revolves|tells?|depict(?:s|ing)|chronicl(?:es|ing)|explor(?:es|ing)|focus(?:es|ed|ing|ses)?|set (?:in|at|on|during|within|around|against|\d+)|about|concerns|examines|portrays|takes place|dramati[sz]es|details|features|charts|traces|story of)\b"
-NOT_ABOUT = r"\b(premiered|premieres?|renewed|cancel|critic|acclaim|award|nominat|Emmy|Golden Globe|filmed|filming|ordered|produced by|executive produc|rating|viewers|directed by|composed|released on|debut|reviews|co-production)\b"
+NOT_ABOUT = r"\b(premiered|premieres?|renewed|cancel\w*|critic\w*|acclaim\w*|awards?|nominat\w*|Emmy|Golden Globe|filmed|filming|ordered|produced by|executive produc|rating|viewers|directed by|composed|released on|debut|reviews|co-production)\b"
 
 
 CAST_AS = r"\bstar(?:s|ring)\b.*\bas\b.*(?:,| )(?:an?|the|who|two|three)\b"
@@ -120,7 +120,7 @@ def status(rec, text, title):
     for x in sentences(plain(cut_blocks(text))):
         if re.search(r"\b(?:HBO|Max|series|show|programme|it)\b.*\bcancel+ed\b", x) and not re.search(r"tour|before being cancel", x): return x, "cancelled", "sentence on the page"
     for x in sentences(plain(cut_blocks(text))):
-        if re.search(r"(?:second|third|fourth|fifth) and final (?:season|series)|would (?:not go|conclude|end)\b|not return for|had concluded|(?:series|show) concluded on|also be the last|be the final season", x) and len(x.split()) < 60: return x, "ended", "sentence on the page"
+        if re.search(r"(?:second|third|fourth|fifth) and final (?:season|series)|would (?:not go|conclude|end)\b|not return for|had concluded|(?:series|show) concluded on|also be the last|be the final season", x) and len(x.split()) < 60 and not re.search(r"received|scored|holds|soundtrack|rating", x): return x, "ended", "sentence on the page"
     return "ended", "ended", "listed as ended; the page does not say whether it was cancelled"
 
 
@@ -160,7 +160,7 @@ def main():
         on = page["fetched"] if page else rec["list"]["fetched"]
         fl, fp = {"tag": "fact", "source": lst, "date": on}, {"tag": "fact", "source": url or lst, "date": on}
         if t in WORLD:
-            by = next((x for x in sentences(lead_of(text)) if WORLD[t][1] in x), None)
+            by = next((x for x in sentences(plain(cut_blocks(text))) if WORLD[t][1] in x), None)
             if not by: raise SystemExit(f"{t}: the franchise sentence is no longer on the page: {WORLD[t][1]}")
         world = old["world"] if old else (WORLD.get(t) or (None,))[0]
         lang = rec["section"].split(" > ")[-1] if "Non-English" in rec["section"] else None
