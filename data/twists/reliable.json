@@ -1,0 +1,405 @@
+{
+ "evidence": {
+  "tag": "calculated",
+  "method": "scripts/twists/reliable.py on judged statements and sortings"
+ },
+ "sorters": {
+  "move": {
+   "n": 696,
+   "same": 0.812,
+   "by_chance": 0.089,
+   "kappa": 0.793,
+   "kappa_range": [
+    0.764,
+    0.817
+   ]
+  },
+  "axis": {
+   "n": 696,
+   "same": 0.812,
+   "by_chance": 0.12,
+   "kappa": 0.786,
+   "kappa_range": [
+    0.756,
+    0.811
+   ]
+  },
+  "none": 0.239
+ },
+ "per_move": {
+  "one-to-many": {
+   "sorted": 36,
+   "agreed": 0.622
+  },
+  "many-to-one": {
+   "sorted": 38,
+   "agreed": 0.5
+  },
+  "private-to-public": {
+   "sorted": 32,
+   "agreed": 0.622
+  },
+  "public-to-private": {
+   "sorted": 43,
+   "agreed": 0.708
+  },
+  "everyday-to-danger": {
+   "sorted": 37,
+   "agreed": 0.717
+  },
+  "danger-to-everyday": {
+   "sorted": 22,
+   "agreed": 0.68
+  },
+  "solver-to-implicated": {
+   "sorted": 23,
+   "agreed": 0.618
+  },
+  "implicated-to-solver": {
+   "sorted": 20,
+   "agreed": 0.87
+  },
+  "insider-to-outsider": {
+   "sorted": 45,
+   "agreed": 0.816
+  },
+  "outsider-to-insider": {
+   "sorted": 33,
+   "agreed": 0.857
+  },
+  "striving-to-coping": {
+   "sorted": 22,
+   "agreed": 0.76
+  },
+  "coping-to-striving": {
+   "sorted": 14,
+   "agreed": 0.429
+  },
+  "real-to-impossible": {
+   "sorted": 23,
+   "agreed": 0.69
+  },
+  "impossible-to-real": {
+   "sorted": 12,
+   "agreed": 0.625
+  },
+  "shifted-moment": {
+   "sorted": 30,
+   "agreed": 0.73
+  },
+  "grown-to-young": {
+   "sorted": 14,
+   "agreed": 0.857
+  },
+  "young-to-grown": {
+   "sorted": 11,
+   "agreed": 0.5
+  },
+  "joined-to-separate": {
+   "sorted": 15,
+   "agreed": 0.778
+  },
+  "separate-to-joined": {
+   "sorted": 25,
+   "agreed": 0.857
+  },
+  "characters-to-real-people": {
+   "sorted": 9,
+   "agreed": 0.8
+  },
+  "chance-to-intent": {
+   "sorted": 6,
+   "agreed": 0.857
+  }
+ },
+ "writers, real": {
+  "move": {
+   "n": 100,
+   "same": 0.69,
+   "by_chance": 0.155,
+   "kappa": 0.633,
+   "kappa_range": [
+    0.543,
+    0.728
+   ]
+  },
+  "axis": {
+   "n": 100,
+   "same": 0.69,
+   "by_chance": 0.175,
+   "kappa": 0.624,
+   "kappa_range": [
+    0.53,
+    0.721
+   ]
+  },
+  "opposite": 0.0,
+  "own_partner_first_minilm": 0.43,
+  "median_place_minilm": 2.0,
+  "own_partner_first_bge-small": 0.56,
+  "median_place_bge-small": 1.0
+ },
+ "writers, random": {
+  "move": {
+   "n": 100,
+   "same": 0.55,
+   "by_chance": 0.083,
+   "kappa": 0.51,
+   "kappa_range": [
+    0.411,
+    0.587
+   ]
+  },
+  "axis": {
+   "n": 100,
+   "same": 0.55,
+   "by_chance": 0.12,
+   "kappa": 0.488,
+   "kappa_range": [
+    0.386,
+    0.57
+   ]
+  },
+  "opposite": 0.0,
+  "own_partner_first_minilm": 0.32,
+  "median_place_minilm": 2.0,
+  "own_partner_first_bge-small": 0.51,
+  "median_place_bge-small": 1.0
+ },
+ "descent": {
+  "first_sorter": {
+   "distance": 0.31,
+   "distance_by_chance": 0.151,
+   "p": 0.0,
+   "moves": {
+    "one-to-many": {
+     "real": 0.04,
+     "random": 0.065,
+     "p_all": 0.997
+    },
+    "many-to-one": {
+     "real": 0.048,
+     "random": 0.056,
+     "p_all": 1.0
+    },
+    "private-to-public": {
+     "real": 0.036,
+     "random": 0.065,
+     "p_all": 0.974
+    },
+    "public-to-private": {
+     "real": 0.028,
+     "random": 0.101,
+     "p_all": 0.012
+    },
+    "everyday-to-danger": {
+     "real": 0.032,
+     "random": 0.085,
+     "p_all": 0.215
+    },
+    "danger-to-everyday": {
+     "real": 0.024,
+     "random": 0.052,
+     "p_all": 0.93
+    },
+    "solver-to-implicated": {
+     "real": 0.052,
+     "random": 0.016,
+     "p_all": 0.392
+    },
+    "implicated-to-solver": {
+     "real": 0.032,
+     "random": 0.024,
+     "p_all": 1.0
+    },
+    "insider-to-outsider": {
+     "real": 0.081,
+     "random": 0.052,
+     "p_all": 0.994
+    },
+    "outsider-to-insider": {
+     "real": 0.056,
+     "random": 0.032,
+     "p_all": 0.99
+    },
+    "striving-to-coping": {
+     "real": 0.048,
+     "random": 0.02,
+     "p_all": 0.835
+    },
+    "coping-to-striving": {
+     "real": 0.02,
+     "random": 0.016,
+     "p_all": 1.0
+    },
+    "real-to-impossible": {
+     "real": 0.024,
+     "random": 0.048,
+     "p_all": 0.981
+    },
+    "impossible-to-real": {
+     "real": 0.008,
+     "random": 0.032,
+     "p_all": 0.702
+    },
+    "shifted-moment": {
+     "real": 0.056,
+     "random": 0.02,
+     "p_all": 0.567
+    },
+    "grown-to-young": {
+     "real": 0.016,
+     "random": 0.028,
+     "p_all": 1.0
+    },
+    "young-to-grown": {
+     "real": 0.016,
+     "random": 0.02,
+     "p_all": 1.0
+    },
+    "joined-to-separate": {
+     "real": 0.016,
+     "random": 0.024,
+     "p_all": 1.0
+    },
+    "separate-to-joined": {
+     "real": 0.024,
+     "random": 0.048,
+     "p_all": 0.978
+    },
+    "characters-to-real-people": {
+     "real": 0.012,
+     "random": 0.012,
+     "p_all": 1.0
+    },
+    "chance-to-intent": {
+     "real": 0.016,
+     "random": 0.0,
+     "p_all": 0.643
+    },
+    "none": {
+     "real": 0.31,
+     "random": 0.181,
+     "p_all": 0.011
+    }
+   }
+  },
+  "second_sorter": {
+   "distance": 0.302,
+   "distance_by_chance": 0.155,
+   "p": 0.0,
+   "moves": {
+    "one-to-many": {
+     "real": 0.032,
+     "random": 0.077,
+     "p_all": 0.462
+    },
+    "many-to-one": {
+     "real": 0.056,
+     "random": 0.081,
+     "p_all": 1.0
+    },
+    "private-to-public": {
+     "real": 0.028,
+     "random": 0.056,
+     "p_all": 0.934
+    },
+    "public-to-private": {
+     "real": 0.028,
+     "random": 0.093,
+     "p_all": 0.033
+    },
+    "everyday-to-danger": {
+     "real": 0.044,
+     "random": 0.093,
+     "p_all": 0.516
+    },
+    "danger-to-everyday": {
+     "real": 0.02,
+     "random": 0.044,
+     "p_all": 0.967
+    },
+    "solver-to-implicated": {
+     "real": 0.065,
+     "random": 0.032,
+     "p_all": 0.878
+    },
+    "implicated-to-solver": {
+     "real": 0.032,
+     "random": 0.028,
+     "p_all": 1.0
+    },
+    "insider-to-outsider": {
+     "real": 0.081,
+     "random": 0.052,
+     "p_all": 0.997
+    },
+    "outsider-to-insider": {
+     "real": 0.048,
+     "random": 0.036,
+     "p_all": 1.0
+    },
+    "striving-to-coping": {
+     "real": 0.052,
+     "random": 0.02,
+     "p_all": 0.714
+    },
+    "coping-to-striving": {
+     "real": 0.04,
+     "random": 0.032,
+     "p_all": 1.0
+    },
+    "real-to-impossible": {
+     "real": 0.036,
+     "random": 0.048,
+     "p_all": 1.0
+    },
+    "impossible-to-real": {
+     "real": 0.012,
+     "random": 0.036,
+     "p_all": 0.834
+    },
+    "shifted-moment": {
+     "real": 0.06,
+     "random": 0.024,
+     "p_all": 0.635
+    },
+    "grown-to-young": {
+     "real": 0.016,
+     "random": 0.02,
+     "p_all": 1.0
+    },
+    "young-to-grown": {
+     "real": 0.02,
+     "random": 0.02,
+     "p_all": 1.0
+    },
+    "joined-to-separate": {
+     "real": 0.016,
+     "random": 0.028,
+     "p_all": 1.0
+    },
+    "separate-to-joined": {
+     "real": 0.028,
+     "random": 0.044,
+     "p_all": 1.0
+    },
+    "characters-to-real-people": {
+     "real": 0.012,
+     "random": 0.012,
+     "p_all": 1.0
+    },
+    "chance-to-intent": {
+     "real": 0.016,
+     "random": 0.004,
+     "p_all": 0.993
+    },
+    "none": {
+     "real": 0.254,
+     "random": 0.117,
+     "p_all": 0.0
+    }
+   }
+  }
+ }
+}

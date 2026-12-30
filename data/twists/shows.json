@@ -1,7 +1,7 @@
 {
  "evidence": {
   "tag": "calculated",
-  "method": "scripts/twists/parents.py and vocabulary.py; sentence, move and keeps are judged"
+  "method": "parents.py and vocabulary.py; sentence, move, keeps and the sorting are judged; plain_changes come from the records"
  },
  "pool": {
   "shows": 278,
@@ -49,10 +49,13 @@
      "score": 7.94
     }
    ],
+   "plain_changes": [
+    "ten years or more later"
+   ],
    "twist": {
-    "id": "t01",
-    "fit": 0.272,
-    "clear": false,
+    "id": "shifted-moment",
+    "second_reader": "shifted-moment",
+    "clear": true,
     "sentence": "Like A, but it follows a planned heist before, during and after, not police investigating a disappearance.",
     "move": "Instead of starting after the wrong is done, it follows the wrongdoing from preparation through aftermath.",
     "keeps": "a crime told through distinct, separated slices of time",
@@ -101,9 +104,10 @@
      "score": 6.531
     }
    ],
+   "plain_changes": [],
    "twist": {
-    "id": "t01",
-    "fit": 0.357,
+    "id": "outsider-to-insider",
+    "second_reader": "outsider-to-insider",
     "clear": true,
     "sentence": "Like A, but the lead is a disgraced ex-detective stuck doing inspections, not an eager young newcomer starting out under a mentor.",
     "move": "Instead of following an ambitious beginner on the way up, follows a fallen veteran pulled back in.",
@@ -153,9 +157,10 @@
      "score": 7.681
     }
    ],
+   "plain_changes": [],
    "twist": {
-    "id": "t09",
-    "fit": 0.415,
+    "id": "unlisted",
+    "second_reader": "solver-to-implicated",
     "clear": false,
     "sentence": "Like A, but the death is an abusive husband's, putting five sisters under suspicion in an insurance inquiry.",
     "move": "Instead of quietly mourning a loss, the survivors are suspected of having a hand in it.",
@@ -206,10 +211,13 @@
      "score": 6.586
     }
    ],
+   "plain_changes": [
+    "another genre"
+   ],
    "twist": {
-    "id": "t08",
-    "fit": 0.622,
-    "clear": true,
+    "id": "unlisted",
+    "second_reader": "unlisted",
+    "clear": false,
     "sentence": "Like A, but the patient intrudes on the grieving doctor and mysteriously knows things, reversing who is pushing into whose life.",
     "move": "Instead of the expert intruding on the other person, the other person intrudes with unexplained knowledge.",
     "keeps": "a psychiatrist entangled with a patient",
@@ -258,10 +266,13 @@
      "score": 8.411
     }
    ],
+   "plain_changes": [
+    "another language"
+   ],
    "twist": {
-    "id": "t01",
-    "fit": 0.324,
-    "clear": false,
+    "id": "outsider-to-insider",
+    "second_reader": "outsider-to-insider",
+    "clear": true,
     "sentence": "Like A, but the lead is a newly arrived boss running a starved department, not trainees learning over one shift.",
     "move": "Instead of following beginners through one long day, the show follows their new leader over time.",
     "keeps": "doctors coping with the pressures of patient care",
@@ -310,9 +321,10 @@
      "score": 6.361
     }
    ],
+   "plain_changes": [],
    "twist": {
-    "id": "t06",
-    "fit": 0.729,
+    "id": "solver-to-implicated",
+    "second_reader": "solver-to-implicated",
     "clear": true,
     "sentence": "Like A, but the man is the offender taking a plea, not an investigator on his way to defending others.",
     "move": "Instead of showing how the lead came to defend the accused, it shows the lead as the accused.",
@@ -361,9 +373,12 @@
      "score": 9.864
     }
    ],
+   "plain_changes": [
+    "ten years or more later"
+   ],
    "twist": {
-    "id": "t03",
-    "fit": 0.643,
+    "id": "one-to-many",
+    "second_reader": "one-to-many",
     "clear": true,
     "sentence": "Like A, but two friends share the lead, and their bond is tested by moving their families under one roof.",
     "move": "Instead of one self-playing lead with others in support, two friends share the lead under strained cohabitation.",
@@ -413,9 +428,10 @@
      "score": 6.613
     }
    ],
+   "plain_changes": [],
    "twist": {
-    "id": "t12",
-    "fit": 0.707,
+    "id": "private-to-public",
+    "second_reader": "private-to-public",
     "clear": true,
     "sentence": "Like A, but the story is told only through phone calls among strangers as the world nears catastrophe.",
     "move": "Instead of exploring a contained mystery through two people, pieces together a global crisis from many strangers' voices.",
@@ -465,9 +481,13 @@
      "score": 6.77
     }
    ],
+   "plain_changes": [
+    "another language",
+    "ten years or more later"
+   ],
    "twist": {
-    "id": "t06",
-    "fit": 0.8,
+    "id": "outsider-to-insider",
+    "second_reader": "outsider-to-insider",
     "clear": true,
     "sentence": "Like A, but politicians want to use the famous man as a spy rather than merely watching him.",
     "move": "Instead of the authorities keeping watch on the lead, they recruit the lead to work for them.",
@@ -517,10 +537,14 @@
      "score": 7.38
     }
    ],
+   "plain_changes": [
+    "animated now",
+    "ten years or more later"
+   ],
    "twist": {
-    "id": "t04",
-    "fit": 0.706,
-    "clear": true,
+    "id": "unlisted",
+    "second_reader": "unlisted",
+    "clear": false,
     "sentence": "Like A, but a self-aware street performer narrates a whole family's story instead of two newcomers chasing music careers.",
     "move": "Instead of two strivers playing themselves, a knowing narrator tells a household's story to the audience.",
     "keeps": "musical comedy about people living in one place",
@@ -568,10 +592,11 @@
      "score": 6.919
     }
    ],
+   "plain_changes": [],
    "twist": {
-    "id": "t06",
-    "fit": 0.74,
-    "clear": true,
+    "id": "unlisted",
+    "second_reader": "everyday-to-danger",
+    "clear": false,
     "sentence": "Like A, but a warrior wins unification through bloody campaigning abroad and at home, not years of lobbying for support.",
     "move": "Instead of pursuing a cause through persuasion, the lead pursues it through fighting.",
     "keeps": "a historical struggle to build a nation",
@@ -619,10 +644,11 @@
      "score": 6.663
     }
    ],
+   "plain_changes": [],
    "twist": {
-    "id": "t08",
-    "fit": 0.538,
-    "clear": false,
+    "id": "private-to-public",
+    "second_reader": "private-to-public",
+    "clear": true,
     "sentence": "Like A, but the victim's shooting opens into a city-wide web of fires, a music scene and a wealthy figure.",
     "move": "Instead of keeping a crime within a small close community, ties it to a sprawling citywide conspiracy.",
     "keeps": "investigating violence against a young woman",
@@ -671,10 +697,11 @@
      "score": 8.843
     }
    ],
+   "plain_changes": [],
    "twist": {
-    "id": "t10",
-    "fit": 0.727,
-    "clear": true,
+    "id": "outsider-to-insider",
+    "second_reader": "everyday-to-danger",
+    "clear": false,
     "sentence": "Like A, but a tiny crew of five astronauts fights to survive badly damaged systems, not a cruise ship's passengers drifting.",
     "move": "Instead of a large crowd stranded off course, a handful of trained people face immediate mortal danger.",
     "keeps": "a spacecraft crippled by a fatal accident",
@@ -723,9 +750,12 @@
      "score": 7.338
     }
    ],
+   "plain_changes": [
+    "another language"
+   ],
    "twist": {
-    "id": "t03",
-    "fit": 0.666,
+    "id": "one-to-many",
+    "second_reader": "one-to-many",
     "clear": true,
     "sentence": "Like A, but two clashing detectives reopen an old case instead of one grieving widow handling a fresh one.",
     "move": "Instead of one grieving lead on a fresh case, two mismatched partners revisit a stale one.",
@@ -775,10 +805,13 @@
      "score": 7.944
     }
    ],
+   "plain_changes": [
+    "another language"
+   ],
    "twist": {
-    "id": "t02",
-    "fit": 0.434,
-    "clear": true,
+    "id": "unlisted",
+    "second_reader": "real-to-impossible",
+    "clear": false,
     "sentence": "Like A, but he is thrust into another version of his life and must stop his other self taking his family.",
     "move": "Instead of investigating how the family was lost, the lead fights a double to keep them.",
     "keeps": "a scientist caught in a mind-bending threat to family",
@@ -826,9 +859,10 @@
      "score": 6.835
     }
    ],
+   "plain_changes": [],
    "twist": {
-    "id": "t09",
-    "fit": 0.591,
+    "id": "striving-to-coping",
+    "second_reader": "striving-to-coping",
     "clear": true,
     "sentence": "Like A, but a young survivor bonds with others to cope, instead of an old man investigating a death before memory fades.",
     "move": "Instead of a lone race to solve a death, mourners come together to heal.",
@@ -877,9 +911,10 @@
      "score": 6.166
     }
    ],
+   "plain_changes": [],
    "twist": {
-    "id": "t07",
-    "fit": 0.668,
+    "id": "solver-to-implicated",
+    "second_reader": "solver-to-implicated",
     "clear": true,
     "sentence": "Like A, but the accused is the investigator's own teenage child, not a stranger from an old reopened case.",
     "move": "Instead of an outsider revisiting a past verdict, parents face a fresh accusation against their child.",
@@ -929,10 +964,11 @@
      "score": 6.265
     }
    ],
+   "plain_changes": [],
    "twist": {
-    "id": "t00",
-    "fit": 0.406,
-    "clear": true,
+    "id": "shifted-moment",
+    "second_reader": "many-to-one",
+    "clear": false,
     "sentence": "Like A, but it centres on one woman from a past era, not two present-day friends.",
     "move": "Instead of two friends sharing the lead in the present, one figure leads in a bygone time.",
     "keeps": "women's lives, relationships and identity",
@@ -980,10 +1016,11 @@
      "score": 6.984
     }
    ],
+   "plain_changes": [],
    "twist": {
-    "id": "t08",
-    "fit": 0.489,
-    "clear": true,
+    "id": "unlisted",
+    "second_reader": "unlisted",
+    "clear": false,
     "sentence": "Like A, but a respected woman finds her secret exposed in a novel, instead of a prisoner telling it under questioning.",
     "move": "Instead of someone in custody narrating their own past, someone free is blindsided as another reveals it.",
     "keeps": "a hidden past gradually brought to light",
@@ -1031,9 +1068,10 @@
      "score": 6.218
     }
    ],
+   "plain_changes": [],
    "twist": {
-    "id": "t08",
-    "fit": 0.772,
+    "id": "insider-to-outsider",
+    "second_reader": "insider-to-outsider",
     "clear": true,
     "sentence": "Like A, but the leads are impostors robbing criminals, not a real officer investigating violent extremists.",
     "move": "Instead of following the legitimate investigator, it follows fakes posing as one who get in over their heads.",
@@ -1082,9 +1120,12 @@
      "score": 6.638
     }
    ],
+   "plain_changes": [
+    "another language"
+   ],
    "twist": {
-    "id": "t08",
-    "fit": 0.428,
+    "id": "insider-to-outsider",
+    "second_reader": "insider-to-outsider",
     "clear": true,
     "sentence": "Like A, but an ordinary woman hires an investigator about a girl missing in her suburb, not an agent seeking her lover abroad.",
     "move": "Instead of a trained insider chasing a loved one, has a civilian seek outside help close to home.",
@@ -1134,9 +1175,12 @@
      "score": 5.186
     }
    ],
+   "plain_changes": [
+    "another language"
+   ],
    "twist": {
-    "id": "t12",
-    "fit": 0.807,
+    "id": "public-to-private",
+    "second_reader": "public-to-private",
     "clear": true,
     "sentence": "Like A, but one bereaved scientist probes dead people's memories to solve a family loss, replacing a blind post-apocalyptic society.",
     "move": "Instead of a whole society living under a strange condition, one person uses a strange ability on a personal mystery.",
@@ -1185,9 +1229,13 @@
      "score": 8.067
     }
    ],
+   "plain_changes": [
+    "another language",
+    "ten years or more later"
+   ],
    "twist": {
-    "id": "t00",
-    "fit": 0.658,
+    "id": "coping-to-striving",
+    "second_reader": "coping-to-striving",
     "clear": true,
     "sentence": "Like A, but the lead must fight a rival to claim an inheritance instead of passively managing a dying town.",
     "move": "Instead of a passive lead stuck in slow decline, the lead fights an opponent to win a rich prize.",
@@ -1236,10 +1284,11 @@
      "score": 6.053
     }
    ],
+   "plain_changes": [],
    "twist": {
-    "id": "t00",
-    "fit": 0.716,
-    "clear": true,
+    "id": "unlisted",
+    "second_reader": "unlisted",
+    "clear": false,
     "sentence": "Like A, but she is kidnapped and her relatives mount an armed rescue instead of her piecing together lost memories.",
     "move": "Instead of a lead uncovering their own hidden past, others fight to retrieve the lead from captors.",
     "keeps": "a woman in peril with a husband involved",
@@ -1287,10 +1336,11 @@
      "score": 7.171
     }
    ],
+   "plain_changes": [],
    "twist": {
-    "id": "t10",
-    "fit": 0.772,
-    "clear": true,
+    "id": "unlisted",
+    "second_reader": "unlisted",
+    "clear": false,
     "sentence": "Like A, but the threat is slow climate change over decades, not an alien attack unfolding in real time.",
     "move": "Instead of a sudden outside enemy in real time, a gradual self-made danger unfolds across many years.",
     "keeps": "a global catastrophe seen through many ordinary viewpoints",
@@ -1338,10 +1388,11 @@
      "score": 5.466
     }
    ],
+   "plain_changes": [],
    "twist": {
-    "id": "t01",
-    "fit": 0.43,
-    "clear": false,
+    "id": "everyday-to-danger",
+    "second_reader": "everyday-to-danger",
+    "clear": true,
     "sentence": "Like A, but the hospital faces one sudden disaster rather than the daily grind of a rundown ward.",
     "move": "Instead of portraying routine daily struggles, it puts the workplace through a single catastrophe.",
     "keeps": "staff of a struggling hospital",
@@ -1390,10 +1441,11 @@
      "score": 6.115
     }
    ],
+   "plain_changes": [],
    "twist": {
-    "id": "t09",
-    "fit": 0.763,
-    "clear": true,
+    "id": "unlisted",
+    "second_reader": "impossible-to-real",
+    "clear": false,
     "sentence": "Like A, but artificial hosts in pleasure parks give way to a rival space race where history went differently.",
     "move": "Instead of exploring whether made beings serve people, it changes one past event and follows the consequences.",
     "keeps": "speculative technology and altered reality",
@@ -1441,10 +1493,11 @@
      "score": 6.361
     }
    ],
+   "plain_changes": [],
    "twist": {
-    "id": "t01",
-    "fit": 0.572,
-    "clear": true,
+    "id": "outsider-to-insider",
+    "second_reader": "private-to-public",
+    "clear": false,
     "sentence": "Like A, but the focus is cloned rulers governing a whole galaxy, not two androids raising children on one planet.",
     "move": "Instead of caretakers building a tiny new community, long-established rulers hold sway over a vast population.",
     "keeps": "far-future survival of humanity and those who shape it",
@@ -1492,9 +1545,12 @@
      "score": 7.557
     }
    ],
+   "plain_changes": [
+    "ten years or more later"
+   ],
    "twist": {
-    "id": "t04",
-    "fit": 0.603,
+    "id": "many-to-one",
+    "second_reader": "many-to-one",
     "clear": true,
     "sentence": "Like A, but one person's years-long campaign to win foreign support replaces the broad story of a changing state.",
     "move": "Instead of portraying a whole society's changeover, the show follows one person's long mission to persuade.",
@@ -1543,9 +1599,12 @@
      "score": 8.209
     }
    ],
+   "plain_changes": [
+    "ten years or more later"
+   ],
    "twist": {
-    "id": "t02",
-    "fit": 0.654,
+    "id": "striving-to-coping",
+    "second_reader": "striving-to-coping",
     "clear": true,
     "sentence": "Like A, but the obstacle is the family that formed while he was away, plus dangerous figures from his past.",
     "move": "Instead of chasing lost glory, the lead tries to fit back into a family that moved on.",
@@ -1595,10 +1654,11 @@
      "score": 7.486
     }
    ],
+   "plain_changes": [],
    "twist": {
-    "id": "t01",
-    "fit": 0.367,
-    "clear": true,
+    "id": "unlisted",
+    "second_reader": "unlisted",
+    "clear": false,
     "sentence": "Like A, but the business is a huckster's dubious door-to-door sales outfit in a retro-futuristic world, not a genuine technical breakthrough.",
     "move": "Instead of building on something truly valuable, has its people hustle to sell something dubious.",
     "keeps": "a small business venture and money being taken",
@@ -1646,10 +1706,13 @@
      "score": 8.786
     }
    ],
+   "plain_changes": [
+    "ten years or more later"
+   ],
    "twist": {
-    "id": "t02",
-    "fit": 0.742,
-    "clear": true,
+    "id": "unlisted",
+    "second_reader": "unlisted",
+    "clear": false,
     "sentence": "Like A, but her beloved mother has just died, so the fresh start comes from grief and addiction.",
     "move": "Instead of returning to a difficult parent, the lead must rebuild after losing a cherished one.",
     "keeps": "a woman trying to change, with a mother in the picture",
@@ -1697,10 +1760,11 @@
      "score": 6.906
     }
    ],
+   "plain_changes": [],
    "twist": {
-    "id": "t06",
-    "fit": 0.317,
-    "clear": false,
+    "id": "implicated-to-solver",
+    "second_reader": "implicated-to-solver",
+    "clear": true,
     "sentence": "Like A, but the lead is a negotiator ending a hijacking in real confinement, not a robber on the run.",
     "move": "Instead of following the wrongdoer's escape, follows the person who must talk wrongdoers down in limited time.",
     "keeps": "a serious crime and international travel",
@@ -1749,10 +1813,11 @@
      "score": 3.629
     }
    ],
+   "plain_changes": [],
    "twist": {
-    "id": "t00",
-    "fit": 0.646,
-    "clear": true,
+    "id": "unlisted",
+    "second_reader": "public-to-private",
+    "clear": false,
     "sentence": "Like A, but instead of travelling between worlds, the girl digs into an old unsolved case in one small town.",
     "move": "Instead of ranging across vast realms, the lead stays in one tight community digging up its buried past.",
     "keeps": "a young girl as the central figure",
@@ -1800,10 +1865,11 @@
      "score": 6.832
     }
    ],
+   "plain_changes": [],
    "twist": {
-    "id": "t03",
-    "fit": 0.291,
-    "clear": false,
+    "id": "solver-to-implicated",
+    "second_reader": "solver-to-implicated",
+    "clear": true,
     "sentence": "Like A, but it centres on the victim's grieving friends and their secrets, not two clashing detectives reopening an old case.",
     "move": "Instead of following professionals revisiting a cold matter, follows close friends reeling from a fresh loss.",
     "keeps": "a murder investigation led partly by women",
@@ -1851,10 +1917,11 @@
      "score": 7.685
     }
    ],
+   "plain_changes": [],
    "twist": {
-    "id": "t09",
-    "fit": 0.646,
-    "clear": false,
+    "id": "shifted-moment",
+    "second_reader": "shifted-moment",
+    "clear": true,
     "sentence": "Like A, but the threat is arriving right now, seen in real time, not generations after everything changed.",
     "move": "Instead of a world long adapted to a loss, shows people confronting the upheaval as it first unfolds.",
     "keeps": "humanity hit by a species-wide catastrophe",
@@ -1904,10 +1971,11 @@
      "score": 7.93
     }
    ],
+   "plain_changes": [],
    "twist": {
-    "id": "t06",
-    "fit": 0.734,
-    "clear": false,
+    "id": "implicated-to-solver",
+    "second_reader": "implicated-to-solver",
+    "clear": true,
     "sentence": "Like A, but the lead investigates an unsolved killing instead of standing accused of one.",
     "move": "Instead of the lead being suspected of the crime, the lead is the one digging into it.",
     "keeps": "a past-era killing tangled with forbidden desire",
@@ -1956,10 +2024,11 @@
      "score": 7.456
     }
    ],
+   "plain_changes": [],
    "twist": {
-    "id": "t02",
-    "fit": 0.439,
-    "clear": false,
+    "id": "impossible-to-real",
+    "second_reader": "impossible-to-real",
+    "clear": true,
     "sentence": "Like A, but her crisis is a husband's collapsed finances, with her family in tow, not a haunting house.",
     "move": "Instead of an eerie hold drawing in a lone lead, practical ruin drives a family to flee.",
     "keeps": "a distressed woman seeking refuge in a new home",
@@ -2007,10 +2076,13 @@
      "score": 8.844
     }
    ],
+   "plain_changes": [
+    "another language"
+   ],
    "twist": {
-    "id": "t02",
-    "fit": 0.664,
-    "clear": true,
+    "id": "striving-to-coping",
+    "second_reader": "unlisted",
+    "clear": false,
     "sentence": "Like A, but the missing person is the lead's own child, gone for years, and a discovered body may end the uncertainty.",
     "move": "Instead of chasing a freshly vanished partner, the lead confronts a long-unresolved loss of their own child.",
     "keeps": "a worn-out law or intelligence veteran facing a loved one's disappearance",
@@ -2058,10 +2130,11 @@
      "score": 6.05
     }
    ],
+   "plain_changes": [],
    "twist": {
-    "id": "t00",
-    "fit": 0.595,
-    "clear": true,
+    "id": "unlisted",
+    "second_reader": "unlisted",
+    "clear": false,
     "sentence": "Like A, but she is a sacked scientist teaching through a television show, not an estate owner reopening a mine.",
     "move": "Instead of fighting neighbours to revive inherited property, the lead uses a new public platform to share expertise.",
     "keeps": "a resourceful woman taking on a venture against the odds",
@@ -2110,10 +2183,13 @@
      "score": 4.184
     }
    ],
+   "plain_changes": [
+    "another genre"
+   ],
    "twist": {
-    "id": "t05",
-    "fit": 0.531,
-    "clear": false,
+    "id": "striving-to-coping",
+    "second_reader": "striving-to-coping",
+    "clear": true,
     "sentence": "Like A, but she is a grieving widow besieged over her husband's unpublished work, not a young writer cut off by parents.",
     "move": "Instead of learning to stand on one's own when starting out, copes with a loved one's coveted legacy.",
     "keeps": "a woman around writing finding her way alone",
@@ -2161,9 +2237,12 @@
      "score": 7.526
     }
    ],
+   "plain_changes": [
+    "ten years or more later"
+   ],
    "twist": {
-    "id": "t04",
-    "fit": 0.527,
+    "id": "joined-to-separate",
+    "second_reader": "joined-to-separate",
     "clear": true,
     "sentence": "Like A, but each story shows different immigrants' funny and heartfelt lives, instead of two friends hustling toward one dream.",
     "move": "Instead of following the same strivers toward a goal, it tells separate stories about many different people.",
@@ -2214,9 +2293,12 @@
      "score": 7.251
     }
    ],
+   "plain_changes": [
+    "ten years or more later"
+   ],
    "twist": {
-    "id": "t03",
-    "fit": 0.486,
+    "id": "striving-to-coping",
+    "second_reader": "striving-to-coping",
     "clear": true,
     "sentence": "Like A, but the lead is a solo songwriter whose lost confidence, not obscurity, holds her back.",
     "move": "Instead of a pair facing an outside struggle to succeed, one person battles their own self-doubt.",
@@ -2265,9 +2347,10 @@
      "score": 9.144
     }
    ],
+   "plain_changes": [],
    "twist": {
-    "id": "t02",
-    "fit": 0.565,
+    "id": "danger-to-everyday",
+    "second_reader": "danger-to-everyday",
     "clear": true,
     "sentence": "Like A, but she leaves rich and free to spiral, instead of being hunted by a husband who tracks her.",
     "move": "Instead of the former partner remaining a menacing threat, the lead's own freedom and emptiness become the problem.",
@@ -2316,10 +2399,13 @@
      "score": 4.44
     }
    ],
+   "plain_changes": [
+    "another language"
+   ],
    "twist": {
-    "id": "t02",
-    "fit": 0.598,
-    "clear": true,
+    "id": "unlisted",
+    "second_reader": "unlisted",
+    "clear": false,
     "sentence": "Like A, but the strain is midlife weariness amid a full house of children, not grief over a lost baby.",
     "move": "Instead of mourning one devastating loss, the lead chafes under the ordinary weight of a full life.",
     "keeps": "a couple's home life under emotional strain",
@@ -2368,9 +2454,12 @@
      "score": 8.711
     }
    ],
+   "plain_changes": [
+    "another language"
+   ],
    "twist": {
-    "id": "t03",
-    "fit": 0.539,
+    "id": "many-to-one",
+    "second_reader": "many-to-one",
     "clear": true,
     "sentence": "Like A, but it follows one pair of old friends through illness and heartbreak, not a new person each romance.",
     "move": "Instead of many different relationships across a life, one bond is followed during a crisis.",
@@ -2420,9 +2509,10 @@
      "score": 8.004
     }
    ],
+   "plain_changes": [],
    "twist": {
-    "id": "t06",
-    "fit": 0.825,
+    "id": "solver-to-implicated",
+    "second_reader": "solver-to-implicated",
     "clear": true,
     "sentence": "Like A, but the woman is a criminal fleeing both the law and the boss, not an agent hunting him.",
     "move": "Instead of the lead pursuing wrongdoers on behalf of authority, the lead is a wrongdoer being pursued.",
@@ -2473,9 +2563,10 @@
      "score": 6.076
     }
    ],
+   "plain_changes": [],
    "twist": {
-    "id": "t08",
-    "fit": 0.526,
+    "id": "implicated-to-solver",
+    "second_reader": "implicated-to-solver",
     "clear": true,
     "sentence": "Like A, but the story is an active hunt for the killer, not an arrested suspect recounting his life.",
     "move": "Instead of looking back from custody at the culprit's past, pursuers race to catch a culprit still free.",
@@ -2524,9 +2615,10 @@
      "score": 9.618
     }
    ],
+   "plain_changes": [],
    "twist": {
-    "id": "t07",
-    "fit": 0.728,
+    "id": "grown-to-young",
+    "second_reader": "grown-to-young",
     "clear": true,
     "sentence": "Like A, but a pregnant student struggling for money takes over from a professor father's tangled family relationships.",
     "move": "Instead of the elder's messy relationships leading, the child's urgent money and parenthood troubles lead.",
@@ -2575,10 +2667,11 @@
      "score": 9.446
     }
    ],
+   "plain_changes": [],
    "twist": {
-    "id": "t10",
-    "fit": 0.92,
-    "clear": true,
+    "id": "unlisted",
+    "second_reader": "unlisted",
+    "clear": false,
     "sentence": "Like A, but it follows combat crews who repeatedly go out to attack, rather than people caught by a disaster.",
     "move": "Instead of people reacting to one sudden catastrophe, people deliberately head into danger again and again.",
     "keeps": "dramatized true history of people facing deadly danger",
@@ -2628,9 +2721,12 @@
      "score": 7.207
     }
    ],
+   "plain_changes": [
+    "another language"
+   ],
    "twist": {
-    "id": "t08",
-    "fit": 0.518,
+    "id": "unlisted",
+    "second_reader": "unlisted",
     "clear": false,
     "sentence": "Like A, but the watcher is a lone woman who witnesses a stranger's abduction on camera, not parents seeking their child.",
     "move": "Instead of searching for one's own family member, becomes entangled by witnessing harm to a near stranger.",
@@ -2680,9 +2776,10 @@
      "score": 7.282
     }
    ],
+   "plain_changes": [],
    "twist": {
-    "id": "t09",
-    "fit": 0.509,
+    "id": "implicated-to-solver",
+    "second_reader": "implicated-to-solver",
     "clear": true,
     "sentence": "Like A, but two siblings search for their missing father and a secret monster agency, rather than surviving a collapsed society.",
     "move": "Instead of enduring after everything has fallen, probes a hidden organisation while searching for a lost relative.",
@@ -2731,9 +2828,10 @@
      "score": 8.593
     }
    ],
+   "plain_changes": [],
    "twist": {
-    "id": "t01",
-    "fit": 0.592,
+    "id": "insider-to-outsider",
+    "second_reader": "insider-to-outsider",
     "clear": true,
     "sentence": "Like A, but it looks through the eyes of a teacher at a public school, not an exclusive private one.",
     "move": "Instead of the privileged world of those being served, shows the daily grind of someone serving the ordinary public.",
@@ -2784,10 +2882,11 @@
      "score": 7.631
     }
    ],
+   "plain_changes": [],
    "twist": {
-    "id": "t01",
-    "fit": 0.378,
-    "clear": true,
+    "id": "unlisted",
+    "second_reader": "unlisted",
+    "clear": false,
     "sentence": "Like A, but the lead is an artificial guard secretly freed, hiding it while doing dangerous jobs.",
     "move": "Instead of people having their minds split by employers, a made servant secretly gains free will.",
     "keeps": "a sinister corporate world and a divided self",
@@ -2835,9 +2934,10 @@
      "score": 8.937
     }
    ],
+   "plain_changes": [],
    "twist": {
-    "id": "t00",
-    "fit": 0.687,
+    "id": "outsider-to-insider",
+    "second_reader": "outsider-to-insider",
     "clear": true,
     "sentence": "Like A, but the company is already established under its famous creator, rather than born from an employee's spare-time invention.",
     "move": "Instead of an unknown underling starting from nothing, the lead already runs a successful operation.",
@@ -2886,9 +2986,10 @@
      "score": 10.145
     }
    ],
+   "plain_changes": [],
    "twist": {
-    "id": "t00",
-    "fit": 0.778,
+    "id": "unlisted",
+    "second_reader": "unlisted",
     "clear": false,
     "sentence": "Like A, but the threat is a known, jailed serial killer attacking the town, not one unsolved murder to untangle.",
     "move": "Instead of hunting an unknown culprit, the lead faces a known enemy who is still causing harm.",
@@ -2937,9 +3038,12 @@
      "score": 7.573
     }
    ],
+   "plain_changes": [
+    "ten years or more later"
+   ],
    "twist": {
-    "id": "t07",
-    "fit": 0.684,
+    "id": "shifted-moment",
+    "second_reader": "shifted-moment",
     "clear": true,
     "sentence": "Like A, but it follows one family across four generations, starting with a woman who emigrates.",
     "move": "Instead of covering one moment of transition, follows a family's line across generations.",
@@ -2989,9 +3093,12 @@
      "score": 7.753
     }
    ],
+   "plain_changes": [
+    "ten years or more later"
+   ],
    "twist": {
-    "id": "t13",
-    "fit": 0.812,
+    "id": "insider-to-outsider",
+    "second_reader": "insider-to-outsider",
     "clear": true,
     "sentence": "Like A, but the focus is an outsider trying to climb into high society through a country club, not life at a private school.",
     "move": "Instead of portraying people already inside an exclusive place, follows an outsider fighting to get in.",
@@ -3040,9 +3147,10 @@
      "score": 9.551
     }
    ],
+   "plain_changes": [],
    "twist": {
-    "id": "t12",
-    "fit": 0.61,
+    "id": "young-to-grown",
+    "second_reader": "young-to-grown",
     "clear": true,
     "sentence": "Like A, but one unhappy grown woman's darkly comic reinvention replaces a circle of teenage friends.",
     "move": "Instead of a young group exploring life together, one older, stifled person remakes herself in secret.",
@@ -3093,10 +3201,11 @@
      "score": 8.683
     }
    ],
+   "plain_changes": [],
    "twist": {
-    "id": "t12",
-    "fit": 0.721,
-    "clear": true,
+    "id": "unlisted",
+    "second_reader": "unlisted",
+    "clear": false,
     "sentence": "Like A, but the lead is one of few unchanged humans in a transformed world, not a secretly free machine.",
     "move": "Instead of a made being hiding among people, an ordinary person stands out among a changed humanity.",
     "keeps": "an outsider uneasy among humans",
@@ -3145,9 +3254,10 @@
      "score": 10.03
     }
    ],
+   "plain_changes": [],
    "twist": {
-    "id": "t06",
-    "fit": 0.787,
+    "id": "solver-to-implicated",
+    "second_reader": "solver-to-implicated",
     "clear": true,
     "sentence": "Like A, but the investigator-side hero becomes the accused, as a prosecutor suspected of killing his lover.",
     "move": "Instead of the leads examining others' guilt, the lead is personally suspected and entangled.",
@@ -3196,9 +3306,12 @@
      "score": 7.498
     }
    ],
+   "plain_changes": [
+    "another language"
+   ],
    "twist": {
-    "id": "t00",
-    "fit": 0.625,
+    "id": "insider-to-outsider",
+    "second_reader": "insider-to-outsider",
     "clear": true,
     "sentence": "Like A, but the man in danger is an innocent student of numbers, not a double agent near a dictator.",
     "move": "Instead of a lead who knowingly holds secrets, the lead is an outsider drawn into unseen watching.",
@@ -3247,9 +3360,10 @@
      "score": 9.876
     }
    ],
+   "plain_changes": [],
    "twist": {
-    "id": "t04",
-    "fit": 0.658,
+    "id": "joined-to-separate",
+    "second_reader": "joined-to-separate",
     "clear": true,
     "sentence": "Like A, but separate stories with different women replace the continuing lives of two best friends.",
     "move": "Instead of following the same pair throughout, each story brings new people around a shared theme.",
@@ -3299,9 +3413,12 @@
      "score": 8.869
     }
    ],
+   "plain_changes": [
+    "ten years or more later"
+   ],
    "twist": {
-    "id": "t00",
-    "fit": 0.803,
+    "id": "real-to-impossible",
+    "second_reader": "real-to-impossible",
     "clear": true,
     "sentence": "Like A, but the pair are trapped in a magical musical town and can only leave by finding true love.",
     "move": "Instead of leads freely chasing success somewhere new, leads are stuck under a magic rule they must satisfy to escape.",
@@ -3351,10 +3468,11 @@
      "score": 5.288
     }
    ],
+   "plain_changes": [],
    "twist": {
-    "id": "t09",
-    "fit": 0.835,
-    "clear": true,
+    "id": "private-to-public",
+    "second_reader": "shifted-moment",
+    "clear": false,
     "sentence": "Like A, but the story jumps generations past a virus, where everyone left is blind and sight is myth.",
     "move": "Instead of living in the raw aftermath of loss, it shows a distant society reshaped by it.",
     "keeps": "humanity after a mysterious mass loss",
@@ -3403,9 +3521,13 @@
      "score": 3.296
     }
    ],
+   "plain_changes": [
+    "ten years or more later",
+    "another genre"
+   ],
    "twist": {
-    "id": "t03",
-    "fit": 0.524,
+    "id": "many-to-one",
+    "second_reader": "many-to-one",
     "clear": true,
     "sentence": "Like A, but it stays with one couple, broken by their baby's death and treated with a doll substitute.",
     "move": "Instead of comparing several couples' troubles, the show goes deep into one pair's single devastating loss.",
@@ -3457,10 +3579,11 @@
      "score": 5.642
     }
    ],
+   "plain_changes": [],
    "twist": {
-    "id": "t11",
-    "fit": 0.492,
-    "clear": true,
+    "id": "everyday-to-danger",
+    "second_reader": "striving-to-coping",
+    "clear": false,
     "sentence": "Like A, but the company is sinister and has split its employees' memories, turning business ambition into a disturbing mystery.",
     "move": "Instead of characters building something of their own, they are trapped and altered by a menacing institution.",
     "keeps": "life inside a tech-driven company",
@@ -3508,10 +3631,11 @@
      "score": 7.256
     }
    ],
+   "plain_changes": [],
    "twist": {
-    "id": "t05",
-    "fit": 0.43,
-    "clear": true,
+    "id": "unlisted",
+    "second_reader": "unlisted",
+    "clear": false,
     "sentence": "Like A, but the lead robs banks and flees abroad instead of building a career inside one.",
     "move": "Instead of newcomers climbing within an institution, a lone person attacks such institutions and runs away.",
     "keeps": "money and banks in the same kind of world",
@@ -3560,10 +3684,13 @@
      "score": 4.519
     }
    ],
+   "plain_changes": [
+    "another genre"
+   ],
    "twist": {
-    "id": "t02",
-    "fit": 0.744,
-    "clear": true,
+    "id": "unlisted",
+    "second_reader": "unlisted",
+    "clear": false,
     "sentence": "Like A, but her wound comes from a violent attack on herself, whose unknown culprit is still out there.",
     "move": "Instead of mourning someone else's death, the lead lives with an unsolved harm done to themselves.",
     "keeps": "a grieving or damaged woman working among written records",
@@ -3611,9 +3738,10 @@
      "score": 8.537
     }
    ],
+   "plain_changes": [],
    "twist": {
-    "id": "t02",
-    "fit": 0.427,
+    "id": "unlisted",
+    "second_reader": "unlisted",
     "clear": false,
     "sentence": "Like A, but the overstepping comes from the therapist's own grief, bluntly telling patients the truth and changing lives.",
     "move": "Instead of intruding on one person's life, the lead's personal pain makes them drop restraint with everyone.",
@@ -3662,10 +3790,11 @@
      "score": 9.492
     }
    ],
+   "plain_changes": [],
    "twist": {
-    "id": "t13",
-    "fit": 0.581,
-    "clear": true,
+    "id": "unlisted",
+    "second_reader": "unlisted",
+    "clear": false,
     "sentence": "Like A, but everyone is confined to one enclosed community living by protective rules, not a galaxy ruled by cloned leaders.",
     "move": "Instead of sprawling rule by visible overlords, a sealed community obeys rules whose purpose is doubtful.",
     "keeps": "a future society under rigid control",
@@ -3714,9 +3843,10 @@
      "score": 6.947
     }
    ],
+   "plain_changes": [],
    "twist": {
-    "id": "t01",
-    "fit": 0.398,
+    "id": "insider-to-outsider",
+    "second_reader": "insider-to-outsider",
     "clear": true,
     "sentence": "Like A, but the staff are disgraced agents exiled for past blunders, rather than medics running a rundown ward.",
     "move": "Instead of workers serving the needy in a poor place, the workers themselves are rejects being punished.",
@@ -3765,10 +3895,11 @@
      "score": 9.636
     }
    ],
+   "plain_changes": [],
    "twist": {
-    "id": "t03",
-    "fit": 0.628,
-    "clear": true,
+    "id": "unlisted",
+    "second_reader": "unlisted",
+    "clear": false,
     "sentence": "Like A, but the pair hunt active serial offenders rather than clashing over an old murder.",
     "move": "Instead of two mismatched partners reopening a past case, two partners race to stop ongoing harm.",
     "keeps": "two investigators working a crime together",
@@ -3816,9 +3947,12 @@
      "score": 11.506
     }
    ],
+   "plain_changes": [
+    "ten years or more later"
+   ],
    "twist": {
-    "id": "t02",
-    "fit": 0.562,
+    "id": "coping-to-striving",
+    "second_reader": "coping-to-striving",
     "clear": true,
     "sentence": "Like A, but the washed-up coach finds a gifted youngster and stakes what he has on that talent.",
     "move": "Instead of the lead coping with family upheaval, the lead bets everything on a protege.",
@@ -3867,9 +4001,10 @@
      "score": 9.238
     }
    ],
+   "plain_changes": [],
    "twist": {
-    "id": "t04",
-    "fit": 0.559,
+    "id": "many-to-one",
+    "second_reader": "many-to-one",
     "clear": true,
     "sentence": "Like A, but the crowd of staff and guests shrinks to two sleepless people who connect by talking through the night.",
     "move": "Instead of following a large crowd of interacting people, the show follows one intimate pair.",
@@ -3919,10 +4054,13 @@
      "score": 7.096
     }
    ],
+   "plain_changes": [
+    "animated now"
+   ],
    "twist": {
-    "id": "t12",
-    "fit": 0.468,
-    "clear": true,
+    "id": "unlisted",
+    "second_reader": "unlisted",
+    "clear": false,
     "sentence": "Like A, but the non-humans are the explorers, gently puzzling out human traits, rather than machines built to serve guests' desires.",
     "move": "Instead of made servants facing their users, outsiders curiously study human ways for themselves.",
     "keeps": "non-human beings and the question of what makes us human",
@@ -3972,10 +4110,13 @@
      "score": 7.751
     }
    ],
+   "plain_changes": [
+    "ten years or more later"
+   ],
    "twist": {
-    "id": "t03",
-    "fit": 0.462,
-    "clear": true,
+    "id": "insider-to-outsider",
+    "second_reader": "many-to-one",
+    "clear": false,
     "sentence": "Like A, but a lone hired investigator searching for a missing woman replaces two detectives chasing a killer for years.",
     "move": "Instead of two partners pursuing a long official hunt, one freelancer works a case for a wealthy client.",
     "keeps": "a private hunt into a dark case",
@@ -4026,9 +4167,10 @@
      "score": 8.385
     }
    ],
+   "plain_changes": [],
    "twist": {
-    "id": "t02",
-    "fit": 0.747,
+    "id": "danger-to-everyday",
+    "second_reader": "danger-to-everyday",
     "clear": true,
     "sentence": "Like A, but the husband is gone, and the machine he leaves behind is a household companion, not a tracker.",
     "move": "Instead of fleeing a controlling partner, the lead is mourning a vanished one through what he left.",
@@ -4077,9 +4219,10 @@
      "score": 6.653
     }
    ],
+   "plain_changes": [],
    "twist": {
-    "id": "t09",
-    "fit": 0.588,
+    "id": "shifted-moment",
+    "second_reader": "shifted-moment",
     "clear": true,
     "sentence": "Like A, but the lead has already built a new married life while still struggling to remember the past.",
     "move": "Instead of beginning right after the injury, follows the life built afterward while old memories stay lost.",
@@ -4130,9 +4273,13 @@
      "score": 4.293
     }
    ],
+   "plain_changes": [
+    "ten years or more later",
+    "another genre"
+   ],
    "twist": {
-    "id": "t06",
-    "fit": 0.566,
+    "id": "solver-to-implicated",
+    "second_reader": "solver-to-implicated",
     "clear": true,
     "sentence": "Like A, but the story belongs to the five suspects whose lives are upended, not to the investigation itself.",
     "move": "Instead of following those seeking the truth, it follows those accused of the wrongdoing.",
@@ -4181,10 +4328,11 @@
      "score": 5.458
     }
    ],
+   "plain_changes": [],
    "twist": {
-    "id": "t01",
-    "fit": 0.514,
-    "clear": false,
+    "id": "insider-to-outsider",
+    "second_reader": "insider-to-outsider",
+    "clear": true,
     "sentence": "Like A, but it follows children's sports, with players, families and coaches, not one newly crowned religious leader.",
     "move": "Instead of one person at the very top, many people strive at the very bottom of the ladder.",
     "keeps": "ambition and politics inside a revered institution or pursuit",
@@ -4232,9 +4380,10 @@
      "score": 10.488
     }
    ],
+   "plain_changes": [],
    "twist": {
-    "id": "t00",
-    "fit": 0.564,
+    "id": "insider-to-outsider",
+    "second_reader": "insider-to-outsider",
     "clear": true,
     "sentence": "Like A, but the lead moves into coaching a game he has never coached, far from anything he knows.",
     "move": "Instead of the lead drawing on firsthand experience in a new role, the lead has none at all.",
@@ -4283,9 +4432,14 @@
      "score": 4.519
     }
    ],
+   "plain_changes": [
+    "another language",
+    "ten years or more later",
+    "another genre"
+   ],
    "twist": {
-    "id": "t05",
-    "fit": 0.551,
+    "id": "insider-to-outsider",
+    "second_reader": "insider-to-outsider",
     "clear": true,
     "sentence": "Like A, but she is a rookie agent on a first mission in her birthplace, not a faded star.",
     "move": "Instead of someone past their peak seeking relevance, someone brand new is tested on their first dangerous assignment.",
@@ -4336,10 +4490,11 @@
      "score": 5.685
     }
    ],
+   "plain_changes": [],
    "twist": {
-    "id": "t04",
-    "fit": 0.578,
-    "clear": true,
+    "id": "unlisted",
+    "second_reader": "unlisted",
+    "clear": false,
     "sentence": "Like A, but events around a single wedding are retold through each guest's perspective in turn.",
     "move": "Instead of moving forward day by day, the story revisits the same events from each person's point of view.",
     "keeps": "an ensemble of guests with tensions beneath the surface",
@@ -4388,9 +4543,10 @@
      "score": 6.857
     }
    ],
+   "plain_changes": [],
    "twist": {
-    "id": "t06",
-    "fit": 0.318,
+    "id": "solver-to-implicated",
+    "second_reader": "solver-to-implicated",
     "clear": true,
     "sentence": "Like A, but the story sides with the hunted founder trying to escape, not the loyal friend tracking a killer.",
     "move": "Instead of following the pursuer, it follows the one being pursued.",
@@ -4439,9 +4595,12 @@
      "score": 8.647
     }
    ],
+   "plain_changes": [
+    "ten years or more later"
+   ],
    "twist": {
-    "id": "t00",
-    "fit": 0.567,
+    "id": "real-to-impossible",
+    "second_reader": "real-to-impossible",
     "clear": true,
     "sentence": "Like A, but a mysterious machine tells townsfolk about their potential, instead of two strivers hustling for a dream.",
     "move": "Instead of leads chasing a goal by their own effort, a strange device makes a whole community question their lives.",
@@ -4490,9 +4649,10 @@
      "score": 7.05
     }
    ],
+   "plain_changes": [],
    "twist": {
-    "id": "t05",
-    "fit": 0.644,
+    "id": "public-to-private",
+    "second_reader": "public-to-private",
     "clear": true,
     "sentence": "Like A, but five bold young newly rich women clashing with high society carry the story of change.",
     "move": "Instead of portraying broad changes across society, it follows a few newcomers challenging an established elite.",
@@ -4542,9 +4702,10 @@
      "score": 7.379
     }
    ],
+   "plain_changes": [],
    "twist": {
-    "id": "t02",
-    "fit": 0.728,
+    "id": "chance-to-intent",
+    "second_reader": "chance-to-intent",
     "clear": true,
     "sentence": "Like A, but the horror is what the mother does, and her partner must go looking for her.",
     "move": "Instead of an outside force tormenting the lead, a loved one commits the terrible act and vanishes.",
@@ -4594,9 +4755,12 @@
      "score": 5.535
     }
    ],
+   "plain_changes": [
+    "another genre"
+   ],
    "twist": {
-    "id": "t00",
-    "fit": 0.662,
+    "id": "unlisted",
+    "second_reader": "coping-to-striving",
     "clear": false,
     "sentence": "Like A, but the thief chases fame as a great outlaw while a pursuer closes in, instead of fleeing abroad.",
     "move": "Instead of the lead escaping far from trouble, the lead stays put and courts notoriety while being hunted.",
@@ -4645,10 +4809,11 @@
      "score": 7.021
     }
    ],
+   "plain_changes": [],
    "twist": {
-    "id": "t00",
-    "fit": 0.489,
-    "clear": false,
+    "id": "shifted-moment",
+    "second_reader": "shifted-moment",
+    "clear": true,
     "sentence": "Like A, but the man has been caught and recounts his life to an interrogator, instead of escaping abroad.",
     "move": "Instead of following the lead's flight as it happens, the lead looks back from custody and reveals it piece by piece.",
     "keeps": "a criminal's life based on a troubled past",
@@ -4696,9 +4861,10 @@
      "score": 6.463
     }
    ],
+   "plain_changes": [],
    "twist": {
-    "id": "t12",
-    "fit": 0.736,
+    "id": "insider-to-outsider",
+    "second_reader": "insider-to-outsider",
     "clear": true,
     "sentence": "Like A, but it follows a widow investigating a mysterious creature, not the life and death of an adored icon.",
     "move": "Instead of retelling a celebrated person's life, it follows an unknown outsider probing a mystery while neighbours turn hostile.",
@@ -4747,9 +4913,12 @@
      "score": 7.8
     }
    ],
+   "plain_changes": [
+    "another language"
+   ],
    "twist": {
-    "id": "t06",
-    "fit": 0.756,
+    "id": "solver-to-implicated",
+    "second_reader": "solver-to-implicated",
     "clear": true,
     "sentence": "Like A, but friends are under fire from an unseen shooter rather than officials hunting a known assassin.",
     "move": "Instead of pursuing the attacker after the fact, the leads are the targets of an ongoing attack.",
@@ -4798,9 +4967,13 @@
      "score": 6.846
     }
    ],
+   "plain_changes": [
+    "another language",
+    "another genre"
+   ],
    "twist": {
-    "id": "t00",
-    "fit": 0.448,
+    "id": "insider-to-outsider",
+    "second_reader": "insider-to-outsider",
     "clear": true,
     "sentence": "Like A, but a frail old man with fading memory investigates, relying on his own brief recollections instead of the dead's.",
     "move": "Instead of a gifted expert extracting others' secrets, a vulnerable lead races to use their own fleeting ability.",
@@ -4849,10 +5022,11 @@
      "score": 7.821
     }
    ],
+   "plain_changes": [],
    "twist": {
-    "id": "t00",
-    "fit": 0.634,
-    "clear": true,
+    "id": "private-to-public",
+    "second_reader": "unlisted",
+    "clear": false,
     "sentence": "Like A, but the plane has already crashed, and the lead must hunt many escaped fugitives across his town.",
     "move": "Instead of talking through one contained standoff, the lead chases dangers scattered loose across a community.",
     "keeps": "a crisis involving an aircraft and one man to resolve it",
@@ -4901,9 +5075,12 @@
      "score": 5.457
     }
    ],
+   "plain_changes": [
+    "another language"
+   ],
    "twist": {
-    "id": "t02",
-    "fit": 0.611,
+    "id": "solver-to-implicated",
+    "second_reader": "solver-to-implicated",
     "clear": true,
     "sentence": "Like A, but the woman is searching for her vanished husband and bonding with his daughter, not solving a stranger's murder.",
     "move": "Instead of solving others' tragedy while grieving, the lead searches for her own missing loved one.",
@@ -4952,9 +5129,10 @@
      "score": 7.648
     }
    ],
+   "plain_changes": [],
    "twist": {
-    "id": "t11",
-    "fit": 0.455,
+    "id": "private-to-public",
+    "second_reader": "private-to-public",
     "clear": true,
     "sentence": "Like A, but identity crises sit inside a larger fight between organizations, with ambitions and a cover-up.",
     "move": "Instead of focusing on personal and social issues, adds rival factions scheming for power and hiding wrongdoing.",
@@ -5004,10 +5182,11 @@
      "score": 3.888
     }
    ],
+   "plain_changes": [],
    "twist": {
-    "id": "t07",
-    "fit": 0.773,
-    "clear": true,
+    "id": "one-to-many",
+    "second_reader": "unlisted",
+    "clear": false,
     "sentence": "Like A, but an inventor flees with his whole family, hunted by the government, instead of solving cases.",
     "move": "Instead of a lone struggler working within society, a parent pulls the family out and flees it.",
     "keeps": "a man at odds with a corrupt society",
@@ -5055,9 +5234,10 @@
      "score": 8.024
     }
    ],
+   "plain_changes": [],
    "twist": {
-    "id": "t03",
-    "fit": 0.586,
+    "id": "private-to-public",
+    "second_reader": "private-to-public",
     "clear": true,
     "sentence": "Like A, but a pair of designers surviving an occupation replaces a fired scientist teaching through a cooking show.",
     "move": "Instead of one person reinventing their job after firing, two partners carry their craft through political upheaval.",
@@ -5106,10 +5286,11 @@
      "score": 7.763
     }
    ],
+   "plain_changes": [],
    "twist": {
-    "id": "t04",
-    "fit": 0.621,
-    "clear": true,
+    "id": "unlisted",
+    "second_reader": "unlisted",
+    "clear": false,
     "sentence": "Like A, but it turns on a therapist intruding into a patient's life, not performers playing themselves.",
     "move": "Instead of winking at the performers' real selves, it tells of one person invading another's life.",
     "keeps": "nothing",
@@ -5157,9 +5338,10 @@
      "score": 10.61
     }
    ],
+   "plain_changes": [],
    "twist": {
-    "id": "t01",
-    "fit": 0.781,
+    "id": "outsider-to-insider",
+    "second_reader": "outsider-to-insider",
     "clear": true,
     "sentence": "Like A, but the lead runs the whole studio and fights for art against commerce, not managing daily set problems.",
     "move": "Instead of a middle manager handling day-to-day snags, the person at the top wrestles with what to make and why.",
@@ -5209,9 +5391,10 @@
      "score": 5.832
     }
    ],
+   "plain_changes": [],
    "twist": {
-    "id": "t04",
-    "fit": 0.535,
+    "id": "one-to-many",
+    "second_reader": "real-to-impossible",
     "clear": false,
     "sentence": "Like A, but children and a ragtag crew hop through history instead of one man seeking criminal glory.",
     "move": "Instead of one ambitious adult in a single era, a mixed band including children jumps between eras.",
@@ -5260,9 +5443,10 @@
      "score": 4.468
     }
    ],
+   "plain_changes": [],
    "twist": {
-    "id": "t08",
-    "fit": 0.719,
+    "id": "insider-to-outsider",
+    "second_reader": "insider-to-outsider",
     "clear": true,
     "sentence": "Like A, but an outsider with a public audience, not an official, digs back into an old murder.",
     "move": "Instead of an official investigating a fresh crime, a private person with an audience reopens an old one.",
@@ -5311,10 +5495,11 @@
      "score": 7.512
     }
    ],
+   "plain_changes": [],
    "twist": {
-    "id": "t03",
-    "fit": 0.757,
-    "clear": true,
+    "id": "unlisted",
+    "second_reader": "coping-to-striving",
+    "clear": false,
     "sentence": "Like A, but the couple are united in trying to become parents rather than one straying to a charismatic stranger.",
     "move": "Instead of a newcomer pulling a couple apart, the couple face outside obstacles to a shared goal together.",
     "keeps": "a couple's relationship under strain",
@@ -5362,9 +5547,12 @@
      "score": 7.993
     }
    ],
+   "plain_changes": [
+    "another language"
+   ],
    "twist": {
-    "id": "t09",
-    "fit": 0.543,
+    "id": "everyday-to-danger",
+    "second_reader": "everyday-to-danger",
     "clear": true,
     "sentence": "Like A, but what is lost is a child, and the searching parents turn to spying on their own neighbours.",
     "move": "Instead of wandering after a lost trinket, desperate people cross moral lines to find a lost loved one.",
@@ -5417,9 +5605,10 @@
      "score": 6.259
     }
    ],
+   "plain_changes": [],
    "twist": {
-    "id": "t12",
-    "fit": 0.513,
+    "id": "outsider-to-insider",
+    "second_reader": "outsider-to-insider",
     "clear": true,
     "sentence": "Like A, but one local leader tries to sell a cursed island to visitors, rather than two strangers arriving separately.",
     "move": "Instead of newcomers exploring a mystery, an insider tries to profit from a place with a dark secret.",
@@ -5469,9 +5658,13 @@
      "score": 6.384
     }
    ],
+   "plain_changes": [
+    "another language",
+    "another genre"
+   ],
    "twist": {
-    "id": "t06",
-    "fit": 0.793,
+    "id": "everyday-to-danger",
+    "second_reader": "everyday-to-danger",
     "clear": true,
     "sentence": "Like A, but they are pioneering police hunting a serial killer, not reporters trailing candidates.",
     "move": "Instead of observing others' flaws from the sidelines, the leads must themselves stop a deadly threat.",
@@ -5521,9 +5714,10 @@
      "score": 8.851
     }
    ],
+   "plain_changes": [],
    "twist": {
-    "id": "t06",
-    "fit": 0.762,
+    "id": "solver-to-implicated",
+    "second_reader": "solver-to-implicated",
     "clear": true,
     "sentence": "Like A, but the man turns criminal himself to keep up his family's lifestyle instead of investigating wrongdoing.",
     "move": "Instead of the lead uncovering others' corruption, the lead commits crimes to hold on to what they had.",
@@ -5572,10 +5766,11 @@
      "score": 10.507
     }
    ],
+   "plain_changes": [],
    "twist": {
-    "id": "t04",
-    "fit": 0.681,
-    "clear": true,
+    "id": "unlisted",
+    "second_reader": "unlisted",
+    "clear": false,
     "sentence": "Like A, but the sketches are carried by a fixed all-women cast, including its creator.",
     "move": "Instead of being defined by its varying format, it is defined by who performs: an all-female troupe.",
     "keeps": "sketch comedy",
@@ -5624,6 +5819,7 @@
      "score": 8.942
     }
    ],
+   "plain_changes": [],
    "twist": null
   },
   {
@@ -5664,10 +5860,14 @@
      "score": 7.718
     }
    ],
+   "plain_changes": [
+    "animated now",
+    "ten years or more later"
+   ],
    "twist": {
-    "id": "t06",
-    "fit": 0.435,
-    "clear": true,
+    "id": "unlisted",
+    "second_reader": "unlisted",
+    "clear": false,
     "sentence": "Like A, but it follows gender-swapped versions of the two heroes.",
     "move": "Instead of following the original leads, it follows mirror versions of them with their genders reversed.",
     "keeps": "the same format, performers and pair of heroes' adventures",
@@ -5716,9 +5916,10 @@
      "score": 6.708
     }
    ],
+   "plain_changes": [],
    "twist": {
-    "id": "t09",
-    "fit": 0.509,
+    "id": "shifted-moment",
+    "second_reader": "shifted-moment",
     "clear": true,
     "sentence": "Like A, but the friends are a larger group moving on from their carefree years into settled lives, long after earlier chapters.",
     "move": "Instead of meeting characters in the thick of building their lives, revisits them years later as freedom gives way.",
@@ -5767,9 +5968,12 @@
      "score": 8.859
     }
    ],
+   "plain_changes": [
+    "animated now"
+   ],
    "twist": {
-    "id": "t04",
-    "fit": 0.539,
+    "id": "separate-to-joined",
+    "second_reader": "separate-to-joined",
     "clear": true,
     "sentence": "Like A, but the sketches are joined by an ongoing story with people and a plot that pays off.",
     "move": "Instead of standalone pieces with no link between them, a running storyline ties the pieces together.",
@@ -5819,10 +6023,11 @@
      "score": 3.991
     }
    ],
+   "plain_changes": [],
    "twist": {
-    "id": "t03",
-    "fit": 0.352,
-    "clear": false,
+    "id": "striving-to-coping",
+    "second_reader": "striving-to-coping",
+    "clear": true,
     "sentence": "Like A, but instead of nations racing to reach new ground, passengers on a cruise ship drift off course after an accident.",
     "move": "Instead of striving to beat a rival, leaves people stuck coping with a journey gone wrong.",
     "keeps": "space travel where one event changes everything",
@@ -5870,10 +6075,11 @@
      "score": 7.926
     }
    ],
+   "plain_changes": [],
    "twist": {
-    "id": "t01",
-    "fit": 0.286,
-    "clear": true,
+    "id": "unlisted",
+    "second_reader": "unlisted",
+    "clear": false,
     "sentence": "Like A, but instead of chasing his old glory as a player, the retired athlete takes a new job managing other players' money.",
     "move": "Instead of trying to win back a former role, moves into looking after those who now hold it.",
     "keeps": "a former pro athlete starting over",
@@ -5922,10 +6128,11 @@
      "score": 6.693
     }
    ],
+   "plain_changes": [],
    "twist": {
-    "id": "t06",
-    "fit": 0.739,
-    "clear": true,
+    "id": "unlisted",
+    "second_reader": "solver-to-implicated",
+    "clear": false,
     "sentence": "Like A, but the man's money and family troubles become a lonely killer's guilt and depression over what he has done.",
     "move": "Instead of the lead's troubles coming from outside circumstances, they come from guilt over their own violent acts.",
     "keeps": "a struggling man at the centre",
@@ -5974,9 +6181,10 @@
      "score": 6.087
     }
    ],
+   "plain_changes": [],
    "twist": {
-    "id": "t13",
-    "fit": 0.862,
+    "id": "many-to-one",
+    "second_reader": "many-to-one",
     "clear": true,
     "sentence": "Like A, but it follows a close circle of women making their place in a male-dominated pastime.",
     "move": "Instead of capturing a whole scene amid upheaval, follows a tight group of outsiders claiming space.",
@@ -6026,9 +6234,10 @@
      "score": 5.52
     }
    ],
+   "plain_changes": [],
    "twist": {
-    "id": "t04",
-    "fit": 0.723,
+    "id": "separate-to-joined",
+    "second_reader": "separate-to-joined",
     "clear": true,
     "sentence": "Like A, but five distinct actresses play five women bound together by a homicide investigation, not one performer playing everyone.",
     "move": "Instead of one performer playing many unconnected characters, an ensemble is tied together by one serious event.",
@@ -6077,10 +6286,13 @@
      "score": 9.445
     }
    ],
+   "plain_changes": [
+    "ten years or more later"
+   ],
    "twist": {
-    "id": "t11",
-    "fit": 0.345,
-    "clear": false,
+    "id": "striving-to-coping",
+    "second_reader": "striving-to-coping",
+    "clear": true,
     "sentence": "Like A, but the struggle is keeping a shaky betting business alive, not winning back lost fame.",
     "move": "Instead of chasing a comeback to past glory, the lead fights to keep a threatened livelihood going.",
     "keeps": "a veteran man struggling to stay afloat",
@@ -6128,10 +6340,13 @@
      "score": 7.052
     }
    ],
+   "plain_changes": [
+    "ten years or more later"
+   ],
    "twist": {
-    "id": "t13",
-    "fit": 0.417,
-    "clear": true,
+    "id": "unlisted",
+    "second_reader": "unlisted",
+    "clear": false,
     "sentence": "Like A, but one disastrous birthday camping trip with a controlling spouse replaces the ongoing life of a working household.",
     "move": "Instead of following a household's daily routine, one trip forces an assorted group into close quarters.",
     "keeps": "a family and friends with everyday strains",
@@ -6179,10 +6394,11 @@
      "score": 6.019
     }
    ],
+   "plain_changes": [],
    "twist": {
-    "id": "t10",
-    "fit": 0.759,
-    "clear": true,
+    "id": "unlisted",
+    "second_reader": "unlisted",
+    "clear": false,
     "sentence": "Like A, but the enemy is a nuclear accident and its aftermath, faced by many kinds of people, not soldiers fighting.",
     "move": "Instead of following one unit against a human enemy, it follows many people responding to a single disaster.",
     "keeps": "dramatised true history of people facing deadly danger",
@@ -6231,9 +6447,14 @@
      "score": 6.681
     }
    ],
+   "plain_changes": [
+    "animated now",
+    "ten years or more later",
+    "another genre"
+   ],
    "twist": {
-    "id": "t05",
-    "fit": 0.338,
+    "id": "unlisted",
+    "second_reader": "unlisted",
     "clear": false,
     "sentence": "Like A, but the couples are neighbors and friends living under one roof rather than patients of one therapist.",
     "move": "Instead of linking people through a helper they consult, links them by sharing a home.",
@@ -6282,10 +6503,13 @@
      "score": 9.721
     }
    ],
+   "plain_changes": [
+    "live action now"
+   ],
    "twist": {
-    "id": "t04",
-    "fit": 0.566,
-    "clear": true,
+    "id": "unlisted",
+    "second_reader": "unlisted",
+    "clear": false,
     "sentence": "Like A, but the man's mishaps start from a betrayal that leaves him homeless while he chases a performing dream.",
     "move": "Instead of piling mishaps on a settled life, the show strips that life away and starts over from nothing.",
     "keeps": "a hapless man's awkward life and troubles",
@@ -6333,10 +6557,13 @@
      "score": 6.561
     }
    ],
+   "plain_changes": [
+    "animated now"
+   ],
    "twist": {
-    "id": "t11",
-    "fit": 0.494,
-    "clear": true,
+    "id": "unlisted",
+    "second_reader": "unlisted",
+    "clear": false,
     "sentence": "Like A, but the lead assembles and commands a team of monsters rather than being forced to join one.",
     "move": "Instead of the lead being pressed into someone's team, the lead builds a team of outlandish members.",
     "keeps": "a black ops squad sequel to a film",
@@ -6384,9 +6611,12 @@
      "score": 10.181
     }
    ],
+   "plain_changes": [
+    "another language"
+   ],
    "twist": {
-    "id": "t07",
-    "fit": 0.643,
+    "id": "grown-to-young",
+    "second_reader": "grown-to-young",
     "clear": true,
     "sentence": "Like A, but the one reinventing herself is a young trans woman scraping by, nursing unspoken love for someone.",
     "move": "Instead of an older parent remaking themselves, a young unattached person in a precarious life faces hidden feelings.",
@@ -6436,10 +6666,11 @@
      "score": 5.429
     }
    ],
+   "plain_changes": [],
    "twist": {
-    "id": "t05",
-    "fit": 0.394,
-    "clear": false,
+    "id": "public-to-private",
+    "second_reader": "public-to-private",
+    "clear": true,
     "sentence": "Like A, but one mother searching for her lost son replaces a national race to catch up after defeat.",
     "move": "Instead of rival powers competing for a historic first, one person desperately searches for a loved one.",
     "keeps": "an altered or distant setting with space and conflict",
@@ -6487,9 +6718,10 @@
      "score": 8.808
     }
    ],
+   "plain_changes": [],
    "twist": {
-    "id": "t03",
-    "fit": 0.531,
+    "id": "one-to-many",
+    "second_reader": "one-to-many",
     "clear": true,
     "sentence": "Like A, but the focus is a friendship strained when a successful star's best friend becomes her employee.",
     "move": "Instead of following one person after success fades, follows two friends when one starts working for the other.",
@@ -6539,9 +6771,10 @@
      "score": 6.445
     }
    ],
+   "plain_changes": [],
    "twist": {
-    "id": "t08",
-    "fit": 0.596,
+    "id": "solver-to-implicated",
+    "second_reader": "solver-to-implicated",
     "clear": true,
     "sentence": "Like A, but the heart is a love triangle among the middle-aged that ends in death, linked to a matchmaking service.",
     "move": "Instead of centring on the investigators, centres on the romantic entanglement of those who end up as the case.",
@@ -6590,9 +6823,10 @@
      "score": 9.494
     }
    ],
+   "plain_changes": [],
    "twist": {
-    "id": "t01",
-    "fit": 0.462,
+    "id": "shifted-moment",
+    "second_reader": "shifted-moment",
     "clear": true,
     "sentence": "Like A, but it is set in the aftermath of a war with machines, centering on two sisters building influence.",
     "move": "Instead of an entrenched ruling order, shows a new order taking shape after a great war.",
@@ -6642,9 +6876,12 @@
      "score": 6.479
     }
    ],
+   "plain_changes": [
+    "another language"
+   ],
    "twist": {
-    "id": "t05",
-    "fit": 0.62,
+    "id": "many-to-one",
+    "second_reader": "many-to-one",
     "clear": true,
     "sentence": "Like A, but a single trailblazing woman takes on a crime syndicate with a criminal helper, not four recruits facing a killer.",
     "move": "Instead of several newcomers facing a lone predator, one pioneer with an unlikely ally faces an organization.",
@@ -6693,10 +6930,11 @@
      "score": 5.478
     }
    ],
+   "plain_changes": [],
    "twist": {
-    "id": "t00",
-    "fit": 0.568,
-    "clear": true,
+    "id": "unlisted",
+    "second_reader": "unlisted",
+    "clear": false,
     "sentence": "Like A, but the self-sabotaging lead is a woman wanting to change the world, moving back in with her estranged mother.",
     "move": "Instead of the lead trying to regain past glory, the lead takes up a new, lofty purpose others doubt.",
     "keeps": "a flawed lead trying to make amends and change",
@@ -6745,9 +6983,10 @@
      "score": 7.037
     }
    ],
+   "plain_changes": [],
    "twist": {
-    "id": "t05",
-    "fit": 0.648,
+    "id": "danger-to-everyday",
+    "second_reader": "danger-to-everyday",
     "clear": true,
     "sentence": "Like A, but a group of school-age youngsters replaces two detectives hunting a ritual killer across many years.",
     "move": "Instead of two professionals on a long grim hunt, a young group lives its ordinary shared life.",
@@ -6796,9 +7035,10 @@
      "score": 8.699
     }
    ],
+   "plain_changes": [],
    "twist": {
-    "id": "t12",
-    "fit": 0.582,
+    "id": "public-to-private",
+    "second_reader": "public-to-private",
     "clear": true,
     "sentence": "Like A, but one person roams about hunting a lost trinket instead of a town facing a revelatory machine.",
     "move": "Instead of a mysterious arrival upending a community, one person goes out on a small quest.",
@@ -6848,10 +7088,14 @@
      "score": 6.586
     }
    ],
+   "plain_changes": [
+    "animated now",
+    "ten years or more later"
+   ],
    "twist": {
-    "id": "t09",
-    "fit": 0.497,
-    "clear": false,
+    "id": "striving-to-coping",
+    "second_reader": "striving-to-coping",
+    "clear": true,
     "sentence": "Like A, but he seeks purpose through odd spiritual teachers and office life rather than clawing back lost fame.",
     "move": "Instead of trying to regain past glory, the lead searches for a new meaning in life.",
     "keeps": "a man trying to reinvent himself",
@@ -6899,9 +7143,10 @@
      "score": 5.025
     }
    ],
+   "plain_changes": [],
    "twist": {
-    "id": "t08",
-    "fit": 0.669,
+    "id": "one-to-many",
+    "second_reader": "one-to-many",
     "clear": true,
     "sentence": "Like A, but the inquiry into a kidnapping ties together many people, not one ailing old man's brief chance to remember.",
     "move": "Instead of a lone frail investigator racing fading ability, a case links many lives and their secrets.",
@@ -6953,9 +7198,12 @@
      "score": 6.218
     }
    ],
+   "plain_changes": [
+    "another language"
+   ],
    "twist": {
-    "id": "t12",
-    "fit": 0.681,
+    "id": "many-to-one",
+    "second_reader": "many-to-one",
     "clear": true,
     "sentence": "Like A, but instead of a whole vessel drifting off course, one thawed person is stranded in an unfamiliar time.",
     "move": "Instead of a whole group being cut off together, one person is alone in an unfamiliar world.",
@@ -7004,9 +7252,12 @@
      "score": 9.202
     }
    ],
+   "plain_changes": [
+    "ten years or more later"
+   ],
    "twist": {
-    "id": "t05",
-    "fit": 0.522,
+    "id": "grown-to-young",
+    "second_reader": "grown-to-young",
     "clear": true,
     "sentence": "Like A, but the friends are high schoolers exploring sexuality and challenging beliefs, not struggling actors chasing work.",
     "move": "Instead of grown people chasing a shared ambition, follows much younger people working out who they are.",
@@ -7055,10 +7306,11 @@
      "score": 3.803
     }
    ],
+   "plain_changes": [],
    "twist": {
-    "id": "t07",
-    "fit": 0.516,
-    "clear": true,
+    "id": "unlisted",
+    "second_reader": "unlisted",
+    "clear": false,
     "sentence": "Like A, but the story follows a landowner being robbed by the law-breaking brothers, who answers by building a legitimate rival operation.",
     "move": "Instead of following the siblings who break the rules, follows the person they wrong, who fights back.",
     "keeps": "siblings running an illicit trade",
@@ -7106,9 +7358,12 @@
      "score": 8.772
     }
    ],
+   "plain_changes": [
+    "ten years or more later"
+   ],
    "twist": {
-    "id": "t08",
-    "fit": 0.795,
+    "id": "separate-to-joined",
+    "second_reader": "separate-to-joined",
     "clear": true,
     "sentence": "Like A, but it follows one investigating duo whose own lives are upended, not selected days of one case.",
     "move": "Instead of sampling isolated days of one inquiry, follows the investigators as cases spill into their lives.",
@@ -7158,10 +7413,11 @@
      "score": 5.43
     }
    ],
+   "plain_changes": [],
    "twist": {
-    "id": "t01",
-    "fit": 0.552,
-    "clear": true,
+    "id": "unlisted",
+    "second_reader": "unlisted",
+    "clear": false,
     "sentence": "Like A, but the staff serve the public in a down-and-out ward instead of propping up one powerful person.",
     "move": "Instead of a team revolving around one important boss, a team shares duty to a stream of needy people.",
     "keeps": "the daily work of a tight staff",
@@ -7209,9 +7465,10 @@
      "score": 6.38
     }
    ],
+   "plain_changes": [],
    "twist": {
-    "id": "t03",
-    "fit": 0.678,
+    "id": "striving-to-coping",
+    "second_reader": "striving-to-coping",
     "clear": true,
     "sentence": "Like A, but a single young woman cut off by her parents replaces the enterprising pair chasing success.",
     "move": "Instead of two partners eagerly building their fortune, one person is forced to fend for themselves.",
@@ -7260,10 +7517,13 @@
      "score": 5.935
     }
    ],
+   "plain_changes": [
+    "another genre"
+   ],
    "twist": {
-    "id": "t04",
-    "fit": 0.831,
-    "clear": true,
+    "id": "unlisted",
+    "second_reader": "unlisted",
+    "clear": false,
     "sentence": "Like A, but it is a spin-off set in an established world with a whole new cast of characters.",
     "move": "Instead of performers playing themselves, new characters inhabit a shared fictional world from an earlier story.",
     "keeps": "nothing",
@@ -7311,9 +7571,10 @@
      "score": 11.085
     }
    ],
+   "plain_changes": [],
    "twist": {
-    "id": "t05",
-    "fit": 0.597,
+    "id": "one-to-many",
+    "second_reader": "one-to-many",
     "clear": true,
     "sentence": "Like A, but a veteran fighting to stay relevant is paired with a struggling young writer.",
     "move": "Instead of one person starting out alone after a collapse, an old hand and a newcomer need each other.",
@@ -7362,10 +7623,13 @@
      "score": 8.263
     }
    ],
+   "plain_changes": [
+    "ten years or more later"
+   ],
    "twist": {
-    "id": "t07",
-    "fit": 0.583,
-    "clear": true,
+    "id": "many-to-one",
+    "second_reader": "separate-to-joined",
+    "clear": false,
     "sentence": "Like A, but it follows one lifelong bond between two unrelated brothers instead of several couples in counselling.",
     "move": "Instead of several troubled romances examined separately, one lifelong sibling-like bond is followed from childhood.",
     "keeps": "close personal bonds under strain",
@@ -7413,9 +7677,12 @@
      "score": 5.912
     }
    ],
+   "plain_changes": [
+    "live action now"
+   ],
    "twist": {
-    "id": "t11",
-    "fit": 0.641,
+    "id": "insider-to-outsider",
+    "second_reader": "insider-to-outsider",
     "clear": true,
     "sentence": "Like A, but young friends growing up at school face an evil wizard, replacing a commander's hand-picked squad of monsters.",
     "move": "Instead of assembling hardened operatives for a mission, innocents become friends while a threat slowly closes in.",
@@ -7465,9 +7732,12 @@
      "score": 4.536
     }
    ],
+   "plain_changes": [
+    "live action now"
+   ],
    "twist": {
-    "id": "t02",
-    "fit": 0.624,
+    "id": "unlisted",
+    "second_reader": "unlisted",
     "clear": false,
     "sentence": "Like A, but the awkward man is single and searching for the woman of his dreams.",
     "move": "Instead of the lead already having a partner, the lead is alone and hunting for one.",
@@ -7516,9 +7786,10 @@
      "score": 7.0
     }
    ],
+   "plain_changes": [],
    "twist": {
-    "id": "t04",
-    "fit": 0.613,
+    "id": "separate-to-joined",
+    "second_reader": "separate-to-joined",
     "clear": true,
     "sentence": "Like A, but one continuing plot tackling weighty personal and social issues replaces the unconnected comic sketches.",
     "move": "Instead of offering short unrelated comic pieces, tells one ongoing story about serious matters.",
@@ -7567,10 +7838,13 @@
      "score": 9.134
     }
    ],
+   "plain_changes": [
+    "ten years or more later"
+   ],
    "twist": {
-    "id": "t06",
-    "fit": 0.547,
-    "clear": false,
+    "id": "joined-to-separate",
+    "second_reader": "joined-to-separate",
+    "clear": true,
     "sentence": "Like A, but each delivery opens a window onto different clients, replacing one aspiring performer's pursuit of recognition.",
     "move": "Instead of tracking the lead's own ambition, the lead links a changing set of other people's stories.",
     "keeps": "a lead in a modest, overlooked line of work",
@@ -7619,9 +7893,12 @@
      "score": 4.22
     }
    ],
+   "plain_changes": [
+    "another genre"
+   ],
    "twist": {
-    "id": "t13",
-    "fit": 0.684,
+    "id": "real-to-impossible",
+    "second_reader": "real-to-impossible",
     "clear": true,
     "sentence": "Like A, but the lone orphan's life unfolds across several linked worlds rather than one well-off neighbourhood.",
     "move": "Instead of staying inside one familiar, sheltered setting, moves between several realities.",
@@ -7671,10 +7948,13 @@
      "score": 6.52
     }
    ],
+   "plain_changes": [
+    "ten years or more later"
+   ],
    "twist": {
-    "id": "t03",
-    "fit": 0.377,
-    "clear": false,
+    "id": "shifted-moment",
+    "second_reader": "shifted-moment",
+    "clear": true,
     "sentence": "Like A, but it concentrates on the single slide into one succession war rather than juggling several separate storylines.",
     "move": "Instead of running many parallel conflicts at once, traces the lead-up to one conflict's eventual ruin.",
     "keeps": "a devastating war over who inherits the throne",
@@ -7722,9 +8002,12 @@
      "score": 6.023
     }
    ],
+   "plain_changes": [
+    "another genre"
+   ],
    "twist": {
-    "id": "t03",
-    "fit": 0.623,
+    "id": "danger-to-everyday",
+    "second_reader": "danger-to-everyday",
     "clear": true,
     "sentence": "Like A, but the twins' ordeal is one brother's severe mental illness, not their shared role in the drug trade.",
     "move": "Instead of twins facing outside violence together, one twin copes with the other's inner breakdown.",
@@ -7773,9 +8056,12 @@
      "score": 10.37
     }
    ],
+   "plain_changes": [
+    "ten years or more later"
+   ],
    "twist": {
-    "id": "t02",
-    "fit": 0.514,
+    "id": "insider-to-outsider",
+    "second_reader": "insider-to-outsider",
     "clear": true,
     "sentence": "Like A, but the lead is a failing agent behind the scenes, and the friend is an estranged one who returns.",
     "move": "Instead of following a successful lead with a loyal friend, it follows a failing lead whose former friend resurfaces.",
@@ -7824,9 +8110,10 @@
      "score": 9.834
     }
    ],
+   "plain_changes": [],
    "twist": {
-    "id": "t00",
-    "fit": 0.637,
+    "id": "outsider-to-insider",
+    "second_reader": "outsider-to-insider",
     "clear": true,
     "sentence": "Like A, but she is already published and fighting a book deadline rather than cut off and just starting out.",
     "move": "Instead of a novice scrambling to support themselves, the lead has had success and must repeat it.",
@@ -7875,9 +8162,12 @@
      "score": 5.499
     }
    ],
+   "plain_changes": [
+    "another language"
+   ],
    "twist": {
-    "id": "t05",
-    "fit": 0.42,
+    "id": "one-to-many",
+    "second_reader": "one-to-many",
     "clear": true,
     "sentence": "Like A, but a whole cohort of graduates competes inside a bank, widening to the entire industry.",
     "move": "Instead of one person on a secret mission, several newcomers share the lead and the view keeps widening.",
@@ -7926,10 +8216,11 @@
      "score": 8.392
     }
    ],
+   "plain_changes": [],
    "twist": {
-    "id": "t03",
-    "fit": 0.781,
-    "clear": true,
+    "id": "unlisted",
+    "second_reader": "unlisted",
+    "clear": false,
     "sentence": "Like A, but the friends stand on equal footing as co-leads, with no boss and assistant arrangement between them.",
     "move": "Instead of one friend employing the other, both friends pursue their own separate paths as equals.",
     "keeps": "two female best friends navigating careers and life",
@@ -7977,9 +8268,12 @@
      "score": 8.645
     }
    ],
+   "plain_changes": [
+    "ten years or more later"
+   ],
    "twist": {
-    "id": "t04",
-    "fit": 0.379,
+    "id": "unlisted",
+    "second_reader": "unlisted",
     "clear": false,
     "sentence": "Like A, but playing oneself turns into a dark thriller where the actress loses track of who she really is.",
     "move": "Instead of playfully mixing real life and performance, makes the confusion a frightening threat to the lead's mind.",
@@ -8028,10 +8322,11 @@
      "score": 6.825
     }
    ],
+   "plain_changes": [],
    "twist": {
-    "id": "t11",
-    "fit": 0.466,
-    "clear": true,
+    "id": "private-to-public",
+    "second_reader": "everyday-to-danger",
+    "clear": false,
     "sentence": "Like A, but an older friend group faces a deadly crisis that bears down on their lives.",
     "move": "Instead of mainly private growing pains, a lethal wider threat closes in on the characters.",
     "keeps": "young people finding chosen family and sexual identity",
@@ -8079,9 +8374,10 @@
      "score": 6.34
     }
    ],
+   "plain_changes": [],
    "twist": {
-    "id": "t13",
-    "fit": 0.876,
+    "id": "outsider-to-insider",
+    "second_reader": "outsider-to-insider",
     "clear": true,
     "sentence": "Like A, but life inside an exclusive, privileged school replaces two strivers hustling to make their names.",
     "move": "Instead of following ambitious outsiders trying to break in, it looks inside an already privileged closed circle.",
@@ -8130,9 +8426,10 @@
      "score": 9.063
     }
    ],
+   "plain_changes": [],
    "twist": {
-    "id": "t04",
-    "fit": 0.849,
+    "id": "separate-to-joined",
+    "second_reader": "separate-to-joined",
     "clear": true,
     "sentence": "Like A, but one rebellious boy sent back to school replaces a single performer's many comic characters.",
     "move": "Instead of one performer juggling many characters, it continues one character's story from an earlier show.",
@@ -8182,10 +8479,13 @@
      "score": 7.275
     }
    ],
+   "plain_changes": [
+    "animated now"
+   ],
    "twist": {
-    "id": "t03",
-    "fit": 0.838,
-    "clear": true,
+    "id": "unlisted",
+    "second_reader": "coping-to-striving",
+    "clear": false,
     "sentence": "Like A, but an established couple building a business together replaces a woman leaving her dull fiance for a stranger.",
     "move": "Instead of a new lover disrupting a relationship, a committed pair takes on a venture side by side.",
     "keeps": "a sexy romantic relationship",
@@ -8236,6 +8536,9 @@
      "score": 7.532
     }
    ],
+   "plain_changes": [
+    "live action now"
+   ],
    "twist": null
   },
   {
@@ -8275,9 +8578,10 @@
      "score": 9.464
     }
    ],
+   "plain_changes": [],
    "twist": {
-    "id": "t04",
-    "fit": 0.792,
+    "id": "characters-to-real-people",
+    "second_reader": "characters-to-real-people",
     "clear": true,
     "sentence": "Like A, but the lead plays a version of himself, with real people appearing as themselves instead of an invented struggling nobody.",
     "move": "Instead of casting invented characters, it has the performers play fictionalised versions of themselves.",
@@ -8326,10 +8630,11 @@
      "score": 8.016
     }
    ],
+   "plain_changes": [],
    "twist": {
-    "id": "t03",
-    "fit": 0.586,
-    "clear": true,
+    "id": "unlisted",
+    "second_reader": "unlisted",
+    "clear": false,
     "sentence": "Like A, but it is about three friends' relationships and growth, not two hustlers bent on making a name.",
     "move": "Instead of a pair single-mindedly chasing success, a trio balances love, work and becoming themselves.",
     "keeps": "young people building lives and careers in a city",
@@ -8377,9 +8682,10 @@
      "score": 7.056
     }
    ],
+   "plain_changes": [],
    "twist": {
-    "id": "t12",
-    "fit": 0.66,
+    "id": "real-to-impossible",
+    "second_reader": "real-to-impossible",
     "clear": true,
     "sentence": "Like A, but the friends sell horror experiences in an eerie land, rather than hustling for conventional success in a city.",
     "move": "Instead of chasing an ordinary dream in the real world, friends trade in something bizarre where strangeness abounds.",
@@ -8429,10 +8735,11 @@
      "score": 8.606
     }
    ],
+   "plain_changes": [],
    "twist": {
-    "id": "t07",
-    "fit": 0.482,
-    "clear": true,
+    "id": "unlisted",
+    "second_reader": "unlisted",
+    "clear": false,
     "sentence": "Like A, but the victim is a neighbor whose husband was the accused's lover, not the accused's own spouse.",
     "move": "Instead of the harm falling inside the household, it falls on an outsider entangled through an affair.",
     "keeps": "a person accused of a violent death",
@@ -8481,9 +8788,10 @@
      "score": 6.928
     }
    ],
+   "plain_changes": [],
    "twist": {
-    "id": "t03",
-    "fit": 0.413,
+    "id": "joined-to-separate",
+    "second_reader": "joined-to-separate",
     "clear": true,
     "sentence": "Like A, but each instalment follows a different person's whole love history, not one woman's single affair.",
     "move": "Instead of one lead's one entanglement, each instalment gives a new person's journey from first love to last.",
@@ -8535,10 +8843,13 @@
      "score": 3.984
     }
    ],
+   "plain_changes": [
+    "another genre"
+   ],
    "twist": {
-    "id": "t00",
-    "fit": 0.706,
-    "clear": true,
+    "id": "unlisted",
+    "second_reader": "everyday-to-danger",
+    "clear": false,
     "sentence": "Like A, but the search is a dangerous road trip with companions to find the missing father, not digging into a town's cold case.",
     "move": "Instead of probing secrets while staying in one place, sends the lead travelling, fighting to survive.",
     "keeps": "a young person seeking truth about an absent father",
@@ -8586,9 +8897,10 @@
      "score": 7.004
     }
    ],
+   "plain_changes": [],
    "twist": {
-    "id": "t02",
-    "fit": 0.727,
+    "id": "coping-to-striving",
+    "second_reader": "coping-to-striving",
     "clear": true,
     "sentence": "Like A, but the heroine is defined by hopeful romantic dreaming rather than by a relative's crime against her mother.",
     "move": "Instead of a lead shaped by a family member's cruelty, a lead shaped by her own hopes.",
@@ -8638,9 +8950,10 @@
      "score": 4.671
     }
    ],
+   "plain_changes": [],
    "twist": {
-    "id": "t08",
-    "fit": 0.587,
+    "id": "chance-to-intent",
+    "second_reader": "chance-to-intent",
     "clear": true,
     "sentence": "Like A, but one woman flees a controlling husband who tracks her through her brain, not passengers adrift after an accident.",
     "move": "Instead of blind mishap stranding many people, one person is deliberately hunted by someone who knows them intimately.",
@@ -8689,9 +9002,10 @@
      "score": 7.633
     }
    ],
+   "plain_changes": [],
    "twist": {
-    "id": "t08",
-    "fit": 0.583,
+    "id": "everyday-to-danger",
+    "second_reader": "everyday-to-danger",
     "clear": true,
     "sentence": "Like A, but a detective investigating a young mother's murder replaces the group of schoolchildren.",
     "move": "Instead of following young people's shared lives, one investigator follows a violent death.",
@@ -8740,9 +9054,10 @@
      "score": 8.633
     }
    ],
+   "plain_changes": [],
    "twist": {
-    "id": "t02",
-    "fit": 0.555,
+    "id": "coping-to-striving",
+    "second_reader": "coping-to-striving",
     "clear": true,
     "sentence": "Like A, but the women's story becomes a risky joint venture to publish something for women, with a disreputable partner.",
     "move": "Instead of leads living parallel personal lives, the lead builds a bold enterprise with an unlikely ally.",
@@ -8791,9 +9106,12 @@
      "score": 5.173
     }
    ],
+   "plain_changes": [
+    "ten years or more later"
+   ],
    "twist": {
-    "id": "t10",
-    "fit": 0.678,
+    "id": "chance-to-intent",
+    "second_reader": "chance-to-intent",
     "clear": true,
     "sentence": "Like A, but the trouble is a deliberate con against one target, not a natural disaster striking many.",
     "move": "Instead of chance calamity bringing grief, one person's calculated deceit drives the harm.",
@@ -8842,9 +9160,12 @@
      "score": 7.151
     }
    ],
+   "plain_changes": [
+    "ten years or more later"
+   ],
    "twist": {
-    "id": "t02",
-    "fit": 0.531,
+    "id": "striving-to-coping",
+    "second_reader": "striving-to-coping",
     "clear": true,
     "sentence": "Like A, but she is a divorced mother remaking herself alongside her son, not a faded actress seeking work.",
     "move": "Instead of chasing lost public glory, the lead seeks a new private self within family life.",
@@ -8897,9 +9218,12 @@
      "score": 6.14
     }
    ],
+   "plain_changes": [
+    "another language"
+   ],
    "twist": {
-    "id": "t12",
-    "fit": 0.737,
+    "id": "real-to-impossible",
+    "second_reader": "real-to-impossible",
     "clear": true,
     "sentence": "Like A, but her wardrobe is a magical portal that forces her to face the ancestry she rejects.",
     "move": "Instead of exploring identity through ordinary life and society, lets an impossible discovery force the question.",
@@ -8948,9 +9272,10 @@
      "score": 6.452
     }
    ],
+   "plain_changes": [],
    "twist": {
-    "id": "t04",
-    "fit": 0.772,
+    "id": "impossible-to-real",
+    "second_reader": "impossible-to-real",
     "clear": true,
     "sentence": "Like A, but the magical strangeness gives way to the ordinary life of a sharp-tongued retired teacher and her kind husband.",
     "move": "Instead of mixing drama with magic, the show stays with one prickly person's plain everyday life.",
@@ -8999,9 +9324,12 @@
      "score": 2.842
     }
    ],
+   "plain_changes": [
+    "ten years or more later"
+   ],
    "twist": {
-    "id": "t08",
-    "fit": 0.652,
+    "id": "private-to-public",
+    "second_reader": "private-to-public",
     "clear": true,
     "sentence": "Like A, but the disappearance is a political killing that pulls the investigator into extremist groups and wider conflict.",
     "move": "Instead of a private family mystery, the case is one thread of a conflict between whole communities.",
@@ -9051,9 +9379,10 @@
      "score": 6.924
     }
    ],
+   "plain_changes": [],
    "twist": {
-    "id": "t03",
-    "fit": 0.489,
+    "id": "unlisted",
+    "second_reader": "unlisted",
     "clear": false,
     "sentence": "Like A, but the bumbling lead has abandoned family and comfort to become a pirate, instead of looking for love.",
     "move": "Instead of wanting a partner, the hapless lead throws away a settled life for a risky new identity.",
@@ -9102,9 +9431,10 @@
      "score": 5.557
     }
    ],
+   "plain_changes": [],
    "twist": {
-    "id": "t10",
-    "fit": 0.592,
+    "id": "one-to-many",
+    "second_reader": "one-to-many",
     "clear": true,
     "sentence": "Like A, but three intertwined young lives head toward tragedy as a great conflict looms.",
     "move": "Instead of one passive person stuck in decline, several linked people move toward tragedy before a looming upheaval.",
@@ -9155,9 +9485,10 @@
      "score": 5.527
     }
    ],
+   "plain_changes": [],
    "twist": {
-    "id": "t11",
-    "fit": 0.597,
+    "id": "young-to-grown",
+    "second_reader": "young-to-grown",
     "clear": true,
     "sentence": "Like A, but the returning hero is a recovering fighter forced into a secret combat squad, not a rebellious boy sent back by his father.",
     "move": "Instead of a youngster's troubles with family and discipline, forces a seasoned adult onto a dangerous secret team.",
@@ -9207,9 +9538,13 @@
      "score": 4.566
     }
    ],
+   "plain_changes": [
+    "ten years or more later",
+    "another genre"
+   ],
    "twist": {
-    "id": "t08",
-    "fit": 0.519,
+    "id": "shifted-moment",
+    "second_reader": "shifted-moment",
     "clear": true,
     "sentence": "Like A, but it goes back to show how the lawyer came to be, amid a struggling investigator's hard times.",
     "move": "Instead of showing an established expert taking a big case, it shows how that expert began.",
@@ -9259,10 +9594,13 @@
      "score": 8.843
     }
    ],
+   "plain_changes": [
+    "another language"
+   ],
    "twist": {
-    "id": "t08",
-    "fit": 0.694,
-    "clear": true,
+    "id": "unlisted",
+    "second_reader": "unlisted",
+    "clear": false,
     "sentence": "Like A, but the arrested man is a famous host brought down by false testimony rather than a real life of crime.",
     "move": "Instead of a guilty nobody caught, a celebrated innocent is framed by people close to them.",
     "keeps": "arrest and a harsh brush with justice",
@@ -9313,9 +9651,10 @@
      "score": 6.885
     }
    ],
+   "plain_changes": [],
    "twist": {
-    "id": "t10",
-    "fit": 0.757,
+    "id": "chance-to-intent",
+    "second_reader": "chance-to-intent",
     "clear": true,
     "sentence": "Like A, but the threat is an anonymous stalker targeting five teenage friends, not an approaching end of the world.",
     "move": "Instead of a catastrophe threatening everyone, aims a hidden enemy's personal scheme at a few.",
@@ -9364,9 +9703,12 @@
      "score": 9.288
     }
    ],
+   "plain_changes": [
+    "another language"
+   ],
    "twist": {
-    "id": "t07",
-    "fit": 0.651,
+    "id": "many-to-one",
+    "second_reader": "many-to-one",
     "clear": true,
     "sentence": "Like A, but one man must raise a child after a family death, instead of a friend group facing an epidemic.",
     "move": "Instead of a circle of friends facing a shared crisis, one person suddenly becomes responsible for a child.",
@@ -9415,10 +9757,13 @@
      "score": 7.811
     }
    ],
+   "plain_changes": [
+    "another language"
+   ],
    "twist": {
-    "id": "t04",
-    "fit": 0.379,
-    "clear": true,
+    "id": "unlisted",
+    "second_reader": "coping-to-striving",
+    "clear": false,
     "sentence": "Like A, but the women have hit breaking point over injustice, in place of quietly navigating how others see them.",
     "move": "Instead of characters coping with how they are judged, characters reach the point of refusing to take it.",
     "keeps": "women's experiences and the unfairness they face",
@@ -9466,9 +9811,10 @@
      "score": 9.496
     }
    ],
+   "plain_changes": [],
    "twist": {
-    "id": "t05",
-    "fit": 0.403,
+    "id": "unlisted",
+    "second_reader": "unlisted",
     "clear": false,
     "sentence": "Like A, but the odd partnership is about forming a makeshift family, not launching a daring business venture.",
     "move": "Instead of uniting opposites to build an enterprise, it unites them through love and caring for a child.",
@@ -9517,10 +9863,11 @@
      "score": 5.335
     }
    ],
+   "plain_changes": [],
    "twist": {
-    "id": "t05",
-    "fit": 0.655,
-    "clear": true,
+    "id": "unlisted",
+    "second_reader": "unlisted",
+    "clear": false,
     "sentence": "Like A, but artificial beings raise the children of a new settlement while a religion rises.",
     "move": "Instead of humans living with a long-lost ability, non-humans raise the next generation from scratch.",
     "keeps": "humanity's survival after catastrophe",
@@ -9568,10 +9915,11 @@
      "score": 8.487
     }
    ],
+   "plain_changes": [],
    "twist": {
-    "id": "t03",
-    "fit": 0.712,
-    "clear": true,
+    "id": "many-to-one",
+    "second_reader": "coping-to-striving",
+    "clear": false,
     "sentence": "Like A, but it follows two estranged old friends reuniting to chase a musical dream, not a large teen circle.",
     "move": "Instead of a big circle exploring themselves, two drifted friends reunite around one shared ambition.",
     "keeps": "school-age friendship",
@@ -9619,10 +9967,13 @@
      "score": 9.227
     }
    ],
+   "plain_changes": [
+    "ten years or more later"
+   ],
    "twist": {
-    "id": "t07",
-    "fit": 0.765,
-    "clear": true,
+    "id": "young-to-grown",
+    "second_reader": "one-to-many",
+    "clear": false,
     "sentence": "Like A, but the focus is an established author and family on a campus, not a graduate cut off alone.",
     "move": "Instead of one young person finding their way, an older parent and grown child navigate strained ties.",
     "keeps": "a writer, parents and children, messy adulthood",
@@ -9671,9 +10022,10 @@
      "score": 6.799
     }
    ],
+   "plain_changes": [],
    "twist": {
-    "id": "t02",
-    "fit": 0.42,
+    "id": "unlisted",
+    "second_reader": "unlisted",
     "clear": false,
     "sentence": "Like A, but she chooses to abandon a settled life to honor an old pact with a former lover.",
     "move": "Instead of being forced to start building a life, the lead willingly walks out on an established one.",
@@ -9722,10 +10074,11 @@
      "score": 7.594
     }
    ],
+   "plain_changes": [],
    "twist": {
-    "id": "t05",
-    "fit": 0.489,
-    "clear": true,
+    "id": "unlisted",
+    "second_reader": "unlisted",
+    "clear": false,
     "sentence": "Like A, but a thrilling affair that turns troubling replaces two friends strained by one employing the other.",
     "move": "Instead of testing an old friendship, a charismatic newcomer pulls the lead away from a settled life.",
     "keeps": "a close relationship where one person gains power over another",
@@ -9774,9 +10127,12 @@
      "score": 6.144
     }
    ],
+   "plain_changes": [
+    "animated now"
+   ],
    "twist": {
-    "id": "t07",
-    "fit": 0.617,
+    "id": "coping-to-striving",
+    "second_reader": "coping-to-striving",
     "clear": true,
     "sentence": "Like A, but the young lead is an ambitious high achiever seeking to make history, not an expelled rebel sent back.",
     "move": "Instead of a young person forced somewhere as punishment, a young person strives to reach a position never held before.",
@@ -9825,9 +10181,14 @@
      "score": 5.448
     }
    ],
+   "plain_changes": [
+    "another language",
+    "ten years or more later",
+    "another genre"
+   ],
    "twist": {
-    "id": "t07",
-    "fit": 0.748,
+    "id": "grown-to-young",
+    "second_reader": "grown-to-young",
     "clear": true,
     "sentence": "Like A, but the story follows a wronged orphaned daughter and a scheming aunt, not a self-sacrificing mother.",
     "move": "Instead of a parent sacrificing for a spoiled child, a child survives the loss of a parent to a treacherous relative.",
@@ -9877,10 +10238,13 @@
      "score": 6.95
     }
    ],
+   "plain_changes": [
+    "animated now"
+   ],
    "twist": {
-    "id": "t10",
-    "fit": 0.7,
-    "clear": true,
+    "id": "unlisted",
+    "second_reader": "unlisted",
+    "clear": false,
     "sentence": "Like A, but the ship is wrecked and survivors are stranded, split up, on a dangerous alien world.",
     "move": "Instead of people stuck together in a vessel drifting off course, scattered survivors fight a hostile environment.",
     "keeps": "a space voyage gone wrong after an accident",
@@ -9930,10 +10294,11 @@
      "score": 2.912
     }
    ],
+   "plain_changes": [],
    "twist": {
-    "id": "t03",
-    "fit": 0.567,
-    "clear": true,
+    "id": "unlisted",
+    "second_reader": "many-to-one",
+    "clear": false,
     "sentence": "Like A, but a lone, damaged reporter returns to her hometown to investigate instead of a detective pair pursuing one killer for years.",
     "move": "Instead of following a steady partnership at work, follows one fragile person forced back to where they grew up.",
     "keeps": "investigating grim killings somewhere",
@@ -9981,10 +10346,11 @@
      "score": 5.593
     }
    ],
+   "plain_changes": [],
    "twist": {
-    "id": "t00",
-    "fit": 0.822,
-    "clear": true,
+    "id": "unlisted",
+    "second_reader": "unlisted",
+    "clear": false,
     "sentence": "Like A, but the lead has a revolutionary invention and investors, not a hopeless run of bit parts.",
     "move": "Instead of a lead stuck unable to get ahead, the lead suddenly holds something extremely valuable.",
     "keeps": "a struggling person chasing professional recognition",
@@ -10032,9 +10398,12 @@
      "score": 8.563
     }
    ],
+   "plain_changes": [
+    "ten years or more later"
+   ],
    "twist": {
-    "id": "t02",
-    "fit": 0.569,
+    "id": "striving-to-coping",
+    "second_reader": "striving-to-coping",
     "clear": true,
     "sentence": "Like A, but her struggle is returning home after her sister's death, not reviving a faded career in show business.",
     "move": "Instead of chasing lost public success, has the lead come home to live with a personal loss.",
@@ -10084,10 +10453,15 @@
      "score": 5.391
     }
    ],
+   "plain_changes": [
+    "another language",
+    "ten years or more later",
+    "another genre"
+   ],
    "twist": {
-    "id": "t11",
-    "fit": 0.626,
-    "clear": true,
+    "id": "unlisted",
+    "second_reader": "unlisted",
+    "clear": false,
     "sentence": "Like A, but the trusted aide is secretly working against the regime, instead of a staff propping up their boss.",
     "move": "Instead of loyal helpers whom the leader depends on, the closest helper is secretly betraying the leader.",
     "keeps": "the inner circle of a powerful leader",
@@ -10135,10 +10509,11 @@
      "score": 9.963
     }
    ],
+   "plain_changes": [],
    "twist": {
-    "id": "t02",
-    "fit": 0.697,
-    "clear": true,
+    "id": "unlisted",
+    "second_reader": "striving-to-coping",
+    "clear": false,
     "sentence": "Like A, but it follows a young woman juggling odd jobs and a lingering on-off romance, not a comedian's fresh start.",
     "move": "Instead of rebuilding after a betrayal, the lead drifts while unable to let go of a relationship.",
     "keeps": "comedy about a struggling adult's messy love life",
@@ -10186,9 +10561,10 @@
      "score": 7.46
     }
    ],
+   "plain_changes": [],
    "twist": {
-    "id": "t10",
-    "fit": 0.663,
+    "id": "shifted-moment",
+    "second_reader": "shifted-moment",
     "clear": true,
     "sentence": "Like A, but the disaster is twenty years past and survivors now face a violent cult of other people.",
     "move": "Instead of living through the blow as it happens, picks up long after, when people threaten each other.",
@@ -10239,10 +10615,11 @@
      "score": 5.115
     }
    ],
+   "plain_changes": [],
    "twist": {
-    "id": "t07",
-    "fit": 0.692,
-    "clear": true,
+    "id": "one-to-many",
+    "second_reader": "young-to-grown",
+    "clear": false,
     "sentence": "Like A, but the children are grown and circling their ailing father's empire, not a rebellious teenager sent away.",
     "move": "Instead of one unruly child being disciplined by a parent, several adult children compete as the parent weakens.",
     "keeps": "a troubled relationship between a father and his children",
@@ -10290,10 +10667,11 @@
      "score": 10.371
     }
    ],
+   "plain_changes": [],
    "twist": {
-    "id": "t01",
-    "fit": 0.3,
-    "clear": false,
+    "id": "implicated-to-solver",
+    "second_reader": "implicated-to-solver",
+    "clear": true,
     "sentence": "Like A, but the lead is the real agent hunting the robbers, not the impostors doing the robbing.",
     "move": "Instead of following the culprits as trouble closes in, follows those assigned to catch such culprits.",
     "keeps": "robberies of criminals, with federal agents involved",
@@ -10341,10 +10719,11 @@
      "score": 8.549
     }
    ],
+   "plain_changes": [],
    "twist": {
-    "id": "t06",
-    "fit": 0.695,
-    "clear": true,
+    "id": "unlisted",
+    "second_reader": "unlisted",
+    "clear": false,
     "sentence": "Like A, but the child is the one coping with badly behaved adults rather than the one making life hard for them.",
     "move": "Instead of the lead causing trouble for those around them, the lead endures the trouble those people cause.",
     "keeps": "a young child at the centre of family trouble",
@@ -10393,9 +10772,10 @@
      "score": 7.494
     }
    ],
+   "plain_changes": [],
    "twist": {
-    "id": "t00",
-    "fit": 0.76,
+    "id": "unlisted",
+    "second_reader": "unlisted",
     "clear": false,
     "sentence": "Like A, but the baby is a violent supernatural intruder forced on an unwilling woman, not a doll replacing a lost child.",
     "move": "Instead of craving something lost and accepting a substitute, the lead is saddled with something unwanted and monstrous.",
@@ -10446,9 +10826,12 @@
      "score": 7.637
     }
    ],
+   "plain_changes": [
+    "another language"
+   ],
    "twist": {
-    "id": "t00",
-    "fit": 0.752,
+    "id": "implicated-to-solver",
+    "second_reader": "implicated-to-solver",
     "clear": true,
     "sentence": "Like A, but the lead stumbles into uncovering a conspiracy, instead of being a secret agent close to a ruler.",
     "move": "Instead of a lead hiding a secret from the powerful, a lead digs out secrets others are hiding.",
@@ -10497,9 +10880,10 @@
      "score": 4.561
     }
    ],
+   "plain_changes": [],
    "twist": {
-    "id": "t06",
-    "fit": 0.431,
+    "id": "everyday-to-danger",
+    "second_reader": "everyday-to-danger",
     "clear": true,
     "sentence": "Like A, but the story follows two brothers inside the drug trade instead of people making their way through music.",
     "move": "Instead of drugs being the backdrop to a creative pursuit, drugs are the central business the leads run.",
@@ -10548,9 +10932,12 @@
      "score": 7.735
     }
    ],
+   "plain_changes": [
+    "another language"
+   ],
    "twist": {
-    "id": "t00",
-    "fit": 0.773,
+    "id": "implicated-to-solver",
+    "second_reader": "implicated-to-solver",
     "clear": true,
     "sentence": "Like A, but an intelligence officer searches for a missing lover instead of facing exposure through a novel.",
     "move": "Instead of the lead's own secret being exposed, the lead goes digging to find a vanished loved one.",
@@ -10601,9 +10988,10 @@
      "score": 5.584
     }
    ],
+   "plain_changes": [],
    "twist": {
-    "id": "t02",
-    "fit": 0.618,
+    "id": "everyday-to-danger",
+    "second_reader": "everyday-to-danger",
     "clear": true,
     "sentence": "Like A, but the lead's reckless living lands them in a dangerous mess, rather than comic mishaps while seeking true love.",
     "move": "Instead of harmless mishaps while longing for romance, self-destructive habits drag the lead into serious danger.",
@@ -10652,9 +11040,10 @@
      "score": 9.029
     }
    ],
+   "plain_changes": [],
    "twist": {
-    "id": "t01",
-    "fit": 0.687,
+    "id": "insider-to-outsider",
+    "second_reader": "insider-to-outsider",
     "clear": true,
     "sentence": "Like A, but the focus is a harried second-in-command handling daily problems, not the creator running the whole operation.",
     "move": "Instead of centring on the visionary in charge, it centres on the deputy who keeps things running.",
@@ -10703,10 +11092,11 @@
      "score": 8.099
     }
    ],
+   "plain_changes": [],
    "twist": {
-    "id": "t10",
-    "fit": 0.491,
-    "clear": true,
+    "id": "danger-to-everyday",
+    "second_reader": "unlisted",
+    "clear": false,
     "sentence": "Like A, but it portrays gradual social and technological change rather than one catastrophe and the response to it.",
     "move": "Instead of centering one sudden disaster, traces slow change as old ways meet new.",
     "keeps": "a dramatized look at a past era",
@@ -10754,10 +11144,11 @@
      "score": 4.562
     }
    ],
+   "plain_changes": [],
    "twist": {
-    "id": "t07",
-    "fit": 0.653,
-    "clear": true,
+    "id": "unlisted",
+    "second_reader": "many-to-one",
+    "clear": false,
     "sentence": "Like A, but one traumatised woman is drawn under the influence of a house and its architect, not a grieving couple.",
     "move": "Instead of a couple clinging to a substitute child, a lone person falls under a place's spell.",
     "keeps": "psychological damage and an unsettling therapeutic refuge",
@@ -10805,9 +11196,12 @@
      "score": 5.199
     }
    ],
+   "plain_changes": [
+    "ten years or more later"
+   ],
    "twist": {
-    "id": "t11",
-    "fit": 0.568,
+    "id": "insider-to-outsider",
+    "second_reader": "insider-to-outsider",
     "clear": true,
     "sentence": "Like A, but it watches from the reporters chasing candidates rather than the staff serving the official.",
     "move": "Instead of following insiders who protect a powerful person, it follows observers who scrutinise such people.",
@@ -10856,9 +11250,10 @@
      "score": 7.573
     }
    ],
+   "plain_changes": [],
    "twist": {
-    "id": "t06",
-    "fit": 0.584,
+    "id": "unlisted",
+    "second_reader": "unlisted",
     "clear": false,
     "sentence": "Like A, but instead of being the revered one, the woman gets romantically involved with a cult's leader.",
     "move": "Instead of the lead being the object of others' devotion, the lead is drawn to someone who commands it.",
@@ -10908,10 +11303,11 @@
      "score": 8.207
     }
    ],
+   "plain_changes": [],
    "twist": {
-    "id": "t10",
-    "fit": 0.731,
-    "clear": true,
+    "id": "unlisted",
+    "second_reader": "unlisted",
+    "clear": false,
     "sentence": "Like A, but the plague left monstrous infected to fight, rather than leaving survivors blind with sight turned into myth.",
     "move": "Instead of survivors lacking an ability everyone once had, survivors face the afflicted as a constant danger.",
     "keeps": "humanity surviving long after a plague",
@@ -10961,10 +11357,13 @@
      "score": 4.615
     }
    ],
+   "plain_changes": [
+    "another genre"
+   ],
    "twist": {
-    "id": "t10",
-    "fit": 0.757,
-    "clear": true,
+    "id": "unlisted",
+    "second_reader": "real-to-impossible",
+    "clear": false,
     "sentence": "Like A, but the catastrophe is an unexplained worldwide vanishing, picked up years later, rather than a local natural disaster months old.",
     "move": "Instead of a disaster with a known cause, it deals with one nobody can explain.",
     "keeps": "ordinary people rebuilding life after a mass catastrophe",
@@ -11013,9 +11412,13 @@
      "score": 4.572
     }
    ],
+   "plain_changes": [
+    "ten years or more later",
+    "another genre"
+   ],
    "twist": {
-    "id": "t11",
-    "fit": 0.613,
+    "id": "private-to-public",
+    "second_reader": "private-to-public",
     "clear": true,
     "sentence": "Like A, but a gang with alien-given powers, hunted by enemies and carrying a world-changing mission, takes center stage.",
     "move": "Instead of gentle unexplained wonder around a few lives, a powered team fights with everything at stake.",
@@ -11064,9 +11467,10 @@
      "score": 7.157
     }
    ],
+   "plain_changes": [],
    "twist": {
-    "id": "t01",
-    "fit": 0.581,
+    "id": "shifted-moment",
+    "second_reader": "shifted-moment",
     "clear": true,
     "sentence": "Like A, but the leader lies in a coma, so others must act while his worshipful following grows dangerous.",
     "move": "Instead of the central figure wielding new power, he is absent and others contend with his legend.",
@@ -11116,9 +11520,10 @@
      "score": 7.045
     }
    ],
+   "plain_changes": [],
    "twist": {
-    "id": "t01",
-    "fit": 0.483,
+    "id": "many-to-one",
+    "second_reader": "many-to-one",
     "clear": true,
     "sentence": "Like A, but it tracks one person's climb through a criminal underworld rather than a many-sided succession war.",
     "move": "Instead of many players in a collective downfall, follows a single figure's rise.",
@@ -11168,9 +11573,10 @@
      "score": 5.859
     }
    ],
+   "plain_changes": [],
    "twist": {
-    "id": "t05",
-    "fit": 0.619,
+    "id": "danger-to-everyday",
+    "second_reader": "danger-to-everyday",
     "clear": true,
     "sentence": "Like A, but trainees learning the job over one shift replace staff coping with a natural disaster.",
     "move": "Instead of an outside catastrophe testing everyone, the newness of the job tests the newcomers over one stretch.",
@@ -11220,9 +11626,12 @@
      "score": 5.091
     }
    ],
+   "plain_changes": [
+    "ten years or more later"
+   ],
    "twist": {
-    "id": "t01",
-    "fit": 0.471,
+    "id": "insider-to-outsider",
+    "second_reader": "insider-to-outsider",
     "clear": true,
     "sentence": "Like A, but the story is seen by a powerless family watching a dangerous leader rise in an altered history.",
     "move": "Instead of following the powerful player at the center, it follows bystanders living under someone else's rise.",
@@ -11271,9 +11680,12 @@
      "score": 8.303
     }
    ],
+   "plain_changes": [
+    "animated now"
+   ],
    "twist": {
-    "id": "t07",
-    "fit": 0.82,
+    "id": "outsider-to-insider",
+    "second_reader": "outsider-to-insider",
     "clear": true,
     "sentence": "Like A, but the boy is a young royal whose antics upset both his family and the monarchy.",
     "move": "Instead of an ordinary rebel sent away, the difficult child belongs to a family that rules.",
@@ -11323,9 +11735,10 @@
      "score": 6.662
     }
    ],
+   "plain_changes": [],
    "twist": {
-    "id": "t01",
-    "fit": 0.686,
+    "id": "outsider-to-insider",
+    "second_reader": "outsider-to-insider",
     "clear": true,
     "sentence": "Like A, but the trouble is seen from inside the leader's own residence, around a vain ruler in an invented nation.",
     "move": "Instead of following the fixers who work for power, follows the powerful one shut away at the centre.",
@@ -11375,10 +11788,11 @@
      "score": 6.181
     }
    ],
+   "plain_changes": [],
    "twist": {
-    "id": "t07",
-    "fit": 0.485,
-    "clear": true,
+    "id": "unlisted",
+    "second_reader": "unlisted",
+    "clear": false,
     "sentence": "Like A, but the family business is a church, and masked strangers threaten them from outside.",
     "move": "Instead of the danger coming mainly from within the family, outside attackers also move against them.",
     "keeps": "rich family empire, ageing patriarch, squabbling grown children",
@@ -11426,10 +11840,15 @@
      "score": 7.47
     }
    ],
+   "plain_changes": [
+    "another language",
+    "ten years or more later",
+    "another genre"
+   ],
    "twist": {
-    "id": "t10",
-    "fit": 0.461,
-    "clear": true,
+    "id": "unlisted",
+    "second_reader": "shifted-moment",
+    "clear": false,
     "sentence": "Like A, but she is tricked by a sham wedding and confined, rather than a ruler resisting a proposed match.",
     "move": "Instead of a powerful person fending off a plan, a deceived person suffers after it has already worked.",
     "keeps": "a woman in the past trapped by marriage politics",
@@ -11478,10 +11897,11 @@
      "score": 7.774
     }
    ],
+   "plain_changes": [],
    "twist": {
-    "id": "t05",
-    "fit": 0.488,
-    "clear": false,
+    "id": "young-to-grown",
+    "second_reader": "young-to-grown",
+    "clear": true,
     "sentence": "Like A, but the friends are a step older, living together away from home and facing the start of adulthood.",
     "move": "Instead of characters still in their childhood community, characters newly on their own share one home.",
     "keeps": "an ensemble of young people exploring sex and identity",
@@ -11530,9 +11950,10 @@
      "score": 7.109
     }
    ],
+   "plain_changes": [],
    "twist": {
-    "id": "t07",
-    "fit": 0.651,
+    "id": "solver-to-implicated",
+    "second_reader": "solver-to-implicated",
     "clear": true,
     "sentence": "Like A, but the accused is a spouse charged with killing their partner, not a child whose parents must cope.",
     "move": "Instead of loved ones standing beside an accused child, the accused is the adult suspected of harming family.",
@@ -11583,10 +12004,11 @@
      "score": 7.201
     }
    ],
+   "plain_changes": [],
    "twist": {
-    "id": "t11",
-    "fit": 0.822,
-    "clear": true,
+    "id": "unlisted",
+    "second_reader": "unlisted",
+    "clear": false,
     "sentence": "Like A, but the hero is an undercover spy torn between old loyalties and a new life after fleeing abroad.",
     "move": "Instead of being pushed into a covert fighting team, secretly serves one side while living among another.",
     "keeps": "a soldier serving in secretive dangerous work",
@@ -11635,9 +12057,12 @@
      "score": 6.549
     }
    ],
+   "plain_changes": [
+    "another language"
+   ],
    "twist": {
-    "id": "t02",
-    "fit": 0.819,
+    "id": "implicated-to-solver",
+    "second_reader": "implicated-to-solver",
     "clear": true,
     "sentence": "Like A, but the lead investigates the killing as an outsider while grieving, rather than fearing their own child did it.",
     "move": "Instead of the lead's family being under suspicion, the lead pursues the culprit while mourning a partner.",
@@ -11687,10 +12112,11 @@
      "score": 5.813
     }
    ],
+   "plain_changes": [],
    "twist": {
-    "id": "t07",
-    "fit": 0.691,
-    "clear": true,
+    "id": "insider-to-outsider",
+    "second_reader": "young-to-grown",
+    "clear": false,
     "sentence": "Like A, but two adults arrive separately on a mysterious island, told in linked parts the audience can inhabit.",
     "move": "Instead of following one child raised inside a world, follows two grown outsiders arriving at different times.",
     "keeps": "journeys through a strange world apart from ours",
@@ -11739,9 +12165,12 @@
      "score": 6.412
     }
    ],
+   "plain_changes": [
+    "another genre"
+   ],
    "twist": {
-    "id": "t09",
-    "fit": 0.428,
+    "id": "unlisted",
+    "second_reader": "unlisted",
     "clear": false,
     "sentence": "Like A, but its questions turn philosophical, about fate and free will, rather than social issues like race and mental illness.",
     "move": "Instead of exploring social and personal struggles, it asks whether people's choices are truly their own.",
@@ -11791,10 +12220,13 @@
      "score": 5.525
     }
    ],
+   "plain_changes": [
+    "another language"
+   ],
    "twist": {
-    "id": "t00",
-    "fit": 0.701,
-    "clear": true,
+    "id": "unlisted",
+    "second_reader": "solver-to-implicated",
+    "clear": false,
     "sentence": "Like A, but the lead is the injured victim with amnesia, not a scientist probing the memories of the dead.",
     "move": "Instead of the lead digging into others' pasts, has the lead unable to recall their own.",
     "keeps": "a tragic accident leaving memory mysteries to solve",
@@ -11842,10 +12274,11 @@
      "score": 7.388
     }
    ],
+   "plain_changes": [],
    "twist": {
-    "id": "t05",
-    "fit": 0.528,
-    "clear": true,
+    "id": "unlisted",
+    "second_reader": "unlisted",
+    "clear": false,
     "sentence": "Like A, but the setting brings together staff and wealthy strangers for a week, not a family birthday camping trip.",
     "move": "Instead of relatives and friends on one occasion, strangers of unequal standing are thrown together as customers and workers.",
     "keeps": "a gathering where hidden tensions surface",
@@ -11893,9 +12326,10 @@
      "score": 6.366
     }
    ],
+   "plain_changes": [],
    "twist": {
-    "id": "t05",
-    "fit": 0.613,
+    "id": "many-to-one",
+    "second_reader": "many-to-one",
     "clear": true,
     "sentence": "Like A, but one young man unexpectedly handed supreme authority replaces three men's doomed romances before a war.",
     "move": "Instead of several people drawn into tragic attachments, one newcomer is suddenly given the highest power.",
@@ -11944,9 +12378,10 @@
      "score": 7.69
     }
    ],
+   "plain_changes": [],
    "twist": {
-    "id": "t13",
-    "fit": 0.656,
+    "id": "insider-to-outsider",
+    "second_reader": "insider-to-outsider",
     "clear": true,
     "sentence": "Like A, but the reporter is a newcomer in a foreign country learning the job, not an established name reopening her old case.",
     "move": "Instead of a known figure revisiting unfinished business, follows an outsider breaking into unfamiliar territory.",
@@ -11998,9 +12433,12 @@
      "score": 2.437
     }
    ],
+   "plain_changes": [
+    "another genre"
+   ],
    "twist": {
-    "id": "t00",
-    "fit": 0.557,
+    "id": "everyday-to-danger",
+    "second_reader": "everyday-to-danger",
     "clear": true,
     "sentence": "Like A, but two detectives spend seventeen years hunting an occult-linked serial killer, with no courtship at the centre.",
     "move": "Instead of light casework wrapped around a romance, one dark hunt consumes the leads for many years.",
@@ -12050,10 +12488,11 @@
      "score": 3.795
     }
    ],
+   "plain_changes": [],
    "twist": {
-    "id": "t01",
-    "fit": 0.506,
-    "clear": false,
+    "id": "outsider-to-insider",
+    "second_reader": "outsider-to-insider",
+    "clear": true,
     "sentence": "Like A, but she holds high office and leans on a whole staff instead of being a doubted would-be reformer.",
     "move": "Instead of a powerless person trying to matter among family, a powerful person depends on an entourage.",
     "keeps": "a woman surrounded by people who manage her",
@@ -12103,9 +12542,13 @@
      "score": 6.76
     }
    ],
+   "plain_changes": [
+    "animated now",
+    "another genre"
+   ],
    "twist": {
-    "id": "t12",
-    "fit": 0.393,
+    "id": "public-to-private",
+    "second_reader": "public-to-private",
     "clear": true,
     "sentence": "Like A, but the focus shifts from a gang's world-changing mission to a tangle of four lovers and a disappearance.",
     "move": "Instead of a group battling enemies to save the world, personal romance and one missing person drive things.",
@@ -12155,9 +12598,12 @@
      "score": 6.333
     }
    ],
+   "plain_changes": [
+    "another genre"
+   ],
    "twist": {
-    "id": "t09",
-    "fit": 0.59,
+    "id": "characters-to-real-people",
+    "second_reader": "characters-to-real-people",
     "clear": true,
     "sentence": "Like A, but it recounts the life and death of one real beloved icon instead of a friendship.",
     "move": "Instead of following an ongoing friendship between invented people, it traces a real celebrated person's life to its end.",
@@ -12206,10 +12652,11 @@
      "score": 8.149
     }
    ],
+   "plain_changes": [],
    "twist": {
-    "id": "t11",
-    "fit": 0.51,
-    "clear": true,
+    "id": "unlisted",
+    "second_reader": "unlisted",
+    "clear": false,
     "sentence": "Like A, but the deputy is scheming to get the top job, feuding with a rival, in a far smaller institution.",
     "move": "Instead of a team propping up a helpless leader, two underlings compete to become the leader.",
     "keeps": "a second-in-command and the workplace politics around them",
@@ -12259,9 +12706,12 @@
      "score": 4.93
     }
    ],
+   "plain_changes": [
+    "ten years or more later"
+   ],
    "twist": {
-    "id": "t09",
-    "fit": 0.421,
+    "id": "unlisted",
+    "second_reader": "unlisted",
     "clear": false,
     "sentence": "Like A, but the upheaval is a wild music scene giving birth to new styles, not a political transition.",
     "move": "Instead of change in how people are governed, the change is in culture and how people express themselves.",
@@ -12311,9 +12761,12 @@
      "score": 4.707
     }
    ],
+   "plain_changes": [
+    "ten years or more later"
+   ],
    "twist": {
-    "id": "t09",
-    "fit": 0.559,
+    "id": "shifted-moment",
+    "second_reader": "shifted-moment",
     "clear": true,
     "sentence": "Like A, but the outcasts are outlawed masked vigilantes, decades after earlier events, rather than vampires split over joining human society.",
     "move": "Instead of a newly revealed group seeking acceptance, revisits a long-banned group years after its heyday.",
@@ -12362,9 +12815,13 @@
      "score": 6.223
     }
    ],
+   "plain_changes": [
+    "ten years or more later",
+    "another genre"
+   ],
    "twist": {
-    "id": "t04",
-    "fit": 0.491,
+    "id": "striving-to-coping",
+    "second_reader": "striving-to-coping",
     "clear": true,
     "sentence": "Like A, but the pair are teenagers discovering love and identity rather than hustlers chasing business success.",
     "move": "Instead of characters chasing outward success, they are working out who they are and whom they love.",
@@ -12413,9 +12870,10 @@
      "score": 7.165
     }
    ],
+   "plain_changes": [],
    "twist": {
-    "id": "t06",
-    "fit": 0.873,
+    "id": "solver-to-implicated",
+    "second_reader": "solver-to-implicated",
     "clear": true,
     "sentence": "Like A, but the officer at the center is one of the corrupt, convicted ones, told out of order.",
     "move": "Instead of the lead pursuing wrongdoers, the lead is among the wrongdoers.",
@@ -12466,9 +12924,12 @@
      "score": 5.186
     }
    ],
+   "plain_changes": [
+    "ten years or more later"
+   ],
    "twist": {
-    "id": "t09",
-    "fit": 0.628,
+    "id": "real-to-impossible",
+    "second_reader": "real-to-impossible",
     "clear": true,
     "sentence": "Like A, but it takes place in a manufactured playground where lifelike machines exist to satisfy visitors' every wish.",
     "move": "Instead of following a real transition in the past, imagines artificial beings built to serve people's desires.",
@@ -12518,9 +12979,12 @@
      "score": 6.11
     }
    ],
+   "plain_changes": [
+    "another language"
+   ],
    "twist": {
-    "id": "t00",
-    "fit": 0.567,
+    "id": "public-to-private",
+    "second_reader": "public-to-private",
     "clear": true,
     "sentence": "Like A, but the death is an ordinary neighbor's puzzling suicide, not a national leader's assassination with a known target to hunt.",
     "move": "Instead of chasing a known culprit after a momentous killing, the lead probes a small, ambiguous death.",
@@ -12570,10 +13034,11 @@
      "score": 7.605
     }
    ],
+   "plain_changes": [],
    "twist": {
-    "id": "t01",
-    "fit": 0.419,
-    "clear": true,
+    "id": "unlisted",
+    "second_reader": "unlisted",
+    "clear": false,
     "sentence": "Like A, but political operatives botch a secret scheme to plug leaks and topple the power they served.",
     "move": "Instead of a gifted creator building something valuable, loyal fixers wreck the very thing they guard.",
     "keeps": "nothing",
@@ -12622,10 +13087,11 @@
      "score": 8.358
     }
    ],
+   "plain_changes": [],
    "twist": {
-    "id": "t05",
-    "fit": 0.52,
-    "clear": false,
+    "id": "characters-to-real-people",
+    "second_reader": "characters-to-real-people",
+    "clear": true,
     "sentence": "Like A, but it dramatizes real teams' lives over a past era rather than one retiree's new career.",
     "move": "Instead of a single invented person's fresh start, it recreates a real group's shared history.",
     "keeps": "the business side of professional sport",
@@ -12676,10 +13142,11 @@
      "score": 6.277
     }
    ],
+   "plain_changes": [],
    "twist": {
-    "id": "t01",
-    "fit": 0.528,
-    "clear": true,
+    "id": "public-to-private",
+    "second_reader": "insider-to-outsider",
+    "clear": false,
     "sentence": "Like A, but an ordinary family's everyday domestic worries replace a media dynasty's fight around its ailing patriarch.",
     "move": "Instead of the very powerful battling over succession, ordinary people handle small everyday concerns.",
     "keeps": "an ensemble of relatives and their troubles",
@@ -12728,9 +13195,13 @@
      "score": 6.397
     }
    ],
+   "plain_changes": [
+    "animated now",
+    "ten years or more later"
+   ],
    "twist": {
-    "id": "t04",
-    "fit": 0.514,
+    "id": "shifted-moment",
+    "second_reader": "shifted-moment",
     "clear": true,
     "sentence": "Like A, but it picks up after an earlier story, with the parents in new creative and service work and new surroundings.",
     "move": "Instead of introducing a household afresh, it continues one after the events of an earlier story.",
@@ -12780,10 +13251,11 @@
      "score": 8.553
     }
    ],
+   "plain_changes": [],
    "twist": {
-    "id": "t00",
-    "fit": 0.663,
-    "clear": true,
+    "id": "unlisted",
+    "second_reader": "insider-to-outsider",
+    "clear": false,
     "sentence": "Like A, but she has no vast fortune, just a job, ageing parents and a teenage son to juggle.",
     "move": "Instead of a lead with limitless means to drift, the lead is squeezed by ordinary obligations.",
     "keeps": "a middle-aged divorced woman rebuilding her life",

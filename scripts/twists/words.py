@@ -36,9 +36,9 @@ key = lambda c, p: hashlib.sha1((c + "\n" + p).encode()).hexdigest()[:12]
 def store(): return json.load(open(STORE)) if os.path.exists(STORE) else {}
 
 
-def ask(name, pairs, R, seed=0):
+def ask(name, pairs, R, seed=0, have=None):
     """pairs: (child index, parent index, sort). Pairs whose two texts were already compared are left out."""
-    have, seen, todo = store(), set(), []
+    have, seen, todo = store() if have is None else have, set(), []
     for c, p, sort in pairs:
         k = key(R[c]["text"], R[p]["text"])
         if k in have or k in seen: continue
@@ -57,8 +57,8 @@ def ask(name, pairs, R, seed=0):
     print(f"{name}: {len(todo)} pairs in {len(index)} files; {len(pairs) - len(todo)} already written")
 
 
-def keep(name, writer):
-    index = json.load(open(os.path.join(ASKED, name + "-key.json"))); have = store(); bad = []
+def keep(name, writer, to=STORE):
+    index = json.load(open(os.path.join(ASKED, name + "-key.json"))); have = json.load(open(to)) if os.path.exists(to) else {}; bad = []
     for at, rows in index.items():
         f = os.path.join(ANSWERS, at + ".json")
         try: got = {x["pair"]: x for x in json.load(open(f))}
@@ -68,13 +68,13 @@ def keep(name, writer):
             if not x or not re.match(r"like a, but ", x.get("twist", ""), re.I) or not re.match(r"instead of ", x.get("move", ""), re.I): bad.append(f"{at} {r['pair']}: missing or not in the form"); continue
             have[r["key"]] = dict(child=r["child"], parent=r["parent"], keeps=x["keeps"].strip(), twist=x["twist"].strip(), move=x["move"].strip(), batch=at,
                                   evidence=dict(tag="judged", by=writer, reason="Written from the masked opening words of the two shows, blind to titles, platforms, dates and outcomes."))
-    json.dump(have, open(STORE, "w"), indent=1, ensure_ascii=False)
+    json.dump(have, open(to, "w"), indent=1, ensure_ascii=False)
     print(f"{len(have)} statements kept;", len(bad), "problems", bad[:10])
 
 
 def main():
     ap = argparse.ArgumentParser(); ap.add_argument("do"); ap.add_argument("round"); ap.add_argument("writer", nargs="?"); a = ap.parse_args()
-    if a.do == "keep": return keep(a.round, a.writer)
+    if a.do == "keep": return keep(a.round, a.writer, *([STORE.replace(".json", "-second-writer.json")] if a.round.startswith("again") else []))
     import pairs; R, P = pairs.plan(); ask(a.round, P, R)
 
 
