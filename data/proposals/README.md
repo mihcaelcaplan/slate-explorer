@@ -57,3 +57,30 @@ each other than with people, and a reader cannot recognise a show it has never h
 `node scripts/propose/match.mjs` → answers → `match.mjs <folder>` · `prompt.mjs 2` → fresh writers → `collect.mjs <folder>` ·
 `readback.py parents`, `write`, `sort`, `keep` (Python from `scripts/embed/.venv`) · `reader.mjs <folder>` → fresh readers ·
 `npm run -s tone` into `tone.json` · `voice.py` · `casting.py` · `npm run propose -- <folder of reader answers>`. Each script's first lines say what it needs.
+
+## Second round: one rewrite that answers the objection (30 December 2026)
+`second/` has the same shape as this folder. `rewrite.mjs write`, `collect`, `read`, `keep` make and judge it; `readback.py` and `voice.py`
+run on it with `PROPOSALS_DIR=data/proposals/second`; `npm run propose` puts both versions into the app file. It works unchanged on a
+new set. `archive/` keeps earlier sets, and a kept note still opens a proposal from them. A set from the wide pool gets ids that start with `w-`.
+
+A rewrite replaces the first version only if it is no copy and not too close to an existing show. Its readers had not seen the first
+version or the objection. A separate judge was shown each version with the old objection, not told which version it was.
+
+| | told the objection | rewritten, not told | left alone, read again |
+|---|---|---|---|
+| Objection gone / partly / holds | 56 / 22 / 0 of 78 | 1 / 12 / 27 of 40 | 0 / 11 / 67 of 78 |
+| A fresh reader sees no objection at all | 15 of 78 | 2 of 40 | 1 of 78 |
+
+| Fails, of the 78 told | before | after | newly |
+|---|---|---|---|
+| Copy | 2 | 0 | 0 |
+| Too close | 5 | 3 | 1 |
+| Tone | 7 | 2 | 0 |
+| Parent not read back | 24 | 46 | 25 |
+| Twist not read back | 33 | 52 | 23 |
+
+- **The objection does the work**, not the rewriting and not the change of reader.
+- **The price is the lineage.** The wanted change reads back in 26 of 78, down from 45, and the voice moves back towards the generator's
+  own: 0.055 to 0.073 (0.067 when not told; unprompted 0.085). Without the objection the twist suffers as well (21 to 14 of 40).
+- **An objection answered is often replaced by another:** 63 of 78 rewrites still get one, though rarely "already tried" (2, from 17).
+- **Shortlist.** Only 6 rewrites pass all five checks with the objection gone. The other four miss one, named on the card.
