@@ -152,7 +152,7 @@ export function mount(el, ctx) {
         h('dl', {}, h('dt', {}, 'Parent'), h('dd', {}, show(p.parent)), h('dt', {}, 'Twist'), h('dd', {}, name('twists', p.twist)), h('dt', {}, 'Tone'), h('dd', {}, toneName(p.tone)),
           h('dt', {}, 'Answered'), h('dd', {}, p.checks.why_empty.text, ' ', tag(p.checks.why_empty.evidence)), h('dt', {}, 'Still said'), h('dd', {}, v.checks.why_empty.text, ' ', tag(v.checks.why_empty.evidence)),
           h('dt', {}, 'Lead'), h('dd', {}, `${leadKind(p)} `, tag((v.casting || p.casting).evidence)), h('dt', {}, 'Checks'), h('dd', {}, miss.length ? h('span', { class: 'marks' }, h('span', { class: 'no' }, `✗ ${miss.join(', ')}`)) : '✓ all five'))); })),
-      r ? h('p', { class: 'muted' }, `The rewrite: told the objection, ${r.objection.rewritten_with_it.gone} of ${r.objection.rewritten_with_it.n} lost it, against ${plain.objection.rewritten_without_it.gone} of ${plain.objection.rewritten_without_it.n} rewritten without being told. ${r.stopped_by_the_brake.n} rewrites were not used because they lost the change or the parent, or came too close to a real show; there the first version stands.`) : null);
+      r ? h('p', { class: 'muted' }, `Of ${r.n} pitches with an objection, each rewritten twice, ${r.stands} have a rewrite in use; for ${r.objection_gone} the objection is gone. Elsewhere the rewrite lost the change or the parent, or came too close to a real show, and the first version stands. Rewritten without being told the objection, ${plain.objection.rewritten_without_it.gone} of ${plain.objection.rewritten_without_it.n} lost it.`) : null);
   }
 
   // A proposal from an earlier set, reached from a kept note.
