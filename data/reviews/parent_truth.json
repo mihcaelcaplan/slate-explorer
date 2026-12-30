@@ -19,7 +19,7 @@
   }
  },
  "how_to_score": "Take edges with parent_refs, child_ref and a grade other than contrast. Any of parent_refs is a hit. Report grade whole and part apart, and pairs with a shared maker or franchise apart. A contrast can still be a true parent (Girls against Sex and the City); it is left out because the critic says the child plays differently. Critics name what comes to mind, not every parent, so a finder's other answers are not wrong: count hits, not misses. Source works (the novel, the comic) were left out when the pairs were collected.",
- "pools": "ce8c531",
+ "pools": "2114a402",
  "counts": {
   "rows": 133,
   "edges": 113,
@@ -32,38 +32,15 @@
    "book": 3,
    "game": 1
   },
-  "series_in_pools": 55,
+  "series_in_pools": 78,
   "different_series": 57,
-  "different_series_in_pools": 38,
-  "usable_for_scoring": 51,
-  "usable_children": 29,
-  "usable_whole": 32,
-  "usable_new_makers": 42,
-  "missing_series": [
-   "Alias",
-   "Andor",
-   "Arrested Development",
-   "Better Call Saul",
-   "Breaking Bad",
-   "Cougar Town",
-   "Curb Your Enthusiasm",
-   "Dark Shadows",
-   "ER",
-   "Friday Night Lights",
-   "Grey's Anatomy",
-   "Homeland",
-   "Mad Men",
-   "Melrose Place",
-   "One Mississippi",
-   "Skins",
-   "The OA",
-   "The Prisoner",
-   "The Wire"
-  ],
-  "children_not_in_pools": [
-   "andor",
-   "better-call-saul"
-  ]
+  "different_series_in_pools": 57,
+  "usable_for_scoring": 73,
+  "usable_children": 34,
+  "usable_whole": 51,
+  "usable_new_makers": 60,
+  "missing_series": [],
+  "children_not_in_pools": []
  },
  "edges": [
   {
@@ -72,7 +49,9 @@
    "in_the_24": true,
    "parent": "Andor",
    "medium": "series",
-   "parent_refs": [],
+   "parent_refs": [
+    "pool/disney-plus/andor"
+   ],
    "note": null,
    "about": [
     "unclear"
@@ -105,7 +84,7 @@
   },
   {
    "child": "andor",
-   "child_ref": null,
+   "child_ref": "pool/disney-plus/andor",
    "in_the_24": false,
    "parent": "Blade Runner",
    "medium": "film",
@@ -122,7 +101,7 @@
   },
   {
    "child": "andor",
-   "child_ref": null,
+   "child_ref": "pool/disney-plus/andor",
    "in_the_24": false,
    "parent": "Star Wars series",
    "medium": "not one work",
@@ -141,7 +120,7 @@
   },
   {
    "child": "andor",
-   "child_ref": null,
+   "child_ref": "pool/disney-plus/andor",
    "in_the_24": false,
    "parent": "The Mandalorian",
    "medium": "series",
@@ -161,11 +140,13 @@
   },
   {
    "child": "andor",
-   "child_ref": null,
+   "child_ref": "pool/disney-plus/andor",
    "in_the_24": false,
    "parent": "The Wire",
    "medium": "series",
-   "parent_refs": [],
+   "parent_refs": [
+    "pool/hbo/the-wire"
+   ],
    "note": null,
    "about": [
     "story"
@@ -235,11 +216,13 @@
   },
   {
    "child": "better-call-saul",
-   "child_ref": null,
+   "child_ref": "pool/amc/better-call-saul",
    "in_the_24": false,
    "parent": "Breaking Bad",
    "medium": "series",
-   "parent_refs": [],
+   "parent_refs": [
+    "pool/amc/breaking-bad"
+   ],
    "note": null,
    "about": [
     "maker",
@@ -256,11 +239,13 @@
   },
   {
    "child": "better-call-saul",
-   "child_ref": null,
+   "child_ref": "pool/amc/better-call-saul",
    "in_the_24": false,
    "parent": "Mad Men",
    "medium": "series",
-   "parent_refs": [],
+   "parent_refs": [
+    "pool/amc/mad-men"
+   ],
    "note": null,
    "about": [
     "story"
@@ -347,7 +332,9 @@
    "in_the_24": true,
    "parent": "The OA",
    "medium": "series",
-   "parent_refs": [],
+   "parent_refs": [
+    "pool/netflix/the-oa"
+   ],
    "note": null,
    "about": [
     "story"
@@ -421,7 +408,7 @@
    "parent": "Law & Order",
    "medium": "series",
    "parent_refs": [
-    "pool/_targets/law-and-order"
+    "pool/nbc/law-and-order"
    ],
    "note": null,
    "about": [
@@ -458,7 +445,9 @@
    "in_the_24": true,
    "parent": "Mad Men",
    "medium": "series",
-   "parent_refs": [],
+   "parent_refs": [
+    "pool/amc/mad-men"
+   ],
    "note": null,
    "about": [
     "tone"
@@ -511,6 +500,7 @@
    "parent": "The Tudors",
    "medium": "series",
    "parent_refs": [
+    "pool/bbc/the-tudors",
     "pool/showtime/the-tudors"
    ],
    "note": null,
@@ -550,7 +540,9 @@
    "in_the_24": true,
    "parent": "Dark Shadows",
    "medium": "series",
-   "parent_refs": [],
+   "parent_refs": [
+    "pool/abc/dark-shadows"
+   ],
    "note": null,
    "about": [
     "tone"
@@ -587,7 +579,9 @@
    "in_the_24": true,
    "parent": "Grey's Anatomy",
    "medium": "series",
-   "parent_refs": [],
+   "parent_refs": [
+    "pool/abc/greys-anatomy"
+   ],
    "note": null,
    "about": [
     "story"
@@ -622,7 +616,9 @@
    "in_the_24": true,
    "parent": "Melrose Place",
    "medium": "series",
-   "parent_refs": [],
+   "parent_refs": [
+    "pool/fox/melrose-place"
+   ],
    "note": null,
    "about": [
     "story",
@@ -640,7 +636,9 @@
    "in_the_24": true,
    "parent": "Skins",
    "medium": "series",
-   "parent_refs": [],
+   "parent_refs": [
+    "pool/channel-4/skins"
+   ],
    "note": null,
    "about": [
     "story"
@@ -732,7 +730,9 @@
    "in_the_24": false,
    "parent": "Friday Night Lights",
    "medium": "series",
-   "parent_refs": [],
+   "parent_refs": [
+    "pool/nbc/friday-night-lights"
+   ],
    "note": null,
    "about": [
     "maker",
@@ -809,7 +809,7 @@
    "parent": "The Office",
    "medium": "series",
    "parent_refs": [
-    "pool/_targets/the-office"
+    "pool/nbc/the-office"
    ],
    "note": null,
    "about": [
@@ -846,7 +846,7 @@
    "parent": "Law & Order",
    "medium": "series",
    "parent_refs": [
-    "pool/_targets/law-and-order"
+    "pool/nbc/law-and-order"
    ],
    "note": null,
    "about": [
@@ -883,7 +883,9 @@
    "in_the_24": true,
    "parent": "Better Call Saul",
    "medium": "series",
-   "parent_refs": [],
+   "parent_refs": [
+    "pool/amc/better-call-saul"
+   ],
    "note": null,
    "about": [
     "maker",
@@ -918,7 +920,9 @@
    "in_the_24": true,
    "parent": "Breaking Bad",
    "medium": "series",
-   "parent_refs": [],
+   "parent_refs": [
+    "pool/amc/breaking-bad"
+   ],
    "note": null,
    "about": [
     "maker",
@@ -1064,7 +1068,7 @@
    "parent": "The Office",
    "medium": "series",
    "parent_refs": [
-    "pool/_targets/the-office",
+    "pool/nbc/the-office",
     "pool/bbc/the-office"
    ],
    "note": "The critic does not say which version. The American one is listed first because the review is American.",
@@ -1084,8 +1088,10 @@
    "in_the_24": true,
    "parent": "The Prisoner",
    "medium": "series",
-   "parent_refs": [],
-   "note": "The critic means the 1967 series; the pools hold only the 2009 remake and a 2026 namesake.",
+   "parent_refs": [
+    "pool/itv/the-prisoner"
+   ],
+   "note": null,
    "about": [
     "story"
    ],
@@ -1120,7 +1126,9 @@
    "in_the_24": true,
    "parent": "Cougar Town",
    "medium": "series",
-   "parent_refs": [],
+   "parent_refs": [
+    "pool/abc/cougar-town"
+   ],
    "note": null,
    "about": [
     "maker",
@@ -1293,7 +1301,9 @@
    "in_the_24": true,
    "parent": "One Mississippi",
    "medium": "series",
-   "parent_refs": [],
+   "parent_refs": [
+    "pool/amazon/one-mississippi"
+   ],
    "note": null,
    "about": [
     "story",
@@ -1348,7 +1358,9 @@
    "in_the_24": true,
    "parent": "Arrested Development",
    "medium": "series",
-   "parent_refs": [],
+   "parent_refs": [
+    "pool/fox/arrested-development"
+   ],
    "note": null,
    "about": [
     "story"
@@ -1515,7 +1527,9 @@
    "in_the_24": false,
    "parent": "Alias",
    "medium": "series",
-   "parent_refs": [],
+   "parent_refs": [
+    "pool/abc/alias"
+   ],
    "note": null,
    "about": [
     "tone"
@@ -1532,7 +1546,9 @@
    "in_the_24": false,
    "parent": "Homeland",
    "medium": "series",
-   "parent_refs": [],
+   "parent_refs": [
+    "pool/showtime/homeland"
+   ],
    "note": null,
    "about": [
     "story",
@@ -1814,7 +1830,9 @@
    "in_the_24": true,
    "parent": "Breaking Bad",
    "medium": "series",
-   "parent_refs": [],
+   "parent_refs": [
+    "pool/amc/breaking-bad"
+   ],
    "note": null,
    "about": [
     "story"
@@ -1922,7 +1940,9 @@
    "in_the_24": true,
    "parent": "ER",
    "medium": "series",
-   "parent_refs": [],
+   "parent_refs": [
+    "pool/nbc/er"
+   ],
    "note": null,
    "about": [
     "maker",
@@ -1959,7 +1979,9 @@
    "in_the_24": true,
    "parent": "Curb Your Enthusiasm",
    "medium": "series",
-   "parent_refs": [],
+   "parent_refs": [
+    "pool/hbo/curb-your-enthusiasm"
+   ],
    "note": null,
    "about": [
     "story",
@@ -1978,7 +2000,7 @@
    "parent": "The Office",
    "medium": "series",
    "parent_refs": [
-    "pool/_targets/the-office"
+    "pool/nbc/the-office"
    ],
    "note": null,
    "about": [
@@ -2051,7 +2073,9 @@
    "in_the_24": false,
    "parent": "Curb Your Enthusiasm",
    "medium": "series",
-   "parent_refs": [],
+   "parent_refs": [
+    "pool/hbo/curb-your-enthusiasm"
+   ],
    "note": null,
    "about": [
     "story",
@@ -2090,7 +2114,7 @@
    "parent": "The Office",
    "medium": "series",
    "parent_refs": [
-    "pool/_targets/the-office",
+    "pool/nbc/the-office",
     "pool/bbc/the-office"
    ],
    "note": "The critic does not say which version. The American one is listed first because the review is American.",
@@ -2342,7 +2366,9 @@
    "child_ref": "roster/apple/constellation",
    "parent": "The OA",
    "medium": "series",
-   "parent_refs": [],
+   "parent_refs": [
+    "pool/netflix/the-oa"
+   ],
    "note": null,
    "about": [
     "story"
@@ -2409,7 +2435,9 @@
    "child_ref": "roster/hbo/industry",
    "parent": "Grey's Anatomy",
    "medium": "series",
-   "parent_refs": [],
+   "parent_refs": [
+    "pool/abc/greys-anatomy"
+   ],
    "note": null,
    "about": [
     "story"
@@ -2452,7 +2480,9 @@
    "child_ref": "roster/hbo/industry",
    "parent": "Melrose Place",
    "medium": "series",
-   "parent_refs": [],
+   "parent_refs": [
+    "pool/fox/melrose-place"
+   ],
    "note": null,
    "about": [
     "story",
@@ -2496,7 +2526,9 @@
    "child_ref": "roster/hbo/industry",
    "parent": "Skins",
    "medium": "series",
-   "parent_refs": [],
+   "parent_refs": [
+    "pool/channel-4/skins"
+   ],
    "note": null,
    "about": [
     "story"
@@ -2588,7 +2620,7 @@
    "parent": "Law & Order",
    "medium": "series",
    "parent_refs": [
-    "pool/_targets/law-and-order"
+    "pool/nbc/law-and-order"
    ],
    "note": null,
    "about": [
@@ -2610,7 +2642,9 @@
    "child_ref": "roster/hbo/somebody-somewhere",
    "parent": "One Mississippi",
    "medium": "series",
-   "parent_refs": [],
+   "parent_refs": [
+    "pool/amazon/one-mississippi"
+   ],
    "note": null,
    "about": [
     "story",
@@ -2722,7 +2756,9 @@
    "child_ref": "roster/hbo/a-knight-of-the-seven-kingdoms",
    "parent": "Andor",
    "medium": "series",
-   "parent_refs": [],
+   "parent_refs": [
+    "pool/disney-plus/andor"
+   ],
    "note": null,
    "about": [
     "unclear"
@@ -2905,7 +2941,9 @@
    "child_ref": "roster/apple/shrinking",
    "parent": "Cougar Town",
    "medium": "series",
-   "parent_refs": [],
+   "parent_refs": [
+    "pool/abc/cougar-town"
+   ],
    "note": null,
    "about": [
     "tone",
@@ -2991,7 +3029,7 @@
    "parent": "The Office",
    "medium": "series",
    "parent_refs": [
-    "pool/_targets/the-office",
+    "pool/nbc/the-office",
     "pool/bbc/the-office"
    ],
    "note": "The critic does not say which version. The American one is listed first because the review is American.",
@@ -3014,8 +3052,10 @@
    "child_ref": "roster/apple/severance",
    "parent": "The Prisoner",
    "medium": "series",
-   "parent_refs": [],
-   "note": "The critic means the 1967 series; the pools hold only the 2009 remake and a 2026 namesake.",
+   "parent_refs": [
+    "pool/itv/the-prisoner"
+   ],
+   "note": null,
    "about": [
     "story"
    ],
@@ -3101,7 +3141,7 @@
    "parent": "The Office",
    "medium": "series",
    "parent_refs": [
-    "pool/_targets/the-office",
+    "pool/nbc/the-office",
     "pool/bbc/the-office"
    ],
    "note": "The critic does not say which version. The American one is listed first because the review is American.",
@@ -3278,7 +3318,9 @@
    "child_ref": "roster/apple/pluribus",
    "parent": "Breaking Bad",
    "medium": "series",
-   "parent_refs": [],
+   "parent_refs": [
+    "pool/amc/breaking-bad"
+   ],
    "note": null,
    "about": [
     "unclear",
@@ -3300,7 +3342,9 @@
    "child_ref": "roster/apple/pluribus",
    "parent": "Better Call Saul",
    "medium": "series",
-   "parent_refs": [],
+   "parent_refs": [
+    "pool/amc/better-call-saul"
+   ],
    "note": null,
    "about": [
     "unclear",
@@ -3343,7 +3387,9 @@
    "child_ref": "roster/hbo/the-pitt",
    "parent": "ER",
    "medium": "series",
-   "parent_refs": [],
+   "parent_refs": [
+    "pool/nbc/er"
+   ],
    "note": null,
    "about": [
     "story"
@@ -3387,7 +3433,9 @@
    "child_ref": "roster/hbo/the-pitt",
    "parent": "ER",
    "medium": "series",
-   "parent_refs": [],
+   "parent_refs": [
+    "pool/nbc/er"
+   ],
    "note": null,
    "about": [
     "story"
@@ -3408,7 +3456,9 @@
    "child_ref": "roster/hbo/the-pitt",
    "parent": "ER",
    "medium": "series",
-   "parent_refs": [],
+   "parent_refs": [
+    "pool/nbc/er"
+   ],
    "note": null,
    "about": [
     "story",
@@ -3430,7 +3480,9 @@
    "child_ref": "roster/apple/for-all-mankind",
    "parent": "Mad Men",
    "medium": "series",
-   "parent_refs": [],
+   "parent_refs": [
+    "pool/amc/mad-men"
+   ],
    "note": null,
    "about": [
     "tone"
@@ -3517,7 +3569,9 @@
    "child_ref": "roster/apple/the-studio",
    "parent": "Curb Your Enthusiasm",
    "medium": "series",
-   "parent_refs": [],
+   "parent_refs": [
+    "pool/hbo/curb-your-enthusiasm"
+   ],
    "note": null,
    "about": [
     "story",
@@ -3604,7 +3658,7 @@
    "parent": "The Office",
    "medium": "series",
    "parent_refs": [
-    "pool/_targets/the-office"
+    "pool/nbc/the-office"
    ],
    "note": null,
    "about": [
@@ -3694,7 +3748,9 @@
    "child_ref": "roster/hbo/succession",
    "parent": "Arrested Development",
    "medium": "series",
-   "parent_refs": [],
+   "parent_refs": [
+    "pool/fox/arrested-development"
+   ],
    "note": null,
    "about": [
     "story"
@@ -3850,7 +3906,9 @@
    "child_ref": "roster/hbo/house-of-the-dragon",
    "parent": "Dark Shadows",
    "medium": "series",
-   "parent_refs": [],
+   "parent_refs": [
+    "pool/abc/dark-shadows"
+   ],
    "note": null,
    "about": [
     "tone"
@@ -4052,7 +4110,9 @@
    "child_ref": "roster/hbo/the-penguin",
    "parent": "Breaking Bad",
    "medium": "series",
-   "parent_refs": [],
+   "parent_refs": [
+    "pool/amc/breaking-bad"
+   ],
    "note": null,
    "about": [
     "story"
@@ -4117,7 +4177,9 @@
    "child_ref": "pool/fx/the-americans",
    "parent": "Alias",
    "medium": "series",
-   "parent_refs": [],
+   "parent_refs": [
+    "pool/abc/alias"
+   ],
    "note": null,
    "about": [
     "tone"
@@ -4138,7 +4200,9 @@
    "child_ref": "pool/fx/the-americans",
    "parent": "Homeland",
    "medium": "series",
-   "parent_refs": [],
+   "parent_refs": [
+    "pool/showtime/homeland"
+   ],
    "note": null,
    "about": [
     "tone",
@@ -4320,7 +4384,9 @@
    "child_ref": "roster/hbo/lanterns",
    "parent": "Friday Night Lights",
    "medium": "series",
-   "parent_refs": [],
+   "parent_refs": [
+    "pool/nbc/friday-night-lights"
+   ],
    "note": null,
    "about": [
     "story",
@@ -4366,7 +4432,9 @@
    "child_ref": "roster/hbo/lanterns",
    "parent": "Friday Night Lights",
    "medium": "series",
-   "parent_refs": [],
+   "parent_refs": [
+    "pool/nbc/friday-night-lights"
+   ],
    "note": null,
    "about": [
     "story"
@@ -4433,7 +4501,7 @@
    "parent": "Law & Order",
    "medium": "series",
    "parent_refs": [
-    "pool/_targets/law-and-order"
+    "pool/nbc/law-and-order"
    ],
    "note": null,
    "about": [
@@ -4478,7 +4546,9 @@
    "child_ref": "roster/hbo/veep",
    "parent": "Curb Your Enthusiasm",
    "medium": "series",
-   "parent_refs": [],
+   "parent_refs": [
+    "pool/hbo/curb-your-enthusiasm"
+   ],
    "note": null,
    "about": [
     "tone",
@@ -4501,7 +4571,7 @@
    "parent": "The Office",
    "medium": "series",
    "parent_refs": [
-    "pool/_targets/the-office",
+    "pool/nbc/the-office",
     "pool/bbc/the-office"
    ],
    "note": "The critic does not say which version. The American one is listed first because the review is American.",
@@ -4526,7 +4596,7 @@
    "parent": "The Office",
    "medium": "series",
    "parent_refs": [
-    "pool/_targets/the-office",
+    "pool/nbc/the-office",
     "pool/bbc/the-office"
    ],
    "note": "The critic does not say which version. The American one is listed first because the review is American.",
@@ -4644,6 +4714,7 @@
    "parent": "The Tudors",
    "medium": "series",
    "parent_refs": [
+    "pool/bbc/the-tudors",
     "pool/showtime/the-tudors"
    ],
    "note": null,
@@ -4889,10 +4960,12 @@
   },
   {
    "child": "better-call-saul",
-   "child_ref": null,
+   "child_ref": "pool/amc/better-call-saul",
    "parent": "Breaking Bad",
    "medium": "series",
-   "parent_refs": [],
+   "parent_refs": [
+    "pool/amc/breaking-bad"
+   ],
    "note": null,
    "about": [
     "story",
@@ -4911,10 +4984,12 @@
   },
   {
    "child": "better-call-saul",
-   "child_ref": null,
+   "child_ref": "pool/amc/better-call-saul",
    "parent": "Mad Men",
    "medium": "series",
-   "parent_refs": [],
+   "parent_refs": [
+    "pool/amc/mad-men"
+   ],
    "note": null,
    "about": [
     "story"
@@ -4932,10 +5007,12 @@
   },
   {
    "child": "better-call-saul",
-   "child_ref": null,
+   "child_ref": "pool/amc/better-call-saul",
    "parent": "Breaking Bad",
    "medium": "series",
-   "parent_refs": [],
+   "parent_refs": [
+    "pool/amc/breaking-bad"
+   ],
    "note": null,
    "about": [
     "tone",
@@ -4954,10 +5031,12 @@
   },
   {
    "child": "better-call-saul",
-   "child_ref": null,
+   "child_ref": "pool/amc/better-call-saul",
    "parent": "Breaking Bad",
    "medium": "series",
-   "parent_refs": [],
+   "parent_refs": [
+    "pool/amc/breaking-bad"
+   ],
    "note": null,
    "about": [
     "tone",
@@ -5002,7 +5081,7 @@
    "parent": "The Office",
    "medium": "series",
    "parent_refs": [
-    "pool/_targets/the-office"
+    "pool/nbc/the-office"
    ],
    "note": null,
    "about": [
@@ -5021,10 +5100,12 @@
   },
   {
    "child": "andor",
-   "child_ref": null,
+   "child_ref": "pool/disney-plus/andor",
    "parent": "The Wire",
    "medium": "series",
-   "parent_refs": [],
+   "parent_refs": [
+    "pool/hbo/the-wire"
+   ],
    "note": null,
    "about": [
     "story"
@@ -5042,7 +5123,7 @@
   },
   {
    "child": "andor",
-   "child_ref": null,
+   "child_ref": "pool/disney-plus/andor",
    "parent": "Blade Runner",
    "medium": "film",
    "parent_refs": [],
@@ -5063,7 +5144,7 @@
   },
   {
    "child": "andor",
-   "child_ref": null,
+   "child_ref": "pool/disney-plus/andor",
    "parent": "Star Wars series",
    "medium": "not one work",
    "parent_refs": [],
@@ -5085,7 +5166,7 @@
   },
   {
    "child": "andor",
-   "child_ref": null,
+   "child_ref": "pool/disney-plus/andor",
    "parent": "Star Wars series",
    "medium": "not one work",
    "parent_refs": [],
@@ -5107,7 +5188,7 @@
   },
   {
    "child": "andor",
-   "child_ref": null,
+   "child_ref": "pool/disney-plus/andor",
    "parent": "The Mandalorian",
    "medium": "series",
    "parent_refs": [

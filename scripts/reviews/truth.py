@@ -12,7 +12,7 @@ NOT_TV = {"film": "Her;A.I.;Gravity;Interstellar;Inception;The Wolf of Wall Stre
           "book": "George Smiley stories;Brave New World;Agatha Christie whodunits", "game": "Fallout (games)", "comics": "Batman", "not one work": "USA Network's light dramas;Star Wars series"}
 MEDIUM = {t: k for k, v in NOT_TV.items() for t in v.split(";")}
 US_OR_UK = "The critic does not say which version. The American one is listed first because the review is American."
-PICK = {"The Office": (["pool/_targets/the-office", "pool/bbc/the-office"], US_OR_UK), "The Riches": (["pool/fx/the-riches"], None), "The Prisoner": ([], "The critic means the 1967 series; the pools hold only the 2009 remake and a 2026 namesake."),
+PICK = {"The Office": (["pool/nbc/the-office", "pool/bbc/the-office"], US_OR_UK), "The Riches": (["pool/fx/the-riches"], None), "The Prisoner": (["pool/itv/the-prisoner"], None), "Law & Order": (["pool/nbc/law-and-order"], None), "Dark Shadows": (["pool/abc/dark-shadows"], None), "Melrose Place": (["pool/fox/melrose-place"], None),
         "Fargo": (["pool/fx/fargo"], "The critic may mean the 1996 film.")}
 SURE_US = {"47", "100"}          # Michael Scott is named, so the American version
 plain = lambda s: re.sub(r"\W+", " ", re.sub(r"^(the|a) ", "", re.sub(r" \((?:[^)]*)\)$", "", s).lower().replace("&", "and"))).strip()
@@ -27,6 +27,7 @@ def main():
     index, when = collections.defaultdict(list), {}
     for f in sorted(glob.glob(os.path.join(ROOT, "data/pool/*/*.json")) + glob.glob(os.path.join(ROOT, "data/roster/*/*.json"))):
         d = json.load(open(f))
+        if os.path.basename(os.path.dirname(f)).startswith("_"): continue            # helper folders, not shows of a pool
         if isinstance(d, dict) and d.get("title") and d.get("id"):
             ref = os.path.relpath(f, os.path.join(ROOT, "data"))[:-5]; index[plain(d["title"])].append(ref); when[ref] = d.get("first_release") or ""
     pairs = json.load(open(os.path.join(F.ROOT, "data/reviews/parents.json")))["pairs"]; prem = {k: v["premiere"] for k, v in json.load(open(os.path.join(F.CACHE, "found.json"))).items()}
