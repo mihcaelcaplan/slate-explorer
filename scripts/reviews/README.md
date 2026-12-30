@@ -17,7 +17,7 @@ Run in this order, with Python and `scripts/embed/requirements.txt` plus `lxml`:
 | `coverage.py` | counts by studio side, outcome and year | `coverage.json` |
 | `parents.py` | checks and counts the earlier works critics name (`pairs.txt`) | `parents.json` |
 | `alike.py` | is a child nearer to its parent than to other shows, in their reviews? 23 links | `alike.json` |
-| `cast.py` | what each lead had done before the premiere | `data/cast/` |
+| `cast.py`, `credits.py` | what each lead had done before the premiere, and the kind of casting that makes. **Still being fetched:** shows and reader counts are missing, and nothing has been checked as a whole | `data/cast/` |
 
 **What is read.** Not paid outlets, not pages marked as not free, and not outlets whose robots file bars this script or
 `Claude-User`, or reserves text and data mining. One request at a time per outlet, 4 seconds apart. A refusal is remembered
