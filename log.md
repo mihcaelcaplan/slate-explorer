@@ -219,3 +219,24 @@ and syndication added), casting, the critics' scoring set and the parent graph.
   the Feeling viewer; myths become a layer on the map. A built copy of the app is kept as an artifact.
 - **Running.** Pages as they stood before premiere, 558 shows at about 2 a minute, to test whether opening text
   predicts the run or was written after it.
+
+### 05:40 UTC: the run-length question is closed; the maps are what the person uses
+- **Premiere-time test.** 150 pages fetched as they stood before premiere, 88 usable. Text from before the premiere
+  scores 0.52 to 0.53 (coin 0.5), today's text on the same shows 0.54 to 0.55, plain facts 0.60. The earlier 0.645 was
+  text plus facts; text adds nothing to facts from either date. Too few to rule out a small effect; not worth the
+  further fetch. Whether a page existed before premiere scores 0.57 (attention, not content). No proposal is scored on
+  a predicted run.
+- **Stated lineage (data-apple).** Spin-offs ran 3+ seasons 48% against 29% expected (n=100); remakes 21% against 32%
+  (n=48, not established). Parent's run, gap in years, shared makers: nothing.
+- **Feel finder (twists).** Null: 35 masked words of plot do not carry how a show feels. Critics' parents on the
+  complete pools: finder 0 of 30 first.
+- **Casting (data-hbo).** Across 13 networks it is Apple, not streamers: little-known ensemble 1% against 12% at other
+  streamers; HBO is ordinary. About two fifths of the gap is subject (Apple makes few teen-led shows: 1 of 98 against
+  42 of 438); among adult-led shows the gap is smaller and not certain. Cast shape does not predict a second season.
+- **Myths.** 506 stories, 40 traditions, masked pilots. As parents: null (2% of readings). As regions: 8, one draws
+  shows beyond chance ("children bound by family duty and marriage"). 88 stories marked ask_first stay out.
+- **Meaning.** Pool shows come in through five layer texts written by Sonnet, not 35 masked words: nearest-20 for a
+  maker's hidden shows 44% against 16% on a 151-show trial. 1,087 shows on the map, 1,500 planned, then a myths layer.
+  Taste marking and a "For you" list are in; not a recommender (misses about 9 in 10 on stand-in sets).
+- **Feeling.** New viewer: map of ten-petal flowers, by lead, compare, slates, table. No scores changed.
+- **Pools final.** A 3,835, B 6,254. Usage limit stopped maps, pool B and myths at about 04:10; restarted 05:32.
