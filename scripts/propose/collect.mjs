@@ -9,7 +9,7 @@ for (const [batch, b] of Object.entries(idx.batches)) {
   const want = b.cells?.length || PER_BATCH;
   if (l.length !== want) bad.push(`${batch}: ${l.length} pitches, expected ${want}`);
   l.forEach((p, i) => {
-    const id = `${batch}-${String(i + 1).padStart(2, '0')}`, c = b.cells?.[i] || {}, words = (p.text || '').split(/\s+/).length;
+    const id = `${idx.vocabulary?.pool?.wide ? 'w-' : ''}${batch}-${String(i + 1).padStart(2, '0')}`, c = b.cells?.[i] || {}, words = (p.text || '').split(/\s+/).length;
     if (words < 18 || words > 190) bad.push(`${id}: ${words} words`);
     if (b.arm !== 'nothing' && !p.lineage) bad.push(`${id}: no lineage`);
     for (const k of LAYERS) if (!p.layers?.[k]) bad.push(`${id}: no ${k}`);

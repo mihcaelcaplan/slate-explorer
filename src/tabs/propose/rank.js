@@ -7,6 +7,8 @@ export const CHECKS = [
   ['tone', 'Tone reads back', p => p.checks?.tone?.hit ?? null],
   ['twist', 'Twist can be read back', p => p.checks?.readback?.twist_hit ?? null],
 ];
+// The version that counts: the rewrite, unless it became a copy or came too close to an existing show.
+export const standing = p => (p.stands === 'second' ? p.second : p);
 export const passes = p => CHECKS.filter(([, , f]) => f(p) === true).length;
 
 // What a slate has: how many of its shows use each twist and each kind of parent, among those whose lineage is known.
@@ -19,6 +21,6 @@ export function slateHas(shows, ids) {
 export const fit = (p, has) => (has.kinds[p.kind]?.length ? 0 : 1) + (has.twists[p.twist]?.length ? 0 : 1);
 
 export function rank(list, has) {
-  const copy = p => (p.checks?.copy?.is_copy ? 1 : 0), far = p => p.checks?.nearest?.sim ?? 1;
-  return [...list].sort((a, b) => copy(a) - copy(b) || (has ? fit(b, has) - fit(a, has) : 0) || passes(b) - passes(a) || far(a) - far(b));
+  const copy = q => { const p = standing(q); return (p.checks?.copy?.is_copy ? 1 : 0); }, far = p => standing(p).checks?.nearest?.sim ?? 1;
+  return [...list].sort((a, b) => copy(a) - copy(b) || (has ? fit(b, has) - fit(a, has) : 0) || passes(standing(b)) - passes(standing(a)) || far(a) - far(b));
 }

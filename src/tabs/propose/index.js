@@ -1,7 +1,7 @@
 import { h, tag, picker, redraw } from '../../core/dom.js';
 import { human } from '../../core/evidence.js';
 import { json } from '../../core/data.js';
-import { CHECKS, fit, passes, rank, slateHas } from './rank.js';
+import { CHECKS, fit, passes, rank, slateHas, standing } from './rank.js';
 import './style.css';
 
 export const meta = {
@@ -88,34 +88,78 @@ export function mount(el, ctx) {
     return l.find(q => q.twist === p.twist) || l[0];
   }
 
-  function card(p, sl, open) {
-    const c = p.checks || {}, has = sl && sl.known.length ? sl : null;
-    const doubt = [
+  const marks = v => CHECKS.map(([, label, f]) => { const ok = f(v); return h('span', { class: ok == null ? 'na' : ok ? 'yes' : 'no' }, `${ok == null ? '?' : ok ? '✓' : '✗'} ${label}`); });
+
+  // Why to doubt one version. v is a first version or a rewrite; p is the proposal, for its parent, twist and tone.
+  function doubts(p, v) {
+    const c = v.checks || {};
+    return [
       c.copy?.is_copy ? ['A copy: ', `a fresh reader, not told what it was, said “${c.copy.title}”, ${c.copy.sure}% sure.`, c.copy.evidence]
         : c.copy?.title ? ['', `Reminds a fresh reader of ${c.copy.title} (${c.copy.sure}% sure it is that show).`, c.copy.evidence] : null,
       c.nearest?.too_close ? ['Close to an existing show: ', `${c.nearest.title}${c.nearest.is_parent ? ', its own parent' : ''}.`, c.nearest.evidence] : null,
-      c.readback && !c.readback.twist_hit ? ['The twist does not come through: ', `read back as ${c.readback.twist ? name('twists', c.readback.twist).toLowerCase() : 'a change on no list'}.`, c.readback.evidence] : null,
+      c.readback && !c.readback.twist_hit ? ['The change does not come through: ', `read back as ${c.readback.twist ? name('twists', c.readback.twist).toLowerCase() : 'a change on no list'}.`, c.readback.evidence] : null,
       c.readback && c.readback.parent_hit === false ? ['The parent does not come through: ', `a reader did not name ${title(p.parent)}, and the parent finder says ${c.readback.found[0]}.`, c.readback.evidence] : null,
       c.tone && !c.tone.hit ? ['The tone does not come through: ', `asked for ${toneName(p.tone)}, read as ${c.tone.read}.`, c.tone.evidence] : null,
-      c.why_empty ? [c.why_empty.kind === 'none' ? 'Why nobody has made it: ' : 'Why it may be empty: ', c.why_empty.text, c.why_empty.evidence] : null,
+      v !== p && c.why_empty ? [c.why_empty.kind === 'none' ? 'What a new reader says: ' : 'What a new reader still objects: ', c.why_empty.text, c.why_empty.evidence]
+        : c.why_empty ? [c.why_empty.kind === 'none' ? 'Why nobody has made it: ' : 'Why it may be empty: ', c.why_empty.text, c.why_empty.evidence] : null,
     ].filter(Boolean);
+  }
+  const doubtList = l => l.length ? [h('h4', {}, 'Reasons to doubt it'), h('ul', {}, l.map(([a, b, ev]) => h('li', {}, h('strong', {}, a), b, ' ', ev ? tag(ev) : null)))] : null;
+
+  // First version, the objection, the rewrite: side by side when there is room.
+  function versions(p) {
+    const s = p.second, o = s.checks.objection, held = { no: 'gone', partly: 'partly answered', yes: 'still holds' }[o.holds] || o.holds;
+    return h('div', { class: 'versions' },
+      h('div', {}, h('h4', {}, 'First version'), h('p', {}, p.text, ' ', tag(p.evidence?.text)), h('p', { class: 'marks' }, marks(p))),
+      h('div', { class: 'objection' }, h('h4', {}, 'The objection'), h('p', {}, p.checks.why_empty.text, ' ', tag(p.checks.why_empty.evidence)),
+        h('p', {}, h('strong', {}, `Now ${held}. `), o.because ? `${o.because}. `.replace(/\.\. $/, '. ') : '', tag(o.evidence)), h('p', { class: 'muted' }, `What changed: ${s.answer} `, tag(s.evidence.answer))),
+      h('div', {}, h('h4', {}, 'Rewrite'), h('p', {}, s.text, ' ', tag(s.evidence.text)), h('p', { class: 'marks' }, marks(s))));
+  }
+
+  function card(p, sl, open) {
+    const v = standing(p), c = v.checks || {}, has = sl && sl.known.length ? sl : null, casting = v.casting || p.casting;
     return h('article', { class: `proposal${open ? ' on' : ''}${c.copy?.is_copy ? ' copy' : ''}`, 'data-pick': p.id },
-      h('h3', {}, h('button', { type: 'button', class: 'plain', 'data-k': `p-${p.id}`, 'aria-expanded': String(open), onclick: () => store.set({ filters: { 'propose.pick': open ? null : p.id } }) }, p.lineage)),
-      h('p', { class: 'from' }, 'From ', show(p.parent), ` · ${name('twists', p.twist)} · ${toneName(p.tone)} `, tag(p.evidence?.lineage)),
-      h('p', {}, p.text, ' ', tag(p.evidence?.text)),
-      h('p', { class: 'marks' }, CHECKS.map(([, label, f]) => { const v = f(p); return h('span', { class: v == null ? 'na' : v ? 'yes' : 'no' }, `${v == null ? '?' : v ? '✓' : '✗'} ${label}`); }),
-        has ? h('span', { class: 'fit' }, ['has both the parent and the twist already', !has.kinds[p.kind]?.length ? 'new kind of parent for it' : 'new twist for it', 'new parent and new twist for it'][fit(p, has)]) : null),
-      doubt.length ? [h('h4', {}, 'Reasons to doubt it'), h('ul', {}, doubt.map(([a, b, ev]) => h('li', {}, h('strong', {}, a), b, ' ', ev ? tag(ev) : null)))] : null,
+      h('h3', {}, h('button', { type: 'button', class: 'plain', 'data-k': `p-${p.id}`, 'aria-expanded': String(open), onclick: () => store.set({ filters: { 'propose.pick': open ? null : p.id } }) }, v.lineage)),
+      h('p', { class: 'from' }, h('b', { class: 'fiction' }, 'Fiction'), ' From ', show(p.parent), ` · ${name('twists', p.twist)} · ${toneName(p.tone)} `, tag(v.evidence?.lineage)),
+      open && p.second ? [p.stands === 'first' ? h('p', {}, h('strong', {}, 'The rewrite was stopped: '), 'it became a copy or came too close to an existing show, so the first version stands.') : null, versions(p)]
+        : [h('p', {}, v.text, ' ', tag(v.evidence?.text)), h('p', { class: 'marks' }, marks(v), has ? h('span', { class: 'fit' }, ['has both the parent and the twist already', !has.kinds[p.kind]?.length ? 'new kind of parent for it' : 'new twist for it', 'new parent and new twist for it'][fit(p, has)]) : null)],
+      !open && p.second && p.stands === 'second' ? h('p', { class: 'muted' }, `Rewritten once. The objection, “${p.checks.why_empty.text}”, is ${{ no: 'gone', partly: 'partly answered', yes: 'still there' }[c.objection.holds]}. `, tag(c.objection.evidence)) : null,
+      doubtList(doubts(p, v)),
       open ? [
-        h('dl', {}, Object.entries(LAYER_NAMES).map(([k, n]) => p.layers?.[k] ? [h('dt', {}, n), h('dd', {}, p.layers[k])] : null)), tag(p.evidence?.layers),
-        p.casting?.known ? h('div', {}, h('h4', {}, 'The kind of lead shows like it had'),
-          h('p', {}, `Of the ${plural(p.casting.known, 'nearest show')} where it is known, ${p.casting.film} had a lead known from film. Usual: about ${Math.round(p.casting.usual_film * 10)} in 10. `, tag(p.casting.evidence)),
-          h('ul', {}, p.casting.examples.map(x => h('li', {}, show(x.id), x.kind))), p.casting.parent ? h('p', { class: 'muted' }, `Its parent, ${title(p.parent)}: ${p.casting.parent}.`) : null,
+        h('dl', {}, Object.entries(LAYER_NAMES).map(([k, n]) => v.layers?.[k] ? [h('dt', {}, n), h('dd', {}, v.layers[k])] : null)), tag(v.evidence?.layers),
+        casting?.known ? h('div', {}, h('h4', {}, 'The kind of lead shows like it had'),
+          h('p', {}, `Of the ${plural(casting.known, 'nearest show')} where it is known, ${casting.film} had a lead known from film. Usual: about ${Math.round(casting.usual_film * 10)} in 10. `, tag(casting.evidence)),
+          h('ul', {}, casting.examples.map(x => h('li', {}, show(x.id), x.kind))), casting.parent ? h('p', { class: 'muted' }, `Its parent, ${title(p.parent)}: ${casting.parent}.`) : null,
           h('p', { class: 'muted' }, 'A description of what was done, not a suggestion of anyone.')) : null,
-        c.nearest ? h('p', {}, 'Nearest existing show: ', c.nearest.id && (P.shows[c.nearest.id] || data.shows[c.nearest.id]) ? show(c.nearest.id) : c.nearest.title, ` closeness ${Number(c.nearest.sim).toFixed(2)} `, tag(c.nearest.evidence)) : null] : null,
-      h('p', { class: 'controls' }, h('button', { type: 'button', onclick: () => { store.set({ filters: { 'propose.pick': p.id } }); notes.open({ about: `Proposal ${p.id}: ${p.lineage}` }); } }, 'Keep with a sentence'),
+        c.nearest ? h('p', {}, 'Nearest existing show: ', show(c.nearest.id), ` closeness ${Number(c.nearest.sim).toFixed(2)} `, tag(c.nearest.evidence)) : null] : null,
+      h('p', { class: 'controls' }, h('button', { type: 'button', onclick: () => { store.set({ filters: { 'propose.pick': p.id } }); notes.open({ about: `Proposal ${p.id}: ${v.lineage}` }); } }, 'Keep with a sentence'),
         p.tone ? flip(p) ? h('button', { type: 'button', onclick: () => { const q = flip(p); set({ 'propose.kind': q.kind, 'propose.twist': q.twist, 'propose.tone': null, 'propose.pick': q.id }, true); } }, `Same parent, opposite tone${flip(p).twist === p.twist ? '' : ', another twist'}`) : h('span', { class: 'muted' }, 'No proposal yet with the opposite tone') : null,
-        open ? null : h('button', { type: 'button', onclick: () => store.set({ filters: { 'propose.pick': p.id } }) }, 'More')));
+        open ? null : h('button', { type: 'button', onclick: () => store.set({ filters: { 'propose.pick': p.id } }) }, p.second ? 'Both versions' : 'More')));
+  }
+
+  const leadKind = p => { const c = standing(p).casting || p.casting; return c?.known ? `${c.film} of ${c.known} near shows had a lead known from film` : 'not known'; };
+  function shortlist(st) {
+    const ten = (P.shortlist || []).map(id => P.proposals.find(p => p.id === id)).filter(Boolean), r = P.report?.second;
+    if (!ten.length) return null;
+    const clean = ten.filter(p => passes(standing(p)) === CHECKS.length).length;
+    return h('details', { class: 'shortlist', open: st.filters['propose.short'] !== 'off', ontoggle: e => { const off = !e.target.open; if (off !== (store.get().filters['propose.short'] === 'off')) store.set({ filters: { 'propose.short': off ? 'off' : null } }); } },
+      h('summary', {}, `Shortlist: the ${ten.length} strongest by the checks`),
+      h('p', {}, h('b', { class: 'fiction' }, 'Fiction'), ' None of these is a real or planned show. They were written, objected to, rewritten and judged by one family of language models. No person has judged them. ',
+        tag({ tag: 'calculated', method: `Rewrites whose objection is gone, not a copy, not too close. ${clean} pass all five checks; the rest miss one, named on the row. Then: no new objection from a fresh reader, then distance from existing shows. One for each parent, two for each change at most.` })),
+      h('ol', {}, ten.map(p => { const v = standing(p), miss = CHECKS.filter(([, , f]) => f(v) !== true).map(([, l]) => l); return h('li', { 'data-short': p.id },
+        h('button', { type: 'button', class: 'plain', 'data-k': `s-${p.id}`, onclick: () => set({ 'propose.pick': p.id, 'propose.kind': null, 'propose.twist': null, 'propose.tone': null }, true) }, v.lineage),
+        h('p', {}, v.text, ' ', tag(v.evidence.text)),
+        h('dl', {}, h('dt', {}, 'Parent'), h('dd', {}, show(p.parent)), h('dt', {}, 'Twist'), h('dd', {}, name('twists', p.twist)), h('dt', {}, 'Tone'), h('dd', {}, toneName(p.tone)),
+          h('dt', {}, 'Answered'), h('dd', {}, p.checks.why_empty.text, ' ', tag(p.checks.why_empty.evidence)), h('dt', {}, 'Still said'), h('dd', {}, v.checks.why_empty.text, ' ', tag(v.checks.why_empty.evidence)),
+          h('dt', {}, 'Lead'), h('dd', {}, `${leadKind(p)} `, tag((v.casting || p.casting).evidence)), h('dt', {}, 'Checks'), h('dd', {}, miss.length ? h('span', { class: 'marks' }, h('span', { class: 'no' }, `✗ ${miss.join(', ')}`)) : '✓ all five'))); })),
+      r ? h('p', { class: 'muted' }, `The rewrite: told the objection, ${r.objection.rewritten_with_it.gone} of ${r.objection.rewritten_with_it.n} lost it, against ${r.objection.rewritten_without_it.gone} of ${r.objection.rewritten_without_it.n} rewritten without being told. The price: the change now reads back in ${r.objection.rewritten_with_it.n - r.checks.twist.fails_after} of ${r.objection.rewritten_with_it.n}, down from ${r.objection.rewritten_with_it.n - r.checks.twist.fails_before}.`) : null);
+  }
+
+  // A proposal from an earlier set, reached from a kept note.
+  function old(p) {
+    return h('article', { class: 'proposal on', 'data-pick': p.id }, h('p', { class: 'standin' }, `From an earlier set: ${p.set}. It is kept so that notes still open it.`),
+      h('h3', {}, p.lineage), h('p', { class: 'from' }, h('b', { class: 'fiction' }, 'Fiction'), ` From ${p.parent_title || p.parent} · ${p.twist_name || p.twist} · ${toneName(p.tone)}`), h('p', {}, p.text, ' ', tag(p.evidence?.text)), h('p', { class: 'marks' }, marks(p)),
+      h('ul', {}, p.checks?.why_empty ? h('li', {}, p.checks.why_empty.text, ' ', tag(p.checks.why_empty.evidence)) : null));
   }
 
   function list(st, sl) {
@@ -125,13 +169,14 @@ export function mount(el, ctx) {
     const chosen = P.proposals.find(p => p.id === pick);
     if (chosen) rows = [chosen, ...rows.filter(p => p !== chosen)]; // a reopened note shows its proposal first
     const inCell = K || T ? Object.entries(P.cells).filter(([k]) => (!K || k.startsWith(`${K}/`)) && (!T || k.endsWith(`/${T}`))).flatMap(([, c]) => c.ids) : [];
-    const tw = P.twists.find(t => t.id === T), survivors = here.filter(p => !p.checks?.copy?.is_copy).length;
+    const tw = P.twists.find(t => t.id === T), survivors = here.filter(p => !standing(p).checks?.copy?.is_copy).length, gone = !chosen && pick ? (P.archived || []).find(p => p.id === pick) : null;
     return [
       h('h2', {}, K || T ? [K ? name('kinds', K) : 'Any parent', T ? `, but: ${name('twists', T).toLowerCase()}` : ''] : 'All proposals'),
       tw ? h('p', {}, tw.says, tw.holds ? '' : ' Blind sorters do not agree well enough on this change, or it is rare: hold it loosely.') : null,
       K || T ? h('p', {}, inCell.length ? ['Made already: ', inCell.slice(0, 14).map(show), inCell.length > 14 ? ` and ${inCell.length - 14} more` : ''] : K && T ? P.match.includes(`${K}/${T}`) ? 'Empty, and a reader found no such show that has what the change starts from.' : 'Nobody in this dataset has made it. That is a gap in what we recorded, not proof that it does not exist.' : 'No real show here.') : null,
       here.length ? h('p', { class: 'muted' }, `${plural(here.length, 'proposal')}, ${survivors} not recognised as a renamed show. All are fiction. Order: copies last, ${has ? 'then what the slate lacks, ' : ''}then checks passed, then distance from existing shows.`)
         : h('p', { class: 'muted' }, K && T ? 'No proposal has been written for this cell yet.' : 'No proposal here yet.'),
+      gone ? old(gone) : null,
       rows.slice(0, limit).map(p => card(p, sl, p.id === pick)),
       rows.length > limit ? h('button', { type: 'button', onclick: () => { limit += 12; draw(); } }, `Show more (${rows.length - limit})`) : null,
     ];
@@ -142,6 +187,7 @@ export function mount(el, ctx) {
     const st = store.get(), sl = slate(st);
     redraw(el,
       P.pool?.wide ? null : h('p', { class: 'standin' }, `Rests on ${P.pool?.shows} Apple and HBO shows only. A show’s parent here is the closest earlier one among them, so most real parents are missing.`),
+      shortlist(st),
       h('div', { class: 'controls' },
         picker('Kind of parent', [['', 'any'], ...P.kinds.map(k => [k.id, k.name])], st.filters['propose.kind'] || '', v => set({ 'propose.kind': v || null, 'propose.pick': null })),
         picker('Twist', [['', 'any'], ...P.twists.map(t => [t.id, t.name])], st.filters['propose.twist'] || '', v => set({ 'propose.twist': v || null, 'propose.pick': null })),
