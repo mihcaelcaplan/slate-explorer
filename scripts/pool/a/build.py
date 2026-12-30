@@ -14,11 +14,20 @@ LICENCE = "CC BY-SA 4.0, by the contributors to the Wikipedia page listed"
 CHANGES = "Markup, links and footnotes removed. Wording unchanged. Whole sentences, except where opening_parts says a sentence was cut short."
 MINE = {"nbc": r"^NBC$|^National Broadcasting", "abc": r"^ABC$|^American Broadcasting", "cbs": r"^CBS$", "fox": r"^Fox$|^Fox Broadcasting|^Fox Network", "the-cw": r"^The CW|^CW$", "fx": r"^FXX?$|^FX on Hulu|^FX Networks?",
         "amc": r"^AMC\b", "showtime": r"^Showtime|^Paramount\+ with Showtime", "starz": r"^Starz", "usa": r"^USA", "tnt": r"^TNT", "hbo": r"^HBO$",
-        "the-wb": r"^(?:The )?WB\b(?!Z|-)|^Kids.? WB", "upn": r"^UPN", "syfy": r"^Syfy|^(?:The )?Sci[- ]?Fi\b(?!\.com)", "comedy-central": r"^Comedy Central(?! \(?(?:UK|Brazil|Africa|Latin))", "syndication": r"syndicat"}
+        "the-wb": r"^(?:The )?WB\b(?!Z|-)|^Kids.? WB", "upn": r"^UPN", "syfy": r"^Syfy|^(?:The )?Sci[- ]?Fi\b(?!\.com)", "comedy-central": r"^Comedy Central(?! \(?(?:UK|Brazil|Africa|Latin))", "syndication": r"syndicat",
+        "adult-swim": r"^Adult Swim|^Cartoon Network$", "bbc-america": r"^BBC America", "pbs": r"^PBS", "mtv": r"^MTV2?(?: \(U| and |$)", "cbc": r"^CBC\b(?! News)", "pop": r"^Pop(?: TV)?$|^TV ?Guide", "ifc": r"^IFC", "sundance-tv": r"^Sundance",
+        "freeform": r"^Freeform|^(?:ABC|Fox) Family|^The Family Channel$", "lifetime": r"^Lifetime", "a-and-e": r"^A&E", "mgm-plus": r"^MGM\+|^Epix", "nickelodeon": r"^Nickelodeon(?! \(?(?:UK|In|Au|La|So))|^Nick at Nite", "disney-channel": r"^(?:The )?Disney Channel(?! \(?(?:In|Sp|It|Ge|Fr|UK|La|Br))"}
 CATS = {"nbc": r"NBC (?!News|Sports|SN|[Rr]adio|Blue|Red)", "abc": r"American Broadcasting Company ", "cbs": r"CBS (?!News|Sports|[Rr]adio|Radio)", "fox": r"Fox Broadcasting Company ", "the-cw": r"The CW ", "fx": r"FXX? (?:Networks )?",
         "amc": r"AMC \(TV c", "showtime": r"Showtime \(TV n", "starz": r"Starz ", "usa": r"USA Network ", "tnt": r"TNT \(American", "hbo": r"HBO (?!\(|Max|Films|documentary|Sports|Shows)",
-        "the-wb": r"The WB ", "upn": r"UPN ", "syfy": r"(?:Syfy|Sci[- ]Fi Channel) ", "comedy-central": r"Comedy Central (?!\(|Records)", "syndication": r"First-run syndicated (?!game)"}
-STREAM_UK = r"Netflix|Amazon|Prime Video|Apple TV|Disney\+|Peacock|^Paramount\+$|HBO Max|^Max$|Hulu|YouTube|Crackle|^BBC|^ITV|Channel 4|Channel 5|^Sky\b|Freevee|Tubi|Roku|Britbox|CBS All Access|Comedy Central UK"
+        "the-wb": r"The WB ", "upn": r"UPN ", "syfy": r"(?:Syfy|Sci[- ]Fi Channel) ", "comedy-central": r"Comedy Central (?!\(|Records)", "syndication": r"First-run syndicated (?!game)",
+        "adult-swim": r"Adult Swim |Cartoon Network (?!\(|programming)", "bbc-america": r"BBC America ", "pbs": r"PBS (?!Digital|Kids Sprout|News)", "mtv": r"MTV2? (?!\()", "cbc": r"CBC (?:Television|Gem|Kids|animated) ", "pop": r"Pop \(American|TV Guide Network", "ifc": r"IFC \(American",
+        "sundance-tv": r"Sundance TV ", "freeform": r"Freeform \(|(?:ABC Family|Fox Family Channel) |The Family Channel \(American", "lifetime": r"Lifetime \(TV", "a-and-e": r"A&E \(TV network", "mgm-plus": r"(?:MGM\+|Epix) ", "nickelodeon": r"(?:\d{4}s )?Nickelodeon (?!\(|Kids)|Nick at Nite ", "disney-channel": r"Disney Channel (?!\(|international)"}
+# The first networks keep every show they already hold: the later ones only take shows none of the first ones has.
+LATER = ("adult-swim", "bbc-america", "pbs", "mtv", "cbc", "pop", "ifc", "sundance-tv", "freeform", "lifetime", "a-and-e", "mgm-plus", "nickelodeon", "disney-channel")
+STREAM_UK = r"Netflix|Amazon|Prime Video|Apple TV|Disney\+|Peacock|^Paramount\+$|HBO Max|^Max$|Hulu|YouTube|Crackle|^BBC(?! America)|^ITV|Channel 4|Channel 5|^Sky\b|Freevee|Tubi|Roku|Britbox|CBS All Access|Comedy Central UK"
+# Read by hand: nothing in the page's genres or categories gives these away.
+SKIP = {"Totally Pauly": "a host introducing music videos and interviewing celebrities", "MTV Spring Break": "annual event coverage", "The Grid (American TV series)": "a hosted weekly rundown of indie culture",
+        "Ancient Mysteries": "documentary series", "My Ghost Story": "people telling their own supposed experiences", "Psychic Kids": "hosted paranormal documentary series", "Stage on Screen": "recorded stage productions and documentaries"}
 SCRIPTED = r"sitcom|drama|comed|soap|animat|science[- ]fiction|sci-?fi|fantasy|horror|western|crime|procedural|legal|medical|thriller|action|adventure|superhero|anthology|spy|espionage|mystery|sketch|teen|supernatural|satire|romance|musical|detective|family|period|histor|biograph|paranormal|noir|mockumentary|war|military|political|cartoon|puppet|telenovela|dystop|apocalyp|slapstick|parody|suspense|slice of life|serial|fiction|gothic"
 UNSCRIPTED = r"\breality|game show|quiz|panel show|talk|news|documentar(?!y[- ]style)|docu-?series|sports?\b|award|infotainment|variety|competition|current affairs|religio|infomercial|makeover|cooking|dating|music (?:show|program|television|video)|hidden camera|stand-?up|magazine|clip show|interstitial|educational(?! comedy)|improvis|lifestyle|court show|blooper|prank|human interest|travel|docu-?reality|unscripted|professional wrestling|telethon|factual|instruction"
 KINCAT = re.compile(r"spin-?off|based on|remake|reboot|revived|revival|sequel|prequel|adapted|adaptation|crossover|franchise|universe", re.I)
@@ -44,7 +53,9 @@ def read(job):
     cats, paras = P.categories(text), P.lead(text)
     ident = P.identity(paras); form = P.form(paras); it = ident.text if ident else (paras[0].text if paras else "")
     genres = P.plain_items(box.get("genre")); g = " | ".join(genres)
-    title, dis = split_title(page["title"]); catline = " | ".join(cats)
+    title, dis = split_title(page["title"])
+    if it.startswith(title[:1].lower() + title[1:]): title = title[:1].lower() + title[1:]        # iCarly
+    later = nets[0] in LATER; catline = ""; catline = " | ".join(cats)
     first, last = P.dates(box.get("first_aired") or box.get("released") or box.get("first_run")), P.dates(box.get("last_aired"))
     first_from = "infobox"
     fr = min((d for d in first if d != "present"), default=None) if first else None
@@ -78,11 +89,17 @@ def read(job):
     if vague and not told and not re.search(r"drama|sitcom|sketch|animated|puppet|miniseries|scripted|satirical|parody|fantasy|fiction|adventure|soap|children", form or "", re.I):
         said = cu + [c for c in cats if re.search(r"paranormal television|reality|stand-up|hosted|documentary|talk show|non-fiction|clip show|music television|late-night", c) and "based on" not in c] + gu
         if said: return out("not scripted: " + said[0])
+    if later:
+        if page["title"] in SKIP: return out("not scripted: read by hand, " + SKIP[page["title"]])
+        if "(franchise)" in page["title"] or form and re.search(r"\b(?:comic book|picture book|web manga|manga|book) series\b", form): return out("the page is about the source or a franchise, not the show: " + (form or page["title"]))
+        real = [c for c in cats if re.search(r"documentary television series|reality television|programming blocks", c) and "based on" not in c]
+        if real and not re.search(r"drama|sitcom|sketch|mockumentary|animated|soap|comedy television series", f"{form} {g} {catline}", re.I): return out("not scripted: " + real[0])
     if gu and not sketch and (not gs or cu or (form and re.search(UNSCRIPTED, form, re.I))): return out("not scripted: " + ", ".join(gu))
     if not gs and form and re.search(UNSCRIPTED, form, re.I) and not sketch and not re.search(r"sitcom|animated.*parody", form, re.I): return out("not scripted: " + form)
     kf = any(re.search(r"\bfilms\b", c) for c in cats)
     if kf and not kc and P.number(box.get("num_seasons")) is None and (P.number(box.get("num_episodes")) or 1) == 1: return out("television film, special or programming block")
-    if not gs and not cs and not (form and re.search(r"(?<!documentary )(?:miniseries|limited series)", form)) and not (form and re.search(SCRIPTED, form, re.I)): return out("nothing on the page says it is scripted: " + (form or "no form stated"))
+    acted = later and not cu and P.premise_section(text)[1] and len(P.items(box.get("starring") or box.get("voices") or "")) >= 3      # a cast and a story, though no genre is given
+    if not gs and not cs and not acted and not (form and re.search(r"(?<!documentary )(?:miniseries|limited series)", form)) and not (form and re.search(SCRIPTED, form, re.I)): return out("nothing on the page says it is scripted: " + (form or "no form stated"))
     if cu and not gs and not cs: return out("not scripted: " + cu[0])
     if not fr: return out("no first broadcast date on the page (often never aired)")
     if fr > TODAY: return out("not released yet")
@@ -93,6 +110,10 @@ def read(job):
     if foreign and not where and "fx" not in nets: return out("pool B: first shown on " + networks[0])
     net = where or nets[0]
     if net == "hbo" and fr >= "2005": return out("already in data/roster/hbo (2005 on)")
+
+    drawn = re.search(r"animated|cartoon|stop motion", form or "", re.I) or any(re.search(r"\banimated\b.*\btelevision (?:series|shows)(?: debuts| endings)?$", c) and "based on" not in c for c in cats)
+    if net == "adult-swim" and not re.search(r"Adult Swim|adult animated|adult animation", catline + head + " ".join(networks), re.I): return out("Cartoon Network, but not its adult programming")
+    if net in ("nickelodeon", "disney-channel") and drawn and not re.search(r"live[- ]action", form or "", re.I): return out("animated; only live-action shows are taken from this channel")
 
     rev = f"https://en.wikipedia.org/w/index.php?oldid={page['revid']}"
     fact = lambda **k: dict(tag="fact", source=rev, date=page["fetched"], **k)
@@ -117,7 +138,7 @@ def read(job):
     lang = P.plain_items(box.get("language") or "")
     ns, ne = P.number(box.get("num_seasons") or box.get("num_series")), P.number(box.get("num_episodes"))
     rec = dict(id=slug(title) + (f"-{dis}" if dis else ""), title=title, network=net, networks=networks, first_release=fr, last_release=la, running=running, seasons=ns, episodes=ne,
-               genres=genres, format=form, childrens=bool(re.search(r"children's|preschool|kids", catline, re.I)), animated=bool(re.search(r"animated", catline + head, re.I)),
+               genres=genres, format=form, childrens=bool(re.search(r"children's|preschool|kids", catline, re.I)) or net in ("nickelodeon", "disney-channel") and "Nick at Nite" not in catline, animated=bool(re.search(r"animated", catline + head, re.I)),
                non_english=bool(lang) and not any("english" in x.lower() for x in lang),
                wikipedia_url="https://en.wikipedia.org/wiki/" + page["title"].replace(" ", "_"),
                premise_text=premise, premise_from=pfrom, premise_words=len(premise.split()) if premise else 0,
@@ -135,6 +156,7 @@ def read(job):
     if ne is None: ev["episodes"]["reason"] = "Not stated in the infobox."
     ev["format"] = fact(reason="The words after 'is a' or 'was a' in the first sentence of the lead.")
     for k in ("childrens", "animated"): ev[k] = calc("A word in the page's own Wikipedia categories, genres or format.")
+    if net in ("nickelodeon", "disney-channel"): ev["childrens"] = calc("True because this is a children's channel; false for Nick at Nite.")
     ev["non_english"] = calc("True when the infobox names languages and English is not one of them.")
     ev["premise_text"] = fact(**({} if premise else {"reason": "The page has no premise section and no lead sentence that says what the show is about."}))
     ev["opening_text"] = fact(reason="Copied from the page; which sentences, and where the first is cut, is decided by the word rules in scripts/pool/a/parse.py.")
@@ -191,6 +213,10 @@ def networks_of(text):
     """Which of our networks a page belongs to: its own categories, or an American show whose infobox names the network first."""
     cats = P.categories(text)
     nets = [n for n, p in CATS.items() if any(re.match(p, c) and re.match(WORDS, c) and not re.search(r"\bradio\b", c) for c in cats)]
+    nets = [n for n in nets if n not in LATER] or nets
+    if not nets or nets[0] in LATER:                               # an American show of a first network that lacks the category
+        named = P.plain_items(P.infobox(text).get("network")) if any(re.match(r"(?:\d{4}s? )?American (?!.*based on)", c) for c in cats) else None
+        if named: nets = [n for n, p in MINE.items() if n not in LATER and re.search(p, named[0], re.I)] or nets
     if not nets and any(re.match(r"(?:\d{4}s? )?American (?!.*based on)", c) for c in cats):
         named = P.plain_items(P.infobox(text).get("network"))
         if named: nets = [n for n, p in MINE.items() if re.search(p, named[0], re.I)]
@@ -202,7 +228,7 @@ def one_file(path):
     for line in gzip.open(path, "rt"):
         d = json.loads(line)
         if re.search(r"^(?:Lists? of )|season \d+\b|\((?:film|character)\)$", d["title"]): continue
-        if not re.search(r"\bNBC\b|National Broadcasting|\bABC\b|American Broadcasting|\bCBS\b|\bFox\b|\bCW\b|\bFXX?\b|\bAMC\b|Showtime|Starz|\bWB\b|\bUPN\b|Syfy|Sci[- ]?Fi Channel|Comedy Central|[Ss]yndicat|\bUSA\b|\bTNT\b|\bHBO\b", d["text"]): continue
+        if not re.search(r"\bNBC\b|National Broadcasting|\bABC\b|American Broadcasting|\bCBS\b|\bFox\b|\bCW\b|\bFXX?\b|\bAMC\b|Showtime|Starz|\bWB\b|\bUPN\b|Syfy|Sci[- ]?Fi Channel|Comedy Central|[Ss]yndicat|Adult Swim|Cartoon Network|BBC America|\bPBS\b|\bMTV|\bCBC\b|\bPop\b|TV Guide Network|\bIFC\b|Sundance|Freeform|Family Channel|ABC Family|Lifetime|A&E|Epix|MGM\+|Nickelodeon|Nick at Nite|Disney Channel|\bUSA\b|\bTNT\b|\bHBO\b", d["text"]): continue
         nets = networks_of(P.no_comments(d["text"]))
         if nets: out.append(read((dict(d, fetched=FETCHED), nets)))
     return out
@@ -227,9 +253,9 @@ def others():
     tar = git("archive", "origin/lane/pool-b", "data/pool").stdout
     if tar:
         for m in (t := tarfile.open(fileobj=io.BytesIO(tar))).getmembers():
-            if not m.name.endswith(".json") or m.name.split("/")[2] in CATS: continue
+            if not m.name.endswith(".json") or m.name.split("/")[2] in CATS or m.name.split("/")[2] == "_premiere": continue
             r = json.load(t.extractfile(m))
-            if isinstance(r, dict) and r.get("wikipedia_url"): out[r["wikipedia_url"].split("/wiki/")[-1].replace("_", " ")] = m.name[10:-5]
+            if isinstance(r, dict) and r.get("wikipedia_url"): out[r["wikipedia_url"].split("/wiki/")[-1].replace("_", " ")] = m.name[10:-5] if "_targets" not in m.name else out.get(r["wikipedia_url"].split("/wiki/")[-1].replace("_", " "), m.name[10:-5])
     return out
 
 
@@ -261,8 +287,15 @@ def main():
     named |= {true.get(t, t) for r in recs if not r.get("ended_before_1980") for x in r["related"] + r["inspired_by_unsourced"] if x["link"] for t in [x["link"].split("#")[0].strip()] for t in [t[:1].upper() + t[1:]]}
     for r in [r for r in recs if r.get("ended_before_1980") and r["page"]["title"] not in named]: outs.append(dict(title=r["page"]["title"], networks=[r["network"]], why="ended before 1980 and no record names it", first=r["first_release"]))
     gone = {o["title"] for o in outs}; recs = [r for r in recs if r["page"]["title"] not in gone]; logs = [l for l in logs if l["show"] not in gone]
-    recs.sort(key=lambda r: (r["network"], r["first_release"], r["page"]["title"])); used = set()
+    elsewhere = others()
+    for r in [r for r in recs if r["network"] in LATER and not elsewhere.get(r["page"]["title"], "_").startswith("_")]: outs.append(dict(title=r["page"]["title"], networks=[r["network"]], why="already in " + elsewhere[r["page"]["title"]], first=r["first_release"]))
+    gone = {o["title"] for o in outs}; recs = [r for r in recs if r["page"]["title"] not in gone]; logs = [l for l in logs if l["show"] not in gone]
+    held = {}                                                      # ids already published stay as they are: other lanes key files on them
+    for n in CATS:
+        for f in glob.glob(os.path.join(OUT, n, "*.json")): held[json.load(open(f))["page"]["title"]] = (n, os.path.basename(f)[:-5])
+    recs.sort(key=lambda r: (r["network"], r["first_release"], r["page"]["title"])); used = {held[r["page"]["title"]] for r in recs if r["page"]["title"] in held}
     for r in recs:
+        if r["page"]["title"] in held: r["network"], r["id"] = held[r["page"]["title"]]; continue
         if (r["network"], r["id"]) in used and not r["id"].endswith(r["first_release"][:4]): r["id"] += "-" + r["first_release"][:4]
         while (r["network"], r["id"]) in used: r["id"] += "-b"
         used.add((r["network"], r["id"]))
@@ -272,7 +305,7 @@ def main():
             t = (x["link"] or "").split("#")[0].strip(); t = t[:1].upper() + t[1:]; t = true.get(t, t)
             if x["kind"] not in ("same_universe_as", "part_of_franchise") and began.get(t, "0") > r["first_release"][:4] and t != r["page"]["title"]:
                 r["lineage"].remove(x); logs.append(dict(show=r["page"]["title"], kind=x["kind"], why="the named show began later", sentence=x.get("sentence") or x["stated"]))
-    ids = {**others(), **{r["page"]["title"]: f"{r['network']}/{r['id']}" for r in recs}}; keep = set()
+    ids = {**elsewhere, **{r["page"]["title"]: f"{r['network']}/{r['id']}" for r in recs}}; keep = set()
     for r in recs:
         tidy_links(r, true, ids, shows)
         d = os.path.join(OUT, r["network"]); os.makedirs(d, exist_ok=True); f = os.path.join(d, r["id"] + ".json"); keep.add(f)
