@@ -119,7 +119,7 @@ export function createStars(el, { label, onpick, onhover, onmenu }) {
       if (!q.text) return; const font = '600 13px system-ui, sans-serif', w = measure(g, font, q.text), [x0, y0] = sc.at[j], x = Math.max(4, Math.min(W - w - 4, x0 - w / 2));
       for (const y of [y0 - 16, y0 + 17, y0 - 32, y0 + 33]) { const b = [x - 2, y - 8, x + w + 2, y + 8]; if (free(taken, b, W, H)) { taken.push(b); sc.titled.push({ shape: j, text: q.text, box: b }); title(q.text, font, x, y, tone(q.color), w); break; } }
     });
-    if (sc.over?.length) { place(); const was = taken.length, view = { W, H, zoom: v.zoom, X, Y, K, visible, alive, project, gain: sc.gain ?? 1, rest: !busy, P, year, flat: sc.flat, taken, moving: busy, tone, halo, ink }, made = sc.over.map(f => f(g, view) || []); hits = made.filter(m => m.hit); overs = [...made.filter(m => !m.hit).flat(), ...hits.flatMap(m => (m.rows || []).map(i => ({ i }))), ...(hits.length ? taken.slice(was).map(box => ({ box })) : [])]; g.globalAlpha = 1; g.setLineDash([]); } else overs = hits = [];
+    if (sc.over?.length) { place(); const was = taken.length, view = { W, H, zoom: v.zoom, X, Y, K, visible, alive, project, gain: sc.gain ?? 1, rest: !busy, P, year, flat: sc.flat, taken, moving: busy, tone, halo, ink }, made = sc.over.map(f => f(g, view) || []); hits = made.filter(m => m.hit); overs = [...made.filter(m => !m.hit).flat(), ...hits.flatMap(m => (m.rows || []).map(i => ({ i }))), ...(hits.length ? taken.slice(was).map(box => ({ box })) : [])]; for (const o of overs) if (o.box) taken.push(o.box); g.globalAlpha = 1; g.setLineDash([]); } else overs = hits = [];
     const told_ = new Set(overs.map(o => o.i)); if (!sc.labels) tags = [];
     else if (!fly || (!fingers.size && !running && !sliding && now - named > (moving ? 260 : 1400))) { named = now; place(); grid = null; tags = names(g, sc.labels, { X, Y, K, visible: i => visible(i) && !told_.has(i) && (!sc.labels.now || sc.labels.now(i, year)), dot: i => size[i] * K[i] * G }, { W, H, zoom: v.zoom, flat: sc.flat, taken, before: new Set(tags.map(t => t.i)) }); }
     for (const t of tags) { const s = of(t.i); t.box = [s[0] + t.dx - 3, s[1] + t.dy - 8, s[0] + t.dx + t.w + 3, s[1] + t.dy + 8]; if (alive(t.i) && sc.shown[t.i] && !told_.has(t.i) && !(fly && covered(t.box))) stamp(g, t, s[0] + t.dx, s[1] + t.dy, sc.labels.quiet && !t.strong ? (th.bg ? '#8b98ad' : '#767676') : ink, halo); else t.box = null; }
@@ -150,7 +150,8 @@ export function createStars(el, { label, onpick, onhover, onmenu }) {
   // Every label one can go to with the keys: { q: as from pick, text, box }.
   const labels = () => [...overs.filter(o => o.box && (o.i != null || (o.node && o.text))).map(o => ({ q: o.i != null ? { i: o.i } : { node: o.node }, text: o.text || sc.labels?.name(o.i) || '', box: o.box })), ...tags.filter(t => t.box && alive(t.i) && sc.shown[t.i]).map(t => ({ q: { i: t.i }, text: t.text, box: t.box })), ...ends.filter(t => t.text).map(t => ({ q: t.pole ? { pole: t.pole } : { node: t.node }, text: t.text, box: t.box })),
     ...areas.filter(a => a.fits && a.node).map(a => ({ q: { node: a.node }, text: a.text, box: [a.x - a.w / 2 - 4, a.y - 10, a.x + a.w / 2 + 4, a.y + 10] })), ...(sc.titled || []).map(t => ({ q: { shape: t.shape }, text: t.text, box: t.box }))].filter(t => t.box[2] > 0 && t.box[3] > 0 && t.box[0] < W && t.box[1] < H);
-  let aim = null; const same = t => String(kindOf(t.q)) === String(kindOf(aim)), mid2 = b => [(b[0] + b[2]) / 2, (b[1] + b[3]) / 2];
+  let aim = null, held_ = null;      // the label the keys stand on, and as it was last seen, should its name give way to others meanwhile
+  const same = t => String(kindOf(t.q)) === String(kindOf(aim)), mid2 = b => [(b[0] + b[2]) / 2, (b[1] + b[3]) / 2];
 
   // ---- moving ----
   const fingers = new Map(); let origin = [0, 0], press = 0, pressed = false, asks = false, hovering = false, moved = 0, spread = 0, middle = null, slide = false, tapped = { t: 0 };      // slide: shift or the right button moves the map in 3D
@@ -164,10 +165,11 @@ export function createStars(el, { label, onpick, onhover, onmenu }) {
     if (onmenu && e.pointerType !== 'mouse') press = setTimeout(() => { if (fingers.size === 1 && moved < SLOP(e)) { pressed = true; menu(pick(e, 20), e.clientX, e.clientY); } }, PRESS);      // a long press neither turns nor picks
   });
   const SLOP = e => (e.pointerType === 'mouse' ? 5 : 9);      // a finger is never quite still
-  let over = 0;
+  let over = 0, mouse = [0, 0], since = null;      // since: where the mouse stood when the map changed under it; nothing is hovered until it has left that place
+  const parked = e => { mouse = [e.clientX, e.clientY]; if (since && Math.hypot(mouse[0] - since[0], mouse[1] - since[1]) > 4) since = null; return !!since; };
   canvas.addEventListener('pointermove', e => {
     const last = fingers.get(e.pointerId);
-    if (!last) { if (e.pointerType === 'mouse' && !moving && !sliding && sc) { cancelAnimationFrame(over); over = requestAnimationFrame(() => { const q = pick(e, 9); hovering = !!q; if (q) idle.touch(); canvas.style.cursor = q ? 'pointer' : 'grab'; onhover?.(q, e); }); } return; }
+    if (!last) { if (e.pointerType === 'mouse' && !parked(e) && !moving && !sliding && sc) { cancelAnimationFrame(over); over = requestAnimationFrame(() => { if (since) return; const q = pick(e, 9); hovering = !!q; if (q) idle.touch(); canvas.style.cursor = q ? 'pointer' : 'grab'; onhover?.(q, e); }); } return; }
     const dx = e.clientX - last[0], dy = e.clientY - last[1]; fingers.set(e.pointerId, [e.clientX, e.clientY]); if (pressed) return; idle.touch(); moved = Math.max(moved, Math.hypot(e.clientX - origin[0], e.clientY - origin[1]));
     if (fingers.size === 2) {
       const [a, b] = [...fingers.values()], s = Math.hypot(a[0] - b[0], a[1] - b[1]), r = canvas.getBoundingClientRect(), m = [(a[0] + b[0]) / 2 - r.left, (a[1] + b[1]) / 2 - r.top];
@@ -175,7 +177,7 @@ export function createStars(el, { label, onpick, onhover, onmenu }) {
     } else if (moved > SLOP(e)) { clearTimeout(press); hovering = false; onhover?.(null); if (sc.flat || slide) pan(dx, dy); else { v.yaw += dx * 0.008; v.pitch = Math.min(1.5, Math.max(-1.5, v.pitch + dy * 0.008)); } stir(); }
   });
   const lift = e => {
-    if (!fingers.delete(e.pointerId)) return; spread = 0; clearTimeout(press); idle.touch(); if (e.type !== 'pointerup' || pressed || moved > SLOP(e)) return; if (asks) return menu(pick(e, 9), e.clientX, e.clientY); if (e.button > 0) return;
+    if (!fingers.delete(e.pointerId)) return; spread = 0; clearTimeout(press); idle.touch(); if (e.pointerType === 'mouse') { since = mouse = [e.clientX, e.clientY]; hovering = false; onhover?.(null); } if (e.type !== 'pointerup' || pressed || moved > SLOP(e)) return; if (asks) return menu(pick(e, 9), e.clientX, e.clientY); if (e.button > 0) return;
     const q = pick(e, e.pointerType === 'mouse' ? 9 : 20), twice = q?.i != null && tapped.i === q.i && e.timeStamp - tapped.t < 400; tapped = { i: q?.i, t: e.timeStamp }; if (q) onpick(q, twice);
   };
   canvas.addEventListener('pointerup', lift); canvas.addEventListener('pointercancel', lift);
@@ -184,10 +186,10 @@ export function createStars(el, { label, onpick, onhover, onmenu }) {
   // ---- keys: from label to label ----
   const STEP = { ArrowLeft: [-1, 0], ArrowRight: [1, 0], ArrowUp: [0, -1], ArrowDown: [0, 1] };
   canvas.addEventListener('keydown', e => {
-    if (!sc || e.altKey || e.metaKey || e.ctrlKey) return; const all = labels(), me = aim && all.find(same), way = STEP[e.key], r = canvas.getBoundingClientRect(), asked = e.key === 'ContextMenu' || (e.key === 'F10' && e.shiftKey);
+    if (!sc || e.altKey || e.metaKey || e.ctrlKey) return; const all = labels(), me = aim && (all.find(same) || held_), way = STEP[e.key], r = canvas.getBoundingClientRect(), asked = e.key === 'ContextMenu' || (e.key === 'F10' && e.shiftKey);
     if (way) {
       const [x, y] = me ? mid2(me.box) : [W / 2, H / 2], far = t => { const [a, b] = mid2(t.box), dx = a - x, dy = b - y, on = dx * way[0] + dy * way[1], off = Math.abs(dx * way[1]) + Math.abs(dy * way[0]); return me ? (t === me || on < 4 ? 1e9 : on + 2.5 * off) : Math.hypot(dx, dy); };
-      const next = all.reduce((p, t) => (far(t) < (p ? far(p) : 1e9) ? t : p), null); if (next) { aim = next.q; told.textContent = next.text; }
+      const next = all.reduce((p, t) => (far(t) < (p ? far(p) : 1e9) ? t : p), null); if (next) { aim = next.q; held_ = next; told.textContent = next.text; }
     } else if (asked) { const b = me?.box; menu(me ? aim : null, r.left + (b ? Math.max(0, b[0]) : W / 2), r.top + (b ? Math.min(H, b[3]) : H / 2)); }
     else if (e.key === 'Enter' || e.key === ' ') { if (me) onpick(aim, false); }
     else if (e.key === '+' || e.key === '=' || e.key === '-') { halt(); zoomAt(e.key === '-' ? 1 / 1.3 : 1.3, W / 2, H / 2); stir(); }
@@ -196,7 +198,7 @@ export function createStars(el, { label, onpick, onhover, onmenu }) {
   });
   for (const t of ['focus', 'blur']) canvas.addEventListener(t, () => queue());
   const look_ = new ResizeObserver(() => queue());
-  const watch = new ResizeObserver(() => { W = box.clientWidth; H = box.clientHeight; const d = devicePixelRatio; for (const c of [canvas, back]) { c.width = W * d; c.height = H * d; } gl?.size(W * d, H * d); drawn = null; grid = null; queue(); }); watch.observe(box);
+  const watch = new ResizeObserver(() => { if (hovering) { hovering = false; onhover?.(null); } since = mouse; W = box.clientWidth; H = box.clientHeight; const d = devicePixelRatio; for (const c of [canvas, back]) { c.width = W * d; c.height = H * d; } gl?.size(W * d, H * d); drawn = null; grid = null; queue(); }); watch.observe(box);
 
   // The part of the map one can see: not what is scrolled away or under the card.
   function room() {
