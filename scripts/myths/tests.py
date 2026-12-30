@@ -203,7 +203,7 @@ def statements():
 
 def sort():
     X = statements(); book = "\n".join(f"- {t['id']}: {t['name']}. {t['description']}" for t in vocabulary())
-    ask("sort", coding.SORT.format(book=book, n=len(X), rows="\n".join(f"{i + 1}. {x['move']}" for i, x in enumerate(X)))); print(len(X))
+    ask("sort-33", coding.SORT.format(book=book, n=len(X), rows="\n".join(f"{i + 1}. {x['move']}" for i, x in enumerate(X)))); print(len(X))
 
 
 def nmi_test(a, b, n=2000):
@@ -279,7 +279,7 @@ def score():
         J["names"] = {str(v): dict(name=q[0]["groups"][k]["name"], drives=q[0]["groups"][k]["drives"], second_reader=q[1]["groups"][k]["name"], evidence=dict(tag="judged", by="a language model, blind", reason="Named from the six masked stories nearest the middle.")) for k, v in K["groups"].items()}
         for r in J["list"]: r["name"] = J["names"][str(r["region"])]["name"]
         save("regions.json", J)
-    X, s = statements(), [answer("sort-a"), answer("sort-b")]
+    X, s = statements(), [answer("sort-33-a"), answer("sort-33-b")]
     M = {m["id"]: m for m in myths()}
     if all(s):
         for i, x in enumerate(X): x["codes"] = [z.get(str(i + 1), "none") for z in s]; x["id"] = x["codes"][0]
@@ -287,7 +287,7 @@ def score():
             "booker": nmi_test([M[x["myth"]]["labels"]["booker"] for x in W], [x["id"] for x in W]), "thompson_first": nmi_test([(M[x["myth"]]["labels"]["thompson"] or ["?"])[0] for x in W], [x["id"] for x in W]), "journey": nmi_test([M[x["myth"]]["labels"]["journey"] for x in W], [x["id"] for x in W])}
         c = [x["codes"] for x in X]; near = [x for x in same if x["sort"] == "near"]
         real = json.load(open(os.path.join(TW, "data", "twists", "shows.json")))["shows"]; rl = collections.Counter(z["twist"]["id"] for z in real if z.get("twist"))
-        out["c_labels"] = dict(pairs=len(X), sorters=kappa([x[0] for x in c], [x[1] for x in c]), no_move_fits=dict(near=float(np.mean([x["id"] == "none" for x in X if x["sort"] == "near"])), random=float(np.mean([x["id"] == "none" for x in X if x["sort"] == "random"]))), agreed=len(same),
+        out["c_labels"] = dict(pairs=len(X), sorters=kappa([x[0] for x in c], [x[1] for x in c]), no_move_fits=dict(each_sorter=[float(np.mean([x["codes"][q] == "none" for x in X])) for q in (0, 1)], note="near and random are the first sorter's", near=float(np.mean([x["id"] == "none" for x in X if x["sort"] == "near"])), random=float(np.mean([x["id"] == "none" for x in X if x["sort"] == "random"]))), agreed=len(same),
             does_the_myths_label_tell_the_move={"near": T(near), "all": T(same)}, move_mix=dict(near_myth=mix(near), random_myth=mix([x for x in same if x["sort"] == "random"]), show_to_show={k: v / sum(rl.values()) for k, v in rl.most_common()}), statements=[{k: x[k] for k in ("show", "myth", "sort", "keeps", "twist", "move", "codes")} for x in X])
     L = list(M.values()); V = {m: parents.unit((lambda A: A - A.mean(0))(pool.embed(m, [x["text"] for x in L]))) for m in MODELS}; at = {x["id"]: i for i, x in enumerate(L)}; fam = [x["id"] for x in L if family(x)]
     near_lab = lambda ids, f: {m: same_label(V[m][[at[i] for i in ids]], [f(M[i]) for i in ids]) for m in MODELS}; allm = list(at)
