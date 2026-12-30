@@ -8,6 +8,8 @@ python3 scripts/pilots/fetch.py                                    PDFs named in
 python3 scripts/pilots/parse.py                                    scenes, speakers, dialogue, action (needs pdftotext)
 scripts/embed/.venv/bin/python scripts/pilots/measure.py           paths and arcs, against shuffled scenes
 python3 scripts/pilots/coverage.py --hbo-roster data/roster/hbo    what was looked for and what was found
+python3 scripts/pilots/subtitles.py --hbo-roster data/roster/hbo   subtitles of pilots, from an open research copy
+scripts/embed/.venv/bin/python scripts/pilots/dialogue.py          the same measures on dialogue alone, for both sources
 ```
 The Python environment is the one `npm run embed` makes.
 
@@ -45,3 +47,22 @@ Definitions and sources are at the top of `measure.py`. What to keep in mind:
 - A slow emotional shape beats random order in 2 of 15 scripts with both word lists (chance: under 1), in neither pilot.
 - Volume follows the number of scenes, so compare it only between scripts of like length.
 - Two shows cannot say anything about studios, success or status.
+
+## Subtitles, for pilots without a script
+Source: OpenSubtitles v2024 in [OPUS](https://opus.nlpl.eu/datasets/OpenSubtitles), texts first given to
+http://www.opensubtitles.org/ . No key needed. Its card gives ODC-BY for the collection and says the authors do not own
+the texts, so they are treated like the scripts: cache only, never committed. 182 of 311 pilots are usable, 16 of the 24.
+Nothing after about 2023 is in it.
+
+- **OpenSubtitles API** (30 December 2026): `/infos/user` answers 401 "No token in request", so the saved `Authorization`
+  secret does not reach `api.opensubtitles.com`; `/subtitles` answers 403 "You cannot consume this service". Its docs say
+  that an `Api-Key` header is always required and `Authorization` as well for downloads. Both must be saved for that host.
+- **Assrt** (assrt.net, China): official API, free for personal use with credit to the site, 20 calls a minute, one key as
+  `Authorization: Bearer ...` on `api.assrt.net`. Not used yet: it needs an account. It may fill 2024-2026.
+
+**Scripts against subtitles** (15 episodes with both, dialogue only): the mood curve agrees closely (median correlation
+0.89), average mood and circuitousness fairly well, **speed not at all**, volume weakly. With about a dozen windows of
+dialogue an episode, do not mix the two sources for speed or volume.
+
+**Across 181 pilots:** a smooth mood shape beats random order in 13 with both word lists. No measure separates Apple from
+HBO or cancelled from other shows once the number of tests is counted (lowest q 0.12 and 0.66).
