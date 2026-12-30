@@ -1,7 +1,8 @@
 """What Wikipedia said about a show on the eve of its premiere -> data/pool/_premiere/<id>.json
 
   python3 scripts/pool/b/premiere.py --sample    draws the sample from both pools (needs the dump cache and origin/lane/pool-a)
-  python3 scripts/pool/b/premiere.py             asks Wikipedia for each page's last revision before the first release
+  python3 scripts/pool/b/premiere.py             asks Wikipedia for each page's last revision before the first release, into .cache only
+  python3 scripts/pool/b/premiere.py --offline   writes the records from whatever is in .cache
 
 Why: the opening of a long-running show may be worded differently after the fact. These texts were written before anybody knew.
 Sample: first released 2005 to 2021 with an exact date, one season (and over) or three and more; no miniseries, animation or
@@ -101,10 +102,13 @@ def main():
     os.makedirs(OUT, exist_ok=True); rows = json.load(open(SAMPLE)); C = collections.Counter()
     for i, x in enumerate(rows):
         if a.offline and not os.path.exists(os.path.join(CACHE, f"{x['pageid']}.json")): continue
-        rec = record(x, revision(x)); C[("1 season" if x["seasons"] == 1 else "3+", rec["page_then"], bool(rec.get("opening_text")))] += 1
+        r = revision(x)
+        if not a.offline:
+            if i % 20 == 19: print(i + 1, "of", len(rows), flush=True)
+            continue
+        rec = record(x, r); C[("1 season" if x["seasons"] == 1 else "3+", rec["page_then"], bool(rec.get("opening_text")))] += 1
         with open(os.path.join(OUT, rec["id"] + ".json"), "w") as h: h.write(json.dumps(rec, indent=2, ensure_ascii=False) + "\n")
-        if i % 20 == 19: print(i + 1, "of", len(rows), dict(C), flush=True)
-    print("done", sum(C.values()), "of", len(rows), dict(C))
+    if a.offline: print("written", sum(C.values()), "of", len(rows), dict(C))
 
 
 if __name__ == "__main__": main()
