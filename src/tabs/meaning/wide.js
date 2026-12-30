@@ -3,9 +3,9 @@
 import { h, picker, tag } from '../../core/dom.js';
 import { json } from '../../core/data.js';
 import { networkName } from '../../core/lines.js';
-import { near } from '../../core/taste-maths.js';
+import { near, unpack } from '../../core/taste-maths.js';
 import { createStars } from '../../lib3d/stars.js';
-import { legend, pct, rosters, swatch } from '../../lib3d/map.js';
+import { legend, pct, rosters, SPACES, swatch } from '../../lib3d/map.js';
 
 const LIKE = '#b3204d', POOL = '#7a7a7a', LINE = '#191919', MYTH = '#7a48bd';
 const plain = t => t.toLowerCase().normalize('NFD').replace(/[^a-z0-9 ]/g, '');
@@ -17,8 +17,16 @@ export function mount(el, ctx) {
   let sky = null, p = null, map = null, dead = false, word = '', scene = null, controls = null, keys = null, myths = null, asked = false, region = null, tale = null;
   const stops = [];
 
-  Promise.all([pool.load(), json('map.json')]).then(([a, b]) => { if (dead) return; if (!b) throw new Error('No wide map yet (public/data/map.json).'); p = a; map = b; start(); }).catch(e => head.replaceChildren(h('p', { class: 'error' }, e.message)));
+  Promise.all([pool.load(), json('map.json'), place('whole')]).then(([a, b]) => { if (dead) return; if (!b) throw new Error('No wide map yet (public/data/map.json).'); p = a; map = b; start(); }).catch(e => head.replaceChildren(h('p', { class: 'error' }, e.message)));
 
+  const places = {}, pools = {};      // positions by layer, and for one layer alone the vectors its lists are made from
+  async function place(l) {
+    const [at, bin] = await Promise.all([json(`map-${l}.json`), l === 'whole' ? null : fetch(`${import.meta.env.BASE_URL}data/map-${l}.bin`).then(r => r.arrayBuffer())]);
+    if (!at) throw new Error(`No map for ${l} yet.`);
+    if (bin) { const dims = bin.byteLength / p.shows.length; pools[l] = { shows: p.shows, index: p.index, dims, vectors: unpack(bin, dims) }; }
+    places[l] = { ...at, gone: new Set(at.without) };
+  }
+  const layerNow = () => (map.layers.includes(store.get().layer) ? store.get().layer : 'whole');
   const name = i => p.shows[i].title, key_ = i => p.shows[i].slug || p.shows[i].id, row = id => p.index.get(p.short.get(id) ?? id);
   const f = () => store.get().filters, put = (k, v) => store.set({ filters: { [`wide.${k}`]: v || null } });
   const keepFn = () => { const net = f()['wide.net'], dec = +f()['wide.decade'] || 0, fam = map.families.indexOf(f()['wide.genre']); return i => { const x = p.shows[i]; return (!net || x.network === net) && (!dec || Math.floor(x.year / 10) * 10 === dec) && (fam < 0 || (map.family[i] >> fam) & 1); }; };
@@ -61,12 +69,13 @@ export function mount(el, ctx) {
       picker('Decade', [['', 'all'], ...decs.map(([d, c]) => [d, `${d}s (${c})`])], f()['wide.decade'], v => put('decade', v)),
       picker('Genre', [['', 'all'], ...fams.map(([g, c]) => [g, `${g} (${c})`])], f()['wide.genre'], v => put('genre', v))));
     controls = () => bar.replaceChildren(...[
-      picker('Axes', [['', 'fitted on all shows'], ['24', 'fitted on the 24']], f()['wide.axes'], v => put('axes', v)),
+      picker('Picture', [['', 'PCA'], ['pca24', 'PCA of the 24'], ['umap', 'UMAP']], f()['wide.pic'], v => put('pic', v)),
+      picker('Layer', SPACES.filter(([l]) => l === 'whole' || map.layers.includes(l)), layerNow(), v => store.set({ layer: v })),
       h('button', { type: 'button', 'aria-pressed': String(store.get().flat), onclick: () => store.set({ flat: !store.get().flat }) }, store.get().flat ? 'Show in 3D' : 'Show flat'),
       h('button', { type: 'button', onclick: () => sky.reset() }, 'Whole map'),
       h('label', {}, h('input', { type: 'checkbox', checked: f()['wide.myths'] === 'on', onchange: e => put('myths', e.target.checked ? 'on' : null) }), ' Myths'), filters()]);
     scene = groups;
-    stops.push(store.subscribe((_, ch) => { if (ch.some(k => ['sel', 'flat', 'filters'].includes(k))) draw(); }), taste.subscribe(draw));
+    stops.push(store.subscribe((_, ch) => { if (ch.some(k => ['sel', 'flat', 'filters', 'layer'].includes(k))) draw(); }), taste.subscribe(draw));
     if (import.meta.env?.DEV) window.__sky = sky;
     draw();
   }
@@ -90,30 +99,32 @@ export function mount(el, ctx) {
   };
 
   function draw() {
-    const st = store.get(), refit = f()['wide.axes'] !== '24', keep = keepFn(), ax = (refit ? 'refit' : 'fixed') + (st.flat ? '2' : '3');
+    const st = store.get(), layer = layerNow(), at = places[layer], pic = { umap: 'umap', pca24: 'fixed' }[f()['wide.pic']] || 'refit', ax = pic + (st.flat ? '2' : '3');
+    if (!at || (layer !== 'whole' && !pools[layer])) { place(layer).then(() => { if (!dead && layerNow() === layer) draw(); }); return; }      // drawn when the layer's file is here
+    const where = keepFn(), keep = i => where(i) && !at.gone.has(i), lp = pools[layer] || p, alone = layer === 'whole' ? {} : { genre: 0 };
     controls(); keys();
     const sel = st.sel.map(row).filter(i => i != null), cur = sel.at(-1), liked = taste.list().map(id => p.index.get(id)).filter(i => i != null), filter = x => keep(p.index.get(x.id));
-    const nb = cur == null ? [] : near(p, [p.shows[cur].id], { limit: 12, keep: filter }), rec = liked.length ? near(p, liked.map(i => p.shows[i].id), { limit: 20, skip: taste.seen.list(), keep: filter }) : [];
-    const kin = cur == null ? [] : map.edges.filter(e => e[0] === cur || e[1] === cur);
-    const shown = Uint8Array.from(p.shows, (_, i) => (keep(i) ? 1 : 0)); for (const i of [...sel, ...kin.flatMap(e => e.slice(0, 2))]) shown[i] = 1;
+    const nb = cur == null || at.gone.has(cur) ? [] : near(lp, [p.shows[cur].id], { limit: 12, keep: filter, ...alone }), rec = liked.length ? near(lp, liked.map(i => p.shows[i].id), { limit: 20, skip: taste.seen.list(), keep: filter, ...alone }) : [];
+    const lost = cur != null && at.gone.has(cur), kin = cur == null || lost ? [] : map.edges.filter(e => e[0] === cur || e[1] === cur);
+    const shown = Uint8Array.from(p.shows, (_, i) => (keep(i) ? 1 : 0)); for (const i of [...sel, ...kin.flatMap(e => e.slice(0, 2))]) if (!at.gone.has(i)) shown[i] = 1;
     const total = shown.reduce((a, b) => a + b, 0), nbs = nb.map(n => p.index.get(n.id)), recs = rec.map(n => p.index.get(n.id));
-    const my = wantMyths(), lit = my && region != null ? my.regions[region].near.filter(i => shown[i]) : [], xyz = x => x[ax].map(v => v / (1000 * map.radius[ax]));
+    const my = wantMyths(), lit = my && region != null ? my.regions[region].near.filter(i => shown[i]) : [], dim = st.flat ? 2 : 3, xyz = x => { const near = x.near.slice(0, 20).filter(i => !at.gone.has(i)); return Array.from({ length: dim }, (_, k) => near.reduce((a, i) => a + at[ax][i * dim + k], 0) / (1000 * at.radius[ax] * (near.length || 1))); };
     const big = p.shows.flatMap((_, i) => (map.tier[i] === 0 && shown[i] ? [i] : []));
     const short = innerWidth < 760 ? 26 : 60, cut = t => (t.length > short ? `${t.slice(0, short).replace(/ \S*$/, '')} …` : t);
-    sky.draw({ flat: st.flat, pos: map[ax], radius: map.radius[ax], shown,
+    sky.draw({ flat: st.flat, pos: at[ax], radius: at.radius[ax], shown,
       groups: [...scene, { color: MYTH, size: 3.6, alpha: .85, points: lit }, { color: '#e3a5b8', size: 4, alpha: 1, points: recs }, { color: LIKE, size: 5.5, alpha: 1, points: liked }],
       lines: kin.map(([c, q, how, conf]) => ({ from: c, to: q, color: LINE, width: how === 0 ? 1.8 : 1, dash: how === 0 ? null : [4, 4], alpha: how === 0 ? .9 : conf >= 2 ? .6 : .3 })),
-      marks: [...nbs.map(i => ({ i, ring: 6, width: 1, color: '#555' })), ...sel.map(i => ({ i, ring: 9 }))],
+      marks: lost ? [] : [...nbs.map(i => ({ i, ring: 6, width: 1, color: '#555' })), ...sel.map(i => ({ i, ring: 9 }))],
       shapes: my ? [...my.regions.map((r, j) => ({ xyz: xyz(r), color: MYTH, r: region == null || j === region ? 8 : 4, on: j === region, fill: j === region ? MYTH : '#fff', text: region == null || j === region ? cut(r.name) : '' })), ...(region == null ? [] : my.regions[region].myths.slice(0, 12).map((m, j) => ({ xyz: xyz(m), color: MYTH, r: 3, on: j === tale })))] : [],
       names: () => { const strong = sel.map(i => [i, name(i), true]), first = [...kin.flatMap(e => e.slice(0, 2)), ...nbs.slice(0, 6), ...(cur == null ? [...lit.slice(0, 10), ...liked, ...recs.slice(0, 5), ...(my ? [] : big)] : [])], near_ = sky.zoomed() > 3 ? sky.inView().slice(-60) : [], seen = new Set(sel); return [...strong, ...[...first, ...near_].filter(i => !seen.has(i) && seen.add(i)).map(i => [i, name(i)])]; } });
 
-    const ev = { tag: 'calculated', method: `Text closeness between layer texts plus shared genres, compared in full (${p.dims} numbers per show), never on the picture. ${p.evidence?.method || ''}` };
-    const share = map.share[ax];
+    const ev = { tag: 'calculated', method: `Closeness between ${layer === 'whole' ? 'the five layer texts, plus shared genres' : 'the texts of this layer'}, compared in full (${lp.dims} numbers per show), never on the picture. ${p.evidence?.method || ''}` };
+    const share = at.share[ax];
     below.replaceChildren(...[
-      h('p', {}, refit ? `These axes are fitted on all ${p.shows.length} shows, so the 24 sit elsewhere than in “The 24”. ` : `These are the first map’s axes, fitted on the 24 only. Every other show is placed on them, which bunches most in the middle. `,
-        h('span', { class: 'muted' }, `They hold ${pct(share)} of the differences between all shows, so two dots can touch and still be unlike: trust the lists below more than the picture. ${total < p.shows.length ? `Filters leave ${total}.` : ''}`)),
+      h('p', {}, h('strong', {}, `${total} shows by ${layer === 'whole' ? 'the whole concept' : SPACES.find(x => x[0] === layer)[1].toLowerCase()}. `), h('span', { class: 'muted' },
+        pic === 'umap' ? 'UMAP keeps near shows together; the distance between groups means nothing.' : `PCA${pic === 'fixed' ? ' on the axes of the 24' : ''}: this picture holds ${pct(share)} of the differences, so trust the lists more.`)),
       my ? mythCard(my) : null,
-      cur == null ? h('p', { class: 'muted' }, 'Tap a dot, or find a show by name, to see what is nearest to it.') : [h('h2', {}, `Nearest to ${name(cur)} `, tag(ev)), list(nb)],
+      cur == null ? h('p', { class: 'muted' }, 'Tap a dot, or find a show by name, to see what is nearest to it.') : [h('h2', {}, `Nearest to ${name(cur)}${layer === 'whole' ? '' : ` by ${SPACES.find(x => x[0] === layer)[1].toLowerCase()}`} `, tag(ev)), lost ? h('p', { class: 'muted' }, 'This show has no text for this layer.') : list(nb)],
       kin.length ? [h('h2', {}, `Parents and children of ${name(cur)}`), h('ul', {}, kin.map(([c, q, how, conf]) => { const other = c === cur ? q : c; return h('li', {}, c === cur ? 'comes from ' : 'led to ', showBtn(other), h('span', { class: 'muted' }, how === 0 ? 'stated by Wikipedia' : `a guess, ${['a stray likeness', 'a loose likeness', 'that show with a change', 'as close as a remake or spin-off'][conf] ?? 'not rated'}`)); }))] : null,
       liked.length ? [h('h2', {}, `Nearest to what you like, not yet marked `, tag(ev)), h('p', { class: 'muted' }, `From ${liked.length} liked: ${liked.map(name).join(', ')}.`), list(rec)] : h('p', { class: 'muted' }, 'Tap ♡ on shows you like: they turn red on the map, and the nearest shows you have not marked are listed here.'),
     ].flat(Infinity).filter(Boolean));
