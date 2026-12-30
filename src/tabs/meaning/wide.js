@@ -8,7 +8,7 @@ import { legend, pct, rosters, SPACES, swatch } from '../../lib3d/map.js';
 import { card } from './card.js';
 import './style.css';
 import { align, bundled, bundles, groups, HELD, moves, step } from '../../lib3d/pyramid.js';
-import { density, night, THEMES } from '../../lib3d/themes.js';
+import { density, EIGHT, night, THEMES } from '../../lib3d/themes.js';
 import { sits, word as pole } from '../../lib3d/axes.js';
 import { boundaries, regions } from '../../lib3d/svm.js';
 import { classesOf, EXTRA, layerOf, menu, ramp } from './classes.js';
@@ -77,7 +77,8 @@ export function mount(el, ctx) {
         if (q.i != null) { if (!deep || !store.get().sel.includes(idOf(q.i))) tooltip.pin('show', idOf(q.i)); return setTimeout(() => (narrow() && stage.scrollIntoView({ block: 'start' }), store.get().sel.includes(idOf(q.i)) ? sky.centre(q.i, deep) : sky.release()), 80); }
         if (q.node) { node = String(node) === String(q.node) ? null : q.node; draw(); return; }
         if (q.pole) { end = String(end) === String(q.pole) ? null : q.pole; draw(); return; }
-        if (q.shape < myths.regions.length) { region = region === q.shape ? null : q.shape; tale = null; } else [region, tale] = singles[q.shape - myths.regions.length];
+        const large = f('motif') !== '' || f('lens') ? 0 : myths.regions.length;
+        if (q.shape < large) { region = region === q.shape ? null : q.shape; tale = null; } else [region, tale] = singles[q.shape - large];
         draw();
       },
       onhover: q => (q?.i != null ? tooltip.show('show', idOf(q.i), sky.where(q.i)) : tooltip.hide()) });
@@ -106,6 +107,7 @@ export function mount(el, ctx) {
         picker('Compare with', [['', 'nothing'], ...SPACES.filter(([l]) => l !== layerNow() && (l === 'whole' || map.layers.includes(l))).map(([l, t]) => [`l:${l}`, `layer: ${t}`]), ...[['refit', 'PCA'], ['fixed', 'PCA of the 24'], ['umap', 'UMAP']].filter(([k]) => k !== picNow()).map(([k, t]) => [`p:${k}`, `picture: ${t}`]), ...[1980, 2000, 2010, 2020].map(y => [`y:${y}`, `up to ${y} and since`])], f('vs'), v => { mixed = 0; node = null; put('vs', v); }),
         picker('Boundaries', [['', 'none'], ['by', 'between the colours'], ['liked', 'liked or not'], ['filter', 'the filter against the rest']], f('svm'), v => put('svm', v)),
         picker('Theme', THEMES, f('theme'), v => put('theme', v)),
+        ...(f('myths') === 'on' && myths ? [picker('Motif', [['', 'any'], ...myths.families.map((x, k) => [k, x.name, Object.values(myths.of).filter(m => m.motifs[k]).length]).sort((a, b) => b[2] - a[2]).map(([k, n, c]) => [k, `${n} (${c})`])], f('motif'), v => { region = tale = null; put('motif', v); }), picker('Stories by', [['', 'region'], ...myths.lenses.map(l => [l.id, l.name])], f('lens'), v => put('lens', v)), tick('Parallels between stories', 'ties')] : []),
         h('button', { type: 'button', 'aria-pressed': String(store.get().flat), onclick: () => store.set({ flat: !store.get().flat }) }, store.get().flat ? 'Show in 3D' : 'Show flat'),
         tick('Years', 'time'), tick('Myths', 'myths'), tick('Links', 'links'), h('label', {}, h('input', { type: 'checkbox', checked: f('axes') !== 'off', onchange: e => put('axes', e.target.checked ? null : 'off') }), ' Axes'),
         f('links') === 'on' ? h('label', { class: 'picker' }, h('span', {}, 'Fewer'), gain(), h('span', {}, 'more links')) : '');
@@ -148,18 +150,33 @@ export function mount(el, ctx) {
 
   function wantMyths() {
     if (f('myths') !== 'on') return null;
-    if (!asked) { asked = true; json('map-myths.json').then(m => { myths = m; if (!dead) draw(); }); }
+    if (!asked) { asked = true; json('map-myths.json').then(m => { m.at = {}; m.of = {}; m.regions.forEach((r, k) => r.myths.forEach((x, j) => { m.at[x.id] = [k, j]; m.of[x.id] = x; })); myths = m; if (!dead) draw(); }); }
     return myths;
   }
+  // The colour of a story under a lens: the kind it is, or, for the lists of parts, darker the more of them it shows.
+  function lensOf(my) {
+    const l = my.lenses.find(x => x.id === f('lens')); if (!l) return null; const listed = Object.values(my.of).some(m => Array.isArray(m.lenses[l.id])), most = listed ? Math.max(...Object.values(my.of).map(m => m.lenses[l.id]?.length || 0)) : 0, kinds = l.parts.map((name, k) => ({ name, color: EIGHT[k % 8] }));
+    const dark = n => shadeOf(n / most); return { l, of: m => { const v = m.lenses[l.id]; return v == null || v === 'none of these' ? null : listed ? dark(v.length) : (kinds[typeof v === 'number' ? v - 1 : l.parts.indexOf(v)] || {}).color; }, legend: listed ? [[swatch(dark(1)), 'one part'], [swatch(dark(most)), `${most} parts`]] : kinds.map(k => [swatch(k.color), k.name]) };
+  }
+  const shadeOf = q => `#${[[214, 196, 240], [74, 20, 130]].reduce((a, b) => a.map((x, k) => Math.round(x + (b[k] - x) * q).toString(16).padStart(2, '0'))).join('')}`;
   function mythCard(my) {
     const r = my.regions[region], t = r?.myths[tale], link = m => h('a', { href: m.url, target: '_blank', rel: 'noopener' }, m.title);
-    if (!r) return [h('h2', {}, 'Regions of myth'), h('p', {}, `${my.count} old stories in ${my.regions.length} loose groups, each among the shows nearest to it. Tap one. `, tag(my.evidence)),
+    const motif = f('motif') === '' ? null : my.families[+f('motif')], lens = my.lenses.find(l => l.id === f('lens'));
+    const story = q => h('button', { type: 'button', style: small, onclick: () => { [region, tale] = my.at[q]; draw(); } }, my.of[q].title);
+    const scheme = lens ? [h('h2', {}, lens.name), h('p', {}, `${lens.who}. ${lens.says} `, h('strong', {}, 'Objection: '), lens.objection, ' ', h('a', { href: lens.source, target: '_blank', rel: 'noopener' }, 'Page read'), ' ', tag({ tag: 'judged', by: 'a language model', reason: my.lens_evidence.reason }))] : [];
+    if (motif && !t) return [...scheme, h('h2', {}, motif.name), h('p', {}, motif.description), h('h3', {}, 'Shows nearest to it in words ', tag(my.motif_evidence)), h('p', { class: 'muted' }, 'A likeness, not descent; some matches are poor.'), list(motif.near.filter(i => now.keep(i)).slice(0, 12)),
+      h('h3', {}, 'Stories built on it'), h('p', {}, Object.values(my.of).filter(m => m.motifs[f('motif')] === 2).map(m => story(m.id))), h('button', { type: 'button', onclick: () => put('motif', null) }, 'All motifs')];
+    if (!r) return [...scheme, h('h2', {}, 'Regions of myth'), h('p', {}, `${my.count} old stories in ${my.regions.length} loose groups, each among the shows nearest to it. Tap one. `, tag(my.evidence)),
       h('ul', {}, my.regions.map((x, j) => h('li', {}, h('button', { type: 'button', style: small, onclick: () => { region = j; tale = null; draw(); } }, x.name)))),
       h('p', { class: 'muted' }, 'Closeness in words, not proof that a show comes from a myth.')];
-    return [h('h2', {}, r.name), h('p', {}, r.drives, ' ', tag(r.evidence)), t ? h('p', {}, link(t), ` (${t.tradition}): ${t.opening}`) : null,
+    const kin = t ? my.links.filter(l => l.a === t.id || l.b === t.id) : [];
+    const told = t && [h('h2', {}, t.title), h('p', {}, link(t), ` (${t.tradition}): ${t.opening}`), Object.keys(t.motifs).length ? h('p', {}, 'Motifs: ', Object.entries(t.motifs).sort((a, b) => b[1] - a[1]).map(([k, v]) => h('button', { type: 'button', style: small, onclick: () => { tale = region = null; put('motif', k); } }, my.families[k].name, v === 2 ? '' : ' (in part)')), tag({ tag: 'judged', by: 'a language model', reason: 'Motifs given from the story’s Wikipedia summary, data/myths.' })) : null,
+      my.lenses.map(l => { const v = t.lenses[l.id]; return v == null || v === 'none of these' ? null : h('p', { class: 'muted' }, `${l.name}: ${Array.isArray(v) ? `${v.length} of ${l.parts.length} parts (${v.map(k => l.parts[k - 1]).join(', ')})` : typeof v === 'number' ? l.parts[v - 1] : v}. Objection: ${l.objection}`); }),
+      kin.length ? [h('h3', {}, 'Like other stories'), h('ul', {}, kin.map(l => h('li', {}, story(l.a === t.id ? l.b : l.a), `${l.says ? `: ${l.says}. ` : ' '}`, l.stated ? h('span', { class: 'muted' }, l.source ? h('a', { href: l.source, target: '_blank', rel: 'noopener' }, 'A page compares them') : 'A page compares them') : h('span', { class: 'muted' }, 'Our guess: they share motifs and words'), ' ', tag(my.link_evidence[l.stated ? 'stated' : 'inferred']))))] : null];
+    return [...scheme, told, h('h2', {}, r.name), h('p', {}, r.drives, ' ', tag(r.evidence)),
       h('h3', {}, 'Shows nearest to this region ', tag(my.evidence)), list(r.near.slice(0, 12)),
       h('details', {}, h('summary', {}, `Its ${r.myths.length} myths, most typical first`), h('ul', {}, r.myths.map(m => h('li', {}, link(m), h('span', { class: 'muted' }, ` ${m.tradition}`))))),
-      h('button', { type: 'button', onclick: () => { region = tale = null; draw(); } }, 'All regions')];
+      h('button', { type: 'button', onclick: () => { region = tale = null; draw(); } }, 'All regions')].flat();
   }
 
   // ---- the state every part draws from ----
@@ -248,7 +265,7 @@ export function mount(el, ctx) {
   function cardFor(i) {
     if (i == null || !now) return null;
     const lost = now.at.gone.has(i);
-    return card(ctx, { i, centre: lost ? null : () => sky.centre(i, true), sits: lost ? null : signature(i), slug: p.shows[i].slug, extra, tone: map.tone, btn, evidence: now.ev, near: lost ? [] : now.nearest([i], 8), kin: map.edges.filter(e => e[0] === i || e[1] === i), region: extra.regions[extra.region[i]] });
+    return card(ctx, { i, centre: lost ? null : () => sky.centre(i, true), sits: lost ? null : signature(i), slug: p.shows[i].slug, extra, tone: map.tone, btn, evidence: now.ev, near: lost ? [] : now.nearest([i], 8), kin: map.edges.filter(e => e[0] === i || e[1] === i), region: extra.regions[extra.region[i]], motifs: extra.motif[i].map(k => extra.motifs[k]) });
   }
 
   const scaleBar = x => { const r = ramp(x); return h('span', {}, `${x.ends[0]} (${r.at(.05)})`, h('span', { 'aria-hidden': 'true', style: `display:inline-block;width:110px;height:9px;border-radius:5px;margin:0 7px;background:linear-gradient(90deg,${r.color(0)},${r.color(1)})` }), `${x.ends[1]} (${r.at(.95)}); half lie above ${r.at(.5)}`); };
@@ -263,8 +280,8 @@ export function mount(el, ctx) {
     const nbs = cur == null || lost ? [] : nearest([cur], 12), recs = liked.length ? nearest(liked, 20, taste.seen.list()) : [], kin = cur == null || lost ? [] : map.edges.filter(e => (e[0] === cur || e[1] === cur) && !at.gone.has(e[0]) && !at.gone.has(e[1]));
     const shown = Uint8Array.from(p.shows, (_, i) => (keep(i) ? 1 : 0)), pass = shown.slice(); let total = 0; for (const v of shown) total += v;
     for (const i of [...sel, ...kin.flatMap(e => e.slice(0, 2))]) if (!at.gone.has(i)) shown[i] = 1;
-    const my = wantMyths(), lit = my && region != null ? my.regions[region].near.filter(i => shown[i]) : [];
-    const middle = nearby => { const n = nearby.slice(0, 20).filter(i => !at.gone.has(i)); return Array.from({ length: dim }, (_, k) => n.reduce((a, i) => a + at[ax][i * dim + k], 0) / (1000 * at.radius[ax] * (n.length || 1))); };
+    const my = wantMyths(), motif = my && f('motif') !== '' ? my.families[+f('motif')] : null, lit = motif ? motif.near.filter(i => shown[i]) : my && region != null ? my.regions[region].near.filter(i => shown[i]) : [];
+    const middleOf = nearby => { const q = middle(nearby); return [q[0], q[1], q[2] || 0]; }, middle = nearby => { const n = nearby.slice(0, 20).filter(i => !at.gone.has(i)); return Array.from({ length: dim }, (_, k) => n.reduce((a, i) => a + at[ax][i * dim + k], 0) / (1000 * at.radius[ax] * (n.length || 1))); };
 
     let base;
     const sort = sorted ? classesOf(by, { p, map, at, liked, slateOf, more: more_ }) : null;
@@ -286,9 +303,13 @@ export function mount(el, ctx) {
     const paths = y == null ? [] : cur != null && p.shows[cur].network ? [trail(p.shows.flatMap((x, i) => (x.network === p.shows[cur].network ? [i] : [])), at, ax, dim, slateOf(p.shows[cur])?.color || LINE)]
       : slates.map(r => trail(p.shows.flatMap((x, i) => (map.tier[i] < 2 && slateOf(x) === r ? [i] : [])), at, ax, dim, r.color));
 
-    const meets = ['engine', 'character_question', 'theme', 'story'].includes(layer) ? layer : null;      // the layers on which single myths sit among shows
-    singles = my && meets ? my.regions.flatMap((r, k) => (region == null || region === k ? r.myths.flatMap((m, j) => (m.near[meets] ? [[k, j]] : [])) : [])) : [];
-    const first = [...sel, ...kin.flatMap(e => e.slice(0, 2)), ...nbs, ...(my && region != null ? lit.slice(0, 12) : []), ...liked, ...recs], had = new Set();      // whose name comes first; then by how well known
+    const meets = ['engine', 'character_question', 'theme', 'story'].includes(layer) ? layer : motif || f('lens') || f('ties') || region != null ? 'story' : null;      // the layers on which single myths sit among shows; elsewhere they show when asked for, placed by what drives them
+    const lens = my && lensOf(my), twin = my && tale != null ? my.links.filter(l => [l.a, l.b].includes(my.regions[region].myths[tale].id)).flatMap(l => [l.a, l.b]) : [];
+    const allTies = f('ties') === 'on', paired = new Set(my && allTies ? my.links.flatMap(l => [l.a, l.b]) : []);
+    singles = my && meets && (allTies || motif || lens || region != null) ? my.regions.flatMap((r, k) => r.myths.flatMap((m, j) => (m.near[meets] && (twin.includes(m.id) || (motif ? m.motifs[f('motif')] : lens ? lens.of(m) : region != null ? region === k : paired.has(m.id))) ? [[k, j]] : []))) : [];
+    const spots = {}; for (const [k, j] of singles) spots[my.regions[k].myths[j].id] = middleOf(my.regions[k].myths[j].near[meets]); const chosen = tale != null ? my.regions[region].myths[tale].id : null;
+    const ties = my && (allTies || motif || region != null) ? my.links.filter(l => spots[l.a] && spots[l.b]).map(l => { const on = l.a === chosen || l.b === chosen; return { a: spots[l.a], b: spots[l.b], color: MYTH, width: on ? 2.4 : l.stated ? 1.1 : .9, dash: l.stated ? null : [3, 5], alpha: on ? .95 : (l.stated ? .4 : .22) * (chosen ? .5 : 1) }; }) : [];
+    const first = [...sel, ...kin.flatMap(e => e.slice(0, 2)), ...nbs, ...lit.slice(0, 12), ...liked, ...recs], had = new Set();      // whose name comes first; then by how well known
     const order = [...first, ...(my && region == null ? byRank.slice(24) : byRank)].filter(i => (pass[i] || first.includes(i)) && shown[i] && !had.has(i) && had.add(i));
     const short = innerWidth < 760 ? 26 : 60, cut = t => (t.length > short ? `${t.slice(0, short).replace(/ \S*$/, '')} …` : t);
     const rows = p.shows.flatMap((_, i) => (pass[i] ? [i] : [])); if (theme === 'density') base = base.map(q => ({ ...q, alpha: q.alpha * .6 }));
@@ -298,16 +319,16 @@ export function mount(el, ctx) {
     sky.draw({ axes, other: vs && vs.kind !== 'y' ? vs.b : null, arrows: vs?.arrows, bundled: net && cur == null ? bundled : null, fade: far || vs ? z => Math.min(1, Math.max(far ? .3 : .45, .3 + .35 * Math.log2(Math.max(1, z)))) : null, quick: theme !== 'density',
       flat: st.flat, pos: at[ax], radius: at.radius[ax], shown, years: born, paths, gain: gainNow(), links: net && { ...net, quiet: cur != null, color: (a, b) => (tints ? tints(a, b) : '#64748b') }, theme: theme === 'night' ? night : null, under: [wall?.under, theme === 'density' ? density(rows) : far ? groups(rows, at.clusters, tinting(by, sort), toned) : null, net && cur == null ? bundles(net, at.clusters, pass, toned('#64748b')) : null].filter(Boolean),
       groups: [...base, { color: MYTH, size: 3.6, alpha: .85, points: lit }, { color: NEXT, size: 4, alpha: 1, points: recs }, { color: LIKE, size: 5.5, alpha: 1, points: liked }],
-      lines: [...own, ...kin.map(([c, q, how, conf]) => ({ from: c, to: q, color: LINE, width: how === 0 ? 1.8 : 1, dash: how === 0 ? null : [4, 4], alpha: how === 0 ? .9 : conf >= 2 ? .6 : .3 }))],
+      lines: [...ties, ...own, ...kin.map(([c, q, how, conf]) => ({ from: c, to: q, color: LINE, width: how === 0 ? 1.8 : 1, dash: how === 0 ? null : [4, 4], alpha: how === 0 ? .9 : conf >= 2 ? .6 : .3 }))],
       marks: lost ? [] : [...nbs.map(i => ({ i, ring: 6, width: 1, color: '#555' })), ...sel.filter(i => !at.gone.has(i)).map(i => ({ i, ring: 9 }))],
-      shapes: my ? [...my.regions.map((r, j) => ({ xyz: middle(r.near), color: MYTH, r: region == null || j === region ? 8 : 4, on: j === region, fill: j === region ? MYTH : '#fff', text: region == null || j === region ? cut(r.name) : '' })),
-        ...singles.map(([r, j]) => ({ xyz: middle(my.regions[r].myths[j].near[meets]), color: MYTH, r: 3, on: r === region && j === tale }))] : [],
+      shapes: my ? [...(motif || lens ? [] : my.regions).map((r, j) => ({ xyz: middle(r.near), color: MYTH, r: region == null || j === region ? 8 : 4, on: j === region, fill: j === region ? MYTH : '#fff', text: region == null || j === region ? cut(r.name) : '' })),
+        ...singles.map(([r, j]) => { const m = my.regions[r].myths[j], c = lens?.of(m) || MYTH, main = motif && m.motifs[f('motif')] === 2, me = m.id === chosen; return { xyz: spots[m.id], color: c, r: me ? 6 : main ? 4.5 : lens ? 4 : 3, fill: lens || main || me ? c : '#fff', on: me, text: me || (chosen && twin.includes(m.id)) ? cut(m.title) : '' }; })] : [],
 labels: { order, name, bold: new Set(sel.filter(i => !at.gone.has(i))), off: () => 0 } });
 
     sky.year(y); filed = JSON.stringify({ ...st.filters, 'wide.year': 0 });
-    key.replaceChildren(...[axes ? axisLine(axes, st.flat) : f('axes') !== 'off' && pic === 'umap' ? h('p', { class: 'muted map-legend', style: 'font-size:13px' }, 'UMAP: directions mean nothing here, so there are no axes.') : null, wall && h('p', { class: 'map-legend', style: 'font-size:13px' }, wall.say), legend([theme === 'density' ? 'darker blue: more shows; lines: equal crowding' : theme === 'islands' ? 'areas: groups found in the full texts, sized by their shows; zoom in and they split; tap a name' : null, ...(sized ? [scaleBar(own_)] : felt ? feelingLegend(by) : sort ? sort.classes.map(c => [swatch(c.color), c.name]) : [...slates.map(r => [swatch(r.color), `${r.name}: large if one of the 24`]), [swatch(POOL), 'other shows']]), own_ ? [`${own_.have} shows have this: ${own_.note} `, tag(own_.evidence)] : null,
+    key.replaceChildren(...[axes ? axisLine(axes, st.flat) : f('axes') !== 'off' && pic === 'umap' ? h('p', { class: 'muted map-legend', style: 'font-size:13px' }, 'UMAP: directions mean nothing here, so there are no axes.') : null, wall && h('p', { class: 'map-legend', style: 'font-size:13px' }, wall.say), legend([my && lens ? [h('strong', {}, `${lens.l.name}. Objection: `), lens.l.objection] : null, ...(lens ? lens.legend : []), theme === 'density' ? 'darker blue: more shows; lines: equal crowding' : theme === 'islands' ? 'areas: groups found in the full texts, sized by their shows; zoom in and they split; tap a name' : null, ...(sized ? [scaleBar(own_)] : felt ? feelingLegend(by) : sort ? sort.classes.map(c => [swatch(c.color), c.name]) : [...slates.map(r => [swatch(r.color), `${r.name}: large if one of the 24`]), [swatch(POOL), 'other shows']]), own_ ? [`${own_.have} shows have this: ${own_.note} `, tag(own_.evidence)] : null,
       liked.length ? [swatch(LIKE), 'liked; pale: the 20 nearest you have not marked'] : null, cur != null ? 'circles: nearest to the pinned show' : null, kin.length ? 'line: parent or child on Wikipedia; dashed: a guess' : null,
-      y != null ? `faint: not out yet; path: the middle of the ${cur != null ? `${networkName(p.shows[cur].network)} shows` : 'two slates'} on air, year by year` : null, net ? 'links: each show’s 4 nearest; from afar, one line for all links between two groups' : null, vs ? 'arrows: groups' : null, ...(vs ? [[swatch(HELD[1]), 'held together'], [swatch(HELD[0]), 'as most'], [swatch(HELD[-1]), 'scattered']] : []), my ? (meets ? 'large diamonds: regions of myth; small: single myths' : 'diamonds: regions of myth (single myths show on the engine, question and theme layers)') : null].filter(Boolean))].filter(Boolean));
+      y != null ? `faint: not out yet; path: the middle of the ${cur != null ? `${networkName(p.shows[cur].network)} shows` : 'two slates'} on air, year by year` : null, net ? 'links: each show’s 4 nearest; from afar, one line for all links between two groups' : null, vs ? 'arrows: groups' : null, ...(vs ? [[swatch(HELD[1]), 'held together'], [swatch(HELD[0]), 'as most'], [swatch(HELD[-1]), 'scattered']] : []), ties.length ? 'lines between stories: a page compares them; dashed: our guess' : null, my ? (motif ? 'filled diamonds: stories built on this motif; hollow: it is in them; purple dots: the shows nearest in words' : lens ? 'diamonds: single stories' : singles.length ? 'large diamonds: regions of myth; small: single stories' : 'diamonds: regions of myth; tap one, or pick a motif or a lens, for its stories') : null].filter(Boolean))].filter(Boolean));
     below.replaceChildren(...[
       h('p', {}, h('strong', {}, `${total} shows by ${layer === 'whole' ? 'the whole concept' : layerName(layer)}. `), h('span', { class: 'muted' },
         pic === 'umap' ? 'UMAP keeps near shows together; the distance between groups means nothing.' : `This picture holds ${pct(at.share[ax])} of the differences, so trust the lists more.`)),
