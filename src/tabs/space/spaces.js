@@ -39,9 +39,19 @@ export async function openSpaces(pool) {
       return S;
     })().catch(e => { delete made[l]; throw e; });
   }
+  // Each show's move from layer A to layer B: B is turned as a whole onto A, then the difference of the two unit vectors, less the average move, at length 1.
+  const moved = {};
+  const moves = (A, B) => moved[`${A.id}/${B.id}`] ??= (async () => {
+    const flip = Object.keys(about.layers).indexOf(A.id) > Object.keys(about.layers).indexOf(B.id), [a, b] = flip ? [B, A] : [A, B], T = new Int16Array(await bytes(`space-turn-${a.id}-${b.id}.bin`)), D = a.dims, E = b.dims, rows = a.rows.filter(i => b.has[i]), M = new Float32Array(n * D);
+    const mid = S => { const m = new Float64Array(S.dims); for (const i of S.rows) { const v = S.vec(i); for (let k = 0; k < m.length; k++) m[k] += v[k] / S.rows.length; } return m; }, ma = mid(a), mb = mid(b), x = new Float64Array(D), y = new Float64Array(D), avg = new Float64Array(D);
+    for (const i of rows) { const va = a.vec(i), vb = b.vec(i); let lx = 0, ly = 0; for (let r = 0; r < D; r++) { x[r] = va[r] - ma[r]; let s = 0; for (let c = 0, o = r * E; c < E; c++) s += T[o + c] * (vb[c] - mb[c]); y[r] = s; lx += x[r] ** 2; ly += s * s; } lx = Math.sqrt(lx) || 1; ly = Math.sqrt(ly) || 1; for (let r = 0; r < D; r++) { M[i * D + r] = (y[r] / ly - x[r] / lx) * (flip ? -1 : 1); avg[r] += M[i * D + r] / rows.length; } }
+    for (const i of rows) { let l = 0; for (let r = 0; r < D; r++) { M[i * D + r] -= avg[r]; l += M[i * D + r] ** 2; } l = Math.sqrt(l) || 1; for (let r = 0; r < D; r++) M[i * D + r] /= l; }
+    // the shows whose move points most nearly the same way as show i's: [{ i, sim }]
+    return i => rows.filter(j => j !== i).map(j => { let s = 0; for (let r = 0; r < D; r++) s += M[i * D + r] * M[j * D + r]; return { i: j, sim: s }; }).sort((p, q) => q.sim - p.sim);
+  })();
   // What sets one set of shows apart from another: the genre whose share differs most. null when nothing does.
   const apart = (rows, others) => { const c = new Map(); for (const [R, w] of [[rows, 1 / rows.length], [others, -1 / others.length]]) for (const i of R) for (const g of genres[i]) c.set(g, (c.get(g) || 0) + w); const [g, d] = [...c].sort((a, b) => b[1] - a[1])[0] || []; return d > .14 ? g : null; };
-  return { p, n, map, names: about.names, layer, layers: ['whole', ...map.layers], apart, genres, rank: map.rank };
+  return { p, n, map, names: about.names, layer, moves, layers: ['whole', ...map.layers], apart, genres, rank: map.rank };
 }
 
 // How far out the usual show lies in a frame, seen from point c: the scale that fits them.

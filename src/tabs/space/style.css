@@ -12,3 +12,6 @@
 @media (min-width: 761px) { .space-head { display: flex; flex-wrap: wrap; gap: 0 18px; align-items: center; } }
 .space-ring { display: flex; gap: 6px 10px; align-items: center; flex-wrap: wrap; margin-top: 6px; font-size: 14px; } .space-ring input { width: 180px; height: 34px; } .space-ring button { min-height: 34px; } .space-ring [aria-pressed=true] { background: var(--ink); color: #fff; } .space-ring span { min-width: 0; flex: 1 1 240px; }
 @media (max-width: 760px) { .space-ring input { flex: 1; } .space-ring span { flex: 1 0 100%; font-size: 13px; } }
+.space-ends { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; font-size: 13px; margin: 0 0 4px; } .space-ends span { display: block; } .space-ends > :last-child { text-align: right; } .space-ends b { font-size: 15px; } .space-caption { font-size: 16px; min-height: 2.7em; margin: 6px 0 0; line-height: 1.35; }
+.tab-space.says { --space-height: calc(100dvh - 385px); }
+@media (max-width: 760px) { .tab-space.says { --space-height: calc(100dvh - 455px); } .space-caption { font-size: 14.5px; min-height: 4.1em; } }

@@ -37,6 +37,15 @@ def follow(l, Z, has, row, said, marks):
     return got
 
 
+def turns(n):
+    """for each pair of layers a, b: the turn that lays b on a as well as a turn can, in the full vectors (rows of a, columns of b; Int16). A show's move from a to b is then a difference of two vectors of one space."""
+    X = {}
+    for l in LAYERS: has = np.ones(n, bool); has[load(f"map-{l}.json")["without"]] = False; V = vectors(l, n); V[has] -= V[has].mean(0); V[~has] = 0; X[l] = (V, has)
+    for i, a in enumerate(LAYERS):
+        for b in LAYERS[i + 1:]:
+            both = X[a][1] & X[b][1]; U, _, W = np.linalg.svd(X[a][0][both].T @ X[b][0][both], full_matrices=False); np.round(U @ W * 32767).astype("<i2").tofile(os.path.join(D, f"space-turn-{a}-{b}.bin"))
+
+
 def main():
     shows = load("pool-shows.json")["shows"]; n = len(shows); row = {x["id"]: i for i, x in enumerate(shows)}; rank = load("map.json")["rank"]; blob, out = b"", {}
     assert len(row) == n == len(rank), "pool-shows.json and map.json do not hold the same shows"
@@ -54,7 +63,7 @@ def main():
             else: o = np.flatnonzero(has)[np.argsort(Z[has, k])]; x["like"] = [int(min(e, key=lambda i: rank[i])) for e in (o[:48], o[-48:])]      # the best known of those far out
             axes.append(x)
         blob += np.round(U * 32767).astype("<i2").tobytes(); out[l] = dict(dims=V.shape[1], axes=axes); print(l, sum("low" in x for x in axes), "of", K, "with words")
-    open(os.path.join(D, "space-directions.bin"), "wb").write(blob)
+    open(os.path.join(D, "space-directions.bin"), "wb").write(blob); turns(n)
     json.dump(dict(k=K, made_from=prints(), layers=out, names=said["evidence"]), open(os.path.join(D, "space.json"), "w"), ensure_ascii=False, separators=(",", ":"))
 
 
