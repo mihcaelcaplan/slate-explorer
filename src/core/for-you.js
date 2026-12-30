@@ -52,11 +52,11 @@ export function createForYou({ store, taste, pool, tooltip }) {
     const at = box.scrollTop;
     redraw(box, head, input, results,
       h('h3', {}, `Liked (${liked.length})`),
-      known.length ? h('ul', {}, known.map(x => row(x))) : h('p', { class: 'muted' }, 'Nothing liked yet. Find a show above, or tap Like on any pinned show.'),
+      known.length ? h('div', { class: 'chips' }, known.map(x => h('button', { type: 'button', 'data-k': `liked:${x.id}`, 'aria-pressed': 'true', title: 'Tap to take it back', 'aria-label': `Liked: ${x.title}. Tap to take it back`, onclick: () => taste.toggle(x.id) }, `♥ ${x.title}`))) : h('p', { class: 'muted' }, 'Nothing liked yet. Find a show above, or tap Like on any pinned show.'),
       lost ? h('p', { class: 'muted' }, `${lost} liked ${lost > 1 ? 'shows are' : 'show is'} not in this pool and cannot be used here.`) : null,
       s.enough ? h('p', {}, `These ${s.n} sit closer together than ${Math.round(s.tighter_than * 100)}% of random sets of ${s.n}. `, tag({ tag: 'calculated', method: `Average cosine between them ${s.together.toFixed(2)}; random sets ${s.random.mean.toFixed(2)} (90% between ${s.random.low.toFixed(2)} and ${s.random.high.toFixed(2)}).` })) : null,
       !known.length ? null : [
-        h('h3', {}, 'Nearest shows you have not marked ', tag({ tag: 'calculated', method: `Closest to any one liked show, by text vectors of the openings (${p.shows.length} shows). It compares what shows are about, not how good they are.` })),
+        h('h3', {}, 'Nearest shows you have not marked ', tag({ tag: 'calculated', method: `Closest to any one liked show, by the words of a short synopsis and shared genres (${p.shows.length} shows). It compares what shows are about, not how good they are. Tested on made-up taste sets only, it finds few of the hidden shows: see data/taste/check.json.` })),
         h('div', { class: 'controls' }, check('Not yet seen', 'unseen'), check('Still running', 'running'),
           picker('Decade', [['', 'any'], ...decades.map(d => [d, `${d}s`])], want.decade, v => { want.decade = v; draw(); })),
         hits.length ? h('ol', {}, hits.slice(0, count).map(n => row(pool.find(n.id), pool.find(n.closest_to).title))) : h('p', { class: 'muted' }, 'No show passes these filters.'),
