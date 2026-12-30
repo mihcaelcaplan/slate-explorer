@@ -124,6 +124,7 @@ def main():
     for n, t in T.items():
         print("==", n)
         for k, v in t.items(): print(f"   {k:42s}", {a: round(b, 2) for a, b in v.items()})
+    pool.save("parents.json", dict(evidence=dict(tag="calculated", method="Places of the stated parent among all strictly earlier shows, from masked opening words. `resembles`: our own judged pairs from data/relations."), pool=len(R), snapshot=json.load(open(os.path.join(pool.OUT, "snapshot.json"))), stated_by_kind=dict(collections.Counter(k for v in lin.values() for k in v.values())), tests=T))
     return R, B, F, V, lin, lost, res, T
 
 

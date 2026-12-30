@@ -18,7 +18,7 @@ WORDS = 35                       # the cut scripts/axes uses: what could have be
 OWNER = {"apple": "apple", "hbo": "hbo"}
 
 
-def fetch():
+def fetch():         # fetching moves the snapshot: data/twists/snapshot.json says which commits the published files stand on
     got = {}
     for b in BRANCHES:
         ref = f"refs/remotes/origin/{b}"
