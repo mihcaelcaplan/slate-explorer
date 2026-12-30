@@ -176,3 +176,27 @@ and data-hbo; pools and twists are still filling and stay unmerged.
   slightly more positive words than HBO's; passes on one word list, misses on the other. Retest when the 52 are in.
 - **Reviews and cast (data-hbo).** Critic-named parents for 17 linked shows, 106 pairs. Casting is a partial build of
   22 shows while pages are read from the dump.
+
+### 03:35 UTC: the parent finder works; the parent does not predict the run
+Person steering: follow the one signal that beats chance (parents), be creative, add myths as parents. Main now holds
+both pools (about 7,400 records; pool B complete, pool A at 59 of 71 dump files with The WB, UPN, Syfy, Comedy Central
+and syndication added), casting, the critics' scoring set and the parent graph.
+- **Parent finder.** 311 shows with a stated show parent, about 3,700 earlier candidates each: right parent first 15%
+  (same genre and nearest year 6%, random 0%), top ten 36%. A blind reader on the finder's first 15: 27% first. The
+  reader's own confidence sorts it: "remake or spin-off" 81% right, "that show with a change" 42%, "loose likeness" 7%,
+  and it calls 75% of all shows a loose likeness. Most found parents are neighbours, not ancestors.
+- **Outcome.** 2,461 shows 1980 to 2021, ran 3+ seasons, against network, period and genre, held out. Parent ran 3+:
+  child 37% against 32% expected (score 0.61 to 0.62; random parent nothing). With the child's own opening text in
+  first (0.645) the parent adds +0.001. Years between, number of earlier children: nothing. Same network as parent:
+  35% against 30%, one test of several. Stated links alone: spin-offs 42% against 27% (n=53), novels 11% against 30%.
+  Decision: no proposal is scored on its parent's run.
+- **Open.** Whether the opening text's 0.645 is real or written after the fact: pool B fetches pages as they stood
+  before premiere for about 500 shows, twists scores on those.
+- **Critics' parents (data-hbo).** 113 pairs from 39 shows, 51 usable. Critics and Wikipedia mostly name different
+  parents: Wikipedia states descent, critics say what a show is like to watch (tone in 20 of 30).
+- **Casting.** 312 shows by kind of lead; close stories agree on "lead from film or not" 59% against 53% by chance.
+  Proposals show kinds only.
+- **Pilots closed** at 200 (person's decision). Apple pilots use more positive words than HBO's, 0.35 to 0.46 SD,
+  borderline. Claims resting on sites that exclude the crawler stay (person's decision).
+- **Started.** Myths lane (comparative myths as masked pilot premises, a third kind of parent); objection-and-rewrite
+  round on the 80 proposals; film and book parents for tone; natural experiments on stated remakes and spin-offs.
