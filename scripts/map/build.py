@@ -128,7 +128,7 @@ TOLD = set("comedy comedies drama dramas television story starts when main chara
 
 
 def clusters(V, has, texts, genres):
-    """Groups in the full vectors of one layer, not on the picture: 40 by k-means, gathered into 8 by Ward's method. Each is named by the genre and
+    """Groups in the full vectors of one layer, not on the picture: 40 by k-means, gathered into 8 by Ward's method, and split into some 300: every group lies wholly inside one of the step above. Each is named by the genre and
     the words that set it apart from the rest (share inside, times the log of how much more common that is than overall)."""
     from sklearn.cluster import KMeans, AgglomerativeClustering
     C = V - V.mean(0); _, _, U = np.linalg.svd(C, full_matrices=False); Z = C @ U[:50].T; k = KMeans(40, n_init=4, random_state=7).fit(Z); up = AgglomerativeClustering(8).fit_predict(k.cluster_centers_)
@@ -141,7 +141,10 @@ def clusters(V, has, texts, genres):
         c = collections.Counter(x for i in rows for x in X[i]); return sorted((x for x in c if all_[x] >= least and c[x] > 2), key=lambda x: -(c[x] / len(rows)) * np.log((c[x] / len(rows)) / (all_[x] / n)))
     def name(rows):
         g = best(G, allG, rows, 5)[:1]; w = [x for x in best(W, allW, rows, 8) if not g or x[:5] not in g[0]]; w = w[:1] + [x for x in w[1:6] if x[:5] != w[0][:5]][:1]; return (g[0] if g else "shows") + (f": {', '.join(map(full, w))}" if w else "")
-    return dict(big=big.tolist(), small=small.tolist(), names=dict(big=[name(np.flatnonzero(big == j)) for j in range(8)], small=[name(np.flatnonzero(small == j)) for j in range(40)]))
+    tiny = np.full(len(has), -1); n_tiny = 0; at = np.flatnonzero(has)      # third step: each of the 40 split again, about twelve shows a piece
+    for j in range(40):
+        own = np.flatnonzero(k.labels_ == j); parts = max(1, round(len(own) / 12)); lab = KMeans(parts, n_init=2, random_state=7).fit_predict(Z[own]) if parts > 1 else np.zeros(len(own), int); tiny[at[own]] = lab + n_tiny; n_tiny += parts
+    return dict(big=big.tolist(), small=small.tolist(), tiny=tiny.tolist(), names=dict(tiny=[name(np.flatnonzero(tiny == j)) for j in range(n_tiny)], big=[name(np.flatnonzero(big == j)) for j in range(8)], small=[name(np.flatnonzero(small == j)) for j in range(40)]))
 
 
 def ranks(R, order):

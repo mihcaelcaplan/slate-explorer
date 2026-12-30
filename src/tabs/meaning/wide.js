@@ -7,11 +7,12 @@ import { createStars } from '../../lib3d/stars.js';
 import { legend, pct, rosters, SPACES, swatch } from '../../lib3d/map.js';
 import { card } from './card.js';
 import './style.css';
-import { density, islands, night, THEMES } from '../../lib3d/themes.js';
+import { align, bundled, bundles, groups, HELD, moves, step } from '../../lib3d/pyramid.js';
+import { density, night, THEMES } from '../../lib3d/themes.js';
 import { sits, word as pole } from '../../lib3d/axes.js';
 import { boundaries, regions } from '../../lib3d/svm.js';
 import { classesOf, EXTRA } from './classes.js';
-import { CHOICES, dots, legend as feelingLegend } from './feelings.js';
+import { CHOICES, dots, legend as feelingLegend, READ, shade } from './feelings.js';
 
 const LIKE = '#b3204d', NEXT = '#e3a5b8', POOL = '#7a7a7a', LINE = '#191919', MYTH = '#7a48bd';
 const small = 'padding:3px 8px;margin:2px 4px 2px 0', FEW = 3;
@@ -19,11 +20,12 @@ const plain = t => t.toLowerCase().normalize('NFD').replace(/&/g, ' and ').repla
 
 export function mount(el, ctx) {
   const { store, tooltip, pool, taste, data } = ctx;
-  const head = h('div'), stage = h('div'), years = h('div'), key = h('div'), below = h('div'); el.append(head, stage, years, key, below);
+  const head = h('div'), stage = h('div'), years = h('div'), duel = h('div'), key = h('div'), below = h('div'); el.append(head, duel, stage, years, key, below);
   head.append(h('p', { class: 'muted' }, 'Loading the shows…'));
   const places = {}, pools = {}, stops = [];      // positions by layer; for one layer alone, the vectors its lists are made from
   let p = null, map = null, extra = null, sky = null, dead = false, word = '', controls = null, now = null, timer = 0;
-  let myths = null, asked = false, region = null, tale = null, singles = [], end = null;      // singles: [region, myth] of the small diamonds drawn
+  let myths = null, asked = false, region = null, tale = null, singles = [], end = null, node = null, mixed = 0, playing = 0;      // node: [step, number] of the group tapped; mixed: how far towards the state compared with
+  //     // singles: [region, myth] of the small diamonds drawn
 
   Promise.all([pool.load(), json('map.json'), json('map-cards.json'), place('whole')])
     .then(([a, b, c]) => { if (dead) return; if (!b || !c) throw new Error('The map is not built yet (scripts/map/build.py).'); p = a; map = b; extra = c; start(); })
@@ -56,6 +58,9 @@ export function mount(el, ctx) {
   let spanned = null; const span = () => spanned ||= (() => { const ys = p.shows.map(x => x.year).filter(Boolean); return [Math.max(1950, Math.min(...ys)), Math.max(...ys)]; })();
   const yearNow = () => (f('time') === 'on' ? Math.min(span()[1], Math.max(span()[0], +f('year') || data.meta.default_year || span()[1])) : null);
 
+  const byNow = () => f('by') || (f('theme') === 'islands' || f('vs') ? 'cluster' : '');      // groups are easier to follow in their own colours
+  const picNow = () => ({ umap: 'umap', pca24: 'fixed' }[f('pic')] || 'refit');
+
   function passes() {
     const net = f('net'), dec = +f('decade') || 0, fam = map.families.indexOf(f('genre')), of = f('of');
     return i => { const x = p.shows[i]; return (!of || map.tier[i] <= (of === '24' ? 0 : 1)) && (!net || x.network === net) && (!dec || Math.floor(x.year / 10) * 10 === dec) && (fam < 0 || (map.family[i] >> fam) & 1); };
@@ -68,6 +73,7 @@ export function mount(el, ctx) {
     sky = createStars(stage, { label: 'Map of shows by meaning. Search and the lists below say the same in words.',
       onpick: (q, deep) => {      // the view then turns so that the show just stays in the frame; a double tap turns around the show itself
         if (q.i != null) { if (!deep || !store.get().sel.includes(idOf(q.i))) tooltip.pin('show', idOf(q.i)); return setTimeout(() => (narrow() && stage.scrollIntoView({ block: 'start' }), store.get().sel.includes(idOf(q.i)) ? sky.centre(q.i, deep) : sky.release()), 80); }
+        if (q.node) { node = String(node) === String(q.node) ? null : q.node; draw(); return; }
         if (q.pole) { end = String(end) === String(q.pole) ? null : q.pole; draw(); return; }
         if (q.shape < myths.regions.length) { region = region === q.shape ? null : q.shape; tale = null; } else [region, tale] = singles[q.shape - myths.regions.length];
         draw();
@@ -94,7 +100,8 @@ export function mount(el, ctx) {
       bar.replaceChildren(
         picker('Picture', [['', 'PCA'], ['pca24', 'PCA of the 24'], ['umap', 'UMAP']], f('pic'), v => put('pic', v)),
         picker('Layer', SPACES.filter(([l]) => l === 'whole' || map.layers.includes(l)), layerNow(), v => store.set({ layer: v })),
-        picker('Colour by', [CHOICES[0], ...EXTRA, ...CHOICES.slice(1)], f('by'), v => put('by', v)),
+        picker('Colour by', [CHOICES[0], ...EXTRA, ...CHOICES.slice(1)], byNow(), v => put('by', v)),
+        picker('Compare with', [['', 'nothing'], ...SPACES.filter(([l]) => l !== layerNow() && (l === 'whole' || map.layers.includes(l))).map(([l, t]) => [`l:${l}`, `layer: ${t}`]), ...[['refit', 'PCA'], ['fixed', 'PCA of the 24'], ['umap', 'UMAP']].filter(([k]) => k !== picNow()).map(([k, t]) => [`p:${k}`, `picture: ${t}`]), ...[1980, 2000, 2010, 2020].map(y => [`y:${y}`, `up to ${y} and since`])], f('vs'), v => { mixed = 0; node = null; put('vs', v); }),
         picker('Boundaries', [['', 'none'], ['by', 'between the colours'], ['liked', 'liked or not'], ['filter', 'the filter against the rest']], f('svm'), v => put('svm', v)),
         picker('Theme', THEMES, f('theme'), v => put('theme', v)),
         h('button', { type: 'button', 'aria-pressed': String(store.get().flat), onclick: () => store.set({ flat: !store.get().flat }) }, store.get().flat ? 'Show in 3D' : 'Show flat'),
@@ -154,7 +161,7 @@ export function mount(el, ctx) {
 
   // ---- the state every part draws from ----
   function look() {
-    const st = store.get(), layer = layerNow(), at = places[layer], pic = { umap: 'umap', pca24: 'fixed' }[f('pic')] || 'refit', dim = st.flat ? 2 : 3;
+    const st = store.get(), layer = layerNow(), at = places[layer], pic = picNow(), dim = st.flat ? 2 : 3;
     if (!at || (layer !== 'whole' && !pools[layer])) return null;
     const ok = passes(), keep = i => ok(i) && !at.gone.has(i), lp = pools[layer] || p, alone = layer === 'whole' ? {} : { genre: 0 };
     const nearest = (ids, n, skip = []) => near(lp, ids.map(i => p.shows[i].id), { limit: n, skip, keep: x => keep(p.index.get(x.id)), ...alone }).map(x => p.index.get(x.id));
@@ -181,6 +188,45 @@ export function mount(el, ctx) {
     return [h('h2', {}, pole(k, high, high ? a.high : a.low)), h('p', {}, `Named from these shows, far out at this end. The other end is “${high ? a.low : a.high}”. Told only the two words, a second model put ${a.right} of ${a.of} other shows from the outer tenths on the right side. `, tag({ tag: 'judged', by: 'a language model', reason: 'Words proposed from the shows at each end of the axis; the axis itself is calculated.' })), list(a.shows[high]), h('button', { type: 'button', onclick: () => { end = null; draw(); } }, 'Close')];
   }
 
+  // ---- groups and what changes between two states of the map (lib3d/pyramid.js) ----
+  const units = {}, unit = (layer, ax) => (units[`${layer}/${ax}`] ||= (() => { const at = places[layer], d = +ax.slice(-1), s = 1 / (1000 * at.radius[ax]), out = new Float32Array(3 * p.shows.length); for (let i = 0; i < p.shows.length; i++) for (let k = 0; k < d; k++) out[3 * i + k] = at[ax][i * d + k] * s; return out; })());
+  let turned = {};
+  function versus() {
+    const [kind, what] = f('vs').split(':'), { at, ax, dim, layer, pic, keep } = now; if (!what || (kind === 'l' && what === layer) || (kind === 'p' && what === pic)) return null;
+    const l2 = kind === 'l' ? what : layer, ax2 = kind === 'p' ? what + dim : ax; if (!places[l2]) { place(l2).then(() => !dead && draw()); return null; }
+    const there = places[l2], a = unit(layer, ax), both = i => !at.gone.has(i) && !there.gone.has(i), all = p.shows.map((_, i) => i).filter(both), rows = all.filter(keep), y = +what;
+    let b = a; if (kind !== 'y') { const id = [layer, ax, l2, ax2].join(); if (turned.id !== id) turned = { id, b: align(a, unit(l2, ax2), all, dim) }; b = turned.b; }
+    const before = kind === 'y' ? rows.filter(i => born[i] <= y) : rows, after = kind === 'y' ? rows.filter(i => born[i] > y && born[i] < 9999) : rows, made = {}, had = s => { const m = new Map(); p.shows.forEach((_, i) => { if (keep(i)) m.set(at.clusters[s][i], (m.get(at.clusters[s][i]) || 0) + 1); }); return m; };
+    const of = s => (made[s] ||= (() => { const m = had(s), l = moves(at.clusters[s], a, b, before, after); return kind === 'y' ? l : l.filter(x => x.n >= .4 * m.get(x.c)); })());      // a group of which few have the other text says nothing
+    const title = (l, x) => (kind === 'p' ? { refit: 'PCA', fixed: 'PCA of the 24', umap: 'UMAP' }[x.slice(0, -1)] : layerName(l));
+    return { kind, l2, there, b, of, rows, names: kind === 'y' ? [`up to ${y}`, `since ${y + 1}`] : [title(layer, ax), title(l2, ax2)], lost: p.shows.filter((_, i) => keep(i) && there.gone.has(i)).length,
+      arrows: zoom => { const s = step(zoom), list = of(s).slice(0, 60), top = Math.max(...list.map(m => m.n), 1); return list.map(m => { const me = String(node) === String([s, m.c]); return { ...m, node: [s, m.c], text: at.clusters.names[s][m.c], wide: 1 + 3 * Math.sqrt(m.n / top), on: me || (node?.[0] === s ? false : undefined) }; }); } };
+  }
+  function halt() { cancelAnimationFrame(playing); playing = 0; const b = duel.querySelector('button'); if (b) b.textContent = 'Play'; }
+  function duelBar(vs) {
+    el.classList.toggle('duel', !!vs); if (!vs) { halt(); if (mixed) sky.mix(mixed = 0); return duel.replaceChildren(); }
+    const far = vs.of('small').slice(0, 3).map(m => now.at.clusters.names.small[m.c]), set = t => { sky.mix(mixed = t); bar.value = t * 100; };
+    const bar = h('input', { type: 'range', min: 0, max: 100, 'aria-label': `From ${vs.names[0]} to ${vs.names[1]}`, style: 'flex:1;min-width:110px;height:36px', oninput: e => { halt(); sky.mix(mixed = e.target.value / 100); } }); bar.value = mixed * 100;
+    const play = h('button', { type: 'button', onclick: () => { if (playing) return halt(); const back = mixed > .5, from = mixed, to = back ? 0 : 1, t0 = performance.now(); play.textContent = 'Stop'; const go = t => { const k = Math.min(1, (t - t0) / 2200), e = k * k * (3 - 2 * k); set(from + (to - from) * e); if (k < 1) playing = requestAnimationFrame(go); else halt(); }; playing = requestAnimationFrame(go); } }, playing ? 'Stop' : 'Play');
+    duel.replaceChildren(vs.kind === 'y' ? '' : h('div', { class: 'controls', style: 'margin:6px 0 0' }, play, h('span', {}, vs.names[0]), bar, h('span', {}, vs.names[1])),
+      h('p', { style: 'margin:4px 0;font-size:13px;max-width:none' }, far.length ? [h('strong', {}, 'Moved most, of the 40 middle-sized groups: '), far.join('; '), '. '] : 'No group has four shows on both sides. ', h('span', { class: 'muted' }, vs.kind === 'y' ? 'Arrows: from the middle of a group’s older shows to the middle of its newer ones.' : `${vs.names[1]} is turned to fit ${vs.names[0]} first, so an arrow is a change of neighbours, not a rotated picture.${vs.lost ? ` ${vs.lost} shows have no text for ${vs.names[1]}; groups that mostly lack one have no arrow.` : ''}`)));
+  }
+  function nodeCard(vs) {
+    if (!node) return null; const [s, c] = node, C = now.at.clusters, all = byRank.filter(i => C[s][i] === c && now.keep(i)); if (!all.length || !C.names[s][c]) return null;
+    const head = h('h2', {}, `${C.names[s][c]} `, tag({ tag: 'calculated', method: 'A group found by k-means in the full vectors of this layer, named by the genre and words that set it apart.' })), foot = h('p', {}, h('button', { type: 'button', onclick: () => sky.fit(all) }, 'Zoom to this group'), ' ', h('button', { type: 'button', onclick: () => { node = null; draw(); } }, 'Close'));
+    const m = vs?.of(s).find(x => x.c === c), how = m && h('p', {}, `Moved ${m.far.toFixed(2)} of the map’s radius; ${{ 1: 'held together better than most groups', 0: 'spread about as most groups did', '-1': 'scattered more than most groups' }[m.held]}.`);
+    const both = vs?.kind === 'l' ? all.filter(i => vs.there.clusters[s][i] >= 0) : [];
+    if (!both.length) return [head, h('p', {}, `${all.length} shows${s === 'tiny' ? '' : ', the best known first'}.`), how, list(all.slice(0, 15)), foot];
+    const T = vs.there.clusters, homes = new Map(); for (const i of both) { const q = T[s][i]; homes.set(q, (homes.get(q) || 0) + 1); } const [home, n] = [...homes].sort((a, b) => b[1] - a[1])[0] || [-1, 0], stay = both.filter(i => T[s][i] === home), left = both.filter(i => T[s][i] !== home);
+    return [head, how, h('p', {}, `By ${vs.names[1]}, ${n} of the ${both.length} shows with a text for it fall into one group, “${T.names[s][home]}”; the others into ${homes.size - 1} more.${both.length < all.length ? ` ${all.length - both.length} of the ${all.length} shows here have none.` : ''}`), h('h3', {}, 'Still together'), list(stay.slice(0, 10)), h('h3', {}, 'Left for other groups'), h('ol', {}, left.slice(0, 15).map(i => h('li', {}, btn(i), h('span', { class: 'muted' }, ` to ${T.names[s][T[s][i]]}`)))), foot];
+  }
+  // The colour of a group: the class it has more of than the map as a whole, or the mean of a feeling.
+  function tinting(by, sort) {
+    if (READ.includes(by)) return all => { const x = all.filter(i => map.tone[by][i]); return x.length ? shade(x.reduce((t, i) => t + map.feel[by][i], 0) / x.length / 100) : '#b4b4b4'; };
+    if (!sort || by === 'cluster') return null; const total = sort.classes.map(() => 1), over = p.shows.length; p.shows.forEach((_, i) => { const c = sort.of(i); if (c >= 0) total[c]++; });
+    return all => { const n = sort.classes.map(() => 0); for (const i of all) { const c = sort.of(i); if (c >= 0) n[c]++; } const lift = n.map((x, c) => (x < 2 ? 0 : x / all.length / (total[c] / over))), c = lift.indexOf(Math.max(...lift)); return lift[c] > 0 ? sort.classes[c].color : '#b4b4b4'; };
+  }
+
   // ---- boundaries: an SVM on the flat picture between the classes chosen (lib3d/svm.js), trained again when they or the filters change ----
   let trained = {};
   function fence(sort, liked) {
@@ -205,7 +251,7 @@ export function mount(el, ctx) {
     controls();
     now = look();
     if (!now) { const l = layerNow(); return place(l).then(() => { if (!dead && layerNow() === l) draw(); }); }      // drawn when the layer's file is here
-    const { st, layer, at, pic, dim, ax, keep, nearest, ev } = now, theme = f('theme'), by = f('by') || (theme === 'islands' ? 'cluster' : ''), sorted = EXTRA.some(x => x[0] === by), felt = !!by && !sorted, y = yearNow(); yearBar(y);
+    const { st, layer, at, pic, dim, ax, keep, nearest, ev } = now, theme = f('theme'), by = byNow(), sorted = EXTRA.some(x => x[0] === by), felt = !!by && !sorted, y = yearNow(); yearBar(y);
     const sel = st.sel.map(row).filter(i => i != null), cur = sel.at(-1), lost = cur != null && at.gone.has(cur), liked = taste.list().map(id => p.index.get(id)).filter(i => i != null);
     if (cur == null || lost) sky.release();
     const nbs = cur == null || lost ? [] : nearest([cur], 12), recs = liked.length ? nearest(liked, 20, taste.seen.list()) : [], kin = cur == null || lost ? [] : map.edges.filter(e => (e[0] === cur || e[1] === cur) && !at.gone.has(e[0]) && !at.gone.has(e[1]));
@@ -241,8 +287,9 @@ export function mount(el, ctx) {
     const rows = p.shows.flatMap((_, i) => (pass[i] ? [i] : [])); if (theme === 'density') base = base.map(q => ({ ...q, alpha: q.alpha * .6 }));
     const net = wantLinks(layer), tints = sort ? (a, b) => { const c = sort.of(a); return c >= 0 && c === sort.of(b) ? sort.classes[c].color : '#64748b'; } : null;      // a link inside one class has its colour
     const own = []; if (net && sel.length) net.strength.forEach((t, k) => { const a = net.pairs[2 * k], b = net.pairs[2 * k + 1]; if ((sel.includes(a) || sel.includes(b)) && shown[a] && shown[b]) own.push({ from: a, to: b, color: '#0f766e', width: 1.2 + 2 * t, alpha: .45 + .5 * t }); });
-    const wall = fence(sort, liked), axes = namesOf(now); if (!axes?.[end?.[0]]?.low) end = null;
-    sky.draw({ axes, flat: st.flat, pos: at[ax], radius: at.radius[ax], shown, years: born, paths, gain: gainNow(), links: net && { ...net, quiet: cur != null, color: (a, b) => (tints ? tints(a, b) : '#64748b') }, theme: theme === 'night' ? night : null, under: [wall?.under, theme === 'density' ? density(rows) : theme === 'islands' ? islands(rows, at.clusters) : null].filter(Boolean),
+    const vs = versus(), wall = fence(sort, liked), axes = vs && vs.kind !== 'y' ? null : namesOf(now), far = theme === 'islands', toned = theme === 'night' ? night.tone : c => c; duelBar(vs); if (!axes?.[end?.[0]]?.low) end = null;
+    sky.draw({ axes, other: vs && vs.kind !== 'y' ? vs.b : null, arrows: vs?.arrows, bundled: net && cur == null ? bundled : null, fade: far || vs ? z => Math.min(1, Math.max(far ? .3 : .45, .3 + .35 * Math.log2(Math.max(1, z)))) : null, quick: theme !== 'density',
+      flat: st.flat, pos: at[ax], radius: at.radius[ax], shown, years: born, paths, gain: gainNow(), links: net && { ...net, quiet: cur != null, color: (a, b) => (tints ? tints(a, b) : '#64748b') }, theme: theme === 'night' ? night : null, under: [wall?.under, theme === 'density' ? density(rows) : far ? groups(rows, at.clusters, tinting(by, sort), toned) : null, net && cur == null ? bundles(net, at.clusters, pass, toned('#64748b')) : null].filter(Boolean),
       groups: [...base, { color: MYTH, size: 3.6, alpha: .85, points: lit }, { color: NEXT, size: 4, alpha: 1, points: recs }, { color: LIKE, size: 5.5, alpha: 1, points: liked }],
       lines: [...own, ...kin.map(([c, q, how, conf]) => ({ from: c, to: q, color: LINE, width: how === 0 ? 1.8 : 1, dash: how === 0 ? null : [4, 4], alpha: how === 0 ? .9 : conf >= 2 ? .6 : .3 }))],
       marks: lost ? [] : [...nbs.map(i => ({ i, ring: 6, width: 1, color: '#555' })), ...sel.filter(i => !at.gone.has(i)).map(i => ({ i, ring: 9 }))],
@@ -251,13 +298,13 @@ export function mount(el, ctx) {
 labels: { order, name, bold: new Set(sel.filter(i => !at.gone.has(i))), off: () => 0 } });
 
     sky.year(y); filed = JSON.stringify({ ...st.filters, 'wide.year': 0 });
-    key.replaceChildren(...[axes ? axisLine(axes, st.flat) : f('axes') !== 'off' && pic === 'umap' ? h('p', { class: 'muted map-legend', style: 'font-size:13px' }, 'UMAP: directions mean nothing here, so there are no axes.') : null, wall && h('p', { class: 'map-legend', style: 'font-size:13px' }, wall.say), legend([theme === 'density' ? 'darker blue: more shows; lines: equal crowding' : theme === 'islands' ? 'shapes: groups found in the full texts, not in the picture; clearest on UMAP' : null, ...(felt ? feelingLegend(by) : sort ? sort.classes.map(c => [swatch(c.color), c.name]) : [...slates.map(r => [swatch(r.color), `${r.name}: large if one of the 24`]), [swatch(POOL), 'other shows']]),
+    key.replaceChildren(...[axes ? axisLine(axes, st.flat) : f('axes') !== 'off' && pic === 'umap' ? h('p', { class: 'muted map-legend', style: 'font-size:13px' }, 'UMAP: directions mean nothing here, so there are no axes.') : null, wall && h('p', { class: 'map-legend', style: 'font-size:13px' }, wall.say), legend([theme === 'density' ? 'darker blue: more shows; lines: equal crowding' : theme === 'islands' ? 'areas: groups found in the full texts, sized by their shows; zoom in and they split; tap a name' : null, ...(felt ? feelingLegend(by) : sort ? sort.classes.map(c => [swatch(c.color), c.name]) : [...slates.map(r => [swatch(r.color), `${r.name}: large if one of the 24`]), [swatch(POOL), 'other shows']]),
       liked.length ? [swatch(LIKE), 'liked; pale: the 20 nearest you have not marked'] : null, cur != null ? 'circles: nearest to the pinned show' : null, kin.length ? 'line: parent or child on Wikipedia; dashed: a guess' : null,
-      y != null ? `faint: not out yet; path: the middle of the ${cur != null ? `${networkName(p.shows[cur].network)} shows` : 'two slates'} on air, year by year` : null, net ? 'links: each show’s 4 nearest; the stronger, the darker' : null, my ? (meets ? 'large diamonds: regions of myth; small: single myths' : 'diamonds: regions of myth (single myths show on the engine, question and theme layers)') : null].filter(Boolean))].filter(Boolean));
+      y != null ? `faint: not out yet; path: the middle of the ${cur != null ? `${networkName(p.shows[cur].network)} shows` : 'two slates'} on air, year by year` : null, net ? 'links: each show’s 4 nearest; from afar, one line for all links between two groups' : null, vs ? 'arrows: groups' : null, ...(vs ? [[swatch(HELD[1]), 'held together'], [swatch(HELD[0]), 'as most'], [swatch(HELD[-1]), 'scattered']] : []), my ? (meets ? 'large diamonds: regions of myth; small: single myths' : 'diamonds: regions of myth (single myths show on the engine, question and theme layers)') : null].filter(Boolean))].filter(Boolean));
     below.replaceChildren(...[
       h('p', {}, h('strong', {}, `${total} shows by ${layer === 'whole' ? 'the whole concept' : layerName(layer)}. `), h('span', { class: 'muted' },
         pic === 'umap' ? 'UMAP keeps near shows together; the distance between groups means nothing.' : `This picture holds ${pct(at.share[ax])} of the differences, so trust the lists more.`)),
-      poleCard(axes),
+      nodeCard(vs), poleCard(axes),
       my ? mythCard(my) : null,
       cur != null && !tooltip.extend ? [h('h2', {}, name(cur)), cardFor(cur)] : null,
       lost ? h('p', { class: 'muted' }, `${name(cur)} has no text for this layer.`) : null,
@@ -266,5 +313,5 @@ labels: { order, name, bold: new Set(sel.filter(i => !at.gone.has(i))), off: () 
     ].flat(Infinity).filter(Boolean));
     if (tooltip.extend) tooltip.refresh();
   }
-  return () => { dead = true; pause(); stops.forEach(s => s()); sky?.destroy(); tooltip.hide(); };
+  return () => { dead = true; pause(); halt(); stops.forEach(s => s()); sky?.destroy(); tooltip.hide(); };
 }
