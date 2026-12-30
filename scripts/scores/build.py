@@ -36,12 +36,16 @@ def find_imdb(text, name, year):
     if c and (len(c) == 1 or rates[c[0]][1] >= 5 * rates[c[1]][1]): return c[0], "title and year"
     return None, "several" if c else None
 
-out, private, n = {}, {}, collections.Counter()
+names = collections.defaultdict(set)
+for n_, ts in named.items():
+    for t in ts: names[t].add(n_)
+out, private, also, n = {}, {}, {}, collections.Counter()
 for s in shows:
     p = page(title(s["id"])); text = p["text"] if p else ""; r = {}; n["page"] += bool(p); c = critics(text)
     parts = {k: round(mean([v for v, _ in x]), 1) for k, x in c.items() if x}
     if parts: r["critics"] = dict(score=round(mean(list(parts.values())), 1), **parts, seasons={k: x for k, x in c.items() if x}, revid=p["revid"])
     t, how = find_imdb(text, s["title"], s["year"]); n[f"imdb: {how}"] += 1
+    if t: also[s["id"]] = sorted(names[t])
     if t and rates[t][1] >= VOTES: private[s["id"]] = round(rates[t][0] * 10, 1)
     m = by_imdb.get(t) if t else None
     if not m: q = [x for x in maze[norm(s["title"])] if near(int(x["premiered"][:4]), s["year"])]; m = q[0] if len(q) == 1 and not (t and q[0]["imdb"] and q[0]["imdb"] != t) else None
@@ -50,4 +54,4 @@ for s in shows:
     n["critics"] += "critics" in r; n["tvmaze"] += "audience" in r; n["imdb"] += s["id"] in private; n["any audience"] += "audience" in r or s["id"] in private; n["both scores"] += "critics" in r and ("audience" in r or s["id"] in private)
 os.makedirs(f"{ROOT}/data/scores", exist_ok=True)
 json.dump(dict(sources=dict(critics="Rotten Tomatoes and Metacritic figures as each show's Wikipedia page gives them, enwiki-20261201 (CC BY-SA 4.0); revid names the version. Pairs are [figure, number of reviews or null], one a season where the page gives them.", audience="TVmaze (tvmaze.com), CC BY-SA; its rating times ten."), evidence=dict(critics="fact", audience="fact", averages="calculated"), shows=out), open(f"{ROOT}/data/scores/scores.json", "w"), ensure_ascii=False, separators=(",", ":"))
-json.dump(private, open(f"{C}/imdb.json", "w")); print(len(shows), dict(n))
+json.dump(private, open(f"{C}/imdb.json", "w")); json.dump(also, open(f"{C}/names.json", "w")); print(len(shows), dict(n))

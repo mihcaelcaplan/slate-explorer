@@ -82,6 +82,16 @@ if os.path.exists(F):
     out["critics"]["parts"] = {"Rotten Tomatoes": [c.get("rotten_tomatoes") for c in crit], "Metacritic": [c.get("metacritic") for c in crit]}
     scale("audience", "Scores", "audience score", aud, ENDS, "viewers’ rating on TVmaze, times ten", dict(tag="fact", reason="TVmaze (tvmaze.com), CC BY-SA; data/scores/scores.json.")); out["audience"]["parts"] = {"TVmaze": aud}
 
+# ---- how many watched: two counts that cannot be added, and one that sets a show beside others of its time ----
+F = os.path.join(ROOT, "data/scores/viewers.json")
+if os.path.exists(F):
+    seen = load("data/scores/viewers.json")["shows"]; net = load("data/scores/netflix.json")["shows"]; mil = [seen.get(u, {}).get("millions") for u in ids]; MADE = dict(tag="calculated", method="data/scores/viewers.json: mean over seasons with a stated average, else over episodes with a figure, from Wikipedia's tables.")
+    UK = {"bbc", "itv", "channel-4", "sky"}; group = [(x["network"] in UK, x.get("year")) for x in P]
+    def beside(i): v = [mil[j] for j in range(len(P)) if mil[j] is not None and group[j][0] == group[i][0] and group[i][1] and group[j][1] and abs(group[j][1] - group[i][1]) <= 4]; return round(100 * (sum(x < mil[i] for x in v) + (sum(x == mil[i] for x in v) - 1) / 2) / (len(v) - 1), 1) if len(v) >= 12 else None
+    scale("viewers", "Audience size", "broadcast viewers", mil, ["fewer viewers", "more viewers"], "millions of viewers for an average episode when first broadcast, in the show’s own country; older shows had far less competition; streamers publish none", MADE); out["viewers"].update(transform="log", unit="million")
+    scale("viewers_day", "Audience size", "viewers for its time", [beside(i) if m is not None else None for i, m in enumerate(mil)], ["fewer than others then", "more than others then"], "of 100 shows that began within four years of it in the same country, how many had fewer broadcast viewers", MADE)
+    scale("netflix_hours", "Audience size", "hours on Netflix", [net[u]["hours"] / 1e6 if u in net else None for u in ids], ["fewer hours", "more hours"], "millions of hours watched on Netflix worldwide, January 2023 to June 2026, all seasons; not its first audience, and a floor", dict(tag="fact", reason="Netflix, What We Watched, seven reports; matched by title, data/scores/netflix.json.")); out["netflix_hours"].update(transform="log", unit="million hours")
+
 json.dump(dict(layers=out), open(os.path.join(ROOT, "public/data/map-layers.json"), "w"), ensure_ascii=False, separators=(",", ":"))
 for k, x in out.items(): print(k, x["have"], dict(zip(x["classes"], [x["values"].count(i) for i in range(len(x["classes"]))])) if x["kind"] == "class" else sorted(v for v in x["values"] if v is not None)[:: max(1, x["have"] // 6)])
 print(os.path.getsize(os.path.join(ROOT, "public/data/map-layers.json")) // 1024, "KB")
