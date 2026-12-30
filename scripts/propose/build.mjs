@@ -92,12 +92,19 @@ const ROUNDS = ['second', 'third'].filter(r => existsSync(join(OUT, r, 'read.jso
 const tries = {};
 for (const r of ROUNDS) report[r] = rewritten(done, r, tries);
 if (ROUNDS.length) report.rewrite = choose(done, tries);
+// How steady the read-back is, said wherever one is shown.
+const steady = ROUNDS.map(r => report[r].first_read_again).filter(Boolean).at(-1) || null;
+if (steady) { const say = ` One reading, and not a steady one: of ${steady.read_back_before} changes read back once, ${steady.read_back_before - steady.still} were not when the same untouched texts were read again.`;
+  for (const p of done) for (const v of [p, p.second]) if (v?.checks?.readback) v.checks.readback = { ...v.checks.readback, evidence: { ...v.checks.readback.evidence, reason: v.checks.readback.evidence.reason + say } }; }
+report.steady = steady;
 
 // The rewrite that answers the reader's objection (rewrite.mjs), checked by other readers. Beside the first version, never over it.
+// A second reading of the same texts, if there is one (readback2.json, read2.json, by other models that were told nothing), has to agree
+// before a change or a parent counts as lost: with nothing changed, one reading loses about one twist in five.
 // The brake: the first version stands if the rewrite is a copy or too close, or if the change or the parent, read back from the first
 // version, no longer reads back.
 function rewritten(list, folder, tries) {
-  const get = f => read(`${folder}/${f}`), rw = get('pitches.json').pitches.filter(p => p.arm !== 'first_again'), { readers, judges } = get('read.json'), near = get('found.json'), rb = get('readback.json'), voice = get('voice.json');
+  const get = f => read(`${folder}/${f}`), rw = get('pitches.json').pitches.filter(p => p.arm !== 'first_again'), { readers, judges } = get('read.json'), near = get('found.json'), rb = get('readback.json'), rb2 = existsSync(join(OUT, folder, 'readback2.json')) ? get('readback2.json') : null, again2 = existsSync(join(OUT, folder, 'read2.json')) ? get('read2.json').readers : null, voice = get('voice.json');
   const by = Object.fromEntries(list.map(p => [p.id, p])), fresh = n => ({ tag: 'judged', by: `a fresh reader (${folder} round, ${n}), a language model shown only the text` });
   const check = (p, id) => { const a = readers[id], n = near.found[id].nearest[0], f = near.found[id].parents, b = rb.read[id], named = !!a.title && plain(a.title) === plain(title(p.parent)), j = judges[id], sure = +a.sure || 0, tone = String(a.tone || '').toLowerCase().replace(/[^a-z]/g, '');
     return { copy: { title: a.title || null, sure, is_copy: !!a.title && sure >= SURE, evidence: { ...fresh(a.by), reason: `Asked which real show this is. ${SURE}% sure or more counts as a copy.` } },
@@ -110,7 +117,7 @@ function rewritten(list, folder, tries) {
   const braked = {};
   for (const { id, of, batch, arm, run, kind, parent, twist, tone, aimed_twist, ...v } of told) {
     const p = by[of], x = failed(v.checks);
-    const y = failed(p.checks), why = [x.copy && 'it became a copy', x.close && 'it came too close to an existing show', x.twist && !y.twist && 'its change no longer reads back', x.parent && !y.parent && 'its parent no longer reads back'].filter(Boolean);
+    const y = failed(p.checks), twistLost = x.twist && !y.twist && (!rb2 || rb2.read[id].twist !== twist), parentLost = x.parent && !y.parent && (!again2 || plain(again2[id]?.title) !== plain(title(parent))), why = [x.copy && 'it became a copy', x.close && 'it came too close to an existing show', twistLost && 'its change no longer reads back', parentLost && 'its parent no longer reads back'].filter(Boolean);
     braked[of] = why; // the brake: a rewrite that loses what made the pitch does not replace anything
     (tries[of] ??= []).push({ ...v, round: folder, braked: why, casting: casting({ id, parent }, near) });
   }
@@ -158,6 +165,6 @@ const proposals = rank(done.filter(p => ['cell', 'other_tone'].includes(p.arm)).
 const now = new Set(proposals.map(p => p.id)), archive = existsSync(join(OUT, 'archive')) ? readdirSync(join(OUT, 'archive')).filter(f => f.endsWith('.json')).map(f => read(`archive/${f}`)) : [];
 const archived = archive.flatMap(a => a.proposals.filter(p => !now.has(p.id)).map(p => ({ ...p, set: a.name })));
 const kinds = src.kinds, twists = src.twists;
-writeFileSync(join(ROOT, 'public/data/proposals.json'), JSON.stringify({ vocabulary: src.source, pool: src.pool, evidence: src.evidence, kinds, twists, tones: TONES, cells: src.cells, match: read('match.json').cells.filter(c => !c.parent).map(c => `${c.kind}/${c.twist}`), report: { casting_lead: report.casting_lead, tone_change: report.tone_change, second: report.second, rewrite: report.rewrite }, shows: Object.fromEntries(Object.entries(src.shows).map(([id, { cast, ...x }]) => [id, x])), shortlist: report.rewrite?.shortlist || [], proposals, archived }, null, 1) + '\n');
+writeFileSync(join(ROOT, 'public/data/proposals.json'), JSON.stringify({ vocabulary: src.source, pool: src.pool, evidence: src.evidence, kinds, twists, tones: TONES, cells: src.cells, match: read('match.json').cells.filter(c => !c.parent).map(c => `${c.kind}/${c.twist}`), report: { casting_lead: report.casting_lead, tone_change: report.tone_change, steady: report.steady, second: report.second, rewrite: report.rewrite }, shows: Object.fromEntries(Object.entries(src.shows).map(([id, { cast, ...x }]) => [id, x])), shortlist: report.rewrite?.shortlist || [], proposals, archived }, null, 1) + '\n');
 console.log(JSON.stringify(report, (k, v) => (k === 'each' || k === 'voice' ? undefined : v), 1));
 console.log(`${proposals.length} proposals, ${proposals.filter(p => standing(p).checks.copy?.is_copy).length} copies among the versions that stand`);

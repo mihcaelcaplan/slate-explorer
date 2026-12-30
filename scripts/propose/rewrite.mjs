@@ -61,7 +61,7 @@ ${l.map((p, i) => `${i + 1}. Known show: ${premise(src.shows[p.parent], 60)}
    Tone: ${N[p.tone].says}
    Pitch (${words(p.text)} words): ${p.text}${told ? `\n   Objection: ${p.checks.why_empty.text}` : ''}`).join('\n\n')}\n`);
   });
-  make('answered', open); if (!GUARD) make('polished', polished);
+  make('answered', open); if (!GUARD && process.env.CONTROL !== 'off') make('polished', polished);
   save('prompts/writers.json', key); console.log(Object.entries(key).map(([k, v]) => `${k}: ${v.length}`).join(', '));
 }
 

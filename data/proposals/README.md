@@ -112,3 +112,9 @@ held to it now.
 - **Two tries beat one stricter try.** `npm run propose` takes, for each proposal, the best rewrite that stands from either round. Choosing the
   better of two also favours lucky readings, so the last column flatters a little.
 - **Shortlist.** All ten now pass the five checks with the objection gone: eight from the third round, two from the second.
+
+## The rewrite step on a new set
+Two rewrites for each pitch, the best that stands is used: `ROUND=second CONTROL=off` (free) and `ROUND=third` (keeps the change and the parent),
+each `rewrite.mjs write`, `collect`, `read`, `keep`, then `readback.py write`, `sort`, `keep`. **Read twice:** give the same `write-*` sheets and one
+more set of reader sheets to other fresh models and keep the answers as `readback2.json` and `read2.json` in the round's folder. A change or a parent
+counts as lost only when both readings lose it. Without those files one reading decides, as in the rounds above.

@@ -104,7 +104,7 @@ export function mount(el, ctx) {
       c.copy?.is_copy ? ['A copy: ', `a fresh reader, not told what it was, said “${c.copy.title}”, ${c.copy.sure}% sure.`, c.copy.evidence]
         : c.copy?.title ? ['', `Reminds a fresh reader of ${c.copy.title} (${c.copy.sure}% sure it is that show).`, c.copy.evidence] : null,
       c.nearest?.too_close ? ['Close to an existing show: ', `${c.nearest.title}${c.nearest.is_parent ? ', its own parent' : ''}.`, c.nearest.evidence] : null,
-      c.readback && !c.readback.twist_hit ? ['The change does not come through: ', `read back as ${c.readback.twist ? name('twists', c.readback.twist).toLowerCase() : 'a change on no list'}.`, c.readback.evidence] : null,
+      c.readback && !c.readback.twist_hit ? ['The change does not come through: ', `read back as ${c.readback.twist ? name('twists', c.readback.twist).toLowerCase() : 'a change on no list'}. ${steady()}`, c.readback.evidence] : null,
       c.readback && c.readback.parent_hit === false ? ['The parent does not come through: ', `a reader did not name ${title(p.parent)}, and the parent finder says ${c.readback.found[0]}.`, c.readback.evidence] : null,
       c.tone && !c.tone.hit ? ['The tone does not come through: ', `asked for ${toneName(p.tone)}, read as ${c.tone.read}.`, c.tone.evidence] : null,
       v !== p && c.why_empty ? [c.why_empty.kind === 'none' ? 'What a new reader says: ' : 'What a new reader still objects: ', c.why_empty.text, c.why_empty.evidence]
@@ -152,6 +152,8 @@ export function mount(el, ctx) {
   }
 
   const leadKind = p => { const c = standing(p).casting || p.casting; return c?.known ? `${c.film} of ${c.known} near shows had a lead known from film` : 'not known'; };
+  const steady = () => { const s = P.report?.steady; return s ? `Reading a change back is not steady: ${s.read_back_before - s.still} of ${s.read_back_before} were “lost” on a second reading of untouched texts. ` : ''; };
+
   function shortlist(st) {
     const ten = (P.shortlist || []).map(id => P.proposals.find(p => p.id === id)).filter(Boolean), r = P.report?.rewrite, plain = P.report?.second;
     if (!ten.length) return null;
@@ -166,7 +168,7 @@ export function mount(el, ctx) {
         h('dl', {}, h('dt', {}, 'Parent'), h('dd', {}, show(p.parent)), h('dt', {}, 'Twist'), h('dd', {}, name('twists', p.twist)), h('dt', {}, 'Tone'), h('dd', {}, toneName(p.tone)),
           h('dt', {}, 'Answered'), h('dd', {}, p.checks.why_empty.text, ' ', tag(p.checks.why_empty.evidence)), h('dt', {}, 'Still said'), h('dd', {}, v.checks.why_empty.text, ' ', tag(v.checks.why_empty.evidence)),
           h('dt', {}, 'Lead'), h('dd', {}, `${leadKind(p)} `, tag((v.casting || p.casting).evidence)), h('dt', {}, 'Checks'), h('dd', {}, miss.length ? h('span', { class: 'marks' }, h('span', { class: 'no' }, `✗ ${miss.join(', ')}`)) : '✓ all five'))); })),
-      r ? h('p', { class: 'muted' }, `Of ${r.n} pitches with an objection, each rewritten twice, ${r.stands} have a rewrite in use; for ${r.objection_gone} the objection is gone. Elsewhere the rewrite lost the change or the parent, or came too close to a real show, and the first version stands. Rewritten without being told the objection, ${plain.objection.rewritten_without_it.gone} of ${plain.objection.rewritten_without_it.n} lost it.`) : null);
+      r ? h('p', { class: 'muted' }, `Of ${r.n} pitches with an objection, each rewritten twice, ${r.stands} have a rewrite in use; for ${r.objection_gone} the objection is gone. Elsewhere the rewrite lost the change or the parent, or came too close to a real show, and the first version stands. Rewritten without being told the objection, ${plain.objection.rewritten_without_it.gone} of ${plain.objection.rewritten_without_it.n} lost it. ${steady()}`) : null);
   }
 
   // A proposal from an earlier set, reached from a kept note.
@@ -188,7 +190,7 @@ export function mount(el, ctx) {
       h('h2', {}, K || T ? [K ? name('kinds', K) : 'Any parent', T ? `, but: ${name('twists', T).toLowerCase()}` : ''] : 'All proposals'),
       tw ? h('p', {}, tw.says, tw.holds ? '' : ' Blind sorters do not agree well enough on this change, or it is rare: hold it loosely.') : null,
       K || T ? h('p', {}, inCell.length ? ['Made already: ', inCell.slice(0, 14).map(show), inCell.length > 14 ? ` and ${inCell.length - 14} more` : ''] : K && T ? P.match.includes(`${K}/${T}`) ? 'Empty, and a reader found no such show that has what the change starts from.' : 'Nobody in this dataset has made it. That is a gap in what we recorded, not proof that it does not exist.' : 'No real show here.') : null,
-      here.length ? h('p', { class: 'muted' }, `${plural(here.length, 'proposal')}, ${survivors} not recognised as a renamed show. All are fiction. Order: copies last, ${has ? 'then what the slate lacks, ' : ''}then checks passed, then distance from existing shows.`)
+      here.length ? h('p', { class: 'muted' }, `${plural(here.length, 'proposal')}, ${survivors} not recognised as a renamed show. All are fiction. Order: copies last, ${has ? 'then what the slate lacks, ' : ''}then checks passed, then distance from existing shows. ${steady()}`)
         : h('p', { class: 'muted' }, K && T ? 'No proposal has been written for this cell yet.' : 'No proposal here yet.'),
       gone ? old(gone) : null,
       rows.slice(0, limit).map(p => card(p, sl, p.id === pick)),
