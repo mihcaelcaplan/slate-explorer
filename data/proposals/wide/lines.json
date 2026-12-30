@@ -57,17 +57,6 @@
   },
   {
    "arm": "lead",
-   "list": "science fiction",
-   "kind": "science fiction",
-   "move": "straight-to-stylised",
-   "counts": {
-    "expected": 3.784,
-    "shows": 0,
-    "by_luck": 0.876
-   }
-  },
-  {
-   "arm": "lead",
    "list": "crime",
    "kind": "crime",
    "move": "ordinary-to-danger",
@@ -117,28 +106,6 @@
    "move": "ordinary-to-danger",
    "counts": {
     "expected": 4.304,
-    "shows": 0,
-    "by_luck": 0.876
-   }
-  },
-  {
-   "arm": "lead",
-   "list": "crime",
-   "kind": "crime",
-   "move": "ordinary-to-danger",
-   "counts": {
-    "expected": 4.304,
-    "shows": 0,
-    "by_luck": 0.876
-   }
-  },
-  {
-   "arm": "lead",
-   "list": "drama",
-   "kind": "drama",
-   "move": "drift-to-purpose",
-   "counts": {
-    "expected": 3.447,
     "shows": 0,
     "by_luck": 0.876
    }
@@ -271,20 +238,6 @@
   {
    "arm": "rare",
    "slate": "apple",
-   "list": "crime",
-   "kind": "crime",
-   "move": "event-to-aftermath",
-   "counts": {
-    "others": 6,
-    "of_others": 465,
-    "slate": 0,
-    "of_slate": 71,
-    "expected": 0.9
-   }
-  },
-  {
-   "arm": "rare",
-   "slate": "apple",
    "list": "comedy",
    "kind": "comedy",
    "move": "choice-to-forced",
@@ -301,20 +254,6 @@
    "slate": "apple",
    "list": "crime",
    "kind": "crime",
-   "move": "choice-to-forced",
-   "counts": {
-    "others": 5,
-    "of_others": 465,
-    "slate": 0,
-    "of_slate": 71,
-    "expected": 0.8
-   }
-  },
-  {
-   "arm": "rare",
-   "slate": "apple",
-   "list": "crime",
-   "kind": "crime",
    "move": "personal-to-public",
    "counts": {
     "others": 5,
@@ -336,132 +275,6 @@
     "slate": 0,
     "of_slate": 71,
     "expected": 0.8
-   }
-  },
-  {
-   "arm": "rare",
-   "slate": "apple",
-   "list": "fantasy",
-   "kind": "fantasy",
-   "move": "insider-to-newcomer",
-   "counts": {
-    "others": 5,
-    "of_others": 465,
-    "slate": 0,
-    "of_slate": 71,
-    "expected": 0.8
-   }
-  },
-  {
-   "arm": "rare",
-   "slate": "apple",
-   "list": "fantasy",
-   "kind": "fantasy",
-   "move": "newcomer-to-insider",
-   "counts": {
-    "others": 5,
-    "of_others": 465,
-    "slate": 0,
-    "of_slate": 71,
-    "expected": 0.8
-   }
-  },
-  {
-   "arm": "rare",
-   "slate": "apple",
-   "list": "science fiction",
-   "kind": "science fiction",
-   "move": "aftermath-to-beginning",
-   "counts": {
-    "others": 5,
-    "of_others": 465,
-    "slate": 0,
-    "of_slate": 71,
-    "expected": 0.8
-   }
-  },
-  {
-   "arm": "rare",
-   "slate": "apple",
-   "list": "science fiction",
-   "kind": "science fiction",
-   "move": "many-stories-to-one",
-   "counts": {
-    "others": 5,
-    "of_others": 465,
-    "slate": 0,
-    "of_slate": 71,
-    "expected": 0.8
-   }
-  },
-  {
-   "arm": "rare",
-   "slate": "apple",
-   "list": "crime",
-   "kind": "crime",
-   "move": "centre-to-bystander",
-   "counts": {
-    "others": 4,
-    "of_others": 465,
-    "slate": 0,
-    "of_slate": 71,
-    "expected": 0.6
-   }
-  },
-  {
-   "arm": "rare",
-   "slate": "apple",
-   "list": "fantasy",
-   "kind": "fantasy",
-   "move": "many-to-one-lead",
-   "counts": {
-    "others": 4,
-    "of_others": 465,
-    "slate": 0,
-    "of_slate": 71,
-    "expected": 0.6
-   }
-  },
-  {
-   "arm": "rare",
-   "slate": "apple",
-   "list": "period",
-   "kind": "period",
-   "move": "straight-to-stylised",
-   "counts": {
-    "others": 4,
-    "of_others": 465,
-    "slate": 0,
-    "of_slate": 71,
-    "expected": 0.6
-   }
-  },
-  {
-   "arm": "rare",
-   "slate": "apple",
-   "list": "political",
-   "kind": "political",
-   "move": "insider-to-newcomer",
-   "counts": {
-    "others": 4,
-    "of_others": 465,
-    "slate": 0,
-    "of_slate": 71,
-    "expected": 0.6
-   }
-  },
-  {
-   "arm": "rare",
-   "slate": "apple",
-   "list": "science fiction",
-   "kind": "science fiction",
-   "move": "personal-to-public",
-   "counts": {
-    "others": 4,
-    "of_others": 465,
-    "slate": 0,
-    "of_slate": 71,
-    "expected": 0.6
    }
   },
   {
@@ -525,20 +338,6 @@
    "slate": "hbo",
    "list": "crime",
    "kind": "crime",
-   "move": "choice-to-forced",
-   "counts": {
-    "others": 5,
-    "of_others": 465,
-    "slate": 0,
-    "of_slate": 97,
-    "expected": 1
-   }
-  },
-  {
-   "arm": "rare",
-   "slate": "hbo",
-   "list": "crime",
-   "kind": "crime",
    "move": "straight-to-stylised",
    "counts": {
     "others": 5,
@@ -591,170 +390,12 @@
    }
   },
   {
-   "arm": "rare",
-   "slate": "hbo",
-   "list": "crime",
-   "kind": "crime",
-   "move": "centre-to-bystander",
-   "counts": {
-    "others": 4,
-    "of_others": 465,
-    "slate": 0,
-    "of_slate": 97,
-    "expected": 0.8
-   }
-  },
-  {
-   "arm": "rare",
-   "slate": "hbo",
-   "list": "fantasy",
-   "kind": "fantasy",
-   "move": "many-to-one-lead",
-   "counts": {
-    "others": 4,
-    "of_others": 465,
-    "slate": 0,
-    "of_slate": 97,
-    "expected": 0.8
-   }
-  },
-  {
-   "arm": "rare",
-   "slate": "hbo",
-   "list": "period",
-   "kind": "period",
-   "move": "straight-to-stylised",
-   "counts": {
-    "others": 4,
-    "of_others": 465,
-    "slate": 0,
-    "of_slate": 97,
-    "expected": 0.8
-   }
-  },
-  {
-   "arm": "rare",
-   "slate": "hbo",
-   "list": "political",
-   "kind": "political",
-   "move": "insider-to-newcomer",
-   "counts": {
-    "others": 4,
-    "of_others": 465,
-    "slate": 0,
-    "of_slate": 97,
-    "expected": 0.8
-   }
-  },
-  {
-   "arm": "rare",
-   "slate": "hbo",
-   "list": "science fiction",
-   "kind": "science fiction",
-   "move": "centre-to-bystander",
-   "counts": {
-    "others": 4,
-    "of_others": 465,
-    "slate": 0,
-    "of_slate": 97,
-    "expected": 0.8
-   }
-  },
-  {
-   "arm": "rare",
-   "slate": "hbo",
-   "list": "science fiction",
-   "kind": "science fiction",
-   "move": "personal-to-public",
-   "counts": {
-    "others": 4,
-    "of_others": 465,
-    "slate": 0,
-    "of_slate": 97,
-    "expected": 0.8
-   }
-  },
-  {
-   "arm": "rare",
-   "slate": "hbo",
-   "list": "science fiction",
-   "kind": "science fiction",
-   "move": "real-to-impossible",
-   "counts": {
-    "others": 4,
-    "of_others": 465,
-    "slate": 0,
-    "of_slate": 97,
-    "expected": 0.8
-   }
-  },
-  {
-   "arm": "rare",
-   "slate": "hbo",
-   "list": "comedy",
-   "kind": "comedy",
-   "move": "wide-to-narrow-span",
-   "counts": {
-    "others": 3,
-    "of_others": 465,
-    "slate": 0,
-    "of_slate": 97,
-    "expected": 0.6
-   }
-  },
-  {
-   "arm": "rare",
-   "slate": "hbo",
-   "list": "crime",
-   "kind": "crime",
-   "move": "inside-to-outside",
-   "counts": {
-    "others": 3,
-    "of_others": 465,
-    "slate": 0,
-    "of_slate": 97,
-    "expected": 0.6
-   }
-  },
-  {
-   "arm": "rare",
-   "slate": "hbo",
-   "list": "crime",
-   "kind": "crime",
-   "move": "newcomer-to-insider",
-   "counts": {
-    "others": 3,
-    "of_others": 465,
-    "slate": 0,
-    "of_slate": 97,
-    "expected": 0.6
-   }
-  },
-  {
    "arm": "recipe",
    "list": "elsewhere",
    "kind": null,
    "move": "many-to-one-lead",
    "counts": {
     "examples": 38
-   }
-  },
-  {
-   "arm": "recipe",
-   "list": "elsewhere",
-   "kind": null,
-   "move": "many-to-one-lead",
-   "counts": {
-    "examples": 38
-   }
-  },
-  {
-   "arm": "recipe",
-   "list": "elsewhere",
-   "kind": null,
-   "move": "insider-to-newcomer",
-   "counts": {
-    "examples": 33
    }
   },
   {
@@ -779,24 +420,6 @@
    "arm": "recipe",
    "list": "elsewhere",
    "kind": null,
-   "move": "one-to-many-leads",
-   "counts": {
-    "examples": 31
-   }
-  },
-  {
-   "arm": "recipe",
-   "list": "elsewhere",
-   "kind": null,
-   "move": "event-to-aftermath",
-   "counts": {
-    "examples": 26
-   }
-  },
-  {
-   "arm": "recipe",
-   "list": "elsewhere",
-   "kind": null,
    "move": "event-to-aftermath",
    "counts": {
     "examples": 26
@@ -807,24 +430,6 @@
    "list": "elsewhere",
    "kind": null,
    "move": "centre-to-bystander",
-   "counts": {
-    "examples": 17
-   }
-  },
-  {
-   "arm": "recipe",
-   "list": "elsewhere",
-   "kind": null,
-   "move": "centre-to-bystander",
-   "counts": {
-    "examples": 17
-   }
-  },
-  {
-   "arm": "recipe",
-   "list": "elsewhere",
-   "kind": null,
-   "move": "public-to-personal",
    "counts": {
     "examples": 17
    }
@@ -851,36 +456,9 @@
    "arm": "recipe",
    "list": "elsewhere",
    "kind": null,
-   "move": "choice-to-forced",
-   "counts": {
-    "examples": 16
-   }
-  },
-  {
-   "arm": "recipe",
-   "list": "elsewhere",
-   "kind": null,
    "move": "aftermath-to-beginning",
    "counts": {
     "examples": 16
-   }
-  },
-  {
-   "arm": "recipe",
-   "list": "elsewhere",
-   "kind": null,
-   "move": "aftermath-to-beginning",
-   "counts": {
-    "examples": 16
-   }
-  },
-  {
-   "arm": "recipe",
-   "list": "elsewhere",
-   "kind": null,
-   "move": "newcomer-to-insider",
-   "counts": {
-    "examples": 14
    }
   },
   {
@@ -905,34 +483,7 @@
    "arm": "recipe",
    "list": "elsewhere",
    "kind": null,
-   "move": "personal-to-public",
-   "counts": {
-    "examples": 13
-   }
-  },
-  {
-   "arm": "recipe",
-   "list": "elsewhere",
-   "kind": null,
    "move": "helper-to-implicated",
-   "counts": {
-    "examples": 12
-   }
-  },
-  {
-   "arm": "recipe",
-   "list": "elsewhere",
-   "kind": null,
-   "move": "helper-to-implicated",
-   "counts": {
-    "examples": 12
-   }
-  },
-  {
-   "arm": "recipe",
-   "list": "elsewhere",
-   "kind": null,
-   "move": "ordinary-to-danger",
    "counts": {
     "examples": 12
    }
@@ -959,60 +510,6 @@
    "arm": "recipe",
    "list": "elsewhere",
    "kind": null,
-   "move": "grown-to-young",
-   "counts": {
-    "examples": 10
-   }
-  },
-  {
-   "arm": "recipe",
-   "list": "elsewhere",
-   "kind": null,
-   "move": "ties-to-family",
-   "counts": {
-    "examples": 10
-   }
-  },
-  {
-   "arm": "recipe",
-   "list": "elsewhere",
-   "kind": null,
-   "move": "ties-to-family",
-   "counts": {
-    "examples": 10
-   }
-  },
-  {
-   "arm": "recipe",
-   "list": "elsewhere",
-   "kind": null,
-   "move": "implicated-to-pursuer",
-   "counts": {
-    "examples": 9
-   }
-  },
-  {
-   "arm": "recipe",
-   "list": "elsewhere",
-   "kind": null,
-   "move": "implicated-to-pursuer",
-   "counts": {
-    "examples": 9
-   }
-  },
-  {
-   "arm": "recipe",
-   "list": "elsewhere",
-   "kind": null,
-   "move": "many-stories-to-one",
-   "counts": {
-    "examples": 22
-   }
-  },
-  {
-   "arm": "recipe",
-   "list": "elsewhere",
-   "kind": null,
    "move": "many-stories-to-one",
    "counts": {
     "examples": 22
@@ -1025,33 +522,6 @@
    "move": "straight-to-stylised",
    "counts": {
     "examples": 20
-   }
-  },
-  {
-   "arm": "recipe",
-   "list": "elsewhere",
-   "kind": null,
-   "move": "straight-to-stylised",
-   "counts": {
-    "examples": 20
-   }
-  },
-  {
-   "arm": "recipe",
-   "list": "elsewhere",
-   "kind": null,
-   "move": "one-story-to-many",
-   "counts": {
-    "examples": 8
-   }
-  },
-  {
-   "arm": "recipe",
-   "list": "elsewhere",
-   "kind": null,
-   "move": "one-story-to-many",
-   "counts": {
-    "examples": 8
    }
   }
  ],
@@ -1140,85 +610,55 @@
    "his-dark-materials",
    "sky/hex"
   ],
-  "period": [
-   "palm-royale",
-   "netflix/selena-the-series",
-   "gentleman-jack",
-   "bbc/ridley-road",
-   "bbc/the-musketeers",
-   "bbc/jane-eyre-2006",
-   "fx/the-americans",
-   "cbs/the-waltons",
-   "netflix/vikings-valhalla",
-   "dickinson",
-   "itv/sanditon",
-   "bbc/call-the-midwife",
-   "bbc/ivanhoe-1997"
-  ],
-  "political": [
-   "starz/gaslit",
-   "suspicion",
-   "white-house-plumbers",
-   "netflix/wave-makers",
-   "itv/faith",
-   "paramount-plus/the-good-fight",
-   "nbc/parks-and-recreation",
-   "bbc/house-of-cards",
-   "netflix/sons-of-the-caliphate",
-   "succession",
-   "veep",
-   "bbc/yes-minister",
-   "channel-4/the-politicians-wife"
-  ],
   "elsewhere": [
-   "bbc/as-time-goes-by",
-   "bbc/spooks",
-   "bbc/2point4-children",
-   "bbc/alas-smith-and-jones",
-   "bbc/terry-and-june",
-   "itv/on-television",
    "itv/cold-feet",
-   "itv/never-the-twain",
-   "bbc/my-family",
-   "bbc/the-onedin-line",
+   "itv/beadles-about",
+   "bbc/waterloo-road",
+   "itv/vera",
    "bbc/inspector-george-gently",
-   "bbc/red-dwarf",
-   "bbc/the-liver-birds",
+   "itv/tales-of-the-unexpected",
+   "bbc/allo-allo",
+   "bbc/alas-smith-and-jones",
+   "bbc/silent-witness",
+   "bbc/my-family",
+   "bbc/on-the-record",
+   "bbc/2point4-children",
+   "itv/peak-practice",
    "bbc/are-you-being-served",
+   "bbc/spooks",
+   "itv/midsomer-murders",
    "bbc/dads-army",
-   "channel-4/shameless",
-   "itv/doc-martin",
-   "bbc/hustle",
+   "itv/on-television",
    "bbc/casualty",
-   "itv/minder",
-   "abc/s-w-a-t-1975",
-   "abc/the-associates",
-   "nbc/second-city-television",
-   "nbc/rowan-and-martins-laugh-in",
+   "itv/the-royal",
+   "cbs/paris-1979",
+   "syndication/hee-haw",
+   "cbs/the-beverly-hillbillies",
    "syndication/the-muppet-show",
-   "cbs/mission-impossible-1966",
+   "cbs/the-dukes-of-hazzard",
+   "cbs/the-waltons",
+   "nbc/rowan-and-martins-laugh-in",
    "nbc/eischied",
    "nbc/the-man-from-u-n-c-l-e",
-   "syndication/the-baxters",
-   "syndication/hee-haw",
-   "nbc/diffrent-strokes",
-   "nbc/star-trek-the-original-series",
+   "nbc/mrs-columbo",
+   "abc/all-my-children",
    "syndication/insight",
-   "cbs/hawaii-five-o-1968",
-   "syfy/defiance",
-   "upn/freedom",
-   "upn/as-if",
-   "syfy/revival",
-   "syfy/warehouse-13",
+   "nbc/chips",
+   "cbs/mission-impossible-1966",
    "syfy/12-monkeys",
+   "syfy/sanctuary",
+   "the-wb/buffy-the-vampire-slayer",
+   "syfy/flash-gordon-2007",
+   "syfy/being-human",
+   "syfy/channel-zero",
+   "syfy/halcyon",
    "the-wb/reba",
-   "upn/seven-days",
-   "syfy/the-expanse",
-   "syfy/krypton",
-   "upn/star-trek-voyager",
-   "upn/good-news",
+   "the-wb/the-army-show",
+   "syfy/mystery-science-theater-3000",
    "upn/love-boat-the-next-wave",
-   "syfy/vagrant-queen"
+   "syfy/robot-combat-league",
+   "syfy/krypton",
+   "syfy/astrid-and-lilly-save-the-world"
   ]
  },
  "totals": {

@@ -6,6 +6,7 @@ import { OUT, ROOT, TONES } from './plan.mjs';
 import { source } from './source.mjs';
 import { rank, standing } from '../../src/tabs/propose/rank.js';
 
+if (!existsSync(join(OUT, 'pitches.json'))) { console.error(`No pitches in ${OUT}. The app shows the Apple and HBO set (data/proposals/archive/roster-rewritten.json), which is finished and not rebuilt: its move ids are from an older data/twists.`); process.exit(1); }
 const read = f => JSON.parse(readFileSync(join(OUT, f), 'utf8')), src = await source();
 const file = read('pitches.json'), P = file.pitches, checks = Object.fromEntries(P.map(p => [p.id, {}])), report = {};
 const plain = t => String(t || '').toLowerCase().normalize('NFKD').replace(/\([^)]*\)/g, '').replace(/[^a-z0-9 ]/g, '').replace(/^(the|a) /, '').trim();

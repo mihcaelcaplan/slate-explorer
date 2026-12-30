@@ -1,3 +1,17 @@
+# Proposals: where this stands (30 December 2026)
+
+**Finished, not running.** The person steering found the proposals themselves of little use, so generation stopped. The Propose tab stays as it is.
+
+- The Apple and HBO set (80 pitches, rewritten twice) is what the app shows. Its working files are in `roster/`, and
+  `archive/roster-rewritten.json` has the set with both versions. It uses the move ids of an older `data/twists`, so `npm run propose` does not rebuild it.
+- `for-map.json`: the 80 pitches in a stable shape for the Meaning map.
+- `wide/`: a probe for the wide pool that was designed but **never written**: the lines of each arm (`lines.json`) and the sheets for choosing parents.
+  No pitch exists and there are no numbers. `scripts/propose/wide.mjs` and `prompt.mjs` hold the design: lead cells, new to a slate, proven
+  recipe, and two controls. One fact from the design is worth keeping: Apple has only 72 usable pairs of parent kind and move and HBO 98, so a
+  pair missing there was expected about once anyway. "New to them" can be said; "a surprising gap" cannot.
+
+What follows describes the Apple and HBO set. Paths in it are now under `roster/`.
+
 # Proposals: fiction
 
 New shows invented by a language model from **one actual show, one change and one tone**. None is real or planned. They are

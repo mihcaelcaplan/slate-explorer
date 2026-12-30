@@ -1,4 +1,4 @@
-// The wide set: arms that can be compared, not a refill of empty cells.
+// The wide set: arms that can be compared, not a refill of empty cells. A probe for now: 12 pitches an arm.
 //   wide.mjs design            the lines of each arm, and two sheets for a reader who picks a parent for each -> lines.json
 //   wide.mjs parents <folder>  the picks -> chosen.json
 // Arms:
@@ -7,8 +7,7 @@
 //   recipe    a move with many real examples, on a strong parent from networks neither slate has drawn on; real pairs as examples.
 //   no_move   control: the parents of rare and recipe, and no move.
 //   random    control: the moves of rare and recipe, and a parent drawn at random.
-//   flipped   the recipe pitches with the opposite tone. Rare in real descent.
-// The other arms keep the parent's tone, because real children do. Nothing is chosen by run length or by what a studio "prefers":
+// Every arm keeps the parent's tone, because real children do. Nothing is chosen by run length or by what a studio "prefers":
 // the twist lane found that neither says anything about moves.
 import { mkdirSync, readFileSync, writeFileSync } from 'node:fs';
 import { join } from 'node:path';
@@ -28,7 +27,7 @@ const usable = id => move[id]?.holds && id !== 'same-setup-moved';
 if (step === 'design') {
   const lines = [];
   // lead
-  for (const c of grid.cells.filter(c => c.state === 'empty')) for (let i = 0; i < 6; i++) lines.push({ arm: 'lead', list: c.parent_kind, kind: c.parent_kind, move: c.twist, counts: { expected: c.expected, shows: 0, by_luck: grid.empty_cells_against_luck.empty_by_luck } });
+  for (const c of grid.cells.filter(c => c.state === 'empty')) for (let i = 0; i < 5; i++) lines.push({ arm: 'lead', list: c.parent_kind, kind: c.parent_kind, move: c.twist, counts: { expected: c.expected, shows: 0, by_luck: grid.empty_cells_against_luck.empty_by_luck } });
   // rare: pairs four or more other shows have, and none on the slate, among moves that hold
   const pair = {}, total = {};
   for (const x of shows) { const t = x.twist, k = x.parents?.[0]?.kind; if (!t || !usable(t.id) || !k) continue;
@@ -36,14 +35,14 @@ if (step === 'design') {
     for (const o of ['apple', 'hbo'].filter(o => own.has(o)).concat(own.has('apple') || own.has('hbo') ? [] : ['others'])) { ((pair[`${k}/${t.id}`] ??= {})[o] = (pair[`${k}/${t.id}`][o] || 0) + 1); total[o] = (total[o] || 0) + 1; } }
   for (const slate of ['apple', 'hbo']) {
     const l = Object.entries(pair).filter(([, c]) => (c.others || 0) >= 3 && !c[slate]).sort((a, b) => b[1].others - a[1].others || (a[0] < b[0] ? -1 : 1)), used = {}, take = [];
-    for (const [k, c] of l) { const [kind, m] = [k.slice(0, k.lastIndexOf('/')), k.slice(k.lastIndexOf('/') + 1)]; if (take.length >= 19 || (used[m] || 0) >= 2) continue; used[m] = (used[m] || 0) + 1;
+    for (const [k, c] of l) { const [kind, m] = [k.slice(0, k.lastIndexOf('/')), k.slice(k.lastIndexOf('/') + 1)]; if (take.length >= 8 || used[m]) continue; used[m] = (used[m] || 0) + 1;
       take.push({ arm: 'rare', slate, list: kind, kind, move: m, counts: { others: c.others, of_others: total.others, slate: 0, of_slate: total[slate], expected: +(c.others / total.others * total[slate]).toFixed(1) } }); }
     lines.push(...take);
   }
   // recipe: the moves with most shows both sorters put there, twice each
   const both = {}; for (const x of shows) if (x.twist?.clear) both[x.twist.id] = (both[x.twist.id] || 0) + 1;
-  const good = V.filter(t => usable(t.id)).sort((a, b) => (both[b.id] || 0) - (both[a.id] || 0)), story14 = good.filter(t => t.kind === 'story').slice(0, 15), format2 = good.filter(t => t.kind === 'format').slice(0, 3);
-  for (const t of [...story14, ...format2]) for (let i = 0; i < 2; i++) lines.push({ arm: 'recipe', list: 'elsewhere', kind: null, move: t.id, counts: { examples: both[t.id] } });
+  const good = V.filter(t => usable(t.id)).sort((a, b) => (both[b.id] || 0) - (both[a.id] || 0)), story14 = good.filter(t => t.kind === 'story').slice(0, 13), format2 = good.filter(t => t.kind === 'format').slice(0, 2);
+  for (const t of [...story14, ...format2]) lines.push({ arm: 'recipe', list: 'elsewhere', kind: null, move: t.id, counts: { examples: both[t.id] } });
 
   // Whom to choose from. Long runs first, then shuffled: the idea needs a parent people know.
   const kindOf = Object.fromEntries(shows.map(x => [x.id, x.kind])); for (const x of shows) for (const p of x.parents || []) kindOf[p.id] ??= p.kind;
