@@ -13,7 +13,8 @@
     "corpus": "node scripts/corpus/index.mjs",
     "clusters": "node scripts/clusters/index.mjs",
     "axes": "node scripts/axes/index.mjs",
-    "judge": "node scripts/axes/judge.mjs"
+    "judge": "node scripts/axes/judge.mjs",
+    "propose": "node scripts/propose/build.mjs"
   },
   "dependencies": {
     "three": "^0.188.0"

@@ -66,8 +66,8 @@ function rosterLines(data, id) {
   const fact = { tag: 'fact', source: x.url || 'https://en.wikipedia.org/wiki/Special:Search?search=' + encodeURIComponent(x.title) };
   const near = x.near?.[0];
   return [
-    { label: 'Title', parts: [{ text: join(x.title, x.year, x.seasons ? `${x.seasons} season${x.seasons > 1 ? 's' : ''}` : '', x.status), ev: fact, strong: true }, { text: x.studio === 'apple' ? 'Apple TV' : 'HBO', ev: fact }] },
-    { label: 'Premise', parts: [{ text: x.text, ev: fact }] },
+    { label: 'Title', parts: [{ text: join(x.title, x.year, x.seasons ? `${x.seasons} season${x.seasons > 1 ? 's' : ''}` : '', x.status), ev: fact, strong: true }, { text: x.studio === 'apple' ? 'Apple TV' : x.studio === 'hbo' ? 'HBO' : x.platform || 'platform not recorded', ev: fact }] },
+    { label: 'Premise', parts: [x.text ? { text: x.text, ev: fact } : none('no premise recorded')] },
     { label: 'Nearest', parts: [near ? { text: data.more[near[0]]?.title || near[0], ev: { tag: 'calculated', method: `Closest masked premise, cosine ${near[1].toFixed(2)}.` } } : none('none')] },
   ];
 }
