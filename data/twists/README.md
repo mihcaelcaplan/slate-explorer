@@ -1,25 +1,33 @@
 # Parents and twists: files for the proposer lane
 
-**Rough version, from the roster alone (278 usable shows, Apple and HBO).** Ids, clusters and cells will change when the
-wider pool lands: read them from the files, do not copy them. What cannot count yet is listed at the bottom.
+**Second version, still from the roster alone (278 usable shows, Apple and HBO).** The method is settled; ids, counts and
+cells will change when the wider pool lands. Read them from the files, do not copy them.
 
 | File | What is in it |
 |---|---|
-| `vocabulary.json` | `twists[]`: `id`, `name`, `description` (judged), `holds` and `tests` (calculated), `examples` (clearest first: child, parent, the worded twist), how much of it is one genre or decade |
-| `shows.json` | `shows[]`: `parents[]` (best first; `how` is `stated: ...` or `found`), and `twist`: `id`, `clear`, `sentence` ("Like A, but ..."), `move` ("Instead of ..., ..."), `keeps` |
-| `grid.json` | `cells[]`: `parent_kind` by `twist`, with `shows`, `expected`, `p` and `state`: `empty`, `crowded`, `thin`, `as expected`, `too few to say` |
-| `studios.json` | per studio: share of each twist and each parent kind, against the same years' shows in the pool |
-| `statements.json` | every worded comparison, real and random pairs, with who wrote it |
-| `asked/` | exactly what each writer was shown; `*-key.json` says which pair was real and which random |
-| `tests.json` | the tests of the twist representations |
+| `vocabulary.json` | `twists[]`: `id`, `name`, `description`, `axis` (moves come in opposed pairs), `kind` (`story` or `format`), `holds`, `tests`, `examples` (both sorters agreed first). `plain_facts`: can genre, year and format predict the move? |
+| `shows.json` | `shows[]`: `parents[]` (best first; `how` is `stated: ...` or `found`), `plain_changes` (format, language, decade, genre: kept apart from the twist), `twist`: `id`, `clear` (both readers agree), `sentence` ("Like A, but ..."), `move`, `keeps`. `id` is `unlisted` when no move fits |
+| `grid.json` | `cells[]`: `parent_kind` by `twist`, with `shows`, `expected`, `p`, `state`. **Use only `empty`**, not `empty, perhaps impossible`: a comedy with no investigator cannot have its investigator accused |
+| `studios.json` | per studio: share of each twist and parent kind, against the same years in the pool |
+| `reliable.json` | do two sorters, and two writers, see the same twist? |
+| `tests.json` | clustering of every twist representation, against random parents and dealt-out numbers |
+| `statements.json`, `statements-second-writer.json`, `books.json`, `codes.json`, `asked/` | the raw judged material: what was written, by whom, from exactly which prompt |
 
-**For a new pitch:** `npm run -s twist -- pitches.json [--out file]`, with `[{ "id", "text", "genres"?, "parent"?, "move"? }]`. It returns
-`parents`, `nearest` and `twist`. A twist can only be read from a worded comparison: without `move` you get `to_write`, the
-question to give a fresh language model; put its `move` back in and ask again. When you built the pitch from a parent, pass
-its id as `parent`.
+**For a new pitch:** `npm run -s twist -- pitches.json [--out file]`, with
+`[{ "id", "text", "genres"?, "parent"?, "move"?, "twist_id"? }]`. You get `parents`, `nearest` and `twist`.
+A twist can only be read by comparing in words, so it takes a language model twice: without `move` you get `to_write` (ask a fresh
+model, keep its `move`); with `move` you get `to_sort` (ask a fresh model, keep the id as `twist_id`) and a quick guess that is right
+only about 3 times in 10. When you built the pitch from a parent, pass its id as `parent`.
+
+## What the roster says so far
+- Subtracting the parent's vector does not work: the differences cluster worse than against a random show.
+- In words it works better. Two sorters agree on the move 81% of the time (9% by chance). Two writers who never saw each other
+  agree on it 69% of the time for the found parent and 55% for a random earlier show (15% and 8% by chance).
+- Against the found parent, moves come in another mix than against a random show, and fewer of them are changes of sheer scale.
+- About three in ten real twists are on no list. The list will be redrawn from the wide pool.
 
 ## What cannot count yet
-- A parent can only be an earlier Apple or HBO show, so most real parents are missing and many "parents" are only the least bad match.
-- Four shows have a stated origin in the pool: far too few to say how often the finder is right.
-- **A random earlier show gives about as good a twist cluster as the found parent.** Treat the vocabulary as a list of ways two
-  shows can differ, not yet as proof that shows descend by these moves.
+- A parent can only be an earlier Apple or HBO show, so most real parents are missing.
+- Four shows have a stated origin in the pool: too few to say how often the parent finder is right.
+- Both empty cells of note are `perhaps impossible`. No studio differs from the other in its twists beyond chance.
+- Every writer, list-maker and sorter is a language model of one family. Agreement between them is not agreement with people.

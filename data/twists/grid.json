@@ -1,7 +1,7 @@
 {
  "evidence": {
   "tag": "calculated",
-  "method": "k-means with 14 clusters on 246 worded moves; scripts/twists/README.md"
+  "method": "246 worded comparisons sorted into a list of 21 moves by two blind readers; the first reader's choice is used, `clear` says whether the second agreed. scripts/twists/README.md"
  },
  "pool": {
   "shows": 278,
@@ -24,71 +24,164 @@
   "drama"
  ],
  "twists": [
-  "t00",
-  "t01",
-  "t02",
-  "t03",
-  "t04",
-  "t05",
-  "t06",
-  "t07",
-  "t08",
-  "t09",
-  "t10",
-  "t11",
-  "t12",
-  "t13"
+  "one-to-many",
+  "many-to-one",
+  "private-to-public",
+  "public-to-private",
+  "everyday-to-danger",
+  "danger-to-everyday",
+  "solver-to-implicated",
+  "implicated-to-solver",
+  "insider-to-outsider",
+  "outsider-to-insider",
+  "striving-to-coping",
+  "coping-to-striving",
+  "real-to-impossible",
+  "impossible-to-real",
+  "shifted-moment",
+  "grown-to-young",
+  "young-to-grown",
+  "joined-to-separate",
+  "separate-to-joined",
+  "characters-to-real-people",
+  "chance-to-intent"
  ],
- "reads": "empty: no show, though 3 or more were to be expected if parents and twists had nothing to do with each other. p is for one cell; p_all_cells allows for looking at all of them.",
+ "reads": "empty: no show, though 3 or more were to be expected if parents and twists had nothing to do with each other, and the move does occur from such a parent to a random later show. 'empty, perhaps impossible': it does not occur there either, so that kind of parent may simply lack what the move changes. p is for one cell; p_all_cells allows for looking at all of them.",
  "cells": [
   {
    "parent_kind": "science fiction",
-   "twist": "t00",
+   "twist": "one-to-many",
+   "shows": 0,
+   "expected": 1.115,
+   "p": 0.4,
+   "p_all_cells": 1.0,
+   "seen_from_random_parents": 1,
+   "state": "too few to say",
+   "ids": []
+  },
+  {
+   "parent_kind": "science fiction",
+   "twist": "many-to-one",
+   "shows": 1,
+   "expected": 1.349,
+   "p": 1.0,
+   "p_all_cells": 1.0,
+   "seen_from_random_parents": 4,
+   "state": "as expected",
+   "ids": [
+    "garcia"
+   ]
+  },
+  {
+   "parent_kind": "science fiction",
+   "twist": "private-to-public",
+   "shows": 0,
+   "expected": 0.887,
+   "p": 0.607,
+   "p_all_cells": 1.0,
+   "seen_from_random_parents": 0,
+   "state": "too few to say",
+   "ids": []
+  },
+  {
+   "parent_kind": "science fiction",
+   "twist": "public-to-private",
+   "shows": 3,
+   "expected": 0.794,
+   "p": 0.036,
+   "p_all_cells": 0.98,
+   "seen_from_random_parents": 10,
+   "state": "crowded",
+   "ids": [
+    "dr-brain",
+    "dmz",
+    "velma"
+   ]
+  },
+  {
+   "parent_kind": "science fiction",
+   "twist": "everyday-to-danger",
+   "shows": 0,
+   "expected": 0.779,
+   "p": 0.609,
+   "p_all_cells": 1.0,
+   "seen_from_random_parents": 2,
+   "state": "too few to say",
+   "ids": []
+  },
+  {
+   "parent_kind": "science fiction",
+   "twist": "danger-to-everyday",
    "shows": 2,
-   "expected": 2.686,
-   "p": 0.756,
+   "expected": 0.575,
+   "p": 0.105,
    "p_all_cells": 1.0,
+   "seen_from_random_parents": 3,
    "state": "as expected",
    "ids": [
-    "the-last-days-of-ptolemy-grey",
-    "the-tourist"
-   ]
-  },
-  {
-   "parent_kind": "science fiction",
-   "twist": "t01",
-   "shows": 3,
-   "expected": 2.257,
-   "p": 0.708,
-   "p_all_cells": 1.0,
-   "state": "as expected",
-   "ids": [
-    "foundation",
-    "murderbot",
-    "dune-prophecy"
-   ]
-  },
-  {
-   "parent_kind": "science fiction",
-   "twist": "t02",
-   "shows": 3,
-   "expected": 2.493,
-   "p": 0.725,
-   "p_all_cells": 1.0,
-   "state": "as expected",
-   "ids": [
-    "dark-matter",
     "loot",
     "sunny"
    ]
   },
   {
    "parent_kind": "science fiction",
-   "twist": "t03",
-   "shows": 1,
-   "expected": 2.347,
-   "p": 0.485,
+   "twist": "solver-to-implicated",
+   "shows": 0,
+   "expected": 1.471,
+   "p": 0.379,
    "p_all_cells": 1.0,
+   "seen_from_random_parents": 1,
+   "state": "too few to say",
+   "ids": []
+  },
+  {
+   "parent_kind": "science fiction",
+   "twist": "implicated-to-solver",
+   "shows": 1,
+   "expected": 0.921,
+   "p": 1.0,
+   "p_all_cells": 1.0,
+   "seen_from_random_parents": 1,
+   "state": "as expected",
+   "ids": [
+    "monarch-legacy-of-monsters"
+   ]
+  },
+  {
+   "parent_kind": "science fiction",
+   "twist": "insider-to-outsider",
+   "shows": 1,
+   "expected": 2.129,
+   "p": 0.499,
+   "p_all_cells": 1.0,
+   "seen_from_random_parents": 0,
+   "state": "as expected",
+   "ids": [
+    "the-last-days-of-ptolemy-grey"
+   ]
+  },
+  {
+   "parent_kind": "science fiction",
+   "twist": "outsider-to-insider",
+   "shows": 2,
+   "expected": 1.245,
+   "p": 0.621,
+   "p_all_cells": 1.0,
+   "seen_from_random_parents": 2,
+   "state": "as expected",
+   "ids": [
+    "constellation",
+    "foundation"
+   ]
+  },
+  {
+   "parent_kind": "science fiction",
+   "twist": "striving-to-coping",
+   "shows": 1,
+   "expected": 1.256,
+   "p": 1.0,
+   "p_all_cells": 1.0,
+   "seen_from_random_parents": 1,
    "state": "as expected",
    "ids": [
     "avenue-5"
@@ -96,146 +189,139 @@
   },
   {
    "parent_kind": "science fiction",
-   "twist": "t04",
+   "twist": "coping-to-striving",
    "shows": 0,
-   "expected": 2.267,
-   "p": 0.128,
+   "expected": 0.454,
+   "p": 1.0,
    "p_all_cells": 1.0,
+   "seen_from_random_parents": 2,
    "state": "too few to say",
    "ids": []
   },
   {
    "parent_kind": "science fiction",
-   "twist": "t05",
-   "shows": 2,
-   "expected": 2.054,
+   "twist": "real-to-impossible",
+   "shows": 0,
+   "expected": 0.579,
+   "p": 0.64,
+   "p_all_cells": 1.0,
+   "seen_from_random_parents": 2,
+   "state": "too few to say",
+   "ids": []
+  },
+  {
+   "parent_kind": "science fiction",
+   "twist": "impossible-to-real",
+   "shows": 0,
+   "expected": 0.235,
    "p": 1.0,
    "p_all_cells": 1.0,
+   "seen_from_random_parents": 2,
+   "state": "too few to say",
+   "ids": []
+  },
+  {
+   "parent_kind": "science fiction",
+   "twist": "shifted-moment",
+   "shows": 3,
+   "expected": 1.471,
+   "p": 0.168,
+   "p_all_cells": 1.0,
+   "seen_from_random_parents": 0,
    "state": "as expected",
    "ids": [
-    "dmz",
-    "raised-by-wolves"
+    "invasion",
+    "dune-prophecy",
+    "station-eleven"
    ]
   },
   {
    "parent_kind": "science fiction",
-   "twist": "t06",
+   "twist": "grown-to-young",
    "shows": 0,
-   "expected": 2.154,
-   "p": 0.129,
+   "expected": 0.332,
+   "p": 1.0,
    "p_all_cells": 1.0,
+   "seen_from_random_parents": 0,
    "state": "too few to say",
    "ids": []
   },
   {
    "parent_kind": "science fiction",
-   "twist": "t07",
+   "twist": "young-to-grown",
    "shows": 0,
-   "expected": 1.921,
-   "p": 0.23,
+   "expected": 0.468,
+   "p": 1.0,
    "p_all_cells": 1.0,
+   "seen_from_random_parents": 0,
    "state": "too few to say",
    "ids": []
   },
   {
    "parent_kind": "science fiction",
-   "twist": "t08",
+   "twist": "joined-to-separate",
+   "shows": 0,
+   "expected": 0.446,
+   "p": 1.0,
+   "p_all_cells": 1.0,
+   "seen_from_random_parents": 0,
+   "state": "too few to say",
+   "ids": []
+  },
+  {
+   "parent_kind": "science fiction",
+   "twist": "separate-to-joined",
+   "shows": 0,
+   "expected": 0.552,
+   "p": 0.643,
+   "p_all_cells": 1.0,
+   "seen_from_random_parents": 0,
+   "state": "too few to say",
+   "ids": []
+  },
+  {
+   "parent_kind": "science fiction",
+   "twist": "characters-to-real-people",
+   "shows": 0,
+   "expected": 0.337,
+   "p": 1.0,
+   "p_all_cells": 1.0,
+   "seen_from_random_parents": 0,
+   "state": "too few to say",
+   "ids": []
+  },
+  {
+   "parent_kind": "science fiction",
+   "twist": "chance-to-intent",
    "shows": 1,
-   "expected": 1.67,
-   "p": 0.699,
+   "expected": 0.222,
+   "p": 0.209,
    "p_all_cells": 1.0,
+   "seen_from_random_parents": 0,
    "state": "as expected",
    "ids": [
     "made-for-love"
    ]
   },
   {
-   "parent_kind": "science fiction",
-   "twist": "t09",
-   "shows": 3,
-   "expected": 1.693,
-   "p": 0.391,
-   "p_all_cells": 1.0,
-   "state": "as expected",
-   "ids": [
-    "for-all-mankind",
-    "invasion",
-    "monarch-legacy-of-monsters"
-   ]
-  },
-  {
-   "parent_kind": "science fiction",
-   "twist": "t10",
-   "shows": 5,
-   "expected": 1.155,
-   "p": 0.003,
-   "p_all_cells": 0.154,
-   "state": "crowded",
-   "ids": [
-    "constellation",
-    "extrapolations",
-    "scavengers-reign",
-    "station-eleven",
-    "the-last-of-us"
-   ]
-  },
-  {
-   "parent_kind": "science fiction",
-   "twist": "t11",
+   "parent_kind": "fantasy",
+   "twist": "one-to-many",
    "shows": 0,
-   "expected": 1.371,
-   "p": 0.378,
+   "expected": 0.403,
+   "p": 1.0,
    "p_all_cells": 1.0,
+   "seen_from_random_parents": 0,
    "state": "too few to say",
    "ids": []
   },
   {
-   "parent_kind": "science fiction",
-   "twist": "t12",
-   "shows": 5,
-   "expected": 1.146,
-   "p": 0.003,
-   "p_all_cells": 0.139,
-   "state": "crowded",
-   "ids": [
-    "dr-brain",
-    "pluribus",
-    "strange-planet",
-    "garcia",
-    "velma"
-   ]
-  },
-  {
-   "parent_kind": "science fiction",
-   "twist": "t13",
-   "shows": 1,
-   "expected": 0.787,
-   "p": 1.0,
-   "p_all_cells": 1.0,
-   "state": "as expected",
-   "ids": [
-    "silo"
-   ]
-  },
-  {
    "parent_kind": "fantasy",
-   "twist": "t00",
+   "twist": "many-to-one",
    "shows": 1,
-   "expected": 0.938,
-   "p": 1.0,
+   "expected": 0.473,
+   "p": 0.396,
    "p_all_cells": 1.0,
-   "state": "as expected",
-   "ids": [
-    "home-before-dark"
-   ]
-  },
-  {
-   "parent_kind": "fantasy",
-   "twist": "t01",
-   "shows": 1,
-   "expected": 0.761,
-   "p": 1.0,
-   "p_all_cells": 1.0,
+   "seen_from_random_parents": 1,
    "state": "as expected",
    "ids": [
     "the-penguin"
@@ -243,201 +329,284 @@
   },
   {
    "parent_kind": "fantasy",
-   "twist": "t02",
-   "shows": 0,
-   "expected": 0.839,
-   "p": 0.616,
-   "p_all_cells": 1.0,
-   "state": "too few to say",
-   "ids": []
-  },
-  {
-   "parent_kind": "fantasy",
-   "twist": "t03",
+   "twist": "private-to-public",
    "shows": 1,
-   "expected": 0.822,
-   "p": 1.0,
+   "expected": 0.32,
+   "p": 0.285,
    "p_all_cells": 1.0,
+   "seen_from_random_parents": 2,
    "state": "as expected",
    "ids": [
-    "house-of-the-dragon"
+    "see"
    ]
   },
   {
    "parent_kind": "fantasy",
-   "twist": "t04",
+   "twist": "public-to-private",
    "shows": 0,
-   "expected": 0.786,
-   "p": 0.607,
-   "p_all_cells": 1.0,
-   "state": "too few to say",
-   "ids": []
-  },
-  {
-   "parent_kind": "fantasy",
-   "twist": "t05",
-   "shows": 0,
-   "expected": 0.712,
-   "p": 0.616,
-   "p_all_cells": 1.0,
-   "state": "too few to say",
-   "ids": []
-  },
-  {
-   "parent_kind": "fantasy",
-   "twist": "t06",
-   "shows": 0,
-   "expected": 0.746,
-   "p": 0.607,
-   "p_all_cells": 1.0,
-   "state": "too few to say",
-   "ids": []
-  },
-  {
-   "parent_kind": "fantasy",
-   "twist": "t07",
-   "shows": 1,
-   "expected": 0.677,
+   "expected": 0.271,
    "p": 1.0,
    "p_all_cells": 1.0,
+   "seen_from_random_parents": 1,
+   "state": "too few to say",
+   "ids": []
+  },
+  {
+   "parent_kind": "fantasy",
+   "twist": "everyday-to-danger",
+   "shows": 0,
+   "expected": 0.266,
+   "p": 1.0,
+   "p_all_cells": 1.0,
+   "seen_from_random_parents": 0,
+   "state": "too few to say",
+   "ids": []
+  },
+  {
+   "parent_kind": "fantasy",
+   "twist": "danger-to-everyday",
+   "shows": 0,
+   "expected": 0.202,
+   "p": 1.0,
+   "p_all_cells": 1.0,
+   "seen_from_random_parents": 0,
+   "state": "too few to say",
+   "ids": []
+  },
+  {
+   "parent_kind": "fantasy",
+   "twist": "solver-to-implicated",
+   "shows": 0,
+   "expected": 0.496,
+   "p": 1.0,
+   "p_all_cells": 1.0,
+   "seen_from_random_parents": 0,
+   "state": "too few to say",
+   "ids": []
+  },
+  {
+   "parent_kind": "fantasy",
+   "twist": "implicated-to-solver",
+   "shows": 0,
+   "expected": 0.302,
+   "p": 1.0,
+   "p_all_cells": 1.0,
+   "seen_from_random_parents": 0,
+   "state": "too few to say",
+   "ids": []
+  },
+  {
+   "parent_kind": "fantasy",
+   "twist": "insider-to-outsider",
+   "shows": 2,
+   "expected": 0.76,
+   "p": 0.175,
+   "p_all_cells": 1.0,
+   "seen_from_random_parents": 1,
    "state": "as expected",
    "ids": [
+    "harry-potter",
     "the-third-day"
    ]
   },
   {
    "parent_kind": "fantasy",
-   "twist": "t08",
+   "twist": "outsider-to-insider",
    "shows": 0,
-   "expected": 0.591,
-   "p": 0.64,
+   "expected": 0.418,
+   "p": 1.0,
    "p_all_cells": 1.0,
+   "seen_from_random_parents": 0,
    "state": "too few to say",
    "ids": []
   },
   {
    "parent_kind": "fantasy",
-   "twist": "t09",
-   "shows": 2,
-   "expected": 0.586,
-   "p": 0.113,
+   "twist": "striving-to-coping",
+   "shows": 0,
+   "expected": 0.416,
+   "p": 1.0,
    "p_all_cells": 1.0,
+   "seen_from_random_parents": 1,
+   "state": "too few to say",
+   "ids": []
+  },
+  {
+   "parent_kind": "fantasy",
+   "twist": "coping-to-striving",
+   "shows": 0,
+   "expected": 0.159,
+   "p": 1.0,
+   "p_all_cells": 1.0,
+   "seen_from_random_parents": 0,
+   "state": "too few to say",
+   "ids": []
+  },
+  {
+   "parent_kind": "fantasy",
+   "twist": "real-to-impossible",
+   "shows": 0,
+   "expected": 0.202,
+   "p": 1.0,
+   "p_all_cells": 1.0,
+   "seen_from_random_parents": 0,
+   "state": "too few to say",
+   "ids": []
+  },
+  {
+   "parent_kind": "fantasy",
+   "twist": "impossible-to-real",
+   "shows": 0,
+   "expected": 0.08,
+   "p": 1.0,
+   "p_all_cells": 1.0,
+   "seen_from_random_parents": 2,
+   "state": "too few to say",
+   "ids": []
+  },
+  {
+   "parent_kind": "fantasy",
+   "twist": "shifted-moment",
+   "shows": 2,
+   "expected": 0.532,
+   "p": 0.089,
+   "p_all_cells": 1.0,
+   "seen_from_random_parents": 0,
    "state": "as expected",
    "ids": [
-    "see",
+    "house-of-the-dragon",
     "watchmen"
    ]
   },
   {
    "parent_kind": "fantasy",
-   "twist": "t10",
+   "twist": "grown-to-young",
    "shows": 0,
-   "expected": 0.39,
+   "expected": 0.124,
    "p": 1.0,
    "p_all_cells": 1.0,
+   "seen_from_random_parents": 0,
    "state": "too few to say",
    "ids": []
   },
   {
    "parent_kind": "fantasy",
-   "twist": "t11",
-   "shows": 3,
-   "expected": 0.48,
-   "p": 0.006,
-   "p_all_cells": 0.161,
-   "state": "crowded",
-   "ids": [
-    "creature-commandos",
-    "harry-potter",
-    "the-sympathizer"
-   ]
-  },
-  {
-   "parent_kind": "fantasy",
-   "twist": "t12",
+   "twist": "young-to-grown",
    "shows": 0,
-   "expected": 0.395,
+   "expected": 0.149,
    "p": 1.0,
    "p_all_cells": 1.0,
+   "seen_from_random_parents": 0,
    "state": "too few to say",
    "ids": []
   },
   {
    "parent_kind": "fantasy",
-   "twist": "t13",
+   "twist": "joined-to-separate",
    "shows": 0,
-   "expected": 0.278,
+   "expected": 0.158,
    "p": 1.0,
    "p_all_cells": 1.0,
+   "seen_from_random_parents": 0,
+   "state": "too few to say",
+   "ids": []
+  },
+  {
+   "parent_kind": "fantasy",
+   "twist": "separate-to-joined",
+   "shows": 0,
+   "expected": 0.2,
+   "p": 1.0,
+   "p_all_cells": 1.0,
+   "seen_from_random_parents": 0,
+   "state": "too few to say",
+   "ids": []
+  },
+  {
+   "parent_kind": "fantasy",
+   "twist": "characters-to-real-people",
+   "shows": 0,
+   "expected": 0.116,
+   "p": 1.0,
+   "p_all_cells": 1.0,
+   "seen_from_random_parents": 0,
+   "state": "too few to say",
+   "ids": []
+  },
+  {
+   "parent_kind": "fantasy",
+   "twist": "chance-to-intent",
+   "shows": 0,
+   "expected": 0.079,
+   "p": 1.0,
+   "p_all_cells": 1.0,
+   "seen_from_random_parents": 0,
    "state": "too few to say",
    "ids": []
   },
   {
    "parent_kind": "horror",
-   "twist": "t00",
+   "twist": "one-to-many",
+   "shows": 0,
+   "expected": 0.346,
+   "p": 1.0,
+   "p_all_cells": 1.0,
+   "seen_from_random_parents": 0,
+   "state": "too few to say",
+   "ids": []
+  },
+  {
+   "parent_kind": "horror",
+   "twist": "many-to-one",
+   "shows": 0,
+   "expected": 0.415,
+   "p": 1.0,
+   "p_all_cells": 1.0,
+   "seen_from_random_parents": 0,
+   "state": "too few to say",
+   "ids": []
+  },
+  {
+   "parent_kind": "horror",
+   "twist": "private-to-public",
+   "shows": 0,
+   "expected": 0.287,
+   "p": 1.0,
+   "p_all_cells": 1.0,
+   "seen_from_random_parents": 0,
+   "state": "too few to say",
+   "ids": []
+  },
+  {
+   "parent_kind": "horror",
+   "twist": "public-to-private",
+   "shows": 0,
+   "expected": 0.263,
+   "p": 1.0,
+   "p_all_cells": 1.0,
+   "seen_from_random_parents": 0,
+   "state": "too few to say",
+   "ids": []
+  },
+  {
+   "parent_kind": "horror",
+   "twist": "everyday-to-danger",
+   "shows": 0,
+   "expected": 0.244,
+   "p": 1.0,
+   "p_all_cells": 1.0,
+   "seen_from_random_parents": 0,
+   "state": "too few to say",
+   "ids": []
+  },
+  {
+   "parent_kind": "horror",
+   "twist": "danger-to-everyday",
    "shows": 1,
-   "expected": 0.823,
-   "p": 1.0,
-   "p_all_cells": 1.0,
-   "state": "as expected",
-   "ids": [
-    "the-baby"
-   ]
-  },
-  {
-   "parent_kind": "horror",
-   "twist": "t01",
-   "shows": 0,
-   "expected": 0.691,
-   "p": 0.636,
-   "p_all_cells": 1.0,
-   "state": "too few to say",
-   "ids": []
-  },
-  {
-   "parent_kind": "horror",
-   "twist": "t02",
-   "shows": 3,
-   "expected": 0.777,
-   "p": 0.032,
-   "p_all_cells": 0.834,
-   "state": "crowded",
-   "ids": [
-    "losing-alice",
-    "shining-girls",
-    "the-changeling"
-   ]
-  },
-  {
-   "parent_kind": "horror",
-   "twist": "t03",
-   "shows": 2,
-   "expected": 0.727,
+   "expected": 0.168,
    "p": 0.157,
    "p_all_cells": 1.0,
-   "state": "as expected",
-   "ids": [
-    "sugar",
-    "sharp-objects"
-   ]
-  },
-  {
-   "parent_kind": "horror",
-   "twist": "t04",
-   "shows": 0,
-   "expected": 0.689,
-   "p": 0.617,
-   "p_all_cells": 1.0,
-   "state": "too few to say",
-   "ids": []
-  },
-  {
-   "parent_kind": "horror",
-   "twist": "t05",
-   "shows": 1,
-   "expected": 0.621,
-   "p": 1.0,
-   "p_all_cells": 1.0,
+   "seen_from_random_parents": 0,
    "state": "as expected",
    "ids": [
     "euphoria"
@@ -445,490 +614,734 @@
   },
   {
    "parent_kind": "horror",
-   "twist": "t06",
+   "twist": "solver-to-implicated",
    "shows": 0,
-   "expected": 0.655,
-   "p": 0.628,
+   "expected": 0.474,
+   "p": 1.0,
    "p_all_cells": 1.0,
+   "seen_from_random_parents": 2,
    "state": "too few to say",
    "ids": []
   },
   {
    "parent_kind": "horror",
-   "twist": "t07",
-   "shows": 1,
-   "expected": 0.596,
+   "twist": "implicated-to-solver",
+   "shows": 0,
+   "expected": 0.266,
    "p": 1.0,
    "p_all_cells": 1.0,
+   "seen_from_random_parents": 1,
+   "state": "too few to say",
+   "ids": []
+  },
+  {
+   "parent_kind": "horror",
+   "twist": "insider-to-outsider",
+   "shows": 1,
+   "expected": 0.658,
+   "p": 1.0,
+   "p_all_cells": 1.0,
+   "seen_from_random_parents": 1,
    "state": "as expected",
    "ids": [
-    "the-girl-before"
+    "sugar"
    ]
   },
   {
    "parent_kind": "horror",
-   "twist": "t08",
+   "twist": "outsider-to-insider",
    "shows": 0,
-   "expected": 0.519,
-   "p": 0.662,
-   "p_all_cells": 1.0,
-   "state": "too few to say",
-   "ids": []
-  },
-  {
-   "parent_kind": "horror",
-   "twist": "t09",
-   "shows": 0,
-   "expected": 0.515,
-   "p": 0.669,
-   "p_all_cells": 1.0,
-   "state": "too few to say",
-   "ids": []
-  },
-  {
-   "parent_kind": "horror",
-   "twist": "t10",
-   "shows": 0,
-   "expected": 0.345,
+   "expected": 0.369,
    "p": 1.0,
    "p_all_cells": 1.0,
+   "seen_from_random_parents": 0,
    "state": "too few to say",
    "ids": []
   },
   {
    "parent_kind": "horror",
-   "twist": "t11",
+   "twist": "striving-to-coping",
    "shows": 0,
-   "expected": 0.421,
+   "expected": 0.383,
    "p": 1.0,
    "p_all_cells": 1.0,
+   "seen_from_random_parents": 0,
    "state": "too few to say",
    "ids": []
   },
   {
    "parent_kind": "horror",
-   "twist": "t12",
+   "twist": "coping-to-striving",
    "shows": 0,
-   "expected": 0.36,
+   "expected": 0.139,
    "p": 1.0,
    "p_all_cells": 1.0,
+   "seen_from_random_parents": 0,
    "state": "too few to say",
    "ids": []
   },
   {
    "parent_kind": "horror",
-   "twist": "t13",
+   "twist": "real-to-impossible",
    "shows": 0,
-   "expected": 0.26,
+   "expected": 0.18,
    "p": 1.0,
    "p_all_cells": 1.0,
+   "seen_from_random_parents": 1,
+   "state": "too few to say",
+   "ids": []
+  },
+  {
+   "parent_kind": "horror",
+   "twist": "impossible-to-real",
+   "shows": 0,
+   "expected": 0.067,
+   "p": 1.0,
+   "p_all_cells": 1.0,
+   "seen_from_random_parents": 0,
+   "state": "too few to say",
+   "ids": []
+  },
+  {
+   "parent_kind": "horror",
+   "twist": "shifted-moment",
+   "shows": 0,
+   "expected": 0.435,
+   "p": 1.0,
+   "p_all_cells": 1.0,
+   "seen_from_random_parents": 0,
+   "state": "too few to say",
+   "ids": []
+  },
+  {
+   "parent_kind": "horror",
+   "twist": "grown-to-young",
+   "shows": 0,
+   "expected": 0.096,
+   "p": 1.0,
+   "p_all_cells": 1.0,
+   "seen_from_random_parents": 0,
+   "state": "too few to say",
+   "ids": []
+  },
+  {
+   "parent_kind": "horror",
+   "twist": "young-to-grown",
+   "shows": 0,
+   "expected": 0.149,
+   "p": 1.0,
+   "p_all_cells": 1.0,
+   "seen_from_random_parents": 0,
+   "state": "too few to say",
+   "ids": []
+  },
+  {
+   "parent_kind": "horror",
+   "twist": "joined-to-separate",
+   "shows": 0,
+   "expected": 0.147,
+   "p": 1.0,
+   "p_all_cells": 1.0,
+   "seen_from_random_parents": 0,
+   "state": "too few to say",
+   "ids": []
+  },
+  {
+   "parent_kind": "horror",
+   "twist": "separate-to-joined",
+   "shows": 0,
+   "expected": 0.173,
+   "p": 1.0,
+   "p_all_cells": 1.0,
+   "seen_from_random_parents": 0,
+   "state": "too few to say",
+   "ids": []
+  },
+  {
+   "parent_kind": "horror",
+   "twist": "characters-to-real-people",
+   "shows": 0,
+   "expected": 0.099,
+   "p": 1.0,
+   "p_all_cells": 1.0,
+   "seen_from_random_parents": 0,
+   "state": "too few to say",
+   "ids": []
+  },
+  {
+   "parent_kind": "horror",
+   "twist": "chance-to-intent",
+   "shows": 1,
+   "expected": 0.078,
+   "p": 0.076,
+   "p_all_cells": 0.831,
+   "seen_from_random_parents": 0,
+   "state": "as expected",
+   "ids": [
+    "the-changeling"
+   ]
+  },
+  {
+   "parent_kind": "political",
+   "twist": "one-to-many",
+   "shows": 0,
+   "expected": 0.472,
+   "p": 1.0,
+   "p_all_cells": 1.0,
+   "seen_from_random_parents": 0,
    "state": "too few to say",
    "ids": []
   },
   {
    "parent_kind": "political",
-   "twist": "t00",
-   "shows": 1,
-   "expected": 1.163,
-   "p": 1.0,
+   "twist": "many-to-one",
+   "shows": 0,
+   "expected": 0.579,
+   "p": 0.654,
    "p_all_cells": 1.0,
-   "state": "as expected",
-   "ids": [
-    "when-no-one-sees-us"
-   ]
+   "seen_from_random_parents": 0,
+   "state": "too few to say",
+   "ids": []
   },
   {
    "parent_kind": "political",
-   "twist": "t01",
-   "shows": 3,
-   "expected": 0.985,
-   "p": 0.063,
-   "p_all_cells": 0.989,
-   "state": "as expected",
+   "twist": "private-to-public",
+   "shows": 0,
+   "expected": 0.397,
+   "p": 1.0,
+   "p_all_cells": 1.0,
+   "seen_from_random_parents": 0,
+   "state": "too few to say",
+   "ids": []
+  },
+  {
+   "parent_kind": "political",
+   "twist": "public-to-private",
+   "shows": 2,
+   "expected": 0.329,
+   "p": 0.037,
+   "p_all_cells": 0.871,
+   "seen_from_random_parents": 2,
+   "state": "crowded",
    "ids": [
-    "getting-on",
-    "the-regime",
+    "when-no-one-sees-us",
     "years-and-years"
    ]
   },
   {
    "parent_kind": "political",
-   "twist": "t02",
-   "shows": 0,
-   "expected": 1.042,
-   "p": 0.401,
+   "twist": "everyday-to-danger",
+   "shows": 1,
+   "expected": 0.338,
+   "p": 0.296,
    "p_all_cells": 1.0,
-   "state": "too few to say",
-   "ids": []
-  },
-  {
-   "parent_kind": "political",
-   "twist": "t03",
-   "shows": 0,
-   "expected": 1.019,
-   "p": 0.401,
-   "p_all_cells": 1.0,
-   "state": "too few to say",
-   "ids": []
-  },
-  {
-   "parent_kind": "political",
-   "twist": "t04",
-   "shows": 0,
-   "expected": 0.966,
-   "p": 0.609,
-   "p_all_cells": 1.0,
-   "state": "too few to say",
-   "ids": []
-  },
-  {
-   "parent_kind": "political",
-   "twist": "t05",
-   "shows": 0,
-   "expected": 0.844,
-   "p": 0.61,
-   "p_all_cells": 1.0,
-   "state": "too few to say",
-   "ids": []
-  },
-  {
-   "parent_kind": "political",
-   "twist": "t06",
-   "shows": 3,
-   "expected": 0.895,
-   "p": 0.051,
-   "p_all_cells": 0.943,
+   "seen_from_random_parents": 0,
    "state": "as expected",
    "ids": [
-    "the-big-cigar",
-    "the-hunt",
     "women-in-blue"
    ]
   },
   {
    "parent_kind": "political",
-   "twist": "t07",
-   "shows": 1,
-   "expected": 0.817,
+   "twist": "danger-to-everyday",
+   "shows": 0,
+   "expected": 0.232,
    "p": 1.0,
    "p_all_cells": 1.0,
-   "state": "as expected",
-   "ids": [
-    "the-righteous-gemstones"
-   ]
-  },
-  {
-   "parent_kind": "political",
-   "twist": "t08",
-   "shows": 0,
-   "expected": 0.713,
-   "p": 0.621,
-   "p_all_cells": 1.0,
+   "seen_from_random_parents": 2,
    "state": "too few to say",
    "ids": []
   },
   {
    "parent_kind": "political",
-   "twist": "t09",
-   "shows": 0,
-   "expected": 0.714,
-   "p": 0.614,
-   "p_all_cells": 1.0,
-   "state": "too few to say",
-   "ids": []
-  },
-  {
-   "parent_kind": "political",
-   "twist": "t10",
-   "shows": 0,
-   "expected": 0.46,
-   "p": 1.0,
-   "p_all_cells": 1.0,
-   "state": "too few to say",
-   "ids": []
-  },
-  {
-   "parent_kind": "political",
-   "twist": "t11",
-   "shows": 3,
-   "expected": 0.578,
-   "p": 0.015,
-   "p_all_cells": 0.348,
-   "state": "crowded",
-   "ids": [
-    "spy-master",
-    "the-girls-on-the-bus",
-    "vice-principals"
-   ]
-  },
-  {
-   "parent_kind": "political",
-   "twist": "t12",
-   "shows": 0,
-   "expected": 0.485,
-   "p": 1.0,
-   "p_all_cells": 1.0,
-   "state": "too few to say",
-   "ids": []
-  },
-  {
-   "parent_kind": "political",
-   "twist": "t13",
-   "shows": 0,
-   "expected": 0.32,
-   "p": 1.0,
-   "p_all_cells": 1.0,
-   "state": "too few to say",
-   "ids": []
-  },
-  {
-   "parent_kind": "crime",
-   "twist": "t00",
-   "shows": 1,
-   "expected": 3.516,
-   "p": 0.14,
-   "p_all_cells": 1.0,
-   "state": "as expected",
-   "ids": [
-    "nocturne"
-   ]
-  },
-  {
-   "parent_kind": "crime",
-   "twist": "t01",
-   "shows": 4,
-   "expected": 2.991,
-   "p": 0.517,
-   "p_all_cells": 1.0,
-   "state": "as expected",
-   "ids": [
-    "12-12-12",
-    "bad-monkey",
-    "task",
-    "the-plot-against-america"
-   ]
-  },
-  {
-   "parent_kind": "crime",
-   "twist": "t02",
+   "twist": "solver-to-implicated",
    "shows": 2,
-   "expected": 3.252,
-   "p": 0.535,
+   "expected": 0.608,
+   "p": 0.123,
    "p_all_cells": 1.0,
+   "seen_from_random_parents": 0,
    "state": "as expected",
    "ids": [
-    "the-last-thing-he-told-me",
-    "the-thaw"
+    "the-big-cigar",
+    "the-hunt"
    ]
   },
   {
-   "parent_kind": "crime",
-   "twist": "t03",
-   "shows": 3,
-   "expected": 3.079,
+   "parent_kind": "political",
+   "twist": "implicated-to-solver",
+   "shows": 0,
+   "expected": 0.382,
    "p": 1.0,
    "p_all_cells": 1.0,
+   "seen_from_random_parents": 0,
+   "state": "too few to say",
+   "ids": []
+  },
+  {
+   "parent_kind": "political",
+   "twist": "insider-to-outsider",
+   "shows": 1,
+   "expected": 0.915,
+   "p": 1.0,
+   "p_all_cells": 1.0,
+   "seen_from_random_parents": 2,
+   "state": "as expected",
+   "ids": [
+    "the-girls-on-the-bus"
+   ]
+  },
+  {
+   "parent_kind": "political",
+   "twist": "outsider-to-insider",
+   "shows": 1,
+   "expected": 0.52,
+   "p": 1.0,
+   "p_all_cells": 1.0,
+   "seen_from_random_parents": 0,
+   "state": "as expected",
+   "ids": [
+    "the-regime"
+   ]
+  },
+  {
+   "parent_kind": "political",
+   "twist": "striving-to-coping",
+   "shows": 0,
+   "expected": 0.52,
+   "p": 0.658,
+   "p_all_cells": 1.0,
+   "seen_from_random_parents": 0,
+   "state": "too few to say",
+   "ids": []
+  },
+  {
+   "parent_kind": "political",
+   "twist": "coping-to-striving",
+   "shows": 0,
+   "expected": 0.18,
+   "p": 1.0,
+   "p_all_cells": 1.0,
+   "seen_from_random_parents": 0,
+   "state": "too few to say",
+   "ids": []
+  },
+  {
+   "parent_kind": "political",
+   "twist": "real-to-impossible",
+   "shows": 0,
+   "expected": 0.239,
+   "p": 1.0,
+   "p_all_cells": 1.0,
+   "seen_from_random_parents": 0,
+   "state": "too few to say",
+   "ids": []
+  },
+  {
+   "parent_kind": "political",
+   "twist": "impossible-to-real",
+   "shows": 0,
+   "expected": 0.099,
+   "p": 1.0,
+   "p_all_cells": 1.0,
+   "seen_from_random_parents": 0,
+   "state": "too few to say",
+   "ids": []
+  },
+  {
+   "parent_kind": "political",
+   "twist": "shifted-moment",
+   "shows": 0,
+   "expected": 0.614,
+   "p": 0.635,
+   "p_all_cells": 1.0,
+   "seen_from_random_parents": 0,
+   "state": "too few to say",
+   "ids": []
+  },
+  {
+   "parent_kind": "political",
+   "twist": "grown-to-young",
+   "shows": 0,
+   "expected": 0.14,
+   "p": 1.0,
+   "p_all_cells": 1.0,
+   "seen_from_random_parents": 0,
+   "state": "too few to say",
+   "ids": []
+  },
+  {
+   "parent_kind": "political",
+   "twist": "young-to-grown",
+   "shows": 0,
+   "expected": 0.191,
+   "p": 1.0,
+   "p_all_cells": 1.0,
+   "seen_from_random_parents": 0,
+   "state": "too few to say",
+   "ids": []
+  },
+  {
+   "parent_kind": "political",
+   "twist": "joined-to-separate",
+   "shows": 0,
+   "expected": 0.183,
+   "p": 1.0,
+   "p_all_cells": 1.0,
+   "seen_from_random_parents": 0,
+   "state": "too few to say",
+   "ids": []
+  },
+  {
+   "parent_kind": "political",
+   "twist": "separate-to-joined",
+   "shows": 0,
+   "expected": 0.239,
+   "p": 1.0,
+   "p_all_cells": 1.0,
+   "seen_from_random_parents": 0,
+   "state": "too few to say",
+   "ids": []
+  },
+  {
+   "parent_kind": "political",
+   "twist": "characters-to-real-people",
+   "shows": 0,
+   "expected": 0.144,
+   "p": 1.0,
+   "p_all_cells": 1.0,
+   "seen_from_random_parents": 0,
+   "state": "too few to say",
+   "ids": []
+  },
+  {
+   "parent_kind": "political",
+   "twist": "chance-to-intent",
+   "shows": 0,
+   "expected": 0.095,
+   "p": 1.0,
+   "p_all_cells": 1.0,
+   "seen_from_random_parents": 0,
+   "state": "too few to say",
+   "ids": []
+  },
+  {
+   "parent_kind": "crime",
+   "twist": "one-to-many",
+   "shows": 2,
+   "expected": 1.476,
+   "p": 0.658,
+   "p_all_cells": 1.0,
+   "seen_from_random_parents": 1,
    "state": "as expected",
    "ids": [
     "criminal-record",
-    "imperfect-women",
-    "smoke"
+    "the-mosquito-coast"
    ]
   },
   {
    "parent_kind": "crime",
-   "twist": "t04",
-   "shows": 0,
-   "expected": 3.014,
-   "p": 0.05,
+   "twist": "many-to-one",
+   "shows": 2,
+   "expected": 1.782,
+   "p": 1.0,
    "p_all_cells": 1.0,
-   "state": "empty",
-   "ids": []
-  },
-  {
-   "parent_kind": "crime",
-   "twist": "t05",
-   "shows": 1,
-   "expected": 2.638,
-   "p": 0.322,
-   "p_all_cells": 1.0,
+   "seen_from_random_parents": 2,
    "state": "as expected",
    "ids": [
+    "betty",
     "duster"
    ]
   },
   {
    "parent_kind": "crime",
-   "twist": "t06",
-   "shows": 9,
-   "expected": 2.775,
-   "p": 0.001,
-   "p_all_cells": 0.078,
+   "twist": "private-to-public",
+   "shows": 2,
+   "expected": 1.161,
+   "p": 0.605,
+   "p_all_cells": 1.0,
+   "seen_from_random_parents": 1,
+   "state": "as expected",
+   "ids": [
+    "city-on-fire",
+    "our-boys"
+   ]
+  },
+  {
+   "parent_kind": "crime",
+   "twist": "public-to-private",
+   "shows": 0,
+   "expected": 1.053,
+   "p": 0.382,
+   "p_all_cells": 1.0,
+   "seen_from_random_parents": 2,
+   "state": "too few to say",
+   "ids": []
+  },
+  {
+   "parent_kind": "crime",
+   "twist": "everyday-to-danger",
+   "shows": 2,
+   "expected": 1.032,
+   "p": 0.602,
+   "p_all_cells": 1.0,
+   "seen_from_random_parents": 1,
+   "state": "as expected",
+   "ids": [
+    "mare-of-easttown",
+    "the-deuce"
+   ]
+  },
+  {
+   "parent_kind": "crime",
+   "twist": "danger-to-everyday",
+   "shows": 0,
+   "expected": 0.731,
+   "p": 0.623,
+   "p_all_cells": 1.0,
+   "seen_from_random_parents": 4,
+   "state": "too few to say",
+   "ids": []
+  },
+  {
+   "parent_kind": "crime",
+   "twist": "solver-to-implicated",
+   "shows": 11,
+   "expected": 1.918,
+   "p": 0.0,
+   "p_all_cells": 0.001,
+   "seen_from_random_parents": 1,
    "state": "crowded",
    "ids": [
     "black-bird",
-    "careme",
-    "lady-in-the-lake",
+    "defending-jacob",
+    "imperfect-women",
     "lucky",
     "presumed-innocent",
     "suspicion",
+    "the-last-thing-he-told-me",
     "your-friends-and-neighbors",
-    "the-deuce",
+    "dtf-st-louis",
+    "the-staircase",
     "we-own-this-city"
    ]
   },
   {
    "parent_kind": "crime",
-   "twist": "t07",
-   "shows": 4,
-   "expected": 2.514,
-   "p": 0.475,
+   "twist": "implicated-to-solver",
+   "shows": 3,
+   "expected": 1.181,
+   "p": 0.097,
    "p_all_cells": 1.0,
+   "seen_from_random_parents": 2,
    "state": "as expected",
    "ids": [
-    "defending-jacob",
-    "the-mosquito-coast",
-    "love-and-death",
-    "the-staircase"
+    "lady-in-the-lake",
+    "task",
+    "the-thaw"
    ]
   },
   {
    "parent_kind": "crime",
-   "twist": "t08",
-   "shows": 8,
-   "expected": 2.251,
-   "p": 0.001,
-   "p_all_cells": 0.051,
-   "state": "crowded",
+   "twist": "insider-to-outsider",
+   "shows": 4,
+   "expected": 2.779,
+   "p": 0.49,
+   "p_all_cells": 1.0,
+   "seen_from_random_parents": 3,
+   "state": "as expected",
    "ids": [
-    "city-on-fire",
     "dope-thief",
     "truth-be-told",
-    "dtf-st-louis",
-    "get-millie-black",
-    "mare-of-easttown",
-    "our-boys",
-    "portobello"
-   ]
-  },
-  {
-   "parent_kind": "crime",
-   "twist": "t09",
-   "shows": 0,
-   "expected": 2.229,
-   "p": 0.131,
-   "p_all_cells": 1.0,
-   "state": "too few to say",
-   "ids": []
-  },
-  {
-   "parent_kind": "crime",
-   "twist": "t10",
-   "shows": 0,
-   "expected": 1.453,
-   "p": 0.364,
-   "p_all_cells": 1.0,
-   "state": "too few to say",
-   "ids": []
-  },
-  {
-   "parent_kind": "crime",
-   "twist": "t11",
-   "shows": 0,
-   "expected": 1.77,
-   "p": 0.215,
-   "p_all_cells": 1.0,
-   "state": "too few to say",
-   "ids": []
-  },
-  {
-   "parent_kind": "crime",
-   "twist": "t12",
-   "shows": 0,
-   "expected": 1.484,
-   "p": 0.377,
-   "p_all_cells": 1.0,
-   "state": "too few to say",
-   "ids": []
-  },
-  {
-   "parent_kind": "crime",
-   "twist": "t13",
-   "shows": 2,
-   "expected": 1.034,
-   "p": 0.605,
-   "p_all_cells": 1.0,
-   "state": "as expected",
-   "ids": [
-    "betty",
+    "the-plot-against-america",
     "tokyo-vice"
    ]
   },
   {
-   "parent_kind": "period",
-   "twist": "t00",
+   "parent_kind": "crime",
+   "twist": "outsider-to-insider",
+   "shows": 2,
+   "expected": 1.636,
+   "p": 1.0,
+   "p_all_cells": 1.0,
+   "seen_from_random_parents": 0,
+   "state": "as expected",
+   "ids": [
+    "bad-monkey",
+    "careme"
+   ]
+  },
+  {
+   "parent_kind": "crime",
+   "twist": "striving-to-coping",
+   "shows": 0,
+   "expected": 1.655,
+   "p": 0.224,
+   "p_all_cells": 1.0,
+   "seen_from_random_parents": 0,
+   "state": "too few to say",
+   "ids": []
+  },
+  {
+   "parent_kind": "crime",
+   "twist": "coping-to-striving",
+   "shows": 0,
+   "expected": 0.579,
+   "p": 0.626,
+   "p_all_cells": 1.0,
+   "seen_from_random_parents": 0,
+   "state": "too few to say",
+   "ids": []
+  },
+  {
+   "parent_kind": "crime",
+   "twist": "real-to-impossible",
+   "shows": 0,
+   "expected": 0.75,
+   "p": 0.611,
+   "p_all_cells": 1.0,
+   "seen_from_random_parents": 1,
+   "state": "too few to say",
+   "ids": []
+  },
+  {
+   "parent_kind": "crime",
+   "twist": "impossible-to-real",
+   "shows": 0,
+   "expected": 0.297,
+   "p": 1.0,
+   "p_all_cells": 1.0,
+   "seen_from_random_parents": 0,
+   "state": "too few to say",
+   "ids": []
+  },
+  {
+   "parent_kind": "crime",
+   "twist": "shifted-moment",
    "shows": 1,
-   "expected": 1.679,
-   "p": 0.706,
+   "expected": 1.91,
+   "p": 0.708,
    "p_all_cells": 1.0,
+   "seen_from_random_parents": 1,
    "state": "as expected",
    "ids": [
-    "lessons-in-chemistry"
+    "12-12-12"
    ]
   },
   {
-   "parent_kind": "period",
-   "twist": "t01",
+   "parent_kind": "crime",
+   "twist": "grown-to-young",
    "shows": 0,
-   "expected": 1.403,
-   "p": 0.383,
+   "expected": 0.439,
+   "p": 1.0,
    "p_all_cells": 1.0,
+   "seen_from_random_parents": 0,
+   "state": "too few to say",
+   "ids": []
+  },
+  {
+   "parent_kind": "crime",
+   "twist": "young-to-grown",
+   "shows": 0,
+   "expected": 0.588,
+   "p": 0.621,
+   "p_all_cells": 1.0,
+   "seen_from_random_parents": 0,
+   "state": "too few to say",
+   "ids": []
+  },
+  {
+   "parent_kind": "crime",
+   "twist": "joined-to-separate",
+   "shows": 0,
+   "expected": 0.619,
+   "p": 0.622,
+   "p_all_cells": 1.0,
+   "seen_from_random_parents": 1,
+   "state": "too few to say",
+   "ids": []
+  },
+  {
+   "parent_kind": "crime",
+   "twist": "separate-to-joined",
+   "shows": 1,
+   "expected": 0.734,
+   "p": 1.0,
+   "p_all_cells": 1.0,
+   "seen_from_random_parents": 0,
+   "state": "as expected",
+   "ids": [
+    "get-millie-black"
+   ]
+  },
+  {
+   "parent_kind": "crime",
+   "twist": "characters-to-real-people",
+   "shows": 0,
+   "expected": 0.453,
+   "p": 1.0,
+   "p_all_cells": 1.0,
+   "seen_from_random_parents": 0,
+   "state": "too few to say",
+   "ids": []
+  },
+  {
+   "parent_kind": "crime",
+   "twist": "chance-to-intent",
+   "shows": 0,
+   "expected": 0.291,
+   "p": 1.0,
+   "p_all_cells": 1.0,
+   "seen_from_random_parents": 0,
    "state": "too few to say",
    "ids": []
   },
   {
    "parent_kind": "period",
-   "twist": "t02",
-   "shows": 0,
-   "expected": 1.569,
-   "p": 0.244,
+   "twist": "one-to-many",
+   "shows": 1,
+   "expected": 0.716,
+   "p": 1.0,
    "p_all_cells": 1.0,
-   "state": "too few to say",
-   "ids": []
-  },
-  {
-   "parent_kind": "period",
-   "twist": "t03",
-   "shows": 2,
-   "expected": 1.444,
-   "p": 0.648,
-   "p_all_cells": 1.0,
+   "seen_from_random_parents": 1,
    "state": "as expected",
    "ids": [
-    "the-new-look",
-    "i-know-this-much-is-true"
-   ]
-  },
-  {
-   "parent_kind": "period",
-   "twist": "t04",
-   "shows": 2,
-   "expected": 1.369,
-   "p": 0.62,
-   "p_all_cells": 1.0,
-   "state": "as expected",
-   "ids": [
-    "franklin",
     "time-bandits"
    ]
   },
   {
    "parent_kind": "period",
-   "twist": "t05",
+   "twist": "many-to-one",
    "shows": 1,
-   "expected": 1.254,
+   "expected": 0.832,
    "p": 1.0,
    "p_all_cells": 1.0,
+   "seen_from_random_parents": 0,
+   "state": "as expected",
+   "ids": [
+    "franklin"
+   ]
+  },
+  {
+   "parent_kind": "period",
+   "twist": "private-to-public",
+   "shows": 1,
+   "expected": 0.566,
+   "p": 1.0,
+   "p_all_cells": 1.0,
+   "seen_from_random_parents": 0,
+   "state": "as expected",
+   "ids": [
+    "the-new-look"
+   ]
+  },
+  {
+   "parent_kind": "period",
+   "twist": "public-to-private",
+   "shows": 1,
+   "expected": 0.472,
+   "p": 0.39,
+   "p_all_cells": 1.0,
+   "seen_from_random_parents": 4,
    "state": "as expected",
    "ids": [
     "the-buccaneers"
@@ -936,649 +1349,796 @@
   },
   {
    "parent_kind": "period",
-   "twist": "t06",
-   "shows": 1,
-   "expected": 1.315,
+   "twist": "everyday-to-danger",
+   "shows": 0,
+   "expected": 0.477,
    "p": 1.0,
    "p_all_cells": 1.0,
-   "state": "as expected",
-   "ids": [
-    "chief-of-war"
-   ]
-  },
-  {
-   "parent_kind": "period",
-   "twist": "t07",
-   "shows": 2,
-   "expected": 1.16,
-   "p": 0.61,
-   "p_all_cells": 1.0,
-   "state": "as expected",
-   "ids": [
-    "pachinko",
-    "gentleman-jack"
-   ]
-  },
-  {
-   "parent_kind": "period",
-   "twist": "t08",
-   "shows": 0,
-   "expected": 1.032,
-   "p": 0.408,
-   "p_all_cells": 1.0,
+   "seen_from_random_parents": 0,
    "state": "too few to say",
    "ids": []
   },
   {
    "parent_kind": "period",
-   "twist": "t09",
+   "twist": "danger-to-everyday",
    "shows": 2,
-   "expected": 1.038,
-   "p": 0.599,
-   "p_all_cells": 1.0,
-   "state": "as expected",
-   "ids": [
-    "vinyl",
-    "westworld"
-   ]
-  },
-  {
-   "parent_kind": "period",
-   "twist": "t10",
-   "shows": 3,
-   "expected": 0.719,
-   "p": 0.026,
-   "p_all_cells": 0.709,
+   "expected": 0.357,
+   "p": 0.045,
+   "p_all_cells": 0.96,
+   "seen_from_random_parents": 1,
    "state": "crowded",
    "ids": [
-    "masters-of-the-air",
-    "chernobyl",
+    "i-know-this-much-is-true",
     "the-gilded-age"
    ]
   },
   {
    "parent_kind": "period",
-   "twist": "t11",
+   "twist": "solver-to-implicated",
    "shows": 0,
-   "expected": 0.843,
-   "p": 0.6,
+   "expected": 0.903,
+   "p": 0.602,
    "p_all_cells": 1.0,
+   "seen_from_random_parents": 0,
    "state": "too few to say",
    "ids": []
   },
   {
    "parent_kind": "period",
-   "twist": "t12",
-   "shows": 2,
-   "expected": 0.678,
-   "p": 0.14,
+   "twist": "implicated-to-solver",
+   "shows": 0,
+   "expected": 0.531,
+   "p": 0.655,
    "p_all_cells": 1.0,
+   "seen_from_random_parents": 0,
+   "state": "too few to say",
+   "ids": []
+  },
+  {
+   "parent_kind": "period",
+   "twist": "insider-to-outsider",
+   "shows": 1,
+   "expected": 1.32,
+   "p": 1.0,
+   "p_all_cells": 1.0,
+   "seen_from_random_parents": 1,
    "state": "as expected",
    "ids": [
-    "the-essex-serpent",
-    "my-magic-closet"
+    "the-essex-serpent"
    ]
   },
   {
    "parent_kind": "period",
-   "twist": "t13",
+   "twist": "outsider-to-insider",
    "shows": 0,
-   "expected": 0.497,
+   "expected": 0.777,
+   "p": 0.626,
+   "p_all_cells": 1.0,
+   "seen_from_random_parents": 0,
+   "state": "too few to say",
+   "ids": []
+  },
+  {
+   "parent_kind": "period",
+   "twist": "striving-to-coping",
+   "shows": 0,
+   "expected": 0.75,
+   "p": 0.613,
+   "p_all_cells": 1.0,
+   "seen_from_random_parents": 0,
+   "state": "too few to say",
+   "ids": []
+  },
+  {
+   "parent_kind": "period",
+   "twist": "coping-to-striving",
+   "shows": 0,
+   "expected": 0.299,
    "p": 1.0,
    "p_all_cells": 1.0,
+   "seen_from_random_parents": 0,
+   "state": "too few to say",
+   "ids": []
+  },
+  {
+   "parent_kind": "period",
+   "twist": "real-to-impossible",
+   "shows": 2,
+   "expected": 0.354,
+   "p": 0.043,
+   "p_all_cells": 0.958,
+   "seen_from_random_parents": 1,
+   "state": "crowded",
+   "ids": [
+    "my-magic-closet",
+    "westworld"
+   ]
+  },
+  {
+   "parent_kind": "period",
+   "twist": "impossible-to-real",
+   "shows": 0,
+   "expected": 0.142,
+   "p": 1.0,
+   "p_all_cells": 1.0,
+   "seen_from_random_parents": 0,
+   "state": "too few to say",
+   "ids": []
+  },
+  {
+   "parent_kind": "period",
+   "twist": "shifted-moment",
+   "shows": 1,
+   "expected": 0.926,
+   "p": 1.0,
+   "p_all_cells": 1.0,
+   "seen_from_random_parents": 1,
+   "state": "as expected",
+   "ids": [
+    "pachinko"
+   ]
+  },
+  {
+   "parent_kind": "period",
+   "twist": "grown-to-young",
+   "shows": 0,
+   "expected": 0.197,
+   "p": 1.0,
+   "p_all_cells": 1.0,
+   "seen_from_random_parents": 0,
+   "state": "too few to say",
+   "ids": []
+  },
+  {
+   "parent_kind": "period",
+   "twist": "young-to-grown",
+   "shows": 0,
+   "expected": 0.26,
+   "p": 1.0,
+   "p_all_cells": 1.0,
+   "seen_from_random_parents": 0,
+   "state": "too few to say",
+   "ids": []
+  },
+  {
+   "parent_kind": "period",
+   "twist": "joined-to-separate",
+   "shows": 0,
+   "expected": 0.267,
+   "p": 1.0,
+   "p_all_cells": 1.0,
+   "seen_from_random_parents": 0,
+   "state": "too few to say",
+   "ids": []
+  },
+  {
+   "parent_kind": "period",
+   "twist": "separate-to-joined",
+   "shows": 0,
+   "expected": 0.335,
+   "p": 1.0,
+   "p_all_cells": 1.0,
+   "seen_from_random_parents": 0,
+   "state": "too few to say",
+   "ids": []
+  },
+  {
+   "parent_kind": "period",
+   "twist": "characters-to-real-people",
+   "shows": 0,
+   "expected": 0.211,
+   "p": 1.0,
+   "p_all_cells": 1.0,
+   "seen_from_random_parents": 0,
+   "state": "too few to say",
+   "ids": []
+  },
+  {
+   "parent_kind": "period",
+   "twist": "chance-to-intent",
+   "shows": 0,
+   "expected": 0.141,
+   "p": 1.0,
+   "p_all_cells": 1.0,
+   "seen_from_random_parents": 0,
    "state": "too few to say",
    "ids": []
   },
   {
    "parent_kind": "thriller",
-   "twist": "t00",
-   "shows": 7,
-   "expected": 1.672,
-   "p": 0.0,
-   "p_all_cells": 0.036,
+   "twist": "one-to-many",
+   "shows": 1,
+   "expected": 0.69,
+   "p": 1.0,
+   "p_all_cells": 1.0,
+   "seen_from_random_parents": 1,
+   "state": "as expected",
+   "ids": [
+    "industry"
+   ]
+  },
+  {
+   "parent_kind": "thriller",
+   "twist": "many-to-one",
+   "shows": 0,
+   "expected": 0.831,
+   "p": 0.6,
+   "p_all_cells": 1.0,
+   "seen_from_random_parents": 0,
+   "state": "too few to say",
+   "ids": []
+  },
+  {
+   "parent_kind": "thriller",
+   "twist": "private-to-public",
+   "shows": 1,
+   "expected": 0.547,
+   "p": 1.0,
+   "p_all_cells": 1.0,
+   "seen_from_random_parents": 1,
+   "state": "as expected",
+   "ids": [
+    "the-last-frontier"
+   ]
+  },
+  {
+   "parent_kind": "thriller",
+   "twist": "public-to-private",
+   "shows": 0,
+   "expected": 0.48,
+   "p": 1.0,
+   "p_all_cells": 1.0,
+   "seen_from_random_parents": 0,
+   "state": "too few to say",
+   "ids": []
+  },
+  {
+   "parent_kind": "thriller",
+   "twist": "everyday-to-danger",
+   "shows": 0,
+   "expected": 0.479,
+   "p": 1.0,
+   "p_all_cells": 1.0,
+   "seen_from_random_parents": 0,
+   "state": "too few to say",
+   "ids": []
+  },
+  {
+   "parent_kind": "thriller",
+   "twist": "danger-to-everyday",
+   "shows": 0,
+   "expected": 0.357,
+   "p": 1.0,
+   "p_all_cells": 1.0,
+   "seen_from_random_parents": 1,
+   "state": "too few to say",
+   "ids": []
+  },
+  {
+   "parent_kind": "thriller",
+   "twist": "solver-to-implicated",
+   "shows": 0,
+   "expected": 0.899,
+   "p": 0.606,
+   "p_all_cells": 1.0,
+   "seen_from_random_parents": 0,
+   "state": "too few to say",
+   "ids": []
+  },
+  {
+   "parent_kind": "thriller",
+   "twist": "implicated-to-solver",
+   "shows": 4,
+   "expected": 0.548,
+   "p": 0.001,
+   "p_all_cells": 0.126,
+   "seen_from_random_parents": 1,
    "state": "crowded",
    "ids": [
-    "echo-3",
-    "prime-target",
-    "the-completely-made-up-adventures-of-dick-turpin",
-    "the-crowded-room",
-    "the-last-frontier",
+    "hijack",
+    "manhunt",
     "the-chair-company",
     "the-eastern-gate"
    ]
   },
   {
    "parent_kind": "thriller",
-   "twist": "t01",
-   "shows": 0,
-   "expected": 1.373,
-   "p": 0.376,
+   "twist": "insider-to-outsider",
+   "shows": 2,
+   "expected": 1.342,
+   "p": 0.631,
    "p_all_cells": 1.0,
+   "seen_from_random_parents": 0,
+   "state": "as expected",
+   "ids": [
+    "down-cemetery-road",
+    "prime-target"
+   ]
+  },
+  {
+   "parent_kind": "thriller",
+   "twist": "outsider-to-insider",
+   "shows": 0,
+   "expected": 0.756,
+   "p": 0.609,
+   "p_all_cells": 1.0,
+   "seen_from_random_parents": 1,
    "state": "too few to say",
    "ids": []
   },
   {
    "parent_kind": "thriller",
-   "twist": "t02",
-   "shows": 2,
-   "expected": 1.531,
+   "twist": "striving-to-coping",
+   "shows": 1,
+   "expected": 0.76,
    "p": 1.0,
    "p_all_cells": 1.0,
+   "seen_from_random_parents": 0,
    "state": "as expected",
    "ids": [
-    "land-of-women",
     "last-seen"
    ]
   },
   {
    "parent_kind": "thriller",
-   "twist": "t03",
+   "twist": "coping-to-striving",
    "shows": 0,
-   "expected": 1.459,
-   "p": 0.37,
+   "expected": 0.274,
+   "p": 1.0,
    "p_all_cells": 1.0,
+   "seen_from_random_parents": 0,
    "state": "too few to say",
    "ids": []
   },
   {
    "parent_kind": "thriller",
-   "twist": "t04",
+   "twist": "real-to-impossible",
    "shows": 0,
-   "expected": 1.406,
-   "p": 0.384,
+   "expected": 0.341,
+   "p": 1.0,
    "p_all_cells": 1.0,
+   "seen_from_random_parents": 0,
    "state": "too few to say",
    "ids": []
   },
   {
    "parent_kind": "thriller",
-   "twist": "t05",
+   "twist": "impossible-to-real",
+   "shows": 1,
+   "expected": 0.133,
+   "p": 0.13,
+   "p_all_cells": 0.995,
+   "seen_from_random_parents": 0,
+   "state": "as expected",
+   "ids": [
+    "land-of-women"
+   ]
+  },
+  {
+   "parent_kind": "thriller",
+   "twist": "shifted-moment",
    "shows": 2,
-   "expected": 1.286,
-   "p": 0.624,
+   "expected": 0.934,
+   "p": 0.241,
    "p_all_cells": 1.0,
+   "seen_from_random_parents": 1,
    "state": "as expected",
    "ids": [
-    "shantaram",
-    "industry"
+    "surface",
+    "the-crowded-room"
    ]
   },
   {
    "parent_kind": "thriller",
-   "twist": "t06",
-   "shows": 1,
-   "expected": 1.327,
+   "twist": "grown-to-young",
+   "shows": 0,
+   "expected": 0.22,
    "p": 1.0,
    "p_all_cells": 1.0,
-   "state": "as expected",
-   "ids": [
-    "hijack"
-   ]
-  },
-  {
-   "parent_kind": "thriller",
-   "twist": "t07",
-   "shows": 0,
-   "expected": 1.148,
-   "p": 0.383,
-   "p_all_cells": 1.0,
+   "seen_from_random_parents": 0,
    "state": "too few to say",
    "ids": []
   },
   {
    "parent_kind": "thriller",
-   "twist": "t08",
-   "shows": 3,
-   "expected": 1.044,
-   "p": 0.068,
-   "p_all_cells": 0.997,
-   "state": "as expected",
-   "ids": [
-    "disclaimer",
-    "down-cemetery-road",
-    "manhunt"
-   ]
-  },
-  {
-   "parent_kind": "thriller",
-   "twist": "t09",
-   "shows": 1,
-   "expected": 1.054,
+   "twist": "young-to-grown",
+   "shows": 0,
+   "expected": 0.277,
    "p": 1.0,
    "p_all_cells": 1.0,
-   "state": "as expected",
-   "ids": [
-    "surface"
-   ]
-  },
-  {
-   "parent_kind": "thriller",
-   "twist": "t10",
-   "shows": 0,
-   "expected": 0.718,
-   "p": 0.626,
-   "p_all_cells": 1.0,
+   "seen_from_random_parents": 0,
    "state": "too few to say",
    "ids": []
   },
   {
    "parent_kind": "thriller",
-   "twist": "t11",
+   "twist": "joined-to-separate",
    "shows": 0,
-   "expected": 0.814,
-   "p": 0.62,
-   "p_all_cells": 1.0,
-   "state": "too few to say",
-   "ids": []
-  },
-  {
-   "parent_kind": "thriller",
-   "twist": "t12",
-   "shows": 0,
-   "expected": 0.687,
-   "p": 0.615,
-   "p_all_cells": 1.0,
-   "state": "too few to say",
-   "ids": []
-  },
-  {
-   "parent_kind": "thriller",
-   "twist": "t13",
-   "shows": 0,
-   "expected": 0.482,
+   "expected": 0.288,
    "p": 1.0,
    "p_all_cells": 1.0,
+   "seen_from_random_parents": 1,
+   "state": "too few to say",
+   "ids": []
+  },
+  {
+   "parent_kind": "thriller",
+   "twist": "separate-to-joined",
+   "shows": 0,
+   "expected": 0.354,
+   "p": 1.0,
+   "p_all_cells": 1.0,
+   "seen_from_random_parents": 0,
+   "state": "too few to say",
+   "ids": []
+  },
+  {
+   "parent_kind": "thriller",
+   "twist": "characters-to-real-people",
+   "shows": 0,
+   "expected": 0.207,
+   "p": 1.0,
+   "p_all_cells": 1.0,
+   "seen_from_random_parents": 0,
+   "state": "too few to say",
+   "ids": []
+  },
+  {
+   "parent_kind": "thriller",
+   "twist": "chance-to-intent",
+   "shows": 0,
+   "expected": 0.136,
+   "p": 1.0,
+   "p_all_cells": 1.0,
+   "seen_from_random_parents": 0,
    "state": "too few to say",
    "ids": []
   },
   {
    "parent_kind": "comedy",
-   "twist": "t00",
-   "shows": 9,
-   "expected": 9.858,
-   "p": 0.831,
+   "twist": "one-to-many",
+   "shows": 4,
+   "expected": 4.078,
+   "p": 1.0,
    "p_all_cells": 1.0,
-   "state": "as expected",
-   "ids": [
-    "dickinson",
-    "mythic-quest",
-    "ted-lasso",
-    "the-big-door-prize",
-    "enlightened",
-    "i-may-destroy-you",
-    "silicon-valley",
-    "true-detective",
-    "youth"
-   ]
-  },
-  {
-   "parent_kind": "comedy",
-   "twist": "t01",
-   "shows": 7,
-   "expected": 8.139,
-   "p": 0.641,
-   "p_all_cells": 1.0,
-   "state": "as expected",
-   "ids": [
-    "hello-tomorrow",
-    "mr-corman",
-    "the-studio",
-    "ballers",
-    "the-franchise",
-    "veep",
-    "white-house-plumbers"
-   ]
-  },
-  {
-   "parent_kind": "comedy",
-   "twist": "t02",
-   "shows": 12,
-   "expected": 8.957,
-   "p": 0.172,
-   "p_all_cells": 1.0,
-   "state": "as expected",
-   "ids": [
-    "government-cheese",
-    "high-desert",
-    "shrinking",
-    "stick",
-    "hello-ladies",
-    "i-love-la",
-    "minx",
-    "mrs-fletcher",
-    "run",
-    "somebody-somewhere",
-    "starstruck",
-    "the-flight-attendant"
-   ]
-  },
-  {
-   "parent_kind": "comedy",
-   "twist": "t03",
-   "shows": 11,
-   "expected": 8.681,
-   "p": 0.362,
-   "p_all_cells": 1.0,
+   "seen_from_random_parents": 9,
    "state": "as expected",
    "ids": [
     "brothers",
-    "love-you-to-death",
-    "trying",
     "doll-and-em",
-    "girls",
-    "insecure",
-    "kite-man-hell-yeah",
-    "looking",
-    "love-life",
-    "our-flag-means-death",
+    "hacks",
+    "succession"
+   ]
+  },
+  {
+   "parent_kind": "comedy",
+   "twist": "many-to-one",
+   "shows": 3,
+   "expected": 4.918,
+   "p": 0.373,
+   "p_all_cells": 1.0,
+   "seen_from_random_parents": 2,
+   "state": "as expected",
+   "ids": [
+    "love-you-to-death",
+    "still-up",
     "rap-sh-t"
    ]
   },
   {
    "parent_kind": "comedy",
-   "twist": "t04",
-   "shows": 17,
-   "expected": 8.104,
-   "p": 0.0,
-   "p_all_cells": 0.076,
-   "state": "crowded",
-   "ids": [
-    "little-america",
-    "roar",
-    "still-up",
-    "the-afterparty",
-    "the-shrink-next-door",
-    "a-black-lady-sketch-show",
-    "animals",
-    "big-little-lies",
-    "crashing",
-    "gossip-girl",
-    "here-and-now",
-    "irma-vep",
-    "jonah-from-tonga",
-    "lifes-too-short",
-    "rage",
-    "we-are-who-we-are",
-    "young-love"
-   ]
-  },
-  {
-   "parent_kind": "comedy",
-   "twist": "t05",
-   "shows": 9,
-   "expected": 7.319,
-   "p": 0.457,
+   "twist": "private-to-public",
+   "shows": 1,
+   "expected": 3.284,
+   "p": 0.147,
    "p_all_cells": 1.0,
+   "seen_from_random_parents": 8,
    "state": "as expected",
    "ids": [
-    "liseys-story",
-    "tehran",
-    "generation",
-    "hacks",
-    "rain-dogs",
-    "sally4ever",
-    "the-sex-lives-of-college-girls",
-    "the-white-lotus",
-    "winning-time"
+    "the-morning-show"
    ]
   },
   {
    "parent_kind": "comedy",
-   "twist": "t06",
+   "twist": "public-to-private",
+   "shows": 1,
+   "expected": 2.841,
+   "p": 0.231,
+   "p_all_cells": 1.0,
+   "seen_from_random_parents": 2,
+   "state": "as expected",
+   "ids": [
+    "fantasmas"
+   ]
+  },
+  {
+   "parent_kind": "comedy",
+   "twist": "everyday-to-danger",
    "shows": 4,
-   "expected": 7.804,
-   "p": 0.088,
+   "expected": 2.888,
+   "p": 0.449,
    "p_all_cells": 1.0,
+   "seen_from_random_parents": 12,
    "state": "as expected",
    "ids": [
-    "adventure-time-fionna-and-cake",
-    "barry",
-    "high-maintenance",
-    "ten-year-old-tom"
-   ]
-  },
-  {
-   "parent_kind": "comedy",
-   "twist": "t07",
-   "shows": 6,
-   "expected": 6.964,
-   "p": 0.81,
-   "p_all_cells": 1.0,
-   "state": "as expected",
-   "ids": [
-    "margos-got-money-troubles",
-    "dafne-and-the-rest",
-    "rooster",
-    "santa-inc",
-    "succession",
-    "the-prince"
-   ]
-  },
-  {
-   "parent_kind": "comedy",
-   "twist": "t08",
-   "shows": 2,
-   "expected": 6.158,
-   "p": 0.028,
-   "p_all_cells": 0.982,
-   "state": "thin",
-   "ids": [
-    "before",
-    "maximum-pleasure-guaranteed"
-   ]
-  },
-  {
-   "parent_kind": "comedy",
-   "twist": "t09",
-   "shows": 6,
-   "expected": 6.116,
-   "p": 1.0,
-   "p_all_cells": 1.0,
-   "state": "as expected",
-   "ids": [
-    "bad-sisters",
+    "severance",
     "wheres-wanda",
-    "and-just-like-that",
-    "fired-on-mars",
-    "the-time-travelers-wife",
-    "veneno"
+    "the-flight-attendant",
+    "true-detective"
    ]
   },
   {
    "parent_kind": "comedy",
-   "twist": "t10",
+   "twist": "danger-to-everyday",
    "shows": 0,
-   "expected": 4.043,
-   "p": 0.005,
-   "p_all_cells": 0.835,
-   "state": "empty",
+   "expected": 2.035,
+   "p": 0.086,
+   "p_all_cells": 1.0,
+   "seen_from_random_parents": 0,
+   "state": "too few to say",
    "ids": []
   },
   {
    "parent_kind": "comedy",
-   "twist": "t11",
-   "shows": 4,
-   "expected": 4.894,
-   "p": 0.761,
+   "twist": "solver-to-implicated",
+   "shows": 0,
+   "expected": 5.333,
+   "p": 0.002,
+   "p_all_cells": 0.811,
+   "seen_from_random_parents": 0,
+   "state": "empty, perhaps impossible",
+   "ids": []
+  },
+  {
+   "parent_kind": "comedy",
+   "twist": "implicated-to-solver",
+   "shows": 0,
+   "expected": 3.314,
+   "p": 0.024,
+   "p_all_cells": 0.998,
+   "seen_from_random_parents": 0,
+   "state": "empty, perhaps impossible",
+   "ids": []
+  },
+  {
+   "parent_kind": "comedy",
+   "twist": "insider-to-outsider",
+   "shows": 6,
+   "expected": 7.798,
+   "p": 0.471,
    "p_all_cells": 1.0,
+   "seen_from_random_parents": 2,
    "state": "as expected",
    "ids": [
-    "severance",
-    "the-morning-show",
-    "bookie",
-    "peacemaker"
+    "mr-corman",
+    "palm-royale",
+    "ted-lasso",
+    "tehran",
+    "i-love-la",
+    "the-franchise"
    ]
   },
   {
    "parent_kind": "comedy",
-   "twist": "t12",
-   "shows": 3,
-   "expected": 4.083,
-   "p": 0.513,
+   "twist": "outsider-to-insider",
+   "shows": 6,
+   "expected": 4.5,
+   "p": 0.532,
    "p_all_cells": 1.0,
+   "seen_from_random_parents": 4,
    "state": "as expected",
    "ids": [
-    "physical",
-    "fantasmas",
+    "mythic-quest",
+    "the-studio",
+    "i-may-destroy-you",
+    "jamie-private-school-girl",
+    "the-prince",
+    "veep"
+   ]
+  },
+  {
+   "parent_kind": "comedy",
+   "twist": "striving-to-coping",
+   "shows": 8,
+   "expected": 4.482,
+   "p": 0.035,
+   "p_all_cells": 1.0,
+   "seen_from_random_parents": 2,
+   "state": "crowded",
+   "ids": [
+    "government-cheese",
+    "liseys-story",
+    "bookie",
+    "fired-on-mars",
+    "girls",
+    "mrs-fletcher",
+    "somebody-somewhere",
+    "we-are-who-we-are"
+   ]
+  },
+  {
+   "parent_kind": "comedy",
+   "twist": "coping-to-striving",
+   "shows": 3,
+   "expected": 1.632,
+   "p": 0.309,
+   "p_all_cells": 1.0,
+   "seen_from_random_parents": 0,
+   "state": "as expected",
+   "ids": [
+    "stick",
+    "minx",
+    "santa-inc"
+   ]
+  },
+  {
+   "parent_kind": "comedy",
+   "twist": "real-to-impossible",
+   "shows": 3,
+   "expected": 2.022,
+   "p": 0.639,
+   "p_all_cells": 1.0,
+   "seen_from_random_parents": 6,
+   "state": "as expected",
+   "ids": [
+    "the-big-door-prize",
+    "his-dark-materials",
     "los-espookys"
    ]
   },
   {
    "parent_kind": "comedy",
-   "twist": "t13",
-   "shows": 4,
-   "expected": 2.881,
-   "p": 0.449,
-   "p_all_cells": 1.0,
-   "state": "as expected",
-   "ids": [
-    "palm-royale",
-    "camping",
-    "his-dark-materials",
-    "jamie-private-school-girl"
-   ]
-  },
-  {
-   "parent_kind": "drama",
-   "twist": "t00",
-   "shows": 1,
-   "expected": 1.664,
-   "p": 0.713,
-   "p_all_cells": 1.0,
-   "state": "as expected",
-   "ids": [
-    "drops-of-god"
-   ]
-  },
-  {
-   "parent_kind": "drama",
-   "twist": "t01",
-   "shows": 2,
-   "expected": 1.399,
-   "p": 0.629,
-   "p_all_cells": 1.0,
-   "state": "as expected",
-   "ids": [
-    "swagger",
-    "the-new-pope"
-   ]
-  },
-  {
-   "parent_kind": "drama",
-   "twist": "t02",
+   "twist": "impossible-to-real",
    "shows": 0,
-   "expected": 1.54,
-   "p": 0.237,
+   "expected": 0.813,
+   "p": 0.517,
    "p_all_cells": 1.0,
+   "seen_from_random_parents": 0,
+   "state": "too few to say",
+   "ids": []
+  },
+  {
+   "parent_kind": "comedy",
+   "twist": "shifted-moment",
+   "shows": 3,
+   "expected": 5.269,
+   "p": 0.249,
+   "p_all_cells": 1.0,
+   "seen_from_random_parents": 1,
+   "state": "as expected",
+   "ids": [
+    "dickinson",
+    "and-just-like-that",
+    "young-love"
+   ]
+  },
+  {
+   "parent_kind": "comedy",
+   "twist": "grown-to-young",
+   "shows": 3,
+   "expected": 1.243,
+   "p": 0.073,
+   "p_all_cells": 1.0,
+   "seen_from_random_parents": 2,
+   "state": "as expected",
+   "ids": [
+    "margos-got-money-troubles",
+    "dafne-and-the-rest",
+    "generation"
+   ]
+  },
+  {
+   "parent_kind": "comedy",
+   "twist": "young-to-grown",
+   "shows": 4,
+   "expected": 1.64,
+   "p": 0.028,
+   "p_all_cells": 0.998,
+   "seen_from_random_parents": 2,
+   "state": "crowded",
+   "ids": [
+    "physical",
+    "peacemaker",
+    "rooster",
+    "the-sex-lives-of-college-girls"
+   ]
+  },
+  {
+   "parent_kind": "comedy",
+   "twist": "joined-to-separate",
+   "shows": 4,
+   "expected": 1.622,
+   "p": 0.025,
+   "p_all_cells": 0.996,
+   "seen_from_random_parents": 3,
+   "state": "crowded",
+   "ids": [
+    "little-america",
+    "roar",
+    "high-maintenance",
+    "love-life"
+   ]
+  },
+  {
+   "parent_kind": "comedy",
+   "twist": "separate-to-joined",
+   "shows": 4,
+   "expected": 2.061,
+   "p": 0.166,
+   "p_all_cells": 1.0,
+   "seen_from_random_parents": 13,
+   "state": "as expected",
+   "ids": [
+    "animals",
+    "big-little-lies",
+    "here-and-now",
+    "jonah-from-tonga"
+   ]
+  },
+  {
+   "parent_kind": "comedy",
+   "twist": "characters-to-real-people",
+   "shows": 3,
+   "expected": 1.222,
+   "p": 0.07,
+   "p_all_cells": 1.0,
+   "seen_from_random_parents": 1,
+   "state": "as expected",
+   "ids": [
+    "lifes-too-short",
+    "veneno",
+    "winning-time"
+   ]
+  },
+  {
+   "parent_kind": "comedy",
+   "twist": "chance-to-intent",
+   "shows": 0,
+   "expected": 0.812,
+   "p": 0.51,
+   "p_all_cells": 1.0,
+   "seen_from_random_parents": 0,
    "state": "too few to say",
    "ids": []
   },
   {
    "parent_kind": "drama",
-   "twist": "t03",
-   "shows": 1,
-   "expected": 1.423,
-   "p": 1.0,
-   "p_all_cells": 1.0,
-   "state": "as expected",
-   "ids": [
-    "servant"
-   ]
-  },
-  {
-   "parent_kind": "drama",
-   "twist": "t04",
-   "shows": 1,
-   "expected": 1.399,
-   "p": 1.0,
-   "p_all_cells": 1.0,
-   "state": "as expected",
-   "ids": [
-    "olive-kitteridge"
-   ]
-  },
-  {
-   "parent_kind": "drama",
-   "twist": "t05",
+   "twist": "one-to-many",
    "shows": 2,
-   "expected": 1.273,
-   "p": 0.629,
+   "expected": 0.705,
+   "p": 0.151,
    "p_all_cells": 1.0,
+   "seen_from_random_parents": 0,
    "state": "as expected",
    "ids": [
-    "close-enough",
+    "full-circle",
+    "parades-end"
+   ]
+  },
+  {
+   "parent_kind": "drama",
+   "twist": "many-to-one",
+   "shows": 4,
+   "expected": 0.821,
+   "p": 0.005,
+   "p_all_cells": 0.491,
+   "seen_from_random_parents": 3,
+   "state": "crowded",
+   "ids": [
+    "servant",
+    "half-man",
+    "proud",
     "the-young-pope"
    ]
   },
   {
    "parent_kind": "drama",
-   "twist": "t06",
-   "shows": 1,
-   "expected": 1.329,
-   "p": 1.0,
-   "p_all_cells": 1.0,
-   "state": "as expected",
-   "ids": [
-    "the-idol"
-   ]
-  },
-  {
-   "parent_kind": "drama",
-   "twist": "t07",
+   "twist": "private-to-public",
    "shows": 2,
-   "expected": 1.204,
-   "p": 0.623,
+   "expected": 0.551,
+   "p": 0.094,
    "p_all_cells": 1.0,
-   "state": "as expected",
-   "ids": [
-    "half-man",
-    "proud"
-   ]
-  },
-  {
-   "parent_kind": "drama",
-   "twist": "t08",
-   "shows": 1,
-   "expected": 1.023,
-   "p": 1.0,
-   "p_all_cells": 1.0,
-   "state": "as expected",
-   "ids": [
-    "full-circle"
-   ]
-  },
-  {
-   "parent_kind": "drama",
-   "twist": "t09",
-   "shows": 1,
-   "expected": 1.056,
-   "p": 1.0,
-   "p_all_cells": 1.0,
-   "state": "as expected",
-   "ids": [
-    "dear-edward"
-   ]
-  },
-  {
-   "parent_kind": "drama",
-   "twist": "t10",
-   "shows": 2,
-   "expected": 0.717,
-   "p": 0.152,
-   "p_all_cells": 1.0,
-   "state": "as expected",
-   "ids": [
-    "parades-end",
-    "the-leftovers"
-   ]
-  },
-  {
-   "parent_kind": "drama",
-   "twist": "t11",
-   "shows": 2,
-   "expected": 0.83,
-   "p": 0.193,
-   "p_all_cells": 1.0,
+   "seen_from_random_parents": 4,
    "state": "as expected",
    "ids": [
     "its-a-sin",
@@ -1587,21 +2147,209 @@
   },
   {
    "parent_kind": "drama",
-   "twist": "t12",
+   "twist": "public-to-private",
    "shows": 0,
-   "expected": 0.682,
-   "p": 0.62,
+   "expected": 0.499,
+   "p": 1.0,
    "p_all_cells": 1.0,
+   "seen_from_random_parents": 1,
    "state": "too few to say",
    "ids": []
   },
   {
    "parent_kind": "drama",
-   "twist": "t13",
+   "twist": "everyday-to-danger",
    "shows": 0,
-   "expected": 0.462,
+   "expected": 0.498,
    "p": 1.0,
    "p_all_cells": 1.0,
+   "seen_from_random_parents": 1,
+   "state": "too few to say",
+   "ids": []
+  },
+  {
+   "parent_kind": "drama",
+   "twist": "danger-to-everyday",
+   "shows": 0,
+   "expected": 0.343,
+   "p": 1.0,
+   "p_all_cells": 1.0,
+   "seen_from_random_parents": 0,
+   "state": "too few to say",
+   "ids": []
+  },
+  {
+   "parent_kind": "drama",
+   "twist": "solver-to-implicated",
+   "shows": 0,
+   "expected": 0.898,
+   "p": 0.613,
+   "p_all_cells": 1.0,
+   "seen_from_random_parents": 0,
+   "state": "too few to say",
+   "ids": []
+  },
+  {
+   "parent_kind": "drama",
+   "twist": "implicated-to-solver",
+   "shows": 0,
+   "expected": 0.553,
+   "p": 0.667,
+   "p_all_cells": 1.0,
+   "seen_from_random_parents": 1,
+   "state": "too few to say",
+   "ids": []
+  },
+  {
+   "parent_kind": "drama",
+   "twist": "insider-to-outsider",
+   "shows": 1,
+   "expected": 1.3,
+   "p": 1.0,
+   "p_all_cells": 1.0,
+   "seen_from_random_parents": 1,
+   "state": "as expected",
+   "ids": [
+    "swagger"
+   ]
+  },
+  {
+   "parent_kind": "drama",
+   "twist": "outsider-to-insider",
+   "shows": 0,
+   "expected": 0.779,
+   "p": 0.624,
+   "p_all_cells": 1.0,
+   "seen_from_random_parents": 1,
+   "state": "too few to say",
+   "ids": []
+  },
+  {
+   "parent_kind": "drama",
+   "twist": "striving-to-coping",
+   "shows": 1,
+   "expected": 0.777,
+   "p": 1.0,
+   "p_all_cells": 1.0,
+   "seen_from_random_parents": 0,
+   "state": "as expected",
+   "ids": [
+    "dear-edward"
+   ]
+  },
+  {
+   "parent_kind": "drama",
+   "twist": "coping-to-striving",
+   "shows": 1,
+   "expected": 0.283,
+   "p": 0.26,
+   "p_all_cells": 1.0,
+   "seen_from_random_parents": 2,
+   "state": "as expected",
+   "ids": [
+    "drops-of-god"
+   ]
+  },
+  {
+   "parent_kind": "drama",
+   "twist": "real-to-impossible",
+   "shows": 0,
+   "expected": 0.333,
+   "p": 1.0,
+   "p_all_cells": 1.0,
+   "seen_from_random_parents": 0,
+   "state": "too few to say",
+   "ids": []
+  },
+  {
+   "parent_kind": "drama",
+   "twist": "impossible-to-real",
+   "shows": 1,
+   "expected": 0.135,
+   "p": 0.13,
+   "p_all_cells": 0.997,
+   "seen_from_random_parents": 3,
+   "state": "as expected",
+   "ids": [
+    "olive-kitteridge"
+   ]
+  },
+  {
+   "parent_kind": "drama",
+   "twist": "shifted-moment",
+   "shows": 1,
+   "expected": 0.908,
+   "p": 1.0,
+   "p_all_cells": 1.0,
+   "seen_from_random_parents": 0,
+   "state": "as expected",
+   "ids": [
+    "the-new-pope"
+   ]
+  },
+  {
+   "parent_kind": "drama",
+   "twist": "grown-to-young",
+   "shows": 0,
+   "expected": 0.209,
+   "p": 1.0,
+   "p_all_cells": 1.0,
+   "seen_from_random_parents": 2,
+   "state": "too few to say",
+   "ids": []
+  },
+  {
+   "parent_kind": "drama",
+   "twist": "young-to-grown",
+   "shows": 0,
+   "expected": 0.279,
+   "p": 1.0,
+   "p_all_cells": 1.0,
+   "seen_from_random_parents": 2,
+   "state": "too few to say",
+   "ids": []
+  },
+  {
+   "parent_kind": "drama",
+   "twist": "joined-to-separate",
+   "shows": 0,
+   "expected": 0.269,
+   "p": 1.0,
+   "p_all_cells": 1.0,
+   "seen_from_random_parents": 1,
+   "state": "too few to say",
+   "ids": []
+  },
+  {
+   "parent_kind": "drama",
+   "twist": "separate-to-joined",
+   "shows": 0,
+   "expected": 0.352,
+   "p": 1.0,
+   "p_all_cells": 1.0,
+   "seen_from_random_parents": 0,
+   "state": "too few to say",
+   "ids": []
+  },
+  {
+   "parent_kind": "drama",
+   "twist": "characters-to-real-people",
+   "shows": 0,
+   "expected": 0.21,
+   "p": 1.0,
+   "p_all_cells": 1.0,
+   "seen_from_random_parents": 1,
+   "state": "too few to say",
+   "ids": []
+  },
+  {
+   "parent_kind": "drama",
+   "twist": "chance-to-intent",
+   "shows": 0,
+   "expected": 0.146,
+   "p": 1.0,
+   "p_all_cells": 1.0,
+   "seen_from_random_parents": 0,
    "state": "too few to say",
    "ids": []
   }

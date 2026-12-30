@@ -2,7 +2,7 @@
  "evidence": {
   "names": "judged",
   "tag": "calculated",
-  "method": "k-means with 14 clusters on 246 worded moves; scripts/twists/README.md"
+  "method": "246 worded comparisons sorted into a list of 21 moves by two blind readers; the first reader's choice is used, `clear` says whether the second agreed. scripts/twists/README.md"
  },
  "pool": {
   "shows": 278,
@@ -12,605 +12,91 @@
   },
   "wide": false
  },
- "k": 14,
- "sweep": [
-  {
-   "k": 6,
-   "held": 1,
-   "covers": 0.272,
-   "second_model": 0.495
-  },
-  {
-   "k": 8,
-   "held": 1,
-   "covers": 0.179,
-   "second_model": 0.506
-  },
-  {
-   "k": 10,
-   "held": 3,
-   "covers": 0.276,
-   "second_model": 0.416
-  },
-  {
-   "k": 12,
-   "held": 2,
-   "covers": 0.175,
-   "second_model": 0.407
-  },
-  {
-   "k": 14,
-   "held": 3,
-   "covers": 0.252,
-   "second_model": 0.36
-  },
-  {
-   "k": 16,
-   "held": 0,
-   "covers": 0.0,
-   "second_model": 0.308
-  }
- ],
  "real_against_random": {
-  "p": 0.43,
-  "reads": "Small: a real parent calls for other moves than a random earlier show. Large: it does not."
+  "p": 0.0,
+  "reads": "Small: a real parent calls for other moves than a random earlier show."
+ },
+ "plain_facts": {
+  "shows": 196,
+  "moves": 11,
+  "commonest": 0.393,
+  "facts of the child": {
+   "right": 0.335,
+   "dealt_out": 0.318,
+   "p": 0.29
+  },
+  "facts of the parent": {
+   "right": 0.355,
+   "dealt_out": 0.326,
+   "p": 0.032
+  },
+  "facts of both": {
+   "right": 0.318,
+   "dealt_out": 0.304,
+   "p": 0.323
+  },
+  "text of both": {
+   "right": 0.393,
+   "dealt_out": 0.32,
+   "p": 0.032
+  },
+  "the worded move": {
+   "right": 0.444,
+   "dealt_out": 0.0,
+   "p": null
+  }
  },
  "twists": [
   {
-   "id": "t00",
-   "n": 0,
-   "name": "The lead's footing changes: hunter, hunted, stuck, rich",
-   "description": "A loose group: what the lead has, seeks or is trapped by becomes something else.",
+   "id": "one-to-many",
+   "name": "One lead becomes a pair or group",
+   "description": "From one person carrying the story to a pair, team, family or community sharing it. If the many people each get their own separate story, use joined-to-separate.",
+   "axis": "how many lead",
+   "kind": "story",
+   "drawn_up_by": "A and B",
    "name_evidence": {
     "tag": "judged",
-    "by": "a language model",
-    "reason": "Named after reading the worded moves of these ten shows, the clearest of the group. Roster only; a first reading."
+    "by": "language models reading the worded moves without titles, genres or platforms"
    },
-   "shows": 26,
-   "share": 0.106,
-   "holds": false,
+   "shows": 10,
+   "share": 0.041,
+   "holds": true,
    "tests": {
-    "reseed": 0.461,
-    "second_model": 0.322,
-    "quarter_dropped": 0.441
+    "sorters_agree": 0.622
    },
    "different_parents": {
-    "parents": 23,
-    "worth": 21.125
+    "parents": 10,
+    "worth": 10.0
    },
    "child_genre": {
-    "most": "thriller",
-    "share": 0.231,
-    "everywhere": 0.098
+    "most": "drama",
+    "share": 0.2,
+    "everywhere": 0.057
    },
    "parent_genre": {
-    "most": "thriller",
-    "share": 0.269,
+    "most": "drama",
+    "share": 0.2,
     "everywhere": 0.065
    },
    "decade": {
-    "most": "2020",
-    "share": 0.846,
-    "everywhere": 0.797
-   },
-   "against_random_parent": {
-    "real_share": 0.106,
-    "random_share": 0.11,
-    "p": 1.0
-   },
-   "examples": [
-    {
-     "child": "silicon-valley",
-     "title": "Silicon Valley",
-     "parent": "extras",
-     "parent_title": "Extras",
-     "twist": "Like A, but the lead has a revolutionary invention and investors, not a hopeless run of bit parts.",
-     "move": "Instead of a lead stuck unable to get ahead, the lead suddenly holds something extremely valuable.",
-     "fit": 0.822
-    },
-    {
-     "child": "schmigadoon",
-     "title": "Schmigadoon!",
-     "parent": "flight-of-the-conchords",
-     "parent_title": "Flight of the Conchords",
-     "twist": "Like A, but the pair are trapped in a magical musical town and can only leave by finding true love.",
-     "move": "Instead of leads freely chasing success somewhere new, leads are stuck under a magic rule they must satisfy to escape.",
-     "fit": 0.803
-    },
-    {
-     "child": "nocturne",
-     "title": "Nocturne",
-     "parent": "mare-of-easttown",
-     "parent_title": "Mare of Easttown",
-     "twist": "Like A, but the threat is a known, jailed serial killer attacking the town, not one unsolved murder to untangle.",
-     "move": "Instead of hunting an unknown culprit, the lead faces a known enemy who is still causing harm.",
-     "fit": 0.778
-    },
-    {
-     "child": "the-eastern-gate",
-     "title": "The Eastern Gate",
-     "parent": "disclaimer",
-     "parent_title": "Disclaimer",
-     "twist": "Like A, but an intelligence officer searches for a missing lover instead of facing exposure through a novel.",
-     "move": "Instead of the lead's own secret being exposed, the lead goes digging to find a vanished loved one.",
-     "fit": 0.773
-    },
-    {
-     "child": "the-baby",
-     "title": "The Baby",
-     "parent": "servant",
-     "parent_title": "Servant",
-     "twist": "Like A, but the baby is a violent supernatural intruder forced on an unwilling woman, not a doll replacing a lost child.",
-     "move": "Instead of craving something lost and accepting a substitute, the lead is saddled with something unwanted and monstrous.",
-     "fit": 0.76
-    },
-    {
-     "child": "the-chair-company",
-     "title": "The Chair Company",
-     "parent": "spy-master",
-     "parent_title": "Spy/Master",
-     "twist": "Like A, but the lead stumbles into uncovering a conspiracy, instead of being a secret agent close to a ruler.",
-     "move": "Instead of a lead hiding a secret from the powerful, a lead digs out secrets others are hiding.",
-     "fit": 0.752
-    },
-    {
-     "child": "echo-3",
-     "title": "Echo 3",
-     "parent": "surface",
-     "parent_title": "Surface",
-     "twist": "Like A, but she is kidnapped and her relatives mount an armed rescue instead of her piecing together lost memories.",
-     "move": "Instead of a lead uncovering their own hidden past, others fight to retrieve the lead from captors.",
-     "fit": 0.716
-    },
-    {
-     "child": "lovecraft-country",
-     "title": "Lovecraft Country",
-     "parent": "home-before-dark",
-     "parent_title": "Home Before Dark",
-     "twist": "Like A, but the search is a dangerous road trip with companions to find the missing father, not digging into a town's cold case.",
-     "move": "Instead of probing secrets while staying in one place, sends the lead travelling, fighting to survive.",
-     "fit": 0.706
-    },
-    {
-     "child": "the-tourist",
-     "title": "The Tourist",
-     "parent": "dr-brain",
-     "parent_title": "Dr. Brain",
-     "twist": "Like A, but the lead is the injured victim with amnesia, not a scientist probing the memories of the dead.",
-     "move": "Instead of the lead digging into others' pasts, has the lead unable to recall their own.",
-     "fit": 0.701
-    },
-    {
-     "child": "mythic-quest",
-     "title": "Mythic Quest",
-     "parent": "silicon-valley",
-     "parent_title": "Silicon Valley",
-     "twist": "Like A, but the company is already established under its famous creator, rather than born from an employee's spare-time invention.",
-     "move": "Instead of an unknown underling starting from nothing, the lead already runs a successful operation.",
-     "fit": 0.687
-    },
-    {
-     "child": "youth",
-     "title": "Youth",
-     "parent": "loot",
-     "parent_title": "Loot",
-     "twist": "Like A, but she has no vast fortune, just a job, ageing parents and a teenage son to juggle.",
-     "move": "Instead of a lead with limitless means to drift, the lead is squeezed by ordinary obligations.",
-     "fit": 0.663
-    },
-    {
-     "child": "the-completely-made-up-adventures-of-dick-turpin",
-     "title": "The Completely Made-Up Adventures of Dick Turpin",
-     "parent": "shantaram",
-     "parent_title": "Shantaram",
-     "twist": "Like A, but the thief chases fame as a great outlaw while a pursuer closes in, instead of fleeing abroad.",
-     "move": "Instead of the lead escaping far from trouble, the lead stays put and courts notoriety while being hunted.",
-     "fit": 0.662
-    }
-   ]
-  },
-  {
-   "id": "t01",
-   "n": 1,
-   "name": "Up or down the ladder of power",
-   "description": "The story moves between the one at the top, the deputies around them, and those with no power.",
-   "name_evidence": {
-    "tag": "judged",
-    "by": "a language model",
-    "reason": "Named after reading the worded moves of these ten shows, the clearest of the group. Roster only; a first reading."
-   },
-   "shows": 23,
-   "share": 0.093,
-   "holds": false,
-   "tests": {
-    "reseed": 0.444,
-    "second_model": 0.262,
-    "quarter_dropped": 0.318
-   },
-   "different_parents": {
-    "parents": 20,
-    "worth": 18.241
-   },
-   "child_genre": {
-    "most": "science fiction",
-    "share": 0.261,
-    "everywhere": 0.138
-   },
-   "parent_genre": {
-    "most": "medical",
-    "share": 0.13,
-    "everywhere": 0.016
-   },
-   "decade": {
-    "most": "2020",
-    "share": 0.826,
-    "everywhere": 0.797
-   },
-   "against_random_parent": {
-    "real_share": 0.093,
-    "random_share": 0.057,
-    "p": 0.817
-   },
-   "examples": [
-    {
-     "child": "the-studio",
-     "title": "The Studio",
-     "parent": "the-franchise",
-     "parent_title": "The Franchise",
-     "twist": "Like A, but the lead runs the whole studio and fights for art against commerce, not managing daily set problems.",
-     "move": "Instead of a middle manager handling day-to-day snags, the person at the top wrestles with what to make and why.",
-     "fit": 0.781
-    },
-    {
-     "child": "the-franchise",
-     "title": "The Franchise",
-     "parent": "mythic-quest",
-     "parent_title": "Mythic Quest",
-     "twist": "Like A, but the focus is a harried second-in-command handling daily problems, not the creator running the whole operation.",
-     "move": "Instead of centring on the visionary in charge, it centres on the deputy who keeps things running.",
-     "fit": 0.687
-    },
-    {
-     "child": "the-regime",
-     "title": "The Regime",
-     "parent": "white-house-plumbers",
-     "parent_title": "White House Plumbers",
-     "twist": "Like A, but the trouble is seen from inside the leader's own residence, around a vain ruler in an invented nation.",
-     "move": "Instead of following the fixers who work for power, follows the powerful one shut away at the centre.",
-     "fit": 0.686
-    },
-    {
-     "child": "mr-corman",
-     "title": "Mr. Corman",
-     "parent": "jamie-private-school-girl",
-     "parent_title": "Ja'mie: Private School Girl",
-     "twist": "Like A, but it looks through the eyes of a teacher at a public school, not an exclusive private one.",
-     "move": "Instead of the privileged world of those being served, shows the daily grind of someone serving the ordinary public.",
-     "fit": 0.592
-    },
-    {
-     "child": "the-new-pope",
-     "title": "The New Pope",
-     "parent": "the-young-pope",
-     "parent_title": "The Young Pope",
-     "twist": "Like A, but the leader lies in a coma, so others must act while his worshipful following grows dangerous.",
-     "move": "Instead of the central figure wielding new power, he is absent and others contend with his legend.",
-     "fit": 0.581
-    },
-    {
-     "child": "foundation",
-     "title": "Foundation",
-     "parent": "raised-by-wolves",
-     "parent_title": "Raised by Wolves",
-     "twist": "Like A, but the focus is cloned rulers governing a whole galaxy, not two androids raising children on one planet.",
-     "move": "Instead of caretakers building a tiny new community, long-established rulers hold sway over a vast population.",
-     "fit": 0.572
-    },
-    {
-     "child": "getting-on",
-     "title": "Getting On",
-     "parent": "veep",
-     "parent_title": "Veep",
-     "twist": "Like A, but the staff serve the public in a down-and-out ward instead of propping up one powerful person.",
-     "move": "Instead of a team revolving around one important boss, a team shares duty to a stream of needy people.",
-     "fit": 0.552
-    },
-    {
-     "child": "years-and-years",
-     "title": "Years and Years",
-     "parent": "succession",
-     "parent_title": "Succession",
-     "twist": "Like A, but an ordinary family's everyday domestic worries replace a media dynasty's fight around its ailing patriarch.",
-     "move": "Instead of the very powerful battling over succession, ordinary people handle small everyday concerns.",
-     "fit": 0.528
-    },
-    {
-     "child": "swagger",
-     "title": "Swagger",
-     "parent": "the-young-pope",
-     "parent_title": "The Young Pope",
-     "twist": "Like A, but it follows children's sports, with players, families and coaches, not one newly crowned religious leader.",
-     "move": "Instead of one person at the very top, many people strive at the very bottom of the ladder.",
-     "fit": 0.514
-    },
-    {
-     "child": "veep",
-     "title": "Veep",
-     "parent": "enlightened",
-     "parent_title": "Enlightened",
-     "twist": "Like A, but she holds high office and leans on a whole staff instead of being a doubted would-be reformer.",
-     "move": "Instead of a powerless person trying to matter among family, a powerful person depends on an entourage.",
-     "fit": 0.506
-    },
-    {
-     "child": "the-penguin",
-     "title": "The Penguin",
-     "parent": "house-of-the-dragon",
-     "parent_title": "House of the Dragon",
-     "twist": "Like A, but it tracks one person's climb through a criminal underworld rather than a many-sided succession war.",
-     "move": "Instead of many players in a collective downfall, follows a single figure's rise.",
-     "fit": 0.483
-    },
-    {
-     "child": "the-plot-against-america",
-     "title": "The Plot Against America",
-     "parent": "boardwalk-empire",
-     "parent_title": "Boardwalk Empire",
-     "twist": "Like A, but the story is seen by a powerless family watching a dangerous leader rise in an altered history.",
-     "move": "Instead of following the powerful player at the center, it follows bystanders living under someone else's rise.",
-     "fit": 0.471
-    }
-   ]
-  },
-  {
-   "id": "t02",
-   "n": 2,
-   "name": "The loss becomes the lead's own",
-   "description": "Someone close is gone or missing, and the lead is the one who carries it, where before the trouble was another's.",
-   "name_evidence": {
-    "tag": "judged",
-    "by": "a language model",
-    "reason": "Named after reading the worded moves of these ten shows, the clearest of the group. Roster only; a first reading."
-   },
-   "shows": 23,
-   "share": 0.093,
-   "holds": true,
-   "tests": {
-    "reseed": 0.647,
-    "second_model": 0.542,
-    "quarter_dropped": 0.554
-   },
-   "different_parents": {
-    "parents": 21,
-    "worth": 19.593
-   },
-   "child_genre": {
-    "most": "comedy",
-    "share": 0.478,
-    "everywhere": 0.264
-   },
-   "parent_genre": {
-    "most": "comedy",
-    "share": 0.522,
-    "everywhere": 0.382
-   },
-   "decade": {
-    "most": "2020",
-    "share": 0.913,
-    "everywhere": 0.797
-   },
-   "against_random_parent": {
-    "real_share": 0.093,
-    "random_share": 0.061,
-    "p": 0.936
-   },
-   "examples": [
-    {
-     "child": "the-thaw",
-     "title": "The Thaw",
-     "parent": "defending-jacob",
-     "parent_title": "Defending Jacob",
-     "twist": "Like A, but the lead investigates the killing as an outsider while grieving, rather than fearing their own child did it.",
-     "move": "Instead of the lead's family being under suspicion, the lead pursues the culprit while mourning a partner.",
-     "fit": 0.819
-    },
-    {
-     "child": "sunny",
-     "title": "Sunny",
-     "parent": "made-for-love",
-     "parent_title": "Made for Love",
-     "twist": "Like A, but the husband is gone, and the machine he leaves behind is a household companion, not a tracker.",
-     "move": "Instead of fleeing a controlling partner, the lead is mourning a vanished one through what he left.",
-     "fit": 0.747
-    },
-    {
-     "child": "shining-girls",
-     "title": "Shining Girls",
-     "parent": "liseys-story",
-     "parent_title": "Lisey's Story",
-     "twist": "Like A, but her wound comes from a violent attack on herself, whose unknown culprit is still out there.",
-     "move": "Instead of mourning someone else's death, the lead lives with an unsolved harm done to themselves.",
-     "fit": 0.744
-    },
-    {
-     "child": "high-desert",
-     "title": "High Desert",
-     "parent": "enlightened",
-     "parent_title": "Enlightened",
-     "twist": "Like A, but her beloved mother has just died, so the fresh start comes from grief and addiction.",
-     "move": "Instead of returning to a difficult parent, the lead must rebuild after losing a cherished one.",
-     "fit": 0.742
-    },
-    {
-     "child": "the-changeling",
-     "title": "The Changeling",
-     "parent": "the-baby",
-     "parent_title": "The Baby",
-     "twist": "Like A, but the horror is what the mother does, and her partner must go looking for her.",
-     "move": "Instead of an outside force tormenting the lead, a loved one commits the terrible act and vanishes.",
-     "fit": 0.728
-    },
-    {
-     "child": "madam-beja",
-     "title": "Madam Beja",
-     "parent": "scars-of-beauty",
-     "parent_title": "Scars of Beauty",
-     "twist": "Like A, but the heroine is defined by hopeful romantic dreaming rather than by a relative's crime against her mother.",
-     "move": "Instead of a lead shaped by a family member's cruelty, a lead shaped by her own hopes.",
-     "fit": 0.727
-    },
-    {
-     "child": "starstruck",
-     "title": "Starstruck",
-     "parent": "crashing",
-     "parent_title": "Crashing",
-     "twist": "Like A, but it follows a young woman juggling odd jobs and a lingering on-off romance, not a comedian's fresh start.",
-     "move": "Instead of rebuilding after a betrayal, the lead drifts while unable to let go of a relationship.",
-     "fit": 0.697
-    },
-    {
-     "child": "last-seen",
-     "title": "Last Seen",
-     "parent": "the-eastern-gate",
-     "parent_title": "The Eastern Gate",
-     "twist": "Like A, but the missing person is the lead's own child, gone for years, and a discovered body may end the uncertainty.",
-     "move": "Instead of chasing a freshly vanished partner, the lead confronts a long-unresolved loss of their own child.",
-     "fit": 0.664
-    },
-    {
-     "child": "government-cheese",
-     "title": "Government Cheese",
-     "parent": "eastbound-and-down",
-     "parent_title": "Eastbound & Down",
-     "twist": "Like A, but the obstacle is the family that formed while he was away, plus dangerous figures from his past.",
-     "move": "Instead of chasing lost glory, the lead tries to fit back into a family that moved on.",
-     "fit": 0.654
-    },
-    {
-     "child": "hello-ladies",
-     "title": "Hello Ladies",
-     "parent": "the-life-and-times-of-tim",
-     "parent_title": "The Life & Times of Tim",
-     "twist": "Like A, but the awkward man is single and searching for the woman of his dreams.",
-     "move": "Instead of the lead already having a partner, the lead is alone and hunting for one.",
-     "fit": 0.624
-    },
-    {
-     "child": "the-flight-attendant",
-     "title": "The Flight Attendant",
-     "parent": "hello-ladies",
-     "parent_title": "Hello Ladies",
-     "twist": "Like A, but the lead's reckless living lands them in a dangerous mess, rather than comic mishaps while seeking true love.",
-     "move": "Instead of harmless mishaps while longing for romance, self-destructive habits drag the lead into serious danger.",
-     "fit": 0.618
-    },
-    {
-     "child": "the-last-thing-he-told-me",
-     "title": "The Last Thing He Told Me",
-     "parent": "the-thaw",
-     "parent_title": "The Thaw",
-     "twist": "Like A, but the woman is searching for her vanished husband and bonding with his daughter, not solving a stranger's murder.",
-     "move": "Instead of solving others' tragedy while grieving, the lead searches for her own missing loved one.",
-     "fit": 0.611
-    }
-   ]
-  },
-  {
-   "id": "t03",
-   "n": 3,
-   "name": "How many share the lead",
-   "description": "One lead becomes a pair or a small circle, or a pair breaks down to one.",
-   "name_evidence": {
-    "tag": "judged",
-    "by": "a language model",
-    "reason": "Named after reading the worded moves of these ten shows, the clearest of the group. Roster only; a first reading."
-   },
-   "shows": 22,
-   "share": 0.089,
-   "holds": false,
-   "tests": {
-    "reseed": 0.595,
-    "second_model": 0.524,
-    "quarter_dropped": 0.488
-   },
-   "different_parents": {
-    "parents": 17,
-    "worth": 14.235
-   },
-   "child_genre": {
-    "most": "comedy",
-    "share": 0.455,
-    "everywhere": 0.264
-   },
-   "parent_genre": {
-    "most": "comedy",
-    "share": 0.5,
-    "everywhere": 0.382
-   },
-   "decade": {
     "most": "2010",
-    "share": 0.273,
+    "share": 0.3,
     "everywhere": 0.203
    },
    "against_random_parent": {
-    "real_share": 0.089,
-    "random_share": 0.093,
-    "p": 1.0
+    "real_share": 0.041,
+    "random_share": 0.061,
+    "p": 0.999
    },
    "examples": [
     {
-     "child": "kite-man-hell-yeah",
-     "title": "Kite Man: Hell Yeah!",
-     "parent": "sally4ever",
-     "parent_title": "Sally4Ever",
-     "twist": "Like A, but an established couple building a business together replaces a woman leaving her dull fiance for a stranger.",
-     "move": "Instead of a new lover disrupting a relationship, a committed pair takes on a venture side by side.",
-     "fit": 0.838
-    },
-    {
-     "child": "insecure",
-     "title": "Insecure",
-     "parent": "doll-and-em",
-     "parent_title": "Doll & Em",
-     "twist": "Like A, but the friends stand on equal footing as co-leads, with no boss and assistant arrangement between them.",
-     "move": "Instead of one friend employing the other, both friends pursue their own separate paths as equals.",
-     "fit": 0.781
-    },
-    {
-     "child": "trying",
-     "title": "Trying",
-     "parent": "sally4ever",
-     "parent_title": "Sally4Ever",
-     "twist": "Like A, but the couple are united in trying to become parents rather than one straying to a charismatic stranger.",
-     "move": "Instead of a newcomer pulling a couple apart, the couple face outside obstacles to a shared goal together.",
-     "fit": 0.757
-    },
-    {
-     "child": "rap-sh-t",
-     "title": "Rap Sh!t",
-     "parent": "generation",
-     "parent_title": "Generation",
-     "twist": "Like A, but it follows two estranged old friends reuniting to chase a musical dream, not a large teen circle.",
-     "move": "Instead of a big circle exploring themselves, two drifted friends reunite around one shared ambition.",
-     "fit": 0.712
-    },
-    {
-     "child": "girls",
-     "title": "Girls",
-     "parent": "how-to-make-it-in-america",
-     "parent_title": "How to Make It in America",
-     "twist": "Like A, but a single young woman cut off by her parents replaces the enterprising pair chasing success.",
-     "move": "Instead of two partners eagerly building their fortune, one person is forced to fend for themselves.",
-     "fit": 0.678
-    },
-    {
-     "child": "criminal-record",
-     "title": "Criminal Record",
-     "parent": "the-thaw",
-     "parent_title": "The Thaw",
-     "twist": "Like A, but two clashing detectives reopen an old case instead of one grieving widow handling a fresh one.",
-     "move": "Instead of one grieving lead on a fresh case, two mismatched partners revisit a stale one.",
-     "fit": 0.666
+     "child": "doll-and-em",
+     "title": "Doll & Em",
+     "parent": "the-comeback",
+     "parent_title": "The Comeback",
+     "twist": "Like A, but the focus is a friendship strained when a successful star's best friend becomes her employee.",
+     "move": "Instead of following one person after success fades, follows two friends when one starts working for the other.",
+     "both_sorters": true
     },
     {
      "child": "brothers",
@@ -619,34 +105,320 @@
      "parent_title": "Life's Too Short",
      "twist": "Like A, but two friends share the lead, and their bond is tested by moving their families under one roof.",
      "move": "Instead of one self-playing lead with others in support, two friends share the lead under strained cohabitation.",
-     "fit": 0.643
+     "both_sorters": true
     },
     {
-     "child": "smoke",
-     "title": "Smoke",
-     "parent": "criminal-record",
-     "parent_title": "Criminal Record",
-     "twist": "Like A, but the pair hunt active serial offenders rather than clashing over an old murder.",
-     "move": "Instead of two mismatched partners reopening a past case, two partners race to stop ongoing harm.",
-     "fit": 0.628
+     "child": "hacks",
+     "title": "Hacks",
+     "parent": "crashing",
+     "parent_title": "Crashing",
+     "twist": "Like A, but a veteran fighting to stay relevant is paired with a struggling young writer.",
+     "move": "Instead of one person starting out alone after a collapse, an old hand and a newcomer need each other.",
+     "both_sorters": true
     },
     {
-     "child": "i-know-this-much-is-true",
-     "title": "I Know This Much Is True",
-     "parent": "the-deuce",
-     "parent_title": "The Deuce",
-     "twist": "Like A, but the twins' ordeal is one brother's severe mental illness, not their shared role in the drug trade.",
-     "move": "Instead of twins facing outside violence together, one twin copes with the other's inner breakdown.",
-     "fit": 0.623
+     "child": "criminal-record",
+     "title": "Criminal Record",
+     "parent": "the-thaw",
+     "parent_title": "The Thaw",
+     "twist": "Like A, but two clashing detectives reopen an old case instead of one grieving widow handling a fresh one.",
+     "move": "Instead of one grieving lead on a fresh case, two mismatched partners revisit a stale one.",
+     "both_sorters": true
     },
     {
-     "child": "looking",
-     "title": "Looking",
-     "parent": "how-to-make-it-in-america",
-     "parent_title": "How to Make It in America",
-     "twist": "Like A, but it is about three friends' relationships and growth, not two hustlers bent on making a name.",
-     "move": "Instead of a pair single-mindedly chasing success, a trio balances love, work and becoming themselves.",
-     "fit": 0.586
+     "child": "parades-end",
+     "title": "Parade's End",
+     "parent": "empire-falls",
+     "parent_title": "Empire Falls",
+     "twist": "Like A, but three intertwined young lives head toward tragedy as a great conflict looms.",
+     "move": "Instead of one passive person stuck in decline, several linked people move toward tragedy before a looming upheaval.",
+     "both_sorters": true
+    },
+    {
+     "child": "full-circle",
+     "title": "Full Circle",
+     "parent": "the-last-days-of-ptolemy-grey",
+     "parent_title": "The Last Days of Ptolemy Grey",
+     "twist": "Like A, but the inquiry into a kidnapping ties together many people, not one ailing old man's brief chance to remember.",
+     "move": "Instead of a lone frail investigator racing fading ability, a case links many lives and their secrets.",
+     "both_sorters": true
+    },
+    {
+     "child": "industry",
+     "title": "Industry",
+     "parent": "tehran",
+     "parent_title": "Tehran",
+     "twist": "Like A, but a whole cohort of graduates competes inside a bank, widening to the entire industry.",
+     "move": "Instead of one person on a secret mission, several newcomers share the lead and the view keeps widening.",
+     "both_sorters": true
+    },
+    {
+     "child": "succession",
+     "title": "Succession",
+     "parent": "jonah-from-tonga",
+     "parent_title": "Jonah from Tonga",
+     "twist": "Like A, but the children are grown and circling their ailing father's empire, not a rebellious teenager sent away.",
+     "move": "Instead of one unruly child being disciplined by a parent, several adult children compete as the parent weakens.",
+     "both_sorters": false
+    },
+    {
+     "child": "time-bandits",
+     "title": "Time Bandits",
+     "parent": "the-completely-made-up-adventures-of-dick-turpin",
+     "parent_title": "The Completely Made-Up Adventures of Dick Turpin",
+     "twist": "Like A, but children and a ragtag crew hop through history instead of one man seeking criminal glory.",
+     "move": "Instead of one ambitious adult in a single era, a mixed band including children jumps between eras.",
+     "both_sorters": false
+    },
+    {
+     "child": "the-mosquito-coast",
+     "title": "The Mosquito Coast",
+     "parent": "perry-mason",
+     "parent_title": "Perry Mason",
+     "twist": "Like A, but an inventor flees with his whole family, hunted by the government, instead of solving cases.",
+     "move": "Instead of a lone struggler working within society, a parent pulls the family out and flees it.",
+     "both_sorters": false
+    }
+   ]
+  },
+  {
+   "id": "many-to-one",
+   "name": "A crowd narrows to one or two",
+   "description": "From a group, community or wide cast sharing the story to a single lead or one close pair. Pick this when the number of people followed is the point; if what shrinks is the reach of the trouble, use public-to-private.",
+   "axis": "how many lead",
+   "kind": "story",
+   "drawn_up_by": "A and B",
+   "name_evidence": {
+    "tag": "judged",
+    "by": "language models reading the worded moves without titles, genres or platforms"
+   },
+   "shows": 12,
+   "share": 0.049,
+   "holds": false,
+   "tests": {
+    "sorters_agree": 0.5
+   },
+   "different_parents": {
+    "parents": 11,
+    "worth": 10.286
+   },
+   "child_genre": {
+    "most": "drama",
+    "share": 0.25,
+    "everywhere": 0.057
+   },
+   "parent_genre": {
+    "most": "drama",
+    "share": 0.333,
+    "everywhere": 0.065
+   },
+   "decade": {
+    "most": "2020",
+    "share": 0.833,
+    "everywhere": 0.797
+   },
+   "against_random_parent": {
+    "real_share": 0.049,
+    "random_share": 0.057,
+    "p": 1.0
+   },
+   "examples": [
+    {
+     "child": "servant",
+     "title": "Servant",
+     "parent": "tell-me-you-love-me",
+     "parent_title": "Tell Me You Love Me",
+     "twist": "Like A, but it stays with one couple, broken by their baby's death and treated with a doll substitute.",
+     "move": "Instead of comparing several couples' troubles, the show goes deep into one pair's single devastating loss.",
+     "both_sorters": true
+    },
+    {
+     "child": "still-up",
+     "title": "Still Up",
+     "parent": "the-white-lotus",
+     "parent_title": "The White Lotus",
+     "twist": "Like A, but the crowd of staff and guests shrinks to two sleepless people who connect by talking through the night.",
+     "move": "Instead of following a large crowd of interacting people, the show follows one intimate pair.",
+     "both_sorters": true
+    },
+    {
+     "child": "love-you-to-death",
+     "title": "Love You to Death",
+     "parent": "love-life",
+     "parent_title": "Love Life",
+     "twist": "Like A, but it follows one pair of old friends through illness and heartbreak, not a new person each romance.",
+     "move": "Instead of many different relationships across a life, one bond is followed during a crisis.",
+     "both_sorters": true
+    },
+    {
+     "child": "garcia",
+     "title": "García!",
+     "parent": "avenue-5",
+     "parent_title": "Avenue 5",
+     "twist": "Like A, but instead of a whole vessel drifting off course, one thawed person is stranded in an unfamiliar time.",
+     "move": "Instead of a whole group being cut off together, one person is alone in an unfamiliar world.",
+     "both_sorters": true
+    },
+    {
+     "child": "proud",
+     "title": "Proud",
+     "parent": "its-a-sin",
+     "parent_title": "It's a Sin",
+     "twist": "Like A, but one man must raise a child after a family death, instead of a friend group facing an epidemic.",
+     "move": "Instead of a circle of friends facing a shared crisis, one person suddenly becomes responsible for a child.",
+     "both_sorters": true
+    },
+    {
+     "child": "duster",
+     "title": "Duster",
+     "parent": "women-in-blue",
+     "parent_title": "Women in Blue",
+     "twist": "Like A, but a single trailblazing woman takes on a crime syndicate with a criminal helper, not four recruits facing a killer.",
+     "move": "Instead of several newcomers facing a lone predator, one pioneer with an unlikely ally faces an organization.",
+     "both_sorters": true
+    },
+    {
+     "child": "franklin",
+     "title": "Franklin",
+     "parent": "rome",
+     "parent_title": "Rome",
+     "twist": "Like A, but one person's years-long campaign to win foreign support replaces the broad story of a changing state.",
+     "move": "Instead of portraying a whole society's changeover, the show follows one person's long mission to persuade.",
+     "both_sorters": true
+    },
+    {
+     "child": "the-penguin",
+     "title": "The Penguin",
+     "parent": "house-of-the-dragon",
+     "parent_title": "House of the Dragon",
+     "twist": "Like A, but it tracks one person's climb through a criminal underworld rather than a many-sided succession war.",
+     "move": "Instead of many players in a collective downfall, follows a single figure's rise.",
+     "both_sorters": true
+    },
+    {
+     "child": "the-young-pope",
+     "title": "The Young Pope",
+     "parent": "parades-end",
+     "parent_title": "Parade's End",
+     "twist": "Like A, but one young man unexpectedly handed supreme authority replaces three men's doomed romances before a war.",
+     "move": "Instead of several people drawn into tragic attachments, one newcomer is suddenly given the highest power.",
+     "both_sorters": true
+    },
+    {
+     "child": "betty",
+     "title": "Betty",
+     "parent": "vinyl",
+     "parent_title": "Vinyl",
+     "twist": "Like A, but it follows a close circle of women making their place in a male-dominated pastime.",
+     "move": "Instead of capturing a whole scene amid upheaval, follows a tight group of outsiders claiming space.",
+     "both_sorters": true
+    },
+    {
+     "child": "rap-sh-t",
+     "title": "Rap Sh!t",
+     "parent": "generation",
+     "parent_title": "Generation",
+     "twist": "Like A, but it follows two estranged old friends reuniting to chase a musical dream, not a large teen circle.",
+     "move": "Instead of a big circle exploring themselves, two drifted friends reunite around one shared ambition.",
+     "both_sorters": false
+    },
+    {
+     "child": "half-man",
+     "title": "Half Man",
+     "parent": "tell-me-you-love-me",
+     "parent_title": "Tell Me You Love Me",
+     "twist": "Like A, but it follows one lifelong bond between two unrelated brothers instead of several couples in counselling.",
+     "move": "Instead of several troubled romances examined separately, one lifelong sibling-like bond is followed from childhood.",
+     "both_sorters": false
+    }
+   ]
+  },
+  {
+   "id": "private-to-public",
+   "name": "A private matter becomes everyone's problem",
+   "description": "From troubles that touch a few people to a threat, rule or upheaval that touches a whole society. If the new danger still hits only the leads and those near them, use everyday-to-danger.",
+   "axis": "reach of the trouble",
+   "kind": "story",
+   "drawn_up_by": "A and B",
+   "name_evidence": {
+    "tag": "judged",
+    "by": "language models reading the worded moves without titles, genres or platforms"
+   },
+   "shows": 9,
+   "share": 0.037,
+   "holds": true,
+   "tests": {
+    "sorters_agree": 0.622
+   },
+   "different_parents": {
+    "parents": 9,
+    "worth": 9.0
+   },
+   "child_genre": {
+    "most": "crime",
+    "share": 0.222,
+    "everywhere": 0.138
+   },
+   "parent_genre": {
+    "most": "drama",
+    "share": 0.222,
+    "everywhere": 0.065
+   },
+   "decade": {
+    "most": "2010",
+    "share": 0.333,
+    "everywhere": 0.203
+   },
+   "against_random_parent": {
+    "real_share": 0.037,
+    "random_share": 0.065,
+    "p": 0.978
+   },
+   "examples": [
+    {
+     "child": "the-morning-show",
+     "title": "The Morning Show",
+     "parent": "here-and-now",
+     "parent_title": "Here and Now",
+     "twist": "Like A, but identity crises sit inside a larger fight between organizations, with ambitions and a cover-up.",
+     "move": "Instead of focusing on personal and social issues, adds rival factions scheming for power and hiding wrongdoing.",
+     "both_sorters": true
+    },
+    {
+     "child": "our-boys",
+     "title": "Our Boys",
+     "parent": "five-days",
+     "parent_title": "Five Days",
+     "twist": "Like A, but the disappearance is a political killing that pulls the investigator into extremist groups and wider conflict.",
+     "move": "Instead of a private family mystery, the case is one thread of a conflict between whole communities.",
+     "both_sorters": true
+    },
+    {
+     "child": "calls",
+     "title": "Calls",
+     "parent": "the-third-day",
+     "parent_title": "The Third Day",
+     "twist": "Like A, but the story is told only through phone calls among strangers as the world nears catastrophe.",
+     "move": "Instead of exploring a contained mystery through two people, pieces together a global crisis from many strangers' voices.",
+     "both_sorters": true
+    },
+    {
+     "child": "city-on-fire",
+     "title": "City on Fire",
+     "parent": "mare-of-easttown",
+     "parent_title": "Mare of Easttown",
+     "twist": "Like A, but the victim's shooting opens into a city-wide web of fires, a music scene and a wealthy figure.",
+     "move": "Instead of keeping a crime within a small close community, ties it to a sprawling citywide conspiracy.",
+     "both_sorters": true
+    },
+    {
+     "child": "the-nevers",
+     "title": "The Nevers",
+     "parent": "john-from-cincinnati",
+     "parent_title": "John from Cincinnati",
+     "twist": "Like A, but a gang with alien-given powers, hunted by enemies and carrying a world-changing mission, takes center stage.",
+     "move": "Instead of gentle unexplained wonder around a few lives, a powered team fights with everything at stake.",
+     "both_sorters": true
     },
     {
      "child": "the-new-look",
@@ -655,60 +427,1763 @@
      "parent_title": "Lessons in Chemistry",
      "twist": "Like A, but a pair of designers surviving an occupation replaces a fired scientist teaching through a cooking show.",
      "move": "Instead of one person reinventing their job after firing, two partners carry their craft through political upheaval.",
-     "fit": 0.586
+     "both_sorters": true
     },
     {
-     "child": "sharp-objects",
-     "title": "Sharp Objects",
-     "parent": "true-detective",
-     "parent_title": "True Detective",
-     "twist": "Like A, but a lone, damaged reporter returns to her hometown to investigate instead of a detective pair pursuing one killer for years.",
-     "move": "Instead of following a steady partnership at work, follows one fragile person forced back to where they grew up.",
-     "fit": 0.567
+     "child": "its-a-sin",
+     "title": "It's a Sin",
+     "parent": "we-are-who-we-are",
+     "parent_title": "We Are Who We Are",
+     "twist": "Like A, but an older friend group faces a deadly crisis that bears down on their lives.",
+     "move": "Instead of mainly private growing pains, a lethal wider threat closes in on the characters.",
+     "both_sorters": false
+    },
+    {
+     "child": "see",
+     "title": "See",
+     "parent": "the-leftovers",
+     "parent_title": "The Leftovers",
+     "twist": "Like A, but the story jumps generations past a virus, where everyone left is blind and sight is myth.",
+     "move": "Instead of living in the raw aftermath of loss, it shows a distant society reshaped by it.",
+     "both_sorters": false
+    },
+    {
+     "child": "the-last-frontier",
+     "title": "The Last Frontier",
+     "parent": "hijack",
+     "parent_title": "Hijack",
+     "twist": "Like A, but the plane has already crashed, and the lead must hunt many escaped fugitives across his town.",
+     "move": "Instead of talking through one contained standoff, the lead chases dangers scattered loose across a community.",
+     "both_sorters": false
     }
    ]
   },
   {
-   "id": "t04",
-   "n": 4,
-   "name": "Another form of telling",
-   "description": "Changes how it is told: performers as themselves, many parts, new people each time, one continuous story.",
+   "id": "public-to-private",
+   "name": "Everyone's problem becomes a private matter",
+   "description": "From a struggle over a society, institution or era to the relationships, loss or troubles of a few people. If the earlier show was about danger to the leads rather than large-scale events, use danger-to-everyday.",
+   "axis": "reach of the trouble",
+   "kind": "story",
+   "drawn_up_by": "A and B",
    "name_evidence": {
     "tag": "judged",
-    "by": "a language model",
-    "reason": "Named after reading the worded moves of these ten shows, the clearest of the group. Roster only; a first reading."
+    "by": "language models reading the worded moves without titles, genres or platforms"
    },
-   "shows": 21,
-   "share": 0.085,
+   "shows": 7,
+   "share": 0.028,
    "holds": true,
    "tests": {
-    "reseed": 0.734,
-    "second_model": 0.627,
-    "quarter_dropped": 0.648
+    "sorters_agree": 0.708
    },
    "different_parents": {
-    "parents": 14,
-    "worth": 11.308
+    "parents": 7,
+    "worth": 7.0
    },
    "child_genre": {
-    "most": "comedy",
-    "share": 0.571,
-    "everywhere": 0.264
+    "most": "science fiction",
+    "share": 0.429,
+    "everywhere": 0.138
+   },
+   "parent_genre": {
+    "most": "science fiction",
+    "share": 0.429,
+    "everywhere": 0.106
+   },
+   "decade": {
+    "most": "2020",
+    "share": 0.857,
+    "everywhere": 0.797
+   },
+   "against_random_parent": {
+    "real_share": 0.028,
+    "random_share": 0.102,
+    "p": 0.02
+   },
+   "examples": [
+    {
+     "child": "dmz",
+     "title": "DMZ",
+     "parent": "for-all-mankind",
+     "parent_title": "For All Mankind",
+     "twist": "Like A, but one mother searching for her lost son replaces a national race to catch up after defeat.",
+     "move": "Instead of rival powers competing for a historic first, one person desperately searches for a loved one.",
+     "both_sorters": true
+    },
+    {
+     "child": "fantasmas",
+     "title": "Fantasmas",
+     "parent": "the-big-door-prize",
+     "parent_title": "The Big Door Prize",
+     "twist": "Like A, but one person roams about hunting a lost trinket instead of a town facing a revelatory machine.",
+     "move": "Instead of a mysterious arrival upending a community, one person goes out on a small quest.",
+     "both_sorters": true
+    },
+    {
+     "child": "dr-brain",
+     "title": "Dr. Brain",
+     "parent": "see",
+     "parent_title": "See",
+     "twist": "Like A, but one bereaved scientist probes dead people's memories to solve a family loss, replacing a blind post-apocalyptic society.",
+     "move": "Instead of a whole society living under a strange condition, one person uses a strange ability on a personal mystery.",
+     "both_sorters": true
+    },
+    {
+     "child": "velma",
+     "title": "Velma",
+     "parent": "the-nevers",
+     "parent_title": "The Nevers",
+     "twist": "Like A, but the focus shifts from a gang's world-changing mission to a tangle of four lovers and a disappearance.",
+     "move": "Instead of a group battling enemies to save the world, personal romance and one missing person drive things.",
+     "both_sorters": true
+    },
+    {
+     "child": "the-buccaneers",
+     "title": "The Buccaneers",
+     "parent": "the-gilded-age",
+     "parent_title": "The Gilded Age",
+     "twist": "Like A, but five bold young newly rich women clashing with high society carry the story of change.",
+     "move": "Instead of portraying broad changes across society, it follows a few newcomers challenging an established elite.",
+     "both_sorters": true
+    },
+    {
+     "child": "when-no-one-sees-us",
+     "title": "When No One Sees Us",
+     "parent": "manhunt",
+     "parent_title": "Manhunt",
+     "twist": "Like A, but the death is an ordinary neighbor's puzzling suicide, not a national leader's assassination with a known target to hunt.",
+     "move": "Instead of chasing a known culprit after a momentous killing, the lead probes a small, ambiguous death.",
+     "both_sorters": true
+    },
+    {
+     "child": "years-and-years",
+     "title": "Years and Years",
+     "parent": "succession",
+     "parent_title": "Succession",
+     "twist": "Like A, but an ordinary family's everyday domestic worries replace a media dynasty's fight around its ailing patriarch.",
+     "move": "Instead of the very powerful battling over succession, ordinary people handle small everyday concerns.",
+     "both_sorters": false
+    }
+   ]
+  },
+  {
+   "id": "everyday-to-danger",
+   "name": "Ordinary life gives way to deadly danger",
+   "description": "From daily worries, growing up, work or romance to violence, crime or a fight to survive. The danger is possible in the real world and aimed at particular people; if it is unreal use real-to-impossible, if it threatens all of society use private-to-public.",
+   "axis": "danger",
+   "kind": "story",
+   "drawn_up_by": "A and B",
+   "name_evidence": {
+    "tag": "judged",
+    "by": "language models reading the worded moves without titles, genres or platforms"
+   },
+   "shows": 8,
+   "share": 0.033,
+   "holds": true,
+   "tests": {
+    "sorters_agree": 0.717
+   },
+   "different_parents": {
+    "parents": 8,
+    "worth": 8.0
+   },
+   "child_genre": {
+    "most": "crime",
+    "share": 0.25,
+    "everywhere": 0.138
    },
    "parent_genre": {
     "most": "comedy",
-    "share": 0.81,
+    "share": 0.5,
     "everywhere": 0.382
    },
    "decade": {
     "most": "2010",
-    "share": 0.381,
+    "share": 0.25,
     "everywhere": 0.203
    },
    "against_random_parent": {
-    "real_share": 0.085,
-    "random_share": 0.126,
-    "p": 0.88
+    "real_share": 0.033,
+    "random_share": 0.085,
+    "p": 0.223
+   },
+   "examples": [
+    {
+     "child": "the-flight-attendant",
+     "title": "The Flight Attendant",
+     "parent": "hello-ladies",
+     "parent_title": "Hello Ladies",
+     "twist": "Like A, but the lead's reckless living lands them in a dangerous mess, rather than comic mishaps while seeking true love.",
+     "move": "Instead of harmless mishaps while longing for romance, self-destructive habits drag the lead into serious danger.",
+     "both_sorters": true
+    },
+    {
+     "child": "women-in-blue",
+     "title": "Women in Blue",
+     "parent": "the-girls-on-the-bus",
+     "parent_title": "The Girls on the Bus",
+     "twist": "Like A, but they are pioneering police hunting a serial killer, not reporters trailing candidates.",
+     "move": "Instead of observing others' flaws from the sidelines, the leads must themselves stop a deadly threat.",
+     "both_sorters": true
+    },
+    {
+     "child": "true-detective",
+     "title": "True Detective",
+     "parent": "the-no-1-ladies-detective-agency",
+     "parent_title": "The No. 1 Ladies' Detective Agency",
+     "twist": "Like A, but two detectives spend seventeen years hunting an occult-linked serial killer, with no courtship at the centre.",
+     "move": "Instead of light casework wrapped around a romance, one dark hunt consumes the leads for many years.",
+     "both_sorters": true
+    },
+    {
+     "child": "the-deuce",
+     "title": "The Deuce",
+     "parent": "vinyl",
+     "parent_title": "Vinyl",
+     "twist": "Like A, but the story follows two brothers inside the drug trade instead of people making their way through music.",
+     "move": "Instead of drugs being the backdrop to a creative pursuit, drugs are the central business the leads run.",
+     "both_sorters": true
+    },
+    {
+     "child": "mare-of-easttown",
+     "title": "Mare of Easttown",
+     "parent": "euphoria",
+     "parent_title": "Euphoria",
+     "twist": "Like A, but a detective investigating a young mother's murder replaces the group of schoolchildren.",
+     "move": "Instead of following young people's shared lives, one investigator follows a violent death.",
+     "both_sorters": true
+    },
+    {
+     "child": "five-days-at-memorial",
+     "title": "Five Days at Memorial",
+     "parent": "getting-on",
+     "parent_title": "Getting On",
+     "twist": "Like A, but the hospital faces one sudden disaster rather than the daily grind of a rundown ward.",
+     "move": "Instead of portraying routine daily struggles, it puts the workplace through a single catastrophe.",
+     "both_sorters": true
+    },
+    {
+     "child": "wheres-wanda",
+     "title": "Where's Wanda?",
+     "parent": "fantasmas",
+     "parent_title": "Fantasmas",
+     "twist": "Like A, but what is lost is a child, and the searching parents turn to spying on their own neighbours.",
+     "move": "Instead of wandering after a lost trinket, desperate people cross moral lines to find a lost loved one.",
+     "both_sorters": true
+    },
+    {
+     "child": "severance",
+     "title": "Severance",
+     "parent": "silicon-valley",
+     "parent_title": "Silicon Valley",
+     "twist": "Like A, but the company is sinister and has split its employees' memories, turning business ambition into a disturbing mystery.",
+     "move": "Instead of characters building something of their own, they are trapped and altered by a menacing institution.",
+     "both_sorters": false
+    }
+   ]
+  },
+  {
+   "id": "danger-to-everyday",
+   "name": "Deadly danger gives way to ordinary life",
+   "description": "From violence, crime or survival to daily pressures, work, family or a growing bond between people. If the earlier show was about large public events rather than danger, use public-to-private.",
+   "axis": "danger",
+   "kind": "story",
+   "drawn_up_by": "A and B",
+   "name_evidence": {
+    "tag": "judged",
+    "by": "language models reading the worded moves without titles, genres or platforms"
+   },
+   "shows": 6,
+   "share": 0.024,
+   "holds": false,
+   "tests": {
+    "sorters_agree": 0.68
+   },
+   "different_parents": {
+    "parents": 5,
+    "worth": 4.5
+   },
+   "child_genre": {
+    "most": "other",
+    "share": 0.167,
+    "everywhere": 0.008
+   },
+   "parent_genre": {
+    "most": "period",
+    "share": 0.333,
+    "everywhere": 0.065
+   },
+   "decade": {
+    "most": "2020",
+    "share": 0.833,
+    "everywhere": 0.797
+   },
+   "against_random_parent": {
+    "real_share": 0.024,
+    "random_share": 0.053,
+    "p": 0.936
+   },
+   "examples": [
+    {
+     "child": "i-know-this-much-is-true",
+     "title": "I Know This Much Is True",
+     "parent": "the-deuce",
+     "parent_title": "The Deuce",
+     "twist": "Like A, but the twins' ordeal is one brother's severe mental illness, not their shared role in the drug trade.",
+     "move": "Instead of twins facing outside violence together, one twin copes with the other's inner breakdown.",
+     "both_sorters": true
+    },
+    {
+     "child": "loot",
+     "title": "Loot",
+     "parent": "made-for-love",
+     "parent_title": "Made for Love",
+     "twist": "Like A, but she leaves rich and free to spiral, instead of being hunted by a husband who tracks her.",
+     "move": "Instead of the former partner remaining a menacing threat, the lead's own freedom and emptiness become the problem.",
+     "both_sorters": true
+    },
+    {
+     "child": "sunny",
+     "title": "Sunny",
+     "parent": "made-for-love",
+     "parent_title": "Made for Love",
+     "twist": "Like A, but the husband is gone, and the machine he leaves behind is a household companion, not a tracker.",
+     "move": "Instead of fleeing a controlling partner, the lead is mourning a vanished one through what he left.",
+     "both_sorters": true
+    },
+    {
+     "child": "the-pitt",
+     "title": "The Pitt",
+     "parent": "five-days-at-memorial",
+     "parent_title": "Five Days at Memorial",
+     "twist": "Like A, but trainees learning the job over one shift replace staff coping with a natural disaster.",
+     "move": "Instead of an outside catastrophe testing everyone, the newness of the job tests the newcomers over one stretch.",
+     "both_sorters": true
+    },
+    {
+     "child": "euphoria",
+     "title": "Euphoria",
+     "parent": "true-detective",
+     "parent_title": "True Detective",
+     "twist": "Like A, but a group of school-age youngsters replaces two detectives hunting a ritual killer across many years.",
+     "move": "Instead of two professionals on a long grim hunt, a young group lives its ordinary shared life.",
+     "both_sorters": true
+    },
+    {
+     "child": "the-gilded-age",
+     "title": "The Gilded Age",
+     "parent": "chernobyl",
+     "parent_title": "Chernobyl",
+     "twist": "Like A, but it portrays gradual social and technological change rather than one catastrophe and the response to it.",
+     "move": "Instead of centering one sudden disaster, traces slow change as old ways meet new.",
+     "both_sorters": false
+    }
+   ]
+  },
+  {
+   "id": "solver-to-implicated",
+   "name": "The one investigating becomes the one implicated",
+   "description": "From a lead who looks into or judges a wrong from outside to a lead who committed it, is accused of it, is hunted for it or is its victim. Pick this when the lead's side of the wrong changes, not merely when a wrong is added.",
+   "axis": "side of the wrong",
+   "kind": "story",
+   "drawn_up_by": "A and B",
+   "name_evidence": {
+    "tag": "judged",
+    "by": "language models reading the worded moves without titles, genres or platforms"
+   },
+   "shows": 13,
+   "share": 0.053,
+   "holds": false,
+   "tests": {
+    "sorters_agree": 0.618
+   },
+   "different_parents": {
+    "parents": 11,
+    "worth": 9.941
+   },
+   "child_genre": {
+    "most": "crime",
+    "share": 0.615,
+    "everywhere": 0.138
+   },
+   "parent_genre": {
+    "most": "crime",
+    "share": 0.846,
+    "everywhere": 0.138
+   },
+   "decade": {
+    "most": "2020",
+    "share": 1.0,
+    "everywhere": 0.797
+   },
+   "against_random_parent": {
+    "real_share": 0.053,
+    "random_share": 0.016,
+    "p": 0.382
+   },
+   "examples": [
+    {
+     "child": "presumed-innocent",
+     "title": "Presumed Innocent",
+     "parent": "criminal-record",
+     "parent_title": "Criminal Record",
+     "twist": "Like A, but the investigator-side hero becomes the accused, as a prosecutor suspected of killing his lover.",
+     "move": "Instead of the leads examining others' guilt, the lead is personally suspected and entangled.",
+     "both_sorters": true
+    },
+    {
+     "child": "lucky",
+     "title": "Lucky",
+     "parent": "duster",
+     "parent_title": "Duster",
+     "twist": "Like A, but the woman is a criminal fleeing both the law and the boss, not an agent hunting him.",
+     "move": "Instead of the lead pursuing wrongdoers on behalf of authority, the lead is a wrongdoer being pursued.",
+     "both_sorters": true
+    },
+    {
+     "child": "we-own-this-city",
+     "title": "We Own This City",
+     "parent": "our-boys",
+     "parent_title": "Our Boys",
+     "twist": "Like A, but the officer at the center is one of the corrupt, convicted ones, told out of order.",
+     "move": "Instead of the lead pursuing wrongdoers, the lead is among the wrongdoers.",
+     "both_sorters": true
+    },
+    {
+     "child": "black-bird",
+     "title": "Black Bird",
+     "parent": "perry-mason",
+     "parent_title": "Perry Mason",
+     "twist": "Like A, but the man is the offender taking a plea, not an investigator on his way to defending others.",
+     "move": "Instead of showing how the lead came to defend the accused, it shows the lead as the accused.",
+     "both_sorters": true
+    },
+    {
+     "child": "suspicion",
+     "title": "Suspicion",
+     "parent": "five-days",
+     "parent_title": "Five Days",
+     "twist": "Like A, but the story belongs to the five suspects whose lives are upended, not to the investigation itself.",
+     "move": "Instead of following those seeking the truth, it follows those accused of the wrongdoing.",
+     "both_sorters": true
+    },
+    {
+     "child": "the-hunt",
+     "title": "The Hunt",
+     "parent": "manhunt",
+     "parent_title": "Manhunt",
+     "twist": "Like A, but friends are under fire from an unseen shooter rather than officials hunting a known assassin.",
+     "move": "Instead of pursuing the attacker after the fact, the leads are the targets of an ongoing attack.",
+     "both_sorters": true
+    },
+    {
+     "child": "your-friends-and-neighbors",
+     "title": "Your Friends & Neighbors",
+     "parent": "bad-monkey",
+     "parent_title": "Bad Monkey",
+     "twist": "Like A, but the man turns criminal himself to keep up his family's lifestyle instead of investigating wrongdoing.",
+     "move": "Instead of the lead uncovering others' corruption, the lead commits crimes to hold on to what they had.",
+     "both_sorters": true
+    },
+    {
+     "child": "the-staircase",
+     "title": "The Staircase",
+     "parent": "defending-jacob",
+     "parent_title": "Defending Jacob",
+     "twist": "Like A, but the accused is a spouse charged with killing their partner, not a child whose parents must cope.",
+     "move": "Instead of loved ones standing beside an accused child, the accused is the adult suspected of harming family.",
+     "both_sorters": true
+    },
+    {
+     "child": "dtf-st-louis",
+     "title": "DTF St. Louis",
+     "parent": "get-millie-black",
+     "parent_title": "Get Millie Black",
+     "twist": "Like A, but the heart is a love triangle among the middle-aged that ends in death, linked to a matchmaking service.",
+     "move": "Instead of centring on the investigators, centres on the romantic entanglement of those who end up as the case.",
+     "both_sorters": true
+    },
+    {
+     "child": "the-big-cigar",
+     "title": "The Big Cigar",
+     "parent": "manhunt",
+     "parent_title": "Manhunt",
+     "twist": "Like A, but the story sides with the hunted founder trying to escape, not the loyal friend tracking a killer.",
+     "move": "Instead of following the pursuer, it follows the one being pursued.",
+     "both_sorters": true
+    },
+    {
+     "child": "defending-jacob",
+     "title": "Defending Jacob",
+     "parent": "truth-be-told",
+     "parent_title": "Truth Be Told",
+     "twist": "Like A, but the accused is the investigator's own teenage child, not a stranger from an old reopened case.",
+     "move": "Instead of an outsider revisiting a past verdict, parents face a fresh accusation against their child.",
+     "both_sorters": true
+    },
+    {
+     "child": "the-last-thing-he-told-me",
+     "title": "The Last Thing He Told Me",
+     "parent": "the-thaw",
+     "parent_title": "The Thaw",
+     "twist": "Like A, but the woman is searching for her vanished husband and bonding with his daughter, not solving a stranger's murder.",
+     "move": "Instead of solving others' tragedy while grieving, the lead searches for her own missing loved one.",
+     "both_sorters": true
+    }
+   ]
+  },
+  {
+   "id": "implicated-to-solver",
+   "name": "The one implicated becomes the one investigating",
+   "description": "From a lead who is the culprit, suspect, victim or passive sufferer of a wrong to a lead who actively searches for the truth, the culprit or a missing person. If the lead's new pursuit is success or a prize rather than an answer, use coping-to-striving.",
+   "axis": "side of the wrong",
+   "kind": "story",
+   "drawn_up_by": "A and B",
+   "name_evidence": {
+    "tag": "judged",
+    "by": "language models reading the worded moves without titles, genres or platforms"
+   },
+   "shows": 8,
+   "share": 0.033,
+   "holds": true,
+   "tests": {
+    "sorters_agree": 0.87
+   },
+   "different_parents": {
+    "parents": 8,
+    "worth": 8.0
+   },
+   "child_genre": {
+    "most": "mystery",
+    "share": 0.25,
+    "everywhere": 0.033
+   },
+   "parent_genre": {
+    "most": "thriller",
+    "share": 0.5,
+    "everywhere": 0.065
+   },
+   "decade": {
+    "most": "2020",
+    "share": 1.0,
+    "everywhere": 0.797
+   },
+   "against_random_parent": {
+    "real_share": 0.033,
+    "random_share": 0.02,
+    "p": 1.0
+   },
+   "examples": [
+    {
+     "child": "the-eastern-gate",
+     "title": "The Eastern Gate",
+     "parent": "disclaimer",
+     "parent_title": "Disclaimer",
+     "twist": "Like A, but an intelligence officer searches for a missing lover instead of facing exposure through a novel.",
+     "move": "Instead of the lead's own secret being exposed, the lead goes digging to find a vanished loved one.",
+     "both_sorters": true
+    },
+    {
+     "child": "lady-in-the-lake",
+     "title": "Lady in the Lake",
+     "parent": "love-and-death",
+     "parent_title": "Love & Death",
+     "twist": "Like A, but the lead investigates an unsolved killing instead of standing accused of one.",
+     "move": "Instead of the lead being suspected of the crime, the lead is the one digging into it.",
+     "both_sorters": true
+    },
+    {
+     "child": "the-chair-company",
+     "title": "The Chair Company",
+     "parent": "spy-master",
+     "parent_title": "Spy/Master",
+     "twist": "Like A, but the lead stumbles into uncovering a conspiracy, instead of being a secret agent close to a ruler.",
+     "move": "Instead of a lead hiding a secret from the powerful, a lead digs out secrets others are hiding.",
+     "both_sorters": true
+    },
+    {
+     "child": "the-thaw",
+     "title": "The Thaw",
+     "parent": "defending-jacob",
+     "parent_title": "Defending Jacob",
+     "twist": "Like A, but the lead investigates the killing as an outsider while grieving, rather than fearing their own child did it.",
+     "move": "Instead of the lead's family being under suspicion, the lead pursues the culprit while mourning a partner.",
+     "both_sorters": true
+    },
+    {
+     "child": "manhunt",
+     "title": "Manhunt",
+     "parent": "the-crowded-room",
+     "parent_title": "The Crowded Room",
+     "twist": "Like A, but the story is an active hunt for the killer, not an arrested suspect recounting his life.",
+     "move": "Instead of looking back from custody at the culprit's past, pursuers race to catch a culprit still free.",
+     "both_sorters": true
+    },
+    {
+     "child": "task",
+     "title": "Task",
+     "parent": "dope-thief",
+     "parent_title": "Dope Thief",
+     "twist": "Like A, but the lead is the real agent hunting the robbers, not the impostors doing the robbing.",
+     "move": "Instead of following the culprits as trouble closes in, follows those assigned to catch such culprits.",
+     "both_sorters": true
+    },
+    {
+     "child": "hijack",
+     "title": "Hijack",
+     "parent": "shantaram",
+     "parent_title": "Shantaram",
+     "twist": "Like A, but the lead is a negotiator ending a hijacking in real confinement, not a robber on the run.",
+     "move": "Instead of following the wrongdoer's escape, follows the person who must talk wrongdoers down in limited time.",
+     "both_sorters": true
+    },
+    {
+     "child": "monarch-legacy-of-monsters",
+     "title": "Monarch: Legacy of Monsters",
+     "parent": "the-last-of-us",
+     "parent_title": "The Last of Us",
+     "twist": "Like A, but two siblings search for their missing father and a secret monster agency, rather than surviving a collapsed society.",
+     "move": "Instead of enduring after everything has fallen, probes a hidden organisation while searching for a lost relative.",
+     "both_sorters": true
+    }
+   ]
+  },
+  {
+   "id": "insider-to-outsider",
+   "name": "An insider gives way to an outsider",
+   "description": "From people who hold power, rank, experience or official standing to newcomers, beginners, misfits, bystanders or those who serve. It is about standing, not age: if age is the point, use grown-to-young.",
+   "axis": "standing",
+   "kind": "story",
+   "drawn_up_by": "A and B",
+   "name_evidence": {
+    "tag": "judged",
+    "by": "language models reading the worded moves without titles, genres or platforms"
+   },
+   "shows": 20,
+   "share": 0.081,
+   "holds": true,
+   "tests": {
+    "sorters_agree": 0.816
+   },
+   "different_parents": {
+    "parents": 18,
+    "worth": 16.667
+   },
+   "child_genre": {
+    "most": "thriller",
+    "share": 0.2,
+    "everywhere": 0.098
+   },
+   "parent_genre": {
+    "most": "fantasy",
+    "share": 0.1,
+    "everywhere": 0.037
+   },
+   "decade": {
+    "most": "2020",
+    "share": 0.95,
+    "everywhere": 0.797
+   },
+   "against_random_parent": {
+    "real_share": 0.081,
+    "random_share": 0.053,
+    "p": 0.991
+   },
+   "examples": [
+    {
+     "child": "the-girls-on-the-bus",
+     "title": "The Girls on the Bus",
+     "parent": "veep",
+     "parent_title": "Veep",
+     "twist": "Like A, but it watches from the reporters chasing candidates rather than the staff serving the official.",
+     "move": "Instead of following insiders who protect a powerful person, it follows observers who scrutinise such people.",
+     "both_sorters": true
+    },
+    {
+     "child": "mr-corman",
+     "title": "Mr. Corman",
+     "parent": "jamie-private-school-girl",
+     "parent_title": "Ja'mie: Private School Girl",
+     "twist": "Like A, but it looks through the eyes of a teacher at a public school, not an exclusive private one.",
+     "move": "Instead of the privileged world of those being served, shows the daily grind of someone serving the ordinary public.",
+     "both_sorters": true
+    },
+    {
+     "child": "palm-royale",
+     "title": "Palm Royale",
+     "parent": "jamie-private-school-girl",
+     "parent_title": "Ja'mie: Private School Girl",
+     "twist": "Like A, but the focus is an outsider trying to climb into high society through a country club, not life at a private school.",
+     "move": "Instead of portraying people already inside an exclusive place, follows an outsider fighting to get in.",
+     "both_sorters": true
+    },
+    {
+     "child": "dope-thief",
+     "title": "Dope Thief",
+     "parent": "our-boys",
+     "parent_title": "Our Boys",
+     "twist": "Like A, but the leads are impostors robbing criminals, not a real officer investigating violent extremists.",
+     "move": "Instead of following the legitimate investigator, it follows fakes posing as one who get in over their heads.",
+     "both_sorters": true
+    },
+    {
+     "child": "prime-target",
+     "title": "Prime Target",
+     "parent": "spy-master",
+     "parent_title": "Spy/Master",
+     "twist": "Like A, but the man in danger is an innocent student of numbers, not a double agent near a dictator.",
+     "move": "Instead of a lead who knowingly holds secrets, the lead is an outsider drawn into unseen watching.",
+     "both_sorters": true
+    },
+    {
+     "child": "the-plot-against-america",
+     "title": "The Plot Against America",
+     "parent": "boardwalk-empire",
+     "parent_title": "Boardwalk Empire",
+     "twist": "Like A, but the story is seen by a powerless family watching a dangerous leader rise in an altered history.",
+     "move": "Instead of following the powerful player at the center, it follows bystanders living under someone else's rise.",
+     "both_sorters": true
+    },
+    {
+     "child": "the-essex-serpent",
+     "title": "The Essex Serpent",
+     "parent": "veneno",
+     "parent_title": "Veneno",
+     "twist": "Like A, but it follows a widow investigating a mysterious creature, not the life and death of an adored icon.",
+     "move": "Instead of retelling a celebrated person's life, it follows an unknown outsider probing a mystery while neighbours turn hostile.",
+     "both_sorters": true
+    },
+    {
+     "child": "tokyo-vice",
+     "title": "Tokyo Vice",
+     "parent": "truth-be-told",
+     "parent_title": "Truth Be Told",
+     "twist": "Like A, but the reporter is a newcomer in a foreign country learning the job, not an established name reopening her old case.",
+     "move": "Instead of a known figure revisiting unfinished business, follows an outsider breaking into unfamiliar territory.",
+     "both_sorters": true
+    },
+    {
+     "child": "truth-be-told",
+     "title": "Truth Be Told",
+     "parent": "our-boys",
+     "parent_title": "Our Boys",
+     "twist": "Like A, but an outsider with a public audience, not an official, digs back into an old murder.",
+     "move": "Instead of an official investigating a fresh crime, a private person with an audience reopens an old one.",
+     "both_sorters": true
+    },
+    {
+     "child": "tehran",
+     "title": "Tehran",
+     "parent": "the-comeback",
+     "parent_title": "The Comeback",
+     "twist": "Like A, but she is a rookie agent on a first mission in her birthplace, not a faded star.",
+     "move": "Instead of someone past their peak seeking relevance, someone brand new is tested on their first dangerous assignment.",
+     "both_sorters": true
+    },
+    {
+     "child": "down-cemetery-road",
+     "title": "Down Cemetery Road",
+     "parent": "the-eastern-gate",
+     "parent_title": "The Eastern Gate",
+     "twist": "Like A, but an ordinary woman hires an investigator about a girl missing in her suburb, not an agent seeking her lover abroad.",
+     "move": "Instead of a trained insider chasing a loved one, has a civilian seek outside help close to home.",
+     "both_sorters": true
+    },
+    {
+     "child": "the-franchise",
+     "title": "The Franchise",
+     "parent": "mythic-quest",
+     "parent_title": "Mythic Quest",
+     "twist": "Like A, but the focus is a harried second-in-command handling daily problems, not the creator running the whole operation.",
+     "move": "Instead of centring on the visionary in charge, it centres on the deputy who keeps things running.",
+     "both_sorters": true
+    }
+   ]
+  },
+  {
+   "id": "outsider-to-insider",
+   "name": "An outsider gives way to an insider",
+   "description": "From newcomers, beginners or powerless people to those already established, privileged, in charge or long experienced. It is about standing, not age: if age is the point, use young-to-grown.",
+   "axis": "standing",
+   "kind": "story",
+   "drawn_up_by": "A and B",
+   "name_evidence": {
+    "tag": "judged",
+    "by": "language models reading the worded moves without titles, genres or platforms"
+   },
+   "shows": 13,
+   "share": 0.053,
+   "holds": true,
+   "tests": {
+    "sorters_agree": 0.857
+   },
+   "different_parents": {
+    "parents": 13,
+    "worth": 13.0
+   },
+   "child_genre": {
+    "most": "political",
+    "share": 0.231,
+    "everywhere": 0.037
+   },
+   "parent_genre": {
+    "most": "comedy",
+    "share": 0.462,
+    "everywhere": 0.382
+   },
+   "decade": {
+    "most": "2020",
+    "share": 0.846,
+    "everywhere": 0.797
+   },
+   "against_random_parent": {
+    "real_share": 0.053,
+    "random_share": 0.033,
+    "p": 0.999
+   },
+   "examples": [
+    {
+     "child": "the-regime",
+     "title": "The Regime",
+     "parent": "white-house-plumbers",
+     "parent_title": "White House Plumbers",
+     "twist": "Like A, but the trouble is seen from inside the leader's own residence, around a vain ruler in an invented nation.",
+     "move": "Instead of following the fixers who work for power, follows the powerful one shut away at the centre.",
+     "both_sorters": true
+    },
+    {
+     "child": "berlin-er",
+     "title": "Berlin ER",
+     "parent": "the-pitt",
+     "parent_title": "The Pitt",
+     "twist": "Like A, but the lead is a newly arrived boss running a starved department, not trainees learning over one shift.",
+     "move": "Instead of following beginners through one long day, the show follows their new leader over time.",
+     "both_sorters": true
+    },
+    {
+     "child": "bad-monkey",
+     "title": "Bad Monkey",
+     "parent": "tokyo-vice",
+     "parent_title": "Tokyo Vice",
+     "twist": "Like A, but the lead is a disgraced ex-detective stuck doing inspections, not an eager young newcomer starting out under a mentor.",
+     "move": "Instead of following an ambitious beginner on the way up, follows a fallen veteran pulled back in.",
+     "both_sorters": true
+    },
+    {
+     "child": "i-may-destroy-you",
+     "title": "I May Destroy You",
+     "parent": "girls",
+     "parent_title": "Girls",
+     "twist": "Like A, but she is already published and fighting a book deadline rather than cut off and just starting out.",
+     "move": "Instead of a novice scrambling to support themselves, the lead has had success and must repeat it.",
+     "both_sorters": true
+    },
+    {
+     "child": "careme",
+     "title": "Carême",
+     "parent": "boardwalk-empire",
+     "parent_title": "Boardwalk Empire",
+     "twist": "Like A, but politicians want to use the famous man as a spy rather than merely watching him.",
+     "move": "Instead of the authorities keeping watch on the lead, they recruit the lead to work for them.",
+     "both_sorters": true
+    },
+    {
+     "child": "jamie-private-school-girl",
+     "title": "Ja'mie: Private School Girl",
+     "parent": "how-to-make-it-in-america",
+     "parent_title": "How to Make It in America",
+     "twist": "Like A, but life inside an exclusive, privileged school replaces two strivers hustling to make their names.",
+     "move": "Instead of following ambitious outsiders trying to break in, it looks inside an already privileged closed circle.",
+     "both_sorters": true
+    },
+    {
+     "child": "the-studio",
+     "title": "The Studio",
+     "parent": "the-franchise",
+     "parent_title": "The Franchise",
+     "twist": "Like A, but the lead runs the whole studio and fights for art against commerce, not managing daily set problems.",
+     "move": "Instead of a middle manager handling day-to-day snags, the person at the top wrestles with what to make and why.",
+     "both_sorters": true
+    },
+    {
+     "child": "mythic-quest",
+     "title": "Mythic Quest",
+     "parent": "silicon-valley",
+     "parent_title": "Silicon Valley",
+     "twist": "Like A, but the company is already established under its famous creator, rather than born from an employee's spare-time invention.",
+     "move": "Instead of an unknown underling starting from nothing, the lead already runs a successful operation.",
+     "both_sorters": true
+    },
+    {
+     "child": "veep",
+     "title": "Veep",
+     "parent": "enlightened",
+     "parent_title": "Enlightened",
+     "twist": "Like A, but she holds high office and leans on a whole staff instead of being a doubted would-be reformer.",
+     "move": "Instead of a powerless person trying to matter among family, a powerful person depends on an entourage.",
+     "both_sorters": true
+    },
+    {
+     "child": "widows-bay",
+     "title": "Widow's Bay",
+     "parent": "the-third-day",
+     "parent_title": "The Third Day",
+     "twist": "Like A, but one local leader tries to sell a cursed island to visitors, rather than two strangers arriving separately.",
+     "move": "Instead of newcomers exploring a mystery, an insider tries to profit from a place with a dark secret.",
+     "both_sorters": true
+    },
+    {
+     "child": "the-prince",
+     "title": "The Prince",
+     "parent": "jonah-from-tonga",
+     "parent_title": "Jonah from Tonga",
+     "twist": "Like A, but the boy is a young royal whose antics upset both his family and the monarchy.",
+     "move": "Instead of an ordinary rebel sent away, the difficult child belongs to a family that rules.",
+     "both_sorters": true
+    },
+    {
+     "child": "foundation",
+     "title": "Foundation",
+     "parent": "raised-by-wolves",
+     "parent_title": "Raised by Wolves",
+     "twist": "Like A, but the focus is cloned rulers governing a whole galaxy, not two androids raising children on one planet.",
+     "move": "Instead of caretakers building a tiny new community, long-established rulers hold sway over a vast population.",
+     "both_sorters": false
+    }
+   ]
+  },
+  {
+   "id": "striving-to-coping",
+   "name": "Chasing a goal becomes coping within",
+   "description": "From ambition, rivalry or building something to enduring a loss, holding on, or wrestling with guilt, doubt or identity. The lead turns from winning something to bearing something; if the earlier show was about danger, use danger-to-everyday.",
+   "axis": "drive",
+   "kind": "story",
+   "drawn_up_by": "A and B",
+   "name_evidence": {
+    "tag": "judged",
+    "by": "language models reading the worded moves without titles, genres or platforms"
+   },
+   "shows": 12,
+   "share": 0.049,
+   "holds": true,
+   "tests": {
+    "sorters_agree": 0.76
+   },
+   "different_parents": {
+    "parents": 8,
+    "worth": 6.545
+   },
+   "child_genre": {
+    "most": "comedy",
+    "share": 0.417,
+    "everywhere": 0.264
+   },
+   "parent_genre": {
+    "most": "comedy",
+    "share": 0.667,
+    "everywhere": 0.382
+   },
+   "decade": {
+    "most": "2020",
+    "share": 0.833,
+    "everywhere": 0.797
+   },
+   "against_random_parent": {
+    "real_share": 0.049,
+    "random_share": 0.02,
+    "p": 0.829
+   },
+   "examples": [
+    {
+     "child": "government-cheese",
+     "title": "Government Cheese",
+     "parent": "eastbound-and-down",
+     "parent_title": "Eastbound & Down",
+     "twist": "Like A, but the obstacle is the family that formed while he was away, plus dangerous figures from his past.",
+     "move": "Instead of chasing lost glory, the lead tries to fit back into a family that moved on.",
+     "both_sorters": true
+    },
+    {
+     "child": "mrs-fletcher",
+     "title": "Mrs. Fletcher",
+     "parent": "the-comeback",
+     "parent_title": "The Comeback",
+     "twist": "Like A, but she is a divorced mother remaking herself alongside her son, not a faded actress seeking work.",
+     "move": "Instead of chasing lost public glory, the lead seeks a new private self within family life.",
+     "both_sorters": true
+    },
+    {
+     "child": "somebody-somewhere",
+     "title": "Somebody Somewhere",
+     "parent": "the-comeback",
+     "parent_title": "The Comeback",
+     "twist": "Like A, but her struggle is returning home after her sister's death, not reviving a faded career in show business.",
+     "move": "Instead of chasing lost public success, has the lead come home to live with a personal loss.",
+     "both_sorters": true
+    },
+    {
+     "child": "bookie",
+     "title": "Bookie",
+     "parent": "eastbound-and-down",
+     "parent_title": "Eastbound & Down",
+     "twist": "Like A, but the struggle is keeping a shaky betting business alive, not winning back lost fame.",
+     "move": "Instead of chasing a comeback to past glory, the lead fights to keep a threatened livelihood going.",
+     "both_sorters": true
+    },
+    {
+     "child": "fired-on-mars",
+     "title": "Fired on Mars",
+     "parent": "eastbound-and-down",
+     "parent_title": "Eastbound & Down",
+     "twist": "Like A, but he seeks purpose through odd spiritual teachers and office life rather than clawing back lost fame.",
+     "move": "Instead of trying to regain past glory, the lead searches for a new meaning in life.",
+     "both_sorters": true
+    },
+    {
+     "child": "avenue-5",
+     "title": "Avenue 5",
+     "parent": "for-all-mankind",
+     "parent_title": "For All Mankind",
+     "twist": "Like A, but instead of nations racing to reach new ground, passengers on a cruise ship drift off course after an accident.",
+     "move": "Instead of striving to beat a rival, leaves people stuck coping with a journey gone wrong.",
+     "both_sorters": true
+    },
+    {
+     "child": "liseys-story",
+     "title": "Lisey's Story",
+     "parent": "girls",
+     "parent_title": "Girls",
+     "twist": "Like A, but she is a grieving widow besieged over her husband's unpublished work, not a young writer cut off by parents.",
+     "move": "Instead of learning to stand on one's own when starting out, copes with a loved one's coveted legacy.",
+     "both_sorters": true
+    },
+    {
+     "child": "dear-edward",
+     "title": "Dear Edward",
+     "parent": "the-last-days-of-ptolemy-grey",
+     "parent_title": "The Last Days of Ptolemy Grey",
+     "twist": "Like A, but a young survivor bonds with others to cope, instead of an old man investigating a death before memory fades.",
+     "move": "Instead of a lone race to solve a death, mourners come together to heal.",
+     "both_sorters": true
+    },
+    {
+     "child": "little-voice",
+     "title": "Little Voice",
+     "parent": "flight-of-the-conchords",
+     "parent_title": "Flight of the Conchords",
+     "twist": "Like A, but the lead is a solo songwriter whose lost confidence, not obscurity, holds her back.",
+     "move": "Instead of a pair facing an outside struggle to succeed, one person battles their own self-doubt.",
+     "both_sorters": true
+    },
+    {
+     "child": "we-are-who-we-are",
+     "title": "We Are Who We Are",
+     "parent": "how-to-make-it-in-america",
+     "parent_title": "How to Make It in America",
+     "twist": "Like A, but the pair are teenagers discovering love and identity rather than hustlers chasing business success.",
+     "move": "Instead of characters chasing outward success, they are working out who they are and whom they love.",
+     "both_sorters": true
+    },
+    {
+     "child": "girls",
+     "title": "Girls",
+     "parent": "how-to-make-it-in-america",
+     "parent_title": "How to Make It in America",
+     "twist": "Like A, but a single young woman cut off by her parents replaces the enterprising pair chasing success.",
+     "move": "Instead of two partners eagerly building their fortune, one person is forced to fend for themselves.",
+     "both_sorters": true
+    },
+    {
+     "child": "last-seen",
+     "title": "Last Seen",
+     "parent": "the-eastern-gate",
+     "parent_title": "The Eastern Gate",
+     "twist": "Like A, but the missing person is the lead's own child, gone for years, and a discovered body may end the uncertainty.",
+     "move": "Instead of chasing a freshly vanished partner, the lead confronts a long-unresolved loss of their own child.",
+     "both_sorters": false
+    }
+   ]
+  },
+  {
+   "id": "coping-to-striving",
+   "name": "Coping within becomes chasing a goal",
+   "description": "From grief, drift, decline or being stuck to actively building, competing, breaking in or setting out for something. If the thing pursued is the truth about a wrong or a missing person, use implicated-to-solver.",
+   "axis": "drive",
+   "kind": "story",
+   "drawn_up_by": "A and B",
+   "name_evidence": {
+    "tag": "judged",
+    "by": "language models reading the worded moves without titles, genres or platforms"
+   },
+   "shows": 5,
+   "share": 0.02,
+   "holds": false,
+   "tests": {
+    "sorters_agree": 0.429
+   },
+   "different_parents": {
+    "parents": 5,
+    "worth": 5.0
+   },
+   "child_genre": {
+    "most": "romance",
+    "share": 0.2,
+    "everywhere": 0.008
+   },
+   "parent_genre": {
+    "most": "comedy",
+    "share": 0.6,
+    "everywhere": 0.382
+   },
+   "decade": {
+    "most": "2020",
+    "share": 1.0,
+    "everywhere": 0.797
+   },
+   "against_random_parent": {
+    "real_share": 0.02,
+    "random_share": 0.016,
+    "p": 1.0
+   },
+   "examples": [
+    {
+     "child": "stick",
+     "title": "Stick",
+     "parent": "hung",
+     "parent_title": "Hung",
+     "twist": "Like A, but the washed-up coach finds a gifted youngster and stakes what he has on that talent.",
+     "move": "Instead of the lead coping with family upheaval, the lead bets everything on a protege.",
+     "both_sorters": true
+    },
+    {
+     "child": "madam-beja",
+     "title": "Madam Beja",
+     "parent": "scars-of-beauty",
+     "parent_title": "Scars of Beauty",
+     "twist": "Like A, but the heroine is defined by hopeful romantic dreaming rather than by a relative's crime against her mother.",
+     "move": "Instead of a lead shaped by a family member's cruelty, a lead shaped by her own hopes.",
+     "both_sorters": true
+    },
+    {
+     "child": "minx",
+     "title": "Minx",
+     "parent": "insecure",
+     "parent_title": "Insecure",
+     "twist": "Like A, but the women's story becomes a risky joint venture to publish something for women, with a disreputable partner.",
+     "move": "Instead of leads living parallel personal lives, the lead builds a bold enterprise with an unlikely ally.",
+     "both_sorters": true
+    },
+    {
+     "child": "drops-of-god",
+     "title": "Drops of God",
+     "parent": "empire-falls",
+     "parent_title": "Empire Falls",
+     "twist": "Like A, but the lead must fight a rival to claim an inheritance instead of passively managing a dying town.",
+     "move": "Instead of a passive lead stuck in slow decline, the lead fights an opponent to win a rich prize.",
+     "both_sorters": true
+    },
+    {
+     "child": "santa-inc",
+     "title": "Santa Inc.",
+     "parent": "jonah-from-tonga",
+     "parent_title": "Jonah from Tonga",
+     "twist": "Like A, but the young lead is an ambitious high achiever seeking to make history, not an expelled rebel sent back.",
+     "move": "Instead of a young person forced somewhere as punishment, a young person strives to reach a position never held before.",
+     "both_sorters": true
+    }
+   ]
+  },
+  {
+   "id": "real-to-impossible",
+   "name": "The real world gains something impossible",
+   "description": "From a world that works like ours to one with an unnatural being, device, ability, place or rule. Pick this whenever the impossible element is the main change, even if it also brings danger or affects everyone.",
+   "axis": "rules of the world",
+   "kind": "story",
+   "drawn_up_by": "A and B",
+   "name_evidence": {
+    "tag": "judged",
+    "by": "language models reading the worded moves without titles, genres or platforms"
+   },
+   "shows": 6,
+   "share": 0.024,
+   "holds": false,
+   "tests": {
+    "sorters_agree": 0.69
+   },
+   "different_parents": {
+    "parents": 5,
+    "worth": 4.5
+   },
+   "child_genre": {
+    "most": "fantasy",
+    "share": 0.333,
+    "everywhere": 0.065
+   },
+   "parent_genre": {
+    "most": "period",
+    "share": 0.333,
+    "everywhere": 0.065
+   },
+   "decade": {
+    "most": "2010",
+    "share": 0.5,
+    "everywhere": 0.203
+   },
+   "against_random_parent": {
+    "real_share": 0.024,
+    "random_share": 0.049,
+    "p": 0.964
+   },
+   "examples": [
+    {
+     "child": "westworld",
+     "title": "Westworld",
+     "parent": "rome",
+     "parent_title": "Rome",
+     "twist": "Like A, but it takes place in a manufactured playground where lifelike machines exist to satisfy visitors' every wish.",
+     "move": "Instead of following a real transition in the past, imagines artificial beings built to serve people's desires.",
+     "both_sorters": true
+    },
+    {
+     "child": "los-espookys",
+     "title": "Los Espookys",
+     "parent": "how-to-make-it-in-america",
+     "parent_title": "How to Make It in America",
+     "twist": "Like A, but the friends sell horror experiences in an eerie land, rather than hustling for conventional success in a city.",
+     "move": "Instead of chasing an ordinary dream in the real world, friends trade in something bizarre where strangeness abounds.",
+     "both_sorters": true
+    },
+    {
+     "child": "my-magic-closet",
+     "title": "My Magic Closet",
+     "parent": "dickinson",
+     "parent_title": "Dickinson",
+     "twist": "Like A, but her wardrobe is a magical portal that forces her to face the ancestry she rejects.",
+     "move": "Instead of exploring identity through ordinary life and society, lets an impossible discovery force the question.",
+     "both_sorters": true
+    },
+    {
+     "child": "his-dark-materials",
+     "title": "His Dark Materials",
+     "parent": "jamie-private-school-girl",
+     "parent_title": "Ja'mie: Private School Girl",
+     "twist": "Like A, but the lone orphan's life unfolds across several linked worlds rather than one well-off neighbourhood.",
+     "move": "Instead of staying inside one familiar, sheltered setting, moves between several realities.",
+     "both_sorters": true
+    },
+    {
+     "child": "the-big-door-prize",
+     "title": "The Big Door Prize",
+     "parent": "how-to-make-it-in-america",
+     "parent_title": "How to Make It in America",
+     "twist": "Like A, but a mysterious machine tells townsfolk about their potential, instead of two strivers hustling for a dream.",
+     "move": "Instead of leads chasing a goal by their own effort, a strange device makes a whole community question their lives.",
+     "both_sorters": true
+    },
+    {
+     "child": "schmigadoon",
+     "title": "Schmigadoon!",
+     "parent": "flight-of-the-conchords",
+     "parent_title": "Flight of the Conchords",
+     "twist": "Like A, but the pair are trapped in a magical musical town and can only leave by finding true love.",
+     "move": "Instead of leads freely chasing success somewhere new, leads are stuck under a magic rule they must satisfy to escape.",
+     "both_sorters": true
+    }
+   ]
+  },
+  {
+   "id": "impossible-to-real",
+   "name": "The impossible gives way to the real world",
+   "description": "From a world with an unnatural being, device, ability, place or rule to one that works like ours. Pick this whenever losing the impossible element is the main change.",
+   "axis": "rules of the world",
+   "kind": "story",
+   "drawn_up_by": "added: the reverse of a move both lists have",
+   "name_evidence": {
+    "tag": "judged",
+    "by": "language models reading the worded moves without titles, genres or platforms"
+   },
+   "shows": 2,
+   "share": 0.008,
+   "holds": false,
+   "tests": {
+    "sorters_agree": 0.625
+   },
+   "different_parents": {
+    "parents": 2,
+    "worth": 2.0
+   },
+   "child_genre": {
+    "most": "drama",
+    "share": 0.5,
+    "everywhere": 0.057
+   },
+   "parent_genre": {
+    "most": "thriller",
+    "share": 0.5,
+    "everywhere": 0.065
+   },
+   "decade": {
+    "most": "2010",
+    "share": 0.5,
+    "everywhere": 0.203
+   },
+   "against_random_parent": {
+    "real_share": 0.008,
+    "random_share": 0.033,
+    "p": 0.715
+   },
+   "examples": [
+    {
+     "child": "land-of-women",
+     "title": "Land of Women",
+     "parent": "the-girl-before",
+     "parent_title": "The Girl Before",
+     "twist": "Like A, but her crisis is a husband's collapsed finances, with her family in tow, not a haunting house.",
+     "move": "Instead of an eerie hold drawing in a lone lead, practical ruin drives a family to flee.",
+     "both_sorters": true
+    },
+    {
+     "child": "olive-kitteridge",
+     "title": "Olive Kitteridge",
+     "parent": "john-from-cincinnati",
+     "parent_title": "John from Cincinnati",
+     "twist": "Like A, but the magical strangeness gives way to the ordinary life of a sharp-tongued retired teacher and her kind husband.",
+     "move": "Instead of mixing drama with magic, the show stays with one prickly person's plain everyday life.",
+     "both_sorters": true
+    }
+   ]
+  },
+  {
+   "id": "shifted-moment",
+   "name": "The story moves to another moment",
+   "description": "From telling events as they happen, or one stage of them, to starting earlier or later: the origins, the lead-up, the long aftermath, years on, or a lead looking back. Pick this when the distance in time is the point.",
+   "axis": "time",
+   "kind": "story",
+   "drawn_up_by": "A; B has only event-to-aftermath",
+   "name_evidence": {
+    "tag": "judged",
+    "by": "language models reading the worded moves without titles, genres or platforms"
+   },
+   "shows": 14,
+   "share": 0.057,
+   "holds": true,
+   "tests": {
+    "sorters_agree": 0.73
+   },
+   "different_parents": {
+    "parents": 13,
+    "worth": 12.25
+   },
+   "child_genre": {
+    "most": "science fiction",
+    "share": 0.286,
+    "everywhere": 0.138
+   },
+   "parent_genre": {
+    "most": "science fiction",
+    "share": 0.214,
+    "everywhere": 0.106
+   },
+   "decade": {
+    "most": "2020",
+    "share": 0.857,
+    "everywhere": 0.797
+   },
+   "against_random_parent": {
+    "real_share": 0.057,
+    "random_share": 0.02,
+    "p": 0.565
+   },
+   "examples": [
+    {
+     "child": "dune-prophecy",
+     "title": "Dune: Prophecy",
+     "parent": "foundation",
+     "parent_title": "Foundation",
+     "twist": "Like A, but it is set in the aftermath of a war with machines, centering on two sisters building influence.",
+     "move": "Instead of an entrenched ruling order, shows a new order taking shape after a great war.",
+     "both_sorters": true
+    },
+    {
+     "child": "invasion",
+     "title": "Invasion",
+     "parent": "see",
+     "parent_title": "See",
+     "twist": "Like A, but the threat is arriving right now, seen in real time, not generations after everything changed.",
+     "move": "Instead of a world long adapted to a loss, shows people confronting the upheaval as it first unfolds.",
+     "both_sorters": true
+    },
+    {
+     "child": "surface",
+     "title": "Surface",
+     "parent": "the-tourist",
+     "parent_title": "The Tourist",
+     "twist": "Like A, but the lead has already built a new married life while still struggling to remember the past.",
+     "move": "Instead of beginning right after the injury, follows the life built afterward while old memories stay lost.",
+     "both_sorters": true
+    },
+    {
+     "child": "12-12-12",
+     "title": "12 12 12",
+     "parent": "five-days",
+     "parent_title": "Five Days",
+     "twist": "Like A, but it follows a planned heist before, during and after, not police investigating a disappearance.",
+     "move": "Instead of starting after the wrong is done, it follows the wrongdoing from preparation through aftermath.",
+     "both_sorters": true
+    },
+    {
+     "child": "young-love",
+     "title": "Young Love",
+     "parent": "lucky-louie",
+     "parent_title": "Lucky Louie",
+     "twist": "Like A, but it picks up after an earlier story, with the parents in new creative and service work and new surroundings.",
+     "move": "Instead of introducing a household afresh, it continues one after the events of an earlier story.",
+     "both_sorters": true
+    },
+    {
+     "child": "pachinko",
+     "title": "Pachinko",
+     "parent": "rome",
+     "parent_title": "Rome",
+     "twist": "Like A, but it follows one family across four generations, starting with a woman who emigrates.",
+     "move": "Instead of covering one moment of transition, follows a family's line across generations.",
+     "both_sorters": true
+    },
+    {
+     "child": "watchmen",
+     "title": "Watchmen",
+     "parent": "true-blood",
+     "parent_title": "True Blood",
+     "twist": "Like A, but the outcasts are outlawed masked vigilantes, decades after earlier events, rather than vampires split over joining human society.",
+     "move": "Instead of a newly revealed group seeking acceptance, revisits a long-banned group years after its heyday.",
+     "both_sorters": true
+    },
+    {
+     "child": "perry-mason",
+     "title": "Perry Mason",
+     "parent": "john-adams",
+     "parent_title": "John Adams",
+     "twist": "Like A, but it goes back to show how the lawyer came to be, amid a struggling investigator's hard times.",
+     "move": "Instead of showing an established expert taking a big case, it shows how that expert began.",
+     "both_sorters": true
+    },
+    {
+     "child": "house-of-the-dragon",
+     "title": "House of the Dragon",
+     "parent": "game-of-thrones",
+     "parent_title": "Game of Thrones",
+     "twist": "Like A, but it concentrates on the single slide into one succession war rather than juggling several separate storylines.",
+     "move": "Instead of running many parallel conflicts at once, traces the lead-up to one conflict's eventual ruin.",
+     "both_sorters": true
+    },
+    {
+     "child": "station-eleven",
+     "title": "Station Eleven",
+     "parent": "invasion",
+     "parent_title": "Invasion",
+     "twist": "Like A, but the disaster is twenty years past and survivors now face a violent cult of other people.",
+     "move": "Instead of living through the blow as it happens, picks up long after, when people threaten each other.",
+     "both_sorters": true
+    },
+    {
+     "child": "and-just-like-that",
+     "title": "And Just Like That...",
+     "parent": "insecure",
+     "parent_title": "Insecure",
+     "twist": "Like A, but the friends are a larger group moving on from their carefree years into settled lives, long after earlier chapters.",
+     "move": "Instead of meeting characters in the thick of building their lives, revisits them years later as freedom gives way.",
+     "both_sorters": true
+    },
+    {
+     "child": "the-crowded-room",
+     "title": "The Crowded Room",
+     "parent": "shantaram",
+     "parent_title": "Shantaram",
+     "twist": "Like A, but the man has been caught and recounts his life to an interrogator, instead of escaping abroad.",
+     "move": "Instead of following the lead's flight as it happens, the lead looks back from custody and reveals it piece by piece.",
+     "both_sorters": true
+    }
+   ]
+  },
+  {
+   "id": "grown-to-young",
+   "name": "Grown leads become young ones",
+   "description": "From adults or parents to children, teenagers or people just reaching adulthood. If the lead is merely new to a place or job, use insider-to-outsider.",
+   "axis": "age",
+   "kind": "story",
+   "drawn_up_by": "A",
+   "name_evidence": {
+    "tag": "judged",
+    "by": "language models reading the worded moves without titles, genres or platforms"
+   },
+   "shows": 4,
+   "share": 0.016,
+   "holds": false,
+   "tests": {
+    "sorters_agree": 0.857
+   },
+   "different_parents": {
+    "parents": 4,
+    "worth": 4.0
+   },
+   "child_genre": {
+    "most": "comedy",
+    "share": 0.75,
+    "everywhere": 0.264
+   },
+   "parent_genre": {
+    "most": "comedy",
+    "share": 0.75,
+    "everywhere": 0.382
+   },
+   "decade": {
+    "most": "2020",
+    "share": 1.0,
+    "everywhere": 0.797
+   },
+   "against_random_parent": {
+    "real_share": 0.016,
+    "random_share": 0.028,
+    "p": 1.0
+   },
+   "examples": [
+    {
+     "child": "dafne-and-the-rest",
+     "title": "Dafne and the Rest",
+     "parent": "mrs-fletcher",
+     "parent_title": "Mrs. Fletcher",
+     "twist": "Like A, but the one reinventing herself is a young trans woman scraping by, nursing unspoken love for someone.",
+     "move": "Instead of an older parent remaking themselves, a young unattached person in a precarious life faces hidden feelings.",
+     "both_sorters": true
+    },
+    {
+     "child": "margos-got-money-troubles",
+     "title": "Margo's Got Money Troubles",
+     "parent": "rooster",
+     "parent_title": "Rooster",
+     "twist": "Like A, but a pregnant student struggling for money takes over from a professor father's tangled family relationships.",
+     "move": "Instead of the elder's messy relationships leading, the child's urgent money and parenthood troubles lead.",
+     "both_sorters": true
+    },
+    {
+     "child": "scars-of-beauty",
+     "title": "Scars of Beauty",
+     "parent": "mildred-pierce",
+     "parent_title": "Mildred Pierce",
+     "twist": "Like A, but the story follows a wronged orphaned daughter and a scheming aunt, not a self-sacrificing mother.",
+     "move": "Instead of a parent sacrificing for a spoiled child, a child survives the loss of a parent to a treacherous relative.",
+     "both_sorters": true
+    },
+    {
+     "child": "generation",
+     "title": "Generation",
+     "parent": "unscripted",
+     "parent_title": "Unscripted",
+     "twist": "Like A, but the friends are high schoolers exploring sexuality and challenging beliefs, not struggling actors chasing work.",
+     "move": "Instead of grown people chasing a shared ambition, follows much younger people working out who they are.",
+     "both_sorters": true
+    }
+   ]
+  },
+  {
+   "id": "young-to-grown",
+   "name": "Young leads become grown ones",
+   "description": "From children, teenagers or people finding themselves to adults, parents or older people with settled lives and duties. If the lead merely has more rank or success, use outsider-to-insider.",
+   "axis": "age",
+   "kind": "story",
+   "drawn_up_by": "A",
+   "name_evidence": {
+    "tag": "judged",
+    "by": "language models reading the worded moves without titles, genres or platforms"
+   },
+   "shows": 4,
+   "share": 0.016,
+   "holds": false,
+   "tests": {
+    "sorters_agree": 0.5
+   },
+   "different_parents": {
+    "parents": 3,
+    "worth": 2.667
+   },
+   "child_genre": {
+    "most": "teen",
+    "share": 0.25,
+    "everywhere": 0.012
+   },
+   "parent_genre": {
+    "most": "comedy",
+    "share": 1.0,
+    "everywhere": 0.382
+   },
+   "decade": {
+    "most": "2020",
+    "share": 1.0,
+    "everywhere": 0.797
+   },
+   "against_random_parent": {
+    "real_share": 0.016,
+    "random_share": 0.02,
+    "p": 1.0
+   },
+   "examples": [
+    {
+     "child": "physical",
+     "title": "Physical",
+     "parent": "generation",
+     "parent_title": "Generation",
+     "twist": "Like A, but one unhappy grown woman's darkly comic reinvention replaces a circle of teenage friends.",
+     "move": "Instead of a young group exploring life together, one older, stifled person remakes herself in secret.",
+     "both_sorters": true
+    },
+    {
+     "child": "peacemaker",
+     "title": "Peacemaker",
+     "parent": "jonah-from-tonga",
+     "parent_title": "Jonah from Tonga",
+     "twist": "Like A, but the returning hero is a recovering fighter forced into a secret combat squad, not a rebellious boy sent back by his father.",
+     "move": "Instead of a youngster's troubles with family and discipline, forces a seasoned adult onto a dangerous secret team.",
+     "both_sorters": true
+    },
+    {
+     "child": "the-sex-lives-of-college-girls",
+     "title": "The Sex Lives of College Girls",
+     "parent": "generation",
+     "parent_title": "Generation",
+     "twist": "Like A, but the friends are a step older, living together away from home and facing the start of adulthood.",
+     "move": "Instead of characters still in their childhood community, characters newly on their own share one home.",
+     "both_sorters": true
+    },
+    {
+     "child": "rooster",
+     "title": "Rooster",
+     "parent": "girls",
+     "parent_title": "Girls",
+     "twist": "Like A, but the focus is an established author and family on a campus, not a graduate cut off alone.",
+     "move": "Instead of one young person finding their way, an older parent and grown child navigate strained ties.",
+     "both_sorters": false
+    }
+   ]
+  },
+  {
+   "id": "joined-to-separate",
+   "name": "One continuous story becomes separate stories",
+   "description": "From following the same people throughout to instalments or strands that each bring new people, linked by a theme, place, world or visitor. If the many people share one ongoing story, use one-to-many.",
+   "axis": "form",
+   "kind": "format",
+   "drawn_up_by": "A and B",
+   "name_evidence": {
+    "tag": "judged",
+    "by": "language models reading the worded moves without titles, genres or platforms"
+   },
+   "shows": 4,
+   "share": 0.016,
+   "holds": false,
+   "tests": {
+    "sorters_agree": 0.778
+   },
+   "different_parents": {
+    "parents": 4,
+    "worth": 4.0
+   },
+   "child_genre": {
+    "most": "comedy",
+    "share": 1.0,
+    "everywhere": 0.264
+   },
+   "parent_genre": {
+    "most": "comedy",
+    "share": 1.0,
+    "everywhere": 0.382
+   },
+   "decade": {
+    "most": "2010",
+    "share": 0.25,
+    "everywhere": 0.203
+   },
+   "against_random_parent": {
+    "real_share": 0.016,
+    "random_share": 0.024,
+    "p": 1.0
+   },
+   "examples": [
+    {
+     "child": "roar",
+     "title": "Roar",
+     "parent": "insecure",
+     "parent_title": "Insecure",
+     "twist": "Like A, but separate stories with different women replace the continuing lives of two best friends.",
+     "move": "Instead of following the same pair throughout, each story brings new people around a shared theme.",
+     "both_sorters": true
+    },
+    {
+     "child": "little-america",
+     "title": "Little America",
+     "parent": "how-to-make-it-in-america",
+     "parent_title": "How to Make It in America",
+     "twist": "Like A, but each story shows different immigrants' funny and heartfelt lives, instead of two friends hustling toward one dream.",
+     "move": "Instead of following the same strivers toward a goal, it tells separate stories about many different people.",
+     "both_sorters": true
+    },
+    {
+     "child": "high-maintenance",
+     "title": "High Maintenance",
+     "parent": "extras",
+     "parent_title": "Extras",
+     "twist": "Like A, but each delivery opens a window onto different clients, replacing one aspiring performer's pursuit of recognition.",
+     "move": "Instead of tracking the lead's own ambition, the lead links a changing set of other people's stories.",
+     "both_sorters": true
+    },
+    {
+     "child": "love-life",
+     "title": "Love Life",
+     "parent": "sally4ever",
+     "parent_title": "Sally4Ever",
+     "twist": "Like A, but each instalment follows a different person's whole love history, not one woman's single affair.",
+     "move": "Instead of one lead's one entanglement, each instalment gives a new person's journey from first love to last.",
+     "both_sorters": true
+    }
+   ]
+  },
+  {
+   "id": "separate-to-joined",
+   "name": "Separate stories become one continuous story",
+   "description": "From unconnected pieces, sketches, separate cases or a changing set of people to one storyline that carries on with the same people. If the earlier show already told one story with a large cast, use many-to-one.",
+   "axis": "form",
+   "kind": "format",
+   "drawn_up_by": "A and B",
+   "name_evidence": {
+    "tag": "judged",
+    "by": "language models reading the worded moves without titles, genres or platforms"
+   },
+   "shows": 5,
+   "share": 0.02,
+   "holds": false,
+   "tests": {
+    "sorters_agree": 0.857
+   },
+   "different_parents": {
+    "parents": 3,
+    "worth": 2.778
+   },
+   "child_genre": {
+    "most": "comedy",
+    "share": 0.6,
+    "everywhere": 0.264
+   },
+   "parent_genre": {
+    "most": "comedy",
+    "share": 0.8,
+    "everywhere": 0.382
+   },
+   "decade": {
+    "most": "2010",
+    "share": 0.8,
+    "everywhere": 0.203
+   },
+   "against_random_parent": {
+    "real_share": 0.02,
+    "random_share": 0.049,
+    "p": 0.81
    },
    "examples": [
     {
@@ -718,34 +2193,7 @@
      "parent_title": "Angry Boys",
      "twist": "Like A, but one rebellious boy sent back to school replaces a single performer's many comic characters.",
      "move": "Instead of one performer juggling many characters, it continues one character's story from an earlier show.",
-     "fit": 0.849
-    },
-    {
-     "child": "gossip-girl",
-     "title": "Gossip Girl",
-     "parent": "lifes-too-short",
-     "parent_title": "Life's Too Short",
-     "twist": "Like A, but it is a spin-off set in an established world with a whole new cast of characters.",
-     "move": "Instead of performers playing themselves, new characters inhabit a shared fictional world from an earlier story.",
-     "fit": 0.831
-    },
-    {
-     "child": "lifes-too-short",
-     "title": "Life's Too Short",
-     "parent": "extras",
-     "parent_title": "Extras",
-     "twist": "Like A, but the lead plays a version of himself, with real people appearing as themselves instead of an invented struggling nobody.",
-     "move": "Instead of casting invented characters, it has the performers play fictionalised versions of themselves.",
-     "fit": 0.792
-    },
-    {
-     "child": "olive-kitteridge",
-     "title": "Olive Kitteridge",
-     "parent": "john-from-cincinnati",
-     "parent_title": "John from Cincinnati",
-     "twist": "Like A, but the magical strangeness gives way to the ordinary life of a sharp-tongued retired teacher and her kind husband.",
-     "move": "Instead of mixing drama with magic, the show stays with one prickly person's plain everyday life.",
-     "fit": 0.772
+     "both_sorters": true
     },
     {
      "child": "big-little-lies",
@@ -754,43 +2202,16 @@
      "parent_title": "Angry Boys",
      "twist": "Like A, but five distinct actresses play five women bound together by a homicide investigation, not one performer playing everyone.",
      "move": "Instead of one performer playing many unconnected characters, an ensemble is tied together by one serious event.",
-     "fit": 0.723
+     "both_sorters": true
     },
     {
-     "child": "central-park",
-     "title": "Central Park",
-     "parent": "flight-of-the-conchords",
-     "parent_title": "Flight of the Conchords",
-     "twist": "Like A, but a self-aware street performer narrates a whole family's story instead of two newcomers chasing music careers.",
-     "move": "Instead of two strivers playing themselves, a knowing narrator tells a household's story to the audience.",
-     "fit": 0.706
-    },
-    {
-     "child": "a-black-lady-sketch-show",
-     "title": "A Black Lady Sketch Show",
+     "child": "animals",
+     "title": "Animals",
      "parent": "funny-or-die-presents",
      "parent_title": "Funny or Die Presents",
-     "twist": "Like A, but the sketches are carried by a fixed all-women cast, including its creator.",
-     "move": "Instead of being defined by its varying format, it is defined by who performs: an all-female troupe.",
-     "fit": 0.681
-    },
-    {
-     "child": "roar",
-     "title": "Roar",
-     "parent": "insecure",
-     "parent_title": "Insecure",
-     "twist": "Like A, but separate stories with different women replace the continuing lives of two best friends.",
-     "move": "Instead of following the same pair throughout, each story brings new people around a shared theme.",
-     "fit": 0.658
-    },
-    {
-     "child": "the-shrink-next-door",
-     "title": "The Shrink Next Door",
-     "parent": "lifes-too-short",
-     "parent_title": "Life's Too Short",
-     "twist": "Like A, but it turns on a therapist intruding into a patient's life, not performers playing themselves.",
-     "move": "Instead of winking at the performers' real selves, it tells of one person invading another's life.",
-     "fit": 0.621
+     "twist": "Like A, but the sketches are joined by an ongoing story with people and a plot that pays off.",
+     "move": "Instead of standalone pieces with no link between them, a running storyline ties the pieces together.",
+     "both_sorters": true
     },
     {
      "child": "here-and-now",
@@ -799,530 +2220,8 @@
      "parent_title": "Funny or Die Presents",
      "twist": "Like A, but one continuing plot tackling weighty personal and social issues replaces the unconnected comic sketches.",
      "move": "Instead of offering short unrelated comic pieces, tells one ongoing story about serious matters.",
-     "fit": 0.613
+     "both_sorters": true
     },
-    {
-     "child": "franklin",
-     "title": "Franklin",
-     "parent": "rome",
-     "parent_title": "Rome",
-     "twist": "Like A, but one person's years-long campaign to win foreign support replaces the broad story of a changing state.",
-     "move": "Instead of portraying a whole society's changeover, the show follows one person's long mission to persuade.",
-     "fit": 0.603
-    },
-    {
-     "child": "the-afterparty",
-     "title": "The Afterparty",
-     "parent": "the-white-lotus",
-     "parent_title": "The White Lotus",
-     "twist": "Like A, but events around a single wedding are retold through each guest's perspective in turn.",
-     "move": "Instead of moving forward day by day, the story revisits the same events from each person's point of view.",
-     "fit": 0.578
-    }
-   ]
-  },
-  {
-   "id": "t05",
-   "n": 5,
-   "name": "Newcomers",
-   "description": "People new to a place, a job or adulthood take over from those already in it.",
-   "name_evidence": {
-    "tag": "judged",
-    "by": "a language model",
-    "reason": "Named after reading the worded moves of these ten shows, the clearest of the group. Roster only; a first reading."
-   },
-   "shows": 19,
-   "share": 0.077,
-   "holds": false,
-   "tests": {
-    "reseed": 0.247,
-    "second_model": 0.218,
-    "quarter_dropped": 0.274
-   },
-   "different_parents": {
-    "parents": 19,
-    "worth": 19.0
-   },
-   "child_genre": {
-    "most": "thriller",
-    "share": 0.158,
-    "everywhere": 0.098
-   },
-   "parent_genre": {
-    "most": "comedy",
-    "share": 0.474,
-    "everywhere": 0.382
-   },
-   "decade": {
-    "most": "2020",
-    "share": 0.842,
-    "everywhere": 0.797
-   },
-   "against_random_parent": {
-    "real_share": 0.077,
-    "random_share": 0.053,
-    "p": 0.988
-   },
-   "examples": [
-    {
-     "child": "raised-by-wolves",
-     "title": "Raised by Wolves",
-     "parent": "see",
-     "parent_title": "See",
-     "twist": "Like A, but artificial beings raise the children of a new settlement while a religion rises.",
-     "move": "Instead of humans living with a long-lost ability, non-humans raise the next generation from scratch.",
-     "fit": 0.655
-    },
-    {
-     "child": "euphoria",
-     "title": "Euphoria",
-     "parent": "true-detective",
-     "parent_title": "True Detective",
-     "twist": "Like A, but a group of school-age youngsters replaces two detectives hunting a ritual killer across many years.",
-     "move": "Instead of two professionals on a long grim hunt, a young group lives its ordinary shared life.",
-     "fit": 0.648
-    },
-    {
-     "child": "the-buccaneers",
-     "title": "The Buccaneers",
-     "parent": "the-gilded-age",
-     "parent_title": "The Gilded Age",
-     "twist": "Like A, but five bold young newly rich women clashing with high society carry the story of change.",
-     "move": "Instead of portraying broad changes across society, it follows a few newcomers challenging an established elite.",
-     "fit": 0.644
-    },
-    {
-     "child": "duster",
-     "title": "Duster",
-     "parent": "women-in-blue",
-     "parent_title": "Women in Blue",
-     "twist": "Like A, but a single trailblazing woman takes on a crime syndicate with a criminal helper, not four recruits facing a killer.",
-     "move": "Instead of several newcomers facing a lone predator, one pioneer with an unlikely ally faces an organization.",
-     "fit": 0.62
-    },
-    {
-     "child": "the-pitt",
-     "title": "The Pitt",
-     "parent": "five-days-at-memorial",
-     "parent_title": "Five Days at Memorial",
-     "twist": "Like A, but trainees learning the job over one shift replace staff coping with a natural disaster.",
-     "move": "Instead of an outside catastrophe testing everyone, the newness of the job tests the newcomers over one stretch.",
-     "fit": 0.619
-    },
-    {
-     "child": "the-young-pope",
-     "title": "The Young Pope",
-     "parent": "parades-end",
-     "parent_title": "Parade's End",
-     "twist": "Like A, but one young man unexpectedly handed supreme authority replaces three men's doomed romances before a war.",
-     "move": "Instead of several people drawn into tragic attachments, one newcomer is suddenly given the highest power.",
-     "fit": 0.613
-    },
-    {
-     "child": "hacks",
-     "title": "Hacks",
-     "parent": "crashing",
-     "parent_title": "Crashing",
-     "twist": "Like A, but a veteran fighting to stay relevant is paired with a struggling young writer.",
-     "move": "Instead of one person starting out alone after a collapse, an old hand and a newcomer need each other.",
-     "fit": 0.597
-    },
-    {
-     "child": "tehran",
-     "title": "Tehran",
-     "parent": "the-comeback",
-     "parent_title": "The Comeback",
-     "twist": "Like A, but she is a rookie agent on a first mission in her birthplace, not a faded star.",
-     "move": "Instead of someone past their peak seeking relevance, someone brand new is tested on their first dangerous assignment.",
-     "fit": 0.551
-    },
-    {
-     "child": "liseys-story",
-     "title": "Lisey's Story",
-     "parent": "girls",
-     "parent_title": "Girls",
-     "twist": "Like A, but she is a grieving widow besieged over her husband's unpublished work, not a young writer cut off by parents.",
-     "move": "Instead of learning to stand on one's own when starting out, copes with a loved one's coveted legacy.",
-     "fit": 0.531
-    },
-    {
-     "child": "the-white-lotus",
-     "title": "The White Lotus",
-     "parent": "camping",
-     "parent_title": "Camping",
-     "twist": "Like A, but the setting brings together staff and wealthy strangers for a week, not a family birthday camping trip.",
-     "move": "Instead of relatives and friends on one occasion, strangers of unequal standing are thrown together as customers and workers.",
-     "fit": 0.528
-    },
-    {
-     "child": "generation",
-     "title": "Generation",
-     "parent": "unscripted",
-     "parent_title": "Unscripted",
-     "twist": "Like A, but the friends are high schoolers exploring sexuality and challenging beliefs, not struggling actors chasing work.",
-     "move": "Instead of grown people chasing a shared ambition, follows much younger people working out who they are.",
-     "fit": 0.522
-    },
-    {
-     "child": "winning-time",
-     "title": "Winning Time: The Rise of the Lakers Dynasty",
-     "parent": "ballers",
-     "parent_title": "Ballers",
-     "twist": "Like A, but it dramatizes real teams' lives over a past era rather than one retiree's new career.",
-     "move": "Instead of a single invented person's fresh start, it recreates a real group's shared history.",
-     "fit": 0.52
-    }
-   ]
-  },
-  {
-   "id": "t06",
-   "n": 6,
-   "name": "The lead changes sides of the law",
-   "description": "The one who pursued the wrong is now the one who did it, is accused of it, or is its target.",
-   "name_evidence": {
-    "tag": "judged",
-    "by": "a language model",
-    "reason": "Named after reading the worded moves of these ten shows, the clearest of the group. Roster only; a first reading."
-   },
-   "shows": 19,
-   "share": 0.077,
-   "holds": false,
-   "tests": {
-    "reseed": 0.547,
-    "second_model": 0.408,
-    "quarter_dropped": 0.427
-   },
-   "different_parents": {
-    "parents": 18,
-    "worth": 17.19
-   },
-   "child_genre": {
-    "most": "crime",
-    "share": 0.368,
-    "everywhere": 0.138
-   },
-   "parent_genre": {
-    "most": "crime",
-    "share": 0.474,
-    "everywhere": 0.138
-   },
-   "decade": {
-    "most": "2020",
-    "share": 0.842,
-    "everywhere": 0.797
-   },
-   "against_random_parent": {
-    "real_share": 0.077,
-    "random_share": 0.049,
-    "p": 0.966
-   },
-   "examples": [
-    {
-     "child": "we-own-this-city",
-     "title": "We Own This City",
-     "parent": "our-boys",
-     "parent_title": "Our Boys",
-     "twist": "Like A, but the officer at the center is one of the corrupt, convicted ones, told out of order.",
-     "move": "Instead of the lead pursuing wrongdoers, the lead is among the wrongdoers.",
-     "fit": 0.873
-    },
-    {
-     "child": "lucky",
-     "title": "Lucky",
-     "parent": "duster",
-     "parent_title": "Duster",
-     "twist": "Like A, but the woman is a criminal fleeing both the law and the boss, not an agent hunting him.",
-     "move": "Instead of the lead pursuing wrongdoers on behalf of authority, the lead is a wrongdoer being pursued.",
-     "fit": 0.825
-    },
-    {
-     "child": "careme",
-     "title": "Carême",
-     "parent": "boardwalk-empire",
-     "parent_title": "Boardwalk Empire",
-     "twist": "Like A, but politicians want to use the famous man as a spy rather than merely watching him.",
-     "move": "Instead of the authorities keeping watch on the lead, they recruit the lead to work for them.",
-     "fit": 0.8
-    },
-    {
-     "child": "women-in-blue",
-     "title": "Women in Blue",
-     "parent": "the-girls-on-the-bus",
-     "parent_title": "The Girls on the Bus",
-     "twist": "Like A, but they are pioneering police hunting a serial killer, not reporters trailing candidates.",
-     "move": "Instead of observing others' flaws from the sidelines, the leads must themselves stop a deadly threat.",
-     "fit": 0.793
-    },
-    {
-     "child": "presumed-innocent",
-     "title": "Presumed Innocent",
-     "parent": "criminal-record",
-     "parent_title": "Criminal Record",
-     "twist": "Like A, but the investigator-side hero becomes the accused, as a prosecutor suspected of killing his lover.",
-     "move": "Instead of the leads examining others' guilt, the lead is personally suspected and entangled.",
-     "fit": 0.787
-    },
-    {
-     "child": "your-friends-and-neighbors",
-     "title": "Your Friends & Neighbors",
-     "parent": "bad-monkey",
-     "parent_title": "Bad Monkey",
-     "twist": "Like A, but the man turns criminal himself to keep up his family's lifestyle instead of investigating wrongdoing.",
-     "move": "Instead of the lead uncovering others' corruption, the lead commits crimes to hold on to what they had.",
-     "fit": 0.762
-    },
-    {
-     "child": "the-hunt",
-     "title": "The Hunt",
-     "parent": "manhunt",
-     "parent_title": "Manhunt",
-     "twist": "Like A, but friends are under fire from an unseen shooter rather than officials hunting a known assassin.",
-     "move": "Instead of pursuing the attacker after the fact, the leads are the targets of an ongoing attack.",
-     "fit": 0.756
-    },
-    {
-     "child": "chief-of-war",
-     "title": "Chief of War",
-     "parent": "franklin",
-     "parent_title": "Franklin",
-     "twist": "Like A, but a warrior wins unification through bloody campaigning abroad and at home, not years of lobbying for support.",
-     "move": "Instead of pursuing a cause through persuasion, the lead pursues it through fighting.",
-     "fit": 0.74
-    },
-    {
-     "child": "barry",
-     "title": "Barry",
-     "parent": "hung",
-     "parent_title": "Hung",
-     "twist": "Like A, but the man's money and family troubles become a lonely killer's guilt and depression over what he has done.",
-     "move": "Instead of the lead's troubles coming from outside circumstances, they come from guilt over their own violent acts.",
-     "fit": 0.739
-    },
-    {
-     "child": "lady-in-the-lake",
-     "title": "Lady in the Lake",
-     "parent": "love-and-death",
-     "parent_title": "Love & Death",
-     "twist": "Like A, but the lead investigates an unsolved killing instead of standing accused of one.",
-     "move": "Instead of the lead being suspected of the crime, the lead is the one digging into it.",
-     "fit": 0.734
-    },
-    {
-     "child": "black-bird",
-     "title": "Black Bird",
-     "parent": "perry-mason",
-     "parent_title": "Perry Mason",
-     "twist": "Like A, but the man is the offender taking a plea, not an investigator on his way to defending others.",
-     "move": "Instead of showing how the lead came to defend the accused, it shows the lead as the accused.",
-     "fit": 0.729
-    },
-    {
-     "child": "ten-year-old-tom",
-     "title": "Ten Year Old Tom",
-     "parent": "the-prince",
-     "parent_title": "The Prince",
-     "twist": "Like A, but the child is the one coping with badly behaved adults rather than the one making life hard for them.",
-     "move": "Instead of the lead causing trouble for those around them, the lead endures the trouble those people cause.",
-     "fit": 0.695
-    }
-   ]
-  },
-  {
-   "id": "t07",
-   "n": 7,
-   "name": "A parent and a child at the centre",
-   "description": "The story is moved into a family line: a parent's or a child's trouble leads.",
-   "name_evidence": {
-    "tag": "judged",
-    "by": "a language model",
-    "reason": "Named after reading the worded moves of these ten shows, the clearest of the group. Roster only; a first reading."
-   },
-   "shows": 18,
-   "share": 0.073,
-   "holds": true,
-   "tests": {
-    "reseed": 0.679,
-    "second_model": 0.542,
-    "quarter_dropped": 0.598
-   },
-   "different_parents": {
-    "parents": 16,
-    "worth": 13.5
-   },
-   "child_genre": {
-    "most": "crime",
-    "share": 0.278,
-    "everywhere": 0.138
-   },
-   "parent_genre": {
-    "most": "crime",
-    "share": 0.222,
-    "everywhere": 0.138
-   },
-   "decade": {
-    "most": "2020",
-    "share": 0.833,
-    "everywhere": 0.797
-   },
-   "against_random_parent": {
-    "real_share": 0.073,
-    "random_share": 0.102,
-    "p": 0.984
-   },
-   "examples": [
-    {
-     "child": "the-prince",
-     "title": "The Prince",
-     "parent": "jonah-from-tonga",
-     "parent_title": "Jonah from Tonga",
-     "twist": "Like A, but the boy is a young royal whose antics upset both his family and the monarchy.",
-     "move": "Instead of an ordinary rebel sent away, the difficult child belongs to a family that rules.",
-     "fit": 0.82
-    },
-    {
-     "child": "the-mosquito-coast",
-     "title": "The Mosquito Coast",
-     "parent": "perry-mason",
-     "parent_title": "Perry Mason",
-     "twist": "Like A, but an inventor flees with his whole family, hunted by the government, instead of solving cases.",
-     "move": "Instead of a lone struggler working within society, a parent pulls the family out and flees it.",
-     "fit": 0.773
-    },
-    {
-     "child": "rooster",
-     "title": "Rooster",
-     "parent": "girls",
-     "parent_title": "Girls",
-     "twist": "Like A, but the focus is an established author and family on a campus, not a graduate cut off alone.",
-     "move": "Instead of one young person finding their way, an older parent and grown child navigate strained ties.",
-     "fit": 0.765
-    },
-    {
-     "child": "scars-of-beauty",
-     "title": "Scars of Beauty",
-     "parent": "mildred-pierce",
-     "parent_title": "Mildred Pierce",
-     "twist": "Like A, but the story follows a wronged orphaned daughter and a scheming aunt, not a self-sacrificing mother.",
-     "move": "Instead of a parent sacrificing for a spoiled child, a child survives the loss of a parent to a treacherous relative.",
-     "fit": 0.748
-    },
-    {
-     "child": "margos-got-money-troubles",
-     "title": "Margo's Got Money Troubles",
-     "parent": "rooster",
-     "parent_title": "Rooster",
-     "twist": "Like A, but a pregnant student struggling for money takes over from a professor father's tangled family relationships.",
-     "move": "Instead of the elder's messy relationships leading, the child's urgent money and parenthood troubles lead.",
-     "fit": 0.728
-    },
-    {
-     "child": "succession",
-     "title": "Succession",
-     "parent": "jonah-from-tonga",
-     "parent_title": "Jonah from Tonga",
-     "twist": "Like A, but the children are grown and circling their ailing father's empire, not a rebellious teenager sent away.",
-     "move": "Instead of one unruly child being disciplined by a parent, several adult children compete as the parent weakens.",
-     "fit": 0.692
-    },
-    {
-     "child": "the-third-day",
-     "title": "The Third Day",
-     "parent": "his-dark-materials",
-     "parent_title": "His Dark Materials",
-     "twist": "Like A, but two adults arrive separately on a mysterious island, told in linked parts the audience can inhabit.",
-     "move": "Instead of following one child raised inside a world, follows two grown outsiders arriving at different times.",
-     "fit": 0.691
-    },
-    {
-     "child": "pachinko",
-     "title": "Pachinko",
-     "parent": "rome",
-     "parent_title": "Rome",
-     "twist": "Like A, but it follows one family across four generations, starting with a woman who emigrates.",
-     "move": "Instead of covering one moment of transition, follows a family's line across generations.",
-     "fit": 0.684
-    },
-    {
-     "child": "defending-jacob",
-     "title": "Defending Jacob",
-     "parent": "truth-be-told",
-     "parent_title": "Truth Be Told",
-     "twist": "Like A, but the accused is the investigator's own teenage child, not a stranger from an old reopened case.",
-     "move": "Instead of an outsider revisiting a past verdict, parents face a fresh accusation against their child.",
-     "fit": 0.668
-    },
-    {
-     "child": "the-girl-before",
-     "title": "The Girl Before",
-     "parent": "servant",
-     "parent_title": "Servant",
-     "twist": "Like A, but one traumatised woman is drawn under the influence of a house and its architect, not a grieving couple.",
-     "move": "Instead of a couple clinging to a substitute child, a lone person falls under a place's spell.",
-     "fit": 0.653
-    },
-    {
-     "child": "the-staircase",
-     "title": "The Staircase",
-     "parent": "defending-jacob",
-     "parent_title": "Defending Jacob",
-     "twist": "Like A, but the accused is a spouse charged with killing their partner, not a child whose parents must cope.",
-     "move": "Instead of loved ones standing beside an accused child, the accused is the adult suspected of harming family.",
-     "fit": 0.651
-    },
-    {
-     "child": "proud",
-     "title": "Proud",
-     "parent": "its-a-sin",
-     "parent_title": "It's a Sin",
-     "twist": "Like A, but one man must raise a child after a family death, instead of a friend group facing an epidemic.",
-     "move": "Instead of a circle of friends facing a shared crisis, one person suddenly becomes responsible for a child.",
-     "fit": 0.651
-    }
-   ]
-  },
-  {
-   "id": "t08",
-   "n": 8,
-   "name": "Who does the investigating",
-   "description": "An inquiry passes to someone else: an outsider, an impostor, the investigators' own lives.",
-   "name_evidence": {
-    "tag": "judged",
-    "by": "a language model",
-    "reason": "Named after reading the worded moves of these ten shows, the clearest of the group. Roster only; a first reading."
-   },
-   "shows": 16,
-   "share": 0.065,
-   "holds": false,
-   "tests": {
-    "reseed": 0.657,
-    "second_model": 0.415,
-    "quarter_dropped": 0.581
-   },
-   "different_parents": {
-    "parents": 13,
-    "worth": 11.636
-   },
-   "child_genre": {
-    "most": "crime",
-    "share": 0.625,
-    "everywhere": 0.138
-   },
-   "parent_genre": {
-    "most": "crime",
-    "share": 0.5,
-    "everywhere": 0.138
-   },
-   "decade": {
-    "most": "2020",
-    "share": 0.875,
-    "everywhere": 0.797
-   },
-   "against_random_parent": {
-    "real_share": 0.065,
-    "random_share": 0.069,
-    "p": 1.0
-   },
-   "examples": [
     {
      "child": "get-millie-black",
      "title": "Get Millie Black",
@@ -1330,140 +2229,40 @@
      "parent_title": "Five Days",
      "twist": "Like A, but it follows one investigating duo whose own lives are upended, not selected days of one case.",
      "move": "Instead of sampling isolated days of one inquiry, follows the investigators as cases spill into their lives.",
-     "fit": 0.795
-    },
-    {
-     "child": "dope-thief",
-     "title": "Dope Thief",
-     "parent": "our-boys",
-     "parent_title": "Our Boys",
-     "twist": "Like A, but the leads are impostors robbing criminals, not a real officer investigating violent extremists.",
-     "move": "Instead of following the legitimate investigator, it follows fakes posing as one who get in over their heads.",
-     "fit": 0.772
-    },
-    {
-     "child": "truth-be-told",
-     "title": "Truth Be Told",
-     "parent": "our-boys",
-     "parent_title": "Our Boys",
-     "twist": "Like A, but an outsider with a public audience, not an official, digs back into an old murder.",
-     "move": "Instead of an official investigating a fresh crime, a private person with an audience reopens an old one.",
-     "fit": 0.719
-    },
-    {
-     "child": "portobello",
-     "title": "Portobello",
-     "parent": "black-bird",
-     "parent_title": "Black Bird",
-     "twist": "Like A, but the arrested man is a famous host brought down by false testimony rather than a real life of crime.",
-     "move": "Instead of a guilty nobody caught, a celebrated innocent is framed by people close to them.",
-     "fit": 0.694
-    },
-    {
-     "child": "full-circle",
-     "title": "Full Circle",
-     "parent": "the-last-days-of-ptolemy-grey",
-     "parent_title": "The Last Days of Ptolemy Grey",
-     "twist": "Like A, but the inquiry into a kidnapping ties together many people, not one ailing old man's brief chance to remember.",
-     "move": "Instead of a lone frail investigator racing fading ability, a case links many lives and their secrets.",
-     "fit": 0.669
-    },
-    {
-     "child": "our-boys",
-     "title": "Our Boys",
-     "parent": "five-days",
-     "parent_title": "Five Days",
-     "twist": "Like A, but the disappearance is a political killing that pulls the investigator into extremist groups and wider conflict.",
-     "move": "Instead of a private family mystery, the case is one thread of a conflict between whole communities.",
-     "fit": 0.652
-    },
-    {
-     "child": "before",
-     "title": "Before",
-     "parent": "the-shrink-next-door",
-     "parent_title": "The Shrink Next Door",
-     "twist": "Like A, but the patient intrudes on the grieving doctor and mysteriously knows things, reversing who is pushing into whose life.",
-     "move": "Instead of the expert intruding on the other person, the other person intrudes with unexplained knowledge.",
-     "fit": 0.622
-    },
-    {
-     "child": "dtf-st-louis",
-     "title": "DTF St. Louis",
-     "parent": "get-millie-black",
-     "parent_title": "Get Millie Black",
-     "twist": "Like A, but the heart is a love triangle among the middle-aged that ends in death, linked to a matchmaking service.",
-     "move": "Instead of centring on the investigators, centres on the romantic entanglement of those who end up as the case.",
-     "fit": 0.596
-    },
-    {
-     "child": "made-for-love",
-     "title": "Made for Love",
-     "parent": "avenue-5",
-     "parent_title": "Avenue 5",
-     "twist": "Like A, but one woman flees a controlling husband who tracks her through her brain, not passengers adrift after an accident.",
-     "move": "Instead of blind mishap stranding many people, one person is deliberately hunted by someone who knows them intimately.",
-     "fit": 0.587
-    },
-    {
-     "child": "mare-of-easttown",
-     "title": "Mare of Easttown",
-     "parent": "euphoria",
-     "parent_title": "Euphoria",
-     "twist": "Like A, but a detective investigating a young mother's murder replaces the group of schoolchildren.",
-     "move": "Instead of following young people's shared lives, one investigator follows a violent death.",
-     "fit": 0.583
-    },
-    {
-     "child": "city-on-fire",
-     "title": "City on Fire",
-     "parent": "mare-of-easttown",
-     "parent_title": "Mare of Easttown",
-     "twist": "Like A, but the victim's shooting opens into a city-wide web of fires, a music scene and a wealthy figure.",
-     "move": "Instead of keeping a crime within a small close community, ties it to a sprawling citywide conspiracy.",
-     "fit": 0.538
-    },
-    {
-     "child": "manhunt",
-     "title": "Manhunt",
-     "parent": "the-crowded-room",
-     "parent_title": "The Crowded Room",
-     "twist": "Like A, but the story is an active hunt for the killer, not an arrested suspect recounting his life.",
-     "move": "Instead of looking back from custody at the culprit's past, pursuers race to catch a culprit still free.",
-     "fit": 0.526
+     "both_sorters": true
     }
    ]
   },
   {
-   "id": "t09",
-   "n": 9,
-   "name": "Before, during or long after the event",
-   "description": "The story is moved in time against the thing that changed everything.",
+   "id": "characters-to-real-people",
+   "name": "Invented characters become versions of real people",
+   "description": "From made-up people to performers playing themselves, or to a retelling of people and events that existed. The change is in how the show relates to reality, not in whether its events are possible.",
+   "axis": "form",
+   "kind": "format",
+   "drawn_up_by": "B",
    "name_evidence": {
     "tag": "judged",
-    "by": "a language model",
-    "reason": "Named after reading the worded moves of these ten shows, the clearest of the group. Roster only; a first reading."
+    "by": "language models reading the worded moves without titles, genres or platforms"
    },
-   "shows": 15,
-   "share": 0.061,
+   "shows": 3,
+   "share": 0.012,
    "holds": false,
    "tests": {
-    "reseed": 0.378,
-    "second_model": 0.24,
-    "quarter_dropped": 0.296
+    "sorters_agree": 0.8
    },
    "different_parents": {
-    "parents": 14,
-    "worth": 13.235
+    "parents": 3,
+    "worth": 3.0
    },
    "child_genre": {
-    "most": "science fiction",
-    "share": 0.533,
-    "everywhere": 0.138
+    "most": "period",
+    "share": 0.667,
+    "everywhere": 0.081
    },
    "parent_genre": {
-    "most": "fantasy",
-    "share": 0.133,
-    "everywhere": 0.037
+    "most": "comedy",
+    "share": 1.0,
+    "everywhere": 0.382
    },
    "decade": {
     "most": "2010",
@@ -1471,55 +2270,19 @@
     "everywhere": 0.203
    },
    "against_random_parent": {
-    "real_share": 0.061,
-    "random_share": 0.057,
+    "real_share": 0.012,
+    "random_share": 0.012,
     "p": 1.0
    },
    "examples": [
     {
-     "child": "see",
-     "title": "See",
-     "parent": "the-leftovers",
-     "parent_title": "The Leftovers",
-     "twist": "Like A, but the story jumps generations past a virus, where everyone left is blind and sight is myth.",
-     "move": "Instead of living in the raw aftermath of loss, it shows a distant society reshaped by it.",
-     "fit": 0.835
-    },
-    {
-     "child": "for-all-mankind",
-     "title": "For All Mankind",
-     "parent": "westworld",
-     "parent_title": "Westworld",
-     "twist": "Like A, but artificial hosts in pleasure parks give way to a rival space race where history went differently.",
-     "move": "Instead of exploring whether made beings serve people, it changes one past event and follows the consequences.",
-     "fit": 0.763
-    },
-    {
-     "child": "invasion",
-     "title": "Invasion",
-     "parent": "see",
-     "parent_title": "See",
-     "twist": "Like A, but the threat is arriving right now, seen in real time, not generations after everything changed.",
-     "move": "Instead of a world long adapted to a loss, shows people confronting the upheaval as it first unfolds.",
-     "fit": 0.646
-    },
-    {
-     "child": "westworld",
-     "title": "Westworld",
-     "parent": "rome",
-     "parent_title": "Rome",
-     "twist": "Like A, but it takes place in a manufactured playground where lifelike machines exist to satisfy visitors' every wish.",
-     "move": "Instead of following a real transition in the past, imagines artificial beings built to serve people's desires.",
-     "fit": 0.628
-    },
-    {
-     "child": "dear-edward",
-     "title": "Dear Edward",
-     "parent": "the-last-days-of-ptolemy-grey",
-     "parent_title": "The Last Days of Ptolemy Grey",
-     "twist": "Like A, but a young survivor bonds with others to cope, instead of an old man investigating a death before memory fades.",
-     "move": "Instead of a lone race to solve a death, mourners come together to heal.",
-     "fit": 0.591
+     "child": "winning-time",
+     "title": "Winning Time: The Rise of the Lakers Dynasty",
+     "parent": "ballers",
+     "parent_title": "Ballers",
+     "twist": "Like A, but it dramatizes real teams' lives over a past era rather than one retiree's new career.",
+     "move": "Instead of a single invented person's fresh start, it recreates a real group's shared history.",
+     "both_sorters": true
     },
     {
      "child": "veneno",
@@ -1528,133 +2291,69 @@
      "parent_title": "Doll & Em",
      "twist": "Like A, but it recounts the life and death of one real beloved icon instead of a friendship.",
      "move": "Instead of following an ongoing friendship between invented people, it traces a real celebrated person's life to its end.",
-     "fit": 0.59
+     "both_sorters": true
     },
     {
-     "child": "surface",
-     "title": "Surface",
-     "parent": "the-tourist",
-     "parent_title": "The Tourist",
-     "twist": "Like A, but the lead has already built a new married life while still struggling to remember the past.",
-     "move": "Instead of beginning right after the injury, follows the life built afterward while old memories stay lost.",
-     "fit": 0.588
-    },
-    {
-     "child": "watchmen",
-     "title": "Watchmen",
-     "parent": "true-blood",
-     "parent_title": "True Blood",
-     "twist": "Like A, but the outcasts are outlawed masked vigilantes, decades after earlier events, rather than vampires split over joining human society.",
-     "move": "Instead of a newly revealed group seeking acceptance, revisits a long-banned group years after its heyday.",
-     "fit": 0.559
-    },
-    {
-     "child": "wheres-wanda",
-     "title": "Where's Wanda?",
-     "parent": "fantasmas",
-     "parent_title": "Fantasmas",
-     "twist": "Like A, but what is lost is a child, and the searching parents turn to spying on their own neighbours.",
-     "move": "Instead of wandering after a lost trinket, desperate people cross moral lines to find a lost loved one.",
-     "fit": 0.543
-    },
-    {
-     "child": "and-just-like-that",
-     "title": "And Just Like That...",
-     "parent": "insecure",
-     "parent_title": "Insecure",
-     "twist": "Like A, but the friends are a larger group moving on from their carefree years into settled lives, long after earlier chapters.",
-     "move": "Instead of meeting characters in the thick of building their lives, revisits them years later as freedom gives way.",
-     "fit": 0.509
-    },
-    {
-     "child": "monarch-legacy-of-monsters",
-     "title": "Monarch: Legacy of Monsters",
-     "parent": "the-last-of-us",
-     "parent_title": "The Last of Us",
-     "twist": "Like A, but two siblings search for their missing father and a secret monster agency, rather than surviving a collapsed society.",
-     "move": "Instead of enduring after everything has fallen, probes a hidden organisation while searching for a lost relative.",
-     "fit": 0.509
-    },
-    {
-     "child": "fired-on-mars",
-     "title": "Fired on Mars",
-     "parent": "eastbound-and-down",
-     "parent_title": "Eastbound & Down",
-     "twist": "Like A, but he seeks purpose through odd spiritual teachers and office life rather than clawing back lost fame.",
-     "move": "Instead of trying to regain past glory, the lead searches for a new meaning in life.",
-     "fit": 0.497
+     "child": "lifes-too-short",
+     "title": "Life's Too Short",
+     "parent": "extras",
+     "parent_title": "Extras",
+     "twist": "Like A, but the lead plays a version of himself, with real people appearing as themselves instead of an invented struggling nobody.",
+     "move": "Instead of casting invented characters, it has the performers play fictionalised versions of themselves.",
+     "both_sorters": true
     }
    ]
   },
   {
-   "id": "t10",
-   "n": 10,
-   "name": "The size and speed of the disaster",
-   "description": "One sudden blow against slow, chosen or repeated danger; a crowd against a few.",
+   "id": "chance-to-intent",
+   "name": "Bad luck becomes someone's deliberate doing",
+   "description": "From harm caused by accident, circumstance or an impersonal force to harm that a particular person plans, often someone close to the lead. Pick this when both shows have harm and its source changes; if the earlier show had no serious harm, use everyday-to-danger.",
+   "axis": "source of the harm",
+   "kind": "story",
+   "drawn_up_by": "B",
    "name_evidence": {
     "tag": "judged",
-    "by": "a language model",
-    "reason": "Named after reading the worded moves of these ten shows, the clearest of the group. Roster only; a first reading."
+    "by": "language models reading the worded moves without titles, genres or platforms"
    },
-   "shows": 13,
-   "share": 0.053,
+   "shows": 4,
+   "share": 0.016,
    "holds": false,
    "tests": {
-    "reseed": 0.566,
-    "second_model": 0.337,
-    "quarter_dropped": 0.668
+    "sorters_agree": 0.857
    },
    "different_parents": {
-    "parents": 10,
-    "worth": 8.895
+    "parents": 4,
+    "worth": 4.0
    },
    "child_genre": {
-    "most": "science fiction",
-    "share": 0.385,
-    "everywhere": 0.138
+    "most": "other",
+    "share": 0.25,
+    "everywhere": 0.008
    },
    "parent_genre": {
-    "most": "science fiction",
-    "share": 0.385,
-    "everywhere": 0.106
+    "most": "other",
+    "share": 0.25,
+    "everywhere": 0.016
    },
    "decade": {
     "most": "2010",
-    "share": 0.308,
+    "share": 0.25,
     "everywhere": 0.203
    },
    "against_random_parent": {
-    "real_share": 0.053,
-    "random_share": 0.081,
-    "p": 0.968
+    "real_share": 0.016,
+    "random_share": 0.0,
+    "p": 0.671
    },
    "examples": [
     {
-     "child": "masters-of-the-air",
-     "title": "Masters of the Air",
-     "parent": "chernobyl",
-     "parent_title": "Chernobyl",
-     "twist": "Like A, but it follows combat crews who repeatedly go out to attack, rather than people caught by a disaster.",
-     "move": "Instead of people reacting to one sudden catastrophe, people deliberately head into danger again and again.",
-     "fit": 0.92
-    },
-    {
-     "child": "extrapolations",
-     "title": "Extrapolations",
-     "parent": "invasion",
-     "parent_title": "Invasion",
-     "twist": "Like A, but the threat is slow climate change over decades, not an alien attack unfolding in real time.",
-     "move": "Instead of a sudden outside enemy in real time, a gradual self-made danger unfolds across many years.",
-     "fit": 0.772
-    },
-    {
-     "child": "chernobyl",
-     "title": "Chernobyl",
-     "parent": "the-pacific",
-     "parent_title": "The Pacific",
-     "twist": "Like A, but the enemy is a nuclear accident and its aftermath, faced by many kinds of people, not soldiers fighting.",
-     "move": "Instead of following one unit against a human enemy, it follows many people responding to a single disaster.",
-     "fit": 0.759
+     "child": "mosaic",
+     "title": "Mosaic",
+     "parent": "tsunami-the-aftermath",
+     "parent_title": "Tsunami: The Aftermath",
+     "twist": "Like A, but the trouble is a deliberate con against one target, not a natural disaster striking many.",
+     "move": "Instead of chance calamity bringing grief, one person's calculated deceit drives the harm.",
+     "both_sorters": true
     },
     {
      "child": "pretty-little-liars",
@@ -1663,187 +2362,150 @@
      "parent_title": "Calls",
      "twist": "Like A, but the threat is an anonymous stalker targeting five teenage friends, not an approaching end of the world.",
      "move": "Instead of a catastrophe threatening everyone, aims a hidden enemy's personal scheme at a few.",
-     "fit": 0.757
+     "both_sorters": true
     },
     {
-     "child": "the-leftovers",
-     "title": "The Leftovers",
-     "parent": "treme",
-     "parent_title": "Treme",
-     "twist": "Like A, but the catastrophe is an unexplained worldwide vanishing, picked up years later, rather than a local natural disaster months old.",
-     "move": "Instead of a disaster with a known cause, it deals with one nobody can explain.",
-     "fit": 0.757
-    },
-    {
-     "child": "the-last-of-us",
-     "title": "The Last of Us",
-     "parent": "see",
-     "parent_title": "See",
-     "twist": "Like A, but the plague left monstrous infected to fight, rather than leaving survivors blind with sight turned into myth.",
-     "move": "Instead of survivors lacking an ability everyone once had, survivors face the afflicted as a constant danger.",
-     "fit": 0.731
-    },
-    {
-     "child": "constellation",
-     "title": "Constellation",
+     "child": "made-for-love",
+     "title": "Made for Love",
      "parent": "avenue-5",
      "parent_title": "Avenue 5",
-     "twist": "Like A, but a tiny crew of five astronauts fights to survive badly damaged systems, not a cruise ship's passengers drifting.",
-     "move": "Instead of a large crowd stranded off course, a handful of trained people face immediate mortal danger.",
-     "fit": 0.727
+     "twist": "Like A, but one woman flees a controlling husband who tracks her through her brain, not passengers adrift after an accident.",
+     "move": "Instead of blind mishap stranding many people, one person is deliberately hunted by someone who knows them intimately.",
+     "both_sorters": true
     },
     {
-     "child": "scavengers-reign",
-     "title": "Scavengers Reign",
-     "parent": "avenue-5",
-     "parent_title": "Avenue 5",
-     "twist": "Like A, but the ship is wrecked and survivors are stranded, split up, on a dangerous alien world.",
-     "move": "Instead of people stuck together in a vessel drifting off course, scattered survivors fight a hostile environment.",
-     "fit": 0.7
-    },
-    {
-     "child": "mosaic",
-     "title": "Mosaic",
-     "parent": "tsunami-the-aftermath",
-     "parent_title": "Tsunami: The Aftermath",
-     "twist": "Like A, but the trouble is a deliberate con against one target, not a natural disaster striking many.",
-     "move": "Instead of chance calamity bringing grief, one person's calculated deceit drives the harm.",
-     "fit": 0.678
-    },
-    {
-     "child": "station-eleven",
-     "title": "Station Eleven",
-     "parent": "invasion",
-     "parent_title": "Invasion",
-     "twist": "Like A, but the disaster is twenty years past and survivors now face a violent cult of other people.",
-     "move": "Instead of living through the blow as it happens, picks up long after, when people threaten each other.",
-     "fit": 0.663
-    },
-    {
-     "child": "parades-end",
-     "title": "Parade's End",
-     "parent": "empire-falls",
-     "parent_title": "Empire Falls",
-     "twist": "Like A, but three intertwined young lives head toward tragedy as a great conflict looms.",
-     "move": "Instead of one passive person stuck in decline, several linked people move toward tragedy before a looming upheaval.",
-     "fit": 0.592
-    },
-    {
-     "child": "the-gilded-age",
-     "title": "The Gilded Age",
-     "parent": "chernobyl",
-     "parent_title": "Chernobyl",
-     "twist": "Like A, but it portrays gradual social and technological change rather than one catastrophe and the response to it.",
-     "move": "Instead of centering one sudden disaster, traces slow change as old ways meet new.",
-     "fit": 0.491
+     "child": "the-changeling",
+     "title": "The Changeling",
+     "parent": "the-baby",
+     "parent_title": "The Baby",
+     "twist": "Like A, but the horror is what the mother does, and her partner must go looking for her.",
+     "move": "Instead of an outside force tormenting the lead, a loved one commits the terrible act and vanishes.",
+     "both_sorters": true
     }
    ]
   },
   {
-   "id": "t11",
-   "n": 11,
-   "name": "A team under a hidden aim",
-   "description": "People are pressed into, build, or betray a group with a dangerous purpose.",
+   "id": "unlisted",
+   "name": "On no list",
+   "description": "The change is none of the moves.",
+   "axis": null,
+   "kind": null,
+   "drawn_up_by": null,
    "name_evidence": {
     "tag": "judged",
-    "by": "a language model",
-    "reason": "Named after reading the worded moves of these ten shows, the clearest of the group. Roster only; a first reading."
+    "by": "language models reading the worded moves without titles, genres or platforms"
    },
-   "shows": 12,
-   "share": 0.049,
+   "shows": 77,
+   "share": 0.313,
    "holds": false,
    "tests": {
-    "reseed": 0.192,
-    "second_model": 0.304,
-    "quarter_dropped": 0.227
+    "sorters_agree": null
    },
    "different_parents": {
-    "parents": 9,
-    "worth": 7.2
+    "parents": 61,
+    "worth": 51.557
    },
    "child_genre": {
-    "most": "fantasy",
-    "share": 0.25,
-    "everywhere": 0.065
+    "most": "comedy",
+    "share": 0.299,
+    "everywhere": 0.264
    },
    "parent_genre": {
-    "most": "fantasy",
-    "share": 0.25,
-    "everywhere": 0.037
+    "most": "comedy",
+    "share": 0.442,
+    "everywhere": 0.382
    },
    "decade": {
-    "most": "2020",
-    "share": 0.833,
-    "everywhere": 0.797
+    "most": "2010",
+    "share": 0.26,
+    "everywhere": 0.203
    },
    "against_random_parent": {
-    "real_share": 0.049,
-    "random_share": 0.053,
-    "p": 1.0
+    "real_share": 0.313,
+    "random_share": 0.183,
+    "p": 0.01
    },
    "examples": [
     {
-     "child": "the-sympathizer",
-     "title": "The Sympathizer",
-     "parent": "peacemaker",
-     "parent_title": "Peacemaker",
-     "twist": "Like A, but the hero is an undercover spy torn between old loyalties and a new life after fleeing abroad.",
-     "move": "Instead of being pushed into a covert fighting team, secretly serves one side while living among another.",
-     "fit": 0.822
+     "child": "ten-year-old-tom",
+     "title": "Ten Year Old Tom",
+     "parent": "the-prince",
+     "parent_title": "The Prince",
+     "twist": "Like A, but the child is the one coping with badly behaved adults rather than the one making life hard for them.",
+     "move": "Instead of the lead causing trouble for those around them, the lead endures the trouble those people cause.",
+     "both_sorters": false
     },
     {
-     "child": "harry-potter",
-     "title": "Harry Potter",
-     "parent": "creature-commandos",
-     "parent_title": "Creature Commandos",
-     "twist": "Like A, but young friends growing up at school face an evil wizard, replacing a commander's hand-picked squad of monsters.",
-     "move": "Instead of assembling hardened operatives for a mission, innocents become friends while a threat slowly closes in.",
-     "fit": 0.641
+     "child": "shrinking",
+     "title": "Shrinking",
+     "parent": "the-shrink-next-door",
+     "parent_title": "The Shrink Next Door",
+     "twist": "Like A, but the overstepping comes from the therapist's own grief, bluntly telling patients the truth and changing lives.",
+     "move": "Instead of intruding on one person's life, the lead's personal pain makes them drop restraint with everyone.",
+     "both_sorters": false
     },
     {
-     "child": "spy-master",
-     "title": "Spy/Master",
-     "parent": "veep",
-     "parent_title": "Veep",
-     "twist": "Like A, but the trusted aide is secretly working against the regime, instead of a staff propping up their boss.",
-     "move": "Instead of loyal helpers whom the leader depends on, the closest helper is secretly betraying the leader.",
-     "fit": 0.626
+     "child": "barry",
+     "title": "Barry",
+     "parent": "hung",
+     "parent_title": "Hung",
+     "twist": "Like A, but the man's money and family troubles become a lonely killer's guilt and depression over what he has done.",
+     "move": "Instead of the lead's troubles coming from outside circumstances, they come from guilt over their own violent acts.",
+     "both_sorters": false
     },
     {
-     "child": "the-nevers",
-     "title": "The Nevers",
-     "parent": "john-from-cincinnati",
-     "parent_title": "John from Cincinnati",
-     "twist": "Like A, but a gang with alien-given powers, hunted by enemies and carrying a world-changing mission, takes center stage.",
-     "move": "Instead of gentle unexplained wonder around a few lives, a powered team fights with everything at stake.",
-     "fit": 0.613
+     "child": "youth",
+     "title": "Youth",
+     "parent": "loot",
+     "parent_title": "Loot",
+     "twist": "Like A, but she has no vast fortune, just a job, ageing parents and a teenage son to juggle.",
+     "move": "Instead of a lead with limitless means to drift, the lead is squeezed by ordinary obligations.",
+     "both_sorters": false
     },
     {
-     "child": "peacemaker",
-     "title": "Peacemaker",
-     "parent": "jonah-from-tonga",
-     "parent_title": "Jonah from Tonga",
-     "twist": "Like A, but the returning hero is a recovering fighter forced into a secret combat squad, not a rebellious boy sent back by his father.",
-     "move": "Instead of a youngster's troubles with family and discipline, forces a seasoned adult onto a dangerous secret team.",
-     "fit": 0.597
+     "child": "the-idol",
+     "title": "The Idol",
+     "parent": "the-new-pope",
+     "parent_title": "The New Pope",
+     "twist": "Like A, but instead of being the revered one, the woman gets romantically involved with a cult's leader.",
+     "move": "Instead of the lead being the object of others' devotion, the lead is drawn to someone who commands it.",
+     "both_sorters": false
     },
     {
-     "child": "the-girls-on-the-bus",
-     "title": "The Girls on the Bus",
-     "parent": "veep",
-     "parent_title": "Veep",
-     "twist": "Like A, but it watches from the reporters chasing candidates rather than the staff serving the official.",
-     "move": "Instead of following insiders who protect a powerful person, it follows observers who scrutinise such people.",
-     "fit": 0.568
+     "child": "nocturne",
+     "title": "Nocturne",
+     "parent": "mare-of-easttown",
+     "parent_title": "Mare of Easttown",
+     "twist": "Like A, but the threat is a known, jailed serial killer attacking the town, not one unsolved murder to untangle.",
+     "move": "Instead of hunting an unknown culprit, the lead faces a known enemy who is still causing harm.",
+     "both_sorters": false
     },
     {
-     "child": "vice-principals",
-     "title": "Vice Principals",
-     "parent": "veep",
-     "parent_title": "Veep",
-     "twist": "Like A, but the deputy is scheming to get the top job, feuding with a rival, in a far smaller institution.",
-     "move": "Instead of a team propping up a helpless leader, two underlings compete to become the leader.",
-     "fit": 0.51
+     "child": "the-baby",
+     "title": "The Baby",
+     "parent": "servant",
+     "parent_title": "Servant",
+     "twist": "Like A, but the baby is a violent supernatural intruder forced on an unwilling woman, not a doll replacing a lost child.",
+     "move": "Instead of craving something lost and accepting a substitute, the lead is saddled with something unwanted and monstrous.",
+     "both_sorters": false
+    },
+    {
+     "child": "chief-of-war",
+     "title": "Chief of War",
+     "parent": "franklin",
+     "parent_title": "Franklin",
+     "twist": "Like A, but a warrior wins unification through bloody campaigning abroad and at home, not years of lobbying for support.",
+     "move": "Instead of pursuing a cause through persuasion, the lead pursues it through fighting.",
+     "both_sorters": false
+    },
+    {
+     "child": "shining-girls",
+     "title": "Shining Girls",
+     "parent": "liseys-story",
+     "parent_title": "Lisey's Story",
+     "twist": "Like A, but her wound comes from a violent attack on herself, whose unknown culprit is still out there.",
+     "move": "Instead of mourning someone else's death, the lead lives with an unsolved harm done to themselves.",
+     "both_sorters": false
     },
     {
      "child": "creature-commandos",
@@ -1852,304 +2514,25 @@
      "parent_title": "Peacemaker",
      "twist": "Like A, but the lead assembles and commands a team of monsters rather than being forced to join one.",
      "move": "Instead of the lead being pressed into someone's team, the lead builds a team of outlandish members.",
-     "fit": 0.494
+     "both_sorters": false
     },
     {
-     "child": "severance",
-     "title": "Severance",
-     "parent": "silicon-valley",
-     "parent_title": "Silicon Valley",
-     "twist": "Like A, but the company is sinister and has split its employees' memories, turning business ambition into a disturbing mystery.",
-     "move": "Instead of characters building something of their own, they are trapped and altered by a menacing institution.",
-     "fit": 0.492
+     "child": "run",
+     "title": "Run",
+     "parent": "girls",
+     "parent_title": "Girls",
+     "twist": "Like A, but she chooses to abandon a settled life to honor an old pact with a former lover.",
+     "move": "Instead of being forced to start building a life, the lead willingly walks out on an established one.",
+     "both_sorters": false
     },
     {
-     "child": "its-a-sin",
-     "title": "It's a Sin",
-     "parent": "we-are-who-we-are",
-     "parent_title": "We Are Who We Are",
-     "twist": "Like A, but an older friend group faces a deadly crisis that bears down on their lives.",
-     "move": "Instead of mainly private growing pains, a lethal wider threat closes in on the characters.",
-     "fit": 0.466
-    },
-    {
-     "child": "the-morning-show",
-     "title": "The Morning Show",
-     "parent": "here-and-now",
-     "parent_title": "Here and Now",
-     "twist": "Like A, but identity crises sit inside a larger fight between organizations, with ambitions and a cover-up.",
-     "move": "Instead of focusing on personal and social issues, adds rival factions scheming for power and hiding wrongdoing.",
-     "fit": 0.455
-    },
-    {
-     "child": "bookie",
-     "title": "Bookie",
-     "parent": "eastbound-and-down",
-     "parent_title": "Eastbound & Down",
-     "twist": "Like A, but the struggle is keeping a shaky betting business alive, not winning back lost fame.",
-     "move": "Instead of chasing a comeback to past glory, the lead fights to keep a threatened livelihood going.",
-     "fit": 0.345
-    }
-   ]
-  },
-  {
-   "id": "t12",
-   "n": 12,
-   "name": "One strange thing in an ordinary life",
-   "description": "A single impossible thing or gift, met by one person, in place of a whole changed world.",
-   "name_evidence": {
-    "tag": "judged",
-    "by": "a language model",
-    "reason": "Named after reading the worded moves of these ten shows, the clearest of the group. Roster only; a first reading."
-   },
-   "shows": 12,
-   "share": 0.049,
-   "holds": false,
-   "tests": {
-    "reseed": 0.347,
-    "second_model": 0.19,
-    "quarter_dropped": 0.362
-   },
-   "different_parents": {
-    "parents": 11,
-    "worth": 10.286
-   },
-   "child_genre": {
-    "most": "science fiction",
-    "share": 0.333,
-    "everywhere": 0.138
-   },
-   "parent_genre": {
-    "most": "science fiction",
-    "share": 0.417,
-    "everywhere": 0.106
-   },
-   "decade": {
-    "most": "2020",
-    "share": 0.917,
-    "everywhere": 0.797
-   },
-   "against_random_parent": {
-    "real_share": 0.049,
-    "random_share": 0.073,
-    "p": 0.983
-   },
-   "examples": [
-    {
-     "child": "dr-brain",
-     "title": "Dr. Brain",
-     "parent": "see",
-     "parent_title": "See",
-     "twist": "Like A, but one bereaved scientist probes dead people's memories to solve a family loss, replacing a blind post-apocalyptic society.",
-     "move": "Instead of a whole society living under a strange condition, one person uses a strange ability on a personal mystery.",
-     "fit": 0.807
-    },
-    {
-     "child": "my-magic-closet",
-     "title": "My Magic Closet",
-     "parent": "dickinson",
-     "parent_title": "Dickinson",
-     "twist": "Like A, but her wardrobe is a magical portal that forces her to face the ancestry she rejects.",
-     "move": "Instead of exploring identity through ordinary life and society, lets an impossible discovery force the question.",
-     "fit": 0.737
-    },
-    {
-     "child": "the-essex-serpent",
-     "title": "The Essex Serpent",
-     "parent": "veneno",
-     "parent_title": "Veneno",
-     "twist": "Like A, but it follows a widow investigating a mysterious creature, not the life and death of an adored icon.",
-     "move": "Instead of retelling a celebrated person's life, it follows an unknown outsider probing a mystery while neighbours turn hostile.",
-     "fit": 0.736
-    },
-    {
-     "child": "pluribus",
-     "title": "Pluribus",
-     "parent": "murderbot",
-     "parent_title": "Murderbot",
-     "twist": "Like A, but the lead is one of few unchanged humans in a transformed world, not a secretly free machine.",
-     "move": "Instead of a made being hiding among people, an ordinary person stands out among a changed humanity.",
-     "fit": 0.721
-    },
-    {
-     "child": "calls",
-     "title": "Calls",
-     "parent": "the-third-day",
-     "parent_title": "The Third Day",
-     "twist": "Like A, but the story is told only through phone calls among strangers as the world nears catastrophe.",
-     "move": "Instead of exploring a contained mystery through two people, pieces together a global crisis from many strangers' voices.",
-     "fit": 0.707
-    },
-    {
-     "child": "garcia",
-     "title": "García!",
-     "parent": "avenue-5",
-     "parent_title": "Avenue 5",
-     "twist": "Like A, but instead of a whole vessel drifting off course, one thawed person is stranded in an unfamiliar time.",
-     "move": "Instead of a whole group being cut off together, one person is alone in an unfamiliar world.",
-     "fit": 0.681
-    },
-    {
-     "child": "los-espookys",
-     "title": "Los Espookys",
-     "parent": "how-to-make-it-in-america",
-     "parent_title": "How to Make It in America",
-     "twist": "Like A, but the friends sell horror experiences in an eerie land, rather than hustling for conventional success in a city.",
-     "move": "Instead of chasing an ordinary dream in the real world, friends trade in something bizarre where strangeness abounds.",
-     "fit": 0.66
-    },
-    {
-     "child": "physical",
-     "title": "Physical",
-     "parent": "generation",
-     "parent_title": "Generation",
-     "twist": "Like A, but one unhappy grown woman's darkly comic reinvention replaces a circle of teenage friends.",
-     "move": "Instead of a young group exploring life together, one older, stifled person remakes herself in secret.",
-     "fit": 0.61
-    },
-    {
-     "child": "fantasmas",
-     "title": "Fantasmas",
-     "parent": "the-big-door-prize",
-     "parent_title": "The Big Door Prize",
-     "twist": "Like A, but one person roams about hunting a lost trinket instead of a town facing a revelatory machine.",
-     "move": "Instead of a mysterious arrival upending a community, one person goes out on a small quest.",
-     "fit": 0.582
-    },
-    {
-     "child": "widows-bay",
-     "title": "Widow's Bay",
-     "parent": "the-third-day",
-     "parent_title": "The Third Day",
-     "twist": "Like A, but one local leader tries to sell a cursed island to visitors, rather than two strangers arriving separately.",
-     "move": "Instead of newcomers exploring a mystery, an insider tries to profit from a place with a dark secret.",
-     "fit": 0.513
-    },
-    {
-     "child": "strange-planet",
-     "title": "Strange Planet",
-     "parent": "westworld",
-     "parent_title": "Westworld",
-     "twist": "Like A, but the non-humans are the explorers, gently puzzling out human traits, rather than machines built to serve guests' desires.",
-     "move": "Instead of made servants facing their users, outsiders curiously study human ways for themselves.",
-     "fit": 0.468
-    },
-    {
-     "child": "velma",
-     "title": "Velma",
-     "parent": "the-nevers",
-     "parent_title": "The Nevers",
-     "twist": "Like A, but the focus shifts from a gang's world-changing mission to a tangle of four lovers and a disappearance.",
-     "move": "Instead of a group battling enemies to save the world, personal romance and one missing person drive things.",
-     "fit": 0.393
-    }
-   ]
-  },
-  {
-   "id": "t13",
-   "n": 13,
-   "name": "Inside or outside the closed circle",
-   "description": "A sheltered, privileged or sealed place, seen from within instead of from without, or the reverse.",
-   "name_evidence": {
-    "tag": "judged",
-    "by": "a language model",
-    "reason": "Named after reading the worded moves of these ten shows, the clearest of the group. Roster only; a first reading."
-   },
-   "shows": 7,
-   "share": 0.028,
-   "holds": false,
-   "tests": {
-    "reseed": 0.42,
-    "second_model": 0.116,
-    "quarter_dropped": 0.293
-   },
-   "different_parents": {
-    "parents": 6,
-    "worth": 5.444
-   },
-   "child_genre": {
-    "most": "teen",
-    "share": 0.143,
-    "everywhere": 0.012
-   },
-   "parent_genre": {
-    "most": "comedy",
-    "share": 0.571,
-    "everywhere": 0.382
-   },
-   "decade": {
-    "most": "2010",
-    "share": 0.429,
-    "everywhere": 0.203
-   },
-   "against_random_parent": {
-    "real_share": 0.028,
-    "random_share": 0.016,
-    "p": 0.997
-   },
-   "examples": [
-    {
-     "child": "jamie-private-school-girl",
-     "title": "Ja'mie: Private School Girl",
-     "parent": "how-to-make-it-in-america",
-     "parent_title": "How to Make It in America",
-     "twist": "Like A, but life inside an exclusive, privileged school replaces two strivers hustling to make their names.",
-     "move": "Instead of following ambitious outsiders trying to break in, it looks inside an already privileged closed circle.",
-     "fit": 0.876
-    },
-    {
-     "child": "betty",
-     "title": "Betty",
-     "parent": "vinyl",
-     "parent_title": "Vinyl",
-     "twist": "Like A, but it follows a close circle of women making their place in a male-dominated pastime.",
-     "move": "Instead of capturing a whole scene amid upheaval, follows a tight group of outsiders claiming space.",
-     "fit": 0.862
-    },
-    {
-     "child": "palm-royale",
-     "title": "Palm Royale",
-     "parent": "jamie-private-school-girl",
-     "parent_title": "Ja'mie: Private School Girl",
-     "twist": "Like A, but the focus is an outsider trying to climb into high society through a country club, not life at a private school.",
-     "move": "Instead of portraying people already inside an exclusive place, follows an outsider fighting to get in.",
-     "fit": 0.812
-    },
-    {
-     "child": "his-dark-materials",
-     "title": "His Dark Materials",
-     "parent": "jamie-private-school-girl",
-     "parent_title": "Ja'mie: Private School Girl",
-     "twist": "Like A, but the lone orphan's life unfolds across several linked worlds rather than one well-off neighbourhood.",
-     "move": "Instead of staying inside one familiar, sheltered setting, moves between several realities.",
-     "fit": 0.684
-    },
-    {
-     "child": "tokyo-vice",
-     "title": "Tokyo Vice",
-     "parent": "truth-be-told",
-     "parent_title": "Truth Be Told",
-     "twist": "Like A, but the reporter is a newcomer in a foreign country learning the job, not an established name reopening her old case.",
-     "move": "Instead of a known figure revisiting unfinished business, follows an outsider breaking into unfamiliar territory.",
-     "fit": 0.656
-    },
-    {
-     "child": "silo",
-     "title": "Silo",
-     "parent": "foundation",
-     "parent_title": "Foundation",
-     "twist": "Like A, but everyone is confined to one enclosed community living by protective rules, not a galaxy ruled by cloned leaders.",
-     "move": "Instead of sprawling rule by visible overlords, a sealed community obeys rules whose purpose is doubtful.",
-     "fit": 0.581
-    },
-    {
-     "child": "camping",
-     "title": "Camping",
-     "parent": "lucky-louie",
-     "parent_title": "Lucky Louie",
-     "twist": "Like A, but one disastrous birthday camping trip with a controlling spouse replaces the ongoing life of a working household.",
-     "move": "Instead of following a household's daily routine, one trip forces an assorted group into close quarters.",
-     "fit": 0.417
+     "child": "hello-ladies",
+     "title": "Hello Ladies",
+     "parent": "the-life-and-times-of-tim",
+     "parent_title": "The Life & Times of Tim",
+     "twist": "Like A, but the awkward man is single and searching for the woman of his dreams.",
+     "move": "Instead of the lead already having a partner, the lead is alone and hunting for one.",
+     "both_sorters": false
     }
    ]
   }
