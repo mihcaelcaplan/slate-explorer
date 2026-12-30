@@ -5,8 +5,8 @@ import { linesFor } from './lines.js';
 const partEl = p => h('span', { class: `part${p.empty ? ' empty' : ''}${p.strong ? ' strong' : ''}` }, p.text, ' ', p.ev ? tag(p.ev) : null);
 
 // Cards side by side: one column per id, one row per line. Also used by the People tab.
-export function cards(ctx, st, items) {
-  const cols = items.map(([kind, id]) => linesFor(ctx, st, kind, id));
+export function cards(ctx, st, items, skip = []) {
+  const cols = items.map(([kind, id]) => linesFor(ctx, st, kind, id).filter(l => !skip.includes(l.label)));
   const rows = Math.max(0, ...cols.map(c => c.length));
   return h('div', { class: `cards n${items.length}` }, Array.from({ length: rows }, (_, i) =>
     cols.map(c => h('div', { class: 'line' }, c[i] ? [h('span', { class: 'label' }, c[i].label), c[i].parts.map(partEl)] : null))));
@@ -56,6 +56,11 @@ export function createTooltip(ctx, dock) {
     return el;
   }
 
+  // A tab may add to each pinned card: extend(id => node or null) -> stop. It says what is nearest itself, so that line goes.
+  const extra = new Set();
+  function extend(fn) { extra.add(fn); drawDock(); return () => { extra.delete(fn); drawDock(); }; }
+  const added = id => [...extra].map(fn => { try { return fn(id); } catch (e) { console.error(e); return null; } });
+
   function drawDock() {
     const st = store.get();
     dock.hidden = !st.sel.length;
@@ -66,7 +71,8 @@ export function createTooltip(ctx, dock) {
           h('button', { type: 'button', 'aria-label': `Unpin ${titleOf(id)}`, onclick: () => pin('show', id) }, '×'))),
         st.sel.length < 2 ? h('span', { class: 'hint' }, 'pick another to compare') : null,
         h('button', { type: 'button', class: 'fold', 'aria-expanded': String(open), onclick: () => { open = !open; drawDock(); } }, open ? 'Fold' : 'Details')),
-      open ? cards(ctx, st, st.sel.map(id => ['show', id])) : '');
+      ...(open ? [cards(ctx, st, st.sel.map(id => ['show', id]), extra.size ? ['Nearest'] : []),
+        extra.size ? h('div', { class: `cards n${st.sel.length}` }, st.sel.map(id => h('div', { class: 'line' }, added(id)))) : ''] : []));
   }
   let lastTab = store.get().tab;
   store.subscribe((st, changed) => {
@@ -79,5 +85,5 @@ export function createTooltip(ctx, dock) {
   store.subscribe((_, changed) => { if (changed.includes('sel')) need(); });
   need();
   drawDock();
-  return { show, hide, pin, bind, refresh: drawDock };
+  return { show, hide, pin, bind, extend, refresh: drawDock };
 }
