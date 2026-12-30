@@ -14,7 +14,12 @@ const LONG = 500, SLIP = 10; // ms held, px of finger movement allowed
 
 export function createMenu() {
   const providers = new Set();
-  let box = null, back = null, cameFrom = 0;
+  let box = null, back = null, cameFrom = 0, touching = false, wait = false; // wait: opened under a finger that is still down
+  addEventListener('pointerdown', e => { touching = e.pointerType !== 'mouse'; wait = false; }, true);
+  for (const t of ['pointerup', 'pointercancel']) addEventListener(t, () => { touching = false; }, true);
+  // That finger's release is neither a pick nor a click elsewhere, and leaves the focus in the menu.
+  addEventListener('mousedown', e => { if (box && wait) e.preventDefault(); }, true);
+  addEventListener('click', e => { if (box && wait) { wait = false; e.preventDefault(); e.stopPropagation(); } }, true);
 
   function close(refocus = false) {
     if (!box) return;
@@ -28,9 +33,9 @@ export function createMenu() {
     if (!list.some(it => it !== '-')) return false;
     back = from instanceof HTMLElement && from !== document.body ? from : null;
     const pick = it => { close(true); it.run(); };
-    box = h('div', { class: 'menu', role: 'menu', 'aria-label': title || 'Actions' }, title ? h('div', { class: 'menu-title', role: 'presentation' }, title) : null,
+    box = h('div', { class: 'ctx-menu', role: 'menu', 'aria-label': title || 'Actions' }, title ? h('div', { class: 'ctx-title', role: 'presentation' }, title) : null,
       list.map(it => (it === '-' ? h('hr') : h('button', { type: 'button', tabindex: '-1', role: it.on == null ? 'menuitem' : 'menuitemcheckbox', 'aria-checked': it.on == null ? null : String(!!it.on), onclick: () => pick(it) },
-        it.on == null ? null : h('span', { class: 'menu-tick', 'aria-hidden': 'true' }, it.on ? '✓' : ''), it.label, it.note ? h('span', { class: 'muted' }, ` ${it.note}`) : null))));
+        it.on == null ? null : h('span', { class: 'ctx-tick', 'aria-hidden': 'true' }, it.on ? '✓' : ''), it.label, it.note ? h('span', { class: 'muted' }, ` ${it.note}`) : null))));
     const all = [...box.querySelectorAll('button')];
     box.addEventListener('keydown', e => {
       const i = all.indexOf(document.activeElement), to = { ArrowDown: i + 1, ArrowUp: i < 0 ? -1 : i - 1, Home: 0, End: -1 }[e.key];
@@ -46,7 +51,7 @@ export function createMenu() {
     x = Math.max(0, Math.min(x, innerWidth)); y = Math.max(0, Math.min(y, innerHeight));
     box.style.left = `${Math.max(4, Math.min(x, innerWidth - w - 4))}px`;
     box.style.top = `${Math.max(4, Math.min(y + t + 4 > innerHeight && y - t > 4 ? y - t : y, innerHeight - t - 4))}px`;
-    all[0].focus({ preventScroll: true });
+    all[0].focus({ preventScroll: true }); wait = touching;
     return true;
   }
 

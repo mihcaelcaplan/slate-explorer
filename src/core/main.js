@@ -43,7 +43,7 @@ async function start() {
     h('header', {},
       h('div', { class: 'top' }, nav, older, yearBox, h('button', { type: 'button', onclick: () => ctx.forYou.open() }, 'For you'), h('button', { type: 'button', onclick: () => ctx.notes.open() }, 'Note')),
       question),
-    h('div', { id: 'body' }, main, dock));
+    h('div', { id: 'body' }, main, ctx.tooltip.grip, dock));
 
   let clean = null, mounted = null;
   function drawHead(st) {

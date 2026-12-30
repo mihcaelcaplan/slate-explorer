@@ -88,9 +88,20 @@ export function createTooltip(ctx, dock) {
   const elsewhere = st => { const [tab, text] = st.tab === 'space' ? ['meaning', 'Open in Meaning'] : ['space', 'Open in Space'];
     return h('div', { class: `cards n${st.sel.length} elsewhere` }, st.sel.map(id => h('div', {}, h('button', { type: 'button', 'data-k': `${tab}:${id}`, 'aria-label': `${text}: ${titleOf(id)}`, onclick: () => ctx.open(tab, id) }, text)))); };
 
+  // On a phone the panel starts low, so the picture keeps its room; tap or pull the grip for more.
+  let tall = false, from = null, pulled = false;
+  const grip = h('button', { type: 'button', id: 'dock-grip', hidden: true, onclick: () => { if (pulled) pulled = false; else stretch(!tall); } });
+  function stretch(v) { tall = v; dock.classList.toggle('tall', tall); grip.textContent = tall ? '▾ less' : '▴ more'; grip.setAttribute('aria-expanded', String(tall)); grip.setAttribute('aria-label', tall ? 'Make the card lower' : 'Make the card taller'); }
+  grip.addEventListener('pointerdown', e => { from = e.clientY; pulled = false; grip.setPointerCapture(e.pointerId); });
+  grip.addEventListener('pointerup', e => { const d = from == null ? 0 : e.clientY - from; from = null; pulled = Math.abs(d) > 20; if (pulled) stretch(d < 0); });
+  grip.addEventListener('keydown', () => { pulled = false; });
+  stretch(false);
+
   function drawDock() {
     const st = store.get();
     dock.hidden = !st.sel.length && !about;
+    if (dock.hidden && tall) stretch(false);
+    grip.hidden = dock.hidden || (!open && !about);
     if (dock.hidden) return dock.replaceChildren();
     const pins = !st.sel.length ? null : h('section', { 'aria-label': 'Pinned shows' },
       h('div', { class: 'dock-bar' },
@@ -114,5 +125,5 @@ export function createTooltip(ctx, dock) {
   store.subscribe((_, changed) => { if (changed.includes('sel')) need(); });
   need();
   drawDock();
-  return { titleOf, show, hide, pin, bind, extend, open: openCard, close: closeCard, refresh: drawDock };
+  return { grip, titleOf, show, hide, pin, bind, extend, open: openCard, close: closeCard, refresh: drawDock };
 }
