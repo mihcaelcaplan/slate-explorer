@@ -13,7 +13,7 @@ Seen at 1280 x 900 and 390 x 800 on a build of main (`1d23db7b`) with the render
 | | Steps | What happened | Severity | Fix | Where |
 |---|---|---|---|---|---|
 | N1 | Theme groups on. Open Look, then click the × of the "groups" chip, or "Clear all". | The menu closes and nothing else happens. A second click works. | broken | Pressing outside the menu redraws the chips before the click arrives, so the clicked button is gone. Close the menu on `click` instead, or do not redraw the chips when only the menu closes. | `bar.js` |
-| N2 | Zoom in with Links on. | No links at all; they came back only from afar. [picture](ui-review/09-links-lost-when-zoomed.png), main on the left | broken | **Fixed on this branch.** | `lib3d` |
+| N2 | Zoom in with Links on. | No links at all; they came back only from afar. [picture](ui-review/09-links-lost-when-zoomed.png), main on the left | broken | **Fixed**, and in main. | `lib3d` |
 | N3 | Groups on, 1280 wide. | The legend covers show names and the axis word "romantic". [picture](ui-review/12-legend-over-names.png), before and after | confusing | **Ready on this branch:** `sky.avoid(key)`. It needs one call. | `lib3d`, then `wide.js` |
 | N4 | Add: choose a slate, remove its chip, then tick "Run through the years". | Years opens on 2026 with everything already there, not on 1990. The slate left its year behind. | confusing | Clear `wide.year` when the slate lent the years. | `wide.js` |
 | N5 | Analyse: Borders, then Nothing. | The map stays flat, though it was 3D before. A "flat" chip appears that nobody asked for. | confusing | Go back to 3D if Borders was what flattened it, as the slate already does with the years. | `wide.js` |
@@ -55,7 +55,7 @@ Of the judgements, these were taken up: the grouping, one choice behind the dots
 - **Idle turn** (`sky.idle`): 7.5 degrees a second. It stops at once under a hand and resumes after 1.5 seconds. It was still in flat view, in Compare, while years play, with a menu open, and under reduced motion.
 - **Context menu** (`onmenu`): right-click, long press and the menu key report the right label. A right-drag still moves the map, and a long press neither turns it nor pins.
 - **Keys on the map:** arrows go from label to label, Enter opens one, + and - zoom. This answers the first pass's point that the map could not be used by keyboard.
-- **Weighted titles** (`labels.weight`): near shows bold, the rest quieter but readable.
+- **Titles drawn by others** (`over`, `labels.quiet`): for neighbours in Meaning. They can be tapped like any label, and the map's own titles step back and keep clear of them.
 
 Not tried in this pass: the Space tab, a real phone, a screen reader, and speed (the container imitates a graphics card).
 

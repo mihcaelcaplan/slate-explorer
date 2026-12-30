@@ -6,6 +6,8 @@
 //              links: { pairs: Uint16 (a, b, a, b …), strength: 0 to 1 per pair, color(a, b), quiet: fainter }, gain: 0 to 1, axes: see axes.js,
 //              theme: { bg, ink, halo, glow, tone(color) }, under: [(g, view) => names of areas, see themes.js], quick: these are cheap, draw them every frame, settle: draw them once more when the map rests, live: they follow the year closely,
 //              other: Float32 x, y, z per point, to mix with (see mix), arrows(zoom), bundled(zoom): links are drawn as bundles, fade(zoom) of small dots })
+//   over in draw(): [(g, view) => [{ box, i or node, text }]], drawn in front of the dots before the map chooses its own names (it leaves out these shows); view as for under, with taken (put boxes there), moving, tone, halo, ink.
+//              What it returns can be picked like any label; a node's first entry is its kind for onmenu.
 //   sky.avoid(el): names keep clear of this element, which lies on the map.
 //   sky.idle(on): the slow turn while nobody touches the map (idle.js); without a value it says whether it is wanted.
 //   onmenu(kind, id, x, y): right click, long press, or the menu key on the focused label. kind: show (row), group, slate or region (node), axis (pole), myth (shape), map (null); x, y in the window.
@@ -18,7 +20,7 @@
 import { h } from '../core/dom.js';
 import { createGL } from './gl.js';
 import { poles, triad } from './axes.js';
-import { arrows } from './pyramid.js';
+import { arrows, STEPS } from './pyramid.js';
 import { free, measure, names, stamp } from './labels.js';
 import { createIdle } from './idle.js';
 
@@ -116,15 +118,17 @@ export function createStars(el, { label, onpick, onhover, onmenu }) {
       if (!q.text) return; const font = '600 13px system-ui, sans-serif', w = measure(g, font, q.text), [x0, y0] = sc.at[j], x = Math.max(4, Math.min(W - w - 4, x0 - w / 2));
       for (const y of [y0 - 16, y0 + 17, y0 - 32, y0 + 33]) { const b = [x - 2, y - 8, x + w + 2, y + 8]; if (free(taken, b, W, H)) { taken.push(b); sc.titled.push({ shape: j, text: q.text, box: b }); title(q.text, font, x, y, tone(q.color), w); break; } }
     });
-    if (!sc.labels) tags = [];
-    else if (!fly || (!fingers.size && !running && !sliding && now - named > (moving ? 260 : 1400))) { named = now; place(); grid = null; tags = names(g, sc.labels, { X, Y, K, visible: sc.labels.now ? i => visible(i) && sc.labels.now(i, year) : visible, dot: i => size[i] * K[i] * G }, { W, H, zoom: v.zoom, flat: sc.flat, taken, before: new Set(tags.map(t => t.i)) }); }
-    for (const t of tags) { const s = of(t.i); t.box = [s[0] + t.dx - 3, s[1] + t.dy - 8, s[0] + t.dx + t.w + 3, s[1] + t.dy + 8]; if (alive(t.i) && sc.shown[t.i]) { g.globalAlpha = t.alpha ?? 1; stamp(g, t, s[0] + t.dx, s[1] + t.dy, ink, halo); } }
-    g.globalAlpha = 1; const me = aim && document.activeElement === canvas && labels().find(same); if (me) { const b = me.box; g.lineWidth = 2; g.strokeStyle = ink; g.strokeRect(b[0] - 2, b[1] - 2, b[2] - b[0] + 4, b[3] - b[1] + 4); }
+    if (sc.over?.length) { place(); overs = sc.over.flatMap(f => f(g, { W, H, zoom: v.zoom, X, Y, K, visible, alive, project, gain: sc.gain ?? 1, rest: !busy, P, year, flat: sc.flat, taken, moving: busy, tone, halo, ink }) || []); g.globalAlpha = 1; g.setLineDash([]); } else overs = [];
+    const told_ = new Set(overs.map(o => o.i)); if (!sc.labels) tags = [];
+    else if (!fly || (!fingers.size && !running && !sliding && now - named > (moving ? 260 : 1400))) { named = now; place(); grid = null; tags = names(g, sc.labels, { X, Y, K, visible: i => visible(i) && !told_.has(i) && (!sc.labels.now || sc.labels.now(i, year)), dot: i => size[i] * K[i] * G }, { W, H, zoom: v.zoom, flat: sc.flat, taken, before: new Set(tags.map(t => t.i)) }); }
+    for (const t of tags) { const s = of(t.i); t.box = [s[0] + t.dx - 3, s[1] + t.dy - 8, s[0] + t.dx + t.w + 3, s[1] + t.dy + 8]; if (alive(t.i) && sc.shown[t.i] && !told_.has(t.i) && !(fly && covered(t.box))) stamp(g, t, s[0] + t.dx, s[1] + t.dy, sc.labels.quiet && !t.strong ? (th.bg ? '#8b98ad' : '#767676') : ink, halo); else t.box = null; }
+    const me = aim && document.activeElement === canvas && labels().find(same); if (me) { const b = me.box; g.lineWidth = 2; g.strokeStyle = ink; g.strokeRect(b[0] - 2, b[1] - 2, b[2] - b[0] + 4, b[3] - b[1] + 4); }
   }
   const queue = () => { frame ||= requestAnimationFrame(paint); };
   let sliding = 0, jump = false;      // sliding: shows glide between two pictures; jump: the view is set at once
   let over_ = null, shy = null;      // an element that lies on the map, such as the key, and its place there: no names under it
   const cover = () => { if (!over_?.offsetParent) return null; const a = over_.getBoundingClientRect(), b = canvas.getBoundingClientRect(); return [a.left - b.left - 4, a.top - b.top - 4, a.right - b.left + 4, a.bottom - b.top + 4]; };
+  let overs = []; const covered = b => overs.some(({ box: o }) => o && b[0] < o[2] && b[2] > o[0] && b[1] < o[3] && b[3] > o[1]);      // labels drawn by others; while the map moves its own names give way to them
   let inked = false;      // something stands on the sheet behind; only wiping it resets this
   let kept = false;      // a zoom is under way that must keep the held show in the frame
   function stir() { moving = true; clearTimeout(rest); rest = setTimeout(() => { if (fingers.size) return stir(); moving = false; if (kept && !glide) { kept = false; if (held != null) centre(held); } queue(); }, REST); queue(); }
@@ -134,16 +138,16 @@ export function createStars(el, { label, onpick, onhover, onmenu }) {
   function squares() { place(); const w = Math.ceil(W / CELL) + 1, m = new Map(); for (let i = 0; i < X.length; i++) if (size[i] && visible(i)) { const k = Math.floor(Y[i] / CELL) * w + Math.floor(X[i] / CELL); if (!m.has(k)) m.set(k, []); m.get(k).push(i); } return { w, m }; }
   function pick(e, reach) {
     if (!sc) return null; const r = canvas.getBoundingClientRect(), x = e.clientX - r.left, y = e.clientY - r.top, pad = reach > 9 ? 8 : 0, on = t => t.box && x >= t.box[0] - pad && x <= t.box[2] + pad && y >= t.box[1] - pad && y <= t.box[3] + pad; let best = null, far = reach;      // a finger gets more room
-    const end = ends.find(on); if (end) return end.pole ? { pole: end.pole } : { node: end.node }; const area = areas.find(t => t.node && t.fits && Math.abs(x - t.x) < t.w / 2 + 4 + pad && Math.abs(y - t.y) < 11 + pad); if (area) return { node: area.node };
+    const own = overs.find(on); if (own) return own.i != null ? { i: own.i } : { node: own.node }; const end = ends.find(on); if (end) return end.pole ? { pole: end.pole } : { node: end.node }; const area = areas.find(t => t.node && t.fits && Math.abs(x - t.x) < t.w / 2 + 4 + pad && Math.abs(y - t.y) < 11 + pad); if (area) return { node: area.node };
     const named_ = sc.titled?.find(on); if (named_) return { shape: named_.shape }; const tagged = tags.find(on);
     (sc?.at || []).forEach((q, j) => { const d = Math.hypot(q[0] - x, q[1] - y); if (d < far) { far = d; best = { shape: j }; } });
     grid ||= squares(); const cx = Math.floor(x / CELL), cy = Math.floor(y / CELL);
     for (let a = cy - 1; a <= cy + 1; a++) for (let b = cx - 1; b <= cx + 1; b++) for (const i of grid.m.get(a * grid.w + b) || []) { const d = Math.hypot(X[i] - x, Y[i] - y) - (size[i] >= 3 ? 4 : 0); if (d < far) { far = d; best = { i }; } }      // the larger dots are easier to hit
     return tagged && far > 5 ? { i: tagged.i } : best;
   }
-  const kindOf = q => (!q ? ['map', null] : q.i != null ? ['show', q.i] : q.pole ? ['axis', q.pole] : q.shape != null ? ['myth', q.shape] : [['slate', 'region'].includes(q.node[0]) ? q.node[0] : 'group', q.node]);
+  const kindOf = q => (!q ? ['map', null] : q.i != null ? ['show', q.i] : q.pole ? ['axis', q.pole] : q.shape != null ? ['myth', q.shape] : [STEPS.includes(q.node[0]) ? 'group' : q.node[0], q.node]);
   // Every label one can go to with the keys: { q: as from pick, text, box }.
-  const labels = () => [...tags.filter(t => t.box && alive(t.i) && sc.shown[t.i]).map(t => ({ q: { i: t.i }, text: t.text, box: t.box })), ...ends.filter(t => t.text).map(t => ({ q: t.pole ? { pole: t.pole } : { node: t.node }, text: t.text, box: t.box })),
+  const labels = () => [...overs.filter(o => o.box && (o.i != null || o.text)).map(o => ({ q: o.i != null ? { i: o.i } : { node: o.node }, text: o.text || sc.labels?.name(o.i) || '', box: o.box })), ...tags.filter(t => t.box && alive(t.i) && sc.shown[t.i]).map(t => ({ q: { i: t.i }, text: t.text, box: t.box })), ...ends.filter(t => t.text).map(t => ({ q: t.pole ? { pole: t.pole } : { node: t.node }, text: t.text, box: t.box })),
     ...areas.filter(a => a.fits && a.node).map(a => ({ q: { node: a.node }, text: a.text, box: [a.x - a.w / 2 - 4, a.y - 10, a.x + a.w / 2 + 4, a.y + 10] })), ...(sc.titled || []).map(t => ({ q: { shape: t.shape }, text: t.text, box: t.box }))].filter(t => t.box[2] > 0 && t.box[3] > 0 && t.box[0] < W && t.box[1] < H);
   let aim = null; const same = t => String(kindOf(t.q)) === String(kindOf(aim)), mid2 = b => [(b[0] + b[2]) / 2, (b[1] + b[3]) / 2];
 
