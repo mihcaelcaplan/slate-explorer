@@ -24,10 +24,10 @@ A layer the text says nothing about is empty.
 A shared maker stands in for taste here. No person's taste has been tested. The percentages are for 151 shows and will be lower in a larger pool.
 
 ## The full run
-3,222 shows are on the map: the 24, 244 more from the Apple and HBO rosters, 2,954 others. Best known first; as nothing records how known a show
+3,414 shows are on the map: the 24, 245 more from the Apple and HBO rosters, 3,145 others. Best known first; as nothing records how known a show
 is, the order comes from seasons, being named as a parent, page length and a judged list (`scripts/layers/well-known.txt`).
-`run-5`, `run-7` and `run-10` hold shows whose pool record says too little; they were written from longer sections of the dump of 1 December 2026.
-82 shows with fewer than three layers are left off. The checks below were made at 1,709 shows and not repeated since.
+`run-5`, `run-7`, `run-10` and `run-15` hold shows whose pool record says too little; they were written from longer sections of the dump of 1 December 2026.
+44 shows with fewer than three layers are left off. The checks below were made at 1,709 shows and not repeated since.
 
 **The same show written twice** (`the-24-again.json`). The 24 have hand-written texts, so the second writer wrote them again. 19 of 24 land nearest to
 their own first text among 1,709. The writer had seen three of the 24 as finished examples, so 19 is a little flattered.
@@ -40,9 +40,9 @@ text without genre labels finds 8%.
 
 **The picture is loose.** Three axes hold 18% of the differences, and 9% of a show's true nearest 10 are nearest on the map too (chance 0.6%).
 
-**Myths** (`public/data/map-myths.json`). Laid on the axes, the myths fall into one heap (33% nearest to their own region's middle, 21% by always naming the largest),
-so each region is drawn among the shows nearest to it in the full vectors, shows and myths each measured from their own middle. Those shows do sit
-closer together on the map than random ones (0.5 to 0.8 of the usual spread). 88 stories marked `ask_first` are left out.
+**Myths** (`public/data/map-myths.json`, from `data/myths/map.json`). On all five layers myths and shows form two crowds, because their settings differ. They
+meet on engine, question and theme (`data/myths/map-check.json`), so nearness is taken there, each kind measured from its own middle. A region or a
+single myth is drawn at the middle of its nearest shows; single myths only on those layers. The 88 stories marked `ask_first` are left out.
 
 ## Build
 `scripts/layers/collect.py` checks and files a batch; `scripts/map/build.py` writes the map (PCA and UMAP, whole and per layer), the myths layer, the
