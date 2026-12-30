@@ -1,0 +1,216 @@
+{
+  "id": "miss-austen",
+  "title": "Miss Austen",
+  "network": "bbc",
+  "networks": [
+    "BBC One",
+    "PBS"
+  ],
+  "elsewhere_first": false,
+  "first_release": "2025-02-02",
+  "last_release": "2025-02-23",
+  "running": false,
+  "seasons": 1,
+  "episodes": 4,
+  "genres": [
+    "Historical drama"
+  ],
+  "format": "four-part historical drama television series",
+  "short_description": "British television series",
+  "country": [
+    "United Kingdom"
+  ],
+  "language": [
+    "English"
+  ],
+  "childrens": false,
+  "animated": false,
+  "non_english": false,
+  "wikipedia_url": "https://en.wikipedia.org/wiki/Miss_Austen",
+  "premise_text": "In year 1830, Cassandra Austen, the sister of the late Jane Austen, visits the family Fowle, when Reverend Fowle is dying, and promises him that his daughter Isabella will go to live with one of her sisters. Additionally, she looks for the letters Jane has written in her youth to Fowle's wife Elizabeth, planning to destroy them so that the private themes discussed cannot stain Jane's reputation. Mary Austen, James Austen's widow, also looks for these letters, in order to write a biography about Jane and James Austen. Reading the letters, Cassandra reminisces about the past, which is shown in flashbacks. These cover Cassandra's engagement to Tom Fowle, who dies soon after, Mary's marriage to James Austen, losses of relatives and homes for the Austen family, new chances for love, and Jane's literary trials and successes. They end before her death. Cassandra burns most of the letters, except for a few she leaves for Mary to discover. She departs after Isabella has reconciled with a former suitor, going against the will of her father, but following her own heart.",
+  "premise_from": "section: premise",
+  "premise_words": 179,
+  "opening_text": "Miss Austen is a four-part historical drama television series.\nIn year 1830, Cassandra Austen, the sister of the late Jane Austen, visits the family Fowle, when Reverend Fowle is dying, and promises him that his daughter Isabella will go to live with one of her sisters.\nAdditionally, she looks for the letters Jane has written in her youth to Fowle's wife Elizabeth, planning to destroy them so that the private themes discussed cannot stain Jane's reputation.\nMary Austen, James Austen's widow, also looks for these letters, in order to write a biography about Jane and James Austen.",
+  "opening_parts": [
+    {
+      "source": "lead",
+      "words": 9,
+      "cut": false
+    },
+    {
+      "source": "section: premise",
+      "words": 37,
+      "cut": false
+    },
+    {
+      "source": "section: premise",
+      "words": 30,
+      "cut": false
+    },
+    {
+      "source": "section: premise",
+      "words": 21,
+      "cut": false
+    }
+  ],
+  "opening_words": 97,
+  "opening_about": true,
+  "opening_leaks": [],
+  "lineage": [
+    {
+      "kind": "based_on",
+      "title": "Miss Austen",
+      "wikipedia_url": null,
+      "by": [
+        "Gill Hornby"
+      ],
+      "target_type": null,
+      "target_description": null,
+      "title_from": null,
+      "stated": "Miss Austen by Gill Hornby",
+      "sentence": null,
+      "where": [
+        "infobox"
+      ],
+      "sourced": false,
+      "pool_id": null,
+      "target_is_show": false
+    }
+  ],
+  "related": [],
+  "lineage_categories": [
+    "Television shows based on British novels"
+  ],
+  "page": {
+    "title": "Miss Austen",
+    "url": "https://en.wikipedia.org/w/index.php?oldid=1387294170",
+    "revid": 1387294170,
+    "revised": "2026-11-23T08:53:15Z",
+    "fetched": "2026-12-30",
+    "dump": "2026-12-01"
+  },
+  "licence": "CC BY-SA 4.0, by the contributors to the Wikipedia page listed",
+  "changes": "Markup, links and footnotes removed. Wording unchanged. Whole sentences, except where opening_parts says a sentence was cut short.",
+  "pool_overlap": [
+    "PBS"
+  ],
+  "evidence": {
+    "page": {
+      "tag": "fact",
+      "source": "https://en.wikipedia.org/w/index.php?oldid=1387294170",
+      "date": "2026-12-30",
+      "reason": "The source of every field tagged fact, unless it names another."
+    },
+    "title": {
+      "tag": "fact"
+    },
+    "wikipedia_url": {
+      "tag": "fact"
+    },
+    "networks": {
+      "tag": "fact"
+    },
+    "network": {
+      "tag": "fact"
+    },
+    "seasons": {
+      "tag": "fact"
+    },
+    "episodes": {
+      "tag": "fact"
+    },
+    "genres": {
+      "tag": "fact"
+    },
+    "running": {
+      "tag": "fact"
+    },
+    "country": {
+      "tag": "fact"
+    },
+    "language": {
+      "tag": "fact"
+    },
+    "short_description": {
+      "tag": "fact"
+    },
+    "first_release": {
+      "tag": "fact"
+    },
+    "last_release": {
+      "tag": "fact"
+    },
+    "format": {
+      "tag": "fact",
+      "reason": "The words after 'is a' or 'was a' in the first sentence of the lead."
+    },
+    "childrens": {
+      "tag": "calculated",
+      "method": "A word in the page's own Wikipedia categories, genres, format or channel."
+    },
+    "animated": {
+      "tag": "calculated",
+      "method": "A word in the page's own Wikipedia categories, genres, format or channel."
+    },
+    "elsewhere_first": {
+      "tag": "calculated",
+      "method": "True when the infobox lists a network outside this pool before ours: a co-production, or a show that moved here."
+    },
+    "non_english": {
+      "tag": "calculated",
+      "method": "True when the infobox names languages and English is not one of them."
+    },
+    "premise_text": {
+      "tag": "fact"
+    },
+    "opening_text": {
+      "tag": "fact",
+      "reason": "Copied from the page; which sentences, and where the first is cut, is decided by the word rules in scripts/pool/b/parse.py."
+    },
+    "premise_from": {
+      "tag": "calculated",
+      "method": "Recorded by scripts/pool/b while copying the text."
+    },
+    "premise_words": {
+      "tag": "calculated",
+      "method": "Recorded by scripts/pool/b while copying the text."
+    },
+    "opening_parts": {
+      "tag": "calculated",
+      "method": "Recorded by scripts/pool/b while copying the text."
+    },
+    "opening_words": {
+      "tag": "calculated",
+      "method": "Recorded by scripts/pool/b while copying the text."
+    },
+    "opening_about": {
+      "tag": "calculated",
+      "method": "Recorded by scripts/pool/b while copying the text."
+    },
+    "opening_leaks": {
+      "tag": "calculated",
+      "method": "Recorded by scripts/pool/b while copying the text."
+    },
+    "lineage": {
+      "tag": "fact",
+      "reason": "Only links the infobox or lead states, or a footnoted 'inspired by' further down; each entry carries the words that state it."
+    },
+    "related": {
+      "tag": "fact",
+      "reason": "Infobox 'related' and 'followed by': Wikipedia gives no direction, so these are not parents."
+    },
+    "lineage_categories": {
+      "tag": "fact",
+      "reason": "The page's own categories about where the show came from."
+    },
+    "pool_overlap": {
+      "tag": "calculated",
+      "method": "US networks in the infobox, which pool A covers."
+    },
+    "parent_named_in": {
+      "tag": "calculated",
+      "method": "A title from lineage appears in that text. Mask it before testing a parent finder."
+    }
+  },
+  "parent_named_in": []
+}

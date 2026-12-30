@@ -1,0 +1,228 @@
+{
+  "id": "star-wars-maul-shadow-lord",
+  "title": "Star Wars: Maul – Shadow Lord",
+  "network": "disney-plus",
+  "networks": [
+    "Disney+"
+  ],
+  "elsewhere_first": false,
+  "first_release": "2026-04-06",
+  "last_release": null,
+  "running": true,
+  "seasons": 1,
+  "episodes": 10,
+  "genres": [
+    "Action-adventure",
+    "Science fiction"
+  ],
+  "format": "American animated television series",
+  "short_description": "2026 animated series",
+  "country": [
+    "United States"
+  ],
+  "language": [
+    "English"
+  ],
+  "childrens": false,
+  "animated": true,
+  "non_english": false,
+  "wikipedia_url": "https://en.wikipedia.org/wiki/Star_Wars:_Maul_–_Shadow_Lord",
+  "premise_text": "Around a year after the Clone Wars, former Sith lord Maul rebuilds his criminal syndicate and seeks a new apprentice on the planet Janix during the reign of the Galactic Empire.",
+  "premise_from": "section: premise",
+  "premise_words": 31,
+  "opening_text": "Star Wars: Maul – Shadow Lord is an American animated television series created by Dave Filoni for the\nIt tells a serialized story and explores questions about Maul that Filoni and Witwer discussed while working on previous series.",
+  "opening_parts": [
+    {
+      "source": "lead",
+      "words": 18,
+      "cut": true
+    },
+    {
+      "source": "lead",
+      "words": 20,
+      "cut": false
+    }
+  ],
+  "opening_words": 38,
+  "opening_about": true,
+  "opening_leaks": [],
+  "lineage": [
+    {
+      "kind": "based_on",
+      "title": "Star Wars",
+      "wikipedia_url": null,
+      "by": [
+        "George Lucas"
+      ],
+      "target_type": "characters",
+      "target_description": null,
+      "title_from": null,
+      "stated": "Star Wars and characters by George Lucas",
+      "sentence": null,
+      "where": [
+        "infobox"
+      ],
+      "sourced": false,
+      "pool_id": null,
+      "target_is_show": false
+    },
+    {
+      "kind": "part_of_franchise",
+      "title": "Star Wars",
+      "wikipedia_url": null,
+      "by": null,
+      "target_type": "franchise",
+      "target_description": null,
+      "title_from": null,
+      "stated": "part of the Star Wars franchise",
+      "sentence": "It is part of the Star Wars franchise, taking place after the events of Star Wars: The Clone Wars (2008–2020), and follows former Sith lord Maul during the reign of the Galactic Empire.",
+      "where": [
+        "lead"
+      ],
+      "sourced": false,
+      "pool_id": null,
+      "target_is_show": false
+    }
+  ],
+  "related": [
+    {
+      "title": "Star Wars: The Clone Wars",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Star_Wars:_The_Clone_Wars",
+      "target_description": "2008 American TV series",
+      "note": null,
+      "field": "related",
+      "stated": "Star Wars: The Clone Wars",
+      "pool_id": null
+    }
+  ],
+  "lineage_categories": [
+    "Animated television shows based on films"
+  ],
+  "page": {
+    "title": "Star Wars: Maul – Shadow Lord",
+    "url": "https://en.wikipedia.org/w/index.php?oldid=1389309508",
+    "revid": 1389309508,
+    "revised": "2026-12-03T00:33:24Z",
+    "fetched": "2026-12-30",
+    "dump": "2026-12-01"
+  },
+  "licence": "CC BY-SA 4.0, by the contributors to the Wikipedia page listed",
+  "changes": "Markup, links and footnotes removed. Wording unchanged. Whole sentences, except where opening_parts says a sentence was cut short.",
+  "evidence": {
+    "page": {
+      "tag": "fact",
+      "source": "https://en.wikipedia.org/w/index.php?oldid=1389309508",
+      "date": "2026-12-30",
+      "reason": "The source of every field tagged fact, unless it names another."
+    },
+    "title": {
+      "tag": "fact"
+    },
+    "wikipedia_url": {
+      "tag": "fact"
+    },
+    "networks": {
+      "tag": "fact"
+    },
+    "network": {
+      "tag": "fact"
+    },
+    "seasons": {
+      "tag": "fact"
+    },
+    "episodes": {
+      "tag": "fact"
+    },
+    "genres": {
+      "tag": "fact"
+    },
+    "running": {
+      "tag": "fact"
+    },
+    "country": {
+      "tag": "fact"
+    },
+    "language": {
+      "tag": "fact"
+    },
+    "short_description": {
+      "tag": "fact"
+    },
+    "first_release": {
+      "tag": "fact"
+    },
+    "last_release": {
+      "tag": "fact"
+    },
+    "format": {
+      "tag": "fact",
+      "reason": "The words after 'is a' or 'was a' in the first sentence of the lead."
+    },
+    "childrens": {
+      "tag": "calculated",
+      "method": "A word in the page's own Wikipedia categories, genres, format or channel."
+    },
+    "animated": {
+      "tag": "calculated",
+      "method": "A word in the page's own Wikipedia categories, genres, format or channel."
+    },
+    "elsewhere_first": {
+      "tag": "calculated",
+      "method": "True when the infobox lists a network outside this pool before ours: a co-production, or a show that moved here."
+    },
+    "non_english": {
+      "tag": "calculated",
+      "method": "True when the infobox names languages and English is not one of them."
+    },
+    "premise_text": {
+      "tag": "fact"
+    },
+    "opening_text": {
+      "tag": "fact",
+      "reason": "Copied from the page; which sentences, and where the first is cut, is decided by the word rules in scripts/pool/b/parse.py."
+    },
+    "premise_from": {
+      "tag": "calculated",
+      "method": "Recorded by scripts/pool/b while copying the text."
+    },
+    "premise_words": {
+      "tag": "calculated",
+      "method": "Recorded by scripts/pool/b while copying the text."
+    },
+    "opening_parts": {
+      "tag": "calculated",
+      "method": "Recorded by scripts/pool/b while copying the text."
+    },
+    "opening_words": {
+      "tag": "calculated",
+      "method": "Recorded by scripts/pool/b while copying the text."
+    },
+    "opening_about": {
+      "tag": "calculated",
+      "method": "Recorded by scripts/pool/b while copying the text."
+    },
+    "opening_leaks": {
+      "tag": "calculated",
+      "method": "Recorded by scripts/pool/b while copying the text."
+    },
+    "lineage": {
+      "tag": "fact",
+      "reason": "Only links the infobox or lead states, or a footnoted 'inspired by' further down; each entry carries the words that state it."
+    },
+    "related": {
+      "tag": "fact",
+      "reason": "Infobox 'related' and 'followed by': Wikipedia gives no direction, so these are not parents."
+    },
+    "lineage_categories": {
+      "tag": "fact",
+      "reason": "The page's own categories about where the show came from."
+    },
+    "parent_named_in": {
+      "tag": "calculated",
+      "method": "A title from lineage appears in that text. Mask it before testing a parent finder."
+    }
+  },
+  "parent_named_in": [
+    "opening_text"
+  ]
+}

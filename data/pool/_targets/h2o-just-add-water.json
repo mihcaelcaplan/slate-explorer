@@ -1,0 +1,83 @@
+{
+  "id": "h2o-just-add-water",
+  "title": "H2O: Just Add Water",
+  "network": "_targets",
+  "networks": [
+    "Network 10"
+  ],
+  "first_release": "2006-07-07",
+  "genres": [
+    "Teen drama",
+    "Fantasy"
+  ],
+  "format": "Australian fantasy children and teen drama television show",
+  "wikipedia_url": "https://en.wikipedia.org/wiki/H2O:_Just_Add_Water",
+  "opening_text": "H2O: Just Add Water, more commonly referred to as H2O, is an Australian fantasy children and teen drama television show created by Jonathan M. Shiff.\nThe show revolves around three teenage girls facing everyday teen problems while keeping the fact they are mermaids a secret.",
+  "opening_parts": [
+    {
+      "source": "lead",
+      "words": 25,
+      "cut": false
+    },
+    {
+      "source": "lead",
+      "words": 20,
+      "cut": false
+    }
+  ],
+  "opening_leaks": [],
+  "named_by": [
+    "netflix/h2o-mermaid-adventures"
+  ],
+  "page": {
+    "title": "H2O: Just Add Water",
+    "url": "https://en.wikipedia.org/w/index.php?oldid=1387267747",
+    "revid": 1387267747,
+    "revised": "2026-11-23T06:06:13Z",
+    "fetched": "2026-12-30",
+    "dump": "2026-12-01"
+  },
+  "licence": "CC BY-SA 4.0, by the contributors to the Wikipedia page listed",
+  "changes": "Markup, links and footnotes removed. Wording unchanged. Whole sentences, except where opening_parts says a sentence was cut short.",
+  "evidence": {
+    "page": {
+      "tag": "fact",
+      "source": "https://en.wikipedia.org/w/index.php?oldid=1387267747",
+      "date": "2026-12-30",
+      "reason": "The source of every field tagged fact."
+    },
+    "title": {
+      "tag": "fact"
+    },
+    "networks": {
+      "tag": "fact"
+    },
+    "first_release": {
+      "tag": "fact"
+    },
+    "genres": {
+      "tag": "fact"
+    },
+    "format": {
+      "tag": "fact"
+    },
+    "wikipedia_url": {
+      "tag": "fact"
+    },
+    "opening_text": {
+      "tag": "fact"
+    },
+    "opening_parts": {
+      "tag": "calculated",
+      "method": "Recorded by scripts/pool/b while copying the text."
+    },
+    "opening_leaks": {
+      "tag": "calculated",
+      "method": "Word list in scripts/pool/b/parse.py."
+    },
+    "named_by": {
+      "tag": "calculated",
+      "method": "Records in this pool whose lineage names this show."
+    }
+  }
+}

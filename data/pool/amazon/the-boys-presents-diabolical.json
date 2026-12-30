@@ -1,0 +1,237 @@
+{
+  "id": "the-boys-presents-diabolical",
+  "title": "The Boys Presents: Diabolical",
+  "network": "amazon",
+  "networks": [
+    "Amazon Prime Video"
+  ],
+  "elsewhere_first": false,
+  "first_release": "2022-03-04",
+  "last_release": "2022",
+  "running": false,
+  "seasons": 1,
+  "episodes": 8,
+  "genres": [
+    "Anthology",
+    "Black comedy",
+    "Drama",
+    "Superhero"
+  ],
+  "format": "American adult animated anthology superhero miniseries",
+  "short_description": "Adult animated superhero anthology series",
+  "country": [
+    "United States"
+  ],
+  "language": [
+    "English"
+  ],
+  "childrens": false,
+  "animated": true,
+  "non_english": false,
+  "wikipedia_url": "https://en.wikipedia.org/wiki/The_Boys_Presents:_Diabolical",
+  "premise_text": "A series of animated shorts telling side stories in the universe of The Boys using various animation styles.",
+  "premise_from": "section: premise",
+  "premise_words": 18,
+  "opening_text": "The Boys Presents: Diabolical, also marketed as simply The Boys: Diabolical, is an American adult animated anthology superhero miniseries\nA series of animated shorts telling side stories in the universe of The Boys using various animation styles.",
+  "opening_parts": [
+    {
+      "source": "lead",
+      "words": 19,
+      "cut": true
+    },
+    {
+      "source": "section: premise",
+      "words": 18,
+      "cut": false
+    }
+  ],
+  "opening_words": 37,
+  "opening_about": true,
+  "opening_leaks": [],
+  "lineage": [
+    {
+      "kind": "based_on",
+      "title": "The Boys",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/The_Boys_(comics)",
+      "by": [
+        "Garth Ennis",
+        "Darick Robertson"
+      ],
+      "target_type": null,
+      "target_description": "American superhero comic book series",
+      "title_from": null,
+      "stated": "The Boys by Garth Ennis, Darick Robertson",
+      "sentence": null,
+      "where": [
+        "infobox"
+      ],
+      "sourced": false,
+      "pool_id": null,
+      "target_is_show": false
+    },
+    {
+      "kind": "spin_off_of",
+      "title": "The Boys",
+      "wikipedia_url": null,
+      "by": null,
+      "target_type": "television series",
+      "target_description": null,
+      "title_from": null,
+      "stated": "spin-off of the live action television series The Boys",
+      "sentence": "It serves as a spin-off of the live action television series The Boys, and is similarly based on the comic book series of the same name by Garth Ennis and Darick Robertson.",
+      "where": [
+        "lead"
+      ],
+      "sourced": false,
+      "pool_id": null,
+      "target_is_show": false
+    }
+  ],
+  "related": [
+    {
+      "title": "The Boys",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/The_Boys_(franchise)",
+      "target_description": "American media franchise",
+      "note": "franchise",
+      "field": "related",
+      "stated": "The Boys (franchise)",
+      "pool_id": null
+    }
+  ],
+  "lineage_categories": [
+    "The Boys (franchise)",
+    "Adult animated television shows based on DC Comics",
+    "American adult animated television spinoffs",
+    "Dynamite Entertainment adaptations",
+    "Television shows based on British comics"
+  ],
+  "page": {
+    "title": "The Boys Presents: Diabolical",
+    "url": "https://en.wikipedia.org/w/index.php?oldid=1388719668",
+    "revid": 1388719668,
+    "revised": "2026-11-29T18:44:51Z",
+    "fetched": "2026-12-30",
+    "dump": "2026-12-01"
+  },
+  "licence": "CC BY-SA 4.0, by the contributors to the Wikipedia page listed",
+  "changes": "Markup, links and footnotes removed. Wording unchanged. Whole sentences, except where opening_parts says a sentence was cut short.",
+  "evidence": {
+    "page": {
+      "tag": "fact",
+      "source": "https://en.wikipedia.org/w/index.php?oldid=1388719668",
+      "date": "2026-12-30",
+      "reason": "The source of every field tagged fact, unless it names another."
+    },
+    "title": {
+      "tag": "fact"
+    },
+    "wikipedia_url": {
+      "tag": "fact"
+    },
+    "networks": {
+      "tag": "fact"
+    },
+    "network": {
+      "tag": "fact"
+    },
+    "seasons": {
+      "tag": "fact"
+    },
+    "episodes": {
+      "tag": "fact"
+    },
+    "genres": {
+      "tag": "fact"
+    },
+    "running": {
+      "tag": "fact"
+    },
+    "country": {
+      "tag": "fact"
+    },
+    "language": {
+      "tag": "fact"
+    },
+    "short_description": {
+      "tag": "fact"
+    },
+    "first_release": {
+      "tag": "fact"
+    },
+    "last_release": {
+      "tag": "fact",
+      "reason": "Year only, from the page's 'endings' category."
+    },
+    "format": {
+      "tag": "fact",
+      "reason": "The words after 'is a' or 'was a' in the first sentence of the lead."
+    },
+    "childrens": {
+      "tag": "calculated",
+      "method": "A word in the page's own Wikipedia categories, genres, format or channel."
+    },
+    "animated": {
+      "tag": "calculated",
+      "method": "A word in the page's own Wikipedia categories, genres, format or channel."
+    },
+    "elsewhere_first": {
+      "tag": "calculated",
+      "method": "True when the infobox lists a network outside this pool before ours: a co-production, or a show that moved here."
+    },
+    "non_english": {
+      "tag": "calculated",
+      "method": "True when the infobox names languages and English is not one of them."
+    },
+    "premise_text": {
+      "tag": "fact"
+    },
+    "opening_text": {
+      "tag": "fact",
+      "reason": "Copied from the page; which sentences, and where the first is cut, is decided by the word rules in scripts/pool/b/parse.py."
+    },
+    "premise_from": {
+      "tag": "calculated",
+      "method": "Recorded by scripts/pool/b while copying the text."
+    },
+    "premise_words": {
+      "tag": "calculated",
+      "method": "Recorded by scripts/pool/b while copying the text."
+    },
+    "opening_parts": {
+      "tag": "calculated",
+      "method": "Recorded by scripts/pool/b while copying the text."
+    },
+    "opening_words": {
+      "tag": "calculated",
+      "method": "Recorded by scripts/pool/b while copying the text."
+    },
+    "opening_about": {
+      "tag": "calculated",
+      "method": "Recorded by scripts/pool/b while copying the text."
+    },
+    "opening_leaks": {
+      "tag": "calculated",
+      "method": "Recorded by scripts/pool/b while copying the text."
+    },
+    "lineage": {
+      "tag": "fact",
+      "reason": "Only links the infobox or lead states, or a footnoted 'inspired by' further down; each entry carries the words that state it."
+    },
+    "related": {
+      "tag": "fact",
+      "reason": "Infobox 'related' and 'followed by': Wikipedia gives no direction, so these are not parents."
+    },
+    "lineage_categories": {
+      "tag": "fact",
+      "reason": "The page's own categories about where the show came from."
+    },
+    "parent_named_in": {
+      "tag": "calculated",
+      "method": "A title from lineage appears in that text. Mask it before testing a parent finder."
+    }
+  },
+  "parent_named_in": [
+    "opening_text",
+    "premise_text"
+  ]
+}

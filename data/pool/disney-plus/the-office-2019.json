@@ -1,0 +1,222 @@
+{
+  "id": "the-office-2019",
+  "title": "The Office",
+  "network": "disney-plus",
+  "networks": [
+    "Hotstar"
+  ],
+  "elsewhere_first": false,
+  "first_release": "2019-06-28",
+  "last_release": "2019-09-15",
+  "running": false,
+  "seasons": 2,
+  "episodes": 27,
+  "genres": [
+    "Sitcom",
+    "Mockumentary",
+    "Cringe comedy"
+  ],
+  "format": "Indian television sitcom streaming",
+  "short_description": "Indian TV series",
+  "country": [
+    "India"
+  ],
+  "language": [
+    "Hindi"
+  ],
+  "childrens": false,
+  "animated": false,
+  "non_english": true,
+  "wikipedia_url": "https://en.wikipedia.org/wiki/The_Office_(Indian_TV_series)",
+  "premise_text": "The show is an adaptation of the original British sitcom, based in a branch of Wilkins Chawla. It depicts a 9 to 5 workplace where the boss, Jagdeep Chaddha (played by Mukul Chadda), desperately tries to keep his employees' morale high. He is an overly familiar boss who tells his employees to consider him one of their pals, but unfortunately his weak jokes and failed attempts at camaraderie fail to impress his colleagues, who are perennially bored.",
+  "premise_from": "section: plot",
+  "premise_words": 77,
+  "opening_text": "The Office is an Indian television sitcom\nThe show is an adaptation of the original British sitcom, based in a branch of Wilkins Chawla.\nIt depicts a 9 to 5 workplace where the boss, Jagdeep Chaddha (played by Mukul Chadda), desperately tries to keep his employees' morale high.\nHe is an overly familiar boss who tells his employees to consider him one of their pals, but unfortunately his weak jokes and failed attempts at camaraderie fail to impress his colleagues, who are perennially bored.",
+  "opening_parts": [
+    {
+      "source": "lead",
+      "words": 7,
+      "cut": true
+    },
+    {
+      "source": "section: plot",
+      "words": 17,
+      "cut": false
+    },
+    {
+      "source": "section: plot",
+      "words": 24,
+      "cut": false
+    },
+    {
+      "source": "section: plot",
+      "words": 36,
+      "cut": false
+    }
+  ],
+  "opening_words": 84,
+  "opening_about": true,
+  "opening_leaks": [],
+  "lineage": [
+    {
+      "kind": "based_on",
+      "title": "The Office",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/The_Office_(British_TV_series)",
+      "by": [
+        "Ricky Gervais",
+        "Stephen Merchant"
+      ],
+      "target_type": null,
+      "target_description": "British mockumentary television sitcom (2001–2003)",
+      "title_from": null,
+      "stated": "The Office by Ricky Gervais, Stephen Merchant",
+      "sentence": "It is an adaptation of the original BBC series of the same name, although it follows the American remake more closely.",
+      "where": [
+        "infobox",
+        "lead"
+      ],
+      "sourced": true,
+      "pool_id": "bbc/the-office",
+      "target_is_show": true
+    }
+  ],
+  "related": [
+    {
+      "title": "The Office",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/The_Office",
+      "target_description": "International series of mockumentary sitcoms",
+      "note": null,
+      "field": "related",
+      "stated": "The Office",
+      "pool_id": null
+    }
+  ],
+  "lineage_categories": [
+    "Indian television series based on British television series"
+  ],
+  "page": {
+    "title": "The Office (Indian TV series)",
+    "url": "https://en.wikipedia.org/w/index.php?oldid=1365310569",
+    "revid": 1365310569,
+    "revised": "2026-07-21T16:26:24Z",
+    "fetched": "2026-12-30",
+    "dump": "2026-12-01"
+  },
+  "licence": "CC BY-SA 4.0, by the contributors to the Wikipedia page listed",
+  "changes": "Markup, links and footnotes removed. Wording unchanged. Whole sentences, except where opening_parts says a sentence was cut short.",
+  "evidence": {
+    "page": {
+      "tag": "fact",
+      "source": "https://en.wikipedia.org/w/index.php?oldid=1365310569",
+      "date": "2026-12-30",
+      "reason": "The source of every field tagged fact, unless it names another."
+    },
+    "title": {
+      "tag": "fact"
+    },
+    "wikipedia_url": {
+      "tag": "fact"
+    },
+    "networks": {
+      "tag": "fact"
+    },
+    "network": {
+      "tag": "fact"
+    },
+    "seasons": {
+      "tag": "fact"
+    },
+    "episodes": {
+      "tag": "fact"
+    },
+    "genres": {
+      "tag": "fact"
+    },
+    "running": {
+      "tag": "fact"
+    },
+    "country": {
+      "tag": "fact"
+    },
+    "language": {
+      "tag": "fact"
+    },
+    "short_description": {
+      "tag": "fact"
+    },
+    "first_release": {
+      "tag": "fact"
+    },
+    "last_release": {
+      "tag": "fact"
+    },
+    "format": {
+      "tag": "fact",
+      "reason": "The words after 'is a' or 'was a' in the first sentence of the lead."
+    },
+    "childrens": {
+      "tag": "calculated",
+      "method": "A word in the page's own Wikipedia categories, genres, format or channel."
+    },
+    "animated": {
+      "tag": "calculated",
+      "method": "A word in the page's own Wikipedia categories, genres, format or channel."
+    },
+    "elsewhere_first": {
+      "tag": "calculated",
+      "method": "True when the infobox lists a network outside this pool before ours: a co-production, or a show that moved here."
+    },
+    "non_english": {
+      "tag": "calculated",
+      "method": "True when the infobox names languages and English is not one of them."
+    },
+    "premise_text": {
+      "tag": "fact"
+    },
+    "opening_text": {
+      "tag": "fact",
+      "reason": "Copied from the page; which sentences, and where the first is cut, is decided by the word rules in scripts/pool/b/parse.py."
+    },
+    "premise_from": {
+      "tag": "calculated",
+      "method": "Recorded by scripts/pool/b while copying the text."
+    },
+    "premise_words": {
+      "tag": "calculated",
+      "method": "Recorded by scripts/pool/b while copying the text."
+    },
+    "opening_parts": {
+      "tag": "calculated",
+      "method": "Recorded by scripts/pool/b while copying the text."
+    },
+    "opening_words": {
+      "tag": "calculated",
+      "method": "Recorded by scripts/pool/b while copying the text."
+    },
+    "opening_about": {
+      "tag": "calculated",
+      "method": "Recorded by scripts/pool/b while copying the text."
+    },
+    "opening_leaks": {
+      "tag": "calculated",
+      "method": "Recorded by scripts/pool/b while copying the text."
+    },
+    "lineage": {
+      "tag": "fact",
+      "reason": "Only links the infobox or lead states, or a footnoted 'inspired by' further down; each entry carries the words that state it."
+    },
+    "related": {
+      "tag": "fact",
+      "reason": "Infobox 'related' and 'followed by': Wikipedia gives no direction, so these are not parents."
+    },
+    "lineage_categories": {
+      "tag": "fact",
+      "reason": "The page's own categories about where the show came from."
+    },
+    "parent_named_in": {
+      "tag": "calculated",
+      "method": "A title from lineage appears in that text. Mask it before testing a parent finder."
+    }
+  },
+  "parent_named_in": []
+}

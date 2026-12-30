@@ -1,0 +1,204 @@
+{
+  "id": "high-school",
+  "title": "High School",
+  "network": "amazon",
+  "networks": [
+    "Amazon Freevee"
+  ],
+  "elsewhere_first": false,
+  "first_release": "2022-10-14",
+  "last_release": "2022-10-28",
+  "running": false,
+  "seasons": 1,
+  "episodes": 8,
+  "genres": [
+    "Drama",
+    "Coming-of-age"
+  ],
+  "format": "coming-of-age drama television series",
+  "short_description": "2022 coming-of-age comedy television series",
+  "country": [
+    "United States",
+    "Canada"
+  ],
+  "language": [
+    "English"
+  ],
+  "childrens": false,
+  "animated": false,
+  "non_english": false,
+  "wikipedia_url": "https://en.wikipedia.org/wiki/High_School_(American_TV_series)",
+  "premise_text": "Through a backdrop of '90s grunge and rave culture, twin sisters navigate identity, love, & music while just trying to \"find\" themselves.",
+  "premise_from": "section: premise",
+  "premise_words": 22,
+  "opening_text": "High School is a coming-of-age drama television series developed by Clea DuVall and Tegan and Sara Quin, based\nThrough a backdrop of '90s grunge and rave culture, twin sisters navigate identity, love, & music while just trying to \"find\" themselves.",
+  "opening_parts": [
+    {
+      "source": "lead",
+      "words": 18,
+      "cut": true
+    },
+    {
+      "source": "section: premise",
+      "words": 22,
+      "cut": false
+    }
+  ],
+  "opening_words": 40,
+  "opening_about": true,
+  "opening_leaks": [],
+  "lineage": [
+    {
+      "kind": "based_on",
+      "title": "High School",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/High_School_(book)",
+      "by": [
+        "Tegan Quin",
+        "Sara Quin"
+      ],
+      "target_type": null,
+      "target_description": "Memoir by Sara Quin and Tegan Quin",
+      "title_from": null,
+      "stated": "High School by Tegan Quin, Sara Quin",
+      "sentence": "High School is a coming-of-age drama television series developed by Clea DuVall and Tegan and Sara Quin, based on the 2019 memoir of the same name by the Quins.",
+      "where": [
+        "infobox",
+        "lead"
+      ],
+      "sourced": false,
+      "pool_id": null,
+      "target_is_show": false
+    }
+  ],
+  "related": [],
+  "lineage_categories": [
+    "Television series based on actual events",
+    "Television series based on singers and musicians",
+    "Television shows based on non-fiction books"
+  ],
+  "page": {
+    "title": "High School (American TV series)",
+    "url": "https://en.wikipedia.org/w/index.php?oldid=1389189606",
+    "revid": 1389189606,
+    "revised": "2026-12-02T07:15:15Z",
+    "fetched": "2026-12-30",
+    "dump": "2026-12-01"
+  },
+  "licence": "CC BY-SA 4.0, by the contributors to the Wikipedia page listed",
+  "changes": "Markup, links and footnotes removed. Wording unchanged. Whole sentences, except where opening_parts says a sentence was cut short.",
+  "evidence": {
+    "page": {
+      "tag": "fact",
+      "source": "https://en.wikipedia.org/w/index.php?oldid=1389189606",
+      "date": "2026-12-30",
+      "reason": "The source of every field tagged fact, unless it names another."
+    },
+    "title": {
+      "tag": "fact"
+    },
+    "wikipedia_url": {
+      "tag": "fact"
+    },
+    "networks": {
+      "tag": "fact"
+    },
+    "network": {
+      "tag": "fact"
+    },
+    "seasons": {
+      "tag": "fact"
+    },
+    "episodes": {
+      "tag": "fact"
+    },
+    "genres": {
+      "tag": "fact"
+    },
+    "running": {
+      "tag": "fact"
+    },
+    "country": {
+      "tag": "fact"
+    },
+    "language": {
+      "tag": "fact"
+    },
+    "short_description": {
+      "tag": "fact"
+    },
+    "first_release": {
+      "tag": "fact"
+    },
+    "last_release": {
+      "tag": "fact"
+    },
+    "format": {
+      "tag": "fact",
+      "reason": "The words after 'is a' or 'was a' in the first sentence of the lead."
+    },
+    "childrens": {
+      "tag": "calculated",
+      "method": "A word in the page's own Wikipedia categories, genres, format or channel."
+    },
+    "animated": {
+      "tag": "calculated",
+      "method": "A word in the page's own Wikipedia categories, genres, format or channel."
+    },
+    "elsewhere_first": {
+      "tag": "calculated",
+      "method": "True when the infobox lists a network outside this pool before ours: a co-production, or a show that moved here."
+    },
+    "non_english": {
+      "tag": "calculated",
+      "method": "True when the infobox names languages and English is not one of them."
+    },
+    "premise_text": {
+      "tag": "fact"
+    },
+    "opening_text": {
+      "tag": "fact",
+      "reason": "Copied from the page; which sentences, and where the first is cut, is decided by the word rules in scripts/pool/b/parse.py."
+    },
+    "premise_from": {
+      "tag": "calculated",
+      "method": "Recorded by scripts/pool/b while copying the text."
+    },
+    "premise_words": {
+      "tag": "calculated",
+      "method": "Recorded by scripts/pool/b while copying the text."
+    },
+    "opening_parts": {
+      "tag": "calculated",
+      "method": "Recorded by scripts/pool/b while copying the text."
+    },
+    "opening_words": {
+      "tag": "calculated",
+      "method": "Recorded by scripts/pool/b while copying the text."
+    },
+    "opening_about": {
+      "tag": "calculated",
+      "method": "Recorded by scripts/pool/b while copying the text."
+    },
+    "opening_leaks": {
+      "tag": "calculated",
+      "method": "Recorded by scripts/pool/b while copying the text."
+    },
+    "lineage": {
+      "tag": "fact",
+      "reason": "Only links the infobox or lead states, or a footnoted 'inspired by' further down; each entry carries the words that state it."
+    },
+    "related": {
+      "tag": "fact",
+      "reason": "Infobox 'related' and 'followed by': Wikipedia gives no direction, so these are not parents."
+    },
+    "lineage_categories": {
+      "tag": "fact",
+      "reason": "The page's own categories about where the show came from."
+    },
+    "parent_named_in": {
+      "tag": "calculated",
+      "method": "A title from lineage appears in that text. Mask it before testing a parent finder."
+    }
+  },
+  "parent_named_in": []
+}

@@ -1,0 +1,88 @@
+{
+  "id": "dexter",
+  "title": "Dexter",
+  "network": "_targets",
+  "networks": [
+    "Showtime"
+  ],
+  "first_release": "2006-10-01",
+  "genres": [
+    "Crime",
+    "Psychological thriller",
+    "Mystery",
+    "Black comedy",
+    "Police procedural",
+    "Inverted detective story"
+  ],
+  "format": "American crime television series",
+  "wikipedia_url": "https://en.wikipedia.org/wiki/Dexter_(TV_series)",
+  "opening_text": "Dexter is an American crime television series\nSet in Miami, the series centers on Dexter Morgan (Michael C. Hall), a forensic technician specializing in bloodstain pattern analysis for the fictional Miami Metro Police Department, who leads a secret parallel life as a vigilante serial killer, hunting down murderers inadequately punished by the justice system due to corruption or legal technicalities.",
+  "opening_parts": [
+    {
+      "source": "lead",
+      "words": 7,
+      "cut": true
+    },
+    {
+      "source": "lead",
+      "words": 53,
+      "cut": false
+    }
+  ],
+  "opening_leaks": [],
+  "named_by": [
+    "paramount-plus/dexter-resurrection",
+    "paramount-plus/dexter-resurrection"
+  ],
+  "page": {
+    "title": "Dexter (TV series)",
+    "url": "https://en.wikipedia.org/w/index.php?oldid=1388464042",
+    "revid": 1388464042,
+    "revised": "2026-11-28T08:10:40Z",
+    "fetched": "2026-12-30",
+    "dump": "2026-12-01"
+  },
+  "licence": "CC BY-SA 4.0, by the contributors to the Wikipedia page listed",
+  "changes": "Markup, links and footnotes removed. Wording unchanged. Whole sentences, except where opening_parts says a sentence was cut short.",
+  "evidence": {
+    "page": {
+      "tag": "fact",
+      "source": "https://en.wikipedia.org/w/index.php?oldid=1388464042",
+      "date": "2026-12-30",
+      "reason": "The source of every field tagged fact."
+    },
+    "title": {
+      "tag": "fact"
+    },
+    "networks": {
+      "tag": "fact"
+    },
+    "first_release": {
+      "tag": "fact"
+    },
+    "genres": {
+      "tag": "fact"
+    },
+    "format": {
+      "tag": "fact"
+    },
+    "wikipedia_url": {
+      "tag": "fact"
+    },
+    "opening_text": {
+      "tag": "fact"
+    },
+    "opening_parts": {
+      "tag": "calculated",
+      "method": "Recorded by scripts/pool/b while copying the text."
+    },
+    "opening_leaks": {
+      "tag": "calculated",
+      "method": "Word list in scripts/pool/b/parse.py."
+    },
+    "named_by": {
+      "tag": "calculated",
+      "method": "Records in this pool whose lineage names this show."
+    }
+  }
+}

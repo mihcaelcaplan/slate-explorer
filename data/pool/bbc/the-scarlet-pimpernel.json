@@ -49,12 +49,12 @@
     {
       "kind": "based_on",
       "title": "The Scarlet Pimpernel",
-      "wikipedia_url": null,
+      "wikipedia_url": "https://en.wikipedia.org/wiki/The_Scarlet_Pimpernel",
       "by": [
         "Baroness Emmuska Orczy"
       ],
       "target_type": null,
-      "target_description": null,
+      "target_description": "1905 novel by Emma Orczy",
       "title_from": null,
       "stated": "The Scarlet Pimpernel by Baroness Emmuska Orczy",
       "sentence": null,
@@ -67,9 +67,11 @@
     },
     {
       "kind": "based_on",
-      "title": "Baroness Emmuska Orczy",
+      "title": null,
       "wikipedia_url": null,
-      "by": null,
+      "by": [
+        "Baroness Emmuska Orczy"
+      ],
       "target_type": "series",
       "target_description": null,
       "title_from": null,
@@ -211,7 +213,5 @@
       "method": "A title from lineage appears in that text. Mask it before testing a parent finder."
     }
   },
-  "parent_named_in": [
-    "opening_text"
-  ]
+  "parent_named_in": []
 }

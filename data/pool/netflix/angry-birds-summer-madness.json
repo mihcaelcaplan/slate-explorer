@@ -1,0 +1,248 @@
+{
+  "id": "angry-birds-summer-madness",
+  "title": "Angry Birds: Summer Madness",
+  "network": "netflix",
+  "networks": [
+    "Netflix"
+  ],
+  "elsewhere_first": false,
+  "first_release": "2022-01-28",
+  "last_release": "2022-08-25",
+  "running": false,
+  "seasons": 3,
+  "episodes": 36,
+  "genres": [
+    "Comedy"
+  ],
+  "format": "animated television series",
+  "short_description": "Animated television series",
+  "country": [
+    "Canada",
+    "Finland",
+    "United Kingdom",
+    "United States"
+  ],
+  "language": [
+    "English"
+  ],
+  "childrens": true,
+  "animated": true,
+  "non_english": false,
+  "wikipedia_url": "https://en.wikipedia.org/wiki/Angry_Birds:_Summer_Madness",
+  "premise_text": "The series features Red, Stella, Chuck, and Bomb as pre-teens at the summer camp Camp Splinterwood, with their teacher being Mighty Eagle.",
+  "premise_from": "section: premise",
+  "premise_words": 22,
+  "opening_text": "Angry Birds: Summer Madness is an animated television series developed by Rob Doherty and Scott Sonneborn for Netflix.\nThe series features Red, Stella, Chuck, and Bomb as pre-teens at the summer camp Camp Splinterwood, with their teacher being Mighty Eagle.",
+  "opening_parts": [
+    {
+      "source": "lead",
+      "words": 18,
+      "cut": false
+    },
+    {
+      "source": "section: premise",
+      "words": 22,
+      "cut": false
+    }
+  ],
+  "opening_words": 40,
+  "opening_about": true,
+  "opening_leaks": [],
+  "lineage": [
+    {
+      "kind": "based_on",
+      "title": "Angry Birds",
+      "wikipedia_url": null,
+      "by": [
+        "Rovio Entertainment"
+      ],
+      "target_type": "franchise",
+      "target_description": null,
+      "title_from": null,
+      "stated": "Angry Birds by Rovio Entertainment",
+      "sentence": "Based on the Angry Birds franchise by Rovio Entertainment, and loosely based on the characters in the style of The Angry Birds Movie films, the series premiered on January 28, 2022.",
+      "where": [
+        "infobox",
+        "lead"
+      ],
+      "sourced": true,
+      "pool_id": null,
+      "target_is_show": false
+    }
+  ],
+  "related": [
+    {
+      "title": "Angry Birds Toons",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Angry_Birds_Toons",
+      "target_description": "Finnish animated television series, 2013–2016",
+      "note": null,
+      "field": "related",
+      "stated": "Angry Birds Toons",
+      "pool_id": null
+    },
+    {
+      "title": "Angry Birds Stella",
+      "wikipedia_url": null,
+      "target_description": null,
+      "note": null,
+      "field": "related",
+      "stated": "Angry Birds Stella",
+      "pool_id": null
+    },
+    {
+      "title": "Piggy Tales",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Piggy_Tales",
+      "target_description": "Finnish animated television series",
+      "note": null,
+      "field": "related",
+      "stated": "Piggy Tales",
+      "pool_id": null
+    },
+    {
+      "title": "Angry Birds Blues",
+      "wikipedia_url": null,
+      "target_description": null,
+      "note": null,
+      "field": "related",
+      "stated": "Angry Birds Blues",
+      "pool_id": null
+    },
+    {
+      "title": "Angry Birds Mystery Island",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Angry_Birds_Mystery_Island",
+      "target_description": null,
+      "note": null,
+      "field": "related",
+      "stated": "Angry Birds Mystery Island",
+      "pool_id": "amazon/angry-birds-mystery-island"
+    }
+  ],
+  "lineage_categories": [],
+  "page": {
+    "title": "Angry Birds: Summer Madness",
+    "url": "https://en.wikipedia.org/w/index.php?oldid=1388777561",
+    "revid": 1388777561,
+    "revised": "2026-11-30T01:36:27Z",
+    "fetched": "2026-12-30",
+    "dump": "2026-12-01"
+  },
+  "licence": "CC BY-SA 4.0, by the contributors to the Wikipedia page listed",
+  "changes": "Markup, links and footnotes removed. Wording unchanged. Whole sentences, except where opening_parts says a sentence was cut short.",
+  "evidence": {
+    "page": {
+      "tag": "fact",
+      "source": "https://en.wikipedia.org/w/index.php?oldid=1388777561",
+      "date": "2026-12-30",
+      "reason": "The source of every field tagged fact, unless it names another."
+    },
+    "title": {
+      "tag": "fact"
+    },
+    "wikipedia_url": {
+      "tag": "fact"
+    },
+    "networks": {
+      "tag": "fact"
+    },
+    "network": {
+      "tag": "fact"
+    },
+    "seasons": {
+      "tag": "fact"
+    },
+    "episodes": {
+      "tag": "fact"
+    },
+    "genres": {
+      "tag": "fact"
+    },
+    "running": {
+      "tag": "fact"
+    },
+    "country": {
+      "tag": "fact"
+    },
+    "language": {
+      "tag": "fact"
+    },
+    "short_description": {
+      "tag": "fact"
+    },
+    "first_release": {
+      "tag": "fact"
+    },
+    "last_release": {
+      "tag": "fact"
+    },
+    "format": {
+      "tag": "fact",
+      "reason": "The words after 'is a' or 'was a' in the first sentence of the lead."
+    },
+    "childrens": {
+      "tag": "calculated",
+      "method": "A word in the page's own Wikipedia categories, genres, format or channel."
+    },
+    "animated": {
+      "tag": "calculated",
+      "method": "A word in the page's own Wikipedia categories, genres, format or channel."
+    },
+    "elsewhere_first": {
+      "tag": "calculated",
+      "method": "True when the infobox lists a network outside this pool before ours: a co-production, or a show that moved here."
+    },
+    "non_english": {
+      "tag": "calculated",
+      "method": "True when the infobox names languages and English is not one of them."
+    },
+    "premise_text": {
+      "tag": "fact"
+    },
+    "opening_text": {
+      "tag": "fact",
+      "reason": "Copied from the page; which sentences, and where the first is cut, is decided by the word rules in scripts/pool/b/parse.py."
+    },
+    "premise_from": {
+      "tag": "calculated",
+      "method": "Recorded by scripts/pool/b while copying the text."
+    },
+    "premise_words": {
+      "tag": "calculated",
+      "method": "Recorded by scripts/pool/b while copying the text."
+    },
+    "opening_parts": {
+      "tag": "calculated",
+      "method": "Recorded by scripts/pool/b while copying the text."
+    },
+    "opening_words": {
+      "tag": "calculated",
+      "method": "Recorded by scripts/pool/b while copying the text."
+    },
+    "opening_about": {
+      "tag": "calculated",
+      "method": "Recorded by scripts/pool/b while copying the text."
+    },
+    "opening_leaks": {
+      "tag": "calculated",
+      "method": "Recorded by scripts/pool/b while copying the text."
+    },
+    "lineage": {
+      "tag": "fact",
+      "reason": "Only links the infobox or lead states, or a footnoted 'inspired by' further down; each entry carries the words that state it."
+    },
+    "related": {
+      "tag": "fact",
+      "reason": "Infobox 'related' and 'followed by': Wikipedia gives no direction, so these are not parents."
+    },
+    "lineage_categories": {
+      "tag": "fact",
+      "reason": "The page's own categories about where the show came from."
+    },
+    "parent_named_in": {
+      "tag": "calculated",
+      "method": "A title from lineage appears in that text. Mask it before testing a parent finder."
+    }
+  },
+  "parent_named_in": [
+    "opening_text"
+  ]
+}

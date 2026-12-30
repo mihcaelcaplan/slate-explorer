@@ -22,8 +22,8 @@ CAT = [("netflix", r"^Netflix (?:original|children|sitcoms|television|anime)|Tel
        ("itv", r"^ITV |^CITV"), ("channel-4", r"^Channel 4 |^E4 "), ("sky", r"^Sky (?:UK|Atlantic|One|1|television|sitcoms|original)")]
 US = r"^(?:ABC$|American Broadcasting|NBC\b|CBS$|Fox\b|FXX?\b|The CW|The WB|UPN|AMC\b|USA|TNT\b|TBS\b|Showtime|Starz|Syfy|Sci[- ]?Fi|Lifetime|Cinemax|Comedy Central|MTV|VH1|Nick|Disney (?:Channel|XD|Junior)|The Disney Channel|Playhouse Disney|Toon Disney|Freeform|ABC Family|Bravo|A&E|History|Adult Swim|Cartoon Network|PBS|IFC|Sundance|BET|Pop\b|TV Land|TeenNick|Audience|Epix|MGM\+|YouTube|Facebook|Crackle|Hallmark|WGN|Spike|Paramount Network|BBC America|Tubi|The Roku|Roku|Quibi|Oxygen|Logo|OWN|First-run|.*[Ss]yndicat|National Geographic|Nat Geo|E!|truTV|CMT|Kids'? WB|Discovery|The Hub|Hub Network|Verizon|AT&T|Spectrum|Paramount\+ with Showtime|Universal Kids|go90|Fuse|Telemundo|Univision|HBO|Max$)"
 SCRIPTED = r"sitcom|drama|dramed|comed|soap|animat|anime|science[- ]fiction|sci-?fi|fantasy|horror|western|crime|procedural|legal|medical|thriller|action|adventure|superhero|anthology|spy|espionage|mystery|sketch|teen|supernatural|satire|satiric|romance|romantic|musical|detective|family|period|histor|biograph|paranormal|noir|mockumentary|war|military|political|cartoon|puppet|telenovela|dystop|apocalyp|slapstick|farce|parody|spoof|suspense|slice of life|serial|fiction|gothic|psychological|erotic|surreal|martial arts|dark humou?r|black humou?r|whodunit"
-UNSCRIPTED = r"\breality|game ?show|quiz|panel (?:show|game)|\btalk|chat ?show|news|documentar(?:y|ies)(?![- ]style)|docu-?series|docu-?reality|sports?\b(?! (?:comedy|drama))|award|infotainment|variety|competition|current affairs|religio|infomercial|makeover|cook(?:ing|ery)|dating|music (?:show|program|programme|television|video)|hidden camera|stand-?up|magazine|clip show|interstitial|educational(?! comedy)|improvis|lifestyle|court show|blooper|prank|human interest|travel|unscripted|professional wrestling|telethon|factual|instruction|light entertainment|entertainment show|talent|property|gardening|antiques|nature|wildlife|consumer|\barts\b|discussion|popular science|food\b|automotive|motoring|true crime$|history (?:documentary|programme)|special$|live (?:event|show)|podcast"
-WORK = r"\b(?:novels?|books?|novellas?|franchise|comics?|comic book|manga|manhwa|characters?|webtoon|web novel|video games?|light novels?|podcasts?|radio (?:\w+ )?(?:series|programme|program|show|sitcom|play|comedy|drama)|short story|stage (?:play|musical)|play|musical|visual novel|film series|duo|double act|toy line|memoir|trilogy|detective|legend)\b"
+UNSCRIPTED = r"\breality|game ?show|quiz|panel (?:show|game)|\btalk|chat ?show|news|documentar(?:y|ies)(?![- ]style)|docu-?series|docu-?reality|sports?\b(?! (?:comedy|drama))|award|infotainment|variety|competition|current affairs|religio|infomercial|makeover|cook(?:ing|ery)|dating|music (?:show|program|programme|television|video)|hidden camera|stand-?up|magazine|clip show|interstitial|educational(?! comedy)|improvis|lifestyle|court show|blooper|prank|human interest|(?<!time )(?<!time-)travel|unscripted|professional wrestling|telethon|factual|instruction|light entertainment|entertainment show|talent|property|gardening|antiques|nature|wildlife|consumer|\barts\b|discussion|popular science|food\b|automotive|motoring|true crime$|history (?:documentary|programme)|special$|live (?:event|show)|podcast"
+WORK = r"\b(?:novels?|books?|novellas?|franchise|comics?|comic book|manga|manhwa|characters?|webtoon|web novel|video games?|light novels?|podcasts?|radio (?:\w+ )?(?:series|programme|program|show|sitcom|play|comedy|drama)|short story|stage (?:play|musical)|play|musical|visual novel|film series|duo|double act|toy line|memoir|trilogy|legend)\b"
 KINCAT = re.compile(r"spin-?off|based on|remake|reboot|revived|revival|sequel|prequel|adapted|adaptation|crossover|franchise|universe", re.I)
 
 
@@ -62,7 +62,7 @@ def read(page):
     if not la and not running:
         y = sorted(re.findall(r"\b((?:19|20)\d\d)\b[\w' -]* endings", catline)); la, last_from = (y[-1] if y else None), "category"
         if not la and "released" in box and not box.get("last_aired"): la, last_from = max((d for d in P.dates(box["released"]) if d != "present"), default=None), "infobox"
-    out = lambda why: ("out", dict(title=page["title"], networks=networks, first=fr, why=why))
+    out = lambda why: ("out", dict(title=page["title"], networks=networks, first=fr, genres=genres, format=form, why=why))
     # whose is it
     how = None
     if byname and byname[0] == "roster": return out("HBO or Apple TV first: covered by data/roster")
@@ -79,7 +79,7 @@ def read(page):
     film = r"\bfilms?\b|\bmovies?\b|\btelefilm\b|\b(?:television|TV) plays?\b|\bspecials?\b|\bblock\b|\bshort\b|\bstrand\b"
     if form and re.search(film, form, re.I) and not re.search(series, form, re.I): return out("a film, single play, special or programming block")
     if not form and sd and re.search(film, sd, re.I) and not re.search(series, sd, re.I): return out("a film, single play, special or programming block")
-    if form and re.search(WORK, form, re.I) and not re.search(r"\b(?:television|TV|sitcom|serial|miniseries|streaming|soap|anime|animated|web series|programmes?|shows?|(?:drama|comedy|children's|crime|thriller|fantasy|sketch) (?:series|serial))\b", re.sub(r"radio (?:series|show|programme|play|sitcom|comedy|drama)|comic books?|musical comedy", "", form, flags=re.I), re.I): return out("the page is about a book, comic, game, person or franchise, with the show inside it")
+    if form and re.search(WORK, form, re.I) and not re.search(r"\b(?:television|TV|sitcom|serial|miniseries|streaming|soap|anime|animated|web series|programmes?|shows?|(?:drama|comedy|children's|crime|thriller|fantasy|sketch) (?:series|serial))\b", re.sub(r"radio (?:series|show|programme|play|sitcom|comedy|drama)|comic books?", "", form, flags=re.I), re.I): return out("the page is about a book, comic, game, person or franchise, with the show inside it")
     if form and re.search(r"\bpilot\b", form) or re.search(r"unsold|unaired (?:television )?pilot|pilots not picked up", catline + " " + (form or ""), re.I): return out("pilot that was not picked up")
     gs = [x for x in genres if re.search(SCRIPTED, x, re.I) and not re.search(UNSCRIPTED, x, re.I)]; gu = [x for x in genres if re.search(UNSCRIPTED, x, re.I)]
     kc = [c for c in cats if re.search(r"television (?:series|dramas?|comed(?:y|ies)|shows|programmes)|sitcoms|miniseries|soap operas|game shows|programs|anime", c)]
@@ -87,14 +87,18 @@ def read(page):
     cu = [c for c in kc if re.search(r"reality|game shows|talk shows|news|documentary|variety|sports|quiz|court shows|dating|panel|cooking|competition|stand-up", c)]
     made_up = re.search(r"sketch|docudrama|mockumentary|sitcom|dramati[sz]|fictional|drama series|spoof|parody|satirical|comedy[- ]drama|scripted", head, re.I) and not re.search(r"panel|game show|quiz|talk show|chat show|stand-up|reality", head, re.I)
     sf = f"{form or ''} | {sd or ''}"
-    if gu and not made_up and (not gs or cu or re.search(UNSCRIPTED, sf, re.I)): return out("not scripted")
-    if re.search(UNSCRIPTED, sf, re.I) and not made_up and not re.search(r"drama|sitcom|soap|serial|thriller|fiction|animat|anime", sf, re.I): return out("not scripted")
-    if not gs and re.search(r"entertainment|popular science|science (?:show|programme)|documentary series|\bpresented by|\bhosted by", sf + " " + (ident.text if ident else ""), re.I) and not re.search(r"sitcom|drama|sketch|animat|puppet", sf, re.I): return out("not scripted")
-    if re.search(r"nature documentary|\breality\b|current affairs|talk show|talent show|quiz|game show|panel (?:show|game)|cookery|cooking", g + " " + (form or ""), re.I) and not re.search(r"sitcom|\bdramas?\b|mockumentary|parody|spoof|fiction|sketch|soap|animat|anime", g + " " + (form or ""), re.I): return out("not scripted")
-    if cu and not gs and not made_up: return out("not scripted")
+    gf = g + " | " + (form or "")
+    plainly = re.search(r"sitcom|\bdramas?\b(?![- ]documentary)|soap opera|\bthriller|mockumentary|news satire|sketch show|mock reality|pseudo-documentary", gf, re.I) and not re.search(r"(?<!pseudo-)(?<!mock )documentar|docu-?series|talk|chat|stand-?up|panel|game show|variety|(?<!mock )reality|quiz|hidden camera|true crime|music show|podcast|talent", gf, re.I)
+    if not plainly:
+        if gu and not made_up and (not gs or cu or re.search(UNSCRIPTED, sf, re.I)): return out("not scripted")
+        if re.search(UNSCRIPTED, sf, re.I) and not made_up and not re.search(r"drama|sitcom|soap|serial|thriller|fiction|animat|anime", sf, re.I): return out("not scripted")
+        if not gs and re.search(r"entertainment|popular science|science (?:show|programme)|documentary series|\bpresented by|\bhosted by", sf + " " + (ident.text if ident else ""), re.I) and not re.search(r"sitcom|drama|sketch|animat|puppet", sf, re.I): return out("not scripted")
+        if re.search(r"nature documentary|\breality\b|current affairs|talk show|talent show|quiz|game show|panel (?:show|game)|cookery|cooking", g + " " + (form or ""), re.I) and not re.search(r"sitcom|\bdramas?\b|mockumentary|parody|spoof|fiction|sketch|soap|animat|anime", g + " " + (form or ""), re.I): return out("not scripted")
+        if cu and not gs and not made_up: return out("not scripted")
     if not gs and not cs and not re.search(SCRIPTED, sf, re.I): return out("nothing on the page says that it is scripted")
     if re.search(r"\bpre-?school|\bnursery\b|\btoddlers?\b", head + catline, re.I): return out("preschool")
     if not fr: return out("no first broadcast date on the page")
+    if fr > DUMPED and form and re.search(r"\bupcoming\b|\bforthcoming\b", form + " " + ident.text) or form and re.match(r"upcoming|forthcoming", form): return out("not released yet when the dump was made")
     if fr > TODAY[:len(fr)]: return out("not released yet")
     if (la or ("9999" if running else fr)) < "1980": return out("ended before 1980")
 
@@ -179,7 +183,7 @@ def _scan(f):
 WORKS = r"\b(novels?|novellas?|series|films?|movies?|sitcoms?|plays?|books?|comics?|comic strip|characters?|video games?|games?|franchise|programmes?|programs?|soap|shows?|podcasts?|operas?|musicals?|stor(?:y|ies)|manga|manhwa|webtoon|legends?|folklore|myth\w*|superhero\w*|supervillain|serials?|telenovela|memoirs?|poems?|poetry|trilogy|tetralogy|anthology|anime|sketch|universe|detective|biography|autobiography|diary|epic|fairy tale|fable|toys?|dolls?|cartoons?|written by|by [A-Z])\b"
 PERSON = r"\((?:born|b\.|c\.|died|\d{3,4}\s*[–-])|\b(?:novelist|author|writer|playwright|journalist|comedian|actor|actress|cartoonist|poet|politician|screenwriter|writers)\b"
 NOT_WORK = r"\b(?:city|town|country|county|village|borough|region|state|suburb|island|district|profession|occupation|genre|subgenre|channel|network|broadcaster|broadcasting|company|publisher|language|decade|year|century|war|term|concept|type of|form of|branch of|street|building|newspaper|magazine|website|platform|organi[sz]ation|festival|award|agency|police force)\b"
-BARE = r"(?:the |an? )?(?:\d{4} )?(?:[a-z][\w'-]* ?)+$|\d{4} [A-Z]?\w+(?: \w+)?$|.*\b(?:same|similar) (?:name|title)|.*\beponymous"
+BARE = r"(?:the |an? |his |her |their )?(?:\d{4} )?(?:[a-z][\w'-]* ?)+$|\d{4} [A-Z]?\w+(?: \w+)?$|.*\b(?:same|similar) (?:name|title)|.*\beponymous"
 
 
 CREDIT = r"\b(?:original |an? )?(?:idea|concept|characters?|story|format|scripts?|creation)s? (?:\w+ )?(?:by|from|of)\b|\b(?:created|devised|conceived|originated) by\b"
@@ -188,10 +192,15 @@ CREDIT = r"\b(?:original |an? )?(?:idea|concept|characters?|story|format|scripts
 def settle(x, page, desc, rec):
     """What a link in running text points at. Wikipedia's own short description of the target decides; nothing is guessed.
     Returns False when the target is not a work, a character or a life the show could come from."""
-    s = x.get("sentence") or x["stated"]; t = x["title"]; same = re.search(r"\bof the same (?:name|title)|\beponymous|\bsame-titled|\bsame[- ]named", s, re.I)
+    s = x.get("sentence") or x["stated"]; t = x["title"]; same = re.search(r"\b(?:of|with|by) the same (?:\w+ )?(?:name|title)|\beponymous|\bsame-titled|\bsame[- ]named", s, re.I)
     if re.search(r"\b(?:appear\w*|seem\w*|thought|believed|rumou?red|said) to (?:be|have been) (?:\w+ )?(?:based|inspired)", s) and not re.match(r"\W*(?:The|This) (?:series|show|programme|drama|sitcom)", s): return False
     if x["where"] == "lead" and x["kind"] in ("based_on", "remake_of") and re.search(r"\b(?:with|unlike|like|against|than|as|to|rivalry) an? (?:\w+ )?adaptation of|\b(?:feature film|film|movie|stage|radio|American|US|U\.S\.) (?:adaptation|version|remake) of", s) and not re.search(r"^[^.]{0,60}\b(?:is|was) an?\b", s): return False
     if x["kind"] == "based_on" and (t is None or re.search(r"^(?:an? |the )?(?:original )?(?:idea|concept|characters?|format|story|series|creation)s?\b", t, re.I)) and re.search(CREDIT, x["stated"] + " | " + s, re.I): return False
+    at = s.find(x["stated"][:40]); before = s[:at] if at > 0 else ""
+    if x["where"] == "lead" and re.search(r"\bwho (?:had |has |have |also |previously )[^,]*$|\bfirst adaptation\b", before + (s if "first adaptation" in s else "")): return False
+    if desc and re.search(r"\b(?:platform|magazine|publisher|publishing|company|newspaper|website|channel|network|broadcaster|studio)s?\b(?! (?:series|by))", desc, re.I) and not re.search(r"\b(?:novel|film|television series|sitcom|play|book|character)s?\b", desc):
+        if x["kind"] != "based_on" or x["where"] != "lead": return False
+        x["title"], x["link"] = rec["title"] if same else None, None; return True
     if x.get("target_type") == "short": x["target_type"] = None
     if t is None:
         if same: x["title"], x["title_from"] = rec["title"], "the page says 'of the same name'"

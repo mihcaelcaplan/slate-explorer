@@ -39,12 +39,14 @@
   "lineage": [
     {
       "kind": "based_on",
-      "title": "Jean Rhys",
+      "title": "Wide Sargasso Sea (2006 film)",
       "wikipedia_url": null,
-      "by": null,
+      "by": [
+        "Jean Rhys"
+      ],
       "target_type": null,
       "target_description": null,
-      "title_from": null,
+      "title_from": "the page says 'of the same name'",
       "stated": "adaptation of Jean Rhys",
       "sentence": "Wide Sargasso Sea is a British television adaptation of Jean Rhys's 1966 novel of the same name.",
       "where": [
@@ -57,10 +59,10 @@
     {
       "kind": "based_on",
       "title": "Jane Eyre",
-      "wikipedia_url": null,
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Jane_Eyre",
       "by": null,
       "target_type": null,
-      "target_description": null,
+      "target_description": "1847 novel by Charlotte Brontë",
       "title_from": null,
       "stated": "adaptation of Jane Eyre",
       "sentence": "It was repeated on BBC One on Sunday, 22 October 2006, the week following the conclusion of BBC One's adaptation of Jane Eyre, to which Wide Sargasso Sea is a prequel.",
@@ -204,7 +206,5 @@
       "method": "A title from lineage appears in that text. Mask it before testing a parent finder."
     }
   },
-  "parent_named_in": [
-    "opening_text"
-  ]
+  "parent_named_in": []
 }

@@ -1,0 +1,86 @@
+{
+  "id": "star-wars-rebels",
+  "title": "Star Wars Rebels",
+  "network": "_targets",
+  "networks": [
+    "Disney XD"
+  ],
+  "first_release": "2014-10-03",
+  "genres": [
+    "Action-adventure",
+    "Science fiction",
+    "Comedy-drama",
+    "Tragedy",
+    "Dystopia"
+  ],
+  "format": "American animated science fiction television series",
+  "wikipedia_url": "https://en.wikipedia.org/wiki/Star_Wars_Rebels",
+  "opening_text": "Star Wars Rebels is an American animated science fiction television series produced by Lucasfilm Animation and set in the shared universe of Star Wars.\nFourteen years after the fall of both the Galactic Republic and the Jedi Order and the rise of the Galactic Empire, a motley group of rebels called the Spectres unite aboard a light freighter called the Ghost and begin to conduct covert operations against Imperial forces on and around the planet Lothal and on other planets that are menaced by the Empire.",
+  "opening_parts": [
+    {
+      "source": "lead",
+      "words": 24,
+      "cut": false
+    },
+    {
+      "source": "section: premise",
+      "words": 62,
+      "cut": false
+    }
+  ],
+  "opening_leaks": [],
+  "named_by": [
+    "disney-plus/star-wars-ahsoka"
+  ],
+  "page": {
+    "title": "Star Wars Rebels",
+    "url": "https://en.wikipedia.org/w/index.php?oldid=1388937789",
+    "revid": 1388937789,
+    "revised": "2026-12-01T00:47:36Z",
+    "fetched": "2026-12-30",
+    "dump": "2026-12-01"
+  },
+  "licence": "CC BY-SA 4.0, by the contributors to the Wikipedia page listed",
+  "changes": "Markup, links and footnotes removed. Wording unchanged. Whole sentences, except where opening_parts says a sentence was cut short.",
+  "evidence": {
+    "page": {
+      "tag": "fact",
+      "source": "https://en.wikipedia.org/w/index.php?oldid=1388937789",
+      "date": "2026-12-30",
+      "reason": "The source of every field tagged fact."
+    },
+    "title": {
+      "tag": "fact"
+    },
+    "networks": {
+      "tag": "fact"
+    },
+    "first_release": {
+      "tag": "fact"
+    },
+    "genres": {
+      "tag": "fact"
+    },
+    "format": {
+      "tag": "fact"
+    },
+    "wikipedia_url": {
+      "tag": "fact"
+    },
+    "opening_text": {
+      "tag": "fact"
+    },
+    "opening_parts": {
+      "tag": "calculated",
+      "method": "Recorded by scripts/pool/b while copying the text."
+    },
+    "opening_leaks": {
+      "tag": "calculated",
+      "method": "Word list in scripts/pool/b/parse.py."
+    },
+    "named_by": {
+      "tag": "calculated",
+      "method": "Records in this pool whose lineage names this show."
+    }
+  }
+}

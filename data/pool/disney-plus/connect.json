@@ -1,0 +1,203 @@
+{
+  "id": "connect",
+  "title": "Connect",
+  "network": "disney-plus",
+  "networks": [
+    "Disney+"
+  ],
+  "elsewhere_first": false,
+  "first_release": "2022-12-07",
+  "last_release": "2022-12-07",
+  "running": false,
+  "seasons": null,
+  "episodes": 6,
+  "genres": [
+    "Horror",
+    "Mystery",
+    "Psychological thriller",
+    "Science fantasy"
+  ],
+  "format": "South Korean television series",
+  "short_description": "2022 South Korean television series",
+  "country": [
+    "South Korea"
+  ],
+  "language": [
+    "Korean"
+  ],
+  "childrens": false,
+  "animated": false,
+  "non_english": true,
+  "wikipedia_url": "https://en.wikipedia.org/wiki/Connect_(TV_series)",
+  "premise_text": "A new human being type, Connect, whose body repairs itself, is kidnapped by an organ trafficking organization. Part way through the organ harvesting surgery, he suddenly wakes up on an operating table and manages to escape, but he is missing one of his eyes. Then he finds out that he can \"see\" through his missing eye, which has now been transplanted into a serial killer who is turning his victims into corpse art. Determined to get back what was, Ha Dong-soo (Jung Hae-in) pursues the killer to make himself whole again.",
+  "premise_from": "section: synopsis",
+  "premise_words": 91,
+  "opening_text": "Connect  (커넥트) is a South Korean television series directed by Takashi Miike, starring Jung Hae-in, Go Kyung-pyo, and Kim Hye-jun.\nBased on a webtoon of the same name, the series depicts a mysterious story that occurs when a man who has been deprived of a part of his body by organ hunters connects with a person who has received an organ transplant.",
+  "opening_parts": [
+    {
+      "source": "lead",
+      "words": 20,
+      "cut": false
+    },
+    {
+      "source": "lead",
+      "words": 42,
+      "cut": false
+    }
+  ],
+  "opening_words": 62,
+  "opening_about": true,
+  "opening_leaks": [],
+  "lineage": [
+    {
+      "kind": "based_on",
+      "title": "Connect",
+      "wikipedia_url": null,
+      "by": [
+        "Shin Dae-sung"
+      ],
+      "target_type": "series",
+      "target_description": null,
+      "title_from": null,
+      "stated": "Connect by Shin Dae-sung",
+      "sentence": "Based on a webtoon of the same name, the series depicts a mysterious story that occurs when a man who has been deprived of a part of his body by organ hunters connects with a person who has received an organ transplant.",
+      "where": [
+        "infobox",
+        "lead"
+      ],
+      "sourced": true,
+      "pool_id": null,
+      "target_is_show": false
+    }
+  ],
+  "related": [],
+  "lineage_categories": [
+    "Television shows based on South Korean webtoons"
+  ],
+  "page": {
+    "title": "Connect (TV series)",
+    "url": "https://en.wikipedia.org/w/index.php?oldid=1386789085",
+    "revid": 1386789085,
+    "revised": "2026-11-20T16:20:44Z",
+    "fetched": "2026-12-30",
+    "dump": "2026-12-01"
+  },
+  "licence": "CC BY-SA 4.0, by the contributors to the Wikipedia page listed",
+  "changes": "Markup, links and footnotes removed. Wording unchanged. Whole sentences, except where opening_parts says a sentence was cut short.",
+  "evidence": {
+    "page": {
+      "tag": "fact",
+      "source": "https://en.wikipedia.org/w/index.php?oldid=1386789085",
+      "date": "2026-12-30",
+      "reason": "The source of every field tagged fact, unless it names another."
+    },
+    "title": {
+      "tag": "fact"
+    },
+    "wikipedia_url": {
+      "tag": "fact"
+    },
+    "networks": {
+      "tag": "fact"
+    },
+    "network": {
+      "tag": "fact"
+    },
+    "seasons": {
+      "tag": "fact",
+      "reason": "Not stated in the infobox."
+    },
+    "episodes": {
+      "tag": "fact"
+    },
+    "genres": {
+      "tag": "fact"
+    },
+    "running": {
+      "tag": "fact"
+    },
+    "country": {
+      "tag": "fact"
+    },
+    "language": {
+      "tag": "fact"
+    },
+    "short_description": {
+      "tag": "fact"
+    },
+    "first_release": {
+      "tag": "fact"
+    },
+    "last_release": {
+      "tag": "fact"
+    },
+    "format": {
+      "tag": "fact",
+      "reason": "The words after 'is a' or 'was a' in the first sentence of the lead."
+    },
+    "childrens": {
+      "tag": "calculated",
+      "method": "A word in the page's own Wikipedia categories, genres, format or channel."
+    },
+    "animated": {
+      "tag": "calculated",
+      "method": "A word in the page's own Wikipedia categories, genres, format or channel."
+    },
+    "elsewhere_first": {
+      "tag": "calculated",
+      "method": "True when the infobox lists a network outside this pool before ours: a co-production, or a show that moved here."
+    },
+    "non_english": {
+      "tag": "calculated",
+      "method": "True when the infobox names languages and English is not one of them."
+    },
+    "premise_text": {
+      "tag": "fact"
+    },
+    "opening_text": {
+      "tag": "fact",
+      "reason": "Copied from the page; which sentences, and where the first is cut, is decided by the word rules in scripts/pool/b/parse.py."
+    },
+    "premise_from": {
+      "tag": "calculated",
+      "method": "Recorded by scripts/pool/b while copying the text."
+    },
+    "premise_words": {
+      "tag": "calculated",
+      "method": "Recorded by scripts/pool/b while copying the text."
+    },
+    "opening_parts": {
+      "tag": "calculated",
+      "method": "Recorded by scripts/pool/b while copying the text."
+    },
+    "opening_words": {
+      "tag": "calculated",
+      "method": "Recorded by scripts/pool/b while copying the text."
+    },
+    "opening_about": {
+      "tag": "calculated",
+      "method": "Recorded by scripts/pool/b while copying the text."
+    },
+    "opening_leaks": {
+      "tag": "calculated",
+      "method": "Recorded by scripts/pool/b while copying the text."
+    },
+    "lineage": {
+      "tag": "fact",
+      "reason": "Only links the infobox or lead states, or a footnoted 'inspired by' further down; each entry carries the words that state it."
+    },
+    "related": {
+      "tag": "fact",
+      "reason": "Infobox 'related' and 'followed by': Wikipedia gives no direction, so these are not parents."
+    },
+    "lineage_categories": {
+      "tag": "fact",
+      "reason": "The page's own categories about where the show came from."
+    },
+    "parent_named_in": {
+      "tag": "calculated",
+      "method": "A title from lineage appears in that text. Mask it before testing a parent finder."
+    }
+  },
+  "parent_named_in": []
+}

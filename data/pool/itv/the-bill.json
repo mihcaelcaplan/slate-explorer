@@ -1,0 +1,224 @@
+{
+  "id": "the-bill",
+  "title": "The Bill",
+  "network": "itv",
+  "networks": [
+    "ITV"
+  ],
+  "elsewhere_first": false,
+  "first_release": "1983-08-16",
+  "last_release": "2010-08-31",
+  "running": false,
+  "seasons": 26,
+  "episodes": 2425,
+  "genres": [
+    "Crime drama",
+    "Police procedural",
+    "Soap opera (series 18-21)"
+  ],
+  "format": "British police procedural television series",
+  "short_description": "British police procedural television series (1984–2010)",
+  "country": [
+    "United Kingdom"
+  ],
+  "language": [
+    "English"
+  ],
+  "childrens": false,
+  "animated": false,
+  "non_english": false,
+  "wikipedia_url": "https://en.wikipedia.org/wiki/The_Bill",
+  "premise_text": "The Bill focuses on the lives and work of one shift of police officers of all ranks, and the storylines deal with situations faced by uniformed officers working on the beat, as well as plainclothes detectives.",
+  "premise_from": "lead",
+  "premise_words": 36,
+  "opening_text": "The Bill is a British police procedural television series\nThe Bill focuses on the lives and work of one shift of police officers of all ranks, and the storylines deal with situations faced by uniformed officers working on the beat, as well as plainclothes detectives.",
+  "opening_parts": [
+    {
+      "source": "lead",
+      "words": 9,
+      "cut": true
+    },
+    {
+      "source": "lead",
+      "words": 36,
+      "cut": false
+    }
+  ],
+  "opening_words": 45,
+  "opening_about": true,
+  "opening_leaks": [],
+  "lineage": [],
+  "related": [
+    {
+      "title": "Bureau Kruislaan",
+      "wikipedia_url": null,
+      "target_description": null,
+      "note": "1992–1995",
+      "field": "related",
+      "stated": "Bureau Kruislaan (1992–1995)",
+      "pool_id": null
+    },
+    {
+      "title": "Die Wache",
+      "wikipedia_url": null,
+      "target_description": null,
+      "note": "1994–2006",
+      "field": "related",
+      "stated": "Die Wache (1994–2006)",
+      "pool_id": null
+    },
+    {
+      "title": "Burnside",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Burnside_(TV_series)",
+      "target_description": "2000 British police procedural TV series",
+      "note": "2000",
+      "field": "related",
+      "stated": "Burnside (2000)",
+      "pool_id": "itv/burnside"
+    },
+    {
+      "title": "MIT: Murder Investigation Team",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Murder_Investigation_Team_(TV_series)",
+      "target_description": "British police procedural TV series (2003–2005)",
+      "note": "2003–2005",
+      "field": "related",
+      "stated": "MIT: Murder Investigation Team (2003–2005)",
+      "pool_id": "itv/murder-investigation-team"
+    },
+    {
+      "title": "Leipzig Homicide",
+      "wikipedia_url": null,
+      "target_description": null,
+      "note": "2001–present",
+      "field": "related",
+      "stated": "Leipzig Homicide (2001–present)",
+      "pool_id": null
+    }
+  ],
+  "lineage_categories": [],
+  "page": {
+    "title": "The Bill",
+    "url": "https://en.wikipedia.org/w/index.php?oldid=1388161364",
+    "revid": 1388161364,
+    "revised": "2026-11-26T21:26:04Z",
+    "fetched": "2026-12-30",
+    "dump": "2026-12-01"
+  },
+  "licence": "CC BY-SA 4.0, by the contributors to the Wikipedia page listed",
+  "changes": "Markup, links and footnotes removed. Wording unchanged. Whole sentences, except where opening_parts says a sentence was cut short.",
+  "evidence": {
+    "page": {
+      "tag": "fact",
+      "source": "https://en.wikipedia.org/w/index.php?oldid=1388161364",
+      "date": "2026-12-30",
+      "reason": "The source of every field tagged fact, unless it names another."
+    },
+    "title": {
+      "tag": "fact"
+    },
+    "wikipedia_url": {
+      "tag": "fact"
+    },
+    "networks": {
+      "tag": "fact"
+    },
+    "network": {
+      "tag": "fact"
+    },
+    "seasons": {
+      "tag": "fact"
+    },
+    "episodes": {
+      "tag": "fact"
+    },
+    "genres": {
+      "tag": "fact"
+    },
+    "running": {
+      "tag": "fact"
+    },
+    "country": {
+      "tag": "fact"
+    },
+    "language": {
+      "tag": "fact"
+    },
+    "short_description": {
+      "tag": "fact"
+    },
+    "first_release": {
+      "tag": "fact"
+    },
+    "last_release": {
+      "tag": "fact"
+    },
+    "format": {
+      "tag": "fact",
+      "reason": "The words after 'is a' or 'was a' in the first sentence of the lead."
+    },
+    "childrens": {
+      "tag": "calculated",
+      "method": "A word in the page's own Wikipedia categories, genres, format or channel."
+    },
+    "animated": {
+      "tag": "calculated",
+      "method": "A word in the page's own Wikipedia categories, genres, format or channel."
+    },
+    "elsewhere_first": {
+      "tag": "calculated",
+      "method": "True when the infobox lists a network outside this pool before ours: a co-production, or a show that moved here."
+    },
+    "non_english": {
+      "tag": "calculated",
+      "method": "True when the infobox names languages and English is not one of them."
+    },
+    "premise_text": {
+      "tag": "fact"
+    },
+    "opening_text": {
+      "tag": "fact",
+      "reason": "Copied from the page; which sentences, and where the first is cut, is decided by the word rules in scripts/pool/b/parse.py."
+    },
+    "premise_from": {
+      "tag": "calculated",
+      "method": "Recorded by scripts/pool/b while copying the text."
+    },
+    "premise_words": {
+      "tag": "calculated",
+      "method": "Recorded by scripts/pool/b while copying the text."
+    },
+    "opening_parts": {
+      "tag": "calculated",
+      "method": "Recorded by scripts/pool/b while copying the text."
+    },
+    "opening_words": {
+      "tag": "calculated",
+      "method": "Recorded by scripts/pool/b while copying the text."
+    },
+    "opening_about": {
+      "tag": "calculated",
+      "method": "Recorded by scripts/pool/b while copying the text."
+    },
+    "opening_leaks": {
+      "tag": "calculated",
+      "method": "Recorded by scripts/pool/b while copying the text."
+    },
+    "lineage": {
+      "tag": "fact",
+      "reason": "Only links the infobox or lead states, or a footnoted 'inspired by' further down; each entry carries the words that state it."
+    },
+    "related": {
+      "tag": "fact",
+      "reason": "Infobox 'related' and 'followed by': Wikipedia gives no direction, so these are not parents."
+    },
+    "lineage_categories": {
+      "tag": "fact",
+      "reason": "The page's own categories about where the show came from."
+    },
+    "parent_named_in": {
+      "tag": "calculated",
+      "method": "A title from lineage appears in that text. Mask it before testing a parent finder."
+    }
+  },
+  "parent_named_in": []
+}

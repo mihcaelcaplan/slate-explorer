@@ -1,0 +1,208 @@
+{
+  "id": "the-office-2024",
+  "title": "The Office",
+  "network": "amazon",
+  "networks": [
+    "Amazon Prime Video"
+  ],
+  "elsewhere_first": false,
+  "first_release": "2024-10-18",
+  "last_release": "2024",
+  "running": false,
+  "seasons": 1,
+  "episodes": 8,
+  "genres": [
+    "Mockumentary",
+    "Workplace comedy",
+    "Sitcom"
+  ],
+  "format": "Australian mockumentary sitcom television series",
+  "short_description": "Australian television series",
+  "country": [
+    "Australia"
+  ],
+  "language": [
+    "English"
+  ],
+  "childrens": false,
+  "animated": false,
+  "non_english": false,
+  "wikipedia_url": "https://en.wikipedia.org/wiki/The_Office_(Australian_TV_series)",
+  "premise_text": "Hannah Howard is the managing director of Sydney's branch of Australia's fourth largest packaging company Flinley Craddick. When she gets news from Head Office that her Rydalmere-based branch will be shut down and everyone will go remote, she goes into survival mode, making promises she can't keep in order to keep her \"work family\" together.",
+  "premise_from": "section: premise",
+  "premise_words": 55,
+  "opening_text": "The Office is an Australian mockumentary sitcom television series based on the British series of the same name created by Ricky Gervais and Stephen Merchant.\nHannah Howard is the managing director of Sydney's branch of Australia's fourth largest packaging company Flinley Craddick.\nWhen she gets news from Head Office that her Rydalmere-based branch will be shut down and everyone will go remote, she goes into survival mode, making promises she can't keep in order to keep her \"work family\" together.",
+  "opening_parts": [
+    {
+      "source": "lead",
+      "words": 25,
+      "cut": false
+    },
+    {
+      "source": "section: premise",
+      "words": 17,
+      "cut": false
+    },
+    {
+      "source": "section: premise",
+      "words": 38,
+      "cut": false
+    }
+  ],
+  "opening_words": 80,
+  "opening_about": true,
+  "opening_leaks": [],
+  "lineage": [
+    {
+      "kind": "based_on",
+      "title": "The Office",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/The_Office_(British_TV_series)",
+      "by": [
+        "Ricky Gervais",
+        "Stephen Merchant"
+      ],
+      "target_type": null,
+      "target_description": "British mockumentary television sitcom (2001–2003)",
+      "title_from": null,
+      "stated": "The Office by Ricky Gervais, Stephen Merchant",
+      "sentence": "The Office is an Australian mockumentary sitcom television series based on the British series of the same name created by Ricky Gervais and Stephen Merchant.",
+      "where": [
+        "infobox",
+        "lead"
+      ],
+      "sourced": false,
+      "pool_id": "bbc/the-office",
+      "target_is_show": true
+    }
+  ],
+  "related": [],
+  "lineage_categories": [
+    "Australian television series based on British television series"
+  ],
+  "page": {
+    "title": "The Office (Australian TV series)",
+    "url": "https://en.wikipedia.org/w/index.php?oldid=1388516685",
+    "revid": 1388516685,
+    "revised": "2026-11-28T15:10:53Z",
+    "fetched": "2026-12-30",
+    "dump": "2026-12-01"
+  },
+  "licence": "CC BY-SA 4.0, by the contributors to the Wikipedia page listed",
+  "changes": "Markup, links and footnotes removed. Wording unchanged. Whole sentences, except where opening_parts says a sentence was cut short.",
+  "evidence": {
+    "page": {
+      "tag": "fact",
+      "source": "https://en.wikipedia.org/w/index.php?oldid=1388516685",
+      "date": "2026-12-30",
+      "reason": "The source of every field tagged fact, unless it names another."
+    },
+    "title": {
+      "tag": "fact"
+    },
+    "wikipedia_url": {
+      "tag": "fact"
+    },
+    "networks": {
+      "tag": "fact"
+    },
+    "network": {
+      "tag": "fact"
+    },
+    "seasons": {
+      "tag": "fact"
+    },
+    "episodes": {
+      "tag": "fact"
+    },
+    "genres": {
+      "tag": "fact"
+    },
+    "running": {
+      "tag": "fact"
+    },
+    "country": {
+      "tag": "fact"
+    },
+    "language": {
+      "tag": "fact"
+    },
+    "short_description": {
+      "tag": "fact"
+    },
+    "first_release": {
+      "tag": "fact"
+    },
+    "last_release": {
+      "tag": "fact",
+      "reason": "Year only, from the page's 'endings' category."
+    },
+    "format": {
+      "tag": "fact",
+      "reason": "The words after 'is a' or 'was a' in the first sentence of the lead."
+    },
+    "childrens": {
+      "tag": "calculated",
+      "method": "A word in the page's own Wikipedia categories, genres, format or channel."
+    },
+    "animated": {
+      "tag": "calculated",
+      "method": "A word in the page's own Wikipedia categories, genres, format or channel."
+    },
+    "elsewhere_first": {
+      "tag": "calculated",
+      "method": "True when the infobox lists a network outside this pool before ours: a co-production, or a show that moved here."
+    },
+    "non_english": {
+      "tag": "calculated",
+      "method": "True when the infobox names languages and English is not one of them."
+    },
+    "premise_text": {
+      "tag": "fact"
+    },
+    "opening_text": {
+      "tag": "fact",
+      "reason": "Copied from the page; which sentences, and where the first is cut, is decided by the word rules in scripts/pool/b/parse.py."
+    },
+    "premise_from": {
+      "tag": "calculated",
+      "method": "Recorded by scripts/pool/b while copying the text."
+    },
+    "premise_words": {
+      "tag": "calculated",
+      "method": "Recorded by scripts/pool/b while copying the text."
+    },
+    "opening_parts": {
+      "tag": "calculated",
+      "method": "Recorded by scripts/pool/b while copying the text."
+    },
+    "opening_words": {
+      "tag": "calculated",
+      "method": "Recorded by scripts/pool/b while copying the text."
+    },
+    "opening_about": {
+      "tag": "calculated",
+      "method": "Recorded by scripts/pool/b while copying the text."
+    },
+    "opening_leaks": {
+      "tag": "calculated",
+      "method": "Recorded by scripts/pool/b while copying the text."
+    },
+    "lineage": {
+      "tag": "fact",
+      "reason": "Only links the infobox or lead states, or a footnoted 'inspired by' further down; each entry carries the words that state it."
+    },
+    "related": {
+      "tag": "fact",
+      "reason": "Infobox 'related' and 'followed by': Wikipedia gives no direction, so these are not parents."
+    },
+    "lineage_categories": {
+      "tag": "fact",
+      "reason": "The page's own categories about where the show came from."
+    },
+    "parent_named_in": {
+      "tag": "calculated",
+      "method": "A title from lineage appears in that text. Mask it before testing a parent finder."
+    }
+  },
+  "parent_named_in": []
+}

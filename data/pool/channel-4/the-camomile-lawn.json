@@ -1,0 +1,207 @@
+{
+  "id": "the-camomile-lawn",
+  "title": "The Camomile Lawn",
+  "network": "channel-4",
+  "networks": [
+    "Channel 4",
+    "ABC"
+  ],
+  "elsewhere_first": false,
+  "first_release": "1992-03-05",
+  "last_release": "1992-04-02",
+  "running": false,
+  "seasons": 1,
+  "episodes": 4,
+  "genres": [],
+  "format": "television",
+  "short_description": null,
+  "country": [
+    "United Kingdom"
+  ],
+  "language": [
+    "English"
+  ],
+  "childrens": false,
+  "animated": false,
+  "non_english": false,
+  "wikipedia_url": "https://en.wikipedia.org/wiki/The_Camomile_Lawn_(serial)",
+  "premise_text": "Set just before and during the Second World War, with an aftermath that takes place in the mid 1980s, the action begins at the Cornish country house of Helena Cuthbertson. The title is drawn from a camomile lawn between the house and the sea cliffs on which some significant events take place.",
+  "premise_from": "lead",
+  "premise_words": 52,
+  "opening_text": "The Camomile Lawn is a television adaptation of the 1984 book of the same name by Mary Wesley, produced by Glenn Wilhide and Sophie Balhetchet at ZED Ltd for Channel 4, directed by Peter Hall.\nSet just before and during the Second World War, with an aftermath that takes place in the mid 1980s, the action begins at the Cornish country house of Helena Cuthbertson.\nThe title is drawn from a camomile lawn between the house and the sea cliffs on which some significant events take place.",
+  "opening_parts": [
+    {
+      "source": "lead",
+      "words": 35,
+      "cut": false
+    },
+    {
+      "source": "lead",
+      "words": 30,
+      "cut": false
+    },
+    {
+      "source": "lead",
+      "words": 22,
+      "cut": false
+    }
+  ],
+  "opening_words": 87,
+  "opening_about": true,
+  "opening_leaks": [],
+  "lineage": [
+    {
+      "kind": "based_on",
+      "title": null,
+      "wikipedia_url": null,
+      "by": null,
+      "target_type": "novel",
+      "target_description": null,
+      "title_from": null,
+      "stated": "adapted from Wesley's novel by Ken Taylor",
+      "sentence": "It was adapted from Wesley's novel by Ken Taylor and first broadcast in 1992.",
+      "where": [
+        "lead"
+      ],
+      "sourced": false,
+      "pool_id": null,
+      "target_is_show": false
+    }
+  ],
+  "related": [],
+  "lineage_categories": [
+    "Films based on British novels"
+  ],
+  "page": {
+    "title": "The Camomile Lawn (serial)",
+    "url": "https://en.wikipedia.org/w/index.php?oldid=1382025202",
+    "revid": 1382025202,
+    "revised": "2026-10-26T02:54:26Z",
+    "fetched": "2026-12-30",
+    "dump": "2026-12-01"
+  },
+  "licence": "CC BY-SA 4.0, by the contributors to the Wikipedia page listed",
+  "changes": "Markup, links and footnotes removed. Wording unchanged. Whole sentences, except where opening_parts says a sentence was cut short.",
+  "pool_overlap": [
+    "ABC"
+  ],
+  "evidence": {
+    "page": {
+      "tag": "fact",
+      "source": "https://en.wikipedia.org/w/index.php?oldid=1382025202",
+      "date": "2026-12-30",
+      "reason": "The source of every field tagged fact, unless it names another."
+    },
+    "title": {
+      "tag": "fact"
+    },
+    "wikipedia_url": {
+      "tag": "fact"
+    },
+    "networks": {
+      "tag": "fact"
+    },
+    "network": {
+      "tag": "fact"
+    },
+    "seasons": {
+      "tag": "fact"
+    },
+    "episodes": {
+      "tag": "fact"
+    },
+    "genres": {
+      "tag": "fact"
+    },
+    "running": {
+      "tag": "fact"
+    },
+    "country": {
+      "tag": "fact"
+    },
+    "language": {
+      "tag": "fact"
+    },
+    "short_description": {
+      "tag": "fact"
+    },
+    "first_release": {
+      "tag": "fact"
+    },
+    "last_release": {
+      "tag": "fact"
+    },
+    "format": {
+      "tag": "fact",
+      "reason": "The words after 'is a' or 'was a' in the first sentence of the lead."
+    },
+    "childrens": {
+      "tag": "calculated",
+      "method": "A word in the page's own Wikipedia categories, genres, format or channel."
+    },
+    "animated": {
+      "tag": "calculated",
+      "method": "A word in the page's own Wikipedia categories, genres, format or channel."
+    },
+    "elsewhere_first": {
+      "tag": "calculated",
+      "method": "True when the infobox lists a network outside this pool before ours: a co-production, or a show that moved here."
+    },
+    "non_english": {
+      "tag": "calculated",
+      "method": "True when the infobox names languages and English is not one of them."
+    },
+    "premise_text": {
+      "tag": "fact"
+    },
+    "opening_text": {
+      "tag": "fact",
+      "reason": "Copied from the page; which sentences, and where the first is cut, is decided by the word rules in scripts/pool/b/parse.py."
+    },
+    "premise_from": {
+      "tag": "calculated",
+      "method": "Recorded by scripts/pool/b while copying the text."
+    },
+    "premise_words": {
+      "tag": "calculated",
+      "method": "Recorded by scripts/pool/b while copying the text."
+    },
+    "opening_parts": {
+      "tag": "calculated",
+      "method": "Recorded by scripts/pool/b while copying the text."
+    },
+    "opening_words": {
+      "tag": "calculated",
+      "method": "Recorded by scripts/pool/b while copying the text."
+    },
+    "opening_about": {
+      "tag": "calculated",
+      "method": "Recorded by scripts/pool/b while copying the text."
+    },
+    "opening_leaks": {
+      "tag": "calculated",
+      "method": "Recorded by scripts/pool/b while copying the text."
+    },
+    "lineage": {
+      "tag": "fact",
+      "reason": "Only links the infobox or lead states, or a footnoted 'inspired by' further down; each entry carries the words that state it."
+    },
+    "related": {
+      "tag": "fact",
+      "reason": "Infobox 'related' and 'followed by': Wikipedia gives no direction, so these are not parents."
+    },
+    "lineage_categories": {
+      "tag": "fact",
+      "reason": "The page's own categories about where the show came from."
+    },
+    "pool_overlap": {
+      "tag": "calculated",
+      "method": "US networks in the infobox, which pool A covers."
+    },
+    "parent_named_in": {
+      "tag": "calculated",
+      "method": "A title from lineage appears in that text. Mask it before testing a parent finder."
+    }
+  },
+  "parent_named_in": []
+}

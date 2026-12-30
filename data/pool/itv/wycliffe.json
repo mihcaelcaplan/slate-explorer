@@ -41,9 +41,11 @@
   "lineage": [
     {
       "kind": "based_on",
-      "title": "W. J. Burley",
+      "title": null,
       "wikipedia_url": null,
-      "by": null,
+      "by": [
+        "W. J. Burley"
+      ],
       "target_type": "novels",
       "target_description": null,
       "title_from": null,
@@ -186,7 +188,5 @@
       "method": "A title from lineage appears in that text. Mask it before testing a parent finder."
     }
   },
-  "parent_named_in": [
-    "opening_text"
-  ]
+  "parent_named_in": []
 }

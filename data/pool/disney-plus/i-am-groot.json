@@ -1,0 +1,233 @@
+{
+  "id": "i-am-groot",
+  "title": "I Am Groot",
+  "network": "disney-plus",
+  "networks": [
+    "Disney+"
+  ],
+  "elsewhere_first": false,
+  "first_release": "2022-08-10",
+  "last_release": "2023-09-06",
+  "running": false,
+  "seasons": 2,
+  "episodes": 10,
+  "genres": [
+    "Comedy",
+    "Science fiction",
+    "Superhero"
+  ],
+  "format": "American series of animated shorts",
+  "short_description": "2022–2023 Marvel Studios animated shorts",
+  "country": [
+    "United States"
+  ],
+  "language": [
+    "English"
+  ],
+  "childrens": true,
+  "animated": true,
+  "non_english": false,
+  "wikipedia_url": "https://en.wikipedia.org/wiki/I_Am_Groot",
+  "premise_text": "Each short follows Baby Groot as he grows up in the galaxy, going on adventures with new and unusual characters that get him into trouble.",
+  "premise_from": "section: premise",
+  "premise_words": 25,
+  "opening_text": "I Am Groot is an American series of animated shorts created by Kirsten Lepore for the\nFeaturing characters from the Marvel Cinematic Universe (MCU) and sharing continuity with the films of the franchise, the series follows Baby Groot on various adventures that get him into trouble between the events of Guardians of the Galaxy (2014) and one of Guardians of the Galaxy Vol. 2's (2017) mid-credits scenes.",
+  "opening_parts": [
+    {
+      "source": "lead",
+      "words": 16,
+      "cut": true
+    },
+    {
+      "source": "lead",
+      "words": 51,
+      "cut": false
+    }
+  ],
+  "opening_words": 67,
+  "opening_about": true,
+  "opening_leaks": [],
+  "lineage": [
+    {
+      "kind": "based_on",
+      "title": "Marvel Comics",
+      "wikipedia_url": null,
+      "by": null,
+      "target_type": null,
+      "target_description": null,
+      "title_from": null,
+      "stated": "Marvel Comics",
+      "sentence": null,
+      "where": [
+        "infobox"
+      ],
+      "sourced": false,
+      "pool_id": null,
+      "target_is_show": false
+    },
+    {
+      "kind": "based_on",
+      "title": "Groot",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Groot",
+      "by": null,
+      "target_type": "comics",
+      "target_description": "Marvel Comics fictional character",
+      "title_from": null,
+      "stated": "based on the Marvel Comics featuring the character Groot",
+      "sentence": "I Am Groot is an American series of animated shorts created by Kirsten Lepore for the streaming service Disney+, based on the Marvel Comics featuring the character Groot.",
+      "where": [
+        "lead"
+      ],
+      "sourced": false,
+      "pool_id": null,
+      "target_is_show": false
+    }
+  ],
+  "related": [
+    {
+      "title": "Marvel Cinematic Universe television series",
+      "wikipedia_url": null,
+      "target_description": null,
+      "note": null,
+      "field": "related",
+      "stated": "Marvel Cinematic Universe television series",
+      "pool_id": null
+    }
+  ],
+  "lineage_categories": [
+    "Animated television series based on Marvel Comics",
+    "Marvel Cinematic Universe shorts",
+    "Marvel Cinematic Universe: Phase Four mass media",
+    "Television shows based on Marvel Comics",
+    "Television shows based on works by Jack Kirby",
+    "Television shows based on works by Stan Lee"
+  ],
+  "page": {
+    "title": "I Am Groot",
+    "url": "https://en.wikipedia.org/w/index.php?oldid=1387222307",
+    "revid": 1387222307,
+    "revised": "2026-11-23T02:06:58Z",
+    "fetched": "2026-12-30",
+    "dump": "2026-12-01"
+  },
+  "licence": "CC BY-SA 4.0, by the contributors to the Wikipedia page listed",
+  "changes": "Markup, links and footnotes removed. Wording unchanged. Whole sentences, except where opening_parts says a sentence was cut short.",
+  "evidence": {
+    "page": {
+      "tag": "fact",
+      "source": "https://en.wikipedia.org/w/index.php?oldid=1387222307",
+      "date": "2026-12-30",
+      "reason": "The source of every field tagged fact, unless it names another."
+    },
+    "title": {
+      "tag": "fact"
+    },
+    "wikipedia_url": {
+      "tag": "fact"
+    },
+    "networks": {
+      "tag": "fact"
+    },
+    "network": {
+      "tag": "fact"
+    },
+    "seasons": {
+      "tag": "fact"
+    },
+    "episodes": {
+      "tag": "fact"
+    },
+    "genres": {
+      "tag": "fact"
+    },
+    "running": {
+      "tag": "fact"
+    },
+    "country": {
+      "tag": "fact"
+    },
+    "language": {
+      "tag": "fact"
+    },
+    "short_description": {
+      "tag": "fact"
+    },
+    "first_release": {
+      "tag": "fact"
+    },
+    "last_release": {
+      "tag": "fact"
+    },
+    "format": {
+      "tag": "fact",
+      "reason": "The words after 'is a' or 'was a' in the first sentence of the lead."
+    },
+    "childrens": {
+      "tag": "calculated",
+      "method": "A word in the page's own Wikipedia categories, genres, format or channel."
+    },
+    "animated": {
+      "tag": "calculated",
+      "method": "A word in the page's own Wikipedia categories, genres, format or channel."
+    },
+    "elsewhere_first": {
+      "tag": "calculated",
+      "method": "True when the infobox lists a network outside this pool before ours: a co-production, or a show that moved here."
+    },
+    "non_english": {
+      "tag": "calculated",
+      "method": "True when the infobox names languages and English is not one of them."
+    },
+    "premise_text": {
+      "tag": "fact"
+    },
+    "opening_text": {
+      "tag": "fact",
+      "reason": "Copied from the page; which sentences, and where the first is cut, is decided by the word rules in scripts/pool/b/parse.py."
+    },
+    "premise_from": {
+      "tag": "calculated",
+      "method": "Recorded by scripts/pool/b while copying the text."
+    },
+    "premise_words": {
+      "tag": "calculated",
+      "method": "Recorded by scripts/pool/b while copying the text."
+    },
+    "opening_parts": {
+      "tag": "calculated",
+      "method": "Recorded by scripts/pool/b while copying the text."
+    },
+    "opening_words": {
+      "tag": "calculated",
+      "method": "Recorded by scripts/pool/b while copying the text."
+    },
+    "opening_about": {
+      "tag": "calculated",
+      "method": "Recorded by scripts/pool/b while copying the text."
+    },
+    "opening_leaks": {
+      "tag": "calculated",
+      "method": "Recorded by scripts/pool/b while copying the text."
+    },
+    "lineage": {
+      "tag": "fact",
+      "reason": "Only links the infobox or lead states, or a footnoted 'inspired by' further down; each entry carries the words that state it."
+    },
+    "related": {
+      "tag": "fact",
+      "reason": "Infobox 'related' and 'followed by': Wikipedia gives no direction, so these are not parents."
+    },
+    "lineage_categories": {
+      "tag": "fact",
+      "reason": "The page's own categories about where the show came from."
+    },
+    "parent_named_in": {
+      "tag": "calculated",
+      "method": "A title from lineage appears in that text. Mask it before testing a parent finder."
+    }
+  },
+  "parent_named_in": [
+    "opening_text",
+    "premise_text"
+  ]
+}

@@ -1,0 +1,203 @@
+{
+  "id": "as-we-see-it",
+  "title": "As We See It",
+  "network": "amazon",
+  "networks": [
+    "Amazon Prime Video"
+  ],
+  "elsewhere_first": false,
+  "first_release": "2022-01-21",
+  "last_release": "2022",
+  "running": false,
+  "seasons": 1,
+  "episodes": 8,
+  "genres": [
+    "Comedy drama"
+  ],
+  "format": "American comedy drama television series",
+  "short_description": "American comedy-drama television series",
+  "country": [
+    "United States"
+  ],
+  "language": [
+    "English"
+  ],
+  "childrens": false,
+  "animated": false,
+  "non_english": false,
+  "wikipedia_url": "https://en.wikipedia.org/wiki/As_We_See_It",
+  "premise_text": "The series follows roommates Jack, Harrison and Violet, all in their 20s, all of whom are autistic, as they look for work, make friends, and fall in love.",
+  "premise_from": "section: synopsis",
+  "premise_words": 28,
+  "opening_text": "As We See It is an American comedy drama television series created by Jason Katims, based on the Israeli series On the Spectrum by Dana Idisis and Yuval Shafferman.\nThe series follows roommates Jack, Harrison and Violet, all in their 20s, all of whom are autistic, as they look for work, make friends, and fall in love.",
+  "opening_parts": [
+    {
+      "source": "lead",
+      "words": 29,
+      "cut": false
+    },
+    {
+      "source": "section: synopsis",
+      "words": 28,
+      "cut": false
+    }
+  ],
+  "opening_words": 57,
+  "opening_about": true,
+  "opening_leaks": [],
+  "lineage": [
+    {
+      "kind": "based_on",
+      "title": "On the Spectrum",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/On_the_Spectrum_(TV_series)",
+      "by": [
+        "Dana Idisis",
+        "Yuval Shafferman"
+      ],
+      "target_type": "series",
+      "target_description": "Israeli television series",
+      "title_from": null,
+      "stated": "On the Spectrum by Dana Idisis, Yuval Shafferman",
+      "sentence": "As We See It is an American comedy drama television series created by Jason Katims, based on the Israeli series On the Spectrum by Dana Idisis and Yuval Shafferman.",
+      "where": [
+        "infobox",
+        "lead"
+      ],
+      "sourced": false,
+      "pool_id": "_targets/on-the-spectrum",
+      "target_is_show": true
+    }
+  ],
+  "related": [],
+  "lineage_categories": [
+    "American television series based on Israeli television series"
+  ],
+  "page": {
+    "title": "As We See It",
+    "url": "https://en.wikipedia.org/w/index.php?oldid=1387190462",
+    "revid": 1387190462,
+    "revised": "2026-11-22T23:48:31Z",
+    "fetched": "2026-12-30",
+    "dump": "2026-12-01"
+  },
+  "licence": "CC BY-SA 4.0, by the contributors to the Wikipedia page listed",
+  "changes": "Markup, links and footnotes removed. Wording unchanged. Whole sentences, except where opening_parts says a sentence was cut short.",
+  "evidence": {
+    "page": {
+      "tag": "fact",
+      "source": "https://en.wikipedia.org/w/index.php?oldid=1387190462",
+      "date": "2026-12-30",
+      "reason": "The source of every field tagged fact, unless it names another."
+    },
+    "title": {
+      "tag": "fact"
+    },
+    "wikipedia_url": {
+      "tag": "fact"
+    },
+    "networks": {
+      "tag": "fact"
+    },
+    "network": {
+      "tag": "fact"
+    },
+    "seasons": {
+      "tag": "fact"
+    },
+    "episodes": {
+      "tag": "fact"
+    },
+    "genres": {
+      "tag": "fact"
+    },
+    "running": {
+      "tag": "fact"
+    },
+    "country": {
+      "tag": "fact"
+    },
+    "language": {
+      "tag": "fact"
+    },
+    "short_description": {
+      "tag": "fact"
+    },
+    "first_release": {
+      "tag": "fact"
+    },
+    "last_release": {
+      "tag": "fact",
+      "reason": "Year only, from the page's 'endings' category."
+    },
+    "format": {
+      "tag": "fact",
+      "reason": "The words after 'is a' or 'was a' in the first sentence of the lead."
+    },
+    "childrens": {
+      "tag": "calculated",
+      "method": "A word in the page's own Wikipedia categories, genres, format or channel."
+    },
+    "animated": {
+      "tag": "calculated",
+      "method": "A word in the page's own Wikipedia categories, genres, format or channel."
+    },
+    "elsewhere_first": {
+      "tag": "calculated",
+      "method": "True when the infobox lists a network outside this pool before ours: a co-production, or a show that moved here."
+    },
+    "non_english": {
+      "tag": "calculated",
+      "method": "True when the infobox names languages and English is not one of them."
+    },
+    "premise_text": {
+      "tag": "fact"
+    },
+    "opening_text": {
+      "tag": "fact",
+      "reason": "Copied from the page; which sentences, and where the first is cut, is decided by the word rules in scripts/pool/b/parse.py."
+    },
+    "premise_from": {
+      "tag": "calculated",
+      "method": "Recorded by scripts/pool/b while copying the text."
+    },
+    "premise_words": {
+      "tag": "calculated",
+      "method": "Recorded by scripts/pool/b while copying the text."
+    },
+    "opening_parts": {
+      "tag": "calculated",
+      "method": "Recorded by scripts/pool/b while copying the text."
+    },
+    "opening_words": {
+      "tag": "calculated",
+      "method": "Recorded by scripts/pool/b while copying the text."
+    },
+    "opening_about": {
+      "tag": "calculated",
+      "method": "Recorded by scripts/pool/b while copying the text."
+    },
+    "opening_leaks": {
+      "tag": "calculated",
+      "method": "Recorded by scripts/pool/b while copying the text."
+    },
+    "lineage": {
+      "tag": "fact",
+      "reason": "Only links the infobox or lead states, or a footnoted 'inspired by' further down; each entry carries the words that state it."
+    },
+    "related": {
+      "tag": "fact",
+      "reason": "Infobox 'related' and 'followed by': Wikipedia gives no direction, so these are not parents."
+    },
+    "lineage_categories": {
+      "tag": "fact",
+      "reason": "The page's own categories about where the show came from."
+    },
+    "parent_named_in": {
+      "tag": "calculated",
+      "method": "A title from lineage appears in that text. Mask it before testing a parent finder."
+    }
+  },
+  "parent_named_in": [
+    "opening_text"
+  ]
+}

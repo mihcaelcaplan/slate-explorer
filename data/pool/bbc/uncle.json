@@ -1,0 +1,192 @@
+{
+  "id": "uncle",
+  "title": "Uncle",
+  "network": "bbc",
+  "networks": [
+    "BBC Three",
+    "BBC One"
+  ],
+  "elsewhere_first": false,
+  "first_release": "2014-01-13",
+  "last_release": "2017-02-12",
+  "running": false,
+  "seasons": 3,
+  "episodes": 19,
+  "genres": [
+    "Sitcom"
+  ],
+  "format": "British sitcom",
+  "short_description": "British television series",
+  "country": [
+    "United Kingdom"
+  ],
+  "language": [
+    "English"
+  ],
+  "childrens": false,
+  "animated": false,
+  "non_english": false,
+  "wikipedia_url": "https://en.wikipedia.org/wiki/Uncle_(British_TV_series)",
+  "premise_text": null,
+  "premise_from": null,
+  "premise_words": 0,
+  "opening_text": "Uncle is a British sitcom written and directed by Oliver Refson and Lilah Vandenburgh.",
+  "opening_parts": [
+    {
+      "source": "lead",
+      "words": 14,
+      "cut": false
+    }
+  ],
+  "opening_words": 14,
+  "opening_about": false,
+  "opening_leaks": [],
+  "lineage": [],
+  "related": [
+    {
+      "title": "Uncle",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Uncle_(South_Korean_TV_series)",
+      "target_description": "2021 South Korean television series",
+      "note": "South Korean TV series",
+      "field": "related",
+      "stated": "Uncle (South Korean TV series)",
+      "pool_id": null
+    },
+    {
+      "title": "Mi tío",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Mi_tío",
+      "target_description": null,
+      "note": null,
+      "field": "related",
+      "stated": "Mi tío",
+      "pool_id": "amazon/mi-tio"
+    }
+  ],
+  "lineage_categories": [],
+  "page": {
+    "title": "Uncle (British TV series)",
+    "url": "https://en.wikipedia.org/w/index.php?oldid=1387501555",
+    "revid": 1387501555,
+    "revised": "2026-11-24T06:24:13Z",
+    "fetched": "2026-12-30",
+    "dump": "2026-12-01"
+  },
+  "licence": "CC BY-SA 4.0, by the contributors to the Wikipedia page listed",
+  "changes": "Markup, links and footnotes removed. Wording unchanged. Whole sentences, except where opening_parts says a sentence was cut short.",
+  "evidence": {
+    "page": {
+      "tag": "fact",
+      "source": "https://en.wikipedia.org/w/index.php?oldid=1387501555",
+      "date": "2026-12-30",
+      "reason": "The source of every field tagged fact, unless it names another."
+    },
+    "title": {
+      "tag": "fact"
+    },
+    "wikipedia_url": {
+      "tag": "fact"
+    },
+    "networks": {
+      "tag": "fact"
+    },
+    "network": {
+      "tag": "fact"
+    },
+    "seasons": {
+      "tag": "fact"
+    },
+    "episodes": {
+      "tag": "fact"
+    },
+    "genres": {
+      "tag": "fact"
+    },
+    "running": {
+      "tag": "fact"
+    },
+    "country": {
+      "tag": "fact"
+    },
+    "language": {
+      "tag": "fact"
+    },
+    "short_description": {
+      "tag": "fact"
+    },
+    "first_release": {
+      "tag": "fact"
+    },
+    "last_release": {
+      "tag": "fact"
+    },
+    "format": {
+      "tag": "fact",
+      "reason": "The words after 'is a' or 'was a' in the first sentence of the lead."
+    },
+    "childrens": {
+      "tag": "calculated",
+      "method": "A word in the page's own Wikipedia categories, genres, format or channel."
+    },
+    "animated": {
+      "tag": "calculated",
+      "method": "A word in the page's own Wikipedia categories, genres, format or channel."
+    },
+    "elsewhere_first": {
+      "tag": "calculated",
+      "method": "True when the infobox lists a network outside this pool before ours: a co-production, or a show that moved here."
+    },
+    "non_english": {
+      "tag": "calculated",
+      "method": "True when the infobox names languages and English is not one of them."
+    },
+    "premise_text": {
+      "tag": "fact",
+      "reason": "The page has no premise section and no lead sentence that says what the show is about."
+    },
+    "opening_text": {
+      "tag": "fact",
+      "reason": "Copied from the page; which sentences, and where the first is cut, is decided by the word rules in scripts/pool/b/parse.py."
+    },
+    "premise_from": {
+      "tag": "calculated",
+      "method": "Recorded by scripts/pool/b while copying the text."
+    },
+    "premise_words": {
+      "tag": "calculated",
+      "method": "Recorded by scripts/pool/b while copying the text."
+    },
+    "opening_parts": {
+      "tag": "calculated",
+      "method": "Recorded by scripts/pool/b while copying the text."
+    },
+    "opening_words": {
+      "tag": "calculated",
+      "method": "Recorded by scripts/pool/b while copying the text."
+    },
+    "opening_about": {
+      "tag": "calculated",
+      "method": "Recorded by scripts/pool/b while copying the text."
+    },
+    "opening_leaks": {
+      "tag": "calculated",
+      "method": "Recorded by scripts/pool/b while copying the text."
+    },
+    "lineage": {
+      "tag": "fact",
+      "reason": "Only links the infobox or lead states, or a footnoted 'inspired by' further down; each entry carries the words that state it."
+    },
+    "related": {
+      "tag": "fact",
+      "reason": "Infobox 'related' and 'followed by': Wikipedia gives no direction, so these are not parents."
+    },
+    "lineage_categories": {
+      "tag": "fact",
+      "reason": "The page's own categories about where the show came from."
+    },
+    "parent_named_in": {
+      "tag": "calculated",
+      "method": "A title from lineage appears in that text. Mask it before testing a parent finder."
+    }
+  },
+  "parent_named_in": []
+}

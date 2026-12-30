@@ -1,0 +1,202 @@
+{
+  "id": "kaos",
+  "title": "Kaos",
+  "network": "netflix",
+  "networks": [
+    "Netflix"
+  ],
+  "elsewhere_first": false,
+  "first_release": "2024-08-29",
+  "last_release": "2024",
+  "running": false,
+  "seasons": 1,
+  "episodes": 8,
+  "genres": [
+    "Comedy-drama",
+    "Dark comedy",
+    "Fantasy"
+  ],
+  "format": "British mythological dark comedy television series",
+  "short_description": "2024 British dark-comedy TV series",
+  "country": [
+    "United Kingdom"
+  ],
+  "language": [
+    "English"
+  ],
+  "childrens": false,
+  "animated": false,
+  "non_english": false,
+  "wikipedia_url": "https://en.wikipedia.org/wiki/Kaos_(TV_series)",
+  "premise_text": "The all-powerful yet insecure Greek god Zeus keeps the Titan Prometheus shackled to the side of a cliff, torturing him as punishment for having dared to interfere with his arbitrary and autocratic rule. Prometheus, who acts throughout as narrator, tells of a prophecy: \"A line appears, the order wanes, the family falls, and Kaos reigns.\" Having for many years bided his time, Prometheus now activates his plan to overthrow Zeus with the help of the prophecy and the unwitting involvement of three mortal humans: Eurydice, Caeneus, and Ariadne.",
+  "premise_from": "section: premise",
+  "premise_words": 88,
+  "opening_text": "Kaos (stylised as KAOS) is a British mythological dark comedy television series created by Charlie Covell for Netflix.\nIt revolves around three humans as they discover their common connection to a prophecy and to each other while dealing with the corrupt and arrogant gods of Greek mythology.",
+  "opening_parts": [
+    {
+      "source": "lead",
+      "words": 18,
+      "cut": false
+    },
+    {
+      "source": "lead",
+      "words": 29,
+      "cut": false
+    }
+  ],
+  "opening_words": 47,
+  "opening_about": true,
+  "opening_leaks": [],
+  "lineage": [
+    {
+      "kind": "based_on",
+      "title": "Greek mythology",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Classical_mythology",
+      "by": null,
+      "target_type": null,
+      "target_description": "Study of myths of the Greeks and Romans",
+      "title_from": null,
+      "stated": "Greek mythology",
+      "sentence": null,
+      "where": [
+        "infobox"
+      ],
+      "sourced": false,
+      "pool_id": null,
+      "target_is_show": false
+    }
+  ],
+  "related": [],
+  "lineage_categories": [
+    "Television series based on classical mythology",
+    "Television series based on mythology"
+  ],
+  "page": {
+    "title": "Kaos (TV series)",
+    "url": "https://en.wikipedia.org/w/index.php?oldid=1387290606",
+    "revid": 1387290606,
+    "revised": "2026-11-23T08:30:12Z",
+    "fetched": "2026-12-30",
+    "dump": "2026-12-01"
+  },
+  "licence": "CC BY-SA 4.0, by the contributors to the Wikipedia page listed",
+  "changes": "Markup, links and footnotes removed. Wording unchanged. Whole sentences, except where opening_parts says a sentence was cut short.",
+  "evidence": {
+    "page": {
+      "tag": "fact",
+      "source": "https://en.wikipedia.org/w/index.php?oldid=1387290606",
+      "date": "2026-12-30",
+      "reason": "The source of every field tagged fact, unless it names another."
+    },
+    "title": {
+      "tag": "fact"
+    },
+    "wikipedia_url": {
+      "tag": "fact"
+    },
+    "networks": {
+      "tag": "fact"
+    },
+    "network": {
+      "tag": "fact"
+    },
+    "seasons": {
+      "tag": "fact"
+    },
+    "episodes": {
+      "tag": "fact"
+    },
+    "genres": {
+      "tag": "fact"
+    },
+    "running": {
+      "tag": "fact"
+    },
+    "country": {
+      "tag": "fact"
+    },
+    "language": {
+      "tag": "fact"
+    },
+    "short_description": {
+      "tag": "fact"
+    },
+    "first_release": {
+      "tag": "fact"
+    },
+    "last_release": {
+      "tag": "fact",
+      "reason": "Year only, from the page's 'endings' category."
+    },
+    "format": {
+      "tag": "fact",
+      "reason": "The words after 'is a' or 'was a' in the first sentence of the lead."
+    },
+    "childrens": {
+      "tag": "calculated",
+      "method": "A word in the page's own Wikipedia categories, genres, format or channel."
+    },
+    "animated": {
+      "tag": "calculated",
+      "method": "A word in the page's own Wikipedia categories, genres, format or channel."
+    },
+    "elsewhere_first": {
+      "tag": "calculated",
+      "method": "True when the infobox lists a network outside this pool before ours: a co-production, or a show that moved here."
+    },
+    "non_english": {
+      "tag": "calculated",
+      "method": "True when the infobox names languages and English is not one of them."
+    },
+    "premise_text": {
+      "tag": "fact"
+    },
+    "opening_text": {
+      "tag": "fact",
+      "reason": "Copied from the page; which sentences, and where the first is cut, is decided by the word rules in scripts/pool/b/parse.py."
+    },
+    "premise_from": {
+      "tag": "calculated",
+      "method": "Recorded by scripts/pool/b while copying the text."
+    },
+    "premise_words": {
+      "tag": "calculated",
+      "method": "Recorded by scripts/pool/b while copying the text."
+    },
+    "opening_parts": {
+      "tag": "calculated",
+      "method": "Recorded by scripts/pool/b while copying the text."
+    },
+    "opening_words": {
+      "tag": "calculated",
+      "method": "Recorded by scripts/pool/b while copying the text."
+    },
+    "opening_about": {
+      "tag": "calculated",
+      "method": "Recorded by scripts/pool/b while copying the text."
+    },
+    "opening_leaks": {
+      "tag": "calculated",
+      "method": "Recorded by scripts/pool/b while copying the text."
+    },
+    "lineage": {
+      "tag": "fact",
+      "reason": "Only links the infobox or lead states, or a footnoted 'inspired by' further down; each entry carries the words that state it."
+    },
+    "related": {
+      "tag": "fact",
+      "reason": "Infobox 'related' and 'followed by': Wikipedia gives no direction, so these are not parents."
+    },
+    "lineage_categories": {
+      "tag": "fact",
+      "reason": "The page's own categories about where the show came from."
+    },
+    "parent_named_in": {
+      "tag": "calculated",
+      "method": "A title from lineage appears in that text. Mask it before testing a parent finder."
+    }
+  },
+  "parent_named_in": [
+    "opening_text"
+  ]
+}

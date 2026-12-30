@@ -1,0 +1,241 @@
+{
+  "id": "a-different-world-2026",
+  "title": "A Different World",
+  "network": "netflix",
+  "networks": [
+    "Netflix"
+  ],
+  "elsewhere_first": false,
+  "first_release": "2026-09-24",
+  "last_release": null,
+  "running": true,
+  "seasons": 1,
+  "episodes": 10,
+  "genres": [
+    "Sitcom"
+  ],
+  "format": "American comedy television series",
+  "short_description": "American sitcom",
+  "country": [
+    "United States"
+  ],
+  "language": [
+    "English"
+  ],
+  "childrens": false,
+  "animated": false,
+  "non_english": false,
+  "wikipedia_url": "https://en.wikipedia.org/wiki/A_Different_World_(2026_TV_series)",
+  "premise_text": "When Dwayne Wayne and Whitley Gilbert-Wayne's free-spirited and kindhearted, yet rebellious youngest child Deborah enters her freshman year at Hillman College, she finds her parents' shadow difficult to escape as she aims to build her own legacy. She does that while also exploring new freedoms as a part of the new generation of Hillman's finest and brightest.",
+  "premise_from": "section: premise",
+  "premise_words": 57,
+  "opening_text": "A Different World is an American comedy television series and a revival\nWhen Dwayne Wayne and Whitley Gilbert-Wayne's free-spirited and kindhearted, yet rebellious youngest child Deborah enters her freshman year at Hillman College, she finds her parents' shadow difficult to escape as she aims to build her own legacy.\nShe does that while also exploring new freedoms as a part of the new generation of Hillman's finest and brightest.",
+  "opening_parts": [
+    {
+      "source": "lead",
+      "words": 12,
+      "cut": true
+    },
+    {
+      "source": "section: premise",
+      "words": 37,
+      "cut": false
+    },
+    {
+      "source": "section: premise",
+      "words": 20,
+      "cut": false
+    }
+  ],
+  "opening_words": 69,
+  "opening_about": true,
+  "opening_leaks": [
+    "revival"
+  ],
+  "lineage": [
+    {
+      "kind": "based_on",
+      "title": "A Different World",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/A_Different_World",
+      "by": [
+        "Bill Cosby"
+      ],
+      "target_type": null,
+      "target_description": "American sitcom (1987–1993)",
+      "title_from": null,
+      "stated": "A Different World by Bill Cosby",
+      "sentence": null,
+      "where": [
+        "infobox"
+      ],
+      "sourced": false,
+      "pool_id": "_targets/a-different-world",
+      "target_is_show": true
+    },
+    {
+      "kind": "revival_of",
+      "title": "A Different World",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/A_Different_World",
+      "by": null,
+      "target_type": null,
+      "target_description": "American sitcom (1987–1993)",
+      "title_from": null,
+      "stated": "revival of the 1987–1993 NBC sitcom of the same title",
+      "sentence": "A Different World is an American comedy television series and a revival of the 1987–1993 NBC sitcom of the same title.",
+      "where": [
+        "lead"
+      ],
+      "sourced": false,
+      "pool_id": "_targets/a-different-world",
+      "target_is_show": true
+    }
+  ],
+  "related": [
+    {
+      "title": "The Cosby Show",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/The_Cosby_Show",
+      "target_description": "American television sitcom (1984–1992)",
+      "note": null,
+      "field": "related",
+      "stated": "The Cosby Show",
+      "pool_id": null
+    },
+    {
+      "title": "A Different World",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/A_Different_World",
+      "target_description": "American sitcom (1987–1993)",
+      "note": null,
+      "field": "related",
+      "stated": "A Different World",
+      "pool_id": null
+    }
+  ],
+  "lineage_categories": [
+    "American television spinoffs"
+  ],
+  "page": {
+    "title": "A Different World (2026 TV series)",
+    "url": "https://en.wikipedia.org/w/index.php?oldid=1387204107",
+    "revid": 1387204107,
+    "revised": "2026-11-23T00:57:07Z",
+    "fetched": "2026-12-30",
+    "dump": "2026-12-01"
+  },
+  "licence": "CC BY-SA 4.0, by the contributors to the Wikipedia page listed",
+  "changes": "Markup, links and footnotes removed. Wording unchanged. Whole sentences, except where opening_parts says a sentence was cut short.",
+  "evidence": {
+    "page": {
+      "tag": "fact",
+      "source": "https://en.wikipedia.org/w/index.php?oldid=1387204107",
+      "date": "2026-12-30",
+      "reason": "The source of every field tagged fact, unless it names another."
+    },
+    "title": {
+      "tag": "fact"
+    },
+    "wikipedia_url": {
+      "tag": "fact"
+    },
+    "networks": {
+      "tag": "fact"
+    },
+    "network": {
+      "tag": "fact"
+    },
+    "seasons": {
+      "tag": "fact"
+    },
+    "episodes": {
+      "tag": "fact"
+    },
+    "genres": {
+      "tag": "fact"
+    },
+    "running": {
+      "tag": "fact"
+    },
+    "country": {
+      "tag": "fact"
+    },
+    "language": {
+      "tag": "fact"
+    },
+    "short_description": {
+      "tag": "fact"
+    },
+    "first_release": {
+      "tag": "fact"
+    },
+    "last_release": {
+      "tag": "fact"
+    },
+    "format": {
+      "tag": "fact",
+      "reason": "The words after 'is a' or 'was a' in the first sentence of the lead."
+    },
+    "childrens": {
+      "tag": "calculated",
+      "method": "A word in the page's own Wikipedia categories, genres, format or channel."
+    },
+    "animated": {
+      "tag": "calculated",
+      "method": "A word in the page's own Wikipedia categories, genres, format or channel."
+    },
+    "elsewhere_first": {
+      "tag": "calculated",
+      "method": "True when the infobox lists a network outside this pool before ours: a co-production, or a show that moved here."
+    },
+    "non_english": {
+      "tag": "calculated",
+      "method": "True when the infobox names languages and English is not one of them."
+    },
+    "premise_text": {
+      "tag": "fact"
+    },
+    "opening_text": {
+      "tag": "fact",
+      "reason": "Copied from the page; which sentences, and where the first is cut, is decided by the word rules in scripts/pool/b/parse.py."
+    },
+    "premise_from": {
+      "tag": "calculated",
+      "method": "Recorded by scripts/pool/b while copying the text."
+    },
+    "premise_words": {
+      "tag": "calculated",
+      "method": "Recorded by scripts/pool/b while copying the text."
+    },
+    "opening_parts": {
+      "tag": "calculated",
+      "method": "Recorded by scripts/pool/b while copying the text."
+    },
+    "opening_words": {
+      "tag": "calculated",
+      "method": "Recorded by scripts/pool/b while copying the text."
+    },
+    "opening_about": {
+      "tag": "calculated",
+      "method": "Recorded by scripts/pool/b while copying the text."
+    },
+    "opening_leaks": {
+      "tag": "calculated",
+      "method": "Recorded by scripts/pool/b while copying the text."
+    },
+    "lineage": {
+      "tag": "fact",
+      "reason": "Only links the infobox or lead states, or a footnoted 'inspired by' further down; each entry carries the words that state it."
+    },
+    "related": {
+      "tag": "fact",
+      "reason": "Infobox 'related' and 'followed by': Wikipedia gives no direction, so these are not parents."
+    },
+    "lineage_categories": {
+      "tag": "fact",
+      "reason": "The page's own categories about where the show came from."
+    },
+    "parent_named_in": {
+      "tag": "calculated",
+      "method": "A title from lineage appears in that text. Mask it before testing a parent finder."
+    }
+  },
+  "parent_named_in": []
+}

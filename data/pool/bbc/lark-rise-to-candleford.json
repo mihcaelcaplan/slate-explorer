@@ -1,0 +1,207 @@
+{
+  "id": "lark-rise-to-candleford",
+  "title": "Lark Rise to Candleford",
+  "network": "bbc",
+  "networks": [
+    "BBC One",
+    "BBC HD"
+  ],
+  "elsewhere_first": false,
+  "first_release": "2008-01-13",
+  "last_release": "2011-02-13",
+  "running": false,
+  "seasons": 4,
+  "episodes": 40,
+  "genres": [
+    "Period drama"
+  ],
+  "format": "British television period drama series",
+  "short_description": "BBC TV drama series, 2008–2011",
+  "country": [
+    "United Kingdom"
+  ],
+  "language": [
+    "English"
+  ],
+  "childrens": false,
+  "animated": false,
+  "non_english": false,
+  "wikipedia_url": "https://en.wikipedia.org/wiki/Lark_Rise_to_Candleford_(TV_series)",
+  "premise_text": "The series is set in the small Oxfordshire hamlet of Lark Rise, and the wealthier neighbouring market town of Candleford at the end of the 19th century, before the coming of the railway. The series chronicles the daily lives of farmworkers, craftsmen and gentry observing the characters in loving, boisterous and competing communities of families, rivals, friends and neighbours.\n\nThe story is seen through the eyes of a young girl, Laura Timmins (Olivia Hallinan), as she leaves Lark Rise to start a new life under the wing of her mother's cousin, the independent and effervescent Dorcas Lane (Julia Sawalha), who is postmistress at the local post office in Candleford. Through these two characters, viewers experience the force of friendship as Laura and Dorcas see each other through the best and worst of times.",
+  "premise_from": "section: premise",
+  "premise_words": 133,
+  "opening_text": "Lark Rise to Candleford is a British television period drama series, adapted by the BBC from Flora Thompson's trilogy of semi-autobiographical novels about the English countryside, published\nThe series is set in the small Oxfordshire hamlet of Lark Rise, and the wealthier neighbouring market town of Candleford at the end of the 19th century, before the coming of the railway.\nThe series chronicles the daily lives of farmworkers, craftsmen and gentry observing the characters in loving, boisterous and competing communities of families, rivals, friends and neighbours.\nThe story is seen through the eyes of a young girl, Laura Timmins (Olivia Hallinan), as she leaves Lark Rise to start a new life under the wing of her mother's cousin, the independent and effervescent Dorcas Lane (Julia Sawalha), who is postmistress at the local post office in Candleford.",
+  "opening_parts": [
+    {
+      "source": "lead",
+      "words": 27,
+      "cut": true
+    },
+    {
+      "source": "section: premise",
+      "words": 33,
+      "cut": false
+    },
+    {
+      "source": "section: premise",
+      "words": 26,
+      "cut": false
+    },
+    {
+      "source": "section: premise",
+      "words": 50,
+      "cut": false
+    }
+  ],
+  "opening_words": 136,
+  "opening_about": true,
+  "opening_leaks": [],
+  "lineage": [
+    {
+      "kind": "based_on",
+      "title": "Lark Rise to Candleford",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Lark_Rise_to_Candleford",
+      "by": [
+        "Flora Thompson"
+      ],
+      "target_type": "trilogy",
+      "target_description": "Trilogy of novels by Flora Thompson",
+      "title_from": null,
+      "stated": "Lark Rise to Candleford trilogy by Flora Thompson",
+      "sentence": null,
+      "where": [
+        "infobox"
+      ],
+      "sourced": false,
+      "pool_id": null,
+      "target_is_show": false
+    }
+  ],
+  "related": [],
+  "lineage_categories": [],
+  "page": {
+    "title": "Lark Rise to Candleford (TV series)",
+    "url": "https://en.wikipedia.org/w/index.php?oldid=1387295440",
+    "revid": 1387295440,
+    "revised": "2026-11-23T09:01:07Z",
+    "fetched": "2026-12-30",
+    "dump": "2026-12-01"
+  },
+  "licence": "CC BY-SA 4.0, by the contributors to the Wikipedia page listed",
+  "changes": "Markup, links and footnotes removed. Wording unchanged. Whole sentences, except where opening_parts says a sentence was cut short.",
+  "evidence": {
+    "page": {
+      "tag": "fact",
+      "source": "https://en.wikipedia.org/w/index.php?oldid=1387295440",
+      "date": "2026-12-30",
+      "reason": "The source of every field tagged fact, unless it names another."
+    },
+    "title": {
+      "tag": "fact"
+    },
+    "wikipedia_url": {
+      "tag": "fact"
+    },
+    "networks": {
+      "tag": "fact"
+    },
+    "network": {
+      "tag": "fact"
+    },
+    "seasons": {
+      "tag": "fact"
+    },
+    "episodes": {
+      "tag": "fact"
+    },
+    "genres": {
+      "tag": "fact"
+    },
+    "running": {
+      "tag": "fact"
+    },
+    "country": {
+      "tag": "fact"
+    },
+    "language": {
+      "tag": "fact"
+    },
+    "short_description": {
+      "tag": "fact"
+    },
+    "first_release": {
+      "tag": "fact"
+    },
+    "last_release": {
+      "tag": "fact"
+    },
+    "format": {
+      "tag": "fact",
+      "reason": "The words after 'is a' or 'was a' in the first sentence of the lead."
+    },
+    "childrens": {
+      "tag": "calculated",
+      "method": "A word in the page's own Wikipedia categories, genres, format or channel."
+    },
+    "animated": {
+      "tag": "calculated",
+      "method": "A word in the page's own Wikipedia categories, genres, format or channel."
+    },
+    "elsewhere_first": {
+      "tag": "calculated",
+      "method": "True when the infobox lists a network outside this pool before ours: a co-production, or a show that moved here."
+    },
+    "non_english": {
+      "tag": "calculated",
+      "method": "True when the infobox names languages and English is not one of them."
+    },
+    "premise_text": {
+      "tag": "fact"
+    },
+    "opening_text": {
+      "tag": "fact",
+      "reason": "Copied from the page; which sentences, and where the first is cut, is decided by the word rules in scripts/pool/b/parse.py."
+    },
+    "premise_from": {
+      "tag": "calculated",
+      "method": "Recorded by scripts/pool/b while copying the text."
+    },
+    "premise_words": {
+      "tag": "calculated",
+      "method": "Recorded by scripts/pool/b while copying the text."
+    },
+    "opening_parts": {
+      "tag": "calculated",
+      "method": "Recorded by scripts/pool/b while copying the text."
+    },
+    "opening_words": {
+      "tag": "calculated",
+      "method": "Recorded by scripts/pool/b while copying the text."
+    },
+    "opening_about": {
+      "tag": "calculated",
+      "method": "Recorded by scripts/pool/b while copying the text."
+    },
+    "opening_leaks": {
+      "tag": "calculated",
+      "method": "Recorded by scripts/pool/b while copying the text."
+    },
+    "lineage": {
+      "tag": "fact",
+      "reason": "Only links the infobox or lead states, or a footnoted 'inspired by' further down; each entry carries the words that state it."
+    },
+    "related": {
+      "tag": "fact",
+      "reason": "Infobox 'related' and 'followed by': Wikipedia gives no direction, so these are not parents."
+    },
+    "lineage_categories": {
+      "tag": "fact",
+      "reason": "The page's own categories about where the show came from."
+    },
+    "parent_named_in": {
+      "tag": "calculated",
+      "method": "A title from lineage appears in that text. Mask it before testing a parent finder."
+    }
+  },
+  "parent_named_in": []
+}
