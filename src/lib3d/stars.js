@@ -1,6 +1,6 @@
 // Thousands of points. Drag turns (3D) or moves (flat), pinch or wheel zooms, tap picks. Nothing per point in the page.
 //   const sky = createStars(el, { label, onpick(q, deep), onhover(q | null) })      q: { i }, { shape } { pole: [axis, 0 low or 1 high] } or { node: [step, number] }; deep: a double tap
-//   sky.draw({ flat, pos: Int16 values, radius, shown: Uint8 per point, years: Float32 per point, groups: [{ color, size, alpha, points: [i] }],
+//   sky.draw({ flat, pos: Int16 values, radius, shown: Uint8 per point, years: Float32 per point, groups: [{ color, size, alpha, points: [i], hollow: drawn as rings }],
 //              marks: [{ i, ring, color }], lines: [{ from, to (points) or a, b (x, y, z), color, dash, width }], paths: [{ color, pts: [[x, y, z, year]] }],
 //              shapes: [{ xyz, color, on, r, text }] (diamonds), labels: see labels.js,
 //              links: { pairs: Uint16 (a, b, a, b …), strength: 0 to 1 per pair, color(a, b), quiet: fainter }, gain: 0 to 1, axes: see axes.js,
@@ -61,7 +61,7 @@ export function createStars(el, { label, onpick, onhover, onmenu }) {
     if (sc.other) { A = P.slice(); blend(); } else A = P;
     if (!gl) return;
     const p = new Float32Array(3 * m), b = sc.other && new Float32Array(3 * m), c = new Uint8Array(4 * m), a = new Float32Array(2 * m); let j = 0;
-    for (const q of sc.groups) { const base = q.colors ? null : bytes(tone(q.color)); q.live.forEach((i, at) => { const col = base || bytes(tone(q.colors(i))); for (let k = 0; k < 3; k++) { p[3 * j + k] = A[3 * i + k]; if (b) b[3 * j + k] = sc.other[3 * i + k]; } c.set(col, 4 * j); c[4 * j + 3] = 255 * q.alpha; a[2 * j] = q.size; a[2 * j + 1] = sc.years?.[i] ?? 0; j++; }); }
+    for (const q of sc.groups) { const base = q.colors ? null : bytes(tone(q.color)); q.live.forEach((i, at) => { const col = base || bytes(tone(q.colors(i))); for (let k = 0; k < 3; k++) { p[3 * j + k] = A[3 * i + k]; if (b) b[3 * j + k] = sc.other[3 * i + k]; } c.set(col, 4 * j); c[4 * j + 3] = 255 * q.alpha; a[2 * j] = q.hollow ? -q.size : q.size; a[2 * j + 1] = sc.years?.[i] ?? 0; j++; }); }
     gl.dots({ p, c, m: a, q: b, n: m });
     const L = sc.links, e = L ? Array.from(L.strength.keys()).filter(k => sc.shown[L.pairs[2 * k]] && sc.shown[L.pairs[2 * k + 1]]) : [], all = e.length;
     const lp = new Float32Array(6 * all), lq = sc.other && new Float32Array(6 * all), lc = new Uint8Array(8 * all), lm = new Float32Array(4 * all); let at = 0;
@@ -76,7 +76,7 @@ export function createStars(el, { label, onpick, onhover, onmenu }) {
 
   function dots2d(c) {      // without WebGL: the dots on the sheet behind, as before
     const tone = sc.theme?.tone || (x => x), G = grow();
-    for (const q of sc.groups) { c.globalAlpha = q.alpha; c.fillStyle = q.colors ? '' : tone(q.color); for (const i of q.live) if (visible(i)) { if (q.colors) c.fillStyle = tone(q.colors(i)); const r = q.size * K[i] * G; c.fillRect(X[i] - r, Y[i] - r, 2 * r, 2 * r); } }
+    for (const q of sc.groups) { c.globalAlpha = q.alpha; c.fillStyle = q.colors ? '' : tone(q.color); for (const i of q.live) if (visible(i)) { if (q.colors) c.fillStyle = tone(q.colors(i)); const r = q.size * K[i] * G; if (q.hollow) { c.save(); c.strokeStyle = c.fillStyle; c.fillStyle = sc.theme?.halo || '#fff'; c.lineWidth = 1.2; c.beginPath(); c.arc(X[i], Y[i], Math.max(.6, r - .6), 0, 7); c.fill(); c.stroke(); c.restore(); } else c.fillRect(X[i] - r, Y[i] - r, 2 * r, 2 * r); } }
     c.globalAlpha = 1;
   }
 
@@ -94,7 +94,7 @@ export function createStars(el, { label, onpick, onhover, onmenu }) {
         drawn = { look, t: now, zoom: v.zoom, C: [...v.C], ox: v.ox, oy: v.oy };
       }
     } else if (!has && inked) { inked = false; back.style.transform = ''; gb.setTransform(1, 0, 0, 1, 0, 0); gb.clearRect(0, 0, back.width, back.height); drawn = null; areas = []; }
-    gl?.render({ ...v, W, H, R: scale(), asp: wide(), flat: sc.flat, year, grow: G, dpr, glow: !!th.glow, mix: sc.other ? t_ : 0, fade: sc.fade ? sc.fade(v.zoom) : 1, gain: sc.bundled?.(v.zoom) ? 0 : sc.gain ?? 1, cut: Math.max(0, .62 - .26 * Math.log2(Math.max(.6, v.zoom)) - .5 * (sc.gain ?? 0)) });
+    gl?.render({ ...v, W, H, R: scale(), asp: wide(), flat: sc.flat, year, grow: G, dpr, glow: !!th.glow, paper: bytes(halo).map(x => x / 255), mix: sc.other ? t_ : 0, fade: sc.fade ? sc.fade(v.zoom) : 1, gain: sc.bundled?.(v.zoom) ? 0 : sc.gain ?? 1, cut: Math.max(0, .62 - .26 * Math.log2(Math.max(.6, v.zoom)) - .5 * (sc.gain ?? 0)) });
 
     // In front: marks, own lines, shapes, names.
     g.setTransform(dpr, 0, 0, dpr, 0, 0); g.globalAlpha = 1; g.clearRect(0, 0, W, H);
@@ -120,16 +120,17 @@ export function createStars(el, { label, onpick, onhover, onmenu }) {
       for (const y of [y0 - 16, y0 + 17, y0 - 32, y0 + 33]) { const b = [x - 2, y - 8, x + w + 2, y + 8]; if (free(taken, b, W, H)) { taken.push(b); sc.titled.push({ shape: j, text: q.text, box: b }); title(q.text, font, x, y, tone(q.color), w); break; } }
     });
     if (sc.over?.length) { place(); const was = taken.length, view = { W, H, zoom: v.zoom, X, Y, K, visible, alive, project, gain: sc.gain ?? 1, rest: !busy, P, year, flat: sc.flat, taken, moving: busy, tone, halo, ink }, made = sc.over.map(f => f(g, view) || []); hits = made.filter(m => m.hit); overs = [...made.filter(m => !m.hit).flat(), ...hits.flatMap(m => (m.rows || []).map(i => ({ i }))), ...(hits.length ? taken.slice(was).map(box => ({ box })) : [])]; for (const o of overs) if (o.box) taken.push(o.box); g.globalAlpha = 1; g.setLineDash([]); } else overs = hits = [];
-    const told_ = new Set(overs.map(o => o.i)); if (!sc.labels) tags = [];
-    else if (!fly || (!fingers.size && !running && !sliding && now - named > (moving ? 260 : 1400))) { named = now; place(); grid = null; tags = names(g, sc.labels, { X, Y, K, visible: i => visible(i) && !told_.has(i) && (!sc.labels.now || sc.labels.now(i, year)), dot: i => size[i] * K[i] * G }, { W, H, zoom: v.zoom, flat: sc.flat, taken, before: new Set(tags.map(t => t.i)) }); }
-    for (const t of tags) { const s = of(t.i); t.box = [s[0] + t.dx - 3, s[1] + t.dy - 8, s[0] + t.dx + t.w + 3, s[1] + t.dy + 8]; if (alive(t.i) && sc.shown[t.i] && !told_.has(t.i) && !(fly && covered(t.box))) stamp(g, t, s[0] + t.dx, s[1] + t.dy, sc.labels.quiet && !t.strong ? (th.bg ? '#8b98ad' : '#767676') : ink, halo); else t.box = null; }
+    const told_ = new Set(overs.map(o => o.i)); let ride = true; if (!sc.labels) tags = [];
+    else if (!fly || (!fingers.size && !running && !sliding && now - named > (moving ? 260 : 1400))) { named = now; ride = false; place(); grid = null; tags = names(g, sc.labels, { X, Y, K, visible: i => visible(i) && !told_.has(i) && (!sc.labels.now || sc.labels.now(i, year)), dot: i => size[i] * K[i] * G }, { W, H, zoom: v.zoom, flat: sc.flat, taken, before: new Set(tags.map(t => t.i)) }); }
+    // Names that ride along drift into each other and over the edge: the lesser one steps aside. In the idle turn it stays away until the next choice, so nothing flickers.
+    for (const t of tags) { const s = of(t.i); t.box = [s[0] + t.dx - 3, s[1] + t.dy - 8, s[0] + t.dx + t.w + 3, s[1] + t.dy + 8]; if (alive(t.i) && sc.shown[t.i] && !told_.has(t.i) && !(ride && (t.off || !free(taken, t.box, W, H)))) { if (ride) taken.push(t.box); stamp(g, t, s[0] + t.dx, s[1] + t.dy, sc.labels.quiet && !t.strong ? (th.bg ? '#8b98ad' : '#767676') : ink, halo); } else { t.box = null; if (idle.turning()) t.off = true; } }
     const me = aim && document.activeElement === canvas && labels().find(same); if (me) { const b = me.box; g.lineWidth = 2; g.strokeStyle = ink; g.strokeRect(b[0] - 2, b[1] - 2, b[2] - b[0] + 4, b[3] - b[1] + 4); }
   }
   const queue = () => { frame ||= requestAnimationFrame(paint); };
   let sliding = 0, jump = false;      // sliding: shows glide between two pictures; jump: the view is set at once
   let over_ = null, shy = null;      // an element that lies on the map, such as the key, and its place there: no names under it
   const cover = () => { if (!over_?.offsetParent) return null; const a = over_.getBoundingClientRect(), b = canvas.getBoundingClientRect(); return [a.left - b.left - 4, a.top - b.top - 4, a.right - b.left + 4, a.bottom - b.top + 4]; };
-  let overs = [], hits = []; const covered = b => overs.some(({ box: o }) => o && b[0] < o[2] && b[2] > o[0] && b[1] < o[3] && b[3] > o[1]);      // labels drawn by others; while the map moves its own names give way to them
+  let overs = [], hits = [];      // labels drawn by others
   let inked = false;      // something stands on the sheet behind; only wiping it resets this
   let kept = false;      // a zoom is under way that must keep the held show in the frame
   function stir() { moving = true; clearTimeout(rest); rest = setTimeout(() => { if (fingers.size) return stir(); moving = false; if (kept && !glide) { kept = false; if (held != null) centre(held); } queue(); }, REST); queue(); }

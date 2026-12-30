@@ -9,9 +9,11 @@ float k; vec4 place(vec3 p) {
   vec2 px = uView.xy * .5 + uShift + vec2(s.x, -s.y) * uView.z; return vec4(px.x / uView.x * 2. - 1., 1. - px.y / uView.y * 2., 0., 1.);
 }
 float out_(float year) { return mix(uDim, 1., clamp(uYear - year + 1., 0., 1.)); }`;
-const DOT = [`attribute vec3 p; attribute vec4 c; attribute vec2 m; attribute vec3 q; uniform float uGrow, uDpr, uGlow, uMix, uFade; varying vec4 v; varying float r; ${PLACE}
-void main() { gl_Position = place(mix(p, q, uMix)); float o = out_(m.y), s = m.x * mix(.75, 1., o) * k * uGrow; r = (uGlow > .5 ? s * 2.4 + 2. : s) * uDpr; gl_PointSize = 2. * r + 1.; v = vec4(c.rgb, c.a * o * (m.x > 3.5 ? 1. : uFade)); }`,
-`varying vec4 v; varying float r; uniform float uGlow; void main() { float d = length(gl_PointCoord - .5) * (2. * r + 1.);
+const DOT = [`attribute vec3 p; attribute vec4 c; attribute vec2 m; attribute vec3 q; uniform float uGrow, uDpr, uGlow, uMix, uFade; varying vec4 v; varying float r, ring; ${PLACE}
+void main() { gl_Position = place(mix(p, q, uMix)); float big = abs(m.x), o = out_(m.y), s = big * mix(.75, 1., o) * k * uGrow; r = (uGlow > .5 ? s * 2.4 + 2. : s) * uDpr; gl_PointSize = 2. * r + 1.; v = vec4(c.rgb, c.a * o * (big > 3.5 ? 1. : uFade)); ring = m.x < 0. ? 1. : 0.; }`,
+`varying vec4 v; varying float r, ring; uniform float uGlow, uDpr; uniform vec3 uPaper; void main() { float d = length(gl_PointCoord - .5) * (2. * r + 1.);
+  if (ring > .5) {      // a hollow dot: a line in its colour, paper inside; it does not glow
+    if (uGlow > .5) discard; float w = max(1., min(1.3, r / uDpr * .55)) * uDpr, all = v.a * clamp(r + .5 - d, 0., 1.); if (all <= 0.) discard; gl_FragColor = vec4(mix(uPaper, v.rgb, clamp(d - r + w + .5, 0., 1.)) * all, all); return; }
   if (uGlow > .5) { float t = max(0., 1. - d / r); float a = v.a * t * t * .42; gl_FragColor = vec4(v.rgb * a, 0.); return; }
   float a = v.a * clamp(r + .5 - d, 0., 1.); if (a <= 0.) discard; gl_FragColor = vec4(v.rgb * a, a); }`];
 // A line's alpha follows its strength; uCut hides the weak ones when seen from afar.
@@ -35,14 +37,14 @@ export function createGL(canvas) {
     g.uniform1f(u.uFlat, s.flat ? 1 : 0); g.uniform1f(u.uAsp, s.asp); g.uniform1f(u.uYear, s.year); g.uniform1f(u.uDim, .13); g.uniform1f(u.uMix, s.mix || 0);
   }
   return {
-    // p: xyz per vertex; c: rgba bytes; m: size (dots) or strength (lines), and year of release; q: where it goes when the view is mixed
+    // p: xyz per vertex; c: rgba bytes; m: size (dots, negative: hollow) or strength (lines), and year of release; q: where it goes when the view is mixed
     dots: v => fill(dot, v), lines: v => fill(line, v),
     lost: () => g.isContextLost(),
     size(w, h) { canvas.width = w; canvas.height = h; g.viewport(0, 0, w, h); },
     render(s) {
       g.clearColor(0, 0, 0, 0); g.clear(g.COLOR_BUFFER_BIT); g.blendFunc(g.ONE, g.ONE_MINUS_SRC_ALPHA);
       if (line.n) { use(line, s); g.uniform1f(line.u.uCut, s.cut); g.uniform1f(line.u.uGain, s.gain); g.drawArrays(g.LINES, 0, line.n); }
-      if (!dot.n) return; use(dot, s); g.uniform1f(dot.u.uGrow, s.grow); g.uniform1f(dot.u.uDpr, s.dpr); g.uniform1f(dot.u.uFade, s.fade ?? 1);
+      if (!dot.n) return; use(dot, s); g.uniform1f(dot.u.uGrow, s.grow); g.uniform1f(dot.u.uDpr, s.dpr); g.uniform3f(dot.u.uPaper, ...(s.paper || [1, 1, 1])); g.uniform1f(dot.u.uFade, s.fade ?? 1);
       if (s.glow) { g.blendFunc(g.ONE, g.ONE); g.uniform1f(dot.u.uGlow, 1); g.drawArrays(g.POINTS, 0, dot.n); g.blendFunc(g.ONE, g.ONE_MINUS_SRC_ALPHA); }
       g.uniform1f(dot.u.uGlow, 0); g.drawArrays(g.POINTS, 0, dot.n);
     },
