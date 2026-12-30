@@ -3,7 +3,7 @@
 import { h } from '../core/dom.js';
 import { free, measure, stamp } from './labels.js';
 
-export const AXIS = ['#c2410c', '#1d4ed8', '#0d9488'];      // checked for colour-blind readers
+export const AXIS = ['#c2410c', '#1d4ed8', '#0f766e'];      // checked for colour-blind readers
 // Ring and struck ring, wedge down and wedge up, line and cross; drawn in a box of 12 around the middle.
 export const SIGNS = [['M-4 0a4 4 0 1 0 8 0a4 4 0 1 0-8 0', 'M-4 0a4 4 0 1 0 8 0a4 4 0 1 0-8 0M0-6V6'], ['M-4.5-3L0 4L4.5-3', 'M-4.5 3L0-4L4.5 3'], ['M-5 0H5', 'M-5 0H5M0-5V5']];
 export const sign = (k, high) => { const s = document.createElementNS('http://www.w3.org/2000/svg', 'svg'), p = document.createElementNS('http://www.w3.org/2000/svg', 'path'); for (const [a, b] of [['viewBox', '-7 -7 14 14'], ['width', 14], ['height', 14], ['aria-hidden', 'true'], ['style', 'vertical-align:-2px;margin-right:3px']]) s.setAttribute(a, b); for (const [a, b] of [['d', SIGNS[k][+high]], ['fill', 'none'], ['stroke', AXIS[k]], ['stroke-width', 1.8]]) p.setAttribute(a, b); s.append(p); return s; };
@@ -22,7 +22,7 @@ export function poles(g, axes, { project, W, H, tone, halo, taken }) {
       for (let t = OUT; t > .3; t -= .04) {
         const [x0, y0] = project(...unit(k, high ? t : -t)); if (x0 < 0 || y0 < 0 || x0 > W || y0 > H) continue;
         const x = Math.max(6, Math.min(W - w - 6, x0 - w / 2)), y = Math.max(12, Math.min(H - 12, y0)), b = [x - 3, y - 10, x + w + 3, y + 10]; if (!free(taken, b, W, H)) continue;
-        taken.push(b); out.push({ pole: [k, high], box: b }); mark(g, k, high, x + 7, y, c, halo); stamp(g, { text: word, font: FONT, w: w - 17 }, x + 17, y, c, halo); break;
+        taken.push(b); out.push({ pole: [k, high], text: word, box: b }); mark(g, k, high, x + 7, y, c, halo); stamp(g, { text: word, font: FONT, w: w - 17 }, x + 17, y, c, halo); break;
       }
     });
   });
