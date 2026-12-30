@@ -1,0 +1,54 @@
+{
+  "id": "channel-4--derry-girls",
+  "wikipedia_url": "https://en.wikipedia.org/wiki/Derry_Girls",
+  "pool_id": "channel-4/derry-girls",
+  "first_release": "2018-01-04",
+  "seasons": 3,
+  "page_then": "article",
+  "as_of_premiere": true,
+  "revision": {
+    "revid": 817533995,
+    "date": "2017-12-29T00:57:55Z",
+    "when": "before",
+    "url": "https://en.wikipedia.org/w/index.php?oldid=817533995"
+  },
+  "premise_text": null,
+  "premise_from": null,
+  "premise_words": 0,
+  "opening_text": "Derry Girls is a British comedy-drama television series set in Northern Ireland during the Troubles.",
+  "opening_parts": [
+    {
+      "source": "lead",
+      "words": 15,
+      "cut": false
+    }
+  ],
+  "opening_words": 15,
+  "opening_leaks": [],
+  "page_words": 16,
+  "licence": "CC BY-SA 4.0, by the contributors to the Wikipedia page listed",
+  "changes": "Markup, links and footnotes removed. Wording unchanged. Whole sentences, except where opening_parts says a sentence was cut short.",
+  "evidence": {
+    "page": {
+      "tag": "fact",
+      "source": "https://en.wikipedia.org/w/index.php?oldid=817533995",
+      "date": "2026-12-30",
+      "reason": "The text as it stood at that revision."
+    },
+    "opening_text": {
+      "tag": "fact"
+    },
+    "premise_text": {
+      "tag": "fact"
+    },
+    "seasons": {
+      "tag": "fact",
+      "source": "https://en.wikipedia.org/wiki/Derry_Girls",
+      "reason": "From the pool record, as the page stands in December 2026."
+    },
+    "page_then": {
+      "tag": "calculated",
+      "method": "From the page's revision history. A page created later, or moved over from a draft, reads as 'no page yet'."
+    }
+  }
+}

@@ -1,0 +1,59 @@
+{
+  "id": "showtime--who-is-america",
+  "wikipedia_url": "https://en.wikipedia.org/wiki/Who_Is_America?",
+  "pool_id": "showtime/who-is-america",
+  "first_release": "2018-07-15",
+  "seasons": 1,
+  "page_then": "article",
+  "as_of_premiere": true,
+  "revision": {
+    "revid": 850275357,
+    "date": "2018-07-14T21:28:07Z",
+    "when": "before",
+    "url": "https://en.wikipedia.org/w/index.php?oldid=850275357"
+  },
+  "premise_text": "Who Is America? will explore \"the diverse individuals, from the infamous to the unknown across the political and cultural spectrum, who populate our unique nation.\"",
+  "premise_from": "section: premise",
+  "premise_words": 25,
+  "opening_text": "Who Is America? is an upcoming American comedy television series created by and starring Sacha Baron Cohen\nWho Is America? will explore \"the diverse individuals, from the infamous to the unknown across the political and cultural spectrum, who populate our unique nation.\"",
+  "opening_parts": [
+    {
+      "source": "lead",
+      "words": 17,
+      "cut": true
+    },
+    {
+      "source": "section: premise",
+      "words": 25,
+      "cut": false
+    }
+  ],
+  "opening_words": 42,
+  "opening_leaks": [],
+  "page_words": 938,
+  "licence": "CC BY-SA 4.0, by the contributors to the Wikipedia page listed",
+  "changes": "Markup, links and footnotes removed. Wording unchanged. Whole sentences, except where opening_parts says a sentence was cut short.",
+  "evidence": {
+    "page": {
+      "tag": "fact",
+      "source": "https://en.wikipedia.org/w/index.php?oldid=850275357",
+      "date": "2026-12-30",
+      "reason": "The text as it stood at that revision."
+    },
+    "opening_text": {
+      "tag": "fact"
+    },
+    "premise_text": {
+      "tag": "fact"
+    },
+    "seasons": {
+      "tag": "fact",
+      "source": "https://en.wikipedia.org/wiki/Who_Is_America?",
+      "reason": "From the pool record, as the page stands in December 2026."
+    },
+    "page_then": {
+      "tag": "calculated",
+      "method": "From the page's revision history. A page created later, or moved over from a draft, reads as 'no page yet'."
+    }
+  }
+}

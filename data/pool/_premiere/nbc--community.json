@@ -1,0 +1,54 @@
+{
+  "id": "nbc--community",
+  "wikipedia_url": "https://en.wikipedia.org/wiki/Community_(TV_series)",
+  "pool_id": "nbc/community",
+  "first_release": "2009-09-17",
+  "seasons": 6,
+  "page_then": "article",
+  "as_of_premiere": true,
+  "revision": {
+    "revid": 313952507,
+    "date": "2009-09-14T20:20:45Z",
+    "when": "before",
+    "url": "https://en.wikipedia.org/w/index.php?oldid=313952507"
+  },
+  "premise_text": null,
+  "premise_from": null,
+  "premise_words": 0,
+  "opening_text": "Community is an upcoming American comedy series on NBC, where it will",
+  "opening_parts": [
+    {
+      "source": "lead",
+      "words": 12,
+      "cut": true
+    }
+  ],
+  "opening_words": 12,
+  "opening_leaks": [],
+  "page_words": 222,
+  "licence": "CC BY-SA 4.0, by the contributors to the Wikipedia page listed",
+  "changes": "Markup, links and footnotes removed. Wording unchanged. Whole sentences, except where opening_parts says a sentence was cut short.",
+  "evidence": {
+    "page": {
+      "tag": "fact",
+      "source": "https://en.wikipedia.org/w/index.php?oldid=313952507",
+      "date": "2026-12-30",
+      "reason": "The text as it stood at that revision."
+    },
+    "opening_text": {
+      "tag": "fact"
+    },
+    "premise_text": {
+      "tag": "fact"
+    },
+    "seasons": {
+      "tag": "fact",
+      "source": "https://en.wikipedia.org/wiki/Community_(TV_series)",
+      "reason": "From the pool record, as the page stands in December 2026."
+    },
+    "page_then": {
+      "tag": "calculated",
+      "method": "From the page's revision history. A page created later, or moved over from a draft, reads as 'no page yet'."
+    }
+  }
+}

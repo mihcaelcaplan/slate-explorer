@@ -1,0 +1,59 @@
+{
+  "id": "itv--sanditon",
+  "wikipedia_url": "https://en.wikipedia.org/wiki/Sanditon_(TV_series)",
+  "pool_id": "itv/sanditon",
+  "first_release": "2019-08-25",
+  "seasons": 3,
+  "page_then": "article",
+  "as_of_premiere": true,
+  "revision": {
+    "revid": 913560940,
+    "date": "2019-09-01T20:51:17Z",
+    "when": "week after",
+    "url": "https://en.wikipedia.org/w/index.php?oldid=913560940"
+  },
+  "premise_text": "Set in a seaside town during a time of social change, at the time of her death in 1817 Austen had completed 24,000 words of the novel.",
+  "premise_from": "lead",
+  "premise_words": 27,
+  "opening_text": "Sanditon is an eight-part British television drama series adapted by Andrew Davies from an unfinished manuscript by Jane Austen.\nSet in a seaside town during a time of social change, at the time of her death in 1817 Austen had completed 24,000 words of the novel.",
+  "opening_parts": [
+    {
+      "source": "lead",
+      "words": 19,
+      "cut": false
+    },
+    {
+      "source": "lead",
+      "words": 27,
+      "cut": false
+    }
+  ],
+  "opening_words": 46,
+  "opening_leaks": [],
+  "page_words": 183,
+  "licence": "CC BY-SA 4.0, by the contributors to the Wikipedia page listed",
+  "changes": "Markup, links and footnotes removed. Wording unchanged. Whole sentences, except where opening_parts says a sentence was cut short.",
+  "evidence": {
+    "page": {
+      "tag": "fact",
+      "source": "https://en.wikipedia.org/w/index.php?oldid=913560940",
+      "date": "2026-12-30",
+      "reason": "The text as it stood at that revision."
+    },
+    "opening_text": {
+      "tag": "fact"
+    },
+    "premise_text": {
+      "tag": "fact"
+    },
+    "seasons": {
+      "tag": "fact",
+      "source": "https://en.wikipedia.org/wiki/Sanditon_(TV_series)",
+      "reason": "From the pool record, as the page stands in December 2026."
+    },
+    "page_then": {
+      "tag": "calculated",
+      "method": "From the page's revision history. A page created later, or moved over from a draft, reads as 'no page yet'."
+    }
+  }
+}

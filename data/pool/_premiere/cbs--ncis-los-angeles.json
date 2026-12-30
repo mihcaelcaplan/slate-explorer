@@ -1,0 +1,54 @@
+{
+  "id": "cbs--ncis-los-angeles",
+  "wikipedia_url": "https://en.wikipedia.org/wiki/NCIS:_Los_Angeles",
+  "pool_id": "cbs/ncis-los-angeles",
+  "first_release": "2009-09-22",
+  "seasons": 14,
+  "page_then": "article",
+  "as_of_premiere": true,
+  "revision": {
+    "revid": 314801502,
+    "date": "2009-09-18T21:52:05Z",
+    "when": "before",
+    "url": "https://en.wikipedia.org/w/index.php?oldid=314801502"
+  },
+  "premise_text": null,
+  "premise_from": null,
+  "premise_words": 0,
+  "opening_text": "NCIS: Los Angeles (Naval Criminal Investigative Service: Los Angeles) is an American police procedural television series",
+  "opening_parts": [
+    {
+      "source": "lead",
+      "words": 16,
+      "cut": true
+    }
+  ],
+  "opening_words": 16,
+  "opening_leaks": [],
+  "page_words": 352,
+  "licence": "CC BY-SA 4.0, by the contributors to the Wikipedia page listed",
+  "changes": "Markup, links and footnotes removed. Wording unchanged. Whole sentences, except where opening_parts says a sentence was cut short.",
+  "evidence": {
+    "page": {
+      "tag": "fact",
+      "source": "https://en.wikipedia.org/w/index.php?oldid=314801502",
+      "date": "2026-12-30",
+      "reason": "The text as it stood at that revision."
+    },
+    "opening_text": {
+      "tag": "fact"
+    },
+    "premise_text": {
+      "tag": "fact"
+    },
+    "seasons": {
+      "tag": "fact",
+      "source": "https://en.wikipedia.org/wiki/NCIS:_Los_Angeles",
+      "reason": "From the pool record, as the page stands in December 2026."
+    },
+    "page_then": {
+      "tag": "calculated",
+      "method": "From the page's revision history. A page created later, or moved over from a draft, reads as 'no page yet'."
+    }
+  }
+}

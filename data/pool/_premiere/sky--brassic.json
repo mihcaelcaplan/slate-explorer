@@ -1,0 +1,64 @@
+{
+  "id": "sky--brassic",
+  "wikipedia_url": "https://en.wikipedia.org/wiki/Brassic",
+  "pool_id": "sky/brassic",
+  "first_release": "2019-08-22",
+  "seasons": 7,
+  "page_then": "article",
+  "as_of_premiere": true,
+  "revision": {
+    "revid": 911841692,
+    "date": "2019-08-21T14:10:56Z",
+    "when": "before",
+    "url": "https://en.wikipedia.org/w/index.php?oldid=911841692"
+  },
+  "premise_text": "Brassic follows the lives of Vinnie and his five friends as they live their lives in their northern town of Hawley. The working-class group commit various crimes to keep money in their pockets, but as they get older some of them start to wonder if there's more to life away from the town.",
+  "premise_from": "section: premise",
+  "premise_words": 53,
+  "opening_text": "Brassic is an upcoming comedy series\nBrassic follows the lives of Vinnie and his five friends as they live their lives in their northern town of Hawley.\nThe working-class group commit various crimes to keep money in their pockets, but as they get older some of them start to wonder if there's more to life away from the town.",
+  "opening_parts": [
+    {
+      "source": "lead",
+      "words": 6,
+      "cut": true
+    },
+    {
+      "source": "section: premise",
+      "words": 21,
+      "cut": false
+    },
+    {
+      "source": "section: premise",
+      "words": 32,
+      "cut": false
+    }
+  ],
+  "opening_words": 59,
+  "opening_leaks": [],
+  "page_words": 105,
+  "licence": "CC BY-SA 4.0, by the contributors to the Wikipedia page listed",
+  "changes": "Markup, links and footnotes removed. Wording unchanged. Whole sentences, except where opening_parts says a sentence was cut short.",
+  "evidence": {
+    "page": {
+      "tag": "fact",
+      "source": "https://en.wikipedia.org/w/index.php?oldid=911841692",
+      "date": "2026-12-30",
+      "reason": "The text as it stood at that revision."
+    },
+    "opening_text": {
+      "tag": "fact"
+    },
+    "premise_text": {
+      "tag": "fact"
+    },
+    "seasons": {
+      "tag": "fact",
+      "source": "https://en.wikipedia.org/wiki/Brassic",
+      "reason": "From the pool record, as the page stands in December 2026."
+    },
+    "page_then": {
+      "tag": "calculated",
+      "method": "From the page's revision history. A page created later, or moved over from a draft, reads as 'no page yet'."
+    }
+  }
+}

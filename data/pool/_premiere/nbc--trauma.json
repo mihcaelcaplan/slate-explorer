@@ -1,0 +1,59 @@
+{
+  "id": "nbc--trauma",
+  "wikipedia_url": "https://en.wikipedia.org/wiki/Trauma_(American_TV_series)",
+  "pool_id": "nbc/trauma",
+  "first_release": "2009-09-28",
+  "seasons": 1,
+  "page_then": "article",
+  "as_of_premiere": true,
+  "revision": {
+    "revid": 316045958,
+    "date": "2009-09-25T02:20:03Z",
+    "when": "before",
+    "url": "https://en.wikipedia.org/w/index.php?oldid=316045958"
+  },
+  "premise_text": "The series is about a group of paramedics in San Francisco, California.",
+  "premise_from": "lead",
+  "premise_words": 12,
+  "opening_text": "Trauma is an upcoming fall television series\nThe series is about a group of paramedics in San Francisco, California.",
+  "opening_parts": [
+    {
+      "source": "lead",
+      "words": 7,
+      "cut": true
+    },
+    {
+      "source": "lead",
+      "words": 12,
+      "cut": false
+    }
+  ],
+  "opening_words": 19,
+  "opening_leaks": [],
+  "page_words": 46,
+  "licence": "CC BY-SA 4.0, by the contributors to the Wikipedia page listed",
+  "changes": "Markup, links and footnotes removed. Wording unchanged. Whole sentences, except where opening_parts says a sentence was cut short.",
+  "evidence": {
+    "page": {
+      "tag": "fact",
+      "source": "https://en.wikipedia.org/w/index.php?oldid=316045958",
+      "date": "2026-12-30",
+      "reason": "The text as it stood at that revision."
+    },
+    "opening_text": {
+      "tag": "fact"
+    },
+    "premise_text": {
+      "tag": "fact"
+    },
+    "seasons": {
+      "tag": "fact",
+      "source": "https://en.wikipedia.org/wiki/Trauma_(American_TV_series)",
+      "reason": "From the pool record, as the page stands in December 2026."
+    },
+    "page_then": {
+      "tag": "calculated",
+      "method": "From the page's revision history. A page created later, or moved over from a draft, reads as 'no page yet'."
+    }
+  }
+}
