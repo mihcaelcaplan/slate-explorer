@@ -1,0 +1,23 @@
+{
+ "shows": 245,
+ "kind_of_lead": {
+  "same_kind": 0.235,
+  "by_chance": 0.216,
+  "p": 0.1064
+ },
+ "mostly_film_or_not": {
+  "same_kind": 0.585,
+  "by_chance": 0.527,
+  "p": 0.0015
+ },
+ "film_or_not_with_comedy_held_fixed": {
+  "same_kind": 0.585,
+  "by_chance": 0.534,
+  "p": 0.0035
+ },
+ "share_film": 0.38,
+ "evidence": {
+  "tag": "calculated",
+  "method": "Five nearest shows by story, against 2,000 deals of the same kinds."
+ }
+}

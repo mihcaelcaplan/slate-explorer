@@ -1,4 +1,4 @@
-// node scripts/propose/build.mjs [folder with reader answers]
+// node scripts/propose/build.mjs [folder with new reader answers]   (kept in data/proposals/readers.json, and read from there otherwise)
 // Puts every check beside its pitch and writes data/proposals/checked.json and public/data/proposals.json.
 import { existsSync, readFileSync, writeFileSync } from 'node:fs';
 import { join } from 'node:path';
@@ -13,10 +13,12 @@ const plain = t => String(t || '').toLowerCase().normalize('NFKD').replace(/\([^
 // The fresh readers. The bar for "copy" is set by the planted real shows: the highest certainty at which readers still
 // catch most of the plants they recognise.
 const SURE = 60;
-if (process.argv[2]) {
-  const key = read('prompts/readers.json'), plants = Object.fromEntries(read('plants.json').plants.map(p => [`plant:${p.id}`, p])), seen = {};
+const key = read('prompts/readers.json');
+if (process.argv[2]) writeFileSync(join(OUT, 'readers.json'), JSON.stringify(Object.fromEntries(Object.keys(key).map(n => [n, JSON.parse(readFileSync(join(process.argv[2], `${n}.json`), 'utf8'))])), null, 1) + '\n');
+{
+  const answers = read('readers.json'), plants = Object.fromEntries(read('plants.json').plants.map(p => [`plant:${p.id}`, p])), seen = {};
   for (const [name, ids] of Object.entries(key)) {
-    const l = JSON.parse(readFileSync(join(process.argv[2], `${name}.json`), 'utf8'));
+    const l = answers[name];
     if (l.length !== ids.length) throw new Error(`${name}: ${l.length} answers for ${ids.length} premises`);
     ids.forEach((id, i) => {
       const a = l[i], sure = Number(a.sure) || 0, by = `a fresh reader (${name}), a language model shown only the text`;
@@ -44,6 +46,17 @@ for (const p of P) {
   if (c.tone_read) c.tone = { read: c.tone_read, hit: tones[c.tone_read] === p.tone, text_says: p.tone === 'amusement' ? null : text[p.id]?.[p.tone]?.says || null, evidence: { ...c.why_empty.evidence, reason: 'The same fresh reader, asked for the tone in one word. Read from text, only wonder and dread can be told, and not often (data/tone).' } };
   delete c.tone_read;
 }
+// What kind of lead the nearest real shows cast. Kinds only, from data/cast/profiles.json: the files with names are never read
+// here, and nobody is suggested for a part. Billing in alphabetical order does not say who leads, so those shows are left out.
+const cast = JSON.parse(readFileSync(join(ROOT, 'data/cast/profiles.json'), 'utf8')).shows, held = read('casting-test.json');
+const VAGUE = ['no page of their own', 'work before not listed', 'working actor, earlier main parts not stated'];
+const kindOf = id => { const c = cast[id]; return !c || c.billing_alphabetical || !c.first_lead || VAGUE.includes(c.first_lead) ? null : c.first_lead; };
+const casting = p => {
+  const near = found.found[p.id].nearest.map(n => ({ id: n.id, title: n.title, kind: kindOf(n.id) })), known = near.filter(n => n.kind);
+  return { film: known.filter(n => /film/.test(n.kind)).length, known: known.length, usual_film: held.share_film, parent: kindOf(p.parent), examples: known,
+    evidence: { tag: 'judged', by: 'fixed rules', reason: `The kind of work the first-billed lead had done before the premiere (data/cast/profiles.json). First billing is not always the lead. Shows with close stories agree on film or not ${Math.round(100 * held.film_or_not_with_comedy_held_fixed.same_kind)}% of the time, against ${Math.round(100 * held.film_or_not_with_comedy_held_fixed.by_chance)}% by chance; the finer kinds are no closer than chance.` } };
+};
+
 const count = (l, f) => ({ n: l.length, yes: l.filter(f).length }), arm = a => P.filter(p => a.includes(p.arm)), ours = arm(['cell', 'other_tone']);
 report.parent = Object.fromEntries(['cell', 'other_tone', 'wrong_twist', 'no_twist'].map(a => [a, { ...count(arm([a]), p => checks[p.id].readback.by_finder), named_by_reader: checks[arm([a])[0].id].copy ? arm([a]).filter(p => checks[p.id].readback.by_reader).length : null }]));
 report.twist = back.arms;
@@ -58,7 +71,7 @@ if (existsSync(join(OUT, 'voice.json'))) report.voice = read('voice.json');
 const done = P.map(p => ({ ...p, checks: checks[p.id] }));
 writeFileSync(join(OUT, 'checked.json'), JSON.stringify({ ...file, report, pitches: done }, null, 1) + '\n');
 // The app gets the proposals for empty cells. The control batches stay in data/proposals.
-const proposals = rank(done.filter(p => ['cell', 'other_tone'].includes(p.arm))).map(({ batch, run, aimed_twist, ...p }) => p);
+const proposals = rank(done.filter(p => ['cell', 'other_tone'].includes(p.arm)).map(p => ({ ...p, casting: casting(p) }))).map(({ batch, run, aimed_twist, ...p }) => p);
 const kinds = src.kinds, twists = src.twists;
 writeFileSync(join(ROOT, 'public/data/proposals.json'), JSON.stringify({ vocabulary: src.source, pool: src.pool, evidence: src.evidence, kinds, twists, tones: TONES, cells: src.cells, match: read('match.json').cells.filter(c => !c.parent).map(c => `${c.kind}/${c.twist}`), report: { ...report, readers: undefined, voice: undefined }, shows: Object.fromEntries(Object.entries(src.shows).map(([id, { cast, ...x }]) => [id, x])), proposals }, null, 1) + '\n');
 console.log(JSON.stringify(report, (k, v) => (k === 'each' || k === 'voice' ? undefined : v), 1));

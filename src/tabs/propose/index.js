@@ -108,6 +108,10 @@ export function mount(el, ctx) {
       doubt.length ? [h('h4', {}, 'Reasons to doubt it'), h('ul', {}, doubt.map(([a, b, ev]) => h('li', {}, h('strong', {}, a), b, ' ', ev ? tag(ev) : null)))] : null,
       open ? [
         h('dl', {}, Object.entries(LAYER_NAMES).map(([k, n]) => p.layers?.[k] ? [h('dt', {}, n), h('dd', {}, p.layers[k])] : null)), tag(p.evidence?.layers),
+        p.casting?.known ? h('div', {}, h('h4', {}, 'The kind of lead shows like it had'),
+          h('p', {}, `Of the ${plural(p.casting.known, 'nearest show')} where it is known, ${p.casting.film} had a lead known from film. Usual: about ${Math.round(p.casting.usual_film * 10)} in 10. `, tag(p.casting.evidence)),
+          h('ul', {}, p.casting.examples.map(x => h('li', {}, show(x.id), x.kind))), p.casting.parent ? h('p', { class: 'muted' }, `Its parent, ${title(p.parent)}: ${p.casting.parent}.`) : null,
+          h('p', { class: 'muted' }, 'A description of what was done, not a suggestion of anyone.')) : null,
         c.nearest ? h('p', {}, 'Nearest existing show: ', c.nearest.id && (P.shows[c.nearest.id] || data.shows[c.nearest.id]) ? show(c.nearest.id) : c.nearest.title, ` closeness ${Number(c.nearest.sim).toFixed(2)} `, tag(c.nearest.evidence)) : null] : null,
       h('p', { class: 'controls' }, h('button', { type: 'button', onclick: () => { store.set({ filters: { 'propose.pick': p.id } }); notes.open({ about: `Proposal ${p.id}: ${p.lineage}` }); } }, 'Keep with a sentence'),
         p.tone ? flip(p) ? h('button', { type: 'button', onclick: () => { const q = flip(p); set({ 'propose.kind': q.kind, 'propose.twist': q.twist, 'propose.tone': null, 'propose.pick': q.id }, true); } }, `Same parent, opposite tone${flip(p).twist === p.twist ? '' : ', another twist'}`) : h('span', { class: 'muted' }, 'No proposal yet with the opposite tone') : null,
