@@ -1,0 +1,84 @@
+// Space: a playground. One show is pinned at the centre and the space of meaning turns, bends or flows around it.
+import { h, picker, tag } from '../../core/dom.js';
+import { legend, SPACES, swatch } from '../../lib3d/map.js';
+import { EIGHT } from '../../lib3d/themes.js';
+import { axes } from './axes.js';
+import { createStage } from './stage.js';
+import { openSpaces, RANK } from './spaces.js';
+import './style.css';
+
+export const meta = {
+  id: 'space', title: 'Space',
+  question: 'What lies around one show, seen from directions the map cannot show?',
+  guess: 'The map shows 3 of many directions, so most of what looks near on it is not.',
+  status: 'sketch', verdict: null, covers: ['show'],
+};
+
+const EXPERIMENTS = [['axes', 'Turn the axes', axes]];
+const plain = t => t.toLowerCase().normalize('NFD').replace(/&/g, ' and ').replace(/[^a-z0-9 ]/g, '').replace(/\s+/g, ' ').trim().replace(/^the (?=.)/, '');
+
+export function mount(el, ctx) {
+  const { store, tooltip, pool } = ctx, wait = h('p', { class: 'muted' }, 'Loading the shows…'); let dead = false, stage = null, exp = null, stop = null; el.append(wait);
+  openSpaces(pool).then(sp => { if (dead) return; wait.remove(); start(sp); }).catch(e => { console.error(e); if (!dead) wait.replaceWith(h('p', { class: 'error' }, e.message)); });
+
+  function start(sp) {
+    const { p } = sp, get = k => store.get().filters[`space.${k}`] || '', put = (k, v) => store.set({ filters: { [`space.${k}`]: v || null } }), row = id => p.index.get(p.short.get(id) ?? id), idOf = i => p.shows[i].slug || p.shows[i].id;
+    const tabsBar = h('div', { class: 'space-tabs' }), top = h('div', { class: 'controls' }), hits = h('div', { class: 'space-hits' }), own = h('div'), under = h('div'), look = h('div', { class: 'controls' }), hold = h('div'), playbar = h('div', { class: 'space-play' }), honest = h('p', { class: 'space-say' }), said = h('p', { class: 'space-say muted' }), key = h('div'), below = h('div', { class: 'space-list' });
+    el.append(tabsBar, h('div', { class: 'space-head' }, top, own), hits, hold, playbar, under, honest, said, look, key, below);
+    const pins = () => store.get().sel.map(row).filter(i => i != null), first = p.index.get(p.short.get('severance')) ?? 0, pinned = () => pins().at(-1) ?? first;
+    const layerOf = l => (sp.layers.includes(l) ? l : 'whole'), layerName = l => SPACES.find(x => x[0] === l)[1];
+    const button = i => { const b = h('button', { type: 'button', onclick: () => lab.pick(i) }, lab.name(i)); b.addEventListener('pointerenter', e => { if (e.pointerType === 'mouse') tooltip.show('show', idOf(i), b); }); b.addEventListener('pointerleave', () => tooltip.hide()); return b; };
+    const lab = {
+      ...sp, get, put, button, layerName, pinned, pins, name: i => p.shows[i].title, year: i => p.shows[i].year, colour: () => get('colour') || 'near', group: (S, i) => EIGHT[Math.max(0, S.clusters.big[i]) % 8],
+      say: x => said.replaceChildren(...x), list: (...x) => below.replaceChildren(...x.flat(9).filter(Boolean)), key: x => key.replaceChildren(x),
+      // Looking from another show: it becomes the last pin; the one before stays pinned, as in the rest of the app.
+      pick(i) { tooltip.hide(); if (i === pinned() && pins().length) return; store.set({ sel: [...store.get().sel.filter(x => row(x) !== i), idOf(i)].slice(-2) }); },
+    };
+    const play = h('button', { type: 'button', onclick: () => (stage.playing() ? stage.stop() : (exp.replay || (() => stage.play(stage.t() > .5 ? 0 : 1)))()) }, 'Play'), bar = h('input', { type: 'range', min: 0, max: 1000, value: 0, 'aria-label': 'By hand: from the first state to the second', oninput: e => { exp.touch?.(); stage.seek(e.target.value / 1000); } });
+    playbar.append(play, bar);
+    stage = lab.stage = createStage(hold, { label: 'Shows around the pinned one. The lists below say the same in words.', onpick: i => lab.pick(i),
+      onhover: i => (i == null ? tooltip.hide() : tooltip.show('show', idOf(i), stage.where(i))),
+      onplay: (t, on) => { bar.value = Math.round(t * 1000); const w = on ? 'Pause' : 'Play'; if (play.textContent !== w) play.textContent = w; exp?.tick?.(t, on); if (on) honest.replaceChildren('…'); else later(); },
+      onrest: () => check(), onidle: () => drawTop() });
+    if (import.meta.env?.DEV) window.__space = { stage, lab, get exp() { return exp; } };
+    let soon = 0; const later = () => { clearTimeout(soon); soon = setTimeout(check, 200); };
+    // How far the picture can be trusted right now: who is drawn nearest against who is nearest.
+    function check() {
+      if (dead || !exp || stage.playing()) return; const S = space?.[exp.at?.() ?? 0]; if (!S || exp.quiet) return honest.replaceChildren(); const i = pinned(), { rank } = S.near(i), seen = stage.around(i, 12), n = seen.filter(j => rank[j] <= 50).length;
+      if (stage.near()) { const { order, dist } = S.near(i), usual = dist[order[order.length >> 1]]; return honest.replaceChildren(h('b', {}, `Even the nearest, ${lab.name(order[0])}, is ${Math.round(100 * dist[order[0]] / usual)}% as far away as the usual show. `), `Distances from the centre are now the true ones, so what only looked near has gone out; the ${S.rows.length} shows form a shell with few in between. Which way a show lies still depends on the axes. `, tag({ tag: 'calculated', method: `Straight-line distance between full vectors of length 1 in this layer (${S.dims} numbers a show); the angle gives the same order.` })); }
+      honest.replaceChildren(h('b', {}, `${n} of the 12 shows`), ` drawn nearest to ${lab.name(i)} right now are among its 50 truly nearest. `, n < 9 ? 'The others only look near: they differ in directions this picture leaves out.' : '', ' ', tag({ tag: 'calculated', method: `True nearness: the angle between the full vectors of this layer (${S.dims} numbers a show). Drawn nearness: distance on the screen as it stands.` }));
+    }
+
+    const search = h('input', { type: 'search', class: 'space-find', 'aria-label': 'Pin a show', oninput: () => found() });
+    function found() {
+      const q = plain(search.value), parts = q.split(' '); if (q.length < 2) return hits.replaceChildren(); const score = i => { const t = plain(lab.name(i)); return t === q ? 0 : t.startsWith(q) ? 1 : t.includes(q) ? 2 : 3; };
+      const got = p.shows.flatMap((x, i) => (parts.every(w => plain(x.title).includes(w)) ? [i] : [])).sort((a, b) => score(a) - score(b) || lab.name(a).length - lab.name(b).length).slice(0, 8);
+      hits.replaceChildren(...(got.length ? got.map(i => h('button', { type: 'button', onclick: () => { search.value = ''; found(); lab.pick(i); } }, `${lab.name(i)}${lab.year(i) ? ` (${lab.year(i)})` : ''}`)) : [h('span', { class: 'muted' }, 'Not among these shows.')]));
+    }
+    const toggle = (text, on, fn, title) => h('button', { type: 'button', 'aria-pressed': String(on), title, onclick: () => { fn(!on); drawTop(); } }, text); let trails = true;
+    function drawTop() {
+      search.placeholder = `Pinned: ${lab.name(pinned())}`;
+      top.replaceChildren(search, ...(exp?.wants?.includes('layer') ? [picker('Layer', SPACES.filter(([l]) => sp.layers.includes(l)), layerOf(store.get().layer), v => store.set({ layer: v }))] : []), ...(exp?.extra?.() || []));
+      look.replaceChildren(exp?.nofar ? '' : toggle('True distance', stage.near(), on => stage.near(on), 'Put every show at its true distance from the pinned one'), toggle('Idle turn', stage.idle(), on => stage.idle(on)), toggle('Trails', trails, on => { trails = on; stage.trails(on); }),
+        exp?.colours === false ? '' : picker('Colour', [['near', 'true nearness'], ['groups', 'groups of the layer']], lab.colour(), v => put('colour', v === 'near' ? null : v)), h('button', { type: 'button', onclick: () => stage.home() }, 'Reset view'));
+    }
+    function drawTabs() { const now = EXPERIMENTS.find(x => x[0] === get('do')) || EXPERIMENTS[0]; tabsBar.replaceChildren(...EXPERIMENTS.map(([id, text]) => h('button', { type: 'button', 'aria-pressed': String(id === now[0]), onclick: () => put('do', id === EXPERIMENTS[0][0] ? null : id) }, text))); return now; }
+    const keyOf = () => lab.key(legend(lab.colour() === 'groups' ? ['Colours are the 8 large groups of this layer, found in the full vectors. Large dots: truly near.'] : [[swatch(RANK.near), '12 truly nearest'], [swatch(RANK.close), 'to 50'], [swatch(RANK.wide), 'to 200'], [swatch(RANK.rest), 'all others']]));
+    const nearList = S => { const i = pinned(), { order } = S.near(i); lab.list(h('h2', {}, `Truly nearest to ${lab.name(i)}`), order.slice(0, 12).map(button), h('p', { class: 'muted' }, 'Tap a show, here or in the picture, to look from there.')); };
+    Object.assign(lab, { nearList, keyOf });
+
+    let running = '', space = null, turn = 0;
+    async function draw(changed) {
+      const [id, , make] = drawTabs(), mine = ++turn;
+      if (running !== id) { exp?.end?.(); exp = make(lab); running = id; own.replaceChildren(exp.controls || ''); under.replaceChildren(exp.under || ''); below.replaceChildren(); hits.replaceChildren(); said.replaceChildren(); space = null; }
+      drawTop(); const need = exp.layers?.() || [layerOf(store.get().layer)], got = await Promise.all(need.map(sp.layer)); if (dead || mine !== turn) return;
+      const i = pinned(), gone = got.find(S => !S.has[i]); if (gone) { said.replaceChildren(`${lab.name(i)} has no text for ${layerName(gone.id).toLowerCase()}, so it has no place there. Pin another show or choose another layer.`); return; }
+      space = got; if (exp.colours !== false) keyOf(); if (!exp.lists) nearList(got[0]); exp.pose(got, i, changed); drawTop(); later();
+    }
+    const fail = e => { console.error(e); said.replaceChildren(h('span', { class: 'error' }, e.message)); };
+    const sign = st => JSON.stringify([st.sel, st.layer, Object.entries(st.filters).filter(([k]) => /^space\./.test(k) && k !== 'space.axes').sort()]); let seen = sign(store.get());      // what the picture depends on; the axes save themselves
+    stop = store.subscribe((st, ch) => { if (st.tab === 'space' && ch.some(k => k === 'sel' || k === 'layer' || k === 'filters')) { const s = sign(st); if (s !== seen) { seen = s; draw(ch).catch(fail); } } });
+    draw([]).catch(fail);
+  }
+  return () => { dead = true; stop?.(); exp?.end?.(); stage?.destroy(); };
+}

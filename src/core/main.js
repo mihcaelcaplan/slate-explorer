@@ -6,7 +6,7 @@ import { createNotes } from './notes.js';
 import { createTaste } from './taste.js';
 import { createPool } from './pool.js';
 import { createForYou } from './for-you.js';
-import { tabs, ARCHIVE, HOME } from '../tabs/index.js';
+import { tabs, ARCHIVE, FRONT } from '../tabs/index.js';
 
 const app = document.getElementById('app');
 
@@ -43,8 +43,8 @@ async function start() {
   function drawHead(st) {
     const go = t => h('button', { type: 'button', 'aria-current': t.meta.id === mounted ? 'page' : null,
       onclick: () => { older.open = false; store.set({ tab: t.meta.id }); } }, t.meta.title);
-    const old = tabs.filter(t => t.meta.id !== HOME), here = old.find(t => t.meta.id === mounted);
-    nav.replaceChildren(...tabs.filter(t => t.meta.id === HOME).map(go));
+    const old = tabs.filter(t => !FRONT.includes(t.meta.id)), here = old.find(t => t.meta.id === mounted);
+    nav.replaceChildren(...tabs.filter(t => FRONT.includes(t.meta.id)).map(go));
     older.replaceChildren(h('summary', {}, here ? here.meta.title : ['Older', h('span', { class: 'wide-only' }, ' views')]), h('div', {}, old.map(go)));
     yearBox.replaceChildren(picker('Year', data.meta.years.map(y => [y, y]), st.year ?? data.meta.default_year,
       v => store.set({ year: +v === data.meta.default_year ? null : +v })));
