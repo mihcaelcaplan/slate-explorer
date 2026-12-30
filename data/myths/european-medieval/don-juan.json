@@ -1,0 +1,128 @@
+{
+  "id": "don-juan",
+  "title": "Don Juan",
+  "tradition": "european-medieval",
+  "tradition_name": "Germanic and other European epic and legend",
+  "region": "Europe",
+  "people": "Spanish",
+  "period": "first written as a play published around 1630",
+  "standing": "historical literature and folk legend",
+  "care": null,
+  "wikipedia_url": "https://en.wikipedia.org/wiki/Don_Juan",
+  "page": {
+    "title": "Don Juan",
+    "url": "https://en.wikipedia.org/w/index.php?oldid=1381695870",
+    "revid": 1381695870,
+    "revised": "2026-10-24T05:21:15Z",
+    "fetched": "2026-12-30",
+    "dump": "2026-12-01"
+  },
+  "licence": "Source page: CC BY-SA 4.0, by the contributors to the Wikipedia page listed. No wording of the page is kept here.",
+  "summary": "Don Juan, a wealthy Andalusian libertine, spends his life seducing women, often in disguise, sure that death is far off and there is time to repent. He gambles and fights, and in most versions kills Don Gonzalo, father of a girl he has seduced. Later he invites the dead man's statue to dinner. In the first play, the statue drags him down to hell. Other versions have him go willingly, unrepentant, die denied salvation, or ask for pardon and receive it.",
+  "codes": [
+    {
+      "system": "ATU",
+      "code": "470A",
+      "stated": "Later in life, he began writing Don Juan Triumphant, spending decades on the piece, which Christine Daaé heard after hiding in her room after removing Erik's mask. The former Thai Queen Sirikit once told reporters that her son Crown Prince ",
+      "where": "text",
+      "source": "https://en.wikipedia.org/w/index.php?oldid=1381695870"
+    }
+  ],
+  "labels": {
+    "booker": "tragedy",
+    "thompson": [
+      "K",
+      "Q"
+    ],
+    "journey": "no"
+  },
+  "pilot": {
+    "named": {
+      "who": "Don Juan, a rich young libertine, along with his servant and the women he pursues.",
+      "where": "Seville and Andalusia in Spain, a society that sets great store by honour.",
+      "wants": "Don Juan wants to seduce women of every age and station.",
+      "obstacle": "Family honour, the consequences of violence, and a judgment he believes is still far away.",
+      "repeats": "He takes on a disguise, seduces another woman, and leaves dishonour and enemies behind.",
+      "opening": "Don Juan, a wealthy libertine who seduces women through smooth talk and disguise, who kills the father of one of them, and who then invites the dead man's statue to dinner."
+    },
+    "masked": {
+      "who": "Someone, a rich young libertine, along with his servant and the women he pursues.",
+      "where": "Somewhere, a society that sets great store by honour.",
+      "wants": "Someone wants to seduce women of every age and station.",
+      "obstacle": "Family honour, the consequences of violence, and a judgment he believes is still far away.",
+      "repeats": "He takes on a disguise, seduces another woman, and leaves dishonour and enemies behind.",
+      "opening": "Someone, a wealthy libertine who seduces women through smooth talk and disguise, who kills the father of one of them, and who then invites the dead man's statue to dinner."
+    }
+  },
+  "evidence": {
+    "page": {
+      "tag": "fact",
+      "source": "https://en.wikipedia.org/w/index.php?oldid=1381695870",
+      "date": "2026-12-30",
+      "reason": "The source of every field tagged fact."
+    },
+    "title": {
+      "tag": "fact"
+    },
+    "wikipedia_url": {
+      "tag": "fact"
+    },
+    "tradition": {
+      "tag": "judged",
+      "by": "Claude Sonnet, second pass, extra-3",
+      "reason": "The lane's grouping of the page, see scripts/myths/candidates.json."
+    },
+    "tradition_name": {
+      "tag": "judged",
+      "by": "Claude Sonnet, second pass, extra-3",
+      "reason": "As tradition."
+    },
+    "region": {
+      "tag": "judged",
+      "by": "Claude Sonnet, second pass, extra-3",
+      "reason": "As tradition."
+    },
+    "people": {
+      "tag": "judged",
+      "by": "Claude Sonnet, second pass, extra-3",
+      "reason": "Read off the page text by the writer; null when the text names none."
+    },
+    "period": {
+      "tag": "judged",
+      "by": "Claude Sonnet, second pass, extra-3",
+      "reason": "Only when the page text states it."
+    },
+    "standing": {
+      "tag": "judged",
+      "by": "Claude Sonnet, second pass, extra-3",
+      "reason": "The lane's note on whether the tradition is living; a caution, not a finding."
+    },
+    "care": {
+      "tag": "judged",
+      "by": "Claude Sonnet, second pass, extra-3",
+      "reason": "The lane's caution for the tradition, plus what the writer found the page to say about sacred or restricted material."
+    },
+    "licence": {
+      "tag": "fact"
+    },
+    "summary": {
+      "tag": "judged",
+      "by": "Claude Sonnet, second pass, extra-3",
+      "reason": "A writer's paraphrase of the page's lead and story sections, told to add nothing from elsewhere. Prompt: data/myths/asked/writer.md."
+    },
+    "codes": {
+      "tag": "fact",
+      "reason": "Tale-type and motif numbers the page itself states, each with the words that state it. A code Wikipedia gives is Wikipedia's claim about the index, not checked against the index."
+    },
+    "labels": {
+      "tag": "judged",
+      "by": "Claude Sonnet, second pass, extra-3",
+      "reason": "The writer's own sorting into Booker's seven plots, Thompson's chapters and a journey shape. Labels only."
+    },
+    "pilot": {
+      "tag": "judged",
+      "by": "Claude Sonnet, second pass, extra-3",
+      "reason": "The story restated as the opening situation of a series, and again with names masked, by the same writer from the same text."
+    }
+  }
+}

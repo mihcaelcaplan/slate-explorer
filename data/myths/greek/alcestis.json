@@ -1,0 +1,120 @@
+{
+  "id": "alcestis",
+  "title": "Alcestis and Admetus",
+  "tradition": "greek",
+  "tradition_name": "Greek",
+  "region": "Mediterranean Europe",
+  "people": "Greek",
+  "period": null,
+  "standing": "historical; retold continuously",
+  "care": null,
+  "wikipedia_url": "https://en.wikipedia.org/wiki/Alcestis",
+  "page": {
+    "title": "Alcestis",
+    "url": "https://en.wikipedia.org/w/index.php?oldid=1382818332",
+    "revid": 1382818332,
+    "revised": "2026-10-30T13:25:33Z",
+    "fetched": "2026-12-30",
+    "dump": "2026-12-01"
+  },
+  "licence": "Source page: CC BY-SA 4.0, by the contributors to the Wikipedia page listed. No wording of the page is kept here.",
+  "summary": "King Pelias will give his daughter Alcestis only to a man who can yoke a lion and a boar to a chariot. Admetus manages it with help from Apollo, then serving as his shepherd, and marries her. He forgets an offering to Artemis and finds snakes in the bridal chamber, a sign of early death. Apollo tricks the Fates into letting someone die in his place. Even his old parents refuse; only Alcestis volunteers. Heracles rescues her from the underworld and brings her back, though she must stay silent for three days.",
+  "codes": [],
+  "labels": {
+    "booker": "rebirth",
+    "thompson": [
+      "T",
+      "E"
+    ],
+    "journey": "yes"
+  },
+  "pilot": {
+    "named": {
+      "who": "A king and the wife who loves him enough to die in his place.",
+      "where": "A royal house in ancient Greece, visited by gods, with the underworld below.",
+      "wants": "To keep her husband alive.",
+      "obstacle": "His death is fated unless another person takes it.",
+      "repeats": "Debts to the gods fall due, and friends and family are tested for what they will give.",
+      "opening": "Alcestis, a princess devoted to the king who won her through an impossible task, who offers to die in his place when nobody else, not even his elderly parents, will do so."
+    },
+    "masked": {
+      "who": "A king and the wife who loves him enough to die in his place.",
+      "where": "A royal house in an ancient land, visited by gods, with the underworld below.",
+      "wants": "To keep her husband alive.",
+      "obstacle": "His death is fated unless another person takes it.",
+      "repeats": "Debts to the gods fall due, and friends and family are tested for what they will give.",
+      "opening": "Someone, a princess devoted to the king who won her through an impossible task, who offers to die in his place when nobody else, not even his elderly parents, will do so."
+    }
+  },
+  "evidence": {
+    "page": {
+      "tag": "fact",
+      "source": "https://en.wikipedia.org/w/index.php?oldid=1382818332",
+      "date": "2026-12-30",
+      "reason": "The source of every field tagged fact."
+    },
+    "title": {
+      "tag": "fact"
+    },
+    "wikipedia_url": {
+      "tag": "fact"
+    },
+    "tradition": {
+      "tag": "judged",
+      "by": "Claude Sonnet, second pass, extra-2",
+      "reason": "The lane's grouping of the page, see scripts/myths/candidates.json."
+    },
+    "tradition_name": {
+      "tag": "judged",
+      "by": "Claude Sonnet, second pass, extra-2",
+      "reason": "As tradition."
+    },
+    "region": {
+      "tag": "judged",
+      "by": "Claude Sonnet, second pass, extra-2",
+      "reason": "As tradition."
+    },
+    "people": {
+      "tag": "judged",
+      "by": "Claude Sonnet, second pass, extra-2",
+      "reason": "Read off the page text by the writer; null when the text names none."
+    },
+    "period": {
+      "tag": "judged",
+      "by": "Claude Sonnet, second pass, extra-2",
+      "reason": "Only when the page text states it."
+    },
+    "standing": {
+      "tag": "judged",
+      "by": "Claude Sonnet, second pass, extra-2",
+      "reason": "The lane's note on whether the tradition is living; a caution, not a finding."
+    },
+    "care": {
+      "tag": "judged",
+      "by": "Claude Sonnet, second pass, extra-2",
+      "reason": "The lane's caution for the tradition, plus what the writer found the page to say about sacred or restricted material."
+    },
+    "licence": {
+      "tag": "fact"
+    },
+    "summary": {
+      "tag": "judged",
+      "by": "Claude Sonnet, second pass, extra-2",
+      "reason": "A writer's paraphrase of the page's lead and story sections, told to add nothing from elsewhere. Prompt: data/myths/asked/writer.md."
+    },
+    "codes": {
+      "tag": "fact",
+      "reason": "Tale-type and motif numbers the page itself states, each with the words that state it. A code Wikipedia gives is Wikipedia's claim about the index, not checked against the index."
+    },
+    "labels": {
+      "tag": "judged",
+      "by": "Claude Sonnet, second pass, extra-2",
+      "reason": "The writer's own sorting into Booker's seven plots, Thompson's chapters and a journey shape. Labels only."
+    },
+    "pilot": {
+      "tag": "judged",
+      "by": "Claude Sonnet, second pass, extra-2",
+      "reason": "The story restated as the opening situation of a series, and again with names masked, by the same writer from the same text."
+    }
+  }
+}

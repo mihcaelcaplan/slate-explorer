@@ -1,0 +1,120 @@
+{
+  "id": "susanna",
+  "title": "Susanna and the Elders",
+  "tradition": "hebrew-bible",
+  "tradition_name": "Hebrew Bible and Jewish narrative",
+  "region": "West Asia",
+  "people": "Jewish and Christian tradition",
+  "period": "Greek text from about the 2nd century BC",
+  "standing": "living sacred scripture in Judaism, Christianity and, in part, Islam",
+  "care": "Sacred scripture for living religions. Described from public encyclopaedic text only, as narrative. This is scripture for several Christian churches, while others place it outside the canon and the Jewish Bible does not include it.",
+  "wikipedia_url": "https://en.wikipedia.org/wiki/Susanna_(Book_of_Daniel)",
+  "page": {
+    "title": "Susanna (Book of Daniel)",
+    "url": "https://en.wikipedia.org/w/index.php?oldid=1386558132",
+    "revid": 1386558132,
+    "revised": "2026-11-19T04:17:18Z",
+    "fetched": "2026-12-30",
+    "dump": "2026-12-01"
+  },
+  "licence": "Source page: CC BY-SA 4.0, by the contributors to the Wikipedia page listed. No wording of the page is kept here.",
+  "summary": "Susanna, a Hebrew wife, bathes alone in her locked garden while two elders spy on her. They demand that she lie with them. When she refuses, they accuse her of adultery with a young man under a tree, and she is condemned to die. The young Daniel interrupts and insists the accusers be questioned separately. One names a small mastic tree and the other a great oak. The contradiction exposes their lie to everyone. Susanna is saved, and the two false accusers are put to death.",
+  "codes": [],
+  "labels": {
+    "booker": "rebirth",
+    "thompson": [
+      "J",
+      "Q"
+    ],
+    "journey": "no"
+  },
+  "pilot": {
+    "named": {
+      "who": "Susanna, a Hebrew wife falsely accused, and Daniel, a young man who speaks up for her.",
+      "where": "A Hebrew community, with a walled private garden and a public judgment.",
+      "wants": "Susanna wants to stay faithful and have her innocence known.",
+      "obstacle": "Two elders, whose word is believed, lie about her to punish her refusal.",
+      "repeats": "Careful questioning could expose the lies of powerful accusers in case after case.",
+      "opening": "Susanna, a faithful wife condemned to death after two elders she refused accuse her of adultery, and Daniel, a young man who halts the execution and sets out to question her accusers separately."
+    },
+    "masked": {
+      "who": "Someone, a wife falsely accused, and someone, a young man who speaks up for her.",
+      "where": "A community of a group, with a walled private garden and a public judgment.",
+      "wants": "Someone wants to stay faithful and have her innocence known.",
+      "obstacle": "Two respected old men, whose word is believed, lie about her to punish her refusal.",
+      "repeats": "Careful questioning could expose the lies of powerful accusers in case after case.",
+      "opening": "Someone, a faithful wife condemned to death after two respected old men she refused accuse her of adultery, and someone, a young man who halts the execution and sets out to question her accusers separately."
+    }
+  },
+  "evidence": {
+    "page": {
+      "tag": "fact",
+      "source": "https://en.wikipedia.org/w/index.php?oldid=1386558132",
+      "date": "2026-12-30",
+      "reason": "The source of every field tagged fact."
+    },
+    "title": {
+      "tag": "fact"
+    },
+    "wikipedia_url": {
+      "tag": "fact"
+    },
+    "tradition": {
+      "tag": "judged",
+      "by": "Claude Sonnet, second pass, extra-7",
+      "reason": "The lane's grouping of the page, see scripts/myths/candidates.json."
+    },
+    "tradition_name": {
+      "tag": "judged",
+      "by": "Claude Sonnet, second pass, extra-7",
+      "reason": "As tradition."
+    },
+    "region": {
+      "tag": "judged",
+      "by": "Claude Sonnet, second pass, extra-7",
+      "reason": "As tradition."
+    },
+    "people": {
+      "tag": "judged",
+      "by": "Claude Sonnet, second pass, extra-7",
+      "reason": "Read off the page text by the writer; null when the text names none."
+    },
+    "period": {
+      "tag": "judged",
+      "by": "Claude Sonnet, second pass, extra-7",
+      "reason": "Only when the page text states it."
+    },
+    "standing": {
+      "tag": "judged",
+      "by": "Claude Sonnet, second pass, extra-7",
+      "reason": "The lane's note on whether the tradition is living; a caution, not a finding."
+    },
+    "care": {
+      "tag": "judged",
+      "by": "Claude Sonnet, second pass, extra-7",
+      "reason": "The lane's caution for the tradition, plus what the writer found the page to say about sacred or restricted material."
+    },
+    "licence": {
+      "tag": "fact"
+    },
+    "summary": {
+      "tag": "judged",
+      "by": "Claude Sonnet, second pass, extra-7",
+      "reason": "A writer's paraphrase of the page's lead and story sections, told to add nothing from elsewhere. Prompt: data/myths/asked/writer.md."
+    },
+    "codes": {
+      "tag": "fact",
+      "reason": "Tale-type and motif numbers the page itself states, each with the words that state it. A code Wikipedia gives is Wikipedia's claim about the index, not checked against the index."
+    },
+    "labels": {
+      "tag": "judged",
+      "by": "Claude Sonnet, second pass, extra-7",
+      "reason": "The writer's own sorting into Booker's seven plots, Thompson's chapters and a journey shape. Labels only."
+    },
+    "pilot": {
+      "tag": "judged",
+      "by": "Claude Sonnet, second pass, extra-7",
+      "reason": "The story restated as the opening situation of a series, and again with names masked, by the same writer from the same text."
+    }
+  }
+}

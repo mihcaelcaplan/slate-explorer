@@ -1,0 +1,120 @@
+{
+  "id": "king-horn",
+  "title": "King Horn",
+  "tradition": "european-medieval",
+  "tradition_name": "Germanic and other European epic and legend",
+  "region": "Europe",
+  "people": "English (Middle English romance)",
+  "period": "mid 13th century",
+  "standing": "historical literature and folk legend",
+  "care": null,
+  "wikipedia_url": "https://en.wikipedia.org/wiki/King_Horn",
+  "page": {
+    "title": "King Horn",
+    "url": "https://en.wikipedia.org/w/index.php?oldid=1376957405",
+    "revid": 1376957405,
+    "revised": "2026-09-27T03:45:25Z",
+    "fetched": "2026-12-30",
+    "dump": "2026-12-01"
+  },
+  "licence": "Source page: CC BY-SA 4.0, by the contributors to the Wikipedia page listed. No wording of the page is kept here.",
+  "summary": "Saracen invaders kill King Murry and set his young son Horn adrift with companions. In Westernesse Horn and Princess Rymenhild fall in love, but the envious Fikenhild betrays them and Horn is exiled. In Ireland he serves King Thurston under a false name and defeats his father's killers. Seven years on, Rymenhild is being married to King Modi. Horn returns disguised as a pilgrim, reveals himself by her ring, and his Irish knights kill Modi and the guests. He marries Rymenhild and vows to free his homeland, which he later does.",
+  "codes": [],
+  "labels": {
+    "booker": "the quest",
+    "thompson": [
+      "R",
+      "T"
+    ],
+    "journey": "partly"
+  },
+  "pilot": {
+    "named": {
+      "who": "Horn, a young prince robbed of his father and throne, and Princess Rymenhild, who loves him.",
+      "where": "Seaside kingdoms: his homeland, Westernesse and Ireland.",
+      "wants": "To win Rymenhild and take back his father's kingdom.",
+      "obstacle": "Invaders, exile, a treacherous friend and a rival king.",
+      "repeats": "Horn proves himself in a new land while enemies and betrayals pull him from home.",
+      "opening": "Horn, a young prince cast adrift after invaders kill his father, who falls in love with the princess Rymenhild at a foreign court, is betrayed into exile and fights to win back both her and his kingdom."
+    },
+    "masked": {
+      "who": "Someone, a young prince robbed of his father and throne, and someone, a princess who loves him.",
+      "where": "Seaside kingdoms: his homeland, somewhere and somewhere.",
+      "wants": "To win someone and take back his father's kingdom.",
+      "obstacle": "Invaders, exile, a treacherous friend and a rival king.",
+      "repeats": "Someone proves himself in a new land while enemies and betrayals pull him from home.",
+      "opening": "Someone, a young prince cast adrift after invaders kill his father, who falls in love with a princess, someone, at a foreign court, is betrayed into exile and fights to win back both her and his kingdom."
+    }
+  },
+  "evidence": {
+    "page": {
+      "tag": "fact",
+      "source": "https://en.wikipedia.org/w/index.php?oldid=1376957405",
+      "date": "2026-12-30",
+      "reason": "The source of every field tagged fact."
+    },
+    "title": {
+      "tag": "fact"
+    },
+    "wikipedia_url": {
+      "tag": "fact"
+    },
+    "tradition": {
+      "tag": "judged",
+      "by": "Claude Sonnet, second pass, extra-7",
+      "reason": "The lane's grouping of the page, see scripts/myths/candidates.json."
+    },
+    "tradition_name": {
+      "tag": "judged",
+      "by": "Claude Sonnet, second pass, extra-7",
+      "reason": "As tradition."
+    },
+    "region": {
+      "tag": "judged",
+      "by": "Claude Sonnet, second pass, extra-7",
+      "reason": "As tradition."
+    },
+    "people": {
+      "tag": "judged",
+      "by": "Claude Sonnet, second pass, extra-7",
+      "reason": "Read off the page text by the writer; null when the text names none."
+    },
+    "period": {
+      "tag": "judged",
+      "by": "Claude Sonnet, second pass, extra-7",
+      "reason": "Only when the page text states it."
+    },
+    "standing": {
+      "tag": "judged",
+      "by": "Claude Sonnet, second pass, extra-7",
+      "reason": "The lane's note on whether the tradition is living; a caution, not a finding."
+    },
+    "care": {
+      "tag": "judged",
+      "by": "Claude Sonnet, second pass, extra-7",
+      "reason": "The lane's caution for the tradition, plus what the writer found the page to say about sacred or restricted material."
+    },
+    "licence": {
+      "tag": "fact"
+    },
+    "summary": {
+      "tag": "judged",
+      "by": "Claude Sonnet, second pass, extra-7",
+      "reason": "A writer's paraphrase of the page's lead and story sections, told to add nothing from elsewhere. Prompt: data/myths/asked/writer.md."
+    },
+    "codes": {
+      "tag": "fact",
+      "reason": "Tale-type and motif numbers the page itself states, each with the words that state it. A code Wikipedia gives is Wikipedia's claim about the index, not checked against the index."
+    },
+    "labels": {
+      "tag": "judged",
+      "by": "Claude Sonnet, second pass, extra-7",
+      "reason": "The writer's own sorting into Booker's seven plots, Thompson's chapters and a journey shape. Labels only."
+    },
+    "pilot": {
+      "tag": "judged",
+      "by": "Claude Sonnet, second pass, extra-7",
+      "reason": "The story restated as the opening situation of a series, and again with names masked, by the same writer from the same text."
+    }
+  }
+}

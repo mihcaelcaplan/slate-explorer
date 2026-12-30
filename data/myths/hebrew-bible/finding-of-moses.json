@@ -1,0 +1,120 @@
+{
+  "id": "finding-of-moses",
+  "title": "Finding of Moses",
+  "tradition": "hebrew-bible",
+  "tradition_name": "Hebrew Bible and Jewish narrative",
+  "region": "West Asia",
+  "people": "Jewish (Hebrew Bible)",
+  "period": null,
+  "standing": "living sacred scripture in Judaism, Christianity and, in part, Islam",
+  "care": "Sacred scripture for living religions. Described from public encyclopaedic text only, as narrative. This is sacred scripture for living religions.",
+  "wikipedia_url": "https://en.wikipedia.org/wiki/Finding_of_Moses",
+  "page": {
+    "title": "Finding of Moses",
+    "url": "https://en.wikipedia.org/w/index.php?oldid=1387900465",
+    "revid": 1387900465,
+    "revised": "2026-11-25T22:57:29Z",
+    "fetched": "2026-12-30",
+    "dump": "2026-12-01"
+  },
+  "licence": "Source page: CC BY-SA 4.0, by the contributors to the Wikipedia page listed. No wording of the page is kept here.",
+  "summary": "While the Jewish people are held in Egypt, Pharaoh orders that every Hebrew boy born must be thrown into the Nile, while girls may live. Moses is born under this order. His mother, traditionally named Jochabed, leaves him among the reeds of the river in a vessel, a basket or small ark; some depictions include his sister Miriam at this moment. There Pharaoh's daughter, with her attendants, finds the baby in the water, and he is saved from it.",
+  "codes": [],
+  "labels": {
+    "booker": "none of these",
+    "thompson": [
+      "R",
+      "S"
+    ],
+    "journey": "no"
+  },
+  "pilot": {
+    "named": {
+      "who": "The baby Moses, his mother, and the daughter of Pharaoh.",
+      "where": "Egypt on the River Nile, where the Jewish people are held captive.",
+      "wants": "His mother's child must live.",
+      "obstacle": "The ruler has ordered every Hebrew boy thrown into the river.",
+      "repeats": "A family must keep a forbidden child safe under a ruler's deadly order.",
+      "opening": "Moses, a Hebrew baby born under a royal order that such boys be drowned, who is set among the reeds of the Nile in a basket and found there by the daughter of Pharaoh."
+    },
+    "masked": {
+      "who": "The baby someone, his mother, and the daughter of a ruler.",
+      "where": "Somewhere on a great river, where a group of people is held captive.",
+      "wants": "His mother's child must live.",
+      "obstacle": "The ruler has ordered every boy of the group thrown into the river.",
+      "repeats": "A family must keep a forbidden child safe under a ruler's deadly order.",
+      "opening": "Someone, a baby born under a royal order that boys of a captive group be drowned, who is set among the reeds of somewhere river in a basket and found there by the daughter of a ruler."
+    }
+  },
+  "evidence": {
+    "page": {
+      "tag": "fact",
+      "source": "https://en.wikipedia.org/w/index.php?oldid=1387900465",
+      "date": "2026-12-30",
+      "reason": "The source of every field tagged fact."
+    },
+    "title": {
+      "tag": "fact"
+    },
+    "wikipedia_url": {
+      "tag": "fact"
+    },
+    "tradition": {
+      "tag": "judged",
+      "by": "Claude Sonnet, second pass, extra-8",
+      "reason": "The lane's grouping of the page, see scripts/myths/candidates.json."
+    },
+    "tradition_name": {
+      "tag": "judged",
+      "by": "Claude Sonnet, second pass, extra-8",
+      "reason": "As tradition."
+    },
+    "region": {
+      "tag": "judged",
+      "by": "Claude Sonnet, second pass, extra-8",
+      "reason": "As tradition."
+    },
+    "people": {
+      "tag": "judged",
+      "by": "Claude Sonnet, second pass, extra-8",
+      "reason": "Read off the page text by the writer; null when the text names none."
+    },
+    "period": {
+      "tag": "judged",
+      "by": "Claude Sonnet, second pass, extra-8",
+      "reason": "Only when the page text states it."
+    },
+    "standing": {
+      "tag": "judged",
+      "by": "Claude Sonnet, second pass, extra-8",
+      "reason": "The lane's note on whether the tradition is living; a caution, not a finding."
+    },
+    "care": {
+      "tag": "judged",
+      "by": "Claude Sonnet, second pass, extra-8",
+      "reason": "The lane's caution for the tradition, plus what the writer found the page to say about sacred or restricted material."
+    },
+    "licence": {
+      "tag": "fact"
+    },
+    "summary": {
+      "tag": "judged",
+      "by": "Claude Sonnet, second pass, extra-8",
+      "reason": "A writer's paraphrase of the page's lead and story sections, told to add nothing from elsewhere. Prompt: data/myths/asked/writer.md."
+    },
+    "codes": {
+      "tag": "fact",
+      "reason": "Tale-type and motif numbers the page itself states, each with the words that state it. A code Wikipedia gives is Wikipedia's claim about the index, not checked against the index."
+    },
+    "labels": {
+      "tag": "judged",
+      "by": "Claude Sonnet, second pass, extra-8",
+      "reason": "The writer's own sorting into Booker's seven plots, Thompson's chapters and a journey shape. Labels only."
+    },
+    "pilot": {
+      "tag": "judged",
+      "by": "Claude Sonnet, second pass, extra-8",
+      "reason": "The story restated as the opening situation of a series, and again with names masked, by the same writer from the same text."
+    }
+  }
+}

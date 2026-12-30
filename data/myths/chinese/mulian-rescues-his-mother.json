@@ -1,0 +1,120 @@
+{
+  "id": "mulian-rescues-his-mother",
+  "title": "Mulian Rescues His Mother",
+  "tradition": "chinese",
+  "tradition_name": "Chinese",
+  "region": "East Asia",
+  "people": "Chinese Buddhist",
+  "period": "first attested in a Dunhuang manuscript of the early 9th century",
+  "standing": "living folk tradition and historical literature",
+  "care": "This is a religious story told within Buddhism, long part of funeral services and tied to the Ghost Festival.",
+  "wikipedia_url": "https://en.wikipedia.org/wiki/Mulian_Rescues_His_Mother",
+  "page": {
+    "title": "Mulian Rescues His Mother",
+    "url": "https://en.wikipedia.org/w/index.php?oldid=1299978265",
+    "revid": 1299978265,
+    "revised": "2025-07-11T14:54:25Z",
+    "fetched": "2026-12-30",
+    "dump": "2026-12-01"
+  },
+  "licence": "Source page: CC BY-SA 4.0, by the contributors to the Wikipedia page listed. No wording of the page is kept here.",
+  "summary": "Mulian, a follower of the Buddha, learns that his mother has been reborn in a place of suffering as a result of her wrongdoing: the world of hungry ghosts in the scripture, or the deepest hell in the longer tale. He wants to save her but cannot do it by his own effort. He turns to the Buddha, who tells him to offer food and gifts to monks and monasteries on the fifteenth day of the seventh lunar month. This offering became the foundation of the Ghost Festival, and the story became a lasting model of a child's devotion.",
+  "codes": [],
+  "labels": {
+    "booker": "the quest",
+    "thompson": [
+      "E",
+      "V"
+    ],
+    "journey": "partly"
+  },
+  "pilot": {
+    "named": {
+      "who": "A devoted son, a follower of the Buddha, and his mother who has died and been reborn in torment.",
+      "where": "The world of the living and monasteries, and a hell where the mother suffers.",
+      "wants": "To rescue his mother from her suffering.",
+      "obstacle": "Her own wrongdoing put her there, and his effort alone cannot free her.",
+      "repeats": "The son seeks help, makes offerings and faces again the question of what the living can do for the dead.",
+      "opening": "Mulian, a devoted follower of the Buddha, who learns that his dead mother is suffering in hell for her wrongdoing and seeks a way to rescue her that his own powers cannot provide."
+    },
+    "masked": {
+      "who": "A devoted son, a follower of someone, and his mother who has died and been reborn in torment.",
+      "where": "The world of the living and monasteries, and a hell where the mother suffers.",
+      "wants": "To rescue his mother from her suffering.",
+      "obstacle": "Her own wrongdoing put her there, and his effort alone cannot free her.",
+      "repeats": "The son seeks help, makes offerings and faces again the question of what the living can do for the dead.",
+      "opening": "Someone, a devoted follower of someone, who learns that his dead mother is suffering in hell for her wrongdoing and seeks a way to rescue her that his own powers cannot provide."
+    }
+  },
+  "evidence": {
+    "page": {
+      "tag": "fact",
+      "source": "https://en.wikipedia.org/w/index.php?oldid=1299978265",
+      "date": "2026-12-30",
+      "reason": "The source of every field tagged fact."
+    },
+    "title": {
+      "tag": "fact"
+    },
+    "wikipedia_url": {
+      "tag": "fact"
+    },
+    "tradition": {
+      "tag": "judged",
+      "by": "Claude Sonnet, second pass, extra-2",
+      "reason": "The lane's grouping of the page, see scripts/myths/candidates.json."
+    },
+    "tradition_name": {
+      "tag": "judged",
+      "by": "Claude Sonnet, second pass, extra-2",
+      "reason": "As tradition."
+    },
+    "region": {
+      "tag": "judged",
+      "by": "Claude Sonnet, second pass, extra-2",
+      "reason": "As tradition."
+    },
+    "people": {
+      "tag": "judged",
+      "by": "Claude Sonnet, second pass, extra-2",
+      "reason": "Read off the page text by the writer; null when the text names none."
+    },
+    "period": {
+      "tag": "judged",
+      "by": "Claude Sonnet, second pass, extra-2",
+      "reason": "Only when the page text states it."
+    },
+    "standing": {
+      "tag": "judged",
+      "by": "Claude Sonnet, second pass, extra-2",
+      "reason": "The lane's note on whether the tradition is living; a caution, not a finding."
+    },
+    "care": {
+      "tag": "judged",
+      "by": "Claude Sonnet, second pass, extra-2",
+      "reason": "The lane's caution for the tradition, plus what the writer found the page to say about sacred or restricted material."
+    },
+    "licence": {
+      "tag": "fact"
+    },
+    "summary": {
+      "tag": "judged",
+      "by": "Claude Sonnet, second pass, extra-2",
+      "reason": "A writer's paraphrase of the page's lead and story sections, told to add nothing from elsewhere. Prompt: data/myths/asked/writer.md."
+    },
+    "codes": {
+      "tag": "fact",
+      "reason": "Tale-type and motif numbers the page itself states, each with the words that state it. A code Wikipedia gives is Wikipedia's claim about the index, not checked against the index."
+    },
+    "labels": {
+      "tag": "judged",
+      "by": "Claude Sonnet, second pass, extra-2",
+      "reason": "The writer's own sorting into Booker's seven plots, Thompson's chapters and a journey shape. Labels only."
+    },
+    "pilot": {
+      "tag": "judged",
+      "by": "Claude Sonnet, second pass, extra-2",
+      "reason": "The story restated as the opening situation of a series, and again with names masked, by the same writer from the same text."
+    }
+  }
+}

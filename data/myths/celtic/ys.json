@@ -1,0 +1,120 @@
+{
+  "id": "ys",
+  "title": "The drowning of the city of Ys",
+  "tradition": "celtic",
+  "tradition_name": "Celtic (Irish, Welsh, Scottish, Breton)",
+  "region": "Northwestern Europe",
+  "people": "Breton",
+  "period": "Developed between the late 15th and 17th centuries",
+  "standing": "historical literature and living folk tradition",
+  "care": null,
+  "wikipedia_url": "https://en.wikipedia.org/wiki/Ys",
+  "page": {
+    "title": "Ys",
+    "url": "https://en.wikipedia.org/w/index.php?oldid=1381993359",
+    "revid": 1381993359,
+    "revised": "2026-10-25T23:30:58Z",
+    "fetched": "2026-12-30",
+    "dump": "2026-12-01"
+  },
+  "licence": "Source page: CC BY-SA 4.0, by the contributors to the Wikipedia page listed. No wording of the page is kept here.",
+  "summary": "King Gradlon rules Ys, a rich city on land won from the sea, guarded by a dike whose gate key he holds. In most versions he is pious and his daughter Dahut wayward. She steals the key while he sleeps, often for a lover, and opens the gates, by folly or mistake. The sea drowns the city. A saint wakes the king, who flees on horseback with Dahut. As the water gains on them, a voice tells him to throw her off; she falls, and he is saved. Some say she became a mermaid who still haunts the sea.",
+  "codes": [],
+  "labels": {
+    "booker": "tragedy",
+    "thompson": [
+      "Q",
+      "F"
+    ],
+    "journey": "no"
+  },
+  "pilot": {
+    "named": {
+      "who": "A pious king and his wayward daughter.",
+      "where": "A rich city below the sea, held back by a dike.",
+      "wants": "The daughter wants pleasure while the king must keep the city safe.",
+      "obstacle": "Sea water waits behind a gate that one key controls.",
+      "repeats": "Feasts, lovers and warnings of punishment keep testing the king's guard.",
+      "opening": "Gradlon, a king who holds the only key to the dike protecting his splendid city of Ys from the sea, and whose wayward daughter Dahut lives for pleasure while warnings of punishment gather."
+    },
+    "masked": {
+      "who": "A pious king and his wayward daughter.",
+      "where": "A rich city below the sea, held back by a dike.",
+      "wants": "The daughter wants pleasure while the king must keep the city safe.",
+      "obstacle": "Sea water waits behind a gate that one key controls.",
+      "repeats": "Feasts, lovers and warnings of punishment keep testing the king's guard.",
+      "opening": "Someone, a king who holds the only key to the dike protecting his splendid city of somewhere from the sea, and whose wayward daughter someone lives for pleasure while warnings of punishment gather."
+    }
+  },
+  "evidence": {
+    "page": {
+      "tag": "fact",
+      "source": "https://en.wikipedia.org/w/index.php?oldid=1381993359",
+      "date": "2026-12-30",
+      "reason": "The source of every field tagged fact."
+    },
+    "title": {
+      "tag": "fact"
+    },
+    "wikipedia_url": {
+      "tag": "fact"
+    },
+    "tradition": {
+      "tag": "judged",
+      "by": "Claude Sonnet, second pass, extra-10",
+      "reason": "The lane's grouping of the page, see scripts/myths/candidates.json."
+    },
+    "tradition_name": {
+      "tag": "judged",
+      "by": "Claude Sonnet, second pass, extra-10",
+      "reason": "As tradition."
+    },
+    "region": {
+      "tag": "judged",
+      "by": "Claude Sonnet, second pass, extra-10",
+      "reason": "As tradition."
+    },
+    "people": {
+      "tag": "judged",
+      "by": "Claude Sonnet, second pass, extra-10",
+      "reason": "Read off the page text by the writer; null when the text names none."
+    },
+    "period": {
+      "tag": "judged",
+      "by": "Claude Sonnet, second pass, extra-10",
+      "reason": "Only when the page text states it."
+    },
+    "standing": {
+      "tag": "judged",
+      "by": "Claude Sonnet, second pass, extra-10",
+      "reason": "The lane's note on whether the tradition is living; a caution, not a finding."
+    },
+    "care": {
+      "tag": "judged",
+      "by": "Claude Sonnet, second pass, extra-10",
+      "reason": "The lane's caution for the tradition, plus what the writer found the page to say about sacred or restricted material."
+    },
+    "licence": {
+      "tag": "fact"
+    },
+    "summary": {
+      "tag": "judged",
+      "by": "Claude Sonnet, second pass, extra-10",
+      "reason": "A writer's paraphrase of the page's lead and story sections, told to add nothing from elsewhere. Prompt: data/myths/asked/writer.md."
+    },
+    "codes": {
+      "tag": "fact",
+      "reason": "Tale-type and motif numbers the page itself states, each with the words that state it. A code Wikipedia gives is Wikipedia's claim about the index, not checked against the index."
+    },
+    "labels": {
+      "tag": "judged",
+      "by": "Claude Sonnet, second pass, extra-10",
+      "reason": "The writer's own sorting into Booker's seven plots, Thompson's chapters and a journey shape. Labels only."
+    },
+    "pilot": {
+      "tag": "judged",
+      "by": "Claude Sonnet, second pass, extra-10",
+      "reason": "The story restated as the opening situation of a series, and again with names masked, by the same writer from the same text."
+    }
+  }
+}

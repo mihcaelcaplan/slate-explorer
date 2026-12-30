@@ -1,0 +1,120 @@
+{
+  "id": "book-of-tobit",
+  "title": "The Book of Tobit",
+  "tradition": "hebrew-bible",
+  "tradition_name": "Hebrew Bible and Jewish narrative",
+  "region": "West Asia",
+  "people": "Israelite; Jewish and Christian scripture",
+  "period": "3rd or early 2nd century BCE",
+  "standing": "living sacred scripture in Judaism, Christianity and, in part, Islam",
+  "care": "Sacred scripture for living religions. Described from public encyclopaedic text only, as narrative. This book is sacred scripture in Christian traditions that count it among the deuterocanonical books.",
+  "wikipedia_url": "https://en.wikipedia.org/wiki/Book_of_Tobit",
+  "page": {
+    "title": "Book of Tobit",
+    "url": "https://en.wikipedia.org/w/index.php?oldid=1386787985",
+    "revid": 1386787985,
+    "revised": "2026-11-20T16:11:58Z",
+    "fetched": "2026-12-30",
+    "dump": "2026-12-01"
+  },
+  "licence": "Source page: CC BY-SA 4.0, by the contributors to the Wikipedia page listed. No wording of the page is kept here.",
+  "summary": "Tobit, a pious exile in Nineveh, goes blind and prays for death. In Ecbatana Sarah, whose suitors are killed by the demon Asmodeus, prays the same. God sends the angel Raphael, disguised as a man, to accompany Tobit's son Tobias on a journey to recover money. On the way they catch a fish whose organs have healing powers. Its burnt heart and liver drive out the demon, and Tobias marries Sarah. They return home, where the fish gall restores Tobit's sight, and Raphael departs, telling them to praise God.",
+  "codes": [],
+  "labels": {
+    "booker": "voyage and return",
+    "thompson": [
+      "V",
+      "D"
+    ],
+    "journey": "partly"
+  },
+  "pilot": {
+    "named": {
+      "who": "Tobit, a blind and devout father, his son Tobias, and Sarah, a woman afflicted by a demon.",
+      "where": "Israelites living in exile in Nineveh and in Media.",
+      "wants": "Relief from suffering, and the recovery of money left with a relative.",
+      "obstacle": "Blindness, poverty, a long road and a demon that kills Sarah's bridegrooms.",
+      "repeats": "Trials of faith on the road are met with prayer and hidden heavenly help.",
+      "opening": "Tobias, the son of a blinded and devout exile, who sets out to recover his father's money with a helpful stranger, unaware that the man is the angel Raphael, and finds a bride haunted by a demon."
+    },
+    "masked": {
+      "who": "Someone, a blind and devout father, his son someone, and someone, a woman afflicted by an evil spirit.",
+      "where": "A group living in exile in somewhere and in somewhere.",
+      "wants": "Relief from suffering, and the recovery of money left with a relative.",
+      "obstacle": "Blindness, poverty, a long road and an evil spirit that kills someone's bridegrooms.",
+      "repeats": "Trials of faith on the road are met with prayer and hidden heavenly help.",
+      "opening": "Someone, the son of a blinded and devout exile, who sets out to recover his father's money with a helpful stranger, unaware that the man is a heavenly helper, and finds a bride haunted by an evil spirit."
+    }
+  },
+  "evidence": {
+    "page": {
+      "tag": "fact",
+      "source": "https://en.wikipedia.org/w/index.php?oldid=1386787985",
+      "date": "2026-12-30",
+      "reason": "The source of every field tagged fact."
+    },
+    "title": {
+      "tag": "fact"
+    },
+    "wikipedia_url": {
+      "tag": "fact"
+    },
+    "tradition": {
+      "tag": "judged",
+      "by": "Claude Sonnet, second pass, extra-7",
+      "reason": "The lane's grouping of the page, see scripts/myths/candidates.json."
+    },
+    "tradition_name": {
+      "tag": "judged",
+      "by": "Claude Sonnet, second pass, extra-7",
+      "reason": "As tradition."
+    },
+    "region": {
+      "tag": "judged",
+      "by": "Claude Sonnet, second pass, extra-7",
+      "reason": "As tradition."
+    },
+    "people": {
+      "tag": "judged",
+      "by": "Claude Sonnet, second pass, extra-7",
+      "reason": "Read off the page text by the writer; null when the text names none."
+    },
+    "period": {
+      "tag": "judged",
+      "by": "Claude Sonnet, second pass, extra-7",
+      "reason": "Only when the page text states it."
+    },
+    "standing": {
+      "tag": "judged",
+      "by": "Claude Sonnet, second pass, extra-7",
+      "reason": "The lane's note on whether the tradition is living; a caution, not a finding."
+    },
+    "care": {
+      "tag": "judged",
+      "by": "Claude Sonnet, second pass, extra-7",
+      "reason": "The lane's caution for the tradition, plus what the writer found the page to say about sacred or restricted material."
+    },
+    "licence": {
+      "tag": "fact"
+    },
+    "summary": {
+      "tag": "judged",
+      "by": "Claude Sonnet, second pass, extra-7",
+      "reason": "A writer's paraphrase of the page's lead and story sections, told to add nothing from elsewhere. Prompt: data/myths/asked/writer.md."
+    },
+    "codes": {
+      "tag": "fact",
+      "reason": "Tale-type and motif numbers the page itself states, each with the words that state it. A code Wikipedia gives is Wikipedia's claim about the index, not checked against the index."
+    },
+    "labels": {
+      "tag": "judged",
+      "by": "Claude Sonnet, second pass, extra-7",
+      "reason": "The writer's own sorting into Booker's seven plots, Thompson's chapters and a journey shape. Labels only."
+    },
+    "pilot": {
+      "tag": "judged",
+      "by": "Claude Sonnet, second pass, extra-7",
+      "reason": "The story restated as the opening situation of a series, and again with names masked, by the same writer from the same text."
+    }
+  }
+}

@@ -1,0 +1,120 @@
+{
+  "id": "mordred",
+  "title": "Mordred's betrayal of Arthur",
+  "tradition": "arthurian",
+  "tradition_name": "Arthurian",
+  "region": "Western Europe",
+  "people": "British Arthurian tradition, with early Welsh sources",
+  "period": "first named in Welsh annals; betrayal told from about 1136",
+  "standing": "historical literature",
+  "care": "The sources differ widely, and early Welsh tradition seems to have viewed Mordred well.",
+  "wikipedia_url": "https://en.wikipedia.org/wiki/Mordred",
+  "page": {
+    "title": "Mordred",
+    "url": "https://en.wikipedia.org/w/index.php?oldid=1386982731",
+    "revid": 1386982731,
+    "revised": "2026-11-21T21:00:35Z",
+    "fetched": "2026-12-30",
+    "dump": "2026-12-01"
+  },
+  "licence": "Source page: CC BY-SA 4.0, by the contributors to the Wikipedia page listed. No wording of the page is kept here.",
+  "summary": "In Geoffrey's account, King Arthur leaves his nephew Mordred in charge of the throne while he crosses the sea to make war on Rome's leader. Mordred crowns himself king and lives in adultery with Arthur's wife, Guinevere. Arthur returns, and they meet at the Battle of Camlann. Mordred is killed, and Arthur, badly wounded, is taken to Avalon to be healed. Later tellings often make Mordred Arthur's own son by his half-sister, ambitious, foretold by Merlin to bring Britain to ruin, and dying as he mortally wounds his father.",
+  "codes": [],
+  "labels": {
+    "booker": "tragedy",
+    "thompson": [
+      "K",
+      "P"
+    ],
+    "journey": "no"
+  },
+  "pilot": {
+    "named": {
+      "who": "Mordred, a kinsman of King Arthur, the king himself, and Arthur's wife Guinevere.",
+      "where": "The royal court of Britain while the king is away at war across the sea.",
+      "wants": "Mordred wants the throne and takes it, along with the queen, during the king's absence.",
+      "obstacle": "Arthur is alive and will return with his forces to reclaim what is his.",
+      "repeats": "Mordred must hold court, win loyalty and defend a stolen crown while news of the king arrives.",
+      "opening": "Mordred, a king's nephew left to guard the throne, who crowns himself and takes the queen while Arthur is at war abroad, knowing the king must one day come home."
+    },
+    "masked": {
+      "who": "Someone, a kinsman of a king, the king himself, and the king's wife someone.",
+      "where": "The royal court of a kingdom while the king is away at war across the sea.",
+      "wants": "Someone wants the throne and takes it, along with the queen, during the king's absence.",
+      "obstacle": "The king is alive and will return with his forces to reclaim what is his.",
+      "repeats": "Someone must hold court, win loyalty and defend a stolen crown while news of the king arrives.",
+      "opening": "Someone, a king's nephew left to guard the throne, who crowns himself and takes the queen while the king is at war abroad, knowing the king must one day come home."
+    }
+  },
+  "evidence": {
+    "page": {
+      "tag": "fact",
+      "source": "https://en.wikipedia.org/w/index.php?oldid=1386982731",
+      "date": "2026-12-30",
+      "reason": "The source of every field tagged fact."
+    },
+    "title": {
+      "tag": "fact"
+    },
+    "wikipedia_url": {
+      "tag": "fact"
+    },
+    "tradition": {
+      "tag": "judged",
+      "by": "Claude Sonnet, second pass, extra-1",
+      "reason": "The lane's grouping of the page, see scripts/myths/candidates.json."
+    },
+    "tradition_name": {
+      "tag": "judged",
+      "by": "Claude Sonnet, second pass, extra-1",
+      "reason": "As tradition."
+    },
+    "region": {
+      "tag": "judged",
+      "by": "Claude Sonnet, second pass, extra-1",
+      "reason": "As tradition."
+    },
+    "people": {
+      "tag": "judged",
+      "by": "Claude Sonnet, second pass, extra-1",
+      "reason": "Read off the page text by the writer; null when the text names none."
+    },
+    "period": {
+      "tag": "judged",
+      "by": "Claude Sonnet, second pass, extra-1",
+      "reason": "Only when the page text states it."
+    },
+    "standing": {
+      "tag": "judged",
+      "by": "Claude Sonnet, second pass, extra-1",
+      "reason": "The lane's note on whether the tradition is living; a caution, not a finding."
+    },
+    "care": {
+      "tag": "judged",
+      "by": "Claude Sonnet, second pass, extra-1",
+      "reason": "The lane's caution for the tradition, plus what the writer found the page to say about sacred or restricted material."
+    },
+    "licence": {
+      "tag": "fact"
+    },
+    "summary": {
+      "tag": "judged",
+      "by": "Claude Sonnet, second pass, extra-1",
+      "reason": "A writer's paraphrase of the page's lead and story sections, told to add nothing from elsewhere. Prompt: data/myths/asked/writer.md."
+    },
+    "codes": {
+      "tag": "fact",
+      "reason": "Tale-type and motif numbers the page itself states, each with the words that state it. A code Wikipedia gives is Wikipedia's claim about the index, not checked against the index."
+    },
+    "labels": {
+      "tag": "judged",
+      "by": "Claude Sonnet, second pass, extra-1",
+      "reason": "The writer's own sorting into Booker's seven plots, Thompson's chapters and a journey shape. Labels only."
+    },
+    "pilot": {
+      "tag": "judged",
+      "by": "Claude Sonnet, second pass, extra-1",
+      "reason": "The story restated as the opening situation of a series, and again with names masked, by the same writer from the same text."
+    }
+  }
+}

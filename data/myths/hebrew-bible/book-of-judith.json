@@ -1,0 +1,120 @@
+{
+  "id": "book-of-judith",
+  "title": "Judith and Holofernes",
+  "tradition": "hebrew-bible",
+  "tradition_name": "Hebrew Bible and Jewish narrative",
+  "region": "West Asia",
+  "people": "Jewish",
+  "period": "ancient, Greco-Roman period",
+  "standing": "living sacred scripture in Judaism, Christianity and, in part, Islam",
+  "care": "Sacred scripture for living religions. Described from public encyclopaedic text only, as narrative. This is scripture for several living churches and part of Jewish narrative tradition, though not of the Hebrew canon, and most modern scholars do not treat it as history.",
+  "wikipedia_url": "https://en.wikipedia.org/wiki/Book_of_Judith",
+  "page": {
+    "title": "Book of Judith",
+    "url": "https://en.wikipedia.org/w/index.php?oldid=1388597273",
+    "revid": 1388597273,
+    "revised": "2026-11-28T23:52:18Z",
+    "fetched": "2026-12-30",
+    "dump": "2026-12-01"
+  },
+  "licence": "Source page: CC BY-SA 4.0, by the contributors to the Wikipedia page listed. No wording of the page is kept here.",
+  "summary": "The Assyrian general Holofernes, leading King Nebuchadnezzar's campaign, besieges the town of Bethulia, and its people want to surrender. Judith, a brave and beautiful widow, is upset that her countrymen do not trust God to deliver them. With her loyal maid she goes to the enemy camp, wins Holofernes' confidence by promising information about Israel, and is admitted to his tent. As he lies drunk she cuts off his head and carries it back to her fearful people. Without their leader the Assyrians scatter, and Israel is saved. Though many court her, Judith never marries again.",
+  "codes": [],
+  "labels": {
+    "booker": "overcoming the monster",
+    "thompson": [
+      "K",
+      "V"
+    ],
+    "journey": "partly"
+  },
+  "pilot": {
+    "named": {
+      "who": "Judith, a daring widow, with her loyal maid, facing the Assyrian general Holofernes.",
+      "where": "The besieged Judean town of Bethulia and the Assyrian camp outside it.",
+      "wants": "To save her people and show that God will deliver them.",
+      "obstacle": "A great army is at the gates, and her own townspeople are ready to surrender.",
+      "repeats": "In the enemy camp she must win more trust with promises while hiding what she means to do.",
+      "opening": "Judith, a daring Jewish widow, who goes with her maid into the camp of the Assyrian general besieging her town and works to win his trust while secretly meaning to save her people."
+    },
+    "masked": {
+      "who": "someone, a daring widow, with her loyal maid, facing the general of a group, someone.",
+      "where": "The besieged town of somewhere and the camp of a group outside it.",
+      "wants": "To save her people and show that God will deliver them.",
+      "obstacle": "A great army is at the gates, and her own townspeople are ready to surrender.",
+      "repeats": "In the enemy camp she must win more trust with promises while hiding what she means to do.",
+      "opening": "someone, a daring widow of a group, who goes with her maid into the camp of the general of a group besieging her town and works to win his trust while secretly meaning to save her people."
+    }
+  },
+  "evidence": {
+    "page": {
+      "tag": "fact",
+      "source": "https://en.wikipedia.org/w/index.php?oldid=1388597273",
+      "date": "2026-12-30",
+      "reason": "The source of every field tagged fact."
+    },
+    "title": {
+      "tag": "fact"
+    },
+    "wikipedia_url": {
+      "tag": "fact"
+    },
+    "tradition": {
+      "tag": "judged",
+      "by": "Claude Sonnet, second pass, extra-5",
+      "reason": "The lane's grouping of the page, see scripts/myths/candidates.json."
+    },
+    "tradition_name": {
+      "tag": "judged",
+      "by": "Claude Sonnet, second pass, extra-5",
+      "reason": "As tradition."
+    },
+    "region": {
+      "tag": "judged",
+      "by": "Claude Sonnet, second pass, extra-5",
+      "reason": "As tradition."
+    },
+    "people": {
+      "tag": "judged",
+      "by": "Claude Sonnet, second pass, extra-5",
+      "reason": "Read off the page text by the writer; null when the text names none."
+    },
+    "period": {
+      "tag": "judged",
+      "by": "Claude Sonnet, second pass, extra-5",
+      "reason": "Only when the page text states it."
+    },
+    "standing": {
+      "tag": "judged",
+      "by": "Claude Sonnet, second pass, extra-5",
+      "reason": "The lane's note on whether the tradition is living; a caution, not a finding."
+    },
+    "care": {
+      "tag": "judged",
+      "by": "Claude Sonnet, second pass, extra-5",
+      "reason": "The lane's caution for the tradition, plus what the writer found the page to say about sacred or restricted material."
+    },
+    "licence": {
+      "tag": "fact"
+    },
+    "summary": {
+      "tag": "judged",
+      "by": "Claude Sonnet, second pass, extra-5",
+      "reason": "A writer's paraphrase of the page's lead and story sections, told to add nothing from elsewhere. Prompt: data/myths/asked/writer.md."
+    },
+    "codes": {
+      "tag": "fact",
+      "reason": "Tale-type and motif numbers the page itself states, each with the words that state it. A code Wikipedia gives is Wikipedia's claim about the index, not checked against the index."
+    },
+    "labels": {
+      "tag": "judged",
+      "by": "Claude Sonnet, second pass, extra-5",
+      "reason": "The writer's own sorting into Booker's seven plots, Thompson's chapters and a journey shape. Labels only."
+    },
+    "pilot": {
+      "tag": "judged",
+      "by": "Claude Sonnet, second pass, extra-5",
+      "reason": "The story restated as the opening situation of a series, and again with names masked, by the same writer from the same text."
+    }
+  }
+}

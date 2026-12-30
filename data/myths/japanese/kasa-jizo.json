@@ -1,0 +1,120 @@
+{
+  "id": "kasa-jizo",
+  "title": "Kasa Jizo",
+  "tradition": "japanese",
+  "tradition_name": "Japanese",
+  "region": "East Asia",
+  "people": "Japanese",
+  "period": null,
+  "standing": "living tradition (Shinto narratives) and folk tales",
+  "care": "Kojiki and Nihon Shoki narratives remain part of Shinto. Described from public encyclopaedic text only.",
+  "wikipedia_url": "https://en.wikipedia.org/wiki/Kasa_Jizō",
+  "page": {
+    "title": "Kasa Jizō",
+    "url": "https://en.wikipedia.org/w/index.php?oldid=1360837065",
+    "revid": 1360837065,
+    "revised": "2026-06-23T22:42:03Z",
+    "fetched": "2026-12-30",
+    "dump": "2026-12-01"
+  },
+  "licence": "Source page: CC BY-SA 4.0, by the contributors to the Wikipedia page listed. No wording of the page is kept here.",
+  "summary": "On New Year's Eve a very poor old couple cannot afford the holiday rice cakes. The old man goes to town to sell his home-made bamboo hats but sells none. Heading home in a blizzard, he finds a row of Jizo statues and covers their heads with the hats, giving the last one his cloth towel. His wife praises him and does not complain. That night they hear heavy thumps and find rice, vegetables, gold coins and rice cakes at the door, and see the statues marching away. The couple can now celebrate.",
+  "codes": [],
+  "labels": {
+    "booker": "rags to riches",
+    "thompson": [
+      "Q",
+      "V"
+    ],
+    "journey": "no"
+  },
+  "pilot": {
+    "named": {
+      "who": "A very poor old man and his kind wife.",
+      "where": "A snowy countryside in Japan at New Year.",
+      "wants": "They want enough money to mark the new year properly.",
+      "obstacle": "The hats do not sell and a blizzard sets in.",
+      "repeats": "Small chances to be generous arise even when they have little.",
+      "opening": "An old hat maker, too poor to buy New Year food, who gives his unsold hats to a row of snow-covered Jizo statues and goes home to his wife with nothing."
+    },
+    "masked": {
+      "who": "A very poor old man and his kind wife.",
+      "where": "A snowy countryside somewhere at New Year.",
+      "wants": "They want enough money to mark the new year properly.",
+      "obstacle": "The hats do not sell and a blizzard sets in.",
+      "repeats": "Small chances to be generous arise even when they have little.",
+      "opening": "An old hat maker, too poor to buy New Year food, who gives his unsold hats to a row of snow-covered holy statues and goes home to his wife with nothing."
+    }
+  },
+  "evidence": {
+    "page": {
+      "tag": "fact",
+      "source": "https://en.wikipedia.org/w/index.php?oldid=1360837065",
+      "date": "2026-12-30",
+      "reason": "The source of every field tagged fact."
+    },
+    "title": {
+      "tag": "fact"
+    },
+    "wikipedia_url": {
+      "tag": "fact"
+    },
+    "tradition": {
+      "tag": "judged",
+      "by": "Claude Sonnet, second pass, extra-10",
+      "reason": "The lane's grouping of the page, see scripts/myths/candidates.json."
+    },
+    "tradition_name": {
+      "tag": "judged",
+      "by": "Claude Sonnet, second pass, extra-10",
+      "reason": "As tradition."
+    },
+    "region": {
+      "tag": "judged",
+      "by": "Claude Sonnet, second pass, extra-10",
+      "reason": "As tradition."
+    },
+    "people": {
+      "tag": "judged",
+      "by": "Claude Sonnet, second pass, extra-10",
+      "reason": "Read off the page text by the writer; null when the text names none."
+    },
+    "period": {
+      "tag": "judged",
+      "by": "Claude Sonnet, second pass, extra-10",
+      "reason": "Only when the page text states it."
+    },
+    "standing": {
+      "tag": "judged",
+      "by": "Claude Sonnet, second pass, extra-10",
+      "reason": "The lane's note on whether the tradition is living; a caution, not a finding."
+    },
+    "care": {
+      "tag": "judged",
+      "by": "Claude Sonnet, second pass, extra-10",
+      "reason": "The lane's caution for the tradition, plus what the writer found the page to say about sacred or restricted material."
+    },
+    "licence": {
+      "tag": "fact"
+    },
+    "summary": {
+      "tag": "judged",
+      "by": "Claude Sonnet, second pass, extra-10",
+      "reason": "A writer's paraphrase of the page's lead and story sections, told to add nothing from elsewhere. Prompt: data/myths/asked/writer.md."
+    },
+    "codes": {
+      "tag": "fact",
+      "reason": "Tale-type and motif numbers the page itself states, each with the words that state it. A code Wikipedia gives is Wikipedia's claim about the index, not checked against the index."
+    },
+    "labels": {
+      "tag": "judged",
+      "by": "Claude Sonnet, second pass, extra-10",
+      "reason": "The writer's own sorting into Booker's seven plots, Thompson's chapters and a journey shape. Labels only."
+    },
+    "pilot": {
+      "tag": "judged",
+      "by": "Claude Sonnet, second pass, extra-10",
+      "reason": "The story restated as the opening situation of a series, and again with names masked, by the same writer from the same text."
+    }
+  }
+}

@@ -1,0 +1,120 @@
+{
+  "id": "lanval",
+  "title": "Lanval",
+  "tradition": "arthurian",
+  "tradition_name": "Arthurian",
+  "region": "Western Europe",
+  "people": null,
+  "period": null,
+  "standing": "historical literature",
+  "care": null,
+  "wikipedia_url": "https://en.wikipedia.org/wiki/Lanval",
+  "page": {
+    "title": "Lanval",
+    "url": "https://en.wikipedia.org/w/index.php?oldid=1380939279",
+    "revid": 1380939279,
+    "revised": "2026-10-18T22:46:50Z",
+    "fetched": "2026-12-30",
+    "dump": "2026-12-01"
+  },
+  "licence": "Source page: CC BY-SA 4.0, by the contributors to the Wikipedia page listed. No wording of the page is kept here.",
+  "summary": "Lanval, a knight whom King Arthur overlooks when giving rewards, falls into poverty. By a stream he is led to a fairy lady, who loves him and gives him endless wealth, provided he tells no one of her. Queen Guinevere makes advances; he refuses, and when she insults him he boasts that even his love's handmaidens are fairer than the queen. Guinevere accuses him, and he is put on trial. The lady does not answer his calls, but at the trial she appears, clears him, and takes him away, the Bretons believe to Avalon.",
+  "codes": [],
+  "labels": {
+    "booker": "rags to riches",
+    "thompson": [
+      "C",
+      "F"
+    ],
+    "journey": "no"
+  },
+  "pilot": {
+    "named": {
+      "who": "Lanval, a neglected knight, and the fairy lady who secretly loves him.",
+      "where": "King Arthur's court and the meadows where the otherworld can be met.",
+      "wants": "Lanval wants to keep his love and live with honour.",
+      "obstacle": "He must never speak of her, and the queen he refuses turns on him.",
+      "repeats": "He spends freely, meets his secret love and dodges the court's envy and curiosity.",
+      "opening": "Lanval, a poor and overlooked knight of King Arthur, who gains a secret fairy lover and endless riches on condition of silence, then breaks his promise when the queen accuses him."
+    },
+    "masked": {
+      "who": "Someone, a neglected knight, and the otherworld lady who secretly loves him.",
+      "where": "King someone's court and the meadows where the otherworld can be met.",
+      "wants": "Someone wants to keep his love and live with honour.",
+      "obstacle": "He must never speak of her, and the queen he refuses turns on him.",
+      "repeats": "He spends freely, meets his secret love and dodges the court's envy and curiosity.",
+      "opening": "Someone, a poor and overlooked knight of King someone, who gains a secret otherworld lover and endless riches on condition of silence, then breaks his promise when the queen accuses him."
+    }
+  },
+  "evidence": {
+    "page": {
+      "tag": "fact",
+      "source": "https://en.wikipedia.org/w/index.php?oldid=1380939279",
+      "date": "2026-12-30",
+      "reason": "The source of every field tagged fact."
+    },
+    "title": {
+      "tag": "fact"
+    },
+    "wikipedia_url": {
+      "tag": "fact"
+    },
+    "tradition": {
+      "tag": "judged",
+      "by": "Claude Sonnet, second pass, extra-8",
+      "reason": "The lane's grouping of the page, see scripts/myths/candidates.json."
+    },
+    "tradition_name": {
+      "tag": "judged",
+      "by": "Claude Sonnet, second pass, extra-8",
+      "reason": "As tradition."
+    },
+    "region": {
+      "tag": "judged",
+      "by": "Claude Sonnet, second pass, extra-8",
+      "reason": "As tradition."
+    },
+    "people": {
+      "tag": "judged",
+      "by": "Claude Sonnet, second pass, extra-8",
+      "reason": "Read off the page text by the writer; null when the text names none."
+    },
+    "period": {
+      "tag": "judged",
+      "by": "Claude Sonnet, second pass, extra-8",
+      "reason": "Only when the page text states it."
+    },
+    "standing": {
+      "tag": "judged",
+      "by": "Claude Sonnet, second pass, extra-8",
+      "reason": "The lane's note on whether the tradition is living; a caution, not a finding."
+    },
+    "care": {
+      "tag": "judged",
+      "by": "Claude Sonnet, second pass, extra-8",
+      "reason": "The lane's caution for the tradition, plus what the writer found the page to say about sacred or restricted material."
+    },
+    "licence": {
+      "tag": "fact"
+    },
+    "summary": {
+      "tag": "judged",
+      "by": "Claude Sonnet, second pass, extra-8",
+      "reason": "A writer's paraphrase of the page's lead and story sections, told to add nothing from elsewhere. Prompt: data/myths/asked/writer.md."
+    },
+    "codes": {
+      "tag": "fact",
+      "reason": "Tale-type and motif numbers the page itself states, each with the words that state it. A code Wikipedia gives is Wikipedia's claim about the index, not checked against the index."
+    },
+    "labels": {
+      "tag": "judged",
+      "by": "Claude Sonnet, second pass, extra-8",
+      "reason": "The writer's own sorting into Booker's seven plots, Thompson's chapters and a journey shape. Labels only."
+    },
+    "pilot": {
+      "tag": "judged",
+      "by": "Claude Sonnet, second pass, extra-8",
+      "reason": "The story restated as the opening situation of a series, and again with names masked, by the same writer from the same text."
+    }
+  }
+}

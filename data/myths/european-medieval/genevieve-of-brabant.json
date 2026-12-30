@@ -1,0 +1,120 @@
+{
+  "id": "genevieve-of-brabant",
+  "title": "Genevieve of Brabant",
+  "tradition": "european-medieval",
+  "tradition_name": "Germanic and other European epic and legend",
+  "region": "Europe",
+  "people": null,
+  "period": "Late medieval legend; widely popular from the 17th century",
+  "standing": "historical literature and folk legend",
+  "care": null,
+  "wikipedia_url": "https://en.wikipedia.org/wiki/Genevieve_of_Brabant",
+  "page": {
+    "title": "Genevieve of Brabant",
+    "url": "https://en.wikipedia.org/w/index.php?oldid=1362621469",
+    "revid": 1362621469,
+    "revised": "2026-07-05T05:19:22Z",
+    "fetched": "2026-12-30",
+    "dump": "2026-12-01"
+  },
+  "licence": "Source page: CC BY-SA 4.0, by the contributors to the Wikipedia page listed. No wording of the page is kept here.",
+  "summary": "Genevieve, wife of the palatine Siegfried of Treves, is falsely accused of infidelity by the steward Golo. She is sentenced to death, but the executioner spares her. For six years she lives with her son in a cave in the Ardennes, fed by a roe deer. Meanwhile Siegfried learns that Golo betrayed them. While hunting the roe he comes upon her hiding place, and he restores her to her former honour.",
+  "codes": [],
+  "labels": {
+    "booker": "rebirth",
+    "thompson": [
+      "K",
+      "S"
+    ],
+    "journey": "partly"
+  },
+  "pilot": {
+    "named": {
+      "who": "A falsely accused wife, her young son, and her husband.",
+      "where": "A medieval noble household and a cave in the forest.",
+      "wants": "She wants to keep her child alive and regain her honour.",
+      "obstacle": "A steward's lie has her condemned and believed dead or gone.",
+      "repeats": "Mother and son struggle to survive hidden with a deer's help.",
+      "opening": "Genevieve, a nobleman's wife condemned for infidelity on a steward's false word and secretly spared, who raises her son in a forest cave with only a deer to feed them."
+    },
+    "masked": {
+      "who": "A falsely accused wife, her young son, and her husband.",
+      "where": "A medieval noble household and a cave in the forest.",
+      "wants": "She wants to keep her child alive and regain her honour.",
+      "obstacle": "A steward's lie has her condemned and believed dead or gone.",
+      "repeats": "Mother and son struggle to survive hidden with a deer's help.",
+      "opening": "Someone, a nobleman's wife condemned for infidelity on a steward's false word and secretly spared, who raises her son in a forest cave with only a deer to feed them."
+    }
+  },
+  "evidence": {
+    "page": {
+      "tag": "fact",
+      "source": "https://en.wikipedia.org/w/index.php?oldid=1362621469",
+      "date": "2026-12-30",
+      "reason": "The source of every field tagged fact."
+    },
+    "title": {
+      "tag": "fact"
+    },
+    "wikipedia_url": {
+      "tag": "fact"
+    },
+    "tradition": {
+      "tag": "judged",
+      "by": "Claude Sonnet, second pass, extra-10",
+      "reason": "The lane's grouping of the page, see scripts/myths/candidates.json."
+    },
+    "tradition_name": {
+      "tag": "judged",
+      "by": "Claude Sonnet, second pass, extra-10",
+      "reason": "As tradition."
+    },
+    "region": {
+      "tag": "judged",
+      "by": "Claude Sonnet, second pass, extra-10",
+      "reason": "As tradition."
+    },
+    "people": {
+      "tag": "judged",
+      "by": "Claude Sonnet, second pass, extra-10",
+      "reason": "Read off the page text by the writer; null when the text names none."
+    },
+    "period": {
+      "tag": "judged",
+      "by": "Claude Sonnet, second pass, extra-10",
+      "reason": "Only when the page text states it."
+    },
+    "standing": {
+      "tag": "judged",
+      "by": "Claude Sonnet, second pass, extra-10",
+      "reason": "The lane's note on whether the tradition is living; a caution, not a finding."
+    },
+    "care": {
+      "tag": "judged",
+      "by": "Claude Sonnet, second pass, extra-10",
+      "reason": "The lane's caution for the tradition, plus what the writer found the page to say about sacred or restricted material."
+    },
+    "licence": {
+      "tag": "fact"
+    },
+    "summary": {
+      "tag": "judged",
+      "by": "Claude Sonnet, second pass, extra-10",
+      "reason": "A writer's paraphrase of the page's lead and story sections, told to add nothing from elsewhere. Prompt: data/myths/asked/writer.md."
+    },
+    "codes": {
+      "tag": "fact",
+      "reason": "Tale-type and motif numbers the page itself states, each with the words that state it. A code Wikipedia gives is Wikipedia's claim about the index, not checked against the index."
+    },
+    "labels": {
+      "tag": "judged",
+      "by": "Claude Sonnet, second pass, extra-10",
+      "reason": "The writer's own sorting into Booker's seven plots, Thompson's chapters and a journey shape. Labels only."
+    },
+    "pilot": {
+      "tag": "judged",
+      "by": "Claude Sonnet, second pass, extra-10",
+      "reason": "The story restated as the opening situation of a series, and again with names masked, by the same writer from the same text."
+    }
+  }
+}

@@ -1,0 +1,120 @@
+{
+  "id": "lac-long-quan",
+  "title": "Lạc Long Quân and Âu Cơ",
+  "tradition": "southeast-asian",
+  "tradition_name": "Southeast Asian (Philippine, Malay, Indonesian, Thai, Khmer, Vietnamese)",
+  "region": "Southeast Asia",
+  "people": "Vietnamese",
+  "period": null,
+  "standing": "living folk and literary traditions",
+  "care": null,
+  "wikipedia_url": "https://en.wikipedia.org/wiki/Lạc_Long_Quân",
+  "page": {
+    "title": "Lạc Long Quân",
+    "url": "https://en.wikipedia.org/w/index.php?oldid=1381897668",
+    "revid": 1381897668,
+    "revised": "2026-10-25T14:04:27Z",
+    "fetched": "2026-12-30",
+    "dump": "2026-12-01"
+  },
+  "licence": "Source page: CC BY-SA 4.0, by the contributors to the Wikipedia page listed. No wording of the page is kept here.",
+  "summary": "Lạc Long Quân, a king of dragon descent, rids his people of monsters. He tricks the giant sea beast Ngư Tinh into swallowing burning metal shaped like a man, then cuts it apart. He traps the man-eating nine-tailed fox Hồ Tinh with wind and thunder, beheads it and frees its captives. He marries the mountain goddess Âu Cơ, who bears a sac of a hundred eggs, the origin of the Vietnamese. Judging dragon and immortal unable to live together, they part, each taking fifty children.",
+  "codes": [],
+  "labels": {
+    "booker": "overcoming the monster",
+    "thompson": [
+      "A",
+      "G"
+    ],
+    "journey": "no"
+  },
+  "pilot": {
+    "named": {
+      "who": "Lạc Long Quân, a king of dragon descent, later husband of the goddess Âu Cơ.",
+      "where": "Ancient Vietnam, with monsters in the sea and in mountain caves.",
+      "wants": "He wants to protect his people from the beasts that eat them.",
+      "obstacle": "Ancient monsters, huge or disguised, and later a marriage of unlike natures.",
+      "repeats": "A new monster terrorises a region and the king goes out to destroy it.",
+      "opening": "Lạc Long Quân, a king of dragon descent in ancient Vietnam, who hunts down the monsters preying on his people and marries a mountain goddess whose hundred eggs hatch into a new nation."
+    },
+    "masked": {
+      "who": "Someone, a king of dragon descent, later husband of the goddess someone.",
+      "where": "An ancient land, with monsters in the sea and in mountain caves.",
+      "wants": "He wants to protect his people from the beasts that eat them.",
+      "obstacle": "Ancient monsters, huge or disguised, and later a marriage of unlike natures.",
+      "repeats": "A new monster terrorises a region and the king goes out to destroy it.",
+      "opening": "Someone, a king of dragon descent in an ancient land, who hunts down the monsters preying on his people and marries a mountain goddess whose hundred eggs hatch into a new nation."
+    }
+  },
+  "evidence": {
+    "page": {
+      "tag": "fact",
+      "source": "https://en.wikipedia.org/w/index.php?oldid=1381897668",
+      "date": "2026-12-30",
+      "reason": "The source of every field tagged fact."
+    },
+    "title": {
+      "tag": "fact"
+    },
+    "wikipedia_url": {
+      "tag": "fact"
+    },
+    "tradition": {
+      "tag": "judged",
+      "by": "Claude Sonnet, second pass, extra-8",
+      "reason": "The lane's grouping of the page, see scripts/myths/candidates.json."
+    },
+    "tradition_name": {
+      "tag": "judged",
+      "by": "Claude Sonnet, second pass, extra-8",
+      "reason": "As tradition."
+    },
+    "region": {
+      "tag": "judged",
+      "by": "Claude Sonnet, second pass, extra-8",
+      "reason": "As tradition."
+    },
+    "people": {
+      "tag": "judged",
+      "by": "Claude Sonnet, second pass, extra-8",
+      "reason": "Read off the page text by the writer; null when the text names none."
+    },
+    "period": {
+      "tag": "judged",
+      "by": "Claude Sonnet, second pass, extra-8",
+      "reason": "Only when the page text states it."
+    },
+    "standing": {
+      "tag": "judged",
+      "by": "Claude Sonnet, second pass, extra-8",
+      "reason": "The lane's note on whether the tradition is living; a caution, not a finding."
+    },
+    "care": {
+      "tag": "judged",
+      "by": "Claude Sonnet, second pass, extra-8",
+      "reason": "The lane's caution for the tradition, plus what the writer found the page to say about sacred or restricted material."
+    },
+    "licence": {
+      "tag": "fact"
+    },
+    "summary": {
+      "tag": "judged",
+      "by": "Claude Sonnet, second pass, extra-8",
+      "reason": "A writer's paraphrase of the page's lead and story sections, told to add nothing from elsewhere. Prompt: data/myths/asked/writer.md."
+    },
+    "codes": {
+      "tag": "fact",
+      "reason": "Tale-type and motif numbers the page itself states, each with the words that state it. A code Wikipedia gives is Wikipedia's claim about the index, not checked against the index."
+    },
+    "labels": {
+      "tag": "judged",
+      "by": "Claude Sonnet, second pass, extra-8",
+      "reason": "The writer's own sorting into Booker's seven plots, Thompson's chapters and a journey shape. Labels only."
+    },
+    "pilot": {
+      "tag": "judged",
+      "by": "Claude Sonnet, second pass, extra-8",
+      "reason": "The story restated as the opening situation of a series, and again with names masked, by the same writer from the same text."
+    }
+  }
+}

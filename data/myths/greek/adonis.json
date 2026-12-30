@@ -1,0 +1,120 @@
+{
+  "id": "adonis",
+  "title": "Adonis",
+  "tradition": "greek",
+  "tradition_name": "Greek",
+  "region": "Mediterranean Europe",
+  "people": "Greek",
+  "period": "known to Sappho; fuller tellings later",
+  "standing": "historical; retold continuously",
+  "care": null,
+  "wikipedia_url": "https://en.wikipedia.org/wiki/Adonis",
+  "page": {
+    "title": "Adonis",
+    "url": "https://en.wikipedia.org/w/index.php?oldid=1379197308",
+    "revid": 1379197308,
+    "revised": "2026-10-08T14:09:24Z",
+    "fetched": "2026-12-30",
+    "dump": "2026-12-01"
+  },
+  "licence": "Source page: CC BY-SA 4.0, by the contributors to the Wikipedia page listed. No wording of the page is kept here.",
+  "summary": "Myrrha, cursed by Aphrodite with desire for her father King Cinyras, sleeps with him through her nurse's scheme. Discovered and driven out, she becomes a myrrh tree and gives birth to Adonis. Aphrodite gives the baby to Persephone to raise in the underworld. Grown, he is so handsome that both goddesses want him, and Zeus divides his year between them and his own choice, which he gives to Aphrodite. Out hunting, he is gored by a wild boar and dies in her arms. She makes anemones grow from his blood and founds a yearly festival.",
+  "codes": [],
+  "labels": {
+    "booker": "tragedy",
+    "thompson": [
+      "T",
+      "A"
+    ],
+    "journey": "partly"
+  },
+  "pilot": {
+    "named": {
+      "who": "Adonis, a very handsome young man, and two goddesses, Aphrodite and Persephone, who both love him.",
+      "where": "The Greek world of gods, the earth above and the underworld below.",
+      "wants": "Each goddess wants him; he chooses to spend his free time with Aphrodite.",
+      "obstacle": "His year is divided between them, and hunting puts his mortal life in danger.",
+      "repeats": "He passes from one goddess to the other as the parts of the year turn.",
+      "opening": "Adonis, a mortal of great beauty born from a tree, who must divide his year between two goddesses, one above ground and one in the underworld, while his love of hunting puts him in danger."
+    },
+    "masked": {
+      "who": "someone, a very handsome young man, and two goddesses, someone and someone, who both love him.",
+      "where": "The somewhere world of gods, the earth above and the underworld below.",
+      "wants": "Each goddess wants him; he chooses to spend his free time with someone.",
+      "obstacle": "His year is divided between them, and hunting puts his mortal life in danger.",
+      "repeats": "He passes from one goddess to the other as the parts of the year turn.",
+      "opening": "someone, a mortal of great beauty born from a tree, who must divide his year between two goddesses, one above ground and one in the underworld, while his love of hunting puts him in danger."
+    }
+  },
+  "evidence": {
+    "page": {
+      "tag": "fact",
+      "source": "https://en.wikipedia.org/w/index.php?oldid=1379197308",
+      "date": "2026-12-30",
+      "reason": "The source of every field tagged fact."
+    },
+    "title": {
+      "tag": "fact"
+    },
+    "wikipedia_url": {
+      "tag": "fact"
+    },
+    "tradition": {
+      "tag": "judged",
+      "by": "Claude Sonnet, second pass, extra-5",
+      "reason": "The lane's grouping of the page, see scripts/myths/candidates.json."
+    },
+    "tradition_name": {
+      "tag": "judged",
+      "by": "Claude Sonnet, second pass, extra-5",
+      "reason": "As tradition."
+    },
+    "region": {
+      "tag": "judged",
+      "by": "Claude Sonnet, second pass, extra-5",
+      "reason": "As tradition."
+    },
+    "people": {
+      "tag": "judged",
+      "by": "Claude Sonnet, second pass, extra-5",
+      "reason": "Read off the page text by the writer; null when the text names none."
+    },
+    "period": {
+      "tag": "judged",
+      "by": "Claude Sonnet, second pass, extra-5",
+      "reason": "Only when the page text states it."
+    },
+    "standing": {
+      "tag": "judged",
+      "by": "Claude Sonnet, second pass, extra-5",
+      "reason": "The lane's note on whether the tradition is living; a caution, not a finding."
+    },
+    "care": {
+      "tag": "judged",
+      "by": "Claude Sonnet, second pass, extra-5",
+      "reason": "The lane's caution for the tradition, plus what the writer found the page to say about sacred or restricted material."
+    },
+    "licence": {
+      "tag": "fact"
+    },
+    "summary": {
+      "tag": "judged",
+      "by": "Claude Sonnet, second pass, extra-5",
+      "reason": "A writer's paraphrase of the page's lead and story sections, told to add nothing from elsewhere. Prompt: data/myths/asked/writer.md."
+    },
+    "codes": {
+      "tag": "fact",
+      "reason": "Tale-type and motif numbers the page itself states, each with the words that state it. A code Wikipedia gives is Wikipedia's claim about the index, not checked against the index."
+    },
+    "labels": {
+      "tag": "judged",
+      "by": "Claude Sonnet, second pass, extra-5",
+      "reason": "The writer's own sorting into Booker's seven plots, Thompson's chapters and a journey shape. Labels only."
+    },
+    "pilot": {
+      "tag": "judged",
+      "by": "Claude Sonnet, second pass, extra-5",
+      "reason": "The story restated as the opening situation of a series, and again with names masked, by the same writer from the same text."
+    }
+  }
+}

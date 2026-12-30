@@ -1,0 +1,135 @@
+{
+  "id": "the-wild-swans",
+  "title": "The Wild Swans",
+  "tradition": "folk-tale-types",
+  "tradition_name": "International folk tale types (mostly European collections)",
+  "region": "International",
+  "people": "Danish author's literary tale (Hans Christian Andersen)",
+  "period": "First published in 1838",
+  "standing": "folk tales in wide circulation",
+  "care": null,
+  "wikipedia_url": "https://en.wikipedia.org/wiki/The_Wild_Swans",
+  "page": {
+    "title": "The Wild Swans",
+    "url": "https://en.wikipedia.org/w/index.php?oldid=1382632743",
+    "revid": 1382632743,
+    "revised": "2026-10-29T15:30:51Z",
+    "fetched": "2026-12-30",
+    "dump": "2026-12-01"
+  },
+  "licence": "Source page: CC BY-SA 4.0, by the contributors to the Wikipedia page listed. No wording of the page is kept here.",
+  "summary": "A witch queen turns her eleven stepsons into swans, human only at night, and banishes their sister Elisa. To free them she must knit shirts from graveyard nettles without speaking, or they die. A king marries her, but the archbishop takes her for a witch and she is condemned to burn. Still knitting, she throws the shirts over the swans, and her brothers return, the youngest keeping one wing. They explain, the pyre blooms with flowers, and the king and Elisa are married.",
+  "codes": [
+    {
+      "system": "ATU",
+      "code": "451",
+      "stated": "It has been adapted to various media including ballet, television, and film. It is categorized as an Aarne-Thompson type 451 (\"The Brothers Who Were Turned into Birds\").",
+      "where": "text",
+      "source": "https://en.wikipedia.org/w/index.php?oldid=1382632743"
+    },
+    {
+      "system": "ATU",
+      "code": "400",
+      "stated": "English translation by Jean Hersholt Category:Danish fairy tales Category:1838 short stories Category:Fairy tales about swans Category:Fairy tales about brothers Category:Fairy tales about talking animals Category:Fictional princes Category",
+      "where": "text",
+      "source": "https://en.wikipedia.org/w/index.php?oldid=1382632743"
+    }
+  ],
+  "labels": {
+    "booker": "the quest",
+    "thompson": [
+      "D",
+      "H"
+    ],
+    "journey": "partly"
+  },
+  "pilot": {
+    "named": {
+      "who": "Elisa is a princess whose eleven brothers are cursed to be swans.",
+      "where": "Her world is one of kingdoms, witches and fairies.",
+      "wants": "She wants to give her brothers back their human shapes.",
+      "obstacle": "She must knit stinging shirts in silence while suspected of witchcraft.",
+      "repeats": "Each night's work could bring new pain and suspicion she cannot answer.",
+      "opening": "Elisa, a banished princess whose brothers have been turned into swans, who must knit them shirts from stinging nettles without speaking a word, even as she is suspected of witchcraft."
+    },
+    "masked": {
+      "who": "Someone is a princess whose eleven brothers are cursed to be swans.",
+      "where": "Her world is one of kingdoms, witches and fairies.",
+      "wants": "She wants to give her brothers back their human shapes.",
+      "obstacle": "She must knit stinging shirts in silence while suspected of witchcraft.",
+      "repeats": "Each night's work could bring new pain and suspicion she cannot answer.",
+      "opening": "Someone, a banished princess whose brothers have been turned into swans, who must knit them shirts from stinging nettles without speaking a word, even as she is suspected of witchcraft."
+    }
+  },
+  "evidence": {
+    "page": {
+      "tag": "fact",
+      "source": "https://en.wikipedia.org/w/index.php?oldid=1382632743",
+      "date": "2026-12-30",
+      "reason": "The source of every field tagged fact."
+    },
+    "title": {
+      "tag": "fact"
+    },
+    "wikipedia_url": {
+      "tag": "fact"
+    },
+    "tradition": {
+      "tag": "judged",
+      "by": "Claude Sonnet, second pass, extra-4",
+      "reason": "The lane's grouping of the page, see scripts/myths/candidates.json."
+    },
+    "tradition_name": {
+      "tag": "judged",
+      "by": "Claude Sonnet, second pass, extra-4",
+      "reason": "As tradition."
+    },
+    "region": {
+      "tag": "judged",
+      "by": "Claude Sonnet, second pass, extra-4",
+      "reason": "As tradition."
+    },
+    "people": {
+      "tag": "judged",
+      "by": "Claude Sonnet, second pass, extra-4",
+      "reason": "Read off the page text by the writer; null when the text names none."
+    },
+    "period": {
+      "tag": "judged",
+      "by": "Claude Sonnet, second pass, extra-4",
+      "reason": "Only when the page text states it."
+    },
+    "standing": {
+      "tag": "judged",
+      "by": "Claude Sonnet, second pass, extra-4",
+      "reason": "The lane's note on whether the tradition is living; a caution, not a finding."
+    },
+    "care": {
+      "tag": "judged",
+      "by": "Claude Sonnet, second pass, extra-4",
+      "reason": "The lane's caution for the tradition, plus what the writer found the page to say about sacred or restricted material."
+    },
+    "licence": {
+      "tag": "fact"
+    },
+    "summary": {
+      "tag": "judged",
+      "by": "Claude Sonnet, second pass, extra-4",
+      "reason": "A writer's paraphrase of the page's lead and story sections, told to add nothing from elsewhere. Prompt: data/myths/asked/writer.md."
+    },
+    "codes": {
+      "tag": "fact",
+      "reason": "Tale-type and motif numbers the page itself states, each with the words that state it. A code Wikipedia gives is Wikipedia's claim about the index, not checked against the index."
+    },
+    "labels": {
+      "tag": "judged",
+      "by": "Claude Sonnet, second pass, extra-4",
+      "reason": "The writer's own sorting into Booker's seven plots, Thompson's chapters and a journey shape. Labels only."
+    },
+    "pilot": {
+      "tag": "judged",
+      "by": "Claude Sonnet, second pass, extra-4",
+      "reason": "The story restated as the opening situation of a series, and again with names masked, by the same writer from the same text."
+    }
+  }
+}

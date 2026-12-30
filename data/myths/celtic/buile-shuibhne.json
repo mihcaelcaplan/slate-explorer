@@ -1,0 +1,120 @@
+{
+  "id": "buile-shuibhne",
+  "title": "Buile Shuibhne (The Madness of Suibhne)",
+  "tradition": "celtic",
+  "tradition_name": "Celtic (Irish, Welsh, Scottish, Breton)",
+  "region": "Northwestern Europe",
+  "people": "Irish",
+  "period": "Medieval; took its current form in the twelfth or early thirteenth century",
+  "standing": "historical literature and living folk tradition",
+  "care": null,
+  "wikipedia_url": "https://en.wikipedia.org/wiki/Buile_Shuibhne",
+  "page": {
+    "title": "Buile Shuibhne",
+    "url": "https://en.wikipedia.org/w/index.php?oldid=1383155927",
+    "revid": 1383155927,
+    "revised": "2026-11-01T07:21:15Z",
+    "fetched": "2026-12-30",
+    "dump": "2026-12-01"
+  },
+  "licence": "Source page: CC BY-SA 4.0, by the contributors to the Wikipedia page listed. No wording of the page is kept here.",
+  "summary": "King Suibhne attacks Saint Rónán for building a church on his land and throws the saint's psalter in a lake. Later he kills a psalmist and damages Rónán's bell. Rónán curses him to wander like a bird and die by a spear. In the din of battle Suibhne goes mad and flees to the trees. He wanders for years, evading capture. His kinsman Loingsechan restores his sanity, but a mill-hag goads him into leaping and the madness returns. He dies under Saint Moling's protection.",
+  "codes": [],
+  "labels": {
+    "booker": "tragedy",
+    "thompson": [
+      "D",
+      "Q"
+    ],
+    "journey": "partly"
+  },
+  "pilot": {
+    "named": {
+      "who": "Suibhne is a king driven mad by a saint's curse.",
+      "where": "He wanders the forests and valleys of medieval Ireland.",
+      "wants": "He seeks refuge from people and from those trying to catch him.",
+      "obstacle": "The curse keeps him restless, bird-like and fated to die by spear.",
+      "repeats": "Kin could keep tracking him, and each near recovery could break again.",
+      "opening": "Suibhne, a hot-tempered king cursed by a saint he attacked, who loses his mind in battle and lives like a bird in the treetops while his wife and kinsman try to bring him back."
+    },
+    "masked": {
+      "who": "Someone is a king driven mad by a saint's curse.",
+      "where": "He wanders the forests and valleys of medieval somewhere.",
+      "wants": "He seeks refuge from people and from those trying to catch him.",
+      "obstacle": "The curse keeps him restless, bird-like and fated to die by spear.",
+      "repeats": "Kin could keep tracking him, and each near recovery could break again.",
+      "opening": "Someone, a hot-tempered king cursed by a saint he attacked, who loses his mind in battle and lives like a bird in the treetops while his wife and kinsman try to bring him back."
+    }
+  },
+  "evidence": {
+    "page": {
+      "tag": "fact",
+      "source": "https://en.wikipedia.org/w/index.php?oldid=1383155927",
+      "date": "2026-12-30",
+      "reason": "The source of every field tagged fact."
+    },
+    "title": {
+      "tag": "fact"
+    },
+    "wikipedia_url": {
+      "tag": "fact"
+    },
+    "tradition": {
+      "tag": "judged",
+      "by": "Claude Sonnet, second pass, extra-4",
+      "reason": "The lane's grouping of the page, see scripts/myths/candidates.json."
+    },
+    "tradition_name": {
+      "tag": "judged",
+      "by": "Claude Sonnet, second pass, extra-4",
+      "reason": "As tradition."
+    },
+    "region": {
+      "tag": "judged",
+      "by": "Claude Sonnet, second pass, extra-4",
+      "reason": "As tradition."
+    },
+    "people": {
+      "tag": "judged",
+      "by": "Claude Sonnet, second pass, extra-4",
+      "reason": "Read off the page text by the writer; null when the text names none."
+    },
+    "period": {
+      "tag": "judged",
+      "by": "Claude Sonnet, second pass, extra-4",
+      "reason": "Only when the page text states it."
+    },
+    "standing": {
+      "tag": "judged",
+      "by": "Claude Sonnet, second pass, extra-4",
+      "reason": "The lane's note on whether the tradition is living; a caution, not a finding."
+    },
+    "care": {
+      "tag": "judged",
+      "by": "Claude Sonnet, second pass, extra-4",
+      "reason": "The lane's caution for the tradition, plus what the writer found the page to say about sacred or restricted material."
+    },
+    "licence": {
+      "tag": "fact"
+    },
+    "summary": {
+      "tag": "judged",
+      "by": "Claude Sonnet, second pass, extra-4",
+      "reason": "A writer's paraphrase of the page's lead and story sections, told to add nothing from elsewhere. Prompt: data/myths/asked/writer.md."
+    },
+    "codes": {
+      "tag": "fact",
+      "reason": "Tale-type and motif numbers the page itself states, each with the words that state it. A code Wikipedia gives is Wikipedia's claim about the index, not checked against the index."
+    },
+    "labels": {
+      "tag": "judged",
+      "by": "Claude Sonnet, second pass, extra-4",
+      "reason": "The writer's own sorting into Booker's seven plots, Thompson's chapters and a journey shape. Labels only."
+    },
+    "pilot": {
+      "tag": "judged",
+      "by": "Claude Sonnet, second pass, extra-4",
+      "reason": "The story restated as the opening situation of a series, and again with names masked, by the same writer from the same text."
+    }
+  }
+}

@@ -1,0 +1,120 @@
+{
+  "id": "endymion",
+  "title": "Selene and Endymion",
+  "tradition": "greek",
+  "tradition_name": "Greek",
+  "region": "Mediterranean Europe",
+  "people": "Greek",
+  "period": "Told by Apollonius of Rhodes (3rd century BC), among others",
+  "standing": "historical; retold continuously",
+  "care": null,
+  "wikipedia_url": "https://en.wikipedia.org/wiki/Endymion_(mythology)",
+  "page": {
+    "title": "Endymion (mythology)",
+    "url": "https://en.wikipedia.org/w/index.php?oldid=1387906255",
+    "revid": 1387906255,
+    "revised": "2026-11-25T23:28:32Z",
+    "fetched": "2026-12-30",
+    "dump": "2026-12-01"
+  },
+  "licence": "Source page: CC BY-SA 4.0, by the contributors to the Wikipedia page listed. No wording of the page is kept here.",
+  "summary": "Selene, goddess of the Moon, falls in love with Endymion, a beautiful mortal described variously as a shepherd, hunter or king. Zeus grants him an endless, ageless sleep: in some tellings because Selene asks it, in others because Endymion chooses it, and in some as punishment for courting Hera. Every night Selene visits him where he sleeps, on Mount Latmus in some accounts, and by him she has fifty daughters.",
+  "codes": [],
+  "labels": {
+    "booker": "none of these",
+    "thompson": [
+      "D",
+      "T"
+    ],
+    "journey": "no"
+  },
+  "pilot": {
+    "named": {
+      "who": "Selene, the moon goddess, loves Endymion, a beautiful mortal man.",
+      "where": "He sleeps in a mountain cave in a world of gods.",
+      "wants": "Selene wants to keep him with her and never lose him.",
+      "obstacle": "He is mortal, and keeping him means he lies in endless sleep.",
+      "repeats": "Every night she could return to a lover who does not wake.",
+      "opening": "Selene, a moon goddess who loves a beautiful mortal man, visits him every night in the cave where he lies in an endless, ageless sleep granted by the king of the gods."
+    },
+    "masked": {
+      "who": "Someone, the moon goddess, loves someone, a beautiful mortal man.",
+      "where": "He sleeps in a mountain cave in a world of gods.",
+      "wants": "Someone wants to keep him with her and never lose him.",
+      "obstacle": "He is mortal, and keeping him means he lies in endless sleep.",
+      "repeats": "Every night she could return to a lover who does not wake.",
+      "opening": "Someone, a moon goddess who loves a beautiful mortal man, visits him every night in the cave where he lies in an endless, ageless sleep granted by the king of the gods."
+    }
+  },
+  "evidence": {
+    "page": {
+      "tag": "fact",
+      "source": "https://en.wikipedia.org/w/index.php?oldid=1387906255",
+      "date": "2026-12-30",
+      "reason": "The source of every field tagged fact."
+    },
+    "title": {
+      "tag": "fact"
+    },
+    "wikipedia_url": {
+      "tag": "fact"
+    },
+    "tradition": {
+      "tag": "judged",
+      "by": "Claude Sonnet, second pass, extra-4",
+      "reason": "The lane's grouping of the page, see scripts/myths/candidates.json."
+    },
+    "tradition_name": {
+      "tag": "judged",
+      "by": "Claude Sonnet, second pass, extra-4",
+      "reason": "As tradition."
+    },
+    "region": {
+      "tag": "judged",
+      "by": "Claude Sonnet, second pass, extra-4",
+      "reason": "As tradition."
+    },
+    "people": {
+      "tag": "judged",
+      "by": "Claude Sonnet, second pass, extra-4",
+      "reason": "Read off the page text by the writer; null when the text names none."
+    },
+    "period": {
+      "tag": "judged",
+      "by": "Claude Sonnet, second pass, extra-4",
+      "reason": "Only when the page text states it."
+    },
+    "standing": {
+      "tag": "judged",
+      "by": "Claude Sonnet, second pass, extra-4",
+      "reason": "The lane's note on whether the tradition is living; a caution, not a finding."
+    },
+    "care": {
+      "tag": "judged",
+      "by": "Claude Sonnet, second pass, extra-4",
+      "reason": "The lane's caution for the tradition, plus what the writer found the page to say about sacred or restricted material."
+    },
+    "licence": {
+      "tag": "fact"
+    },
+    "summary": {
+      "tag": "judged",
+      "by": "Claude Sonnet, second pass, extra-4",
+      "reason": "A writer's paraphrase of the page's lead and story sections, told to add nothing from elsewhere. Prompt: data/myths/asked/writer.md."
+    },
+    "codes": {
+      "tag": "fact",
+      "reason": "Tale-type and motif numbers the page itself states, each with the words that state it. A code Wikipedia gives is Wikipedia's claim about the index, not checked against the index."
+    },
+    "labels": {
+      "tag": "judged",
+      "by": "Claude Sonnet, second pass, extra-4",
+      "reason": "The writer's own sorting into Booker's seven plots, Thompson's chapters and a journey shape. Labels only."
+    },
+    "pilot": {
+      "tag": "judged",
+      "by": "Claude Sonnet, second pass, extra-4",
+      "reason": "The story restated as the opening situation of a series, and again with names masked, by the same writer from the same text."
+    }
+  }
+}

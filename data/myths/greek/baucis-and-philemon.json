@@ -1,0 +1,128 @@
+{
+  "id": "baucis-and-philemon",
+  "title": "Baucis and Philemon",
+  "tradition": "greek",
+  "tradition_name": "Greek",
+  "region": "Mediterranean Europe",
+  "people": "Roman",
+  "period": "known from Ovid's Metamorphoses",
+  "standing": "historical; retold continuously",
+  "care": null,
+  "wikipedia_url": "https://en.wikipedia.org/wiki/Baucis_and_Philemon",
+  "page": {
+    "title": "Baucis and Philemon",
+    "url": "https://en.wikipedia.org/w/index.php?oldid=1385029520",
+    "revid": 1385029520,
+    "revised": "2026-11-11T14:07:14Z",
+    "fetched": "2026-12-30",
+    "dump": "2026-12-01"
+  },
+  "licence": "Source page: CC BY-SA 4.0, by the contributors to the Wikipedia page listed. No wording of the page is kept here.",
+  "summary": "Jupiter and Mercury, disguised as travelling peasants, are turned away by everyone in a town until a poor old couple, Baucis and Philemon, welcome them. When the wine pitcher stays full, the couple realise their guests are gods and try to catch their goose for a better meal, but it flees to Jupiter. The gods lead them up a mountain. Looking back, they see the town flooded and their cottage made into a temple. They are granted their wish to guard it and to die together, and become two intertwined trees.",
+  "codes": [
+    {
+      "system": "ATU",
+      "code": "750",
+      "stated": "Upon their death, the couple were changed into an intertwining pair of trees, an oak and a linden, standing in the deserted boggy terrain. Analysis The story belongs to Aarne-Thompson-Uther tale type 750.",
+      "where": "text",
+      "source": "https://en.wikipedia.org/w/index.php?oldid=1385029520"
+    }
+  ],
+  "labels": {
+    "booker": "none of these",
+    "thompson": [
+      "Q",
+      "D"
+    ],
+    "journey": "no"
+  },
+  "pilot": {
+    "named": {
+      "who": "Baucis and Philemon, a poor and devoted old married couple.",
+      "where": "A town in Phrygia where gods may walk in disguise.",
+      "wants": "They want to treat their guests well and never be parted.",
+      "obstacle": "Their poverty makes hosting hard, and their town is doomed for its inhospitality.",
+      "repeats": "Strangers arrive at doors, and each household's welcome or refusal shows what it is.",
+      "opening": "Baucis and Philemon, a poor old married couple, who are alone in their town in welcoming two travellers, discover that their guests are gods and are spared when the town is destroyed."
+    },
+    "masked": {
+      "who": "Someone and someone, a poor and devoted old married couple.",
+      "where": "A town in somewhere where gods may walk in disguise.",
+      "wants": "They want to treat their guests well and never be parted.",
+      "obstacle": "Their poverty makes hosting hard, and their town is doomed for its inhospitality.",
+      "repeats": "Strangers arrive at doors, and each household's welcome or refusal shows what it is.",
+      "opening": "Someone and someone, a poor old married couple, who are alone in their town in welcoming two travellers, discover that their guests are gods and are spared when the town is destroyed."
+    }
+  },
+  "evidence": {
+    "page": {
+      "tag": "fact",
+      "source": "https://en.wikipedia.org/w/index.php?oldid=1385029520",
+      "date": "2026-12-30",
+      "reason": "The source of every field tagged fact."
+    },
+    "title": {
+      "tag": "fact"
+    },
+    "wikipedia_url": {
+      "tag": "fact"
+    },
+    "tradition": {
+      "tag": "judged",
+      "by": "Claude Sonnet, second pass, extra-9",
+      "reason": "The lane's grouping of the page, see scripts/myths/candidates.json."
+    },
+    "tradition_name": {
+      "tag": "judged",
+      "by": "Claude Sonnet, second pass, extra-9",
+      "reason": "As tradition."
+    },
+    "region": {
+      "tag": "judged",
+      "by": "Claude Sonnet, second pass, extra-9",
+      "reason": "As tradition."
+    },
+    "people": {
+      "tag": "judged",
+      "by": "Claude Sonnet, second pass, extra-9",
+      "reason": "Read off the page text by the writer; null when the text names none."
+    },
+    "period": {
+      "tag": "judged",
+      "by": "Claude Sonnet, second pass, extra-9",
+      "reason": "Only when the page text states it."
+    },
+    "standing": {
+      "tag": "judged",
+      "by": "Claude Sonnet, second pass, extra-9",
+      "reason": "The lane's note on whether the tradition is living; a caution, not a finding."
+    },
+    "care": {
+      "tag": "judged",
+      "by": "Claude Sonnet, second pass, extra-9",
+      "reason": "The lane's caution for the tradition, plus what the writer found the page to say about sacred or restricted material."
+    },
+    "licence": {
+      "tag": "fact"
+    },
+    "summary": {
+      "tag": "judged",
+      "by": "Claude Sonnet, second pass, extra-9",
+      "reason": "A writer's paraphrase of the page's lead and story sections, told to add nothing from elsewhere. Prompt: data/myths/asked/writer.md."
+    },
+    "codes": {
+      "tag": "fact",
+      "reason": "Tale-type and motif numbers the page itself states, each with the words that state it. A code Wikipedia gives is Wikipedia's claim about the index, not checked against the index."
+    },
+    "labels": {
+      "tag": "judged",
+      "by": "Claude Sonnet, second pass, extra-9",
+      "reason": "The writer's own sorting into Booker's seven plots, Thompson's chapters and a journey shape. Labels only."
+    },
+    "pilot": {
+      "tag": "judged",
+      "by": "Claude Sonnet, second pass, extra-9",
+      "reason": "The story restated as the opening situation of a series, and again with names masked, by the same writer from the same text."
+    }
+  }
+}

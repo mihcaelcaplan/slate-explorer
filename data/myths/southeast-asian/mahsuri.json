@@ -1,0 +1,120 @@
+{
+  "id": "mahsuri",
+  "title": "Mahsuri",
+  "tradition": "southeast-asian",
+  "tradition_name": "Southeast Asian (Philippine, Malay, Indonesian, Thai, Khmer, Vietnamese)",
+  "region": "Southeast Asia",
+  "people": "Malaysian (Langkawi)",
+  "period": null,
+  "standing": "living folk and literary traditions",
+  "care": null,
+  "wikipedia_url": "https://en.wikipedia.org/wiki/Mahsuri",
+  "page": {
+    "title": "Mahsuri",
+    "url": "https://en.wikipedia.org/w/index.php?oldid=1302555980",
+    "revid": 1302555980,
+    "revised": "2025-07-26T04:47:58Z",
+    "fetched": "2026-12-30",
+    "dump": "2026-12-01"
+  },
+  "licence": "Source page: CC BY-SA 4.0, by the contributors to the Wikipedia page listed. No wording of the page is kept here.",
+  "summary": "Mahsuri, the most beautiful woman on Langkawi, marries the warrior Wan Darus. While he is away at war she befriends a young traveler, Deramang. Wan Mahora, the village chief's jealous wife, spreads a rumour of adultery, and the villagers believe it despite Mahsuri's pleas. Tied to a tree, she cannot be stabbed until she tells them to use her family's own dagger. White blood shows her innocence, birds cover her, and she curses the island with seven generations of bad luck. Siamese forces soon raid, villagers burn their rice fields, and her family returns to Siam.",
+  "codes": [],
+  "labels": {
+    "booker": "tragedy",
+    "thompson": [
+      "M",
+      "K"
+    ],
+    "journey": "no"
+  },
+  "pilot": {
+    "named": {
+      "who": "Mahsuri, a beautiful young wife whose warrior husband Wan Darus has gone to war.",
+      "where": "A village on the island of Langkawi, in a time of war with Siam.",
+      "wants": "To live in peace and be believed innocent while her husband is away.",
+      "obstacle": "Wan Mahora, the chief's jealous wife, spreads a rumour that she is unfaithful.",
+      "repeats": "The rumour grows, neighbours turn against her, and each plea of innocence goes unheard.",
+      "opening": "Mahsuri, a beautiful young wife on the island of Langkawi, who is accused of adultery by a jealous chief's wife while her warrior husband is away at war, and cannot make anyone believe her."
+    },
+    "masked": {
+      "who": "someone, a beautiful young wife whose warrior husband someone has gone to war.",
+      "where": "A village on the island of somewhere, in a time of war with somewhere.",
+      "wants": "To live in peace and be believed innocent while her husband is away.",
+      "obstacle": "someone, the chief's jealous wife, spreads a rumour that she is unfaithful.",
+      "repeats": "The rumour grows, neighbours turn against her, and each plea of innocence goes unheard.",
+      "opening": "someone, a beautiful young wife on the island of somewhere, who is accused of adultery by a jealous chief's wife while her warrior husband is away at war, and cannot make anyone believe her."
+    }
+  },
+  "evidence": {
+    "page": {
+      "tag": "fact",
+      "source": "https://en.wikipedia.org/w/index.php?oldid=1302555980",
+      "date": "2026-12-30",
+      "reason": "The source of every field tagged fact."
+    },
+    "title": {
+      "tag": "fact"
+    },
+    "wikipedia_url": {
+      "tag": "fact"
+    },
+    "tradition": {
+      "tag": "judged",
+      "by": "Claude Sonnet, second pass, extra-5",
+      "reason": "The lane's grouping of the page, see scripts/myths/candidates.json."
+    },
+    "tradition_name": {
+      "tag": "judged",
+      "by": "Claude Sonnet, second pass, extra-5",
+      "reason": "As tradition."
+    },
+    "region": {
+      "tag": "judged",
+      "by": "Claude Sonnet, second pass, extra-5",
+      "reason": "As tradition."
+    },
+    "people": {
+      "tag": "judged",
+      "by": "Claude Sonnet, second pass, extra-5",
+      "reason": "Read off the page text by the writer; null when the text names none."
+    },
+    "period": {
+      "tag": "judged",
+      "by": "Claude Sonnet, second pass, extra-5",
+      "reason": "Only when the page text states it."
+    },
+    "standing": {
+      "tag": "judged",
+      "by": "Claude Sonnet, second pass, extra-5",
+      "reason": "The lane's note on whether the tradition is living; a caution, not a finding."
+    },
+    "care": {
+      "tag": "judged",
+      "by": "Claude Sonnet, second pass, extra-5",
+      "reason": "The lane's caution for the tradition, plus what the writer found the page to say about sacred or restricted material."
+    },
+    "licence": {
+      "tag": "fact"
+    },
+    "summary": {
+      "tag": "judged",
+      "by": "Claude Sonnet, second pass, extra-5",
+      "reason": "A writer's paraphrase of the page's lead and story sections, told to add nothing from elsewhere. Prompt: data/myths/asked/writer.md."
+    },
+    "codes": {
+      "tag": "fact",
+      "reason": "Tale-type and motif numbers the page itself states, each with the words that state it. A code Wikipedia gives is Wikipedia's claim about the index, not checked against the index."
+    },
+    "labels": {
+      "tag": "judged",
+      "by": "Claude Sonnet, second pass, extra-5",
+      "reason": "The writer's own sorting into Booker's seven plots, Thompson's chapters and a journey shape. Labels only."
+    },
+    "pilot": {
+      "tag": "judged",
+      "by": "Claude Sonnet, second pass, extra-5",
+      "reason": "The story restated as the opening situation of a series, and again with names masked, by the same writer from the same text."
+    }
+  }
+}
