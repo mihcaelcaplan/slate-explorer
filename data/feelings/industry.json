@@ -1,0 +1,121 @@
+{
+  "show": "industry",
+  "periods": [
+    {
+      "seasons": "1-2",
+      "elements": {
+        "warmth": {
+          "score": 1,
+          "reason": "Friendships flicker and are then used."
+        },
+        "amusement": {
+          "score": 2,
+          "reason": "Fast, filthy banter among people pretending to be sure."
+        },
+        "wonder": {
+          "score": 1,
+          "reason": "The trading floor dazzles for a moment."
+        },
+        "hope": {
+          "score": 1,
+          "reason": "A permanent place would fix everything, or so they think."
+        },
+        "longing": {
+          "score": 2,
+          "reason": "They want to be chosen by a boss, a lover or a class."
+        },
+        "grief": {
+          "score": 1,
+          "reason": "A colleague's death in the first hour is soon passed over."
+        },
+        "shame": {
+          "score": 2,
+          "reason": "Class, sex and mistakes are all made public at work."
+        },
+        "anger": {
+          "score": 2,
+          "reason": "Bosses who harass and bully go unpunished."
+        },
+        "dread": {
+          "score": 1,
+          "reason": "We fear for their careers more than for their lives."
+        },
+        "tension": {
+          "score": 3,
+          "reason": "Every trade is a held breath."
+        }
+      },
+      "lead": "tension",
+      "counter": "longing",
+      "movement": "Days swing from panic to partying; the seasons turn on who will be cut.",
+      "what_stays": "A hangover: impressed, and slightly ashamed of it.",
+      "tone": "fast, crude, cool",
+      "characters_feel": "High, frightened and performing confidence."
+    },
+    {
+      "seasons": "3-4",
+      "elements": {
+        "warmth": {
+          "score": 1,
+          "reason": "Two women who hurt each other keep coming back."
+        },
+        "amusement": {
+          "score": 2,
+          "reason": "Aristocrats and politicians are fair game."
+        },
+        "wonder": {
+          "score": 1,
+          "reason": "Money now buys estates and stages, shown as hollow."
+        },
+        "hope": {
+          "score": 0,
+          "reason": "Winning no longer looks like a way out."
+        },
+        "longing": {
+          "score": 2,
+          "reason": "They miss the people they traded away."
+        },
+        "grief": {
+          "score": 2,
+          "reason": "A drowned father, a murder and a suicide attempt carry weight."
+        },
+        "shame": {
+          "score": 3,
+          "reason": "Secrets about bodies and money are filmed, leaked and sold."
+        },
+        "anger": {
+          "score": 2,
+          "reason": "Fraud and abuse are protected by people with titles."
+        },
+        "dread": {
+          "score": 2,
+          "reason": "Fraud, blackmail and spies make real harm likely."
+        },
+        "tension": {
+          "score": 3,
+          "reason": "Collapsing banks and short positions run on a clock."
+        }
+      },
+      "lead": "tension",
+      "counter": "shame",
+      "movement": "The scale grows from a desk to a government, and each success leaves someone more alone.",
+      "what_stays": "That they got what they wanted, and it was this.",
+      "tone": "fast, crude, darker",
+      "characters_feel": "Triumph that lasts minutes, then emptiness."
+    }
+  ],
+  "evidence": {
+    "periods": {
+      "tag": "judged",
+      "reason": "Split into seasons 1-2 and 3-4 because the lead or counter feeling, or the balance under it, changes there; scores describe what the show aims for, not measured viewers."
+    },
+    "periods.1-2": {
+      "tag": "judged",
+      "reason": "Tension leads because the trades are cut like chases; longing to belong is the quieter draw."
+    },
+    "periods.3-4": {
+      "tag": "judged",
+      "reason": "Shame is raised because exposure drives both seasons; a reviewer might keep one mix for the whole show."
+    }
+  }
+}
