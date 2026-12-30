@@ -3,7 +3,7 @@
 //   sky.draw({ flat, pos: Int16 values, radius, shown: Uint8 per point, years: Float32 per point, groups: [{ color, size, alpha, points: [i], hollow: drawn as rings }],
 //              marks: [{ i, ring, color }], lines: [{ from, to (points) or a, b (x, y, z), color, dash, width }], paths: [{ color, pts: [[x, y, z, year]] }],
 //              shapes: [{ xyz, color, on, r, text }] (diamonds), labels: see labels.js,
-//              links: { pairs: Uint16 (a, b, a, b …), strength: 0 to 1 per pair, color(a, b), quiet: fainter }, gain: 0 to 1, axes: see axes.js,
+//              links: { pairs: Uint16 (a, b, a, b …), strength: 0 to 1 per pair, color(a, b), quiet: fainter }, gain: 0 to 1, axes: see axes.js, axesFade(t): how strongly they show, 0 to 1, at this mix,
 //              theme: { bg, ink, halo, glow, tone(color) }, under: [(g, view) => names of areas, see themes.js], quick: these are cheap, draw them every frame, settle: draw them once more when the map rests, live: they follow the year closely,
 //              other: Float32 x, y, z per point, to mix with (see mix), arrows(zoom), bundled(zoom): links are drawn as bundles, fade(zoom) of small dots })
 //   over in draw(): [(g, view) => [{ box, i or node, text }]], drawn in front of the dots before the map chooses its own names (it leaves out these shows); view as for under, with taken (put boxes there), moving, tone, halo, ink.
@@ -106,8 +106,8 @@ export function createStars(el, { label, onpick, onhover, onmenu }) {
       if (T.length) { const [x, y] = T.at(-1); g.fillRect(x - 6, y - 6, 12, 12); g.strokeStyle = halo; g.lineWidth = 1.5; g.strokeRect(x - 6, y - 6, 12, 12); }
     }
     if (!fly) shy = cover(); const taken = shy ? [shy] : [], kit = { project, W, H, tone, halo, taken };
-    if (sc.axes) triad(g, sc.axes, { ...kit, turn: sc.flat ? (x, y) => [x, -y, 0] : (x, y, z) => { const cx = Math.cos(v.yaw), sx = Math.sin(v.yaw), cy = Math.cos(v.pitch), sy = Math.sin(v.pitch), b = -x * sx + z * cx; return [x * cx + z * sx, -(y * cy - b * sy), y * sy + b * cy]; } });
-    ends = sc.axes ? poles(g, sc.axes, kit) : []; if (sc.arrows) ends.push(...arrows(g, sc.arrows(v.zoom), kit));
+    const dim = !sc.axes ? 0 : sc.axesFade ? Math.min(1, Math.max(0, sc.axesFade(sc.other && !sliding ? t_ : 0))) : 1; if (dim) triad(g, sc.axes, { ...kit, dim, turn: sc.flat ? (x, y) => [x, -y, 0] : (x, y, z) => { const cx = Math.cos(v.yaw), sx = Math.sin(v.yaw), cy = Math.cos(v.pitch), sy = Math.sin(v.pitch), b = -x * sx + z * cx; return [x * cx + z * sx, -(y * cy - b * sy), y * sy + b * cy]; } });
+    ends = dim ? poles(g, sc.axes, { ...kit, dim }) : []; if (sc.arrows) ends.push(...arrows(g, sc.arrows(v.zoom), kit));
     sc.at = (sc.shapes || []).map(q => { const s = project(q.xyz[0], q.xyz[1], q.xyz[2] || 0), r = (q.r || 5) * s[2] * G; g.beginPath(); g.moveTo(s[0], s[1] - r); g.lineTo(s[0] + r, s[1]); g.lineTo(s[0], s[1] + r); g.lineTo(s[0] - r, s[1]); g.closePath(); g.fillStyle = q.fill ? tone(q.fill) : halo; g.fill(); g.strokeStyle = tone(q.color); g.lineWidth = q.on ? 2.5 : 1.5; g.stroke(); return s; });
     for (const m of sc.marks || []) { const s = of(m.i); g.strokeStyle = m.color ? tone(m.color) : ink; g.lineWidth = m.width || 2; g.beginPath(); g.arc(s[0], s[1], m.ring * G, 0, 7); g.stroke(); }
 
