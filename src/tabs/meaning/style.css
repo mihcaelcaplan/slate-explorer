@@ -7,10 +7,10 @@
 .below-map { flex: none; max-height: 42%; overflow: auto; }
 
 .bar { display: flex; gap: 8px; align-items: center; } .dyn { display: flex; flex: 1; gap: 8px; align-items: center; min-width: 0; } .gap { flex: 1; }
-.find { position: relative; flex: 0 1 200px; min-width: 120px; } .find input { width: 100%; }
+.find { position: relative; flex: 0 1 170px; min-width: 120px; } .find input { width: 100%; }
 .hits { position: absolute; z-index: 12; top: 100%; left: 0; width: max(100%, 280px); background: #fff; border: 1px solid var(--axis); border-radius: 6px; box-shadow: 0 6px 20px #0002; padding: 4px; display: grid; } .hits button { border: 0; text-align: left; min-height: 38px; }
 .bar input, .bar select, .bar button, .pop select, .pop button, .foot button { min-height: 38px; border: 1px solid #8a8a8a; border-radius: 6px; background: #fff; padding: 4px 10px; }
-.pick { display: flex; align-items: center; gap: 6px; font-size: 14px; min-width: 0; } .pick > span { color: var(--ink2); white-space: nowrap; } .bar .pick select { max-width: 190px; min-width: 0; }
+.pick { display: flex; align-items: center; gap: 6px; font-size: 14px; min-width: 0; } .pick > span { color: var(--ink2); white-space: nowrap; } .bar .pick select { max-width: 160px; min-width: 0; } .bar .pick select[data-k=layer] { min-width: 122px; } .bar .pick-size .pick select { max-width: 112px; }
 .bar button[aria-expanded=true] { background: var(--ink); color: #fff; } .opens::after { content: '\00a0▾'; font-size: 11px; } .foot .opens::after { content: none; }
 .on-line { display: flex; gap: 6px; align-items: center; flex-wrap: wrap; font-size: 14px; min-height: 30px; } .on-line strong { margin-right: 4px; white-space: nowrap; }
 .on-chip { border: 0; border-radius: 15px; background: #e6eefb; min-height: 30px; padding: 3px 11px; white-space: nowrap; } .on-chip.waits { opacity: .55; text-decoration: line-through; }
@@ -28,6 +28,7 @@
 .seat { flex: none; position: relative; z-index: 3; height: 0; } .map-key { position: absolute; left: 8px; bottom: 8px; max-width: min(620px, 70%); max-height: 58vh; overflow: auto; background: #fffe; border: 1px solid var(--line); border-radius: 6px; padding: 6px 10px; font-size: 13px; }
 .map-key p { margin: 2px 0; max-width: none; } .map-key .items { display: flex; flex-wrap: wrap; gap: 3px 13px; align-items: center; } .verdict { font-weight: 600; }
 .nothing { position: absolute; z-index: 4; inset: 0; margin: auto; width: min(360px, 88%); height: fit-content; background: #fff; border: 1px solid #8a8a8a; border-radius: 8px; padding: 14px 16px; text-align: center; }
+.lean { display: flex; flex-direction: column; justify-content: center; flex: 0 0 128px; min-width: 0; font-size: 11px; line-height: 1.2; color: var(--ink2); } .bar .lean input, .lean input { width: 100%; min-height: 0; height: 20px; margin: 0; padding: 0; border: 0; background: none; } .lean-says { text-align: center; white-space: nowrap; } .lean input:disabled { opacity: .45; } .pop .lean { font-size: 14px; } .pop .lean input { height: 40px; }
 .size-dot { display: inline-block; flex: none; vertical-align: middle; margin-right: 5px; border-radius: 50%; background: var(--ink2); } .size-dot.hollow { background: none; border: 1px solid var(--ink2); box-sizing: content-box; }
 .radius { display: inline-flex; align-items: center; gap: 6px; font-size: 13px; } .radius input { width: 110px; margin: 0; } .radius .part:not([hidden]), .radius label { display: inline-flex; align-items: center; gap: 6px; } .map-key [tabindex] { border-radius: 4px; cursor: context-menu; }
 .night .map-key { background: #0d1320dd; color: #eef2f8; border-color: #2a3750; } .night .map-key .muted { color: #aebccd; } .night .map-key button { background: none; color: inherit; }
@@ -38,7 +39,7 @@
 .stats { display: flex; flex-wrap: wrap; gap: 6px 18px; font-size: 13px; } .stat { display: flex; flex-direction: column; }
 
 .first { container-type: inline-size; } .bar button { white-space: nowrap; }
-@container (max-width: 1080px) { .bar .pick > span { display: none; } .bar .pick-size .pick > span { display: inline; } .bar .pick-size .pick select { max-width: 92px; } .find { flex-basis: 120px; } .bar .pick select { max-width: 128px; } .bar, .dyn { gap: 6px; } .bar button { padding: 4px 8px; } }
+@container (max-width: 1080px) { .bar .pick > span { display: none; } .bar .pick-size .pick select { max-width: 92px; } .find { flex-basis: 96px; min-width: 90px; } .lean { flex-basis: 104px; } .bar .pick select { max-width: 100px; } .bar .pick select[data-k=layer] { max-width: 118px; min-width: 112px; } .bar, .dyn { gap: 6px; } .bar button { padding: 4px 8px; } }
 @media (max-width: 760px) {
   .radius input { width: 58px; } .radius .told { display: none; } .on-line .radius .as-link { order: 0; min-height: 36px; min-width: 32px; }  .on-line:has(.radius) .whole { display: none; }
   .first { padding: 6px 8px 0; } .dyn { display: none; } .find { flex: 1; } .bar input, .bar button { min-height: 44px; }
