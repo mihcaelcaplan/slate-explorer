@@ -1,0 +1,120 @@
+{
+  "id": "rostam-and-sohrab",
+  "title": "Rostam and Sohrab",
+  "tradition": "persian",
+  "tradition_name": "Persian",
+  "region": "Iran and Central Asia",
+  "people": "Persian (Iranian)",
+  "period": "10th century, in Ferdowsi's Shahnameh",
+  "standing": "historical literature, still widely recited",
+  "care": null,
+  "wikipedia_url": "https://en.wikipedia.org/wiki/Rostam_and_Sohrab",
+  "page": {
+    "title": "Rostam and Sohrab",
+    "url": "https://en.wikipedia.org/w/index.php?oldid=1381072429",
+    "revid": 1381072429,
+    "revised": "2026-10-19T20:54:07Z",
+    "fetched": "2026-12-30",
+    "dump": "2026-12-01"
+  },
+  "licence": "Source page: CC BY-SA 4.0, by the contributors to the Wikipedia page listed. No wording of the page is kept here.",
+  "summary": "Rostam, a hero of Zabulistan, follows the tracks of his lost horse Rakhsh into Samangan. Princess Tahmina comes to him at night and declares her love; they marry, but he leaves her pregnant, giving her a seal to bind on a son's arm. She bears Sohrab, who grows up the best fighter of Turan. When war comes, only Sohrab dares face Rostam, and neither knows the other. Sohrab wins the first bout, but Rostam talks his way out; in the second he breaks Sohrab's back and stabs him. Dying, Sohrab shows the armband and Rostam understands. Medicine arrives too late, and Tahmina dies of grief.",
+  "codes": [],
+  "labels": {
+    "booker": "tragedy",
+    "thompson": [
+      "N",
+      "H"
+    ],
+    "journey": "no"
+  },
+  "pilot": {
+    "named": {
+      "who": "Rostam, a famed warrior, Tahmina, the princess he married and left, and Sohrab, the son he has never seen.",
+      "where": "The legendary kingdoms of an old epic, Zabulistan, Samangan and Turan, on the eve of war.",
+      "wants": "The son wants to find his father; the father wants to defend his king's side in the war.",
+      "obstacle": "They serve opposing armies and neither knows the other's face.",
+      "repeats": "Father and son keep coming close to learning who the other is, and each time a battle, a trick or silence prevents it.",
+      "opening": "Sohrab, a young champion raised by his mother Tahmina with only a token from the father he has never met, rises to lead the fighters of Turan against the army of that father, the hero Rostam."
+    },
+    "masked": {
+      "who": "Someone, a famed warrior, someone, the princess he married and left, and someone, the son he has never seen.",
+      "where": "The legendary kingdoms of an old epic, somewhere, somewhere and somewhere, on the eve of war.",
+      "wants": "The son wants to find his father; the father wants to defend his king's side in the war.",
+      "obstacle": "They serve opposing armies and neither knows the other's face.",
+      "repeats": "Father and son keep coming close to learning who the other is, and each time a battle, a trick or silence prevents it.",
+      "opening": "Someone, a young champion raised by his mother someone with only a token from the father he has never met, rises to lead the fighters of somewhere against the army of that father, the hero someone."
+    }
+  },
+  "evidence": {
+    "page": {
+      "tag": "fact",
+      "source": "https://en.wikipedia.org/w/index.php?oldid=1381072429",
+      "date": "2026-12-30",
+      "reason": "The source of every field tagged fact."
+    },
+    "title": {
+      "tag": "fact"
+    },
+    "wikipedia_url": {
+      "tag": "fact"
+    },
+    "tradition": {
+      "tag": "judged",
+      "by": "a language model, writer writer-06",
+      "reason": "The lane's grouping of the page, see scripts/myths/candidates.json."
+    },
+    "tradition_name": {
+      "tag": "judged",
+      "by": "a language model, writer writer-06",
+      "reason": "As tradition."
+    },
+    "region": {
+      "tag": "judged",
+      "by": "a language model, writer writer-06",
+      "reason": "As tradition."
+    },
+    "people": {
+      "tag": "judged",
+      "by": "a language model, writer writer-06",
+      "reason": "Read off the page text by the writer; null when the text names none."
+    },
+    "period": {
+      "tag": "judged",
+      "by": "a language model, writer writer-06",
+      "reason": "Only when the page text states it."
+    },
+    "standing": {
+      "tag": "judged",
+      "by": "a language model, writer writer-06",
+      "reason": "The lane's note on whether the tradition is living; a caution, not a finding."
+    },
+    "care": {
+      "tag": "judged",
+      "by": "a language model, writer writer-06",
+      "reason": "The lane's caution for the tradition, plus what the writer found the page to say about sacred or restricted material."
+    },
+    "licence": {
+      "tag": "fact"
+    },
+    "summary": {
+      "tag": "judged",
+      "by": "a language model, writer writer-06",
+      "reason": "A writer's paraphrase of the page's lead and story sections, told to add nothing from elsewhere. Prompt: data/myths/asked/writer.md."
+    },
+    "codes": {
+      "tag": "fact",
+      "reason": "Tale-type and motif numbers the page itself states, each with the words that state it. A code Wikipedia gives is Wikipedia's claim about the index, not checked against the index."
+    },
+    "labels": {
+      "tag": "judged",
+      "by": "a language model, writer writer-06",
+      "reason": "The writer's own sorting into Booker's seven plots, Thompson's chapters and a journey shape. Labels only."
+    },
+    "pilot": {
+      "tag": "judged",
+      "by": "a language model, writer writer-06",
+      "reason": "The story restated as the opening situation of a series, and again with names masked, by the same writer from the same text."
+    }
+  }
+}

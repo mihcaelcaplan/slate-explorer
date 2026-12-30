@@ -1,0 +1,136 @@
+{
+  "id": "the-firebird-and-princess-vasilisa",
+  "title": "The Firebird and Princess Vasilisa",
+  "tradition": "slavic",
+  "tradition_name": "Slavic",
+  "region": "Eastern and Central Europe, Balkans",
+  "people": "Russian",
+  "period": null,
+  "standing": "historical literature and living folk tradition",
+  "care": null,
+  "wikipedia_url": "https://en.wikipedia.org/wiki/The_Firebird_and_Princess_Vasilisa",
+  "page": {
+    "title": "The Firebird and Princess Vasilisa",
+    "url": "https://en.wikipedia.org/w/index.php?oldid=1371387857",
+    "revid": 1371387857,
+    "revised": "2026-08-26T04:37:15Z",
+    "fetched": "2026-12-30",
+    "dump": "2026-12-01"
+  },
+  "licence": "Source page: CC BY-SA 4.0, by the contributors to the Wikipedia page listed. No wording of the page is kept here.",
+  "summary": "A king's huntsman picks up a firebird's feather against his horse's warning. The king then demands the bird itself, and the horse shows him how to catch it with corn strewn across the fields. Next the king wants Princess Vasilisa as his bride. The huntsman tempts her from her silver boat with food and wine and carries her off asleep. She will not marry without her gown from the sea floor, which crabs fetch for the horse. Then she demands that the huntsman enter boiling water. The horse's charm protects him, and he emerges handsome. The king tries it and dies. The huntsman takes his throne and bride.",
+  "codes": [
+    {
+      "system": "ATU",
+      "code": "531",
+      "stated": "ATU 531 (The Clever Horse)",
+      "where": "infobox",
+      "source": "https://en.wikipedia.org/w/index.php?oldid=1371387857"
+    },
+    {
+      "system": "ATU",
+      "code": "500",
+      "stated": "The hesitant monarch says the youth should try it first, and the white horse \"blows its breath to cool it\". See also The Gifts of the Magician Tsarevitch Ivan, the Fire Bird and the Gray Wolf How Ian Direach got the Blue Falcon The Sister o",
+      "where": "text",
+      "source": "https://en.wikipedia.org/w/index.php?oldid=1371387857"
+    }
+  ],
+  "labels": {
+    "booker": "rags to riches",
+    "thompson": [
+      "H",
+      "B",
+      "L"
+    ],
+    "journey": "partly"
+  },
+  "pilot": {
+    "named": {
+      "who": "A royal huntsman serves a demanding king and relies on his wise talking horse.",
+      "where": "The story is set in a king's realm of fields, lakes and seas, where the firebird flies.",
+      "wants": "The huntsman wants to carry out the king's orders and come through them alive.",
+      "obstacle": "Each success brings a harder order, and Princess Vasilisa, whom he has carried off for the king, sets conditions of her own.",
+      "repeats": "A new impossible task is given, he goes to his horse for advice, and the horse finds a way.",
+      "opening": "A royal huntsman, who ignores his talking horse's warning and picks up one of the firebird's feathers, and is then sent by his king on one impossible errand after another, including the capture of Princess Vasilisa as a bride."
+    },
+    "masked": {
+      "who": "A royal huntsman serves a demanding king and relies on his wise talking horse.",
+      "where": "The story is set in a king's realm of fields, lakes and seas, where a magical bird flies.",
+      "wants": "The huntsman wants to carry out the king's orders and come through them alive.",
+      "obstacle": "Each success brings a harder order, and someone, whom he has carried off for the king, sets conditions of her own.",
+      "repeats": "A new impossible task is given, he goes to his horse for advice, and the horse finds a way.",
+      "opening": "A royal huntsman, who ignores his talking horse's warning and picks up one of a magical bird's feathers, and is then sent by his king on one impossible errand after another, including the capture of someone as a bride."
+    }
+  },
+  "evidence": {
+    "page": {
+      "tag": "fact",
+      "source": "https://en.wikipedia.org/w/index.php?oldid=1371387857",
+      "date": "2026-12-30",
+      "reason": "The source of every field tagged fact."
+    },
+    "title": {
+      "tag": "fact"
+    },
+    "wikipedia_url": {
+      "tag": "fact"
+    },
+    "tradition": {
+      "tag": "judged",
+      "by": "a language model, writer writer-14",
+      "reason": "The lane's grouping of the page, see scripts/myths/candidates.json."
+    },
+    "tradition_name": {
+      "tag": "judged",
+      "by": "a language model, writer writer-14",
+      "reason": "As tradition."
+    },
+    "region": {
+      "tag": "judged",
+      "by": "a language model, writer writer-14",
+      "reason": "As tradition."
+    },
+    "people": {
+      "tag": "judged",
+      "by": "a language model, writer writer-14",
+      "reason": "Read off the page text by the writer; null when the text names none."
+    },
+    "period": {
+      "tag": "judged",
+      "by": "a language model, writer writer-14",
+      "reason": "Only when the page text states it."
+    },
+    "standing": {
+      "tag": "judged",
+      "by": "a language model, writer writer-14",
+      "reason": "The lane's note on whether the tradition is living; a caution, not a finding."
+    },
+    "care": {
+      "tag": "judged",
+      "by": "a language model, writer writer-14",
+      "reason": "The lane's caution for the tradition, plus what the writer found the page to say about sacred or restricted material."
+    },
+    "licence": {
+      "tag": "fact"
+    },
+    "summary": {
+      "tag": "judged",
+      "by": "a language model, writer writer-14",
+      "reason": "A writer's paraphrase of the page's lead and story sections, told to add nothing from elsewhere. Prompt: data/myths/asked/writer.md."
+    },
+    "codes": {
+      "tag": "fact",
+      "reason": "Tale-type and motif numbers the page itself states, each with the words that state it. A code Wikipedia gives is Wikipedia's claim about the index, not checked against the index."
+    },
+    "labels": {
+      "tag": "judged",
+      "by": "a language model, writer writer-14",
+      "reason": "The writer's own sorting into Booker's seven plots, Thompson's chapters and a journey shape. Labels only."
+    },
+    "pilot": {
+      "tag": "judged",
+      "by": "a language model, writer writer-14",
+      "reason": "The story restated as the opening situation of a series, and again with names masked, by the same writer from the same text."
+    }
+  }
+}

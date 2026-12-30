@@ -1,0 +1,120 @@
+{
+  "id": "book-of-job",
+  "title": "The Book of Job",
+  "tradition": "hebrew-bible",
+  "tradition_name": "Hebrew Bible and Jewish narrative",
+  "region": "West Asia",
+  "people": "Jewish (Hebrew Bible); also in the Christian Old Testament",
+  "period": "composed in the Persian period, 540–330 BCE",
+  "standing": "living sacred scripture in Judaism, Christianity and, in part, Islam",
+  "care": "Sacred scripture for living religions. Described from public encyclopaedic text only, as narrative. This is scripture for living religions and is described here only as narrative.",
+  "wikipedia_url": "https://en.wikipedia.org/wiki/Book_of_Job",
+  "page": {
+    "title": "Book of Job",
+    "url": "https://en.wikipedia.org/w/index.php?oldid=1387726692",
+    "revid": 1387726692,
+    "revised": "2026-11-25T06:21:20Z",
+    "fetched": "2026-12-30",
+    "dump": "2026-12-01"
+  },
+  "licence": "Source page: CC BY-SA 4.0, by the contributors to the Wikipedia page listed. No wording of the page is kept here.",
+  "summary": "Job is a good and wealthy man in the land of Uz. In heaven Satan, the adversary, claims that Job is pious only because he is fortunate, and God lets him test this. Job loses his wealth, servants and children, then is covered in painful boils, yet he refuses to curse God. Three friends mourn with him for a week, then insist he must have sinned. Job denies it, protests that his suffering is unjust and demands an answer. A bystander, Elihu, speaks of wisdom. God finally speaks from a whirlwind, giving no explanation but recalling the making of the world, and Job admits how little he knows.",
+  "codes": [],
+  "labels": {
+    "booker": "none of these",
+    "thompson": [
+      "H",
+      "V"
+    ],
+    "journey": "no"
+  },
+  "pilot": {
+    "named": {
+      "who": "Job is a good man who has lost everything, and Eliphaz, Bildad and Zophar are the friends who come to sit with him.",
+      "where": "He sits in the ashes of his former estate in the land of Uz, while God and Satan watch from heaven.",
+      "wants": "Job wants God to answer him and say why an innocent man should suffer.",
+      "obstacle": "His friends insist that he must have deserved it, and nobody tells him that he is being tested.",
+      "repeats": "Someone comes to Job with a new explanation or accusation, and he defends his innocence and asks again for an answer.",
+      "opening": "Job, a wealthy and pious man in the land of Uz, who loses his children, riches and health in a test he knows nothing about, and who argues with his accusing friends while demanding an answer from God."
+    },
+    "masked": {
+      "who": "someone is a good man who has lost everything, and someone, someone and someone are the friends who come to sit with him.",
+      "where": "He sits in the ashes of his former estate in somewhere, while someone and someone watch from heaven.",
+      "wants": "someone wants someone to answer him and say why an innocent man should suffer.",
+      "obstacle": "His friends insist that he must have deserved it, and nobody tells him that he is being tested.",
+      "repeats": "Someone comes to someone with a new explanation or accusation, and he defends his innocence and asks again for an answer.",
+      "opening": "someone, a wealthy and pious man in somewhere, who loses his children, riches and health in a test he knows nothing about, and who argues with his accusing friends while demanding an answer from someone."
+    }
+  },
+  "evidence": {
+    "page": {
+      "tag": "fact",
+      "source": "https://en.wikipedia.org/w/index.php?oldid=1387726692",
+      "date": "2026-12-30",
+      "reason": "The source of every field tagged fact."
+    },
+    "title": {
+      "tag": "fact"
+    },
+    "wikipedia_url": {
+      "tag": "fact"
+    },
+    "tradition": {
+      "tag": "judged",
+      "by": "a language model, writer writer-24",
+      "reason": "The lane's grouping of the page, see scripts/myths/candidates.json."
+    },
+    "tradition_name": {
+      "tag": "judged",
+      "by": "a language model, writer writer-24",
+      "reason": "As tradition."
+    },
+    "region": {
+      "tag": "judged",
+      "by": "a language model, writer writer-24",
+      "reason": "As tradition."
+    },
+    "people": {
+      "tag": "judged",
+      "by": "a language model, writer writer-24",
+      "reason": "Read off the page text by the writer; null when the text names none."
+    },
+    "period": {
+      "tag": "judged",
+      "by": "a language model, writer writer-24",
+      "reason": "Only when the page text states it."
+    },
+    "standing": {
+      "tag": "judged",
+      "by": "a language model, writer writer-24",
+      "reason": "The lane's note on whether the tradition is living; a caution, not a finding."
+    },
+    "care": {
+      "tag": "judged",
+      "by": "a language model, writer writer-24",
+      "reason": "The lane's caution for the tradition, plus what the writer found the page to say about sacred or restricted material."
+    },
+    "licence": {
+      "tag": "fact"
+    },
+    "summary": {
+      "tag": "judged",
+      "by": "a language model, writer writer-24",
+      "reason": "A writer's paraphrase of the page's lead and story sections, told to add nothing from elsewhere. Prompt: data/myths/asked/writer.md."
+    },
+    "codes": {
+      "tag": "fact",
+      "reason": "Tale-type and motif numbers the page itself states, each with the words that state it. A code Wikipedia gives is Wikipedia's claim about the index, not checked against the index."
+    },
+    "labels": {
+      "tag": "judged",
+      "by": "a language model, writer writer-24",
+      "reason": "The writer's own sorting into Booker's seven plots, Thompson's chapters and a journey shape. Labels only."
+    },
+    "pilot": {
+      "tag": "judged",
+      "by": "a language model, writer writer-24",
+      "reason": "The story restated as the opening situation of a series, and again with names masked, by the same writer from the same text."
+    }
+  }
+}

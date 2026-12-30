@@ -1,0 +1,120 @@
+{
+  "id": "oghuz-khagan",
+  "title": "The legend of Oghuz Khagan",
+  "tradition": "inner-asian",
+  "tradition_name": "Turkic, Mongolian and Tibetan epic",
+  "region": "Central and Inner Asia",
+  "people": "Turkic peoples (Oghuz Turks)",
+  "period": null,
+  "standing": "living epic performance traditions",
+  "care": null,
+  "wikipedia_url": "https://en.wikipedia.org/wiki/Oghuz_Khagan",
+  "page": {
+    "title": "Oghuz Khagan",
+    "url": "https://en.wikipedia.org/w/index.php?oldid=1384903741",
+    "revid": 1384903741,
+    "revised": "2026-11-10T18:49:38Z",
+    "fetched": "2026-12-30",
+    "dump": "2026-12-01"
+  },
+  "licence": "Source page: CC BY-SA 4.0, by the contributors to the Wikipedia page listed. No wording of the page is kept here.",
+  "summary": "Oghuz, son of Qara Khan, speaks at birth. He kills the dragon Kiyant that preys on the Turkic lands and gathers forty lords' sons into a warrior band. His stepmother and half-brother turn his father against him; Oghuz learns of the plan to kill him on a hunt and kills his father instead, becoming khan. He marries a girl who comes down in light and another found in a tree, and has six sons. Guided by a grey wolf, he defeats Urum Khan and conquers widely. In old age he divides a golden bow and three silver arrows, and his lands, among his sons.",
+  "codes": [],
+  "labels": {
+    "booker": "overcoming the monster",
+    "thompson": [
+      "A",
+      "B"
+    ],
+    "journey": "no"
+  },
+  "pilot": {
+    "named": {
+      "who": "Oghuz, a young khan of the Turkic people, with his two wives and six sons.",
+      "where": "The open grasslands of Central Asia in a legendary age of dragons and rival rulers.",
+      "wants": "Oghuz wants every ruler of the four corners of the earth to obey him.",
+      "obstacle": "Urum Khan and other rulers refuse, and his own family once plotted to kill him.",
+      "repeats": "Oghuz and his sons march on a new land, with a grey wolf walking ahead to guide the army.",
+      "opening": "Oghuz, a khan of the Turkic people who killed a dragon in his youth and took the throne from his own father, leads his six sons and a guiding grey wolf to war against the rulers of the earth."
+    },
+    "masked": {
+      "who": "Someone, a young ruler of a group, with his two wives and six sons.",
+      "where": "The open grasslands of somewhere in a legendary age of dragons and rival rulers.",
+      "wants": "Someone wants every ruler of the four corners of the earth to obey him.",
+      "obstacle": "Someone and other rulers refuse, and his own family once plotted to kill him.",
+      "repeats": "Someone and his sons march on a new land, with a grey wolf walking ahead to guide the army.",
+      "opening": "Someone, a ruler of a group who killed a dragon in his youth and took the throne from his own father, leads his six sons and a guiding grey wolf to war against the rulers of the earth."
+    }
+  },
+  "evidence": {
+    "page": {
+      "tag": "fact",
+      "source": "https://en.wikipedia.org/w/index.php?oldid=1384903741",
+      "date": "2026-12-30",
+      "reason": "The source of every field tagged fact."
+    },
+    "title": {
+      "tag": "fact"
+    },
+    "wikipedia_url": {
+      "tag": "fact"
+    },
+    "tradition": {
+      "tag": "judged",
+      "by": "a language model, writer writer-01",
+      "reason": "The lane's grouping of the page, see scripts/myths/candidates.json."
+    },
+    "tradition_name": {
+      "tag": "judged",
+      "by": "a language model, writer writer-01",
+      "reason": "As tradition."
+    },
+    "region": {
+      "tag": "judged",
+      "by": "a language model, writer writer-01",
+      "reason": "As tradition."
+    },
+    "people": {
+      "tag": "judged",
+      "by": "a language model, writer writer-01",
+      "reason": "Read off the page text by the writer; null when the text names none."
+    },
+    "period": {
+      "tag": "judged",
+      "by": "a language model, writer writer-01",
+      "reason": "Only when the page text states it."
+    },
+    "standing": {
+      "tag": "judged",
+      "by": "a language model, writer writer-01",
+      "reason": "The lane's note on whether the tradition is living; a caution, not a finding."
+    },
+    "care": {
+      "tag": "judged",
+      "by": "a language model, writer writer-01",
+      "reason": "The lane's caution for the tradition, plus what the writer found the page to say about sacred or restricted material."
+    },
+    "licence": {
+      "tag": "fact"
+    },
+    "summary": {
+      "tag": "judged",
+      "by": "a language model, writer writer-01",
+      "reason": "A writer's paraphrase of the page's lead and story sections, told to add nothing from elsewhere. Prompt: data/myths/asked/writer.md."
+    },
+    "codes": {
+      "tag": "fact",
+      "reason": "Tale-type and motif numbers the page itself states, each with the words that state it. A code Wikipedia gives is Wikipedia's claim about the index, not checked against the index."
+    },
+    "labels": {
+      "tag": "judged",
+      "by": "a language model, writer writer-01",
+      "reason": "The writer's own sorting into Booker's seven plots, Thompson's chapters and a journey shape. Labels only."
+    },
+    "pilot": {
+      "tag": "judged",
+      "by": "a language model, writer writer-01",
+      "reason": "The story restated as the opening situation of a series, and again with names masked, by the same writer from the same text."
+    }
+  }
+}

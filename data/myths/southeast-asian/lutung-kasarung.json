@@ -1,0 +1,121 @@
+{
+  "id": "lutung-kasarung",
+  "title": "Lutung Kasarung (The Lost Ape)",
+  "tradition": "southeast-asian",
+  "tradition_name": "Southeast Asian (Philippine, Malay, Indonesian, Thai, Khmer, Vietnamese)",
+  "region": "Southeast Asia",
+  "people": "Sundanese",
+  "period": null,
+  "standing": "living folk and literary traditions",
+  "care": null,
+  "wikipedia_url": "https://en.wikipedia.org/wiki/Lutung_Kasarung",
+  "page": {
+    "title": "Lutung Kasarung",
+    "url": "https://en.wikipedia.org/w/index.php?oldid=1341041502",
+    "revid": 1341041502,
+    "revised": "2026-03-01T03:06:25Z",
+    "fetched": "2026-12-30",
+    "dump": "2026-12-01"
+  },
+  "licence": "Source page: CC BY-SA 4.0, by the contributors to the Wikipedia page listed. No wording of the page is kept here.",
+  "summary": "The proud god Guruminda defies the mother goddess and must live as a black monkey on earth until he learns humility and wins a woman's true love. In Pasir Batang the king prefers his kind younger daughter Purbasari as heir, so her sister Purbararang has a witch give her a rash and she is driven into the jungle. The monkey, Lutung Kasarung, heals her and turns her hut into a palace. He helps her tame a raging bull and dry up a wetland, tasks set by her sister. Purbararang jails her, and the monkey fights to free her until the king returns and finds his daughters struggling for the throne.",
+  "codes": [],
+  "labels": {
+    "booker": "rags to riches",
+    "thompson": [
+      "D",
+      "H",
+      "L"
+    ],
+    "journey": "partly"
+  },
+  "pilot": {
+    "named": {
+      "who": "Purbasari is an exiled princess, and Lutung Kasarung is a talking monkey who is really a banished god.",
+      "where": "The story is set in the kingdom of Pasir Batang and the jungle around it.",
+      "wants": "She wants to live safely and regain her place, and he needs to earn a woman's true love.",
+      "obstacle": "Her elder sister Purbararang wants the throne and keeps plotting against her.",
+      "repeats": "The sister sets an impossible task, and the monkey's magic helps the princess to complete it.",
+      "opening": "Purbasari, a kind princess driven into the jungle by her jealous elder sister, who builds a new life there with the help of Lutung Kasarung, a magical black monkey who is secretly a god banished from heaven."
+    },
+    "masked": {
+      "who": "Someone is an exiled princess, and someone is a talking monkey who is really a banished god.",
+      "where": "The story is set in the kingdom of somewhere and the jungle around it.",
+      "wants": "She wants to live safely and regain her place, and he needs to earn a woman's true love.",
+      "obstacle": "Her elder sister someone wants the throne and keeps plotting against her.",
+      "repeats": "The sister sets an impossible task, and the monkey's magic helps the princess to complete it.",
+      "opening": "Someone, a kind princess driven into the jungle by her jealous elder sister, who builds a new life there with the help of someone, a magical black monkey who is secretly a god banished from heaven."
+    }
+  },
+  "evidence": {
+    "page": {
+      "tag": "fact",
+      "source": "https://en.wikipedia.org/w/index.php?oldid=1341041502",
+      "date": "2026-12-30",
+      "reason": "The source of every field tagged fact."
+    },
+    "title": {
+      "tag": "fact"
+    },
+    "wikipedia_url": {
+      "tag": "fact"
+    },
+    "tradition": {
+      "tag": "judged",
+      "by": "a language model, writer writer-10",
+      "reason": "The lane's grouping of the page, see scripts/myths/candidates.json."
+    },
+    "tradition_name": {
+      "tag": "judged",
+      "by": "a language model, writer writer-10",
+      "reason": "As tradition."
+    },
+    "region": {
+      "tag": "judged",
+      "by": "a language model, writer writer-10",
+      "reason": "As tradition."
+    },
+    "people": {
+      "tag": "judged",
+      "by": "a language model, writer writer-10",
+      "reason": "Read off the page text by the writer; null when the text names none."
+    },
+    "period": {
+      "tag": "judged",
+      "by": "a language model, writer writer-10",
+      "reason": "Only when the page text states it."
+    },
+    "standing": {
+      "tag": "judged",
+      "by": "a language model, writer writer-10",
+      "reason": "The lane's note on whether the tradition is living; a caution, not a finding."
+    },
+    "care": {
+      "tag": "judged",
+      "by": "a language model, writer writer-10",
+      "reason": "The lane's caution for the tradition, plus what the writer found the page to say about sacred or restricted material."
+    },
+    "licence": {
+      "tag": "fact"
+    },
+    "summary": {
+      "tag": "judged",
+      "by": "a language model, writer writer-10",
+      "reason": "A writer's paraphrase of the page's lead and story sections, told to add nothing from elsewhere. Prompt: data/myths/asked/writer.md."
+    },
+    "codes": {
+      "tag": "fact",
+      "reason": "Tale-type and motif numbers the page itself states, each with the words that state it. A code Wikipedia gives is Wikipedia's claim about the index, not checked against the index."
+    },
+    "labels": {
+      "tag": "judged",
+      "by": "a language model, writer writer-10",
+      "reason": "The writer's own sorting into Booker's seven plots, Thompson's chapters and a journey shape. Labels only."
+    },
+    "pilot": {
+      "tag": "judged",
+      "by": "a language model, writer writer-10",
+      "reason": "The story restated as the opening situation of a series, and again with names masked, by the same writer from the same text."
+    }
+  }
+}

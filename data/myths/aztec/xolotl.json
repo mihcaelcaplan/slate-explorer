@@ -1,0 +1,121 @@
+{
+  "id": "xolotl",
+  "title": "Xolotl's flight from the sacrifice for the Fifth Sun",
+  "tradition": "aztec",
+  "tradition_name": "Aztec (Nahua) and Mexican folk",
+  "region": "Mesoamerica",
+  "people": "Aztec",
+  "period": null,
+  "standing": "historical texts; living Nahua peoples and folk tradition",
+  "care": null,
+  "wikipedia_url": "https://en.wikipedia.org/wiki/Xolotl",
+  "page": {
+    "title": "Xolotl",
+    "url": "https://en.wikipedia.org/w/index.php?oldid=1375809704",
+    "revid": 1375809704,
+    "revised": "2026-09-20T05:01:31Z",
+    "fetched": "2026-12-30",
+    "dump": "2026-12-01"
+  },
+  "licence": "Source page: CC BY-SA 4.0, by the contributors to the Wikipedia page listed. No wording of the page is kept here.",
+  "summary": "When the Fifth Sun had been made, it hung still and would not move. Ehecatl, the wind god, began killing the other gods so that the sun would start on its way. Xolotl did not want to die for this. He hid by changing shape, first into a young maize plant with two stalks, then into a double maguey, and then into the water animal called the axolotl. In the end Ehecatl found him and killed him. A related legend, set at Teotihuacan, says the gods chose to give up their own lives for the sun, and that Xolotl drew back and wept until his eyes dropped out.",
+  "codes": [],
+  "labels": {
+    "booker": "tragedy",
+    "thompson": [
+      "A",
+      "D",
+      "R"
+    ],
+    "journey": "no"
+  },
+  "pilot": {
+    "named": {
+      "who": "Xolotl is a shape-changing god, and Ehecatl is the wind god who hunts him.",
+      "where": "The world is newly made, and its sun hangs motionless in the sky.",
+      "wants": "Xolotl wants to stay alive while the other gods are being killed.",
+      "obstacle": "Ehecatl means to slay every god so that the sun will move.",
+      "repeats": "Xolotl takes the shape of a new plant or animal, and Ehecatl keeps searching for him.",
+      "opening": "Xolotl, a shape-changing god, who refuses to die to set the newly made sun in motion and hides in the forms of plants and a water animal while Ehecatl, the wind god, hunts him down."
+    },
+    "masked": {
+      "who": "Someone is a shape-changing god, and someone is the wind god who hunts him.",
+      "where": "The world is newly made, and its sun hangs motionless in the sky.",
+      "wants": "Someone wants to stay alive while the other gods are being killed.",
+      "obstacle": "Someone means to slay every god so that the sun will move.",
+      "repeats": "Someone takes the shape of a new plant or animal, and someone keeps searching for him.",
+      "opening": "Someone, a shape-changing god, who refuses to die to set the newly made sun in motion and hides in the forms of plants and a water animal while someone, the wind god, hunts him down."
+    }
+  },
+  "evidence": {
+    "page": {
+      "tag": "fact",
+      "source": "https://en.wikipedia.org/w/index.php?oldid=1375809704",
+      "date": "2026-12-30",
+      "reason": "The source of every field tagged fact."
+    },
+    "title": {
+      "tag": "fact"
+    },
+    "wikipedia_url": {
+      "tag": "fact"
+    },
+    "tradition": {
+      "tag": "judged",
+      "by": "a language model, writer writer-15",
+      "reason": "The lane's grouping of the page, see scripts/myths/candidates.json."
+    },
+    "tradition_name": {
+      "tag": "judged",
+      "by": "a language model, writer writer-15",
+      "reason": "As tradition."
+    },
+    "region": {
+      "tag": "judged",
+      "by": "a language model, writer writer-15",
+      "reason": "As tradition."
+    },
+    "people": {
+      "tag": "judged",
+      "by": "a language model, writer writer-15",
+      "reason": "Read off the page text by the writer; null when the text names none."
+    },
+    "period": {
+      "tag": "judged",
+      "by": "a language model, writer writer-15",
+      "reason": "Only when the page text states it."
+    },
+    "standing": {
+      "tag": "judged",
+      "by": "a language model, writer writer-15",
+      "reason": "The lane's note on whether the tradition is living; a caution, not a finding."
+    },
+    "care": {
+      "tag": "judged",
+      "by": "a language model, writer writer-15",
+      "reason": "The lane's caution for the tradition, plus what the writer found the page to say about sacred or restricted material."
+    },
+    "licence": {
+      "tag": "fact"
+    },
+    "summary": {
+      "tag": "judged",
+      "by": "a language model, writer writer-15",
+      "reason": "A writer's paraphrase of the page's lead and story sections, told to add nothing from elsewhere. Prompt: data/myths/asked/writer.md."
+    },
+    "codes": {
+      "tag": "fact",
+      "reason": "Tale-type and motif numbers the page itself states, each with the words that state it. A code Wikipedia gives is Wikipedia's claim about the index, not checked against the index."
+    },
+    "labels": {
+      "tag": "judged",
+      "by": "a language model, writer writer-15",
+      "reason": "The writer's own sorting into Booker's seven plots, Thompson's chapters and a journey shape. Labels only."
+    },
+    "pilot": {
+      "tag": "judged",
+      "by": "a language model, writer writer-15",
+      "reason": "The story restated as the opening situation of a series, and again with names masked, by the same writer from the same text."
+    }
+  }
+}

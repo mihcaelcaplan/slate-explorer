@@ -1,0 +1,128 @@
+{
+  "id": "children-of-lir",
+  "title": "The Children of Lir",
+  "tradition": "celtic",
+  "tradition_name": "Celtic (Irish, Welsh, Scottish, Breton)",
+  "region": "Northwestern Europe",
+  "people": "Irish",
+  "period": "after Christianity came to Ireland",
+  "standing": "historical literature and living folk tradition",
+  "care": null,
+  "wikipedia_url": "https://en.wikipedia.org/wiki/Children_of_Lir",
+  "page": {
+    "title": "Children of Lir",
+    "url": "https://en.wikipedia.org/w/index.php?oldid=1383301355",
+    "revid": 1383301355,
+    "revised": "2026-11-02T00:41:01Z",
+    "fetched": "2026-12-30",
+    "dump": "2026-12-01"
+  },
+  "licence": "Source page: CC BY-SA 4.0, by the contributors to the Wikipedia page listed. No wording of the page is kept here.",
+  "summary": "Lir makes peace with King Bodb Derg by marrying his daughter Aoibh, who bears Fionnghuala, Aodh, Fiacra and Conn before dying. Bodb then gives him another daughter, Aoife. Jealous of the love shown to the four children, Aoife plans their deaths, cannot go through with it, and instead turns them into white swans for nine hundred years, spent on three different waters. They keep their speech and sing beautifully. Lir finds them and learns the truth, and Bodb punishes Aoife by changing her into an air demon. People gather to hear the swans until, after three hundred years, they must leave for the cold northern sea.",
+  "codes": [
+    {
+      "system": "ATU",
+      "code": "451",
+      "stated": "That was the fate of the children of Lir. Analysis Folklorists have supposed a connection between the Irish tale The Children of Lir and tale type ATU 451, \"The Maiden who Seeks her Brothers\", of the international Aarne-Thompson-Uther Index",
+      "where": "text",
+      "source": "https://en.wikipedia.org/w/index.php?oldid=1383301355"
+    }
+  ],
+  "labels": {
+    "booker": "tragedy",
+    "thompson": [
+      "D",
+      "S"
+    ],
+    "journey": "no"
+  },
+  "pilot": {
+    "named": {
+      "who": "Fionnghuala and her brothers Aodh, Fiacra and Conn are the children of Lir, turned into swans by their stepmother Aoife.",
+      "where": "The lakes and cold seas of a legendary Ireland, as the rule of the Tuatha Dé Danann gives way to the Milesians.",
+      "wants": "They want to live through the spell and be free of it.",
+      "obstacle": "The spell lasts nine hundred years, and the friends of their family lack the power to undo it.",
+      "repeats": "People keep coming to the water to hear the swans sing, and the swans must move on when each term ends.",
+      "opening": "Fionnghuala, a daughter of Lir, who is turned into a swan with her three brothers by their jealous stepmother Aoife. Keeping their human voices, the four must pass nine hundred years on three different waters."
+    },
+    "masked": {
+      "who": "Someone and her brothers someone, someone and someone are the children of someone, turned into swans by their stepmother someone.",
+      "where": "The lakes and cold seas of a legendary somewhere, as the rule of a group gives way to a group.",
+      "wants": "They want to live through the spell and be free of it.",
+      "obstacle": "The spell lasts nine hundred years, and the friends of their family lack the power to undo it.",
+      "repeats": "People keep coming to the water to hear the swans sing, and the swans must move on when each term ends.",
+      "opening": "Someone, a daughter of someone, who is turned into a swan with her three brothers by their jealous stepmother someone. Keeping their human voices, the four must pass nine hundred years on three different waters."
+    }
+  },
+  "evidence": {
+    "page": {
+      "tag": "fact",
+      "source": "https://en.wikipedia.org/w/index.php?oldid=1383301355",
+      "date": "2026-12-30",
+      "reason": "The source of every field tagged fact."
+    },
+    "title": {
+      "tag": "fact"
+    },
+    "wikipedia_url": {
+      "tag": "fact"
+    },
+    "tradition": {
+      "tag": "judged",
+      "by": "a language model, writer writer-22",
+      "reason": "The lane's grouping of the page, see scripts/myths/candidates.json."
+    },
+    "tradition_name": {
+      "tag": "judged",
+      "by": "a language model, writer writer-22",
+      "reason": "As tradition."
+    },
+    "region": {
+      "tag": "judged",
+      "by": "a language model, writer writer-22",
+      "reason": "As tradition."
+    },
+    "people": {
+      "tag": "judged",
+      "by": "a language model, writer writer-22",
+      "reason": "Read off the page text by the writer; null when the text names none."
+    },
+    "period": {
+      "tag": "judged",
+      "by": "a language model, writer writer-22",
+      "reason": "Only when the page text states it."
+    },
+    "standing": {
+      "tag": "judged",
+      "by": "a language model, writer writer-22",
+      "reason": "The lane's note on whether the tradition is living; a caution, not a finding."
+    },
+    "care": {
+      "tag": "judged",
+      "by": "a language model, writer writer-22",
+      "reason": "The lane's caution for the tradition, plus what the writer found the page to say about sacred or restricted material."
+    },
+    "licence": {
+      "tag": "fact"
+    },
+    "summary": {
+      "tag": "judged",
+      "by": "a language model, writer writer-22",
+      "reason": "A writer's paraphrase of the page's lead and story sections, told to add nothing from elsewhere. Prompt: data/myths/asked/writer.md."
+    },
+    "codes": {
+      "tag": "fact",
+      "reason": "Tale-type and motif numbers the page itself states, each with the words that state it. A code Wikipedia gives is Wikipedia's claim about the index, not checked against the index."
+    },
+    "labels": {
+      "tag": "judged",
+      "by": "a language model, writer writer-22",
+      "reason": "The writer's own sorting into Booker's seven plots, Thompson's chapters and a journey shape. Labels only."
+    },
+    "pilot": {
+      "tag": "judged",
+      "by": "a language model, writer writer-22",
+      "reason": "The story restated as the opening situation of a series, and again with names masked, by the same writer from the same text."
+    }
+  }
+}

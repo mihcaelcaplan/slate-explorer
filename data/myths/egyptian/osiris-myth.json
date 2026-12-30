@@ -1,0 +1,120 @@
+{
+  "id": "osiris-myth",
+  "title": "Osiris myth",
+  "tradition": "egyptian",
+  "tradition_name": "Egyptian",
+  "region": "North Africa",
+  "people": "Ancient Egyptian",
+  "period": "In or before the 24th century BCE",
+  "standing": "historical",
+  "care": null,
+  "wikipedia_url": "https://en.wikipedia.org/wiki/Osiris_myth",
+  "page": {
+    "title": "Osiris myth",
+    "url": "https://en.wikipedia.org/w/index.php?oldid=1385453394",
+    "revid": 1385453394,
+    "revised": "2026-11-13T10:02:26Z",
+    "fetched": "2026-12-30",
+    "dump": "2026-12-01"
+  },
+  "licence": "Source page: CC BY-SA 4.0, by the contributors to the Wikipedia page listed. No wording of the page is kept here.",
+  "summary": "Osiris rules Egypt with his queen Isis until his brother Set murders him and takes the throne. In a later tradition Set also cuts up the body and scatters it over the land. Isis looks for her husband with her sister Nephthys. They recover and restore him, often helped by Thoth and Anubis, and Isis conceives a son, Horus, by the dead king. She protects the child while he is weak. When Horus grows up he fights Set for the kingship, often violently, and wins. His victory brings back right order to Egypt and completes the return of Osiris.",
+  "codes": [],
+  "labels": {
+    "booker": "overcoming the monster",
+    "thompson": [
+      "A",
+      "E"
+    ],
+    "journey": "no"
+  },
+  "pilot": {
+    "named": {
+      "who": "Isis is the widow of the murdered king Osiris, and Horus is the son she had by him after his death.",
+      "where": "Ancient Egypt, in an early age when gods were its rulers.",
+      "wants": "She wants to protect her son and see him take his father's throne.",
+      "obstacle": "Set, who killed his own brother Osiris, holds the kingship and is violent and strong.",
+      "repeats": "Mother and son face another danger or another clash with the usurper over who should rule.",
+      "opening": "Isis, a queen and goddess who restores the body of her murdered husband and bears his son, as she shields the boy from the brother who took the throne until he can fight for it himself."
+    },
+    "masked": {
+      "who": "Someone is the widow of the murdered king someone, and someone is the son she had by him after his death.",
+      "where": "Ancient somewhere, in an early age when gods were its rulers.",
+      "wants": "She wants to protect her son and see him take his father's throne.",
+      "obstacle": "Someone, who killed his own brother someone, holds the kingship and is violent and strong.",
+      "repeats": "Mother and son face another danger or another clash with the usurper over who should rule.",
+      "opening": "Someone, a queen and goddess who restores the body of her murdered husband and bears his son, as she shields the boy from the brother who took the throne until he can fight for it himself."
+    }
+  },
+  "evidence": {
+    "page": {
+      "tag": "fact",
+      "source": "https://en.wikipedia.org/w/index.php?oldid=1385453394",
+      "date": "2026-12-30",
+      "reason": "The source of every field tagged fact."
+    },
+    "title": {
+      "tag": "fact"
+    },
+    "wikipedia_url": {
+      "tag": "fact"
+    },
+    "tradition": {
+      "tag": "judged",
+      "by": "a language model, writer writer-17",
+      "reason": "The lane's grouping of the page, see scripts/myths/candidates.json."
+    },
+    "tradition_name": {
+      "tag": "judged",
+      "by": "a language model, writer writer-17",
+      "reason": "As tradition."
+    },
+    "region": {
+      "tag": "judged",
+      "by": "a language model, writer writer-17",
+      "reason": "As tradition."
+    },
+    "people": {
+      "tag": "judged",
+      "by": "a language model, writer writer-17",
+      "reason": "Read off the page text by the writer; null when the text names none."
+    },
+    "period": {
+      "tag": "judged",
+      "by": "a language model, writer writer-17",
+      "reason": "Only when the page text states it."
+    },
+    "standing": {
+      "tag": "judged",
+      "by": "a language model, writer writer-17",
+      "reason": "The lane's note on whether the tradition is living; a caution, not a finding."
+    },
+    "care": {
+      "tag": "judged",
+      "by": "a language model, writer writer-17",
+      "reason": "The lane's caution for the tradition, plus what the writer found the page to say about sacred or restricted material."
+    },
+    "licence": {
+      "tag": "fact"
+    },
+    "summary": {
+      "tag": "judged",
+      "by": "a language model, writer writer-17",
+      "reason": "A writer's paraphrase of the page's lead and story sections, told to add nothing from elsewhere. Prompt: data/myths/asked/writer.md."
+    },
+    "codes": {
+      "tag": "fact",
+      "reason": "Tale-type and motif numbers the page itself states, each with the words that state it. A code Wikipedia gives is Wikipedia's claim about the index, not checked against the index."
+    },
+    "labels": {
+      "tag": "judged",
+      "by": "a language model, writer writer-17",
+      "reason": "The writer's own sorting into Booker's seven plots, Thompson's chapters and a journey shape. Labels only."
+    },
+    "pilot": {
+      "tag": "judged",
+      "by": "a language model, writer writer-17",
+      "reason": "The story restated as the opening situation of a series, and again with names masked, by the same writer from the same text."
+    }
+  }
+}

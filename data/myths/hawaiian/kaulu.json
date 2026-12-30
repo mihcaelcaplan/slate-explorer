@@ -1,0 +1,121 @@
+{
+  "id": "kaulu",
+  "title": "Stories of Kaulu",
+  "tradition": "hawaiian",
+  "tradition_name": "Hawaiian",
+  "region": "Polynesia (Hawaiʻi)",
+  "people": "Hawaiian",
+  "period": null,
+  "standing": "living tradition",
+  "care": "Moʻolelo of a living Indigenous people; some belong to particular families and places. Only what the public page tells is used. These are traditional stories of Native Hawaiians, a living Indigenous people, and only what the public page tells is given here.",
+  "wikipedia_url": "https://en.wikipedia.org/wiki/Kaulu",
+  "page": {
+    "title": "Kaulu",
+    "url": "https://en.wikipedia.org/w/index.php?oldid=1370248208",
+    "revid": 1370248208,
+    "revised": "2026-08-20T00:52:11Z",
+    "fetched": "2026-12-30",
+    "dump": "2026-12-01"
+  },
+  "licence": "Source page: CC BY-SA 4.0, by the contributors to the Wikipedia page listed. No wording of the page is kept here.",
+  "summary": "As a child, the trickster god Kaulu taunts the spirits of the sea and strikes the surf, which is why waves are smaller now. He tears apart a giant dog monster, so dogs are smaller too. He finds his elder brother Kaeha living among the Akua, who share a drink called ʻawa, and hides in a leaf to answer as his brother's god. The puzzled Akua learn from the sage Makaliʻi who he is and search for him in vain. When famine strikes, blamed in some versions on Haumea, he tricks the gods out of their food. With Makaliʻi's magic net he kills Haumea, and he slays the gods' shark.",
+  "codes": [],
+  "labels": {
+    "booker": "overcoming the monster",
+    "thompson": [
+      "A",
+      "K",
+      "F"
+    ],
+    "journey": "partly"
+  },
+  "pilot": {
+    "named": {
+      "who": "Kaulu is a small, young-looking trickster god, and Kaeha is his older brother.",
+      "where": "The story is set in the Hawaiian islands and the heavens, among gods, spirits and monsters.",
+      "wants": "Kaulu wants to test his strength and stand by his brother.",
+      "obstacle": "The Akua his brother lives with turn hostile, and far larger beings stand against him.",
+      "repeats": "Kaulu meets another spirit, monster or god who seems stronger, and beats it by force or by a trick.",
+      "opening": "Kaulu, a small and youthful trickster god of great strength, who taunts the sea, fights monsters and joins his older brother Kaeha among the Akua, where his pranks turn their hosts against the two of them."
+    },
+    "masked": {
+      "who": "Someone is a small, young-looking trickster god, and someone is his older brother.",
+      "where": "The story is set in somewhere, a group of islands, and the heavens, among gods, spirits and monsters.",
+      "wants": "Someone wants to test his strength and stand by his brother.",
+      "obstacle": "The spirits his brother lives with turn hostile, and far larger beings stand against him.",
+      "repeats": "Someone meets another spirit, monster or god who seems stronger, and beats it by force or by a trick.",
+      "opening": "Someone, a small and youthful trickster god of great strength, who taunts the sea, fights monsters and joins his older brother someone among a group of spirits, where his pranks turn their hosts against the two of them."
+    }
+  },
+  "evidence": {
+    "page": {
+      "tag": "fact",
+      "source": "https://en.wikipedia.org/w/index.php?oldid=1370248208",
+      "date": "2026-12-30",
+      "reason": "The source of every field tagged fact."
+    },
+    "title": {
+      "tag": "fact"
+    },
+    "wikipedia_url": {
+      "tag": "fact"
+    },
+    "tradition": {
+      "tag": "judged",
+      "by": "a language model, writer writer-20",
+      "reason": "The lane's grouping of the page, see scripts/myths/candidates.json."
+    },
+    "tradition_name": {
+      "tag": "judged",
+      "by": "a language model, writer writer-20",
+      "reason": "As tradition."
+    },
+    "region": {
+      "tag": "judged",
+      "by": "a language model, writer writer-20",
+      "reason": "As tradition."
+    },
+    "people": {
+      "tag": "judged",
+      "by": "a language model, writer writer-20",
+      "reason": "Read off the page text by the writer; null when the text names none."
+    },
+    "period": {
+      "tag": "judged",
+      "by": "a language model, writer writer-20",
+      "reason": "Only when the page text states it."
+    },
+    "standing": {
+      "tag": "judged",
+      "by": "a language model, writer writer-20",
+      "reason": "The lane's note on whether the tradition is living; a caution, not a finding."
+    },
+    "care": {
+      "tag": "judged",
+      "by": "a language model, writer writer-20",
+      "reason": "The lane's caution for the tradition, plus what the writer found the page to say about sacred or restricted material."
+    },
+    "licence": {
+      "tag": "fact"
+    },
+    "summary": {
+      "tag": "judged",
+      "by": "a language model, writer writer-20",
+      "reason": "A writer's paraphrase of the page's lead and story sections, told to add nothing from elsewhere. Prompt: data/myths/asked/writer.md."
+    },
+    "codes": {
+      "tag": "fact",
+      "reason": "Tale-type and motif numbers the page itself states, each with the words that state it. A code Wikipedia gives is Wikipedia's claim about the index, not checked against the index."
+    },
+    "labels": {
+      "tag": "judged",
+      "by": "a language model, writer writer-20",
+      "reason": "The writer's own sorting into Booker's seven plots, Thompson's chapters and a journey shape. Labels only."
+    },
+    "pilot": {
+      "tag": "judged",
+      "by": "a language model, writer writer-20",
+      "reason": "The story restated as the opening situation of a series, and again with names masked, by the same writer from the same text."
+    }
+  }
+}

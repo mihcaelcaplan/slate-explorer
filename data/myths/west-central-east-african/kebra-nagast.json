@@ -1,0 +1,122 @@
+{
+  "id": "kebra-nagast",
+  "title": "The Queen of Sheba, Solomon and Menelik (Kebra Nagast)",
+  "tradition": "west-central-east-african",
+  "tradition_name": "Other West, Central and East African",
+  "region": "Sub-Saharan Africa",
+  "people": "Ethiopian (Ethiopian Orthodox Christian)",
+  "period": "14th century",
+  "standing": "living oral traditions",
+  "care": "Oral traditions of living peoples; some versions are held by griots or elders. Only what the public page tells is used. The page says modern scholars think the stories were largely made to support a new dynasty's claim to rule, while many Ethiopian Christians hold the work to be reliable history.",
+  "wikipedia_url": "https://en.wikipedia.org/wiki/Kebra_Nagast",
+  "page": {
+    "title": "Kebra Nagast",
+    "url": "https://en.wikipedia.org/w/index.php?oldid=1389046834",
+    "revid": 1389046834,
+    "revised": "2026-12-01T14:00:12Z",
+    "fetched": "2026-12-30",
+    "dump": "2026-12-01"
+  },
+  "licence": "Source page: CC BY-SA 4.0, by the contributors to the Wikipedia page listed. No wording of the page is kept here.",
+  "summary": "Queen Makeda of Ethiopia hears from the merchant Tamrin how wise King Solomon is and visits him in Jerusalem. She takes up the worship of his God. Before she leaves, Solomon tricks her into his bed and gives her a ring for any child. Her son Menelik is born on the way home. At 22 he goes to Jerusalem and proves who he is with the ring. He refuses to stay as heir, so Solomon sends the elders' eldest sons with him. Unknown to Menelik, they steal the Ark of the Covenant. Its power flies them home beyond Solomon's reach, and Makeda gives Menelik her throne.",
+  "codes": [],
+  "labels": {
+    "booker": "the quest",
+    "thompson": [
+      "H",
+      "K",
+      "T",
+      "V"
+    ],
+    "journey": "partly"
+  },
+  "pilot": {
+    "named": {
+      "who": "Menelik is the grown son of Queen Makeda of Ethiopia and King Solomon, who has never met his father.",
+      "where": "The story moves between the court of Jerusalem and the kingdom of Ethiopia in the days of King Solomon.",
+      "wants": "Menelik wants his father's blessing and then to go home to his mother.",
+      "obstacle": "Solomon wants him to stay as heir, and the young men sent home with him have secretly stolen the Ark of the Covenant.",
+      "repeats": "On each stage of the road, Menelik must lead unwilling companions while the king comes after what they took.",
+      "opening": "Menelik, a young man raised by Queen Makeda of Ethiopia, who carries a ring to Jerusalem to meet his father, King Solomon, and then heads home with a company of nobles who have secretly stolen the Ark of the Covenant."
+    },
+    "masked": {
+      "who": "Someone is the grown son of Queen someone of somewhere and King someone, who has never met his father.",
+      "where": "The story moves between the court of somewhere and the kingdom of somewhere in the days of King someone.",
+      "wants": "Someone wants his father's blessing and then to go home to his mother.",
+      "obstacle": "Someone wants him to stay as heir, and the young men sent home with him have secretly stolen a sacred chest.",
+      "repeats": "On each stage of the road, someone must lead unwilling companions while the king comes after what they took.",
+      "opening": "Someone, a young man raised by Queen someone of somewhere, who carries a ring to somewhere to meet his father, King someone, and then heads home with a company of nobles who have secretly stolen a sacred chest."
+    }
+  },
+  "evidence": {
+    "page": {
+      "tag": "fact",
+      "source": "https://en.wikipedia.org/w/index.php?oldid=1389046834",
+      "date": "2026-12-30",
+      "reason": "The source of every field tagged fact."
+    },
+    "title": {
+      "tag": "fact"
+    },
+    "wikipedia_url": {
+      "tag": "fact"
+    },
+    "tradition": {
+      "tag": "judged",
+      "by": "a language model, writer writer-11",
+      "reason": "The lane's grouping of the page, see scripts/myths/candidates.json."
+    },
+    "tradition_name": {
+      "tag": "judged",
+      "by": "a language model, writer writer-11",
+      "reason": "As tradition."
+    },
+    "region": {
+      "tag": "judged",
+      "by": "a language model, writer writer-11",
+      "reason": "As tradition."
+    },
+    "people": {
+      "tag": "judged",
+      "by": "a language model, writer writer-11",
+      "reason": "Read off the page text by the writer; null when the text names none."
+    },
+    "period": {
+      "tag": "judged",
+      "by": "a language model, writer writer-11",
+      "reason": "Only when the page text states it."
+    },
+    "standing": {
+      "tag": "judged",
+      "by": "a language model, writer writer-11",
+      "reason": "The lane's note on whether the tradition is living; a caution, not a finding."
+    },
+    "care": {
+      "tag": "judged",
+      "by": "a language model, writer writer-11",
+      "reason": "The lane's caution for the tradition, plus what the writer found the page to say about sacred or restricted material."
+    },
+    "licence": {
+      "tag": "fact"
+    },
+    "summary": {
+      "tag": "judged",
+      "by": "a language model, writer writer-11",
+      "reason": "A writer's paraphrase of the page's lead and story sections, told to add nothing from elsewhere. Prompt: data/myths/asked/writer.md."
+    },
+    "codes": {
+      "tag": "fact",
+      "reason": "Tale-type and motif numbers the page itself states, each with the words that state it. A code Wikipedia gives is Wikipedia's claim about the index, not checked against the index."
+    },
+    "labels": {
+      "tag": "judged",
+      "by": "a language model, writer writer-11",
+      "reason": "The writer's own sorting into Booker's seven plots, Thompson's chapters and a journey shape. Labels only."
+    },
+    "pilot": {
+      "tag": "judged",
+      "by": "a language model, writer writer-11",
+      "reason": "The story restated as the opening situation of a series, and again with names masked, by the same writer from the same text."
+    }
+  }
+}

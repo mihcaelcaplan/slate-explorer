@@ -1,0 +1,120 @@
+{
+  "id": "story-of-sinuhe",
+  "title": "The Story of Sinuhe",
+  "tradition": "egyptian",
+  "tradition_name": "Egyptian",
+  "region": "North Africa",
+  "people": "Ancient Egyptian",
+  "period": "early Twelfth Dynasty, some time after 1971 BC",
+  "standing": "historical",
+  "care": null,
+  "wikipedia_url": "https://en.wikipedia.org/wiki/Story_of_Sinuhe",
+  "page": {
+    "title": "Story of Sinuhe",
+    "url": "https://en.wikipedia.org/w/index.php?oldid=1386479552",
+    "revid": 1386479552,
+    "revised": "2026-11-18T19:50:13Z",
+    "fetched": "2026-12-30",
+    "dump": "2026-12-01"
+  },
+  "licence": "Source page: CC BY-SA 4.0, by the contributors to the Wikipedia page listed. No wording of the page is kept here.",
+  "summary": "Sinuhe, who serves the Egyptian royal household, is campaigning in Libya beside the king's eldest son when he hears that the king has been killed. Afraid of being blamed for the plot, he slips past the guards and flees abroad. He nearly dies of thirst before a foreign leader who knows him saves him. Amunenshi, who rules upper Retjenu, takes him in and gives him command of his armies. Sinuhe defeats a challenger but aches for home and for burial in his own country. Senusret I, now king, writes to call him back, and he returns to court and is restored as an Egyptian.",
+  "codes": [],
+  "labels": {
+    "booker": "voyage and return",
+    "thompson": [
+      "R",
+      "P"
+    ],
+    "journey": "partly"
+  },
+  "pilot": {
+    "named": {
+      "who": "Sinuhe is a runaway royal servant who now commands armies for Amunenshi, a foreign ruler.",
+      "where": "The story is set in the lands beyond Egypt, in the age of the pharaohs.",
+      "wants": "He wants to go home and have his grave in his own country.",
+      "obstacle": "He fled when the old king was murdered and fears he will be tied to the plot.",
+      "repeats": "He must prove himself among strangers, face rivals, and look for word from the court he left.",
+      "opening": "Sinuhe, a servant in the Egyptian royal household, who flees abroad in fear of being blamed for the king's murder and rises to command a foreign ruler's armies while longing to return home before he dies."
+    },
+    "masked": {
+      "who": "Someone is a runaway royal servant who now commands armies for someone, a foreign ruler.",
+      "where": "The story is set in the lands beyond somewhere, in the age of the ancient kings.",
+      "wants": "He wants to go home and have his grave in his own country.",
+      "obstacle": "He fled when the old king was murdered and fears he will be tied to the plot.",
+      "repeats": "He must prove himself among strangers, face rivals, and look for word from the court he left.",
+      "opening": "Someone, a servant in a group's royal household, who flees abroad in fear of being blamed for the king's murder and rises to command a foreign ruler's armies while longing to return home before he dies."
+    }
+  },
+  "evidence": {
+    "page": {
+      "tag": "fact",
+      "source": "https://en.wikipedia.org/w/index.php?oldid=1386479552",
+      "date": "2026-12-30",
+      "reason": "The source of every field tagged fact."
+    },
+    "title": {
+      "tag": "fact"
+    },
+    "wikipedia_url": {
+      "tag": "fact"
+    },
+    "tradition": {
+      "tag": "judged",
+      "by": "a language model, writer writer-10",
+      "reason": "The lane's grouping of the page, see scripts/myths/candidates.json."
+    },
+    "tradition_name": {
+      "tag": "judged",
+      "by": "a language model, writer writer-10",
+      "reason": "As tradition."
+    },
+    "region": {
+      "tag": "judged",
+      "by": "a language model, writer writer-10",
+      "reason": "As tradition."
+    },
+    "people": {
+      "tag": "judged",
+      "by": "a language model, writer writer-10",
+      "reason": "Read off the page text by the writer; null when the text names none."
+    },
+    "period": {
+      "tag": "judged",
+      "by": "a language model, writer writer-10",
+      "reason": "Only when the page text states it."
+    },
+    "standing": {
+      "tag": "judged",
+      "by": "a language model, writer writer-10",
+      "reason": "The lane's note on whether the tradition is living; a caution, not a finding."
+    },
+    "care": {
+      "tag": "judged",
+      "by": "a language model, writer writer-10",
+      "reason": "The lane's caution for the tradition, plus what the writer found the page to say about sacred or restricted material."
+    },
+    "licence": {
+      "tag": "fact"
+    },
+    "summary": {
+      "tag": "judged",
+      "by": "a language model, writer writer-10",
+      "reason": "A writer's paraphrase of the page's lead and story sections, told to add nothing from elsewhere. Prompt: data/myths/asked/writer.md."
+    },
+    "codes": {
+      "tag": "fact",
+      "reason": "Tale-type and motif numbers the page itself states, each with the words that state it. A code Wikipedia gives is Wikipedia's claim about the index, not checked against the index."
+    },
+    "labels": {
+      "tag": "judged",
+      "by": "a language model, writer writer-10",
+      "reason": "The writer's own sorting into Booker's seven plots, Thompson's chapters and a journey shape. Labels only."
+    },
+    "pilot": {
+      "tag": "judged",
+      "by": "a language model, writer writer-10",
+      "reason": "The story restated as the opening situation of a series, and again with names masked, by the same writer from the same text."
+    }
+  }
+}

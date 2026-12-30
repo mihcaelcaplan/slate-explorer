@@ -1,0 +1,120 @@
+{
+  "id": "sir-gawain-and-the-green-knight",
+  "title": "Sir Gawain and the Green Knight",
+  "tradition": "arthurian",
+  "tradition_name": "Arthurian",
+  "region": "Western Europe",
+  "people": null,
+  "period": "late 14th century",
+  "standing": "historical literature",
+  "care": null,
+  "wikipedia_url": "https://en.wikipedia.org/wiki/Sir_Gawain_and_the_Green_Knight",
+  "page": {
+    "title": "Sir Gawain and the Green Knight",
+    "url": "https://en.wikipedia.org/w/index.php?oldid=1388332563",
+    "revid": 1388332563,
+    "revised": "2026-11-27T17:34:45Z",
+    "fetched": "2026-12-30",
+    "dump": "2026-12-01"
+  },
+  "licence": "Source page: CC BY-SA 4.0, by the contributors to the Wikipedia page listed. No wording of the page is kept here.",
+  "summary": "At New Year a huge green stranger enters King Arthur's hall and offers a game: one blow with his axe now, to be repaid after a year and a day. Gawain takes it up and beheads him, but the Green Knight lifts his head and rides off. Travelling to meet him, Gawain stays at a castle whose lord agrees to swap each day's winnings. The lady of the house sets out to seduce Gawain; he passes on her kisses but hides the sash she says will protect him. At the Green Chapel he flinches at the first swing, and the knight holds back the second to test his nerve.",
+  "codes": [],
+  "labels": {
+    "booker": "the quest",
+    "thompson": [
+      "H",
+      "M"
+    ],
+    "journey": "yes"
+  },
+  "pilot": {
+    "named": {
+      "who": "Sir Gawain is a young knight and the nephew of King Arthur, bound by a bargain to the Green Knight.",
+      "where": "Camelot, a splendid castle and the Green Chapel, in a world of knights and enchantment.",
+      "wants": "Gawain wants to keep his word with honour and still come out alive.",
+      "obstacle": "He owes the Green Knight a blow to the neck, and his host's wife tempts him to be less than honest.",
+      "repeats": "Each day brings a new test of his courage or courtesy, and in the evening he must give account of what he gained.",
+      "opening": "Gawain, a young knight at the court of his uncle King Arthur, who beheads the Green Knight in a New Year game and must travel to receive a blow in return, with his honour tested on the way."
+    },
+    "masked": {
+      "who": "Sir someone is a young knight and the nephew of King someone, bound by a bargain to someone.",
+      "where": "Somewhere, a splendid castle and somewhere, in a world of knights and enchantment.",
+      "wants": "Someone wants to keep his word with honour and still come out alive.",
+      "obstacle": "He owes someone a blow to the neck, and his host's wife tempts him to be less than honest.",
+      "repeats": "Each day brings a new test of his courage or courtesy, and in the evening he must give account of what he gained.",
+      "opening": "Someone, a young knight at the court of his uncle King someone, who beheads someone in a New Year game and must travel to receive a blow in return, with his honour tested on the way."
+    }
+  },
+  "evidence": {
+    "page": {
+      "tag": "fact",
+      "source": "https://en.wikipedia.org/w/index.php?oldid=1388332563",
+      "date": "2026-12-30",
+      "reason": "The source of every field tagged fact."
+    },
+    "title": {
+      "tag": "fact"
+    },
+    "wikipedia_url": {
+      "tag": "fact"
+    },
+    "tradition": {
+      "tag": "judged",
+      "by": "a language model, writer writer-22",
+      "reason": "The lane's grouping of the page, see scripts/myths/candidates.json."
+    },
+    "tradition_name": {
+      "tag": "judged",
+      "by": "a language model, writer writer-22",
+      "reason": "As tradition."
+    },
+    "region": {
+      "tag": "judged",
+      "by": "a language model, writer writer-22",
+      "reason": "As tradition."
+    },
+    "people": {
+      "tag": "judged",
+      "by": "a language model, writer writer-22",
+      "reason": "Read off the page text by the writer; null when the text names none."
+    },
+    "period": {
+      "tag": "judged",
+      "by": "a language model, writer writer-22",
+      "reason": "Only when the page text states it."
+    },
+    "standing": {
+      "tag": "judged",
+      "by": "a language model, writer writer-22",
+      "reason": "The lane's note on whether the tradition is living; a caution, not a finding."
+    },
+    "care": {
+      "tag": "judged",
+      "by": "a language model, writer writer-22",
+      "reason": "The lane's caution for the tradition, plus what the writer found the page to say about sacred or restricted material."
+    },
+    "licence": {
+      "tag": "fact"
+    },
+    "summary": {
+      "tag": "judged",
+      "by": "a language model, writer writer-22",
+      "reason": "A writer's paraphrase of the page's lead and story sections, told to add nothing from elsewhere. Prompt: data/myths/asked/writer.md."
+    },
+    "codes": {
+      "tag": "fact",
+      "reason": "Tale-type and motif numbers the page itself states, each with the words that state it. A code Wikipedia gives is Wikipedia's claim about the index, not checked against the index."
+    },
+    "labels": {
+      "tag": "judged",
+      "by": "a language model, writer writer-22",
+      "reason": "The writer's own sorting into Booker's seven plots, Thompson's chapters and a journey shape. Labels only."
+    },
+    "pilot": {
+      "tag": "judged",
+      "by": "a language model, writer writer-22",
+      "reason": "The story restated as the opening situation of a series, and again with names masked, by the same writer from the same text."
+    }
+  }
+}

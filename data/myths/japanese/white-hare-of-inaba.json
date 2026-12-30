@@ -1,0 +1,121 @@
+{
+  "id": "white-hare-of-inaba",
+  "title": "The White Hare of Inaba",
+  "tradition": "japanese",
+  "tradition_name": "Japanese",
+  "region": "East Asia",
+  "people": "Japanese (Izumo tradition, Shinto)",
+  "period": "Kojiki, 711-712",
+  "standing": "living tradition (Shinto narratives) and folk tales",
+  "care": "Kojiki and Nihon Shoki narratives remain part of Shinto. Described from public encyclopaedic text only. The narratives of the Kojiki remain part of Shinto, and the hare is revered at a shrine today.",
+  "wikipedia_url": "https://en.wikipedia.org/wiki/White_Hare_of_Inaba",
+  "page": {
+    "title": "White Hare of Inaba",
+    "url": "https://en.wikipedia.org/w/index.php?oldid=1340877103",
+    "revid": 1340877103,
+    "revised": "2026-02-28T05:53:20Z",
+    "fetched": "2026-12-30",
+    "dump": "2026-12-01"
+  },
+  "licence": "Source page: CC BY-SA 4.0, by the contributors to the Wikipedia page listed. No wording of the page is kept here.",
+  "summary": "A hare wants to cross from the Island of Oki to Cape Keta. He dares the sharks to find out whose clan is bigger, has them line up over the water, and hops across their backs while counting. Almost ashore, he boasts of the trick, and the last shark tears off his fur. Eighty brothers on their way to court Princess Yakami tell him to bathe in the sea and dry in the wind, which makes the pain worse. Their youngest brother, Ōnamuchi, tells him to wash in fresh water and roll in cattail pollen. Healed, the hare shows himself as a god and promises that Ōnamuchi will marry the princess.",
+  "codes": [],
+  "labels": {
+    "booker": "rags to riches",
+    "thompson": [
+      "B",
+      "K",
+      "Q"
+    ],
+    "journey": "no"
+  },
+  "pilot": {
+    "named": {
+      "who": "Ōnamuchi is the kind, lowest-born brother of eighty quarrelsome suitors, and he befriends an injured hare.",
+      "where": "The coast of Inaba, in an age when gods and animals speak with one another.",
+      "wants": "The brothers all hope to marry Princess Yakami, and the hare wants to be healed.",
+      "obstacle": "His elder brothers outrank him and are cruel, and their advice has made the hare's wounds worse.",
+      "repeats": "On the road the brothers meet someone in need and do harm, and Ōnamuchi comes after them and puts it right.",
+      "opening": "Ōnamuchi, the lowest-born of a large band of brothers travelling to woo a princess, who stops to heal a skinned hare that his elders have cruelly misled, and learns that the animal is really a god."
+    },
+    "masked": {
+      "who": "Someone is the kind, lowest-born brother of eighty quarrelsome suitors, and he befriends an injured hare.",
+      "where": "The coast of somewhere, in an age when gods and animals speak with one another.",
+      "wants": "The brothers all hope to marry Princess someone, and the hare wants to be healed.",
+      "obstacle": "His elder brothers outrank him and are cruel, and their advice has made the hare's wounds worse.",
+      "repeats": "On the road the brothers meet someone in need and do harm, and someone comes after them and puts it right.",
+      "opening": "Someone, the lowest-born of a large band of brothers travelling to woo a princess, who stops to heal a skinned hare that his elders have cruelly misled, and learns that the animal is really a god."
+    }
+  },
+  "evidence": {
+    "page": {
+      "tag": "fact",
+      "source": "https://en.wikipedia.org/w/index.php?oldid=1340877103",
+      "date": "2026-12-30",
+      "reason": "The source of every field tagged fact."
+    },
+    "title": {
+      "tag": "fact"
+    },
+    "wikipedia_url": {
+      "tag": "fact"
+    },
+    "tradition": {
+      "tag": "judged",
+      "by": "a language model, writer writer-12",
+      "reason": "The lane's grouping of the page, see scripts/myths/candidates.json."
+    },
+    "tradition_name": {
+      "tag": "judged",
+      "by": "a language model, writer writer-12",
+      "reason": "As tradition."
+    },
+    "region": {
+      "tag": "judged",
+      "by": "a language model, writer writer-12",
+      "reason": "As tradition."
+    },
+    "people": {
+      "tag": "judged",
+      "by": "a language model, writer writer-12",
+      "reason": "Read off the page text by the writer; null when the text names none."
+    },
+    "period": {
+      "tag": "judged",
+      "by": "a language model, writer writer-12",
+      "reason": "Only when the page text states it."
+    },
+    "standing": {
+      "tag": "judged",
+      "by": "a language model, writer writer-12",
+      "reason": "The lane's note on whether the tradition is living; a caution, not a finding."
+    },
+    "care": {
+      "tag": "judged",
+      "by": "a language model, writer writer-12",
+      "reason": "The lane's caution for the tradition, plus what the writer found the page to say about sacred or restricted material."
+    },
+    "licence": {
+      "tag": "fact"
+    },
+    "summary": {
+      "tag": "judged",
+      "by": "a language model, writer writer-12",
+      "reason": "A writer's paraphrase of the page's lead and story sections, told to add nothing from elsewhere. Prompt: data/myths/asked/writer.md."
+    },
+    "codes": {
+      "tag": "fact",
+      "reason": "Tale-type and motif numbers the page itself states, each with the words that state it. A code Wikipedia gives is Wikipedia's claim about the index, not checked against the index."
+    },
+    "labels": {
+      "tag": "judged",
+      "by": "a language model, writer writer-12",
+      "reason": "The writer's own sorting into Booker's seven plots, Thompson's chapters and a journey shape. Labels only."
+    },
+    "pilot": {
+      "tag": "judged",
+      "by": "a language model, writer writer-12",
+      "reason": "The story restated as the opening situation of a series, and again with names masked, by the same writer from the same text."
+    }
+  }
+}

@@ -1,0 +1,120 @@
+{
+  "id": "golem",
+  "title": "The Golem of Prague",
+  "tradition": "european-medieval",
+  "tradition_name": "Germanic and other European epic and legend",
+  "region": "Europe",
+  "people": "Jewish",
+  "period": "set in the late 16th century; golem legends are said to go back to the 12th century or the Talmud",
+  "standing": "historical literature and folk legend",
+  "care": null,
+  "wikipedia_url": "https://en.wikipedia.org/wiki/Golem",
+  "page": {
+    "title": "Golem",
+    "url": "https://en.wikipedia.org/w/index.php?oldid=1388797768",
+    "revid": 1388797768,
+    "revised": "2026-11-30T03:57:39Z",
+    "fetched": "2026-12-30",
+    "dump": "2026-12-01"
+  },
+  "licence": "Source page: CC BY-SA 4.0, by the contributors to the Wikipedia page listed. No wording of the page is kept here.",
+  "summary": "The best-known golem story concerns Judah Loew ben Bezalel, a sixteenth-century rabbi of Prague. With the Jews of the city facing expulsion or killing under Emperor Rudolf II, he is said to have shaped a figure from clay taken beside the river Vltava and brought it to life with rituals and Hebrew incantations, to defend the ghetto from attacks. The golem was named Josef and could make himself invisible and call up spirits of the dead. A slip of paper bearing the name of God, set in his head or mouth, gave him life; each Friday evening the rabbi took it out so that the golem rested over the Sabbath.",
+  "codes": [],
+  "labels": {
+    "booker": "none of these",
+    "thompson": [
+      "D",
+      "V"
+    ],
+    "journey": "no"
+  },
+  "pilot": {
+    "named": {
+      "who": "Judah Loew, rabbi of Prague, and Josef, the clay man he has made and brought to life.",
+      "where": "The Jewish ghetto of Prague in the late sixteenth century, under Emperor Rudolf II.",
+      "wants": "The rabbi wants to protect his community from attack, expulsion or death.",
+      "obstacle": "The threats keep coming from outside, and the golem lives only while the holy name is inside him.",
+      "repeats": "A new danger to the ghetto arises, the golem is sent against it, and each Friday evening the rabbi puts him to rest.",
+      "opening": "Judah Loew, a rabbi of sixteenth-century Prague, who shapes a man from river clay and brings him to life with a holy name so that he can defend his people in the city from those who attack them."
+    },
+    "masked": {
+      "who": "Someone, religious teacher of somewhere, and someone, the clay man he has made and brought to life.",
+      "where": "A group's quarter of somewhere in the late sixteenth century, under a ruler, someone.",
+      "wants": "The religious teacher wants to protect his community from attack, expulsion or death.",
+      "obstacle": "The threats keep coming from outside, and the clay man lives only while the holy name is inside him.",
+      "repeats": "A new danger to the quarter arises, the clay man is sent against it, and each week on the same evening the religious teacher puts him to rest.",
+      "opening": "Someone, a religious teacher of sixteenth-century somewhere, who shapes a man from river clay and brings him to life with a holy name so that he can defend his people in the city from those who attack them."
+    }
+  },
+  "evidence": {
+    "page": {
+      "tag": "fact",
+      "source": "https://en.wikipedia.org/w/index.php?oldid=1388797768",
+      "date": "2026-12-30",
+      "reason": "The source of every field tagged fact."
+    },
+    "title": {
+      "tag": "fact"
+    },
+    "wikipedia_url": {
+      "tag": "fact"
+    },
+    "tradition": {
+      "tag": "judged",
+      "by": "a language model, writer writer-03",
+      "reason": "The lane's grouping of the page, see scripts/myths/candidates.json."
+    },
+    "tradition_name": {
+      "tag": "judged",
+      "by": "a language model, writer writer-03",
+      "reason": "As tradition."
+    },
+    "region": {
+      "tag": "judged",
+      "by": "a language model, writer writer-03",
+      "reason": "As tradition."
+    },
+    "people": {
+      "tag": "judged",
+      "by": "a language model, writer writer-03",
+      "reason": "Read off the page text by the writer; null when the text names none."
+    },
+    "period": {
+      "tag": "judged",
+      "by": "a language model, writer writer-03",
+      "reason": "Only when the page text states it."
+    },
+    "standing": {
+      "tag": "judged",
+      "by": "a language model, writer writer-03",
+      "reason": "The lane's note on whether the tradition is living; a caution, not a finding."
+    },
+    "care": {
+      "tag": "judged",
+      "by": "a language model, writer writer-03",
+      "reason": "The lane's caution for the tradition, plus what the writer found the page to say about sacred or restricted material."
+    },
+    "licence": {
+      "tag": "fact"
+    },
+    "summary": {
+      "tag": "judged",
+      "by": "a language model, writer writer-03",
+      "reason": "A writer's paraphrase of the page's lead and story sections, told to add nothing from elsewhere. Prompt: data/myths/asked/writer.md."
+    },
+    "codes": {
+      "tag": "fact",
+      "reason": "Tale-type and motif numbers the page itself states, each with the words that state it. A code Wikipedia gives is Wikipedia's claim about the index, not checked against the index."
+    },
+    "labels": {
+      "tag": "judged",
+      "by": "a language model, writer writer-03",
+      "reason": "The writer's own sorting into Booker's seven plots, Thompson's chapters and a journey shape. Labels only."
+    },
+    "pilot": {
+      "tag": "judged",
+      "by": "a language model, writer writer-03",
+      "reason": "The story restated as the opening situation of a series, and again with names masked, by the same writer from the same text."
+    }
+  }
+}

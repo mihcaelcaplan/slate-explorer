@@ -8,7 +8,7 @@
 //   npm run check:taste      about a minute; writes data/taste/check.json
 import { readFileSync, writeFileSync, mkdirSync, readdirSync } from 'node:fs';
 import { unpack, near, spread, genresOf } from '../../src/core/taste-maths.js';
-const SPLITS = 10, TOPS = [20, 50], MIN = 4;
+const SPLITS = +(process.env.SPLITS || 40), TOPS = [20, 50], MIN = 4;
 const read = f => JSON.parse(readFileSync(f, 'utf8'));
 const file = read('public/data/pool-shows.json'), bytes = readFileSync('public/data/pool-vectors.bin');
 const pool = { ...file, index: new Map(file.shows.map((x, i) => [x.id, i])), vectors: unpack(bytes.buffer.slice(bytes.byteOffset, bytes.byteOffset + bytes.length), file.dims) };
@@ -41,7 +41,7 @@ for (const ids of Object.values(joined)) if (ids.length >= 4) sets.critic.push({
 const solo = sets.maker;
 for (let i = 0; i + 1 < solo.length; i += 2) sets.mixed.push({ name: `${solo[i].name} + ${solo[i + 1].name.replace('credited to ', '')}`, ids: [...new Set([...solo[i].ids, ...solo[i + 1].ids])] });
 
-let seed = 7; const rnd = () => (seed = (Math.imul(seed, 1664525) + 1013904223) >>> 0) / 4294967296;
+let seed = +(process.env.SEED || 7); const rnd = () => (seed = (Math.imul(seed, 1664525) + 1013904223) >>> 0) / 4294967296;
 const shuffle = l => { l = [...l]; for (let i = l.length - 1; i > 0; i--) { const j = Math.floor(rnd() * (i + 1)); [l[i], l[j]] = [l[j], l[i]]; } return l; };
 const genres = new Map(file.shows.map(x => [x.id, new Set(genresOf(x))]));
 const WAYS = { closest: {}, text_only: { genre: 0 }, middle: { by: 'middle' } }; // closest is what the app uses
@@ -76,4 +76,4 @@ for (const [kind, list] of Object.entries(sets)) {
 }
 if (process.argv.includes('--dry')) process.exit();
 mkdirSync('data/taste', { recursive: true });
-writeFileSync('data/taste/check.json', JSON.stringify({ evidence: { tag: 'calculated', method: `Synthetic taste sets, no person's marks. Half of each set liked, half hidden, ${SPLITS} random halves; sequels, spin-offs and related pages of liked shows left out. Random: the average for a draw from shows sharing a genre with the liked half.` }, built_on: file.evidence?.method, tuning: 'The weight of genres was chosen (from 0.2, 0.3, 0.4, 0.6 and 0.8) on pairs of shows by the same maker, some of them in these sets, so the maker rows flatter it a little.', reading: 'closest is what the app uses; text_only leaves genres out; middle measures from the average of the liked shows.', pool: file.shows.length, dims: file.dims, ...result }, null, 1));
+writeFileSync('data/taste/check.json', JSON.stringify({ evidence: { tag: 'calculated', method: `Synthetic taste sets, no person's marks. Half of each set liked, half hidden, ${SPLITS} random halves; sequels, spin-offs and related pages of liked shows left out. Random: the average for a draw from shows sharing a genre with the liked half.` }, built_on: file.evidence?.method, tuning: 'The weight of genres was chosen (from 0.2, 0.3, 0.4, 0.6 and 0.8) on pairs of shows by the same maker, some of them in these sets, so the maker rows flatter it a little.', reading: 'closest is what the app uses; text_only leaves genres out; middle measures from the average of the liked shows: better for one maker, no better for two makers mixed, so the app keeps closest, which can also say which liked show a suggestion is near.', pool: file.shows.length, dims: file.dims, ...result }, null, 1));

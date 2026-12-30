@@ -1,0 +1,120 @@
+{
+  "id": "aino",
+  "title": "Aino",
+  "tradition": "finnic-baltic-uralic",
+  "tradition_name": "Finnic, Baltic, Hungarian and Sámi",
+  "region": "Northern and Eastern Europe",
+  "people": "Finnish (Kalevala)",
+  "period": null,
+  "standing": "historical literature and living folk tradition",
+  "care": "Sámi narratives belong to a living Indigenous people. Only what the public page tells is used.",
+  "wikipedia_url": "https://en.wikipedia.org/wiki/Aino_(character)",
+  "page": {
+    "title": "Aino (character)",
+    "url": "https://en.wikipedia.org/w/index.php?oldid=1384445204",
+    "revid": 1384445204,
+    "revised": "2026-11-08T07:01:07Z",
+    "fetched": "2026-12-30",
+    "dump": "2026-12-01"
+  },
+  "licence": "Source page: CC BY-SA 4.0, by the contributors to the Wikipedia page listed. No wording of the page is kept here.",
+  "summary": "Joukahainen is beaten by the old singer Väinämöinen in a contest of song and, as the price, promises him his only sister Aino as a wife. Their mother is glad, since the suitor is famous and of good family. Aino herself does not want to be married to so old a man. She weeps on the shore, and then drowns herself, or in another telling is changed into a water spirit. Later Väinämöinen, grieving, goes fishing and catches a small fish, which he throws back. The fish is Aino, come back as a perch; she laughs at him and disappears for good.",
+  "codes": [],
+  "labels": {
+    "booker": "tragedy",
+    "thompson": [
+      "T",
+      "D"
+    ],
+    "journey": "no"
+  },
+  "pilot": {
+    "named": {
+      "who": "Aino, an only daughter, her brother Joukahainen who has promised her away, and Väinämöinen, the old singer she is promised to.",
+      "where": "A land of forests, lakes and shores in the world of the Kalevala, where contests are fought with song.",
+      "wants": "Aino wants not to be married to the old man.",
+      "obstacle": "Her brother has given his word, her mother is pleased with the match, and nobody asks her.",
+      "repeats": "The old suitor keeps coming near, her family keeps pressing, and Aino keeps looking for a way out, with the water always close by.",
+      "opening": "Aino, an only daughter, who learns that her brother has lost a singing contest and promised her in marriage to the old singer who beat him, and who finds her own mother pleased with the match."
+    },
+    "masked": {
+      "who": "Someone, an only daughter, her brother someone who has promised her away, and someone, the old singer she is promised to.",
+      "where": "A land of forests, lakes and shores in the world of an old epic, where contests are fought with song.",
+      "wants": "Someone wants not to be married to the old man.",
+      "obstacle": "Her brother has given his word, her mother is pleased with the match, and nobody asks her.",
+      "repeats": "The old suitor keeps coming near, her family keeps pressing, and someone keeps looking for a way out, with the water always close by.",
+      "opening": "Someone, an only daughter, who learns that her brother has lost a singing contest and promised her in marriage to the old singer who beat him, and who finds her own mother pleased with the match."
+    }
+  },
+  "evidence": {
+    "page": {
+      "tag": "fact",
+      "source": "https://en.wikipedia.org/w/index.php?oldid=1384445204",
+      "date": "2026-12-30",
+      "reason": "The source of every field tagged fact."
+    },
+    "title": {
+      "tag": "fact"
+    },
+    "wikipedia_url": {
+      "tag": "fact"
+    },
+    "tradition": {
+      "tag": "judged",
+      "by": "a language model, writer writer-02",
+      "reason": "The lane's grouping of the page, see scripts/myths/candidates.json."
+    },
+    "tradition_name": {
+      "tag": "judged",
+      "by": "a language model, writer writer-02",
+      "reason": "As tradition."
+    },
+    "region": {
+      "tag": "judged",
+      "by": "a language model, writer writer-02",
+      "reason": "As tradition."
+    },
+    "people": {
+      "tag": "judged",
+      "by": "a language model, writer writer-02",
+      "reason": "Read off the page text by the writer; null when the text names none."
+    },
+    "period": {
+      "tag": "judged",
+      "by": "a language model, writer writer-02",
+      "reason": "Only when the page text states it."
+    },
+    "standing": {
+      "tag": "judged",
+      "by": "a language model, writer writer-02",
+      "reason": "The lane's note on whether the tradition is living; a caution, not a finding."
+    },
+    "care": {
+      "tag": "judged",
+      "by": "a language model, writer writer-02",
+      "reason": "The lane's caution for the tradition, plus what the writer found the page to say about sacred or restricted material."
+    },
+    "licence": {
+      "tag": "fact"
+    },
+    "summary": {
+      "tag": "judged",
+      "by": "a language model, writer writer-02",
+      "reason": "A writer's paraphrase of the page's lead and story sections, told to add nothing from elsewhere. Prompt: data/myths/asked/writer.md."
+    },
+    "codes": {
+      "tag": "fact",
+      "reason": "Tale-type and motif numbers the page itself states, each with the words that state it. A code Wikipedia gives is Wikipedia's claim about the index, not checked against the index."
+    },
+    "labels": {
+      "tag": "judged",
+      "by": "a language model, writer writer-02",
+      "reason": "The writer's own sorting into Booker's seven plots, Thompson's chapters and a journey shape. Labels only."
+    },
+    "pilot": {
+      "tag": "judged",
+      "by": "a language model, writer writer-02",
+      "reason": "The story restated as the opening situation of a series, and again with names masked, by the same writer from the same text."
+    }
+  }
+}

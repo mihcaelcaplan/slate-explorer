@@ -1,0 +1,120 @@
+{
+  "id": "pan-twardowski",
+  "title": "Pan Twardowski",
+  "tradition": "slavic",
+  "tradition_name": "Slavic",
+  "region": "Eastern and Central Europe, Balkans",
+  "people": "Polish",
+  "period": null,
+  "standing": "historical literature and living folk tradition",
+  "care": null,
+  "wikipedia_url": "https://en.wikipedia.org/wiki/Pan_Twardowski",
+  "page": {
+    "title": "Pan Twardowski",
+    "url": "https://en.wikipedia.org/w/index.php?oldid=1378629106",
+    "revid": 1378629106,
+    "revised": "2026-10-05T09:23:03Z",
+    "fetched": "2026-12-30",
+    "dump": "2026-12-01"
+  },
+  "licence": "Source page: CC BY-SA 4.0, by the contributors to the Wikipedia page listed. No wording of the page is kept here.",
+  "summary": "Twardowski, a nobleman of Kraków, gives the devil his soul in return for knowledge and magic. He writes into the contract that his soul can be taken only in Rome, where he never means to go. He grows rich and famous and serves King Sigismund Augustus at court, raising the spirit of the dead queen Barbara Radziwiłł with a magic mirror. The devil catches him at an inn named Rzym, the Polish word for Rome. Carried off, Twardowski calls on the Virgin Mary in prayer; the devil drops him and he lands on the Moon, where he lives still with a servant he long ago changed to a spider.",
+  "codes": [],
+  "labels": {
+    "booker": "none of these",
+    "thompson": [
+      "M",
+      "K"
+    ],
+    "journey": "no"
+  },
+  "pilot": {
+    "named": {
+      "who": "Twardowski, a nobleman turned sorcerer, the devil who holds his contract, and a servant he changed into a spider.",
+      "where": "Kraków and the royal court of Poland, in a world where the devil keeps written bargains.",
+      "wants": "Twardowski wants knowledge, magic and fame without ever paying with his soul.",
+      "obstacle": "The devil can claim him the moment he sets foot in Rome, and is looking for a way around the wording.",
+      "repeats": "Each new feat of magic for king or court draws on the devil's help, and each time the devil tries another trick to collect.",
+      "opening": "Twardowski, a nobleman who has traded his soul to the devil for knowledge and magic on the condition that it can only be collected in Rome, rises as a sorcerer at the king's court while avoiding that city."
+    },
+    "masked": {
+      "who": "Someone, a nobleman turned sorcerer, the devil who holds his contract, and a servant he changed into a spider.",
+      "where": "Somewhere and the royal court of somewhere, in a world where the devil keeps written bargains.",
+      "wants": "Someone wants knowledge, magic and fame without ever paying with his soul.",
+      "obstacle": "The devil can claim him the moment he sets foot in somewhere, and is looking for a way around the wording.",
+      "repeats": "Each new feat of magic for king or court draws on the devil's help, and each time the devil tries another trick to collect.",
+      "opening": "Someone, a nobleman who has traded his soul to the devil for knowledge and magic on the condition that it can only be collected in somewhere, rises as a sorcerer at the king's court while avoiding that city."
+    }
+  },
+  "evidence": {
+    "page": {
+      "tag": "fact",
+      "source": "https://en.wikipedia.org/w/index.php?oldid=1378629106",
+      "date": "2026-12-30",
+      "reason": "The source of every field tagged fact."
+    },
+    "title": {
+      "tag": "fact"
+    },
+    "wikipedia_url": {
+      "tag": "fact"
+    },
+    "tradition": {
+      "tag": "judged",
+      "by": "a language model, writer writer-05",
+      "reason": "The lane's grouping of the page, see scripts/myths/candidates.json."
+    },
+    "tradition_name": {
+      "tag": "judged",
+      "by": "a language model, writer writer-05",
+      "reason": "As tradition."
+    },
+    "region": {
+      "tag": "judged",
+      "by": "a language model, writer writer-05",
+      "reason": "As tradition."
+    },
+    "people": {
+      "tag": "judged",
+      "by": "a language model, writer writer-05",
+      "reason": "Read off the page text by the writer; null when the text names none."
+    },
+    "period": {
+      "tag": "judged",
+      "by": "a language model, writer writer-05",
+      "reason": "Only when the page text states it."
+    },
+    "standing": {
+      "tag": "judged",
+      "by": "a language model, writer writer-05",
+      "reason": "The lane's note on whether the tradition is living; a caution, not a finding."
+    },
+    "care": {
+      "tag": "judged",
+      "by": "a language model, writer writer-05",
+      "reason": "The lane's caution for the tradition, plus what the writer found the page to say about sacred or restricted material."
+    },
+    "licence": {
+      "tag": "fact"
+    },
+    "summary": {
+      "tag": "judged",
+      "by": "a language model, writer writer-05",
+      "reason": "A writer's paraphrase of the page's lead and story sections, told to add nothing from elsewhere. Prompt: data/myths/asked/writer.md."
+    },
+    "codes": {
+      "tag": "fact",
+      "reason": "Tale-type and motif numbers the page itself states, each with the words that state it. A code Wikipedia gives is Wikipedia's claim about the index, not checked against the index."
+    },
+    "labels": {
+      "tag": "judged",
+      "by": "a language model, writer writer-05",
+      "reason": "The writer's own sorting into Booker's seven plots, Thompson's chapters and a journey shape. Labels only."
+    },
+    "pilot": {
+      "tag": "judged",
+      "by": "a language model, writer writer-05",
+      "reason": "The story restated as the opening situation of a series, and again with names masked, by the same writer from the same text."
+    }
+  }
+}

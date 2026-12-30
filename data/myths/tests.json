@@ -1,0 +1,316 @@
+{
+ "evidence": {
+  "tag": "calculated",
+  "method": "scripts/myths/tests.py score, from data/myths/asked and the readers' answers in data/myths/answers.json. Readers are language models of one family; agreement between them is not agreement with people."
+ },
+ "a_pick": {
+  "shows": 120,
+  "sheets": "Shows were dealt to four sheets at random. Only sheets both readers finished are counted; the rest were not read twice.",
+  "read_once": {
+   "shows": 60,
+   "near show": 0.917,
+   "random show": 0.017,
+   "near myth": 0.067,
+   "random myth": 0.0
+  },
+  "chance": "each sort fills 4 of 16 places, so 0.25 each and 0.5 for a myth",
+  "overall": {
+   "near show": 0.967,
+   "random show": 0.013,
+   "near myth": 0.008,
+   "random myth": 0.013,
+   "shows": 120,
+   "a myth": 0.021
+  },
+  "by_sort": {
+   "none stated": {
+    "near show": 0.959,
+    "random show": 0.018,
+    "near myth": 0.006,
+    "random myth": 0.018,
+    "shows": 85,
+    "a myth": 0.024
+   },
+   "stated show": {
+    "near show": 1.0,
+    "random show": 0.0,
+    "near myth": 0.0,
+    "random myth": 0.0,
+    "shows": 32,
+    "a myth": 0.0
+   },
+   "stated myth": {
+    "near show": 0.833,
+    "random show": 0.0,
+    "near myth": 0.167,
+    "random myth": 0.0,
+    "shows": 3,
+    "a myth": 0.167
+   }
+  },
+  "near_against_random_myth": {
+   "near": 2,
+   "random": 3,
+   "p": 1.0
+  },
+  "two_readers_same_story": {
+   "agree": 0.758,
+   "chance": 0.062
+  },
+  "two_readers_same_answer_to_myth_or_show": {
+   "agree": 0.958,
+   "chance": 0.959
+  },
+  "both_readers_same_story": {
+   "shows": 91,
+   "a_myth": 0.0
+  },
+  "fit": {
+   "show": {
+    "0": 18,
+    "1": 122,
+    "2": 69,
+    "3": 26
+   },
+   "myth": {
+    "0": 1,
+    "1": 2,
+    "2": 2,
+    "3": 0
+   }
+  },
+  "by_kind": {
+   "comedy": {
+    "near show": 0.974,
+    "random show": 0.026,
+    "near myth": 0.0,
+    "random myth": 0.0,
+    "shows": 38,
+    "a myth": 0.0
+   },
+   "crime": {
+    "near show": 0.984,
+    "random show": 0.0,
+    "near myth": 0.0,
+    "random myth": 0.016,
+    "shows": 31,
+    "a myth": 0.016
+   },
+   "thriller": {
+    "near show": 0.966,
+    "random show": 0.017,
+    "near myth": 0.0,
+    "random myth": 0.017,
+    "shows": 29,
+    "a myth": 0.017
+   },
+   "period": {
+    "near show": 1.0,
+    "random show": 0.0,
+    "near myth": 0.0,
+    "random myth": 0.0,
+    "shows": 18,
+    "a myth": 0.0
+   },
+   "fantasy": {
+    "near show": 0.882,
+    "random show": 0.029,
+    "near myth": 0.059,
+    "random myth": 0.029,
+    "shows": 17,
+    "a myth": 0.088
+   },
+   "drama": {
+    "near show": 0.964,
+    "random show": 0.0,
+    "near myth": 0.0,
+    "random myth": 0.036,
+    "shows": 14,
+    "a myth": 0.036
+   }
+  },
+  "stated_show_found": {
+   "shows": 32,
+   "picked": 0.672
+  },
+  "stated_myth": [
+   {
+    "show": "netflix/ragnarok",
+    "stated": "norse/",
+    "picked": [
+     "itv/the-stars-look-down",
+     "itv/the-stars-look-down"
+    ],
+    "listed": true,
+    "right": [
+     false,
+     false
+    ]
+   },
+   {
+    "show": "starz/camelot",
+    "stated": "arthurian/",
+    "picked": [
+     "itv/into-the-labyrinth",
+     "itv/into-the-labyrinth"
+    ],
+    "listed": false,
+    "right": [
+     false,
+     false
+    ]
+   },
+   {
+    "show": "netflix/cursed-2020",
+    "stated": "arthurian/",
+    "picked": [
+     "the-cw/legacies",
+     "lady-of-the-lake"
+    ],
+    "listed": true,
+    "right": [
+     false,
+     true
+    ]
+   }
+  ],
+  "myths_picked_with_fit_2_or_more": [
+   {
+    "show": "netflix/the-devil-punisher",
+    "myth": "tochmarc-etaine",
+    "fit": 2,
+    "by": 0
+   },
+   {
+    "show": "netflix/cursed-2020",
+    "myth": "lady-of-the-lake",
+    "fit": 2,
+    "by": 1
+   }
+  ]
+ },
+ "b_place": {
+  "shows": 80,
+  "regions": 8,
+  "readers": {
+   "agree": 0.525,
+   "chance": 0.183
+  },
+  "reader_against_measure": [
+   {
+    "agree": 0.375,
+    "chance": 0.142
+   },
+   {
+    "agree": 0.438,
+    "chance": 0.129
+   }
+  ],
+  "where_readers_agree": {
+   "agree": 0.476,
+   "chance": 0.136,
+   "shows": 21
+  },
+  "fit": [
+   {
+    "2": 8,
+    "0": 45,
+    "1": 27
+   },
+   {
+    "1": 61,
+    "0": 12,
+    "2": 7
+   }
+  ]
+ },
+ "c_do_stories_with_one_label_sit_together": {
+  "booker": {
+   "minilm": {
+    "n": 506,
+    "shared": 0.284,
+    "dealt": 0.177,
+    "p": 0.0
+   },
+   "bge-small": {
+    "n": 506,
+    "shared": 0.293,
+    "dealt": 0.177,
+    "p": 0.0
+   },
+   "mpnet": {
+    "n": 506,
+    "shared": 0.304,
+    "dealt": 0.177,
+    "p": 0.0
+   }
+  },
+  "thompson_first": {
+   "minilm": {
+    "n": 506,
+    "shared": 0.335,
+    "dealt": 0.162,
+    "p": 0.0
+   },
+   "bge-small": {
+    "n": 506,
+    "shared": 0.321,
+    "dealt": 0.162,
+    "p": 0.0
+   },
+   "mpnet": {
+    "n": 506,
+    "shared": 0.328,
+    "dealt": 0.162,
+    "p": 0.0
+   }
+  },
+  "tale_type_family": {
+   "minilm": {
+    "n": 72,
+    "shared": 0.756,
+    "dealt": 0.657,
+    "p": 0.0
+   },
+   "bge-small": {
+    "n": 72,
+    "shared": 0.744,
+    "dealt": 0.656,
+    "p": 0.0
+   },
+   "mpnet": {
+    "n": 72,
+    "shared": 0.772,
+    "dealt": 0.657,
+    "p": 0.0
+   }
+  },
+  "tradition": {
+   "minilm": {
+    "n": 506,
+    "shared": 0.138,
+    "dealt": 0.026,
+    "p": 0.0
+   },
+   "bge-small": {
+    "n": 506,
+    "shared": 0.112,
+    "dealt": 0.027,
+    "p": 0.0
+   },
+   "mpnet": {
+    "n": 506,
+    "shared": 0.13,
+    "dealt": 0.026,
+    "p": 0.0
+   }
+  },
+  "families": {
+   "tales of magic": 58,
+   "realistic tales": 6,
+   "animal tales": 5,
+   "anecdotes and jokes": 2,
+   "religious tales": 1
+  }
+ }
+}

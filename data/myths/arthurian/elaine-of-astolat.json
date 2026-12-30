@@ -1,0 +1,119 @@
+{
+  "id": "elaine-of-astolat",
+  "title": "Elaine of Astolat",
+  "tradition": "arthurian",
+  "tradition_name": "Arthurian",
+  "region": "Western Europe",
+  "people": null,
+  "period": "Early 13th-century French prose romance; Malory's version 1485",
+  "standing": "historical literature",
+  "care": null,
+  "wikipedia_url": "https://en.wikipedia.org/wiki/Elaine_of_Astolat",
+  "page": {
+    "title": "Elaine of Astolat",
+    "url": "https://en.wikipedia.org/w/index.php?oldid=1382801462",
+    "revid": 1382801462,
+    "revised": "2026-10-30T10:54:32Z",
+    "fetched": "2026-12-30",
+    "dump": "2026-12-01"
+  },
+  "licence": "Source page: CC BY-SA 4.0, by the contributors to the Wikipedia page listed. No wording of the page is kept here.",
+  "summary": "Lancelot stays with Bernard, lord of Astolat, before a tournament, and Bernard's daughter Elaine falls in love with him. At her plea he wears her token, fighting in disguise with her brother Torre's plain shield while she guards his own. He wins but is wounded by Bors, and Elaine nurses him back to health. When he offers her payment she is insulted, and he leaves for good. Ten days later she dies of heartbreak. As she instructed, her body drifts by boat to Camelot holding a lily and a letter. Lancelot hears it read and, ashamed, pays for a rich burial.",
+  "codes": [],
+  "labels": {
+    "booker": "tragedy",
+    "thompson": [
+      "T"
+    ],
+    "journey": "no"
+  },
+  "pilot": {
+    "named": {
+      "who": "Elaine, the daughter of the lord of Astolat, and Sir Lancelot, the visiting knight she loves.",
+      "where": "A castle in the days of King Arthur, near the tournaments and down the river from which lies Camelot.",
+      "wants": "Elaine wants Lancelot to return her love.",
+      "obstacle": "Lancelot does not love her, and he offers her payment for her care.",
+      "repeats": "The knight's secrets, his wound and his guarded shield keep bringing the two together without changing his heart.",
+      "opening": "Elaine, the daughter of the lord of Astolat, who falls in love with the visiting knight Lancelot, guards his shield while he fights in disguise, and nurses his wounds although he does not return her love."
+    },
+    "masked": {
+      "who": "Someone, the daughter of the lord of somewhere, and someone, the visiting knight she loves.",
+      "where": "A castle in the days of someone, near the tournaments and down the river from which lies somewhere.",
+      "wants": "Someone wants someone to return her love.",
+      "obstacle": "Someone does not love her, and he offers her payment for her care.",
+      "repeats": "The knight's secrets, his wound and his guarded shield keep bringing the two together without changing his heart.",
+      "opening": "Someone, the daughter of the lord of somewhere, who falls in love with the visiting knight someone, guards his shield while he fights in disguise, and nurses his wounds although he does not return her love."
+    }
+  },
+  "evidence": {
+    "page": {
+      "tag": "fact",
+      "source": "https://en.wikipedia.org/w/index.php?oldid=1382801462",
+      "date": "2026-12-30",
+      "reason": "The source of every field tagged fact."
+    },
+    "title": {
+      "tag": "fact"
+    },
+    "wikipedia_url": {
+      "tag": "fact"
+    },
+    "tradition": {
+      "tag": "judged",
+      "by": "a language model, writer writer-13",
+      "reason": "The lane's grouping of the page, see scripts/myths/candidates.json."
+    },
+    "tradition_name": {
+      "tag": "judged",
+      "by": "a language model, writer writer-13",
+      "reason": "As tradition."
+    },
+    "region": {
+      "tag": "judged",
+      "by": "a language model, writer writer-13",
+      "reason": "As tradition."
+    },
+    "people": {
+      "tag": "judged",
+      "by": "a language model, writer writer-13",
+      "reason": "Read off the page text by the writer; null when the text names none."
+    },
+    "period": {
+      "tag": "judged",
+      "by": "a language model, writer writer-13",
+      "reason": "Only when the page text states it."
+    },
+    "standing": {
+      "tag": "judged",
+      "by": "a language model, writer writer-13",
+      "reason": "The lane's note on whether the tradition is living; a caution, not a finding."
+    },
+    "care": {
+      "tag": "judged",
+      "by": "a language model, writer writer-13",
+      "reason": "The lane's caution for the tradition, plus what the writer found the page to say about sacred or restricted material."
+    },
+    "licence": {
+      "tag": "fact"
+    },
+    "summary": {
+      "tag": "judged",
+      "by": "a language model, writer writer-13",
+      "reason": "A writer's paraphrase of the page's lead and story sections, told to add nothing from elsewhere. Prompt: data/myths/asked/writer.md."
+    },
+    "codes": {
+      "tag": "fact",
+      "reason": "Tale-type and motif numbers the page itself states, each with the words that state it. A code Wikipedia gives is Wikipedia's claim about the index, not checked against the index."
+    },
+    "labels": {
+      "tag": "judged",
+      "by": "a language model, writer writer-13",
+      "reason": "The writer's own sorting into Booker's seven plots, Thompson's chapters and a journey shape. Labels only."
+    },
+    "pilot": {
+      "tag": "judged",
+      "by": "a language model, writer writer-13",
+      "reason": "The story restated as the opening situation of a series, and again with names masked, by the same writer from the same text."
+    }
+  }
+}

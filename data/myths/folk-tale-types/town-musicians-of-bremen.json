@@ -1,0 +1,143 @@
+{
+  "id": "town-musicians-of-bremen",
+  "title": "Town Musicians of Bremen",
+  "tradition": "folk-tale-types",
+  "tradition_name": "International folk tale types (mostly European collections)",
+  "region": "International",
+  "people": "German",
+  "period": "published in 1819 by the Brothers Grimm",
+  "standing": "folk tales in wide circulation",
+  "care": null,
+  "wikipedia_url": "https://en.wikipedia.org/wiki/Town_Musicians_of_Bremen",
+  "page": {
+    "title": "Town Musicians of Bremen",
+    "url": "https://en.wikipedia.org/w/index.php?oldid=1383557094",
+    "revid": 1383557094,
+    "revised": "2026-11-03T08:51:59Z",
+    "fetched": "2026-12-30",
+    "dump": "2026-12-01"
+  },
+  "licence": "Source page: CC BY-SA 4.0, by the contributors to the Wikipedia page listed. No wording of the page is kept here.",
+  "summary": "A donkey, a dog, a cat and a rooster are too old to be useful, and their masters mean to get rid of them. They run away and head together for Bremen to become musicians. On the road they find robbers in a cottage, climb on one another's backs and sing, and the frightened men flee. The animals eat and go to sleep there. When a robber creeps back at night, he is scratched, bitten, kicked and crowed at in the dark. He tells the others that a witch, a monster, a giant and a judge attacked him. The robbers give up the house, and the animals stay there happily.",
+  "codes": [
+    {
+      "system": "ATU",
+      "code": "130",
+      "stated": "ATU 130 (The Animals in Night Quarters)",
+      "where": "infobox",
+      "source": "https://en.wikipedia.org/w/index.php?oldid=1383557094"
+    },
+    {
+      "system": "ATU",
+      "code": "210",
+      "stated": "Folklorists Stith Thompson and Barre Toelken see a deep relation between this type and type ATU 210, \"Cock (Rooster), Hen, Duck, Pin, and Needle on a Journey\". Folklorist Antti Aarne proposed an Asian origin for the tale type ATU 130, \"Die ",
+      "where": "text",
+      "source": "https://en.wikipedia.org/w/index.php?oldid=1383557094"
+    },
+    {
+      "system": "ATU",
+      "code": "100",
+      "stated": "Ashliman Some of the best known adaptations are: Disney 1922 animated version Russian animated version Brazilian musical free adaptation of the tale 1989 Spanish animated movie version 1997 German edition, also released in English under the",
+      "where": "text",
+      "source": "https://en.wikipedia.org/w/index.php?oldid=1383557094"
+    }
+  ],
+  "labels": {
+    "booker": "comedy",
+    "thompson": [
+      "B",
+      "K",
+      "N"
+    ],
+    "journey": "no"
+  },
+  "pilot": {
+    "named": {
+      "who": "A donkey, a dog, a cat and a rooster are ageing farm animals who have run away and become companions.",
+      "where": "The story is set on the road to Bremen and in a lonely cottage they take from robbers.",
+      "wants": "They want to live freely without masters and make music.",
+      "obstacle": "Their masters wanted them gone, and the robbers want their cottage back.",
+      "repeats": "The robbers can come back again and again, and the four must use their different talents together to drive them off.",
+      "opening": "A donkey, a dog, a cat and a rooster, ageing farm animals unwanted by their masters, who set out for Bremen to become musicians and instead settle in a cottage they must defend against the robbers who held it."
+    },
+    "masked": {
+      "who": "A donkey, a dog, a cat and a rooster are ageing farm animals who have run away and become companions.",
+      "where": "The story is set on the road to somewhere and in a lonely cottage they take from robbers.",
+      "wants": "They want to live freely without masters and make music.",
+      "obstacle": "Their masters wanted them gone, and the robbers want their cottage back.",
+      "repeats": "The robbers can come back again and again, and the four must use their different talents together to drive them off.",
+      "opening": "A donkey, a dog, a cat and a rooster, ageing farm animals unwanted by their masters, who set out for somewhere to become musicians and instead settle in a cottage they must defend against the robbers who held it."
+    }
+  },
+  "evidence": {
+    "page": {
+      "tag": "fact",
+      "source": "https://en.wikipedia.org/w/index.php?oldid=1383557094",
+      "date": "2026-12-30",
+      "reason": "The source of every field tagged fact."
+    },
+    "title": {
+      "tag": "fact"
+    },
+    "wikipedia_url": {
+      "tag": "fact"
+    },
+    "tradition": {
+      "tag": "judged",
+      "by": "a language model, writer writer-19",
+      "reason": "The lane's grouping of the page, see scripts/myths/candidates.json."
+    },
+    "tradition_name": {
+      "tag": "judged",
+      "by": "a language model, writer writer-19",
+      "reason": "As tradition."
+    },
+    "region": {
+      "tag": "judged",
+      "by": "a language model, writer writer-19",
+      "reason": "As tradition."
+    },
+    "people": {
+      "tag": "judged",
+      "by": "a language model, writer writer-19",
+      "reason": "Read off the page text by the writer; null when the text names none."
+    },
+    "period": {
+      "tag": "judged",
+      "by": "a language model, writer writer-19",
+      "reason": "Only when the page text states it."
+    },
+    "standing": {
+      "tag": "judged",
+      "by": "a language model, writer writer-19",
+      "reason": "The lane's note on whether the tradition is living; a caution, not a finding."
+    },
+    "care": {
+      "tag": "judged",
+      "by": "a language model, writer writer-19",
+      "reason": "The lane's caution for the tradition, plus what the writer found the page to say about sacred or restricted material."
+    },
+    "licence": {
+      "tag": "fact"
+    },
+    "summary": {
+      "tag": "judged",
+      "by": "a language model, writer writer-19",
+      "reason": "A writer's paraphrase of the page's lead and story sections, told to add nothing from elsewhere. Prompt: data/myths/asked/writer.md."
+    },
+    "codes": {
+      "tag": "fact",
+      "reason": "Tale-type and motif numbers the page itself states, each with the words that state it. A code Wikipedia gives is Wikipedia's claim about the index, not checked against the index."
+    },
+    "labels": {
+      "tag": "judged",
+      "by": "a language model, writer writer-19",
+      "reason": "The writer's own sorting into Booker's seven plots, Thompson's chapters and a journey shape. Labels only."
+    },
+    "pilot": {
+      "tag": "judged",
+      "by": "a language model, writer writer-19",
+      "reason": "The story restated as the opening situation of a series, and again with names masked, by the same writer from the same text."
+    }
+  }
+}

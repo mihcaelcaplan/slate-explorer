@@ -1,0 +1,120 @@
+{
+  "id": "hiawatha",
+  "title": "Hiawatha",
+  "tradition": "pueblo-plains-woodlands",
+  "tradition_name": "Other North American (Pueblo, Plains, Woodlands, Southeast)",
+  "region": "North America",
+  "people": "Haudenosaunee (Mohawk version)",
+  "period": null,
+  "standing": "living traditions of many distinct nations",
+  "care": "Each story belongs to a named nation; some are sacred and seasonally told. Only what the public page tells is used; ceremonial detail is left out. This is the Mohawk version of a living people's founding story about a possibly real person; the Onondaga have their own version, and ceremonial detail is left out here.",
+  "wikipedia_url": "https://en.wikipedia.org/wiki/Hiawatha",
+  "page": {
+    "title": "Hiawatha",
+    "url": "https://en.wikipedia.org/w/index.php?oldid=1385720354",
+    "revid": 1385720354,
+    "revised": "2026-11-14T22:49:32Z",
+    "fetched": "2026-12-30",
+    "dump": "2026-12-01"
+  },
+  "licence": "Source page: CC BY-SA 4.0, by the contributors to the Wikipedia page listed. No wording of the page is kept here.",
+  "summary": "A wild man who eats people sees the face of Dekanawidah, the Great Peacemaker, reflected in his kettle, takes it for his own and is ashamed. He accepts the Great Law of Peace and is named Hiawatha, he who combs, because he is to comb the snakes from the hair of Tadodaho, the Onondaga's cruel chief. Tadodaho blocks him and is said to kill his wife and daughters by magic. Hiawatha wanders in grief until Dekanawidah consoles him among the Mohawk. Together they win over the five nations. Tadodaho is offered the leading place, his mind and body are healed, and Hiawatha combs out the snakes.",
+  "codes": [],
+  "labels": {
+    "booker": "rebirth",
+    "thompson": [
+      "P",
+      "D"
+    ],
+    "journey": "partly"
+  },
+  "pilot": {
+    "named": {
+      "who": "Hiawatha is a former cannibal turned speaker for peace, and Dekanawidah is the peacemaker who changed him.",
+      "where": "The story is set among the five nations around the eastern Great Lakes.",
+      "wants": "Hiawatha and Dekanawidah want to unite the nations under one law of peace.",
+      "obstacle": "The Onondaga chief Tadodaho, who has snakes in his hair, uses fear and magic to break up their councils.",
+      "repeats": "They bring the message to another nation and must win over its doubters.",
+      "opening": "Hiawatha, a former cannibal won over to peace by the prophet Dekanawidah, who travels with him from nation to nation to unite them under one law, against the cruel chief Tadodaho, whose hair is full of living snakes."
+    },
+    "masked": {
+      "who": "Someone is a former cannibal turned speaker for peace, and someone is the peacemaker who changed him.",
+      "where": "The story is set among the five nations around somewhere.",
+      "wants": "Someone and someone want to unite the nations under one law of peace.",
+      "obstacle": "The chief someone of a group, who has snakes in his hair, uses fear and magic to break up their councils.",
+      "repeats": "They bring the message to another nation and must win over its doubters.",
+      "opening": "Someone, a former cannibal won over to peace by the prophet someone, who travels with him from nation to nation to unite them under one law, against the cruel chief someone, whose hair is full of living snakes."
+    }
+  },
+  "evidence": {
+    "page": {
+      "tag": "fact",
+      "source": "https://en.wikipedia.org/w/index.php?oldid=1385720354",
+      "date": "2026-12-30",
+      "reason": "The source of every field tagged fact."
+    },
+    "title": {
+      "tag": "fact"
+    },
+    "wikipedia_url": {
+      "tag": "fact"
+    },
+    "tradition": {
+      "tag": "judged",
+      "by": "a language model, writer writer-16",
+      "reason": "The lane's grouping of the page, see scripts/myths/candidates.json."
+    },
+    "tradition_name": {
+      "tag": "judged",
+      "by": "a language model, writer writer-16",
+      "reason": "As tradition."
+    },
+    "region": {
+      "tag": "judged",
+      "by": "a language model, writer writer-16",
+      "reason": "As tradition."
+    },
+    "people": {
+      "tag": "judged",
+      "by": "a language model, writer writer-16",
+      "reason": "Read off the page text by the writer; null when the text names none."
+    },
+    "period": {
+      "tag": "judged",
+      "by": "a language model, writer writer-16",
+      "reason": "Only when the page text states it."
+    },
+    "standing": {
+      "tag": "judged",
+      "by": "a language model, writer writer-16",
+      "reason": "The lane's note on whether the tradition is living; a caution, not a finding."
+    },
+    "care": {
+      "tag": "judged",
+      "by": "a language model, writer writer-16",
+      "reason": "The lane's caution for the tradition, plus what the writer found the page to say about sacred or restricted material."
+    },
+    "licence": {
+      "tag": "fact"
+    },
+    "summary": {
+      "tag": "judged",
+      "by": "a language model, writer writer-16",
+      "reason": "A writer's paraphrase of the page's lead and story sections, told to add nothing from elsewhere. Prompt: data/myths/asked/writer.md."
+    },
+    "codes": {
+      "tag": "fact",
+      "reason": "Tale-type and motif numbers the page itself states, each with the words that state it. A code Wikipedia gives is Wikipedia's claim about the index, not checked against the index."
+    },
+    "labels": {
+      "tag": "judged",
+      "by": "a language model, writer writer-16",
+      "reason": "The writer's own sorting into Booker's seven plots, Thompson's chapters and a journey shape. Labels only."
+    },
+    "pilot": {
+      "tag": "judged",
+      "by": "a language model, writer writer-16",
+      "reason": "The story restated as the opening situation of a series, and again with names masked, by the same writer from the same text."
+    }
+  }
+}

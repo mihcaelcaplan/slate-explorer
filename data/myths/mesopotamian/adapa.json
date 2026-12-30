@@ -1,0 +1,120 @@
+{
+  "id": "adapa",
+  "title": "Adapa and the South Wind",
+  "tradition": "mesopotamian",
+  "tradition_name": "Mesopotamian",
+  "region": "West Asia",
+  "people": "Mesopotamian",
+  "period": "Sumerian tablets of about the 19th to 16th century BC",
+  "standing": "historical",
+  "care": null,
+  "wikipedia_url": "https://en.wikipedia.org/wiki/Adapa",
+  "page": {
+    "title": "Adapa",
+    "url": "https://en.wikipedia.org/w/index.php?oldid=1381075850",
+    "revid": 1381075850,
+    "revised": "2026-10-19T21:26:54Z",
+    "fetched": "2026-12-30",
+    "dump": "2026-12-01"
+  },
+  "licence": "Source page: CC BY-SA 4.0, by the contributors to the Wikipedia page listed. No wording of the page is kept here.",
+  "summary": "Adapa, a mortal priest in Ea's temple at Eridu, has been given great wisdom by the god but not endless life. When a strong wind overturns his fishing boat, he angrily breaks the south wind's wings, and it cannot blow for seven days. Anu summons him to heaven. Ea coaches him to win over the gatekeepers Dumuzid and Gishzida by wearing mourning, and to refuse all food and drink. Adapa obeys, and so unknowingly turns down immortality. Anu laughs at what Ea has done, says that humans will suffer disease, and sends Adapa home. The end of the text is lost.",
+  "codes": [],
+  "labels": {
+    "booker": "tragedy",
+    "thompson": [
+      "A",
+      "J"
+    ],
+    "journey": "yes"
+  },
+  "pilot": {
+    "named": {
+      "who": "Adapa is a mortal priest and sage who serves the god Ea, the giver of his wisdom.",
+      "where": "The temple city of Eridu, after the flood, in a world where a man can be called up to heaven.",
+      "wants": "He wants to answer for breaking the south wind's wings and come through the judgment of the god Anu alive.",
+      "obstacle": "Ea has told him to refuse heaven's food and drink, and he does not know that they would give him endless life.",
+      "repeats": "Again and again he must carry out his temple duties, face the anger of a god, and decide whether to trust his own god's advice.",
+      "opening": "Adapa, a mortal priest with god-given wisdom, who breaks the wings of the south wind after it sinks his fishing boat and is called to heaven to explain himself, guided only by the advice of his god Ea."
+    },
+    "masked": {
+      "who": "Someone is a mortal priest and sage who serves the god someone, the giver of his wisdom.",
+      "where": "The temple city of somewhere, after the flood, in a world where a man can be called up to heaven.",
+      "wants": "He wants to answer for breaking the south wind's wings and come through the judgment of the god someone alive.",
+      "obstacle": "Someone has told him to refuse heaven's food and drink, and he does not know that they would give him endless life.",
+      "repeats": "Again and again he must carry out his temple duties, face the anger of a god, and decide whether to trust his own god's advice.",
+      "opening": "Someone, a mortal priest with god-given wisdom, who breaks the wings of the south wind after it sinks his fishing boat and is called to heaven to explain himself, guided only by the advice of his god someone."
+    }
+  },
+  "evidence": {
+    "page": {
+      "tag": "fact",
+      "source": "https://en.wikipedia.org/w/index.php?oldid=1381075850",
+      "date": "2026-12-30",
+      "reason": "The source of every field tagged fact."
+    },
+    "title": {
+      "tag": "fact"
+    },
+    "wikipedia_url": {
+      "tag": "fact"
+    },
+    "tradition": {
+      "tag": "judged",
+      "by": "a language model, writer writer-12",
+      "reason": "The lane's grouping of the page, see scripts/myths/candidates.json."
+    },
+    "tradition_name": {
+      "tag": "judged",
+      "by": "a language model, writer writer-12",
+      "reason": "As tradition."
+    },
+    "region": {
+      "tag": "judged",
+      "by": "a language model, writer writer-12",
+      "reason": "As tradition."
+    },
+    "people": {
+      "tag": "judged",
+      "by": "a language model, writer writer-12",
+      "reason": "Read off the page text by the writer; null when the text names none."
+    },
+    "period": {
+      "tag": "judged",
+      "by": "a language model, writer writer-12",
+      "reason": "Only when the page text states it."
+    },
+    "standing": {
+      "tag": "judged",
+      "by": "a language model, writer writer-12",
+      "reason": "The lane's note on whether the tradition is living; a caution, not a finding."
+    },
+    "care": {
+      "tag": "judged",
+      "by": "a language model, writer writer-12",
+      "reason": "The lane's caution for the tradition, plus what the writer found the page to say about sacred or restricted material."
+    },
+    "licence": {
+      "tag": "fact"
+    },
+    "summary": {
+      "tag": "judged",
+      "by": "a language model, writer writer-12",
+      "reason": "A writer's paraphrase of the page's lead and story sections, told to add nothing from elsewhere. Prompt: data/myths/asked/writer.md."
+    },
+    "codes": {
+      "tag": "fact",
+      "reason": "Tale-type and motif numbers the page itself states, each with the words that state it. A code Wikipedia gives is Wikipedia's claim about the index, not checked against the index."
+    },
+    "labels": {
+      "tag": "judged",
+      "by": "a language model, writer writer-12",
+      "reason": "The writer's own sorting into Booker's seven plots, Thompson's chapters and a journey shape. Labels only."
+    },
+    "pilot": {
+      "tag": "judged",
+      "by": "a language model, writer writer-12",
+      "reason": "The story restated as the opening situation of a series, and again with names masked, by the same writer from the same text."
+    }
+  }
+}

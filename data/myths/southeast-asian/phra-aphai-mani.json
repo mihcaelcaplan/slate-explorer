@@ -1,0 +1,120 @@
+{
+  "id": "phra-aphai-mani",
+  "title": "Phra Aphai Mani",
+  "tradition": "southeast-asian",
+  "tradition_name": "Southeast Asian (Philippine, Malay, Indonesian, Thai, Khmer, Vietnamese)",
+  "region": "Southeast Asia",
+  "people": "Thai",
+  "period": "composed by Sunthorn Phu, 1822 to 1844",
+  "standing": "living folk and literary traditions",
+  "care": "The text says this is an original poem by Sunthorn Phu and not a retelling of an older folk story.",
+  "wikipedia_url": "https://en.wikipedia.org/wiki/Phra_Aphai_Mani",
+  "page": {
+    "title": "Phra Aphai Mani",
+    "url": "https://en.wikipedia.org/w/index.php?oldid=1386718786",
+    "revid": 1386718786,
+    "revised": "2026-11-20T04:08:29Z",
+    "fetched": "2026-12-30",
+    "dump": "2026-12-01"
+  },
+  "licence": "Source page: CC BY-SA 4.0, by the contributors to the Wikipedia page listed. No wording of the page is kept here.",
+  "summary": "Prince Aphai Mani and his brother Sri Suwan of Rattana are sent abroad to study; Aphai masters a magic flute that can lull listeners asleep or kill them, Sri Suwan the sword. Their father, finding this useless for rulers, banishes them. A sea ogress, Phisuea Samut, carries Aphai to her cave and lives with him disguised as a maiden; they have a son, Sin Samut. After eight years a family of merfolk helps father and son escape to an island where a hermit keeps the ogress away. When Aphai leaves by ship with Princess Suwanmali, the ogress attacks, and Aphai kills her with his flute.",
+  "codes": [],
+  "labels": {
+    "booker": "voyage and return",
+    "thompson": [
+      "G",
+      "R"
+    ],
+    "journey": "partly"
+  },
+  "pilot": {
+    "named": {
+      "who": "Aphai Mani, an exiled prince with a magic flute, his half-ogre son Sin Samut, and his brother Sri Suwan who searches for him.",
+      "where": "Seas, islands and rival kingdoms in a fantasy world of ogres, merfolk, hermits and pirates.",
+      "wants": "Aphai wants to get free of the sea ogress and find his way to a home and a throne.",
+      "obstacle": "The ogress who holds him as her husband hunts him across the sea.",
+      "repeats": "Each voyage brings new islands, storms, suitors and pirates, and the scattered family keep searching for one another.",
+      "opening": "Aphai Mani, a prince who is banished for learning to play a magic flute instead of the arts of rule, and who is carried off by a sea ogress and held in her cave as her husband."
+    },
+    "masked": {
+      "who": "Someone, an exiled prince with a magic flute, his half-ogre son someone, and his brother someone who searches for him.",
+      "where": "Seas, islands and rival kingdoms in a fantasy world of ogres, merfolk, hermits and pirates.",
+      "wants": "Someone wants to get free of the sea ogress and find his way to a home and a throne.",
+      "obstacle": "The ogress who holds him as her husband hunts him across the sea.",
+      "repeats": "Each voyage brings new islands, storms, suitors and pirates, and the scattered family keep searching for one another.",
+      "opening": "Someone, a prince who is banished for learning to play a magic flute instead of the arts of rule, and who is carried off by a sea ogress and held in her cave as her husband."
+    }
+  },
+  "evidence": {
+    "page": {
+      "tag": "fact",
+      "source": "https://en.wikipedia.org/w/index.php?oldid=1386718786",
+      "date": "2026-12-30",
+      "reason": "The source of every field tagged fact."
+    },
+    "title": {
+      "tag": "fact"
+    },
+    "wikipedia_url": {
+      "tag": "fact"
+    },
+    "tradition": {
+      "tag": "judged",
+      "by": "a language model, writer writer-04",
+      "reason": "The lane's grouping of the page, see scripts/myths/candidates.json."
+    },
+    "tradition_name": {
+      "tag": "judged",
+      "by": "a language model, writer writer-04",
+      "reason": "As tradition."
+    },
+    "region": {
+      "tag": "judged",
+      "by": "a language model, writer writer-04",
+      "reason": "As tradition."
+    },
+    "people": {
+      "tag": "judged",
+      "by": "a language model, writer writer-04",
+      "reason": "Read off the page text by the writer; null when the text names none."
+    },
+    "period": {
+      "tag": "judged",
+      "by": "a language model, writer writer-04",
+      "reason": "Only when the page text states it."
+    },
+    "standing": {
+      "tag": "judged",
+      "by": "a language model, writer writer-04",
+      "reason": "The lane's note on whether the tradition is living; a caution, not a finding."
+    },
+    "care": {
+      "tag": "judged",
+      "by": "a language model, writer writer-04",
+      "reason": "The lane's caution for the tradition, plus what the writer found the page to say about sacred or restricted material."
+    },
+    "licence": {
+      "tag": "fact"
+    },
+    "summary": {
+      "tag": "judged",
+      "by": "a language model, writer writer-04",
+      "reason": "A writer's paraphrase of the page's lead and story sections, told to add nothing from elsewhere. Prompt: data/myths/asked/writer.md."
+    },
+    "codes": {
+      "tag": "fact",
+      "reason": "Tale-type and motif numbers the page itself states, each with the words that state it. A code Wikipedia gives is Wikipedia's claim about the index, not checked against the index."
+    },
+    "labels": {
+      "tag": "judged",
+      "by": "a language model, writer writer-04",
+      "reason": "The writer's own sorting into Booker's seven plots, Thompson's chapters and a journey shape. Labels only."
+    },
+    "pilot": {
+      "tag": "judged",
+      "by": "a language model, writer writer-04",
+      "reason": "The story restated as the opening situation of a series, and again with names masked, by the same writer from the same text."
+    }
+  }
+}

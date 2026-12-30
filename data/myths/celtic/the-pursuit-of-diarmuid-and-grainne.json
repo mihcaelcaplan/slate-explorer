@@ -1,0 +1,121 @@
+{
+  "id": "the-pursuit-of-diarmuid-and-grainne",
+  "title": "The Pursuit of Diarmuid and Gráinne",
+  "tradition": "celtic",
+  "tradition_name": "Celtic (Irish, Welsh, Scottish, Breton)",
+  "region": "Northwestern Europe",
+  "people": "Irish",
+  "period": "earliest surviving texts 16th century; some elements 10th century",
+  "standing": "historical literature and living folk tradition",
+  "care": null,
+  "wikipedia_url": "https://en.wikipedia.org/wiki/The_Pursuit_of_Diarmuid_and_Gráinne",
+  "page": {
+    "title": "The Pursuit of Diarmuid and Gráinne",
+    "url": "https://en.wikipedia.org/w/index.php?oldid=1388431948",
+    "revid": 1388431948,
+    "revised": "2026-11-28T04:48:23Z",
+    "fetched": "2026-12-30",
+    "dump": "2026-12-01"
+  },
+  "licence": "Source page: CC BY-SA 4.0, by the contributors to the Wikipedia page listed. No wording of the page is kept here.",
+  "summary": "The princess Gráinne and the warrior Diarmuid are lovers, and the mighty fighter Fionn mac Cumhaill is the third side of the triangle. After many adventures Aengus, who fostered Diarmuid, makes peace with Fionn, and the couple settle in Keshcorran and have five children. Fionn later holds a boar hunt, and Diarmuid joins it although a prophecy says a boar will kill him. He slays the animal but is fatally hurt. Fionn could heal him with water carried in his hands but twice lets it run away. Threatened by Oscar, his grandson, he tries again, too late. Versions differ on whether Gráinne seeks revenge, dies grieving or marries Fionn.",
+  "codes": [],
+  "labels": {
+    "booker": "tragedy",
+    "thompson": [
+      "T",
+      "M",
+      "R"
+    ],
+    "journey": "no"
+  },
+  "pilot": {
+    "named": {
+      "who": "Diarmuid and Gráinne are lovers, and the mighty fighter Fionn is their rival.",
+      "where": "The story is set in the Ireland of legend, among bands of warriors.",
+      "wants": "They want to live quietly together and raise their five children.",
+      "obstacle": "Fionn has made peace but not forgotten, and a prophecy says a boar will kill Diarmuid.",
+      "repeats": "Fionn comes back into their lives with an invitation or a demand, and the peace is tested again.",
+      "opening": "Diarmuid and Gráinne, a warrior and a princess, who settle down to raise five children after a hard-won peace with her rival suitor Fionn, while a prophecy warns that a boar will kill Diarmuid."
+    },
+    "masked": {
+      "who": "Someone and someone are lovers, and the mighty fighter someone is their rival.",
+      "where": "The story is set in the somewhere of legend, among bands of warriors.",
+      "wants": "They want to live quietly together and raise their five children.",
+      "obstacle": "Someone has made peace but not forgotten, and a prophecy says a boar will kill someone.",
+      "repeats": "Someone comes back into their lives with an invitation or a demand, and the peace is tested again.",
+      "opening": "Someone and someone, a warrior and a princess, who settle down to raise five children after a hard-won peace with her rival suitor someone, while a prophecy warns that a boar will kill someone."
+    }
+  },
+  "evidence": {
+    "page": {
+      "tag": "fact",
+      "source": "https://en.wikipedia.org/w/index.php?oldid=1388431948",
+      "date": "2026-12-30",
+      "reason": "The source of every field tagged fact."
+    },
+    "title": {
+      "tag": "fact"
+    },
+    "wikipedia_url": {
+      "tag": "fact"
+    },
+    "tradition": {
+      "tag": "judged",
+      "by": "a language model, writer writer-10",
+      "reason": "The lane's grouping of the page, see scripts/myths/candidates.json."
+    },
+    "tradition_name": {
+      "tag": "judged",
+      "by": "a language model, writer writer-10",
+      "reason": "As tradition."
+    },
+    "region": {
+      "tag": "judged",
+      "by": "a language model, writer writer-10",
+      "reason": "As tradition."
+    },
+    "people": {
+      "tag": "judged",
+      "by": "a language model, writer writer-10",
+      "reason": "Read off the page text by the writer; null when the text names none."
+    },
+    "period": {
+      "tag": "judged",
+      "by": "a language model, writer writer-10",
+      "reason": "Only when the page text states it."
+    },
+    "standing": {
+      "tag": "judged",
+      "by": "a language model, writer writer-10",
+      "reason": "The lane's note on whether the tradition is living; a caution, not a finding."
+    },
+    "care": {
+      "tag": "judged",
+      "by": "a language model, writer writer-10",
+      "reason": "The lane's caution for the tradition, plus what the writer found the page to say about sacred or restricted material."
+    },
+    "licence": {
+      "tag": "fact"
+    },
+    "summary": {
+      "tag": "judged",
+      "by": "a language model, writer writer-10",
+      "reason": "A writer's paraphrase of the page's lead and story sections, told to add nothing from elsewhere. Prompt: data/myths/asked/writer.md."
+    },
+    "codes": {
+      "tag": "fact",
+      "reason": "Tale-type and motif numbers the page itself states, each with the words that state it. A code Wikipedia gives is Wikipedia's claim about the index, not checked against the index."
+    },
+    "labels": {
+      "tag": "judged",
+      "by": "a language model, writer writer-10",
+      "reason": "The writer's own sorting into Booker's seven plots, Thompson's chapters and a journey shape. Labels only."
+    },
+    "pilot": {
+      "tag": "judged",
+      "by": "a language model, writer writer-10",
+      "reason": "The story restated as the opening situation of a series, and again with names masked, by the same writer from the same text."
+    }
+  }
+}

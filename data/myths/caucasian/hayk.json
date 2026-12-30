@@ -1,0 +1,120 @@
+{
+  "id": "hayk",
+  "title": "Hayk and Bel",
+  "tradition": "caucasian",
+  "tradition_name": "Armenian, Georgian and North Caucasian",
+  "region": "Caucasus",
+  "people": "Armenian",
+  "period": "In a history attributed to a 5th-century historian",
+  "standing": "historical literature and living epic tradition",
+  "care": null,
+  "wikipedia_url": "https://en.wikipedia.org/wiki/Hayk",
+  "page": {
+    "title": "Hayk",
+    "url": "https://en.wikipedia.org/w/index.php?oldid=1385667891",
+    "revid": 1385667891,
+    "revised": "2026-11-14T16:24:53Z",
+    "fetched": "2026-12-30",
+    "dump": "2026-12-01"
+  },
+  "licence": "Source page: CC BY-SA 4.0, by the contributors to the Wikipedia page listed. No wording of the page is kept here.",
+  "summary": "When the arrogant Bel makes himself king over all in Babylon, Hayk leaves with his family, servants and about 300 warriors and founds a village near Ararad. Bel sends a son to ask him to return, but Hayk refuses, so Bel marches with a huge force. Hayk's grandson Kadmos gives warning. By Lake Van, Hayk tells his men to kill Bel or die rather than be slaves. When Bel draws back to a hill to wait for more troops, Hayk kills him with an almost impossible bowshot, and the king's army falls apart. Hayk founds a settlement on the battlefield, and the country takes his name.",
+  "codes": [],
+  "labels": {
+    "booker": "overcoming the monster",
+    "thompson": [
+      "A",
+      "R"
+    ],
+    "journey": "no"
+  },
+  "pilot": {
+    "named": {
+      "who": "Hayk is a chieftain and archer who leads his large family, among them his grandson Kadmos, and about 300 warriors.",
+      "where": "They have left the city of Babylon and settled in high mountain country beside Lake Van.",
+      "wants": "He wants his people to live free in their new home.",
+      "obstacle": "Bel, the king they left, demands their return and has a far larger army.",
+      "repeats": "The settlers build and hold their villages while messengers, warnings and threats keep coming from the king.",
+      "opening": "Hayk, a chieftain and archer, who leads his family and about 300 warriors out of Babylon to found a village in the mountains, and who must defend it when the tyrant king Bel comes to force them back."
+    },
+    "masked": {
+      "who": "Someone is a chieftain and archer who leads his large family, among them his grandson someone, and about 300 warriors.",
+      "where": "They have left the city of somewhere and settled in high mountain country beside somewhere.",
+      "wants": "He wants his people to live free in their new home.",
+      "obstacle": "Someone, the king they left, demands their return and has a far larger army.",
+      "repeats": "The settlers build and hold their villages while messengers, warnings and threats keep coming from the king.",
+      "opening": "Someone, a chieftain and archer, who leads his family and about 300 warriors out of somewhere to found a village in the mountains, and who must defend it when the tyrant king someone comes to force them back."
+    }
+  },
+  "evidence": {
+    "page": {
+      "tag": "fact",
+      "source": "https://en.wikipedia.org/w/index.php?oldid=1385667891",
+      "date": "2026-12-30",
+      "reason": "The source of every field tagged fact."
+    },
+    "title": {
+      "tag": "fact"
+    },
+    "wikipedia_url": {
+      "tag": "fact"
+    },
+    "tradition": {
+      "tag": "judged",
+      "by": "a language model, writer writer-23",
+      "reason": "The lane's grouping of the page, see scripts/myths/candidates.json."
+    },
+    "tradition_name": {
+      "tag": "judged",
+      "by": "a language model, writer writer-23",
+      "reason": "As tradition."
+    },
+    "region": {
+      "tag": "judged",
+      "by": "a language model, writer writer-23",
+      "reason": "As tradition."
+    },
+    "people": {
+      "tag": "judged",
+      "by": "a language model, writer writer-23",
+      "reason": "Read off the page text by the writer; null when the text names none."
+    },
+    "period": {
+      "tag": "judged",
+      "by": "a language model, writer writer-23",
+      "reason": "Only when the page text states it."
+    },
+    "standing": {
+      "tag": "judged",
+      "by": "a language model, writer writer-23",
+      "reason": "The lane's note on whether the tradition is living; a caution, not a finding."
+    },
+    "care": {
+      "tag": "judged",
+      "by": "a language model, writer writer-23",
+      "reason": "The lane's caution for the tradition, plus what the writer found the page to say about sacred or restricted material."
+    },
+    "licence": {
+      "tag": "fact"
+    },
+    "summary": {
+      "tag": "judged",
+      "by": "a language model, writer writer-23",
+      "reason": "A writer's paraphrase of the page's lead and story sections, told to add nothing from elsewhere. Prompt: data/myths/asked/writer.md."
+    },
+    "codes": {
+      "tag": "fact",
+      "reason": "Tale-type and motif numbers the page itself states, each with the words that state it. A code Wikipedia gives is Wikipedia's claim about the index, not checked against the index."
+    },
+    "labels": {
+      "tag": "judged",
+      "by": "a language model, writer writer-23",
+      "reason": "The writer's own sorting into Booker's seven plots, Thompson's chapters and a journey shape. Labels only."
+    },
+    "pilot": {
+      "tag": "judged",
+      "by": "a language model, writer writer-23",
+      "reason": "The story restated as the opening situation of a series, and again with names masked, by the same writer from the same text."
+    }
+  }
+}

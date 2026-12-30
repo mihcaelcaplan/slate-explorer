@@ -1,0 +1,121 @@
+{
+  "id": "tawhaki",
+  "title": "Tāwhaki and Hāpai (Arawa version)",
+  "tradition": "maori",
+  "tradition_name": "Māori",
+  "region": "Polynesia (Aotearoa New Zealand)",
+  "people": "Māori (Arawa)",
+  "period": "an 1850 version by Hohepa Paraone of the Arawa tribe",
+  "standing": "living tradition; versions belong to particular iwi",
+  "care": "Narratives belong to iwi and hapū and differ between them. Only what the public page tells is used; tapu knowledge is not sought. The story varies between iwi, and this record follows only the Arawa version given in the text.",
+  "wikipedia_url": "https://en.wikipedia.org/wiki/Tāwhaki",
+  "page": {
+    "title": "Tāwhaki",
+    "url": "https://en.wikipedia.org/w/index.php?oldid=1377821818",
+    "revid": 1377821818,
+    "revised": "2026-10-01T08:50:18Z",
+    "fetched": "2026-12-30",
+    "dump": "2026-12-01"
+  },
+  "licence": "Source page: CC BY-SA 4.0, by the contributors to the Wikipedia page listed. No wording of the page is kept here.",
+  "summary": "Hāpai, a woman from the heavens, visits the mortal Tāwhaki each night, and they have a daughter, Puanga. When Tāwhaki complains of the baby's smell, Hāpai takes her back to the sky. Months later he sets out after them with two slaves, one of whom loses his eyes for looking at Tongameha's fortress. Tāwhaki meets his blind ancestress Matakerepō, who guards the vines to the heavens. He cures her sight, and she helps him climb. Above, disguised as an old slave, he secretly works on his brothers-in-law's canoe and sits in Hāpai's seat. She asks who he is; he shows himself, and she recognises him.",
+  "codes": [],
+  "labels": {
+    "booker": "the quest",
+    "thompson": [
+      "F",
+      "C",
+      "H"
+    ],
+    "journey": "partly"
+  },
+  "pilot": {
+    "named": {
+      "who": "Tāwhaki is a mortal man, and Hāpai is his wife from the heavens, who has left him and taken their daughter Puanga.",
+      "where": "A village in the heavens, reached by climbing vines from the earth.",
+      "wants": "Tāwhaki wants to find his wife and daughter and be accepted by them again.",
+      "obstacle": "He offended Hāpai, and he is living in her village disguised as an old slave.",
+      "repeats": "Each day he works on his brothers-in-law's canoe, and each evening he takes his wife's special seat while the villagers protest.",
+      "opening": "Tāwhaki, a mortal man, who climbs to the heavens to find Hāpai, the wife he offended, and their daughter Puanga, and who lives among her brothers disguised as an old slave while he tries to be noticed."
+    },
+    "masked": {
+      "who": "Someone is a mortal man, and someone is his wife from the heavens, who has left him and taken their daughter someone.",
+      "where": "A village in the heavens, reached by climbing vines from the earth.",
+      "wants": "Someone wants to find his wife and daughter and be accepted by them again.",
+      "obstacle": "He offended someone, and he is living in her village disguised as an old slave.",
+      "repeats": "Each day he works on his brothers-in-law's canoe, and each evening he takes his wife's special seat while the villagers protest.",
+      "opening": "Someone, a mortal man, who climbs to the heavens to find someone, the wife he offended, and their daughter someone, and who lives among her brothers disguised as an old slave while he tries to be noticed."
+    }
+  },
+  "evidence": {
+    "page": {
+      "tag": "fact",
+      "source": "https://en.wikipedia.org/w/index.php?oldid=1377821818",
+      "date": "2026-12-30",
+      "reason": "The source of every field tagged fact."
+    },
+    "title": {
+      "tag": "fact"
+    },
+    "wikipedia_url": {
+      "tag": "fact"
+    },
+    "tradition": {
+      "tag": "judged",
+      "by": "a language model, writer writer-21",
+      "reason": "The lane's grouping of the page, see scripts/myths/candidates.json."
+    },
+    "tradition_name": {
+      "tag": "judged",
+      "by": "a language model, writer writer-21",
+      "reason": "As tradition."
+    },
+    "region": {
+      "tag": "judged",
+      "by": "a language model, writer writer-21",
+      "reason": "As tradition."
+    },
+    "people": {
+      "tag": "judged",
+      "by": "a language model, writer writer-21",
+      "reason": "Read off the page text by the writer; null when the text names none."
+    },
+    "period": {
+      "tag": "judged",
+      "by": "a language model, writer writer-21",
+      "reason": "Only when the page text states it."
+    },
+    "standing": {
+      "tag": "judged",
+      "by": "a language model, writer writer-21",
+      "reason": "The lane's note on whether the tradition is living; a caution, not a finding."
+    },
+    "care": {
+      "tag": "judged",
+      "by": "a language model, writer writer-21",
+      "reason": "The lane's caution for the tradition, plus what the writer found the page to say about sacred or restricted material."
+    },
+    "licence": {
+      "tag": "fact"
+    },
+    "summary": {
+      "tag": "judged",
+      "by": "a language model, writer writer-21",
+      "reason": "A writer's paraphrase of the page's lead and story sections, told to add nothing from elsewhere. Prompt: data/myths/asked/writer.md."
+    },
+    "codes": {
+      "tag": "fact",
+      "reason": "Tale-type and motif numbers the page itself states, each with the words that state it. A code Wikipedia gives is Wikipedia's claim about the index, not checked against the index."
+    },
+    "labels": {
+      "tag": "judged",
+      "by": "a language model, writer writer-21",
+      "reason": "The writer's own sorting into Booker's seven plots, Thompson's chapters and a journey shape. Labels only."
+    },
+    "pilot": {
+      "tag": "judged",
+      "by": "a language model, writer writer-21",
+      "reason": "The story restated as the opening situation of a series, and again with names masked, by the same writer from the same text."
+    }
+  }
+}

@@ -1,0 +1,120 @@
+{
+  "id": "romulus-and-remus",
+  "title": "Romulus and Remus",
+  "tradition": "roman",
+  "tradition_name": "Roman",
+  "region": "Mediterranean Europe",
+  "people": "Roman",
+  "period": "earliest known written account late 3rd century BC",
+  "standing": "historical",
+  "care": null,
+  "wikipedia_url": "https://en.wikipedia.org/wiki/Romulus_and_Remus",
+  "page": {
+    "title": "Romulus and Remus",
+    "url": "https://en.wikipedia.org/w/index.php?oldid=1383364366",
+    "revid": 1383364366,
+    "revised": "2026-11-02T08:39:38Z",
+    "fetched": "2026-12-30",
+    "dump": "2026-12-01"
+  },
+  "licence": "Source page: CC BY-SA 4.0, by the contributors to the Wikipedia page listed. No wording of the page is kept here.",
+  "summary": "Romulus and Remus are twins born in Alba Longa to Rhea Silvia, daughter of the ousted king Numitor. Her uncle, King Amulius, fears them and has them left by the Tiber to die. The river god Tiberinus saves them, a she-wolf suckles them in a cave, and the shepherd Faustulus raises them. Grown, they are drawn into a quarrel between the two kings' followers; Remus is captured, Romulus comes to free him, they learn who they are, Amulius is killed and Numitor restored. Setting out to found a city, they quarrel over which hill and over a bird omen, Remus is killed, and Romulus founds Rome.",
+  "codes": [],
+  "labels": {
+    "booker": "rags to riches",
+    "thompson": [
+      "S",
+      "L"
+    ],
+    "journey": "no"
+  },
+  "pilot": {
+    "named": {
+      "who": "Romulus and Remus, twin brothers raised as shepherds, who are really grandsons of a deposed king.",
+      "where": "The hills and riverbank near Alba Longa, before any city stands there.",
+      "wants": "They want to win back their grandfather's throne and build a city of their own.",
+      "obstacle": "A usurping king wants them dead, and the brothers cannot agree which of them should lead.",
+      "repeats": "The twins gather followers and face threats together while their rivalry with each other grows.",
+      "opening": "Romulus and Remus, twin brothers who were left to die by a river as infants, nursed by a wolf and raised by a shepherd, and who grow up leading a band of followers, unaware they are a king's grandsons."
+    },
+    "masked": {
+      "who": "Someone and someone, twin brothers raised as shepherds, who are really grandsons of a deposed king.",
+      "where": "The hills and riverbank near somewhere, before any city stands there.",
+      "wants": "They want to win back their grandfather's throne and build a city of their own.",
+      "obstacle": "A usurping king wants them dead, and the brothers cannot agree which of them should lead.",
+      "repeats": "The twins gather followers and face threats together while their rivalry with each other grows.",
+      "opening": "Someone and someone, twin brothers who were left to die by a river as infants, nursed by a wolf and raised by a shepherd, and who grow up leading a band of followers, unaware they are a king's grandsons."
+    }
+  },
+  "evidence": {
+    "page": {
+      "tag": "fact",
+      "source": "https://en.wikipedia.org/w/index.php?oldid=1383364366",
+      "date": "2026-12-30",
+      "reason": "The source of every field tagged fact."
+    },
+    "title": {
+      "tag": "fact"
+    },
+    "wikipedia_url": {
+      "tag": "fact"
+    },
+    "tradition": {
+      "tag": "judged",
+      "by": "a language model, writer writer-04",
+      "reason": "The lane's grouping of the page, see scripts/myths/candidates.json."
+    },
+    "tradition_name": {
+      "tag": "judged",
+      "by": "a language model, writer writer-04",
+      "reason": "As tradition."
+    },
+    "region": {
+      "tag": "judged",
+      "by": "a language model, writer writer-04",
+      "reason": "As tradition."
+    },
+    "people": {
+      "tag": "judged",
+      "by": "a language model, writer writer-04",
+      "reason": "Read off the page text by the writer; null when the text names none."
+    },
+    "period": {
+      "tag": "judged",
+      "by": "a language model, writer writer-04",
+      "reason": "Only when the page text states it."
+    },
+    "standing": {
+      "tag": "judged",
+      "by": "a language model, writer writer-04",
+      "reason": "The lane's note on whether the tradition is living; a caution, not a finding."
+    },
+    "care": {
+      "tag": "judged",
+      "by": "a language model, writer writer-04",
+      "reason": "The lane's caution for the tradition, plus what the writer found the page to say about sacred or restricted material."
+    },
+    "licence": {
+      "tag": "fact"
+    },
+    "summary": {
+      "tag": "judged",
+      "by": "a language model, writer writer-04",
+      "reason": "A writer's paraphrase of the page's lead and story sections, told to add nothing from elsewhere. Prompt: data/myths/asked/writer.md."
+    },
+    "codes": {
+      "tag": "fact",
+      "reason": "Tale-type and motif numbers the page itself states, each with the words that state it. A code Wikipedia gives is Wikipedia's claim about the index, not checked against the index."
+    },
+    "labels": {
+      "tag": "judged",
+      "by": "a language model, writer writer-04",
+      "reason": "The writer's own sorting into Booker's seven plots, Thompson's chapters and a journey shape. Labels only."
+    },
+    "pilot": {
+      "tag": "judged",
+      "by": "a language model, writer writer-04",
+      "reason": "The story restated as the opening situation of a series, and again with names masked, by the same writer from the same text."
+    }
+  }
+}

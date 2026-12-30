@@ -1,0 +1,120 @@
+{
+  "id": "abrskil",
+  "title": "Abrskil",
+  "tradition": "caucasian",
+  "tradition_name": "Armenian, Georgian and North Caucasian",
+  "region": "Caucasus",
+  "people": "Abkhazian",
+  "period": null,
+  "standing": "historical literature and living epic tradition",
+  "care": null,
+  "wikipedia_url": "https://en.wikipedia.org/wiki/Abrskil",
+  "page": {
+    "title": "Abrskil",
+    "url": "https://en.wikipedia.org/w/index.php?oldid=1282125968",
+    "revid": 1282125968,
+    "revised": "2025-03-24T14:15:56Z",
+    "fetched": "2026-12-30",
+    "dump": "2026-12-01"
+  },
+  "licence": "Source page: CC BY-SA 4.0, by the contributors to the Wikipedia page listed. No wording of the page is kept here.",
+  "summary": "Abrskil, born out of wedlock to a girl called Abkhazia, grows up wild, handsome and very strong. Riding his magic horse Arasch between mountains and sea, he claims to be God's equal. God tells him to stop killing people and destroying forests and to submit to punishment, but he refuses, and angels are sent to catch him. They spread slippery cow skins by the shore; Arasch falls, Abrskil's staff breaks and he is taken. Chained to a pillar in a cave near Otap, he struggles for seven days, then strikes at a bird and jams his hammer in the pillar. His friends cannot free him.",
+  "codes": [],
+  "labels": {
+    "booker": "tragedy",
+    "thompson": [
+      "Q",
+      "A"
+    ],
+    "journey": "no"
+  },
+  "pilot": {
+    "named": {
+      "who": "Abrskil is a proud and very strong rider with a band of loyal friends and a magic horse, Arasch.",
+      "where": "He roams between the mountains and the Black Sea in Abkhazia, where God's angels act on earth.",
+      "wants": "He wants to live as God's equal and answer to no one.",
+      "obstacle": "God has ordered his capture, and the angels are planning traps for him.",
+      "repeats": "The angels try again and again to catch him, and he leaps out of reach between mountain and shore.",
+      "opening": "Abrskil, a proud young rider of great strength, who claims to be the equal of God and refuses all punishment, leaping between mountain and sea on his magic horse Arasch while angels plan to trap him."
+    },
+    "masked": {
+      "who": "Someone is a proud and very strong rider with a band of loyal friends and a magic horse, someone.",
+      "where": "He roams between the mountains and the sea in somewhere, where someone's heavenly servants act on earth.",
+      "wants": "He wants to live as someone's equal and answer to no one.",
+      "obstacle": "Someone has ordered his capture, and the heavenly servants are planning traps for him.",
+      "repeats": "The heavenly servants try again and again to catch him, and he leaps out of reach between mountain and shore.",
+      "opening": "Someone, a proud young rider of great strength, who claims to be the equal of someone and refuses all punishment, leaping between mountain and sea on his magic horse someone while heavenly servants plan to trap him."
+    }
+  },
+  "evidence": {
+    "page": {
+      "tag": "fact",
+      "source": "https://en.wikipedia.org/w/index.php?oldid=1282125968",
+      "date": "2026-12-30",
+      "reason": "The source of every field tagged fact."
+    },
+    "title": {
+      "tag": "fact"
+    },
+    "wikipedia_url": {
+      "tag": "fact"
+    },
+    "tradition": {
+      "tag": "judged",
+      "by": "a language model, writer writer-09",
+      "reason": "The lane's grouping of the page, see scripts/myths/candidates.json."
+    },
+    "tradition_name": {
+      "tag": "judged",
+      "by": "a language model, writer writer-09",
+      "reason": "As tradition."
+    },
+    "region": {
+      "tag": "judged",
+      "by": "a language model, writer writer-09",
+      "reason": "As tradition."
+    },
+    "people": {
+      "tag": "judged",
+      "by": "a language model, writer writer-09",
+      "reason": "Read off the page text by the writer; null when the text names none."
+    },
+    "period": {
+      "tag": "judged",
+      "by": "a language model, writer writer-09",
+      "reason": "Only when the page text states it."
+    },
+    "standing": {
+      "tag": "judged",
+      "by": "a language model, writer writer-09",
+      "reason": "The lane's note on whether the tradition is living; a caution, not a finding."
+    },
+    "care": {
+      "tag": "judged",
+      "by": "a language model, writer writer-09",
+      "reason": "The lane's caution for the tradition, plus what the writer found the page to say about sacred or restricted material."
+    },
+    "licence": {
+      "tag": "fact"
+    },
+    "summary": {
+      "tag": "judged",
+      "by": "a language model, writer writer-09",
+      "reason": "A writer's paraphrase of the page's lead and story sections, told to add nothing from elsewhere. Prompt: data/myths/asked/writer.md."
+    },
+    "codes": {
+      "tag": "fact",
+      "reason": "Tale-type and motif numbers the page itself states, each with the words that state it. A code Wikipedia gives is Wikipedia's claim about the index, not checked against the index."
+    },
+    "labels": {
+      "tag": "judged",
+      "by": "a language model, writer writer-09",
+      "reason": "The writer's own sorting into Booker's seven plots, Thompson's chapters and a journey shape. Labels only."
+    },
+    "pilot": {
+      "tag": "judged",
+      "by": "a language model, writer writer-09",
+      "reason": "The story restated as the opening situation of a series, and again with names masked, by the same writer from the same text."
+    }
+  }
+}

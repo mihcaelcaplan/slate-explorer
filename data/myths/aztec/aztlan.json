@@ -1,0 +1,120 @@
+{
+  "id": "aztlan",
+  "title": "The migration from Aztlán",
+  "tradition": "aztec",
+  "tradition_name": "Aztec (Nahua) and Mexican folk",
+  "region": "Mesoamerica",
+  "people": "Mexica (Aztec, Nahua)",
+  "period": "recorded in colonial-period sources",
+  "standing": "historical texts; living Nahua peoples and folk tradition",
+  "care": "The text says that the accounts contradict one another and that it is debated whether Aztlán was a real place.",
+  "wikipedia_url": "https://en.wikipedia.org/wiki/Aztlán",
+  "page": {
+    "title": "Aztlán",
+    "url": "https://en.wikipedia.org/w/index.php?oldid=1379278724",
+    "revid": 1379278724,
+    "revised": "2026-10-09T00:51:12Z",
+    "fetched": "2026-12-30",
+    "dump": "2026-12-01"
+  },
+  "licence": "Source page: CC BY-SA 4.0, by the contributors to the Wikipedia page listed. No wording of the page is kept here.",
+  "summary": "The people of Aztlán need a land of their own; one source says they lived there under a harsh elite. A man hears a bird telling him to go, and his chief takes this as the sign he has waited for. The people set out, following an image of their god Huitzilopochtli carried by priests, through whom he speaks. He renames them Mexica and tells them to travel until they find a great lake and an eagle on a cactus. The march lasts two hundred years. Some stay behind in Tollan. The rest reach Lake Texcoco, see the eagle holding a serpent, and build Tenochtitlán.",
+  "codes": [],
+  "labels": {
+    "booker": "the quest",
+    "thompson": [
+      "A",
+      "M"
+    ],
+    "journey": "partly"
+  },
+  "pilot": {
+    "named": {
+      "who": "The Mexica are a people on the march, led by their chief and the priests of their god Huitzilopochtli.",
+      "where": "The story is set on the long road south from Aztlán, through lands that belong to others.",
+      "wants": "They want to find the land their god has promised them.",
+      "obstacle": "The road takes generations, the sign has not yet appeared, and some would rather stop where they are.",
+      "repeats": "At each halt the people settle for a while, the god speaks or shows himself, and they must choose to stay or go on.",
+      "opening": "The Mexica, a people who leave their old home of Aztlán after a bird's call, and who travel for generations behind priests carrying their god Huitzilopochtli, looking for the sign that will show them where to build a city."
+    },
+    "masked": {
+      "who": "A group are a people on the march, led by their chief and the priests of their god someone.",
+      "where": "The story is set on the long road south from somewhere, through lands that belong to others.",
+      "wants": "They want to find the land their god has promised them.",
+      "obstacle": "The road takes generations, the sign has not yet appeared, and some would rather stop where they are.",
+      "repeats": "At each halt the people settle for a while, the god speaks or shows himself, and they must choose to stay or go on.",
+      "opening": "A group, a people who leave their old home of somewhere after a bird's call, and who travel for generations behind priests carrying their god someone, looking for the sign that will show them where to build a city."
+    }
+  },
+  "evidence": {
+    "page": {
+      "tag": "fact",
+      "source": "https://en.wikipedia.org/w/index.php?oldid=1379278724",
+      "date": "2026-12-30",
+      "reason": "The source of every field tagged fact."
+    },
+    "title": {
+      "tag": "fact"
+    },
+    "wikipedia_url": {
+      "tag": "fact"
+    },
+    "tradition": {
+      "tag": "judged",
+      "by": "a language model, writer writer-18",
+      "reason": "The lane's grouping of the page, see scripts/myths/candidates.json."
+    },
+    "tradition_name": {
+      "tag": "judged",
+      "by": "a language model, writer writer-18",
+      "reason": "As tradition."
+    },
+    "region": {
+      "tag": "judged",
+      "by": "a language model, writer writer-18",
+      "reason": "As tradition."
+    },
+    "people": {
+      "tag": "judged",
+      "by": "a language model, writer writer-18",
+      "reason": "Read off the page text by the writer; null when the text names none."
+    },
+    "period": {
+      "tag": "judged",
+      "by": "a language model, writer writer-18",
+      "reason": "Only when the page text states it."
+    },
+    "standing": {
+      "tag": "judged",
+      "by": "a language model, writer writer-18",
+      "reason": "The lane's note on whether the tradition is living; a caution, not a finding."
+    },
+    "care": {
+      "tag": "judged",
+      "by": "a language model, writer writer-18",
+      "reason": "The lane's caution for the tradition, plus what the writer found the page to say about sacred or restricted material."
+    },
+    "licence": {
+      "tag": "fact"
+    },
+    "summary": {
+      "tag": "judged",
+      "by": "a language model, writer writer-18",
+      "reason": "A writer's paraphrase of the page's lead and story sections, told to add nothing from elsewhere. Prompt: data/myths/asked/writer.md."
+    },
+    "codes": {
+      "tag": "fact",
+      "reason": "Tale-type and motif numbers the page itself states, each with the words that state it. A code Wikipedia gives is Wikipedia's claim about the index, not checked against the index."
+    },
+    "labels": {
+      "tag": "judged",
+      "by": "a language model, writer writer-18",
+      "reason": "The writer's own sorting into Booker's seven plots, Thompson's chapters and a journey shape. Labels only."
+    },
+    "pilot": {
+      "tag": "judged",
+      "by": "a language model, writer writer-18",
+      "reason": "The story restated as the opening situation of a series, and again with names masked, by the same writer from the same text."
+    }
+  }
+}

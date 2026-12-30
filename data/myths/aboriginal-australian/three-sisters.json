@@ -1,0 +1,120 @@
+{
+  "id": "three-sisters",
+  "title": "The Three Sisters",
+  "tradition": "aboriginal-australian",
+  "tradition_name": "Aboriginal Australian",
+  "region": "Australia",
+  "people": null,
+  "period": null,
+  "standing": "living traditions of many distinct peoples; much is held by custodians",
+  "care": "Many stories are owned by particular peoples and custodians, and some knowledge is secret or restricted by gender or initiation. Only publicly told versions on the public page are used; where a page says material is secret or restricted, it is left out and the record says so. Each record names the people the page names. The text says this commonly told version, though often called an Aboriginal Dreamtime legend, may trace back to a non-Indigenous schoolgirl, Patricia Stone, and that the Gundungurra traditional owners have a different legend, which is not told here.",
+  "wikipedia_url": "https://en.wikipedia.org/wiki/Three_Sisters_(Australia)",
+  "page": {
+    "title": "Three Sisters (Australia)",
+    "url": "https://en.wikipedia.org/w/index.php?oldid=1388686471",
+    "revid": 1388686471,
+    "revised": "2026-11-29T13:12:03Z",
+    "fetched": "2026-12-30",
+    "dump": "2026-12-01"
+  },
+  "licence": "Source page: CC BY-SA 4.0, by the contributors to the Wikipedia page listed. No wording of the page is kept here.",
+  "summary": "In the commonly told version, three sisters, Wimalah, Meeni and Gunedoo, live in the Jamison Valley and belong to the Katoomba tribe. They and three brothers of the Nepean tribe next door fall in love, but tribal law forbids the marriages. The brothers will not accept this and decide to carry the sisters off, and a great battle between the tribes follows. To keep the sisters safe an elder turns them to stone. He is killed in the fighting, and nobody else is able to change them back, so they remain as three rocks.",
+  "codes": [],
+  "labels": {
+    "booker": "tragedy",
+    "thompson": [
+      "T",
+      "D"
+    ],
+    "journey": "no"
+  },
+  "pilot": {
+    "named": {
+      "who": "Three sisters of one tribe and three brothers of the neighbouring tribe who love them.",
+      "where": "A mountain valley shared by two neighbouring tribes, each bound by its own law.",
+      "wants": "The sisters and the brothers want to marry.",
+      "obstacle": "Tribal law forbids marriage between them, and the brothers' answer is to take the sisters by force.",
+      "repeats": "The lovers try to reach each other across the boundary, and the elders and the law of each tribe push back.",
+      "opening": "Three sisters, living in a mountain valley, who love three brothers from the tribe next door, although the law of their peoples forbids such marriages and the brothers are not willing to accept it."
+    },
+    "masked": {
+      "who": "Three sisters of one tribe and three brothers of the neighbouring tribe who love them.",
+      "where": "A mountain valley shared by two neighbouring tribes, each bound by its own law.",
+      "wants": "The sisters and the brothers want to marry.",
+      "obstacle": "Tribal law forbids marriage between them, and the brothers' answer is to take the sisters by force.",
+      "repeats": "The lovers try to reach each other across the boundary, and the elders and the law of each tribe push back.",
+      "opening": "Three sisters, living in a mountain valley, who love three brothers from the tribe next door, although the law of their peoples forbids such marriages and the brothers are not willing to accept it."
+    }
+  },
+  "evidence": {
+    "page": {
+      "tag": "fact",
+      "source": "https://en.wikipedia.org/w/index.php?oldid=1388686471",
+      "date": "2026-12-30",
+      "reason": "The source of every field tagged fact."
+    },
+    "title": {
+      "tag": "fact"
+    },
+    "wikipedia_url": {
+      "tag": "fact"
+    },
+    "tradition": {
+      "tag": "judged",
+      "by": "a language model, writer writer-02",
+      "reason": "The lane's grouping of the page, see scripts/myths/candidates.json."
+    },
+    "tradition_name": {
+      "tag": "judged",
+      "by": "a language model, writer writer-02",
+      "reason": "As tradition."
+    },
+    "region": {
+      "tag": "judged",
+      "by": "a language model, writer writer-02",
+      "reason": "As tradition."
+    },
+    "people": {
+      "tag": "judged",
+      "by": "a language model, writer writer-02",
+      "reason": "Read off the page text by the writer; null when the text names none."
+    },
+    "period": {
+      "tag": "judged",
+      "by": "a language model, writer writer-02",
+      "reason": "Only when the page text states it."
+    },
+    "standing": {
+      "tag": "judged",
+      "by": "a language model, writer writer-02",
+      "reason": "The lane's note on whether the tradition is living; a caution, not a finding."
+    },
+    "care": {
+      "tag": "judged",
+      "by": "a language model, writer writer-02",
+      "reason": "The lane's caution for the tradition, plus what the writer found the page to say about sacred or restricted material."
+    },
+    "licence": {
+      "tag": "fact"
+    },
+    "summary": {
+      "tag": "judged",
+      "by": "a language model, writer writer-02",
+      "reason": "A writer's paraphrase of the page's lead and story sections, told to add nothing from elsewhere. Prompt: data/myths/asked/writer.md."
+    },
+    "codes": {
+      "tag": "fact",
+      "reason": "Tale-type and motif numbers the page itself states, each with the words that state it. A code Wikipedia gives is Wikipedia's claim about the index, not checked against the index."
+    },
+    "labels": {
+      "tag": "judged",
+      "by": "a language model, writer writer-02",
+      "reason": "The writer's own sorting into Booker's seven plots, Thompson's chapters and a journey shape. Labels only."
+    },
+    "pilot": {
+      "tag": "judged",
+      "by": "a language model, writer writer-02",
+      "reason": "The story restated as the opening situation of a series, and again with names masked, by the same writer from the same text."
+    }
+  }
+}

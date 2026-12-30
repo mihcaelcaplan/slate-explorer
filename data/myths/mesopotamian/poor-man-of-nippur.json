@@ -1,0 +1,120 @@
+{
+  "id": "poor-man-of-nippur",
+  "title": "The Poor Man of Nippur",
+  "tradition": "mesopotamian",
+  "tradition_name": "Mesopotamian",
+  "region": "West Asia",
+  "people": "Akkadian (Mesopotamian)",
+  "period": "around 1500 BC",
+  "standing": "historical",
+  "care": null,
+  "wikipedia_url": "https://en.wikipedia.org/wiki/Poor_Man_of_Nippur",
+  "page": {
+    "title": "Poor Man of Nippur",
+    "url": "https://en.wikipedia.org/w/index.php?oldid=1301335675",
+    "revid": 1301335675,
+    "revised": "2025-07-19T07:21:30Z",
+    "fetched": "2026-12-30",
+    "dump": "2026-12-01"
+  },
+  "licence": "Source page: CC BY-SA 4.0, by the contributors to the Wikipedia page listed. No wording of the page is kept here.",
+  "summary": "Gimil-Ninurta, a poor citizen of Nippur, sells his clothes to buy a goat. Having no beer for a feast, he gives it to the mayor. The mayor takes it as a bribe, gives him poor beer and scraps, and throws him out. Gimil-Ninurta vows revenge three times over, and the mayor laughs. In a robe and chariot hired from the king, he poses as a royal courier carrying gold, frees two birds from his chest, beats the mayor for the theft and is paid in gold. Then, as a physician, he beats him in a dark room, and last, with an accomplice luring the staff away, beats him again.",
+  "codes": [],
+  "labels": {
+    "booker": "comedy",
+    "thompson": [
+      "K",
+      "Q"
+    ],
+    "journey": "no"
+  },
+  "pilot": {
+    "named": {
+      "who": "Gimil-Ninurta, a poor and hungry citizen, and the mayor of his city who took his goat and threw him out.",
+      "where": "The city of Nippur in ancient Mesopotamia, with its market, mayor's house, temple and king.",
+      "wants": "Gimil-Ninurta wants to pay the mayor back three times over for the insult.",
+      "obstacle": "He has nothing, not even a change of clothes, and the mayor has a house, a gate and a staff to guard him.",
+      "repeats": "He arrives in a new disguise, gets the mayor alone, and beats him before slipping away.",
+      "opening": "Gimil-Ninurta, a poor man of Nippur, who gives his only goat to the mayor, is fed scraps and thrown out, and swears to take his revenge three times, to the mayor's great amusement."
+    },
+    "masked": {
+      "who": "Someone, a poor and hungry citizen, and the mayor of his city who took his goat and threw him out.",
+      "where": "The city of somewhere in ancient somewhere, with its market, mayor's house, temple and king.",
+      "wants": "Someone wants to pay the mayor back three times over for the insult.",
+      "obstacle": "He has nothing, not even a change of clothes, and the mayor has a house, a gate and a staff to guard him.",
+      "repeats": "He arrives in a new disguise, gets the mayor alone, and beats him before slipping away.",
+      "opening": "Someone, a poor man of somewhere, who gives his only goat to the mayor, is fed scraps and thrown out, and swears to take his revenge three times, to the mayor's great amusement."
+    }
+  },
+  "evidence": {
+    "page": {
+      "tag": "fact",
+      "source": "https://en.wikipedia.org/w/index.php?oldid=1301335675",
+      "date": "2026-12-30",
+      "reason": "The source of every field tagged fact."
+    },
+    "title": {
+      "tag": "fact"
+    },
+    "wikipedia_url": {
+      "tag": "fact"
+    },
+    "tradition": {
+      "tag": "judged",
+      "by": "a language model, writer writer-02",
+      "reason": "The lane's grouping of the page, see scripts/myths/candidates.json."
+    },
+    "tradition_name": {
+      "tag": "judged",
+      "by": "a language model, writer writer-02",
+      "reason": "As tradition."
+    },
+    "region": {
+      "tag": "judged",
+      "by": "a language model, writer writer-02",
+      "reason": "As tradition."
+    },
+    "people": {
+      "tag": "judged",
+      "by": "a language model, writer writer-02",
+      "reason": "Read off the page text by the writer; null when the text names none."
+    },
+    "period": {
+      "tag": "judged",
+      "by": "a language model, writer writer-02",
+      "reason": "Only when the page text states it."
+    },
+    "standing": {
+      "tag": "judged",
+      "by": "a language model, writer writer-02",
+      "reason": "The lane's note on whether the tradition is living; a caution, not a finding."
+    },
+    "care": {
+      "tag": "judged",
+      "by": "a language model, writer writer-02",
+      "reason": "The lane's caution for the tradition, plus what the writer found the page to say about sacred or restricted material."
+    },
+    "licence": {
+      "tag": "fact"
+    },
+    "summary": {
+      "tag": "judged",
+      "by": "a language model, writer writer-02",
+      "reason": "A writer's paraphrase of the page's lead and story sections, told to add nothing from elsewhere. Prompt: data/myths/asked/writer.md."
+    },
+    "codes": {
+      "tag": "fact",
+      "reason": "Tale-type and motif numbers the page itself states, each with the words that state it. A code Wikipedia gives is Wikipedia's claim about the index, not checked against the index."
+    },
+    "labels": {
+      "tag": "judged",
+      "by": "a language model, writer writer-02",
+      "reason": "The writer's own sorting into Booker's seven plots, Thompson's chapters and a journey shape. Labels only."
+    },
+    "pilot": {
+      "tag": "judged",
+      "by": "a language model, writer writer-02",
+      "reason": "The story restated as the opening situation of a series, and again with names masked, by the same writer from the same text."
+    }
+  }
+}

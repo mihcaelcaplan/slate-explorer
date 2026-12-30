@@ -1,0 +1,121 @@
+{
+  "id": "maui-c",
+  "title": "The creation of Te Ika-a-Māui",
+  "tradition": "maori",
+  "tradition_name": "Māori",
+  "region": "Polynesia (Aotearoa New Zealand)",
+  "people": "Māori",
+  "period": null,
+  "standing": "living tradition; versions belong to particular iwi",
+  "care": "Narratives belong to iwi and hapū and differ between them. Only what the public page tells is used; tapu knowledge is not sought. These narratives belong to iwi and hapū and differ between them, and the text says southern iwi traditions strongly dispute that Māui fished up the North Island.",
+  "wikipedia_url": "https://en.wikipedia.org/wiki/Māui_(Māori_mythology)",
+  "page": {
+    "title": "Māui (Māori mythology)",
+    "url": "https://en.wikipedia.org/w/index.php?oldid=1386333511",
+    "revid": 1386333511,
+    "revised": "2026-11-18T00:16:24Z",
+    "fetched": "2026-12-30",
+    "dump": "2026-12-01"
+  },
+  "licence": "Source page: CC BY-SA 4.0, by the contributors to the Wikipedia page listed. No wording of the page is kept here.",
+  "summary": "Māui's older brothers would never take him fishing. One night he made a flax line, strengthened it with a chant and tied on a magic hook made from his grandmother Murirangawhenua's jaw-bone. He hid in his brothers' canoe and showed himself only when land was far behind. They refused him bait, so he used blood from his own nose. He drew up an enormous fish, which became the North Island of New Zealand. While he was away finding an expert to perform the rites, his brothers disobeyed and cut into the fish. It thrashed in pain and broke into mountains, cliffs and valleys instead of level land.",
+  "codes": [],
+  "labels": {
+    "booker": "none of these",
+    "thompson": [
+      "A",
+      "D",
+      "C"
+    ],
+    "journey": "no"
+  },
+  "pilot": {
+    "named": {
+      "who": "Māui is a young man with older brothers and owns a magic hook made from his grandmother's jaw-bone.",
+      "where": "The world is the open sea, far from shore, in his brothers' canoe.",
+      "wants": "He wants to go fishing with his brothers and bring up a great catch.",
+      "obstacle": "His brothers shut him out, refuse him bait and ignore his instructions.",
+      "repeats": "Māui joins a trip uninvited, does something astonishing, and his brothers spoil part of it.",
+      "opening": "Māui, a young man whose older brothers never let him fish with them, who hides in their canoe with a magic hook made from his grandmother's jaw-bone and hauls up a fish the size of an island."
+    },
+    "masked": {
+      "who": "Someone is a young man with older brothers and owns a magic hook made from his grandmother's jaw-bone.",
+      "where": "The world is the open sea, far from shore, in his brothers' canoe.",
+      "wants": "He wants to go fishing with his brothers and bring up a great catch.",
+      "obstacle": "His brothers shut him out, refuse him bait and ignore his instructions.",
+      "repeats": "Someone joins a trip uninvited, does something astonishing, and his brothers spoil part of it.",
+      "opening": "Someone, a young man whose older brothers never let him fish with them, who hides in their canoe with a magic hook made from his grandmother's jaw-bone and hauls up a fish the size of an island."
+    }
+  },
+  "evidence": {
+    "page": {
+      "tag": "fact",
+      "source": "https://en.wikipedia.org/w/index.php?oldid=1386333511",
+      "date": "2026-12-30",
+      "reason": "The source of every field tagged fact."
+    },
+    "title": {
+      "tag": "fact"
+    },
+    "wikipedia_url": {
+      "tag": "fact"
+    },
+    "tradition": {
+      "tag": "judged",
+      "by": "a language model, writer writer-15",
+      "reason": "The lane's grouping of the page, see scripts/myths/candidates.json."
+    },
+    "tradition_name": {
+      "tag": "judged",
+      "by": "a language model, writer writer-15",
+      "reason": "As tradition."
+    },
+    "region": {
+      "tag": "judged",
+      "by": "a language model, writer writer-15",
+      "reason": "As tradition."
+    },
+    "people": {
+      "tag": "judged",
+      "by": "a language model, writer writer-15",
+      "reason": "Read off the page text by the writer; null when the text names none."
+    },
+    "period": {
+      "tag": "judged",
+      "by": "a language model, writer writer-15",
+      "reason": "Only when the page text states it."
+    },
+    "standing": {
+      "tag": "judged",
+      "by": "a language model, writer writer-15",
+      "reason": "The lane's note on whether the tradition is living; a caution, not a finding."
+    },
+    "care": {
+      "tag": "judged",
+      "by": "a language model, writer writer-15",
+      "reason": "The lane's caution for the tradition, plus what the writer found the page to say about sacred or restricted material."
+    },
+    "licence": {
+      "tag": "fact"
+    },
+    "summary": {
+      "tag": "judged",
+      "by": "a language model, writer writer-15",
+      "reason": "A writer's paraphrase of the page's lead and story sections, told to add nothing from elsewhere. Prompt: data/myths/asked/writer.md."
+    },
+    "codes": {
+      "tag": "fact",
+      "reason": "Left empty: the page holds several stories and its codes cannot be tied to one of them."
+    },
+    "labels": {
+      "tag": "judged",
+      "by": "a language model, writer writer-15",
+      "reason": "The writer's own sorting into Booker's seven plots, Thompson's chapters and a journey shape. Labels only."
+    },
+    "pilot": {
+      "tag": "judged",
+      "by": "a language model, writer writer-15",
+      "reason": "The story restated as the opening situation of a series, and again with names masked, by the same writer from the same text."
+    }
+  }
+}

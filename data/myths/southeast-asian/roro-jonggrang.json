@@ -1,0 +1,120 @@
+{
+  "id": "roro-jonggrang",
+  "title": "Roro Jonggrang",
+  "tradition": "southeast-asian",
+  "tradition_name": "Southeast Asian (Philippine, Malay, Indonesian, Thai, Khmer, Vietnamese)",
+  "region": "Southeast Asia",
+  "people": "Javanese",
+  "period": null,
+  "standing": "living folk and literary traditions",
+  "care": null,
+  "wikipedia_url": "https://en.wikipedia.org/wiki/Roro_Jonggrang",
+  "page": {
+    "title": "Roro Jonggrang",
+    "url": "https://en.wikipedia.org/w/index.php?oldid=1306557280",
+    "revid": 1306557280,
+    "revised": "2025-08-18T11:51:01Z",
+    "fetched": "2026-12-30",
+    "dump": "2026-12-01"
+  },
+  "licence": "Source page: CC BY-SA 4.0, by the contributors to the Wikipedia page listed. No wording of the page is kept here.",
+  "summary": "Prabu Boko, a man-eating giant king, attacks prosperous Pengging. Its prince Bandung Bondowoso kills him with supernatural power and takes Boko's palace, where he falls for the grieving princess Roro Jonggrang. Refused, he presses her, and she sets two impossible tasks: dig the well Jalatunda and raise a thousand temples within a single night. He finishes the well; she lures him in and the giant Patih Gupolo buries him, yet he escapes and forgives her. Spirits raise 999 temples until she and her maids light fires and pound rice so that roosters crow and the spirits flee. Enraged, he turns her to stone, completing the last temple.",
+  "codes": [],
+  "labels": {
+    "booker": "tragedy",
+    "thompson": [
+      "H",
+      "K"
+    ],
+    "journey": "no"
+  },
+  "pilot": {
+    "named": {
+      "who": "Roro Jonggrang, a princess whose father has just been killed, and Bandung Bondowoso, the enemy prince who killed him and now wants to marry her.",
+      "where": "A captured palace in Java long ago, in a world of giants, spirits and magic.",
+      "wants": "Roro Jonggrang wants to avoid marrying the man who killed her father without refusing him outright.",
+      "obstacle": "The prince commands spirits and demons and can finish almost any task she sets.",
+      "repeats": "She sets a task meant to be impossible, he nearly completes it by magic, and she must find a trick to spoil it.",
+      "opening": "Roro Jonggrang, a princess of a conquered kingdom in Java, who is courted by Bandung Bondowoso, the prince who killed her giant father, and who sets him impossible building tasks and then schemes to make him fail them."
+    },
+    "masked": {
+      "who": "Someone, a princess whose father has just been killed, and someone, the enemy prince who killed him and now wants to marry her.",
+      "where": "A captured palace in somewhere long ago, in a world of giants, spirits and magic.",
+      "wants": "Someone wants to avoid marrying the man who killed her father without refusing him outright.",
+      "obstacle": "The prince commands spirits and demons and can finish almost any task she sets.",
+      "repeats": "She sets a task meant to be impossible, he nearly completes it by magic, and she must find a trick to spoil it.",
+      "opening": "Someone, a princess of a conquered kingdom in somewhere, who is courted by someone, the prince who killed her giant father, and who sets him impossible building tasks and then schemes to make him fail them."
+    }
+  },
+  "evidence": {
+    "page": {
+      "tag": "fact",
+      "source": "https://en.wikipedia.org/w/index.php?oldid=1306557280",
+      "date": "2026-12-30",
+      "reason": "The source of every field tagged fact."
+    },
+    "title": {
+      "tag": "fact"
+    },
+    "wikipedia_url": {
+      "tag": "fact"
+    },
+    "tradition": {
+      "tag": "judged",
+      "by": "a language model, writer writer-08",
+      "reason": "The lane's grouping of the page, see scripts/myths/candidates.json."
+    },
+    "tradition_name": {
+      "tag": "judged",
+      "by": "a language model, writer writer-08",
+      "reason": "As tradition."
+    },
+    "region": {
+      "tag": "judged",
+      "by": "a language model, writer writer-08",
+      "reason": "As tradition."
+    },
+    "people": {
+      "tag": "judged",
+      "by": "a language model, writer writer-08",
+      "reason": "Read off the page text by the writer; null when the text names none."
+    },
+    "period": {
+      "tag": "judged",
+      "by": "a language model, writer writer-08",
+      "reason": "Only when the page text states it."
+    },
+    "standing": {
+      "tag": "judged",
+      "by": "a language model, writer writer-08",
+      "reason": "The lane's note on whether the tradition is living; a caution, not a finding."
+    },
+    "care": {
+      "tag": "judged",
+      "by": "a language model, writer writer-08",
+      "reason": "The lane's caution for the tradition, plus what the writer found the page to say about sacred or restricted material."
+    },
+    "licence": {
+      "tag": "fact"
+    },
+    "summary": {
+      "tag": "judged",
+      "by": "a language model, writer writer-08",
+      "reason": "A writer's paraphrase of the page's lead and story sections, told to add nothing from elsewhere. Prompt: data/myths/asked/writer.md."
+    },
+    "codes": {
+      "tag": "fact",
+      "reason": "Tale-type and motif numbers the page itself states, each with the words that state it. A code Wikipedia gives is Wikipedia's claim about the index, not checked against the index."
+    },
+    "labels": {
+      "tag": "judged",
+      "by": "a language model, writer writer-08",
+      "reason": "The writer's own sorting into Booker's seven plots, Thompson's chapters and a journey shape. Labels only."
+    },
+    "pilot": {
+      "tag": "judged",
+      "by": "a language model, writer writer-08",
+      "reason": "The story restated as the opening situation of a series, and again with names masked, by the same writer from the same text."
+    }
+  }
+}

@@ -1,0 +1,121 @@
+{
+  "id": "midas",
+  "title": "The Golden Touch",
+  "tradition": "greek",
+  "tradition_name": "Greek",
+  "region": "Mediterranean Europe",
+  "people": "Greek",
+  "period": "told by Ovid in the Metamorphoses",
+  "standing": "historical; retold continuously",
+  "care": null,
+  "wikipedia_url": "https://en.wikipedia.org/wiki/Midas",
+  "page": {
+    "title": "Midas",
+    "url": "https://en.wikipedia.org/w/index.php?oldid=1383473991",
+    "revid": 1383473991,
+    "revised": "2026-11-02T21:53:06Z",
+    "fetched": "2026-12-30",
+    "dump": "2026-12-01"
+  },
+  "licence": "Source page: CC BY-SA 4.0, by the contributors to the Wikipedia page listed. No wording of the page is kept here.",
+  "summary": "The old satyr Silenus, foster father of the god Dionysus, wanders off drunk and is found by Phrygian peasants, who carry him to King Midas. Midas knows who he is and entertains him kindly for ten days and nights, while Silenus gives the court stories and songs. On the eleventh day Midas brings him back to Dionysus in Lydia. The god offers any reward he likes, and Midas asks that all he touches become gold. Delighted, he tries it on a twig and a stone, then goes home and turns every rose in his garden to gold. In a later version by Hawthorne, his daughter too becomes a golden statue.",
+  "codes": [],
+  "labels": {
+    "booker": "none of these",
+    "thompson": [
+      "D",
+      "J",
+      "Q"
+    ],
+    "journey": "no"
+  },
+  "pilot": {
+    "named": {
+      "who": "Midas is a king, and Dionysus is the god who owes him a reward for looking after his foster father Silenus.",
+      "where": "The royal house and rose garden of Phrygia, in a world where gods grant wishes.",
+      "wants": "Midas wants everything he touches to become gold.",
+      "obstacle": "The gift works on whatever his hand meets, whether it is a stone or a living rose.",
+      "repeats": "Midas reaches for one more thing, and it turns to gold.",
+      "opening": "Midas, a king of Phrygia, who shelters the lost old satyr Silenus and is offered any reward by the grateful god Dionysus, and who returns home to his rose garden with the power to turn whatever he touches into gold."
+    },
+    "masked": {
+      "who": "Someone is a king, and someone is the god who owes him a reward for looking after his foster father someone.",
+      "where": "The royal house and rose garden of somewhere, in a world where gods grant wishes.",
+      "wants": "Someone wants everything he touches to become gold.",
+      "obstacle": "The gift works on whatever his hand meets, whether it is a stone or a living rose.",
+      "repeats": "Someone reaches for one more thing, and it turns to gold.",
+      "opening": "Someone, a king of somewhere, who shelters the lost old woodland spirit someone and is offered any reward by the grateful god someone, and who returns home to his rose garden with the power to turn whatever he touches into gold."
+    }
+  },
+  "evidence": {
+    "page": {
+      "tag": "fact",
+      "source": "https://en.wikipedia.org/w/index.php?oldid=1383473991",
+      "date": "2026-12-30",
+      "reason": "The source of every field tagged fact."
+    },
+    "title": {
+      "tag": "fact"
+    },
+    "wikipedia_url": {
+      "tag": "fact"
+    },
+    "tradition": {
+      "tag": "judged",
+      "by": "a language model, writer writer-21",
+      "reason": "The lane's grouping of the page, see scripts/myths/candidates.json."
+    },
+    "tradition_name": {
+      "tag": "judged",
+      "by": "a language model, writer writer-21",
+      "reason": "As tradition."
+    },
+    "region": {
+      "tag": "judged",
+      "by": "a language model, writer writer-21",
+      "reason": "As tradition."
+    },
+    "people": {
+      "tag": "judged",
+      "by": "a language model, writer writer-21",
+      "reason": "Read off the page text by the writer; null when the text names none."
+    },
+    "period": {
+      "tag": "judged",
+      "by": "a language model, writer writer-21",
+      "reason": "Only when the page text states it."
+    },
+    "standing": {
+      "tag": "judged",
+      "by": "a language model, writer writer-21",
+      "reason": "The lane's note on whether the tradition is living; a caution, not a finding."
+    },
+    "care": {
+      "tag": "judged",
+      "by": "a language model, writer writer-21",
+      "reason": "The lane's caution for the tradition, plus what the writer found the page to say about sacred or restricted material."
+    },
+    "licence": {
+      "tag": "fact"
+    },
+    "summary": {
+      "tag": "judged",
+      "by": "a language model, writer writer-21",
+      "reason": "A writer's paraphrase of the page's lead and story sections, told to add nothing from elsewhere. Prompt: data/myths/asked/writer.md."
+    },
+    "codes": {
+      "tag": "fact",
+      "reason": "Tale-type and motif numbers the page itself states, each with the words that state it. A code Wikipedia gives is Wikipedia's claim about the index, not checked against the index."
+    },
+    "labels": {
+      "tag": "judged",
+      "by": "a language model, writer writer-21",
+      "reason": "The writer's own sorting into Booker's seven plots, Thompson's chapters and a journey shape. Labels only."
+    },
+    "pilot": {
+      "tag": "judged",
+      "by": "a language model, writer writer-21",
+      "reason": "The story restated as the opening situation of a series, and again with names masked, by the same writer from the same text."
+    }
+  }
+}

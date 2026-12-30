@@ -1,0 +1,120 @@
+{
+  "id": "batraz",
+  "title": "Batraz (Nart sagas)",
+  "tradition": "caucasian",
+  "tradition_name": "Armenian, Georgian and North Caucasian",
+  "region": "Caucasus",
+  "people": "Ossetian, and other peoples of the North Caucasus",
+  "period": null,
+  "standing": "historical literature and living epic tradition",
+  "care": null,
+  "wikipedia_url": "https://en.wikipedia.org/wiki/Batraz",
+  "page": {
+    "title": "Batraz",
+    "url": "https://en.wikipedia.org/w/index.php?oldid=1332183445",
+    "revid": 1332183445,
+    "revised": "2026-01-10T10:38:28Z",
+    "fetched": "2026-12-30",
+    "dump": "2026-12-01"
+  },
+  "licence": "Source page: CC BY-SA 4.0, by the contributors to the Wikipedia page listed. No wording of the page is kept here.",
+  "summary": "When the Nart Syrdon mocks the frog-shaped wife of Khamis, she leaves, first breathing her unborn son onto her husband's back. Batraz is born from there glowing hot, and Syrdon throws him into the sea, where he grows up. The smith god Kurdalægon heats him white-hot and casts him into the water, giving him his powers. He lives in the sky, calls down lightning to help the Narts and punishes a giant who harmed their young. After other Narts kill Khamis for misusing a magic tooth, Batraz takes cruel revenge on them and blames the heavenly spirits. God finally puts him to death, weeping three tears that become shrines.",
+  "codes": [],
+  "labels": {
+    "booker": "tragedy",
+    "thompson": [
+      "A",
+      "F"
+    ],
+    "journey": "no"
+  },
+  "pilot": {
+    "named": {
+      "who": "Batraz is a hero with a body like hot iron, the son of the Nart Khamis and a woman of the sea.",
+      "where": "He lives in the sky above the Narts, a legendary people of the Caucasus, and comes down with lightning.",
+      "wants": "Batraz wants to avenge the killing of his father.",
+      "obstacle": "The killers are Narts, the same people he has always protected, and his anger is turning against heaven as well.",
+      "repeats": "Batraz finds another person he holds guilty, has himself heated and hardened for the fight, and strikes with growing cruelty.",
+      "opening": "Batraz, a sky-dwelling hero of the Narts with a body like hot iron, who once used his lightning to protect his people and now hunts those among them who killed his father, Khamis."
+    },
+    "masked": {
+      "who": "someone is a hero with a body like hot iron, the son of someone, a man of a group, and a woman of the sea.",
+      "where": "He lives in the sky above a group, a legendary people of somewhere, and comes down with lightning.",
+      "wants": "someone wants to avenge the killing of his father.",
+      "obstacle": "The killers are of a group, the same people he has always protected, and his anger is turning against heaven as well.",
+      "repeats": "someone finds another person he holds guilty, has himself heated and hardened for the fight, and strikes with growing cruelty.",
+      "opening": "someone, a sky-dwelling hero of a group with a body like hot iron, who once used his lightning to protect his people and now hunts those among them who killed his father, someone."
+    }
+  },
+  "evidence": {
+    "page": {
+      "tag": "fact",
+      "source": "https://en.wikipedia.org/w/index.php?oldid=1332183445",
+      "date": "2026-12-30",
+      "reason": "The source of every field tagged fact."
+    },
+    "title": {
+      "tag": "fact"
+    },
+    "wikipedia_url": {
+      "tag": "fact"
+    },
+    "tradition": {
+      "tag": "judged",
+      "by": "a language model, writer writer-24",
+      "reason": "The lane's grouping of the page, see scripts/myths/candidates.json."
+    },
+    "tradition_name": {
+      "tag": "judged",
+      "by": "a language model, writer writer-24",
+      "reason": "As tradition."
+    },
+    "region": {
+      "tag": "judged",
+      "by": "a language model, writer writer-24",
+      "reason": "As tradition."
+    },
+    "people": {
+      "tag": "judged",
+      "by": "a language model, writer writer-24",
+      "reason": "Read off the page text by the writer; null when the text names none."
+    },
+    "period": {
+      "tag": "judged",
+      "by": "a language model, writer writer-24",
+      "reason": "Only when the page text states it."
+    },
+    "standing": {
+      "tag": "judged",
+      "by": "a language model, writer writer-24",
+      "reason": "The lane's note on whether the tradition is living; a caution, not a finding."
+    },
+    "care": {
+      "tag": "judged",
+      "by": "a language model, writer writer-24",
+      "reason": "The lane's caution for the tradition, plus what the writer found the page to say about sacred or restricted material."
+    },
+    "licence": {
+      "tag": "fact"
+    },
+    "summary": {
+      "tag": "judged",
+      "by": "a language model, writer writer-24",
+      "reason": "A writer's paraphrase of the page's lead and story sections, told to add nothing from elsewhere. Prompt: data/myths/asked/writer.md."
+    },
+    "codes": {
+      "tag": "fact",
+      "reason": "Tale-type and motif numbers the page itself states, each with the words that state it. A code Wikipedia gives is Wikipedia's claim about the index, not checked against the index."
+    },
+    "labels": {
+      "tag": "judged",
+      "by": "a language model, writer writer-24",
+      "reason": "The writer's own sorting into Booker's seven plots, Thompson's chapters and a journey shape. Labels only."
+    },
+    "pilot": {
+      "tag": "judged",
+      "by": "a language model, writer writer-24",
+      "reason": "The story restated as the opening situation of a series, and again with names masked, by the same writer from the same text."
+    }
+  }
+}

@@ -1,0 +1,120 @@
+{
+  "id": "epic-of-manas",
+  "title": "Epic of Manas",
+  "tradition": "inner-asian",
+  "tradition_name": "Turkic, Mongolian and Tibetan epic",
+  "region": "Central and Inner Asia",
+  "people": "Kyrgyz",
+  "period": "first written reference 1792; versions from the 19th century; Kyrgyz tradition holds it much older",
+  "standing": "living epic performance traditions",
+  "care": "The text says historians doubt the great age claimed for the epic, and that older versions make Manas a Nogai leader while later ones make him Kyrgyz.",
+  "wikipedia_url": "https://en.wikipedia.org/wiki/Epic_of_Manas",
+  "page": {
+    "title": "Epic of Manas",
+    "url": "https://en.wikipedia.org/w/index.php?oldid=1388212188",
+    "revid": 1388212188,
+    "revised": "2026-11-27T02:29:20Z",
+    "fetched": "2026-12-30",
+    "dump": "2026-12-01"
+  },
+  "licence": "Source page: CC BY-SA 4.0, by the contributors to the Wikipedia page listed. No wording of the page is kept here.",
+  "summary": "The Oirats invade and bring ruin. Jakyp, rich in herds but without an heir, prays for a son; when the boy Manas is born, Jakyp dedicates to him the colt Toruchaar, foaled that same day. Manas grows up stronger, more mischievous and more generous than his fellows. The Oirats hear of him and plot to seize him but fail, and Manas rallies his people and is proclaimed khan. He subdues the Uyghurs and weds a defeated ruler's daughter, leads the Kyrgyz back from the Altai to their ancestral mountains, campaigns with forty companions, makes allies of the beaten Afghans and marries the daughter of Bukhara's ruler.",
+  "codes": [],
+  "labels": {
+    "booker": "the quest",
+    "thompson": [
+      "P",
+      "T"
+    ],
+    "journey": "no"
+  },
+  "pilot": {
+    "named": {
+      "who": "Manas, a strong and generous young warrior, his father Jakyp, his forty companions, and his enemy Joloy of the Oirats.",
+      "where": "The steppes and mountains of Central Asia, from the Altai to the homeland of the Kyrgyz.",
+      "wants": "Manas wants to unite his people, free them from the invaders and lead them back to their ancestral mountains.",
+      "obstacle": "The Oirats have overrun the land and plot to capture him, and neighbouring peoples stand in his path.",
+      "repeats": "Manas and his companions meet another neighbouring people, fight them, and bind them by alliance or marriage.",
+      "opening": "Manas, the long-awaited son of the herd-owner Jakyp, who grows into a generous warrior, escapes a plot by the Oirats to seize him, and is made khan of the Kyrgyz, whom he sets out to lead home with forty companions."
+    },
+    "masked": {
+      "who": "Someone, a strong and generous young warrior, his father someone, his forty companions, and his enemy someone of a group.",
+      "where": "The steppes and mountains of somewhere, from somewhere to the homeland of a group.",
+      "wants": "Someone wants to unite his people, free them from the invaders and lead them back to their ancestral mountains.",
+      "obstacle": "A group have overrun the land and plot to capture him, and neighbouring peoples stand in his path.",
+      "repeats": "Someone and his companions meet another neighbouring people, fight them, and bind them by alliance or marriage.",
+      "opening": "Someone, the long-awaited son of the herd-owner someone, who grows into a generous warrior, escapes a plot by a group to seize him, and is made ruler of a group, whom he sets out to lead home with forty companions."
+    }
+  },
+  "evidence": {
+    "page": {
+      "tag": "fact",
+      "source": "https://en.wikipedia.org/w/index.php?oldid=1388212188",
+      "date": "2026-12-30",
+      "reason": "The source of every field tagged fact."
+    },
+    "title": {
+      "tag": "fact"
+    },
+    "wikipedia_url": {
+      "tag": "fact"
+    },
+    "tradition": {
+      "tag": "judged",
+      "by": "a language model, writer writer-08",
+      "reason": "The lane's grouping of the page, see scripts/myths/candidates.json."
+    },
+    "tradition_name": {
+      "tag": "judged",
+      "by": "a language model, writer writer-08",
+      "reason": "As tradition."
+    },
+    "region": {
+      "tag": "judged",
+      "by": "a language model, writer writer-08",
+      "reason": "As tradition."
+    },
+    "people": {
+      "tag": "judged",
+      "by": "a language model, writer writer-08",
+      "reason": "Read off the page text by the writer; null when the text names none."
+    },
+    "period": {
+      "tag": "judged",
+      "by": "a language model, writer writer-08",
+      "reason": "Only when the page text states it."
+    },
+    "standing": {
+      "tag": "judged",
+      "by": "a language model, writer writer-08",
+      "reason": "The lane's note on whether the tradition is living; a caution, not a finding."
+    },
+    "care": {
+      "tag": "judged",
+      "by": "a language model, writer writer-08",
+      "reason": "The lane's caution for the tradition, plus what the writer found the page to say about sacred or restricted material."
+    },
+    "licence": {
+      "tag": "fact"
+    },
+    "summary": {
+      "tag": "judged",
+      "by": "a language model, writer writer-08",
+      "reason": "A writer's paraphrase of the page's lead and story sections, told to add nothing from elsewhere. Prompt: data/myths/asked/writer.md."
+    },
+    "codes": {
+      "tag": "fact",
+      "reason": "Tale-type and motif numbers the page itself states, each with the words that state it. A code Wikipedia gives is Wikipedia's claim about the index, not checked against the index."
+    },
+    "labels": {
+      "tag": "judged",
+      "by": "a language model, writer writer-08",
+      "reason": "The writer's own sorting into Booker's seven plots, Thompson's chapters and a journey shape. Labels only."
+    },
+    "pilot": {
+      "tag": "judged",
+      "by": "a language model, writer writer-08",
+      "reason": "The story restated as the opening situation of a series, and again with names masked, by the same writer from the same text."
+    }
+  }
+}

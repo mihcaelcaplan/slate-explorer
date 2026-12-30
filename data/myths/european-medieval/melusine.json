@@ -1,0 +1,128 @@
+{
+  "id": "melusine",
+  "title": "Melusine",
+  "tradition": "european-medieval",
+  "tradition_name": "Germanic and other European epic and legend",
+  "region": "Europe",
+  "people": "French",
+  "period": "Best-known literary version written in 1393",
+  "standing": "historical literature and folk legend",
+  "care": null,
+  "wikipedia_url": "https://en.wikipedia.org/wiki/Melusine",
+  "page": {
+    "title": "Melusine",
+    "url": "https://en.wikipedia.org/w/index.php?oldid=1388295871",
+    "revid": 1388295871,
+    "revised": "2026-11-27T13:14:02Z",
+    "fetched": "2026-12-30",
+    "dump": "2026-12-01"
+  },
+  "licence": "Source page: CC BY-SA 4.0, by the contributors to the Wikipedia page listed. No wording of the page is kept here.",
+  "summary": "Melusine is the daughter of King Elinas and the fay Pressine, who left him when he broke a promise. Melusine and her sisters shut their father inside a mountain, and their mother punishes them. Melusine must become a serpent below the waist every Saturday, and any husband must never see her that day. She marries Count Raymondin on this condition, bears him ten sons and has fine castles built. Goaded by his family, he spies on her bath. He stays silent until one son murders another, then calls her a serpent before his court. She becomes a dragon, leaves him two magic rings and flies away for ever.",
+  "codes": [
+    {
+      "system": "ATU",
+      "code": "400",
+      "stated": "Ashliman at the University of Pittsburgh Jean D'Arras, Melusine, Archive.org Category:Fictional characters introduced in the 14th century Category:European legendary creatures Category:Fictional Scottish people Category:Medieval legends Cat",
+      "where": "text",
+      "source": "https://en.wikipedia.org/w/index.php?oldid=1388295871"
+    }
+  ],
+  "labels": {
+    "booker": "tragedy",
+    "thompson": [
+      "C",
+      "D"
+    ],
+    "journey": "no"
+  },
+  "pilot": {
+    "named": {
+      "who": "Melusine is the daughter of a fay and a king, and the wife of Count Raymondin, with whom she has ten sons.",
+      "where": "They live among the forests and new castles of Poitiers, in a medieval world touched by magic.",
+      "wants": "She wants a contented life with her husband and children.",
+      "obstacle": "Her mother's curse makes her a serpent below the waist every Saturday, and he must never see her then.",
+      "repeats": "Every week she shuts herself away, his family asks why, and he must choose again to keep his promise.",
+      "opening": "Melusine, a fay's daughter married to Count Raymondin, who builds castles and raises ten sons with him while hiding the curse that turns her half serpent every Saturday, as his family urges him to find out her secret."
+    },
+    "masked": {
+      "who": "Someone is the daughter of a magical woman and a king, and the wife of a nobleman, someone, with whom she has ten sons.",
+      "where": "They live among the forests and new castles of somewhere, in a medieval world touched by magic.",
+      "wants": "She wants a contented life with her husband and children.",
+      "obstacle": "Her mother's curse makes her a serpent below the waist every Saturday, and he must never see her then.",
+      "repeats": "Every week she shuts herself away, his family asks why, and he must choose again to keep his promise.",
+      "opening": "Someone, a magical woman's daughter married to a nobleman, someone, who builds castles and raises ten sons with him while hiding the curse that turns her half serpent every Saturday, as his family urges him to find out her secret."
+    }
+  },
+  "evidence": {
+    "page": {
+      "tag": "fact",
+      "source": "https://en.wikipedia.org/w/index.php?oldid=1388295871",
+      "date": "2026-12-30",
+      "reason": "The source of every field tagged fact."
+    },
+    "title": {
+      "tag": "fact"
+    },
+    "wikipedia_url": {
+      "tag": "fact"
+    },
+    "tradition": {
+      "tag": "judged",
+      "by": "a language model, writer writer-23",
+      "reason": "The lane's grouping of the page, see scripts/myths/candidates.json."
+    },
+    "tradition_name": {
+      "tag": "judged",
+      "by": "a language model, writer writer-23",
+      "reason": "As tradition."
+    },
+    "region": {
+      "tag": "judged",
+      "by": "a language model, writer writer-23",
+      "reason": "As tradition."
+    },
+    "people": {
+      "tag": "judged",
+      "by": "a language model, writer writer-23",
+      "reason": "Read off the page text by the writer; null when the text names none."
+    },
+    "period": {
+      "tag": "judged",
+      "by": "a language model, writer writer-23",
+      "reason": "Only when the page text states it."
+    },
+    "standing": {
+      "tag": "judged",
+      "by": "a language model, writer writer-23",
+      "reason": "The lane's note on whether the tradition is living; a caution, not a finding."
+    },
+    "care": {
+      "tag": "judged",
+      "by": "a language model, writer writer-23",
+      "reason": "The lane's caution for the tradition, plus what the writer found the page to say about sacred or restricted material."
+    },
+    "licence": {
+      "tag": "fact"
+    },
+    "summary": {
+      "tag": "judged",
+      "by": "a language model, writer writer-23",
+      "reason": "A writer's paraphrase of the page's lead and story sections, told to add nothing from elsewhere. Prompt: data/myths/asked/writer.md."
+    },
+    "codes": {
+      "tag": "fact",
+      "reason": "Tale-type and motif numbers the page itself states, each with the words that state it. A code Wikipedia gives is Wikipedia's claim about the index, not checked against the index."
+    },
+    "labels": {
+      "tag": "judged",
+      "by": "a language model, writer writer-23",
+      "reason": "The writer's own sorting into Booker's seven plots, Thompson's chapters and a journey shape. Labels only."
+    },
+    "pilot": {
+      "tag": "judged",
+      "by": "a language model, writer writer-23",
+      "reason": "The story restated as the opening situation of a series, and again with names masked, by the same writer from the same text."
+    }
+  }
+}

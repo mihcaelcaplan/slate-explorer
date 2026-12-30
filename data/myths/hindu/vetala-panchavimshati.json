@@ -1,0 +1,120 @@
+{
+  "id": "vetala-panchavimshati",
+  "title": "Vetala Panchavimshati (Vikram and the Vetala)",
+  "tradition": "hindu",
+  "tradition_name": "Hindu",
+  "region": "South Asia",
+  "people": "Indian",
+  "period": "one of the oldest versions is in an 11th-century work based on older, lost materials",
+  "standing": "living tradition; sacred narrative for many",
+  "care": "Sacred to practising Hindus. Described from public encyclopaedic text only. The tale includes deities who are sacred to practising Hindus.",
+  "wikipedia_url": "https://en.wikipedia.org/wiki/Vetala_Panchavimshati",
+  "page": {
+    "title": "Vetala Panchavimshati",
+    "url": "https://en.wikipedia.org/w/index.php?oldid=1379827792",
+    "revid": 1379827792,
+    "revised": "2026-10-12T03:54:08Z",
+    "fetched": "2026-12-30",
+    "dump": "2026-12-01"
+  },
+  "licence": "Source page: CC BY-SA 4.0, by the contributors to the Wikipedia page listed. No wording of the page is kept here.",
+  "summary": "King Vikrama promises a sorcerer that he will bring him a vetala, a spirit that inhabits dead bodies and hangs from a tree. Each time he catches it, the vetala tells a story ending in a riddle. Vikrama must speak if he knows the answer, or his head will burst, but a right answer sets the vetala free. This happens twenty-four times. The twenty-fifth riddle baffles him, and the vetala lets itself be carried off. It then warns that the sorcerer means to behead Vikrama as a sacrifice. Following its advice, Vikrama asks to be shown how to bow and beheads the sorcerer, then wishes him cleansed and alive again.",
+  "codes": [],
+  "labels": {
+    "booker": "the quest",
+    "thompson": [
+      "H",
+      "K"
+    ],
+    "journey": "partly"
+  },
+  "pilot": {
+    "named": {
+      "who": "Vikrama is a king bound by a promise, and his captive is a vetala, a clever spirit that lives in dead bodies.",
+      "where": "They travel between the vetala's tree and the place where a sorcerer waits, in a legendary India.",
+      "wants": "Vikrama wants to keep his word and deliver the vetala to the sorcerer.",
+      "obstacle": "A right answer to the vetala's riddle sets it free, and staying silent when he knows the answer would burst his head.",
+      "repeats": "The king catches the vetala, it tells him a story with a riddle, he answers correctly, and it flies back to its tree.",
+      "opening": "Vikrama, a king who has promised to bring a sorcerer a vetala, a spirit that inhabits dead bodies, and who loses his captive each time he correctly answers the riddle at the end of its story."
+    },
+    "masked": {
+      "who": "someone is a king bound by a promise, and his captive is a corpse spirit, a clever spirit that lives in dead bodies.",
+      "where": "They travel between the corpse spirit's tree and the place where a sorcerer waits, in a legendary somewhere.",
+      "wants": "someone wants to keep his word and deliver the corpse spirit to the sorcerer.",
+      "obstacle": "A right answer to the corpse spirit's riddle sets it free, and staying silent when he knows the answer would burst his head.",
+      "repeats": "The king catches the corpse spirit, it tells him a story with a riddle, he answers correctly, and it flies back to its tree.",
+      "opening": "someone, a king who has promised to bring a sorcerer a corpse spirit, a spirit that inhabits dead bodies, and who loses his captive each time he correctly answers the riddle at the end of its story."
+    }
+  },
+  "evidence": {
+    "page": {
+      "tag": "fact",
+      "source": "https://en.wikipedia.org/w/index.php?oldid=1379827792",
+      "date": "2026-12-30",
+      "reason": "The source of every field tagged fact."
+    },
+    "title": {
+      "tag": "fact"
+    },
+    "wikipedia_url": {
+      "tag": "fact"
+    },
+    "tradition": {
+      "tag": "judged",
+      "by": "a language model, writer writer-24",
+      "reason": "The lane's grouping of the page, see scripts/myths/candidates.json."
+    },
+    "tradition_name": {
+      "tag": "judged",
+      "by": "a language model, writer writer-24",
+      "reason": "As tradition."
+    },
+    "region": {
+      "tag": "judged",
+      "by": "a language model, writer writer-24",
+      "reason": "As tradition."
+    },
+    "people": {
+      "tag": "judged",
+      "by": "a language model, writer writer-24",
+      "reason": "Read off the page text by the writer; null when the text names none."
+    },
+    "period": {
+      "tag": "judged",
+      "by": "a language model, writer writer-24",
+      "reason": "Only when the page text states it."
+    },
+    "standing": {
+      "tag": "judged",
+      "by": "a language model, writer writer-24",
+      "reason": "The lane's note on whether the tradition is living; a caution, not a finding."
+    },
+    "care": {
+      "tag": "judged",
+      "by": "a language model, writer writer-24",
+      "reason": "The lane's caution for the tradition, plus what the writer found the page to say about sacred or restricted material."
+    },
+    "licence": {
+      "tag": "fact"
+    },
+    "summary": {
+      "tag": "judged",
+      "by": "a language model, writer writer-24",
+      "reason": "A writer's paraphrase of the page's lead and story sections, told to add nothing from elsewhere. Prompt: data/myths/asked/writer.md."
+    },
+    "codes": {
+      "tag": "fact",
+      "reason": "Tale-type and motif numbers the page itself states, each with the words that state it. A code Wikipedia gives is Wikipedia's claim about the index, not checked against the index."
+    },
+    "labels": {
+      "tag": "judged",
+      "by": "a language model, writer writer-24",
+      "reason": "The writer's own sorting into Booker's seven plots, Thompson's chapters and a journey shape. Labels only."
+    },
+    "pilot": {
+      "tag": "judged",
+      "by": "a language model, writer writer-24",
+      "reason": "The story restated as the opening situation of a series, and again with names masked, by the same writer from the same text."
+    }
+  }
+}

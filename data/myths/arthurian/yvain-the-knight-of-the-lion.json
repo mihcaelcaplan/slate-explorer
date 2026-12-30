@@ -1,0 +1,120 @@
+{
+  "id": "yvain-the-knight-of-the-lion",
+  "title": "Yvain, the Knight of the Lion",
+  "tradition": "arthurian",
+  "tradition_name": "Arthurian",
+  "region": "Western Europe",
+  "people": null,
+  "period": "Written about 1180",
+  "standing": "historical literature",
+  "care": null,
+  "wikipedia_url": "https://en.wikipedia.org/wiki/Yvain,_the_Knight_of_the_Lion",
+  "page": {
+    "title": "Yvain, the Knight of the Lion",
+    "url": "https://en.wikipedia.org/w/index.php?oldid=1374632222",
+    "revid": 1374632222,
+    "revised": "2026-09-13T05:59:24Z",
+    "fetched": "2026-12-30",
+    "dump": "2026-12-01"
+  },
+  "licence": "Source page: CC BY-SA 4.0, by the contributors to the Wikipedia page listed. No wording of the page is kept here.",
+  "summary": "Yvain sets out to avenge his cousin Calogrenant, beaten by the knight Esclados beside a magic stone that raises storms. He defeats Esclados and falls in love with his widow, Laudine. Her servant Lunete helps him marry her. Gawain persuades him to go adventuring, and Laudine allows him one year. He forgets the date, and she rejects him. Mad with grief, he is cured by a noblewoman and resolves to win Laudine back. He saves a lion from a dragon, and with its help he defeats a giant, three knights and two demons. He rescues Lunete from burning, and she helps him return to his wife.",
+  "codes": [],
+  "labels": {
+    "booker": "rebirth",
+    "thompson": [
+      "B",
+      "T"
+    ],
+    "journey": "partly"
+  },
+  "pilot": {
+    "named": {
+      "who": "Yvain is a knight whose wife, Laudine, has cast him off, and a loyal lion travels with him.",
+      "where": "The world is one of enchanted forests, castles and wandering knights.",
+      "wants": "He wants to win back his wife's favour.",
+      "obstacle": "He broke his promise to come home within a year, and she no longer trusts him.",
+      "repeats": "He and the lion meet someone in danger, fight a giant, a demon or cruel knights, and he slowly earns back his good name.",
+      "opening": "Yvain, a knight rejected by his wife Laudine for staying away beyond the year she allowed, who recovers from madness and travels with a lion he has rescued, defending people in danger in the hope of returning to her."
+    },
+    "masked": {
+      "who": "Someone is a knight whose wife, someone, has cast him off, and a loyal lion travels with him.",
+      "where": "The world is one of enchanted forests, castles and wandering knights.",
+      "wants": "He wants to win back his wife's favour.",
+      "obstacle": "He broke his promise to come home within a year, and she no longer trusts him.",
+      "repeats": "He and the lion meet someone in danger, fight a giant, a demon or cruel knights, and he slowly earns back his good name.",
+      "opening": "Someone, a knight rejected by his wife someone for staying away beyond the year she allowed, who recovers from madness and travels with a lion he has rescued, defending people in danger in the hope of returning to her."
+    }
+  },
+  "evidence": {
+    "page": {
+      "tag": "fact",
+      "source": "https://en.wikipedia.org/w/index.php?oldid=1374632222",
+      "date": "2026-12-30",
+      "reason": "The source of every field tagged fact."
+    },
+    "title": {
+      "tag": "fact"
+    },
+    "wikipedia_url": {
+      "tag": "fact"
+    },
+    "tradition": {
+      "tag": "judged",
+      "by": "a language model, writer writer-23",
+      "reason": "The lane's grouping of the page, see scripts/myths/candidates.json."
+    },
+    "tradition_name": {
+      "tag": "judged",
+      "by": "a language model, writer writer-23",
+      "reason": "As tradition."
+    },
+    "region": {
+      "tag": "judged",
+      "by": "a language model, writer writer-23",
+      "reason": "As tradition."
+    },
+    "people": {
+      "tag": "judged",
+      "by": "a language model, writer writer-23",
+      "reason": "Read off the page text by the writer; null when the text names none."
+    },
+    "period": {
+      "tag": "judged",
+      "by": "a language model, writer writer-23",
+      "reason": "Only when the page text states it."
+    },
+    "standing": {
+      "tag": "judged",
+      "by": "a language model, writer writer-23",
+      "reason": "The lane's note on whether the tradition is living; a caution, not a finding."
+    },
+    "care": {
+      "tag": "judged",
+      "by": "a language model, writer writer-23",
+      "reason": "The lane's caution for the tradition, plus what the writer found the page to say about sacred or restricted material."
+    },
+    "licence": {
+      "tag": "fact"
+    },
+    "summary": {
+      "tag": "judged",
+      "by": "a language model, writer writer-23",
+      "reason": "A writer's paraphrase of the page's lead and story sections, told to add nothing from elsewhere. Prompt: data/myths/asked/writer.md."
+    },
+    "codes": {
+      "tag": "fact",
+      "reason": "Tale-type and motif numbers the page itself states, each with the words that state it. A code Wikipedia gives is Wikipedia's claim about the index, not checked against the index."
+    },
+    "labels": {
+      "tag": "judged",
+      "by": "a language model, writer writer-23",
+      "reason": "The writer's own sorting into Booker's seven plots, Thompson's chapters and a journey shape. Labels only."
+    },
+    "pilot": {
+      "tag": "judged",
+      "by": "a language model, writer writer-23",
+      "reason": "The story restated as the opening situation of a series, and again with names masked, by the same writer from the same text."
+    }
+  }
+}

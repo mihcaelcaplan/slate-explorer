@@ -1,0 +1,120 @@
+{
+  "id": "iunn",
+  "title": "The abduction of Iðunn",
+  "tradition": "norse",
+  "tradition_name": "Norse",
+  "region": "Northern Europe",
+  "people": "Norse",
+  "period": "13th century (Prose Edda)",
+  "standing": "historical; revived by modern Heathen groups",
+  "care": null,
+  "wikipedia_url": "https://en.wikipedia.org/wiki/Iðunn",
+  "page": {
+    "title": "Iðunn",
+    "url": "https://en.wikipedia.org/w/index.php?oldid=1299098484",
+    "revid": 1299098484,
+    "revised": "2025-07-06T15:23:39Z",
+    "fetched": "2026-12-30",
+    "dump": "2026-12-01"
+  },
+  "licence": "Source page: CC BY-SA 4.0, by the contributors to the Wikipedia page listed. No wording of the page is kept here.",
+  "summary": "Iðunn, wife of the god Bragi, keeps the apples that give the gods lasting youth. The jötunn Þjazi forces Loki to lure her out of Asgard into a wood by promising apples finer than hers. There Þjazi, as an eagle, carries her off to his home. Without her the gods turn old and grey, and they work out that Loki is to blame. Forced to fetch her, Loki flies out as a falcon, finds her alone, changes her into a nut and carries her back. Þjazi chases them as an eagle. The gods light a fire in Asgard's courtyard; Þjazi flies through it, falls burning, and is killed.",
+  "codes": [],
+  "labels": {
+    "booker": "overcoming the monster",
+    "thompson": [
+      "R",
+      "D"
+    ],
+    "journey": "partly"
+  },
+  "pilot": {
+    "named": {
+      "who": "Iðunn, keeper of the apples of youth, her fellow gods, and Loki, who betrayed her.",
+      "where": "Asgard, the home of the gods, and the house of a jötunn beyond it.",
+      "wants": "The gods want Iðunn and her apples back so they can stay young.",
+      "obstacle": "The jötunn Þjazi holds her at his home and can hunt in the shape of an eagle.",
+      "repeats": "Loki's dealings put the gods in danger, and he is forced to change shape and put things right.",
+      "opening": "Iðunn, a goddess who keeps the apples that hold off old age, is lured from Asgard by Loki and seized by the jötunn Þjazi, leaving the other gods to grow grey until Loki is made to rescue her."
+    },
+    "masked": {
+      "who": "Someone, keeper of the apples of youth, her fellow gods, and someone, who betrayed her.",
+      "where": "Somewhere, the home of the gods, and the house of a giant beyond it.",
+      "wants": "The gods want someone and her apples back so they can stay young.",
+      "obstacle": "The giant someone holds her at his home and can hunt in the shape of an eagle.",
+      "repeats": "Someone's dealings put the gods in danger, and he is forced to change shape and put things right.",
+      "opening": "Someone, a goddess who keeps the apples that hold off old age, is lured from somewhere by someone and seized by the giant someone, leaving the other gods to grow grey until someone is made to rescue her."
+    }
+  },
+  "evidence": {
+    "page": {
+      "tag": "fact",
+      "source": "https://en.wikipedia.org/w/index.php?oldid=1299098484",
+      "date": "2026-12-30",
+      "reason": "The source of every field tagged fact."
+    },
+    "title": {
+      "tag": "fact"
+    },
+    "wikipedia_url": {
+      "tag": "fact"
+    },
+    "tradition": {
+      "tag": "judged",
+      "by": "a language model, writer writer-01",
+      "reason": "The lane's grouping of the page, see scripts/myths/candidates.json."
+    },
+    "tradition_name": {
+      "tag": "judged",
+      "by": "a language model, writer writer-01",
+      "reason": "As tradition."
+    },
+    "region": {
+      "tag": "judged",
+      "by": "a language model, writer writer-01",
+      "reason": "As tradition."
+    },
+    "people": {
+      "tag": "judged",
+      "by": "a language model, writer writer-01",
+      "reason": "Read off the page text by the writer; null when the text names none."
+    },
+    "period": {
+      "tag": "judged",
+      "by": "a language model, writer writer-01",
+      "reason": "Only when the page text states it."
+    },
+    "standing": {
+      "tag": "judged",
+      "by": "a language model, writer writer-01",
+      "reason": "The lane's note on whether the tradition is living; a caution, not a finding."
+    },
+    "care": {
+      "tag": "judged",
+      "by": "a language model, writer writer-01",
+      "reason": "The lane's caution for the tradition, plus what the writer found the page to say about sacred or restricted material."
+    },
+    "licence": {
+      "tag": "fact"
+    },
+    "summary": {
+      "tag": "judged",
+      "by": "a language model, writer writer-01",
+      "reason": "A writer's paraphrase of the page's lead and story sections, told to add nothing from elsewhere. Prompt: data/myths/asked/writer.md."
+    },
+    "codes": {
+      "tag": "fact",
+      "reason": "Tale-type and motif numbers the page itself states, each with the words that state it. A code Wikipedia gives is Wikipedia's claim about the index, not checked against the index."
+    },
+    "labels": {
+      "tag": "judged",
+      "by": "a language model, writer writer-01",
+      "reason": "The writer's own sorting into Booker's seven plots, Thompson's chapters and a journey shape. Labels only."
+    },
+    "pilot": {
+      "tag": "judged",
+      "by": "a language model, writer writer-01",
+      "reason": "The story restated as the opening situation of a series, and again with names masked, by the same writer from the same text."
+    }
+  }
+}

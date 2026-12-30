@@ -1,0 +1,120 @@
+{
+  "id": "supay",
+  "title": "Myth of Lake Titicaca",
+  "tradition": "andean-south-american",
+  "tradition_name": "Inca, Andean and other South American",
+  "region": "South America",
+  "people": "Quechua, Aymara and Inca",
+  "period": null,
+  "standing": "historical texts and living Indigenous and folk traditions",
+  "care": "Many are oral traditions of living Indigenous peoples. Only what the public page tells is used.",
+  "wikipedia_url": "https://en.wikipedia.org/wiki/Supay",
+  "page": {
+    "title": "Supay",
+    "url": "https://en.wikipedia.org/w/index.php?oldid=1386055079",
+    "revid": 1386055079,
+    "revised": "2026-11-16T17:29:35Z",
+    "fetched": "2026-12-30",
+    "dump": "2026-12-01"
+  },
+  "licence": "Source page: CC BY-SA 4.0, by the contributors to the Wikipedia page listed. No wording of the page is kept here.",
+  "summary": "Where Lake Titicaca now lies there was once a fertile valley whose people lived in peace, knowing neither death nor hatred. The Apus, the mountain gods, protect them on one condition: nobody may climb to the summits where the Sacred Fire burns. Supay, a spirit doomed to the dark, cannot stand their happiness and tricks them into going to look for the fire. Caught halfway, they are devoured by thousands of pumas sent by the Apus, and Supay ignores their pleas. Inti, the sun god, weeps a flood of forty days. One man and one woman survive in a reed boat and see the drowned pumas turned to stone.",
+  "codes": [],
+  "labels": {
+    "booker": "tragedy",
+    "thompson": [
+      "A",
+      "C"
+    ],
+    "journey": "no"
+  },
+  "pilot": {
+    "named": {
+      "who": "The people of a peaceful valley, the mountain gods who protect them, and Supay, a spirit of darkness who envies them.",
+      "where": "A fertile valley ringed by mountains, where a sacred fire burns on the peaks.",
+      "wants": "The people want to go on living without want, and the spirit wants to turn them against their gods.",
+      "obstacle": "One rule keeps them safe, never to climb to the fire, and the spirit works to make them curious.",
+      "repeats": "Each time the spirit finds a new trick to sow quarrels and tempt another person up the mountain.",
+      "opening": "Supay, a spirit doomed to dwell in the dark, who cannot bear the happiness of a valley people guarded by the mountain gods and sets about tempting them to break the one rule those gods have given."
+    },
+    "masked": {
+      "who": "The people of a peaceful valley, the mountain gods who protect them, and someone, a spirit of darkness who envies them.",
+      "where": "A fertile valley ringed by mountains, where a sacred fire burns on the peaks.",
+      "wants": "The people want to go on living without want, and the spirit wants to turn them against their gods.",
+      "obstacle": "One rule keeps them safe, never to climb to the fire, and the spirit works to make them curious.",
+      "repeats": "Each time the spirit finds a new trick to sow quarrels and tempt another person up the mountain.",
+      "opening": "Someone, a spirit doomed to dwell in the dark, who cannot bear the happiness of a valley people guarded by the mountain gods and sets about tempting them to break the one rule those gods have given."
+    }
+  },
+  "evidence": {
+    "page": {
+      "tag": "fact",
+      "source": "https://en.wikipedia.org/w/index.php?oldid=1386055079",
+      "date": "2026-12-30",
+      "reason": "The source of every field tagged fact."
+    },
+    "title": {
+      "tag": "fact"
+    },
+    "wikipedia_url": {
+      "tag": "fact"
+    },
+    "tradition": {
+      "tag": "judged",
+      "by": "a language model, writer writer-07",
+      "reason": "The lane's grouping of the page, see scripts/myths/candidates.json."
+    },
+    "tradition_name": {
+      "tag": "judged",
+      "by": "a language model, writer writer-07",
+      "reason": "As tradition."
+    },
+    "region": {
+      "tag": "judged",
+      "by": "a language model, writer writer-07",
+      "reason": "As tradition."
+    },
+    "people": {
+      "tag": "judged",
+      "by": "a language model, writer writer-07",
+      "reason": "Read off the page text by the writer; null when the text names none."
+    },
+    "period": {
+      "tag": "judged",
+      "by": "a language model, writer writer-07",
+      "reason": "Only when the page text states it."
+    },
+    "standing": {
+      "tag": "judged",
+      "by": "a language model, writer writer-07",
+      "reason": "The lane's note on whether the tradition is living; a caution, not a finding."
+    },
+    "care": {
+      "tag": "judged",
+      "by": "a language model, writer writer-07",
+      "reason": "The lane's caution for the tradition, plus what the writer found the page to say about sacred or restricted material."
+    },
+    "licence": {
+      "tag": "fact"
+    },
+    "summary": {
+      "tag": "judged",
+      "by": "a language model, writer writer-07",
+      "reason": "A writer's paraphrase of the page's lead and story sections, told to add nothing from elsewhere. Prompt: data/myths/asked/writer.md."
+    },
+    "codes": {
+      "tag": "fact",
+      "reason": "Tale-type and motif numbers the page itself states, each with the words that state it. A code Wikipedia gives is Wikipedia's claim about the index, not checked against the index."
+    },
+    "labels": {
+      "tag": "judged",
+      "by": "a language model, writer writer-07",
+      "reason": "The writer's own sorting into Booker's seven plots, Thompson's chapters and a journey shape. Labels only."
+    },
+    "pilot": {
+      "tag": "judged",
+      "by": "a language model, writer writer-07",
+      "reason": "The story restated as the opening situation of a series, and again with names masked, by the same writer from the same text."
+    }
+  }
+}

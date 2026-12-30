@@ -1,0 +1,120 @@
+{
+  "id": "inkarri",
+  "title": "Inkarri",
+  "tradition": "andean-south-american",
+  "tradition_name": "Inca, Andean and other South American",
+  "region": "South America",
+  "people": "Inca",
+  "period": null,
+  "standing": "historical texts and living Indigenous and folk traditions",
+  "care": "Many are oral traditions of living Indigenous peoples. Only what the public page tells is used. This is an oral tradition of living Andean peoples and exists in several differing versions; only the outline on the public page is given.",
+  "wikipedia_url": "https://en.wikipedia.org/wiki/Inkarri",
+  "page": {
+    "title": "Inkarri",
+    "url": "https://en.wikipedia.org/w/index.php?oldid=1378531549",
+    "revid": 1378531549,
+    "revised": "2026-10-04T22:30:52Z",
+    "fetched": "2026-12-30",
+    "dump": "2026-12-01"
+  },
+  "licence": "Source page: CC BY-SA 4.0, by the contributors to the Wikipedia page listed. No wording of the page is kept here.",
+  "summary": "When the Spanish conquerors put to death Atahualpa, the last ruler of the Inca, he swore he would one day return to avenge his killing. The legend says the Spaniards buried the parts of his body far apart: the head beneath the presidential palace in Lima, the arms under a square in Cusco, the legs in Ayacucho. Under the ground he keeps growing. On the day he is ready he will rise, reclaim his kingdom and put right the bond between the earth goddess Pacha Mama and her children. He is also said to have founded the lost city of Paititi.",
+  "codes": [],
+  "labels": {
+    "booker": "rebirth",
+    "thompson": [
+      "M",
+      "E"
+    ],
+    "journey": "no"
+  },
+  "pilot": {
+    "named": {
+      "who": "Inkarri, the executed last ruler of the Inca, and the people who wait for him under Spanish rule.",
+      "where": "The Andes after the Spanish conquest, where the parts of his body lie buried in three distant cities.",
+      "wants": "Inkarri wants to rise again, avenge his death and take back his kingdom.",
+      "obstacle": "His body was cut apart and buried in places far from one another, and must grow underground until its day comes.",
+      "repeats": "Season after season the buried ruler grows a little more while the conquerors rule above and his people watch for signs.",
+      "opening": "Inkarri, the last ruler of the Inca, who is put to death by Spanish conquerors and buried in pieces across his kingdom, and who grows beneath the earth towards the day he will rise and reclaim it."
+    },
+    "masked": {
+      "who": "Someone, the executed last ruler of a group, and the people who wait for him under a group's rule.",
+      "where": "Somewhere after a group's conquest, where the parts of his body lie buried in three distant cities.",
+      "wants": "Someone wants to rise again, avenge his death and take back his kingdom.",
+      "obstacle": "His body was cut apart and buried in places far from one another, and must grow underground until its day comes.",
+      "repeats": "Season after season the buried ruler grows a little more while the conquerors rule above and his people watch for signs.",
+      "opening": "Someone, the last ruler of a group, who is put to death by a group's conquerors and buried in pieces across his kingdom, and who grows beneath the earth towards the day he will rise and reclaim it."
+    }
+  },
+  "evidence": {
+    "page": {
+      "tag": "fact",
+      "source": "https://en.wikipedia.org/w/index.php?oldid=1378531549",
+      "date": "2026-12-30",
+      "reason": "The source of every field tagged fact."
+    },
+    "title": {
+      "tag": "fact"
+    },
+    "wikipedia_url": {
+      "tag": "fact"
+    },
+    "tradition": {
+      "tag": "judged",
+      "by": "a language model, writer writer-03",
+      "reason": "The lane's grouping of the page, see scripts/myths/candidates.json."
+    },
+    "tradition_name": {
+      "tag": "judged",
+      "by": "a language model, writer writer-03",
+      "reason": "As tradition."
+    },
+    "region": {
+      "tag": "judged",
+      "by": "a language model, writer writer-03",
+      "reason": "As tradition."
+    },
+    "people": {
+      "tag": "judged",
+      "by": "a language model, writer writer-03",
+      "reason": "Read off the page text by the writer; null when the text names none."
+    },
+    "period": {
+      "tag": "judged",
+      "by": "a language model, writer writer-03",
+      "reason": "Only when the page text states it."
+    },
+    "standing": {
+      "tag": "judged",
+      "by": "a language model, writer writer-03",
+      "reason": "The lane's note on whether the tradition is living; a caution, not a finding."
+    },
+    "care": {
+      "tag": "judged",
+      "by": "a language model, writer writer-03",
+      "reason": "The lane's caution for the tradition, plus what the writer found the page to say about sacred or restricted material."
+    },
+    "licence": {
+      "tag": "fact"
+    },
+    "summary": {
+      "tag": "judged",
+      "by": "a language model, writer writer-03",
+      "reason": "A writer's paraphrase of the page's lead and story sections, told to add nothing from elsewhere. Prompt: data/myths/asked/writer.md."
+    },
+    "codes": {
+      "tag": "fact",
+      "reason": "Tale-type and motif numbers the page itself states, each with the words that state it. A code Wikipedia gives is Wikipedia's claim about the index, not checked against the index."
+    },
+    "labels": {
+      "tag": "judged",
+      "by": "a language model, writer writer-03",
+      "reason": "The writer's own sorting into Booker's seven plots, Thompson's chapters and a journey shape. Labels only."
+    },
+    "pilot": {
+      "tag": "judged",
+      "by": "a language model, writer writer-03",
+      "reason": "The story restated as the opening situation of a series, and again with names masked, by the same writer from the same text."
+    }
+  }
+}

@@ -1,0 +1,120 @@
+{
+  "id": "anzu",
+  "title": "The Epic of Anzu (the theft of the Tablet of Destinies)",
+  "tradition": "mesopotamian",
+  "tradition_name": "Mesopotamian",
+  "region": "West Asia",
+  "people": "Mesopotamian (Sumerian, Akkadian, Babylonian)",
+  "period": "Old Babylonian version of the early second millennium BC",
+  "standing": "historical",
+  "care": null,
+  "wikipedia_url": "https://en.wikipedia.org/wiki/Anzû",
+  "page": {
+    "title": "Anzû",
+    "url": "https://en.wikipedia.org/w/index.php?oldid=1384159313",
+    "revid": 1384159313,
+    "revised": "2026-11-06T22:15:39Z",
+    "fetched": "2026-12-30",
+    "dump": "2026-12-01"
+  },
+  "licence": "Source page: CC BY-SA 4.0, by the contributors to the Wikipedia page listed. No wording of the page is kept here.",
+  "summary": "Anzû is a divine storm-bird, half man and half bird, linked with the south wind and the thunderclouds. He steals the Tablet of Destinies from the god Enlil, challenging his power over the other gods, and hides it on the top of a mountain. Anu orders the gods to bring it back, though all of them are afraid of the thief. Texts differ about who finally defeats him. In one, Marduk kills the bird. In another, he dies by the arrows of Ninurta, who is the hero of the best-known version, while an older one gives that part to Ningirsu.",
+  "codes": [],
+  "labels": {
+    "booker": "overcoming the monster",
+    "thompson": [
+      "A",
+      "B"
+    ],
+    "journey": "partly"
+  },
+  "pilot": {
+    "named": {
+      "who": "Ninurta is a god and archer, facing Anzû, the storm-bird who has robbed the god Enlil.",
+      "where": "The story is set among the gods and on the mountaintop where the stolen tablet is hidden.",
+      "wants": "The gods want to recover the Tablet of Destinies.",
+      "obstacle": "The thief is so feared that none of the gods wants to face him.",
+      "repeats": "With the tablet gone, Anu keeps calling on frightened gods to go after the thief.",
+      "opening": "Ninurta, a god armed with arrows, who is among the gods ordered by Anu to recover the stolen Tablet of Destinies from Anzû, a storm-bird so feared that none of them wishes to face him on his mountain."
+    },
+    "masked": {
+      "who": "Someone is a god and archer, facing someone, the storm-bird who has robbed the god someone.",
+      "where": "The story is set among the gods and on the mountaintop where the stolen tablet is hidden.",
+      "wants": "The gods want to recover a tablet of power.",
+      "obstacle": "The thief is so feared that none of the gods wants to face him.",
+      "repeats": "With the tablet gone, someone keeps calling on frightened gods to go after the thief.",
+      "opening": "Someone, a god armed with arrows, who is among the gods ordered by someone to recover a stolen tablet of power from someone, a storm-bird so feared that none of them wishes to face him on his mountain."
+    }
+  },
+  "evidence": {
+    "page": {
+      "tag": "fact",
+      "source": "https://en.wikipedia.org/w/index.php?oldid=1384159313",
+      "date": "2026-12-30",
+      "reason": "The source of every field tagged fact."
+    },
+    "title": {
+      "tag": "fact"
+    },
+    "wikipedia_url": {
+      "tag": "fact"
+    },
+    "tradition": {
+      "tag": "judged",
+      "by": "a language model, writer writer-20",
+      "reason": "The lane's grouping of the page, see scripts/myths/candidates.json."
+    },
+    "tradition_name": {
+      "tag": "judged",
+      "by": "a language model, writer writer-20",
+      "reason": "As tradition."
+    },
+    "region": {
+      "tag": "judged",
+      "by": "a language model, writer writer-20",
+      "reason": "As tradition."
+    },
+    "people": {
+      "tag": "judged",
+      "by": "a language model, writer writer-20",
+      "reason": "Read off the page text by the writer; null when the text names none."
+    },
+    "period": {
+      "tag": "judged",
+      "by": "a language model, writer writer-20",
+      "reason": "Only when the page text states it."
+    },
+    "standing": {
+      "tag": "judged",
+      "by": "a language model, writer writer-20",
+      "reason": "The lane's note on whether the tradition is living; a caution, not a finding."
+    },
+    "care": {
+      "tag": "judged",
+      "by": "a language model, writer writer-20",
+      "reason": "The lane's caution for the tradition, plus what the writer found the page to say about sacred or restricted material."
+    },
+    "licence": {
+      "tag": "fact"
+    },
+    "summary": {
+      "tag": "judged",
+      "by": "a language model, writer writer-20",
+      "reason": "A writer's paraphrase of the page's lead and story sections, told to add nothing from elsewhere. Prompt: data/myths/asked/writer.md."
+    },
+    "codes": {
+      "tag": "fact",
+      "reason": "Tale-type and motif numbers the page itself states, each with the words that state it. A code Wikipedia gives is Wikipedia's claim about the index, not checked against the index."
+    },
+    "labels": {
+      "tag": "judged",
+      "by": "a language model, writer writer-20",
+      "reason": "The writer's own sorting into Booker's seven plots, Thompson's chapters and a journey shape. Labels only."
+    },
+    "pilot": {
+      "tag": "judged",
+      "by": "a language model, writer writer-20",
+      "reason": "The story restated as the opening situation of a series, and again with names masked, by the same writer from the same text."
+    }
+  }
+}

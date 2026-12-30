@@ -1,0 +1,130 @@
+{
+  "id": "yamata-no-orochi",
+  "title": "Susanoo and Yamata no Orochi",
+  "tradition": "japanese",
+  "tradition_name": "Japanese",
+  "region": "East Asia",
+  "people": "Japanese (Shinto)",
+  "period": "Kojiki, completed in 712",
+  "standing": "living tradition (Shinto narratives) and folk tales",
+  "care": "Kojiki and Nihon Shoki narratives remain part of Shinto. Described from public encyclopaedic text only. The narratives of the Kojiki and Nihon Shoki remain part of Shinto, a living religion.",
+  "wikipedia_url": "https://en.wikipedia.org/wiki/Yamata_no_Orochi",
+  "page": {
+    "title": "Yamata no Orochi",
+    "url": "https://en.wikipedia.org/w/index.php?oldid=1376329548",
+    "revid": 1376329548,
+    "revised": "2026-09-23T13:55:29Z",
+    "fetched": "2026-12-30",
+    "dump": "2026-12-01"
+  },
+  "licence": "Source page: CC BY-SA 4.0, by the contributors to the Wikipedia page listed. No wording of the page is kept here.",
+  "summary": "Banished from heaven, the god Susanoo comes down to Izumo and sees a chopstick drifting on the River Hi. Upstream he finds an old couple, Ashinazuchi and Tenazuchi, weeping with their daughter Kushinada-hime. Each year an eight-headed serpent has eaten one of their eight daughters, and she is the last. Susanoo offers to kill it if he may marry her. He turns her into a comb and wears her in his hair, then has the parents brew strong sake and set a vat at each of eight gates. He defeats the serpent and finds in its tail the sword Kusanagi, later one of the imperial treasures.",
+  "codes": [
+    {
+      "system": "ATU",
+      "code": "300",
+      "stated": "The leads Kyo Kusanagi and his rival Iori Yagami inherited the powers of the Imperial Regalia of Japan needed to defeat the demon while the supporting character Chizuru Kagura remains as the guardian of the seal when the creature is defeate",
+      "where": "text",
+      "source": "https://en.wikipedia.org/w/index.php?oldid=1376329548"
+    }
+  ],
+  "labels": {
+    "booker": "overcoming the monster",
+    "thompson": [
+      "A",
+      "B",
+      "K",
+      "R"
+    ],
+    "journey": "partly"
+  },
+  "pilot": {
+    "named": {
+      "who": "Susanoo is a banished god who meets an old couple and Kushinada-hime, their last living daughter.",
+      "where": "The upper reaches of a river in Izumo, a land of gods and monsters below heaven.",
+      "wants": "He wants to save Kushinada-hime from the serpent and marry her.",
+      "obstacle": "The serpent has eight heads and eight tails, and it has already eaten her seven sisters.",
+      "repeats": "The serpent comes back every year for another daughter, and the household must find a way to be ready for it.",
+      "opening": "Susanoo, a god banished from heaven, who meets a grieving old couple by a river and promises to kill the eight-headed serpent that has eaten seven of their daughters, in return for marrying the last one."
+    },
+    "masked": {
+      "who": "Someone is a banished god who meets an old couple and someone, their last living daughter.",
+      "where": "The upper reaches of a river in somewhere, a land of gods and monsters below heaven.",
+      "wants": "He wants to save someone from the serpent and marry her.",
+      "obstacle": "The serpent has eight heads and eight tails, and it has already eaten her seven sisters.",
+      "repeats": "The serpent comes back every year for another daughter, and the household must find a way to be ready for it.",
+      "opening": "Someone, a god banished from heaven, who meets a grieving old couple by a river and promises to kill the eight-headed serpent that has eaten seven of their daughters, in return for marrying the last one."
+    }
+  },
+  "evidence": {
+    "page": {
+      "tag": "fact",
+      "source": "https://en.wikipedia.org/w/index.php?oldid=1376329548",
+      "date": "2026-12-30",
+      "reason": "The source of every field tagged fact."
+    },
+    "title": {
+      "tag": "fact"
+    },
+    "wikipedia_url": {
+      "tag": "fact"
+    },
+    "tradition": {
+      "tag": "judged",
+      "by": "a language model, writer writer-12",
+      "reason": "The lane's grouping of the page, see scripts/myths/candidates.json."
+    },
+    "tradition_name": {
+      "tag": "judged",
+      "by": "a language model, writer writer-12",
+      "reason": "As tradition."
+    },
+    "region": {
+      "tag": "judged",
+      "by": "a language model, writer writer-12",
+      "reason": "As tradition."
+    },
+    "people": {
+      "tag": "judged",
+      "by": "a language model, writer writer-12",
+      "reason": "Read off the page text by the writer; null when the text names none."
+    },
+    "period": {
+      "tag": "judged",
+      "by": "a language model, writer writer-12",
+      "reason": "Only when the page text states it."
+    },
+    "standing": {
+      "tag": "judged",
+      "by": "a language model, writer writer-12",
+      "reason": "The lane's note on whether the tradition is living; a caution, not a finding."
+    },
+    "care": {
+      "tag": "judged",
+      "by": "a language model, writer writer-12",
+      "reason": "The lane's caution for the tradition, plus what the writer found the page to say about sacred or restricted material."
+    },
+    "licence": {
+      "tag": "fact"
+    },
+    "summary": {
+      "tag": "judged",
+      "by": "a language model, writer writer-12",
+      "reason": "A writer's paraphrase of the page's lead and story sections, told to add nothing from elsewhere. Prompt: data/myths/asked/writer.md."
+    },
+    "codes": {
+      "tag": "fact",
+      "reason": "Tale-type and motif numbers the page itself states, each with the words that state it. A code Wikipedia gives is Wikipedia's claim about the index, not checked against the index."
+    },
+    "labels": {
+      "tag": "judged",
+      "by": "a language model, writer writer-12",
+      "reason": "The writer's own sorting into Booker's seven plots, Thompson's chapters and a journey shape. Labels only."
+    },
+    "pilot": {
+      "tag": "judged",
+      "by": "a language model, writer writer-12",
+      "reason": "The story restated as the opening situation of a series, and again with names masked, by the same writer from the same text."
+    }
+  }
+}

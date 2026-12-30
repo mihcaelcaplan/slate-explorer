@@ -1,0 +1,121 @@
+{
+  "id": "heungbu-and-nolbu",
+  "title": "Heungbu and Nolbu",
+  "tradition": "korean",
+  "tradition_name": "Korean",
+  "region": "East Asia",
+  "people": "Korean",
+  "period": "written in the late Joseon Dynasty",
+  "standing": "living tradition; several are shamanic ritual narratives still performed",
+  "care": "The bonpuri and Bari narratives are sung in shamanic rites. Described from public encyclopaedic text only.",
+  "wikipedia_url": "https://en.wikipedia.org/wiki/Heungbu_and_Nolbu",
+  "page": {
+    "title": "Heungbu and Nolbu",
+    "url": "https://en.wikipedia.org/w/index.php?oldid=1386394707",
+    "revid": 1386394707,
+    "revised": "2026-11-18T07:50:56Z",
+    "fetched": "2026-12-30",
+    "dump": "2026-12-01"
+  },
+  "licence": "Source page: CC BY-SA 4.0, by the contributors to the Wikipedia page listed. No wording of the page is kept here.",
+  "summary": "When their rich father dies, greedy Nolbu cheats his gentle younger brother Heungbu of his half and throws his family out. Hungry Heungbu begs for food, and Nolbu's wife hits him with a rice ladle; he takes home the grains stuck to his face. He then rescues a baby swallow from a snake and mends its leg. The bird brings him a seed, which grows pumpkins full of treasure. Nolbu copies him, but breaks a swallow's leg himself. His gourds release dokkaebi who beat him, debt collectors, and a muddy flood. Ruined, he and his wife ask forgiveness, and the brothers live together happily.",
+  "codes": [],
+  "labels": {
+    "booker": "rags to riches",
+    "thompson": [
+      "Q",
+      "J",
+      "B"
+    ],
+    "journey": "no"
+  },
+  "pilot": {
+    "named": {
+      "who": "Heungbu and Nolbu are brothers, the younger poor and kind, the elder rich and greedy.",
+      "where": "They live near each other in a town in old Korea, where a swallow can repay a kindness.",
+      "wants": "Heungbu wants to feed his children, and Nolbu wants to keep all the wealth for himself.",
+      "obstacle": "Nolbu has cheated his brother out of their father's fortune and will not share even food.",
+      "repeats": "Heungbu meets each hardship with patience, and Nolbu grasps at whatever good comes to his brother.",
+      "opening": "Heungbu, a kind and penniless father cheated of his inheritance by his elder brother Nolbu, who struggles to feed his family until a swallow he has healed repays him, and his brother tries to win the same luck."
+    },
+    "masked": {
+      "who": "Someone and someone are brothers, the younger poor and kind, the elder rich and greedy.",
+      "where": "They live near each other in a town in old somewhere, where a swallow can repay a kindness.",
+      "wants": "Someone wants to feed his children, and someone wants to keep all the wealth for himself.",
+      "obstacle": "Someone has cheated his brother out of their father's fortune and will not share even food.",
+      "repeats": "Someone meets each hardship with patience, and someone grasps at whatever good comes to his brother.",
+      "opening": "Someone, a kind and penniless father cheated of his inheritance by his elder brother someone, who struggles to feed his family until a swallow he has healed repays him, and his brother tries to win the same luck."
+    }
+  },
+  "evidence": {
+    "page": {
+      "tag": "fact",
+      "source": "https://en.wikipedia.org/w/index.php?oldid=1386394707",
+      "date": "2026-12-30",
+      "reason": "The source of every field tagged fact."
+    },
+    "title": {
+      "tag": "fact"
+    },
+    "wikipedia_url": {
+      "tag": "fact"
+    },
+    "tradition": {
+      "tag": "judged",
+      "by": "a language model, writer writer-14",
+      "reason": "The lane's grouping of the page, see scripts/myths/candidates.json."
+    },
+    "tradition_name": {
+      "tag": "judged",
+      "by": "a language model, writer writer-14",
+      "reason": "As tradition."
+    },
+    "region": {
+      "tag": "judged",
+      "by": "a language model, writer writer-14",
+      "reason": "As tradition."
+    },
+    "people": {
+      "tag": "judged",
+      "by": "a language model, writer writer-14",
+      "reason": "Read off the page text by the writer; null when the text names none."
+    },
+    "period": {
+      "tag": "judged",
+      "by": "a language model, writer writer-14",
+      "reason": "Only when the page text states it."
+    },
+    "standing": {
+      "tag": "judged",
+      "by": "a language model, writer writer-14",
+      "reason": "The lane's note on whether the tradition is living; a caution, not a finding."
+    },
+    "care": {
+      "tag": "judged",
+      "by": "a language model, writer writer-14",
+      "reason": "The lane's caution for the tradition, plus what the writer found the page to say about sacred or restricted material."
+    },
+    "licence": {
+      "tag": "fact"
+    },
+    "summary": {
+      "tag": "judged",
+      "by": "a language model, writer writer-14",
+      "reason": "A writer's paraphrase of the page's lead and story sections, told to add nothing from elsewhere. Prompt: data/myths/asked/writer.md."
+    },
+    "codes": {
+      "tag": "fact",
+      "reason": "Tale-type and motif numbers the page itself states, each with the words that state it. A code Wikipedia gives is Wikipedia's claim about the index, not checked against the index."
+    },
+    "labels": {
+      "tag": "judged",
+      "by": "a language model, writer writer-14",
+      "reason": "The writer's own sorting into Booker's seven plots, Thompson's chapters and a journey shape. Labels only."
+    },
+    "pilot": {
+      "tag": "judged",
+      "by": "a language model, writer writer-14",
+      "reason": "The story restated as the opening situation of a series, and again with names masked, by the same writer from the same text."
+    }
+  }
+}

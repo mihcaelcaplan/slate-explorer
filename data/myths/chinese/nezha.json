@@ -1,0 +1,120 @@
+{
+  "id": "nezha",
+  "title": "The legend of Nezha",
+  "tradition": "chinese",
+  "tradition_name": "Chinese",
+  "region": "East Asia",
+  "people": "Chinese",
+  "period": null,
+  "standing": "living folk tradition and historical literature",
+  "care": null,
+  "wikipedia_url": "https://en.wikipedia.org/wiki/Nezha",
+  "page": {
+    "title": "Nezha",
+    "url": "https://en.wikipedia.org/w/index.php?oldid=1387382887",
+    "revid": 1387382887,
+    "revised": "2026-11-23T18:46:40Z",
+    "fetched": "2026-12-30",
+    "dump": "2026-12-01"
+  },
+  "licence": "Source page: CC BY-SA 4.0, by the contributors to the Wikipedia page listed. No wording of the page is kept here.",
+  "summary": "Nezha, son of the commander Li Jing, is born from a ball of flesh, already able to walk, and becomes the pupil of the immortal Taiyi Zhenren. At seven his bathing shakes the palace of the Dragon King Ao Guang, and he kills an envoy and then the king's son, Ao Bing. He beats Ao Guang to stop him complaining to heaven. A stray arrow then kills an acolyte of Lady Rock, whom Taiyi destroys. When the four Dragon Kings come for his parents, Nezha takes his own life, giving back his flesh and bones to them so that they are spared.",
+  "codes": [],
+  "labels": {
+    "booker": "tragedy",
+    "thompson": [
+      "F",
+      "D"
+    ],
+    "journey": "no"
+  },
+  "pilot": {
+    "named": {
+      "who": "Nezha is a boy of great strength, the son of the commander Li Jing and Lady Yin and the pupil of the immortal Taiyi Zhenren.",
+      "where": "The fortress of Chentang Pass in the Shang dynasty, in a world of immortals, demons and undersea palaces.",
+      "wants": "Nezha wants to play freely, and then to save himself and his family from what follows.",
+      "obstacle": "He has killed the son of the Dragon King Ao Guang, who takes his complaint to the Jade Emperor.",
+      "repeats": "A careless act by Nezha harms some powerful being, who comes to his parents for justice, and he runs to his teacher for help.",
+      "opening": "Nezha, a seven-year-old boy of extraordinary strength, who kills the son of the Dragon King Ao Guang and brings the anger of powerful beings upon his father, the commander of the fortress at Chentang Pass."
+    },
+    "masked": {
+      "who": "Someone is a boy of great strength, the son of the commander someone and someone and the pupil of the immortal someone.",
+      "where": "The fortress of somewhere in an ancient age, in a world of immortals, demons and undersea palaces.",
+      "wants": "Someone wants to play freely, and then to save himself and his family from what follows.",
+      "obstacle": "He has killed the son of the sea ruler someone, who takes his complaint to the ruler of heaven.",
+      "repeats": "A careless act by someone harms some powerful being, who comes to his parents for justice, and he runs to his teacher for help.",
+      "opening": "Someone, a seven-year-old boy of extraordinary strength, who kills the son of the sea ruler someone and brings the anger of powerful beings upon his father, the commander of the fortress at somewhere."
+    }
+  },
+  "evidence": {
+    "page": {
+      "tag": "fact",
+      "source": "https://en.wikipedia.org/w/index.php?oldid=1387382887",
+      "date": "2026-12-30",
+      "reason": "The source of every field tagged fact."
+    },
+    "title": {
+      "tag": "fact"
+    },
+    "wikipedia_url": {
+      "tag": "fact"
+    },
+    "tradition": {
+      "tag": "judged",
+      "by": "a language model, writer writer-22",
+      "reason": "The lane's grouping of the page, see scripts/myths/candidates.json."
+    },
+    "tradition_name": {
+      "tag": "judged",
+      "by": "a language model, writer writer-22",
+      "reason": "As tradition."
+    },
+    "region": {
+      "tag": "judged",
+      "by": "a language model, writer writer-22",
+      "reason": "As tradition."
+    },
+    "people": {
+      "tag": "judged",
+      "by": "a language model, writer writer-22",
+      "reason": "Read off the page text by the writer; null when the text names none."
+    },
+    "period": {
+      "tag": "judged",
+      "by": "a language model, writer writer-22",
+      "reason": "Only when the page text states it."
+    },
+    "standing": {
+      "tag": "judged",
+      "by": "a language model, writer writer-22",
+      "reason": "The lane's note on whether the tradition is living; a caution, not a finding."
+    },
+    "care": {
+      "tag": "judged",
+      "by": "a language model, writer writer-22",
+      "reason": "The lane's caution for the tradition, plus what the writer found the page to say about sacred or restricted material."
+    },
+    "licence": {
+      "tag": "fact"
+    },
+    "summary": {
+      "tag": "judged",
+      "by": "a language model, writer writer-22",
+      "reason": "A writer's paraphrase of the page's lead and story sections, told to add nothing from elsewhere. Prompt: data/myths/asked/writer.md."
+    },
+    "codes": {
+      "tag": "fact",
+      "reason": "Tale-type and motif numbers the page itself states, each with the words that state it. A code Wikipedia gives is Wikipedia's claim about the index, not checked against the index."
+    },
+    "labels": {
+      "tag": "judged",
+      "by": "a language model, writer writer-22",
+      "reason": "The writer's own sorting into Booker's seven plots, Thompson's chapters and a journey shape. Labels only."
+    },
+    "pilot": {
+      "tag": "judged",
+      "by": "a language model, writer writer-22",
+      "reason": "The story restated as the opening situation of a series, and again with names masked, by the same writer from the same text."
+    }
+  }
+}

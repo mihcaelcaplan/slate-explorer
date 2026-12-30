@@ -1,0 +1,120 @@
+{
+  "id": "nyikang",
+  "title": "The migration of Nyikang",
+  "tradition": "west-central-east-african",
+  "tradition_name": "Other West, Central and East African",
+  "region": "Sub-Saharan Africa",
+  "people": "Shilluk",
+  "period": "oral tradition, recorded in 1912 and 1918",
+  "standing": "living oral traditions",
+  "care": "Oral traditions of living peoples; some versions are held by griots or elders. Only what the public page tells is used. This is an oral tradition of the living Shilluk people, and the text says versions differ between regions and narrators.",
+  "wikipedia_url": "https://en.wikipedia.org/wiki/Nyikang",
+  "page": {
+    "title": "Nyikang",
+    "url": "https://en.wikipedia.org/w/index.php?oldid=1324322970",
+    "revid": 1324322970,
+    "revised": "2025-11-26T23:19:44Z",
+    "fetched": "2026-12-30",
+    "dump": "2026-12-01"
+  },
+  "licence": "Source page: CC BY-SA 4.0, by the contributors to the Wikipedia page listed. No wording of the page is kept here.",
+  "summary": "Nyikang, son of Okwa and descendant of a river cow and the crocodile's sister, lives in Duwat, a land without death. After Okwa disappears, the people split over whether Nyikang or his brother Duwad should succeed, and Nyikang leaves; his brother throws a digging stick after him. In the land of Dim he marries a local woman, who bears Dak. Dak grows violent, and a council plots to kill him. Obogi, pretending to be deaf, overhears and warns Nyikang, who makes a wooden figure that the attackers strike instead. Dak appears at his own funeral dance. Nyikang leaves, and at the mouth of the Sobat he founds the Shilluk kingdom.",
+  "codes": [],
+  "labels": {
+    "booker": "the quest",
+    "thompson": [
+      "A",
+      "K"
+    ],
+    "journey": "partly"
+  },
+  "pilot": {
+    "named": {
+      "who": "Nyikang, an exiled prince, his unruly son Dak, and the loyal followers who left home with him.",
+      "where": "Lands along the Nile in a mythic past, between a deathless homeland and a country ruled by strangers.",
+      "wants": "He wants a place where he and his people can settle and he can rule.",
+      "obstacle": "He lost the succession at home, and his hosts in the new land turn against his son.",
+      "repeats": "The exiles settle among another people, a quarrel grows, a loyal servant brings warning, and a trick buys them time to move on.",
+      "opening": "Nyikang, a prince who leaves his deathless homeland after a quarrel over who should succeed his father, wanders with a band of followers and a dangerous son in search of land for a kingdom."
+    },
+    "masked": {
+      "who": "Someone, an exiled prince, his unruly son someone, and the loyal followers who left home with him.",
+      "where": "Lands along somewhere in a mythic past, between a deathless homeland and a country ruled by strangers.",
+      "wants": "He wants a place where he and his people can settle and he can rule.",
+      "obstacle": "He lost the succession at home, and his hosts in the new land turn against his son.",
+      "repeats": "The exiles settle among another people, a quarrel grows, a loyal servant brings warning, and a trick buys them time to move on.",
+      "opening": "Someone, a prince who leaves his deathless homeland after a quarrel over who should succeed his father, wanders with a band of followers and a dangerous son in search of land for a kingdom."
+    }
+  },
+  "evidence": {
+    "page": {
+      "tag": "fact",
+      "source": "https://en.wikipedia.org/w/index.php?oldid=1324322970",
+      "date": "2026-12-30",
+      "reason": "The source of every field tagged fact."
+    },
+    "title": {
+      "tag": "fact"
+    },
+    "wikipedia_url": {
+      "tag": "fact"
+    },
+    "tradition": {
+      "tag": "judged",
+      "by": "a language model, writer writer-06",
+      "reason": "The lane's grouping of the page, see scripts/myths/candidates.json."
+    },
+    "tradition_name": {
+      "tag": "judged",
+      "by": "a language model, writer writer-06",
+      "reason": "As tradition."
+    },
+    "region": {
+      "tag": "judged",
+      "by": "a language model, writer writer-06",
+      "reason": "As tradition."
+    },
+    "people": {
+      "tag": "judged",
+      "by": "a language model, writer writer-06",
+      "reason": "Read off the page text by the writer; null when the text names none."
+    },
+    "period": {
+      "tag": "judged",
+      "by": "a language model, writer writer-06",
+      "reason": "Only when the page text states it."
+    },
+    "standing": {
+      "tag": "judged",
+      "by": "a language model, writer writer-06",
+      "reason": "The lane's note on whether the tradition is living; a caution, not a finding."
+    },
+    "care": {
+      "tag": "judged",
+      "by": "a language model, writer writer-06",
+      "reason": "The lane's caution for the tradition, plus what the writer found the page to say about sacred or restricted material."
+    },
+    "licence": {
+      "tag": "fact"
+    },
+    "summary": {
+      "tag": "judged",
+      "by": "a language model, writer writer-06",
+      "reason": "A writer's paraphrase of the page's lead and story sections, told to add nothing from elsewhere. Prompt: data/myths/asked/writer.md."
+    },
+    "codes": {
+      "tag": "fact",
+      "reason": "Tale-type and motif numbers the page itself states, each with the words that state it. A code Wikipedia gives is Wikipedia's claim about the index, not checked against the index."
+    },
+    "labels": {
+      "tag": "judged",
+      "by": "a language model, writer writer-06",
+      "reason": "The writer's own sorting into Booker's seven plots, Thompson's chapters and a journey shape. Labels only."
+    },
+    "pilot": {
+      "tag": "judged",
+      "by": "a language model, writer writer-06",
+      "reason": "The story restated as the opening situation of a series, and again with names masked, by the same writer from the same text."
+    }
+  }
+}

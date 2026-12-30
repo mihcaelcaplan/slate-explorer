@@ -1,0 +1,120 @@
+{
+  "id": "fisher-king",
+  "title": "The Fisher King",
+  "tradition": "arthurian",
+  "tradition_name": "Arthurian",
+  "region": "Western Europe",
+  "people": "Arthurian legend (medieval French, German and Welsh sources)",
+  "period": "late 12th century, Chrétien de Troyes",
+  "standing": "historical literature",
+  "care": null,
+  "wikipedia_url": "https://en.wikipedia.org/wiki/Fisher_King",
+  "page": {
+    "title": "Fisher King",
+    "url": "https://en.wikipedia.org/w/index.php?oldid=1385997284",
+    "revid": 1385997284,
+    "revised": "2026-11-16T08:44:45Z",
+    "fetched": "2026-12-30",
+    "dump": "2026-12-01"
+  },
+  "licence": "Source page: CC BY-SA 4.0, by the contributors to the Wikipedia page listed. No wording of the page is kept here.",
+  "summary": "The Fisher King is the last of a line of British kings who guard the Holy Grail. A wound in the thigh or groin cripples him, and his kingdom turns barren with him; he passes the time fishing and waits for the knight who will cure him. In Chrétien's unfinished Perceval the knight comes to the Grail Castle. In Wolfram's Parzival the king is Anfortas, wounded as punishment for courting a woman not chosen for him. Parzival, his sister Herzeloyde's son, does not put the question that would heal him and wanders for years, but at last returns and cures him.",
+  "codes": [],
+  "labels": {
+    "booker": "the quest",
+    "thompson": [
+      "H",
+      "Q"
+    ],
+    "journey": "partly"
+  },
+  "pilot": {
+    "named": {
+      "who": "Anfortas, called the Fisher King, a wounded king who keeps the Grail, and Parzival, the young knight who is his nephew.",
+      "where": "Legendary Britain, in a hidden castle at the heart of a kingdom gone barren.",
+      "wants": "The king wants to be healed so that his land can live again.",
+      "obstacle": "Only the right knight asking the right question can cure him, and that knight left without asking.",
+      "repeats": "Knights arrive at the castle, see its wonders and fail the unspoken test, while the king goes on fishing and waiting.",
+      "opening": "Anfortas, a king who guards the Grail and whose wound has left both him and his land barren, waits in his castle for his nephew Parzival, a knight who once visited and did not ask the needed question."
+    },
+    "masked": {
+      "who": "Someone, called something, a wounded king who keeps a holy vessel, and someone, the young knight who is his nephew.",
+      "where": "Legendary somewhere, in a hidden castle at the heart of a kingdom gone barren.",
+      "wants": "The king wants to be healed so that his land can live again.",
+      "obstacle": "Only the right knight asking the right question can cure him, and that knight left without asking.",
+      "repeats": "Knights arrive at the castle, see its wonders and fail the unspoken test, while the king goes on fishing and waiting.",
+      "opening": "Someone, a king who guards a holy vessel and whose wound has left both him and his land barren, waits in his castle for his nephew someone, a knight who once visited and did not ask the needed question."
+    }
+  },
+  "evidence": {
+    "page": {
+      "tag": "fact",
+      "source": "https://en.wikipedia.org/w/index.php?oldid=1385997284",
+      "date": "2026-12-30",
+      "reason": "The source of every field tagged fact."
+    },
+    "title": {
+      "tag": "fact"
+    },
+    "wikipedia_url": {
+      "tag": "fact"
+    },
+    "tradition": {
+      "tag": "judged",
+      "by": "a language model, writer writer-06",
+      "reason": "The lane's grouping of the page, see scripts/myths/candidates.json."
+    },
+    "tradition_name": {
+      "tag": "judged",
+      "by": "a language model, writer writer-06",
+      "reason": "As tradition."
+    },
+    "region": {
+      "tag": "judged",
+      "by": "a language model, writer writer-06",
+      "reason": "As tradition."
+    },
+    "people": {
+      "tag": "judged",
+      "by": "a language model, writer writer-06",
+      "reason": "Read off the page text by the writer; null when the text names none."
+    },
+    "period": {
+      "tag": "judged",
+      "by": "a language model, writer writer-06",
+      "reason": "Only when the page text states it."
+    },
+    "standing": {
+      "tag": "judged",
+      "by": "a language model, writer writer-06",
+      "reason": "The lane's note on whether the tradition is living; a caution, not a finding."
+    },
+    "care": {
+      "tag": "judged",
+      "by": "a language model, writer writer-06",
+      "reason": "The lane's caution for the tradition, plus what the writer found the page to say about sacred or restricted material."
+    },
+    "licence": {
+      "tag": "fact"
+    },
+    "summary": {
+      "tag": "judged",
+      "by": "a language model, writer writer-06",
+      "reason": "A writer's paraphrase of the page's lead and story sections, told to add nothing from elsewhere. Prompt: data/myths/asked/writer.md."
+    },
+    "codes": {
+      "tag": "fact",
+      "reason": "Tale-type and motif numbers the page itself states, each with the words that state it. A code Wikipedia gives is Wikipedia's claim about the index, not checked against the index."
+    },
+    "labels": {
+      "tag": "judged",
+      "by": "a language model, writer writer-06",
+      "reason": "The writer's own sorting into Booker's seven plots, Thompson's chapters and a journey shape. Labels only."
+    },
+    "pilot": {
+      "tag": "judged",
+      "by": "a language model, writer writer-06",
+      "reason": "The story restated as the opening situation of a series, and again with names masked, by the same writer from the same text."
+    }
+  }
+}

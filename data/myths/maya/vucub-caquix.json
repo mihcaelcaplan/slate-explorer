@@ -1,0 +1,120 @@
+{
+  "id": "vucub-caquix",
+  "title": "Vucub-Caquix and the Hero Twins",
+  "tradition": "maya",
+  "tradition_name": "Maya",
+  "region": "Mesoamerica",
+  "people": "Kʼicheʼ Maya",
+  "period": "known before 200 CE; preserved in the 18th-century Popol Vuh document",
+  "standing": "historical texts; living Maya peoples and practice",
+  "care": "The Popol Vuh is a sacred text of the Kʼicheʼ Maya, a living people. Described from public encyclopaedic text only.",
+  "wikipedia_url": "https://en.wikipedia.org/wiki/Vucub_Caquix",
+  "page": {
+    "title": "Vucub Caquix",
+    "url": "https://en.wikipedia.org/w/index.php?oldid=1353517814",
+    "revid": 1353517814,
+    "revised": "2026-05-10T18:52:27Z",
+    "fetched": "2026-12-30",
+    "dump": "2026-12-01"
+  },
+  "licence": "Source page: CC BY-SA 4.0, by the contributors to the Wikipedia page listed. No wording of the page is kept here.",
+  "summary": "In the twilight world that lay between an earlier creation and today's, the great bird Vucub-Caquix passes himself off as both sun and moon. He has shining eyes and sits each day in a tall tree eating its fruit; he is father of Zipacna and of Cabrakan, the earthquake god. Hun-Ahpu, one of the Hero Twins, uses a blowgun to shoot him down from his perch, yet the bird still manages to tear off the hero's arm. In the end the demon loses eyes, teeth, riches and power. The Twins themselves go on to become the real sun and moon of the world that now exists.",
+  "codes": [],
+  "labels": {
+    "booker": "overcoming the monster",
+    "thompson": [
+      "A",
+      "B"
+    ],
+    "journey": "no"
+  },
+  "pilot": {
+    "named": {
+      "who": "Hun-Ahpu and his twin brother, two young heroes, and Vucub-Caquix, a great bird who claims to be the sun and moon.",
+      "where": "A dim twilight world between one creation and the next, around a tall fruit tree.",
+      "wants": "The twins want to bring down the false sun so a true one can rise.",
+      "obstacle": "The bird is powerful and rich, and even wounded he can tear off a hero's arm.",
+      "repeats": "The twins try one attack after another against the bird, paying for each with wounds.",
+      "opening": "Hun-Ahpu, a young hunter with a blowgun who works alongside his twin brother, sets out in a twilight world without a real sun to bring down Vucub-Caquix, a shining bird who has declared himself both sun and moon."
+    },
+    "masked": {
+      "who": "Someone and his twin brother, two young heroes, and someone, a great bird who claims to be the sun and moon.",
+      "where": "A dim twilight world between one creation and the next, around a tall fruit tree.",
+      "wants": "The twins want to bring down the false sun so a true one can rise.",
+      "obstacle": "The bird is powerful and rich, and even wounded he can tear off a hero's arm.",
+      "repeats": "The twins try one attack after another against the bird, paying for each with wounds.",
+      "opening": "Someone, a young hunter with a blowgun who works alongside his twin brother, sets out in a twilight world without a real sun to bring down someone, a shining bird who has declared himself both sun and moon."
+    }
+  },
+  "evidence": {
+    "page": {
+      "tag": "fact",
+      "source": "https://en.wikipedia.org/w/index.php?oldid=1353517814",
+      "date": "2026-12-30",
+      "reason": "The source of every field tagged fact."
+    },
+    "title": {
+      "tag": "fact"
+    },
+    "wikipedia_url": {
+      "tag": "fact"
+    },
+    "tradition": {
+      "tag": "judged",
+      "by": "a language model, writer writer-05",
+      "reason": "The lane's grouping of the page, see scripts/myths/candidates.json."
+    },
+    "tradition_name": {
+      "tag": "judged",
+      "by": "a language model, writer writer-05",
+      "reason": "As tradition."
+    },
+    "region": {
+      "tag": "judged",
+      "by": "a language model, writer writer-05",
+      "reason": "As tradition."
+    },
+    "people": {
+      "tag": "judged",
+      "by": "a language model, writer writer-05",
+      "reason": "Read off the page text by the writer; null when the text names none."
+    },
+    "period": {
+      "tag": "judged",
+      "by": "a language model, writer writer-05",
+      "reason": "Only when the page text states it."
+    },
+    "standing": {
+      "tag": "judged",
+      "by": "a language model, writer writer-05",
+      "reason": "The lane's note on whether the tradition is living; a caution, not a finding."
+    },
+    "care": {
+      "tag": "judged",
+      "by": "a language model, writer writer-05",
+      "reason": "The lane's caution for the tradition, plus what the writer found the page to say about sacred or restricted material."
+    },
+    "licence": {
+      "tag": "fact"
+    },
+    "summary": {
+      "tag": "judged",
+      "by": "a language model, writer writer-05",
+      "reason": "A writer's paraphrase of the page's lead and story sections, told to add nothing from elsewhere. Prompt: data/myths/asked/writer.md."
+    },
+    "codes": {
+      "tag": "fact",
+      "reason": "Tale-type and motif numbers the page itself states, each with the words that state it. A code Wikipedia gives is Wikipedia's claim about the index, not checked against the index."
+    },
+    "labels": {
+      "tag": "judged",
+      "by": "a language model, writer writer-05",
+      "reason": "The writer's own sorting into Booker's seven plots, Thompson's chapters and a journey shape. Labels only."
+    },
+    "pilot": {
+      "tag": "judged",
+      "by": "a language model, writer writer-05",
+      "reason": "The story restated as the opening situation of a series, and again with names masked, by the same writer from the same text."
+    }
+  }
+}

@@ -34,8 +34,9 @@ function genreRows(p) {
 }
 const shared = (a, b) => { let s = 0; for (const [g, x] of a) s += x * (b.get(g) || 0); return s; };
 
-// How much shared genres count beside the text. The text alone matches subjects (one sentence of a synopsis); with genres it finds
-// about twice as many shows by the same maker and more sequels: see data/taste/check.json.
+// How much shared genres count beside the text. On pairs that belong together (data/taste/scores.json) text plus genres beats text alone:
+// clearly for sequels, a little for shows by one maker. In the held-out check (check.json) it helps in the nearest 50 for one maker's
+// shows and not in the nearest 20. Neither is a person's taste.
 export const GENRE = 0.6;
 
 // Nearest shows that are not liked, nearest first: [{ id, score, closest_to }]

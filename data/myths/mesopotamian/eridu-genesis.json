@@ -1,0 +1,120 @@
+{
+  "id": "eridu-genesis",
+  "title": "Eridu Genesis (the Sumerian Flood Myth)",
+  "tradition": "mesopotamian",
+  "tradition_name": "Mesopotamian",
+  "region": "West Asia",
+  "people": "Sumerian",
+  "period": null,
+  "standing": "historical",
+  "care": null,
+  "wikipedia_url": "https://en.wikipedia.org/wiki/Eridu_Genesis",
+  "page": {
+    "title": "Eridu Genesis",
+    "url": "https://en.wikipedia.org/w/index.php?oldid=1385838930",
+    "revid": 1385838930,
+    "revised": "2026-11-15T13:28:36Z",
+    "fetched": "2026-12-30",
+    "dump": "2026-12-01"
+  },
+  "licence": "Source page: CC BY-SA 4.0, by the contributors to the Wikipedia page listed. No wording of the page is kept here.",
+  "summary": "The goddess Nintur, who gave birth to humankind, calls people from wandering to build cities and temples, and the first cities are founded, Eridu before the rest. In time human noise keeps the god Enlil from sleeping, and he decides to wipe people out with a flood. Enki warns one man, Ziusudra, ruler of Shuruppak, and tells him to build a great boat. Ziusudra boards it with his family and animals, and the storm lasts seven days and nights. When the sun god Utu appears, he bows and makes offerings. An and Enlil grant him unending life. Parts of the text are lost.",
+  "codes": [],
+  "labels": {
+    "booker": "rebirth",
+    "thompson": [
+      "A",
+      "Q"
+    ],
+    "journey": "partly"
+  },
+  "pilot": {
+    "named": {
+      "who": "Ziusudra is the ruler of Shuruppak, and Enki is the god who secretly warns him.",
+      "where": "The world is an early land of the first cities, watched over by gods.",
+      "wants": "He wants to save his family and the animals from a coming flood.",
+      "obstacle": "The god Enlil has resolved to destroy humankind because its noise keeps him awake.",
+      "repeats": "The gods decide something about humankind, and Ziusudra must act on Enki's advice to survive it.",
+      "opening": "Ziusudra, the ruler of the early city of Shuruppak, who is warned by the god Enki that a flood is about to destroy humankind and builds a huge boat to carry his family and the animals through it."
+    },
+    "masked": {
+      "who": "Someone is the ruler of somewhere, and someone is the god who secretly warns him.",
+      "where": "The world is an early land of the first cities, watched over by gods.",
+      "wants": "He wants to save his family and the animals from a coming flood.",
+      "obstacle": "The god someone has resolved to destroy humankind because its noise keeps him awake.",
+      "repeats": "The gods decide something about humankind, and someone must act on someone's advice to survive it.",
+      "opening": "Someone, the ruler of the early city of somewhere, who is warned by the god someone that a flood is about to destroy humankind and builds a huge boat to carry his family and the animals through it."
+    }
+  },
+  "evidence": {
+    "page": {
+      "tag": "fact",
+      "source": "https://en.wikipedia.org/w/index.php?oldid=1385838930",
+      "date": "2026-12-30",
+      "reason": "The source of every field tagged fact."
+    },
+    "title": {
+      "tag": "fact"
+    },
+    "wikipedia_url": {
+      "tag": "fact"
+    },
+    "tradition": {
+      "tag": "judged",
+      "by": "a language model, writer writer-15",
+      "reason": "The lane's grouping of the page, see scripts/myths/candidates.json."
+    },
+    "tradition_name": {
+      "tag": "judged",
+      "by": "a language model, writer writer-15",
+      "reason": "As tradition."
+    },
+    "region": {
+      "tag": "judged",
+      "by": "a language model, writer writer-15",
+      "reason": "As tradition."
+    },
+    "people": {
+      "tag": "judged",
+      "by": "a language model, writer writer-15",
+      "reason": "Read off the page text by the writer; null when the text names none."
+    },
+    "period": {
+      "tag": "judged",
+      "by": "a language model, writer writer-15",
+      "reason": "Only when the page text states it."
+    },
+    "standing": {
+      "tag": "judged",
+      "by": "a language model, writer writer-15",
+      "reason": "The lane's note on whether the tradition is living; a caution, not a finding."
+    },
+    "care": {
+      "tag": "judged",
+      "by": "a language model, writer writer-15",
+      "reason": "The lane's caution for the tradition, plus what the writer found the page to say about sacred or restricted material."
+    },
+    "licence": {
+      "tag": "fact"
+    },
+    "summary": {
+      "tag": "judged",
+      "by": "a language model, writer writer-15",
+      "reason": "A writer's paraphrase of the page's lead and story sections, told to add nothing from elsewhere. Prompt: data/myths/asked/writer.md."
+    },
+    "codes": {
+      "tag": "fact",
+      "reason": "Tale-type and motif numbers the page itself states, each with the words that state it. A code Wikipedia gives is Wikipedia's claim about the index, not checked against the index."
+    },
+    "labels": {
+      "tag": "judged",
+      "by": "a language model, writer writer-15",
+      "reason": "The writer's own sorting into Booker's seven plots, Thompson's chapters and a journey shape. Labels only."
+    },
+    "pilot": {
+      "tag": "judged",
+      "by": "a language model, writer writer-15",
+      "reason": "The story restated as the opening situation of a series, and again with names masked, by the same writer from the same text."
+    }
+  }
+}

@@ -1,0 +1,120 @@
+{
+  "id": "dhruva",
+  "title": "Dhruva",
+  "tradition": "hindu",
+  "tradition_name": "Hindu",
+  "region": "South Asia",
+  "people": "Hindu",
+  "period": "told in the Vishnu Purana and the Bhagavata Purana",
+  "standing": "living tradition; sacred narrative for many",
+  "care": "Sacred to practising Hindus. Described from public encyclopaedic text only. The story is sacred to practising Hindus and is described here only from a public encyclopaedic text.",
+  "wikipedia_url": "https://en.wikipedia.org/wiki/Dhruva",
+  "page": {
+    "title": "Dhruva",
+    "url": "https://en.wikipedia.org/w/index.php?oldid=1381327141",
+    "revid": 1381327141,
+    "revised": "2026-10-21T17:11:54Z",
+    "fetched": "2026-12-30",
+    "dump": "2026-12-01"
+  },
+  "licence": "Source page: CC BY-SA 4.0, by the contributors to the Wikipedia page listed. No wording of the page is kept here.",
+  "summary": "Five-year-old Dhruva, son of King Uttānapāda, tries to sit on his father's lap and is cruelly scolded by the king's favoured wife, Suruchi. He goes to the forest to seek Vishnu. The sage Narada tries to dissuade him, then teaches him how to pray. After six months of meditation without food or water, Vishnu appears. Dhruva asks only for a life of devotion and is granted a lasting place as the Pole Star. He goes home and becomes a just king. When a Yaksha kills his half-brother, he makes war on them and slays even the innocent, until his grandfather Manu calms him and he apologises.",
+  "codes": [],
+  "labels": {
+    "booker": "the quest",
+    "thompson": [
+      "V",
+      "Q"
+    ],
+    "journey": "yes"
+  },
+  "pilot": {
+    "named": {
+      "who": "Dhruva is a five-year-old prince, the son of the king's less favoured wife, Suniti.",
+      "where": "The story is set between a royal court and a forest where sages and gods appear.",
+      "wants": "He wants a place that nobody can take from him, and seeks it from Vishnu himself.",
+      "obstacle": "His stepmother Suruchi drives him from his father's lap, and the discipline he takes on is very hard for a child.",
+      "repeats": "Each slight or loss from his family tests his resolve, and a wiser elder comes to guide or restrain him.",
+      "opening": "Dhruva, a five-year-old prince pushed from his father's lap by his stepmother Suruchi, who leaves the palace for the forest to seek the god Vishnu, and who is taught there by the sage Narada how to pray."
+    },
+    "masked": {
+      "who": "Someone is a five-year-old prince, the son of the king's less favoured wife, someone.",
+      "where": "The story is set between a royal court and a forest where sages and gods appear.",
+      "wants": "He wants a place that nobody can take from him, and seeks it from someone himself.",
+      "obstacle": "His stepmother someone drives him from his father's lap, and the discipline he takes on is very hard for a child.",
+      "repeats": "Each slight or loss from his family tests his resolve, and a wiser elder comes to guide or restrain him.",
+      "opening": "Someone, a five-year-old prince pushed from his father's lap by his stepmother someone, who leaves the palace for the forest to seek the god someone, and who is taught there by the sage someone how to pray."
+    }
+  },
+  "evidence": {
+    "page": {
+      "tag": "fact",
+      "source": "https://en.wikipedia.org/w/index.php?oldid=1381327141",
+      "date": "2026-12-30",
+      "reason": "The source of every field tagged fact."
+    },
+    "title": {
+      "tag": "fact"
+    },
+    "wikipedia_url": {
+      "tag": "fact"
+    },
+    "tradition": {
+      "tag": "judged",
+      "by": "a language model, writer writer-18",
+      "reason": "The lane's grouping of the page, see scripts/myths/candidates.json."
+    },
+    "tradition_name": {
+      "tag": "judged",
+      "by": "a language model, writer writer-18",
+      "reason": "As tradition."
+    },
+    "region": {
+      "tag": "judged",
+      "by": "a language model, writer writer-18",
+      "reason": "As tradition."
+    },
+    "people": {
+      "tag": "judged",
+      "by": "a language model, writer writer-18",
+      "reason": "Read off the page text by the writer; null when the text names none."
+    },
+    "period": {
+      "tag": "judged",
+      "by": "a language model, writer writer-18",
+      "reason": "Only when the page text states it."
+    },
+    "standing": {
+      "tag": "judged",
+      "by": "a language model, writer writer-18",
+      "reason": "The lane's note on whether the tradition is living; a caution, not a finding."
+    },
+    "care": {
+      "tag": "judged",
+      "by": "a language model, writer writer-18",
+      "reason": "The lane's caution for the tradition, plus what the writer found the page to say about sacred or restricted material."
+    },
+    "licence": {
+      "tag": "fact"
+    },
+    "summary": {
+      "tag": "judged",
+      "by": "a language model, writer writer-18",
+      "reason": "A writer's paraphrase of the page's lead and story sections, told to add nothing from elsewhere. Prompt: data/myths/asked/writer.md."
+    },
+    "codes": {
+      "tag": "fact",
+      "reason": "Tale-type and motif numbers the page itself states, each with the words that state it. A code Wikipedia gives is Wikipedia's claim about the index, not checked against the index."
+    },
+    "labels": {
+      "tag": "judged",
+      "by": "a language model, writer writer-18",
+      "reason": "The writer's own sorting into Booker's seven plots, Thompson's chapters and a journey shape. Labels only."
+    },
+    "pilot": {
+      "tag": "judged",
+      "by": "a language model, writer writer-18",
+      "reason": "The story restated as the opening situation of a series, and again with names masked, by the same writer from the same text."
+    }
+  }
+}

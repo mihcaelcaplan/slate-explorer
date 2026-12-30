@@ -1,0 +1,121 @@
+{
+  "id": "perceval-the-story-of-the-grail",
+  "title": "Perceval, the Story of the Grail",
+  "tradition": "arthurian",
+  "tradition_name": "Arthurian",
+  "region": "Western Europe",
+  "people": null,
+  "period": "late 12th century, in Old French",
+  "standing": "historical literature",
+  "care": null,
+  "wikipedia_url": "https://en.wikipedia.org/wiki/Perceval,_the_Story_of_the_Grail",
+  "page": {
+    "title": "Perceval, the Story of the Grail",
+    "url": "https://en.wikipedia.org/w/index.php?oldid=1388273971",
+    "revid": 1388273971,
+    "revised": "2026-11-27T10:54:32Z",
+    "fetched": "2026-12-30",
+    "dump": "2026-12-01"
+  },
+  "licence": "Source page: CC BY-SA 4.0, by the contributors to the Wikipedia page listed. No wording of the page is kept here.",
+  "summary": "Perceval, brought up by his mother in the woods of Wales, meets some knights and leaves for King Arthur's court to become one. He kills a troublesome knight, learns from Gornemant and rescues Blancheflor. Riding home to see his mother, he is lodged by the Fisher King and watches a bleeding lance and a golden grail carried past. Taught not to talk too much, he asks nothing, and later hears that a question would have cured the king, and that his mother is dead. He takes revenge on Kay and joins the court, but is blamed again for his silence. The poem turns to Gawain's adventures and stops unfinished.",
+  "codes": [],
+  "labels": {
+    "booker": "the quest",
+    "thompson": [
+      "H",
+      "D",
+      "C"
+    ],
+    "journey": "partly"
+  },
+  "pilot": {
+    "named": {
+      "who": "Perceval is a boy raised by his mother in the woods who becomes a knight of King Arthur.",
+      "where": "The story moves between the forests of Wales, Arthur's court and the castle of the Fisher King.",
+      "wants": "He wants to be a knight and to see his mother again.",
+      "obstacle": "His lack of worldly knowledge makes him stay silent when one question would heal a wounded king.",
+      "repeats": "He rides out, meets strangers in need, wins fights and learns too late what he should have said.",
+      "opening": "Perceval, a boy raised in the woods by his mother, who leaves home to become a knight at King Arthur's court and, while a guest of the wounded Fisher King, fails to ask about a mysterious grail."
+    },
+    "masked": {
+      "who": "Someone is a boy raised by his mother in the woods who becomes a knight of someone, a king.",
+      "where": "The story moves between the forests of somewhere, a king's court and the castle of another king.",
+      "wants": "He wants to be a knight and to see his mother again.",
+      "obstacle": "His lack of worldly knowledge makes him stay silent when one question would heal a wounded king.",
+      "repeats": "He rides out, meets strangers in need, wins fights and learns too late what he should have said.",
+      "opening": "Someone, a boy raised in the woods by his mother, who leaves home to become a knight at a king's court and, while a guest of another, wounded king, fails to ask about a mysterious serving dish."
+    }
+  },
+  "evidence": {
+    "page": {
+      "tag": "fact",
+      "source": "https://en.wikipedia.org/w/index.php?oldid=1388273971",
+      "date": "2026-12-30",
+      "reason": "The source of every field tagged fact."
+    },
+    "title": {
+      "tag": "fact"
+    },
+    "wikipedia_url": {
+      "tag": "fact"
+    },
+    "tradition": {
+      "tag": "judged",
+      "by": "a language model, writer writer-15",
+      "reason": "The lane's grouping of the page, see scripts/myths/candidates.json."
+    },
+    "tradition_name": {
+      "tag": "judged",
+      "by": "a language model, writer writer-15",
+      "reason": "As tradition."
+    },
+    "region": {
+      "tag": "judged",
+      "by": "a language model, writer writer-15",
+      "reason": "As tradition."
+    },
+    "people": {
+      "tag": "judged",
+      "by": "a language model, writer writer-15",
+      "reason": "Read off the page text by the writer; null when the text names none."
+    },
+    "period": {
+      "tag": "judged",
+      "by": "a language model, writer writer-15",
+      "reason": "Only when the page text states it."
+    },
+    "standing": {
+      "tag": "judged",
+      "by": "a language model, writer writer-15",
+      "reason": "The lane's note on whether the tradition is living; a caution, not a finding."
+    },
+    "care": {
+      "tag": "judged",
+      "by": "a language model, writer writer-15",
+      "reason": "The lane's caution for the tradition, plus what the writer found the page to say about sacred or restricted material."
+    },
+    "licence": {
+      "tag": "fact"
+    },
+    "summary": {
+      "tag": "judged",
+      "by": "a language model, writer writer-15",
+      "reason": "A writer's paraphrase of the page's lead and story sections, told to add nothing from elsewhere. Prompt: data/myths/asked/writer.md."
+    },
+    "codes": {
+      "tag": "fact",
+      "reason": "Tale-type and motif numbers the page itself states, each with the words that state it. A code Wikipedia gives is Wikipedia's claim about the index, not checked against the index."
+    },
+    "labels": {
+      "tag": "judged",
+      "by": "a language model, writer writer-15",
+      "reason": "The writer's own sorting into Booker's seven plots, Thompson's chapters and a journey shape. Labels only."
+    },
+    "pilot": {
+      "tag": "judged",
+      "by": "a language model, writer writer-15",
+      "reason": "The story restated as the opening situation of a series, and again with names masked, by the same writer from the same text."
+    }
+  }
+}

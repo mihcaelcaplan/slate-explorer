@@ -1,0 +1,120 @@
+{
+  "id": "song-of-roland",
+  "title": "The Song of Roland",
+  "tradition": "european-medieval",
+  "tradition_name": "Germanic and other European epic and legend",
+  "region": "Europe",
+  "people": "French (Frankish)",
+  "period": "11th century; an early version composed about 1040",
+  "standing": "historical literature and folk legend",
+  "care": "The text says the poem's account of the battle is not supported by history, in which the attackers were Basques.",
+  "wikipedia_url": "https://en.wikipedia.org/wiki/Song_of_Roland",
+  "page": {
+    "title": "Song of Roland",
+    "url": "https://en.wikipedia.org/w/index.php?oldid=1383797395",
+    "revid": 1383797395,
+    "revised": "2026-11-04T22:54:28Z",
+    "fetched": "2026-12-30",
+    "dump": "2026-12-01"
+  },
+  "licence": "Source page: CC BY-SA 4.0, by the contributors to the Wikipedia page listed. No wording of the page is kept here.",
+  "summary": "After seven years' war in Spain, Charlemagne accepts a peace offer from King Marsile of Zaragoza. His nephew Roland names his stepfather Ganelon as envoy; Ganelon, fearing death and blaming Roland, tells the Saracens how to trap the army's rearguard. At Roncesvalles Roland, Oliver and Archbishop Turpin are overwhelmed. Roland at first refuses to sound his horn, then blows it so hard his temples bleed, and dies; angels bear his soul to Paradise. Charlemagne returns, drives the enemy into the Ebro, kills the emir Baligant and takes Zaragoza. Ganelon is tried; after Thierry beats Pinabel in combat, he is torn apart by horses.",
+  "codes": [],
+  "labels": {
+    "booker": "tragedy",
+    "thompson": [
+      "K",
+      "P"
+    ],
+    "journey": "no"
+  },
+  "pilot": {
+    "named": {
+      "who": "Roland, a war leader of the Franks, his uncle the emperor Charlemagne, his friend Oliver, and his stepfather Ganelon, who resents him.",
+      "where": "Spain and the mountain passes into Francia during the long war of Charlemagne, as the poem imagines it.",
+      "wants": "Roland wants to serve his emperor with honour and bring the army home.",
+      "obstacle": "His own stepfather is plotting with the enemy, and his pride keeps him from calling for help.",
+      "repeats": "The boldness of Roland wins a fight but deepens the grudge of Ganelon, and Oliver urges a caution that Roland refuses.",
+      "opening": "Roland, a commander of the Franks and nephew of the emperor Charlemagne, who after seven years of war in Spain puts forward his stepfather Ganelon for an embassy, making an enemy who plots against him with the other side."
+    },
+    "masked": {
+      "who": "Someone, a war leader of a group, his uncle the emperor someone, his friend someone, and his stepfather someone, who resents him.",
+      "where": "Somewhere and the mountain passes into somewhere during the long war of someone, as the poem imagines it.",
+      "wants": "Someone wants to serve his emperor with honour and bring the army home.",
+      "obstacle": "His own stepfather is plotting with the enemy, and his pride keeps him from calling for help.",
+      "repeats": "The boldness of someone wins a fight but deepens the grudge of someone, and someone urges a caution that someone refuses.",
+      "opening": "Someone, a commander of a group and nephew of the emperor someone, who after seven years of war in somewhere puts forward his stepfather someone for an embassy, making an enemy who plots against him with the other side."
+    }
+  },
+  "evidence": {
+    "page": {
+      "tag": "fact",
+      "source": "https://en.wikipedia.org/w/index.php?oldid=1383797395",
+      "date": "2026-12-30",
+      "reason": "The source of every field tagged fact."
+    },
+    "title": {
+      "tag": "fact"
+    },
+    "wikipedia_url": {
+      "tag": "fact"
+    },
+    "tradition": {
+      "tag": "judged",
+      "by": "a language model, writer writer-08",
+      "reason": "The lane's grouping of the page, see scripts/myths/candidates.json."
+    },
+    "tradition_name": {
+      "tag": "judged",
+      "by": "a language model, writer writer-08",
+      "reason": "As tradition."
+    },
+    "region": {
+      "tag": "judged",
+      "by": "a language model, writer writer-08",
+      "reason": "As tradition."
+    },
+    "people": {
+      "tag": "judged",
+      "by": "a language model, writer writer-08",
+      "reason": "Read off the page text by the writer; null when the text names none."
+    },
+    "period": {
+      "tag": "judged",
+      "by": "a language model, writer writer-08",
+      "reason": "Only when the page text states it."
+    },
+    "standing": {
+      "tag": "judged",
+      "by": "a language model, writer writer-08",
+      "reason": "The lane's note on whether the tradition is living; a caution, not a finding."
+    },
+    "care": {
+      "tag": "judged",
+      "by": "a language model, writer writer-08",
+      "reason": "The lane's caution for the tradition, plus what the writer found the page to say about sacred or restricted material."
+    },
+    "licence": {
+      "tag": "fact"
+    },
+    "summary": {
+      "tag": "judged",
+      "by": "a language model, writer writer-08",
+      "reason": "A writer's paraphrase of the page's lead and story sections, told to add nothing from elsewhere. Prompt: data/myths/asked/writer.md."
+    },
+    "codes": {
+      "tag": "fact",
+      "reason": "Tale-type and motif numbers the page itself states, each with the words that state it. A code Wikipedia gives is Wikipedia's claim about the index, not checked against the index."
+    },
+    "labels": {
+      "tag": "judged",
+      "by": "a language model, writer writer-08",
+      "reason": "The writer's own sorting into Booker's seven plots, Thompson's chapters and a journey shape. Labels only."
+    },
+    "pilot": {
+      "tag": "judged",
+      "by": "a language model, writer writer-08",
+      "reason": "The story restated as the opening situation of a series, and again with names masked, by the same writer from the same text."
+    }
+  }
+}

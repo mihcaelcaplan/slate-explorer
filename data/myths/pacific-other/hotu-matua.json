@@ -1,0 +1,120 @@
+{
+  "id": "hotu-matua",
+  "title": "Hotu Matuꞌa and the settling of Easter Island",
+  "tradition": "pacific-other",
+  "tradition_name": "Other Pacific (Samoa, Tonga, Tahiti, Rapa Nui, Melanesia, Micronesia)",
+  "region": "Oceania",
+  "people": "Rapa Nui",
+  "period": null,
+  "standing": "living traditions",
+  "care": "Oral traditions of living peoples. Only what the public page tells is used. This is oral history of the Rapa Nui, a living people; the page says that most of its details are unlikely to be verifiable.",
+  "wikipedia_url": "https://en.wikipedia.org/wiki/Hotu_Matuꞌa",
+  "page": {
+    "title": "Hotu Matuꞌa",
+    "url": "https://en.wikipedia.org/w/index.php?oldid=1385701137",
+    "revid": 1385701137,
+    "revised": "2026-11-14T20:32:16Z",
+    "fetched": "2026-12-30",
+    "dump": "2026-12-01"
+  },
+  "licence": "Source page: CC BY-SA 4.0, by the contributors to the Wikipedia page listed. No wording of the page is kept here.",
+  "summary": "In the land of Hiva, King Hotu Matuꞌa needs a new country for his people. His adviser Hau-Maka dreams that his spirit travels far away and comes to an island. On waking he tells the king, who sends seven men across the ocean to look for it. They find the island and come back to Hiva. The king then sails there himself with his queen, Vakai, and his settlers, and they land at Anakena beach. His people spread over the island, now called Easter Island, and divide it among clans that trace their descent from his sons.",
+  "codes": [],
+  "labels": {
+    "booker": "the quest",
+    "thompson": [
+      "A",
+      "D"
+    ],
+    "journey": "partly"
+  },
+  "pilot": {
+    "named": {
+      "who": "Hotu Matuꞌa is a king who travels with his queen, Vakai, guided by a dream of his adviser Hau-Maka.",
+      "where": "The land of Hiva, the open ocean, and a far island where nobody yet lives.",
+      "wants": "He wants to find a new land and settle his people there.",
+      "obstacle": "The island is known only from a dream, and it lies far away across the sea.",
+      "repeats": "Scouts and settlers cross the ocean, explore more of the island, and share it out among the growing clans.",
+      "opening": "Hotu Matuꞌa, a king in search of new land, who trusts his adviser's dream of a distant island, sends seven men to find it, and then sails there with his queen and his people to make a home."
+    },
+    "masked": {
+      "who": "Someone is a king who travels with his queen, someone, guided by a dream of his adviser someone.",
+      "where": "The land of somewhere, the open ocean, and a far island where nobody yet lives.",
+      "wants": "He wants to find a new land and settle his people there.",
+      "obstacle": "The island is known only from a dream, and it lies far away across the sea.",
+      "repeats": "Scouts and settlers cross the ocean, explore more of the island, and share it out among the growing clans.",
+      "opening": "Someone, a king in search of new land, who trusts his adviser's dream of a distant island, sends seven men to find it, and then sails there with his queen and his people to make a home."
+    }
+  },
+  "evidence": {
+    "page": {
+      "tag": "fact",
+      "source": "https://en.wikipedia.org/w/index.php?oldid=1385701137",
+      "date": "2026-12-30",
+      "reason": "The source of every field tagged fact."
+    },
+    "title": {
+      "tag": "fact"
+    },
+    "wikipedia_url": {
+      "tag": "fact"
+    },
+    "tradition": {
+      "tag": "judged",
+      "by": "a language model, writer writer-12",
+      "reason": "The lane's grouping of the page, see scripts/myths/candidates.json."
+    },
+    "tradition_name": {
+      "tag": "judged",
+      "by": "a language model, writer writer-12",
+      "reason": "As tradition."
+    },
+    "region": {
+      "tag": "judged",
+      "by": "a language model, writer writer-12",
+      "reason": "As tradition."
+    },
+    "people": {
+      "tag": "judged",
+      "by": "a language model, writer writer-12",
+      "reason": "Read off the page text by the writer; null when the text names none."
+    },
+    "period": {
+      "tag": "judged",
+      "by": "a language model, writer writer-12",
+      "reason": "Only when the page text states it."
+    },
+    "standing": {
+      "tag": "judged",
+      "by": "a language model, writer writer-12",
+      "reason": "The lane's note on whether the tradition is living; a caution, not a finding."
+    },
+    "care": {
+      "tag": "judged",
+      "by": "a language model, writer writer-12",
+      "reason": "The lane's caution for the tradition, plus what the writer found the page to say about sacred or restricted material."
+    },
+    "licence": {
+      "tag": "fact"
+    },
+    "summary": {
+      "tag": "judged",
+      "by": "a language model, writer writer-12",
+      "reason": "A writer's paraphrase of the page's lead and story sections, told to add nothing from elsewhere. Prompt: data/myths/asked/writer.md."
+    },
+    "codes": {
+      "tag": "fact",
+      "reason": "Tale-type and motif numbers the page itself states, each with the words that state it. A code Wikipedia gives is Wikipedia's claim about the index, not checked against the index."
+    },
+    "labels": {
+      "tag": "judged",
+      "by": "a language model, writer writer-12",
+      "reason": "The writer's own sorting into Booker's seven plots, Thompson's chapters and a journey shape. Labels only."
+    },
+    "pilot": {
+      "tag": "judged",
+      "by": "a language model, writer writer-12",
+      "reason": "The story restated as the opening situation of a series, and again with names masked, by the same writer from the same text."
+    }
+  }
+}

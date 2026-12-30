@@ -1,0 +1,120 @@
+{
+  "id": "book-of-the-heavenly-cow",
+  "title": "The Destruction of Mankind (Book of the Heavenly Cow)",
+  "tradition": "egyptian",
+  "tradition_name": "Egyptian",
+  "region": "North Africa",
+  "people": "Ancient Egyptian",
+  "period": "recorded in the New Kingdom, perhaps composed earlier",
+  "standing": "historical",
+  "care": null,
+  "wikipedia_url": "https://en.wikipedia.org/wiki/Book_of_the_Heavenly_Cow",
+  "page": {
+    "title": "Book of the Heavenly Cow",
+    "url": "https://en.wikipedia.org/w/index.php?oldid=1383635644",
+    "revid": 1383635644,
+    "revised": "2026-11-03T21:11:09Z",
+    "fetched": "2026-12-30",
+    "dump": "2026-12-01"
+  },
+  "licence": "Source page: CC BY-SA 4.0, by the contributors to the Wikipedia page listed. No wording of the page is kept here.",
+  "summary": "Humankind plots against the sun god Ra. After taking counsel with the other gods, Ra sends the goddess Hathor as his violent Eye to punish them. She slaughters the rebels, and death enters the world. To save those who are left, Ra tricks her with beer dyed to look like blood; she drinks it and becomes drunk. Ra then withdraws to the sky on the back of Nut, the heavenly cow, held up by Shu and the Heh gods. The survivors live apart from him, the underworld is made, and the rule of humankind passes to Osiris, with Thoth as deputy over the night sky.",
+  "codes": [],
+  "labels": {
+    "booker": "none of these",
+    "thompson": [
+      "A",
+      "Q"
+    ],
+    "journey": "no"
+  },
+  "pilot": {
+    "named": {
+      "who": "Ra, the sun god who rules gods and people, and Hathor, the goddess he sends out as his avenging eye.",
+      "where": "Egypt at the beginning of time, when the creator still lives on earth among humankind.",
+      "wants": "He wants to put down the rebellion of humankind without losing all of them.",
+      "obstacle": "The goddess he unleashed keeps killing, and the unity between him and his creatures is broken.",
+      "repeats": "People test the god's rule, the gods meet in council, and a punishment is sent that then has to be reined in.",
+      "opening": "Ra, the sun god and ruler of the first world, who learns that humankind is plotting against him, sends the goddess Hathor to punish the rebels and must then find a way to stop her."
+    },
+    "masked": {
+      "who": "Someone, the sun god who rules gods and people, and someone, the goddess he sends out as his avenging eye.",
+      "where": "Somewhere at the beginning of time, when the creator still lives on earth among humankind.",
+      "wants": "He wants to put down the rebellion of humankind without losing all of them.",
+      "obstacle": "The goddess he unleashed keeps killing, and the unity between him and his creatures is broken.",
+      "repeats": "People test the god's rule, the gods meet in council, and a punishment is sent that then has to be reined in.",
+      "opening": "Someone, the sun god and ruler of the first world, who learns that humankind is plotting against him, sends the goddess someone to punish the rebels and must then find a way to stop her."
+    }
+  },
+  "evidence": {
+    "page": {
+      "tag": "fact",
+      "source": "https://en.wikipedia.org/w/index.php?oldid=1383635644",
+      "date": "2026-12-30",
+      "reason": "The source of every field tagged fact."
+    },
+    "title": {
+      "tag": "fact"
+    },
+    "wikipedia_url": {
+      "tag": "fact"
+    },
+    "tradition": {
+      "tag": "judged",
+      "by": "a language model, writer writer-06",
+      "reason": "The lane's grouping of the page, see scripts/myths/candidates.json."
+    },
+    "tradition_name": {
+      "tag": "judged",
+      "by": "a language model, writer writer-06",
+      "reason": "As tradition."
+    },
+    "region": {
+      "tag": "judged",
+      "by": "a language model, writer writer-06",
+      "reason": "As tradition."
+    },
+    "people": {
+      "tag": "judged",
+      "by": "a language model, writer writer-06",
+      "reason": "Read off the page text by the writer; null when the text names none."
+    },
+    "period": {
+      "tag": "judged",
+      "by": "a language model, writer writer-06",
+      "reason": "Only when the page text states it."
+    },
+    "standing": {
+      "tag": "judged",
+      "by": "a language model, writer writer-06",
+      "reason": "The lane's note on whether the tradition is living; a caution, not a finding."
+    },
+    "care": {
+      "tag": "judged",
+      "by": "a language model, writer writer-06",
+      "reason": "The lane's caution for the tradition, plus what the writer found the page to say about sacred or restricted material."
+    },
+    "licence": {
+      "tag": "fact"
+    },
+    "summary": {
+      "tag": "judged",
+      "by": "a language model, writer writer-06",
+      "reason": "A writer's paraphrase of the page's lead and story sections, told to add nothing from elsewhere. Prompt: data/myths/asked/writer.md."
+    },
+    "codes": {
+      "tag": "fact",
+      "reason": "Tale-type and motif numbers the page itself states, each with the words that state it. A code Wikipedia gives is Wikipedia's claim about the index, not checked against the index."
+    },
+    "labels": {
+      "tag": "judged",
+      "by": "a language model, writer writer-06",
+      "reason": "The writer's own sorting into Booker's seven plots, Thompson's chapters and a journey shape. Labels only."
+    },
+    "pilot": {
+      "tag": "judged",
+      "by": "a language model, writer writer-06",
+      "reason": "The story restated as the opening situation of a series, and again with names masked, by the same writer from the same text."
+    }
+  }
+}

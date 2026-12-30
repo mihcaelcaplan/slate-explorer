@@ -1,0 +1,120 @@
+{
+  "id": "golden-fleece",
+  "title": "The Golden Fleece",
+  "tradition": "greek",
+  "tradition_name": "Greek",
+  "region": "Mediterranean Europe",
+  "people": "Greek",
+  "period": "current in the time of Homer, eighth century BC",
+  "standing": "historical; retold continuously",
+  "care": null,
+  "wikipedia_url": "https://en.wikipedia.org/wiki/Golden_Fleece",
+  "page": {
+    "title": "Golden Fleece",
+    "url": "https://en.wikipedia.org/w/index.php?oldid=1372782349",
+    "revid": 1372782349,
+    "revised": "2026-09-02T06:39:51Z",
+    "fetched": "2026-12-30",
+    "dump": "2026-12-01"
+  },
+  "licence": "Source page: CC BY-SA 4.0, by the contributors to the Wikipedia page listed. No wording of the page is kept here.",
+  "summary": "Ino, second wife of King Athamas, plots against her stepchildren Phrixus and Helle. Their mother Nephele sends a winged ram with a golden coat, which carries them over the sea. Helle falls and drowns, but Phrixus reaches Colchis, where the ram is sacrificed. King Aeëtes keeps its fleece on an oak in a sacred grove, watched by a dragon that never sleeps. Later King Pelias sends Jason to fetch the fleece so that he may take the throne of Iolcus. Jason sails with the Argonauts, is challenged by Aeëtes to yoke fire-breathing bulls, and steals the fleece with help from the king's daughter Medea.",
+  "codes": [],
+  "labels": {
+    "booker": "the quest",
+    "thompson": [
+      "H",
+      "B"
+    ],
+    "journey": "yes"
+  },
+  "pilot": {
+    "named": {
+      "who": "Jason is a claimant to a throne, leading the crew called the Argonauts.",
+      "where": "The story is set at sea and in the far kingdom of Colchis, in an age of gods and heroes.",
+      "wants": "He wants to bring back the Golden Fleece and so win the throne of Iolcus.",
+      "obstacle": "King Aeëtes sets him deadly tasks, and a sleepless dragon guards the prize.",
+      "repeats": "Each time the crew comes closer to the prize, another task or guardian must be faced, often with the help of the king's daughter Medea.",
+      "opening": "Jason, a claimant to the throne of Iolcus, who is sent by King Pelias to a distant kingdom to fetch the Golden Fleece, and who must rely on his crew and on Medea, the daughter of its keeper."
+    },
+    "masked": {
+      "who": "Someone is a claimant to a throne, leading the crew called a group.",
+      "where": "The story is set at sea and in the far kingdom of somewhere, in an age of gods and heroes.",
+      "wants": "He wants to bring back a royal treasure and so win the throne of somewhere.",
+      "obstacle": "King someone sets him deadly tasks, and a sleepless dragon guards the prize.",
+      "repeats": "Each time the crew comes closer to the prize, another task or guardian must be faced, often with the help of the king's daughter someone.",
+      "opening": "Someone, a claimant to the throne of somewhere, who is sent by King someone to a distant kingdom to fetch a royal treasure, and who must rely on his crew and on someone, the daughter of its keeper."
+    }
+  },
+  "evidence": {
+    "page": {
+      "tag": "fact",
+      "source": "https://en.wikipedia.org/w/index.php?oldid=1372782349",
+      "date": "2026-12-30",
+      "reason": "The source of every field tagged fact."
+    },
+    "title": {
+      "tag": "fact"
+    },
+    "wikipedia_url": {
+      "tag": "fact"
+    },
+    "tradition": {
+      "tag": "judged",
+      "by": "a language model, writer writer-18",
+      "reason": "The lane's grouping of the page, see scripts/myths/candidates.json."
+    },
+    "tradition_name": {
+      "tag": "judged",
+      "by": "a language model, writer writer-18",
+      "reason": "As tradition."
+    },
+    "region": {
+      "tag": "judged",
+      "by": "a language model, writer writer-18",
+      "reason": "As tradition."
+    },
+    "people": {
+      "tag": "judged",
+      "by": "a language model, writer writer-18",
+      "reason": "Read off the page text by the writer; null when the text names none."
+    },
+    "period": {
+      "tag": "judged",
+      "by": "a language model, writer writer-18",
+      "reason": "Only when the page text states it."
+    },
+    "standing": {
+      "tag": "judged",
+      "by": "a language model, writer writer-18",
+      "reason": "The lane's note on whether the tradition is living; a caution, not a finding."
+    },
+    "care": {
+      "tag": "judged",
+      "by": "a language model, writer writer-18",
+      "reason": "The lane's caution for the tradition, plus what the writer found the page to say about sacred or restricted material."
+    },
+    "licence": {
+      "tag": "fact"
+    },
+    "summary": {
+      "tag": "judged",
+      "by": "a language model, writer writer-18",
+      "reason": "A writer's paraphrase of the page's lead and story sections, told to add nothing from elsewhere. Prompt: data/myths/asked/writer.md."
+    },
+    "codes": {
+      "tag": "fact",
+      "reason": "Tale-type and motif numbers the page itself states, each with the words that state it. A code Wikipedia gives is Wikipedia's claim about the index, not checked against the index."
+    },
+    "labels": {
+      "tag": "judged",
+      "by": "a language model, writer writer-18",
+      "reason": "The writer's own sorting into Booker's seven plots, Thompson's chapters and a journey shape. Labels only."
+    },
+    "pilot": {
+      "tag": "judged",
+      "by": "a language model, writer writer-18",
+      "reason": "The story restated as the opening situation of a series, and again with names masked, by the same writer from the same text."
+    }
+  }
+}

@@ -1,0 +1,120 @@
+{
+  "id": "wagyl",
+  "title": "The Wagyl",
+  "tradition": "aboriginal-australian",
+  "tradition_name": "Aboriginal Australian",
+  "region": "Australia",
+  "people": "Noongar",
+  "period": null,
+  "standing": "living traditions of many distinct peoples; much is held by custodians",
+  "care": "Many stories are owned by particular peoples and custodians, and some knowledge is secret or restricted by gender or initiation. Only publicly told versions on the public page are used; where a page says material is secret or restricted, it is left out and the record says so. Each record names the people the page names. The text says places where the Wagyl rested or left traces are sacred sites, and that the stories vary among the fourteen Noongar groups.",
+  "wikipedia_url": "https://en.wikipedia.org/wiki/Wagyl",
+  "page": {
+    "title": "Wagyl",
+    "url": "https://en.wikipedia.org/w/index.php?oldid=1385946097",
+    "revid": 1385946097,
+    "revised": "2026-11-16T02:06:13Z",
+    "fetched": "2026-12-30",
+    "dump": "2026-12-01"
+  },
+  "licence": "Source page: CC BY-SA 4.0, by the contributors to the Wikipedia page listed. No wording of the page is kept here.",
+  "summary": "The Wagyl, a Noongar serpent being, travels over the land; its body scours out the Swan River and the Canning, and its resting places become bays and lakes. Near Fremantle it fights a crocodile and with its tail divides salt water from fresh. It appoints the Noongar as keepers of the country. In a great drought the elders go to the ocean shore and pray; the Wagyl rises from the sea, makes the Peel inlet and bears her young there. They travel east forming three rivers; searching for them she makes more lakes. The young starve, dissolve into water and refill the underground stores, ending the drought.",
+  "codes": [],
+  "labels": {
+    "booker": "none of these",
+    "thompson": [
+      "A",
+      "B"
+    ],
+    "journey": "no"
+  },
+  "pilot": {
+    "named": {
+      "who": "The Wagyl, a great serpent being, her young, and the Noongar elders whom she made keepers of the country.",
+      "where": "The rivers, lakes and coast of south-western Australia in the time of creation.",
+      "wants": "The elders want the Wagyl to end a long drought and keep the fresh water flowing.",
+      "obstacle": "The water has failed, and the young of the Wagyl wander off and are lost as she searches for them.",
+      "repeats": "Wherever the Wagyl or her young travel or rest, a new river, lake or landform appears for the people to care for.",
+      "opening": "The Wagyl, a great serpent being who shaped the rivers and lakes of Noongar country, and who rises from the ocean when the elders pray in a drought, bearing young whose travels and deaths bring the water back."
+    },
+    "masked": {
+      "who": "Someone, a great serpent being, her young, and a group's elders whom she made keepers of the country.",
+      "where": "The rivers, lakes and coast of somewhere in the time of creation.",
+      "wants": "The elders want someone to end a long drought and keep the fresh water flowing.",
+      "obstacle": "The water has failed, and the young of someone wander off and are lost as she searches for them.",
+      "repeats": "Wherever someone or her young travel or rest, a new river, lake or landform appears for the people to care for.",
+      "opening": "Someone, a great serpent being who shaped the rivers and lakes of a group's country, and who rises from the ocean when the elders pray in a drought, bearing young whose travels and deaths bring the water back."
+    }
+  },
+  "evidence": {
+    "page": {
+      "tag": "fact",
+      "source": "https://en.wikipedia.org/w/index.php?oldid=1385946097",
+      "date": "2026-12-30",
+      "reason": "The source of every field tagged fact."
+    },
+    "title": {
+      "tag": "fact"
+    },
+    "wikipedia_url": {
+      "tag": "fact"
+    },
+    "tradition": {
+      "tag": "judged",
+      "by": "a language model, writer writer-08",
+      "reason": "The lane's grouping of the page, see scripts/myths/candidates.json."
+    },
+    "tradition_name": {
+      "tag": "judged",
+      "by": "a language model, writer writer-08",
+      "reason": "As tradition."
+    },
+    "region": {
+      "tag": "judged",
+      "by": "a language model, writer writer-08",
+      "reason": "As tradition."
+    },
+    "people": {
+      "tag": "judged",
+      "by": "a language model, writer writer-08",
+      "reason": "Read off the page text by the writer; null when the text names none."
+    },
+    "period": {
+      "tag": "judged",
+      "by": "a language model, writer writer-08",
+      "reason": "Only when the page text states it."
+    },
+    "standing": {
+      "tag": "judged",
+      "by": "a language model, writer writer-08",
+      "reason": "The lane's note on whether the tradition is living; a caution, not a finding."
+    },
+    "care": {
+      "tag": "judged",
+      "by": "a language model, writer writer-08",
+      "reason": "The lane's caution for the tradition, plus what the writer found the page to say about sacred or restricted material."
+    },
+    "licence": {
+      "tag": "fact"
+    },
+    "summary": {
+      "tag": "judged",
+      "by": "a language model, writer writer-08",
+      "reason": "A writer's paraphrase of the page's lead and story sections, told to add nothing from elsewhere. Prompt: data/myths/asked/writer.md."
+    },
+    "codes": {
+      "tag": "fact",
+      "reason": "Tale-type and motif numbers the page itself states, each with the words that state it. A code Wikipedia gives is Wikipedia's claim about the index, not checked against the index."
+    },
+    "labels": {
+      "tag": "judged",
+      "by": "a language model, writer writer-08",
+      "reason": "The writer's own sorting into Booker's seven plots, Thompson's chapters and a journey shape. Labels only."
+    },
+    "pilot": {
+      "tag": "judged",
+      "by": "a language model, writer writer-08",
+      "reason": "The story restated as the opening situation of a series, and again with names masked, by the same writer from the same text."
+    }
+  }
+}

@@ -1,0 +1,135 @@
+{
+  "id": "etana",
+  "title": "The Myth of Etana",
+  "tradition": "mesopotamian",
+  "tradition_name": "Mesopotamian",
+  "region": "West Asia",
+  "people": "Babylonian",
+  "period": "Oldest named version is Old Babylonian",
+  "standing": "historical",
+  "care": null,
+  "wikipedia_url": "https://en.wikipedia.org/wiki/Etana",
+  "page": {
+    "title": "Etana",
+    "url": "https://en.wikipedia.org/w/index.php?oldid=1369720356",
+    "revid": 1369720356,
+    "revised": "2026-08-16T18:39:07Z",
+    "fetched": "2026-12-30",
+    "dump": "2026-12-01"
+  },
+  "licence": "Source page: CC BY-SA 4.0, by the contributors to the Wikipedia page listed. No wording of the page is kept here.",
+  "summary": "An eagle and a serpent share a tree and swear to the sun god Utu to treat each other well. Then the bird devours the serpent's young. On Utu's advice the serpent hides in a dead bull, seizes the eagle when it comes to feed, and casts it into a pit, where it will starve. Utu sends Etana, king of Kish, who longs for a son. He rescues the eagle and asks for its help in finding the plant of birth. The eagle carries him towards the heaven of Anu, but he takes fright and returns. On a second try he finds the plant, and his son Balih is born.",
+  "codes": [
+    {
+      "system": "ATU",
+      "code": "537",
+      "stated": "The Old Babylonian version comes from Susa and Tell Harmal, the Middle Assyrian version comes from Assur, and the Standard version is from Nineveh. Analysis Folklorist scholarship recognizes that the tale of Etana helping an eagle fits into",
+      "where": "text",
+      "source": "https://en.wikipedia.org/w/index.php?oldid=1369720356"
+    },
+    {
+      "system": "ATU",
+      "code": "500",
+      "stated": ". . External links Etana epic on Encyclopædia Britannica The Myth of Etana The Assyro-Babylonian Mythology FAQ: Etana Category:Kings of Kish Category:Legendary monarchs Category:ATU 500-559 Category:Heroes in Asian mythology",
+      "where": "text",
+      "source": "https://en.wikipedia.org/w/index.php?oldid=1369720356"
+    }
+  ],
+  "labels": {
+    "booker": "the quest",
+    "thompson": [
+      "B",
+      "F"
+    ],
+    "journey": "yes"
+  },
+  "pilot": {
+    "named": {
+      "who": "Etana is a childless king, and an eagle he has saved from a pit is his helper.",
+      "where": "The land of Kish and the heaven high above it, where gods and animals speak with people.",
+      "wants": "He wants to get hold of the plant that will let him have a son.",
+      "obstacle": "The plant is up in the heavens, and he is afraid of the height.",
+      "repeats": "The eagle carries him up again, and he must master his fear and search a little further.",
+      "opening": "Etana, a childless king who rescues a starving eagle from the pit where a wronged serpent threw it, as he rides the bird towards heaven in search of a plant that will give him a son."
+    },
+    "masked": {
+      "who": "Someone is a childless king, and an eagle he has saved from a pit is his helper.",
+      "where": "The land of somewhere and the heaven high above it, where gods and animals speak with people.",
+      "wants": "He wants to get hold of the plant that will let him have a son.",
+      "obstacle": "The plant is up in the heavens, and he is afraid of the height.",
+      "repeats": "The eagle carries him up again, and he must master his fear and search a little further.",
+      "opening": "Someone, a childless king who rescues a starving eagle from the pit where a wronged serpent threw it, as he rides the bird towards heaven in search of a plant that will give him a son."
+    }
+  },
+  "evidence": {
+    "page": {
+      "tag": "fact",
+      "source": "https://en.wikipedia.org/w/index.php?oldid=1369720356",
+      "date": "2026-12-30",
+      "reason": "The source of every field tagged fact."
+    },
+    "title": {
+      "tag": "fact"
+    },
+    "wikipedia_url": {
+      "tag": "fact"
+    },
+    "tradition": {
+      "tag": "judged",
+      "by": "a language model, writer writer-17",
+      "reason": "The lane's grouping of the page, see scripts/myths/candidates.json."
+    },
+    "tradition_name": {
+      "tag": "judged",
+      "by": "a language model, writer writer-17",
+      "reason": "As tradition."
+    },
+    "region": {
+      "tag": "judged",
+      "by": "a language model, writer writer-17",
+      "reason": "As tradition."
+    },
+    "people": {
+      "tag": "judged",
+      "by": "a language model, writer writer-17",
+      "reason": "Read off the page text by the writer; null when the text names none."
+    },
+    "period": {
+      "tag": "judged",
+      "by": "a language model, writer writer-17",
+      "reason": "Only when the page text states it."
+    },
+    "standing": {
+      "tag": "judged",
+      "by": "a language model, writer writer-17",
+      "reason": "The lane's note on whether the tradition is living; a caution, not a finding."
+    },
+    "care": {
+      "tag": "judged",
+      "by": "a language model, writer writer-17",
+      "reason": "The lane's caution for the tradition, plus what the writer found the page to say about sacred or restricted material."
+    },
+    "licence": {
+      "tag": "fact"
+    },
+    "summary": {
+      "tag": "judged",
+      "by": "a language model, writer writer-17",
+      "reason": "A writer's paraphrase of the page's lead and story sections, told to add nothing from elsewhere. Prompt: data/myths/asked/writer.md."
+    },
+    "codes": {
+      "tag": "fact",
+      "reason": "Tale-type and motif numbers the page itself states, each with the words that state it. A code Wikipedia gives is Wikipedia's claim about the index, not checked against the index."
+    },
+    "labels": {
+      "tag": "judged",
+      "by": "a language model, writer writer-17",
+      "reason": "The writer's own sorting into Booker's seven plots, Thompson's chapters and a journey shape. Labels only."
+    },
+    "pilot": {
+      "tag": "judged",
+      "by": "a language model, writer writer-17",
+      "reason": "The story restated as the opening situation of a series, and again with names masked, by the same writer from the same text."
+    }
+  }
+}

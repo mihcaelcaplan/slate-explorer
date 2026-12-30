@@ -1,0 +1,128 @@
+{
+  "id": "legend-of-the-white-snake",
+  "title": "Legend of the White Snake",
+  "tradition": "chinese",
+  "tradition_name": "Chinese",
+  "region": "East Asia",
+  "people": "Chinese",
+  "period": "Oldest related tale is from the mid-Tang dynasty",
+  "standing": "living folk tradition and historical literature",
+  "care": null,
+  "wikipedia_url": "https://en.wikipedia.org/wiki/Legend_of_the_White_Snake",
+  "page": {
+    "title": "Legend of the White Snake",
+    "url": "https://en.wikipedia.org/w/index.php?oldid=1366687990",
+    "revid": 1366687990,
+    "revised": "2026-07-29T15:05:58Z",
+    "fetched": "2026-12-30",
+    "dump": "2026-12-01"
+  },
+  "licence": "Source page: CC BY-SA 4.0, by the contributors to the Wikipedia page listed. No wording of the page is kept here.",
+  "summary": "Bai Suzhen, a white snake spirit in the form of a woman, falls in love with a man named Xu Xian, and they become husband and wife. He does not know what she is. A monk with spiritual powers confronts her and reveals to her husband that she is a snake. She is then shut up in the Leifeng Pagoda beside the West Lake in Hangzhou, though some versions give the couple a happy ending. In the earliest forms of the tale the snake was a demon who turned into a beautiful woman in white to carry off young men and eat their hearts and livers.",
+  "codes": [
+    {
+      "system": "ATU",
+      "code": "411",
+      "stated": "Chinese folklorist and scholar classified the versions of The White Snake under the Aarne–Thompson–Uther Index tale type ATU 411, \"The King and the Lamia\".",
+      "where": "text",
+      "source": "https://en.wikipedia.org/w/index.php?oldid=1366687990"
+    }
+  ],
+  "labels": {
+    "booker": "tragedy",
+    "thompson": [
+      "B",
+      "T"
+    ],
+    "journey": "no"
+  },
+  "pilot": {
+    "named": {
+      "who": "Bai Suzhen is a white snake spirit in human form, and Xu Xian is her human husband.",
+      "where": "They live by the West Lake in Hangzhou, in a China where spirits pass as people.",
+      "wants": "She wants to go on living as his wife.",
+      "obstacle": "Her husband does not know what she is, and a monk with spiritual powers means to expose her.",
+      "repeats": "The monk comes close to revealing her, and she must hide her true nature once more.",
+      "opening": "Bai Suzhen, a white snake spirit in the form of a woman, who marries a man named Xu Xian and hides her true nature from him, while a monk with spiritual powers sets out to expose and imprison her."
+    },
+    "masked": {
+      "who": "Someone is a snake spirit in human form, and someone is her human husband.",
+      "where": "They live by the lake in somewhere, in a land where spirits pass as people.",
+      "wants": "She wants to go on living as his wife.",
+      "obstacle": "Her husband does not know what she is, and a monk with spiritual powers means to expose her.",
+      "repeats": "The monk comes close to revealing her, and she must hide her true nature once more.",
+      "opening": "Someone, a snake spirit in the form of a woman, who marries a man named someone and hides her true nature from him, while a monk with spiritual powers sets out to expose and imprison her."
+    }
+  },
+  "evidence": {
+    "page": {
+      "tag": "fact",
+      "source": "https://en.wikipedia.org/w/index.php?oldid=1366687990",
+      "date": "2026-12-30",
+      "reason": "The source of every field tagged fact."
+    },
+    "title": {
+      "tag": "fact"
+    },
+    "wikipedia_url": {
+      "tag": "fact"
+    },
+    "tradition": {
+      "tag": "judged",
+      "by": "a language model, writer writer-09",
+      "reason": "The lane's grouping of the page, see scripts/myths/candidates.json."
+    },
+    "tradition_name": {
+      "tag": "judged",
+      "by": "a language model, writer writer-09",
+      "reason": "As tradition."
+    },
+    "region": {
+      "tag": "judged",
+      "by": "a language model, writer writer-09",
+      "reason": "As tradition."
+    },
+    "people": {
+      "tag": "judged",
+      "by": "a language model, writer writer-09",
+      "reason": "Read off the page text by the writer; null when the text names none."
+    },
+    "period": {
+      "tag": "judged",
+      "by": "a language model, writer writer-09",
+      "reason": "Only when the page text states it."
+    },
+    "standing": {
+      "tag": "judged",
+      "by": "a language model, writer writer-09",
+      "reason": "The lane's note on whether the tradition is living; a caution, not a finding."
+    },
+    "care": {
+      "tag": "judged",
+      "by": "a language model, writer writer-09",
+      "reason": "The lane's caution for the tradition, plus what the writer found the page to say about sacred or restricted material."
+    },
+    "licence": {
+      "tag": "fact"
+    },
+    "summary": {
+      "tag": "judged",
+      "by": "a language model, writer writer-09",
+      "reason": "A writer's paraphrase of the page's lead and story sections, told to add nothing from elsewhere. Prompt: data/myths/asked/writer.md."
+    },
+    "codes": {
+      "tag": "fact",
+      "reason": "Tale-type and motif numbers the page itself states, each with the words that state it. A code Wikipedia gives is Wikipedia's claim about the index, not checked against the index."
+    },
+    "labels": {
+      "tag": "judged",
+      "by": "a language model, writer writer-09",
+      "reason": "The writer's own sorting into Booker's seven plots, Thompson's chapters and a journey shape. Labels only."
+    },
+    "pilot": {
+      "tag": "judged",
+      "by": "a language model, writer writer-09",
+      "reason": "The story restated as the opening situation of a series, and again with names masked, by the same writer from the same text."
+    }
+  }
+}

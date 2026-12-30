@@ -1,0 +1,120 @@
+{
+  "id": "tristan-and-iseult",
+  "title": "Tristan and Iseult",
+  "tradition": "arthurian",
+  "tradition_name": "Arthurian",
+  "region": "Western Europe",
+  "people": "usually assumed to be Celtic, though the source is disputed",
+  "period": "12th century",
+  "standing": "historical literature",
+  "care": null,
+  "wikipedia_url": "https://en.wikipedia.org/wiki/Tristan_and_Iseult",
+  "page": {
+    "title": "Tristan and Iseult",
+    "url": "https://en.wikipedia.org/w/index.php?oldid=1384917583",
+    "revid": 1384917583,
+    "revised": "2026-11-10T20:15:16Z",
+    "fetched": "2026-12-30",
+    "dump": "2026-12-01"
+  },
+  "licence": "Source page: CC BY-SA 4.0, by the contributors to the Wikipedia page listed. No wording of the page is kept here.",
+  "summary": "After beating the Irish knight Morholt, Tristan sails to Ireland to fetch Iseult as a bride for his uncle, King Mark of Cornwall. On the way the two drink a love potion and fall helplessly in love. Iseult marries Mark, but she and Tristan keep meeting and use tricks to fool the suspicious court. In Béroul's version Mark finally condemns them; Tristan escapes by a miraculous leap, rescues Iseult, and they hide in a forest for years until Mark takes pity and she goes back. Tristan leaves and, in Thomas's version, marries another Iseult in Brittany. He never stops loving the first, and the two die together.",
+  "codes": [],
+  "labels": {
+    "booker": "tragedy",
+    "thompson": [
+      "T",
+      "K"
+    ],
+    "journey": "no"
+  },
+  "pilot": {
+    "named": {
+      "who": "Tristan is a knight, Iseult is a princess from Ireland, and King Mark is both his uncle and her husband.",
+      "where": "They live at Mark's court in Cornwall in the days of King Arthur.",
+      "wants": "Tristan and Iseult want to be together, because a love potion has bound them to each other.",
+      "obstacle": "She is married to the king, and his barons keep trying to prove that the two are lovers.",
+      "repeats": "The lovers arrange a secret meeting, the court lays a trap, and they must use a trick or a disguise to seem innocent.",
+      "opening": "Tristan, a knight in Cornwall, who drinks a love potion with the Irish princess Iseult while bringing her to marry his uncle, King Mark, and must then hide their love from a court full of watchful barons."
+    },
+    "masked": {
+      "who": "someone is a knight, someone is a princess from somewhere, and King someone is both his uncle and her husband.",
+      "where": "They live at someone's court in somewhere in the days of King someone.",
+      "wants": "someone and someone want to be together, because a love potion has bound them to each other.",
+      "obstacle": "She is married to the king, and his barons keep trying to prove that the two are lovers.",
+      "repeats": "The lovers arrange a secret meeting, the court lays a trap, and they must use a trick or a disguise to seem innocent.",
+      "opening": "someone, a knight in somewhere, who drinks a love potion with the foreign princess someone while bringing her to marry his uncle, King someone, and must then hide their love from a court full of watchful barons."
+    }
+  },
+  "evidence": {
+    "page": {
+      "tag": "fact",
+      "source": "https://en.wikipedia.org/w/index.php?oldid=1384917583",
+      "date": "2026-12-30",
+      "reason": "The source of every field tagged fact."
+    },
+    "title": {
+      "tag": "fact"
+    },
+    "wikipedia_url": {
+      "tag": "fact"
+    },
+    "tradition": {
+      "tag": "judged",
+      "by": "a language model, writer writer-24",
+      "reason": "The lane's grouping of the page, see scripts/myths/candidates.json."
+    },
+    "tradition_name": {
+      "tag": "judged",
+      "by": "a language model, writer writer-24",
+      "reason": "As tradition."
+    },
+    "region": {
+      "tag": "judged",
+      "by": "a language model, writer writer-24",
+      "reason": "As tradition."
+    },
+    "people": {
+      "tag": "judged",
+      "by": "a language model, writer writer-24",
+      "reason": "Read off the page text by the writer; null when the text names none."
+    },
+    "period": {
+      "tag": "judged",
+      "by": "a language model, writer writer-24",
+      "reason": "Only when the page text states it."
+    },
+    "standing": {
+      "tag": "judged",
+      "by": "a language model, writer writer-24",
+      "reason": "The lane's note on whether the tradition is living; a caution, not a finding."
+    },
+    "care": {
+      "tag": "judged",
+      "by": "a language model, writer writer-24",
+      "reason": "The lane's caution for the tradition, plus what the writer found the page to say about sacred or restricted material."
+    },
+    "licence": {
+      "tag": "fact"
+    },
+    "summary": {
+      "tag": "judged",
+      "by": "a language model, writer writer-24",
+      "reason": "A writer's paraphrase of the page's lead and story sections, told to add nothing from elsewhere. Prompt: data/myths/asked/writer.md."
+    },
+    "codes": {
+      "tag": "fact",
+      "reason": "Tale-type and motif numbers the page itself states, each with the words that state it. A code Wikipedia gives is Wikipedia's claim about the index, not checked against the index."
+    },
+    "labels": {
+      "tag": "judged",
+      "by": "a language model, writer writer-24",
+      "reason": "The writer's own sorting into Booker's seven plots, Thompson's chapters and a journey shape. Labels only."
+    },
+    "pilot": {
+      "tag": "judged",
+      "by": "a language model, writer writer-24",
+      "reason": "The story restated as the opening situation of a series, and again with names masked, by the same writer from the same text."
+    }
+  }
+}

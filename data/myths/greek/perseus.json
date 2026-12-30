@@ -1,0 +1,120 @@
+{
+  "id": "perseus",
+  "title": "Perseus",
+  "tradition": "greek",
+  "tradition_name": "Greek",
+  "region": "Mediterranean Europe",
+  "people": "Greek",
+  "period": null,
+  "standing": "historical; retold continuously",
+  "care": null,
+  "wikipedia_url": "https://en.wikipedia.org/wiki/Perseus",
+  "page": {
+    "title": "Perseus",
+    "url": "https://en.wikipedia.org/w/index.php?oldid=1384908732",
+    "revid": 1384908732,
+    "revised": "2026-11-10T19:22:14Z",
+    "fetched": "2026-12-30",
+    "dump": "2026-12-01"
+  },
+  "licence": "Source page: CC BY-SA 4.0, by the contributors to the Wikipedia page listed. No wording of the page is kept here.",
+  "summary": "Warned by the oracle that his grandson will kill him, King Acrisius of Argos shuts his daughter Danaë in a bronze tower, but Zeus reaches her as golden rain and Perseus is born. Acrisius sets mother and child adrift in a chest; the fisherman Dictys shelters them on Seriphos. King Polydectes desires Danaë and, to be rid of Perseus, holds him to a promise to bring Medusa's head. Hermes and Athena equip him with winged sandals, a sword, a helm that hides him, a shield and a bag. He forces the Graeae to say where the Gorgons live, beheads the sleeping Medusa by her reflection, and escapes her sisters unseen.",
+  "codes": [],
+  "labels": {
+    "booker": "overcoming the monster",
+    "thompson": [
+      "D",
+      "M"
+    ],
+    "journey": "partly"
+  },
+  "pilot": {
+    "named": {
+      "who": "Perseus, a young man fathered by Zeus, his mother Danaë, and Polydectes, the island king who wants her.",
+      "where": "The island of Seriphos and the far places where monsters live, in a world of gods and oracles.",
+      "wants": "Perseus wants to protect his mother and make good his promise to bring back the head of Medusa.",
+      "obstacle": "The gaze of Medusa turns people to stone, and the king hopes the errand will get rid of him.",
+      "repeats": "Each stage of the errand sets him against a new strange being, with borrowed gifts from the gods to help him through.",
+      "opening": "Perseus, a fisherman's foster son who is the child of Zeus, is trapped by the island king Polydectes into promising the head of the monster Medusa, and sets out with gifts lent by the gods."
+    },
+    "masked": {
+      "who": "Someone, a young man fathered by a god, his mother someone, and someone, the island king who wants her.",
+      "where": "The island of somewhere and the far places where monsters live, in a world of gods and oracles.",
+      "wants": "Someone wants to protect his mother and make good his promise to bring back the head of someone.",
+      "obstacle": "The gaze of someone turns people to stone, and the king hopes the errand will get rid of him.",
+      "repeats": "Each stage of the errand sets him against a new strange being, with borrowed gifts from the gods to help him through.",
+      "opening": "Someone, a fisherman's foster son who is the child of a god, is trapped by the island king someone into promising the head of the monster someone, and sets out with gifts lent by the gods."
+    }
+  },
+  "evidence": {
+    "page": {
+      "tag": "fact",
+      "source": "https://en.wikipedia.org/w/index.php?oldid=1384908732",
+      "date": "2026-12-30",
+      "reason": "The source of every field tagged fact."
+    },
+    "title": {
+      "tag": "fact"
+    },
+    "wikipedia_url": {
+      "tag": "fact"
+    },
+    "tradition": {
+      "tag": "judged",
+      "by": "a language model, writer writer-05",
+      "reason": "The lane's grouping of the page, see scripts/myths/candidates.json."
+    },
+    "tradition_name": {
+      "tag": "judged",
+      "by": "a language model, writer writer-05",
+      "reason": "As tradition."
+    },
+    "region": {
+      "tag": "judged",
+      "by": "a language model, writer writer-05",
+      "reason": "As tradition."
+    },
+    "people": {
+      "tag": "judged",
+      "by": "a language model, writer writer-05",
+      "reason": "Read off the page text by the writer; null when the text names none."
+    },
+    "period": {
+      "tag": "judged",
+      "by": "a language model, writer writer-05",
+      "reason": "Only when the page text states it."
+    },
+    "standing": {
+      "tag": "judged",
+      "by": "a language model, writer writer-05",
+      "reason": "The lane's note on whether the tradition is living; a caution, not a finding."
+    },
+    "care": {
+      "tag": "judged",
+      "by": "a language model, writer writer-05",
+      "reason": "The lane's caution for the tradition, plus what the writer found the page to say about sacred or restricted material."
+    },
+    "licence": {
+      "tag": "fact"
+    },
+    "summary": {
+      "tag": "judged",
+      "by": "a language model, writer writer-05",
+      "reason": "A writer's paraphrase of the page's lead and story sections, told to add nothing from elsewhere. Prompt: data/myths/asked/writer.md."
+    },
+    "codes": {
+      "tag": "fact",
+      "reason": "Tale-type and motif numbers the page itself states, each with the words that state it. A code Wikipedia gives is Wikipedia's claim about the index, not checked against the index."
+    },
+    "labels": {
+      "tag": "judged",
+      "by": "a language model, writer writer-05",
+      "reason": "The writer's own sorting into Booker's seven plots, Thompson's chapters and a journey shape. Labels only."
+    },
+    "pilot": {
+      "tag": "judged",
+      "by": "a language model, writer writer-05",
+      "reason": "The story restated as the opening situation of a series, and again with names masked, by the same writer from the same text."
+    }
+  }
+}

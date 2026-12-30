@@ -1,0 +1,128 @@
+{
+  "id": "manohara",
+  "title": "Manohara and Prince Sudhana",
+  "tradition": "buddhist-jataka",
+  "tradition_name": "Buddhist (Jataka and related)",
+  "region": "South and Southeast Asia",
+  "people": "Buddhist (a Jataka tale)",
+  "period": null,
+  "standing": "living tradition; sacred narrative for many",
+  "care": "Sacred to practising Buddhists. Described from public encyclopaedic text only. The tale belongs to the Jataka literature, sacred to practising Buddhists, and is described here only from public encyclopaedic text.",
+  "wikipedia_url": "https://en.wikipedia.org/wiki/Manohara",
+  "page": {
+    "title": "Manohara",
+    "url": "https://en.wikipedia.org/w/index.php?oldid=1380637245",
+    "revid": 1380637245,
+    "revised": "2026-10-17T00:16:57Z",
+    "fetched": "2026-12-30",
+    "dump": "2026-12-01"
+  },
+  "licence": "Source page: CC BY-SA 4.0, by the contributors to the Wikipedia page listed. No wording of the page is kept here.",
+  "summary": "Manohara, youngest daughter of the Kimnara king, lives on Mount Kailash. Visiting the human realm, she is caught by a hunter and given to Prince Sudhana, a famed archer and heir of Panchala. They fall in love and marry. While he is away at war, a royal counsellor accuses her of bringing bad luck and her life is threatened, so she flies home, leaving a ring and directions. Sudhana follows for over seven years, learning animal speech from a hermit and passing an ogre, a river of flames and a giant tree. He passes the king's three tests, the last by knowing her ring, and they return.",
+  "codes": [
+    {
+      "system": "ATU",
+      "code": "400",
+      "stated": "xlviii-l and 44–74. Further reading Category:Buddhist legendary creatures Category:Cambodian legendary creatures Category:Thai legendary creatures Category:Laotian legendary creatures Category:Sri Lankan legendary creatures Category:Burmese",
+      "where": "text",
+      "source": "https://en.wikipedia.org/w/index.php?oldid=1380637245"
+    }
+  ],
+  "labels": {
+    "booker": "the quest",
+    "thompson": [
+      "H",
+      "F"
+    ],
+    "journey": "yes"
+  },
+  "pilot": {
+    "named": {
+      "who": "Manohara, a bird-woman princess, and Sudhana, the human prince and archer who marries her.",
+      "where": "The kingdom of Panchala in the human realm and the far mountain kingdom of the bird people.",
+      "wants": "He wants to find his wife again and be accepted by her father.",
+      "obstacle": "Her home lies years away past an ogre and a river of fire, and her father demands proof of his worth.",
+      "repeats": "Each stage of the road brings a guardian or a trial that he must pass by strength, patience or wit.",
+      "opening": "Sudhana, a prince and archer whose bird-woman wife is driven from his city by a counsellor's accusation while he is at war, sets out with her ring and her directions to find her father's kingdom."
+    },
+    "masked": {
+      "who": "Someone, a bird-woman princess, and someone, the human prince and archer who marries her.",
+      "where": "The kingdom of somewhere in the human realm and the far mountain kingdom of the bird people.",
+      "wants": "He wants to find his wife again and be accepted by her father.",
+      "obstacle": "Her home lies years away past an ogre and a river of fire, and her father demands proof of his worth.",
+      "repeats": "Each stage of the road brings a guardian or a trial that he must pass by strength, patience or wit.",
+      "opening": "Someone, a prince and archer whose bird-woman wife is driven from his city by a counsellor's accusation while he is at war, sets out with her ring and her directions to find her father's kingdom."
+    }
+  },
+  "evidence": {
+    "page": {
+      "tag": "fact",
+      "source": "https://en.wikipedia.org/w/index.php?oldid=1380637245",
+      "date": "2026-12-30",
+      "reason": "The source of every field tagged fact."
+    },
+    "title": {
+      "tag": "fact"
+    },
+    "wikipedia_url": {
+      "tag": "fact"
+    },
+    "tradition": {
+      "tag": "judged",
+      "by": "a language model, writer writer-06",
+      "reason": "The lane's grouping of the page, see scripts/myths/candidates.json."
+    },
+    "tradition_name": {
+      "tag": "judged",
+      "by": "a language model, writer writer-06",
+      "reason": "As tradition."
+    },
+    "region": {
+      "tag": "judged",
+      "by": "a language model, writer writer-06",
+      "reason": "As tradition."
+    },
+    "people": {
+      "tag": "judged",
+      "by": "a language model, writer writer-06",
+      "reason": "Read off the page text by the writer; null when the text names none."
+    },
+    "period": {
+      "tag": "judged",
+      "by": "a language model, writer writer-06",
+      "reason": "Only when the page text states it."
+    },
+    "standing": {
+      "tag": "judged",
+      "by": "a language model, writer writer-06",
+      "reason": "The lane's note on whether the tradition is living; a caution, not a finding."
+    },
+    "care": {
+      "tag": "judged",
+      "by": "a language model, writer writer-06",
+      "reason": "The lane's caution for the tradition, plus what the writer found the page to say about sacred or restricted material."
+    },
+    "licence": {
+      "tag": "fact"
+    },
+    "summary": {
+      "tag": "judged",
+      "by": "a language model, writer writer-06",
+      "reason": "A writer's paraphrase of the page's lead and story sections, told to add nothing from elsewhere. Prompt: data/myths/asked/writer.md."
+    },
+    "codes": {
+      "tag": "fact",
+      "reason": "Tale-type and motif numbers the page itself states, each with the words that state it. A code Wikipedia gives is Wikipedia's claim about the index, not checked against the index."
+    },
+    "labels": {
+      "tag": "judged",
+      "by": "a language model, writer writer-06",
+      "reason": "The writer's own sorting into Booker's seven plots, Thompson's chapters and a journey shape. Labels only."
+    },
+    "pilot": {
+      "tag": "judged",
+      "by": "a language model, writer writer-06",
+      "reason": "The story restated as the opening situation of a series, and again with names masked, by the same writer from the same text."
+    }
+  }
+}

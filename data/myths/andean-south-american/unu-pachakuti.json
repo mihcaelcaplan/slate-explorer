@@ -1,0 +1,120 @@
+{
+  "id": "unu-pachakuti",
+  "title": "Unu Pachakuti",
+  "tradition": "andean-south-american",
+  "tradition_name": "Inca, Andean and other South American",
+  "region": "South America",
+  "people": "Inca",
+  "period": null,
+  "standing": "historical texts and living Indigenous and folk traditions",
+  "care": "Many are oral traditions of living Indigenous peoples. Only what the public page tells is used.",
+  "wikipedia_url": "https://en.wikipedia.org/wiki/Unu_Pachakuti",
+  "page": {
+    "title": "Unu Pachakuti",
+    "url": "https://en.wikipedia.org/w/index.php?oldid=1369987579",
+    "revid": 1369987579,
+    "revised": "2026-08-18T12:33:32Z",
+    "fetched": "2026-12-30",
+    "dump": "2026-12-01"
+  },
+  "licence": "Source page: CC BY-SA 4.0, by the contributors to the Wikipedia page listed. No wording of the page is kept here.",
+  "summary": "Viracocha, creator and highest god of the Inca, first makes a race of giants. They will not obey, so he drowns them in a great flood and turns them to stone, and afterwards forms human beings out of smaller stones. Other versions say the wrongdoers were the people who lived around Lake Titicaca before the Inca. Viracocha destroys them with the flood but spares one couple, so that humankind can begin again and civilization can spread everywhere else. In some tellings the two survivors drift to the lake in a wooden box.",
+  "codes": [],
+  "labels": {
+    "booker": "rebirth",
+    "thompson": [
+      "A",
+      "Q"
+    ],
+    "journey": "no"
+  },
+  "pilot": {
+    "named": {
+      "who": "One man and one woman are the only two people spared by the creator god Viracocha.",
+      "where": "The story is set around Lake Titicaca, high in the Andes, just after a flood has destroyed everyone there.",
+      "wants": "They are to renew humankind and carry civilization to all other lands.",
+      "obstacle": "Their whole people has been drowned for its impiety, and they have only each other.",
+      "repeats": "Again and again they must begin anew what the flood has ended, in one place after another.",
+      "opening": "One man and one woman, the only survivors of a flood sent by the creator Viracocha against an impious people, who drift in a wooden box to Lake Titicaca and must begin the human race again."
+    },
+    "masked": {
+      "who": "One man and one woman are the only two people spared by the creator god someone.",
+      "where": "The story is set around somewhere, high in somewhere, just after a flood has destroyed everyone there.",
+      "wants": "They are to renew humankind and carry civilization to all other lands.",
+      "obstacle": "Their whole people has been drowned for its impiety, and they have only each other.",
+      "repeats": "Again and again they must begin anew what the flood has ended, in one place after another.",
+      "opening": "One man and one woman, the only survivors of a flood sent by the creator someone against an impious people, who drift in a wooden box to somewhere and must begin the human race again."
+    }
+  },
+  "evidence": {
+    "page": {
+      "tag": "fact",
+      "source": "https://en.wikipedia.org/w/index.php?oldid=1369987579",
+      "date": "2026-12-30",
+      "reason": "The source of every field tagged fact."
+    },
+    "title": {
+      "tag": "fact"
+    },
+    "wikipedia_url": {
+      "tag": "fact"
+    },
+    "tradition": {
+      "tag": "judged",
+      "by": "a language model, writer writer-14",
+      "reason": "The lane's grouping of the page, see scripts/myths/candidates.json."
+    },
+    "tradition_name": {
+      "tag": "judged",
+      "by": "a language model, writer writer-14",
+      "reason": "As tradition."
+    },
+    "region": {
+      "tag": "judged",
+      "by": "a language model, writer writer-14",
+      "reason": "As tradition."
+    },
+    "people": {
+      "tag": "judged",
+      "by": "a language model, writer writer-14",
+      "reason": "Read off the page text by the writer; null when the text names none."
+    },
+    "period": {
+      "tag": "judged",
+      "by": "a language model, writer writer-14",
+      "reason": "Only when the page text states it."
+    },
+    "standing": {
+      "tag": "judged",
+      "by": "a language model, writer writer-14",
+      "reason": "The lane's note on whether the tradition is living; a caution, not a finding."
+    },
+    "care": {
+      "tag": "judged",
+      "by": "a language model, writer writer-14",
+      "reason": "The lane's caution for the tradition, plus what the writer found the page to say about sacred or restricted material."
+    },
+    "licence": {
+      "tag": "fact"
+    },
+    "summary": {
+      "tag": "judged",
+      "by": "a language model, writer writer-14",
+      "reason": "A writer's paraphrase of the page's lead and story sections, told to add nothing from elsewhere. Prompt: data/myths/asked/writer.md."
+    },
+    "codes": {
+      "tag": "fact",
+      "reason": "Tale-type and motif numbers the page itself states, each with the words that state it. A code Wikipedia gives is Wikipedia's claim about the index, not checked against the index."
+    },
+    "labels": {
+      "tag": "judged",
+      "by": "a language model, writer writer-14",
+      "reason": "The writer's own sorting into Booker's seven plots, Thompson's chapters and a journey shape. Labels only."
+    },
+    "pilot": {
+      "tag": "judged",
+      "by": "a language model, writer writer-14",
+      "reason": "The story restated as the opening situation of a series, and again with names masked, by the same writer from the same text."
+    }
+  }
+}

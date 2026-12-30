@@ -1,0 +1,121 @@
+{
+  "id": "blind-man-and-the-loon",
+  "title": "The Blind Man (or Boy) and the Loon, also called the Lumaaq Story",
+  "tradition": "inuit",
+  "tradition_name": "Inuit and other Arctic",
+  "region": "Arctic",
+  "people": "Inuit and Athabaskan speakers",
+  "period": null,
+  "standing": "living traditions",
+  "care": "Oral traditions of living peoples. Only what the public page tells is used. This is an oral tradition of living peoples, told in many versions, and only what the public page tells is given here.",
+  "wikipedia_url": "https://en.wikipedia.org/wiki/Blind_Man_and_the_Loon",
+  "page": {
+    "title": "Blind Man and the Loon",
+    "url": "https://en.wikipedia.org/w/index.php?oldid=1364092562",
+    "revid": 1364092562,
+    "revised": "2026-07-14T12:50:05Z",
+    "fetched": "2026-12-30",
+    "dump": "2026-12-01"
+  },
+  "licence": "Source page: CC BY-SA 4.0, by the contributors to the Wikipedia page listed. No wording of the page is kept here.",
+  "summary": "A blind boy lives with his sister and a cruel woman who is his mother, grandmother or stepmother, depending on the version. A polar bear comes to their camp and he shoots it through the window. The woman tells him he missed and keeps the meat, but his sister brings him some in secret. At a lake a loon takes him under the water several times, and each time they come up he sees a little better, until he sees fully. Later, at a beluga hunt, the woman is tied to the harpoon line as its anchor. The whale drags her out to sea; some versions make her a narwhal.",
+  "codes": [],
+  "labels": {
+    "booker": "rebirth",
+    "thompson": [
+      "S",
+      "B",
+      "Q"
+    ],
+    "journey": "partly"
+  },
+  "pilot": {
+    "named": {
+      "who": "A blind boy lives with his kind sister and a cruel woman who is their guardian.",
+      "where": "They live in a small hunting camp in the Arctic, near a lake and the sea.",
+      "wants": "The boy wants to see and to have his fair share as a hunter.",
+      "obstacle": "His guardian lies to him, keeps food from him and takes advantage of his blindness.",
+      "repeats": "The camp must hunt to live, the guardian deceives him, and his sister helps him in secret.",
+      "opening": "A blind boy in an Arctic hunting camp, who is lied to and denied food by his cruel guardian and helped in secret by his sister, until a loon at a nearby lake begins to restore his sight."
+    },
+    "masked": {
+      "who": "A blind boy lives with his kind sister and a cruel woman who is their guardian.",
+      "where": "They live in a small hunting camp in somewhere, near a lake and the sea.",
+      "wants": "The boy wants to see and to have his fair share as a hunter.",
+      "obstacle": "His guardian lies to him, keeps food from him and takes advantage of his blindness.",
+      "repeats": "The camp must hunt to live, the guardian deceives him, and his sister helps him in secret.",
+      "opening": "A blind boy in a hunting camp somewhere, who is lied to and denied food by his cruel guardian and helped in secret by his sister, until a water bird at a nearby lake begins to restore his sight."
+    }
+  },
+  "evidence": {
+    "page": {
+      "tag": "fact",
+      "source": "https://en.wikipedia.org/w/index.php?oldid=1364092562",
+      "date": "2026-12-30",
+      "reason": "The source of every field tagged fact."
+    },
+    "title": {
+      "tag": "fact"
+    },
+    "wikipedia_url": {
+      "tag": "fact"
+    },
+    "tradition": {
+      "tag": "judged",
+      "by": "a language model, writer writer-20",
+      "reason": "The lane's grouping of the page, see scripts/myths/candidates.json."
+    },
+    "tradition_name": {
+      "tag": "judged",
+      "by": "a language model, writer writer-20",
+      "reason": "As tradition."
+    },
+    "region": {
+      "tag": "judged",
+      "by": "a language model, writer writer-20",
+      "reason": "As tradition."
+    },
+    "people": {
+      "tag": "judged",
+      "by": "a language model, writer writer-20",
+      "reason": "Read off the page text by the writer; null when the text names none."
+    },
+    "period": {
+      "tag": "judged",
+      "by": "a language model, writer writer-20",
+      "reason": "Only when the page text states it."
+    },
+    "standing": {
+      "tag": "judged",
+      "by": "a language model, writer writer-20",
+      "reason": "The lane's note on whether the tradition is living; a caution, not a finding."
+    },
+    "care": {
+      "tag": "judged",
+      "by": "a language model, writer writer-20",
+      "reason": "The lane's caution for the tradition, plus what the writer found the page to say about sacred or restricted material."
+    },
+    "licence": {
+      "tag": "fact"
+    },
+    "summary": {
+      "tag": "judged",
+      "by": "a language model, writer writer-20",
+      "reason": "A writer's paraphrase of the page's lead and story sections, told to add nothing from elsewhere. Prompt: data/myths/asked/writer.md."
+    },
+    "codes": {
+      "tag": "fact",
+      "reason": "Tale-type and motif numbers the page itself states, each with the words that state it. A code Wikipedia gives is Wikipedia's claim about the index, not checked against the index."
+    },
+    "labels": {
+      "tag": "judged",
+      "by": "a language model, writer writer-20",
+      "reason": "The writer's own sorting into Booker's seven plots, Thompson's chapters and a journey shape. Labels only."
+    },
+    "pilot": {
+      "tag": "judged",
+      "by": "a language model, writer writer-20",
+      "reason": "The story restated as the opening situation of a series, and again with names masked, by the same writer from the same text."
+    }
+  }
+}

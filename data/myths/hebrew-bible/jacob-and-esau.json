@@ -1,0 +1,120 @@
+{
+  "id": "jacob-and-esau",
+  "title": "Jacob and Esau",
+  "tradition": "hebrew-bible",
+  "tradition_name": "Hebrew Bible and Jewish narrative",
+  "region": "West Asia",
+  "people": "Jewish (Hebrew Bible)",
+  "period": null,
+  "standing": "living sacred scripture in Judaism, Christianity and, in part, Islam",
+  "care": "Sacred scripture for living religions. Described from public encyclopaedic text only, as narrative. This is sacred scripture for living religions and is described here only as narrative.",
+  "wikipedia_url": "https://en.wikipedia.org/wiki/Jacob_and_Esau",
+  "page": {
+    "title": "Jacob and Esau",
+    "url": "https://en.wikipedia.org/w/index.php?oldid=1388382699",
+    "revid": 1388382699,
+    "revised": "2026-11-27T23:31:46Z",
+    "fetched": "2026-12-30",
+    "dump": "2026-12-01"
+  },
+  "licence": "Source page: CC BY-SA 4.0, by the contributors to the Wikipedia page listed. No wording of the page is kept here.",
+  "summary": "Rebekah is told before her twins are born that two nations are within her and that the elder will serve the younger. Esau comes first, with Jacob holding his heel. Isaac favours Esau, and Rebekah favours Jacob. One day Esau, starving after work in the fields, trades his rights as firstborn to Jacob for some stew. When Isaac, now blind and old, plans to bless Esau, Rebekah helps Jacob to disguise himself and take the blessing. Esau swears to kill him. Jacob flees to his uncle Laban, leaving the family's wealth behind, and works there for wages.",
+  "codes": [],
+  "labels": {
+    "booker": "none of these",
+    "thompson": [
+      "K",
+      "P"
+    ],
+    "journey": "no"
+  },
+  "pilot": {
+    "named": {
+      "who": "Jacob and Esau are twin brothers, sons of the ageing Isaac and of Rebekah.",
+      "where": "The story is set among the tents, flocks and fields of a family in biblical times.",
+      "wants": "Each wants the blessing and the inheritance of the firstborn.",
+      "obstacle": "Each parent favours a different son, and Jacob gains by bargaining and disguise what Esau was born to.",
+      "repeats": "One brother gains an advantage, the other learns of it, and the parents take sides.",
+      "opening": "Jacob and Esau, twin brothers in a herding family of biblical times, who compete for the firstborn's rights and blessing while their blind father Isaac and their mother Rebekah each favour a different son."
+    },
+    "masked": {
+      "who": "Someone and someone are twin brothers, sons of the ageing someone and of someone.",
+      "where": "The story is set among the tents, flocks and fields of a family in ancient times.",
+      "wants": "Each wants the blessing and the inheritance of the firstborn.",
+      "obstacle": "Each parent favours a different son, and someone gains by bargaining and disguise what someone was born to.",
+      "repeats": "One brother gains an advantage, the other learns of it, and the parents take sides.",
+      "opening": "Someone and someone, twin brothers in a herding family of ancient times, who compete for the firstborn's rights and blessing while their blind father someone and their mother someone each favour a different son."
+    }
+  },
+  "evidence": {
+    "page": {
+      "tag": "fact",
+      "source": "https://en.wikipedia.org/w/index.php?oldid=1388382699",
+      "date": "2026-12-30",
+      "reason": "The source of every field tagged fact."
+    },
+    "title": {
+      "tag": "fact"
+    },
+    "wikipedia_url": {
+      "tag": "fact"
+    },
+    "tradition": {
+      "tag": "judged",
+      "by": "a language model, writer writer-10",
+      "reason": "The lane's grouping of the page, see scripts/myths/candidates.json."
+    },
+    "tradition_name": {
+      "tag": "judged",
+      "by": "a language model, writer writer-10",
+      "reason": "As tradition."
+    },
+    "region": {
+      "tag": "judged",
+      "by": "a language model, writer writer-10",
+      "reason": "As tradition."
+    },
+    "people": {
+      "tag": "judged",
+      "by": "a language model, writer writer-10",
+      "reason": "Read off the page text by the writer; null when the text names none."
+    },
+    "period": {
+      "tag": "judged",
+      "by": "a language model, writer writer-10",
+      "reason": "Only when the page text states it."
+    },
+    "standing": {
+      "tag": "judged",
+      "by": "a language model, writer writer-10",
+      "reason": "The lane's note on whether the tradition is living; a caution, not a finding."
+    },
+    "care": {
+      "tag": "judged",
+      "by": "a language model, writer writer-10",
+      "reason": "The lane's caution for the tradition, plus what the writer found the page to say about sacred or restricted material."
+    },
+    "licence": {
+      "tag": "fact"
+    },
+    "summary": {
+      "tag": "judged",
+      "by": "a language model, writer writer-10",
+      "reason": "A writer's paraphrase of the page's lead and story sections, told to add nothing from elsewhere. Prompt: data/myths/asked/writer.md."
+    },
+    "codes": {
+      "tag": "fact",
+      "reason": "Tale-type and motif numbers the page itself states, each with the words that state it. A code Wikipedia gives is Wikipedia's claim about the index, not checked against the index."
+    },
+    "labels": {
+      "tag": "judged",
+      "by": "a language model, writer writer-10",
+      "reason": "The writer's own sorting into Booker's seven plots, Thompson's chapters and a journey shape. Labels only."
+    },
+    "pilot": {
+      "tag": "judged",
+      "by": "a language model, writer writer-10",
+      "reason": "The story restated as the opening situation of a series, and again with names masked, by the same writer from the same text."
+    }
+  }
+}

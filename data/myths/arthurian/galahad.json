@@ -1,0 +1,120 @@
+{
+  "id": "galahad",
+  "title": "Galahad and the quest for the Holy Grail",
+  "tradition": "arthurian",
+  "tradition_name": "Arthurian",
+  "region": "Western Europe",
+  "people": null,
+  "period": "13th-century Old French prose cycle",
+  "standing": "historical literature",
+  "care": null,
+  "wikipedia_url": "https://en.wikipedia.org/wiki/Galahad",
+  "page": {
+    "title": "Galahad",
+    "url": "https://en.wikipedia.org/w/index.php?oldid=1384522399",
+    "revid": 1384522399,
+    "revised": "2026-11-08T17:36:24Z",
+    "fetched": "2026-12-30",
+    "dump": "2026-12-01"
+  },
+  "licence": "Source page: CC BY-SA 4.0, by the contributors to the Wikipedia page listed. No wording of the page is kept here.",
+  "summary": "Elaine of Corbenic deceives Lancelot into sleeping with her, and their son, born outside marriage, is Galahad. Through his mother's side he belongs to the line of Grail kings, with ancestors from the Bible. While still in his teens he becomes the finest knight at Arthur's Round Table, admired for his courage, his virtue and his purity, for he remains a virgin. He carries a white shield marked with a red cross. He joins the search for the Holy Grail, and he above all succeeds in it. As soon as the quest is complete, though he is still young, he rises to heaven.",
+  "codes": [],
+  "labels": {
+    "booker": "the quest",
+    "thompson": [
+      "H",
+      "V"
+    ],
+    "journey": "partly"
+  },
+  "pilot": {
+    "named": {
+      "who": "Galahad is a teenage knight, the son of Elaine of Corbenic and Lancelot, born outside marriage.",
+      "where": "The story is set at King Arthur's court and on the roads of the quest, in a world of knights and holy wonders.",
+      "wants": "He wants to find the Holy Grail.",
+      "obstacle": "Only a knight of complete virtue and purity can succeed, and the quest tests all who attempt it.",
+      "repeats": "The quest goes on from one adventure to the next, and he must stay pure through each of them.",
+      "opening": "Galahad, a teenage knight of the Round Table born from a deception practised on his father Lancelot, who sets out with a red-crossed white shield to find the Holy Grail, a quest in which his purity sets him apart."
+    },
+    "masked": {
+      "who": "Someone is a teenage knight, the son of someone and someone, born outside marriage.",
+      "where": "The story is set at someone's court and on the roads of the quest, in a world of knights and holy wonders.",
+      "wants": "He wants to find a holy object.",
+      "obstacle": "Only a knight of complete virtue and purity can succeed, and the quest tests all who attempt it.",
+      "repeats": "The quest goes on from one adventure to the next, and he must stay pure through each of them.",
+      "opening": "Someone, a teenage knight of a group born from a deception practised on his father someone, who sets out with a red-crossed white shield to find a holy object, a quest in which his purity sets him apart."
+    }
+  },
+  "evidence": {
+    "page": {
+      "tag": "fact",
+      "source": "https://en.wikipedia.org/w/index.php?oldid=1384522399",
+      "date": "2026-12-30",
+      "reason": "The source of every field tagged fact."
+    },
+    "title": {
+      "tag": "fact"
+    },
+    "wikipedia_url": {
+      "tag": "fact"
+    },
+    "tradition": {
+      "tag": "judged",
+      "by": "a language model, writer writer-14",
+      "reason": "The lane's grouping of the page, see scripts/myths/candidates.json."
+    },
+    "tradition_name": {
+      "tag": "judged",
+      "by": "a language model, writer writer-14",
+      "reason": "As tradition."
+    },
+    "region": {
+      "tag": "judged",
+      "by": "a language model, writer writer-14",
+      "reason": "As tradition."
+    },
+    "people": {
+      "tag": "judged",
+      "by": "a language model, writer writer-14",
+      "reason": "Read off the page text by the writer; null when the text names none."
+    },
+    "period": {
+      "tag": "judged",
+      "by": "a language model, writer writer-14",
+      "reason": "Only when the page text states it."
+    },
+    "standing": {
+      "tag": "judged",
+      "by": "a language model, writer writer-14",
+      "reason": "The lane's note on whether the tradition is living; a caution, not a finding."
+    },
+    "care": {
+      "tag": "judged",
+      "by": "a language model, writer writer-14",
+      "reason": "The lane's caution for the tradition, plus what the writer found the page to say about sacred or restricted material."
+    },
+    "licence": {
+      "tag": "fact"
+    },
+    "summary": {
+      "tag": "judged",
+      "by": "a language model, writer writer-14",
+      "reason": "A writer's paraphrase of the page's lead and story sections, told to add nothing from elsewhere. Prompt: data/myths/asked/writer.md."
+    },
+    "codes": {
+      "tag": "fact",
+      "reason": "Tale-type and motif numbers the page itself states, each with the words that state it. A code Wikipedia gives is Wikipedia's claim about the index, not checked against the index."
+    },
+    "labels": {
+      "tag": "judged",
+      "by": "a language model, writer writer-14",
+      "reason": "The writer's own sorting into Booker's seven plots, Thompson's chapters and a journey shape. Labels only."
+    },
+    "pilot": {
+      "tag": "judged",
+      "by": "a language model, writer writer-14",
+      "reason": "The story restated as the opening situation of a series, and again with names masked, by the same writer from the same text."
+    }
+  }
+}

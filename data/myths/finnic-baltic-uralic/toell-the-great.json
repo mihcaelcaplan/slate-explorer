@@ -1,0 +1,121 @@
+{
+  "id": "toell-the-great",
+  "title": "Suur Tõll (Toell the Great)",
+  "tradition": "finnic-baltic-uralic",
+  "tradition_name": "Finnic, Baltic, Hungarian and Sámi",
+  "region": "Northern and Eastern Europe",
+  "people": "Estonian",
+  "period": null,
+  "standing": "historical literature and living folk tradition",
+  "care": "Sámi narratives belong to a living Indigenous people. Only what the public page tells is used.",
+  "wikipedia_url": "https://en.wikipedia.org/wiki/Toell_the_Great",
+  "page": {
+    "title": "Toell the Great",
+    "url": "https://en.wikipedia.org/w/index.php?oldid=1381645184",
+    "revid": 1381645184,
+    "revised": "2026-10-23T21:28:24Z",
+    "fetched": "2026-12-30",
+    "dump": "2026-12-01"
+  },
+  "licence": "Source page: CC BY-SA 4.0, by the contributors to the Wikipedia page listed. No wording of the page is kept here.",
+  "summary": "Suur Tõll is a giant and king of the island of Saaremaa, though he lives as a plain farmer with his wife Piret. He is kind but quick to anger, and hurls great rocks at his chief enemy, Vanatühi, and at others who threaten the islanders. When a foe cuts off his head, he sets it on his sword and walks to his own grave. He promises to rise again and help if war comes. Children wake him with a false cry of war as a joke. Furious, he returns to the grave and swears that he will never come back.",
+  "codes": [],
+  "labels": {
+    "booker": "tragedy",
+    "thompson": [
+      "F",
+      "E",
+      "W"
+    ],
+    "journey": "no"
+  },
+  "pilot": {
+    "named": {
+      "who": "Suur Tõll is a giant who is king of his island, and Piret is his wife.",
+      "where": "They live as farmers in a coastal village on the island of Saaremaa in the Baltic Sea.",
+      "wants": "Tõll wants to keep the islanders safe and enjoy a simple life at home.",
+      "obstacle": "His old enemy Vanatühi and other foes keep threatening the island, and his own temper is hot.",
+      "repeats": "Each new threat or call for help brings him out with his rocks, and his anger can spoil the good he does.",
+      "opening": "Suur Tõll, a kind but hot-tempered giant, who is king of the island of Saaremaa yet lives as a farmer with his wife Piret, and hurls huge rocks at Vanatühi and other enemies of his people."
+    },
+    "masked": {
+      "who": "Someone is a giant who is king of his island, and someone is his wife.",
+      "where": "They live as farmers in a coastal village on the island of somewhere in a sea somewhere.",
+      "wants": "Someone wants to keep the islanders safe and enjoy a simple life at home.",
+      "obstacle": "His old enemy someone and other foes keep threatening the island, and his own temper is hot.",
+      "repeats": "Each new threat or call for help brings him out with his rocks, and his anger can spoil the good he does.",
+      "opening": "Someone, a kind but hot-tempered giant, who is king of the island of somewhere yet lives as a farmer with his wife someone, and hurls huge rocks at someone and other enemies of his people."
+    }
+  },
+  "evidence": {
+    "page": {
+      "tag": "fact",
+      "source": "https://en.wikipedia.org/w/index.php?oldid=1381645184",
+      "date": "2026-12-30",
+      "reason": "The source of every field tagged fact."
+    },
+    "title": {
+      "tag": "fact"
+    },
+    "wikipedia_url": {
+      "tag": "fact"
+    },
+    "tradition": {
+      "tag": "judged",
+      "by": "a language model, writer writer-19",
+      "reason": "The lane's grouping of the page, see scripts/myths/candidates.json."
+    },
+    "tradition_name": {
+      "tag": "judged",
+      "by": "a language model, writer writer-19",
+      "reason": "As tradition."
+    },
+    "region": {
+      "tag": "judged",
+      "by": "a language model, writer writer-19",
+      "reason": "As tradition."
+    },
+    "people": {
+      "tag": "judged",
+      "by": "a language model, writer writer-19",
+      "reason": "Read off the page text by the writer; null when the text names none."
+    },
+    "period": {
+      "tag": "judged",
+      "by": "a language model, writer writer-19",
+      "reason": "Only when the page text states it."
+    },
+    "standing": {
+      "tag": "judged",
+      "by": "a language model, writer writer-19",
+      "reason": "The lane's note on whether the tradition is living; a caution, not a finding."
+    },
+    "care": {
+      "tag": "judged",
+      "by": "a language model, writer writer-19",
+      "reason": "The lane's caution for the tradition, plus what the writer found the page to say about sacred or restricted material."
+    },
+    "licence": {
+      "tag": "fact"
+    },
+    "summary": {
+      "tag": "judged",
+      "by": "a language model, writer writer-19",
+      "reason": "A writer's paraphrase of the page's lead and story sections, told to add nothing from elsewhere. Prompt: data/myths/asked/writer.md."
+    },
+    "codes": {
+      "tag": "fact",
+      "reason": "Tale-type and motif numbers the page itself states, each with the words that state it. A code Wikipedia gives is Wikipedia's claim about the index, not checked against the index."
+    },
+    "labels": {
+      "tag": "judged",
+      "by": "a language model, writer writer-19",
+      "reason": "The writer's own sorting into Booker's seven plots, Thompson's chapters and a journey shape. Labels only."
+    },
+    "pilot": {
+      "tag": "judged",
+      "by": "a language model, writer writer-19",
+      "reason": "The story restated as the opening situation of a series, and again with names masked, by the same writer from the same text."
+    }
+  }
+}

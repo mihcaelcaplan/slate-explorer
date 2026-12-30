@@ -1,0 +1,120 @@
+{
+  "id": "maya-hero-twins-b",
+  "title": "The Hero Twins and their older half-brothers",
+  "tradition": "maya",
+  "tradition_name": "Maya",
+  "region": "Mesoamerica",
+  "people": "Kʼicheʼ Maya",
+  "period": "Written down in the colonial-era Popol Vuh; the Twins appear in Maya art of 200–900 AD",
+  "standing": "historical texts; living Maya peoples and practice",
+  "care": "The Popol Vuh is a sacred text of the Kʼicheʼ Maya, a living people. Described from public encyclopaedic text only. The Popol Vuh is a sacred text of the Kʼicheʼ Maya, a living people.",
+  "wikipedia_url": "https://en.wikipedia.org/wiki/Maya_Hero_Twins",
+  "page": {
+    "title": "Maya Hero Twins",
+    "url": "https://en.wikipedia.org/w/index.php?oldid=1375499160",
+    "revid": 1375499160,
+    "revised": "2026-09-18T03:56:19Z",
+    "fetched": "2026-12-30",
+    "dump": "2026-12-01"
+  },
+  "licence": "Source page: CC BY-SA 4.0, by the contributors to the Wikipedia page listed. No wording of the page is kept here.",
+  "summary": "Hunahpu and Xbalanque are unwelcome from birth in their grandmother's house. Their half-brothers, One Howler Monkey and One Artisan, admired for their arts and jealous of the newcomers, leave the babies on an anthill and among brambles, but they survive. As boys the twins hunt birds all day while the older pair sing, play and eat first. One day the twins say their catch is stuck in a tree. The half-brothers climb up, the tree grows taller, and they cannot get down. Told to tie their loincloths around their waists, they find the cloths becoming tails and turn into monkeys. Their grandmother laughs at them, and they flee in shame.",
+  "codes": [],
+  "labels": {
+    "booker": "none of these",
+    "thompson": [
+      "D",
+      "K"
+    ],
+    "journey": "no"
+  },
+  "pilot": {
+    "named": {
+      "who": "Hunahpu and Xbalanque are young twins living with their grandmother and two older half-brothers, One Howler Monkey and One Artisan.",
+      "where": "They live in a family household near hunting grounds, in a world where gods and magic are close by.",
+      "wants": "The twins want to hold their own in a home that never welcomed them.",
+      "obstacle": "Their jealous half-brothers want them gone, and their grandmother favours the older pair.",
+      "repeats": "Each day the twins are sent out to hunt and treated unfairly, and they answer with their wits.",
+      "opening": "Hunahpu and Xbalanque, twin boys unwelcome in their grandmother's house, who hunt all day to feed two jealous older half-brothers and begin to use their wits and strange powers to turn the tables on them."
+    },
+    "masked": {
+      "who": "Someone and someone are young twins living with their grandmother and two older half-brothers, someone and someone.",
+      "where": "They live in a family household near hunting grounds, in a world where gods and magic are close by.",
+      "wants": "The twins want to hold their own in a home that never welcomed them.",
+      "obstacle": "Their jealous half-brothers want them gone, and their grandmother favours the older pair.",
+      "repeats": "Each day the twins are sent out to hunt and treated unfairly, and they answer with their wits.",
+      "opening": "Someone and someone, twin boys unwelcome in their grandmother's house, who hunt all day to feed two jealous older half-brothers and begin to use their wits and strange powers to turn the tables on them."
+    }
+  },
+  "evidence": {
+    "page": {
+      "tag": "fact",
+      "source": "https://en.wikipedia.org/w/index.php?oldid=1375499160",
+      "date": "2026-12-30",
+      "reason": "The source of every field tagged fact."
+    },
+    "title": {
+      "tag": "fact"
+    },
+    "wikipedia_url": {
+      "tag": "fact"
+    },
+    "tradition": {
+      "tag": "judged",
+      "by": "a language model, writer writer-20",
+      "reason": "The lane's grouping of the page, see scripts/myths/candidates.json."
+    },
+    "tradition_name": {
+      "tag": "judged",
+      "by": "a language model, writer writer-20",
+      "reason": "As tradition."
+    },
+    "region": {
+      "tag": "judged",
+      "by": "a language model, writer writer-20",
+      "reason": "As tradition."
+    },
+    "people": {
+      "tag": "judged",
+      "by": "a language model, writer writer-20",
+      "reason": "Read off the page text by the writer; null when the text names none."
+    },
+    "period": {
+      "tag": "judged",
+      "by": "a language model, writer writer-20",
+      "reason": "Only when the page text states it."
+    },
+    "standing": {
+      "tag": "judged",
+      "by": "a language model, writer writer-20",
+      "reason": "The lane's note on whether the tradition is living; a caution, not a finding."
+    },
+    "care": {
+      "tag": "judged",
+      "by": "a language model, writer writer-20",
+      "reason": "The lane's caution for the tradition, plus what the writer found the page to say about sacred or restricted material."
+    },
+    "licence": {
+      "tag": "fact"
+    },
+    "summary": {
+      "tag": "judged",
+      "by": "a language model, writer writer-20",
+      "reason": "A writer's paraphrase of the page's lead and story sections, told to add nothing from elsewhere. Prompt: data/myths/asked/writer.md."
+    },
+    "codes": {
+      "tag": "fact",
+      "reason": "Left empty: the page holds several stories and its codes cannot be tied to one of them."
+    },
+    "labels": {
+      "tag": "judged",
+      "by": "a language model, writer writer-20",
+      "reason": "The writer's own sorting into Booker's seven plots, Thompson's chapters and a journey shape. Labels only."
+    },
+    "pilot": {
+      "tag": "judged",
+      "by": "a language model, writer writer-20",
+      "reason": "The story restated as the opening situation of a series, and again with names masked, by the same writer from the same text."
+    }
+  }
+}

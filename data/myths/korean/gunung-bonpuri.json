@@ -1,0 +1,120 @@
+{
+  "id": "gunung-bonpuri",
+  "title": "Gunung Bonpuri",
+  "tradition": "korean",
+  "tradition_name": "Korean",
+  "region": "East Asia",
+  "people": "Korean",
+  "period": null,
+  "standing": "living tradition; several are shamanic ritual narratives still performed",
+  "care": "The bonpuri and Bari narratives are sung in shamanic rites. Described from public encyclopaedic text only. This narrative is sung in Korean shamanic rites and is described here only from public encyclopaedic text.",
+  "wikipedia_url": "https://en.wikipedia.org/wiki/Gunung_Bonpuri",
+  "page": {
+    "title": "Gunung Bonpuri",
+    "url": "https://en.wikipedia.org/w/index.php?oldid=1212056993",
+    "revid": 1212056993,
+    "revised": "2024-03-05T23:31:26Z",
+    "fetched": "2026-12-30",
+    "dump": "2026-12-01"
+  },
+  "licence": "Source page: CC BY-SA 4.0, by the contributors to the Wikipedia page listed. No wording of the page is kept here.",
+  "summary": "The Dragon Kings of the East and West Seas are at war, and the East is losing. The eastern king sends his son Choribdongi to fetch Wang Janggun, an iron-limbed giant who fears water. Only the promise of the king's daughter persuades him, and Choribdongi opens a dry path under the sea. When the eastern king feigns retreat and his rival leaps for joy, Wang Janggun shoots the golden scale under his ear. Offered any reward, he asks for a writing box in which the daughter is hidden. They marry and have three sons. She returns to the palace, and father and sons become the Gunungsin, gods of war.",
+  "codes": [],
+  "labels": {
+    "booker": "the quest",
+    "thompson": [
+      "A",
+      "B"
+    ],
+    "journey": "yes"
+  },
+  "pilot": {
+    "named": {
+      "who": "Wang Janggun, a giant woodcutter born of sky and earth deities, and Choribdongi, the dragon prince who recruits him.",
+      "where": "Mythic Korea, with deep forests on land and rival dragon palaces under two seas.",
+      "wants": "He wants the hand of the dragon king's daughter, promised to him for winning the war.",
+      "obstacle": "He is terrified of water, and the enemy dragon king's scales cannot be broken even by lightning.",
+      "repeats": "The dragon prince coaxes the reluctant giant into another task under the sea, and whispers to him how to get the better of the king's bargains.",
+      "opening": "Wang Janggun, a giant woodcutter with limbs of iron who is afraid of water, is talked by a dragon prince into going beneath the sea to end a war between two dragon kings."
+    },
+    "masked": {
+      "who": "Someone, a giant woodcutter born of sky and earth deities, and someone, the dragon prince who recruits him.",
+      "where": "Mythic somewhere, with deep forests on land and rival dragon palaces under two seas.",
+      "wants": "He wants the hand of the dragon king's daughter, promised to him for winning the war.",
+      "obstacle": "He is terrified of water, and the enemy dragon king's scales cannot be broken even by lightning.",
+      "repeats": "The dragon prince coaxes the reluctant giant into another task under the sea, and whispers to him how to get the better of the king's bargains.",
+      "opening": "Someone, a giant woodcutter with limbs of iron who is afraid of water, is talked by a dragon prince into going beneath the sea to end a war between two dragon kings."
+    }
+  },
+  "evidence": {
+    "page": {
+      "tag": "fact",
+      "source": "https://en.wikipedia.org/w/index.php?oldid=1212056993",
+      "date": "2026-12-30",
+      "reason": "The source of every field tagged fact."
+    },
+    "title": {
+      "tag": "fact"
+    },
+    "wikipedia_url": {
+      "tag": "fact"
+    },
+    "tradition": {
+      "tag": "judged",
+      "by": "a language model, writer writer-06",
+      "reason": "The lane's grouping of the page, see scripts/myths/candidates.json."
+    },
+    "tradition_name": {
+      "tag": "judged",
+      "by": "a language model, writer writer-06",
+      "reason": "As tradition."
+    },
+    "region": {
+      "tag": "judged",
+      "by": "a language model, writer writer-06",
+      "reason": "As tradition."
+    },
+    "people": {
+      "tag": "judged",
+      "by": "a language model, writer writer-06",
+      "reason": "Read off the page text by the writer; null when the text names none."
+    },
+    "period": {
+      "tag": "judged",
+      "by": "a language model, writer writer-06",
+      "reason": "Only when the page text states it."
+    },
+    "standing": {
+      "tag": "judged",
+      "by": "a language model, writer writer-06",
+      "reason": "The lane's note on whether the tradition is living; a caution, not a finding."
+    },
+    "care": {
+      "tag": "judged",
+      "by": "a language model, writer writer-06",
+      "reason": "The lane's caution for the tradition, plus what the writer found the page to say about sacred or restricted material."
+    },
+    "licence": {
+      "tag": "fact"
+    },
+    "summary": {
+      "tag": "judged",
+      "by": "a language model, writer writer-06",
+      "reason": "A writer's paraphrase of the page's lead and story sections, told to add nothing from elsewhere. Prompt: data/myths/asked/writer.md."
+    },
+    "codes": {
+      "tag": "fact",
+      "reason": "Tale-type and motif numbers the page itself states, each with the words that state it. A code Wikipedia gives is Wikipedia's claim about the index, not checked against the index."
+    },
+    "labels": {
+      "tag": "judged",
+      "by": "a language model, writer writer-06",
+      "reason": "The writer's own sorting into Booker's seven plots, Thompson's chapters and a journey shape. Labels only."
+    },
+    "pilot": {
+      "tag": "judged",
+      "by": "a language model, writer writer-06",
+      "reason": "The story restated as the opening situation of a series, and again with names masked, by the same writer from the same text."
+    }
+  }
+}

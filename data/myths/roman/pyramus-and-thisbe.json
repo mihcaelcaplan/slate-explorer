@@ -1,0 +1,120 @@
+{
+  "id": "pyramus-and-thisbe",
+  "title": "Pyramus and Thisbe",
+  "tradition": "roman",
+  "tradition_name": "Roman",
+  "region": "Mediterranean Europe",
+  "people": "Roman (Ovid's Metamorphoses), set in Babylon",
+  "period": "8 AD (Ovid's version, the oldest surviving)",
+  "standing": "historical",
+  "care": null,
+  "wikipedia_url": "https://en.wikipedia.org/wiki/Pyramus_and_Thisbe",
+  "page": {
+    "title": "Pyramus and Thisbe",
+    "url": "https://en.wikipedia.org/w/index.php?oldid=1370376825",
+    "revid": 1370376825,
+    "revised": "2026-08-20T19:48:46Z",
+    "fetched": "2026-12-30",
+    "dump": "2026-12-01"
+  },
+  "licence": "Source page: CC BY-SA 4.0, by the contributors to the Wikipedia page listed. No wording of the page is kept here.",
+  "summary": "Pyramus and Thisbe live in adjoining houses in Babylon and love each other, but their rival parents forbid them to marry. They whisper through a crack in the shared wall and agree to meet by a tomb under a mulberry tree. Thisbe arrives first, sees a lioness with a bloodied mouth and runs, dropping her cloak, which the animal tears and stains. Pyramus finds it, believes her dead and falls on his sword; his blood darkens the white mulberries. Thisbe returns, finds him, prays that they be buried together, and kills herself with the same sword. The gods keep the fruit dark, and the lovers' ashes share one urn.",
+  "codes": [],
+  "labels": {
+    "booker": "tragedy",
+    "thompson": [
+      "T",
+      "N"
+    ],
+    "journey": "no"
+  },
+  "pilot": {
+    "named": {
+      "who": "Pyramus and Thisbe, young lovers who live in houses joined by a wall.",
+      "where": "The city of Babylon in ancient times.",
+      "wants": "They want to be together and to marry.",
+      "obstacle": "Their parents are rivals and forbid the match, so they can only whisper through a crack in the wall.",
+      "repeats": "The two find a new secret way to speak or meet, and risk being found out or missing each other.",
+      "opening": "Pyramus and Thisbe, two young lovers in neighbouring houses whose feuding parents forbid them to marry, whisper to each other through a crack in the wall between them and plan to slip away and meet in secret."
+    },
+    "masked": {
+      "who": "Someone and someone, young lovers who live in houses joined by a wall.",
+      "where": "The city of somewhere in ancient times.",
+      "wants": "They want to be together and to marry.",
+      "obstacle": "Their parents are rivals and forbid the match, so they can only whisper through a crack in the wall.",
+      "repeats": "The two find a new secret way to speak or meet, and risk being found out or missing each other.",
+      "opening": "Someone and someone, two young lovers in neighbouring houses whose feuding parents forbid them to marry, whisper to each other through a crack in the wall between them and plan to slip away and meet in secret."
+    }
+  },
+  "evidence": {
+    "page": {
+      "tag": "fact",
+      "source": "https://en.wikipedia.org/w/index.php?oldid=1370376825",
+      "date": "2026-12-30",
+      "reason": "The source of every field tagged fact."
+    },
+    "title": {
+      "tag": "fact"
+    },
+    "wikipedia_url": {
+      "tag": "fact"
+    },
+    "tradition": {
+      "tag": "judged",
+      "by": "a language model, writer writer-01",
+      "reason": "The lane's grouping of the page, see scripts/myths/candidates.json."
+    },
+    "tradition_name": {
+      "tag": "judged",
+      "by": "a language model, writer writer-01",
+      "reason": "As tradition."
+    },
+    "region": {
+      "tag": "judged",
+      "by": "a language model, writer writer-01",
+      "reason": "As tradition."
+    },
+    "people": {
+      "tag": "judged",
+      "by": "a language model, writer writer-01",
+      "reason": "Read off the page text by the writer; null when the text names none."
+    },
+    "period": {
+      "tag": "judged",
+      "by": "a language model, writer writer-01",
+      "reason": "Only when the page text states it."
+    },
+    "standing": {
+      "tag": "judged",
+      "by": "a language model, writer writer-01",
+      "reason": "The lane's note on whether the tradition is living; a caution, not a finding."
+    },
+    "care": {
+      "tag": "judged",
+      "by": "a language model, writer writer-01",
+      "reason": "The lane's caution for the tradition, plus what the writer found the page to say about sacred or restricted material."
+    },
+    "licence": {
+      "tag": "fact"
+    },
+    "summary": {
+      "tag": "judged",
+      "by": "a language model, writer writer-01",
+      "reason": "A writer's paraphrase of the page's lead and story sections, told to add nothing from elsewhere. Prompt: data/myths/asked/writer.md."
+    },
+    "codes": {
+      "tag": "fact",
+      "reason": "Tale-type and motif numbers the page itself states, each with the words that state it. A code Wikipedia gives is Wikipedia's claim about the index, not checked against the index."
+    },
+    "labels": {
+      "tag": "judged",
+      "by": "a language model, writer writer-01",
+      "reason": "The writer's own sorting into Booker's seven plots, Thompson's chapters and a journey shape. Labels only."
+    },
+    "pilot": {
+      "tag": "judged",
+      "by": "a language model, writer writer-01",
+      "reason": "The story restated as the opening situation of a series, and again with names masked, by the same writer from the same text."
+    }
+  }
+}

@@ -1,0 +1,135 @@
+{
+  "id": "judgement-of-solomon",
+  "title": "The Judgement of Solomon",
+  "tradition": "hebrew-bible",
+  "tradition_name": "Hebrew Bible and Jewish narrative",
+  "region": "West Asia",
+  "people": "Israelite; Hebrew Bible (Book of Kings)",
+  "period": null,
+  "standing": "living sacred scripture in Judaism, Christianity and, in part, Islam",
+  "care": "Sacred scripture for living religions. Described from public encyclopaedic text only, as narrative. This is a narrative from scripture held sacred by living religions and is described here only as a story.",
+  "wikipedia_url": "https://en.wikipedia.org/wiki/Judgement_of_Solomon",
+  "page": {
+    "title": "Judgement of Solomon",
+    "url": "https://en.wikipedia.org/w/index.php?oldid=1388578435",
+    "revid": 1388578435,
+    "revised": "2026-11-28T22:08:59Z",
+    "fetched": "2026-12-30",
+    "dump": "2026-12-01"
+  },
+  "licence": "Source page: CC BY-SA 4.0, by the contributors to the Wikipedia page listed. No wording of the page is kept here.",
+  "summary": "Two women who share a house, each the mother of a baby boy, come before King Solomon. One baby has been smothered, and each woman says the living boy is hers. Solomon calls for a sword and rules that the child be cut in two, half for each. One woman accepts, saying that neither of them should then have him. The other begs the king to hand the boy to her rival rather than kill him. Solomon names the second woman the true mother and gives her the child. The ruling becomes known across Israel as a sign of his wisdom.",
+  "codes": [
+    {
+      "system": "ATU",
+      "code": "926",
+      "stated": "The story is classified as Aarne-Thompson tale type 926, and many parallel stories have been found in world folklore.",
+      "where": "text",
+      "source": "https://en.wikipedia.org/w/index.php?oldid=1388578435"
+    },
+    {
+      "system": "ATU",
+      "code": "850",
+      "stated": "dissertation, University of Maryland, College Park, 1994 Other material Variants on the tale. External links Category:Proverbs Category:Books of Kings Category:Women in the Hebrew Bible Category:Metaphors referring to people Category:Solomo",
+      "where": "text",
+      "source": "https://en.wikipedia.org/w/index.php?oldid=1388578435"
+    }
+  ],
+  "labels": {
+    "booker": "none of these",
+    "thompson": [
+      "J",
+      "H"
+    ],
+    "journey": "no"
+  },
+  "pilot": {
+    "named": {
+      "who": "Solomon, a king who judges disputes, and the people who bring their quarrels before him.",
+      "where": "The royal court of ancient Israel.",
+      "wants": "Solomon wants to find the truth and give a fair ruling when no witness can settle a case.",
+      "obstacle": "Both sides swear to the same claim and there is nothing to prove who is lying.",
+      "repeats": "Two people arrive with a quarrel that seems impossible to settle, and the king devises a test that shows who is honest.",
+      "opening": "Solomon, a king who sits in judgement over his people, faces two women who each claim the same baby as her own and must find a way to learn which of them is telling the truth."
+    },
+    "masked": {
+      "who": "Someone, a king who judges disputes, and the people who bring their quarrels before him.",
+      "where": "The royal court of ancient somewhere.",
+      "wants": "Someone wants to find the truth and give a fair ruling when no witness can settle a case.",
+      "obstacle": "Both sides swear to the same claim and there is nothing to prove who is lying.",
+      "repeats": "Two people arrive with a quarrel that seems impossible to settle, and the king devises a test that shows who is honest.",
+      "opening": "Someone, a king who sits in judgement over his people, faces two women who each claim the same baby as her own and must find a way to learn which of them is telling the truth."
+    }
+  },
+  "evidence": {
+    "page": {
+      "tag": "fact",
+      "source": "https://en.wikipedia.org/w/index.php?oldid=1388578435",
+      "date": "2026-12-30",
+      "reason": "The source of every field tagged fact."
+    },
+    "title": {
+      "tag": "fact"
+    },
+    "wikipedia_url": {
+      "tag": "fact"
+    },
+    "tradition": {
+      "tag": "judged",
+      "by": "a language model, writer writer-01",
+      "reason": "The lane's grouping of the page, see scripts/myths/candidates.json."
+    },
+    "tradition_name": {
+      "tag": "judged",
+      "by": "a language model, writer writer-01",
+      "reason": "As tradition."
+    },
+    "region": {
+      "tag": "judged",
+      "by": "a language model, writer writer-01",
+      "reason": "As tradition."
+    },
+    "people": {
+      "tag": "judged",
+      "by": "a language model, writer writer-01",
+      "reason": "Read off the page text by the writer; null when the text names none."
+    },
+    "period": {
+      "tag": "judged",
+      "by": "a language model, writer writer-01",
+      "reason": "Only when the page text states it."
+    },
+    "standing": {
+      "tag": "judged",
+      "by": "a language model, writer writer-01",
+      "reason": "The lane's note on whether the tradition is living; a caution, not a finding."
+    },
+    "care": {
+      "tag": "judged",
+      "by": "a language model, writer writer-01",
+      "reason": "The lane's caution for the tradition, plus what the writer found the page to say about sacred or restricted material."
+    },
+    "licence": {
+      "tag": "fact"
+    },
+    "summary": {
+      "tag": "judged",
+      "by": "a language model, writer writer-01",
+      "reason": "A writer's paraphrase of the page's lead and story sections, told to add nothing from elsewhere. Prompt: data/myths/asked/writer.md."
+    },
+    "codes": {
+      "tag": "fact",
+      "reason": "Tale-type and motif numbers the page itself states, each with the words that state it. A code Wikipedia gives is Wikipedia's claim about the index, not checked against the index."
+    },
+    "labels": {
+      "tag": "judged",
+      "by": "a language model, writer writer-01",
+      "reason": "The writer's own sorting into Booker's seven plots, Thompson's chapters and a journey shape. Labels only."
+    },
+    "pilot": {
+      "tag": "judged",
+      "by": "a language model, writer writer-01",
+      "reason": "The story restated as the opening situation of a series, and again with names masked, by the same writer from the same text."
+    }
+  }
+}

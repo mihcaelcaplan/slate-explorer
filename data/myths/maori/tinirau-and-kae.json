@@ -1,0 +1,120 @@
+{
+  "id": "tinirau-and-kae",
+  "title": "Tinirau and Kae",
+  "tradition": "maori",
+  "tradition_name": "Māori",
+  "region": "Polynesia (Aotearoa New Zealand)",
+  "people": "Māori",
+  "period": null,
+  "standing": "living tradition; versions belong to particular iwi",
+  "care": "Narratives belong to iwi and hapū and differ between them. Only what the public page tells is used; tapu knowledge is not sought. The narrative belongs to Māori tribes and sub-tribes and differs between them, and only what the public page tells is used.",
+  "wikipedia_url": "https://en.wikipedia.org/wiki/Tinirau_and_Kae",
+  "page": {
+    "title": "Tinirau and Kae",
+    "url": "https://en.wikipedia.org/w/index.php?oldid=1349891269",
+    "revid": 1349891269,
+    "revised": "2026-04-19T10:09:10Z",
+    "fetched": "2026-12-30",
+    "dump": "2026-12-01"
+  },
+  "licence": "Source page: CC BY-SA 4.0, by the contributors to the Wikipedia page listed. No wording of the page is kept here.",
+  "summary": "Tinirau, guardian of fish and son of the sea god Tangaroa, marries Hinauri, who was washed up at his island home. The priest Kae performs the birth rite for their child Tūhuruhuru, and Tinirau lends him the pet whale Tutu-nui to ride home. Ignoring his orders, Kae drives the whale into the shallows, where it perishes and becomes a meal for his people. Tinirau sends Hinauri and other women to find a man with overlapping front teeth. Their dances make Kae laugh and show his teeth. They sing him to sleep and bring him to Tinirau, who kills him. Tūhuruhuru is later killed in return, and Whakatau burns the killers.",
+  "codes": [],
+  "labels": {
+    "booker": "tragedy",
+    "thompson": [
+      "K",
+      "Q"
+    ],
+    "journey": "no"
+  },
+  "pilot": {
+    "named": {
+      "who": "Tinirau is a fish guardian, Hinauri is his wife, and Kae is the priest who served at their child's birth.",
+      "where": "The sacred island of Motutapu, ringed with fish pools, and the villages across the sea.",
+      "wants": "Tinirau wants to punish Kae for killing and eating his pet whale.",
+      "obstacle": "Kae is far away among his own people and must first be found and recognised by his crooked teeth.",
+      "repeats": "Each killing is paid back with another, and someone must be tricked, caught or avenged.",
+      "opening": "Tinirau, a fish guardian who lends his own whale to a visiting priest, as he learns that the priest has eaten it and sends his wife and other women to capture the man by trickery."
+    },
+    "masked": {
+      "who": "Someone is a fish guardian, someone is his wife, and someone is the priest who served at their child's birth.",
+      "where": "The sacred island of somewhere, ringed with fish pools, and the villages across the sea.",
+      "wants": "Someone wants to punish someone for killing and eating his pet whale.",
+      "obstacle": "Someone is far away among his own people and must first be found and recognised by his crooked teeth.",
+      "repeats": "Each killing is paid back with another, and someone must be tricked, caught or avenged.",
+      "opening": "Someone, a fish guardian who lends his own whale to a visiting priest, as he learns that the priest has eaten it and sends his wife and other women to capture the man by trickery."
+    }
+  },
+  "evidence": {
+    "page": {
+      "tag": "fact",
+      "source": "https://en.wikipedia.org/w/index.php?oldid=1349891269",
+      "date": "2026-12-30",
+      "reason": "The source of every field tagged fact."
+    },
+    "title": {
+      "tag": "fact"
+    },
+    "wikipedia_url": {
+      "tag": "fact"
+    },
+    "tradition": {
+      "tag": "judged",
+      "by": "a language model, writer writer-17",
+      "reason": "The lane's grouping of the page, see scripts/myths/candidates.json."
+    },
+    "tradition_name": {
+      "tag": "judged",
+      "by": "a language model, writer writer-17",
+      "reason": "As tradition."
+    },
+    "region": {
+      "tag": "judged",
+      "by": "a language model, writer writer-17",
+      "reason": "As tradition."
+    },
+    "people": {
+      "tag": "judged",
+      "by": "a language model, writer writer-17",
+      "reason": "Read off the page text by the writer; null when the text names none."
+    },
+    "period": {
+      "tag": "judged",
+      "by": "a language model, writer writer-17",
+      "reason": "Only when the page text states it."
+    },
+    "standing": {
+      "tag": "judged",
+      "by": "a language model, writer writer-17",
+      "reason": "The lane's note on whether the tradition is living; a caution, not a finding."
+    },
+    "care": {
+      "tag": "judged",
+      "by": "a language model, writer writer-17",
+      "reason": "The lane's caution for the tradition, plus what the writer found the page to say about sacred or restricted material."
+    },
+    "licence": {
+      "tag": "fact"
+    },
+    "summary": {
+      "tag": "judged",
+      "by": "a language model, writer writer-17",
+      "reason": "A writer's paraphrase of the page's lead and story sections, told to add nothing from elsewhere. Prompt: data/myths/asked/writer.md."
+    },
+    "codes": {
+      "tag": "fact",
+      "reason": "Tale-type and motif numbers the page itself states, each with the words that state it. A code Wikipedia gives is Wikipedia's claim about the index, not checked against the index."
+    },
+    "labels": {
+      "tag": "judged",
+      "by": "a language model, writer writer-17",
+      "reason": "The writer's own sorting into Booker's seven plots, Thompson's chapters and a journey shape. Labels only."
+    },
+    "pilot": {
+      "tag": "judged",
+      "by": "a language model, writer writer-17",
+      "reason": "The story restated as the opening situation of a series, and again with names masked, by the same writer from the same text."
+    }
+  }
+}

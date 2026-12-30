@@ -1,0 +1,122 @@
+{
+  "id": "ninhursag",
+  "title": "Enki and Ninhursag",
+  "tradition": "mesopotamian",
+  "tradition_name": "Mesopotamian",
+  "region": "West Asia",
+  "people": "Sumerian",
+  "period": null,
+  "standing": "historical",
+  "care": null,
+  "wikipedia_url": "https://en.wikipedia.org/wiki/Ninhursag",
+  "page": {
+    "title": "Ninhursag",
+    "url": "https://en.wikipedia.org/w/index.php?oldid=1383115977",
+    "revid": 1383115977,
+    "revised": "2026-11-01T01:52:53Z",
+    "fetched": "2026-12-30",
+    "dump": "2026-12-01"
+  },
+  "licence": "Source page: CC BY-SA 4.0, by the contributors to the Wikipedia page listed. No wording of the page is kept here.",
+  "summary": "Ninhursag tells Enki that the city of Dilmun has no water, and he turns it into a rich wetland. They have a daughter, Ninsar. Enki sleeps with Ninsar, then with the daughter born of that, Ninkurra, and then with Uttu, born in turn. Ninhursag takes his seed from Uttu and puts it in the ground, where eight plants grow. She curses Enki, turning her life-giving eye from him, and he falls badly ill. A fox offers Enlil to fetch her back, in return for two birch trees and fame. It succeeds, and Ninhursag heals Enki, bearing eight lesser gods from the parts of him that ail.",
+  "codes": [],
+  "labels": {
+    "booker": "none of these",
+    "thompson": [
+      "A",
+      "T",
+      "Q",
+      "B"
+    ],
+    "journey": "no"
+  },
+  "pilot": {
+    "named": {
+      "who": "Ninhursag is a mother goddess, and Enki is the god who fathers her daughter.",
+      "where": "The world is Dilmun, a dry city that has become a rich wetland.",
+      "wants": "She wants Enki to answer for how he treats her daughter and the daughters who follow.",
+      "obstacle": "Her curse leaves him gravely ill, and only she can heal him.",
+      "repeats": "Enki wrongs another young goddess, and Ninhursag must decide whether to punish or to heal.",
+      "opening": "Ninhursag, a mother goddess living in the well-watered city of Dilmun, who curses the god Enki for his conduct towards their daughter and her descendants, and is then sought out by a fox because only she can cure him."
+    },
+    "masked": {
+      "who": "Someone is a mother goddess, and someone is the god who fathers her daughter.",
+      "where": "The world is somewhere, a dry city that has become a rich wetland.",
+      "wants": "She wants someone to answer for how he treats her daughter and the daughters who follow.",
+      "obstacle": "Her curse leaves him gravely ill, and only she can heal him.",
+      "repeats": "Someone wrongs another young goddess, and someone must decide whether to punish or to heal.",
+      "opening": "Someone, a mother goddess living in the well-watered city of somewhere, who curses the god someone for his conduct towards their daughter and her descendants, and is then sought out by a fox because only she can cure him."
+    }
+  },
+  "evidence": {
+    "page": {
+      "tag": "fact",
+      "source": "https://en.wikipedia.org/w/index.php?oldid=1383115977",
+      "date": "2026-12-30",
+      "reason": "The source of every field tagged fact."
+    },
+    "title": {
+      "tag": "fact"
+    },
+    "wikipedia_url": {
+      "tag": "fact"
+    },
+    "tradition": {
+      "tag": "judged",
+      "by": "a language model, writer writer-15",
+      "reason": "The lane's grouping of the page, see scripts/myths/candidates.json."
+    },
+    "tradition_name": {
+      "tag": "judged",
+      "by": "a language model, writer writer-15",
+      "reason": "As tradition."
+    },
+    "region": {
+      "tag": "judged",
+      "by": "a language model, writer writer-15",
+      "reason": "As tradition."
+    },
+    "people": {
+      "tag": "judged",
+      "by": "a language model, writer writer-15",
+      "reason": "Read off the page text by the writer; null when the text names none."
+    },
+    "period": {
+      "tag": "judged",
+      "by": "a language model, writer writer-15",
+      "reason": "Only when the page text states it."
+    },
+    "standing": {
+      "tag": "judged",
+      "by": "a language model, writer writer-15",
+      "reason": "The lane's note on whether the tradition is living; a caution, not a finding."
+    },
+    "care": {
+      "tag": "judged",
+      "by": "a language model, writer writer-15",
+      "reason": "The lane's caution for the tradition, plus what the writer found the page to say about sacred or restricted material."
+    },
+    "licence": {
+      "tag": "fact"
+    },
+    "summary": {
+      "tag": "judged",
+      "by": "a language model, writer writer-15",
+      "reason": "A writer's paraphrase of the page's lead and story sections, told to add nothing from elsewhere. Prompt: data/myths/asked/writer.md."
+    },
+    "codes": {
+      "tag": "fact",
+      "reason": "Tale-type and motif numbers the page itself states, each with the words that state it. A code Wikipedia gives is Wikipedia's claim about the index, not checked against the index."
+    },
+    "labels": {
+      "tag": "judged",
+      "by": "a language model, writer writer-15",
+      "reason": "The writer's own sorting into Booker's seven plots, Thompson's chapters and a journey shape. Labels only."
+    },
+    "pilot": {
+      "tag": "judged",
+      "by": "a language model, writer writer-15",
+      "reason": "The story restated as the opening situation of a series, and again with names masked, by the same writer from the same text."
+    }
+  }
+}

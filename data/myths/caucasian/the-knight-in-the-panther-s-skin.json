@@ -1,0 +1,120 @@
+{
+  "id": "the-knight-in-the-panther-s-skin",
+  "title": "The Knight in the Panther's Skin",
+  "tradition": "caucasian",
+  "tradition_name": "Armenian, Georgian and North Caucasian",
+  "region": "Caucasus",
+  "people": "Georgian",
+  "period": "Written in the 12th or 13th century by Shota Rustaveli",
+  "standing": "historical literature and living epic tradition",
+  "care": null,
+  "wikipedia_url": "https://en.wikipedia.org/wiki/The_Knight_in_the_Panther's_Skin",
+  "page": {
+    "title": "The Knight in the Panther's Skin",
+    "url": "https://en.wikipedia.org/w/index.php?oldid=1383797451",
+    "revid": 1383797451,
+    "revised": "2026-11-04T22:54:50Z",
+    "fetched": "2026-12-30",
+    "dump": "2026-12-01"
+  },
+  "licence": "Source page: CC BY-SA 4.0, by the contributors to the Wikipedia page listed. No wording of the page is kept here.",
+  "summary": "Rostevan, king of Arabia, has no son and hands his throne to his daughter Tinatin, who is fond of the army commander Avtandil. While hunting, Rostevan and Avtandil see a weeping knight in a panther's skin, who kills the slaves sent to him and vanishes. The king's searches fail. Tinatin asks Avtandil to find the stranger within three years and promises to marry him if he does. Near the end of that time he finds the knight in a cave with one maiden. He is Tariel, an Indian prince who loves Nestan-Darejan, daughter of King Pharsadan. The two become devoted friends, and Avtandil goes in quest of her.",
+  "codes": [],
+  "labels": {
+    "booker": "the quest",
+    "thompson": [
+      "H",
+      "T"
+    ],
+    "journey": "partly"
+  },
+  "pilot": {
+    "named": {
+      "who": "Avtandil is a knight and army commander, and Tariel is the grieving prince who becomes his friend.",
+      "where": "They ride through distant lands between Arabia and India in an age of kings and knights.",
+      "wants": "They want to find Nestan-Darejan, the princess Tariel loves.",
+      "obstacle": "She is lost, and nobody they know can say where she is.",
+      "repeats": "The search leads to another distant land, and their friendship and loyalty are tested there.",
+      "opening": "Avtandil, a knight in love with the ruler of Arabia, who is sent to find a weeping stranger in a panther's skin and, having found and befriended him, joins the search for the stranger's lost love, Nestan-Darejan."
+    },
+    "masked": {
+      "who": "Someone is a knight and army commander, and someone is the grieving prince who becomes his friend.",
+      "where": "They ride through distant lands between somewhere and somewhere in an age of kings and knights.",
+      "wants": "They want to find someone, the princess someone loves.",
+      "obstacle": "She is lost, and nobody they know can say where she is.",
+      "repeats": "The search leads to another distant land, and their friendship and loyalty are tested there.",
+      "opening": "Someone, a knight in love with the ruler of somewhere, who is sent to find a weeping stranger in an animal's skin and, having found and befriended him, joins the search for the stranger's lost love, someone."
+    }
+  },
+  "evidence": {
+    "page": {
+      "tag": "fact",
+      "source": "https://en.wikipedia.org/w/index.php?oldid=1383797451",
+      "date": "2026-12-30",
+      "reason": "The source of every field tagged fact."
+    },
+    "title": {
+      "tag": "fact"
+    },
+    "wikipedia_url": {
+      "tag": "fact"
+    },
+    "tradition": {
+      "tag": "judged",
+      "by": "a language model, writer writer-09",
+      "reason": "The lane's grouping of the page, see scripts/myths/candidates.json."
+    },
+    "tradition_name": {
+      "tag": "judged",
+      "by": "a language model, writer writer-09",
+      "reason": "As tradition."
+    },
+    "region": {
+      "tag": "judged",
+      "by": "a language model, writer writer-09",
+      "reason": "As tradition."
+    },
+    "people": {
+      "tag": "judged",
+      "by": "a language model, writer writer-09",
+      "reason": "Read off the page text by the writer; null when the text names none."
+    },
+    "period": {
+      "tag": "judged",
+      "by": "a language model, writer writer-09",
+      "reason": "Only when the page text states it."
+    },
+    "standing": {
+      "tag": "judged",
+      "by": "a language model, writer writer-09",
+      "reason": "The lane's note on whether the tradition is living; a caution, not a finding."
+    },
+    "care": {
+      "tag": "judged",
+      "by": "a language model, writer writer-09",
+      "reason": "The lane's caution for the tradition, plus what the writer found the page to say about sacred or restricted material."
+    },
+    "licence": {
+      "tag": "fact"
+    },
+    "summary": {
+      "tag": "judged",
+      "by": "a language model, writer writer-09",
+      "reason": "A writer's paraphrase of the page's lead and story sections, told to add nothing from elsewhere. Prompt: data/myths/asked/writer.md."
+    },
+    "codes": {
+      "tag": "fact",
+      "reason": "Tale-type and motif numbers the page itself states, each with the words that state it. A code Wikipedia gives is Wikipedia's claim about the index, not checked against the index."
+    },
+    "labels": {
+      "tag": "judged",
+      "by": "a language model, writer writer-09",
+      "reason": "The writer's own sorting into Booker's seven plots, Thompson's chapters and a journey shape. Labels only."
+    },
+    "pilot": {
+      "tag": "judged",
+      "by": "a language model, writer writer-09",
+      "reason": "The story restated as the opening situation of a series, and again with names masked, by the same writer from the same text."
+    }
+  }
+}

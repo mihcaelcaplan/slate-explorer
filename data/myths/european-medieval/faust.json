@@ -1,0 +1,121 @@
+{
+  "id": "faust",
+  "title": "Faust",
+  "tradition": "european-medieval",
+  "tradition_name": "Germanic and other European epic and legend",
+  "region": "Europe",
+  "people": "German",
+  "period": "16th-century chapbooks",
+  "standing": "historical literature and folk legend",
+  "care": null,
+  "wikipedia_url": "https://en.wikipedia.org/wiki/Faust",
+  "page": {
+    "title": "Faust",
+    "url": "https://en.wikipedia.org/w/index.php?oldid=1386676003",
+    "revid": 1386676003,
+    "revised": "2026-11-19T22:27:22Z",
+    "fetched": "2026-12-30",
+    "dump": "2026-12-01"
+  },
+  "licence": "Source page: CC BY-SA 4.0, by the contributors to the Wikipedia page listed. No wording of the page is kept here.",
+  "summary": "Faust is a brilliant scholar who feels that learning has failed him and his life is wasted. After trying to kill himself, he calls on the Devil for power, knowledge and pleasure. The demon Mephistopheles comes, and Faust gives up his soul in return for 24 years of service. In Goethe's play and many later versions, the demon helps him seduce innocent Gretchen, who bears his child, drowns it and is condemned to die, though her soul is saved. In the early tales he despairs of forgiveness and is carried off to Hell when the years run out. In Goethe's version he is saved through his striving and Gretchen's prayers.",
+  "codes": [],
+  "labels": {
+    "booker": "tragedy",
+    "thompson": [
+      "M",
+      "G",
+      "Q"
+    ],
+    "journey": "no"
+  },
+  "pilot": {
+    "named": {
+      "who": "Faust is a brilliant, embittered scholar, and Mephistopheles is the demon bound to serve him.",
+      "where": "The story is set in old Germany, in a world where hell answers those who call on it.",
+      "wants": "Faust wants all the knowledge and pleasure in the world.",
+      "obstacle": "He has traded his soul for them, and the bargain ends after 24 years.",
+      "repeats": "He keeps calling on the demon for some new power or pleasure, others are harmed by it, and the term grows shorter.",
+      "opening": "Faust, a brilliant scholar made bitter by what learning cannot give, who trades his soul for 24 years of service from the demon Mephistopheles and seeks every knowledge and pleasure as the day of payment comes closer."
+    },
+    "masked": {
+      "who": "Someone is a brilliant, embittered scholar, and someone is the demon bound to serve him.",
+      "where": "The story is set in old somewhere, in a world where hell answers those who call on it.",
+      "wants": "Someone wants all the knowledge and pleasure in the world.",
+      "obstacle": "He has traded his soul for them, and the bargain ends after 24 years.",
+      "repeats": "He keeps calling on the demon for some new power or pleasure, others are harmed by it, and the term grows shorter.",
+      "opening": "Someone, a brilliant scholar made bitter by what learning cannot give, who trades his soul for 24 years of service from the demon someone and seeks every knowledge and pleasure as the day of payment comes closer."
+    }
+  },
+  "evidence": {
+    "page": {
+      "tag": "fact",
+      "source": "https://en.wikipedia.org/w/index.php?oldid=1386676003",
+      "date": "2026-12-30",
+      "reason": "The source of every field tagged fact."
+    },
+    "title": {
+      "tag": "fact"
+    },
+    "wikipedia_url": {
+      "tag": "fact"
+    },
+    "tradition": {
+      "tag": "judged",
+      "by": "a language model, writer writer-14",
+      "reason": "The lane's grouping of the page, see scripts/myths/candidates.json."
+    },
+    "tradition_name": {
+      "tag": "judged",
+      "by": "a language model, writer writer-14",
+      "reason": "As tradition."
+    },
+    "region": {
+      "tag": "judged",
+      "by": "a language model, writer writer-14",
+      "reason": "As tradition."
+    },
+    "people": {
+      "tag": "judged",
+      "by": "a language model, writer writer-14",
+      "reason": "Read off the page text by the writer; null when the text names none."
+    },
+    "period": {
+      "tag": "judged",
+      "by": "a language model, writer writer-14",
+      "reason": "Only when the page text states it."
+    },
+    "standing": {
+      "tag": "judged",
+      "by": "a language model, writer writer-14",
+      "reason": "The lane's note on whether the tradition is living; a caution, not a finding."
+    },
+    "care": {
+      "tag": "judged",
+      "by": "a language model, writer writer-14",
+      "reason": "The lane's caution for the tradition, plus what the writer found the page to say about sacred or restricted material."
+    },
+    "licence": {
+      "tag": "fact"
+    },
+    "summary": {
+      "tag": "judged",
+      "by": "a language model, writer writer-14",
+      "reason": "A writer's paraphrase of the page's lead and story sections, told to add nothing from elsewhere. Prompt: data/myths/asked/writer.md."
+    },
+    "codes": {
+      "tag": "fact",
+      "reason": "Tale-type and motif numbers the page itself states, each with the words that state it. A code Wikipedia gives is Wikipedia's claim about the index, not checked against the index."
+    },
+    "labels": {
+      "tag": "judged",
+      "by": "a language model, writer writer-14",
+      "reason": "The writer's own sorting into Booker's seven plots, Thompson's chapters and a journey shape. Labels only."
+    },
+    "pilot": {
+      "tag": "judged",
+      "by": "a language model, writer writer-14",
+      "reason": "The story restated as the opening situation of a series, and again with names masked, by the same writer from the same text."
+    }
+  }
+}

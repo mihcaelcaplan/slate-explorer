@@ -1,0 +1,120 @@
+{
+  "id": "volsunga-saga",
+  "title": "Völsunga saga",
+  "tradition": "norse",
+  "tradition_name": "Norse",
+  "region": "Northern Europe",
+  "people": "Norse (Icelandic)",
+  "period": "late 13th century",
+  "standing": "historical; revived by modern Heathen groups",
+  "care": null,
+  "wikipedia_url": "https://en.wikipedia.org/wiki/Völsunga_saga",
+  "page": {
+    "title": "Völsunga saga",
+    "url": "https://en.wikipedia.org/w/index.php?oldid=1387767359",
+    "revid": 1387767359,
+    "revised": "2026-11-25T10:05:14Z",
+    "fetched": "2026-12-30",
+    "dump": "2026-12-01"
+  },
+  "licence": "Source page: CC BY-SA 4.0, by the contributors to the Wikipedia page listed. No wording of the page is kept here.",
+  "summary": "Sigi goes hunting with Breði, Skaði's thrall; when the thrall does better, Sigi kills him and hides the body in a snowdrift. Skaði finds it and outlaws him. Sigi turns raider and wins Hunaland, until his wife's envious brothers kill him. His son Rerir avenges him but has no heir; Odin and Frigg send a magic apple, and after a very long pregnancy the dying queen has the child cut out: Vǫlsung. King Vǫlsung builds a hall round the tree Barnstokkr and gives his unwilling daughter Signý to King Siggeir. At the wedding a one-eyed hooded stranger drives a sword into the tree for whoever can draw it.",
+  "codes": [],
+  "labels": {
+    "booker": "tragedy",
+    "thompson": [
+      "D",
+      "H"
+    ],
+    "journey": "no"
+  },
+  "pilot": {
+    "named": {
+      "who": "King Vǫlsung, descendant of Odin, his twin children Sigmund and Signý, and Siggeir, the king Signý is made to marry.",
+      "where": "The halls and kingdoms of the legendary North, with a great hall built around the tree Barnstokkr.",
+      "wants": "Vǫlsung wants his daughter's marriage to Siggeir to go ahead, and his line wants to hold its power.",
+      "obstacle": "Signý despises her husband, and a sword left in the tree by a one-eyed stranger will go to only one man.",
+      "repeats": "Envy between kin and in-laws breaks out into killing and revenge, generation after generation, with Odin stepping in.",
+      "opening": "Vǫlsung, a king descended from the god Odin, who marries his unwilling daughter Signý to King Siggeir, and at whose wedding feast a hooded one-eyed stranger drives a sword into the great tree in the hall."
+    },
+    "masked": {
+      "who": "King someone, descendant of someone, his twin children someone and someone, and someone, the king someone is made to marry.",
+      "where": "The halls and kingdoms of legendary somewhere, with a great hall built around the tree something.",
+      "wants": "Someone wants his daughter's marriage to someone to go ahead, and his line wants to hold its power.",
+      "obstacle": "Someone despises her husband, and a sword left in the tree by a one-eyed stranger will go to only one man.",
+      "repeats": "Envy between kin and in-laws breaks out into killing and revenge, generation after generation, with someone stepping in.",
+      "opening": "Someone, a king descended from the god someone, who marries his unwilling daughter someone to King someone, and at whose wedding feast a hooded one-eyed stranger drives a sword into the great tree in the hall."
+    }
+  },
+  "evidence": {
+    "page": {
+      "tag": "fact",
+      "source": "https://en.wikipedia.org/w/index.php?oldid=1387767359",
+      "date": "2026-12-30",
+      "reason": "The source of every field tagged fact."
+    },
+    "title": {
+      "tag": "fact"
+    },
+    "wikipedia_url": {
+      "tag": "fact"
+    },
+    "tradition": {
+      "tag": "judged",
+      "by": "a language model, writer writer-03",
+      "reason": "The lane's grouping of the page, see scripts/myths/candidates.json."
+    },
+    "tradition_name": {
+      "tag": "judged",
+      "by": "a language model, writer writer-03",
+      "reason": "As tradition."
+    },
+    "region": {
+      "tag": "judged",
+      "by": "a language model, writer writer-03",
+      "reason": "As tradition."
+    },
+    "people": {
+      "tag": "judged",
+      "by": "a language model, writer writer-03",
+      "reason": "Read off the page text by the writer; null when the text names none."
+    },
+    "period": {
+      "tag": "judged",
+      "by": "a language model, writer writer-03",
+      "reason": "Only when the page text states it."
+    },
+    "standing": {
+      "tag": "judged",
+      "by": "a language model, writer writer-03",
+      "reason": "The lane's note on whether the tradition is living; a caution, not a finding."
+    },
+    "care": {
+      "tag": "judged",
+      "by": "a language model, writer writer-03",
+      "reason": "The lane's caution for the tradition, plus what the writer found the page to say about sacred or restricted material."
+    },
+    "licence": {
+      "tag": "fact"
+    },
+    "summary": {
+      "tag": "judged",
+      "by": "a language model, writer writer-03",
+      "reason": "A writer's paraphrase of the page's lead and story sections, told to add nothing from elsewhere. Prompt: data/myths/asked/writer.md."
+    },
+    "codes": {
+      "tag": "fact",
+      "reason": "Tale-type and motif numbers the page itself states, each with the words that state it. A code Wikipedia gives is Wikipedia's claim about the index, not checked against the index."
+    },
+    "labels": {
+      "tag": "judged",
+      "by": "a language model, writer writer-03",
+      "reason": "The writer's own sorting into Booker's seven plots, Thompson's chapters and a journey shape. Labels only."
+    },
+    "pilot": {
+      "tag": "judged",
+      "by": "a language model, writer writer-03",
+      "reason": "The story restated as the opening situation of a series, and again with names masked, by the same writer from the same text."
+    }
+  }
+}

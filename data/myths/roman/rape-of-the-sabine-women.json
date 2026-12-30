@@ -1,0 +1,120 @@
+{
+  "id": "rape-of-the-sabine-women",
+  "title": "The abduction of the Sabine women",
+  "tradition": "roman",
+  "tradition_name": "Roman",
+  "region": "Mediterranean Europe",
+  "people": "Roman",
+  "period": null,
+  "standing": "historical",
+  "care": "The story concerns the mass abduction of women for forced marriage.",
+  "wikipedia_url": "https://en.wikipedia.org/wiki/Rape_of_the_Sabine_women",
+  "page": {
+    "title": "Rape of the Sabine women",
+    "url": "https://en.wikipedia.org/w/index.php?oldid=1386070692",
+    "revid": 1386070692,
+    "revised": "2026-11-16T19:23:24Z",
+    "fetched": "2026-12-30",
+    "dump": "2026-12-01"
+  },
+  "licence": "Source page: CC BY-SA 4.0, by the contributors to the Wikipedia page listed. No wording of the page is kept here.",
+  "summary": "Rome is new and has few women, and Romulus fears it will die out within a generation. Neighbouring peoples, the Sabines among them, refuse to let their daughters marry Romans. Romulus announces a festival of games, and when the guests arrive he signals with his cloak and his men seize the women. He urges the angry captives to accept their new husbands. Three nearby towns make war and are beaten. Then the Sabine king Titus Tatius takes the citadel through the treachery of Tarpeia, whom his men crush with their shields. Battle turns against the Romans; later Hersilia, wife of Romulus, steps in to end the war.",
+  "codes": [],
+  "labels": {
+    "booker": "none of these",
+    "thompson": [
+      "R",
+      "K"
+    ],
+    "journey": "no"
+  },
+  "pilot": {
+    "named": {
+      "who": "Romulus is the founder of a new city, and Hersilia is one of the abducted women, now his wife.",
+      "where": "The story is set in early Rome, a young settlement among wary neighbouring towns.",
+      "wants": "He wants families for his city so that it will outlast one generation.",
+      "obstacle": "The neighbours refused marriage, and the abduction of their women has brought them to war.",
+      "repeats": "Each time another town marches to win back its women, the city must fight, and the captives stand between their fathers and their new husbands.",
+      "opening": "Hersilia, one of many women seized at a festival by the men of Rome, who becomes the wife of its founder Romulus and is caught between the new city and the Sabines, who march to avenge the abduction."
+    },
+    "masked": {
+      "who": "Someone is the founder of a new city, and someone is one of the abducted women, now his wife.",
+      "where": "The story is set in early somewhere, a young settlement among wary neighbouring towns.",
+      "wants": "He wants families for his city so that it will outlast one generation.",
+      "obstacle": "The neighbours refused marriage, and the abduction of their women has brought them to war.",
+      "repeats": "Each time another town marches to win back its women, the city must fight, and the captives stand between their fathers and their new husbands.",
+      "opening": "Someone, one of many women seized at a festival by the men of somewhere, who becomes the wife of its founder someone and is caught between the new city and a group, who march to avenge the abduction."
+    }
+  },
+  "evidence": {
+    "page": {
+      "tag": "fact",
+      "source": "https://en.wikipedia.org/w/index.php?oldid=1386070692",
+      "date": "2026-12-30",
+      "reason": "The source of every field tagged fact."
+    },
+    "title": {
+      "tag": "fact"
+    },
+    "wikipedia_url": {
+      "tag": "fact"
+    },
+    "tradition": {
+      "tag": "judged",
+      "by": "a language model, writer writer-18",
+      "reason": "The lane's grouping of the page, see scripts/myths/candidates.json."
+    },
+    "tradition_name": {
+      "tag": "judged",
+      "by": "a language model, writer writer-18",
+      "reason": "As tradition."
+    },
+    "region": {
+      "tag": "judged",
+      "by": "a language model, writer writer-18",
+      "reason": "As tradition."
+    },
+    "people": {
+      "tag": "judged",
+      "by": "a language model, writer writer-18",
+      "reason": "Read off the page text by the writer; null when the text names none."
+    },
+    "period": {
+      "tag": "judged",
+      "by": "a language model, writer writer-18",
+      "reason": "Only when the page text states it."
+    },
+    "standing": {
+      "tag": "judged",
+      "by": "a language model, writer writer-18",
+      "reason": "The lane's note on whether the tradition is living; a caution, not a finding."
+    },
+    "care": {
+      "tag": "judged",
+      "by": "a language model, writer writer-18",
+      "reason": "The lane's caution for the tradition, plus what the writer found the page to say about sacred or restricted material."
+    },
+    "licence": {
+      "tag": "fact"
+    },
+    "summary": {
+      "tag": "judged",
+      "by": "a language model, writer writer-18",
+      "reason": "A writer's paraphrase of the page's lead and story sections, told to add nothing from elsewhere. Prompt: data/myths/asked/writer.md."
+    },
+    "codes": {
+      "tag": "fact",
+      "reason": "Tale-type and motif numbers the page itself states, each with the words that state it. A code Wikipedia gives is Wikipedia's claim about the index, not checked against the index."
+    },
+    "labels": {
+      "tag": "judged",
+      "by": "a language model, writer writer-18",
+      "reason": "The writer's own sorting into Booker's seven plots, Thompson's chapters and a journey shape. Labels only."
+    },
+    "pilot": {
+      "tag": "judged",
+      "by": "a language model, writer writer-18",
+      "reason": "The story restated as the opening situation of a series, and again with names masked, by the same writer from the same text."
+    }
+  }
+}

@@ -1,0 +1,135 @@
+{
+  "id": "one-thousand-and-one-nights",
+  "title": "The Frame Story (Scheherazade and Shahryar)",
+  "tradition": "arabic",
+  "tradition_name": "Arabic",
+  "region": "West Asia and North Africa",
+  "people": "Middle Eastern, in Arabic, with the frame story drawn from a Persian work",
+  "period": "compiled in the Islamic Golden Age; earliest known summary is from the tenth century",
+  "standing": "historical literature and living storytelling",
+  "care": null,
+  "wikipedia_url": "https://en.wikipedia.org/wiki/One_Thousand_and_One_Nights",
+  "page": {
+    "title": "One Thousand and One Nights",
+    "url": "https://en.wikipedia.org/w/index.php?oldid=1387176995",
+    "revid": 1387176995,
+    "revised": "2026-11-22T22:36:30Z",
+    "fetched": "2026-12-30",
+    "dump": "2026-12-01"
+  },
+  "licence": "Source page: CC BY-SA 4.0, by the contributors to the Wikipedia page listed. No wording of the page is kept here.",
+  "summary": "King Shahriyâr and his brother Shâhzamân both find that their wives have betrayed them. They wander the world, meet a jinn whose captive woman deceives him too, and go home. Shahriyâr kills his wife, then marries a new bride each day and has her executed the next morning. When the Vizier can find no more brides, his daughter Scheherazade offers herself. With help from her sister Dinarzad, she begins a tale on the wedding night and leaves it unfinished at dawn. Wanting the ending, the king puts off her death, night after night, for a thousand and one nights. At last he pardons her and spares her life.",
+  "codes": [
+    {
+      "system": "ATU",
+      "code": "875B",
+      "stated": "Many of Scheherazade's tales are themselves frame stories, such as the \"Tale of Sinbad the Seaman and Sinbad the Landsman\", which is a collection of adventures related by Sinbad the Seaman to Sinbad the Landsman. In folkloristics, the frame",
+      "where": "text",
+      "source": "https://en.wikipedia.org/w/index.php?oldid=1387176995"
+    },
+    {
+      "system": "ATU",
+      "code": "850",
+      "stated": "I by Lane-Poole, Poole, Harvey, and Lane – HTML, EPUB, Kindle, plain text The Thousand Nights and a Night in several classic translations, including the Sir Richard Francis Burton unexpurgated translation and John Payne translation, with ad",
+      "where": "text",
+      "source": "https://en.wikipedia.org/w/index.php?oldid=1387176995"
+    }
+  ],
+  "labels": {
+    "booker": "overcoming the monster",
+    "thompson": [
+      "J",
+      "S"
+    ],
+    "journey": "no"
+  },
+  "pilot": {
+    "named": {
+      "who": "Scheherazade is a vizier's daughter who has married King Shahriyâr, and her sister Dinarzad is her helper.",
+      "where": "They live in the palace of a king whose empire stretches from Persia to India.",
+      "wants": "Scheherazade wants to stay alive past the morning by keeping the king eager for her stories.",
+      "obstacle": "Shahriyâr believes that all women are faithless and has every new wife executed the day after the wedding.",
+      "repeats": "Each night Scheherazade tells a tale and leaves it open at dawn, and the king delays her death to hear how it ends.",
+      "opening": "Scheherazade, a vizier's daughter, who marries King Shahriyâr knowing that he executes each new bride at morning, and who stays alive by telling him a story every night and leaving it unfinished when dawn comes."
+    },
+    "masked": {
+      "who": "someone is a chief minister's daughter who has married King someone, and her sister someone is her helper.",
+      "where": "They live in the palace of a king whose empire stretches from somewhere to somewhere.",
+      "wants": "someone wants to stay alive past the morning by keeping the king eager for her stories.",
+      "obstacle": "someone believes that all women are faithless and has every new wife executed the day after the wedding.",
+      "repeats": "Each night someone tells a tale and leaves it open at dawn, and the king delays her death to hear how it ends.",
+      "opening": "someone, a chief minister's daughter, who marries King someone knowing that he executes each new bride at morning, and who stays alive by telling him a story every night and leaving it unfinished when dawn comes."
+    }
+  },
+  "evidence": {
+    "page": {
+      "tag": "fact",
+      "source": "https://en.wikipedia.org/w/index.php?oldid=1387176995",
+      "date": "2026-12-30",
+      "reason": "The source of every field tagged fact."
+    },
+    "title": {
+      "tag": "fact"
+    },
+    "wikipedia_url": {
+      "tag": "fact"
+    },
+    "tradition": {
+      "tag": "judged",
+      "by": "a language model, writer writer-24",
+      "reason": "The lane's grouping of the page, see scripts/myths/candidates.json."
+    },
+    "tradition_name": {
+      "tag": "judged",
+      "by": "a language model, writer writer-24",
+      "reason": "As tradition."
+    },
+    "region": {
+      "tag": "judged",
+      "by": "a language model, writer writer-24",
+      "reason": "As tradition."
+    },
+    "people": {
+      "tag": "judged",
+      "by": "a language model, writer writer-24",
+      "reason": "Read off the page text by the writer; null when the text names none."
+    },
+    "period": {
+      "tag": "judged",
+      "by": "a language model, writer writer-24",
+      "reason": "Only when the page text states it."
+    },
+    "standing": {
+      "tag": "judged",
+      "by": "a language model, writer writer-24",
+      "reason": "The lane's note on whether the tradition is living; a caution, not a finding."
+    },
+    "care": {
+      "tag": "judged",
+      "by": "a language model, writer writer-24",
+      "reason": "The lane's caution for the tradition, plus what the writer found the page to say about sacred or restricted material."
+    },
+    "licence": {
+      "tag": "fact"
+    },
+    "summary": {
+      "tag": "judged",
+      "by": "a language model, writer writer-24",
+      "reason": "A writer's paraphrase of the page's lead and story sections, told to add nothing from elsewhere. Prompt: data/myths/asked/writer.md."
+    },
+    "codes": {
+      "tag": "fact",
+      "reason": "Tale-type and motif numbers the page itself states, each with the words that state it. A code Wikipedia gives is Wikipedia's claim about the index, not checked against the index."
+    },
+    "labels": {
+      "tag": "judged",
+      "by": "a language model, writer writer-24",
+      "reason": "The writer's own sorting into Booker's seven plots, Thompson's chapters and a journey shape. Labels only."
+    },
+    "pilot": {
+      "tag": "judged",
+      "by": "a language model, writer writer-24",
+      "reason": "The story restated as the opening situation of a series, and again with names masked, by the same writer from the same text."
+    }
+  }
+}

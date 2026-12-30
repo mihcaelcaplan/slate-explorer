@@ -1,0 +1,128 @@
+{
+  "id": "the-fisherman-and-the-jinni",
+  "title": "The Fisherman and the Jinni",
+  "tradition": "arabic",
+  "tradition_name": "Arabic",
+  "region": "West Asia and North Africa",
+  "people": "Arabic; One Thousand and One Nights",
+  "period": null,
+  "standing": "historical literature and living storytelling",
+  "care": null,
+  "wikipedia_url": "https://en.wikipedia.org/wiki/The_Fisherman_and_the_Jinni",
+  "page": {
+    "title": "The Fisherman and the Jinni",
+    "url": "https://en.wikipedia.org/w/index.php?oldid=1386904367",
+    "revid": 1386904367,
+    "revised": "2026-11-21T09:02:21Z",
+    "fetched": "2026-12-30",
+    "dump": "2026-12-01"
+  },
+  "licence": "Source page: CC BY-SA 4.0, by the contributors to the Wikipedia page listed. No wording of the page is kept here.",
+  "summary": "A poor old fisherman casts his net four times a day. On the fourth cast he draws up a copper jar sealed with Solomon's seal. He opens it and smoke forms into a jinni who, long imprisoned, has sworn to kill whoever frees him. The fisherman asks how he ever fitted inside; the jinni shows him and is capped in again. The jinni swears to help and is released. He leads the fisherman to a pond of strange fish for the Sultan. The fish lead the Sultan to a prince turned half to stone, whom he frees by killing the prince's enchantress wife. The fisherman's family is rewarded.",
+  "codes": [
+    {
+      "system": "ATU",
+      "code": "331",
+      "stated": "She does as he commands and when she comes to greet him, the king pulls out his sword and cuts her in two. The king and the now-cured prince become close friends, and the fisherman who first found the fish is rewarded with his son being app",
+      "where": "text",
+      "source": "https://en.wikipedia.org/w/index.php?oldid=1386904367"
+    }
+  ],
+  "labels": {
+    "booker": "rags to riches",
+    "thompson": [
+      "D",
+      "K"
+    ],
+    "journey": "no"
+  },
+  "pilot": {
+    "named": {
+      "who": "An old, poor fisherman and the jinni he lets out of a sealed copper jar.",
+      "where": "A seashore and a sultan's city in a world of magic.",
+      "wants": "The fisherman wants a catch he can sell to feed his family.",
+      "obstacle": "The jinni he frees has sworn to kill his rescuer and cannot be trusted.",
+      "repeats": "The fisherman's net or the jinni's help brings up something strange, and it leads to another person with a tale and a spell to undo.",
+      "opening": "An old fisherman, a poor man who casts his net only four times a day, hauls up a sealed copper jar and frees a jinni who has sworn to kill his rescuer, forcing him to bargain for his life."
+    },
+    "masked": {
+      "who": "An old, poor fisherman and the trapped spirit he lets out of a sealed copper jar.",
+      "where": "A seashore and a ruler's city in a world of magic.",
+      "wants": "The fisherman wants a catch he can sell to feed his family.",
+      "obstacle": "The trapped spirit he frees has sworn to kill his rescuer and cannot be trusted.",
+      "repeats": "The fisherman's net or the trapped spirit's help brings up something strange, and it leads to another person with a tale and a spell to undo.",
+      "opening": "An old fisherman, a poor man who casts his net only four times a day, hauls up a sealed copper jar and frees a trapped spirit who has sworn to kill his rescuer, forcing him to bargain for his life."
+    }
+  },
+  "evidence": {
+    "page": {
+      "tag": "fact",
+      "source": "https://en.wikipedia.org/w/index.php?oldid=1386904367",
+      "date": "2026-12-30",
+      "reason": "The source of every field tagged fact."
+    },
+    "title": {
+      "tag": "fact"
+    },
+    "wikipedia_url": {
+      "tag": "fact"
+    },
+    "tradition": {
+      "tag": "judged",
+      "by": "a language model, writer writer-01",
+      "reason": "The lane's grouping of the page, see scripts/myths/candidates.json."
+    },
+    "tradition_name": {
+      "tag": "judged",
+      "by": "a language model, writer writer-01",
+      "reason": "As tradition."
+    },
+    "region": {
+      "tag": "judged",
+      "by": "a language model, writer writer-01",
+      "reason": "As tradition."
+    },
+    "people": {
+      "tag": "judged",
+      "by": "a language model, writer writer-01",
+      "reason": "Read off the page text by the writer; null when the text names none."
+    },
+    "period": {
+      "tag": "judged",
+      "by": "a language model, writer writer-01",
+      "reason": "Only when the page text states it."
+    },
+    "standing": {
+      "tag": "judged",
+      "by": "a language model, writer writer-01",
+      "reason": "The lane's note on whether the tradition is living; a caution, not a finding."
+    },
+    "care": {
+      "tag": "judged",
+      "by": "a language model, writer writer-01",
+      "reason": "The lane's caution for the tradition, plus what the writer found the page to say about sacred or restricted material."
+    },
+    "licence": {
+      "tag": "fact"
+    },
+    "summary": {
+      "tag": "judged",
+      "by": "a language model, writer writer-01",
+      "reason": "A writer's paraphrase of the page's lead and story sections, told to add nothing from elsewhere. Prompt: data/myths/asked/writer.md."
+    },
+    "codes": {
+      "tag": "fact",
+      "reason": "Tale-type and motif numbers the page itself states, each with the words that state it. A code Wikipedia gives is Wikipedia's claim about the index, not checked against the index."
+    },
+    "labels": {
+      "tag": "judged",
+      "by": "a language model, writer writer-01",
+      "reason": "The writer's own sorting into Booker's seven plots, Thompson's chapters and a journey shape. Labels only."
+    },
+    "pilot": {
+      "tag": "judged",
+      "by": "a language model, writer writer-01",
+      "reason": "The story restated as the opening situation of a series, and again with names masked, by the same writer from the same text."
+    }
+  }
+}

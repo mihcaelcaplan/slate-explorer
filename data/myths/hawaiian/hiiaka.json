@@ -1,0 +1,120 @@
+{
+  "id": "hiiaka",
+  "title": "Hiʻiaka and the journey for Lohiʻau",
+  "tradition": "hawaiian",
+  "tradition_name": "Hawaiian",
+  "region": "Polynesia (Hawaiʻi)",
+  "people": "Hawaiian",
+  "period": null,
+  "standing": "living tradition",
+  "care": "Moʻolelo of a living Indigenous people; some belong to particular families and places. Only what the public page tells is used. This is a story of a living Indigenous people and may belong to particular families and places; only what the public page tells is given, and its ending differs between versions.",
+  "wikipedia_url": "https://en.wikipedia.org/wiki/Hiʻiaka",
+  "page": {
+    "title": "Hiʻiaka",
+    "url": "https://en.wikipedia.org/w/index.php?oldid=1383854990",
+    "revid": 1383854990,
+    "revised": "2026-11-05T04:41:29Z",
+    "fetched": "2026-12-30",
+    "dump": "2026-12-01"
+  },
+  "licence": "Source page: CC BY-SA 4.0, by the contributors to the Wikipedia page listed. No wording of the page is kept here.",
+  "summary": "Hiʻiaka is conceived in Tahiti and carried to Hawaii as an egg by her sister Pele, who keeps it close to hatch it. She lives in a grove of lehua trees, dancing with the forest spirits, and is Pele's favourite and most loyal sister. She sets out on a dangerous journey to bring Lohiʻau to Pele. On the way she discovers her power to heal land and make it fertile, and defeats many monsters with the help of companions and gifts from Pele. In the end Pele destroys Hiʻiaka's sacred forest and her lover, and afterwards Lohiʻau is given the choice of whom to be with; versions end differently.",
+  "codes": [],
+  "labels": {
+    "booker": "the quest",
+    "thompson": [
+      "H",
+      "G"
+    ],
+    "journey": "partly"
+  },
+  "pilot": {
+    "named": {
+      "who": "Hiʻiaka, goddess of hula and healing, her sister Pele, and Lohiʻau, the man she is bringing to Pele.",
+      "where": "The Hawaiian islands, with a sacred grove of lehua trees and Pele's volcanoes.",
+      "wants": "Hiʻiaka wants to bring Lohiʻau safely to her sister.",
+      "obstacle": "The road is full of monsters, and the two sisters, though close, have their differences.",
+      "repeats": "On each stage of the journey Hiʻiaka meets a monster or a barren place and overcomes or heals it with her companions.",
+      "opening": "Hiʻiaka, a goddess of hula and healing and the favourite sister of the volcano goddess Pele, who sets out on a dangerous journey past many monsters to bring a man named Lohiʻau back to her sister."
+    },
+    "masked": {
+      "who": "Someone, goddess of dance and healing, her sister someone, and someone, the man she is bringing to someone.",
+      "where": "A group's islands, with a sacred grove of flowering trees and someone's volcanoes.",
+      "wants": "Someone wants to bring someone safely to her sister.",
+      "obstacle": "The road is full of monsters, and the two sisters, though close, have their differences.",
+      "repeats": "On each stage of the journey someone meets a monster or a barren place and overcomes or heals it with her companions.",
+      "opening": "Someone, a goddess of dance and healing and the favourite sister of the volcano goddess someone, who sets out on a dangerous journey past many monsters to bring a man named someone back to her sister."
+    }
+  },
+  "evidence": {
+    "page": {
+      "tag": "fact",
+      "source": "https://en.wikipedia.org/w/index.php?oldid=1383854990",
+      "date": "2026-12-30",
+      "reason": "The source of every field tagged fact."
+    },
+    "title": {
+      "tag": "fact"
+    },
+    "wikipedia_url": {
+      "tag": "fact"
+    },
+    "tradition": {
+      "tag": "judged",
+      "by": "a language model, writer writer-03",
+      "reason": "The lane's grouping of the page, see scripts/myths/candidates.json."
+    },
+    "tradition_name": {
+      "tag": "judged",
+      "by": "a language model, writer writer-03",
+      "reason": "As tradition."
+    },
+    "region": {
+      "tag": "judged",
+      "by": "a language model, writer writer-03",
+      "reason": "As tradition."
+    },
+    "people": {
+      "tag": "judged",
+      "by": "a language model, writer writer-03",
+      "reason": "Read off the page text by the writer; null when the text names none."
+    },
+    "period": {
+      "tag": "judged",
+      "by": "a language model, writer writer-03",
+      "reason": "Only when the page text states it."
+    },
+    "standing": {
+      "tag": "judged",
+      "by": "a language model, writer writer-03",
+      "reason": "The lane's note on whether the tradition is living; a caution, not a finding."
+    },
+    "care": {
+      "tag": "judged",
+      "by": "a language model, writer writer-03",
+      "reason": "The lane's caution for the tradition, plus what the writer found the page to say about sacred or restricted material."
+    },
+    "licence": {
+      "tag": "fact"
+    },
+    "summary": {
+      "tag": "judged",
+      "by": "a language model, writer writer-03",
+      "reason": "A writer's paraphrase of the page's lead and story sections, told to add nothing from elsewhere. Prompt: data/myths/asked/writer.md."
+    },
+    "codes": {
+      "tag": "fact",
+      "reason": "Tale-type and motif numbers the page itself states, each with the words that state it. A code Wikipedia gives is Wikipedia's claim about the index, not checked against the index."
+    },
+    "labels": {
+      "tag": "judged",
+      "by": "a language model, writer writer-03",
+      "reason": "The writer's own sorting into Booker's seven plots, Thompson's chapters and a journey shape. Labels only."
+    },
+    "pilot": {
+      "tag": "judged",
+      "by": "a language model, writer writer-03",
+      "reason": "The story restated as the opening situation of a series, and again with names masked, by the same writer from the same text."
+    }
+  }
+}

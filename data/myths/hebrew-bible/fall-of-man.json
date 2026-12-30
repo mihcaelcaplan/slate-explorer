@@ -1,0 +1,121 @@
+{
+  "id": "fall-of-man",
+  "title": "The fall of man (Adam and Eve in the Garden of Eden)",
+  "tradition": "hebrew-bible",
+  "tradition_name": "Hebrew Bible and Jewish narrative",
+  "region": "West Asia",
+  "people": "Shared by the Abrahamic religions; the term and doctrine of the Fall are Christian",
+  "period": null,
+  "standing": "living sacred scripture in Judaism, Christianity and, in part, Islam",
+  "care": "Sacred scripture for living religions. Described from public encyclopaedic text only, as narrative. This is scripture for living religions, which the page says read it in different ways, and it is told here only as narrative.",
+  "wikipedia_url": "https://en.wikipedia.org/wiki/Fall_of_man",
+  "page": {
+    "title": "Fall of man",
+    "url": "https://en.wikipedia.org/w/index.php?oldid=1383920559",
+    "revid": 1383920559,
+    "revised": "2026-11-05T16:20:24Z",
+    "fetched": "2026-12-30",
+    "dump": "2026-12-01"
+  },
+  "licence": "Source page: CC BY-SA 4.0, by the contributors to the Wikipedia page listed. No wording of the page is kept here.",
+  "summary": "Adam and Eve, the first man and woman, live with God in the Garden of Eden in innocence and obedience. God has forbidden them the fruit of one tree, the tree of the knowledge of good and evil. The serpent tempts them, and they eat from it. At once they feel shame at being naked. God sends them out of the Garden so that they cannot also eat from the tree of life and live for ever. In Christian teaching this moment is called the Fall, when the first people passed from innocence into guilt, and many Christians hold that it brought sin into the world.",
+  "codes": [],
+  "labels": {
+    "booker": "tragedy",
+    "thompson": [
+      "A",
+      "C",
+      "Q"
+    ],
+    "journey": "no"
+  },
+  "pilot": {
+    "named": {
+      "who": "Adam and Eve are the first man and woman, and they live close to God.",
+      "where": "They live in the Garden of Eden, where two special trees grow.",
+      "wants": "Adam and Eve want to try the one fruit that God has kept from them.",
+      "obstacle": "God has forbidden it, and a serpent keeps urging them to disobey.",
+      "repeats": "Each day in the Garden the serpent can tempt them again, and they must choose whether to obey.",
+      "opening": "Adam and Eve, the first man and woman, who live in innocence with God in the Garden of Eden, and who are tempted by a serpent to eat the one fruit they have been told to leave alone."
+    },
+    "masked": {
+      "who": "Someone and someone are the first man and woman, and they live close to someone.",
+      "where": "They live in somewhere, where two special trees grow.",
+      "wants": "Someone and someone want to try the one fruit that someone has kept from them.",
+      "obstacle": "Someone has forbidden it, and a serpent keeps urging them to disobey.",
+      "repeats": "Each day in somewhere the serpent can tempt them again, and they must choose whether to obey.",
+      "opening": "Someone and someone, the first man and woman, who live in innocence with someone in somewhere, and who are tempted by a serpent to eat the one fruit they have been told to leave alone."
+    }
+  },
+  "evidence": {
+    "page": {
+      "tag": "fact",
+      "source": "https://en.wikipedia.org/w/index.php?oldid=1383920559",
+      "date": "2026-12-30",
+      "reason": "The source of every field tagged fact."
+    },
+    "title": {
+      "tag": "fact"
+    },
+    "wikipedia_url": {
+      "tag": "fact"
+    },
+    "tradition": {
+      "tag": "judged",
+      "by": "a language model, writer writer-11",
+      "reason": "The lane's grouping of the page, see scripts/myths/candidates.json."
+    },
+    "tradition_name": {
+      "tag": "judged",
+      "by": "a language model, writer writer-11",
+      "reason": "As tradition."
+    },
+    "region": {
+      "tag": "judged",
+      "by": "a language model, writer writer-11",
+      "reason": "As tradition."
+    },
+    "people": {
+      "tag": "judged",
+      "by": "a language model, writer writer-11",
+      "reason": "Read off the page text by the writer; null when the text names none."
+    },
+    "period": {
+      "tag": "judged",
+      "by": "a language model, writer writer-11",
+      "reason": "Only when the page text states it."
+    },
+    "standing": {
+      "tag": "judged",
+      "by": "a language model, writer writer-11",
+      "reason": "The lane's note on whether the tradition is living; a caution, not a finding."
+    },
+    "care": {
+      "tag": "judged",
+      "by": "a language model, writer writer-11",
+      "reason": "The lane's caution for the tradition, plus what the writer found the page to say about sacred or restricted material."
+    },
+    "licence": {
+      "tag": "fact"
+    },
+    "summary": {
+      "tag": "judged",
+      "by": "a language model, writer writer-11",
+      "reason": "A writer's paraphrase of the page's lead and story sections, told to add nothing from elsewhere. Prompt: data/myths/asked/writer.md."
+    },
+    "codes": {
+      "tag": "fact",
+      "reason": "Tale-type and motif numbers the page itself states, each with the words that state it. A code Wikipedia gives is Wikipedia's claim about the index, not checked against the index."
+    },
+    "labels": {
+      "tag": "judged",
+      "by": "a language model, writer writer-11",
+      "reason": "The writer's own sorting into Booker's seven plots, Thompson's chapters and a journey shape. Labels only."
+    },
+    "pilot": {
+      "tag": "judged",
+      "by": "a language model, writer writer-11",
+      "reason": "The story restated as the opening situation of a series, and again with names masked, by the same writer from the same text."
+    }
+  }
+}

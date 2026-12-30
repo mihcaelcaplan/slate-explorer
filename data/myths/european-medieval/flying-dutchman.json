@@ -1,0 +1,121 @@
+{
+  "id": "flying-dutchman",
+  "title": "The Flying Dutchman",
+  "tradition": "european-medieval",
+  "tradition_name": "Germanic and other European epic and legend",
+  "region": "Europe",
+  "people": null,
+  "period": "First known in print 1790; first printed as a story in 1821",
+  "standing": "historical literature and folk legend",
+  "care": null,
+  "wikipedia_url": "https://en.wikipedia.org/wiki/Flying_Dutchman",
+  "page": {
+    "title": "Flying Dutchman",
+    "url": "https://en.wikipedia.org/w/index.php?oldid=1388879489",
+    "revid": 1388879489,
+    "revised": "2026-11-30T17:45:50Z",
+    "fetched": "2026-12-30",
+    "dump": "2026-12-01"
+  },
+  "licence": "Source page: CC BY-SA 4.0, by the contributors to the Wikipedia page listed. No wording of the page is kept here.",
+  "summary": "Captain Hendrick van der Decken swears that he will get around the Cape of Good Hope even if the attempt lasts until Judgment Day. His ship, the Flying Dutchman, is doomed to sail for ever and can never reach a port. When other vessels meet it, the crew try to hand over letters for people on land who died long ago, and anyone who accepts them meets misfortune. Sailors take the sight of the ship as a sign of disaster. Other tellings explain the doom as punishment for a crime aboard, such as murder and piracy, or for bringing the first enslaved people from Africa.",
+  "codes": [],
+  "labels": {
+    "booker": "tragedy",
+    "thompson": [
+      "E",
+      "Q",
+      "M"
+    ],
+    "journey": "no"
+  },
+  "pilot": {
+    "named": {
+      "who": "Hendrick van der Decken is the captain of the Flying Dutchman, and his crew share his fate.",
+      "where": "The stormy seas off the Cape of Good Hope, in an age of trading ships and ghosts.",
+      "wants": "He wants to round the cape, as he swore to do, and his crew want their letters carried home.",
+      "obstacle": "The ship is doomed never to make port, and the people the letters are meant for are long dead.",
+      "repeats": "Each time another ship comes near, the crew hail it and offer their letters, and those who accept them meet misfortune.",
+      "opening": "Hendrick van der Decken, a sea captain, who swears to round the Cape of Good Hope however long it takes, and who is doomed to sail for ever with a crew that begs passing ships to carry its letters."
+    },
+    "masked": {
+      "who": "Someone is the captain of something, a ship, and his crew share his fate.",
+      "where": "The stormy seas off somewhere, in an age of trading ships and ghosts.",
+      "wants": "He wants to round the cape, as he swore to do, and his crew want their letters carried home.",
+      "obstacle": "The ship is doomed never to make port, and the people the letters are meant for are long dead.",
+      "repeats": "Each time another ship comes near, the crew hail it and offer their letters, and those who accept them meet misfortune.",
+      "opening": "Someone, a sea captain, who swears to round somewhere however long it takes, and who is doomed to sail for ever with a crew that begs passing ships to carry its letters."
+    }
+  },
+  "evidence": {
+    "page": {
+      "tag": "fact",
+      "source": "https://en.wikipedia.org/w/index.php?oldid=1388879489",
+      "date": "2026-12-30",
+      "reason": "The source of every field tagged fact."
+    },
+    "title": {
+      "tag": "fact"
+    },
+    "wikipedia_url": {
+      "tag": "fact"
+    },
+    "tradition": {
+      "tag": "judged",
+      "by": "a language model, writer writer-12",
+      "reason": "The lane's grouping of the page, see scripts/myths/candidates.json."
+    },
+    "tradition_name": {
+      "tag": "judged",
+      "by": "a language model, writer writer-12",
+      "reason": "As tradition."
+    },
+    "region": {
+      "tag": "judged",
+      "by": "a language model, writer writer-12",
+      "reason": "As tradition."
+    },
+    "people": {
+      "tag": "judged",
+      "by": "a language model, writer writer-12",
+      "reason": "Read off the page text by the writer; null when the text names none."
+    },
+    "period": {
+      "tag": "judged",
+      "by": "a language model, writer writer-12",
+      "reason": "Only when the page text states it."
+    },
+    "standing": {
+      "tag": "judged",
+      "by": "a language model, writer writer-12",
+      "reason": "The lane's note on whether the tradition is living; a caution, not a finding."
+    },
+    "care": {
+      "tag": "judged",
+      "by": "a language model, writer writer-12",
+      "reason": "The lane's caution for the tradition, plus what the writer found the page to say about sacred or restricted material."
+    },
+    "licence": {
+      "tag": "fact"
+    },
+    "summary": {
+      "tag": "judged",
+      "by": "a language model, writer writer-12",
+      "reason": "A writer's paraphrase of the page's lead and story sections, told to add nothing from elsewhere. Prompt: data/myths/asked/writer.md."
+    },
+    "codes": {
+      "tag": "fact",
+      "reason": "Tale-type and motif numbers the page itself states, each with the words that state it. A code Wikipedia gives is Wikipedia's claim about the index, not checked against the index."
+    },
+    "labels": {
+      "tag": "judged",
+      "by": "a language model, writer writer-12",
+      "reason": "The writer's own sorting into Booker's seven plots, Thompson's chapters and a journey shape. Labels only."
+    },
+    "pilot": {
+      "tag": "judged",
+      "by": "a language model, writer writer-12",
+      "reason": "The story restated as the opening situation of a series, and again with names masked, by the same writer from the same text."
+    }
+  }
+}

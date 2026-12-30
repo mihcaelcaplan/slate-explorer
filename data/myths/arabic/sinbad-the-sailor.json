@@ -1,0 +1,120 @@
+{
+  "id": "sinbad-the-sailor",
+  "title": "Sinbad the Sailor",
+  "tradition": "arabic",
+  "tradition_name": "Arabic",
+  "region": "West Asia and North Africa",
+  "people": "Arabic; One Thousand and One Nights",
+  "period": null,
+  "standing": "historical literature and living storytelling",
+  "care": null,
+  "wikipedia_url": "https://en.wikipedia.org/wiki/Sinbad_the_Sailor",
+  "page": {
+    "title": "Sinbad the Sailor",
+    "url": "https://en.wikipedia.org/w/index.php?oldid=1381735254",
+    "revid": 1381735254,
+    "revised": "2026-10-24T12:49:57Z",
+    "fetched": "2026-12-30",
+    "dump": "2026-12-01"
+  },
+  "licence": "Source page: CC BY-SA 4.0, by the contributors to the Wikipedia page listed. No wording of the page is kept here.",
+  "summary": "In Baghdad a poor porter named Sinbad rests outside a rich merchant's gate and complains of his lot. The owner, also called Sinbad, calls him in and tells of seven voyages that made him rich. On the first, he lands on an island that is really a sleeping whale; it dives, and he drifts to another shore, where he saves a king's mare, wins favour and comes home richer. On the second, left behind, he ties himself to a roc, reaches a valley of huge snakes and diamonds, and escapes strapped to meat that the birds carry up. Each day he gives the porter gold and asks him back.",
+  "codes": [],
+  "labels": {
+    "booker": "voyage and return",
+    "thompson": [
+      "F",
+      "N"
+    ],
+    "journey": "yes"
+  },
+  "pilot": {
+    "named": {
+      "who": "Sinbad the Sailor, a rich merchant of Baghdad, and Sinbad the Porter, a poor man who listens to his tales.",
+      "where": "Baghdad in the time of the early caliphs, and strange islands in the eastern seas.",
+      "wants": "The sailor wants to mend his fortune and see the world, and each time to get home alive.",
+      "obstacle": "Every voyage leaves him stranded among monsters and marvels far from his ship.",
+      "repeats": "He grows restless, sails again, is cast away in a strange place, and must find a clever way home with new riches.",
+      "opening": "Sinbad, a merchant of Baghdad who squandered his inheritance and went to sea to win it back, tells a poor porter who shares his name how each voyage left him stranded among monsters before bringing him home rich."
+    },
+    "masked": {
+      "who": "Someone, a rich merchant of somewhere, and someone, a poor man who listens to his tales.",
+      "where": "Somewhere in the time of an early line of rulers, and strange islands in the eastern seas.",
+      "wants": "The sailor wants to mend his fortune and see the world, and each time to get home alive.",
+      "obstacle": "Every voyage leaves him stranded among monsters and marvels far from his ship.",
+      "repeats": "He grows restless, sails again, is cast away in a strange place, and must find a clever way home with new riches.",
+      "opening": "Someone, a merchant of somewhere who squandered his inheritance and went to sea to win it back, tells a poor porter who shares his name how each voyage left him stranded among monsters before bringing him home rich."
+    }
+  },
+  "evidence": {
+    "page": {
+      "tag": "fact",
+      "source": "https://en.wikipedia.org/w/index.php?oldid=1381735254",
+      "date": "2026-12-30",
+      "reason": "The source of every field tagged fact."
+    },
+    "title": {
+      "tag": "fact"
+    },
+    "wikipedia_url": {
+      "tag": "fact"
+    },
+    "tradition": {
+      "tag": "judged",
+      "by": "a language model, writer writer-01",
+      "reason": "The lane's grouping of the page, see scripts/myths/candidates.json."
+    },
+    "tradition_name": {
+      "tag": "judged",
+      "by": "a language model, writer writer-01",
+      "reason": "As tradition."
+    },
+    "region": {
+      "tag": "judged",
+      "by": "a language model, writer writer-01",
+      "reason": "As tradition."
+    },
+    "people": {
+      "tag": "judged",
+      "by": "a language model, writer writer-01",
+      "reason": "Read off the page text by the writer; null when the text names none."
+    },
+    "period": {
+      "tag": "judged",
+      "by": "a language model, writer writer-01",
+      "reason": "Only when the page text states it."
+    },
+    "standing": {
+      "tag": "judged",
+      "by": "a language model, writer writer-01",
+      "reason": "The lane's note on whether the tradition is living; a caution, not a finding."
+    },
+    "care": {
+      "tag": "judged",
+      "by": "a language model, writer writer-01",
+      "reason": "The lane's caution for the tradition, plus what the writer found the page to say about sacred or restricted material."
+    },
+    "licence": {
+      "tag": "fact"
+    },
+    "summary": {
+      "tag": "judged",
+      "by": "a language model, writer writer-01",
+      "reason": "A writer's paraphrase of the page's lead and story sections, told to add nothing from elsewhere. Prompt: data/myths/asked/writer.md."
+    },
+    "codes": {
+      "tag": "fact",
+      "reason": "Tale-type and motif numbers the page itself states, each with the words that state it. A code Wikipedia gives is Wikipedia's claim about the index, not checked against the index."
+    },
+    "labels": {
+      "tag": "judged",
+      "by": "a language model, writer writer-01",
+      "reason": "The writer's own sorting into Booker's seven plots, Thompson's chapters and a journey shape. Labels only."
+    },
+    "pilot": {
+      "tag": "judged",
+      "by": "a language model, writer writer-01",
+      "reason": "The story restated as the opening situation of a series, and again with names masked, by the same writer from the same text."
+    }
+  }
+}

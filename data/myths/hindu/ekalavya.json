@@ -1,0 +1,121 @@
+{
+  "id": "ekalavya",
+  "title": "Ekalavya",
+  "tradition": "hindu",
+  "tradition_name": "Hindu",
+  "region": "South Asia",
+  "people": "Hindu",
+  "period": "first told in the Adi Parva of the Mahabharata, c. 400 BCE to 400 CE",
+  "standing": "living tradition; sacred narrative for many",
+  "care": "Sacred to practising Hindus. Described from public encyclopaedic text only. The story comes from an epic sacred to practising Hindus.",
+  "wikipedia_url": "https://en.wikipedia.org/wiki/Ekalavya",
+  "page": {
+    "title": "Ekalavya",
+    "url": "https://en.wikipedia.org/w/index.php?oldid=1387949999",
+    "revid": 1387949999,
+    "revised": "2026-11-26T03:48:16Z",
+    "fetched": "2026-12-30",
+    "dump": "2026-12-01"
+  },
+  "licence": "Source page: CC BY-SA 4.0, by the contributors to the Wikipedia page listed. No wording of the page is kept here.",
+  "summary": "Ekalavya, son of the Nishada king Hiranyadhanus, asks Dronacharya, teacher of the Kuru princes, to train him in archery. He is refused because of his low status and because he might outdo the princes. In the forest he makes a clay figure of Dronacharya and practises before it until he is a superb archer. When a hunting dog barks at him, he fills its mouth with seven arrows without hurting it. Prince Arjuna, who had been called the best pupil, feels threatened and complains. Dronacharya asks Ekalavya for his right thumb as a teacher's fee. Ekalavya cuts it off out of respect, and his skill suffers.",
+  "codes": [],
+  "labels": {
+    "booker": "tragedy",
+    "thompson": [
+      "P",
+      "W",
+      "H"
+    ],
+    "journey": "no"
+  },
+  "pilot": {
+    "named": {
+      "who": "Ekalavya is a young prince of the Nishada forest people, and Dronacharya is the royal teacher who has refused him.",
+      "where": "A forest near the Kuru court, in the world of ancient Indian kings.",
+      "wants": "Ekalavya wants to become a great archer as Dronacharya's pupil.",
+      "obstacle": "The teacher will not take him because of his low status and because he might surpass the royal princes.",
+      "repeats": "He practises alone each day before a clay figure of the teacher, growing better than those who were accepted.",
+      "opening": "Ekalavya, a young prince of the Nishada forest people, who is turned away by the royal archery teacher Dronacharya and trains alone in the forest before a clay figure of him, until his skill alarms the teacher's favourite pupil, Arjuna."
+    },
+    "masked": {
+      "who": "Someone is a young prince of a group of forest people, and someone is the royal teacher who has refused him.",
+      "where": "A forest near the court of a group, in the world of ancient kings.",
+      "wants": "Someone wants to become a great archer as someone's pupil.",
+      "obstacle": "The teacher will not take him because of his low status and because he might surpass the royal princes.",
+      "repeats": "He practises alone each day before a clay figure of the teacher, growing better than those who were accepted.",
+      "opening": "Someone, a young prince of a group of forest people, who is turned away by the royal archery teacher someone and trains alone in the forest before a clay figure of him, until his skill alarms the teacher's favourite pupil, someone."
+    }
+  },
+  "evidence": {
+    "page": {
+      "tag": "fact",
+      "source": "https://en.wikipedia.org/w/index.php?oldid=1387949999",
+      "date": "2026-12-30",
+      "reason": "The source of every field tagged fact."
+    },
+    "title": {
+      "tag": "fact"
+    },
+    "wikipedia_url": {
+      "tag": "fact"
+    },
+    "tradition": {
+      "tag": "judged",
+      "by": "a language model, writer writer-21",
+      "reason": "The lane's grouping of the page, see scripts/myths/candidates.json."
+    },
+    "tradition_name": {
+      "tag": "judged",
+      "by": "a language model, writer writer-21",
+      "reason": "As tradition."
+    },
+    "region": {
+      "tag": "judged",
+      "by": "a language model, writer writer-21",
+      "reason": "As tradition."
+    },
+    "people": {
+      "tag": "judged",
+      "by": "a language model, writer writer-21",
+      "reason": "Read off the page text by the writer; null when the text names none."
+    },
+    "period": {
+      "tag": "judged",
+      "by": "a language model, writer writer-21",
+      "reason": "Only when the page text states it."
+    },
+    "standing": {
+      "tag": "judged",
+      "by": "a language model, writer writer-21",
+      "reason": "The lane's note on whether the tradition is living; a caution, not a finding."
+    },
+    "care": {
+      "tag": "judged",
+      "by": "a language model, writer writer-21",
+      "reason": "The lane's caution for the tradition, plus what the writer found the page to say about sacred or restricted material."
+    },
+    "licence": {
+      "tag": "fact"
+    },
+    "summary": {
+      "tag": "judged",
+      "by": "a language model, writer writer-21",
+      "reason": "A writer's paraphrase of the page's lead and story sections, told to add nothing from elsewhere. Prompt: data/myths/asked/writer.md."
+    },
+    "codes": {
+      "tag": "fact",
+      "reason": "Tale-type and motif numbers the page itself states, each with the words that state it. A code Wikipedia gives is Wikipedia's claim about the index, not checked against the index."
+    },
+    "labels": {
+      "tag": "judged",
+      "by": "a language model, writer writer-21",
+      "reason": "The writer's own sorting into Booker's seven plots, Thompson's chapters and a journey shape. Labels only."
+    },
+    "pilot": {
+      "tag": "judged",
+      "by": "a language model, writer writer-21",
+      "reason": "The story restated as the opening situation of a series, and again with names masked, by the same writer from the same text."
+    }
+  }
+}

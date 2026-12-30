@@ -1,0 +1,120 @@
+{
+  "id": "azeban",
+  "title": "Azeban and the waterfall",
+  "tradition": "pueblo-plains-woodlands",
+  "tradition_name": "Other North American (Pueblo, Plains, Woodlands, Southeast)",
+  "region": "North America",
+  "people": "Abenaki",
+  "period": null,
+  "standing": "living traditions of many distinct nations",
+  "care": "Each story belongs to a named nation; some are sacred and seasonally told. Only what the public page tells is used; ceremonial detail is left out. The story belongs to the Abenaki, a living people, and only what the public page tells is used.",
+  "wikipedia_url": "https://en.wikipedia.org/wiki/Azeban",
+  "page": {
+    "title": "Azeban",
+    "url": "https://en.wikipedia.org/w/index.php?oldid=1374928684",
+    "revid": 1374928684,
+    "revised": "2026-09-14T22:14:01Z",
+    "fetched": "2026-12-30",
+    "dump": "2026-12-01"
+  },
+  "licence": "Source page: CC BY-SA 4.0, by the contributors to the Wikipedia page listed. No wording of the page is kept here.",
+  "summary": "Azeban is the raccoon trickster of the Abenaki. He is foolish and full of mischief, and he fools animals and others into giving him food or doing things for him, but he is not cruel or dangerous. One day he comes upon a waterfall and admires the great noise it makes. He decides that he can be louder still. He shouts at the falling water, and goes on shouting, until his footing goes and tumbles in.",
+  "codes": [],
+  "labels": {
+    "booker": "comedy",
+    "thompson": [
+      "J",
+      "B"
+    ],
+    "journey": "no"
+  },
+  "pilot": {
+    "named": {
+      "who": "Azeban is a raccoon and a trickster who means no real harm.",
+      "where": "The homeland of the Abenaki, among animals, spirits and a roaring waterfall.",
+      "wants": "He wants to be louder than the waterfall.",
+      "obstacle": "The waterfall is far stronger than he is, and he does not know when to stop.",
+      "repeats": "He tricks other creatures for food or favours, or takes on something too big for him and comes off worst.",
+      "opening": "Azeban, a raccoon trickster who lives by fooling other animals out of food and favours, as his mischief and his high opinion of himself lead him into foolish contests, including a shouting match with a waterfall."
+    },
+    "masked": {
+      "who": "Someone is a raccoon and a trickster who means no real harm.",
+      "where": "The homeland of a group, among animals, spirits and a roaring waterfall.",
+      "wants": "He wants to be louder than the waterfall.",
+      "obstacle": "The waterfall is far stronger than he is, and he does not know when to stop.",
+      "repeats": "He tricks other creatures for food or favours, or takes on something too big for him and comes off worst.",
+      "opening": "Someone, a raccoon trickster who lives by fooling other animals out of food and favours, as his mischief and his high opinion of himself lead him into foolish contests, including a shouting match with a waterfall."
+    }
+  },
+  "evidence": {
+    "page": {
+      "tag": "fact",
+      "source": "https://en.wikipedia.org/w/index.php?oldid=1374928684",
+      "date": "2026-12-30",
+      "reason": "The source of every field tagged fact."
+    },
+    "title": {
+      "tag": "fact"
+    },
+    "wikipedia_url": {
+      "tag": "fact"
+    },
+    "tradition": {
+      "tag": "judged",
+      "by": "a language model, writer writer-17",
+      "reason": "The lane's grouping of the page, see scripts/myths/candidates.json."
+    },
+    "tradition_name": {
+      "tag": "judged",
+      "by": "a language model, writer writer-17",
+      "reason": "As tradition."
+    },
+    "region": {
+      "tag": "judged",
+      "by": "a language model, writer writer-17",
+      "reason": "As tradition."
+    },
+    "people": {
+      "tag": "judged",
+      "by": "a language model, writer writer-17",
+      "reason": "Read off the page text by the writer; null when the text names none."
+    },
+    "period": {
+      "tag": "judged",
+      "by": "a language model, writer writer-17",
+      "reason": "Only when the page text states it."
+    },
+    "standing": {
+      "tag": "judged",
+      "by": "a language model, writer writer-17",
+      "reason": "The lane's note on whether the tradition is living; a caution, not a finding."
+    },
+    "care": {
+      "tag": "judged",
+      "by": "a language model, writer writer-17",
+      "reason": "The lane's caution for the tradition, plus what the writer found the page to say about sacred or restricted material."
+    },
+    "licence": {
+      "tag": "fact"
+    },
+    "summary": {
+      "tag": "judged",
+      "by": "a language model, writer writer-17",
+      "reason": "A writer's paraphrase of the page's lead and story sections, told to add nothing from elsewhere. Prompt: data/myths/asked/writer.md."
+    },
+    "codes": {
+      "tag": "fact",
+      "reason": "Tale-type and motif numbers the page itself states, each with the words that state it. A code Wikipedia gives is Wikipedia's claim about the index, not checked against the index."
+    },
+    "labels": {
+      "tag": "judged",
+      "by": "a language model, writer writer-17",
+      "reason": "The writer's own sorting into Booker's seven plots, Thompson's chapters and a journey shape. Labels only."
+    },
+    "pilot": {
+      "tag": "judged",
+      "by": "a language model, writer writer-17",
+      "reason": "The story restated as the opening situation of a series, and again with names masked, by the same writer from the same text."
+    }
+  }
+}

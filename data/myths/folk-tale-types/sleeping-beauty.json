@@ -1,0 +1,136 @@
+{
+  "id": "sleeping-beauty",
+  "title": "Sleeping Beauty",
+  "tradition": "folk-tale-types",
+  "tradition_name": "International folk tale types (mostly European collections)",
+  "region": "International",
+  "people": null,
+  "period": "early versions from the 14th century; first full literary version published 1634–36",
+  "standing": "folk tales in wide circulation",
+  "care": null,
+  "wikipedia_url": "https://en.wikipedia.org/wiki/Sleeping_Beauty",
+  "page": {
+    "title": "Sleeping Beauty",
+    "url": "https://en.wikipedia.org/w/index.php?oldid=1388938350",
+    "revid": 1388938350,
+    "revised": "2026-12-01T00:52:07Z",
+    "fetched": "2026-12-30",
+    "dump": "2026-12-01"
+  },
+  "licence": "Source page: CC BY-SA 4.0, by the contributors to the Wikipedia page listed. No wording of the page is kept here.",
+  "summary": "A wicked fairy tells a king and queen that their daughter will die when she pricks her finger on a certain thing, in some versions a spindle and in others flax. They clear the kingdom of it, but the girl is pricked all the same. She does not die but falls into a deep sleep of a hundred years, and a good fairy makes the whole palace sleep with her. A prince finds her and she wakes. Some versions go on: a woman in the prince's life orders the princess and her children killed, a cook hides the children, and the woman suffers the death she had planned.",
+  "codes": [
+    {
+      "system": "ATU",
+      "code": "410",
+      "stated": "ATU 410 (Sleeping Beauty)",
+      "where": "infobox",
+      "source": "https://en.wikipedia.org/w/index.php?oldid=1388938350"
+    },
+    {
+      "system": "ATU",
+      "code": "400",
+      "stated": "Bacon and with a poetical illustration by Letitia Elizabeth Landon in the Forget Me Not annual, 1837. Sleeping beauty in the woods, by Perrault, 1870 illustrated scanned book via the Internet Archive The Stalk of Flax adapted by Amy Friedma",
+      "where": "text",
+      "source": "https://en.wikipedia.org/w/index.php?oldid=1388938350"
+    }
+  ],
+  "labels": {
+    "booker": "rebirth",
+    "thompson": [
+      "D",
+      "M",
+      "T"
+    ],
+    "journey": "no"
+  },
+  "pilot": {
+    "named": {
+      "who": "A princess lives under a curse, and her royal parents try to protect her.",
+      "where": "The story is set in a palace and forest in a kingdom where fairies give blessings and curses.",
+      "wants": "Her parents want to keep her safe from the thing that is meant to harm her.",
+      "obstacle": "A wicked fairy has foretold that a pricked finger will be her end, and nothing they do can stop it.",
+      "repeats": "Each time one danger is removed, the curse or a jealous rival finds another way to reach her.",
+      "opening": "A princess, cursed by a wicked fairy to be struck down by a pricked finger, whose parents try to rid the kingdom of the danger before she falls into a sleep that will last a hundred years."
+    },
+    "masked": {
+      "who": "A princess lives under a curse, and her royal parents try to protect her.",
+      "where": "The story is set in a palace and forest in a kingdom where magical beings give blessings and curses.",
+      "wants": "Her parents want to keep her safe from the thing that is meant to harm her.",
+      "obstacle": "A wicked magical being has foretold that a pricked finger will be her end, and nothing they do can stop it.",
+      "repeats": "Each time one danger is removed, the curse or a jealous rival finds another way to reach her.",
+      "opening": "A princess, cursed by a wicked magical being to be struck down by a pricked finger, whose parents try to rid the kingdom of the danger before she falls into a sleep that will last a hundred years."
+    }
+  },
+  "evidence": {
+    "page": {
+      "tag": "fact",
+      "source": "https://en.wikipedia.org/w/index.php?oldid=1388938350",
+      "date": "2026-12-30",
+      "reason": "The source of every field tagged fact."
+    },
+    "title": {
+      "tag": "fact"
+    },
+    "wikipedia_url": {
+      "tag": "fact"
+    },
+    "tradition": {
+      "tag": "judged",
+      "by": "a language model, writer writer-19",
+      "reason": "The lane's grouping of the page, see scripts/myths/candidates.json."
+    },
+    "tradition_name": {
+      "tag": "judged",
+      "by": "a language model, writer writer-19",
+      "reason": "As tradition."
+    },
+    "region": {
+      "tag": "judged",
+      "by": "a language model, writer writer-19",
+      "reason": "As tradition."
+    },
+    "people": {
+      "tag": "judged",
+      "by": "a language model, writer writer-19",
+      "reason": "Read off the page text by the writer; null when the text names none."
+    },
+    "period": {
+      "tag": "judged",
+      "by": "a language model, writer writer-19",
+      "reason": "Only when the page text states it."
+    },
+    "standing": {
+      "tag": "judged",
+      "by": "a language model, writer writer-19",
+      "reason": "The lane's note on whether the tradition is living; a caution, not a finding."
+    },
+    "care": {
+      "tag": "judged",
+      "by": "a language model, writer writer-19",
+      "reason": "The lane's caution for the tradition, plus what the writer found the page to say about sacred or restricted material."
+    },
+    "licence": {
+      "tag": "fact"
+    },
+    "summary": {
+      "tag": "judged",
+      "by": "a language model, writer writer-19",
+      "reason": "A writer's paraphrase of the page's lead and story sections, told to add nothing from elsewhere. Prompt: data/myths/asked/writer.md."
+    },
+    "codes": {
+      "tag": "fact",
+      "reason": "Tale-type and motif numbers the page itself states, each with the words that state it. A code Wikipedia gives is Wikipedia's claim about the index, not checked against the index."
+    },
+    "labels": {
+      "tag": "judged",
+      "by": "a language model, writer writer-19",
+      "reason": "The writer's own sorting into Booker's seven plots, Thompson's chapters and a journey shape. Labels only."
+    },
+    "pilot": {
+      "tag": "judged",
+      "by": "a language model, writer writer-19",
+      "reason": "The story restated as the opening situation of a series, and again with names masked, by the same writer from the same text."
+    }
+  }
+}

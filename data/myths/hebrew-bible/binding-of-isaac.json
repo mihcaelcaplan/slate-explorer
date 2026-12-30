@@ -1,0 +1,120 @@
+{
+  "id": "binding-of-isaac",
+  "title": "Binding of Isaac",
+  "tradition": "hebrew-bible",
+  "tradition_name": "Hebrew Bible and Jewish narrative",
+  "region": "West Asia",
+  "people": "Hebrew Bible (Judaism, also commented on in Christianity and Islam)",
+  "period": null,
+  "standing": "living sacred scripture in Judaism, Christianity and, in part, Islam",
+  "care": "Sacred scripture for living religions. Described from public encyclopaedic text only, as narrative. This is sacred scripture for living religions; the text notes that some scholars and some traditions hold that in another form of the account Isaac was actually sacrificed.",
+  "wikipedia_url": "https://en.wikipedia.org/wiki/Binding_of_Isaac",
+  "page": {
+    "title": "Binding of Isaac",
+    "url": "https://en.wikipedia.org/w/index.php?oldid=1384167880",
+    "revid": 1384167880,
+    "revised": "2026-11-06T23:13:03Z",
+    "fetched": "2026-12-30",
+    "dump": "2026-12-01"
+  },
+  "licence": "Source page: CC BY-SA 4.0, by the contributors to the Wikipedia page listed. No wording of the page is kept here.",
+  "summary": "Abraham is told by God that he must offer up Isaac, his son, on a mountain in the Moriah region. Abraham sets about obeying. He binds Isaac upon an altar, but before he can carry out the sacrifice an angel sent by God stops him and says that it is now known he fears God. Lifting his eyes, Abraham finds a ram, which he slaughters in place of his son. God commends his obedience, and Abraham gives the place the name Jehovah-jireh. Later books call a mount Moriah the place where Solomon's Temple stood, while the Samaritan reading places the event on Mount Gerizim.",
+  "codes": [],
+  "labels": {
+    "booker": "none of these",
+    "thompson": [
+      "H",
+      "V"
+    ],
+    "journey": "no"
+  },
+  "pilot": {
+    "named": {
+      "who": "Abraham, a father devoted to his God, and Isaac, his son.",
+      "where": "The land of Moriah in the world of the Book of Genesis, at a mountain where offerings are made.",
+      "wants": "He wants to obey his God in everything.",
+      "obstacle": "What is asked of him is the life of his own son.",
+      "repeats": "The father's obedience is tried by a command, and he must decide how far to go before a word from heaven comes.",
+      "opening": "Abraham, a father who is told by his God to give up his son Isaac on an altar, takes the boy to a mountain in Moriah and prepares to obey until a messenger from heaven intervenes."
+    },
+    "masked": {
+      "who": "Someone, a father devoted to his god, and someone, his son.",
+      "where": "The land of somewhere in the world of a holy book, at a mountain where offerings are made.",
+      "wants": "He wants to obey his god in everything.",
+      "obstacle": "What is asked of him is the life of his own son.",
+      "repeats": "The father's obedience is tried by a command, and he must decide how far to go before a word from heaven comes.",
+      "opening": "Someone, a father who is told by his god to give up his son someone on an altar, takes the boy to a mountain in somewhere and prepares to obey until a messenger from heaven intervenes."
+    }
+  },
+  "evidence": {
+    "page": {
+      "tag": "fact",
+      "source": "https://en.wikipedia.org/w/index.php?oldid=1384167880",
+      "date": "2026-12-30",
+      "reason": "The source of every field tagged fact."
+    },
+    "title": {
+      "tag": "fact"
+    },
+    "wikipedia_url": {
+      "tag": "fact"
+    },
+    "tradition": {
+      "tag": "judged",
+      "by": "a language model, writer writer-06",
+      "reason": "The lane's grouping of the page, see scripts/myths/candidates.json."
+    },
+    "tradition_name": {
+      "tag": "judged",
+      "by": "a language model, writer writer-06",
+      "reason": "As tradition."
+    },
+    "region": {
+      "tag": "judged",
+      "by": "a language model, writer writer-06",
+      "reason": "As tradition."
+    },
+    "people": {
+      "tag": "judged",
+      "by": "a language model, writer writer-06",
+      "reason": "Read off the page text by the writer; null when the text names none."
+    },
+    "period": {
+      "tag": "judged",
+      "by": "a language model, writer writer-06",
+      "reason": "Only when the page text states it."
+    },
+    "standing": {
+      "tag": "judged",
+      "by": "a language model, writer writer-06",
+      "reason": "The lane's note on whether the tradition is living; a caution, not a finding."
+    },
+    "care": {
+      "tag": "judged",
+      "by": "a language model, writer writer-06",
+      "reason": "The lane's caution for the tradition, plus what the writer found the page to say about sacred or restricted material."
+    },
+    "licence": {
+      "tag": "fact"
+    },
+    "summary": {
+      "tag": "judged",
+      "by": "a language model, writer writer-06",
+      "reason": "A writer's paraphrase of the page's lead and story sections, told to add nothing from elsewhere. Prompt: data/myths/asked/writer.md."
+    },
+    "codes": {
+      "tag": "fact",
+      "reason": "Tale-type and motif numbers the page itself states, each with the words that state it. A code Wikipedia gives is Wikipedia's claim about the index, not checked against the index."
+    },
+    "labels": {
+      "tag": "judged",
+      "by": "a language model, writer writer-06",
+      "reason": "The writer's own sorting into Booker's seven plots, Thompson's chapters and a journey shape. Labels only."
+    },
+    "pilot": {
+      "tag": "judged",
+      "by": "a language model, writer writer-06",
+      "reason": "The story restated as the opening situation of a series, and again with names masked, by the same writer from the same text."
+    }
+  }
+}

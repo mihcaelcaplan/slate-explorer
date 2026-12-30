@@ -1,0 +1,120 @@
+{
+  "id": "amarok",
+  "title": "The Amarok and the persecuted boy",
+  "tradition": "inuit",
+  "tradition_name": "Inuit and other Arctic",
+  "region": "Arctic",
+  "people": "Inuit (Greenlandic)",
+  "period": "Recounted by Hinrich Johannes Rink in the 19th century",
+  "standing": "living traditions",
+  "care": "Oral traditions of living peoples. Only what the public page tells is used. This is an oral tradition of a living people, and only what the public page tells is given here.",
+  "wikipedia_url": "https://en.wikipedia.org/wiki/Amarok_(legendary_creature)",
+  "page": {
+    "title": "Amarok (legendary creature)",
+    "url": "https://en.wikipedia.org/w/index.php?oldid=1380890239",
+    "revid": 1380890239,
+    "revised": "2026-10-18T15:34:23Z",
+    "fetched": "2026-12-30",
+    "dump": "2026-12-01"
+  },
+  "licence": "Source page: CC BY-SA 4.0, by the contributors to the Wikipedia page listed. No wording of the page is kept here.",
+  "summary": "A boy who is ill-treated and whose growth has been stunted wants to become stronger. He calls to the lord of strength, and an Amarok, a gigantic wolf, appears. It wraps him with its tail and wrestles him down, and a number of little bones drop out of his body. The Amarok explains that these bones had kept him from growing, and tells him to come back each day to build up his strength. After several days of wrestling with the wolf, the boy is able to beat three large bears, and his village comes to respect him.",
+  "codes": [],
+  "labels": {
+    "booker": "rags to riches",
+    "thompson": [
+      "B",
+      "L"
+    ],
+    "journey": "partly"
+  },
+  "pilot": {
+    "named": {
+      "who": "A small, ill-treated boy and the Amarok, a gigantic wolf who becomes his teacher.",
+      "where": "A village in the Arctic and the wild country where the great wolf appears.",
+      "wants": "The boy wants to grow strong.",
+      "obstacle": "Small bones in his body have stopped his growth, and the people around him persecute him.",
+      "repeats": "Each day he goes back to wrestle the wolf, and each day he returns to the village a little stronger.",
+      "opening": "A boy, small for his age and persecuted by those around him, who calls on the lord of strength and is answered by the Amarok, a gigantic wolf that wrestles with him every day to make him strong."
+    },
+    "masked": {
+      "who": "A small, ill-treated boy and someone, a gigantic wolf who becomes his teacher.",
+      "where": "A village in somewhere and the wild country where the great wolf appears.",
+      "wants": "The boy wants to grow strong.",
+      "obstacle": "Small bones in his body have stopped his growth, and the people around him persecute him.",
+      "repeats": "Each day he goes back to wrestle the wolf, and each day he returns to the village a little stronger.",
+      "opening": "A boy, small for his age and persecuted by those around him, who calls on the lord of strength and is answered by someone, a gigantic wolf that wrestles with him every day to make him strong."
+    }
+  },
+  "evidence": {
+    "page": {
+      "tag": "fact",
+      "source": "https://en.wikipedia.org/w/index.php?oldid=1380890239",
+      "date": "2026-12-30",
+      "reason": "The source of every field tagged fact."
+    },
+    "title": {
+      "tag": "fact"
+    },
+    "wikipedia_url": {
+      "tag": "fact"
+    },
+    "tradition": {
+      "tag": "judged",
+      "by": "a language model, writer writer-13",
+      "reason": "The lane's grouping of the page, see scripts/myths/candidates.json."
+    },
+    "tradition_name": {
+      "tag": "judged",
+      "by": "a language model, writer writer-13",
+      "reason": "As tradition."
+    },
+    "region": {
+      "tag": "judged",
+      "by": "a language model, writer writer-13",
+      "reason": "As tradition."
+    },
+    "people": {
+      "tag": "judged",
+      "by": "a language model, writer writer-13",
+      "reason": "Read off the page text by the writer; null when the text names none."
+    },
+    "period": {
+      "tag": "judged",
+      "by": "a language model, writer writer-13",
+      "reason": "Only when the page text states it."
+    },
+    "standing": {
+      "tag": "judged",
+      "by": "a language model, writer writer-13",
+      "reason": "The lane's note on whether the tradition is living; a caution, not a finding."
+    },
+    "care": {
+      "tag": "judged",
+      "by": "a language model, writer writer-13",
+      "reason": "The lane's caution for the tradition, plus what the writer found the page to say about sacred or restricted material."
+    },
+    "licence": {
+      "tag": "fact"
+    },
+    "summary": {
+      "tag": "judged",
+      "by": "a language model, writer writer-13",
+      "reason": "A writer's paraphrase of the page's lead and story sections, told to add nothing from elsewhere. Prompt: data/myths/asked/writer.md."
+    },
+    "codes": {
+      "tag": "fact",
+      "reason": "Tale-type and motif numbers the page itself states, each with the words that state it. A code Wikipedia gives is Wikipedia's claim about the index, not checked against the index."
+    },
+    "labels": {
+      "tag": "judged",
+      "by": "a language model, writer writer-13",
+      "reason": "The writer's own sorting into Booker's seven plots, Thompson's chapters and a journey shape. Labels only."
+    },
+    "pilot": {
+      "tag": "judged",
+      "by": "a language model, writer writer-13",
+      "reason": "The story restated as the opening situation of a series, and again with names masked, by the same writer from the same text."
+    }
+  }
+}

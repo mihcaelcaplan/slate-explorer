@@ -1,0 +1,120 @@
+{
+  "id": "issun-boshi",
+  "title": "Issun-bōshi",
+  "tradition": "japanese",
+  "tradition_name": "Japanese",
+  "region": "East Asia",
+  "people": "Japanese",
+  "period": "Found in the old illustrated book Otogizōshi",
+  "standing": "living tradition (Shinto narratives) and folk tales",
+  "care": "Kojiki and Nihon Shoki narratives remain part of Shinto. Described from public encyclopaedic text only.",
+  "wikipedia_url": "https://en.wikipedia.org/wiki/Issun-bōshi",
+  "page": {
+    "title": "Issun-bōshi",
+    "url": "https://en.wikipedia.org/w/index.php?oldid=1381364287",
+    "revid": 1381364287,
+    "revised": "2026-10-21T22:55:09Z",
+    "fetched": "2026-12-30",
+    "dump": "2026-12-01"
+  },
+  "licence": "Source page: CC BY-SA 4.0, by the contributors to the Wikipedia page listed. No wording of the page is kept here.",
+  "summary": "An old couple without children pray to the Sumiyoshi deities and are given a son, who never grows beyond about three centimetres. Named Issun-bōshi, he decides to become a warrior and sets off for the capital in a bowl, with a chopstick for a paddle and a needle for a sword. He finds work in a great house. When the daughter of the family is carried off by an oni, he tries to save her and is swallowed. He stabs the oni from inside until it spits him out and runs away. With its magic hammer he makes himself full-sized, marries the girl and brings his family lasting wealth.",
+  "codes": [],
+  "labels": {
+    "booker": "overcoming the monster",
+    "thompson": [
+      "F",
+      "G"
+    ],
+    "journey": "partly"
+  },
+  "pilot": {
+    "named": {
+      "who": "Issun-bōshi is a tiny young man in the service of a rich family and its daughter.",
+      "where": "He lives in the old capital of Japan, where oni come down from the mountains.",
+      "wants": "He wants to become a warrior and to protect the daughter.",
+      "obstacle": "He is only about three centimetres tall, and his sword is a needle.",
+      "repeats": "He meets someone or something far larger than himself and has to win by using his small size.",
+      "opening": "Issun-bōshi, a boy only three centimetres tall, who paddles to the capital in a bowl to become a warrior, enters the service of a great house and guards its daughter from an oni with a needle."
+    },
+    "masked": {
+      "who": "Someone is a tiny young man in the service of a rich family and its daughter.",
+      "where": "He lives in the old capital of somewhere, where ogres come down from the mountains.",
+      "wants": "He wants to become a warrior and to protect the daughter.",
+      "obstacle": "He is only about three centimetres tall, and his sword is a needle.",
+      "repeats": "He meets someone or something far larger than himself and has to win by using his small size.",
+      "opening": "Someone, a boy only three centimetres tall, who paddles to the capital in a bowl to become a warrior, enters the service of a great house and guards its daughter from an ogre with a needle."
+    }
+  },
+  "evidence": {
+    "page": {
+      "tag": "fact",
+      "source": "https://en.wikipedia.org/w/index.php?oldid=1381364287",
+      "date": "2026-12-30",
+      "reason": "The source of every field tagged fact."
+    },
+    "title": {
+      "tag": "fact"
+    },
+    "wikipedia_url": {
+      "tag": "fact"
+    },
+    "tradition": {
+      "tag": "judged",
+      "by": "a language model, writer writer-09",
+      "reason": "The lane's grouping of the page, see scripts/myths/candidates.json."
+    },
+    "tradition_name": {
+      "tag": "judged",
+      "by": "a language model, writer writer-09",
+      "reason": "As tradition."
+    },
+    "region": {
+      "tag": "judged",
+      "by": "a language model, writer writer-09",
+      "reason": "As tradition."
+    },
+    "people": {
+      "tag": "judged",
+      "by": "a language model, writer writer-09",
+      "reason": "Read off the page text by the writer; null when the text names none."
+    },
+    "period": {
+      "tag": "judged",
+      "by": "a language model, writer writer-09",
+      "reason": "Only when the page text states it."
+    },
+    "standing": {
+      "tag": "judged",
+      "by": "a language model, writer writer-09",
+      "reason": "The lane's note on whether the tradition is living; a caution, not a finding."
+    },
+    "care": {
+      "tag": "judged",
+      "by": "a language model, writer writer-09",
+      "reason": "The lane's caution for the tradition, plus what the writer found the page to say about sacred or restricted material."
+    },
+    "licence": {
+      "tag": "fact"
+    },
+    "summary": {
+      "tag": "judged",
+      "by": "a language model, writer writer-09",
+      "reason": "A writer's paraphrase of the page's lead and story sections, told to add nothing from elsewhere. Prompt: data/myths/asked/writer.md."
+    },
+    "codes": {
+      "tag": "fact",
+      "reason": "Tale-type and motif numbers the page itself states, each with the words that state it. A code Wikipedia gives is Wikipedia's claim about the index, not checked against the index."
+    },
+    "labels": {
+      "tag": "judged",
+      "by": "a language model, writer writer-09",
+      "reason": "The writer's own sorting into Booker's seven plots, Thompson's chapters and a journey shape. Labels only."
+    },
+    "pilot": {
+      "tag": "judged",
+      "by": "a language model, writer writer-09",
+      "reason": "The story restated as the opening situation of a series, and again with names masked, by the same writer from the same text."
+    }
+  }
+}

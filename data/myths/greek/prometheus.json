@@ -1,0 +1,121 @@
+{
+  "id": "prometheus",
+  "title": "Prometheus and the theft of fire",
+  "tradition": "greek",
+  "tradition_name": "Greek",
+  "region": "Mediterranean Europe",
+  "people": "Greek",
+  "period": "Hesiod's Theogony, late 8th century BC",
+  "standing": "historical; retold continuously",
+  "care": null,
+  "wikipedia_url": "https://en.wikipedia.org/wiki/Prometheus",
+  "page": {
+    "title": "Prometheus",
+    "url": "https://en.wikipedia.org/w/index.php?oldid=1386728542",
+    "revid": 1386728542,
+    "revised": "2026-11-20T05:50:01Z",
+    "fetched": "2026-12-30",
+    "dump": "2026-12-01"
+  },
+  "licence": "Source page: CC BY-SA 4.0, by the contributors to the Wikipedia page listed. No wording of the page is kept here.",
+  "summary": "At a meal meant to settle matters between gods and mortals, the Titan Prometheus tricks Zeus into choosing bones wrapped in fat, so that humans keep the meat. Zeus angrily hides fire from them. Prometheus steals it back in a fennel stalk. In revenge Zeus has Pandora, the first woman, made and sent to earth. Epimetheus takes her in although his brother Prometheus had warned him, and sorrows and diseases escape from her jar, with only Hope left inside. Zeus chains Prometheus up and sends an eagle to eat his liver, which grows back every night. Years later Heracles kills the eagle and sets him free.",
+  "codes": [],
+  "labels": {
+    "booker": "tragedy",
+    "thompson": [
+      "A",
+      "K",
+      "Q"
+    ],
+    "journey": "no"
+  },
+  "pilot": {
+    "named": {
+      "who": "Prometheus is a clever Titan who takes the side of humans against Zeus, the king of the gods.",
+      "where": "The world of early humankind, watched over by the gods of Olympus.",
+      "wants": "He wants humans to have fire and the better share of what is divided with the gods.",
+      "obstacle": "Zeus hides fire, punishes humankind for every trick, and has the power to chain Prometheus up for ever.",
+      "repeats": "Prometheus finds a new way to help humans, Zeus strikes back, and both he and the humans must live with the result.",
+      "opening": "Prometheus, a clever Titan, who tricks the king of the gods and steals back the fire hidden from humankind, and who sees each gift to the mortals he protects answered by a harsher punishment from Zeus."
+    },
+    "masked": {
+      "who": "Someone is a clever divine being who takes the side of humans against someone, the king of the gods.",
+      "where": "The world of early humankind, watched over by the gods of somewhere.",
+      "wants": "He wants humans to have fire and the better share of what is divided with the gods.",
+      "obstacle": "Someone hides fire, punishes humankind for every trick, and has the power to chain someone up for ever.",
+      "repeats": "Someone finds a new way to help humans, someone strikes back, and both he and the humans must live with the result.",
+      "opening": "Someone, a clever divine being, who tricks the king of the gods and steals back the fire hidden from humankind, and who sees each gift to the mortals he protects answered by a harsher punishment from someone."
+    }
+  },
+  "evidence": {
+    "page": {
+      "tag": "fact",
+      "source": "https://en.wikipedia.org/w/index.php?oldid=1386728542",
+      "date": "2026-12-30",
+      "reason": "The source of every field tagged fact."
+    },
+    "title": {
+      "tag": "fact"
+    },
+    "wikipedia_url": {
+      "tag": "fact"
+    },
+    "tradition": {
+      "tag": "judged",
+      "by": "a language model, writer writer-12",
+      "reason": "The lane's grouping of the page, see scripts/myths/candidates.json."
+    },
+    "tradition_name": {
+      "tag": "judged",
+      "by": "a language model, writer writer-12",
+      "reason": "As tradition."
+    },
+    "region": {
+      "tag": "judged",
+      "by": "a language model, writer writer-12",
+      "reason": "As tradition."
+    },
+    "people": {
+      "tag": "judged",
+      "by": "a language model, writer writer-12",
+      "reason": "Read off the page text by the writer; null when the text names none."
+    },
+    "period": {
+      "tag": "judged",
+      "by": "a language model, writer writer-12",
+      "reason": "Only when the page text states it."
+    },
+    "standing": {
+      "tag": "judged",
+      "by": "a language model, writer writer-12",
+      "reason": "The lane's note on whether the tradition is living; a caution, not a finding."
+    },
+    "care": {
+      "tag": "judged",
+      "by": "a language model, writer writer-12",
+      "reason": "The lane's caution for the tradition, plus what the writer found the page to say about sacred or restricted material."
+    },
+    "licence": {
+      "tag": "fact"
+    },
+    "summary": {
+      "tag": "judged",
+      "by": "a language model, writer writer-12",
+      "reason": "A writer's paraphrase of the page's lead and story sections, told to add nothing from elsewhere. Prompt: data/myths/asked/writer.md."
+    },
+    "codes": {
+      "tag": "fact",
+      "reason": "Tale-type and motif numbers the page itself states, each with the words that state it. A code Wikipedia gives is Wikipedia's claim about the index, not checked against the index."
+    },
+    "labels": {
+      "tag": "judged",
+      "by": "a language model, writer writer-12",
+      "reason": "The writer's own sorting into Booker's seven plots, Thompson's chapters and a journey shape. Labels only."
+    },
+    "pilot": {
+      "tag": "judged",
+      "by": "a language model, writer writer-12",
+      "reason": "The story restated as the opening situation of a series, and again with names masked, by the same writer from the same text."
+    }
+  }
+}

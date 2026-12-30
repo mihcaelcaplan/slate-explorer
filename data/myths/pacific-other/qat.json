@@ -1,0 +1,121 @@
+{
+  "id": "qat",
+  "title": "Qat and the sky maiden",
+  "tradition": "pacific-other",
+  "tradition_name": "Other Pacific (Samoa, Tonga, Tahiti, Rapa Nui, Melanesia, Micronesia)",
+  "region": "Oceania",
+  "people": "Banks Islanders (northern Vanuatu)",
+  "period": null,
+  "standing": "living traditions",
+  "care": "Oral traditions of living peoples. Only what the public page tells is used.",
+  "wikipedia_url": "https://en.wikipedia.org/wiki/Qat_(deity)",
+  "page": {
+    "title": "Qat (deity)",
+    "url": "https://en.wikipedia.org/w/index.php?oldid=1334063600",
+    "revid": 1334063600,
+    "revised": "2026-01-21T08:41:02Z",
+    "fetched": "2026-12-30",
+    "dump": "2026-12-01"
+  },
+  "licence": "Source page: CC BY-SA 4.0, by the contributors to the Wikipedia page listed. No wording of the page is kept here.",
+  "summary": "Qat, maker of the first men and women, comes upon sky maidens bathing without their wings. He buries one pair, so that one of them, Vinmara, cannot leave. In time she becomes his wife and is called Ro-Lei. One day Qat's mother scolds her, and her tears wash the earth from the hidden wings. She puts them on and flies home. Qat shoots an arrow with a rope into the roots of a banyan in the sky and climbs after her. As he brings her down, the root breaks and he falls to his death, while she flies off. Other versions have him sail away, promising to return.",
+  "codes": [],
+  "labels": {
+    "booker": "tragedy",
+    "thompson": [
+      "A",
+      "D",
+      "F"
+    ],
+    "journey": "partly"
+  },
+  "pilot": {
+    "named": {
+      "who": "Qat is a god, and Ro-Lei is his wife, a sky maiden whose wings he has hidden.",
+      "where": "The Banks Islands, below a sky world where winged people live.",
+      "wants": "Qat wants to keep his wife with him on earth.",
+      "obstacle": "Her wings lie buried close by, and his mother's harsh words make her weep over the place.",
+      "repeats": "Life at home goes on around a hidden secret that a few tears could uncover.",
+      "opening": "Qat, a god of the Banks Islands, who hides the wings of a bathing sky maiden and marries her under the name Ro-Lei, while his mother's reproaches and the buried wings threaten to send her back to the sky."
+    },
+    "masked": {
+      "who": "Someone is a god, and someone is his wife, a sky maiden whose wings he has hidden.",
+      "where": "Somewhere, below a sky world where winged people live.",
+      "wants": "Someone wants to keep his wife with him on earth.",
+      "obstacle": "Her wings lie buried close by, and his mother's harsh words make her weep over the place.",
+      "repeats": "Life at home goes on around a hidden secret that a few tears could uncover.",
+      "opening": "Someone, a god of somewhere, who hides the wings of a bathing sky maiden and marries her under the name someone, while his mother's reproaches and the buried wings threaten to send her back to the sky."
+    }
+  },
+  "evidence": {
+    "page": {
+      "tag": "fact",
+      "source": "https://en.wikipedia.org/w/index.php?oldid=1334063600",
+      "date": "2026-12-30",
+      "reason": "The source of every field tagged fact."
+    },
+    "title": {
+      "tag": "fact"
+    },
+    "wikipedia_url": {
+      "tag": "fact"
+    },
+    "tradition": {
+      "tag": "judged",
+      "by": "a language model, writer writer-21",
+      "reason": "The lane's grouping of the page, see scripts/myths/candidates.json."
+    },
+    "tradition_name": {
+      "tag": "judged",
+      "by": "a language model, writer writer-21",
+      "reason": "As tradition."
+    },
+    "region": {
+      "tag": "judged",
+      "by": "a language model, writer writer-21",
+      "reason": "As tradition."
+    },
+    "people": {
+      "tag": "judged",
+      "by": "a language model, writer writer-21",
+      "reason": "Read off the page text by the writer; null when the text names none."
+    },
+    "period": {
+      "tag": "judged",
+      "by": "a language model, writer writer-21",
+      "reason": "Only when the page text states it."
+    },
+    "standing": {
+      "tag": "judged",
+      "by": "a language model, writer writer-21",
+      "reason": "The lane's note on whether the tradition is living; a caution, not a finding."
+    },
+    "care": {
+      "tag": "judged",
+      "by": "a language model, writer writer-21",
+      "reason": "The lane's caution for the tradition, plus what the writer found the page to say about sacred or restricted material."
+    },
+    "licence": {
+      "tag": "fact"
+    },
+    "summary": {
+      "tag": "judged",
+      "by": "a language model, writer writer-21",
+      "reason": "A writer's paraphrase of the page's lead and story sections, told to add nothing from elsewhere. Prompt: data/myths/asked/writer.md."
+    },
+    "codes": {
+      "tag": "fact",
+      "reason": "Tale-type and motif numbers the page itself states, each with the words that state it. A code Wikipedia gives is Wikipedia's claim about the index, not checked against the index."
+    },
+    "labels": {
+      "tag": "judged",
+      "by": "a language model, writer writer-21",
+      "reason": "The writer's own sorting into Booker's seven plots, Thompson's chapters and a journey shape. Labels only."
+    },
+    "pilot": {
+      "tag": "judged",
+      "by": "a language model, writer writer-21",
+      "reason": "The story restated as the opening situation of a series, and again with names masked, by the same writer from the same text."
+    }
+  }
+}

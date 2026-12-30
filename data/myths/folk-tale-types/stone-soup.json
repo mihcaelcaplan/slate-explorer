@@ -1,0 +1,127 @@
+{
+  "id": "stone-soup",
+  "title": "Stone Soup",
+  "tradition": "folk-tale-types",
+  "tradition_name": "International folk tale types (mostly European collections)",
+  "region": "International",
+  "people": "European folk tale",
+  "period": null,
+  "standing": "folk tales in wide circulation",
+  "care": null,
+  "wikipedia_url": "https://en.wikipedia.org/wiki/Stone_Soup",
+  "page": {
+    "title": "Stone Soup",
+    "url": "https://en.wikipedia.org/w/index.php?oldid=1379631492",
+    "revid": 1379631492,
+    "revised": "2026-10-11T01:54:15Z",
+    "fetched": "2026-12-30",
+    "dump": "2026-12-01"
+  },
+  "licence": "Source page: CC BY-SA 4.0, by the contributors to the Wikipedia page listed. No wording of the page is kept here.",
+  "summary": "Hungry travellers reach a village with only an empty pot, and the villagers will not share their food. The travellers fill the pot at a stream, drop in a large stone and set it over a fire. A curious villager asks what they are cooking and is told it is stone soup, tasty but lacking a little garnish. Hoping for a share, he gives some carrots. Others pass by and each adds something: potatoes, onions, meat, salt and more. At the end the stone is taken out and everyone, travellers and villagers, eats a good soup made from what they were tricked into giving.",
+  "codes": [
+    {
+      "system": "ATU",
+      "code": "1525",
+      "stated": "He did this during the Battle of Sicily, in the advance on Palermo, and again in the campaign in northwest Europe, near Metz when his 3rd US Army was officially halted during Operation Market Garden. Places A large pool located on Karl Joha",
+      "where": "text",
+      "source": "https://en.wikipedia.org/w/index.php?oldid=1379631492"
+    }
+  ],
+  "labels": {
+    "booker": "comedy",
+    "thompson": [
+      "K"
+    ],
+    "journey": "no"
+  },
+  "pilot": {
+    "named": {
+      "who": "A small band of hungry travellers who own nothing but a cooking pot.",
+      "where": "A village in Europe where people guard their food stores from strangers.",
+      "wants": "The travellers want a meal.",
+      "obstacle": "The villagers refuse to share any food with them.",
+      "repeats": "The travellers reach a new place, start boiling a stone, and coax each passer-by into adding one more ingredient.",
+      "opening": "A band of hungry travellers, strangers with nothing but an empty cooking pot, arrive in a village that will not feed them and set about boiling a stone, persuading each curious villager to add a little food."
+    },
+    "masked": {
+      "who": "A small band of hungry travellers who own nothing but a cooking pot.",
+      "where": "A village in somewhere where people guard their food stores from strangers.",
+      "wants": "The travellers want a meal.",
+      "obstacle": "The villagers refuse to share any food with them.",
+      "repeats": "The travellers reach a new place, start boiling a stone, and coax each passer-by into adding one more ingredient.",
+      "opening": "A band of hungry travellers, strangers with nothing but an empty cooking pot, arrive in a village that will not feed them and set about boiling a stone, persuading each curious villager to add a little food."
+    }
+  },
+  "evidence": {
+    "page": {
+      "tag": "fact",
+      "source": "https://en.wikipedia.org/w/index.php?oldid=1379631492",
+      "date": "2026-12-30",
+      "reason": "The source of every field tagged fact."
+    },
+    "title": {
+      "tag": "fact"
+    },
+    "wikipedia_url": {
+      "tag": "fact"
+    },
+    "tradition": {
+      "tag": "judged",
+      "by": "a language model, writer writer-01",
+      "reason": "The lane's grouping of the page, see scripts/myths/candidates.json."
+    },
+    "tradition_name": {
+      "tag": "judged",
+      "by": "a language model, writer writer-01",
+      "reason": "As tradition."
+    },
+    "region": {
+      "tag": "judged",
+      "by": "a language model, writer writer-01",
+      "reason": "As tradition."
+    },
+    "people": {
+      "tag": "judged",
+      "by": "a language model, writer writer-01",
+      "reason": "Read off the page text by the writer; null when the text names none."
+    },
+    "period": {
+      "tag": "judged",
+      "by": "a language model, writer writer-01",
+      "reason": "Only when the page text states it."
+    },
+    "standing": {
+      "tag": "judged",
+      "by": "a language model, writer writer-01",
+      "reason": "The lane's note on whether the tradition is living; a caution, not a finding."
+    },
+    "care": {
+      "tag": "judged",
+      "by": "a language model, writer writer-01",
+      "reason": "The lane's caution for the tradition, plus what the writer found the page to say about sacred or restricted material."
+    },
+    "licence": {
+      "tag": "fact"
+    },
+    "summary": {
+      "tag": "judged",
+      "by": "a language model, writer writer-01",
+      "reason": "A writer's paraphrase of the page's lead and story sections, told to add nothing from elsewhere. Prompt: data/myths/asked/writer.md."
+    },
+    "codes": {
+      "tag": "fact",
+      "reason": "Tale-type and motif numbers the page itself states, each with the words that state it. A code Wikipedia gives is Wikipedia's claim about the index, not checked against the index."
+    },
+    "labels": {
+      "tag": "judged",
+      "by": "a language model, writer writer-01",
+      "reason": "The writer's own sorting into Booker's seven plots, Thompson's chapters and a journey shape. Labels only."
+    },
+    "pilot": {
+      "tag": "judged",
+      "by": "a language model, writer writer-01",
+      "reason": "The story restated as the opening situation of a series, and again with names masked, by the same writer from the same text."
+    }
+  }
+}

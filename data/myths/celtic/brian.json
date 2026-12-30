@@ -1,0 +1,120 @@
+{
+  "id": "brian",
+  "title": "The Tragedy of the Sons of Tuireann",
+  "tradition": "celtic",
+  "tradition_name": "Celtic (Irish, Welsh, Scottish, Breton)",
+  "region": "Northwestern Europe",
+  "people": "Gaelic (Irish)",
+  "period": null,
+  "standing": "historical literature and living folk tradition",
+  "care": null,
+  "wikipedia_url": "https://en.wikipedia.org/wiki/Brian_(mythology)",
+  "page": {
+    "title": "Brian (mythology)",
+    "url": "https://en.wikipedia.org/w/index.php?oldid=1365877612",
+    "revid": 1365877612,
+    "revised": "2026-07-24T23:47:58Z",
+    "fetched": "2026-12-30",
+    "dump": "2026-12-01"
+  },
+  "licence": "Source page: CC BY-SA 4.0, by the contributors to the Wikipedia page listed. No wording of the page is kept here.",
+  "summary": "Brian and his brothers Iuchar and Iucharba, the Sons of Tuireann, set out to kill Cian, their father's enemy and the father of Lugh. Cian hides in the shape of a pig, but the brothers hunt him as dogs, let him turn back into a man, kill him, cut up the body and try to hide the deed. As payment Lugh sends them across the world to fetch magical weapons he means to use in the Second Battle of Magh Tuireadh. They bring back everything but come home badly hurt, and Lugh will not heal them. In some versions they fail the last of eight tasks and Lugh kills them.",
+  "codes": [],
+  "labels": {
+    "booker": "tragedy",
+    "thompson": [
+      "H",
+      "Q"
+    ],
+    "journey": "partly"
+  },
+  "pilot": {
+    "named": {
+      "who": "Brian, the clever one, and his brothers Iuchar and Iucharba, who follow his lead, all bound to Lugh, whose father they killed.",
+      "where": "Ireland and the far lands beyond it, in an age of shapeshifters and magical weapons.",
+      "wants": "They want to pay off the killing by fetching every weapon Lugh demands.",
+      "obstacle": "Each prize lies far away, the tasks are meant to be impossible, and Lugh has no wish to forgive them.",
+      "repeats": "Each time the brothers reach a new land and must win another magical weapon by wit or force.",
+      "opening": "Brian, a clever shapeshifter, who with his easily awed brothers Iuchar and Iucharba must roam the world fetching magical weapons for Lugh as payment for having killed and cut up Lugh's father Cian."
+    },
+    "masked": {
+      "who": "Someone, the clever one, and his brothers someone and someone, who follow his lead, all bound to someone, whose father they killed.",
+      "where": "Somewhere and the far lands beyond it, in an age of shapeshifters and magical weapons.",
+      "wants": "They want to pay off the killing by fetching every weapon someone demands.",
+      "obstacle": "Each prize lies far away, the tasks are meant to be impossible, and someone has no wish to forgive them.",
+      "repeats": "Each time the brothers reach a new land and must win another magical weapon by wit or force.",
+      "opening": "Someone, a clever shapeshifter, who with his easily awed brothers someone and someone must roam the world fetching magical weapons for someone as payment for having killed and cut up someone's father someone."
+    }
+  },
+  "evidence": {
+    "page": {
+      "tag": "fact",
+      "source": "https://en.wikipedia.org/w/index.php?oldid=1365877612",
+      "date": "2026-12-30",
+      "reason": "The source of every field tagged fact."
+    },
+    "title": {
+      "tag": "fact"
+    },
+    "wikipedia_url": {
+      "tag": "fact"
+    },
+    "tradition": {
+      "tag": "judged",
+      "by": "a language model, writer writer-07",
+      "reason": "The lane's grouping of the page, see scripts/myths/candidates.json."
+    },
+    "tradition_name": {
+      "tag": "judged",
+      "by": "a language model, writer writer-07",
+      "reason": "As tradition."
+    },
+    "region": {
+      "tag": "judged",
+      "by": "a language model, writer writer-07",
+      "reason": "As tradition."
+    },
+    "people": {
+      "tag": "judged",
+      "by": "a language model, writer writer-07",
+      "reason": "Read off the page text by the writer; null when the text names none."
+    },
+    "period": {
+      "tag": "judged",
+      "by": "a language model, writer writer-07",
+      "reason": "Only when the page text states it."
+    },
+    "standing": {
+      "tag": "judged",
+      "by": "a language model, writer writer-07",
+      "reason": "The lane's note on whether the tradition is living; a caution, not a finding."
+    },
+    "care": {
+      "tag": "judged",
+      "by": "a language model, writer writer-07",
+      "reason": "The lane's caution for the tradition, plus what the writer found the page to say about sacred or restricted material."
+    },
+    "licence": {
+      "tag": "fact"
+    },
+    "summary": {
+      "tag": "judged",
+      "by": "a language model, writer writer-07",
+      "reason": "A writer's paraphrase of the page's lead and story sections, told to add nothing from elsewhere. Prompt: data/myths/asked/writer.md."
+    },
+    "codes": {
+      "tag": "fact",
+      "reason": "Tale-type and motif numbers the page itself states, each with the words that state it. A code Wikipedia gives is Wikipedia's claim about the index, not checked against the index."
+    },
+    "labels": {
+      "tag": "judged",
+      "by": "a language model, writer writer-07",
+      "reason": "The writer's own sorting into Booker's seven plots, Thompson's chapters and a journey shape. Labels only."
+    },
+    "pilot": {
+      "tag": "judged",
+      "by": "a language model, writer writer-07",
+      "reason": "The story restated as the opening situation of a series, and again with names masked, by the same writer from the same text."
+    }
+  }
+}

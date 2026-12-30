@@ -1,0 +1,120 @@
+{
+  "id": "coyote-c",
+  "title": "Coyote and the making of human beings",
+  "tradition": "pueblo-plains-woodlands",
+  "tradition_name": "Other North American (Pueblo, Plains, Woodlands, Southeast)",
+  "region": "North America",
+  "people": "Miwok",
+  "period": null,
+  "standing": "living traditions of many distinct nations",
+  "care": "Each story belongs to a named nation; some are sacred and seasonally told. Only what the public page tells is used; ceremonial detail is left out. Some stories of these nations are sacred and seasonally told; only what the public page tells is given.",
+  "wikipedia_url": "https://en.wikipedia.org/wiki/Coyote_(mythology)",
+  "page": {
+    "title": "Coyote (mythology)",
+    "url": "https://en.wikipedia.org/w/index.php?oldid=1373807611",
+    "revid": 1373807611,
+    "revised": "2026-09-08T01:43:31Z",
+    "fetched": "2026-12-30",
+    "dump": "2026-12-01"
+  },
+  "licence": "Source page: CC BY-SA 4.0, by the contributors to the Wikipedia page listed. No wording of the page is kept here.",
+  "summary": "Coyote creates all the animals and then gathers them in a council to talk over how human beings should be made. Each animal wants people to be given its own finest quality, and an argument breaks out. Coyote mocks them all and vows that humans should have his own wit and cunning. Every animal then shapes a model of a human that looks like itself. During the night Coyote destroys all the other models, so that in the morning only the one he made himself comes to life.",
+  "codes": [],
+  "labels": {
+    "booker": "none of these",
+    "thompson": [
+      "A",
+      "K"
+    ],
+    "journey": "no"
+  },
+  "pilot": {
+    "named": {
+      "who": "Coyote, maker of the animals, and the council of animals he has gathered.",
+      "where": "The world of Miwok tradition before there are any human beings.",
+      "wants": "Coyote wants human beings to have his own wit and cunning.",
+      "obstacle": "Every other animal wants people made to look like itself and to share its own finest quality.",
+      "repeats": "The animals argue over one more feature of the people to come, and Coyote mocks them and gets his way by a trick in the night.",
+      "opening": "Coyote, the maker of all the animals, who gathers them in a council to decide how human beings should be made, and finds each of them arguing that people must have its own finest quality."
+    },
+    "masked": {
+      "who": "Someone, maker of the animals, and the council of animals he has gathered.",
+      "where": "The world of a group's tradition before there are any human beings.",
+      "wants": "Someone wants human beings to have his own wit and cunning.",
+      "obstacle": "Every other animal wants people made to look like itself and to share its own finest quality.",
+      "repeats": "The animals argue over one more feature of the people to come, and someone mocks them and gets his way by a trick in the night.",
+      "opening": "Someone, the maker of all the animals, who gathers them in a council to decide how human beings should be made, and finds each of them arguing that people must have its own finest quality."
+    }
+  },
+  "evidence": {
+    "page": {
+      "tag": "fact",
+      "source": "https://en.wikipedia.org/w/index.php?oldid=1373807611",
+      "date": "2026-12-30",
+      "reason": "The source of every field tagged fact."
+    },
+    "title": {
+      "tag": "fact"
+    },
+    "wikipedia_url": {
+      "tag": "fact"
+    },
+    "tradition": {
+      "tag": "judged",
+      "by": "a language model, writer writer-02",
+      "reason": "The lane's grouping of the page, see scripts/myths/candidates.json."
+    },
+    "tradition_name": {
+      "tag": "judged",
+      "by": "a language model, writer writer-02",
+      "reason": "As tradition."
+    },
+    "region": {
+      "tag": "judged",
+      "by": "a language model, writer writer-02",
+      "reason": "As tradition."
+    },
+    "people": {
+      "tag": "judged",
+      "by": "a language model, writer writer-02",
+      "reason": "Read off the page text by the writer; null when the text names none."
+    },
+    "period": {
+      "tag": "judged",
+      "by": "a language model, writer writer-02",
+      "reason": "Only when the page text states it."
+    },
+    "standing": {
+      "tag": "judged",
+      "by": "a language model, writer writer-02",
+      "reason": "The lane's note on whether the tradition is living; a caution, not a finding."
+    },
+    "care": {
+      "tag": "judged",
+      "by": "a language model, writer writer-02",
+      "reason": "The lane's caution for the tradition, plus what the writer found the page to say about sacred or restricted material."
+    },
+    "licence": {
+      "tag": "fact"
+    },
+    "summary": {
+      "tag": "judged",
+      "by": "a language model, writer writer-02",
+      "reason": "A writer's paraphrase of the page's lead and story sections, told to add nothing from elsewhere. Prompt: data/myths/asked/writer.md."
+    },
+    "codes": {
+      "tag": "fact",
+      "reason": "Left empty: the page holds several stories and its codes cannot be tied to one of them."
+    },
+    "labels": {
+      "tag": "judged",
+      "by": "a language model, writer writer-02",
+      "reason": "The writer's own sorting into Booker's seven plots, Thompson's chapters and a journey shape. Labels only."
+    },
+    "pilot": {
+      "tag": "judged",
+      "by": "a language model, writer writer-02",
+      "reason": "The story restated as the opening situation of a series, and again with names masked, by the same writer from the same text."
+    }
+  }
+}

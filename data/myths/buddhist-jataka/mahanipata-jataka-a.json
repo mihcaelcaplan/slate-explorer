@@ -1,0 +1,121 @@
+{
+  "id": "mahanipata-jataka-a",
+  "title": "Prince Temiya (the crippled mute prince)",
+  "tradition": "buddhist-jataka",
+  "tradition_name": "Buddhist (Jataka and related)",
+  "region": "South and Southeast Asia",
+  "people": "Buddhist",
+  "period": null,
+  "standing": "living tradition; sacred narrative for many",
+  "care": "Sacred to practising Buddhists. Described from public encyclopaedic text only. This story is sacred to practising Buddhists; it tells of one of the last lives of the Buddha before his final birth.",
+  "wikipedia_url": "https://en.wikipedia.org/wiki/Mahānipāta_Jātaka",
+  "page": {
+    "title": "Mahānipāta Jātaka",
+    "url": "https://en.wikipedia.org/w/index.php?oldid=1385670035",
+    "revid": 1385670035,
+    "revised": "2026-11-14T16:40:47Z",
+    "fetched": "2026-12-30",
+    "dump": "2026-12-01"
+  },
+  "licence": "Source page: CC BY-SA 4.0, by the contributors to the Wikipedia page listed. No wording of the page is kept here.",
+  "summary": "Temiya, a bodhisattva born as heir to Benares, does not wish to be king. From infancy he acts as though he can neither walk nor speak. When he is sixteen, the soothsayers warn his father, King Kasiraya, against such an heir, and advise that he be taken in an ill-omened chariot to the burial place and put in the ground there. As the charioteer Sunanda digs the grave, Temiya sees his chance. He raises the chariot high to show his strength, speaks aloud and warns Sunanda of the guilt he would bear. The charioteer lets him go, and Temiya enters the forest to live as an ascetic.",
+  "codes": [],
+  "labels": {
+    "booker": "rebirth",
+    "thompson": [
+      "K",
+      "V",
+      "P"
+    ],
+    "journey": "no"
+  },
+  "pilot": {
+    "named": {
+      "who": "Temiya is a prince who pretends he can neither walk nor speak, and King Kasiraya is his father.",
+      "where": "The world is the royal court of Benares, with a burial ground and a forest beyond it.",
+      "wants": "He wants to avoid becoming king and to live a holy life.",
+      "obstacle": "He is heir to the throne, and the soothsayers advise the king to have him buried.",
+      "repeats": "Temiya must keep up his silence and stillness while the court decides what to do with him.",
+      "opening": "Temiya, a prince of Benares, who has pretended since infancy to be unable to walk or speak so that he will never be king, and whose father is now advised by soothsayers to have him buried."
+    },
+    "masked": {
+      "who": "Someone is a prince who pretends he can neither walk nor speak, and King someone is his father.",
+      "where": "The world is the royal court of somewhere, with a burial ground and a forest beyond it.",
+      "wants": "He wants to avoid becoming king and to live a holy life.",
+      "obstacle": "He is heir to the throne, and the soothsayers advise the king to have him buried.",
+      "repeats": "Someone must keep up his silence and stillness while the court decides what to do with him.",
+      "opening": "Someone, a prince of somewhere, who has pretended since infancy to be unable to walk or speak so that he will never be king, and whose father is now advised by soothsayers to have him buried."
+    }
+  },
+  "evidence": {
+    "page": {
+      "tag": "fact",
+      "source": "https://en.wikipedia.org/w/index.php?oldid=1385670035",
+      "date": "2026-12-30",
+      "reason": "The source of every field tagged fact."
+    },
+    "title": {
+      "tag": "fact"
+    },
+    "wikipedia_url": {
+      "tag": "fact"
+    },
+    "tradition": {
+      "tag": "judged",
+      "by": "a language model, writer writer-15",
+      "reason": "The lane's grouping of the page, see scripts/myths/candidates.json."
+    },
+    "tradition_name": {
+      "tag": "judged",
+      "by": "a language model, writer writer-15",
+      "reason": "As tradition."
+    },
+    "region": {
+      "tag": "judged",
+      "by": "a language model, writer writer-15",
+      "reason": "As tradition."
+    },
+    "people": {
+      "tag": "judged",
+      "by": "a language model, writer writer-15",
+      "reason": "Read off the page text by the writer; null when the text names none."
+    },
+    "period": {
+      "tag": "judged",
+      "by": "a language model, writer writer-15",
+      "reason": "Only when the page text states it."
+    },
+    "standing": {
+      "tag": "judged",
+      "by": "a language model, writer writer-15",
+      "reason": "The lane's note on whether the tradition is living; a caution, not a finding."
+    },
+    "care": {
+      "tag": "judged",
+      "by": "a language model, writer writer-15",
+      "reason": "The lane's caution for the tradition, plus what the writer found the page to say about sacred or restricted material."
+    },
+    "licence": {
+      "tag": "fact"
+    },
+    "summary": {
+      "tag": "judged",
+      "by": "a language model, writer writer-15",
+      "reason": "A writer's paraphrase of the page's lead and story sections, told to add nothing from elsewhere. Prompt: data/myths/asked/writer.md."
+    },
+    "codes": {
+      "tag": "fact",
+      "reason": "Left empty: the page holds several stories and its codes cannot be tied to one of them."
+    },
+    "labels": {
+      "tag": "judged",
+      "by": "a language model, writer writer-15",
+      "reason": "The writer's own sorting into Booker's seven plots, Thompson's chapters and a journey shape. Labels only."
+    },
+    "pilot": {
+      "tag": "judged",
+      "by": "a language model, writer writer-15",
+      "reason": "The story restated as the opening situation of a series, and again with names masked, by the same writer from the same text."
+    }
+  }
+}

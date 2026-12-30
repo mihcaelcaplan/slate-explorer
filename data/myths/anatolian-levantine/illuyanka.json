@@ -1,0 +1,120 @@
+{
+  "id": "illuyanka",
+  "title": "The Storm God and Illuyanka",
+  "tradition": "anatolian-levantine",
+  "tradition_name": "Hittite, Hurrian and Ugaritic",
+  "region": "West Asia",
+  "people": "Hittite",
+  "period": "Hittite cuneiform tablets",
+  "standing": "historical",
+  "care": null,
+  "wikipedia_url": "https://en.wikipedia.org/wiki/Illuyanka",
+  "page": {
+    "title": "Illuyanka",
+    "url": "https://en.wikipedia.org/w/index.php?oldid=1375539340",
+    "revid": 1375539340,
+    "revised": "2026-09-18T12:12:09Z",
+    "fetched": "2026-12-30",
+    "dump": "2026-12-01"
+  },
+  "licence": "Source page: CC BY-SA 4.0, by the contributors to the Wikipedia page listed. No wording of the page is kept here.",
+  "summary": "The Storm God fights the serpent Illuyanka and loses. In one version the goddess Inaras promises to sleep with a mortal, Hupasiyas, if he helps her. She gets the dragon drunk at a feast, Hupasiyas ties it up, and the Storm God kills it. In the other version the serpent takes the god's heart and eyes. The god marries a poor man's daughter, and their son Sarruma marries the dragon's daughter and asks for the stolen parts as a wedding gift. Whole again, the god returns to battle. The son learns he was used and demands to die too, so his father kills both.",
+  "codes": [],
+  "labels": {
+    "booker": "overcoming the monster",
+    "thompson": [
+      "A",
+      "K"
+    ],
+    "journey": "no"
+  },
+  "pilot": {
+    "named": {
+      "who": "The Storm God is a beaten god, and Sarruma is his son by a poor man's daughter.",
+      "where": "The story is set in a world where gods, dragons and mortals fight, feast and marry one another.",
+      "wants": "The god wants his stolen heart and eyes back, and revenge on Illuyanka.",
+      "obstacle": "The dragon has already defeated him, and his son has married into the dragon's family.",
+      "repeats": "Again and again the god uses the people close to him to reach his enemy, and they find out what it costs.",
+      "opening": "Sarruma, the son of the defeated Storm God, who marries the daughter of the dragon Illuyanka and is told by his father to ask for a wedding gift, without knowing the war it will start again."
+    },
+    "masked": {
+      "who": "Someone is a beaten god, and someone is his son by a poor man's daughter.",
+      "where": "The story is set in a world where gods, dragons and mortals fight, feast and marry one another.",
+      "wants": "The god wants his stolen heart and eyes back, and revenge on someone.",
+      "obstacle": "The dragon has already defeated him, and his son has married into the dragon's family.",
+      "repeats": "Again and again the god uses the people close to him to reach his enemy, and they find out what it costs.",
+      "opening": "Someone, the son of the defeated someone, who marries the daughter of the dragon someone and is told by his father to ask for a wedding gift, without knowing the war it will start again."
+    }
+  },
+  "evidence": {
+    "page": {
+      "tag": "fact",
+      "source": "https://en.wikipedia.org/w/index.php?oldid=1375539340",
+      "date": "2026-12-30",
+      "reason": "The source of every field tagged fact."
+    },
+    "title": {
+      "tag": "fact"
+    },
+    "wikipedia_url": {
+      "tag": "fact"
+    },
+    "tradition": {
+      "tag": "judged",
+      "by": "a language model, writer writer-18",
+      "reason": "The lane's grouping of the page, see scripts/myths/candidates.json."
+    },
+    "tradition_name": {
+      "tag": "judged",
+      "by": "a language model, writer writer-18",
+      "reason": "As tradition."
+    },
+    "region": {
+      "tag": "judged",
+      "by": "a language model, writer writer-18",
+      "reason": "As tradition."
+    },
+    "people": {
+      "tag": "judged",
+      "by": "a language model, writer writer-18",
+      "reason": "Read off the page text by the writer; null when the text names none."
+    },
+    "period": {
+      "tag": "judged",
+      "by": "a language model, writer writer-18",
+      "reason": "Only when the page text states it."
+    },
+    "standing": {
+      "tag": "judged",
+      "by": "a language model, writer writer-18",
+      "reason": "The lane's note on whether the tradition is living; a caution, not a finding."
+    },
+    "care": {
+      "tag": "judged",
+      "by": "a language model, writer writer-18",
+      "reason": "The lane's caution for the tradition, plus what the writer found the page to say about sacred or restricted material."
+    },
+    "licence": {
+      "tag": "fact"
+    },
+    "summary": {
+      "tag": "judged",
+      "by": "a language model, writer writer-18",
+      "reason": "A writer's paraphrase of the page's lead and story sections, told to add nothing from elsewhere. Prompt: data/myths/asked/writer.md."
+    },
+    "codes": {
+      "tag": "fact",
+      "reason": "Tale-type and motif numbers the page itself states, each with the words that state it. A code Wikipedia gives is Wikipedia's claim about the index, not checked against the index."
+    },
+    "labels": {
+      "tag": "judged",
+      "by": "a language model, writer writer-18",
+      "reason": "The writer's own sorting into Booker's seven plots, Thompson's chapters and a journey shape. Labels only."
+    },
+    "pilot": {
+      "tag": "judged",
+      "by": "a language model, writer writer-18",
+      "reason": "The story restated as the opening situation of a series, and again with names masked, by the same writer from the same text."
+    }
+  }
+}

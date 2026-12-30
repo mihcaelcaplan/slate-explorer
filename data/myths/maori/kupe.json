@@ -1,0 +1,121 @@
+{
+  "id": "kupe",
+  "title": "Kupe's voyage to New Zealand",
+  "tradition": "maori",
+  "tradition_name": "Māori",
+  "region": "Polynesia (Aotearoa New Zealand)",
+  "people": "Māori",
+  "period": null,
+  "standing": "living tradition; versions belong to particular iwi",
+  "care": "Narratives belong to iwi and hapū and differ between them. Only what the public page tells is used; tapu knowledge is not sought. The connected version told here is the so-called orthodox one tied to S. Percy Smith and Hoani Te Whatahoro Jury; its authenticity is disputed, one scholar called it a European construction rather than Māori tradition, and details of Kupe's life differ between iwi.",
+  "wikipedia_url": "https://en.wikipedia.org/wiki/Kupe",
+  "page": {
+    "title": "Kupe",
+    "url": "https://en.wikipedia.org/w/index.php?oldid=1385059147",
+    "revid": 1385059147,
+    "revised": "2026-11-11T17:35:50Z",
+    "fetched": "2026-12-30",
+    "dump": "2026-12-01"
+  },
+  "licence": "Source page: CC BY-SA 4.0, by the contributors to the Wikipedia page listed. No wording of the page is kept here.",
+  "summary": "In the so-called orthodox version, Kupe is a great chief in Hawaiki. On a fishing trip he abandons Hoturapa, his cousin, to drown, then carries off Hoturapa's wife, Kūrāmarotini, and escapes with her in her large canoe, Matahourua. As they travel they defeat many monsters and demons of the sea, among them the giant octopus Te Wheke-a-Muturangi, and they come upon New Zealand. Kupe goes back to Hawaiki, describes what he has seen and done, and persuades other people to move there with him. The traditions of different iwi vary, and many also speak of him hunting down the octopus.",
+  "codes": [],
+  "labels": {
+    "booker": "voyage and return",
+    "thompson": [
+      "A",
+      "G",
+      "R"
+    ],
+    "journey": "yes"
+  },
+  "pilot": {
+    "named": {
+      "who": "Kupe is a chief who has let his cousin Hoturapa drown and fled with his cousin's wife, Kūrāmarotini.",
+      "where": "They sail from Hawaiki over the open ocean in Matahourua, her large canoe, through waters full of sea demons.",
+      "wants": "Kupe wants to get away and to find a way across the sea.",
+      "obstacle": "Monsters stand in their path, above all the giant octopus Te Wheke-a-Muturangi.",
+      "repeats": "Each stretch of the voyage brings another sea creature to overcome and new waters to cross.",
+      "opening": "Kupe, a chief of Hawaiki, who leaves his cousin to drown, takes his cousin's wife Kūrāmarotini and flees with her in a great canoe, fighting sea demons and a giant octopus on the way to an unknown land."
+    },
+    "masked": {
+      "who": "Someone is a chief who has let his cousin someone drown and fled with his cousin's wife, someone.",
+      "where": "They sail from somewhere over the open ocean in something, her large canoe, through waters full of sea demons.",
+      "wants": "Someone wants to get away and to find a way across the sea.",
+      "obstacle": "Monsters stand in their path, above all the giant octopus someone.",
+      "repeats": "Each stretch of the voyage brings another sea creature to overcome and new waters to cross.",
+      "opening": "Someone, a chief of somewhere, who leaves his cousin to drown, takes his cousin's wife someone and flees with her in a great canoe, fighting sea demons and a giant octopus on the way to an unknown land."
+    }
+  },
+  "evidence": {
+    "page": {
+      "tag": "fact",
+      "source": "https://en.wikipedia.org/w/index.php?oldid=1385059147",
+      "date": "2026-12-30",
+      "reason": "The source of every field tagged fact."
+    },
+    "title": {
+      "tag": "fact"
+    },
+    "wikipedia_url": {
+      "tag": "fact"
+    },
+    "tradition": {
+      "tag": "judged",
+      "by": "a language model, writer writer-14",
+      "reason": "The lane's grouping of the page, see scripts/myths/candidates.json."
+    },
+    "tradition_name": {
+      "tag": "judged",
+      "by": "a language model, writer writer-14",
+      "reason": "As tradition."
+    },
+    "region": {
+      "tag": "judged",
+      "by": "a language model, writer writer-14",
+      "reason": "As tradition."
+    },
+    "people": {
+      "tag": "judged",
+      "by": "a language model, writer writer-14",
+      "reason": "Read off the page text by the writer; null when the text names none."
+    },
+    "period": {
+      "tag": "judged",
+      "by": "a language model, writer writer-14",
+      "reason": "Only when the page text states it."
+    },
+    "standing": {
+      "tag": "judged",
+      "by": "a language model, writer writer-14",
+      "reason": "The lane's note on whether the tradition is living; a caution, not a finding."
+    },
+    "care": {
+      "tag": "judged",
+      "by": "a language model, writer writer-14",
+      "reason": "The lane's caution for the tradition, plus what the writer found the page to say about sacred or restricted material."
+    },
+    "licence": {
+      "tag": "fact"
+    },
+    "summary": {
+      "tag": "judged",
+      "by": "a language model, writer writer-14",
+      "reason": "A writer's paraphrase of the page's lead and story sections, told to add nothing from elsewhere. Prompt: data/myths/asked/writer.md."
+    },
+    "codes": {
+      "tag": "fact",
+      "reason": "Tale-type and motif numbers the page itself states, each with the words that state it. A code Wikipedia gives is Wikipedia's claim about the index, not checked against the index."
+    },
+    "labels": {
+      "tag": "judged",
+      "by": "a language model, writer writer-14",
+      "reason": "The writer's own sorting into Booker's seven plots, Thompson's chapters and a journey shape. Labels only."
+    },
+    "pilot": {
+      "tag": "judged",
+      "by": "a language model, writer writer-14",
+      "reason": "The story restated as the opening situation of a series, and again with names masked, by the same writer from the same text."
+    }
+  }
+}

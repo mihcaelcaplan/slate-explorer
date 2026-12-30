@@ -1,0 +1,120 @@
+{
+  "id": "asena",
+  "title": "The legend of Asena",
+  "tradition": "inner-asian",
+  "tradition_name": "Turkic, Mongolian and Tibetan epic",
+  "region": "Central and Inner Asia",
+  "people": "Göktürks (Turkic)",
+  "period": null,
+  "standing": "living epic performance traditions",
+  "care": "The text notes that the she-wolf is mentioned but not named in the two old wolf tales.",
+  "wikipedia_url": "https://en.wikipedia.org/wiki/Asena",
+  "page": {
+    "title": "Asena",
+    "url": "https://en.wikipedia.org/w/index.php?oldid=1306792796",
+    "revid": 1306792796,
+    "revised": "2025-08-19T18:39:30Z",
+    "fetched": "2026-12-30",
+    "dump": "2026-12-01"
+  },
+  "licence": "Source page: CC BY-SA 4.0, by the contributors to the Wikipedia page listed. No wording of the page is kept here.",
+  "summary": "In the founding legend of the Göktürks, a young boy survives a battle. A she-wolf, later called Asena, finds the wounded child and nurses him until he is well. She becomes pregnant by him. Fleeing her enemies, she crosses the Western Sea and reaches a cave near the Qocho mountains and a Tocharian city, where she gives birth to ten boys who are half wolf and half human. One of them, Yizhi Nishidu, becomes their leader and founds the Ashina clan, which goes on to rule the Göktürks and other Turkic nomadic empires.",
+  "codes": [],
+  "labels": {
+    "booker": "none of these",
+    "thompson": [
+      "A",
+      "B"
+    ],
+    "journey": "no"
+  },
+  "pilot": {
+    "named": {
+      "who": "A she-wolf, Asena, the wounded boy she rescues, and the ten sons she later bears.",
+      "where": "A battlefield, a sea crossing and a cave near the Qocho mountains.",
+      "wants": "The she-wolf wants to keep the boy and then her children alive.",
+      "obstacle": "Enemies hunt them and drive her to flee across the sea.",
+      "repeats": "Pursuers close in, and the wolf must find a new refuge for those in her care.",
+      "opening": "Asena, a she-wolf who finds a boy lying wounded after a battle, tends him until he recovers and, pursued by enemies, flees across a sea to raise her half-wolf sons in a cave."
+    },
+    "masked": {
+      "who": "A she-wolf, someone, the wounded boy she rescues, and the ten sons she later bears.",
+      "where": "A battlefield, a sea crossing and a cave near the mountains of somewhere.",
+      "wants": "The she-wolf wants to keep the boy and then her children alive.",
+      "obstacle": "Enemies hunt them and drive her to flee across the sea.",
+      "repeats": "Pursuers close in, and the wolf must find a new refuge for those in her care.",
+      "opening": "Someone, a she-wolf who finds a boy lying wounded after a battle, tends him until he recovers and, pursued by enemies, flees across a sea to raise her half-wolf sons in a cave."
+    }
+  },
+  "evidence": {
+    "page": {
+      "tag": "fact",
+      "source": "https://en.wikipedia.org/w/index.php?oldid=1306792796",
+      "date": "2026-12-30",
+      "reason": "The source of every field tagged fact."
+    },
+    "title": {
+      "tag": "fact"
+    },
+    "wikipedia_url": {
+      "tag": "fact"
+    },
+    "tradition": {
+      "tag": "judged",
+      "by": "a language model, writer writer-01",
+      "reason": "The lane's grouping of the page, see scripts/myths/candidates.json."
+    },
+    "tradition_name": {
+      "tag": "judged",
+      "by": "a language model, writer writer-01",
+      "reason": "As tradition."
+    },
+    "region": {
+      "tag": "judged",
+      "by": "a language model, writer writer-01",
+      "reason": "As tradition."
+    },
+    "people": {
+      "tag": "judged",
+      "by": "a language model, writer writer-01",
+      "reason": "Read off the page text by the writer; null when the text names none."
+    },
+    "period": {
+      "tag": "judged",
+      "by": "a language model, writer writer-01",
+      "reason": "Only when the page text states it."
+    },
+    "standing": {
+      "tag": "judged",
+      "by": "a language model, writer writer-01",
+      "reason": "The lane's note on whether the tradition is living; a caution, not a finding."
+    },
+    "care": {
+      "tag": "judged",
+      "by": "a language model, writer writer-01",
+      "reason": "The lane's caution for the tradition, plus what the writer found the page to say about sacred or restricted material."
+    },
+    "licence": {
+      "tag": "fact"
+    },
+    "summary": {
+      "tag": "judged",
+      "by": "a language model, writer writer-01",
+      "reason": "A writer's paraphrase of the page's lead and story sections, told to add nothing from elsewhere. Prompt: data/myths/asked/writer.md."
+    },
+    "codes": {
+      "tag": "fact",
+      "reason": "Tale-type and motif numbers the page itself states, each with the words that state it. A code Wikipedia gives is Wikipedia's claim about the index, not checked against the index."
+    },
+    "labels": {
+      "tag": "judged",
+      "by": "a language model, writer writer-01",
+      "reason": "The writer's own sorting into Booker's seven plots, Thompson's chapters and a journey shape. Labels only."
+    },
+    "pilot": {
+      "tag": "judged",
+      "by": "a language model, writer writer-01",
+      "reason": "The story restated as the opening situation of a series, and again with names masked, by the same writer from the same text."
+    }
+  }
+}

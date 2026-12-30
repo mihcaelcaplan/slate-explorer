@@ -1,0 +1,121 @@
+{
+  "id": "lugal-e",
+  "title": "Lugal-e (Ninurta's Exploits)",
+  "tradition": "mesopotamian",
+  "tradition_name": "Mesopotamian",
+  "region": "West Asia",
+  "people": "Mesopotamian",
+  "period": "Probably the late third millennium BCE",
+  "standing": "historical",
+  "care": null,
+  "wikipedia_url": "https://en.wikipedia.org/wiki/Lugal-e",
+  "page": {
+    "title": "Lugal-e",
+    "url": "https://en.wikipedia.org/w/index.php?oldid=1370354773",
+    "revid": 1370354773,
+    "revised": "2026-08-20T17:20:23Z",
+    "fetched": "2026-12-30",
+    "dump": "2026-12-01"
+  },
+  "licence": "Source page: CC BY-SA 4.0, by the contributors to the Wikipedia page listed. No wording of the page is kept here.",
+  "summary": "While the warrior god Ninurta feasts with the gods, his weapon Šar'ur brings news that the demon á-sàg and an army of rebel stones have attacked the border cities. Ninurta rushes out to fight. A dust storm holds him back until the god Enlil sends rain, and then he defeats the demon. He frees water locked in the mountain ice, so that the Tigris fills and the plains can be watered. He calms his worried mother and sits in judgement on the stones, giving each a use or a punishment. At last he goes home to Nippur, where his father and the gods praise him.",
+  "codes": [],
+  "labels": {
+    "booker": "overcoming the monster",
+    "thompson": [
+      "A",
+      "F",
+      "Q"
+    ],
+    "journey": "partly"
+  },
+  "pilot": {
+    "named": {
+      "who": "Ninurta is a warrior god, and Šar'ur is the weapon that brings him news.",
+      "where": "The story takes place in the cities and plains along the Tigris and in the mountains beyond.",
+      "wants": "Ninurta wants to defeat the demon á-sàg and bring water back to the plains.",
+      "obstacle": "The demon leads an army of rebel stones, and a dust storm holds Ninurta back.",
+      "repeats": "After each fight Ninurta must judge another of the defeated stones and decide what it will be used for.",
+      "opening": "Ninurta, a warrior god who leaves a feast when his weapon Šar'ur reports that the demon á-sàg and an army of rebel stones are raiding the border cities, and who must also free the waters trapped in the mountains."
+    },
+    "masked": {
+      "who": "Someone is a warrior god, and something is the weapon that brings him news.",
+      "where": "The story takes place in the cities and plains along somewhere and in the mountains beyond.",
+      "wants": "Someone wants to defeat the demon someone and bring water back to the plains.",
+      "obstacle": "The demon leads an army of rebel stones, and a dust storm holds someone back.",
+      "repeats": "After each fight someone must judge another of the defeated stones and decide what it will be used for.",
+      "opening": "Someone, a warrior god who leaves a feast when his weapon something reports that the demon someone and an army of rebel stones are raiding the border cities, and who must also free the waters trapped in the mountains."
+    }
+  },
+  "evidence": {
+    "page": {
+      "tag": "fact",
+      "source": "https://en.wikipedia.org/w/index.php?oldid=1370354773",
+      "date": "2026-12-30",
+      "reason": "The source of every field tagged fact."
+    },
+    "title": {
+      "tag": "fact"
+    },
+    "wikipedia_url": {
+      "tag": "fact"
+    },
+    "tradition": {
+      "tag": "judged",
+      "by": "a language model, writer writer-11",
+      "reason": "The lane's grouping of the page, see scripts/myths/candidates.json."
+    },
+    "tradition_name": {
+      "tag": "judged",
+      "by": "a language model, writer writer-11",
+      "reason": "As tradition."
+    },
+    "region": {
+      "tag": "judged",
+      "by": "a language model, writer writer-11",
+      "reason": "As tradition."
+    },
+    "people": {
+      "tag": "judged",
+      "by": "a language model, writer writer-11",
+      "reason": "Read off the page text by the writer; null when the text names none."
+    },
+    "period": {
+      "tag": "judged",
+      "by": "a language model, writer writer-11",
+      "reason": "Only when the page text states it."
+    },
+    "standing": {
+      "tag": "judged",
+      "by": "a language model, writer writer-11",
+      "reason": "The lane's note on whether the tradition is living; a caution, not a finding."
+    },
+    "care": {
+      "tag": "judged",
+      "by": "a language model, writer writer-11",
+      "reason": "The lane's caution for the tradition, plus what the writer found the page to say about sacred or restricted material."
+    },
+    "licence": {
+      "tag": "fact"
+    },
+    "summary": {
+      "tag": "judged",
+      "by": "a language model, writer writer-11",
+      "reason": "A writer's paraphrase of the page's lead and story sections, told to add nothing from elsewhere. Prompt: data/myths/asked/writer.md."
+    },
+    "codes": {
+      "tag": "fact",
+      "reason": "Tale-type and motif numbers the page itself states, each with the words that state it. A code Wikipedia gives is Wikipedia's claim about the index, not checked against the index."
+    },
+    "labels": {
+      "tag": "judged",
+      "by": "a language model, writer writer-11",
+      "reason": "The writer's own sorting into Booker's seven plots, Thompson's chapters and a journey shape. Labels only."
+    },
+    "pilot": {
+      "tag": "judged",
+      "by": "a language model, writer writer-11",
+      "reason": "The story restated as the opening situation of a series, and again with names masked, by the same writer from the same text."
+    }
+  }
+}

@@ -1,0 +1,120 @@
+{
+  "id": "tain-bo-cuailnge",
+  "title": "Táin Bó Cúailnge",
+  "tradition": "celtic",
+  "tradition_name": "Celtic (Irish, Welsh, Scottish, Breton)",
+  "region": "Northwestern Europe",
+  "people": "Irish",
+  "period": "Survives in manuscripts of the 12th century and later",
+  "standing": "historical literature and living folk tradition",
+  "care": null,
+  "wikipedia_url": "https://en.wikipedia.org/wiki/Táin_Bó_Cúailnge",
+  "page": {
+    "title": "Táin Bó Cúailnge",
+    "url": "https://en.wikipedia.org/w/index.php?oldid=1386534436",
+    "revid": 1386534436,
+    "revised": "2026-11-19T01:53:21Z",
+    "fetched": "2026-12-30",
+    "dump": "2026-12-01"
+  },
+  "licence": "Source page: CC BY-SA 4.0, by the contributors to the Wikipedia page listed. No wording of the page is kept here.",
+  "summary": "Queen Medb of Connacht finds that her husband Ailill is richer than she is by one fine bull, Finnbhennach. She tries to borrow its equal, Donn Cuailnge, but her drunken messengers spoil the bargain, so she marches on Ulster. A curse has left Ulster's men unable to fight. Only Cú Chulainn, aged seventeen, can resist, and he holds up the army by meeting its champions one at a time at river fords. The Morrígan, whom he rejects, harries him, and his father Lug heals him. Medb still takes the bull. When Ulster's youths are slaughtered, Cú Chulainn changes into a monstrous shape and avenges them.",
+  "codes": [],
+  "labels": {
+    "booker": "overcoming the monster",
+    "thompson": [
+      "F",
+      "D"
+    ],
+    "journey": "no"
+  },
+  "pilot": {
+    "named": {
+      "who": "Cú Chulainn is a demigod of seventeen, helped by his charioteer Láeg, and Queen Medb is the invader he faces.",
+      "where": "The story is set at the river fords of Ulster in a pagan heroic age.",
+      "wants": "Cú Chulainn wants to hold back Medb's army while she wants to seize the bull Donn Cuailnge.",
+      "obstacle": "A curse has disabled every other warrior of Ulster, so he must fight alone.",
+      "repeats": "Each day another champion comes to the ford to meet him in single combat.",
+      "opening": "Cú Chulainn, a demigod of seventeen, who must defend Ulster alone while a curse disables its warriors, meeting one champion after another at the river fords to hold back Queen Medb, who has come to seize a bull."
+    },
+    "masked": {
+      "who": "Someone is a demigod of seventeen, helped by his charioteer someone, and Queen someone is the invader he faces.",
+      "where": "The story is set at the river fords of somewhere in a pagan heroic age.",
+      "wants": "Someone wants to hold back someone's army while she wants to seize the bull someone.",
+      "obstacle": "A curse has disabled every other warrior of somewhere, so he must fight alone.",
+      "repeats": "Each day another champion comes to the ford to meet him in single combat.",
+      "opening": "Someone, a demigod of seventeen, who must defend somewhere alone while a curse disables its warriors, meeting one champion after another at the river fords to hold back Queen someone, who has come to seize a bull."
+    }
+  },
+  "evidence": {
+    "page": {
+      "tag": "fact",
+      "source": "https://en.wikipedia.org/w/index.php?oldid=1386534436",
+      "date": "2026-12-30",
+      "reason": "The source of every field tagged fact."
+    },
+    "title": {
+      "tag": "fact"
+    },
+    "wikipedia_url": {
+      "tag": "fact"
+    },
+    "tradition": {
+      "tag": "judged",
+      "by": "a language model, writer writer-16",
+      "reason": "The lane's grouping of the page, see scripts/myths/candidates.json."
+    },
+    "tradition_name": {
+      "tag": "judged",
+      "by": "a language model, writer writer-16",
+      "reason": "As tradition."
+    },
+    "region": {
+      "tag": "judged",
+      "by": "a language model, writer writer-16",
+      "reason": "As tradition."
+    },
+    "people": {
+      "tag": "judged",
+      "by": "a language model, writer writer-16",
+      "reason": "Read off the page text by the writer; null when the text names none."
+    },
+    "period": {
+      "tag": "judged",
+      "by": "a language model, writer writer-16",
+      "reason": "Only when the page text states it."
+    },
+    "standing": {
+      "tag": "judged",
+      "by": "a language model, writer writer-16",
+      "reason": "The lane's note on whether the tradition is living; a caution, not a finding."
+    },
+    "care": {
+      "tag": "judged",
+      "by": "a language model, writer writer-16",
+      "reason": "The lane's caution for the tradition, plus what the writer found the page to say about sacred or restricted material."
+    },
+    "licence": {
+      "tag": "fact"
+    },
+    "summary": {
+      "tag": "judged",
+      "by": "a language model, writer writer-16",
+      "reason": "A writer's paraphrase of the page's lead and story sections, told to add nothing from elsewhere. Prompt: data/myths/asked/writer.md."
+    },
+    "codes": {
+      "tag": "fact",
+      "reason": "Tale-type and motif numbers the page itself states, each with the words that state it. A code Wikipedia gives is Wikipedia's claim about the index, not checked against the index."
+    },
+    "labels": {
+      "tag": "judged",
+      "by": "a language model, writer writer-16",
+      "reason": "The writer's own sorting into Booker's seven plots, Thompson's chapters and a journey shape. Labels only."
+    },
+    "pilot": {
+      "tag": "judged",
+      "by": "a language model, writer writer-16",
+      "reason": "The story restated as the opening situation of a series, and again with names masked, by the same writer from the same text."
+    }
+  }
+}

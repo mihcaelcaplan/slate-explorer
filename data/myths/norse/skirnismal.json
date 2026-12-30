@@ -1,0 +1,121 @@
+{
+  "id": "skirnismal",
+  "title": "Skírnismál (Skírnir's journey)",
+  "tradition": "norse",
+  "tradition_name": "Norse",
+  "region": "Northern Europe",
+  "people": "Norse",
+  "period": "in 13th-century manuscripts, perhaps composed in the early 10th century",
+  "standing": "historical; revived by modern Heathen groups",
+  "care": null,
+  "wikipedia_url": "https://en.wikipedia.org/wiki/Skírnismál",
+  "page": {
+    "title": "Skírnismál",
+    "url": "https://en.wikipedia.org/w/index.php?oldid=1379386893",
+    "revid": 1379386893,
+    "revised": "2026-10-09T17:57:59Z",
+    "fetched": "2026-12-30",
+    "dump": "2026-12-01"
+  },
+  "licence": "Source page: CC BY-SA 4.0, by the contributors to the Wikipedia page listed. No wording of the page is kept here.",
+  "summary": "From Odin's throne the god Freyr looks across the worlds and sees Gerðr, a beautiful giant's daughter in Jötunheimr. He is seized with desire and sinks into gloom, thinking he cannot have her. Skaði sends Skírnir to ask what is wrong. Freyr confesses, gives Skírnir his magic horse and sword, and sends him to win her. At the hall of her father Gymir, Gerðr refuses the gifts Skírnir offers, so he threatens her with violence and curses until she gives way. She agrees to meet Freyr in nine nights, and Freyr complains that the wait is too long. In Snorri's version there is no threat of a curse.",
+  "codes": [],
+  "labels": {
+    "booker": "the quest",
+    "thompson": [
+      "T",
+      "A",
+      "D"
+    ],
+    "journey": "partly"
+  },
+  "pilot": {
+    "named": {
+      "who": "Skírnir is the messenger of the god Freyr, who is sick with desire for Gerðr, a giant's daughter.",
+      "where": "The story moves between the home of the gods and Jötunheimr, the land of the giants.",
+      "wants": "Skírnir wants to bring back Gerðr's promise to meet Freyr.",
+      "obstacle": "Gerðr does not want the gifts or the meeting, and her father is a giant.",
+      "repeats": "The messenger rides back and forth between two hostile worlds, trying gifts, threats and bargains.",
+      "opening": "Skírnir, a messenger of the god Freyr, who is lent a magic horse and sword and sent into the land of the giants to win over Gerðr, the giant's daughter his lovesick master has seen from afar."
+    },
+    "masked": {
+      "who": "Someone is the messenger of the god someone, who is sick with desire for someone, a giant's daughter.",
+      "where": "The story moves between the home of the gods and somewhere, the land of the giants.",
+      "wants": "Someone wants to bring back someone's promise to meet someone.",
+      "obstacle": "Someone does not want the gifts or the meeting, and her father is a giant.",
+      "repeats": "The messenger rides back and forth between two hostile worlds, trying gifts, threats and bargains.",
+      "opening": "Someone, a messenger of the god someone, who is lent a magic horse and sword and sent into the land of the giants to win over someone, the giant's daughter his lovesick master has seen from afar."
+    }
+  },
+  "evidence": {
+    "page": {
+      "tag": "fact",
+      "source": "https://en.wikipedia.org/w/index.php?oldid=1379386893",
+      "date": "2026-12-30",
+      "reason": "The source of every field tagged fact."
+    },
+    "title": {
+      "tag": "fact"
+    },
+    "wikipedia_url": {
+      "tag": "fact"
+    },
+    "tradition": {
+      "tag": "judged",
+      "by": "a language model, writer writer-19",
+      "reason": "The lane's grouping of the page, see scripts/myths/candidates.json."
+    },
+    "tradition_name": {
+      "tag": "judged",
+      "by": "a language model, writer writer-19",
+      "reason": "As tradition."
+    },
+    "region": {
+      "tag": "judged",
+      "by": "a language model, writer writer-19",
+      "reason": "As tradition."
+    },
+    "people": {
+      "tag": "judged",
+      "by": "a language model, writer writer-19",
+      "reason": "Read off the page text by the writer; null when the text names none."
+    },
+    "period": {
+      "tag": "judged",
+      "by": "a language model, writer writer-19",
+      "reason": "Only when the page text states it."
+    },
+    "standing": {
+      "tag": "judged",
+      "by": "a language model, writer writer-19",
+      "reason": "The lane's note on whether the tradition is living; a caution, not a finding."
+    },
+    "care": {
+      "tag": "judged",
+      "by": "a language model, writer writer-19",
+      "reason": "The lane's caution for the tradition, plus what the writer found the page to say about sacred or restricted material."
+    },
+    "licence": {
+      "tag": "fact"
+    },
+    "summary": {
+      "tag": "judged",
+      "by": "a language model, writer writer-19",
+      "reason": "A writer's paraphrase of the page's lead and story sections, told to add nothing from elsewhere. Prompt: data/myths/asked/writer.md."
+    },
+    "codes": {
+      "tag": "fact",
+      "reason": "Tale-type and motif numbers the page itself states, each with the words that state it. A code Wikipedia gives is Wikipedia's claim about the index, not checked against the index."
+    },
+    "labels": {
+      "tag": "judged",
+      "by": "a language model, writer writer-19",
+      "reason": "The writer's own sorting into Booker's seven plots, Thompson's chapters and a journey shape. Labels only."
+    },
+    "pilot": {
+      "tag": "judged",
+      "by": "a language model, writer writer-19",
+      "reason": "The story restated as the opening situation of a series, and again with names masked, by the same writer from the same text."
+    }
+  }
+}

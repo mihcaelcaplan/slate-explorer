@@ -1,0 +1,120 @@
+{
+  "id": "arachne",
+  "title": "Arachne",
+  "tradition": "greek",
+  "tradition_name": "Greek",
+  "region": "Mediterranean Europe",
+  "people": "Roman (classical mythology)",
+  "period": "Known mainly from Ovid (43 BCE–17 CE)",
+  "standing": "historical; retold continuously",
+  "care": null,
+  "wikipedia_url": "https://en.wikipedia.org/wiki/Arachne",
+  "page": {
+    "title": "Arachne",
+    "url": "https://en.wikipedia.org/w/index.php?oldid=1384758102",
+    "revid": 1384758102,
+    "revised": "2026-11-10T00:13:20Z",
+    "fetched": "2026-12-30",
+    "dump": "2026-12-01"
+  },
+  "licence": "Source page: CC BY-SA 4.0, by the contributors to the Wikipedia page listed. No wording of the page is kept here.",
+  "summary": "Arachne, a shepherd's daughter, weaves so well that she claims to be better than the goddess Minerva and will not credit her for the gift. Minerva comes disguised as an old woman and advises her to ask pardon. Arachne insults her and dares the goddess to come herself, so Minerva reveals who she is and the two compete. Minerva weaves scenes of mortals punished for rivalling gods, while Arachne shows gods deceiving women. Furious at the faultless work, Minerva tears it up and strikes her. Arachne hangs herself in shame, and Minerva, now sorry for her, turns her into a spider that weaves for ever.",
+  "codes": [],
+  "labels": {
+    "booker": "tragedy",
+    "thompson": [
+      "A",
+      "H"
+    ],
+    "journey": "no"
+  },
+  "pilot": {
+    "named": {
+      "who": "Arachne is a shepherd's daughter and a brilliant weaver, and Minerva is the goddess she claims to surpass.",
+      "where": "The story is set at the looms of a mortal world that gods visit in disguise.",
+      "wants": "Arachne wants to be known as the better weaver, owing nothing to the goddess.",
+      "obstacle": "Minerva takes offence and has the power to punish any mortal who claims to be her equal.",
+      "repeats": "Each new weaving is another boast, and the goddess answers it with a warning or a challenge.",
+      "opening": "Arachne, a shepherd's daughter and gifted weaver, who boasts that her skill is greater than that of the goddess Minerva, refuses a warning to ask for pardon, and is drawn into a weaving contest with the offended goddess herself."
+    },
+    "masked": {
+      "who": "Someone is a shepherd's daughter and a brilliant weaver, and someone is the goddess she claims to surpass.",
+      "where": "The story is set at the looms of a mortal world that gods visit in disguise.",
+      "wants": "Someone wants to be known as the better weaver, owing nothing to the goddess.",
+      "obstacle": "Someone takes offence and has the power to punish any mortal who claims to be her equal.",
+      "repeats": "Each new weaving is another boast, and the goddess answers it with a warning or a challenge.",
+      "opening": "Someone, a shepherd's daughter and gifted weaver, who boasts that her skill is greater than that of the goddess someone, refuses a warning to ask for pardon, and is drawn into a weaving contest with the offended goddess herself."
+    }
+  },
+  "evidence": {
+    "page": {
+      "tag": "fact",
+      "source": "https://en.wikipedia.org/w/index.php?oldid=1384758102",
+      "date": "2026-12-30",
+      "reason": "The source of every field tagged fact."
+    },
+    "title": {
+      "tag": "fact"
+    },
+    "wikipedia_url": {
+      "tag": "fact"
+    },
+    "tradition": {
+      "tag": "judged",
+      "by": "a language model, writer writer-16",
+      "reason": "The lane's grouping of the page, see scripts/myths/candidates.json."
+    },
+    "tradition_name": {
+      "tag": "judged",
+      "by": "a language model, writer writer-16",
+      "reason": "As tradition."
+    },
+    "region": {
+      "tag": "judged",
+      "by": "a language model, writer writer-16",
+      "reason": "As tradition."
+    },
+    "people": {
+      "tag": "judged",
+      "by": "a language model, writer writer-16",
+      "reason": "Read off the page text by the writer; null when the text names none."
+    },
+    "period": {
+      "tag": "judged",
+      "by": "a language model, writer writer-16",
+      "reason": "Only when the page text states it."
+    },
+    "standing": {
+      "tag": "judged",
+      "by": "a language model, writer writer-16",
+      "reason": "The lane's note on whether the tradition is living; a caution, not a finding."
+    },
+    "care": {
+      "tag": "judged",
+      "by": "a language model, writer writer-16",
+      "reason": "The lane's caution for the tradition, plus what the writer found the page to say about sacred or restricted material."
+    },
+    "licence": {
+      "tag": "fact"
+    },
+    "summary": {
+      "tag": "judged",
+      "by": "a language model, writer writer-16",
+      "reason": "A writer's paraphrase of the page's lead and story sections, told to add nothing from elsewhere. Prompt: data/myths/asked/writer.md."
+    },
+    "codes": {
+      "tag": "fact",
+      "reason": "Tale-type and motif numbers the page itself states, each with the words that state it. A code Wikipedia gives is Wikipedia's claim about the index, not checked against the index."
+    },
+    "labels": {
+      "tag": "judged",
+      "by": "a language model, writer writer-16",
+      "reason": "The writer's own sorting into Booker's seven plots, Thompson's chapters and a journey shape. Labels only."
+    },
+    "pilot": {
+      "tag": "judged",
+      "by": "a language model, writer writer-16",
+      "reason": "The story restated as the opening situation of a series, and again with names masked, by the same writer from the same text."
+    }
+  }
+}

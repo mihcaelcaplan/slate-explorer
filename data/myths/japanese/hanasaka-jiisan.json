@@ -1,0 +1,120 @@
+{
+  "id": "hanasaka-jiisan",
+  "title": "Hanasaka Jiisan (The Old Man Who Made Withered Trees to Blossom)",
+  "tradition": "japanese",
+  "tradition_name": "Japanese",
+  "region": "East Asia",
+  "people": "Japanese",
+  "period": "Collected in 1871",
+  "standing": "living tradition (Shinto narratives) and folk tales",
+  "care": "Kojiki and Nihon Shoki narratives remain part of Shinto. Described from public encyclopaedic text only.",
+  "wikipedia_url": "https://en.wikipedia.org/wiki/Hanasaka_Jiisan",
+  "page": {
+    "title": "Hanasaka Jiisan",
+    "url": "https://en.wikipedia.org/w/index.php?oldid=1365197218",
+    "revid": 1365197218,
+    "revised": "2026-07-20T22:15:41Z",
+    "fetched": "2026-12-30",
+    "dump": "2026-12-01"
+  },
+  "licence": "Source page: CC BY-SA 4.0, by the contributors to the Wikipedia page listed. No wording of the page is kept here.",
+  "summary": "A childless old couple love their dog, which digs up a box of gold in their garden. A jealous neighbour borrows it, finds only bones, and kills it. The dog comes to its master in a dream and tells him to make a mortar from the tree above its grave, and rice put in the mortar turns to gold. The neighbour borrows this too, gets foul berries, and burns it. In another dream the dog says to scatter the ashes on cherry trees. They bloom, and a passing lord rewards the old man. The neighbour copies him, blows ash in the lord's eyes, and is jailed and then shunned.",
+  "codes": [],
+  "labels": {
+    "booker": "rags to riches",
+    "thompson": [
+      "Q",
+      "D"
+    ],
+    "journey": "no"
+  },
+  "pilot": {
+    "named": {
+      "who": "An old man and his wife have no children, and they love their dog.",
+      "where": "They live in a farming village under a feudal lord, next door to a greedy neighbour.",
+      "wants": "They want to live quietly and honour the wishes their dead dog sends in dreams.",
+      "obstacle": "The neighbour borrows every gift they receive and destroys it when it fails him.",
+      "repeats": "The dog sends a dream, the couple obey and are blessed, and the neighbour tries to copy them and comes off badly.",
+      "opening": "An old man, a villager who lives with his wife beside a jealous neighbour, who receives advice in dreams from the beloved dog that the neighbour killed, and finds that each piece of advice brings a new wonder."
+    },
+    "masked": {
+      "who": "An old man and his wife have no children, and they love their dog.",
+      "where": "They live in a farming village under a feudal lord, next door to a greedy neighbour.",
+      "wants": "They want to live quietly and honour the wishes their dead dog sends in dreams.",
+      "obstacle": "The neighbour borrows every gift they receive and destroys it when it fails him.",
+      "repeats": "The dog sends a dream, the couple obey and are blessed, and the neighbour tries to copy them and comes off badly.",
+      "opening": "An old man, a villager who lives with his wife beside a jealous neighbour, who receives advice in dreams from the beloved dog that the neighbour killed, and finds that each piece of advice brings a new wonder."
+    }
+  },
+  "evidence": {
+    "page": {
+      "tag": "fact",
+      "source": "https://en.wikipedia.org/w/index.php?oldid=1365197218",
+      "date": "2026-12-30",
+      "reason": "The source of every field tagged fact."
+    },
+    "title": {
+      "tag": "fact"
+    },
+    "wikipedia_url": {
+      "tag": "fact"
+    },
+    "tradition": {
+      "tag": "judged",
+      "by": "a language model, writer writer-23",
+      "reason": "The lane's grouping of the page, see scripts/myths/candidates.json."
+    },
+    "tradition_name": {
+      "tag": "judged",
+      "by": "a language model, writer writer-23",
+      "reason": "As tradition."
+    },
+    "region": {
+      "tag": "judged",
+      "by": "a language model, writer writer-23",
+      "reason": "As tradition."
+    },
+    "people": {
+      "tag": "judged",
+      "by": "a language model, writer writer-23",
+      "reason": "Read off the page text by the writer; null when the text names none."
+    },
+    "period": {
+      "tag": "judged",
+      "by": "a language model, writer writer-23",
+      "reason": "Only when the page text states it."
+    },
+    "standing": {
+      "tag": "judged",
+      "by": "a language model, writer writer-23",
+      "reason": "The lane's note on whether the tradition is living; a caution, not a finding."
+    },
+    "care": {
+      "tag": "judged",
+      "by": "a language model, writer writer-23",
+      "reason": "The lane's caution for the tradition, plus what the writer found the page to say about sacred or restricted material."
+    },
+    "licence": {
+      "tag": "fact"
+    },
+    "summary": {
+      "tag": "judged",
+      "by": "a language model, writer writer-23",
+      "reason": "A writer's paraphrase of the page's lead and story sections, told to add nothing from elsewhere. Prompt: data/myths/asked/writer.md."
+    },
+    "codes": {
+      "tag": "fact",
+      "reason": "Tale-type and motif numbers the page itself states, each with the words that state it. A code Wikipedia gives is Wikipedia's claim about the index, not checked against the index."
+    },
+    "labels": {
+      "tag": "judged",
+      "by": "a language model, writer writer-23",
+      "reason": "The writer's own sorting into Booker's seven plots, Thompson's chapters and a journey shape. Labels only."
+    },
+    "pilot": {
+      "tag": "judged",
+      "by": "a language model, writer writer-23",
+      "reason": "The story restated as the opening situation of a series, and again with names masked, by the same writer from the same text."
+    }
+  }
+}

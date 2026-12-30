@@ -1,0 +1,120 @@
+{
+  "id": "the-wedding-of-sir-gawain-and-dame-ragnelle",
+  "title": "The Wedding of Sir Gawain and Dame Ragnelle",
+  "tradition": "arthurian",
+  "tradition_name": "Arthurian",
+  "region": "Western Europe",
+  "people": "English",
+  "period": "15th-century English poem",
+  "standing": "historical literature",
+  "care": null,
+  "wikipedia_url": "https://en.wikipedia.org/wiki/The_Wedding_of_Sir_Gawain_and_Dame_Ragnelle",
+  "page": {
+    "title": "The Wedding of Sir Gawain and Dame Ragnelle",
+    "url": "https://en.wikipedia.org/w/index.php?oldid=1378053737",
+    "revid": 1378053737,
+    "revised": "2026-10-02T18:09:21Z",
+    "fetched": "2026-12-30",
+    "dump": "2026-12-01"
+  },
+  "licence": "Source page: CC BY-SA 4.0, by the contributors to the Wikipedia page listed. No wording of the page is kept here.",
+  "summary": "Hunting alone in Inglewood Forest, King Arthur is surprised by the armed Sir Gromer, who says Gawain has taken his lands. Arthur must return in a year and say what women most desire, or lose his head. He and his nephew Gawain gather answers in vain. The hag Ragnelle, Gromer's sister, offers the right one if she may marry Gawain, who agrees. Her answer, sovereignty over men, saves Arthur. On the wedding night she becomes beautiful, but only for half of each day; Gawain lets her choose which half, and the spell breaks entirely. They live happily until she dies five years later, and he mourns her always.",
+  "codes": [],
+  "labels": {
+    "booker": "comedy",
+    "thompson": [
+      "H",
+      "D"
+    ],
+    "journey": "no"
+  },
+  "pilot": {
+    "named": {
+      "who": "King Arthur, his loyal nephew Sir Gawain, and Dame Ragnelle, a hag who asks to marry Gawain.",
+      "where": "The court at Carlisle and the nearby Inglewood Forest, where strange meetings happen.",
+      "wants": "Arthur wants the answer to a question that will save his life.",
+      "obstacle": "Sir Gromer will behead him if he fails, and the price of the answer is Gawain's marriage.",
+      "repeats": "The king and his nephew ride out to ask people everywhere what women most desire, and return to weigh the answers.",
+      "opening": "King Arthur, who has one year to discover what women most desire or lose his head to Sir Gromer, and his nephew Gawain, who agrees to marry the hag Ragnelle in return for the answer."
+    },
+    "masked": {
+      "who": "King someone, his loyal nephew someone, and someone, a hag who asks to marry someone.",
+      "where": "The court at somewhere and the nearby forest of somewhere, where strange meetings happen.",
+      "wants": "Someone wants the answer to a question that will save his life.",
+      "obstacle": "Someone will behead him if he fails, and the price of the answer is someone's marriage.",
+      "repeats": "The king and his nephew ride out to ask people everywhere what women most desire, and return to weigh the answers.",
+      "opening": "King someone, who has one year to discover what women most desire or lose his head to someone, and his nephew someone, who agrees to marry the hag someone in return for the answer."
+    }
+  },
+  "evidence": {
+    "page": {
+      "tag": "fact",
+      "source": "https://en.wikipedia.org/w/index.php?oldid=1378053737",
+      "date": "2026-12-30",
+      "reason": "The source of every field tagged fact."
+    },
+    "title": {
+      "tag": "fact"
+    },
+    "wikipedia_url": {
+      "tag": "fact"
+    },
+    "tradition": {
+      "tag": "judged",
+      "by": "a language model, writer writer-13",
+      "reason": "The lane's grouping of the page, see scripts/myths/candidates.json."
+    },
+    "tradition_name": {
+      "tag": "judged",
+      "by": "a language model, writer writer-13",
+      "reason": "As tradition."
+    },
+    "region": {
+      "tag": "judged",
+      "by": "a language model, writer writer-13",
+      "reason": "As tradition."
+    },
+    "people": {
+      "tag": "judged",
+      "by": "a language model, writer writer-13",
+      "reason": "Read off the page text by the writer; null when the text names none."
+    },
+    "period": {
+      "tag": "judged",
+      "by": "a language model, writer writer-13",
+      "reason": "Only when the page text states it."
+    },
+    "standing": {
+      "tag": "judged",
+      "by": "a language model, writer writer-13",
+      "reason": "The lane's note on whether the tradition is living; a caution, not a finding."
+    },
+    "care": {
+      "tag": "judged",
+      "by": "a language model, writer writer-13",
+      "reason": "The lane's caution for the tradition, plus what the writer found the page to say about sacred or restricted material."
+    },
+    "licence": {
+      "tag": "fact"
+    },
+    "summary": {
+      "tag": "judged",
+      "by": "a language model, writer writer-13",
+      "reason": "A writer's paraphrase of the page's lead and story sections, told to add nothing from elsewhere. Prompt: data/myths/asked/writer.md."
+    },
+    "codes": {
+      "tag": "fact",
+      "reason": "Tale-type and motif numbers the page itself states, each with the words that state it. A code Wikipedia gives is Wikipedia's claim about the index, not checked against the index."
+    },
+    "labels": {
+      "tag": "judged",
+      "by": "a language model, writer writer-13",
+      "reason": "The writer's own sorting into Booker's seven plots, Thompson's chapters and a journey shape. Labels only."
+    },
+    "pilot": {
+      "tag": "judged",
+      "by": "a language model, writer writer-13",
+      "reason": "The story restated as the opening situation of a series, and again with names masked, by the same writer from the same text."
+    }
+  }
+}

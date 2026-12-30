@@ -1,0 +1,129 @@
+{
+  "id": "tom-thumb",
+  "title": "Tom Thumb (as told in Henry Fielding's play)",
+  "tradition": "folk-tale-types",
+  "tradition_name": "International folk tale types (mostly European collections)",
+  "region": "International",
+  "people": "English",
+  "period": "Tom's History was printed in 1621; Fielding's play dates from 1730 and was rewritten in 1731",
+  "standing": "folk tales in wide circulation",
+  "care": "The only full plot the text gives is Henry Fielding's satirical stage version, not the older folk tale.",
+  "wikipedia_url": "https://en.wikipedia.org/wiki/Tom_Thumb",
+  "page": {
+    "title": "Tom Thumb",
+    "url": "https://en.wikipedia.org/w/index.php?oldid=1388016076",
+    "revid": 1388016076,
+    "revised": "2026-11-26T09:32:46Z",
+    "fetched": "2026-12-30",
+    "dump": "2026-12-01"
+  },
+  "licence": "Source page: CC BY-SA 4.0, by the contributors to the Wikipedia page listed. No wording of the page is kept here.",
+  "summary": "Tom Thumb of English folklore is no bigger than his father's thumb. In Fielding's play he is a mighty warrior at King Arthur's court, a conqueror of giants whom many of the ladies desire. Arthur grants him the hand of Princess Huncamunca. This enrages Queen Dollalolla, Arthur's wife, and the jealous Grizzle, and both look for revenge. Tom meets his end when a cow swallows him, but he comes back as a ghost. Grizzle kills the ghost too, and most of the others die by duelling or by their own hands in grief. A later version has the cow spit him out and Merlin revive the rest.",
+  "codes": [
+    {
+      "system": "ATU",
+      "code": "700",
+      "stated": "700",
+      "where": "infobox",
+      "source": "https://en.wikipedia.org/w/index.php?oldid=1388016076"
+    }
+  ],
+  "labels": {
+    "booker": "tragedy",
+    "thompson": [
+      "F",
+      "T",
+      "X"
+    ],
+    "journey": "no"
+  },
+  "pilot": {
+    "named": {
+      "who": "Tom Thumb is a tiny warrior promised in marriage to Princess Huncamunca, daughter of the court he serves.",
+      "where": "The story is set at the court of King Arthur, in a world of giants, ghosts and magic.",
+      "wants": "Tom wants to enjoy the reward he has been given, the princess's hand.",
+      "obstacle": "Queen Dollalolla and the jealous Grizzle both want revenge over the match.",
+      "repeats": "Tangled loves and jealousies at court keep setting its members against one another.",
+      "opening": "Tom Thumb, a warrior no bigger than a thumb, who conquers giants for King Arthur and is promised Princess Huncamunca in marriage, only for the queen and the jealous Grizzle to turn against him and seek revenge."
+    },
+    "masked": {
+      "who": "Someone is a tiny warrior promised in marriage to Princess someone, daughter of the court he serves.",
+      "where": "The story is set at the court of King someone, in a world of giants, ghosts and magic.",
+      "wants": "Someone wants to enjoy the reward he has been given, the princess's hand.",
+      "obstacle": "Queen someone and the jealous someone both want revenge over the match.",
+      "repeats": "Tangled loves and jealousies at court keep setting its members against one another.",
+      "opening": "Someone, a warrior no bigger than a thumb, who conquers giants for King someone and is promised Princess someone in marriage, only for the queen and the jealous someone to turn against him and seek revenge."
+    }
+  },
+  "evidence": {
+    "page": {
+      "tag": "fact",
+      "source": "https://en.wikipedia.org/w/index.php?oldid=1388016076",
+      "date": "2026-12-30",
+      "reason": "The source of every field tagged fact."
+    },
+    "title": {
+      "tag": "fact"
+    },
+    "wikipedia_url": {
+      "tag": "fact"
+    },
+    "tradition": {
+      "tag": "judged",
+      "by": "a language model, writer writer-20",
+      "reason": "The lane's grouping of the page, see scripts/myths/candidates.json."
+    },
+    "tradition_name": {
+      "tag": "judged",
+      "by": "a language model, writer writer-20",
+      "reason": "As tradition."
+    },
+    "region": {
+      "tag": "judged",
+      "by": "a language model, writer writer-20",
+      "reason": "As tradition."
+    },
+    "people": {
+      "tag": "judged",
+      "by": "a language model, writer writer-20",
+      "reason": "Read off the page text by the writer; null when the text names none."
+    },
+    "period": {
+      "tag": "judged",
+      "by": "a language model, writer writer-20",
+      "reason": "Only when the page text states it."
+    },
+    "standing": {
+      "tag": "judged",
+      "by": "a language model, writer writer-20",
+      "reason": "The lane's note on whether the tradition is living; a caution, not a finding."
+    },
+    "care": {
+      "tag": "judged",
+      "by": "a language model, writer writer-20",
+      "reason": "The lane's caution for the tradition, plus what the writer found the page to say about sacred or restricted material."
+    },
+    "licence": {
+      "tag": "fact"
+    },
+    "summary": {
+      "tag": "judged",
+      "by": "a language model, writer writer-20",
+      "reason": "A writer's paraphrase of the page's lead and story sections, told to add nothing from elsewhere. Prompt: data/myths/asked/writer.md."
+    },
+    "codes": {
+      "tag": "fact",
+      "reason": "Tale-type and motif numbers the page itself states, each with the words that state it. A code Wikipedia gives is Wikipedia's claim about the index, not checked against the index."
+    },
+    "labels": {
+      "tag": "judged",
+      "by": "a language model, writer writer-20",
+      "reason": "The writer's own sorting into Booker's seven plots, Thompson's chapters and a journey shape. Labels only."
+    },
+    "pilot": {
+      "tag": "judged",
+      "by": "a language model, writer writer-20",
+      "reason": "The story restated as the opening situation of a series, and again with names masked, by the same writer from the same text."
+    }
+  }
+}

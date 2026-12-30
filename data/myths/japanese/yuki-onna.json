@@ -1,0 +1,120 @@
+{
+  "id": "yuki-onna",
+  "title": "Yuki-onna (the snow woman)",
+  "tradition": "japanese",
+  "tradition_name": "Japanese",
+  "region": "East Asia",
+  "people": "Japanese",
+  "period": "Legends already existed in the Muromachi period",
+  "standing": "living tradition (Shinto narratives) and folk tales",
+  "care": "Kojiki and Nihon Shoki narratives remain part of Shinto. Described from public encyclopaedic text only.",
+  "wikipedia_url": "https://en.wikipedia.org/wiki/Yuki-onna",
+  "page": {
+    "title": "Yuki-onna",
+    "url": "https://en.wikipedia.org/w/index.php?oldid=1385042691",
+    "revid": 1385042691,
+    "revised": "2026-11-11T15:42:43Z",
+    "fetched": "2026-12-30",
+    "dump": "2026-12-01"
+  },
+  "licence": "Source page: CC BY-SA 4.0, by the contributors to the Wikipedia page listed. No wording of the page is kept here.",
+  "summary": "Several regions tell of the yuki-onna, a snow woman. In Ojiya, a beautiful woman comes to a man and becomes his wife by her own wish. She avoids the bath, and when she is made to enter it, only thin floating icicles remain. In Kaminoyama, one warms herself at an old couple's hearth; when the old man takes her cold hand to keep her, she whirls away up the chimney as snow. In Hirosaki, one asks a warrior to hold a child that usually grows heavier until the holder freezes. He keeps a blade by its head, escapes harm, and receives treasures from her.",
+  "codes": [],
+  "labels": {
+    "booker": "tragedy",
+    "thompson": [
+      "F",
+      "T"
+    ],
+    "journey": "no"
+  },
+  "pilot": {
+    "named": {
+      "who": "A yuki-onna, a woman made of snow, has chosen a man and become his wife.",
+      "where": "They live in a snowbound country district, where such women walk on winter nights.",
+      "wants": "She wants to live beside him as an ordinary wife.",
+      "obstacle": "Heat will destroy her, and he does not know what she is.",
+      "repeats": "The bath is offered again, she finds a reason to refuse, and he wonders a little more about her.",
+      "opening": "A yuki-onna, a beautiful woman made of snow, who comes by her own wish to marry a man in a snowbound district, and who must keep avoiding the hot bath that would make her vanish and reveal what she is."
+    },
+    "masked": {
+      "who": "A winter spirit, a woman made of snow, has chosen a man and become his wife.",
+      "where": "They live in a snowbound country district, where such women walk on winter nights.",
+      "wants": "She wants to live beside him as an ordinary wife.",
+      "obstacle": "Heat will destroy her, and he does not know what she is.",
+      "repeats": "The bath is offered again, she finds a reason to refuse, and he wonders a little more about her.",
+      "opening": "A winter spirit, a beautiful woman made of snow, who comes by her own wish to marry a man in a snowbound district, and who must keep avoiding the hot bath that would make her vanish and reveal what she is."
+    }
+  },
+  "evidence": {
+    "page": {
+      "tag": "fact",
+      "source": "https://en.wikipedia.org/w/index.php?oldid=1385042691",
+      "date": "2026-12-30",
+      "reason": "The source of every field tagged fact."
+    },
+    "title": {
+      "tag": "fact"
+    },
+    "wikipedia_url": {
+      "tag": "fact"
+    },
+    "tradition": {
+      "tag": "judged",
+      "by": "a language model, writer writer-23",
+      "reason": "The lane's grouping of the page, see scripts/myths/candidates.json."
+    },
+    "tradition_name": {
+      "tag": "judged",
+      "by": "a language model, writer writer-23",
+      "reason": "As tradition."
+    },
+    "region": {
+      "tag": "judged",
+      "by": "a language model, writer writer-23",
+      "reason": "As tradition."
+    },
+    "people": {
+      "tag": "judged",
+      "by": "a language model, writer writer-23",
+      "reason": "Read off the page text by the writer; null when the text names none."
+    },
+    "period": {
+      "tag": "judged",
+      "by": "a language model, writer writer-23",
+      "reason": "Only when the page text states it."
+    },
+    "standing": {
+      "tag": "judged",
+      "by": "a language model, writer writer-23",
+      "reason": "The lane's note on whether the tradition is living; a caution, not a finding."
+    },
+    "care": {
+      "tag": "judged",
+      "by": "a language model, writer writer-23",
+      "reason": "The lane's caution for the tradition, plus what the writer found the page to say about sacred or restricted material."
+    },
+    "licence": {
+      "tag": "fact"
+    },
+    "summary": {
+      "tag": "judged",
+      "by": "a language model, writer writer-23",
+      "reason": "A writer's paraphrase of the page's lead and story sections, told to add nothing from elsewhere. Prompt: data/myths/asked/writer.md."
+    },
+    "codes": {
+      "tag": "fact",
+      "reason": "Tale-type and motif numbers the page itself states, each with the words that state it. A code Wikipedia gives is Wikipedia's claim about the index, not checked against the index."
+    },
+    "labels": {
+      "tag": "judged",
+      "by": "a language model, writer writer-23",
+      "reason": "The writer's own sorting into Booker's seven plots, Thompson's chapters and a journey shape. Labels only."
+    },
+    "pilot": {
+      "tag": "judged",
+      "by": "a language model, writer writer-23",
+      "reason": "The story restated as the opening situation of a series, and again with names masked, by the same writer from the same text."
+    }
+  }
+}

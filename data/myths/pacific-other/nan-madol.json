@@ -1,0 +1,121 @@
+{
+  "id": "nan-madol",
+  "title": "Olisihpa and Olosohpa build Nan Madol",
+  "tradition": "pacific-other",
+  "tradition_name": "Other Pacific (Samoa, Tonga, Tahiti, Rapa Nui, Melanesia, Micronesia)",
+  "region": "Oceania",
+  "people": "Pohnpeian",
+  "period": null,
+  "standing": "living traditions",
+  "care": "Oral traditions of living peoples. Only what the public page tells is used.",
+  "wikipedia_url": "https://en.wikipedia.org/wiki/Nan_Madol",
+  "page": {
+    "title": "Nan Madol",
+    "url": "https://en.wikipedia.org/w/index.php?oldid=1386329417",
+    "revid": 1386329417,
+    "revised": "2026-11-17T23:43:24Z",
+    "fetched": "2026-12-30",
+    "dump": "2026-12-01"
+  },
+  "licence": "Source page: CC BY-SA 4.0, by the contributors to the Wikipedia page listed. No wording of the page is kept here.",
+  "summary": "Twin sorcerers, Olisihpa and Olosohpa, come by great canoe from the mythical land of Western Katau. They are looking for a place to build an altar to Nahnisohn Sahpw, the god of agriculture. Several attempts fail before they succeed off Temwen Island, where they carry out their rituals. The legend says they raised the huge stones of Nan Madol into the air with the help of a flying dragon. Olisihpa dies of old age, and Olosohpa becomes the first Saudeleur ruler. He marries a local woman, and his line rules for twelve generations, kindly at first and then with ever heavier demands, until Isokelekel invades.",
+  "codes": [],
+  "labels": {
+    "booker": "the quest",
+    "thompson": [
+      "A",
+      "D",
+      "V"
+    ],
+    "journey": "no"
+  },
+  "pilot": {
+    "named": {
+      "who": "Olisihpa and Olosohpa are twin brothers and sorcerers.",
+      "where": "The reefs off the island of Pohnpei, in a world of magic and a flying dragon.",
+      "wants": "The brothers want to build an altar where they can worship Nahnisohn Sahpw, the god of agriculture.",
+      "obstacle": "They are newcomers, the stones are enormous, and their first attempts fail.",
+      "repeats": "They choose a site, raise the stones by magic, and start again elsewhere when it goes wrong.",
+      "opening": "Olisihpa and Olosohpa, twin sorcerers, who arrive at the island of Pohnpei in a large canoe and seek a place to build an altar to the god of agriculture, lifting huge stones with the help of a flying dragon."
+    },
+    "masked": {
+      "who": "Someone and someone are twin brothers and sorcerers.",
+      "where": "The reefs off the island of somewhere, in a world of magic and a flying dragon.",
+      "wants": "The brothers want to build an altar where they can worship someone, the god of agriculture.",
+      "obstacle": "They are newcomers, the stones are enormous, and their first attempts fail.",
+      "repeats": "They choose a site, raise the stones by magic, and start again elsewhere when it goes wrong.",
+      "opening": "Someone and someone, twin sorcerers, who arrive at the island of somewhere in a large canoe and seek a place to build an altar to the god of agriculture, lifting huge stones with the help of a flying dragon."
+    }
+  },
+  "evidence": {
+    "page": {
+      "tag": "fact",
+      "source": "https://en.wikipedia.org/w/index.php?oldid=1386329417",
+      "date": "2026-12-30",
+      "reason": "The source of every field tagged fact."
+    },
+    "title": {
+      "tag": "fact"
+    },
+    "wikipedia_url": {
+      "tag": "fact"
+    },
+    "tradition": {
+      "tag": "judged",
+      "by": "a language model, writer writer-21",
+      "reason": "The lane's grouping of the page, see scripts/myths/candidates.json."
+    },
+    "tradition_name": {
+      "tag": "judged",
+      "by": "a language model, writer writer-21",
+      "reason": "As tradition."
+    },
+    "region": {
+      "tag": "judged",
+      "by": "a language model, writer writer-21",
+      "reason": "As tradition."
+    },
+    "people": {
+      "tag": "judged",
+      "by": "a language model, writer writer-21",
+      "reason": "Read off the page text by the writer; null when the text names none."
+    },
+    "period": {
+      "tag": "judged",
+      "by": "a language model, writer writer-21",
+      "reason": "Only when the page text states it."
+    },
+    "standing": {
+      "tag": "judged",
+      "by": "a language model, writer writer-21",
+      "reason": "The lane's note on whether the tradition is living; a caution, not a finding."
+    },
+    "care": {
+      "tag": "judged",
+      "by": "a language model, writer writer-21",
+      "reason": "The lane's caution for the tradition, plus what the writer found the page to say about sacred or restricted material."
+    },
+    "licence": {
+      "tag": "fact"
+    },
+    "summary": {
+      "tag": "judged",
+      "by": "a language model, writer writer-21",
+      "reason": "A writer's paraphrase of the page's lead and story sections, told to add nothing from elsewhere. Prompt: data/myths/asked/writer.md."
+    },
+    "codes": {
+      "tag": "fact",
+      "reason": "Tale-type and motif numbers the page itself states, each with the words that state it. A code Wikipedia gives is Wikipedia's claim about the index, not checked against the index."
+    },
+    "labels": {
+      "tag": "judged",
+      "by": "a language model, writer writer-21",
+      "reason": "The writer's own sorting into Booker's seven plots, Thompson's chapters and a journey shape. Labels only."
+    },
+    "pilot": {
+      "tag": "judged",
+      "by": "a language model, writer writer-21",
+      "reason": "The story restated as the opening situation of a series, and again with names masked, by the same writer from the same text."
+    }
+  }
+}

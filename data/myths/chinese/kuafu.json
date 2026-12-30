@@ -1,0 +1,121 @@
+{
+  "id": "kuafu",
+  "title": "Kua Fu Chases the Sun",
+  "tradition": "chinese",
+  "tradition_name": "Chinese",
+  "region": "East Asia",
+  "people": "Chinese",
+  "period": null,
+  "standing": "living folk tradition and historical literature",
+  "care": null,
+  "wikipedia_url": "https://en.wikipedia.org/wiki/Kuafu",
+  "page": {
+    "title": "Kuafu",
+    "url": "https://en.wikipedia.org/w/index.php?oldid=1355480805",
+    "revid": 1355480805,
+    "revised": "2026-05-22T02:58:40Z",
+    "fetched": "2026-12-30",
+    "dump": "2026-12-01"
+  },
+  "licence": "Source page: CC BY-SA 4.0, by the contributors to the Wikipedia page listed. No wording of the page is kept here.",
+  "summary": "Kuafu, a giant and grandson of Houtu, makes up his mind to run down the Sun and catch it. He pursues it across the world from east to west. The chase leaves him burning with thirst, and he drinks dry the Wei River, the Yellow River and every other water he comes to, yet it is never enough. Still looking for more to drink, he dies of thirst. The wooden club he had carried grows into a great peach forest known as the Deng Forest. One version says that Kuafu himself becomes a range of mountains.",
+  "codes": [],
+  "labels": {
+    "booker": "tragedy",
+    "thompson": [
+      "A",
+      "F",
+      "J"
+    ],
+    "journey": "no"
+  },
+  "pilot": {
+    "named": {
+      "who": "Kuafu is a giant and the grandson of Houtu.",
+      "where": "He crosses a wide land of great rivers and lakes, running from sunrise to sunset.",
+      "wants": "Kuafu wants to chase the Sun and catch it.",
+      "obstacle": "The chase gives him a burning thirst that even the Wei River and the Yellow River cannot end.",
+      "repeats": "Each day he can run after the Sun again and must find new water to drink on the way.",
+      "opening": "Kuafu, a giant and grandson of Houtu, who sets out on foot with a wooden club to catch the Sun, crossing the land from east to west and drinking whole rivers dry as his thirst grows worse."
+    },
+    "masked": {
+      "who": "Someone is a giant and the grandson of someone.",
+      "where": "He crosses a wide land of great rivers and lakes, running from sunrise to sunset.",
+      "wants": "Someone wants to chase the Sun and catch it.",
+      "obstacle": "The chase gives him a burning thirst that even somewhere and somewhere cannot end.",
+      "repeats": "Each day he can run after the Sun again and must find new water to drink on the way.",
+      "opening": "Someone, a giant and grandson of someone, who sets out on foot with a wooden club to catch the Sun, crossing the land from east to west and drinking whole rivers dry as his thirst grows worse."
+    }
+  },
+  "evidence": {
+    "page": {
+      "tag": "fact",
+      "source": "https://en.wikipedia.org/w/index.php?oldid=1355480805",
+      "date": "2026-12-30",
+      "reason": "The source of every field tagged fact."
+    },
+    "title": {
+      "tag": "fact"
+    },
+    "wikipedia_url": {
+      "tag": "fact"
+    },
+    "tradition": {
+      "tag": "judged",
+      "by": "a language model, writer writer-11",
+      "reason": "The lane's grouping of the page, see scripts/myths/candidates.json."
+    },
+    "tradition_name": {
+      "tag": "judged",
+      "by": "a language model, writer writer-11",
+      "reason": "As tradition."
+    },
+    "region": {
+      "tag": "judged",
+      "by": "a language model, writer writer-11",
+      "reason": "As tradition."
+    },
+    "people": {
+      "tag": "judged",
+      "by": "a language model, writer writer-11",
+      "reason": "Read off the page text by the writer; null when the text names none."
+    },
+    "period": {
+      "tag": "judged",
+      "by": "a language model, writer writer-11",
+      "reason": "Only when the page text states it."
+    },
+    "standing": {
+      "tag": "judged",
+      "by": "a language model, writer writer-11",
+      "reason": "The lane's note on whether the tradition is living; a caution, not a finding."
+    },
+    "care": {
+      "tag": "judged",
+      "by": "a language model, writer writer-11",
+      "reason": "The lane's caution for the tradition, plus what the writer found the page to say about sacred or restricted material."
+    },
+    "licence": {
+      "tag": "fact"
+    },
+    "summary": {
+      "tag": "judged",
+      "by": "a language model, writer writer-11",
+      "reason": "A writer's paraphrase of the page's lead and story sections, told to add nothing from elsewhere. Prompt: data/myths/asked/writer.md."
+    },
+    "codes": {
+      "tag": "fact",
+      "reason": "Tale-type and motif numbers the page itself states, each with the words that state it. A code Wikipedia gives is Wikipedia's claim about the index, not checked against the index."
+    },
+    "labels": {
+      "tag": "judged",
+      "by": "a language model, writer writer-11",
+      "reason": "The writer's own sorting into Booker's seven plots, Thompson's chapters and a journey shape. Labels only."
+    },
+    "pilot": {
+      "tag": "judged",
+      "by": "a language model, writer writer-11",
+      "reason": "The story restated as the opening situation of a series, and again with names masked, by the same writer from the same text."
+    }
+  }
+}

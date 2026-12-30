@@ -1,0 +1,120 @@
+{
+  "id": "anansi-b",
+  "title": "Anansi and the dispersal of wisdom",
+  "tradition": "akan",
+  "tradition_name": "Akan",
+  "region": "West Africa",
+  "people": "Akan-Ashanti",
+  "period": null,
+  "standing": "living folk tradition",
+  "care": null,
+  "wikipedia_url": "https://en.wikipedia.org/wiki/Anansi",
+  "page": {
+    "title": "Anansi",
+    "url": "https://en.wikipedia.org/w/index.php?oldid=1388629735",
+    "revid": 1388629735,
+    "revised": "2026-11-29T03:07:56Z",
+    "fetched": "2026-12-30",
+    "dump": "2026-12-01"
+  },
+  "licence": "Source page: CC BY-SA 4.0, by the contributors to the Wikipedia page listed. No wording of the page is kept here.",
+  "summary": "Anansi the spider decides to collect all the wisdom in the world and keep it for himself alone. He puts everything he can find into a pot, which some tellings say is a calabash, and looks for somewhere nobody else will reach it. He chooses a tree and tries to climb up with the pot in his hold, but every attempt ends in a fall. His younger son Ntikuma catches him at it and makes fun of him, asking why he never thought to tie the pot behind him, which would have made the climb easier. So the one who hoards wisdom is shown a simple answer by a child.",
+  "codes": [],
+  "labels": {
+    "booker": "comedy",
+    "thompson": [
+      "J",
+      "A"
+    ],
+    "journey": "no"
+  },
+  "pilot": {
+    "named": {
+      "who": "Anansi is a cunning spider and a father, and Ntikuma is the young son who sees through him.",
+      "where": "The story is set around the family's home and a tall tree nearby.",
+      "wants": "He wants to have all the wisdom in the world for himself, hidden in a pot.",
+      "obstacle": "He cannot climb the tree while holding the pot, and he will not let anyone know what he is doing.",
+      "repeats": "Each time he finds a new place or way to hide what he has gathered, he fails at something simple that his son can see at once.",
+      "opening": "Anansi, a cunning spider who gathers all the world's wisdom into a pot and tries again and again to hide it up a tree, while his young son Ntikuma watches and sees the plain mistake his father is making."
+    },
+    "masked": {
+      "who": "Someone is a cunning spider and a father, and someone is the young son who sees through him.",
+      "where": "The story is set around the family's home and a tall tree nearby.",
+      "wants": "He wants to have all the wisdom in the world for himself, hidden in a pot.",
+      "obstacle": "He cannot climb the tree while holding the pot, and he will not let anyone know what he is doing.",
+      "repeats": "Each time he finds a new place or way to hide what he has gathered, he fails at something simple that his son can see at once.",
+      "opening": "Someone, a cunning spider who gathers all the world's wisdom into a pot and tries again and again to hide it up a tree, while his young son someone watches and sees the plain mistake his father is making."
+    }
+  },
+  "evidence": {
+    "page": {
+      "tag": "fact",
+      "source": "https://en.wikipedia.org/w/index.php?oldid=1388629735",
+      "date": "2026-12-30",
+      "reason": "The source of every field tagged fact."
+    },
+    "title": {
+      "tag": "fact"
+    },
+    "wikipedia_url": {
+      "tag": "fact"
+    },
+    "tradition": {
+      "tag": "judged",
+      "by": "a language model, writer writer-18",
+      "reason": "The lane's grouping of the page, see scripts/myths/candidates.json."
+    },
+    "tradition_name": {
+      "tag": "judged",
+      "by": "a language model, writer writer-18",
+      "reason": "As tradition."
+    },
+    "region": {
+      "tag": "judged",
+      "by": "a language model, writer writer-18",
+      "reason": "As tradition."
+    },
+    "people": {
+      "tag": "judged",
+      "by": "a language model, writer writer-18",
+      "reason": "Read off the page text by the writer; null when the text names none."
+    },
+    "period": {
+      "tag": "judged",
+      "by": "a language model, writer writer-18",
+      "reason": "Only when the page text states it."
+    },
+    "standing": {
+      "tag": "judged",
+      "by": "a language model, writer writer-18",
+      "reason": "The lane's note on whether the tradition is living; a caution, not a finding."
+    },
+    "care": {
+      "tag": "judged",
+      "by": "a language model, writer writer-18",
+      "reason": "The lane's caution for the tradition, plus what the writer found the page to say about sacred or restricted material."
+    },
+    "licence": {
+      "tag": "fact"
+    },
+    "summary": {
+      "tag": "judged",
+      "by": "a language model, writer writer-18",
+      "reason": "A writer's paraphrase of the page's lead and story sections, told to add nothing from elsewhere. Prompt: data/myths/asked/writer.md."
+    },
+    "codes": {
+      "tag": "fact",
+      "reason": "Left empty: the page holds several stories and its codes cannot be tied to one of them."
+    },
+    "labels": {
+      "tag": "judged",
+      "by": "a language model, writer writer-18",
+      "reason": "The writer's own sorting into Booker's seven plots, Thompson's chapters and a journey shape. Labels only."
+    },
+    "pilot": {
+      "tag": "judged",
+      "by": "a language model, writer writer-18",
+      "reason": "The story restated as the opening situation of a series, and again with names masked, by the same writer from the same text."
+    }
+  }
+}

@@ -1,0 +1,120 @@
+{
+  "id": "kon",
+  "title": "Legend of Kón",
+  "tradition": "andean-south-american",
+  "tradition_name": "Inca, Andean and other South American",
+  "region": "South America",
+  "people": "Paracas, later Nazca and Inca",
+  "period": null,
+  "standing": "historical texts and living Indigenous and folk traditions",
+  "care": "Many are oral traditions of living Indigenous peoples. Only what the public page tells is used.",
+  "wikipedia_url": "https://en.wikipedia.org/wiki/Kon_(Pre-Incan_mythology)",
+  "page": {
+    "title": "Kon (Pre-Incan mythology)",
+    "url": "https://en.wikipedia.org/w/index.php?oldid=1379722924",
+    "revid": 1379722924,
+    "revised": "2026-10-11T15:37:42Z",
+    "fetched": "2026-12-30",
+    "dump": "2026-12-01"
+  },
+  "licence": "Source page: CC BY-SA 4.0, by the contributors to the Wikipedia page listed. No wording of the page is kept here.",
+  "summary": "At the beginning of time Kón, a boneless god who brings rain and wind and a son of the sun god Inti, arrives from the North. Wandering the earth he raises mountains, shapes valleys and makes humans, giving them fruit, bread and rain, and asking only to be honoured. In time the people forget him. Angry, he takes the rain away and turns the green land into coastal desert with few rivers. Then a second son of Inti, Pachacámac, comes from the South, fights Kón and drives him into the sky. Pachacámac changes Kón's people into birds, foxes, lizards and monkeys and makes new humans.",
+  "codes": [],
+  "labels": {
+    "booker": "tragedy",
+    "thompson": [
+      "A",
+      "Q"
+    ],
+    "journey": "no"
+  },
+  "pilot": {
+    "named": {
+      "who": "Kón, a boneless god who brings rain, the humans he made, and later his rival Pachacámac, another son of the sun.",
+      "where": "A land of mountains, valleys and coast at the beginning of time.",
+      "wants": "Kón wants the people he made and feeds to keep honouring him.",
+      "obstacle": "The people grow comfortable and forget what they owe him, and a rival god is coming from the South.",
+      "repeats": "Kón gives or withholds rain according to how well the people remember him, and they must win his favour back.",
+      "opening": "Kón, a boneless rain-bringing god and son of the sun, who comes from the North at the start of time, makes mountains, valleys and people, and asks only that those he feeds with rain go on honouring him."
+    },
+    "masked": {
+      "who": "Someone, a boneless god who brings rain, the humans he made, and later his rival someone, another son of the sun.",
+      "where": "A land of mountains, valleys and coast at the beginning of time.",
+      "wants": "Someone wants the people he made and feeds to keep honouring him.",
+      "obstacle": "The people grow comfortable and forget what they owe him, and a rival god is coming from the South.",
+      "repeats": "Someone gives or withholds rain according to how well the people remember him, and they must win his favour back.",
+      "opening": "Someone, a boneless rain-bringing god and son of the sun, who comes from the North at the start of time, makes mountains, valleys and people, and asks only that those he feeds with rain go on honouring him."
+    }
+  },
+  "evidence": {
+    "page": {
+      "tag": "fact",
+      "source": "https://en.wikipedia.org/w/index.php?oldid=1379722924",
+      "date": "2026-12-30",
+      "reason": "The source of every field tagged fact."
+    },
+    "title": {
+      "tag": "fact"
+    },
+    "wikipedia_url": {
+      "tag": "fact"
+    },
+    "tradition": {
+      "tag": "judged",
+      "by": "a language model, writer writer-08",
+      "reason": "The lane's grouping of the page, see scripts/myths/candidates.json."
+    },
+    "tradition_name": {
+      "tag": "judged",
+      "by": "a language model, writer writer-08",
+      "reason": "As tradition."
+    },
+    "region": {
+      "tag": "judged",
+      "by": "a language model, writer writer-08",
+      "reason": "As tradition."
+    },
+    "people": {
+      "tag": "judged",
+      "by": "a language model, writer writer-08",
+      "reason": "Read off the page text by the writer; null when the text names none."
+    },
+    "period": {
+      "tag": "judged",
+      "by": "a language model, writer writer-08",
+      "reason": "Only when the page text states it."
+    },
+    "standing": {
+      "tag": "judged",
+      "by": "a language model, writer writer-08",
+      "reason": "The lane's note on whether the tradition is living; a caution, not a finding."
+    },
+    "care": {
+      "tag": "judged",
+      "by": "a language model, writer writer-08",
+      "reason": "The lane's caution for the tradition, plus what the writer found the page to say about sacred or restricted material."
+    },
+    "licence": {
+      "tag": "fact"
+    },
+    "summary": {
+      "tag": "judged",
+      "by": "a language model, writer writer-08",
+      "reason": "A writer's paraphrase of the page's lead and story sections, told to add nothing from elsewhere. Prompt: data/myths/asked/writer.md."
+    },
+    "codes": {
+      "tag": "fact",
+      "reason": "Tale-type and motif numbers the page itself states, each with the words that state it. A code Wikipedia gives is Wikipedia's claim about the index, not checked against the index."
+    },
+    "labels": {
+      "tag": "judged",
+      "by": "a language model, writer writer-08",
+      "reason": "The writer's own sorting into Booker's seven plots, Thompson's chapters and a journey shape. Labels only."
+    },
+    "pilot": {
+      "tag": "judged",
+      "by": "a language model, writer writer-08",
+      "reason": "The story restated as the opening situation of a series, and again with names masked, by the same writer from the same text."
+    }
+  }
+}

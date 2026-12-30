@@ -1,0 +1,121 @@
+{
+  "id": "biag-ni-lam-ang",
+  "title": "Biag ni Lam-ang",
+  "tradition": "southeast-asian",
+  "tradition_name": "Southeast Asian (Philippine, Malay, Indonesian, Thai, Khmer, Vietnamese)",
+  "region": "Southeast Asia",
+  "people": "Ilocano",
+  "period": "believed to be pre-colonial in origin; written down in the Spanish colonial period",
+  "standing": "living folk and literary traditions",
+  "care": null,
+  "wikipedia_url": "https://en.wikipedia.org/wiki/Biag_ni_Lam-ang",
+  "page": {
+    "title": "Biag ni Lam-ang",
+    "url": "https://en.wikipedia.org/w/index.php?oldid=1366211721",
+    "revid": 1366211721,
+    "revised": "2026-07-26T21:53:12Z",
+    "fetched": "2026-12-30",
+    "dump": "2026-12-01"
+  },
+  "licence": "Source page: CC BY-SA 4.0, by the contributors to the Wikipedia page listed. No wording of the page is kept here.",
+  "summary": "Lam-ang can speak at birth and picks his own name. At nine months old he goes to the highlands to look for his father, Don Juan, who never came back from battle. He finds that headhunters have beheaded him, kills them all and carries the head home. Bathing in the Amburayan River, he washes off so much filth that the fish die. Against the wishes of his mother Namongan he goes to court Ines Kannoyan, beating a rival and monsters with the help of a magical dog and rooster, and marries her. A huge fish eats him, but his bones are found and his animals bring him back to life.",
+  "codes": [],
+  "labels": {
+    "booker": "the quest",
+    "thompson": [
+      "F",
+      "B",
+      "E"
+    ],
+    "journey": "partly"
+  },
+  "pilot": {
+    "named": {
+      "who": "Lam-ang is an extraordinary youth who could speak at birth, and a magical dog and rooster are his companions.",
+      "where": "The lowlands and highlands of Ilocos, a world of headhunters and monsters.",
+      "wants": "Lam-ang wants to win Ines Kannoyan as his wife.",
+      "obstacle": "His mother disapproves, and a rival suitor and various monsters stand on the road.",
+      "repeats": "He sets out on a journey, meets a new opponent, and defeats him with his strength or his animals' magic.",
+      "opening": "Lam-ang, a youth who could speak from birth and has already avenged his father on the headhunters, who sets out with his magical dog and rooster, past rivals and monsters, to win Ines Kannoyan as his wife."
+    },
+    "masked": {
+      "who": "Someone is an extraordinary youth who could speak at birth, and a magical dog and rooster are his companions.",
+      "where": "The lowlands and highlands of somewhere, a world of headhunters and monsters.",
+      "wants": "Someone wants to win someone as his wife.",
+      "obstacle": "His mother disapproves, and a rival suitor and various monsters stand on the road.",
+      "repeats": "He sets out on a journey, meets a new opponent, and defeats him with his strength or his animals' magic.",
+      "opening": "Someone, a youth who could speak from birth and has already avenged his father on the headhunters, who sets out with his magical dog and rooster, past rivals and monsters, to win someone as his wife."
+    }
+  },
+  "evidence": {
+    "page": {
+      "tag": "fact",
+      "source": "https://en.wikipedia.org/w/index.php?oldid=1366211721",
+      "date": "2026-12-30",
+      "reason": "The source of every field tagged fact."
+    },
+    "title": {
+      "tag": "fact"
+    },
+    "wikipedia_url": {
+      "tag": "fact"
+    },
+    "tradition": {
+      "tag": "judged",
+      "by": "a language model, writer writer-21",
+      "reason": "The lane's grouping of the page, see scripts/myths/candidates.json."
+    },
+    "tradition_name": {
+      "tag": "judged",
+      "by": "a language model, writer writer-21",
+      "reason": "As tradition."
+    },
+    "region": {
+      "tag": "judged",
+      "by": "a language model, writer writer-21",
+      "reason": "As tradition."
+    },
+    "people": {
+      "tag": "judged",
+      "by": "a language model, writer writer-21",
+      "reason": "Read off the page text by the writer; null when the text names none."
+    },
+    "period": {
+      "tag": "judged",
+      "by": "a language model, writer writer-21",
+      "reason": "Only when the page text states it."
+    },
+    "standing": {
+      "tag": "judged",
+      "by": "a language model, writer writer-21",
+      "reason": "The lane's note on whether the tradition is living; a caution, not a finding."
+    },
+    "care": {
+      "tag": "judged",
+      "by": "a language model, writer writer-21",
+      "reason": "The lane's caution for the tradition, plus what the writer found the page to say about sacred or restricted material."
+    },
+    "licence": {
+      "tag": "fact"
+    },
+    "summary": {
+      "tag": "judged",
+      "by": "a language model, writer writer-21",
+      "reason": "A writer's paraphrase of the page's lead and story sections, told to add nothing from elsewhere. Prompt: data/myths/asked/writer.md."
+    },
+    "codes": {
+      "tag": "fact",
+      "reason": "Tale-type and motif numbers the page itself states, each with the words that state it. A code Wikipedia gives is Wikipedia's claim about the index, not checked against the index."
+    },
+    "labels": {
+      "tag": "judged",
+      "by": "a language model, writer writer-21",
+      "reason": "The writer's own sorting into Booker's seven plots, Thompson's chapters and a journey shape. Labels only."
+    },
+    "pilot": {
+      "tag": "judged",
+      "by": "a language model, writer writer-21",
+      "reason": "The story restated as the opening situation of a series, and again with names masked, by the same writer from the same text."
+    }
+  }
+}

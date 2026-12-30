@@ -1,0 +1,120 @@
+{
+  "id": "malin-kundang",
+  "title": "Malin Kundang",
+  "tradition": "southeast-asian",
+  "tradition_name": "Southeast Asian (Philippine, Malay, Indonesian, Thai, Khmer, Vietnamese)",
+  "region": "Southeast Asia",
+  "people": "Minangkabau (West Sumatra, Indonesia)",
+  "period": null,
+  "standing": "living folk and literary traditions",
+  "care": null,
+  "wikipedia_url": "https://en.wikipedia.org/wiki/Malin_Kundang",
+  "page": {
+    "title": "Malin Kundang",
+    "url": "https://en.wikipedia.org/w/index.php?oldid=1370886853",
+    "revid": 1370886853,
+    "revised": "2026-08-23T16:04:36Z",
+    "fetched": "2026-12-30",
+    "dump": "2026-12-01"
+  },
+  "licence": "Source page: CC BY-SA 4.0, by the contributors to the Wikipedia page listed. No wording of the page is kept here.",
+  "summary": "Malin Kundang grows up poor with his mother in a fishing village near Padang. Hoping for a better life, he persuades her to let him leave on a ship; she asks him to remember her and come home. She waits at the pier for years. At last a rich ship arrives carrying Malin and a finely dressed wife. His mother embraces him, but he is ashamed of her rags, pushes her down and denies she is his mother, then sails off. She prays for God's justice. A storm rises, lightning wrecks the ship, and Malin is found on the beach turned to a kneeling stone.",
+  "codes": [],
+  "labels": {
+    "booker": "tragedy",
+    "thompson": [
+      "Q",
+      "D"
+    ],
+    "journey": "no"
+  },
+  "pilot": {
+    "named": {
+      "who": "Malin Kundang, a clever young man, and the poor mother who raised him.",
+      "where": "A fishing village on a beach near Padang, and the sea routes to the city beyond.",
+      "wants": "Malin wants to leave poverty behind and make his fortune; his mother wants him to remember her and come home.",
+      "obstacle": "Wealth and a proud wife make him ashamed of where he came from.",
+      "repeats": "Each time a ship docks at the pier, the mother searches for her son while he moves further from his origins.",
+      "opening": "Malin Kundang, a poor fisherman's son who leaves his village by ship to seek a fortune, while his mother waits at the pier each morning, praying he will remember her and return home as he promised."
+    },
+    "masked": {
+      "who": "Someone, a clever young man, and the poor mother who raised him.",
+      "where": "A fishing village on a beach near somewhere, and the sea routes to the city beyond.",
+      "wants": "Someone wants to leave poverty behind and make his fortune; his mother wants him to remember her and come home.",
+      "obstacle": "Wealth and a proud wife make him ashamed of where he came from.",
+      "repeats": "Each time a ship docks at the pier, the mother searches for her son while he moves further from his origins.",
+      "opening": "Someone, a poor fisherman's son who leaves his village by ship to seek a fortune, while his mother waits at the pier each morning, praying he will remember her and return home as he promised."
+    }
+  },
+  "evidence": {
+    "page": {
+      "tag": "fact",
+      "source": "https://en.wikipedia.org/w/index.php?oldid=1370886853",
+      "date": "2026-12-30",
+      "reason": "The source of every field tagged fact."
+    },
+    "title": {
+      "tag": "fact"
+    },
+    "wikipedia_url": {
+      "tag": "fact"
+    },
+    "tradition": {
+      "tag": "judged",
+      "by": "a language model, writer writer-04",
+      "reason": "The lane's grouping of the page, see scripts/myths/candidates.json."
+    },
+    "tradition_name": {
+      "tag": "judged",
+      "by": "a language model, writer writer-04",
+      "reason": "As tradition."
+    },
+    "region": {
+      "tag": "judged",
+      "by": "a language model, writer writer-04",
+      "reason": "As tradition."
+    },
+    "people": {
+      "tag": "judged",
+      "by": "a language model, writer writer-04",
+      "reason": "Read off the page text by the writer; null when the text names none."
+    },
+    "period": {
+      "tag": "judged",
+      "by": "a language model, writer writer-04",
+      "reason": "Only when the page text states it."
+    },
+    "standing": {
+      "tag": "judged",
+      "by": "a language model, writer writer-04",
+      "reason": "The lane's note on whether the tradition is living; a caution, not a finding."
+    },
+    "care": {
+      "tag": "judged",
+      "by": "a language model, writer writer-04",
+      "reason": "The lane's caution for the tradition, plus what the writer found the page to say about sacred or restricted material."
+    },
+    "licence": {
+      "tag": "fact"
+    },
+    "summary": {
+      "tag": "judged",
+      "by": "a language model, writer writer-04",
+      "reason": "A writer's paraphrase of the page's lead and story sections, told to add nothing from elsewhere. Prompt: data/myths/asked/writer.md."
+    },
+    "codes": {
+      "tag": "fact",
+      "reason": "Tale-type and motif numbers the page itself states, each with the words that state it. A code Wikipedia gives is Wikipedia's claim about the index, not checked against the index."
+    },
+    "labels": {
+      "tag": "judged",
+      "by": "a language model, writer writer-04",
+      "reason": "The writer's own sorting into Booker's seven plots, Thompson's chapters and a journey shape. Labels only."
+    },
+    "pilot": {
+      "tag": "judged",
+      "by": "a language model, writer writer-04",
+      "reason": "The story restated as the opening situation of a series, and again with names masked, by the same writer from the same text."
+    }
+  }
+}

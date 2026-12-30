@@ -1,0 +1,120 @@
+{
+  "id": "parzival",
+  "title": "Parzival",
+  "tradition": "arthurian",
+  "tradition_name": "Arthurian",
+  "region": "Western Europe",
+  "people": null,
+  "period": "first quarter of the 13th century",
+  "standing": "historical literature",
+  "care": null,
+  "wikipedia_url": "https://en.wikipedia.org/wiki/Parzival",
+  "page": {
+    "title": "Parzival",
+    "url": "https://en.wikipedia.org/w/index.php?oldid=1386786041",
+    "revid": 1386786041,
+    "revised": "2026-11-20T15:57:32Z",
+    "fetched": "2026-12-30",
+    "dump": "2026-12-01"
+  },
+  "licence": "Source page: CC BY-SA 4.0, by the contributors to the Wikipedia page listed. No wording of the page is kept here.",
+  "summary": "After the knight Gahmuret dies in battle, his widow Herzeloyde brings up their son Parzival in a forest, hiding knighthood from him. Three passing knights tell him of Arthur's court and he leaves, dressed as a fool; his mother dies of grief. He kills the red knight Ither, learns manners from Gurnemanz, frees and marries Queen Condwiramurs, then sets off again. At the Grail castle he sees his host Anfortas's strange wound but, warned against curiosity, asks nothing. He wakes to an empty castle. His cousin Sigune condemns his silence. He returns to Arthur a worthy knight, with a long search for the Grail before him.",
+  "codes": [],
+  "labels": {
+    "booker": "the quest",
+    "thompson": [
+      "H",
+      "J"
+    ],
+    "journey": "partly"
+  },
+  "pilot": {
+    "named": {
+      "who": "Parzival is a young man raised in ignorance of knighthood by his widowed mother Herzeloyde, and later the husband of Queen Condwiramurs.",
+      "where": "The forests, courts and castles of King Arthur's world, where the hidden castle of the Grail also stands.",
+      "wants": "Parzival wants to become a knight, and then to find the Grail again.",
+      "obstacle": "He knows little of the world, and at the Grail castle he failed to ask the question he should have asked.",
+      "repeats": "He rides to a new place, meets a knight or lady in trouble, and learns what an earlier mistake has cost.",
+      "opening": "Parzival, a young man kept ignorant of knighthood by his widowed mother, who leaves home for King Arthur's court, wins renown and a queen's hand, and seeks the Grail after failing to ask a vital question."
+    },
+    "masked": {
+      "who": "Someone is a young man raised in ignorance of knighthood by his widowed mother someone, and later the husband of Queen someone.",
+      "where": "The forests, courts and castles of King someone's world, where the hidden castle of a holy object also stands.",
+      "wants": "Someone wants to become a knight, and then to find the holy object again.",
+      "obstacle": "He knows little of the world, and at the holy object's castle he failed to ask the question he should have asked.",
+      "repeats": "He rides to a new place, meets a knight or lady in trouble, and learns what an earlier mistake has cost.",
+      "opening": "Someone, a young man kept ignorant of knighthood by his widowed mother, who leaves home for King someone's court, wins renown and a queen's hand, and seeks a holy object after failing to ask a vital question."
+    }
+  },
+  "evidence": {
+    "page": {
+      "tag": "fact",
+      "source": "https://en.wikipedia.org/w/index.php?oldid=1386786041",
+      "date": "2026-12-30",
+      "reason": "The source of every field tagged fact."
+    },
+    "title": {
+      "tag": "fact"
+    },
+    "wikipedia_url": {
+      "tag": "fact"
+    },
+    "tradition": {
+      "tag": "judged",
+      "by": "a language model, writer writer-22",
+      "reason": "The lane's grouping of the page, see scripts/myths/candidates.json."
+    },
+    "tradition_name": {
+      "tag": "judged",
+      "by": "a language model, writer writer-22",
+      "reason": "As tradition."
+    },
+    "region": {
+      "tag": "judged",
+      "by": "a language model, writer writer-22",
+      "reason": "As tradition."
+    },
+    "people": {
+      "tag": "judged",
+      "by": "a language model, writer writer-22",
+      "reason": "Read off the page text by the writer; null when the text names none."
+    },
+    "period": {
+      "tag": "judged",
+      "by": "a language model, writer writer-22",
+      "reason": "Only when the page text states it."
+    },
+    "standing": {
+      "tag": "judged",
+      "by": "a language model, writer writer-22",
+      "reason": "The lane's note on whether the tradition is living; a caution, not a finding."
+    },
+    "care": {
+      "tag": "judged",
+      "by": "a language model, writer writer-22",
+      "reason": "The lane's caution for the tradition, plus what the writer found the page to say about sacred or restricted material."
+    },
+    "licence": {
+      "tag": "fact"
+    },
+    "summary": {
+      "tag": "judged",
+      "by": "a language model, writer writer-22",
+      "reason": "A writer's paraphrase of the page's lead and story sections, told to add nothing from elsewhere. Prompt: data/myths/asked/writer.md."
+    },
+    "codes": {
+      "tag": "fact",
+      "reason": "Tale-type and motif numbers the page itself states, each with the words that state it. A code Wikipedia gives is Wikipedia's claim about the index, not checked against the index."
+    },
+    "labels": {
+      "tag": "judged",
+      "by": "a language model, writer writer-22",
+      "reason": "The writer's own sorting into Booker's seven plots, Thompson's chapters and a journey shape. Labels only."
+    },
+    "pilot": {
+      "tag": "judged",
+      "by": "a language model, writer writer-22",
+      "reason": "The story restated as the opening situation of a series, and again with names masked, by the same writer from the same text."
+    }
+  }
+}

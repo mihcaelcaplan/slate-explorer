@@ -1,0 +1,135 @@
+{
+  "id": "snow-white",
+  "title": "Snow White",
+  "tradition": "folk-tale-types",
+  "tradition_name": "International folk tale types (mostly European collections)",
+  "region": "International",
+  "people": "German",
+  "period": "early 19th century; published 1812",
+  "standing": "folk tales in wide circulation",
+  "care": null,
+  "wikipedia_url": "https://en.wikipedia.org/wiki/Snow_White",
+  "page": {
+    "title": "Snow White",
+    "url": "https://en.wikipedia.org/w/index.php?oldid=1388814731",
+    "revid": 1388814731,
+    "revised": "2026-11-30T06:25:40Z",
+    "fetched": "2026-12-30",
+    "dump": "2026-12-01"
+  },
+  "licence": "Source page: CC BY-SA 4.0, by the contributors to the Wikipedia page listed. No wording of the page is kept here.",
+  "summary": "A queen wishes for a daughter white as snow and dies when Snow White is born. The king's new wife, a vain woman who practises witchcraft, asks her magic mirror each morning who is fairest. When Snow White is seven the mirror names her, and the Queen orders a huntsman to kill the girl and bring back her lungs and liver. He spares her and brings a boar's instead, which the Queen eats. Snow White finds the cottage of seven dwarfs, who take her in. The mirror reveals she lives, so the Queen comes disguised as a peddler and laces her bodice until she faints; the dwarfs revive her.",
+  "codes": [
+    {
+      "system": "ATU",
+      "code": "709",
+      "stated": "709",
+      "where": "infobox",
+      "source": "https://en.wikipedia.org/w/index.php?oldid=1388814731"
+    },
+    {
+      "system": "ATU",
+      "code": "700",
+      "stated": "(In Russ.) DOI: 10.22455/2500-4247-2018-3-4-140-151 External links Text of \"Little Snow-white\" from \"Household Tales by Brothers Grimm\" on Project Gutenberg Category:1812 short stories Category:Grimms' Fairy Tales Category:Female characters",
+      "where": "text",
+      "source": "https://en.wikipedia.org/w/index.php?oldid=1388814731"
+    }
+  ],
+  "labels": {
+    "booker": "rebirth",
+    "thompson": [
+      "S",
+      "D"
+    ],
+    "journey": "no"
+  },
+  "pilot": {
+    "named": {
+      "who": "Snow White, a young princess, her stepmother the queen, and the seven dwarfs who shelter her.",
+      "where": "A fairy-tale kingdom in Germany, with a royal castle, a great forest and a small cottage in the mountains.",
+      "wants": "She wants to stay alive and hidden; the queen wants to be the fairest in the land.",
+      "obstacle": "A mirror that never lies tells the queen where the girl is, and the queen comes in disguise.",
+      "repeats": "The queen consults the mirror, invents a new disguise and a new deadly gift, and the dwarfs come home just in time.",
+      "opening": "Snow White, a princess whose stepmother orders her killed after a magic mirror names the girl the fairest, is spared by the huntsman and hides as housemaid to seven dwarfs while the queen hunts her in disguise."
+    },
+    "masked": {
+      "who": "Someone, a young princess, her stepmother the queen, and the seven dwarfs who shelter her.",
+      "where": "A fairy-tale kingdom in somewhere, with a royal castle, a great forest and a small cottage in the mountains.",
+      "wants": "She wants to stay alive and hidden; the queen wants to be the fairest in the land.",
+      "obstacle": "A mirror that never lies tells the queen where the girl is, and the queen comes in disguise.",
+      "repeats": "The queen consults the mirror, invents a new disguise and a new deadly gift, and the dwarfs come home just in time.",
+      "opening": "Someone, a princess whose stepmother orders her killed after a magic mirror names the girl the fairest, is spared by the huntsman and hides as housemaid to seven dwarfs while the queen hunts her in disguise."
+    }
+  },
+  "evidence": {
+    "page": {
+      "tag": "fact",
+      "source": "https://en.wikipedia.org/w/index.php?oldid=1388814731",
+      "date": "2026-12-30",
+      "reason": "The source of every field tagged fact."
+    },
+    "title": {
+      "tag": "fact"
+    },
+    "wikipedia_url": {
+      "tag": "fact"
+    },
+    "tradition": {
+      "tag": "judged",
+      "by": "a language model, writer writer-06",
+      "reason": "The lane's grouping of the page, see scripts/myths/candidates.json."
+    },
+    "tradition_name": {
+      "tag": "judged",
+      "by": "a language model, writer writer-06",
+      "reason": "As tradition."
+    },
+    "region": {
+      "tag": "judged",
+      "by": "a language model, writer writer-06",
+      "reason": "As tradition."
+    },
+    "people": {
+      "tag": "judged",
+      "by": "a language model, writer writer-06",
+      "reason": "Read off the page text by the writer; null when the text names none."
+    },
+    "period": {
+      "tag": "judged",
+      "by": "a language model, writer writer-06",
+      "reason": "Only when the page text states it."
+    },
+    "standing": {
+      "tag": "judged",
+      "by": "a language model, writer writer-06",
+      "reason": "The lane's note on whether the tradition is living; a caution, not a finding."
+    },
+    "care": {
+      "tag": "judged",
+      "by": "a language model, writer writer-06",
+      "reason": "The lane's caution for the tradition, plus what the writer found the page to say about sacred or restricted material."
+    },
+    "licence": {
+      "tag": "fact"
+    },
+    "summary": {
+      "tag": "judged",
+      "by": "a language model, writer writer-06",
+      "reason": "A writer's paraphrase of the page's lead and story sections, told to add nothing from elsewhere. Prompt: data/myths/asked/writer.md."
+    },
+    "codes": {
+      "tag": "fact",
+      "reason": "Tale-type and motif numbers the page itself states, each with the words that state it. A code Wikipedia gives is Wikipedia's claim about the index, not checked against the index."
+    },
+    "labels": {
+      "tag": "judged",
+      "by": "a language model, writer writer-06",
+      "reason": "The writer's own sorting into Booker's seven plots, Thompson's chapters and a journey shape. Labels only."
+    },
+    "pilot": {
+      "tag": "judged",
+      "by": "a language model, writer writer-06",
+      "reason": "The story restated as the opening situation of a series, and again with names masked, by the same writer from the same text."
+    }
+  }
+}

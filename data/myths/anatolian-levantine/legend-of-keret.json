@@ -1,0 +1,120 @@
+{
+  "id": "legend-of-keret",
+  "title": "Legend of Keret",
+  "tradition": "anatolian-levantine",
+  "tradition_name": "Hittite, Hurrian and Ugaritic",
+  "region": "West Asia",
+  "people": "Ugaritic",
+  "period": "Late Bronze Age, about 1500 to 1200 BCE",
+  "standing": "historical",
+  "care": null,
+  "wikipedia_url": "https://en.wikipedia.org/wiki/Legend_of_Keret",
+  "page": {
+    "title": "Legend of Keret",
+    "url": "https://en.wikipedia.org/w/index.php?oldid=1386788658",
+    "revid": 1386788658,
+    "revised": "2026-11-20T16:17:00Z",
+    "fetched": "2026-12-30",
+    "dump": "2026-12-01"
+  },
+  "licence": "Source page: CC BY-SA 4.0, by the contributors to the Wikipedia page listed. No wording of the page is kept here.",
+  "summary": "Kirta, king of Hubur and reputedly a son of the god El, has lost seven wives and all his brothers and has no heir. El comes to him in sleep and tells him to march on Udum and demand King Pubala's daughter, turning down any payment for peace. On the way Kirta vows a rich tribute to the goddess Athirat. He takes Udum, marries Hariya and has eight children, but never pays. Athirat sends a mortal sickness on him. His daughter Tatmanat prays; El makes a winged healer named Shatiqatu, who cures him. Then his eldest son Yassub demands the throne and Kirta curses him. The ending is lost.",
+  "codes": [],
+  "labels": {
+    "booker": "none of these",
+    "thompson": [
+      "M",
+      "Q"
+    ],
+    "journey": "no"
+  },
+  "pilot": {
+    "named": {
+      "who": "Kirta, a king said to be the son of the god El, his wife Hariya, and their children, among them Yassub, Elhu and Tatmanat.",
+      "where": "The kingdom of Hubur, in a world where gods visit in dreams and answer vows.",
+      "wants": "Kirta wants an heir and a lasting royal house.",
+      "obstacle": "He broke a vow to the goddess Athirat, who sends sickness, and his eldest son wants his throne.",
+      "repeats": "Each gain the king makes brings a new debt to a god or a new quarrel in his family that must be settled.",
+      "opening": "Kirta, a king who has lost seven wives and all his brothers and has no heir, is told in a dream by his divine father El to march on a neighbouring kingdom and demand its princess as his bride."
+    },
+    "masked": {
+      "who": "Someone, a king said to be the son of a great god, his wife someone, and their children, among them someone, someone and someone.",
+      "where": "The kingdom of somewhere, in a world where gods visit in dreams and answer vows.",
+      "wants": "Someone wants an heir and a lasting royal house.",
+      "obstacle": "He broke a vow to a goddess, someone, who sends sickness, and his eldest son wants his throne.",
+      "repeats": "Each gain the king makes brings a new debt to a god or a new quarrel in his family that must be settled.",
+      "opening": "Someone, a king who has lost seven wives and all his brothers and has no heir, is told in a dream by his divine father someone to march on a neighbouring kingdom and demand its princess as his bride."
+    }
+  },
+  "evidence": {
+    "page": {
+      "tag": "fact",
+      "source": "https://en.wikipedia.org/w/index.php?oldid=1386788658",
+      "date": "2026-12-30",
+      "reason": "The source of every field tagged fact."
+    },
+    "title": {
+      "tag": "fact"
+    },
+    "wikipedia_url": {
+      "tag": "fact"
+    },
+    "tradition": {
+      "tag": "judged",
+      "by": "a language model, writer writer-05",
+      "reason": "The lane's grouping of the page, see scripts/myths/candidates.json."
+    },
+    "tradition_name": {
+      "tag": "judged",
+      "by": "a language model, writer writer-05",
+      "reason": "As tradition."
+    },
+    "region": {
+      "tag": "judged",
+      "by": "a language model, writer writer-05",
+      "reason": "As tradition."
+    },
+    "people": {
+      "tag": "judged",
+      "by": "a language model, writer writer-05",
+      "reason": "Read off the page text by the writer; null when the text names none."
+    },
+    "period": {
+      "tag": "judged",
+      "by": "a language model, writer writer-05",
+      "reason": "Only when the page text states it."
+    },
+    "standing": {
+      "tag": "judged",
+      "by": "a language model, writer writer-05",
+      "reason": "The lane's note on whether the tradition is living; a caution, not a finding."
+    },
+    "care": {
+      "tag": "judged",
+      "by": "a language model, writer writer-05",
+      "reason": "The lane's caution for the tradition, plus what the writer found the page to say about sacred or restricted material."
+    },
+    "licence": {
+      "tag": "fact"
+    },
+    "summary": {
+      "tag": "judged",
+      "by": "a language model, writer writer-05",
+      "reason": "A writer's paraphrase of the page's lead and story sections, told to add nothing from elsewhere. Prompt: data/myths/asked/writer.md."
+    },
+    "codes": {
+      "tag": "fact",
+      "reason": "Tale-type and motif numbers the page itself states, each with the words that state it. A code Wikipedia gives is Wikipedia's claim about the index, not checked against the index."
+    },
+    "labels": {
+      "tag": "judged",
+      "by": "a language model, writer writer-05",
+      "reason": "The writer's own sorting into Booker's seven plots, Thompson's chapters and a journey shape. Labels only."
+    },
+    "pilot": {
+      "tag": "judged",
+      "by": "a language model, writer writer-05",
+      "reason": "The story restated as the opening situation of a series, and again with names masked, by the same writer from the same text."
+    }
+  }
+}

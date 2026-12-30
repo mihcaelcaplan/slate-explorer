@@ -1,0 +1,120 @@
+{
+  "id": "peredur-son-of-efrawg",
+  "title": "Peredur son of Efrawg",
+  "tradition": "arthurian",
+  "tradition_name": "Arthurian",
+  "region": "Western Europe",
+  "people": "Welsh",
+  "period": "manuscripts from the 14th century; some date it to the 12th",
+  "standing": "historical literature",
+  "care": null,
+  "wikipedia_url": "https://en.wikipedia.org/wiki/Peredur_son_of_Efrawg",
+  "page": {
+    "title": "Peredur son of Efrawg",
+    "url": "https://en.wikipedia.org/w/index.php?oldid=1379321393",
+    "revid": 1379321393,
+    "revised": "2026-10-09T06:16:11Z",
+    "fetched": "2026-12-30",
+    "dump": "2026-12-01"
+  },
+  "licence": "Source page: CC BY-SA 4.0, by the contributors to the Wikipedia page listed. No wording of the page is kept here.",
+  "summary": "After his father's death Peredur is brought up alone in the woods by his mother. He meets some knights, wants to be one, and goes to King Arthur's court, where Cei mocks him. Vowing to answer the insult, he rides out. One uncle trains him in arms and tells him not to ask about the strange things he sees; another shows him a severed head on a dish, and he stays silent. He lodges with the Nine Witches of Gloucester and meets his love, Angharad Golden-Hand. After more adventures he learns that the head was his cousin's and the witches killed him. With Arthur he destroys them.",
+  "codes": [],
+  "labels": {
+    "booker": "the quest",
+    "thompson": [
+      "G",
+      "C"
+    ],
+    "journey": "partly"
+  },
+  "pilot": {
+    "named": {
+      "who": "Peredur is a fatherless youth, raised in hiding by his mother, who has just met his first knights.",
+      "where": "The story is set in the forests, castles and courts of King Arthur's world.",
+      "wants": "He wants to become a knight and to answer the insults of Cei.",
+      "obstacle": "He knows little of the world and has been warned not to ask about the strange things he sees.",
+      "repeats": "Each ride from court brings a new castle, a new host and a mystery he leaves unasked, until his family's wrong comes to light.",
+      "opening": "Peredur, a youth raised alone in the woods by his widowed mother, who leaves to become a knight at King Arthur's court and, mocked there by Cei, rides out into adventures whose meaning he does not ask."
+    },
+    "masked": {
+      "who": "Someone is a fatherless youth, raised in hiding by his mother, who has just met his first knights.",
+      "where": "The story is set in the forests, castles and courts of King someone's world.",
+      "wants": "He wants to become a knight and to answer the insults of someone.",
+      "obstacle": "He knows little of the world and has been warned not to ask about the strange things he sees.",
+      "repeats": "Each ride from court brings a new castle, a new host and a mystery he leaves unasked, until his family's wrong comes to light.",
+      "opening": "Someone, a youth raised alone in the woods by his widowed mother, who leaves to become a knight at King someone's court and, mocked there by someone, rides out into adventures whose meaning he does not ask."
+    }
+  },
+  "evidence": {
+    "page": {
+      "tag": "fact",
+      "source": "https://en.wikipedia.org/w/index.php?oldid=1379321393",
+      "date": "2026-12-30",
+      "reason": "The source of every field tagged fact."
+    },
+    "title": {
+      "tag": "fact"
+    },
+    "wikipedia_url": {
+      "tag": "fact"
+    },
+    "tradition": {
+      "tag": "judged",
+      "by": "a language model, writer writer-18",
+      "reason": "The lane's grouping of the page, see scripts/myths/candidates.json."
+    },
+    "tradition_name": {
+      "tag": "judged",
+      "by": "a language model, writer writer-18",
+      "reason": "As tradition."
+    },
+    "region": {
+      "tag": "judged",
+      "by": "a language model, writer writer-18",
+      "reason": "As tradition."
+    },
+    "people": {
+      "tag": "judged",
+      "by": "a language model, writer writer-18",
+      "reason": "Read off the page text by the writer; null when the text names none."
+    },
+    "period": {
+      "tag": "judged",
+      "by": "a language model, writer writer-18",
+      "reason": "Only when the page text states it."
+    },
+    "standing": {
+      "tag": "judged",
+      "by": "a language model, writer writer-18",
+      "reason": "The lane's note on whether the tradition is living; a caution, not a finding."
+    },
+    "care": {
+      "tag": "judged",
+      "by": "a language model, writer writer-18",
+      "reason": "The lane's caution for the tradition, plus what the writer found the page to say about sacred or restricted material."
+    },
+    "licence": {
+      "tag": "fact"
+    },
+    "summary": {
+      "tag": "judged",
+      "by": "a language model, writer writer-18",
+      "reason": "A writer's paraphrase of the page's lead and story sections, told to add nothing from elsewhere. Prompt: data/myths/asked/writer.md."
+    },
+    "codes": {
+      "tag": "fact",
+      "reason": "Tale-type and motif numbers the page itself states, each with the words that state it. A code Wikipedia gives is Wikipedia's claim about the index, not checked against the index."
+    },
+    "labels": {
+      "tag": "judged",
+      "by": "a language model, writer writer-18",
+      "reason": "The writer's own sorting into Booker's seven plots, Thompson's chapters and a journey shape. Labels only."
+    },
+    "pilot": {
+      "tag": "judged",
+      "by": "a language model, writer writer-18",
+      "reason": "The story restated as the opening situation of a series, and again with names masked, by the same writer from the same text."
+    }
+  }
+}

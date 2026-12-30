@@ -1,0 +1,120 @@
+{
+  "id": "hun-hunahpu",
+  "title": "Hun Hunahpu",
+  "tradition": "maya",
+  "tradition_name": "Maya",
+  "region": "Mesoamerica",
+  "people": "Maya",
+  "period": "Early colonial period, in the Popol Vuh",
+  "standing": "historical texts; living Maya peoples and practice",
+  "care": "The Popol Vuh is a sacred text of the Kʼicheʼ Maya, a living people. Described from public encyclopaedic text only. The story comes from the Popol Vuh, a sacred text of the Kʼicheʼ Maya, a living people.",
+  "wikipedia_url": "https://en.wikipedia.org/wiki/Hun_Hunahpu",
+  "page": {
+    "title": "Hun Hunahpu",
+    "url": "https://en.wikipedia.org/w/index.php?oldid=1378366580",
+    "revid": 1378366580,
+    "revised": "2026-10-04T04:03:54Z",
+    "fetched": "2026-12-30",
+    "dump": "2026-12-01"
+  },
+  "licence": "Source page: CC BY-SA 4.0, by the contributors to the Wikipedia page listed. No wording of the page is kept here.",
+  "summary": "Hun Hunahpu and his brother Vucub-Hunahpu are lured by a trick by the rulers of Xibalba, the underworld, into its Dark House and put to death there. Hun Hunahpu's head is hung in a tree, where it turns into a calabash. Its juice, which is his saliva, makes Xquic pregnant, though she is the daughter of an underworld lord. She escapes from that realm and has twin boys, Hunahpu and Xbalanque. The twins later overcome the lords who killed their father. They find what is left of him and of their uncle, but they are not able to bring the two back to life.",
+  "codes": [],
+  "labels": {
+    "booker": "overcoming the monster",
+    "thompson": [
+      "E",
+      "K"
+    ],
+    "journey": "partly"
+  },
+  "pilot": {
+    "named": {
+      "who": "Xquic is the daughter of an underworld lord, and she is carrying the twin sons of Hun Hunahpu, whom the lords killed.",
+      "where": "The underworld of Xibalba, with its Dark House, and the world outside it.",
+      "wants": "She wants to get away and bear her children, who will one day answer for their father's death.",
+      "obstacle": "The underworld's lords are cunning and deadly, and her own father is one of them.",
+      "repeats": "The family of the dead man meets the underworld lords again, and each side tries to defeat the other.",
+      "opening": "Xquic, a daughter of an underworld lord who becomes pregnant through the severed head of a man her people sacrificed, as she flees her home and bears twin sons who will one day stand against its rulers."
+    },
+    "masked": {
+      "who": "Someone is the daughter of an underworld lord, and she is carrying the twin sons of someone, whom the lords killed.",
+      "where": "The underworld of somewhere, with its somewhere, and the world outside it.",
+      "wants": "She wants to get away and bear her children, who will one day answer for their father's death.",
+      "obstacle": "The underworld's lords are cunning and deadly, and her own father is one of them.",
+      "repeats": "The family of the dead man meets the underworld lords again, and each side tries to defeat the other.",
+      "opening": "Someone, a daughter of an underworld lord who becomes pregnant through the severed head of a man her people sacrificed, as she flees her home and bears twin sons who will one day stand against its rulers."
+    }
+  },
+  "evidence": {
+    "page": {
+      "tag": "fact",
+      "source": "https://en.wikipedia.org/w/index.php?oldid=1378366580",
+      "date": "2026-12-30",
+      "reason": "The source of every field tagged fact."
+    },
+    "title": {
+      "tag": "fact"
+    },
+    "wikipedia_url": {
+      "tag": "fact"
+    },
+    "tradition": {
+      "tag": "judged",
+      "by": "a language model, writer writer-17",
+      "reason": "The lane's grouping of the page, see scripts/myths/candidates.json."
+    },
+    "tradition_name": {
+      "tag": "judged",
+      "by": "a language model, writer writer-17",
+      "reason": "As tradition."
+    },
+    "region": {
+      "tag": "judged",
+      "by": "a language model, writer writer-17",
+      "reason": "As tradition."
+    },
+    "people": {
+      "tag": "judged",
+      "by": "a language model, writer writer-17",
+      "reason": "Read off the page text by the writer; null when the text names none."
+    },
+    "period": {
+      "tag": "judged",
+      "by": "a language model, writer writer-17",
+      "reason": "Only when the page text states it."
+    },
+    "standing": {
+      "tag": "judged",
+      "by": "a language model, writer writer-17",
+      "reason": "The lane's note on whether the tradition is living; a caution, not a finding."
+    },
+    "care": {
+      "tag": "judged",
+      "by": "a language model, writer writer-17",
+      "reason": "The lane's caution for the tradition, plus what the writer found the page to say about sacred or restricted material."
+    },
+    "licence": {
+      "tag": "fact"
+    },
+    "summary": {
+      "tag": "judged",
+      "by": "a language model, writer writer-17",
+      "reason": "A writer's paraphrase of the page's lead and story sections, told to add nothing from elsewhere. Prompt: data/myths/asked/writer.md."
+    },
+    "codes": {
+      "tag": "fact",
+      "reason": "Tale-type and motif numbers the page itself states, each with the words that state it. A code Wikipedia gives is Wikipedia's claim about the index, not checked against the index."
+    },
+    "labels": {
+      "tag": "judged",
+      "by": "a language model, writer writer-17",
+      "reason": "The writer's own sorting into Booker's seven plots, Thompson's chapters and a journey shape. Labels only."
+    },
+    "pilot": {
+      "tag": "judged",
+      "by": "a language model, writer writer-17",
+      "reason": "The story restated as the opening situation of a series, and again with names masked, by the same writer from the same text."
+    }
+  }
+}

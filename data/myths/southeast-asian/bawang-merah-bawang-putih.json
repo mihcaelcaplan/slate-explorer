@@ -1,0 +1,128 @@
+{
+  "id": "bawang-merah-bawang-putih",
+  "title": "Bawang Merah Bawang Putih",
+  "tradition": "southeast-asian",
+  "tradition_name": "Southeast Asian (Philippine, Malay, Indonesian, Thai, Khmer, Vietnamese)",
+  "region": "Southeast Asia",
+  "people": "Indonesian (Riau)",
+  "period": null,
+  "standing": "living folk and literary traditions",
+  "care": null,
+  "wikipedia_url": "https://en.wikipedia.org/wiki/Bawang_Merah_Bawang_Putih",
+  "page": {
+    "title": "Bawang Merah Bawang Putih",
+    "url": "https://en.wikipedia.org/w/index.php?oldid=1388259683",
+    "revid": 1388259683,
+    "revised": "2026-11-27T09:00:31Z",
+    "fetched": "2026-12-30",
+    "dump": "2026-12-01"
+  },
+  "licence": "Source page: CC BY-SA 4.0, by the contributors to the Wikipedia page listed. No wording of the page is kept here.",
+  "summary": "Bawang Putih, kind and hard-working, does all the housework for her stepmother and her vain, lazy stepsister Bawang Merah. When a garment drifts off in the river, she follows the water to a cave where an old woman agrees to return it in exchange for help with chores. Pleased with her, the old woman offers a pumpkin, and Bawang Putih takes the smaller. At home the angry stepmother smashes it and finds gold and diamonds. Bawang Merah copies the journey but refuses to work and demands the big pumpkin. It is full of venomous snakes, and mother and daughter ask Bawang Putih to forgive them.",
+  "codes": [
+    {
+      "system": "ATU",
+      "code": "500",
+      "stated": "The film take a more fictionalised portrayal of the siblings. See also Cinderella Leungli Rushen Coatie The Golden Slipper The Story of Tam and Cam The Wonderful Birch Vasilissa the Beautiful Ye Xian Diamonds and Toads References External l",
+      "where": "text",
+      "source": "https://en.wikipedia.org/w/index.php?oldid=1388259683"
+    }
+  ],
+  "labels": {
+    "booker": "rags to riches",
+    "thompson": [
+      "Q",
+      "S"
+    ],
+    "journey": "partly"
+  },
+  "pilot": {
+    "named": {
+      "who": "Bawang Putih is a kind girl living with her stepmother and her vain stepsister Bawang Merah.",
+      "where": "The story is set in a village by a river, with an old woman's cave further along the water.",
+      "wants": "She wants to do her work honestly and avoid her stepmother's anger.",
+      "obstacle": "The stepmother and stepsister leave every chore to her and grow greedy at any luck she has.",
+      "repeats": "Each time the kind girl is rewarded for her work, the stepsister tries to win the same reward without working.",
+      "opening": "Bawang Putih, a gentle girl who does all the work for her stepmother and her idle stepsister Bawang Merah, and whose search for a garment lost in the river leads her to an old woman with strange gifts."
+    },
+    "masked": {
+      "who": "Someone is a kind girl living with her stepmother and her vain stepsister someone.",
+      "where": "The story is set in a village by a river, with an old woman's cave further along the water.",
+      "wants": "She wants to do her work honestly and avoid her stepmother's anger.",
+      "obstacle": "The stepmother and stepsister leave every chore to her and grow greedy at any luck she has.",
+      "repeats": "Each time the kind girl is rewarded for her work, the stepsister tries to win the same reward without working.",
+      "opening": "Someone, a gentle girl who does all the work for her stepmother and her idle stepsister someone, and whose search for a garment lost in the river leads her to an old woman with strange gifts."
+    }
+  },
+  "evidence": {
+    "page": {
+      "tag": "fact",
+      "source": "https://en.wikipedia.org/w/index.php?oldid=1388259683",
+      "date": "2026-12-30",
+      "reason": "The source of every field tagged fact."
+    },
+    "title": {
+      "tag": "fact"
+    },
+    "wikipedia_url": {
+      "tag": "fact"
+    },
+    "tradition": {
+      "tag": "judged",
+      "by": "a language model, writer writer-18",
+      "reason": "The lane's grouping of the page, see scripts/myths/candidates.json."
+    },
+    "tradition_name": {
+      "tag": "judged",
+      "by": "a language model, writer writer-18",
+      "reason": "As tradition."
+    },
+    "region": {
+      "tag": "judged",
+      "by": "a language model, writer writer-18",
+      "reason": "As tradition."
+    },
+    "people": {
+      "tag": "judged",
+      "by": "a language model, writer writer-18",
+      "reason": "Read off the page text by the writer; null when the text names none."
+    },
+    "period": {
+      "tag": "judged",
+      "by": "a language model, writer writer-18",
+      "reason": "Only when the page text states it."
+    },
+    "standing": {
+      "tag": "judged",
+      "by": "a language model, writer writer-18",
+      "reason": "The lane's note on whether the tradition is living; a caution, not a finding."
+    },
+    "care": {
+      "tag": "judged",
+      "by": "a language model, writer writer-18",
+      "reason": "The lane's caution for the tradition, plus what the writer found the page to say about sacred or restricted material."
+    },
+    "licence": {
+      "tag": "fact"
+    },
+    "summary": {
+      "tag": "judged",
+      "by": "a language model, writer writer-18",
+      "reason": "A writer's paraphrase of the page's lead and story sections, told to add nothing from elsewhere. Prompt: data/myths/asked/writer.md."
+    },
+    "codes": {
+      "tag": "fact",
+      "reason": "Tale-type and motif numbers the page itself states, each with the words that state it. A code Wikipedia gives is Wikipedia's claim about the index, not checked against the index."
+    },
+    "labels": {
+      "tag": "judged",
+      "by": "a language model, writer writer-18",
+      "reason": "The writer's own sorting into Booker's seven plots, Thompson's chapters and a journey shape. Labels only."
+    },
+    "pilot": {
+      "tag": "judged",
+      "by": "a language model, writer writer-18",
+      "reason": "The story restated as the opening situation of a series, and again with names masked, by the same writer from the same text."
+    }
+  }
+}

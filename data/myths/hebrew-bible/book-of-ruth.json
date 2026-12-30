@@ -1,0 +1,120 @@
+{
+  "id": "book-of-ruth",
+  "title": "Book of Ruth",
+  "tradition": "hebrew-bible",
+  "tradition_name": "Hebrew Bible and Jewish narrative",
+  "region": "West Asia",
+  "people": "Jewish (Hebrew Bible)",
+  "period": "likely written in the Persian period",
+  "standing": "living sacred scripture in Judaism, Christianity and, in part, Islam",
+  "care": "Sacred scripture for living religions. Described from public encyclopaedic text only, as narrative. This is scripture for living religions, and the text says it is chanted in synagogues at the festival of Shavuot.",
+  "wikipedia_url": "https://en.wikipedia.org/wiki/Book_of_Ruth",
+  "page": {
+    "title": "Book of Ruth",
+    "url": "https://en.wikipedia.org/w/index.php?oldid=1374486736",
+    "revid": 1374486736,
+    "revised": "2026-09-12T10:48:09Z",
+    "fetched": "2026-12-30",
+    "dump": "2026-12-01"
+  },
+  "licence": "Source page: CC BY-SA 4.0, by the contributors to the Wikipedia page listed. No wording of the page is kept here.",
+  "summary": "Naomi of Bethlehem loses her husband and both sons while living in Moab. She tells her Moabite daughters-in-law to go home; Orpah leaves, but Ruth vows to stay with her for life. In Bethlehem Ruth gathers leftover grain in the field of Boaz, a kinsman of Naomi's husband, who treats her kindly. Sent by Naomi, she goes to him at night on the threshing floor and asks for his protection as a family redeemer. A closer relative has the first claim, but gives it up before the elders. Boaz marries Ruth, and their son Obed becomes King David's grandfather.",
+  "codes": [],
+  "labels": {
+    "booker": "rags to riches",
+    "thompson": [
+      "P",
+      "T"
+    ],
+    "journey": "no"
+  },
+  "pilot": {
+    "named": {
+      "who": "Ruth is a young Moabite widow, and Naomi is the mother-in-law she refuses to leave.",
+      "where": "The town of Bethlehem and its barley fields, in the age of the biblical judges.",
+      "wants": "Ruth wants to stay with Naomi and provide for them both.",
+      "obstacle": "They are widows without support, and a closer relative has a claim that comes before that of the kindly Boaz.",
+      "repeats": "Ruth goes out to gather grain and brings back news, and Naomi advises her on what to do next.",
+      "opening": "Ruth, a young widow from Moab, who follows her mother-in-law Naomi to Bethlehem and gathers grain to support them both, in the field of Boaz, a relative who may be able to restore their family."
+    },
+    "masked": {
+      "who": "Someone is a young foreign widow, and someone is the mother-in-law she refuses to leave.",
+      "where": "The town of somewhere and its barley fields, in an ancient time before kings.",
+      "wants": "Someone wants to stay with someone and provide for them both.",
+      "obstacle": "They are widows without support, and a closer relative has a claim that comes before that of the kindly someone.",
+      "repeats": "Someone goes out to gather grain and brings back news, and someone advises her on what to do next.",
+      "opening": "Someone, a young widow from somewhere, who follows her mother-in-law someone to somewhere and gathers grain to support them both, in the field of someone, a relative who may be able to restore their family."
+    }
+  },
+  "evidence": {
+    "page": {
+      "tag": "fact",
+      "source": "https://en.wikipedia.org/w/index.php?oldid=1374486736",
+      "date": "2026-12-30",
+      "reason": "The source of every field tagged fact."
+    },
+    "title": {
+      "tag": "fact"
+    },
+    "wikipedia_url": {
+      "tag": "fact"
+    },
+    "tradition": {
+      "tag": "judged",
+      "by": "a language model, writer writer-22",
+      "reason": "The lane's grouping of the page, see scripts/myths/candidates.json."
+    },
+    "tradition_name": {
+      "tag": "judged",
+      "by": "a language model, writer writer-22",
+      "reason": "As tradition."
+    },
+    "region": {
+      "tag": "judged",
+      "by": "a language model, writer writer-22",
+      "reason": "As tradition."
+    },
+    "people": {
+      "tag": "judged",
+      "by": "a language model, writer writer-22",
+      "reason": "Read off the page text by the writer; null when the text names none."
+    },
+    "period": {
+      "tag": "judged",
+      "by": "a language model, writer writer-22",
+      "reason": "Only when the page text states it."
+    },
+    "standing": {
+      "tag": "judged",
+      "by": "a language model, writer writer-22",
+      "reason": "The lane's note on whether the tradition is living; a caution, not a finding."
+    },
+    "care": {
+      "tag": "judged",
+      "by": "a language model, writer writer-22",
+      "reason": "The lane's caution for the tradition, plus what the writer found the page to say about sacred or restricted material."
+    },
+    "licence": {
+      "tag": "fact"
+    },
+    "summary": {
+      "tag": "judged",
+      "by": "a language model, writer writer-22",
+      "reason": "A writer's paraphrase of the page's lead and story sections, told to add nothing from elsewhere. Prompt: data/myths/asked/writer.md."
+    },
+    "codes": {
+      "tag": "fact",
+      "reason": "Tale-type and motif numbers the page itself states, each with the words that state it. A code Wikipedia gives is Wikipedia's claim about the index, not checked against the index."
+    },
+    "labels": {
+      "tag": "judged",
+      "by": "a language model, writer writer-22",
+      "reason": "The writer's own sorting into Booker's seven plots, Thompson's chapters and a journey shape. Labels only."
+    },
+    "pilot": {
+      "tag": "judged",
+      "by": "a language model, writer writer-22",
+      "reason": "The story restated as the opening situation of a series, and again with names masked, by the same writer from the same text."
+    }
+  }
+}

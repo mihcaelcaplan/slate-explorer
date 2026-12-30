@@ -1,0 +1,120 @@
+{
+  "id": "the-building-of-skadar",
+  "title": "The Building of Skadar",
+  "tradition": "slavic",
+  "tradition_name": "Slavic",
+  "region": "Eastern and Central Europe, Balkans",
+  "people": "Serbian",
+  "period": null,
+  "standing": "historical literature and living folk tradition",
+  "care": null,
+  "wikipedia_url": "https://en.wikipedia.org/wiki/The_Building_of_Skadar",
+  "page": {
+    "title": "The Building of Skadar",
+    "url": "https://en.wikipedia.org/w/index.php?oldid=1375536234",
+    "revid": 1375536234,
+    "revised": "2026-09-18T11:32:23Z",
+    "fetched": "2026-12-30",
+    "dump": "2026-12-01"
+  },
+  "licence": "Source page: CC BY-SA 4.0, by the contributors to the Wikipedia page listed. No wording of the page is kept here.",
+  "summary": "Three brothers of the Mrnjavčević family, Vukašin, Uglješa and Gojko, are raising a fortress beside the Bojana river at Skadar. A vila, a fairy of the mountain, demands a human sacrifice for it. The price falls on the household of Gojko, who has to shut his young wife up alive inside the fortress walls. The song reflects a belief, reported by the collector Vuk Karadžić, that no great building could be put up unless a person was given to it, and that people even kept away from building sites for fear their shadows might be walled in.",
+  "codes": [],
+  "labels": {
+    "booker": "tragedy",
+    "thompson": [
+      "S",
+      "F"
+    ],
+    "journey": "no"
+  },
+  "pilot": {
+    "named": {
+      "who": "Vukašin, Uglješa and Gojko are three brothers, and Gojko has a young wife.",
+      "where": "The story is set at a fortress under construction on the Bojana river at Skadar.",
+      "wants": "The brothers want to raise their fortress.",
+      "obstacle": "A mountain fairy demands that a living person be walled up as a sacrifice.",
+      "repeats": "The building work goes on under the fairy's demand, and people near the walls fear for their lives.",
+      "opening": "Gojko, one of three brothers building a fortress on the Bojana river at Skadar, who learns that a mountain fairy demands a human sacrifice for the work and that his own young wife must be walled up alive."
+    },
+    "masked": {
+      "who": "Someone, someone and someone are three brothers, and someone has a young wife.",
+      "where": "The story is set at a fortress under construction on the river somewhere at somewhere.",
+      "wants": "The brothers want to raise their fortress.",
+      "obstacle": "A mountain fairy demands that a living person be walled up as a sacrifice.",
+      "repeats": "The building work goes on under the fairy's demand, and people near the walls fear for their lives.",
+      "opening": "Someone, one of three brothers building a fortress on the river somewhere at somewhere, who learns that a mountain fairy demands a human sacrifice for the work and that his own young wife must be walled up alive."
+    }
+  },
+  "evidence": {
+    "page": {
+      "tag": "fact",
+      "source": "https://en.wikipedia.org/w/index.php?oldid=1375536234",
+      "date": "2026-12-30",
+      "reason": "The source of every field tagged fact."
+    },
+    "title": {
+      "tag": "fact"
+    },
+    "wikipedia_url": {
+      "tag": "fact"
+    },
+    "tradition": {
+      "tag": "judged",
+      "by": "a language model, writer writer-16",
+      "reason": "The lane's grouping of the page, see scripts/myths/candidates.json."
+    },
+    "tradition_name": {
+      "tag": "judged",
+      "by": "a language model, writer writer-16",
+      "reason": "As tradition."
+    },
+    "region": {
+      "tag": "judged",
+      "by": "a language model, writer writer-16",
+      "reason": "As tradition."
+    },
+    "people": {
+      "tag": "judged",
+      "by": "a language model, writer writer-16",
+      "reason": "Read off the page text by the writer; null when the text names none."
+    },
+    "period": {
+      "tag": "judged",
+      "by": "a language model, writer writer-16",
+      "reason": "Only when the page text states it."
+    },
+    "standing": {
+      "tag": "judged",
+      "by": "a language model, writer writer-16",
+      "reason": "The lane's note on whether the tradition is living; a caution, not a finding."
+    },
+    "care": {
+      "tag": "judged",
+      "by": "a language model, writer writer-16",
+      "reason": "The lane's caution for the tradition, plus what the writer found the page to say about sacred or restricted material."
+    },
+    "licence": {
+      "tag": "fact"
+    },
+    "summary": {
+      "tag": "judged",
+      "by": "a language model, writer writer-16",
+      "reason": "A writer's paraphrase of the page's lead and story sections, told to add nothing from elsewhere. Prompt: data/myths/asked/writer.md."
+    },
+    "codes": {
+      "tag": "fact",
+      "reason": "Tale-type and motif numbers the page itself states, each with the words that state it. A code Wikipedia gives is Wikipedia's claim about the index, not checked against the index."
+    },
+    "labels": {
+      "tag": "judged",
+      "by": "a language model, writer writer-16",
+      "reason": "The writer's own sorting into Booker's seven plots, Thompson's chapters and a journey shape. Labels only."
+    },
+    "pilot": {
+      "tag": "judged",
+      "by": "a language model, writer writer-16",
+      "reason": "The story restated as the opening situation of a series, and again with names masked, by the same writer from the same text."
+    }
+  }
+}

@@ -1,0 +1,120 @@
+{
+  "id": "vis-and-ramin",
+  "title": "Vis and Rāmin",
+  "tradition": "persian",
+  "tradition_name": "Persian",
+  "region": "Iran and Central Asia",
+  "people": "Persian",
+  "period": "composed in verse in the 11th century; thought to be Parthian, about the 1st century AD",
+  "standing": "historical literature, still widely recited",
+  "care": null,
+  "wikipedia_url": "https://en.wikipedia.org/wiki/Vis_and_Rāmin",
+  "page": {
+    "title": "Vis and Rāmin",
+    "url": "https://en.wikipedia.org/w/index.php?oldid=1383798095",
+    "revid": 1383798095,
+    "revised": "2026-11-04T22:59:04Z",
+    "fetched": "2026-12-30",
+    "dump": "2026-12-01"
+  },
+  "licence": "Source page: CC BY-SA 4.0, by the contributors to the Wikipedia page listed. No wording of the page is kept here.",
+  "summary": "King Mobed Manikan of Marv is promised the unborn daughter of Shāhrū of Māh. The girl, Vis, is raised by a nurse alongside Manikan's brother Ramin, then married to her own brother Viru. Manikan makes war, bribes Shāhrū and carries Vis off. Her nurse's talisman, lost in a flood, leaves him impotent for good. Ramin and Vis become lovers; discovered, they flee a fire ordeal, are reconciled with the king, and meet again when Ramin climbs her prison wall. Despairing, Ramin goes away and marries Gol, but after Vis's pleading messages he tires of that life and returns to her.",
+  "codes": [],
+  "labels": {
+    "booker": "comedy",
+    "thompson": [
+      "T",
+      "K"
+    ],
+    "journey": "no"
+  },
+  "pilot": {
+    "named": {
+      "who": "Vis, a princess taken as a king's bride, Ramin, the king's brother who grew up beside her, and King Mobed Manikan, her husband.",
+      "where": "The royal courts and castles of Iran long ago, chiefly the king's city of Marv.",
+      "wants": "Vis and Ramin want to be together.",
+      "obstacle": "She is the king's wife, he is the king's brother, and the king watches them, imprisons her and takes Ramin off to war.",
+      "repeats": "The lovers find a way to meet, the king discovers or suspects them, and they are parted and must find each other again.",
+      "opening": "Vis, a princess carried off to be the bride of King Mobed Manikan of Marv, who loves his brother Ramin, raised beside her by the same nurse, and meets him in secret whenever the king is away."
+    },
+    "masked": {
+      "who": "Someone, a princess taken as a king's bride, someone, the king's brother who grew up beside her, and someone, her husband.",
+      "where": "The royal courts and castles of somewhere long ago, chiefly the king's city of somewhere.",
+      "wants": "Someone and someone want to be together.",
+      "obstacle": "She is the king's wife, he is the king's brother, and the king watches them, imprisons her and takes someone off to war.",
+      "repeats": "The lovers find a way to meet, the king discovers or suspects them, and they are parted and must find each other again.",
+      "opening": "Someone, a princess carried off to be the bride of someone of somewhere, who loves his brother someone, raised beside her by the same nurse, and meets him in secret whenever the king is away."
+    }
+  },
+  "evidence": {
+    "page": {
+      "tag": "fact",
+      "source": "https://en.wikipedia.org/w/index.php?oldid=1383798095",
+      "date": "2026-12-30",
+      "reason": "The source of every field tagged fact."
+    },
+    "title": {
+      "tag": "fact"
+    },
+    "wikipedia_url": {
+      "tag": "fact"
+    },
+    "tradition": {
+      "tag": "judged",
+      "by": "a language model, writer writer-08",
+      "reason": "The lane's grouping of the page, see scripts/myths/candidates.json."
+    },
+    "tradition_name": {
+      "tag": "judged",
+      "by": "a language model, writer writer-08",
+      "reason": "As tradition."
+    },
+    "region": {
+      "tag": "judged",
+      "by": "a language model, writer writer-08",
+      "reason": "As tradition."
+    },
+    "people": {
+      "tag": "judged",
+      "by": "a language model, writer writer-08",
+      "reason": "Read off the page text by the writer; null when the text names none."
+    },
+    "period": {
+      "tag": "judged",
+      "by": "a language model, writer writer-08",
+      "reason": "Only when the page text states it."
+    },
+    "standing": {
+      "tag": "judged",
+      "by": "a language model, writer writer-08",
+      "reason": "The lane's note on whether the tradition is living; a caution, not a finding."
+    },
+    "care": {
+      "tag": "judged",
+      "by": "a language model, writer writer-08",
+      "reason": "The lane's caution for the tradition, plus what the writer found the page to say about sacred or restricted material."
+    },
+    "licence": {
+      "tag": "fact"
+    },
+    "summary": {
+      "tag": "judged",
+      "by": "a language model, writer writer-08",
+      "reason": "A writer's paraphrase of the page's lead and story sections, told to add nothing from elsewhere. Prompt: data/myths/asked/writer.md."
+    },
+    "codes": {
+      "tag": "fact",
+      "reason": "Tale-type and motif numbers the page itself states, each with the words that state it. A code Wikipedia gives is Wikipedia's claim about the index, not checked against the index."
+    },
+    "labels": {
+      "tag": "judged",
+      "by": "a language model, writer writer-08",
+      "reason": "The writer's own sorting into Booker's seven plots, Thompson's chapters and a journey shape. Labels only."
+    },
+    "pilot": {
+      "tag": "judged",
+      "by": "a language model, writer writer-08",
+      "reason": "The story restated as the opening situation of a series, and again with names masked, by the same writer from the same text."
+    }
+  }
+}

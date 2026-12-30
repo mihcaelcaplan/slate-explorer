@@ -1,0 +1,135 @@
+{
+  "id": "jack-and-the-beanstalk",
+  "title": "Jack and the Beanstalk",
+  "tradition": "folk-tale-types",
+  "tradition_name": "International folk tale types (mostly European collections)",
+  "region": "International",
+  "people": "English",
+  "period": "printed in 1734; the tale type is said to be over five thousand years old",
+  "standing": "folk tales in wide circulation",
+  "care": null,
+  "wikipedia_url": "https://en.wikipedia.org/wiki/Jack_and_the_Beanstalk",
+  "page": {
+    "title": "Jack and the Beanstalk",
+    "url": "https://en.wikipedia.org/w/index.php?oldid=1383639197",
+    "revid": 1383639197,
+    "revised": "2026-11-03T21:41:39Z",
+    "fetched": "2026-12-30",
+    "dump": "2026-12-01"
+  },
+  "licence": "Source page: CC BY-SA 4.0, by the contributors to the Wikipedia page listed. No wording of the page is kept here.",
+  "summary": "Jack, a poor widow's son, swaps the family cow for magic beans. They grow into a stalk reaching the clouds. Climbing it, he finds a house where an ogre's wife feeds him and hides him in the oven when her boy-eating husband comes home. While the ogre sleeps Jack takes a bag of gold. On a second climb he takes a hen that lays gold eggs, and on a third a singing golden harp, which cries out and wakes the ogre. Jack races down and chops the stalk with an axe, and the ogre falls and dies. Jack and his mother live rich, and he marries a princess.",
+  "codes": [
+    {
+      "system": "ATU",
+      "code": "328",
+      "stated": "AT 328 (\"The Treasures of the Giant\")",
+      "where": "infobox",
+      "source": "https://en.wikipedia.org/w/index.php?oldid=1383639197"
+    },
+    {
+      "system": "ATU",
+      "code": "300",
+      "stated": "The Giantess then causes the deaths of Jack's mother and other important characters before being finally killed by Jack. See also Child cannibalism \"Jack the Giant Killer\" Jacob's Ladder Fee, Fi, Fo, Fum, and Phooey, five mice who orbited t",
+      "where": "text",
+      "source": "https://en.wikipedia.org/w/index.php?oldid=1383639197"
+    }
+  ],
+  "labels": {
+    "booker": "overcoming the monster",
+    "thompson": [
+      "G",
+      "K"
+    ],
+    "journey": "yes"
+  },
+  "pilot": {
+    "named": {
+      "who": "Jack, a poor country boy, and his widowed mother; above them live an ogre and his wife.",
+      "where": "A poor cottage in the English countryside and a land above the clouds reached by a giant stalk.",
+      "wants": "Jack wants to lift himself and his mother out of poverty with the ogre's treasures.",
+      "obstacle": "The ogre eats boys and can smell Jack whenever he hides in the house.",
+      "repeats": "Jack climbs up again, hides in the kitchen, and steals another treasure while the ogre sleeps.",
+      "opening": "Jack, a poor country boy who trades his mother's cow for magic seeds, climbs the giant stalk that grows from them to a land above the clouds, where he steals treasure from a sleeping ogre who eats boys."
+    },
+    "masked": {
+      "who": "Someone, a poor country boy, and his widowed mother; above them live an ogre and his wife.",
+      "where": "A poor cottage in the countryside of somewhere and a land above the clouds reached by a giant stalk.",
+      "wants": "Someone wants to lift himself and his mother out of poverty with the ogre's treasures.",
+      "obstacle": "The ogre eats boys and can smell someone whenever he hides in the house.",
+      "repeats": "Someone climbs up again, hides in the kitchen, and steals another treasure while the ogre sleeps.",
+      "opening": "Someone, a poor country boy who trades his mother's cow for magic seeds, climbs the giant stalk that grows from them to a land above the clouds, where he steals treasure from a sleeping ogre who eats boys."
+    }
+  },
+  "evidence": {
+    "page": {
+      "tag": "fact",
+      "source": "https://en.wikipedia.org/w/index.php?oldid=1383639197",
+      "date": "2026-12-30",
+      "reason": "The source of every field tagged fact."
+    },
+    "title": {
+      "tag": "fact"
+    },
+    "wikipedia_url": {
+      "tag": "fact"
+    },
+    "tradition": {
+      "tag": "judged",
+      "by": "a language model, writer writer-01",
+      "reason": "The lane's grouping of the page, see scripts/myths/candidates.json."
+    },
+    "tradition_name": {
+      "tag": "judged",
+      "by": "a language model, writer writer-01",
+      "reason": "As tradition."
+    },
+    "region": {
+      "tag": "judged",
+      "by": "a language model, writer writer-01",
+      "reason": "As tradition."
+    },
+    "people": {
+      "tag": "judged",
+      "by": "a language model, writer writer-01",
+      "reason": "Read off the page text by the writer; null when the text names none."
+    },
+    "period": {
+      "tag": "judged",
+      "by": "a language model, writer writer-01",
+      "reason": "Only when the page text states it."
+    },
+    "standing": {
+      "tag": "judged",
+      "by": "a language model, writer writer-01",
+      "reason": "The lane's note on whether the tradition is living; a caution, not a finding."
+    },
+    "care": {
+      "tag": "judged",
+      "by": "a language model, writer writer-01",
+      "reason": "The lane's caution for the tradition, plus what the writer found the page to say about sacred or restricted material."
+    },
+    "licence": {
+      "tag": "fact"
+    },
+    "summary": {
+      "tag": "judged",
+      "by": "a language model, writer writer-01",
+      "reason": "A writer's paraphrase of the page's lead and story sections, told to add nothing from elsewhere. Prompt: data/myths/asked/writer.md."
+    },
+    "codes": {
+      "tag": "fact",
+      "reason": "Tale-type and motif numbers the page itself states, each with the words that state it. A code Wikipedia gives is Wikipedia's claim about the index, not checked against the index."
+    },
+    "labels": {
+      "tag": "judged",
+      "by": "a language model, writer writer-01",
+      "reason": "The writer's own sorting into Booker's seven plots, Thompson's chapters and a journey shape. Labels only."
+    },
+    "pilot": {
+      "tag": "judged",
+      "by": "a language model, writer writer-01",
+      "reason": "The story restated as the opening situation of a series, and again with names masked, by the same writer from the same text."
+    }
+  }
+}

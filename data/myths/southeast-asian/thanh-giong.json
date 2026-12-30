@@ -1,0 +1,120 @@
+{
+  "id": "thanh-giong",
+  "title": "The legend of Thánh Gióng",
+  "tradition": "southeast-asian",
+  "tradition_name": "Southeast Asian (Philippine, Malay, Indonesian, Thai, Khmer, Vietnamese)",
+  "region": "Southeast Asia",
+  "people": "Vietnamese",
+  "period": null,
+  "standing": "living folk and literary traditions",
+  "care": "The page says a temple was raised to worship him, so he is a religious figure as well as a folk hero.",
+  "wikipedia_url": "https://en.wikipedia.org/wiki/Thánh_Gióng",
+  "page": {
+    "title": "Thánh Gióng",
+    "url": "https://en.wikipedia.org/w/index.php?oldid=1380854953",
+    "revid": 1380854953,
+    "revised": "2026-10-18T10:33:46Z",
+    "fetched": "2026-12-30",
+    "dump": "2026-12-01"
+  },
+  "licence": "Source page: CC BY-SA 4.0, by the contributors to the Wikipedia page listed. No wording of the page is kept here.",
+  "summary": "A fearsome enemy threatens the country, and the king seeks someone able to beat it. A boy of three in the village of Phù Đổng has never talked or crawled. When he hears of the king's search he speaks for the first time. In one version he asks his mother for a great deal of food and within months is a big man. He joins the army and asks the king to give him an iron horse and a sword. He rides into battle and defeats the enemy. With peace restored, he goes to a mountain, climbs a banyan and flies off. People build a temple to him.",
+  "codes": [],
+  "labels": {
+    "booker": "overcoming the monster",
+    "thompson": [
+      "F",
+      "L"
+    ],
+    "journey": "no"
+  },
+  "pilot": {
+    "named": {
+      "who": "Gióng is a village child of three who has never spoken, and his mother is the one who feeds him.",
+      "where": "Phù Đổng village in an old kingdom under threat from a fearsome enemy.",
+      "wants": "He wants to answer the king's call and save the country.",
+      "obstacle": "He is only a small child who cannot yet crawl, and the enemy is fearsome.",
+      "repeats": "The threat to the kingdom draws closer, and the strange child grows and makes ready to meet it.",
+      "opening": "Gióng, a silent three-year-old village boy who speaks for the first time when the king calls for a champion, as he grows quickly into a warrior and rides an iron horse against his country's enemy."
+    },
+    "masked": {
+      "who": "Someone is a village child of three who has never spoken, and his mother is the one who feeds him.",
+      "where": "Somewhere village in an old kingdom under threat from a fearsome enemy.",
+      "wants": "He wants to answer the king's call and save the country.",
+      "obstacle": "He is only a small child who cannot yet crawl, and the enemy is fearsome.",
+      "repeats": "The threat to the kingdom draws closer, and the strange child grows and makes ready to meet it.",
+      "opening": "Someone, a silent three-year-old village boy who speaks for the first time when the king calls for a champion, as he grows quickly into a warrior and rides an iron horse against his country's enemy."
+    }
+  },
+  "evidence": {
+    "page": {
+      "tag": "fact",
+      "source": "https://en.wikipedia.org/w/index.php?oldid=1380854953",
+      "date": "2026-12-30",
+      "reason": "The source of every field tagged fact."
+    },
+    "title": {
+      "tag": "fact"
+    },
+    "wikipedia_url": {
+      "tag": "fact"
+    },
+    "tradition": {
+      "tag": "judged",
+      "by": "a language model, writer writer-17",
+      "reason": "The lane's grouping of the page, see scripts/myths/candidates.json."
+    },
+    "tradition_name": {
+      "tag": "judged",
+      "by": "a language model, writer writer-17",
+      "reason": "As tradition."
+    },
+    "region": {
+      "tag": "judged",
+      "by": "a language model, writer writer-17",
+      "reason": "As tradition."
+    },
+    "people": {
+      "tag": "judged",
+      "by": "a language model, writer writer-17",
+      "reason": "Read off the page text by the writer; null when the text names none."
+    },
+    "period": {
+      "tag": "judged",
+      "by": "a language model, writer writer-17",
+      "reason": "Only when the page text states it."
+    },
+    "standing": {
+      "tag": "judged",
+      "by": "a language model, writer writer-17",
+      "reason": "The lane's note on whether the tradition is living; a caution, not a finding."
+    },
+    "care": {
+      "tag": "judged",
+      "by": "a language model, writer writer-17",
+      "reason": "The lane's caution for the tradition, plus what the writer found the page to say about sacred or restricted material."
+    },
+    "licence": {
+      "tag": "fact"
+    },
+    "summary": {
+      "tag": "judged",
+      "by": "a language model, writer writer-17",
+      "reason": "A writer's paraphrase of the page's lead and story sections, told to add nothing from elsewhere. Prompt: data/myths/asked/writer.md."
+    },
+    "codes": {
+      "tag": "fact",
+      "reason": "Tale-type and motif numbers the page itself states, each with the words that state it. A code Wikipedia gives is Wikipedia's claim about the index, not checked against the index."
+    },
+    "labels": {
+      "tag": "judged",
+      "by": "a language model, writer writer-17",
+      "reason": "The writer's own sorting into Booker's seven plots, Thompson's chapters and a journey shape. Labels only."
+    },
+    "pilot": {
+      "tag": "judged",
+      "by": "a language model, writer writer-17",
+      "reason": "The story restated as the opening situation of a series, and again with names masked, by the same writer from the same text."
+    }
+  }
+}

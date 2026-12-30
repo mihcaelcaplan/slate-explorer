@@ -1,0 +1,120 @@
+{
+  "id": "samudra-manthana",
+  "title": "Samudra Manthana (the churning of the ocean)",
+  "tradition": "hindu",
+  "tradition_name": "Hindu",
+  "region": "South Asia",
+  "people": "Hindu",
+  "period": null,
+  "standing": "living tradition; sacred narrative for many",
+  "care": "Sacred to practising Hindus. Described from public encyclopaedic text only. The story is sacred to practising Hindus, and the text notes that its details vary between scriptures.",
+  "wikipedia_url": "https://en.wikipedia.org/wiki/Samudra_Manthana",
+  "page": {
+    "title": "Samudra Manthana",
+    "url": "https://en.wikipedia.org/w/index.php?oldid=1387759902",
+    "revid": 1387759902,
+    "revised": "2026-11-25T09:10:35Z",
+    "fetched": "2026-12-30",
+    "dump": "2026-12-01"
+  },
+  "licence": "Source page: CC BY-SA 4.0, by the contributors to the Wikipedia page listed. No wording of the page is kept here.",
+  "summary": "Indra's elephant throws down a garland given by Durvasa, a sage, who curses the devas to lose their strength and fortune. The asuras under Bali then defeat them and rule the three worlds. On Vishnu's advice the devas join their enemies in churning the Ocean of Milk for a nectar that gives immortality, though Vishnu promises it to the devas alone. A mountain serves as churning rod and the serpent Vasuki the rope. Vishnu, as a turtle, holds the mountain up. A deadly poison appears, and Shiva drinks it to save creation, turning his throat blue. Treasures, goddesses and wondrous animals rise from the sea and are shared out.",
+  "codes": [],
+  "labels": {
+    "booker": "the quest",
+    "thompson": [
+      "A",
+      "D"
+    ],
+    "journey": "no"
+  },
+  "pilot": {
+    "named": {
+      "who": "Indra is king of the devas, gods who have lost their strength and must work with their rivals, the asuras.",
+      "where": "The story is set in the three worlds and on the shores of an ocean made of milk.",
+      "wants": "Both sides want the nectar of undying life hidden in the ocean.",
+      "obstacle": "The sides do not trust each other, and Vishnu has secretly promised the nectar to the devas alone.",
+      "repeats": "The churning brings up a new treasure or danger, and the two sides must decide who takes it.",
+      "opening": "Indra, king of the devas, who loses his power to a sage's curse and must join his enemies the asuras in churning the ocean for a nectar of undying life, as treasures and dangers rise from it."
+    },
+    "masked": {
+      "who": "Someone is king of a group, gods who have lost their strength and must work with their rivals, a group.",
+      "where": "The story is set in the three worlds and on the shores of a magical ocean.",
+      "wants": "Both sides want the nectar of undying life hidden in the ocean.",
+      "obstacle": "The sides do not trust each other, and someone has secretly promised the nectar to a group alone.",
+      "repeats": "The churning brings up a new treasure or danger, and the two sides must decide who takes it.",
+      "opening": "Someone, king of a group, who loses his power to a sage's curse and must join his enemies a group in churning the ocean for a nectar of undying life, as treasures and dangers rise from it."
+    }
+  },
+  "evidence": {
+    "page": {
+      "tag": "fact",
+      "source": "https://en.wikipedia.org/w/index.php?oldid=1387759902",
+      "date": "2026-12-30",
+      "reason": "The source of every field tagged fact."
+    },
+    "title": {
+      "tag": "fact"
+    },
+    "wikipedia_url": {
+      "tag": "fact"
+    },
+    "tradition": {
+      "tag": "judged",
+      "by": "a language model, writer writer-10",
+      "reason": "The lane's grouping of the page, see scripts/myths/candidates.json."
+    },
+    "tradition_name": {
+      "tag": "judged",
+      "by": "a language model, writer writer-10",
+      "reason": "As tradition."
+    },
+    "region": {
+      "tag": "judged",
+      "by": "a language model, writer writer-10",
+      "reason": "As tradition."
+    },
+    "people": {
+      "tag": "judged",
+      "by": "a language model, writer writer-10",
+      "reason": "Read off the page text by the writer; null when the text names none."
+    },
+    "period": {
+      "tag": "judged",
+      "by": "a language model, writer writer-10",
+      "reason": "Only when the page text states it."
+    },
+    "standing": {
+      "tag": "judged",
+      "by": "a language model, writer writer-10",
+      "reason": "The lane's note on whether the tradition is living; a caution, not a finding."
+    },
+    "care": {
+      "tag": "judged",
+      "by": "a language model, writer writer-10",
+      "reason": "The lane's caution for the tradition, plus what the writer found the page to say about sacred or restricted material."
+    },
+    "licence": {
+      "tag": "fact"
+    },
+    "summary": {
+      "tag": "judged",
+      "by": "a language model, writer writer-10",
+      "reason": "A writer's paraphrase of the page's lead and story sections, told to add nothing from elsewhere. Prompt: data/myths/asked/writer.md."
+    },
+    "codes": {
+      "tag": "fact",
+      "reason": "Tale-type and motif numbers the page itself states, each with the words that state it. A code Wikipedia gives is Wikipedia's claim about the index, not checked against the index."
+    },
+    "labels": {
+      "tag": "judged",
+      "by": "a language model, writer writer-10",
+      "reason": "The writer's own sorting into Booker's seven plots, Thompson's chapters and a journey shape. Labels only."
+    },
+    "pilot": {
+      "tag": "judged",
+      "by": "a language model, writer writer-10",
+      "reason": "The story restated as the opening situation of a series, and again with names masked, by the same writer from the same text."
+    }
+  }
+}

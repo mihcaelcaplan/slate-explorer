@@ -1,0 +1,120 @@
+{
+  "id": "kantele",
+  "title": "Väinämöinen makes the kantele",
+  "tradition": "finnic-baltic-uralic",
+  "tradition_name": "Finnic, Baltic, Hungarian and Sámi",
+  "region": "Northern and Eastern Europe",
+  "people": "Finnish",
+  "period": null,
+  "standing": "historical literature and living folk tradition",
+  "care": "Sámi narratives belong to a living Indigenous people. Only what the public page tells is used.",
+  "wikipedia_url": "https://en.wikipedia.org/wiki/Kantele",
+  "page": {
+    "title": "Kantele",
+    "url": "https://en.wikipedia.org/w/index.php?oldid=1318651962",
+    "revid": 1318651962,
+    "revised": "2025-10-25T05:34:11Z",
+    "fetched": "2026-12-30",
+    "dump": "2026-12-01"
+  },
+  "licence": "Source page: CC BY-SA 4.0, by the contributors to the Wikipedia page listed. No wording of the page is kept here.",
+  "summary": "In Finland's epic, the Kalevala, a mage named Väinämöinen builds the first kantele, a plucked string instrument. He uses the jaw of a huge pike for its body and hairs from the stallion of Hiisi for its strings. When it is played, all the animals of the forest come close to marvel at the sound. Later the kantele is lost, and he mourns it. He then makes a second one out of birch wood, stringing it with hair that a maiden gives willingly, and its magic is just as strong. When Christianity arrives and the ageless mage goes away from Kaleva, he leaves the instrument behind as his gift.",
+  "codes": [],
+  "labels": {
+    "booker": "none of these",
+    "thompson": [
+      "A",
+      "D"
+    ],
+    "journey": "no"
+  },
+  "pilot": {
+    "named": {
+      "who": "Väinämöinen is an ageless mage and the maker of the first kantele.",
+      "where": "The story is set in the land of Kaleva, a country of forests where music has magic in it.",
+      "wants": "He wants to make an instrument whose music can enchant all who hear it.",
+      "obstacle": "His first kantele is lost, and he must find new materials to make another.",
+      "repeats": "He gathers strange or freely given materials, builds and plays, and the creatures of the forest come to listen.",
+      "opening": "Väinämöinen, an ageless mage of Kaleva, who makes a magical kantele out of a huge pike's jaw, draws the forest creatures with its music and, after losing it, must find the materials to make another."
+    },
+    "masked": {
+      "who": "Someone is an ageless mage and the maker of the first stringed instrument.",
+      "where": "The story is set in the land of somewhere, a country of forests where music has magic in it.",
+      "wants": "He wants to make an instrument whose music can enchant all who hear it.",
+      "obstacle": "His first stringed instrument is lost, and he must find new materials to make another.",
+      "repeats": "He gathers strange or freely given materials, builds and plays, and the creatures of the forest come to listen.",
+      "opening": "Someone, an ageless mage of somewhere, who makes a magical stringed instrument out of a huge pike's jaw, draws the forest creatures with its music and, after losing it, must find the materials to make another."
+    }
+  },
+  "evidence": {
+    "page": {
+      "tag": "fact",
+      "source": "https://en.wikipedia.org/w/index.php?oldid=1318651962",
+      "date": "2026-12-30",
+      "reason": "The source of every field tagged fact."
+    },
+    "title": {
+      "tag": "fact"
+    },
+    "wikipedia_url": {
+      "tag": "fact"
+    },
+    "tradition": {
+      "tag": "judged",
+      "by": "a language model, writer writer-14",
+      "reason": "The lane's grouping of the page, see scripts/myths/candidates.json."
+    },
+    "tradition_name": {
+      "tag": "judged",
+      "by": "a language model, writer writer-14",
+      "reason": "As tradition."
+    },
+    "region": {
+      "tag": "judged",
+      "by": "a language model, writer writer-14",
+      "reason": "As tradition."
+    },
+    "people": {
+      "tag": "judged",
+      "by": "a language model, writer writer-14",
+      "reason": "Read off the page text by the writer; null when the text names none."
+    },
+    "period": {
+      "tag": "judged",
+      "by": "a language model, writer writer-14",
+      "reason": "Only when the page text states it."
+    },
+    "standing": {
+      "tag": "judged",
+      "by": "a language model, writer writer-14",
+      "reason": "The lane's note on whether the tradition is living; a caution, not a finding."
+    },
+    "care": {
+      "tag": "judged",
+      "by": "a language model, writer writer-14",
+      "reason": "The lane's caution for the tradition, plus what the writer found the page to say about sacred or restricted material."
+    },
+    "licence": {
+      "tag": "fact"
+    },
+    "summary": {
+      "tag": "judged",
+      "by": "a language model, writer writer-14",
+      "reason": "A writer's paraphrase of the page's lead and story sections, told to add nothing from elsewhere. Prompt: data/myths/asked/writer.md."
+    },
+    "codes": {
+      "tag": "fact",
+      "reason": "Tale-type and motif numbers the page itself states, each with the words that state it. A code Wikipedia gives is Wikipedia's claim about the index, not checked against the index."
+    },
+    "labels": {
+      "tag": "judged",
+      "by": "a language model, writer writer-14",
+      "reason": "The writer's own sorting into Booker's seven plots, Thompson's chapters and a journey shape. Labels only."
+    },
+    "pilot": {
+      "tag": "judged",
+      "by": "a language model, writer writer-14",
+      "reason": "The story restated as the opening situation of a series, and again with names masked, by the same writer from the same text."
+    }
+  }
+}

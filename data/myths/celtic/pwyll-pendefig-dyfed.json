@@ -1,0 +1,120 @@
+{
+  "id": "pwyll-pendefig-dyfed",
+  "title": "Pwyll Pendefig Dyfed (Pwyll, Prince of Dyfed)",
+  "tradition": "celtic",
+  "tradition_name": "Celtic (Irish, Welsh, Scottish, Breton)",
+  "region": "Northwestern Europe",
+  "people": "Welsh",
+  "period": "medieval",
+  "standing": "historical literature and living folk tradition",
+  "care": null,
+  "wikipedia_url": "https://en.wikipedia.org/wiki/Pwyll_Pendefig_Dyfed",
+  "page": {
+    "title": "Pwyll Pendefig Dyfed",
+    "url": "https://en.wikipedia.org/w/index.php?oldid=1321307197",
+    "revid": 1321307197,
+    "revised": "2025-11-09T21:17:35Z",
+    "fetched": "2026-12-30",
+    "dump": "2026-12-01"
+  },
+  "licence": "Source page: CC BY-SA 4.0, by the contributors to the Wikipedia page listed. No wording of the page is kept here.",
+  "summary": "Having offended Arawn, who rules the otherworld Annwn, Prince Pwyll makes amends by taking his shape and place for a year. He kills Arawn's rival Hafgan and they become friends. Later Pwyll meets Rhiannon, who has chosen him over her betrothed, Gwawl. A careless promise at the wedding feast gives her to Gwawl, but she wins free by means of a magic bag in which Gwawl is trapped. Their baby son vanishes the night he is born, and frightened attendants make it seem that she killed him. She does penance until Teyrnon, who has raised the boy, sees how like Pwyll he is and he is returned, named Pryderi.",
+  "codes": [],
+  "labels": {
+    "booker": "none of these",
+    "thompson": [
+      "F",
+      "K"
+    ],
+    "journey": "partly"
+  },
+  "pilot": {
+    "named": {
+      "who": "Pwyll is a prince married to Rhiannon, a clever woman who chose him over another man.",
+      "where": "The story is set in the princedom of Dyfed in legendary Wales, which borders the otherworld of Annwn.",
+      "wants": "They want to rule well together and to have an heir.",
+      "obstacle": "Their baby son has vanished and Rhiannon is wrongly blamed for his death.",
+      "repeats": "A stranger or marvel arrives, a hasty promise is made, and the couple must find a way out of it.",
+      "opening": "Pwyll, a prince of Dyfed who once ruled the otherworld in another man's shape, who marries the clever Rhiannon and must hold his court together when their newborn son vanishes and she is wrongly blamed."
+    },
+    "masked": {
+      "who": "Someone is a prince married to someone, a clever woman who chose him over another man.",
+      "where": "The story is set in the princedom of somewhere in legendary somewhere, which borders the otherworld of somewhere.",
+      "wants": "They want to rule well together and to have an heir.",
+      "obstacle": "Their baby son has vanished and someone is wrongly blamed for his death.",
+      "repeats": "A stranger or marvel arrives, a hasty promise is made, and the couple must find a way out of it.",
+      "opening": "Someone, a prince of somewhere who once ruled the otherworld in another man's shape, who marries the clever someone and must hold his court together when their newborn son vanishes and she is wrongly blamed."
+    }
+  },
+  "evidence": {
+    "page": {
+      "tag": "fact",
+      "source": "https://en.wikipedia.org/w/index.php?oldid=1321307197",
+      "date": "2026-12-30",
+      "reason": "The source of every field tagged fact."
+    },
+    "title": {
+      "tag": "fact"
+    },
+    "wikipedia_url": {
+      "tag": "fact"
+    },
+    "tradition": {
+      "tag": "judged",
+      "by": "a language model, writer writer-10",
+      "reason": "The lane's grouping of the page, see scripts/myths/candidates.json."
+    },
+    "tradition_name": {
+      "tag": "judged",
+      "by": "a language model, writer writer-10",
+      "reason": "As tradition."
+    },
+    "region": {
+      "tag": "judged",
+      "by": "a language model, writer writer-10",
+      "reason": "As tradition."
+    },
+    "people": {
+      "tag": "judged",
+      "by": "a language model, writer writer-10",
+      "reason": "Read off the page text by the writer; null when the text names none."
+    },
+    "period": {
+      "tag": "judged",
+      "by": "a language model, writer writer-10",
+      "reason": "Only when the page text states it."
+    },
+    "standing": {
+      "tag": "judged",
+      "by": "a language model, writer writer-10",
+      "reason": "The lane's note on whether the tradition is living; a caution, not a finding."
+    },
+    "care": {
+      "tag": "judged",
+      "by": "a language model, writer writer-10",
+      "reason": "The lane's caution for the tradition, plus what the writer found the page to say about sacred or restricted material."
+    },
+    "licence": {
+      "tag": "fact"
+    },
+    "summary": {
+      "tag": "judged",
+      "by": "a language model, writer writer-10",
+      "reason": "A writer's paraphrase of the page's lead and story sections, told to add nothing from elsewhere. Prompt: data/myths/asked/writer.md."
+    },
+    "codes": {
+      "tag": "fact",
+      "reason": "Tale-type and motif numbers the page itself states, each with the words that state it. A code Wikipedia gives is Wikipedia's claim about the index, not checked against the index."
+    },
+    "labels": {
+      "tag": "judged",
+      "by": "a language model, writer writer-10",
+      "reason": "The writer's own sorting into Booker's seven plots, Thompson's chapters and a journey shape. Labels only."
+    },
+    "pilot": {
+      "tag": "judged",
+      "by": "a language model, writer writer-10",
+      "reason": "The story restated as the opening situation of a series, and again with names masked, by the same writer from the same text."
+    }
+  }
+}

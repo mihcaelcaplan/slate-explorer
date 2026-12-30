@@ -1,0 +1,119 @@
+{
+  "id": "ruaumoko",
+  "title": "Origin story of Rūaumoko",
+  "tradition": "maori",
+  "tradition_name": "Māori",
+  "region": "Polynesia (Aotearoa New Zealand)",
+  "people": "Māori",
+  "period": null,
+  "standing": "living tradition; versions belong to particular iwi",
+  "care": "Narratives belong to iwi and hapū and differ between them. Only what the public page tells is used; tapu knowledge is not sought. Māori narratives belong to particular iwi and hapū and differ between them, and the text gives several versions.",
+  "wikipedia_url": "https://en.wikipedia.org/wiki/Rūaumoko",
+  "page": {
+    "title": "Rūaumoko",
+    "url": "https://en.wikipedia.org/w/index.php?oldid=1365223842",
+    "revid": 1365223842,
+    "revised": "2026-07-21T02:14:19Z",
+    "fetched": "2026-12-30",
+    "dump": "2026-12-01"
+  },
+  "licence": "Source page: CC BY-SA 4.0, by the contributors to the Wikipedia page listed. No wording of the page is kept here.",
+  "summary": "Tāne Mahuta forces apart his parents, Ranginui the Sky Father and Papatūānuku the Earth Mother. Ranginui weeps so much that his tears soak the land. To end this, the sons turn their mother face down, so that the parents can no longer see each other's grief. Rūaumoko, the youngest, is at her breast and is carried with her into the world below. Tama-kaka gives him fire to keep warm, and his movements cause earthquakes and volcanoes. The quakes also bring the earth's warmth or cold to the surface and so change the seasons. In other versions he stays in his mother's womb, in some to keep her company.",
+  "codes": [],
+  "labels": {
+    "booker": "none of these",
+    "thompson": [
+      "A"
+    ],
+    "journey": "no"
+  },
+  "pilot": {
+    "named": {
+      "who": "Rūaumoko is the youngest son of Ranginui, the Sky Father, and Papatūānuku, the Earth Mother.",
+      "where": "He lives in the world below the earth, with a fire for warmth, while his brothers live above.",
+      "wants": "His brothers want an end to their parents' weeping, and he stays close to his mother.",
+      "obstacle": "His parents have been parted, and turning his mother over has carried him underground.",
+      "repeats": "Rūaumoko moves below, and the land above shakes, erupts or changes season.",
+      "opening": "Rūaumoko, the youngest child of the Sky Father and the Earth Mother, who is carried into the world below when his brothers part their grieving parents, and whose movements there bring earthquakes, volcanoes and the changing seasons."
+    },
+    "masked": {
+      "who": "Someone is the youngest son of someone, the sky god, and someone, the earth goddess.",
+      "where": "He lives in the world below the earth, with a fire for warmth, while his brothers live above.",
+      "wants": "His brothers want an end to their parents' weeping, and he stays close to his mother.",
+      "obstacle": "His parents have been parted, and turning his mother over has carried him underground.",
+      "repeats": "Someone moves below, and the land above shakes, erupts or changes season.",
+      "opening": "Someone, the youngest child of the sky god and the earth goddess, who is carried into the world below when his brothers part their grieving parents, and whose movements there bring earthquakes, volcanoes and the changing seasons."
+    }
+  },
+  "evidence": {
+    "page": {
+      "tag": "fact",
+      "source": "https://en.wikipedia.org/w/index.php?oldid=1365223842",
+      "date": "2026-12-30",
+      "reason": "The source of every field tagged fact."
+    },
+    "title": {
+      "tag": "fact"
+    },
+    "wikipedia_url": {
+      "tag": "fact"
+    },
+    "tradition": {
+      "tag": "judged",
+      "by": "a language model, writer writer-09",
+      "reason": "The lane's grouping of the page, see scripts/myths/candidates.json."
+    },
+    "tradition_name": {
+      "tag": "judged",
+      "by": "a language model, writer writer-09",
+      "reason": "As tradition."
+    },
+    "region": {
+      "tag": "judged",
+      "by": "a language model, writer writer-09",
+      "reason": "As tradition."
+    },
+    "people": {
+      "tag": "judged",
+      "by": "a language model, writer writer-09",
+      "reason": "Read off the page text by the writer; null when the text names none."
+    },
+    "period": {
+      "tag": "judged",
+      "by": "a language model, writer writer-09",
+      "reason": "Only when the page text states it."
+    },
+    "standing": {
+      "tag": "judged",
+      "by": "a language model, writer writer-09",
+      "reason": "The lane's note on whether the tradition is living; a caution, not a finding."
+    },
+    "care": {
+      "tag": "judged",
+      "by": "a language model, writer writer-09",
+      "reason": "The lane's caution for the tradition, plus what the writer found the page to say about sacred or restricted material."
+    },
+    "licence": {
+      "tag": "fact"
+    },
+    "summary": {
+      "tag": "judged",
+      "by": "a language model, writer writer-09",
+      "reason": "A writer's paraphrase of the page's lead and story sections, told to add nothing from elsewhere. Prompt: data/myths/asked/writer.md."
+    },
+    "codes": {
+      "tag": "fact",
+      "reason": "Tale-type and motif numbers the page itself states, each with the words that state it. A code Wikipedia gives is Wikipedia's claim about the index, not checked against the index."
+    },
+    "labels": {
+      "tag": "judged",
+      "by": "a language model, writer writer-09",
+      "reason": "The writer's own sorting into Booker's seven plots, Thompson's chapters and a journey shape. Labels only."
+    },
+    "pilot": {
+      "tag": "judged",
+      "by": "a language model, writer writer-09",
+      "reason": "The story restated as the opening situation of a series, and again with names masked, by the same writer from the same text."
+    }
+  }
+}

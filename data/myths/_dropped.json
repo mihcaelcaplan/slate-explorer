@@ -1,0 +1,3570 @@
+{
+ "evidence": {
+  "tag": "calculated",
+  "method": "scripts/myths/fetch.py and ask.py: titles tried and not kept, with the reason"
+ },
+ "dropped": [
+  {
+   "tradition": "greek",
+   "title": "Antigone",
+   "page": "Antigone",
+   "reason": "page too short to hold a story"
+  },
+  {
+   "tradition": "greek",
+   "title": "Medea",
+   "page": "Medea",
+   "reason": "not needed: the tradition already has its share"
+  },
+  {
+   "tradition": "greek",
+   "title": "Atalanta",
+   "page": "Atalanta",
+   "reason": "not needed: the tradition already has its share"
+  },
+  {
+   "tradition": "greek",
+   "title": "Phaethon",
+   "page": "Phaethon",
+   "reason": "not needed: the tradition already has its share"
+  },
+  {
+   "tradition": "greek",
+   "title": "Bellerophon",
+   "page": "Bellerophon",
+   "reason": "not needed: the tradition already has its share"
+  },
+  {
+   "tradition": "greek",
+   "title": "Tantalus",
+   "page": "Tantalus",
+   "reason": "not needed: the tradition already has its share"
+  },
+  {
+   "tradition": "greek",
+   "title": "Deucalion",
+   "page": "Deucalion",
+   "reason": "not needed: the tradition already has its share"
+  },
+  {
+   "tradition": "greek",
+   "title": "Baucis and Philemon",
+   "page": "Baucis and Philemon",
+   "reason": "not needed: the tradition already has its share"
+  },
+  {
+   "tradition": "greek",
+   "title": "Echo (mythology)",
+   "page": "Echo (mythology)",
+   "reason": "page too short to hold a story"
+  },
+  {
+   "tradition": "greek",
+   "title": "Niobe",
+   "page": "Niobe",
+   "reason": "not needed: the tradition already has its share"
+  },
+  {
+   "tradition": "greek",
+   "title": "Philomela",
+   "page": "Philomela",
+   "reason": "not needed: the tradition already has its share"
+  },
+  {
+   "tradition": "greek",
+   "title": "Actaeon",
+   "page": "Actaeon",
+   "reason": "not needed: the tradition already has its share"
+  },
+  {
+   "tradition": "greek",
+   "title": "Judgement of Paris",
+   "page": "Judgement of Paris",
+   "reason": "not needed: the tradition already has its share"
+  },
+  {
+   "tradition": "greek",
+   "title": "Alcestis",
+   "page": "Alcestis",
+   "reason": "not needed: the tradition already has its share"
+  },
+  {
+   "tradition": "roman",
+   "title": "Horatii and Curiatii",
+   "page": "Horatii and Curiatii",
+   "reason": "page too short to hold a story"
+  },
+  {
+   "tradition": "roman",
+   "title": "Horatius Cocles",
+   "page": "Horatius Cocles",
+   "reason": "page too short to hold a story"
+  },
+  {
+   "tradition": "roman",
+   "title": "Cloelia",
+   "page": "Cloelia",
+   "reason": "page too short to hold a story"
+  },
+  {
+   "tradition": "norse",
+   "title": "Útgarða-Loki",
+   "page": "Útgarða-Loki",
+   "reason": "page too short to hold a story"
+  },
+  {
+   "tradition": "norse",
+   "title": "Wayland the Smith",
+   "page": "Wayland the Smith",
+   "reason": "page too short to hold a story"
+  },
+  {
+   "tradition": "norse",
+   "title": "Ask and Embla",
+   "page": "Ask and Embla",
+   "reason": "page too short to hold a story"
+  },
+  {
+   "tradition": "norse",
+   "title": "Svaðilfari",
+   "page": "Svaðilfari",
+   "reason": "page too short to hold a story"
+  },
+  {
+   "tradition": "norse",
+   "title": "Starkad",
+   "page": "Starkad",
+   "reason": "page too short to hold a story"
+  },
+  {
+   "tradition": "norse",
+   "title": "Geirröðr",
+   "page": "Geirröðr",
+   "reason": "page too short to hold a story"
+  },
+  {
+   "tradition": "norse",
+   "title": "Þjazi",
+   "page": "Þjazi",
+   "reason": "page too short to hold a story"
+  },
+  {
+   "tradition": "norse",
+   "title": "Alvíssmál",
+   "page": "Alvíssmál",
+   "reason": "not needed: the tradition already has its share"
+  },
+  {
+   "tradition": "norse",
+   "title": "Ragnar Lodbrok",
+   "page": "Ragnar Lodbrok",
+   "reason": "not needed: the tradition already has its share"
+  },
+  {
+   "tradition": "norse",
+   "title": "Frithiof's Saga",
+   "page": "Frithiof's Saga",
+   "reason": "not needed: the tradition already has its share"
+  },
+  {
+   "tradition": "norse",
+   "title": "Örvar-Oddr",
+   "page": "Örvar-Oddr",
+   "reason": "not needed: the tradition already has its share"
+  },
+  {
+   "tradition": "norse",
+   "title": "Amleth",
+   "page": "Amleth",
+   "reason": "not needed: the tradition already has its share"
+  },
+  {
+   "tradition": "mesopotamian",
+   "title": "Inanna's Descent into the Netherworld",
+   "reason": "no page of that title in the dump"
+  },
+  {
+   "tradition": "mesopotamian",
+   "title": "Nergal and Ereshkigal",
+   "reason": "no page of that title in the dump"
+  },
+  {
+   "tradition": "mesopotamian",
+   "title": "Erra (god)",
+   "page": "Erra (god)",
+   "reason": "page too short to hold a story"
+  },
+  {
+   "tradition": "mesopotamian",
+   "title": "Inanna and Ebih",
+   "reason": "no page of that title in the dump"
+  },
+  {
+   "tradition": "mesopotamian",
+   "title": "Sargon of Akkad",
+   "page": "Sargon of Akkad",
+   "reason": "not needed: the tradition already has its share"
+  },
+  {
+   "tradition": "mesopotamian",
+   "title": "Ludlul bēl nēmeqi",
+   "page": "Ludlul bēl nēmeqi",
+   "reason": "not needed: the tradition already has its share"
+  },
+  {
+   "tradition": "mesopotamian",
+   "title": "Enki and the World Order",
+   "reason": "no page of that title in the dump"
+  },
+  {
+   "tradition": "mesopotamian",
+   "title": "Ninurta's Journey to Eridu",
+   "reason": "no page of that title in the dump"
+  },
+  {
+   "tradition": "mesopotamian",
+   "title": "Gilgamesh, Enkidu, and the Netherworld",
+   "page": "Gilgamesh, Enkidu, and the Netherworld",
+   "reason": "not needed: the tradition already has its share"
+  },
+  {
+   "tradition": "mesopotamian",
+   "title": "Marriage of Martu",
+   "reason": "no page of that title in the dump"
+  },
+  {
+   "tradition": "anatolian-levantine",
+   "title": "Hedammu",
+   "reason": "no page of that title in the dump"
+  },
+  {
+   "tradition": "anatolian-levantine",
+   "title": "Song of Kumarbi",
+   "reason": "same page as another candidate (Kumarbi)"
+  },
+  {
+   "tradition": "anatolian-levantine",
+   "title": "Appu",
+   "reason": "a list of meanings, not an article"
+  },
+  {
+   "tradition": "anatolian-levantine",
+   "title": "Kessi",
+   "page": "Kessi",
+   "reason": "page too short to hold a story"
+  },
+  {
+   "tradition": "egyptian",
+   "title": "Setne Khamwas and Naneferkaptah",
+   "reason": "no page of that title in the dump"
+  },
+  {
+   "tradition": "egyptian",
+   "title": "Apep",
+   "page": "Apophis",
+   "reason": "page too short to hold a story"
+  },
+  {
+   "tradition": "egyptian",
+   "title": "Bentresh stela",
+   "page": "Bentresh stela",
+   "reason": "page too short to hold a story"
+  },
+  {
+   "tradition": "egyptian",
+   "title": "Famine Stela",
+   "page": "Famine Stela",
+   "reason": "page too short to hold a story"
+  },
+  {
+   "tradition": "egyptian",
+   "title": "Dream Stele",
+   "page": "Dream Stele",
+   "reason": "page too short to hold a story"
+  },
+  {
+   "tradition": "egyptian",
+   "title": "The Prince of Bekhten",
+   "reason": "no page of that title in the dump"
+  },
+  {
+   "tradition": "egyptian",
+   "title": "Myth of the Heavenly Cow",
+   "reason": "no page of that title in the dump"
+  },
+  {
+   "tradition": "egyptian",
+   "title": "Ancient Egyptian creation myths",
+   "page": "Ancient Egyptian creation myths",
+   "reason": "not needed: the tradition already has its share"
+  },
+  {
+   "tradition": "hindu",
+   "title": "Nachiketa",
+   "page": "Nachiketa",
+   "reason": "page too short to hold a story"
+  },
+  {
+   "tradition": "hindu",
+   "title": "Gajendra Moksha",
+   "page": "Gajendra Moksha",
+   "reason": "not needed: the tradition already has its share"
+  },
+  {
+   "tradition": "hindu",
+   "title": "Urvashi",
+   "page": "Urvashi",
+   "reason": "not needed: the tradition already has its share"
+  },
+  {
+   "tradition": "hindu",
+   "title": "Bhagiratha",
+   "page": "Bhagiratha",
+   "reason": "not needed: the tradition already has its share"
+  },
+  {
+   "tradition": "hindu",
+   "title": "Shibi (king)",
+   "page": "Shibi (king)",
+   "reason": "not needed: the tradition already has its share"
+  },
+  {
+   "tradition": "hindu",
+   "title": "Yayati",
+   "page": "Yayati",
+   "reason": "not needed: the tradition already has its share"
+  },
+  {
+   "tradition": "hindu",
+   "title": "Kacha (sage)",
+   "page": "Kacha (sage)",
+   "reason": "not needed: the tradition already has its share"
+  },
+  {
+   "tradition": "hindu",
+   "title": "The Brahmin and the Mongoose",
+   "page": "The Brahmin and the Mongoose",
+   "reason": "not needed: the tradition already has its share"
+  },
+  {
+   "tradition": "hindu",
+   "title": "The Blue Jackal",
+   "page": "The Blue Jackal",
+   "reason": "page too short to hold a story"
+  },
+  {
+   "tradition": "hindu",
+   "title": "Ahalya",
+   "page": "Ahalya",
+   "reason": "not needed: the tradition already has its share"
+  },
+  {
+   "tradition": "hindu",
+   "title": "Shravana Kumara",
+   "page": "Shravana Kumara",
+   "reason": "not needed: the tradition already has its share"
+  },
+  {
+   "tradition": "hindu",
+   "title": "Satyavati",
+   "page": "Satyavati",
+   "reason": "not needed: the tradition already has its share"
+  },
+  {
+   "tradition": "hindu",
+   "title": "Karna",
+   "page": "Karna",
+   "reason": "not needed: the tradition already has its share"
+  },
+  {
+   "tradition": "hindu",
+   "title": "Abhimanyu",
+   "page": "Abhimanyu",
+   "reason": "not needed: the tradition already has its share"
+  },
+  {
+   "tradition": "buddhist-jataka",
+   "title": "The Banyan Deer",
+   "reason": "no page of that title in the dump"
+  },
+  {
+   "tradition": "buddhist-jataka",
+   "title": "Śaśajātaka",
+   "reason": "no page of that title in the dump"
+  },
+  {
+   "tradition": "buddhist-jataka",
+   "title": "The Monkey and the Crocodile",
+   "reason": "no page of that title in the dump"
+  },
+  {
+   "tradition": "buddhist-jataka",
+   "title": "Mahajanaka",
+   "reason": "same page as another candidate (Mahānipāta Jātaka)"
+  },
+  {
+   "tradition": "buddhist-jataka",
+   "title": "Nimi Jataka",
+   "reason": "no page of that title in the dump"
+  },
+  {
+   "tradition": "buddhist-jataka",
+   "title": "The Ass in the Lion's Skin",
+   "page": "The Ass in the Lion's Skin",
+   "reason": "page too short to hold a story"
+  },
+  {
+   "tradition": "buddhist-jataka",
+   "title": "Mahākapi Jātaka",
+   "reason": "no page of that title in the dump"
+  },
+  {
+   "tradition": "buddhist-jataka",
+   "title": "The Mouse Turned into a Maid",
+   "page": "The Mouse Turned into a Maid",
+   "reason": "page too short to hold a story"
+  },
+  {
+   "tradition": "buddhist-jataka",
+   "title": "Suvannasama Jataka",
+   "reason": "no page of that title in the dump"
+  },
+  {
+   "tradition": "buddhist-jataka",
+   "title": "Temiya Jataka",
+   "reason": "no page of that title in the dump"
+  },
+  {
+   "tradition": "buddhist-jataka",
+   "title": "Vidhura Pandita Jataka",
+   "reason": "no page of that title in the dump"
+  },
+  {
+   "tradition": "buddhist-jataka",
+   "title": "Bhuridatta Jataka",
+   "reason": "no page of that title in the dump"
+  },
+  {
+   "tradition": "buddhist-jataka",
+   "title": "Candakumara Jataka",
+   "reason": "no page of that title in the dump"
+  },
+  {
+   "tradition": "buddhist-jataka",
+   "title": "Narada Jataka",
+   "reason": "no page of that title in the dump"
+  },
+  {
+   "tradition": "buddhist-jataka",
+   "title": "Mahosadha Jataka",
+   "reason": "no page of that title in the dump"
+  },
+  {
+   "tradition": "buddhist-jataka",
+   "title": "The Golden Goose",
+   "page": "The Golden Goose",
+   "reason": "not needed: the tradition already has its share"
+  },
+  {
+   "tradition": "buddhist-jataka",
+   "title": "Patacara",
+   "page": "Patacara",
+   "reason": "not needed: the tradition already has its share"
+  },
+  {
+   "tradition": "buddhist-jataka",
+   "title": "Sudhana",
+   "page": "Sudhana",
+   "reason": "not needed: the tradition already has its share"
+  },
+  {
+   "tradition": "buddhist-jataka",
+   "title": "Chaddanta",
+   "reason": "no page of that title in the dump"
+  },
+  {
+   "tradition": "buddhist-jataka",
+   "title": "The Great Renunciation",
+   "reason": "no page of that title in the dump"
+  },
+  {
+   "tradition": "buddhist-jataka",
+   "title": "Vyaghri Jataka",
+   "reason": "no page of that title in the dump"
+  },
+  {
+   "tradition": "buddhist-jataka",
+   "title": "Prince Sattva",
+   "page": "Prince Sattva",
+   "reason": "page too short to hold a story"
+  },
+  {
+   "tradition": "buddhist-jataka",
+   "title": "Sumedha",
+   "page": "Sumedha",
+   "reason": "not needed: the tradition already has its share"
+  },
+  {
+   "tradition": "chinese",
+   "title": "Hua Mulan",
+   "page": "Hua Mulan",
+   "reason": "page too short to hold a story"
+  },
+  {
+   "tradition": "chinese",
+   "title": "Chenxiang",
+   "page": "Agarwood",
+   "reason": "not needed: the tradition already has its share"
+  },
+  {
+   "tradition": "chinese",
+   "title": "Peach Blossom Spring",
+   "page": "The Peach Blossom Spring",
+   "reason": "not needed: the tradition already has its share"
+  },
+  {
+   "tradition": "chinese",
+   "title": "The Painted Skin",
+   "page": "The Painted Skin",
+   "reason": "not needed: the tradition already has its share"
+  },
+  {
+   "tradition": "chinese",
+   "title": "Battle of Zhuolu",
+   "page": "Battle of Zhuolu",
+   "reason": "not needed: the tradition already has its share"
+  },
+  {
+   "tradition": "chinese",
+   "title": "Gun (Chinese mythology)",
+   "page": "Gun, Earl of Chong",
+   "reason": "not needed: the tradition already has its share"
+  },
+  {
+   "tradition": "chinese",
+   "title": "Eight Immortals",
+   "page": "Eight Immortals",
+   "reason": "not needed: the tradition already has its share"
+  },
+  {
+   "tradition": "chinese",
+   "title": "Zhong Kui",
+   "page": "Zhong Kui",
+   "reason": "not needed: the tradition already has its share"
+  },
+  {
+   "tradition": "chinese",
+   "title": "Tian Xian Pei",
+   "page": "Dong Yong and the Seventh Fairy",
+   "reason": "not needed: the tradition already has its share"
+  },
+  {
+   "tradition": "chinese",
+   "title": "Shennong",
+   "page": "Shennong",
+   "reason": "not needed: the tradition already has its share"
+  },
+  {
+   "tradition": "chinese",
+   "title": "Fuxi",
+   "page": "Fuxi",
+   "reason": "not needed: the tradition already has its share"
+  },
+  {
+   "tradition": "chinese",
+   "title": "The Orphan of Zhao",
+   "page": "The Orphan of Zhao",
+   "reason": "not needed: the tradition already has its share"
+  },
+  {
+   "tradition": "chinese",
+   "title": "Ganjiang and Moye",
+   "reason": "no page of that title in the dump"
+  },
+  {
+   "tradition": "chinese",
+   "title": "Mulian Rescues His Mother",
+   "page": "Mulian Rescues His Mother",
+   "reason": "not needed: the tradition already has its share"
+  },
+  {
+   "tradition": "japanese",
+   "title": "Tsuru no Ongaeshi",
+   "page": "Tsuru no Ongaeshi",
+   "reason": "page too short to hold a story"
+  },
+  {
+   "tradition": "japanese",
+   "title": "Yamato Takeru",
+   "page": "Yamato Takeru",
+   "reason": "not needed: the tradition already has its share"
+  },
+  {
+   "tradition": "japanese",
+   "title": "Tamamo-no-Mae",
+   "page": "Tamamo-no-Mae",
+   "reason": "not needed: the tradition already has its share"
+  },
+  {
+   "tradition": "japanese",
+   "title": "Bunbuku Chagama",
+   "page": "Bunbuku Chagama",
+   "reason": "not needed: the tradition already has its share"
+  },
+  {
+   "tradition": "japanese",
+   "title": "The Crab and the Monkey",
+   "page": "The Crab and the Monkey",
+   "reason": "not needed: the tradition already has its share"
+  },
+  {
+   "tradition": "japanese",
+   "title": "Kasa Jizō",
+   "page": "Kasa Jizō",
+   "reason": "not needed: the tradition already has its share"
+  },
+  {
+   "tradition": "japanese",
+   "title": "Hagoromo (play)",
+   "page": "Hagoromo (play)",
+   "reason": "not needed: the tradition already has its share"
+  },
+  {
+   "tradition": "japanese",
+   "title": "Shuten-dōji",
+   "page": "Shuten-dōji",
+   "reason": "not needed: the tradition already has its share"
+  },
+  {
+   "tradition": "japanese",
+   "title": "Ōkuninushi",
+   "page": "Ōkuninushi",
+   "reason": "not needed: the tradition already has its share"
+  },
+  {
+   "tradition": "japanese",
+   "title": "Kuzunoha",
+   "page": "Kuzunoha",
+   "reason": "not needed: the tradition already has its share"
+  },
+  {
+   "tradition": "japanese",
+   "title": "Kiyohime",
+   "page": "Kiyohime",
+   "reason": "not needed: the tradition already has its share"
+  },
+  {
+   "tradition": "japanese",
+   "title": "Tawara Tōda",
+   "reason": "no page of that title in the dump"
+  },
+  {
+   "tradition": "japanese",
+   "title": "Hachikazuki",
+   "page": "Hachikazuki",
+   "reason": "not needed: the tradition already has its share"
+  },
+  {
+   "tradition": "japanese",
+   "title": "Banchō Sarayashiki",
+   "page": "Banchō Sarayashiki",
+   "reason": "not needed: the tradition already has its share"
+  },
+  {
+   "tradition": "ainu-ryukyuan",
+   "title": "Ainu mythology",
+   "page": "Ainu religion",
+   "reason": "page too short to hold a story"
+  },
+  {
+   "tradition": "ainu-ryukyuan",
+   "title": "Tametomo",
+   "reason": "no page of that title in the dump"
+  },
+  {
+   "tradition": "korean",
+   "title": "Dangun",
+   "page": "Tan'gun",
+   "reason": "page too short to hold a story"
+  },
+  {
+   "tradition": "korean",
+   "title": "Bari gongju",
+   "reason": "no page of that title in the dump"
+  },
+  {
+   "tradition": "korean",
+   "title": "The Fairy and the Woodcutter",
+   "reason": "no page of that title in the dump"
+  },
+  {
+   "tradition": "korean",
+   "title": "Segyeong Bonpuri",
+   "reason": "no page of that title in the dump"
+  },
+  {
+   "tradition": "korean",
+   "title": "Samgong Bonpuri",
+   "reason": "no page of that title in the dump"
+  },
+  {
+   "tradition": "korean",
+   "title": "Woncheongang Bonpuri",
+   "reason": "no page of that title in the dump"
+  },
+  {
+   "tradition": "korean",
+   "title": "Jangja-mot legend",
+   "reason": "no page of that title in the dump"
+  },
+  {
+   "tradition": "korean",
+   "title": "Chogong Bonpuri",
+   "reason": "no page of that title in the dump"
+  },
+  {
+   "tradition": "korean",
+   "title": "Suro of Geumgwan Gaya",
+   "page": "Suro of Geumgwan Gaya",
+   "reason": "not needed: the tradition already has its share"
+  },
+  {
+   "tradition": "korean",
+   "title": "Ondal",
+   "page": "Andal, Paschim Bardhaman",
+   "reason": "page too short to hold a story"
+  },
+  {
+   "tradition": "korean",
+   "title": "Seodong-yo",
+   "reason": "no page of that title in the dump"
+  },
+  {
+   "tradition": "korean",
+   "title": "Chilseong Bonpuri",
+   "reason": "no page of that title in the dump"
+  },
+  {
+   "tradition": "korean",
+   "title": "Gasin faith",
+   "page": "Gasin faith",
+   "reason": "page too short to hold a story"
+  },
+  {
+   "tradition": "korean",
+   "title": "Sugungga",
+   "page": "Sugungga",
+   "reason": "not needed: the tradition already has its share"
+  },
+  {
+   "tradition": "inner-asian",
+   "title": "Ergenekon",
+   "reason": "a list of meanings, not an article"
+  },
+  {
+   "tradition": "inner-asian",
+   "title": "Kyrk Kyz",
+   "reason": "no page of that title in the dump"
+  },
+  {
+   "tradition": "inner-asian",
+   "title": "Nyurgun Bootur the Swift",
+   "reason": "no page of that title in the dump"
+  },
+  {
+   "tradition": "inner-asian",
+   "title": "Bamsi Beyrek",
+   "page": "Bamsi Beyrek",
+   "reason": "page too short to hold a story"
+  },
+  {
+   "tradition": "inner-asian",
+   "title": "Tepegöz",
+   "page": "Tepegöz",
+   "reason": "page too short to hold a story"
+  },
+  {
+   "tradition": "inner-asian",
+   "title": "Maadai-Kara",
+   "reason": "no page of that title in the dump"
+  },
+  {
+   "tradition": "inner-asian",
+   "title": "Gesar",
+   "reason": "same page as another candidate (Epic of King Gesar)"
+  },
+  {
+   "tradition": "southeast-asian",
+   "title": "Jaka Tarub",
+   "reason": "no page of that title in the dump"
+  },
+  {
+   "tradition": "southeast-asian",
+   "title": "Sơn Tinh – Thủy Tinh",
+   "page": "Sơn Tinh – Thủy Tinh",
+   "reason": "not needed: the tradition already has its share"
+  },
+  {
+   "tradition": "southeast-asian",
+   "title": "The Story of Tấm and Cám",
+   "page": "The Story of Tấm and Cám",
+   "reason": "not needed: the tradition already has its share"
+  },
+  {
+   "tradition": "southeast-asian",
+   "title": "Thạch Sanh",
+   "page": "The Story of Thạch Sanh",
+   "reason": "not needed: the tradition already has its share"
+  },
+  {
+   "tradition": "southeast-asian",
+   "title": "Mahsuri",
+   "page": "Mahsuri",
+   "reason": "not needed: the tradition already has its share"
+  },
+  {
+   "tradition": "southeast-asian",
+   "title": "Puteri Gunung Ledang",
+   "page": "Legend of Puteri Gunung Ledang",
+   "reason": "page too short to hold a story"
+  },
+  {
+   "tradition": "southeast-asian",
+   "title": "Keong Emas",
+   "page": "Keong Emas",
+   "reason": "not needed: the tradition already has its share"
+  },
+  {
+   "tradition": "southeast-asian",
+   "title": "Preah Ko Preah Keo",
+   "page": "Preah Ko Preah Keo",
+   "reason": "not needed: the tradition already has its share"
+  },
+  {
+   "tradition": "southeast-asian",
+   "title": "Krai Thong",
+   "page": "Krai Thong",
+   "reason": "not needed: the tradition already has its share"
+  },
+  {
+   "tradition": "southeast-asian",
+   "title": "The Twelve Sisters",
+   "page": "The Twelve Sisters",
+   "reason": "not needed: the tradition already has its share"
+  },
+  {
+   "tradition": "southeast-asian",
+   "title": "Mae Nak Phra Khanong",
+   "page": "Mae Nak Phra Khanong",
+   "reason": "not needed: the tradition already has its share"
+  },
+  {
+   "tradition": "southeast-asian",
+   "title": "La Galigo",
+   "page": "La Galigo",
+   "reason": "page too short to hold a story"
+  },
+  {
+   "tradition": "southeast-asian",
+   "title": "Darangen",
+   "page": "Darangen",
+   "reason": "not needed: the tradition already has its share"
+  },
+  {
+   "tradition": "southeast-asian",
+   "title": "Lạc Long Quân",
+   "page": "Lạc Long Quân",
+   "reason": "not needed: the tradition already has its share"
+  },
+  {
+   "tradition": "yoruba",
+   "title": "Shango",
+   "page": "Shango",
+   "reason": "page too short to hold a story"
+  },
+  {
+   "tradition": "yoruba",
+   "title": "Ọrunmila",
+   "page": "Ọrunmila",
+   "reason": "page too short to hold a story"
+  },
+  {
+   "tradition": "yoruba",
+   "title": "Eshu",
+   "page": "Eshu",
+   "reason": "page too short to hold a story"
+  },
+  {
+   "tradition": "yoruba",
+   "title": "Ọya",
+   "page": "Ọya",
+   "reason": "page too short to hold a story"
+  },
+  {
+   "tradition": "yoruba",
+   "title": "Ogun",
+   "page": "Ogun",
+   "reason": "page too short to hold a story"
+  },
+  {
+   "tradition": "yoruba",
+   "title": "Aganju",
+   "page": "Aganju",
+   "reason": "page too short to hold a story"
+  },
+  {
+   "tradition": "yoruba",
+   "title": "Osanyin",
+   "page": "Ọsanyìn",
+   "reason": "page too short to hold a story"
+  },
+  {
+   "tradition": "yoruba",
+   "title": "Olodumare",
+   "page": "Ọlọrun",
+   "reason": "page too short to hold a story"
+  },
+  {
+   "tradition": "yoruba",
+   "title": "Ijapa",
+   "reason": "no page of that title in the dump"
+  },
+  {
+   "tradition": "yoruba",
+   "title": "Sàngó",
+   "page": "Shango",
+   "reason": "page too short to hold a story"
+  },
+  {
+   "tradition": "yoruba",
+   "title": "Queen Luwoo",
+   "reason": "no page of that title in the dump"
+  },
+  {
+   "tradition": "yoruba",
+   "title": "Ọbalúayé",
+   "reason": "no page of that title in the dump"
+  },
+  {
+   "tradition": "akan",
+   "title": "Nyame",
+   "page": "Nyankapon-Nyame-Odomankoma",
+   "reason": "page too short to hold a story"
+  },
+  {
+   "tradition": "akan",
+   "title": "Golden Stool",
+   "page": "Golden Stool",
+   "reason": "page too short to hold a story"
+  },
+  {
+   "tradition": "akan",
+   "title": "Anansesem",
+   "reason": "no page of that title in the dump"
+  },
+  {
+   "tradition": "akan",
+   "title": "Tano (Ta Kora)",
+   "page": "Tano (Ta Kora)",
+   "reason": "page too short to hold a story"
+  },
+  {
+   "tradition": "akan",
+   "title": "Owuo",
+   "page": "Owuo",
+   "reason": "page too short to hold a story"
+  },
+  {
+   "tradition": "akan",
+   "title": "Abosom",
+   "reason": "same page as another candidate (Akan religion)"
+  },
+  {
+   "tradition": "akan",
+   "title": "Okomfo Anokye",
+   "page": "Okomfo Anokye",
+   "reason": "page too short to hold a story"
+  },
+  {
+   "tradition": "akan",
+   "title": "Ntikuma",
+   "reason": "no page of that title in the dump"
+  },
+  {
+   "tradition": "akan",
+   "title": "Bosomtwe",
+   "reason": "no page of that title in the dump"
+  },
+  {
+   "tradition": "west-central-east-african",
+   "title": "Fumo Liyongo",
+   "page": "Fumo Liyongo",
+   "reason": "page too short to hold a story"
+  },
+  {
+   "tradition": "west-central-east-african",
+   "title": "Aido-Hwedo",
+   "reason": "no page of that title in the dump"
+  },
+  {
+   "tradition": "west-central-east-african",
+   "title": "Nyambe",
+   "page": "Nyambe",
+   "reason": "page too short to hold a story"
+  },
+  {
+   "tradition": "west-central-east-african",
+   "title": "Ryangombe",
+   "reason": "no page of that title in the dump"
+  },
+  {
+   "tradition": "west-central-east-african",
+   "title": "Gikuyu and Mumbi",
+   "reason": "no page of that title in the dump"
+  },
+  {
+   "tradition": "west-central-east-african",
+   "title": "Epic of Silamaka",
+   "reason": "no page of that title in the dump"
+  },
+  {
+   "tradition": "west-central-east-african",
+   "title": "Lianja",
+   "reason": "no page of that title in the dump"
+  },
+  {
+   "tradition": "west-central-east-african",
+   "title": "Ozidi Saga",
+   "reason": "no page of that title in the dump"
+  },
+  {
+   "tradition": "west-central-east-african",
+   "title": "Dausi",
+   "reason": "no page of that title in the dump"
+  },
+  {
+   "tradition": "west-central-east-african",
+   "title": "Abuk (mythology)",
+   "page": "Abuk (mythology)",
+   "reason": "page too short to hold a story"
+  },
+  {
+   "tradition": "west-central-east-african",
+   "title": "Kibuka",
+   "reason": "no page of that title in the dump"
+  },
+  {
+   "tradition": "west-central-east-african",
+   "title": "Wanga (mythology)",
+   "page": "Wanga (mythology)",
+   "reason": "page too short to hold a story"
+  },
+  {
+   "tradition": "west-central-east-african",
+   "title": "Legba",
+   "page": "Papa Legba",
+   "reason": "not needed: the tradition already has its share"
+  },
+  {
+   "tradition": "west-central-east-african",
+   "title": "Oghene",
+   "reason": "a list of meanings, not an article"
+  },
+  {
+   "tradition": "southern-african",
+   "title": "Unkulunkulu",
+   "page": "Unkulunkulu",
+   "reason": "page too short to hold a story"
+  },
+  {
+   "tradition": "southern-african",
+   "title": "Nomkhubulwane",
+   "reason": "no page of that title in the dump"
+  },
+  {
+   "tradition": "southern-african",
+   "title": "Inkanyamba",
+   "page": "Inkanyamba",
+   "reason": "page too short to hold a story"
+  },
+  {
+   "tradition": "southern-african",
+   "title": "Umvelinqangi",
+   "page": "Umvelinqangi",
+   "reason": "page too short to hold a story"
+  },
+  {
+   "tradition": "southern-african",
+   "title": "Lightning bird",
+   "page": "Lightning bird",
+   "reason": "page too short to hold a story"
+  },
+  {
+   "tradition": "southern-african",
+   "title": "Zulu traditional religion",
+   "page": "Zulu traditional religion",
+   "reason": "page too short to hold a story"
+  },
+  {
+   "tradition": "southern-african",
+   "title": "Mbaba Mwana Waresa",
+   "reason": "no page of that title in the dump"
+  },
+  {
+   "tradition": "southern-african",
+   "title": "Tsui-ǁgoab",
+   "reason": "no page of that title in the dump"
+  },
+  {
+   "tradition": "southern-african",
+   "title": "ǃXu",
+   "page": "ǃXu",
+   "reason": "page too short to hold a story"
+  },
+  {
+   "tradition": "southern-african",
+   "title": "Moshanyana",
+   "reason": "no page of that title in the dump"
+  },
+  {
+   "tradition": "southern-african",
+   "title": "Kholumolumo",
+   "page": "Kholumolumo",
+   "reason": "page too short to hold a story"
+  },
+  {
+   "tradition": "southern-african",
+   "title": "Uthlanga",
+   "page": "Uhlanga",
+   "reason": "page too short to hold a story"
+  },
+  {
+   "tradition": "southern-african",
+   "title": "Tintibane",
+   "reason": "no page of that title in the dump"
+  },
+  {
+   "tradition": "southern-african",
+   "title": "Nomkhubulwana",
+   "reason": "no page of that title in the dump"
+  },
+  {
+   "tradition": "southern-african",
+   "title": "Usilosimapundu",
+   "reason": "no page of that title in the dump"
+  },
+  {
+   "tradition": "southern-african",
+   "title": "Sikhulumi",
+   "reason": "no page of that title in the dump"
+  },
+  {
+   "tradition": "southern-african",
+   "title": "Tselane",
+   "reason": "no page of that title in the dump"
+  },
+  {
+   "tradition": "southern-african",
+   "title": "Demane and Demazana",
+   "reason": "no page of that title in the dump"
+  },
+  {
+   "tradition": "southern-african",
+   "title": "Khodumodumo",
+   "reason": "no page of that title in the dump"
+  },
+  {
+   "tradition": "maori",
+   "title": "Rangi and Papa",
+   "page": "Rangi and Papa",
+   "reason": "page too short to hold a story"
+  },
+  {
+   "tradition": "maori",
+   "title": "Tāne",
+   "page": "Tāne",
+   "reason": "page too short to hold a story"
+  },
+  {
+   "tradition": "maori",
+   "title": "Hine-nui-te-pō",
+   "page": "Hine-nui-te-pō",
+   "reason": "page too short to hold a story"
+  },
+  {
+   "tradition": "maori",
+   "title": "Rona (Māori mythology)",
+   "reason": "no page of that title in the dump"
+  },
+  {
+   "tradition": "maori",
+   "title": "Tama-te-kapua",
+   "page": "Tama-te-kapua",
+   "reason": "not needed: the tradition already has its share"
+  },
+  {
+   "tradition": "maori",
+   "title": "Hine-tītama",
+   "reason": "no page of that title in the dump"
+  },
+  {
+   "tradition": "maori",
+   "title": "Tāwhirimātea",
+   "page": "Tāwhirimātea",
+   "reason": "not needed: the tradition already has its share"
+  },
+  {
+   "tradition": "maori",
+   "title": "Tūmatauenga",
+   "page": "Tūmatauenga",
+   "reason": "not needed: the tradition already has its share"
+  },
+  {
+   "tradition": "maori",
+   "title": "Wahieroa",
+   "page": "Wahieroa",
+   "reason": "not needed: the tradition already has its share"
+  },
+  {
+   "tradition": "maori",
+   "title": "Hema (mythology)",
+   "page": "Hemā",
+   "reason": "page too short to hold a story"
+  },
+  {
+   "tradition": "maori",
+   "title": "Kae (mythology)",
+   "reason": "no page of that title in the dump"
+  },
+  {
+   "tradition": "maori",
+   "title": "Tangaroa",
+   "page": "Tangaroa",
+   "reason": "page too short to hold a story"
+  },
+  {
+   "tradition": "maori",
+   "title": "Uenuku",
+   "page": "Uenuku",
+   "reason": "not needed: the tradition already has its share"
+  },
+  {
+   "tradition": "maori",
+   "title": "Mataora",
+   "reason": "no page of that title in the dump"
+  },
+  {
+   "tradition": "maori",
+   "title": "Niwareka",
+   "reason": "no page of that title in the dump"
+  },
+  {
+   "tradition": "maori",
+   "title": "Rongo",
+   "page": "Rongo",
+   "reason": "page too short to hold a story"
+  },
+  {
+   "tradition": "maori",
+   "title": "Kurangaituku",
+   "page": "Kurangaituku",
+   "reason": "not needed: the tradition already has its share"
+  },
+  {
+   "tradition": "hawaiian",
+   "title": "ʻAukelenuiaʻīkō",
+   "reason": "no page of that title in the dump"
+  },
+  {
+   "tradition": "hawaiian",
+   "title": "Kana (mythology)",
+   "reason": "no page of that title in the dump"
+  },
+  {
+   "tradition": "hawaiian",
+   "title": "Pāʻao",
+   "reason": "no page of that title in the dump"
+  },
+  {
+   "tradition": "hawaiian",
+   "title": "Kahalaopuna",
+   "reason": "no page of that title in the dump"
+  },
+  {
+   "tradition": "hawaiian",
+   "title": "Lohiʻau",
+   "reason": "no page of that title in the dump"
+  },
+  {
+   "tradition": "hawaiian",
+   "title": "Hōpoe",
+   "reason": "no page of that title in the dump"
+  },
+  {
+   "tradition": "hawaiian",
+   "title": "Kāne Milohaʻi",
+   "page": "Kāne Milohaʻi",
+   "reason": "page too short to hold a story"
+  },
+  {
+   "tradition": "hawaiian",
+   "title": "Kū",
+   "page": "Kū",
+   "reason": "page too short to hold a story"
+  },
+  {
+   "tradition": "hawaiian",
+   "title": "ʻUmi-a-Līloa",
+   "page": "ʻUmi-a-Līloa",
+   "reason": "not needed: the tradition already has its share"
+  },
+  {
+   "tradition": "hawaiian",
+   "title": "Kapo (mythology)",
+   "page": "Kapo (mythology)",
+   "reason": "not needed: the tradition already has its share"
+  },
+  {
+   "tradition": "hawaiian",
+   "title": "Haumea (mythology)",
+   "page": "Haumea (mythology)",
+   "reason": "not needed: the tradition already has its share"
+  },
+  {
+   "tradition": "hawaiian",
+   "title": "Kawelo",
+   "page": "Kawelo",
+   "reason": "page too short to hold a story"
+  },
+  {
+   "tradition": "hawaiian",
+   "title": "Kaululaau",
+   "reason": "no page of that title in the dump"
+  },
+  {
+   "tradition": "hawaiian",
+   "title": "Naupaka",
+   "page": "Scaevola (plant)",
+   "reason": "page too short to hold a story"
+  },
+  {
+   "tradition": "pacific-other",
+   "title": "Tinilau",
+   "page": "Tinirau",
+   "reason": "page too short to hold a story"
+  },
+  {
+   "tradition": "pacific-other",
+   "title": "Nafanua",
+   "page": "Nafanua",
+   "reason": "page too short to hold a story"
+  },
+  {
+   "tradition": "pacific-other",
+   "title": "Rata (Tahitian mythology)",
+   "page": "Rata (Tahitian mythology)",
+   "reason": "page too short to hold a story"
+  },
+  {
+   "tradition": "pacific-other",
+   "title": "Makemake (deity)",
+   "page": "Makemake (deity)",
+   "reason": "page too short to hold a story"
+  },
+  {
+   "tradition": "pacific-other",
+   "title": "Nareau",
+   "page": "Nareau",
+   "reason": "page too short to hold a story"
+  },
+  {
+   "tradition": "pacific-other",
+   "title": "Tagaro",
+   "page": "Tangaroa",
+   "reason": "page too short to hold a story"
+  },
+  {
+   "tradition": "pacific-other",
+   "title": "Māui (Tongan mythology)",
+   "reason": "no page of that title in the dump"
+  },
+  {
+   "tradition": "pacific-other",
+   "title": "ʻAhoʻeitu",
+   "page": "ʻAhoʻeitu",
+   "reason": "page too short to hold a story"
+  },
+  {
+   "tradition": "pacific-other",
+   "title": "Kae and Longopoa",
+   "page": "Kae and Longopoa",
+   "reason": "page too short to hold a story"
+  },
+  {
+   "tradition": "pacific-other",
+   "title": "Taʻaroa",
+   "reason": "no page of that title in the dump"
+  },
+  {
+   "tradition": "pacific-other",
+   "title": "Hiro (mythology)",
+   "reason": "no page of that title in the dump"
+  },
+  {
+   "tradition": "pacific-other",
+   "title": "Tāwhaki",
+   "reason": "same page as another candidate (Tāwhaki)"
+  },
+  {
+   "tradition": "pacific-other",
+   "title": "Tangaloa",
+   "page": "Tangaloa",
+   "reason": "page too short to hold a story"
+  },
+  {
+   "tradition": "pacific-other",
+   "title": "Dakuwaqa",
+   "page": "Dakuwaqa",
+   "reason": "page too short to hold a story"
+  },
+  {
+   "tradition": "pacific-other",
+   "title": "Lata (mythology)",
+   "reason": "no page of that title in the dump"
+  },
+  {
+   "tradition": "pacific-other",
+   "title": "Aluluei",
+   "reason": "no page of that title in the dump"
+  },
+  {
+   "tradition": "aboriginal-australian",
+   "title": "Ngurunderi",
+   "reason": "no page of that title in the dump"
+  },
+  {
+   "tradition": "aboriginal-australian",
+   "title": "Eingana",
+   "page": "Eingana",
+   "reason": "page too short to hold a story"
+  },
+  {
+   "tradition": "aboriginal-australian",
+   "title": "Crow (Australian Aboriginal mythology)",
+   "page": "Crow (Australian Aboriginal mythology)",
+   "reason": "page too short to hold a story"
+  },
+  {
+   "tradition": "aboriginal-australian",
+   "title": "Eaglehawk and Crow",
+   "reason": "no page of that title in the dump"
+  },
+  {
+   "tradition": "aboriginal-australian",
+   "title": "Julunggul",
+   "reason": "same page as another candidate (Rainbow Serpent)"
+  },
+  {
+   "tradition": "aboriginal-australian",
+   "title": "Namarrkon",
+   "reason": "no page of that title in the dump"
+  },
+  {
+   "tradition": "aboriginal-australian",
+   "title": "Waa (mythology)",
+   "reason": "no page of that title in the dump"
+  },
+  {
+   "tradition": "aboriginal-australian",
+   "title": "Seven Sisters (Aboriginal Australian story)",
+   "reason": "no page of that title in the dump"
+  },
+  {
+   "tradition": "aboriginal-australian",
+   "title": "Kuniya",
+   "page": "Ajatashatru",
+   "reason": "not needed: the tradition already has its share"
+  },
+  {
+   "tradition": "aboriginal-australian",
+   "title": "Mar'rallang",
+   "page": "Mar'rallang",
+   "reason": "not needed: the tradition already has its share"
+  },
+  {
+   "tradition": "aboriginal-australian",
+   "title": "Wurundjeri creation stories",
+   "reason": "no page of that title in the dump"
+  },
+  {
+   "tradition": "aboriginal-australian",
+   "title": "Karatgurk",
+   "page": "Karatgurk",
+   "reason": "not needed: the tradition already has its share"
+  },
+  {
+   "tradition": "aboriginal-australian",
+   "title": "Thukeri",
+   "reason": "no page of that title in the dump"
+  },
+  {
+   "tradition": "aboriginal-australian",
+   "title": "Wirnpa",
+   "page": "Wirnpa",
+   "reason": "page too short to hold a story"
+  },
+  {
+   "tradition": "navajo",
+   "title": "Spider Grandmother",
+   "page": "Spider Grandmother",
+   "reason": "page too short to hold a story"
+  },
+  {
+   "tradition": "navajo",
+   "title": "Tobadzischini",
+   "page": "Tobadzischini",
+   "reason": "page too short to hold a story"
+  },
+  {
+   "tradition": "navajo",
+   "title": "Navajo mythology",
+   "reason": "same page as another candidate (Diné Bahaneʼ)"
+  },
+  {
+   "tradition": "navajo",
+   "title": "Changing Woman",
+   "reason": "a list of meanings, not an article"
+  },
+  {
+   "tradition": "navajo",
+   "title": "Monster Slayer",
+   "reason": "a list of meanings, not an article"
+  },
+  {
+   "tradition": "navajo",
+   "title": "First Man and First Woman",
+   "reason": "no page of that title in the dump"
+  },
+  {
+   "tradition": "navajo",
+   "title": "Tsohanoai",
+   "reason": "no page of that title in the dump"
+  },
+  {
+   "tradition": "navajo",
+   "title": "Nílchʼi",
+   "reason": "no page of that title in the dump"
+  },
+  {
+   "tradition": "navajo",
+   "title": "Ánaye",
+   "reason": "no page of that title in the dump"
+  },
+  {
+   "tradition": "pueblo-plains-woodlands",
+   "title": "Glooscap",
+   "page": "Glooscap",
+   "reason": "page too short to hold a story"
+  },
+  {
+   "tradition": "pueblo-plains-woodlands",
+   "title": "Great Peacemaker",
+   "page": "Great Peacemaker",
+   "reason": "page too short to hold a story"
+  },
+  {
+   "tradition": "pueblo-plains-woodlands",
+   "title": "Selu (Cherokee)",
+   "reason": "no page of that title in the dump"
+  },
+  {
+   "tradition": "pueblo-plains-woodlands",
+   "title": "The Star Husband Tale",
+   "reason": "no page of that title in the dump"
+  },
+  {
+   "tradition": "pueblo-plains-woodlands",
+   "title": "Uktena",
+   "page": "Horned Serpent",
+   "reason": "page too short to hold a story"
+  },
+  {
+   "tradition": "pueblo-plains-woodlands",
+   "title": "Napi (mythology)",
+   "reason": "no page of that title in the dump"
+  },
+  {
+   "tradition": "pueblo-plains-woodlands",
+   "title": "Wisakedjak",
+   "page": "Wisakedjak",
+   "reason": "page too short to hold a story"
+  },
+  {
+   "tradition": "pueblo-plains-woodlands",
+   "title": "Masauwu",
+   "reason": "no page of that title in the dump"
+  },
+  {
+   "tradition": "pueblo-plains-woodlands",
+   "title": "Flint (Iroquois)",
+   "reason": "no page of that title in the dump"
+  },
+  {
+   "tradition": "pueblo-plains-woodlands",
+   "title": "Kanati",
+   "reason": "no page of that title in the dump"
+  },
+  {
+   "tradition": "pueblo-plains-woodlands",
+   "title": "Tawa (mythology)",
+   "page": "Hopi mythology",
+   "reason": "page too short to hold a story"
+  },
+  {
+   "tradition": "pueblo-plains-woodlands",
+   "title": "Hopi mythology",
+   "page": "Hopi mythology",
+   "reason": "page too short to hold a story"
+  },
+  {
+   "tradition": "pueblo-plains-woodlands",
+   "title": "Jumping Mouse",
+   "page": "Zapodidae",
+   "reason": "not needed: the tradition already has its share"
+  },
+  {
+   "tradition": "pueblo-plains-woodlands",
+   "title": "Scarface (Blackfoot)",
+   "reason": "no page of that title in the dump"
+  },
+  {
+   "tradition": "pueblo-plains-woodlands",
+   "title": "Sweet Medicine",
+   "page": "Sweet Medicine",
+   "reason": "page too short to hold a story"
+  },
+  {
+   "tradition": "pueblo-plains-woodlands",
+   "title": "Stone Boy",
+   "reason": "no page of that title in the dump"
+  },
+  {
+   "tradition": "pacific-northwest",
+   "title": "Kushtaka",
+   "page": "Kushtaka",
+   "reason": "page too short to hold a story"
+  },
+  {
+   "tradition": "pacific-northwest",
+   "title": "Dzunukwa",
+   "page": "Dzunukwa",
+   "reason": "page too short to hold a story"
+  },
+  {
+   "tradition": "pacific-northwest",
+   "title": "Sisiutl",
+   "page": "Sisiutl",
+   "reason": "page too short to hold a story"
+  },
+  {
+   "tradition": "pacific-northwest",
+   "title": "Baxbaxwalanuksiwe",
+   "reason": "no page of that title in the dump"
+  },
+  {
+   "tradition": "pacific-northwest",
+   "title": "Tlingit mythology",
+   "reason": "no page of that title in the dump"
+  },
+  {
+   "tradition": "pacific-northwest",
+   "title": "Nuu-chah-nulth mythology",
+   "page": "Nuu-chah-nulth mythology",
+   "reason": "page too short to hold a story"
+  },
+  {
+   "tradition": "pacific-northwest",
+   "title": "Qaniqilak",
+   "reason": "no page of that title in the dump"
+  },
+  {
+   "tradition": "pacific-northwest",
+   "title": "Bear Mother",
+   "reason": "no page of that title in the dump"
+  },
+  {
+   "tradition": "pacific-northwest",
+   "title": "Sʼus",
+   "reason": "no page of that title in the dump"
+  },
+  {
+   "tradition": "pacific-northwest",
+   "title": "Gyaa'aang",
+   "reason": "no page of that title in the dump"
+  },
+  {
+   "tradition": "pacific-northwest",
+   "title": "Wasgo",
+   "reason": "no page of that title in the dump"
+  },
+  {
+   "tradition": "pacific-northwest",
+   "title": "Thunderbird and Whale",
+   "page": "Thunderbird and Whale",
+   "reason": "page too short to hold a story"
+  },
+  {
+   "tradition": "pacific-northwest",
+   "title": "Salmon Boy",
+   "reason": "no page of that title in the dump"
+  },
+  {
+   "tradition": "pacific-northwest",
+   "title": "Lagaic",
+   "reason": "no page of that title in the dump"
+  },
+  {
+   "tradition": "pacific-northwest",
+   "title": "Nanasimgit",
+   "reason": "no page of that title in the dump"
+  },
+  {
+   "tradition": "pacific-northwest",
+   "title": "Fog Woman",
+   "reason": "no page of that title in the dump"
+  },
+  {
+   "tradition": "pacific-northwest",
+   "title": "Ta'xet",
+   "page": "Ta'xet",
+   "reason": "page too short to hold a story"
+  },
+  {
+   "tradition": "pacific-northwest",
+   "title": "Lagua",
+   "reason": "no page of that title in the dump"
+  },
+  {
+   "tradition": "pacific-northwest",
+   "title": "Kʼuuna Llnagaay",
+   "reason": "no page of that title in the dump"
+  },
+  {
+   "tradition": "pacific-northwest",
+   "title": "Transformer (mythology)",
+   "reason": "no page of that title in the dump"
+  },
+  {
+   "tradition": "pacific-northwest",
+   "title": "Xáːls",
+   "reason": "no page of that title in the dump"
+  },
+  {
+   "tradition": "inuit",
+   "title": "Igaluk",
+   "reason": "same page as another candidate (Sun and Moon (Inuit myth))"
+  },
+  {
+   "tradition": "inuit",
+   "title": "Mahaha",
+   "page": "List of Sgt. Frog characters",
+   "reason": "page too short to hold a story"
+  },
+  {
+   "tradition": "inuit",
+   "title": "Akhlut",
+   "page": "Akhlut",
+   "reason": "page too short to hold a story"
+  },
+  {
+   "tradition": "inuit",
+   "title": "Pinga",
+   "reason": "a list of meanings, not an article"
+  },
+  {
+   "tradition": "inuit",
+   "title": "Tulugaak",
+   "page": "Tulugaak",
+   "reason": "page too short to hold a story"
+  },
+  {
+   "tradition": "inuit",
+   "title": "Qallupilluit",
+   "reason": "same page as another candidate (Qallupilluit)"
+  },
+  {
+   "tradition": "inuit",
+   "title": "Kaassassuk",
+   "reason": "no page of that title in the dump"
+  },
+  {
+   "tradition": "inuit",
+   "title": "Lumaajuuq",
+   "reason": "no page of that title in the dump"
+  },
+  {
+   "tradition": "inuit",
+   "title": "Anguta",
+   "page": "Anguta",
+   "reason": "page too short to hold a story"
+  },
+  {
+   "tradition": "inuit",
+   "title": "Agloolik",
+   "page": "Agloolik",
+   "reason": "page too short to hold a story"
+  },
+  {
+   "tradition": "inuit",
+   "title": "Akna (Inuit mythology)",
+   "page": "Akna (Inuit mythology)",
+   "reason": "page too short to hold a story"
+  },
+  {
+   "tradition": "inuit",
+   "title": "Silap Inua",
+   "page": "Silap Inua",
+   "reason": "page too short to hold a story"
+  },
+  {
+   "tradition": "inuit",
+   "title": "Nerrivik",
+   "reason": "same page as another candidate (Sedna (mythology))"
+  },
+  {
+   "tradition": "inuit",
+   "title": "Arnakuagsak",
+   "reason": "same page as another candidate (Sedna (mythology))"
+  },
+  {
+   "tradition": "inuit",
+   "title": "Tornarsuk",
+   "page": "Torngarsuk",
+   "reason": "page too short to hold a story"
+  },
+  {
+   "tradition": "inuit",
+   "title": "Asiaq",
+   "page": "Asiaq",
+   "reason": "page too short to hold a story"
+  },
+  {
+   "tradition": "inuit",
+   "title": "Aipaloovik",
+   "page": "Aipaloovik",
+   "reason": "page too short to hold a story"
+  },
+  {
+   "tradition": "maya",
+   "title": "Zipacna",
+   "page": "Zipacna",
+   "reason": "page too short to hold a story"
+  },
+  {
+   "tradition": "maya",
+   "title": "Camazotz",
+   "page": "Camazotz",
+   "reason": "page too short to hold a story"
+  },
+  {
+   "tradition": "maya",
+   "title": "Xibalba",
+   "page": "Xibalba",
+   "reason": "page too short to hold a story"
+  },
+  {
+   "tradition": "maya",
+   "title": "Cabrakan",
+   "page": "Cabrakan",
+   "reason": "page too short to hold a story"
+  },
+  {
+   "tradition": "maya",
+   "title": "Maya mythology",
+   "page": "Maya mythology",
+   "reason": "not needed: the tradition already has its share"
+  },
+  {
+   "tradition": "maya",
+   "title": "Tohil",
+   "page": "Tohil",
+   "reason": "not needed: the tradition already has its share"
+  },
+  {
+   "tradition": "maya",
+   "title": "Xmucane and Xpiacoc",
+   "page": "Xmucane and Xpiacoc",
+   "reason": "not needed: the tradition already has its share"
+  },
+  {
+   "tradition": "maya",
+   "title": "Awilix",
+   "page": "Awilix",
+   "reason": "page too short to hold a story"
+  },
+  {
+   "tradition": "maya",
+   "title": "Bacab",
+   "page": "Bacab",
+   "reason": "page too short to hold a story"
+  },
+  {
+   "tradition": "maya",
+   "title": "Kukulkan",
+   "page": "Kukulkan",
+   "reason": "not needed: the tradition already has its share"
+  },
+  {
+   "tradition": "maya",
+   "title": "Sac Nicté",
+   "reason": "no page of that title in the dump"
+  },
+  {
+   "tradition": "maya",
+   "title": "Aluxʼob",
+   "reason": "no page of that title in the dump"
+  },
+  {
+   "tradition": "maya",
+   "title": "Huay Chivo",
+   "page": "Huay Chivo",
+   "reason": "page too short to hold a story"
+  },
+  {
+   "tradition": "maya",
+   "title": "Chilam Balam",
+   "page": "Chilam Balam",
+   "reason": "not needed: the tradition already has its share"
+  },
+  {
+   "tradition": "maya",
+   "title": "Tecun Uman",
+   "page": "Tecun Uman",
+   "reason": "page too short to hold a story"
+  },
+  {
+   "tradition": "maya",
+   "title": "Ixtab",
+   "page": "Ixtab",
+   "reason": "page too short to hold a story"
+  },
+  {
+   "tradition": "maya",
+   "title": "Uay",
+   "reason": "a list of meanings, not an article"
+  },
+  {
+   "tradition": "maya",
+   "title": "Annals of the Cakchiquels",
+   "page": "Annals of the Cakchiquels",
+   "reason": "not needed: the tradition already has its share"
+  },
+  {
+   "tradition": "maya",
+   "title": "Dwarf of Uxmal",
+   "reason": "no page of that title in the dump"
+  },
+  {
+   "tradition": "aztec",
+   "title": "Nanahuatzin",
+   "page": "Nanāhuātzin",
+   "reason": "page too short to hold a story"
+  },
+  {
+   "tradition": "aztec",
+   "title": "Mayahuel",
+   "page": "Mayahuel",
+   "reason": "page too short to hold a story"
+  },
+  {
+   "tradition": "aztec",
+   "title": "Xochiquetzal",
+   "page": "Xōchiquetzal",
+   "reason": "page too short to hold a story"
+  },
+  {
+   "tradition": "aztec",
+   "title": "Tamoanchan",
+   "page": "Tamoanchan",
+   "reason": "page too short to hold a story"
+  },
+  {
+   "tradition": "aztec",
+   "title": "Cōātlīcue",
+   "page": "Cōātlīcue",
+   "reason": "not needed: the tradition already has its share"
+  },
+  {
+   "tradition": "aztec",
+   "title": "Centzon Tōtōchtin",
+   "page": "Centzon Tōtōchtin",
+   "reason": "page too short to hold a story"
+  },
+  {
+   "tradition": "aztec",
+   "title": "Tlālōcān",
+   "page": "Tlālōcān",
+   "reason": "page too short to hold a story"
+  },
+  {
+   "tradition": "aztec",
+   "title": "Xochipilli",
+   "page": "Xōchipilli",
+   "reason": "page too short to hold a story"
+  },
+  {
+   "tradition": "aztec",
+   "title": "Huēhuecoyōtl",
+   "page": "Huēhuecoyōtl",
+   "reason": "not needed: the tradition already has its share"
+  },
+  {
+   "tradition": "aztec",
+   "title": "Ītzpāpālōtl",
+   "page": "Ītzpāpālōtl",
+   "reason": "not needed: the tradition already has its share"
+  },
+  {
+   "tradition": "aztec",
+   "title": "Tepoztēcatl",
+   "page": "Tepoztēcatl",
+   "reason": "not needed: the tradition already has its share"
+  },
+  {
+   "tradition": "aztec",
+   "title": "Aztec creation myth",
+   "page": "Aztec mythology",
+   "reason": "not needed: the tradition already has its share"
+  },
+  {
+   "tradition": "aztec",
+   "title": "Legend of the Fifth Sun",
+   "reason": "no page of that title in the dump"
+  },
+  {
+   "tradition": "aztec",
+   "title": "Founding of Tenochtitlan",
+   "reason": "no page of that title in the dump"
+  },
+  {
+   "tradition": "andean-south-american",
+   "title": "Paryaqaqa",
+   "page": "Pariacaca",
+   "reason": "page too short to hold a story"
+  },
+  {
+   "tradition": "andean-south-american",
+   "title": "Naylamp",
+   "page": "Sican culture",
+   "reason": "page too short to hold a story"
+  },
+  {
+   "tradition": "andean-south-american",
+   "title": "Yacumama",
+   "page": "Yacumama",
+   "reason": "not needed: the tradition already has its share"
+  },
+  {
+   "tradition": "andean-south-american",
+   "title": "Jurupari",
+   "page": "Jurupari",
+   "reason": "not needed: the tradition already has its share"
+  },
+  {
+   "tradition": "andean-south-american",
+   "title": "Makunaima",
+   "page": "Makunaima",
+   "reason": "page too short to hold a story"
+  },
+  {
+   "tradition": "andean-south-american",
+   "title": "Curupira",
+   "page": "Curupira",
+   "reason": "not needed: the tradition already has its share"
+  },
+  {
+   "tradition": "andean-south-american",
+   "title": "Iara (mythology)",
+   "page": "Iara (mythology)",
+   "reason": "not needed: the tradition already has its share"
+  },
+  {
+   "tradition": "andean-south-american",
+   "title": "Saci (Brazilian folklore)",
+   "page": "Saci (folklore)",
+   "reason": "not needed: the tradition already has its share"
+  },
+  {
+   "tradition": "andean-south-american",
+   "title": "Encantado (mythology)",
+   "page": "River dolphin",
+   "reason": "not needed: the tradition already has its share"
+  },
+  {
+   "tradition": "andean-south-american",
+   "title": "Caipora",
+   "page": "Caipora",
+   "reason": "not needed: the tradition already has its share"
+  },
+  {
+   "tradition": "andean-south-american",
+   "title": "Tau and Kerana",
+   "reason": "no page of that title in the dump"
+  },
+  {
+   "tradition": "andean-south-american",
+   "title": "Trentren Vilu and Caicai Vilu",
+   "reason": "no page of that title in the dump"
+  },
+  {
+   "tradition": "andean-south-american",
+   "title": "Pombero",
+   "page": "Pombero",
+   "reason": "page too short to hold a story"
+  },
+  {
+   "tradition": "andean-south-american",
+   "title": "Luison",
+   "page": "Luison",
+   "reason": "not needed: the tradition already has its share"
+  },
+  {
+   "tradition": "celtic",
+   "title": "Cath Maige Tuired",
+   "page": "Cath Maige Tuired",
+   "reason": "page too short to hold a story"
+  },
+  {
+   "tradition": "celtic",
+   "title": "Blodeuwedd",
+   "page": "Blodeuwedd",
+   "reason": "page too short to hold a story"
+  },
+  {
+   "tradition": "celtic",
+   "title": "Lludd and Llefelys",
+   "page": "Lludd and Llefelys",
+   "reason": "not needed: the tradition already has its share"
+  },
+  {
+   "tradition": "celtic",
+   "title": "The Dream of Macsen Wledig",
+   "page": "Welsh mythology",
+   "reason": "not needed: the tradition already has its share"
+  },
+  {
+   "tradition": "celtic",
+   "title": "Selkie",
+   "page": "Selkie",
+   "reason": "not needed: the tradition already has its share"
+  },
+  {
+   "tradition": "celtic",
+   "title": "Tam Lin",
+   "page": "Tam Lin",
+   "reason": "not needed: the tradition already has its share"
+  },
+  {
+   "tradition": "celtic",
+   "title": "Thomas the Rhymer",
+   "page": "Thomas the Rhymer",
+   "reason": "not needed: the tradition already has its share"
+  },
+  {
+   "tradition": "celtic",
+   "title": "Togail Bruidne Dá Derga",
+   "page": "Togail Bruidne Dá Derga",
+   "reason": "not needed: the tradition already has its share"
+  },
+  {
+   "tradition": "celtic",
+   "title": "Scéla Mucce Meic Dathó",
+   "reason": "no page of that title in the dump"
+  },
+  {
+   "tradition": "celtic",
+   "title": "Fled Bricrenn",
+   "page": "Fled Bricrenn",
+   "reason": "not needed: the tradition already has its share"
+  },
+  {
+   "tradition": "celtic",
+   "title": "The Voyage of Máel Dúin",
+   "page": "The Voyage of Máel Dúin",
+   "reason": "not needed: the tradition already has its share"
+  },
+  {
+   "tradition": "celtic",
+   "title": "Buile Shuibhne",
+   "page": "Buile Shuibhne",
+   "reason": "not needed: the tradition already has its share"
+  },
+  {
+   "tradition": "celtic",
+   "title": "Echtra Condla",
+   "page": "Echtra Condla",
+   "reason": "not needed: the tradition already has its share"
+  },
+  {
+   "tradition": "celtic",
+   "title": "Ys",
+   "page": "Ys",
+   "reason": "not needed: the tradition already has its share"
+  },
+  {
+   "tradition": "arthurian",
+   "title": "Geraint and Enid",
+   "page": "Three Welsh Romances",
+   "reason": "page too short to hold a story"
+  },
+  {
+   "tradition": "arthurian",
+   "title": "Owain, or the Lady of the Fountain",
+   "page": "Three Welsh Romances",
+   "reason": "page too short to hold a story"
+  },
+  {
+   "tradition": "arthurian",
+   "title": "Mordred",
+   "page": "Mordred",
+   "reason": "not needed: the tradition already has its share"
+  },
+  {
+   "tradition": "arthurian",
+   "title": "Balin (Arthurian legend)",
+   "page": "Sir Balin",
+   "reason": "not needed: the tradition already has its share"
+  },
+  {
+   "tradition": "arthurian",
+   "title": "Lanval",
+   "page": "Lanval",
+   "reason": "not needed: the tradition already has its share"
+  },
+  {
+   "tradition": "arthurian",
+   "title": "Cligès",
+   "page": "Cligès",
+   "reason": "not needed: the tradition already has its share"
+  },
+  {
+   "tradition": "arthurian",
+   "title": "The Awntyrs off Arthure",
+   "page": "The Awntyrs off Arthure",
+   "reason": "not needed: the tradition already has its share"
+  },
+  {
+   "tradition": "arthurian",
+   "title": "Sir Orfeo",
+   "page": "Sir Orfeo",
+   "reason": "not needed: the tradition already has its share"
+  },
+  {
+   "tradition": "arthurian",
+   "title": "Gareth",
+   "page": "Gareth",
+   "reason": "not needed: the tradition already has its share"
+  },
+  {
+   "tradition": "arthurian",
+   "title": "Morgan le Fay",
+   "page": "Morgan le Fay",
+   "reason": "not needed: the tradition already has its share"
+  },
+  {
+   "tradition": "arthurian",
+   "title": "Uther Pendragon",
+   "page": "Uther Pendragon",
+   "reason": "not needed: the tradition already has its share"
+  },
+  {
+   "tradition": "arthurian",
+   "title": "Vortigern",
+   "page": "Vortigern",
+   "reason": "not needed: the tradition already has its share"
+  },
+  {
+   "tradition": "arthurian",
+   "title": "The Knight of the Two Swords",
+   "reason": "no page of that title in the dump"
+  },
+  {
+   "tradition": "arthurian",
+   "title": "La Tavola Ritonda",
+   "page": "La Tavola Ritonda",
+   "reason": "page too short to hold a story"
+  },
+  {
+   "tradition": "european-medieval",
+   "title": "Lorelei",
+   "page": "Lorelei",
+   "reason": "page too short to hold a story"
+  },
+  {
+   "tradition": "european-medieval",
+   "title": "King Horn",
+   "page": "King Horn",
+   "reason": "not needed: the tradition already has its share"
+  },
+  {
+   "tradition": "european-medieval",
+   "title": "Bisclavret",
+   "page": "Bisclavret",
+   "reason": "not needed: the tradition already has its share"
+  },
+  {
+   "tradition": "european-medieval",
+   "title": "Valentine and Orson",
+   "page": "Valentine and Orson",
+   "reason": "page too short to hold a story"
+  },
+  {
+   "tradition": "european-medieval",
+   "title": "Amis and Amiles",
+   "page": "Amis et Amiles",
+   "reason": "not needed: the tradition already has its share"
+  },
+  {
+   "tradition": "european-medieval",
+   "title": "Huon of Bordeaux",
+   "page": "Huon of Bordeaux",
+   "reason": "not needed: the tradition already has its share"
+  },
+  {
+   "tradition": "european-medieval",
+   "title": "Genevieve of Brabant",
+   "page": "Genevieve of Brabant",
+   "reason": "not needed: the tradition already has its share"
+  },
+  {
+   "tradition": "european-medieval",
+   "title": "Griselda (folklore)",
+   "page": "Griselda (folklore)",
+   "reason": "page too short to hold a story"
+  },
+  {
+   "tradition": "european-medieval",
+   "title": "Robert the Devil",
+   "page": "Robert the Devil",
+   "reason": "page too short to hold a story"
+  },
+  {
+   "tradition": "european-medieval",
+   "title": "Don Juan",
+   "page": "Don Juan",
+   "reason": "not needed: the tradition already has its share"
+  },
+  {
+   "tradition": "european-medieval",
+   "title": "Kudrun",
+   "page": "Kudrun",
+   "reason": "not needed: the tradition already has its share"
+  },
+  {
+   "tradition": "european-medieval",
+   "title": "Hildebrandslied",
+   "page": "Hildebrandslied",
+   "reason": "not needed: the tradition already has its share"
+  },
+  {
+   "tradition": "european-medieval",
+   "title": "Lady Godiva",
+   "page": "Lady Godiva",
+   "reason": "not needed: the tradition already has its share"
+  },
+  {
+   "tradition": "european-medieval",
+   "title": "Saint George and the Dragon",
+   "page": "Saint George and the Dragon",
+   "reason": "not needed: the tradition already has its share"
+  },
+  {
+   "tradition": "slavic",
+   "title": "Baba Yaga",
+   "page": "Baba Yaga",
+   "reason": "page too short to hold a story"
+  },
+  {
+   "tradition": "slavic",
+   "title": "Morozko",
+   "reason": "a list of meanings, not an article"
+  },
+  {
+   "tradition": "slavic",
+   "title": "Zmei (Russian)",
+   "page": "Zmei (Russian folklore)",
+   "reason": "not needed: the tradition already has its share"
+  },
+  {
+   "tradition": "slavic",
+   "title": "Snegurochka",
+   "page": "Snegurochka",
+   "reason": "page too short to hold a story"
+  },
+  {
+   "tradition": "slavic",
+   "title": "Rusalka",
+   "page": "Rusalka",
+   "reason": "not needed: the tradition already has its share"
+  },
+  {
+   "tradition": "slavic",
+   "title": "Kitezh",
+   "page": "Kitezh",
+   "reason": "not needed: the tradition already has its share"
+  },
+  {
+   "tradition": "slavic",
+   "title": "Alyosha Popovich",
+   "page": "Alyosha Popovich",
+   "reason": "page too short to hold a story"
+  },
+  {
+   "tradition": "slavic",
+   "title": "Svyatogor",
+   "page": "Svyatogor",
+   "reason": "page too short to hold a story"
+  },
+  {
+   "tradition": "slavic",
+   "title": "Volga Svyatoslavich",
+   "page": "Volga Svyatoslavich",
+   "reason": "page too short to hold a story"
+  },
+  {
+   "tradition": "slavic",
+   "title": "The Feather of Finist the Falcon",
+   "page": "The Feather of Finist the Falcon",
+   "reason": "not needed: the tradition already has its share"
+  },
+  {
+   "tradition": "slavic",
+   "title": "Sister Alenushka and Brother Ivanushka",
+   "reason": "no page of that title in the dump"
+  },
+  {
+   "tradition": "slavic",
+   "title": "Vasilisa the Priest's Daughter",
+   "page": "Vasilisa the Priest's Daughter",
+   "reason": "not needed: the tradition already has its share"
+  },
+  {
+   "tradition": "slavic",
+   "title": "The Sea Tsar and Vasilisa the Wise",
+   "page": "The Sea Tsar and Vasilisa the Wise",
+   "reason": "not needed: the tradition already has its share"
+  },
+  {
+   "tradition": "slavic",
+   "title": "At the Pike's Behest",
+   "page": "At the Pike's Behest",
+   "reason": "not needed: the tradition already has its share"
+  },
+  {
+   "tradition": "finnic-baltic-uralic",
+   "title": "Lemminkäinen",
+   "page": "Lemminkäinen",
+   "reason": "page too short to hold a story"
+  },
+  {
+   "tradition": "finnic-baltic-uralic",
+   "title": "Kullervo",
+   "page": "Kullervo",
+   "reason": "page too short to hold a story"
+  },
+  {
+   "tradition": "finnic-baltic-uralic",
+   "title": "Sampo",
+   "page": "Sampo",
+   "reason": "page too short to hold a story"
+  },
+  {
+   "tradition": "finnic-baltic-uralic",
+   "title": "Louhi",
+   "page": "Louhi",
+   "reason": "page too short to hold a story"
+  },
+  {
+   "tradition": "finnic-baltic-uralic",
+   "title": "Joukahainen",
+   "page": "Joukahainen",
+   "reason": "page too short to hold a story"
+  },
+  {
+   "tradition": "finnic-baltic-uralic",
+   "title": "Marjatta (Kalevala)",
+   "reason": "no page of that title in the dump"
+  },
+  {
+   "tradition": "finnic-baltic-uralic",
+   "title": "Stallo",
+   "page": "Stallo",
+   "reason": "page too short to hold a story"
+  },
+  {
+   "tradition": "finnic-baltic-uralic",
+   "title": "Toldi",
+   "reason": "a list of meanings, not an article"
+  },
+  {
+   "tradition": "finnic-baltic-uralic",
+   "title": "Neringa (mythology)",
+   "reason": "no page of that title in the dump"
+  },
+  {
+   "tradition": "finnic-baltic-uralic",
+   "title": "Mari mythology",
+   "page": "Mari mythology",
+   "reason": "not needed: the tradition already has its share"
+  },
+  {
+   "tradition": "finnic-baltic-uralic",
+   "title": "Komi mythology",
+   "page": "Komi mythology",
+   "reason": "page too short to hold a story"
+  },
+  {
+   "tradition": "finnic-baltic-uralic",
+   "title": "Yön-Pas",
+   "reason": "no page of that title in the dump"
+  },
+  {
+   "tradition": "finnic-baltic-uralic",
+   "title": "Numi-Torem",
+   "page": "Num-Torum",
+   "reason": "page too short to hold a story"
+  },
+  {
+   "tradition": "finnic-baltic-uralic",
+   "title": "Mir-Susne-Khum",
+   "reason": "no page of that title in the dump"
+  },
+  {
+   "tradition": "caucasian",
+   "title": "Sosruko",
+   "page": "Sosruko",
+   "reason": "page too short to hold a story"
+  },
+  {
+   "tradition": "caucasian",
+   "title": "Vahagn",
+   "page": "Vahagn",
+   "reason": "page too short to hold a story"
+  },
+  {
+   "tradition": "caucasian",
+   "title": "Soslan",
+   "reason": "a list of meanings, not an article"
+  },
+  {
+   "tradition": "caucasian",
+   "title": "Syrdon",
+   "reason": "no page of that title in the dump"
+  },
+  {
+   "tradition": "caucasian",
+   "title": "Tsovinar (goddess)",
+   "page": "Tsovinar (mother)",
+   "reason": "page too short to hold a story"
+  },
+  {
+   "tradition": "caucasian",
+   "title": "Aram (Armenian mythology)",
+   "reason": "no page of that title in the dump"
+  },
+  {
+   "tradition": "caucasian",
+   "title": "Pataraz",
+   "reason": "same page as another candidate (Batraz)"
+  },
+  {
+   "tradition": "caucasian",
+   "title": "Batradz",
+   "reason": "same page as another candidate (Batraz)"
+  },
+  {
+   "tradition": "caucasian",
+   "title": "Tariel",
+   "reason": "a list of meanings, not an article"
+  },
+  {
+   "tradition": "persian",
+   "title": "Zahhak",
+   "page": "Zahhak",
+   "reason": "page too short to hold a story"
+  },
+  {
+   "tradition": "persian",
+   "title": "Bijan and Manijeh",
+   "page": "Bijan and Manijeh",
+   "reason": "page too short to hold a story"
+  },
+  {
+   "tradition": "persian",
+   "title": "Rostam's Seven Labours",
+   "page": "Rostam's Seven Labours",
+   "reason": "page too short to hold a story"
+  },
+  {
+   "tradition": "persian",
+   "title": "Esfandiyār",
+   "page": "Esfandiyār",
+   "reason": "page too short to hold a story"
+  },
+  {
+   "tradition": "persian",
+   "title": "Kay Kāvus",
+   "page": "Kay Kāvus",
+   "reason": "page too short to hold a story"
+  },
+  {
+   "tradition": "persian",
+   "title": "Keyumars",
+   "page": "Keyumars",
+   "reason": "page too short to hold a story"
+  },
+  {
+   "tradition": "persian",
+   "title": "Hushang",
+   "page": "Hushang",
+   "reason": "page too short to hold a story"
+  },
+  {
+   "tradition": "persian",
+   "title": "Garshasp",
+   "page": "Garshasp",
+   "reason": "page too short to hold a story"
+  },
+  {
+   "tradition": "persian",
+   "title": "Rostam and Esfandiyar",
+   "reason": "no page of that title in the dump"
+  },
+  {
+   "tradition": "persian",
+   "title": "Sudabeh",
+   "page": "Sudabeh",
+   "reason": "not needed: the tradition already has its share"
+  },
+  {
+   "tradition": "persian",
+   "title": "Tahmina",
+   "page": "Tahmina",
+   "reason": "page too short to hold a story"
+  },
+  {
+   "tradition": "persian",
+   "title": "Gordafarid",
+   "page": "Gordafarid",
+   "reason": "page too short to hold a story"
+  },
+  {
+   "tradition": "persian",
+   "title": "Farhad (Persian literature)",
+   "page": "Farhad (Persian literature)",
+   "reason": "not needed: the tradition already has its share"
+  },
+  {
+   "tradition": "persian",
+   "title": "Yusuf and Zulaikha",
+   "page": "Yusuf and Zulaikha",
+   "reason": "not needed: the tradition already has its share"
+  },
+  {
+   "tradition": "arabic",
+   "title": "The City of Brass",
+   "reason": "a list of meanings, not an article"
+  },
+  {
+   "tradition": "arabic",
+   "title": "The Tale of the Hunchback",
+   "reason": "no page of that title in the dump"
+  },
+  {
+   "tradition": "arabic",
+   "title": "Iram of the Pillars",
+   "page": "Iram of the Pillars",
+   "reason": "page too short to hold a story"
+  },
+  {
+   "tradition": "arabic",
+   "title": "Zarqa al-Yamama",
+   "reason": "no page of that title in the dump"
+  },
+  {
+   "tradition": "arabic",
+   "title": "Sirat Antar",
+   "reason": "no page of that title in the dump"
+  },
+  {
+   "tradition": "arabic",
+   "title": "Sirat al-Zahir Baibars",
+   "page": "Sirat al-Zahir Baybars",
+   "reason": "page too short to hold a story"
+  },
+  {
+   "tradition": "arabic",
+   "title": "Prince Ahmed and the Fairy Paribanou",
+   "reason": "no page of that title in the dump"
+  },
+  {
+   "tradition": "arabic",
+   "title": "Julnar the Sea-Born and Her Son King Badr Basim of Persia",
+   "reason": "no page of that title in the dump"
+  },
+  {
+   "tradition": "arabic",
+   "title": "Ma'ruf the Cobbler",
+   "reason": "no page of that title in the dump"
+  },
+  {
+   "tradition": "arabic",
+   "title": "Abu Kir and Abu Sir",
+   "reason": "no page of that title in the dump"
+  },
+  {
+   "tradition": "arabic",
+   "title": "The Tale of the Three Princes and the Princess Nouronnihar",
+   "reason": "no page of that title in the dump"
+  },
+  {
+   "tradition": "arabic",
+   "title": "The Porter and the Three Ladies of Baghdad",
+   "reason": "no page of that title in the dump"
+  },
+  {
+   "tradition": "arabic",
+   "title": "Qamar al-Zaman",
+   "reason": "a list of meanings, not an article"
+  },
+  {
+   "tradition": "arabic",
+   "title": "Delhemma",
+   "page": "Delhemma",
+   "reason": "not needed: the tradition already has its share"
+  },
+  {
+   "tradition": "hebrew-bible",
+   "title": "Sodom and Gomorrah",
+   "page": "Sodom and Gomorrah",
+   "reason": "not needed: the tradition already has its share"
+  },
+  {
+   "tradition": "hebrew-bible",
+   "title": "Jephthah",
+   "page": "Jephthah",
+   "reason": "not needed: the tradition already has its share"
+  },
+  {
+   "tradition": "hebrew-bible",
+   "title": "Book of Tobit",
+   "page": "Book of Tobit",
+   "reason": "not needed: the tradition already has its share"
+  },
+  {
+   "tradition": "hebrew-bible",
+   "title": "Book of Judith",
+   "page": "Book of Judith",
+   "reason": "not needed: the tradition already has its share"
+  },
+  {
+   "tradition": "hebrew-bible",
+   "title": "Susanna (Book of Daniel)",
+   "page": "Susanna (Book of Daniel)",
+   "reason": "not needed: the tradition already has its share"
+  },
+  {
+   "tradition": "hebrew-bible",
+   "title": "Jacob wrestling with the angel",
+   "page": "Jacob wrestling with the angel",
+   "reason": "page too short to hold a story"
+  },
+  {
+   "tradition": "hebrew-bible",
+   "title": "Shadrach, Meshach, and Abednego",
+   "page": "Shadrach, Meshach, and Abednego",
+   "reason": "not needed: the tradition already has its share"
+  },
+  {
+   "tradition": "hebrew-bible",
+   "title": "Balaam",
+   "page": "Balaam",
+   "reason": "not needed: the tradition already has its share"
+  },
+  {
+   "tradition": "hebrew-bible",
+   "title": "Deborah",
+   "page": "Deborah",
+   "reason": "not needed: the tradition already has its share"
+  },
+  {
+   "tradition": "hebrew-bible",
+   "title": "Bathsheba",
+   "page": "Bathsheba",
+   "reason": "not needed: the tradition already has its share"
+  },
+  {
+   "tradition": "hebrew-bible",
+   "title": "Absalom",
+   "page": "Absalom",
+   "reason": "not needed: the tradition already has its share"
+  },
+  {
+   "tradition": "hebrew-bible",
+   "title": "Golden calf",
+   "page": "Golden calf",
+   "reason": "not needed: the tradition already has its share"
+  },
+  {
+   "tradition": "hebrew-bible",
+   "title": "Battle of Jericho",
+   "page": "Fall of Jericho",
+   "reason": "not needed: the tradition already has its share"
+  },
+  {
+   "tradition": "hebrew-bible",
+   "title": "Jacob's Ladder",
+   "page": "Jacob's Ladder",
+   "reason": "page too short to hold a story"
+  },
+  {
+   "tradition": "folk-tale-types",
+   "title": "The Boy Who Cried Wolf",
+   "page": "The Boy Who Cried Wolf",
+   "reason": "not needed: the tradition already has its share"
+  },
+  {
+   "tradition": "folk-tale-types",
+   "title": "The Tortoise and the Hare",
+   "page": "The Tortoise and the Hare",
+   "reason": "not needed: the tradition already has its share"
+  },
+  {
+   "tradition": "folk-tale-types",
+   "title": "The Ant and the Grasshopper",
+   "page": "The Ant and the Grasshopper",
+   "reason": "not needed: the tradition already has its share"
+  },
+  {
+   "tradition": "folk-tale-types",
+   "title": "The Fox and the Grapes",
+   "page": "The Fox and the Grapes",
+   "reason": "page too short to hold a story"
+  },
+  {
+   "tradition": "folk-tale-types",
+   "title": "Swan maiden",
+   "page": "Swan maiden",
+   "reason": "not needed: the tradition already has its share"
+  },
+  {
+   "tradition": "folk-tale-types",
+   "title": "The Dancing Water, the Singing Apple, and the Speaking Bird",
+   "page": "The Dancing Water, the Singing Apple, and the Speaking Bird",
+   "reason": "not needed: the tradition already has its share"
+  },
+  {
+   "tradition": "folk-tale-types",
+   "title": "Sweetheart Roland",
+   "page": "Sweetheart Roland",
+   "reason": "not needed: the tradition already has its share"
+  },
+  {
+   "tradition": "folk-tale-types",
+   "title": "The Master Thief",
+   "page": "The Master Thief",
+   "reason": "not needed: the tradition already has its share"
+  },
+  {
+   "tradition": "folk-tale-types",
+   "title": "The Golden Bird",
+   "page": "The Golden Bird",
+   "reason": "not needed: the tradition already has its share"
+  },
+  {
+   "tradition": "folk-tale-types",
+   "title": "Iron John",
+   "page": "Iron John",
+   "reason": "not needed: the tradition already has its share"
+  },
+  {
+   "tradition": "folk-tale-types",
+   "title": "The Water of Life (German fairy tale)",
+   "page": "The Water of Life (German fairy tale)",
+   "reason": "not needed: the tradition already has its share"
+  },
+  {
+   "tradition": "folk-tale-types",
+   "title": "Frau Holle",
+   "page": "Frau Holle",
+   "reason": "not needed: the tradition already has its share"
+  },
+  {
+   "tradition": "folk-tale-types",
+   "title": "Snow-White and Rose-Red",
+   "page": "Snow-White and Rose-Red",
+   "reason": "not needed: the tradition already has its share"
+  },
+  {
+   "tradition": "folk-tale-types",
+   "title": "Brother and Sister",
+   "page": "Brother and Sister",
+   "reason": "not needed: the tradition already has its share"
+  },
+  {
+   "tradition": "folk-tale-types",
+   "title": "The Seven Ravens",
+   "page": "The Seven Ravens",
+   "reason": "not needed: the tradition already has its share"
+  },
+  {
+   "tradition": "folk-tale-types",
+   "title": "Fitcher's Bird",
+   "page": "Fitcher's Bird",
+   "reason": "not needed: the tradition already has its share"
+  },
+  {
+   "tradition": "folk-tale-types",
+   "title": "The Story of the Youth Who Went Forth to Learn What Fear Was",
+   "page": "The Story of the Youth Who Went Forth to Learn What Fear Was",
+   "reason": "not needed: the tradition already has its share"
+  },
+  {
+   "tradition": "folk-tale-types",
+   "title": "The Magic Flight",
+   "reason": "no page of that title in the dump"
+  },
+  {
+   "tradition": "folk-tale-types",
+   "title": "Calumniated Wife",
+   "page": "Calumniated Wife",
+   "reason": "not needed: the tradition already has its share"
+  },
+  {
+   "tradition": "folk-tale-types",
+   "title": "Animal as Bridegroom",
+   "page": "Animal as Bridegroom",
+   "reason": "not needed: the tradition already has its share"
+  },
+  {
+   "tradition": "folk-tale-types",
+   "title": "The Kind and the Unkind Girls",
+   "page": "The Spinning-Woman by the Spring",
+   "reason": "not needed: the tradition already has its share"
+  },
+  {
+   "tradition": "folk-tale-types",
+   "title": "Allerleirauh",
+   "page": "Allerleirauh",
+   "reason": "not needed: the tradition already has its share"
+  },
+  {
+   "tradition": "folk-tale-types",
+   "title": "The Three Feathers",
+   "page": "The Three Feathers",
+   "reason": "not needed: the tradition already has its share"
+  },
+  {
+   "tradition": "folk-tale-types",
+   "title": "The Tinderbox",
+   "page": "The Tinderbox",
+   "reason": "not needed: the tradition already has its share"
+  },
+  {
+   "tradition": "folk-tale-types",
+   "title": "Fortunatus (book)",
+   "page": "Fortunatus (book)",
+   "reason": "not needed: the tradition already has its share"
+  },
+  {
+   "tradition": "folk-tale-types",
+   "title": "The King of the Golden Mountain",
+   "page": "The King of the Golden Mountain",
+   "reason": "not needed: the tradition already has its share"
+  },
+  {
+   "tradition": "folk-tale-types",
+   "title": "The Glass Coffin",
+   "page": "The Glass Coffin",
+   "reason": "not needed: the tradition already has its share"
+  },
+  {
+   "tradition": "folk-tale-types",
+   "title": "Clever Hans",
+   "page": "Clever Hans",
+   "reason": "page too short to hold a story"
+  },
+  {
+   "tradition": "folk-tale-types",
+   "title": "The Gingerbread Man",
+   "page": "The Gingerbread Man",
+   "reason": "not needed: the tradition already has its share"
+  },
+  {
+   "tradition": "folk-tale-types",
+   "title": "Goldilocks and the Three Bears",
+   "page": "Goldilocks and the Three Bears",
+   "reason": "not needed: the tradition already has its share"
+  },
+  {
+   "tradition": "folk-tale-types",
+   "title": "The Princess and the Pea",
+   "page": "The Princess and the Pea",
+   "reason": "not needed: the tradition already has its share"
+  },
+  {
+   "tradition": "folk-tale-types",
+   "title": "The Snow Queen",
+   "page": "The Snow Queen",
+   "reason": "not needed: the tradition already has its share"
+  },
+  {
+   "tradition": "folk-tale-types",
+   "title": "The Little Mermaid",
+   "page": "The Little Mermaid",
+   "reason": "not needed: the tradition already has its share"
+  },
+  {
+   "tradition": "folk-tale-types",
+   "title": "The Wild Swans",
+   "page": "The Wild Swans",
+   "reason": "not needed: the tradition already has its share"
+  },
+  {
+   "tradition": "caribbean-diaspora",
+   "title": "La Diablesse",
+   "page": "La Diablesse",
+   "reason": "page too short to hold a story"
+  },
+  {
+   "tradition": "caribbean-diaspora",
+   "title": "Flying Africans",
+   "page": "Flying Africans",
+   "reason": "page too short to hold a story"
+  },
+  {
+   "tradition": "caribbean-diaspora",
+   "title": "Mama D'Leau",
+   "page": "Mama D'Leau",
+   "reason": "page too short to hold a story"
+  },
+  {
+   "tradition": "caribbean-diaspora",
+   "title": "Bouki (folklore)",
+   "reason": "no page of that title in the dump"
+  },
+  {
+   "tradition": "caribbean-diaspora",
+   "title": "Compère Lapin",
+   "page": "Compère Lapin",
+   "reason": "page too short to hold a story"
+  },
+  {
+   "tradition": "caribbean-diaspora",
+   "title": "Anansi the Spider",
+   "reason": "a list of meanings, not an article"
+  },
+  {
+   "tradition": "caribbean-diaspora",
+   "title": "Shine (folklore)",
+   "reason": "no page of that title in the dump"
+  },
+  {
+   "tradition": "caribbean-diaspora",
+   "title": "Uncle Remus",
+   "page": "Uncle Remus",
+   "reason": "page too short to hold a story"
+  },
+  {
+   "tradition": "caribbean-diaspora",
+   "title": "River Mumma",
+   "reason": "no page of that title in the dump"
+  },
+  {
+   "tradition": "caribbean-diaspora",
+   "title": "Bacoo",
+   "reason": "no page of that title in the dump"
+  },
+  {
+   "tradition": "caribbean-diaspora",
+   "title": "Gang Gang Sara",
+   "reason": "no page of that title in the dump"
+  },
+  {
+   "tradition": "caribbean-diaspora",
+   "title": "Cric? Crac!",
+   "reason": "no page of that title in the dump"
+  },
+  {
+   "tradition": "caribbean-diaspora",
+   "title": "Bouqui and Lapin",
+   "reason": "no page of that title in the dump"
+  },
+  {
+   "tradition": "caribbean-diaspora",
+   "title": "Ciguapa",
+   "page": "Ciguapa",
+   "reason": "not needed: the tradition already has its share"
+  },
+  {
+   "tradition": "inner-asian",
+   "title": "Olonkho",
+   "reason": "the writer found no story told on the page: Describes an epic tradition and the history of its study; no story is told."
+  },
+  {
+   "tradition": "pueblo-plains-woodlands",
+   "title": "Creation myth",
+   "reason": "the writer found no story told on the page: A general article on what creation myths are; it tells no particular story."
+  },
+  {
+   "tradition": "european-medieval",
+   "title": "Reynard the Fox",
+   "reason": "the writer found no story told on the page: Describes a cycle of fables and its trickster fox in general terms; no particular tale is told."
+  },
+  {
+   "tradition": "caribbean-diaspora",
+   "title": "Br'er Rabbit",
+   "reason": "the writer found no story told on the page: Describes the trickster character and where his tales come from; no tale is told in the text."
+  },
+  {
+   "tradition": "slavic",
+   "title": "Dobrynya Nikitich",
+   "reason": "the writer found no story told on the page: The text only describes the hero, his standing and his skills; it tells no story."
+  },
+  {
+   "tradition": "pueblo-plains-woodlands",
+   "title": "Deer Woman",
+   "reason": "the writer found no story told on the page: The text describes a spirit and her role in several nations' traditions but tells no particular story."
+  },
+  {
+   "tradition": "pacific-northwest",
+   "title": "Tsimshian mythology",
+   "reason": "the writer found no story told on the page: An overview of a mythology and its kinds of tale; no story with events is told."
+  },
+  {
+   "tradition": "aztec",
+   "title": "La Llorona",
+   "reason": "the writer found no story told on the page: The text describes a ghost and scholars' views of her origins and related goddesses; it tells no connected story of events."
+  },
+  {
+   "tradition": "greek",
+   "title": "Pygmalion (mythology)",
+   "reason": "the writer found no story told on the page: The text only mentions that a sculptor fell in love with his statue and then lists parallels; it does not tell what came of it."
+  },
+  {
+   "tradition": "yoruba",
+   "title": "Oduduwa",
+   "reason": "the writer found no story told on the page: The text describes a divine king and his standing as ancestor and creator figure but tells no events."
+  },
+  {
+   "tradition": "caucasian",
+   "title": "David of Sassoun",
+   "reason": "the writer found no story told on the page: The text names the hero, his father and the things he inherits but does not tell what happens in the epic."
+  },
+  {
+   "tradition": "inuit",
+   "title": "Inuit religion",
+   "reason": "the writer found no story told on the page: The text describes a religion and its history and tells no story."
+  },
+  {
+   "tradition": "yoruba",
+   "title": "Ọranyan",
+   "reason": "the writer found no story told on the page: The text gives a legendary king's parentage, names and titles and says he founded kingdoms, but tells no story with events and an outcome."
+  },
+  {
+   "tradition": "southern-african",
+   "title": "San religion",
+   "reason": "the writer found no story told on the page: The text lists gods and mythical figures and their family ties but tells no story."
+  },
+  {
+   "tradition": "caribbean-diaspora",
+   "title": "Annie Christmas",
+   "reason": "the writer found no story told on the page: The text describes a folklore character and notes disputed accounts of her origin and death, but does not tell any tale from start to end."
+  },
+  {
+   "tradition": "norse",
+   "title": "Hjaðningavíg",
+   "reason": "the writer found no story told on the page: The text only lists the sources of the legend of a never-ending battle and does not tell its events."
+  },
+  {
+   "tradition": "pacific-other",
+   "title": "Tangata manu",
+   "reason": "the writer found no story told on the page: The text describes a ritual competition and the gods linked to it, with no story told."
+  },
+  {
+   "tradition": "caribbean-diaspora",
+   "title": "Soucouyant",
+   "reason": "the writer found no story told on the page: The text describes a kind of creature, its habits and possible origins, with no particular story of events."
+  },
+  {
+   "tradition": "west-central-east-african",
+   "title": "Ture (Zande character)",
+   "reason": "the writer found no story told on the page: The text introduces a trickster figure and lists tale titles but tells none of the tales."
+  },
+  {
+   "tradition": "caucasian",
+   "title": "Satanaya",
+   "reason": "the writer found no story told on the page: The text describes a mother figure of the Nart sagas and her role, without telling a story of events."
+  },
+  {
+   "tradition": "caribbean-diaspora",
+   "title": "Douen",
+   "reason": "the writer found no story told on the page: Describes a folklore being, its looks and habits and where the belief may come from; no story with events is told."
+  },
+  {
+   "tradition": "maya",
+   "title": "Ixchel",
+   "reason": "the writer found no story told on the page: Describes a goddess and her counterparts; the one myth mentioned is a single line of parentage with no events to retell."
+  },
+  {
+   "tradition": "maya",
+   "title": "Maya maize god",
+   "reason": "the writer found no story told on the page: The text describes the deity and scholars' theories about scenes in art; it names episodes but does not tell a story from start to end."
+  },
+  {
+   "tradition": "norse",
+   "title": "Baldr",
+   "reason": "the writer found no story told on the page: The text only describes the god, his family and where his death is mentioned; it does not tell the events of a story."
+  },
+  {
+   "tradition": "slavic",
+   "title": "The Tale of Igor's Campaign",
+   "reason": "the writer found no story told on the page: The text is about a poem on a real prince's failed raid and gives its themes and background, but tells no legend's events beyond the raid having failed."
+  },
+  {
+   "tradition": "pacific-other",
+   "title": "Degei",
+   "reason": "the writer found no story told on the page: Describes a Fijian god, his roles and powers, without telling a story with events."
+  },
+  {
+   "tradition": "inner-asian",
+   "title": "Epic of Koroghlu",
+   "reason": "the writer found no story told on the page: Describes the epic and its spread among Turkic peoples but tells none of its events."
+  },
+  {
+   "tradition": "mesopotamian",
+   "title": "Enūma Eliš",
+   "reason": "the writer found no story told on the page: Describes the Babylonian text, its tablets and discovery, and only lists its contents without telling the events."
+  },
+  {
+   "tradition": "inner-asian",
+   "title": "Edigu",
+   "reason": "the writer found no story told on the page: A real historical emir; the text gives his career and a disputed lineage claim but tells no legend with events."
+  },
+  {
+   "tradition": "maya",
+   "title": "Howler monkey gods",
+   "reason": "the writer found no story told on the page: Describes the Maya monkey patrons of the arts and their images; the one story is only mentioned in a single line."
+  },
+  {
+   "tradition": "southern-african",
+   "title": "Tokoloshe",
+   "reason": "the writer found no story told on the page: Describes a spirit, how it is said to be made and how to keep it away; no particular story with events is told."
+  },
+  {
+   "tradition": "caribbean-diaspora",
+   "title": "Duppy",
+   "reason": "the writer found no story told on the page: Explains a word for a ghost and the beliefs around it; the text tells no story."
+  },
+  {
+   "tradition": "pueblo-plains-woodlands",
+   "title": "Kokopelli",
+   "reason": "the writer found no story told on the page: Describes a deity, his roles and images and theories of his origin; no events are told."
+  },
+  {
+   "tradition": "caribbean-diaspora",
+   "title": "Ti Malice and Bouki",
+   "reason": "the writer found no story told on the page: Describes two folk characters and their African origins; the text tells none of their tales."
+  },
+  {
+   "tradition": "southern-african",
+   "title": "Modimo",
+   "reason": "the writer found no story told on the page: The page describes a supreme deity, the name and the beliefs around it; it says legends exist but tells none."
+  },
+  {
+   "tradition": "southeast-asian",
+   "title": "Bernardo Carpio",
+   "reason": "the writer found no story told on the page: The page says the figure is held to cause earthquakes and discusses possible origins, but the text does not tell what happens in his tale."
+  },
+  {
+   "tradition": "persian",
+   "title": "Shahnameh",
+   "reason": "the writer found no story told on the page: The page describes a long epic poem, its parts and its reception; it lists many stories by name but tells none of them."
+  },
+  {
+   "tradition": "slavic",
+   "title": "Prince Marko",
+   "reason": "the writer found no story told on the page: The page is about a historical ruler; it says he became a major figure in oral tradition but the text tells none of the legends."
+  },
+  {
+   "tradition": "aztec",
+   "title": "Chicomoztoc",
+   "reason": "the writer found no story told on the page: The page describes a mythical place of origin, its name and its meaning; it tells no sequence of events."
+  },
+  {
+   "tradition": "caucasian",
+   "title": "Uryzmaeg",
+   "reason": "the writer found no story told on the page: The page only compares motifs from the hero's saga with other traditions; it mentions episodes in passing but does not tell the story."
+  },
+  {
+   "tradition": "caribbean-diaspora",
+   "title": "Lagahoo",
+   "reason": "the writer found no story told on the page: The page describes a shapeshifting creature and how it may be killed, with no story about particular events."
+  },
+  {
+   "tradition": "maya",
+   "title": "Qʼuqʼumatz",
+   "reason": "the writer found no story told on the page: The page describes a god, his roles and his priests; the creation is mentioned in one line and not told."
+  },
+  {
+   "tradition": "ainu-ryukyuan",
+   "title": "Chūzan Seikan",
+   "reason": "the writer found no story told on the page: The page describes a history book, how it was compiled and its sources; it tells no story from it."
+  },
+  {
+   "tradition": "persian",
+   "title": "Simurgh",
+   "reason": "the writer found no story told on the page: The page describes a mythical bird, its appearance, meaning and place in belief, without telling a story about it."
+  },
+  {
+   "tradition": "pacific-northwest",
+   "title": "Bigfoot",
+   "reason": "the writer found no story told on the page: The page describes a creature and lists beliefs about it from many peoples; it mentions tales only in passing and tells none of them as a story with a beginning and an end."
+  },
+  {
+   "tradition": "finnic-baltic-uralic",
+   "title": "Turul",
+   "reason": "the writer found no story told on the page: The page describes a mythological bird and its use as a symbol; the two dreams in which it appears are only mentioned, without enough events to make a story."
+  },
+  {
+   "tradition": "caucasian",
+   "title": "Dali (goddess)",
+   "reason": "the writer found no story told on the page: The page describes the goddess, her names, origins and habits; stories about her are only summed up in a line and none is told."
+  },
+  {
+   "tradition": "mesopotamian",
+   "title": "Inanna",
+   "reason": "the writer found no story told on the page: The text describes the goddess, her worship and the surviving versions of her descent, but breaks off before telling what happens in the story."
+  },
+  {
+   "tradition": "inuit",
+   "title": "Nanook",
+   "reason": "the writer found no story told on the page: The text describes the master of bears and the respect hunters showed to bears, as belief and custom, without telling a particular story."
+  },
+  {
+   "tradition": "pacific-northwest",
+   "title": "The Raven and the First Men",
+   "reason": "the writer found no story told on the page: The text is about how a sculpture was commissioned and carved; it names the Haida creation myth it shows but does not tell it."
+  },
+  {
+   "tradition": "caucasian",
+   "title": "Nart saga",
+   "reason": "the writer found no story told on the page: The text describes a body of North Caucasus tales and compares it with other traditions, without telling any of the stories."
+  },
+  {
+   "tradition": "caribbean-diaspora",
+   "title": "Boo hag",
+   "reason": "the writer found no story told on the page: The text describes a being in Gullah Geechee belief, what it was said to do and how people guarded against it, without telling a particular story."
+  },
+  {
+   "tradition": "arabic",
+   "title": "Sirat Bani Hilal",
+   "reason": "the writer found no story told on the page: The text describes the epic, its history and its performance, and says only that it recounts a tribe's journey, without telling any events."
+  },
+  {
+   "tradition": "inner-asian",
+   "title": "Epic of King Gesar",
+   "reason": "the writer found no story told on the page: The text covers the epic's spread, singers, editions and translations and only says that Gesar did heroic deeds, without telling any of them."
+  },
+  {
+   "tradition": "roman",
+   "title": "Cupid and Psyche",
+   "reason": "the writer found no story told on the page: The text only says that the two lovers overcome obstacles and are united in marriage; it does not tell the events of the tale."
+  },
+  {
+   "tradition": "slavic",
+   "title": "Koshchei",
+   "reason": "the writer found no story told on the page: The text describes a villain type, his hidden death and the origins of his name, but does not tell any one tale about him."
+  },
+  {
+   "tradition": "buddhist-jataka",
+   "title": "Jataka tales",
+   "reason": "the writer found no story told on the page: The text describes the collection and its place in Buddhism; the only tale mentioned, a woodpecker taking a bone from a lion's throat, is a single picture caption and not told as a story."
+  },
+  {
+   "tradition": "west-central-east-african",
+   "title": "Nana Buluku",
+   "reason": "the writer found no story told on the page: The text describes a supreme deity and her place in worship; that she gave birth to the universe and then withdrew is stated as belief, not told as a story."
+  },
+  {
+   "tradition": "finnic-baltic-uralic",
+   "title": "Hunor and Magor",
+   "reason": "the writer found no story told on the page: The text discusses the brothers' ancestry and the purpose of the legend; it says only that they were hunting and that their descendants multiplied, with no course of events told."
+  },
+  {
+   "tradition": "korean",
+   "title": "Samsin Halmeoni",
+   "reason": "the writer found no story told on the page: The text gives the goddess's parentage and role and notes on the history of the belief; the myth of the two princesses is mentioned but its events are not told."
+  },
+  {
+   "tradition": "aboriginal-australian",
+   "title": "Daramulum",
+   "reason": "the writer found no story told on the page: The page describes a sky hero, his images and his place in ceremony, but tells no events; part of it also concerns initiation."
+  },
+  {
+   "tradition": "hawaiian",
+   "title": "Lono",
+   "reason": "the writer found no story told on the page: The page describes the god and his festival; the one story it mentions, his coming down on a rainbow to marry Laka, is given in a single clause with nothing further told."
+  },
+  {
+   "tradition": "andean-south-american",
+   "title": "Mama Killa",
+   "reason": "the writer found no story told on the page: The page describes the moon goddess, her family and beliefs about eclipses, with no connected events."
+  },
+  {
+   "tradition": "southeast-asian",
+   "title": "Maria Makiling",
+   "reason": "the writer found no story told on the page: The page describes the guardian spirit of a mountain and what she protects, but tells no events."
+  },
+  {
+   "tradition": "arthurian",
+   "title": "Le Morte d'Arthur",
+   "reason": "the writer found no story told on the page: The page is about a book, its text and the identity of its author; it does not tell the events of the story."
+  },
+  {
+   "tradition": "finnic-baltic-uralic",
+   "title": "Hungarian mythology",
+   "reason": "the writer found no story told on the page: The page describes the three worlds, gods and creatures of Hungarian belief but tells no story with connected events."
+  },
+  {
+   "tradition": "navajo",
+   "title": "Yeii",
+   "reason": "the writer found no story told on the page: The page describes Navajo spirit deities and their place in ceremony but tells no story."
+  },
+  {
+   "tradition": "pacific-northwest",
+   "title": "Haida mythology",
+   "reason": "the writer found no story told on the page: The page describes Haida beliefs and supernatural beings in general and tells no story."
+  },
+  {
+   "tradition": "finnic-baltic-uralic",
+   "title": "Ilmarinen",
+   "reason": "the writer found no story told on the page: The page describes the smith god and names his great works but tells no story about them."
+  },
+  {
+   "tradition": "hawaiian",
+   "title": "Menehune",
+   "reason": "the writer found no story told on the page: The page describes the Menehune and their habits in general and tells no particular story."
+  },
+  {
+   "tradition": "navajo",
+   "title": "Asdzą́ą́ Nádleehé",
+   "reason": "the writer found no story told on the page: The page mainly describes a sacred being, her names and the rites linked with her; it mentions acts of creation in a line or two but does not tell them as a story."
+  },
+  {
+   "tradition": "celtic",
+   "title": "Salmon of Knowledge",
+   "reason": "the writer found no story told on the page: The page text identifies the salmon and compares it with tales from other traditions but does not tell the salmon's own story."
+  },
+  {
+   "tradition": "southern-african",
+   "title": "Mamlambo",
+   "reason": "the writer found no story told on the page: The page describes a river being and newspaper reports of sightings and real deaths, without telling a story."
+  },
+  {
+   "tradition": "inuit",
+   "title": "Tupilaq",
+   "reason": "the writer found no story told on the page: The page describes a kind of made monster, how it was used and its later carvings, with no particular story."
+  },
+  {
+   "tradition": "maya",
+   "title": "Rabinal Achí",
+   "reason": "the writer found no story told on the page: The text describes the play, its performance and its recording, and mentions only that it concerns a feud between two cities, without telling any events."
+  },
+  {
+   "tradition": "egyptian",
+   "title": "Eye of Ra",
+   "reason": "the writer found no story told on the page: The text explains a goddess and a religious idea and only alludes to her rampages and the gods' efforts to calm her, without telling a story."
+  },
+  {
+   "tradition": "yoruba",
+   "title": "Yemọja",
+   "reason": "the writer found no story told on the page: The text describes a deity, her character and her worship, and only mentions beliefs about creation in passing without telling a story."
+  },
+  {
+   "tradition": "ainu-ryukyuan",
+   "title": "Yukar",
+   "reason": "the writer found no story told on the page: The page describes a genre of Ainu oral literature and its themes; the one named story is given only as a starting situation, with no events told."
+  },
+  {
+   "tradition": "yoruba",
+   "title": "Ibeji",
+   "reason": "the writer found no story told on the page: The page describes the twin Orisha, carved twin figures and beliefs about twins, without telling a story."
+  },
+  {
+   "tradition": "pacific-northwest",
+   "title": "Kwakwakaʼwakw",
+   "reason": "the writer found no story told on the page: The page describes a people and their history; its origin traditions are mentioned only in general terms, with no particular story told."
+  },
+  {
+   "tradition": "inuit",
+   "title": "Dorset culture",
+   "reason": "the writer found no story told on the page: The page is about an archaeological culture; it only mentions that Inuit legends describe the Tuniit, with no events told."
+  },
+  {
+   "tradition": "slavic",
+   "title": "Ilya Muromets",
+   "reason": "the writer found no story told on the page: The text discusses who the hero may have been based on and only names his deeds in passing, without telling any story."
+  },
+  {
+   "tradition": "caribbean-diaspora",
+   "title": "John the Conqueror",
+   "reason": "the writer found no story told on the page: The text describes a folk hero and the roots and charms linked to his name, but tells no story about him."
+  },
+  {
+   "tradition": "pueblo-plains-woodlands",
+   "title": "Wendigo",
+   "reason": "the writer found no story told on the page: The page describes a kind of being and its effects on people, with no events told."
+  },
+  {
+   "tradition": "inner-asian",
+   "title": "Kara-Khanid Khanate",
+   "reason": "the writer found no story told on the page: The page is a political history of a Central Asian state and tells no myth or legend."
+  },
+  {
+   "tradition": "aboriginal-australian",
+   "title": "Bunyip",
+   "reason": "the writer found no story told on the page: The page describes a creature, theories about its origin and settler reports of sightings; it does not tell a story with events that lead anywhere."
+  },
+  {
+   "tradition": "yoruba",
+   "title": "Yoruba religion",
+   "reason": "the writer found no story told on the page: The text describes a religion, its homeland and its related faiths; no story is told."
+  },
+  {
+   "tradition": "caucasian",
+   "title": "Akdamar Island",
+   "reason": "the writer found no story told on the page: The text gives the geography and history of an island and its cathedral; no legend is told."
+  },
+  {
+   "tradition": "pacific-northwest",
+   "title": "Gonakadet",
+   "reason": "the writer found no story told on the page: The text describes the creature and the luck it brings and says a story exists about a transformed human, but does not tell it."
+  },
+  {
+   "tradition": "hawaiian",
+   "title": "Wākea",
+   "reason": "the writer found no story told on the page: The text gives the sky father's family, titles and the meaning of his name; no story with events is told."
+  },
+  {
+   "tradition": "caribbean-diaspora",
+   "title": "Papa Bois",
+   "reason": "the writer found no story told on the page: The page describes a forest guardian's looks, powers and habits, and tells no story with particular events."
+  },
+  {
+   "tradition": "aztec",
+   "title": "Cihuacōātl",
+   "reason": "the writer found no story told on the page: The page describes a goddess and her roles; the events it mentions, such as leaving her son at a crossroads, get only a sentence each and are not told as a story."
+  }
+ ]
+}

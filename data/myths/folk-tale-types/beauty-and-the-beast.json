@@ -1,0 +1,142 @@
+{
+  "id": "beauty-and-the-beast",
+  "title": "Beauty and the Beast",
+  "tradition": "folk-tale-types",
+  "tradition_name": "International folk tale types (mostly European collections)",
+  "region": "International",
+  "people": "French",
+  "period": "Published in 1740",
+  "standing": "folk tales in wide circulation",
+  "care": null,
+  "wikipedia_url": "https://en.wikipedia.org/wiki/Beauty_and_the_Beast",
+  "page": {
+    "title": "Beauty and the Beast",
+    "url": "https://en.wikipedia.org/w/index.php?oldid=1387048223",
+    "revid": 1387048223,
+    "revised": "2026-11-22T04:52:01Z",
+    "fetched": "2026-12-30",
+    "dump": "2026-12-01"
+  },
+  "licence": "Source page: CC BY-SA 4.0, by the contributors to the Wikipedia page listed. No wording of the page is kept here.",
+  "summary": "A widowed merchant with twelve children loses his wealth, and the family moves to a country cottage. Leaving to recover a ship, he asks what gifts they want; his youngest daughter, Beauty, wants only a rose. Lost in snow on the way home, he shelters in a palace and picks a rose there. Its owner, a scaly Beast, spares him in exchange for a daughter. Beauty goes willingly. She lives in luxury, and each night she dreams of a handsome stranger who loves her, while a lady warns her not to trust appearances. When the Beast asks to share her bed, she refuses. The page's account stops there.",
+  "codes": [
+    {
+      "system": "ATU",
+      "code": "425C",
+      "stated": "ATU 425C (Beauty and the Beast)",
+      "where": "infobox",
+      "source": "https://en.wikipedia.org/w/index.php?oldid=1387048223"
+    },
+    {
+      "system": "ATU",
+      "code": "425",
+      "stated": "It is related to the general type ATU 425, \"The Search for the Lost Husband\" and subtypes. In a study about the myth of Cupid and Psyche, Danish folklorist Inger Margrethe Boberg argued that \"Beauty and the Beast\" was \"an older form\" of the",
+      "where": "text",
+      "source": "https://en.wikipedia.org/w/index.php?oldid=1387048223"
+    },
+    {
+      "system": "ATU",
+      "code": "400",
+      "stated": "\"Beauty and the Beast: folktales of Aarne-Thompson type 425C\" Cinderella Bibliography – includes an exhaustive list of B&tB productions in books, TV and recordings Original version and psychological analysis of Beauty and the Beast (Archive",
+      "where": "text",
+      "source": "https://en.wikipedia.org/w/index.php?oldid=1387048223"
+    }
+  ],
+  "labels": {
+    "booker": "rebirth",
+    "thompson": [
+      "D",
+      "T"
+    ],
+    "journey": "partly"
+  },
+  "pilot": {
+    "named": {
+      "who": "Beauty is the youngest daughter of a ruined merchant, and she lives with the Beast in her father's place.",
+      "where": "They live in a magical palace surrounded by lifelike statues.",
+      "wants": "She wants to keep her father safe and to find out who the handsome stranger in her dreams is.",
+      "obstacle": "The Beast frightens her, and she does not see how the palace and the dreams are linked.",
+      "repeats": "By day she explores new rooms, at supper the Beast puts his question again, and at night the stranger returns.",
+      "opening": "Beauty, the youngest daughter of a ruined merchant, who goes to live in the enchanted palace of the Beast to save her father, and who dreams there of a handsome stranger while she refuses her host's nightly request."
+    },
+    "masked": {
+      "who": "Someone is the youngest daughter of a ruined merchant, and she lives with someone in her father's place.",
+      "where": "They live in a magical palace surrounded by lifelike statues.",
+      "wants": "She wants to keep her father safe and to find out who the handsome stranger in her dreams is.",
+      "obstacle": "Someone frightens her, and she does not see how the palace and the dreams are linked.",
+      "repeats": "By day she explores new rooms, at supper someone puts his question again, and at night the stranger returns.",
+      "opening": "Someone, the youngest daughter of a ruined merchant, who goes to live in the enchanted palace of someone to save her father, and who dreams there of a handsome stranger while she refuses her host's nightly request."
+    }
+  },
+  "evidence": {
+    "page": {
+      "tag": "fact",
+      "source": "https://en.wikipedia.org/w/index.php?oldid=1387048223",
+      "date": "2026-12-30",
+      "reason": "The source of every field tagged fact."
+    },
+    "title": {
+      "tag": "fact"
+    },
+    "wikipedia_url": {
+      "tag": "fact"
+    },
+    "tradition": {
+      "tag": "judged",
+      "by": "a language model, writer writer-23",
+      "reason": "The lane's grouping of the page, see scripts/myths/candidates.json."
+    },
+    "tradition_name": {
+      "tag": "judged",
+      "by": "a language model, writer writer-23",
+      "reason": "As tradition."
+    },
+    "region": {
+      "tag": "judged",
+      "by": "a language model, writer writer-23",
+      "reason": "As tradition."
+    },
+    "people": {
+      "tag": "judged",
+      "by": "a language model, writer writer-23",
+      "reason": "Read off the page text by the writer; null when the text names none."
+    },
+    "period": {
+      "tag": "judged",
+      "by": "a language model, writer writer-23",
+      "reason": "Only when the page text states it."
+    },
+    "standing": {
+      "tag": "judged",
+      "by": "a language model, writer writer-23",
+      "reason": "The lane's note on whether the tradition is living; a caution, not a finding."
+    },
+    "care": {
+      "tag": "judged",
+      "by": "a language model, writer writer-23",
+      "reason": "The lane's caution for the tradition, plus what the writer found the page to say about sacred or restricted material."
+    },
+    "licence": {
+      "tag": "fact"
+    },
+    "summary": {
+      "tag": "judged",
+      "by": "a language model, writer writer-23",
+      "reason": "A writer's paraphrase of the page's lead and story sections, told to add nothing from elsewhere. Prompt: data/myths/asked/writer.md."
+    },
+    "codes": {
+      "tag": "fact",
+      "reason": "Tale-type and motif numbers the page itself states, each with the words that state it. A code Wikipedia gives is Wikipedia's claim about the index, not checked against the index."
+    },
+    "labels": {
+      "tag": "judged",
+      "by": "a language model, writer writer-23",
+      "reason": "The writer's own sorting into Booker's seven plots, Thompson's chapters and a journey shape. Labels only."
+    },
+    "pilot": {
+      "tag": "judged",
+      "by": "a language model, writer writer-23",
+      "reason": "The story restated as the opening situation of a series, and again with names masked, by the same writer from the same text."
+    }
+  }
+}

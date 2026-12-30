@@ -1,0 +1,120 @@
+{
+  "id": "rata",
+  "title": "Rātā",
+  "tradition": "maori",
+  "tradition_name": "Māori",
+  "region": "Polynesia (Aotearoa New Zealand)",
+  "people": "Māori",
+  "period": null,
+  "standing": "living tradition; versions belong to particular iwi",
+  "care": "Narratives belong to iwi and hapū and differ between them. Only what the public page tells is used; tapu knowledge is not sought. The page says accounts of Rātā's ancestry vary, so this is only one public telling of a story that belongs to living Māori communities.",
+  "wikipedia_url": "https://en.wikipedia.org/wiki/Rātā_(Māori_mythology)",
+  "page": {
+    "title": "Rātā (Māori mythology)",
+    "url": "https://en.wikipedia.org/w/index.php?oldid=1317247803",
+    "revid": 1317247803,
+    "revised": "2025-10-17T04:33:45Z",
+    "fetched": "2026-12-30",
+    "dump": "2026-12-01"
+  },
+  "licence": "Source page: CC BY-SA 4.0, by the contributors to the Wikipedia page listed. No wording of the page is kept here.",
+  "summary": "The ogre Matuku-tangotango treacherously kills Wahieroa, and his son Rātā sets out for revenge. He waits by the pool where the ogre washes, seizes him by the hair and kills him. To recover his father's bones from the Ponaturi he needs a canoe, but each tree he fells is standing again by morning. The hākuturi, forest spirits, explain that he neglected the rites owed to Tāne, god of the forest. Rātā is sorry, and they build the canoe for him. He takes back the bones, and when the pursuing Ponaturi are winning, he recites a chant learned from their priests. His dead warriors rise and destroy them.",
+  "codes": [],
+  "labels": {
+    "booker": "the quest",
+    "thompson": [
+      "G",
+      "D"
+    ],
+    "journey": "yes"
+  },
+  "pilot": {
+    "named": {
+      "who": "Rātā is the son of Wahieroa, who was murdered by an ogre, and he leads a band of his own people.",
+      "where": "He moves between a forest full of spirits, the sea, and the village of the hostile Ponaturi.",
+      "wants": "Rātā wants to avenge his father and bring his bones home so that they can be treated with respect.",
+      "obstacle": "The Ponaturi hold the bones across the water, and the forest spirits undo his work when he forgets the rites owed to the god Tāne.",
+      "repeats": "Rātā sets off to right one more wrong, runs into a power he does not understand, and must learn its rule or its words before he can go on.",
+      "opening": "Rātā, a young man whose father Wahieroa was killed by an ogre, who sets out to avenge him and recover his bones from the Ponaturi, and who must first make peace with the spirits of the forest."
+    },
+    "masked": {
+      "who": "someone is the son of someone, who was murdered by an ogre, and he leads a band of his own people.",
+      "where": "He moves between a forest full of spirits, the sea, and the village of a hostile group.",
+      "wants": "someone wants to avenge his father and bring his bones home so that they can be treated with respect.",
+      "obstacle": "a group hold the bones across the water, and the forest spirits undo his work when he forgets the rites owed to the god someone.",
+      "repeats": "someone sets off to right one more wrong, runs into a power he does not understand, and must learn its rule or its words before he can go on.",
+      "opening": "someone, a young man whose father someone was killed by an ogre, who sets out to avenge him and recover his bones from a group, and who must first make peace with the spirits of the forest."
+    }
+  },
+  "evidence": {
+    "page": {
+      "tag": "fact",
+      "source": "https://en.wikipedia.org/w/index.php?oldid=1317247803",
+      "date": "2026-12-30",
+      "reason": "The source of every field tagged fact."
+    },
+    "title": {
+      "tag": "fact"
+    },
+    "wikipedia_url": {
+      "tag": "fact"
+    },
+    "tradition": {
+      "tag": "judged",
+      "by": "a language model, writer writer-24",
+      "reason": "The lane's grouping of the page, see scripts/myths/candidates.json."
+    },
+    "tradition_name": {
+      "tag": "judged",
+      "by": "a language model, writer writer-24",
+      "reason": "As tradition."
+    },
+    "region": {
+      "tag": "judged",
+      "by": "a language model, writer writer-24",
+      "reason": "As tradition."
+    },
+    "people": {
+      "tag": "judged",
+      "by": "a language model, writer writer-24",
+      "reason": "Read off the page text by the writer; null when the text names none."
+    },
+    "period": {
+      "tag": "judged",
+      "by": "a language model, writer writer-24",
+      "reason": "Only when the page text states it."
+    },
+    "standing": {
+      "tag": "judged",
+      "by": "a language model, writer writer-24",
+      "reason": "The lane's note on whether the tradition is living; a caution, not a finding."
+    },
+    "care": {
+      "tag": "judged",
+      "by": "a language model, writer writer-24",
+      "reason": "The lane's caution for the tradition, plus what the writer found the page to say about sacred or restricted material."
+    },
+    "licence": {
+      "tag": "fact"
+    },
+    "summary": {
+      "tag": "judged",
+      "by": "a language model, writer writer-24",
+      "reason": "A writer's paraphrase of the page's lead and story sections, told to add nothing from elsewhere. Prompt: data/myths/asked/writer.md."
+    },
+    "codes": {
+      "tag": "fact",
+      "reason": "Tale-type and motif numbers the page itself states, each with the words that state it. A code Wikipedia gives is Wikipedia's claim about the index, not checked against the index."
+    },
+    "labels": {
+      "tag": "judged",
+      "by": "a language model, writer writer-24",
+      "reason": "The writer's own sorting into Booker's seven plots, Thompson's chapters and a journey shape. Labels only."
+    },
+    "pilot": {
+      "tag": "judged",
+      "by": "a language model, writer writer-24",
+      "reason": "The story restated as the opening situation of a series, and again with names masked, by the same writer from the same text."
+    }
+  }
+}

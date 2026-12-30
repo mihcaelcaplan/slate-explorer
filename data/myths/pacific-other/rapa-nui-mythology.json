@@ -1,0 +1,120 @@
+{
+  "id": "rapa-nui-mythology",
+  "title": "Hotu Matuꞌa and the settling of Easter Island",
+  "tradition": "pacific-other",
+  "tradition_name": "Other Pacific (Samoa, Tonga, Tahiti, Rapa Nui, Melanesia, Micronesia)",
+  "region": "Oceania",
+  "people": "Rapa Nui",
+  "period": null,
+  "standing": "living traditions",
+  "care": "Oral traditions of living peoples. Only what the public page tells is used.",
+  "wikipedia_url": "https://en.wikipedia.org/wiki/Rapa_Nui_mythology",
+  "page": {
+    "title": "Rapa Nui mythology",
+    "url": "https://en.wikipedia.org/w/index.php?oldid=1384785332",
+    "revid": 1384785332,
+    "revised": "2026-11-10T02:21:17Z",
+    "fetched": "2026-12-30",
+    "dump": "2026-12-01"
+  },
+  "licence": "Source page: CC BY-SA 4.0, by the contributors to the Wikipedia page listed. No wording of the page is kept here.",
+  "summary": "In the Rapa Nui origin story, Hotu Matuꞌa is the first settler of Easter Island and its first supreme chief. He leads a Polynesian party over the ocean from a homeland called Hiva, whose location is no longer known, in two canoes or in one canoe with a double hull. They come ashore on Anakena beach. His people then spread over the whole island and share it out among clans that trace themselves back to his sons. They live there on their own for over ten centuries, until the Dutch captain Jacob Roggeveen arrives in 1722.",
+  "codes": [],
+  "labels": {
+    "booker": "none of these",
+    "thompson": [
+      "A",
+      "P"
+    ],
+    "journey": "no"
+  },
+  "pilot": {
+    "named": {
+      "who": "Hotu Matuꞌa is a supreme chief who leads a party of Polynesian settlers, and his sons are the forefathers of its clans.",
+      "where": "They come by canoe from the land of Hiva to Easter Island, alone in the wide ocean.",
+      "wants": "They want to settle the island and make it their home.",
+      "obstacle": "The island is far from any other people, and the land has to be divided between clans.",
+      "repeats": "The people keep moving out to new parts of the island, and each clan takes its share.",
+      "opening": "Hotu Matuꞌa, a supreme chief from the land of Hiva, who brings his people by canoe to the beach of Anakena on Easter Island, where they spread out and divide their remote new home between clans."
+    },
+    "masked": {
+      "who": "Someone is a supreme chief who leads a party of settlers from a group, and his sons are the forefathers of its clans.",
+      "where": "They come by canoe from the land of somewhere to somewhere, alone in the wide ocean.",
+      "wants": "They want to settle the island and make it their home.",
+      "obstacle": "The island is far from any other people, and the land has to be divided between clans.",
+      "repeats": "The people keep moving out to new parts of the island, and each clan takes its share.",
+      "opening": "Someone, a supreme chief from the land of somewhere, who brings his people by canoe to the beach of somewhere on somewhere, where they spread out and divide their remote new home between clans."
+    }
+  },
+  "evidence": {
+    "page": {
+      "tag": "fact",
+      "source": "https://en.wikipedia.org/w/index.php?oldid=1384785332",
+      "date": "2026-12-30",
+      "reason": "The source of every field tagged fact."
+    },
+    "title": {
+      "tag": "fact"
+    },
+    "wikipedia_url": {
+      "tag": "fact"
+    },
+    "tradition": {
+      "tag": "judged",
+      "by": "a language model, writer writer-14",
+      "reason": "The lane's grouping of the page, see scripts/myths/candidates.json."
+    },
+    "tradition_name": {
+      "tag": "judged",
+      "by": "a language model, writer writer-14",
+      "reason": "As tradition."
+    },
+    "region": {
+      "tag": "judged",
+      "by": "a language model, writer writer-14",
+      "reason": "As tradition."
+    },
+    "people": {
+      "tag": "judged",
+      "by": "a language model, writer writer-14",
+      "reason": "Read off the page text by the writer; null when the text names none."
+    },
+    "period": {
+      "tag": "judged",
+      "by": "a language model, writer writer-14",
+      "reason": "Only when the page text states it."
+    },
+    "standing": {
+      "tag": "judged",
+      "by": "a language model, writer writer-14",
+      "reason": "The lane's note on whether the tradition is living; a caution, not a finding."
+    },
+    "care": {
+      "tag": "judged",
+      "by": "a language model, writer writer-14",
+      "reason": "The lane's caution for the tradition, plus what the writer found the page to say about sacred or restricted material."
+    },
+    "licence": {
+      "tag": "fact"
+    },
+    "summary": {
+      "tag": "judged",
+      "by": "a language model, writer writer-14",
+      "reason": "A writer's paraphrase of the page's lead and story sections, told to add nothing from elsewhere. Prompt: data/myths/asked/writer.md."
+    },
+    "codes": {
+      "tag": "fact",
+      "reason": "Tale-type and motif numbers the page itself states, each with the words that state it. A code Wikipedia gives is Wikipedia's claim about the index, not checked against the index."
+    },
+    "labels": {
+      "tag": "judged",
+      "by": "a language model, writer writer-14",
+      "reason": "The writer's own sorting into Booker's seven plots, Thompson's chapters and a journey shape. Labels only."
+    },
+    "pilot": {
+      "tag": "judged",
+      "by": "a language model, writer writer-14",
+      "reason": "The story restated as the opening situation of a series, and again with names masked, by the same writer from the same text."
+    }
+  }
+}

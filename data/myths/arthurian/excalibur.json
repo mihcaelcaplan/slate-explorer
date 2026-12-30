@@ -1,0 +1,120 @@
+{
+  "id": "excalibur",
+  "title": "The Sword in the Stone and the Sword in the Lake",
+  "tradition": "arthurian",
+  "tradition_name": "Arthurian",
+  "region": "Western Europe",
+  "people": null,
+  "period": "Sword in the stone first told in a French poem of about 1200",
+  "standing": "historical literature",
+  "care": null,
+  "wikipedia_url": "https://en.wikipedia.org/wiki/Excalibur",
+  "page": {
+    "title": "Excalibur",
+    "url": "https://en.wikipedia.org/w/index.php?oldid=1388567153",
+    "revid": 1388567153,
+    "revised": "2026-11-28T20:53:44Z",
+    "fetched": "2026-12-30",
+    "dump": "2026-12-01"
+  },
+  "licence": "Source page: CC BY-SA 4.0, by the contributors to the Wikipedia page listed. No wording of the page is kept here.",
+  "summary": "A sword fixed in an anvil on a stone appears in a churchyard on Christmas Eve, and Merlin foretells that only the true king can draw it. Nobles fail. Young Arthur, squire to his foster brother Kay, pulls it out by chance, then again in public, and Merlin reveals his parentage. In later versions Arthur breaks this sword fighting King Pellinore, and a Lady of the Lake gives him Excalibur in return for a future favour. Near death, he orders a knight, Griflet or Bedivere, to throw it into the water. The knight twice deceives him, then obeys, and a woman's hand catches it.",
+  "codes": [],
+  "labels": {
+    "booker": "rags to riches",
+    "thompson": [
+      "D",
+      "H"
+    ],
+    "journey": "no"
+  },
+  "pilot": {
+    "named": {
+      "who": "Arthur is a teenage squire who serves his foster brother Kay and does not know he is a king's son.",
+      "where": "The place is Britain in an age of knights, magic and an empty throne.",
+      "wants": "He wants to prove that he is the rightful king and to hold the throne.",
+      "obstacle": "Nobles have tried for the same crown, a rival king breaks his sword, and its replacement comes with a debt.",
+      "repeats": "New challengers test his right to rule, and Merlin guides him while the favour he owes waits to be claimed.",
+      "opening": "Arthur, a teenage squire raised by foster parents, who draws a sword from a stone and learns from Merlin that he is the true king of Britain, then must defend his crown with a second sword given at a price."
+    },
+    "masked": {
+      "who": "Someone is a teenage squire who serves his foster brother someone and does not know he is a king's son.",
+      "where": "The place is somewhere in an age of knights, magic and an empty throne.",
+      "wants": "He wants to prove that he is the rightful king and to hold the throne.",
+      "obstacle": "Nobles have tried for the same crown, a rival king breaks his sword, and its replacement comes with a debt.",
+      "repeats": "New challengers test his right to rule, and someone guides him while the favour he owes waits to be claimed.",
+      "opening": "Someone, a teenage squire raised by foster parents, who draws a sword from a stone and learns from someone that he is the true king of somewhere, then must defend his crown with a second sword given at a price."
+    }
+  },
+  "evidence": {
+    "page": {
+      "tag": "fact",
+      "source": "https://en.wikipedia.org/w/index.php?oldid=1388567153",
+      "date": "2026-12-30",
+      "reason": "The source of every field tagged fact."
+    },
+    "title": {
+      "tag": "fact"
+    },
+    "wikipedia_url": {
+      "tag": "fact"
+    },
+    "tradition": {
+      "tag": "judged",
+      "by": "a language model, writer writer-23",
+      "reason": "The lane's grouping of the page, see scripts/myths/candidates.json."
+    },
+    "tradition_name": {
+      "tag": "judged",
+      "by": "a language model, writer writer-23",
+      "reason": "As tradition."
+    },
+    "region": {
+      "tag": "judged",
+      "by": "a language model, writer writer-23",
+      "reason": "As tradition."
+    },
+    "people": {
+      "tag": "judged",
+      "by": "a language model, writer writer-23",
+      "reason": "Read off the page text by the writer; null when the text names none."
+    },
+    "period": {
+      "tag": "judged",
+      "by": "a language model, writer writer-23",
+      "reason": "Only when the page text states it."
+    },
+    "standing": {
+      "tag": "judged",
+      "by": "a language model, writer writer-23",
+      "reason": "The lane's note on whether the tradition is living; a caution, not a finding."
+    },
+    "care": {
+      "tag": "judged",
+      "by": "a language model, writer writer-23",
+      "reason": "The lane's caution for the tradition, plus what the writer found the page to say about sacred or restricted material."
+    },
+    "licence": {
+      "tag": "fact"
+    },
+    "summary": {
+      "tag": "judged",
+      "by": "a language model, writer writer-23",
+      "reason": "A writer's paraphrase of the page's lead and story sections, told to add nothing from elsewhere. Prompt: data/myths/asked/writer.md."
+    },
+    "codes": {
+      "tag": "fact",
+      "reason": "Tale-type and motif numbers the page itself states, each with the words that state it. A code Wikipedia gives is Wikipedia's claim about the index, not checked against the index."
+    },
+    "labels": {
+      "tag": "judged",
+      "by": "a language model, writer writer-23",
+      "reason": "The writer's own sorting into Booker's seven plots, Thompson's chapters and a journey shape. Labels only."
+    },
+    "pilot": {
+      "tag": "judged",
+      "by": "a language model, writer writer-23",
+      "reason": "The story restated as the opening situation of a series, and again with names masked, by the same writer from the same text."
+    }
+  }
+}

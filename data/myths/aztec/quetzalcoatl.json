@@ -1,0 +1,120 @@
+{
+  "id": "quetzalcoatl",
+  "title": "Quetzalcoatl becomes the morning star",
+  "tradition": "aztec",
+  "tradition_name": "Aztec (Nahua) and Mexican folk",
+  "region": "Mesoamerica",
+  "people": "Aztec",
+  "period": "Told in the Codex Chimalpopoca",
+  "standing": "historical texts; living Nahua peoples and folk tradition",
+  "care": "The page gives several differing accounts of Quetzalcoatl and notes that later records mixed the god with a legendary ruler of Tollan; this is only one version.",
+  "wikipedia_url": "https://en.wikipedia.org/wiki/Quetzalcōātl",
+  "page": {
+    "title": "Quetzalcōātl",
+    "url": "https://en.wikipedia.org/w/index.php?oldid=1387064847",
+    "revid": 1387064847,
+    "revised": "2026-11-22T07:45:13Z",
+    "fetched": "2026-12-30",
+    "dump": "2026-12-01"
+  },
+  "licence": "Source page: CC BY-SA 4.0, by the contributors to the Wikipedia page listed. No wording of the page is kept here.",
+  "summary": "In the account of the Codex Chimalpopoca, Quetzalcoatl is pressed by Tezcatlipoca into getting drunk on pulque, a strong drink. In that state he carouses with his elder sister Quetzalpetlatl, a priestess sworn to celibacy, and the two forget their religious duties. When morning comes he is full of shame and regret. He tells his servants to make him a chest of stone and to dress him in turquoise. He lies down in the chest and sets himself alight. His ashes go up into the sky, his heart rises after them, and he becomes the morning star.",
+  "codes": [],
+  "labels": {
+    "booker": "rebirth",
+    "thompson": [
+      "A",
+      "C"
+    ],
+    "journey": "no"
+  },
+  "pilot": {
+    "named": {
+      "who": "Quetzalcoatl is a god with religious duties, Quetzalpetlatl is his priestess sister, and Tezcatlipoca is the god who works against them.",
+      "where": "The story is set in a sacred household served by attendants, in a world where gods can become stars.",
+      "wants": "Quetzalcoatl wants to keep his religious duties and his honour.",
+      "obstacle": "Tezcatlipoca pushes him to drink until he forgets himself.",
+      "repeats": "Tezcatlipoca brings a new temptation, and brother and sister must hold to their duties.",
+      "opening": "Quetzalcoatl, a god bound by religious duties alongside his elder sister Quetzalpetlatl, a celibate priestess, who is pressed by the rival god Tezcatlipoca to get drunk and forget his obligations, and who must face his shame the next morning."
+    },
+    "masked": {
+      "who": "Someone is a god with religious duties, someone is his priestess sister, and someone is the god who works against them.",
+      "where": "The story is set in a sacred household served by attendants, in a world where gods can become stars.",
+      "wants": "Someone wants to keep his religious duties and his honour.",
+      "obstacle": "Someone pushes him to drink until he forgets himself.",
+      "repeats": "Someone brings a new temptation, and brother and sister must hold to their duties.",
+      "opening": "Someone, a god bound by religious duties alongside his elder sister someone, a celibate priestess, who is pressed by the rival god someone to get drunk and forget his obligations, and who must face his shame the next morning."
+    }
+  },
+  "evidence": {
+    "page": {
+      "tag": "fact",
+      "source": "https://en.wikipedia.org/w/index.php?oldid=1387064847",
+      "date": "2026-12-30",
+      "reason": "The source of every field tagged fact."
+    },
+    "title": {
+      "tag": "fact"
+    },
+    "wikipedia_url": {
+      "tag": "fact"
+    },
+    "tradition": {
+      "tag": "judged",
+      "by": "a language model, writer writer-16",
+      "reason": "The lane's grouping of the page, see scripts/myths/candidates.json."
+    },
+    "tradition_name": {
+      "tag": "judged",
+      "by": "a language model, writer writer-16",
+      "reason": "As tradition."
+    },
+    "region": {
+      "tag": "judged",
+      "by": "a language model, writer writer-16",
+      "reason": "As tradition."
+    },
+    "people": {
+      "tag": "judged",
+      "by": "a language model, writer writer-16",
+      "reason": "Read off the page text by the writer; null when the text names none."
+    },
+    "period": {
+      "tag": "judged",
+      "by": "a language model, writer writer-16",
+      "reason": "Only when the page text states it."
+    },
+    "standing": {
+      "tag": "judged",
+      "by": "a language model, writer writer-16",
+      "reason": "The lane's note on whether the tradition is living; a caution, not a finding."
+    },
+    "care": {
+      "tag": "judged",
+      "by": "a language model, writer writer-16",
+      "reason": "The lane's caution for the tradition, plus what the writer found the page to say about sacred or restricted material."
+    },
+    "licence": {
+      "tag": "fact"
+    },
+    "summary": {
+      "tag": "judged",
+      "by": "a language model, writer writer-16",
+      "reason": "A writer's paraphrase of the page's lead and story sections, told to add nothing from elsewhere. Prompt: data/myths/asked/writer.md."
+    },
+    "codes": {
+      "tag": "fact",
+      "reason": "Tale-type and motif numbers the page itself states, each with the words that state it. A code Wikipedia gives is Wikipedia's claim about the index, not checked against the index."
+    },
+    "labels": {
+      "tag": "judged",
+      "by": "a language model, writer writer-16",
+      "reason": "The writer's own sorting into Booker's seven plots, Thompson's chapters and a journey shape. Labels only."
+    },
+    "pilot": {
+      "tag": "judged",
+      "by": "a language model, writer writer-16",
+      "reason": "The story restated as the opening situation of a series, and again with names masked, by the same writer from the same text."
+    }
+  }
+}

@@ -1,0 +1,120 @@
+{
+  "id": "till-eulenspiegel",
+  "title": "Till Eulenspiegel",
+  "tradition": "european-medieval",
+  "tradition_name": "Germanic and other European epic and legend",
+  "region": "Europe",
+  "people": "German",
+  "period": "Oldest known chapbook published around 1510",
+  "standing": "historical literature and folk legend",
+  "care": null,
+  "wikipedia_url": "https://en.wikipedia.org/wiki/Till_Eulenspiegel",
+  "page": {
+    "title": "Till Eulenspiegel",
+    "url": "https://en.wikipedia.org/w/index.php?oldid=1374829063",
+    "revid": 1374829063,
+    "revised": "2026-09-14T09:04:30Z",
+    "fetched": "2026-12-30",
+    "dump": "2026-12-01"
+  },
+  "licence": "Source page: CC BY-SA 4.0, by the contributors to the Wikipedia page listed. No wording of the page is kept here.",
+  "summary": "Till Eulenspiegel is born in Kneitlingen, near Brunswick, around 1300. His mischief starts early: as a small boy riding behind his father, he bares his backside at the townspeople. He grows up to be a wanderer and travels through the Holy Roman Empire, the Low Countries, Bohemia and Italy, playing practical jokes, many of them filthy, that show up the vices of those he meets. He dies in Mölln during the plague of 1350. Even on his deathbed he plays a trick, getting a priest to dirty his hands.",
+  "codes": [],
+  "labels": {
+    "booker": "comedy",
+    "thompson": [
+      "K",
+      "X"
+    ],
+    "journey": "no"
+  },
+  "pilot": {
+    "named": {
+      "who": "Till Eulenspiegel is a wandering prankster with no fixed home or master.",
+      "where": "He travels the towns of the Holy Roman Empire in the first half of the 14th century.",
+      "wants": "He wants to play jokes on the people he meets and show up their vices.",
+      "obstacle": "He is a vagrant among strangers, and his victims include priests and townspeople.",
+      "repeats": "He arrives in a new town, finds a vice to expose, plays a trick and moves on.",
+      "opening": "Till Eulenspiegel, a vagrant prankster from a village near Brunswick, who wanders from town to town across the Holy Roman Empire in the 14th century, playing coarse practical jokes that expose the vices of the people he meets."
+    },
+    "masked": {
+      "who": "Someone is a wandering prankster with no fixed home or master.",
+      "where": "He travels the towns of somewhere in the first half of the 14th century.",
+      "wants": "He wants to play jokes on the people he meets and show up their vices.",
+      "obstacle": "He is a vagrant among strangers, and his victims include priests and townspeople.",
+      "repeats": "He arrives in a new town, finds a vice to expose, plays a trick and moves on.",
+      "opening": "Someone, a vagrant prankster from a village near somewhere, who wanders from town to town across somewhere in the 14th century, playing coarse practical jokes that expose the vices of the people he meets."
+    }
+  },
+  "evidence": {
+    "page": {
+      "tag": "fact",
+      "source": "https://en.wikipedia.org/w/index.php?oldid=1374829063",
+      "date": "2026-12-30",
+      "reason": "The source of every field tagged fact."
+    },
+    "title": {
+      "tag": "fact"
+    },
+    "wikipedia_url": {
+      "tag": "fact"
+    },
+    "tradition": {
+      "tag": "judged",
+      "by": "a language model, writer writer-09",
+      "reason": "The lane's grouping of the page, see scripts/myths/candidates.json."
+    },
+    "tradition_name": {
+      "tag": "judged",
+      "by": "a language model, writer writer-09",
+      "reason": "As tradition."
+    },
+    "region": {
+      "tag": "judged",
+      "by": "a language model, writer writer-09",
+      "reason": "As tradition."
+    },
+    "people": {
+      "tag": "judged",
+      "by": "a language model, writer writer-09",
+      "reason": "Read off the page text by the writer; null when the text names none."
+    },
+    "period": {
+      "tag": "judged",
+      "by": "a language model, writer writer-09",
+      "reason": "Only when the page text states it."
+    },
+    "standing": {
+      "tag": "judged",
+      "by": "a language model, writer writer-09",
+      "reason": "The lane's note on whether the tradition is living; a caution, not a finding."
+    },
+    "care": {
+      "tag": "judged",
+      "by": "a language model, writer writer-09",
+      "reason": "The lane's caution for the tradition, plus what the writer found the page to say about sacred or restricted material."
+    },
+    "licence": {
+      "tag": "fact"
+    },
+    "summary": {
+      "tag": "judged",
+      "by": "a language model, writer writer-09",
+      "reason": "A writer's paraphrase of the page's lead and story sections, told to add nothing from elsewhere. Prompt: data/myths/asked/writer.md."
+    },
+    "codes": {
+      "tag": "fact",
+      "reason": "Tale-type and motif numbers the page itself states, each with the words that state it. A code Wikipedia gives is Wikipedia's claim about the index, not checked against the index."
+    },
+    "labels": {
+      "tag": "judged",
+      "by": "a language model, writer writer-09",
+      "reason": "The writer's own sorting into Booker's seven plots, Thompson's chapters and a journey shape. Labels only."
+    },
+    "pilot": {
+      "tag": "judged",
+      "by": "a language model, writer writer-09",
+      "reason": "The story restated as the opening situation of a series, and again with names masked, by the same writer from the same text."
+    }
+  }
+}

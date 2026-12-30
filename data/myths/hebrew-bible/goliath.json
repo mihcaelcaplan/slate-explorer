@@ -1,0 +1,120 @@
+{
+  "id": "goliath",
+  "title": "David and Goliath",
+  "tradition": "hebrew-bible",
+  "tradition_name": "Hebrew Bible and Jewish narrative",
+  "region": "West Asia",
+  "people": "Israelites (Hebrew Bible)",
+  "period": null,
+  "standing": "living sacred scripture in Judaism, Christianity and, in part, Islam",
+  "care": "Sacred scripture for living religions. Described from public encyclopaedic text only, as narrative. This is scripture for living religions, and the text notes that an older biblical passage credits the killing of Goliath to Elhanan rather than David.",
+  "wikipedia_url": "https://en.wikipedia.org/wiki/Goliath",
+  "page": {
+    "title": "Goliath",
+    "url": "https://en.wikipedia.org/w/index.php?oldid=1388171990",
+    "revid": 1388171990,
+    "revised": "2026-11-26T22:15:22Z",
+    "fetched": "2026-12-30",
+    "dump": "2026-12-01"
+  },
+  "licence": "Source page: CC BY-SA 4.0, by the contributors to the Wikipedia page listed. No wording of the page is kept here.",
+  "summary": "The armies of Israel and the Philistines face each other in the Valley of Elah. Morning and evening for forty days, the giant Goliath steps out and calls for one Israelite to fight him alone. King Saul is afraid. David, a young shepherd, accepts, turns down the king's armour and takes a staff, a sling and five stones from a brook. His stone strikes Goliath's forehead, and David cuts off the fallen giant's head. The Philistines run and are chased to their cities. David carries the head to Jerusalem, and Saul has the boy brought to him to ask whose son he is.",
+  "codes": [],
+  "labels": {
+    "booker": "overcoming the monster",
+    "thompson": [
+      "G",
+      "L"
+    ],
+    "journey": "no"
+  },
+  "pilot": {
+    "named": {
+      "who": "David is a young shepherd, and Saul is the frightened king he offers to fight for.",
+      "where": "The Valley of Elah, where the armies of the Israelites and the Philistines are camped face to face.",
+      "wants": "David wants to answer the enemy champion's challenge and win the day for his people.",
+      "obstacle": "The champion Goliath is an armoured giant, and David has only a staff, a sling and five stones.",
+      "repeats": "Every morning and evening the giant walks out between the lines and demands an opponent, and nobody in the camp dares to go.",
+      "opening": "David, a young shepherd, who comes to the camp of King Saul in the Valley of Elah, where the giant Goliath challenges the frightened Israelites twice a day, and who offers to fight him with a sling."
+    },
+    "masked": {
+      "who": "Someone is a young shepherd, and someone is the frightened king he offers to fight for.",
+      "where": "Somewhere, where the armies of a group and a group are camped face to face.",
+      "wants": "Someone wants to answer the enemy champion's challenge and win the day for his people.",
+      "obstacle": "The champion someone is an armoured giant, and someone has only a staff, a sling and five stones.",
+      "repeats": "Every morning and evening the giant walks out between the lines and demands an opponent, and nobody in the camp dares to go.",
+      "opening": "Someone, a young shepherd, who comes to the camp of King someone in somewhere, where the giant someone challenges the frightened group twice a day, and who offers to fight him with a sling."
+    }
+  },
+  "evidence": {
+    "page": {
+      "tag": "fact",
+      "source": "https://en.wikipedia.org/w/index.php?oldid=1388171990",
+      "date": "2026-12-30",
+      "reason": "The source of every field tagged fact."
+    },
+    "title": {
+      "tag": "fact"
+    },
+    "wikipedia_url": {
+      "tag": "fact"
+    },
+    "tradition": {
+      "tag": "judged",
+      "by": "a language model, writer writer-21",
+      "reason": "The lane's grouping of the page, see scripts/myths/candidates.json."
+    },
+    "tradition_name": {
+      "tag": "judged",
+      "by": "a language model, writer writer-21",
+      "reason": "As tradition."
+    },
+    "region": {
+      "tag": "judged",
+      "by": "a language model, writer writer-21",
+      "reason": "As tradition."
+    },
+    "people": {
+      "tag": "judged",
+      "by": "a language model, writer writer-21",
+      "reason": "Read off the page text by the writer; null when the text names none."
+    },
+    "period": {
+      "tag": "judged",
+      "by": "a language model, writer writer-21",
+      "reason": "Only when the page text states it."
+    },
+    "standing": {
+      "tag": "judged",
+      "by": "a language model, writer writer-21",
+      "reason": "The lane's note on whether the tradition is living; a caution, not a finding."
+    },
+    "care": {
+      "tag": "judged",
+      "by": "a language model, writer writer-21",
+      "reason": "The lane's caution for the tradition, plus what the writer found the page to say about sacred or restricted material."
+    },
+    "licence": {
+      "tag": "fact"
+    },
+    "summary": {
+      "tag": "judged",
+      "by": "a language model, writer writer-21",
+      "reason": "A writer's paraphrase of the page's lead and story sections, told to add nothing from elsewhere. Prompt: data/myths/asked/writer.md."
+    },
+    "codes": {
+      "tag": "fact",
+      "reason": "Tale-type and motif numbers the page itself states, each with the words that state it. A code Wikipedia gives is Wikipedia's claim about the index, not checked against the index."
+    },
+    "labels": {
+      "tag": "judged",
+      "by": "a language model, writer writer-21",
+      "reason": "The writer's own sorting into Booker's seven plots, Thompson's chapters and a journey shape. Labels only."
+    },
+    "pilot": {
+      "tag": "judged",
+      "by": "a language model, writer writer-21",
+      "reason": "The story restated as the opening situation of a series, and again with names masked, by the same writer from the same text."
+    }
+  }
+}

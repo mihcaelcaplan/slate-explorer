@@ -1,0 +1,127 @@
+{
+  "id": "hanes-taliesin",
+  "title": "Hanes Taliesin (The Tale of Taliesin)",
+  "tradition": "celtic",
+  "tradition_name": "Celtic (Irish, Welsh, Scottish, Breton)",
+  "region": "Northwestern Europe",
+  "people": "Welsh",
+  "period": "mid-16th century, by Elis Gruffydd",
+  "standing": "historical literature and living folk tradition",
+  "care": null,
+  "wikipedia_url": "https://en.wikipedia.org/wiki/Hanes_Taliesin",
+  "page": {
+    "title": "Hanes Taliesin",
+    "url": "https://en.wikipedia.org/w/index.php?oldid=1320317246",
+    "revid": 1320317246,
+    "revised": "2025-11-04T00:11:12Z",
+    "fetched": "2026-12-30",
+    "dump": "2026-12-01"
+  },
+  "licence": "Source page: CC BY-SA 4.0, by the contributors to the Wikipedia page listed. No wording of the page is kept here.",
+  "summary": "In King Arthur's time the magician Ceridwen wants wisdom for her ugly son Morfran. She brews herbs in a cauldron for one year plus a day; blind Morda stirs and the boy Gwion Bach feeds the fire. Only three drops, the first, give learning and prophecy; the rest is poison. While she sleeps the drops spring out, and Gwion pushes Morfran aside and takes them. He flees; she chases him, hare and greyhound, fish and otter, bird and hawk, until he becomes a grain and she, as a hen, eats him. She bears him as a child, too beautiful to kill, and casts him on the water in a basket.",
+  "codes": [
+    {
+      "system": "ATU",
+      "code": "673",
+      "stated": "In this form, the motif is well-known in European fairy tales and corresponds to Aarne–Thompson type 673 (KHM 17, see The White Serpent's flesh), frequently found in Central and Eastern Europe, but also in Scotland, Ireland, Scandinavia, in",
+      "where": "text",
+      "source": "https://en.wikipedia.org/w/index.php?oldid=1320317246"
+    }
+  ],
+  "labels": {
+    "booker": "rebirth",
+    "thompson": [
+      "D"
+    ],
+    "journey": "no"
+  },
+  "pilot": {
+    "named": {
+      "who": "Gwion Bach, a servant boy who has taken the wisdom meant for another, and Ceridwen, the magician mistress who hunts him.",
+      "where": "Wales in the days of King Arthur, a land of magic, rivers and barns.",
+      "wants": "Gwion wants to get away from Ceridwen's anger alive.",
+      "obstacle": "She is skilled in spells, magic and foretelling and can match every shape he takes.",
+      "repeats": "He changes into a new creature to escape, and she changes into the one that hunts it.",
+      "opening": "Gwion Bach, a servant boy set to feed the fire under a magician's cauldron, who takes the three drops of wisdom brewed for her son and must run, changing shape, from her fury."
+    },
+    "masked": {
+      "who": "Someone, a servant boy who has taken the wisdom meant for another, and someone, the magician mistress who hunts him.",
+      "where": "Somewhere in the days of king someone, a land of magic, rivers and barns.",
+      "wants": "Someone wants to get away from someone's anger alive.",
+      "obstacle": "She is skilled in spells, magic and foretelling and can match every shape he takes.",
+      "repeats": "He changes into a new creature to escape, and she changes into the one that hunts it.",
+      "opening": "Someone, a servant boy set to feed the fire under a magician's cauldron, who takes the three drops of wisdom brewed for her son and must run, changing shape, from her fury."
+    }
+  },
+  "evidence": {
+    "page": {
+      "tag": "fact",
+      "source": "https://en.wikipedia.org/w/index.php?oldid=1320317246",
+      "date": "2026-12-30",
+      "reason": "The source of every field tagged fact."
+    },
+    "title": {
+      "tag": "fact"
+    },
+    "wikipedia_url": {
+      "tag": "fact"
+    },
+    "tradition": {
+      "tag": "judged",
+      "by": "a language model, writer writer-02",
+      "reason": "The lane's grouping of the page, see scripts/myths/candidates.json."
+    },
+    "tradition_name": {
+      "tag": "judged",
+      "by": "a language model, writer writer-02",
+      "reason": "As tradition."
+    },
+    "region": {
+      "tag": "judged",
+      "by": "a language model, writer writer-02",
+      "reason": "As tradition."
+    },
+    "people": {
+      "tag": "judged",
+      "by": "a language model, writer writer-02",
+      "reason": "Read off the page text by the writer; null when the text names none."
+    },
+    "period": {
+      "tag": "judged",
+      "by": "a language model, writer writer-02",
+      "reason": "Only when the page text states it."
+    },
+    "standing": {
+      "tag": "judged",
+      "by": "a language model, writer writer-02",
+      "reason": "The lane's note on whether the tradition is living; a caution, not a finding."
+    },
+    "care": {
+      "tag": "judged",
+      "by": "a language model, writer writer-02",
+      "reason": "The lane's caution for the tradition, plus what the writer found the page to say about sacred or restricted material."
+    },
+    "licence": {
+      "tag": "fact"
+    },
+    "summary": {
+      "tag": "judged",
+      "by": "a language model, writer writer-02",
+      "reason": "A writer's paraphrase of the page's lead and story sections, told to add nothing from elsewhere. Prompt: data/myths/asked/writer.md."
+    },
+    "codes": {
+      "tag": "fact",
+      "reason": "Tale-type and motif numbers the page itself states, each with the words that state it. A code Wikipedia gives is Wikipedia's claim about the index, not checked against the index."
+    },
+    "labels": {
+      "tag": "judged",
+      "by": "a language model, writer writer-02",
+      "reason": "The writer's own sorting into Booker's seven plots, Thompson's chapters and a journey shape. Labels only."
+    },
+    "pilot": {
+      "tag": "judged",
+      "by": "a language model, writer writer-02",
+      "reason": "The story restated as the opening situation of a series, and again with names masked, by the same writer from the same text."
+    }
+  }
+}

@@ -1,0 +1,119 @@
+{
+  "id": "atra-hasis",
+  "title": "Atra-Hasis",
+  "tradition": "mesopotamian",
+  "tradition_name": "Mesopotamian",
+  "region": "West Asia",
+  "people": "Akkadian",
+  "period": "18th century BC",
+  "standing": "historical",
+  "care": null,
+  "wikipedia_url": "https://en.wikipedia.org/wiki/Atra-Hasis",
+  "page": {
+    "title": "Atra-Hasis",
+    "url": "https://en.wikipedia.org/w/index.php?oldid=1387040189",
+    "revid": 1387040189,
+    "revised": "2026-11-22T03:41:42Z",
+    "fetched": "2026-12-30",
+    "dump": "2026-12-01"
+  },
+  "licence": "Source page: CC BY-SA 4.0, by the contributors to the Wikipedia page listed. No wording of the page is kept here.",
+  "summary": "The gods who do the heavy farm work grow unhappy and rebel against Enlil, who rules the universe. To settle the quarrel, the gods, helped by divine women, make the first two humans, whose descendants will labour for all the gods for ever. Humans multiply without limit, and within a few thousand years there are far too many of them. The higher gods try several ways to bring the numbers down, and at last send a flood over the whole world. A lesser god secretly undermines the plan, so a single fertile couple lives through it. The epic takes its name from the wise priest Atra-Hasis.",
+  "codes": [],
+  "labels": {
+    "booker": "none of these",
+    "thompson": [
+      "A"
+    ],
+    "journey": "no"
+  },
+  "pilot": {
+    "named": {
+      "who": "Atra-Hasis is a very wise priest among the humans whom the gods made as their workers.",
+      "where": "Ancient Mesopotamia, in an early world where gods rule and humans dig and farm for them.",
+      "wants": "The humans want to live and go on having children.",
+      "obstacle": "Enlil and the upper gods think there are too many people and mean to destroy them.",
+      "repeats": "The higher gods try one way after another to cut down the humans, and a lower god works against them.",
+      "opening": "Atra-Hasis, a wise priest who lives among the humans made to labour for the gods, as the higher gods try again and again to reduce the growing population and finally plan a flood, which one lower god sabotages."
+    },
+    "masked": {
+      "who": "Someone is a very wise priest among the humans whom the gods made as their workers.",
+      "where": "Ancient somewhere, in an early world where gods rule and humans dig and farm for them.",
+      "wants": "The humans want to live and go on having children.",
+      "obstacle": "Someone and the upper gods think there are too many people and mean to destroy them.",
+      "repeats": "The higher gods try one way after another to cut down the humans, and a lower god works against them.",
+      "opening": "Someone, a wise priest who lives among the humans made to labour for the gods, as the higher gods try again and again to reduce the growing population and finally plan a flood, which one lower god sabotages."
+    }
+  },
+  "evidence": {
+    "page": {
+      "tag": "fact",
+      "source": "https://en.wikipedia.org/w/index.php?oldid=1387040189",
+      "date": "2026-12-30",
+      "reason": "The source of every field tagged fact."
+    },
+    "title": {
+      "tag": "fact"
+    },
+    "wikipedia_url": {
+      "tag": "fact"
+    },
+    "tradition": {
+      "tag": "judged",
+      "by": "a language model, writer writer-17",
+      "reason": "The lane's grouping of the page, see scripts/myths/candidates.json."
+    },
+    "tradition_name": {
+      "tag": "judged",
+      "by": "a language model, writer writer-17",
+      "reason": "As tradition."
+    },
+    "region": {
+      "tag": "judged",
+      "by": "a language model, writer writer-17",
+      "reason": "As tradition."
+    },
+    "people": {
+      "tag": "judged",
+      "by": "a language model, writer writer-17",
+      "reason": "Read off the page text by the writer; null when the text names none."
+    },
+    "period": {
+      "tag": "judged",
+      "by": "a language model, writer writer-17",
+      "reason": "Only when the page text states it."
+    },
+    "standing": {
+      "tag": "judged",
+      "by": "a language model, writer writer-17",
+      "reason": "The lane's note on whether the tradition is living; a caution, not a finding."
+    },
+    "care": {
+      "tag": "judged",
+      "by": "a language model, writer writer-17",
+      "reason": "The lane's caution for the tradition, plus what the writer found the page to say about sacred or restricted material."
+    },
+    "licence": {
+      "tag": "fact"
+    },
+    "summary": {
+      "tag": "judged",
+      "by": "a language model, writer writer-17",
+      "reason": "A writer's paraphrase of the page's lead and story sections, told to add nothing from elsewhere. Prompt: data/myths/asked/writer.md."
+    },
+    "codes": {
+      "tag": "fact",
+      "reason": "Tale-type and motif numbers the page itself states, each with the words that state it. A code Wikipedia gives is Wikipedia's claim about the index, not checked against the index."
+    },
+    "labels": {
+      "tag": "judged",
+      "by": "a language model, writer writer-17",
+      "reason": "The writer's own sorting into Booker's seven plots, Thompson's chapters and a journey shape. Labels only."
+    },
+    "pilot": {
+      "tag": "judged",
+      "by": "a language model, writer writer-17",
+      "reason": "The story restated as the opening situation of a series, and again with names masked, by the same writer from the same text."
+    }
+  }
+}

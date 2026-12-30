@@ -1,0 +1,120 @@
+{
+  "id": "the-three-apples",
+  "title": "The Three Apples (The Tale of the Murdered Woman)",
+  "tradition": "arabic",
+  "tradition_name": "Arabic",
+  "region": "West Asia and North Africa",
+  "people": "Arabic (One Thousand and One Nights)",
+  "period": null,
+  "standing": "historical literature and living storytelling",
+  "care": null,
+  "wikipedia_url": "https://en.wikipedia.org/wiki/The_Three_Apples",
+  "page": {
+    "title": "The Three Apples",
+    "url": "https://en.wikipedia.org/w/index.php?oldid=1387807827",
+    "revid": 1387807827,
+    "revised": "2026-11-25T15:16:02Z",
+    "fetched": "2026-12-30",
+    "dump": "2026-12-01"
+  },
+  "licence": "Source page: CC BY-SA 4.0, by the contributors to the Wikipedia page listed. No wording of the page is kept here.",
+  "summary": "A fisherman pulls a locked chest from the Tigris and sells it to the Caliph Harun al-Rashid; inside is a young woman's cut-up body. Harun gives his vizier Ja'far three days to find the killer. A man confesses: his sick wife asked for a rare apple, he fetched three from Basra, then met a slave holding one, said to be a lover's gift, and killed her. His son had in fact taken the apple, and the slave stole it. Harun spares him and orders Ja'far to find the slave. Ja'far finds the apple in his daughter's pocket: the slave is his own, Rayhan. A tale wins Rayhan's pardon.",
+  "codes": [],
+  "labels": {
+    "booker": "tragedy",
+    "thompson": [
+      "N",
+      "T"
+    ],
+    "journey": "no"
+  },
+  "pilot": {
+    "named": {
+      "who": "Ja'far, vizier to the Caliph Harun al-Rashid, who must answer with his life for every crime his master wants solved.",
+      "where": "Baghdad on the Tigris under the Caliph, a city of shops, slaves and the court.",
+      "wants": "Ja'far wants to find the guilty person before the three days run out.",
+      "obstacle": "He has no idea where to look, stays at home in despair, and the Caliph will execute him if he fails.",
+      "repeats": "The Caliph sets a new case with a three-day limit, and the answer arrives by confession or by chance at the last moment.",
+      "opening": "Ja'far, vizier to the Caliph Harun al-Rashid, who is given three days to find out who killed a young woman found cut up in a chest from the river, or else be put to death himself."
+    },
+    "masked": {
+      "who": "Someone, chief minister to the ruler someone, who must answer with his life for every crime his master wants solved.",
+      "where": "Somewhere on a river under the ruler, a city of shops, slaves and the court.",
+      "wants": "Someone wants to find the guilty person before the three days run out.",
+      "obstacle": "He has no idea where to look, stays at home in despair, and the ruler will execute him if he fails.",
+      "repeats": "The ruler sets a new case with a three-day limit, and the answer arrives by confession or by chance at the last moment.",
+      "opening": "Someone, chief minister to the ruler someone, who is given three days to find out who killed a young woman found cut up in a chest from the river, or else be put to death himself."
+    }
+  },
+  "evidence": {
+    "page": {
+      "tag": "fact",
+      "source": "https://en.wikipedia.org/w/index.php?oldid=1387807827",
+      "date": "2026-12-30",
+      "reason": "The source of every field tagged fact."
+    },
+    "title": {
+      "tag": "fact"
+    },
+    "wikipedia_url": {
+      "tag": "fact"
+    },
+    "tradition": {
+      "tag": "judged",
+      "by": "a language model, writer writer-02",
+      "reason": "The lane's grouping of the page, see scripts/myths/candidates.json."
+    },
+    "tradition_name": {
+      "tag": "judged",
+      "by": "a language model, writer writer-02",
+      "reason": "As tradition."
+    },
+    "region": {
+      "tag": "judged",
+      "by": "a language model, writer writer-02",
+      "reason": "As tradition."
+    },
+    "people": {
+      "tag": "judged",
+      "by": "a language model, writer writer-02",
+      "reason": "Read off the page text by the writer; null when the text names none."
+    },
+    "period": {
+      "tag": "judged",
+      "by": "a language model, writer writer-02",
+      "reason": "Only when the page text states it."
+    },
+    "standing": {
+      "tag": "judged",
+      "by": "a language model, writer writer-02",
+      "reason": "The lane's note on whether the tradition is living; a caution, not a finding."
+    },
+    "care": {
+      "tag": "judged",
+      "by": "a language model, writer writer-02",
+      "reason": "The lane's caution for the tradition, plus what the writer found the page to say about sacred or restricted material."
+    },
+    "licence": {
+      "tag": "fact"
+    },
+    "summary": {
+      "tag": "judged",
+      "by": "a language model, writer writer-02",
+      "reason": "A writer's paraphrase of the page's lead and story sections, told to add nothing from elsewhere. Prompt: data/myths/asked/writer.md."
+    },
+    "codes": {
+      "tag": "fact",
+      "reason": "Tale-type and motif numbers the page itself states, each with the words that state it. A code Wikipedia gives is Wikipedia's claim about the index, not checked against the index."
+    },
+    "labels": {
+      "tag": "judged",
+      "by": "a language model, writer writer-02",
+      "reason": "The writer's own sorting into Booker's seven plots, Thompson's chapters and a journey shape. Labels only."
+    },
+    "pilot": {
+      "tag": "judged",
+      "by": "a language model, writer writer-02",
+      "reason": "The story restated as the opening situation of a series, and again with names masked, by the same writer from the same text."
+    }
+  }
+}

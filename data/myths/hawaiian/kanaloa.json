@@ -1,0 +1,120 @@
+{
+  "id": "kanaloa",
+  "title": "Kanaloa's rebellion against the gods",
+  "tradition": "hawaiian",
+  "tradition_name": "Hawaiian",
+  "region": "Polynesia (Hawaiʻi)",
+  "people": "Native Hawaiian",
+  "period": null,
+  "standing": "living tradition",
+  "care": "Moʻolelo of a living Indigenous people; some belong to particular families and places. Only what the public page tells is used. The page's account is contested: it says that before outside contact the god of the Underworld was Milu, not Kanaloa, and that the New Age Huna teaching about Kanaloa is rejected by Native Hawaiians.",
+  "wikipedia_url": "https://en.wikipedia.org/wiki/Kanaloa",
+  "page": {
+    "title": "Kanaloa",
+    "url": "https://en.wikipedia.org/w/index.php?oldid=1370250022",
+    "revid": 1370250022,
+    "revised": "2026-08-20T01:04:12Z",
+    "fetched": "2026-12-30",
+    "dump": "2026-12-01"
+  },
+  "licence": "Source page: CC BY-SA 4.0, by the contributors to the Wikipedia page listed. No wording of the page is kept here.",
+  "summary": "Legends tell that Kanaloa, elsewhere known as a god of the ocean and the companion of Kāne, became chief of the first band of spirits, whom the gods had spat out. After a time he led these spirits in a revolt. The gods won, and the spirits were cast into the Underworld as their punishment. In this account Kanaloa is also the Underworld's god and one who teaches magic. The page adds that in older Hawaiian tradition, before outside contact, the god of death and the Underworld was Milu, and that related Polynesian traditions about Miru support this.",
+  "codes": [],
+  "labels": {
+    "booker": "tragedy",
+    "thompson": [
+      "A",
+      "Q"
+    ],
+    "journey": "no"
+  },
+  "pilot": {
+    "named": {
+      "who": "Kanaloa is the leader of the first spirits, who were spat out by the gods.",
+      "where": "The story takes place among gods and spirits, and ends in the Underworld.",
+      "wants": "Kanaloa and his spirits want to overturn the gods.",
+      "obstacle": "The gods are stronger and throw the defeated rebels into the Underworld.",
+      "repeats": "Kanaloa leads his band of spirits against the gods and faces what follows from it.",
+      "opening": "Kanaloa, the leader of the first spirits spat out by the gods, who takes his followers into rebellion against those gods, is defeated by them, and sees the rebels thrown down into the Underworld as their punishment."
+    },
+    "masked": {
+      "who": "Someone is the leader of the first spirits, who were spat out by the gods.",
+      "where": "The story takes place among gods and spirits, and ends in the underworld.",
+      "wants": "Someone and his spirits want to overturn the gods.",
+      "obstacle": "The gods are stronger and throw the defeated rebels into the underworld.",
+      "repeats": "Someone leads his band of spirits against the gods and faces what follows from it.",
+      "opening": "Someone, the leader of the first spirits spat out by the gods, who takes his followers into rebellion against those gods, is defeated by them, and sees the rebels thrown down into the underworld as their punishment."
+    }
+  },
+  "evidence": {
+    "page": {
+      "tag": "fact",
+      "source": "https://en.wikipedia.org/w/index.php?oldid=1370250022",
+      "date": "2026-12-30",
+      "reason": "The source of every field tagged fact."
+    },
+    "title": {
+      "tag": "fact"
+    },
+    "wikipedia_url": {
+      "tag": "fact"
+    },
+    "tradition": {
+      "tag": "judged",
+      "by": "a language model, writer writer-15",
+      "reason": "The lane's grouping of the page, see scripts/myths/candidates.json."
+    },
+    "tradition_name": {
+      "tag": "judged",
+      "by": "a language model, writer writer-15",
+      "reason": "As tradition."
+    },
+    "region": {
+      "tag": "judged",
+      "by": "a language model, writer writer-15",
+      "reason": "As tradition."
+    },
+    "people": {
+      "tag": "judged",
+      "by": "a language model, writer writer-15",
+      "reason": "Read off the page text by the writer; null when the text names none."
+    },
+    "period": {
+      "tag": "judged",
+      "by": "a language model, writer writer-15",
+      "reason": "Only when the page text states it."
+    },
+    "standing": {
+      "tag": "judged",
+      "by": "a language model, writer writer-15",
+      "reason": "The lane's note on whether the tradition is living; a caution, not a finding."
+    },
+    "care": {
+      "tag": "judged",
+      "by": "a language model, writer writer-15",
+      "reason": "The lane's caution for the tradition, plus what the writer found the page to say about sacred or restricted material."
+    },
+    "licence": {
+      "tag": "fact"
+    },
+    "summary": {
+      "tag": "judged",
+      "by": "a language model, writer writer-15",
+      "reason": "A writer's paraphrase of the page's lead and story sections, told to add nothing from elsewhere. Prompt: data/myths/asked/writer.md."
+    },
+    "codes": {
+      "tag": "fact",
+      "reason": "Tale-type and motif numbers the page itself states, each with the words that state it. A code Wikipedia gives is Wikipedia's claim about the index, not checked against the index."
+    },
+    "labels": {
+      "tag": "judged",
+      "by": "a language model, writer writer-15",
+      "reason": "The writer's own sorting into Booker's seven plots, Thompson's chapters and a journey shape. Labels only."
+    },
+    "pilot": {
+      "tag": "judged",
+      "by": "a language model, writer writer-15",
+      "reason": "The story restated as the opening situation of a series, and again with names masked, by the same writer from the same text."
+    }
+  }
+}

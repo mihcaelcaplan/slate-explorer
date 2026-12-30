@@ -1,0 +1,136 @@
+{
+  "id": "the-three-spinners",
+  "title": "The Three Spinners",
+  "tradition": "folk-tale-types",
+  "tradition_name": "International folk tale types (mostly European collections)",
+  "region": "International",
+  "people": "German",
+  "period": "Published by the Brothers Grimm in 1819",
+  "standing": "folk tales in wide circulation",
+  "care": null,
+  "wikipedia_url": "https://en.wikipedia.org/wiki/The_Three_Spinners",
+  "page": {
+    "title": "The Three Spinners",
+    "url": "https://en.wikipedia.org/w/index.php?oldid=1382215359",
+    "revid": 1382215359,
+    "revised": "2026-10-27T10:06:36Z",
+    "fetched": "2026-12-30",
+    "dump": "2026-12-01"
+  },
+  "licence": "Source page: CC BY-SA 4.0, by the contributors to the Wikipedia page listed. No wording of the page is kept here.",
+  "summary": "A lovely but idle girl will not spin, and her mother beats her. When the Queen passes and asks why, the ashamed mother claims the girl spins more flax than she can pay for. The Queen brings her to the castle and promises her the eldest prince if a roomful of flax is spun in three days. Three women, with a swollen foot, a huge thumb and a hanging lip, do the work in return for being called her aunts at the wedding. There the prince asks about their deformities, hears that spinning caused them, and forbids his bride ever to spin again.",
+  "codes": [
+    {
+      "system": "ATU",
+      "code": "501",
+      "stated": "* ATU 501 (The Three Old Women Helper) \n ATU 501 (The Three Old Spinning Women)",
+      "where": "infobox",
+      "source": "https://en.wikipedia.org/w/index.php?oldid=1382215359"
+    },
+    {
+      "system": "ATU",
+      "code": "500",
+      "stated": "[Analysis of Aarne-Thompson-Uther tale types 500 and 501] Further reading External links The Three Spinning Women and Hateful Flax Spinning Category:German fairy tales Category:Grimms' Fairy Tales Category:Flax Category:Textiles in folklore",
+      "where": "text",
+      "source": "https://en.wikipedia.org/w/index.php?oldid=1382215359"
+    }
+  ],
+  "labels": {
+    "booker": "rags to riches",
+    "thompson": [
+      "H",
+      "K",
+      "N"
+    ],
+    "journey": "no"
+  },
+  "pilot": {
+    "named": {
+      "who": "A beautiful girl who hates spinning is taken in by a Queen who thinks she loves it.",
+      "where": "The story takes place in a royal castle with a room full of flax.",
+      "wants": "The girl wants to marry the prince without having to spin.",
+      "obstacle": "The Queen will allow the wedding only when all the flax has been spun in three days.",
+      "repeats": "The Queen can set more work, and the girl must find an excuse or call on three strange women to do it.",
+      "opening": "A beautiful but idle girl who is brought to a royal castle because the Queen believes she loves to spin, and who relies on three strange women with misshapen bodies to finish the work that will win her a prince."
+    },
+    "masked": {
+      "who": "A beautiful girl who hates spinning is taken in by a Queen who thinks she loves it.",
+      "where": "The story takes place in a royal castle with a room full of flax.",
+      "wants": "The girl wants to marry the prince without having to spin.",
+      "obstacle": "The Queen will allow the wedding only when all the flax has been spun in three days.",
+      "repeats": "The Queen can set more work, and the girl must find an excuse or call on three strange women to do it.",
+      "opening": "A beautiful but idle girl who is brought to a royal castle because the Queen believes she loves to spin, and who relies on three strange women with misshapen bodies to finish the work that will win her a prince."
+    }
+  },
+  "evidence": {
+    "page": {
+      "tag": "fact",
+      "source": "https://en.wikipedia.org/w/index.php?oldid=1382215359",
+      "date": "2026-12-30",
+      "reason": "The source of every field tagged fact."
+    },
+    "title": {
+      "tag": "fact"
+    },
+    "wikipedia_url": {
+      "tag": "fact"
+    },
+    "tradition": {
+      "tag": "judged",
+      "by": "a language model, writer writer-11",
+      "reason": "The lane's grouping of the page, see scripts/myths/candidates.json."
+    },
+    "tradition_name": {
+      "tag": "judged",
+      "by": "a language model, writer writer-11",
+      "reason": "As tradition."
+    },
+    "region": {
+      "tag": "judged",
+      "by": "a language model, writer writer-11",
+      "reason": "As tradition."
+    },
+    "people": {
+      "tag": "judged",
+      "by": "a language model, writer writer-11",
+      "reason": "Read off the page text by the writer; null when the text names none."
+    },
+    "period": {
+      "tag": "judged",
+      "by": "a language model, writer writer-11",
+      "reason": "Only when the page text states it."
+    },
+    "standing": {
+      "tag": "judged",
+      "by": "a language model, writer writer-11",
+      "reason": "The lane's note on whether the tradition is living; a caution, not a finding."
+    },
+    "care": {
+      "tag": "judged",
+      "by": "a language model, writer writer-11",
+      "reason": "The lane's caution for the tradition, plus what the writer found the page to say about sacred or restricted material."
+    },
+    "licence": {
+      "tag": "fact"
+    },
+    "summary": {
+      "tag": "judged",
+      "by": "a language model, writer writer-11",
+      "reason": "A writer's paraphrase of the page's lead and story sections, told to add nothing from elsewhere. Prompt: data/myths/asked/writer.md."
+    },
+    "codes": {
+      "tag": "fact",
+      "reason": "Tale-type and motif numbers the page itself states, each with the words that state it. A code Wikipedia gives is Wikipedia's claim about the index, not checked against the index."
+    },
+    "labels": {
+      "tag": "judged",
+      "by": "a language model, writer writer-11",
+      "reason": "The writer's own sorting into Booker's seven plots, Thompson's chapters and a journey shape. Labels only."
+    },
+    "pilot": {
+      "tag": "judged",
+      "by": "a language model, writer writer-11",
+      "reason": "The story restated as the opening situation of a series, and again with names masked, by the same writer from the same text."
+    }
+  }
+}

@@ -1,0 +1,120 @@
+{
+  "id": "persephone",
+  "title": "The abduction of Persephone",
+  "tradition": "greek",
+  "tradition_name": "Greek",
+  "region": "Mediterranean Europe",
+  "people": "Greek",
+  "period": null,
+  "standing": "historical; retold continuously",
+  "care": null,
+  "wikipedia_url": "https://en.wikipedia.org/wiki/Persephone",
+  "page": {
+    "title": "Persephone",
+    "url": "https://en.wikipedia.org/w/index.php?oldid=1387553980",
+    "revid": 1387553980,
+    "revised": "2026-11-24T14:13:14Z",
+    "fetched": "2026-12-30",
+    "dump": "2026-12-01"
+  },
+  "licence": "Source page: CC BY-SA 4.0, by the contributors to the Wikipedia page listed. No wording of the page is kept here.",
+  "summary": "Hades, king of the underworld, loves Persephone, and her father Zeus lets him take her, knowing her mother Demeter would refuse. While she picks flowers with her companions, the ground splits and Hades carries her off. Demeter hunts for her across the world with torches, and in her grief nothing grows. Helios finally tells her what happened. With people starving, Zeus orders Hades to give Persephone back. Hades obeys, but first tricks her into tasting some pomegranate. Because she has eaten in the underworld, she must live there for a third of every year and may spend the rest among the other gods.",
+  "codes": [],
+  "labels": {
+    "booker": "rebirth",
+    "thompson": [
+      "A",
+      "R"
+    ],
+    "journey": "yes"
+  },
+  "pilot": {
+    "named": {
+      "who": "Persephone is the daughter of Demeter, and Hades is the uncle who has carried her off to be his queen.",
+      "where": "The underworld and the earth above it, where the crops depend on the gods.",
+      "wants": "Demeter wants her daughter back, whatever it costs the world.",
+      "obstacle": "Persephone has eaten the food of the dead, and so she cannot leave the underworld for good.",
+      "repeats": "Every year she goes down to her husband and comes up to her mother, and the earth fails and grows again.",
+      "opening": "Persephone, a young goddess who is seized by the king of the underworld with her father's consent, as her grieving mother lets the earth go barren and she comes to divide each year between two homes."
+    },
+    "masked": {
+      "who": "Someone is the daughter of someone, and someone is the uncle who has carried her off to be his queen.",
+      "where": "The underworld and the earth above it, where the crops depend on the gods.",
+      "wants": "Someone wants her daughter back, whatever it costs the world.",
+      "obstacle": "Someone has eaten the food of the dead, and so she cannot leave the underworld for good.",
+      "repeats": "Every year she goes down to her husband and comes up to her mother, and the earth fails and grows again.",
+      "opening": "Someone, a young goddess who is seized by the king of the underworld with her father's consent, as her grieving mother lets the earth go barren and she comes to divide each year between two homes."
+    }
+  },
+  "evidence": {
+    "page": {
+      "tag": "fact",
+      "source": "https://en.wikipedia.org/w/index.php?oldid=1387553980",
+      "date": "2026-12-30",
+      "reason": "The source of every field tagged fact."
+    },
+    "title": {
+      "tag": "fact"
+    },
+    "wikipedia_url": {
+      "tag": "fact"
+    },
+    "tradition": {
+      "tag": "judged",
+      "by": "a language model, writer writer-17",
+      "reason": "The lane's grouping of the page, see scripts/myths/candidates.json."
+    },
+    "tradition_name": {
+      "tag": "judged",
+      "by": "a language model, writer writer-17",
+      "reason": "As tradition."
+    },
+    "region": {
+      "tag": "judged",
+      "by": "a language model, writer writer-17",
+      "reason": "As tradition."
+    },
+    "people": {
+      "tag": "judged",
+      "by": "a language model, writer writer-17",
+      "reason": "Read off the page text by the writer; null when the text names none."
+    },
+    "period": {
+      "tag": "judged",
+      "by": "a language model, writer writer-17",
+      "reason": "Only when the page text states it."
+    },
+    "standing": {
+      "tag": "judged",
+      "by": "a language model, writer writer-17",
+      "reason": "The lane's note on whether the tradition is living; a caution, not a finding."
+    },
+    "care": {
+      "tag": "judged",
+      "by": "a language model, writer writer-17",
+      "reason": "The lane's caution for the tradition, plus what the writer found the page to say about sacred or restricted material."
+    },
+    "licence": {
+      "tag": "fact"
+    },
+    "summary": {
+      "tag": "judged",
+      "by": "a language model, writer writer-17",
+      "reason": "A writer's paraphrase of the page's lead and story sections, told to add nothing from elsewhere. Prompt: data/myths/asked/writer.md."
+    },
+    "codes": {
+      "tag": "fact",
+      "reason": "Tale-type and motif numbers the page itself states, each with the words that state it. A code Wikipedia gives is Wikipedia's claim about the index, not checked against the index."
+    },
+    "labels": {
+      "tag": "judged",
+      "by": "a language model, writer writer-17",
+      "reason": "The writer's own sorting into Booker's seven plots, Thompson's chapters and a journey shape. Labels only."
+    },
+    "pilot": {
+      "tag": "judged",
+      "by": "a language model, writer writer-17",
+      "reason": "The story restated as the opening situation of a series, and again with names masked, by the same writer from the same text."
+    }
+  }
+}

@@ -1,0 +1,135 @@
+{
+  "id": "donkeyskin",
+  "title": "Donkeyskin (Peau d'Âne)",
+  "tradition": "folk-tale-types",
+  "tradition_name": "International folk tale types (mostly European collections)",
+  "region": "International",
+  "people": "French",
+  "period": "First published in 1695",
+  "standing": "folk tales in wide circulation",
+  "care": null,
+  "wikipedia_url": "https://en.wikipedia.org/wiki/Donkeyskin",
+  "page": {
+    "title": "Donkeyskin",
+    "url": "https://en.wikipedia.org/w/index.php?oldid=1382024851",
+    "revid": 1382024851,
+    "revised": "2026-10-26T02:51:52Z",
+    "fetched": "2026-12-30",
+    "dump": "2026-12-01"
+  },
+  "licence": "Source page: CC BY-SA 4.0, by the contributors to the Wikipedia page listed. No wording of the page is kept here.",
+  "summary": "A king whose wealth comes from a donkey that drops gold promises his dying wife to remarry only a woman who equals her. He settles on his own daughter. Guided by her godmother, the lilac fairy, the princess asks for three impossible dresses and then the donkey's hide, but he grants everything. She flees, disguised in the skin, and works on a farm in another kingdom, mocked as Donkeyskin. A prince sees her in her finery and falls sick with love. He finds her ring in a cake she bakes him and vows to marry its owner. It fits her, her identity is revealed, and they marry.",
+  "codes": [
+    {
+      "system": "ATU",
+      "code": "510B",
+      "stated": "It is classed among folktales of Aarne-Thompson type 510B, unnatural love. Synopsis Illustration by Gustave Doré. An extremely fortunate and wealthy king lives with his beautiful wife and daughter.",
+      "where": "text",
+      "source": "https://en.wikipedia.org/w/index.php?oldid=1382024851"
+    },
+    {
+      "system": "ATU",
+      "code": "500",
+      "stated": "Ashliman Category:French fairy tales Category:Fairy tales about magic Category:Works by Charles Perrault Category:Female characters in fairy tales Category:Fiction about incest Category:ATU 500-559",
+      "where": "text",
+      "source": "https://en.wikipedia.org/w/index.php?oldid=1382024851"
+    }
+  ],
+  "labels": {
+    "booker": "rags to riches",
+    "thompson": [
+      "T",
+      "H"
+    ],
+    "journey": "partly"
+  },
+  "pilot": {
+    "named": {
+      "who": "A princess known as Donkeyskin is hiding from her father, the king, with help from her godmother, the lilac fairy.",
+      "where": "She lives on a farm in a foreign kingdom, in a world of fairies and magic.",
+      "wants": "She wants to be safe from her father, who is determined to marry her.",
+      "obstacle": "She must hide who she is under an ugly hide while people mock her.",
+      "repeats": "She works in disguise by day, puts on her fine gowns in secret on holidays, and risks being seen.",
+      "opening": "Donkeyskin, a princess who flees her father's wish to marry her and hides as a farm worker under an animal's hide, secretly dressing in her fine gowns on holidays until a prince catches sight of her."
+    },
+    "masked": {
+      "who": "A princess known as someone is hiding from her father, the king, with help from her godmother, someone, a fairy.",
+      "where": "She lives on a farm in a foreign kingdom, in a world of fairies and magic.",
+      "wants": "She wants to be safe from her father, who is determined to marry her.",
+      "obstacle": "She must hide who she is under an ugly hide while people mock her.",
+      "repeats": "She works in disguise by day, puts on her fine gowns in secret on holidays, and risks being seen.",
+      "opening": "Someone, a princess who flees her father's wish to marry her and hides as a farm worker under an animal's hide, secretly dressing in her fine gowns on holidays until a prince catches sight of her."
+    }
+  },
+  "evidence": {
+    "page": {
+      "tag": "fact",
+      "source": "https://en.wikipedia.org/w/index.php?oldid=1382024851",
+      "date": "2026-12-30",
+      "reason": "The source of every field tagged fact."
+    },
+    "title": {
+      "tag": "fact"
+    },
+    "wikipedia_url": {
+      "tag": "fact"
+    },
+    "tradition": {
+      "tag": "judged",
+      "by": "a language model, writer writer-20",
+      "reason": "The lane's grouping of the page, see scripts/myths/candidates.json."
+    },
+    "tradition_name": {
+      "tag": "judged",
+      "by": "a language model, writer writer-20",
+      "reason": "As tradition."
+    },
+    "region": {
+      "tag": "judged",
+      "by": "a language model, writer writer-20",
+      "reason": "As tradition."
+    },
+    "people": {
+      "tag": "judged",
+      "by": "a language model, writer writer-20",
+      "reason": "Read off the page text by the writer; null when the text names none."
+    },
+    "period": {
+      "tag": "judged",
+      "by": "a language model, writer writer-20",
+      "reason": "Only when the page text states it."
+    },
+    "standing": {
+      "tag": "judged",
+      "by": "a language model, writer writer-20",
+      "reason": "The lane's note on whether the tradition is living; a caution, not a finding."
+    },
+    "care": {
+      "tag": "judged",
+      "by": "a language model, writer writer-20",
+      "reason": "The lane's caution for the tradition, plus what the writer found the page to say about sacred or restricted material."
+    },
+    "licence": {
+      "tag": "fact"
+    },
+    "summary": {
+      "tag": "judged",
+      "by": "a language model, writer writer-20",
+      "reason": "A writer's paraphrase of the page's lead and story sections, told to add nothing from elsewhere. Prompt: data/myths/asked/writer.md."
+    },
+    "codes": {
+      "tag": "fact",
+      "reason": "Tale-type and motif numbers the page itself states, each with the words that state it. A code Wikipedia gives is Wikipedia's claim about the index, not checked against the index."
+    },
+    "labels": {
+      "tag": "judged",
+      "by": "a language model, writer writer-20",
+      "reason": "The writer's own sorting into Booker's seven plots, Thompson's chapters and a journey shape. Labels only."
+    },
+    "pilot": {
+      "tag": "judged",
+      "by": "a language model, writer writer-20",
+      "reason": "The story restated as the opening situation of a series, and again with names masked, by the same writer from the same text."
+    }
+  }
+}

@@ -1,0 +1,120 @@
+{
+  "id": "tale-of-aqhat",
+  "title": "Tale of Aqhat",
+  "tradition": "anatolian-levantine",
+  "tradition_name": "Hittite, Hurrian and Ugaritic",
+  "region": "West Asia",
+  "people": "Canaanite (Ugarit)",
+  "period": "about 1350 BCE",
+  "standing": "historical",
+  "care": null,
+  "wikipedia_url": "https://en.wikipedia.org/wiki/Tale_of_Aqhat",
+  "page": {
+    "title": "Tale of Aqhat",
+    "url": "https://en.wikipedia.org/w/index.php?oldid=1386788670",
+    "revid": 1386788670,
+    "revised": "2026-11-20T16:17:04Z",
+    "fetched": "2026-12-30",
+    "dump": "2026-12-01"
+  },
+  "licence": "Source page: CC BY-SA 4.0, by the contributors to the Wikipedia page listed. No wording of the page is kept here.",
+  "summary": "Danel, a just ruler without a son, makes offerings for six days; on the seventh Baal asks the high god El, who grants him one, Aqhat. The god Kothar-wa-Khasis, thankful for Danel's hospitality, gives a bow, which passes to Aqhat. The goddess Anat offers gold and silver, then immortality, for it; Aqhat refuses rudely, saying all men die and bows are not for women. With El's reluctant leave she has her follower Yatpan, in eagle form, kill him. The bow breaks, Anat mourns, and drought sets in. Danel and his daughter Pugat learn the truth, and Danel has Baal bring down vultures until he finds his son's remains.",
+  "codes": [],
+  "labels": {
+    "booker": "tragedy",
+    "thompson": [
+      "A",
+      "Q"
+    ],
+    "journey": "no"
+  },
+  "pilot": {
+    "named": {
+      "who": "Danel, a just ruler; his long-prayed-for son Aqhat; his daughter Pugat; and the goddess Anat.",
+      "where": "A city of ancient Canaan where gods come to feasts and answer offerings.",
+      "wants": "Anat wants Aqhat's bow, and Danel wants his son and his land to thrive.",
+      "obstacle": "Aqhat refuses the goddess with scorn, and she is willing to threaten even the high god to punish him.",
+      "repeats": "Gods and mortals bargain over gifts, offerings and insults, and each refusal brings a heavier answer.",
+      "opening": "Danel, a just ruler who prayed to the gods for a son, whose boy Aqhat grows up to own a bow given by a god and refuses, with scorn, to give it to the goddess Anat."
+    },
+    "masked": {
+      "who": "Someone, a just ruler; his long-prayed-for son someone; his daughter someone; and the goddess someone.",
+      "where": "A city of ancient somewhere where gods come to feasts and answer offerings.",
+      "wants": "Someone wants someone's bow, and someone wants his son and his land to thrive.",
+      "obstacle": "Someone refuses the goddess with scorn, and she is willing to threaten even the high god to punish him.",
+      "repeats": "Gods and mortals bargain over gifts, offerings and insults, and each refusal brings a heavier answer.",
+      "opening": "Someone, a just ruler who prayed to the gods for a son, whose boy someone grows up to own a bow given by a god and refuses, with scorn, to give it to the goddess someone."
+    }
+  },
+  "evidence": {
+    "page": {
+      "tag": "fact",
+      "source": "https://en.wikipedia.org/w/index.php?oldid=1386788670",
+      "date": "2026-12-30",
+      "reason": "The source of every field tagged fact."
+    },
+    "title": {
+      "tag": "fact"
+    },
+    "wikipedia_url": {
+      "tag": "fact"
+    },
+    "tradition": {
+      "tag": "judged",
+      "by": "a language model, writer writer-03",
+      "reason": "The lane's grouping of the page, see scripts/myths/candidates.json."
+    },
+    "tradition_name": {
+      "tag": "judged",
+      "by": "a language model, writer writer-03",
+      "reason": "As tradition."
+    },
+    "region": {
+      "tag": "judged",
+      "by": "a language model, writer writer-03",
+      "reason": "As tradition."
+    },
+    "people": {
+      "tag": "judged",
+      "by": "a language model, writer writer-03",
+      "reason": "Read off the page text by the writer; null when the text names none."
+    },
+    "period": {
+      "tag": "judged",
+      "by": "a language model, writer writer-03",
+      "reason": "Only when the page text states it."
+    },
+    "standing": {
+      "tag": "judged",
+      "by": "a language model, writer writer-03",
+      "reason": "The lane's note on whether the tradition is living; a caution, not a finding."
+    },
+    "care": {
+      "tag": "judged",
+      "by": "a language model, writer writer-03",
+      "reason": "The lane's caution for the tradition, plus what the writer found the page to say about sacred or restricted material."
+    },
+    "licence": {
+      "tag": "fact"
+    },
+    "summary": {
+      "tag": "judged",
+      "by": "a language model, writer writer-03",
+      "reason": "A writer's paraphrase of the page's lead and story sections, told to add nothing from elsewhere. Prompt: data/myths/asked/writer.md."
+    },
+    "codes": {
+      "tag": "fact",
+      "reason": "Tale-type and motif numbers the page itself states, each with the words that state it. A code Wikipedia gives is Wikipedia's claim about the index, not checked against the index."
+    },
+    "labels": {
+      "tag": "judged",
+      "by": "a language model, writer writer-03",
+      "reason": "The writer's own sorting into Booker's seven plots, Thompson's chapters and a journey shape. Labels only."
+    },
+    "pilot": {
+      "tag": "judged",
+      "by": "a language model, writer writer-03",
+      "reason": "The story restated as the opening situation of a series, and again with names masked, by the same writer from the same text."
+    }
+  }
+}

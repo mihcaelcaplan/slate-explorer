@@ -1,0 +1,120 @@
+{
+  "id": "pkharmat",
+  "title": "Pkharmat",
+  "tradition": "caucasian",
+  "tradition_name": "Armenian, Georgian and North Caucasian",
+  "region": "Caucasus",
+  "people": "Vainakh",
+  "period": null,
+  "standing": "historical literature and living epic tradition",
+  "care": null,
+  "wikipedia_url": "https://en.wikipedia.org/wiki/Pkharmat",
+  "page": {
+    "title": "Pkharmat",
+    "url": "https://en.wikipedia.org/w/index.php?oldid=1385953324",
+    "revid": 1385953324,
+    "revised": "2026-11-16T02:55:24Z",
+    "fetched": "2026-12-30",
+    "dump": "2026-12-01"
+  },
+  "licence": "Source page: CC BY-SA 4.0, by the contributors to the Wikipedia page listed. No wording of the page is kept here.",
+  "summary": "The Narts have no fire; they eat their food raw and drink their milk cold, while the cruel god Sela, who keeps the only fire, is pleased. The hero Pkharmat forges a bronze coat, sword and shield without heat and rides his horse Turpal to Mount Bashlam. Sela's wife Sata, in bird form, advises him. He leaps over the fire and seizes a burning brand. Sela pursues, loosing night, storm and cold, but Sata guides him and he reaches the Narts' cave and gives them fire. Sela has the cyclops Uja chain him to the mountain peak with bronze, where the falcon Ida tears his liver every morning.",
+  "codes": [],
+  "labels": {
+    "booker": "the quest",
+    "thompson": [
+      "A",
+      "Q"
+    ],
+    "journey": "yes"
+  },
+  "pilot": {
+    "named": {
+      "who": "Pkharmat, a hero who pities his fireless people, his horse Turpal, and Sata, a goddess who secretly helps him against her husband Sela.",
+      "where": "The mountains around Mount Bashlam in the age of the Narts, under a sky ruled by a cruel god of thunder.",
+      "wants": "Pkharmat wants to bring fire down to his people.",
+      "obstacle": "Sela keeps the only fire, hunts anyone who defies him, and can loose darkness, storm and cold.",
+      "repeats": "Sela lets loose a new danger on the road home, and Pkharmat and his horse push through it with the bird's guidance.",
+      "opening": "Pkharmat, a hero who pities his people for living cold and in the dark, who forges bronze arms without heat and rides to a mountain top to steal fire from the cruel thunder god who hoards it."
+    },
+    "masked": {
+      "who": "Someone, a hero who pities his fireless people, his horse someone, and someone, a goddess who secretly helps him against her husband someone.",
+      "where": "The mountains around somewhere in the age of a group, under a sky ruled by a cruel god of thunder.",
+      "wants": "Someone wants to bring fire down to his people.",
+      "obstacle": "Someone keeps the only fire, hunts anyone who defies him, and can loose darkness, storm and cold.",
+      "repeats": "Someone lets loose a new danger on the road home, and someone and his horse push through it with the bird's guidance.",
+      "opening": "Someone, a hero who pities his people for living cold and in the dark, who forges bronze arms without heat and rides to a mountain top to steal fire from the cruel thunder god who hoards it."
+    }
+  },
+  "evidence": {
+    "page": {
+      "tag": "fact",
+      "source": "https://en.wikipedia.org/w/index.php?oldid=1385953324",
+      "date": "2026-12-30",
+      "reason": "The source of every field tagged fact."
+    },
+    "title": {
+      "tag": "fact"
+    },
+    "wikipedia_url": {
+      "tag": "fact"
+    },
+    "tradition": {
+      "tag": "judged",
+      "by": "a language model, writer writer-02",
+      "reason": "The lane's grouping of the page, see scripts/myths/candidates.json."
+    },
+    "tradition_name": {
+      "tag": "judged",
+      "by": "a language model, writer writer-02",
+      "reason": "As tradition."
+    },
+    "region": {
+      "tag": "judged",
+      "by": "a language model, writer writer-02",
+      "reason": "As tradition."
+    },
+    "people": {
+      "tag": "judged",
+      "by": "a language model, writer writer-02",
+      "reason": "Read off the page text by the writer; null when the text names none."
+    },
+    "period": {
+      "tag": "judged",
+      "by": "a language model, writer writer-02",
+      "reason": "Only when the page text states it."
+    },
+    "standing": {
+      "tag": "judged",
+      "by": "a language model, writer writer-02",
+      "reason": "The lane's note on whether the tradition is living; a caution, not a finding."
+    },
+    "care": {
+      "tag": "judged",
+      "by": "a language model, writer writer-02",
+      "reason": "The lane's caution for the tradition, plus what the writer found the page to say about sacred or restricted material."
+    },
+    "licence": {
+      "tag": "fact"
+    },
+    "summary": {
+      "tag": "judged",
+      "by": "a language model, writer writer-02",
+      "reason": "A writer's paraphrase of the page's lead and story sections, told to add nothing from elsewhere. Prompt: data/myths/asked/writer.md."
+    },
+    "codes": {
+      "tag": "fact",
+      "reason": "Tale-type and motif numbers the page itself states, each with the words that state it. A code Wikipedia gives is Wikipedia's claim about the index, not checked against the index."
+    },
+    "labels": {
+      "tag": "judged",
+      "by": "a language model, writer writer-02",
+      "reason": "The writer's own sorting into Booker's seven plots, Thompson's chapters and a journey shape. Labels only."
+    },
+    "pilot": {
+      "tag": "judged",
+      "by": "a language model, writer writer-02",
+      "reason": "The story restated as the opening situation of a series, and again with names masked, by the same writer from the same text."
+    }
+  }
+}

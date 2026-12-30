@@ -1,0 +1,120 @@
+{
+  "id": "epic-of-gilgamesh",
+  "title": "Epic of Gilgamesh",
+  "tradition": "mesopotamian",
+  "tradition_name": "Mesopotamian",
+  "region": "West Asia",
+  "people": "Ancient Mesopotamian (Sumerian and Babylonian)",
+  "period": "combined epic from the 18th century BCE; older Sumerian poems",
+  "standing": "historical",
+  "care": null,
+  "wikipedia_url": "https://en.wikipedia.org/wiki/Epic_of_Gilgamesh",
+  "page": {
+    "title": "Epic of Gilgamesh",
+    "url": "https://en.wikipedia.org/w/index.php?oldid=1388752925",
+    "revid": 1388752925,
+    "revised": "2026-11-29T23:01:32Z",
+    "fetched": "2026-12-30",
+    "dump": "2026-12-01"
+  },
+  "licence": "Source page: CC BY-SA 4.0, by the contributors to the Wikipedia page listed. No wording of the page is kept here.",
+  "summary": "Gilgamesh, king of Uruk, oppresses his people, so the gods make Enkidu, a wild man, to stop him. Gilgamesh's mother Ninsun reads his dreams as the coming of a new friend. Enkidu is civilised through Shamhat, goes to Uruk and challenges the king to a trial of strength. Gilgamesh wins, yet the two become friends. They travel six days to the Cedar Forest, kill its guardian Humbaba and fell the sacred cedar. Gilgamesh meets Uta-napishti, hero of the flood, and brings back knowledge of worship, of why humans must die, of good kingship and of living well. In an added tablet Enkidu returns from the underworld as a spirit.",
+  "codes": [],
+  "labels": {
+    "booker": "the quest",
+    "thompson": [
+      "H",
+      "F"
+    ],
+    "journey": "yes"
+  },
+  "pilot": {
+    "named": {
+      "who": "Gilgamesh, king of Uruk, and Enkidu, the wild man made by the gods to be his match, who becomes his friend.",
+      "where": "The city of Uruk in ancient Mesopotamia and the wild lands beyond it, as far as the Cedar Forest.",
+      "wants": "They want to prove themselves in great deeds, and the king comes to want an answer to death.",
+      "obstacle": "The gods who made one to check the other watch them, guardians stand over sacred places, and humans are ordained to die.",
+      "repeats": "The two set out from the city on an expedition, face a guardian or a god's displeasure, and come back changed.",
+      "opening": "Gilgamesh, a king whose harsh rule leads the gods to create a wild man to oppose him, defeats the newcomer in a contest, makes him his friend and sets out with him to a distant forest."
+    },
+    "masked": {
+      "who": "Someone, king of somewhere, and someone, the wild man made by the gods to be his match, who becomes his friend.",
+      "where": "The city of somewhere in ancient somewhere and the wild lands beyond it, as far as somewhere.",
+      "wants": "They want to prove themselves in great deeds, and the king comes to want an answer to death.",
+      "obstacle": "The gods who made one to check the other watch them, guardians stand over sacred places, and humans are ordained to die.",
+      "repeats": "The two set out from the city on an expedition, face a guardian or a god's displeasure, and come back changed.",
+      "opening": "Someone, a king whose harsh rule leads the gods to create a wild man to oppose him, defeats the newcomer in a contest, makes him his friend and sets out with him to a distant forest."
+    }
+  },
+  "evidence": {
+    "page": {
+      "tag": "fact",
+      "source": "https://en.wikipedia.org/w/index.php?oldid=1388752925",
+      "date": "2026-12-30",
+      "reason": "The source of every field tagged fact."
+    },
+    "title": {
+      "tag": "fact"
+    },
+    "wikipedia_url": {
+      "tag": "fact"
+    },
+    "tradition": {
+      "tag": "judged",
+      "by": "a language model, writer writer-06",
+      "reason": "The lane's grouping of the page, see scripts/myths/candidates.json."
+    },
+    "tradition_name": {
+      "tag": "judged",
+      "by": "a language model, writer writer-06",
+      "reason": "As tradition."
+    },
+    "region": {
+      "tag": "judged",
+      "by": "a language model, writer writer-06",
+      "reason": "As tradition."
+    },
+    "people": {
+      "tag": "judged",
+      "by": "a language model, writer writer-06",
+      "reason": "Read off the page text by the writer; null when the text names none."
+    },
+    "period": {
+      "tag": "judged",
+      "by": "a language model, writer writer-06",
+      "reason": "Only when the page text states it."
+    },
+    "standing": {
+      "tag": "judged",
+      "by": "a language model, writer writer-06",
+      "reason": "The lane's note on whether the tradition is living; a caution, not a finding."
+    },
+    "care": {
+      "tag": "judged",
+      "by": "a language model, writer writer-06",
+      "reason": "The lane's caution for the tradition, plus what the writer found the page to say about sacred or restricted material."
+    },
+    "licence": {
+      "tag": "fact"
+    },
+    "summary": {
+      "tag": "judged",
+      "by": "a language model, writer writer-06",
+      "reason": "A writer's paraphrase of the page's lead and story sections, told to add nothing from elsewhere. Prompt: data/myths/asked/writer.md."
+    },
+    "codes": {
+      "tag": "fact",
+      "reason": "Tale-type and motif numbers the page itself states, each with the words that state it. A code Wikipedia gives is Wikipedia's claim about the index, not checked against the index."
+    },
+    "labels": {
+      "tag": "judged",
+      "by": "a language model, writer writer-06",
+      "reason": "The writer's own sorting into Booker's seven plots, Thompson's chapters and a journey shape. Labels only."
+    },
+    "pilot": {
+      "tag": "judged",
+      "by": "a language model, writer writer-06",
+      "reason": "The story restated as the opening situation of a series, and again with names masked, by the same writer from the same text."
+    }
+  }
+}

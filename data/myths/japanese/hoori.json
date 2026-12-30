@@ -1,0 +1,120 @@
+{
+  "id": "hoori",
+  "title": "Hoori and the lost fish-hook",
+  "tradition": "japanese",
+  "tradition_name": "Japanese",
+  "region": "East Asia",
+  "people": "Japanese",
+  "period": null,
+  "standing": "living tradition (Shinto narratives) and folk tales",
+  "care": "Kojiki and Nihon Shoki narratives remain part of Shinto. Described from public encyclopaedic text only. The story remains part of the living Shinto religion and is described here only from the public page.",
+  "wikipedia_url": "https://en.wikipedia.org/wiki/Hoori",
+  "page": {
+    "title": "Hoori",
+    "url": "https://en.wikipedia.org/w/index.php?oldid=1366655873",
+    "revid": 1366655873,
+    "revised": "2026-07-29T09:41:52Z",
+    "fetched": "2026-12-30",
+    "dump": "2026-12-01"
+  },
+  "licence": "Source page: CC BY-SA 4.0, by the contributors to the Wikipedia page listed. No wording of the page is kept here.",
+  "summary": "Hoori, a hunter, presses his elder brother Hoderi, a fisherman, to lend him a fish-hook and then loses it. Hoderi will take no other in its place. Hoori goes down to the sea bed to look and meets Toyotamahime, daughter of the sea god Ōwatatsumi, who helps him recover the hook. The two marry and live three years in an undersea palace, until Hoori longs for home. He returns the hook and is forgiven. While giving birth, Toyotamahime makes him swear not to look at her, but he does and sees her true shape, a Wani. Ashamed, she goes back to her father for good.",
+  "codes": [],
+  "labels": {
+    "booker": "voyage and return",
+    "thompson": [
+      "C",
+      "F"
+    ],
+    "journey": "yes"
+  },
+  "pilot": {
+    "named": {
+      "who": "Hoori is a hunter, Hoderi is his elder brother, and Toyotamahime is the sea god's daughter he marries.",
+      "where": "The story is set between the land and a palace at the bottom of the sea.",
+      "wants": "Hoori wants to recover his brother's lost fish-hook and make peace with him.",
+      "obstacle": "The hook is lost in the sea, and Hoderi will accept no other.",
+      "repeats": "Life in the undersea palace keeps pulling Hoori between his wife's world and his own home.",
+      "opening": "Hoori, a hunter who has lost the fish-hook he made his elder brother Hoderi lend him, who goes down to the bottom of the sea to find it and there meets Toyotamahime, the daughter of the sea god."
+    },
+    "masked": {
+      "who": "Someone is a hunter, someone is his elder brother, and someone is the sea god's daughter he marries.",
+      "where": "The story is set between the land and a palace at the bottom of the sea.",
+      "wants": "Someone wants to recover his brother's lost fish-hook and make peace with him.",
+      "obstacle": "The hook is lost in the sea, and someone will accept no other.",
+      "repeats": "Life in the undersea palace keeps pulling someone between his wife's world and his own home.",
+      "opening": "Someone, a hunter who has lost the fish-hook he made his elder brother someone lend him, who goes down to the bottom of the sea to find it and there meets someone, the daughter of the sea god."
+    }
+  },
+  "evidence": {
+    "page": {
+      "tag": "fact",
+      "source": "https://en.wikipedia.org/w/index.php?oldid=1366655873",
+      "date": "2026-12-30",
+      "reason": "The source of every field tagged fact."
+    },
+    "title": {
+      "tag": "fact"
+    },
+    "wikipedia_url": {
+      "tag": "fact"
+    },
+    "tradition": {
+      "tag": "judged",
+      "by": "a language model, writer writer-16",
+      "reason": "The lane's grouping of the page, see scripts/myths/candidates.json."
+    },
+    "tradition_name": {
+      "tag": "judged",
+      "by": "a language model, writer writer-16",
+      "reason": "As tradition."
+    },
+    "region": {
+      "tag": "judged",
+      "by": "a language model, writer writer-16",
+      "reason": "As tradition."
+    },
+    "people": {
+      "tag": "judged",
+      "by": "a language model, writer writer-16",
+      "reason": "Read off the page text by the writer; null when the text names none."
+    },
+    "period": {
+      "tag": "judged",
+      "by": "a language model, writer writer-16",
+      "reason": "Only when the page text states it."
+    },
+    "standing": {
+      "tag": "judged",
+      "by": "a language model, writer writer-16",
+      "reason": "The lane's note on whether the tradition is living; a caution, not a finding."
+    },
+    "care": {
+      "tag": "judged",
+      "by": "a language model, writer writer-16",
+      "reason": "The lane's caution for the tradition, plus what the writer found the page to say about sacred or restricted material."
+    },
+    "licence": {
+      "tag": "fact"
+    },
+    "summary": {
+      "tag": "judged",
+      "by": "a language model, writer writer-16",
+      "reason": "A writer's paraphrase of the page's lead and story sections, told to add nothing from elsewhere. Prompt: data/myths/asked/writer.md."
+    },
+    "codes": {
+      "tag": "fact",
+      "reason": "Tale-type and motif numbers the page itself states, each with the words that state it. A code Wikipedia gives is Wikipedia's claim about the index, not checked against the index."
+    },
+    "labels": {
+      "tag": "judged",
+      "by": "a language model, writer writer-16",
+      "reason": "The writer's own sorting into Booker's seven plots, Thompson's chapters and a journey shape. Labels only."
+    },
+    "pilot": {
+      "tag": "judged",
+      "by": "a language model, writer writer-16",
+      "reason": "The story restated as the opening situation of a series, and again with names masked, by the same writer from the same text."
+    }
+  }
+}

@@ -1,0 +1,120 @@
+{
+  "id": "popol-vuh-b",
+  "title": "The Hero Twins Hunahpú and Xbalanqué",
+  "tradition": "maya",
+  "tradition_name": "Maya",
+  "region": "Mesoamerica",
+  "people": "Kʼicheʼ Maya",
+  "period": "Oral tradition, written down around 1550",
+  "standing": "historical texts; living Maya peoples and practice",
+  "care": "The Popol Vuh is a sacred text of the Kʼicheʼ Maya, a living people. Described from public encyclopaedic text only. The Popol Vuh is a sacred text of the Kʼicheʼ Maya, a living people.",
+  "wikipedia_url": "https://en.wikipedia.org/wiki/Popol_Vuh",
+  "page": {
+    "title": "Popol Vuh",
+    "url": "https://en.wikipedia.org/w/index.php?oldid=1385243028",
+    "revid": 1385243028,
+    "revised": "2026-11-12T13:25:20Z",
+    "fetched": "2026-12-30",
+    "dump": "2026-12-01"
+  },
+  "licence": "Source page: CC BY-SA 4.0, by the contributors to the Wikipedia page listed. No wording of the page is kept here.",
+  "summary": "The lords of Xibalba, the underworld, invite the twins Hun-Hunahpú and Vucub-Hunahpú to a ballgame, put them through deceitful trials and kill them. Hun-Hunahpú's head is set in a calabash tree. It spits into the hand of Xquiq, who becomes pregnant and leaves the underworld to live with his mother, Xmucane. Her sons are the Hero Twins, Hunahpú and Xbalanqué. They put an end to Vucub-Caquix and his two sons, which brings balance back to the world. They also go down to Xibalba to avenge their father and uncle, defeat its lords, and become the sun and the moon.",
+  "codes": [],
+  "labels": {
+    "booker": "overcoming the monster",
+    "thompson": [
+      "A",
+      "H"
+    ],
+    "journey": "yes"
+  },
+  "pilot": {
+    "named": {
+      "who": "Hunahpú and Xbalanqué are twin brothers, the sons of a murdered father and of Xquiq, who came from the underworld.",
+      "where": "The world above and Xibalba, the underworld, where the lords of the dead play a ballgame.",
+      "wants": "They want to avenge their father and uncle by defeating the lords who killed them.",
+      "obstacle": "The lords set trials full of tricks, and nobody in the family has yet come through them alive.",
+      "repeats": "The twins face one more contest or powerful enemy, and must see through the trickery that destroyed their elders.",
+      "opening": "Hunahpú and Xbalanqué, twin brothers born after their father was killed by the lords of the underworld, who go down to the place where he died to face its deadly games and trials and take revenge."
+    },
+    "masked": {
+      "who": "Someone and someone are twin brothers, the sons of a murdered father and of someone, who came from the underworld.",
+      "where": "The world above and somewhere, the underworld, where the lords of the dead play a ballgame.",
+      "wants": "They want to avenge their father and uncle by defeating the lords who killed them.",
+      "obstacle": "The lords set trials full of tricks, and nobody in the family has yet come through them alive.",
+      "repeats": "The twins face one more contest or powerful enemy, and must see through the trickery that destroyed their elders.",
+      "opening": "Someone and someone, twin brothers born after their father was killed by the lords of the underworld, who go down to the place where he died to face its deadly games and trials and take revenge."
+    }
+  },
+  "evidence": {
+    "page": {
+      "tag": "fact",
+      "source": "https://en.wikipedia.org/w/index.php?oldid=1385243028",
+      "date": "2026-12-30",
+      "reason": "The source of every field tagged fact."
+    },
+    "title": {
+      "tag": "fact"
+    },
+    "wikipedia_url": {
+      "tag": "fact"
+    },
+    "tradition": {
+      "tag": "judged",
+      "by": "a language model, writer writer-12",
+      "reason": "The lane's grouping of the page, see scripts/myths/candidates.json."
+    },
+    "tradition_name": {
+      "tag": "judged",
+      "by": "a language model, writer writer-12",
+      "reason": "As tradition."
+    },
+    "region": {
+      "tag": "judged",
+      "by": "a language model, writer writer-12",
+      "reason": "As tradition."
+    },
+    "people": {
+      "tag": "judged",
+      "by": "a language model, writer writer-12",
+      "reason": "Read off the page text by the writer; null when the text names none."
+    },
+    "period": {
+      "tag": "judged",
+      "by": "a language model, writer writer-12",
+      "reason": "Only when the page text states it."
+    },
+    "standing": {
+      "tag": "judged",
+      "by": "a language model, writer writer-12",
+      "reason": "The lane's note on whether the tradition is living; a caution, not a finding."
+    },
+    "care": {
+      "tag": "judged",
+      "by": "a language model, writer writer-12",
+      "reason": "The lane's caution for the tradition, plus what the writer found the page to say about sacred or restricted material."
+    },
+    "licence": {
+      "tag": "fact"
+    },
+    "summary": {
+      "tag": "judged",
+      "by": "a language model, writer writer-12",
+      "reason": "A writer's paraphrase of the page's lead and story sections, told to add nothing from elsewhere. Prompt: data/myths/asked/writer.md."
+    },
+    "codes": {
+      "tag": "fact",
+      "reason": "Left empty: the page holds several stories and its codes cannot be tied to one of them."
+    },
+    "labels": {
+      "tag": "judged",
+      "by": "a language model, writer writer-12",
+      "reason": "The writer's own sorting into Booker's seven plots, Thompson's chapters and a journey shape. Labels only."
+    },
+    "pilot": {
+      "tag": "judged",
+      "by": "a language model, writer writer-12",
+      "reason": "The story restated as the opening situation of a series, and again with names masked, by the same writer from the same text."
+    }
+  }
+}

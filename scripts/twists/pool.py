@@ -38,13 +38,14 @@ def unpack(sha, where):
 
 def frozen():
     """The pool at exactly the commits in data/twists/snapshot.json, whatever data/pool in this checkout has grown to."""
-    snap = json.load(open(os.path.join(OUT, "snapshot.json"))); have = os.path.join(CACHE, "branches.json")
+    other = os.environ.get("TWIST_SNAPSHOT")          # a side run on other commits: its own cache, and nothing published moves
+    snap = json.load(open(other or os.path.join(OUT, "snapshot.json"))); where = os.path.join(CACHE, "side") if other else CACHE; os.makedirs(where, exist_ok=True); have = os.path.join(where, "branches.json")
     if not os.path.exists(have) or json.load(open(have)) != snap:
         for b, sha in snap.items():
             subprocess.run(["git", "fetch", "-q", "origin", f"+refs/heads/{b}:refs/remotes/origin/{b}"], cwd=ROOT, capture_output=True)
-            if not unpack(sha, os.path.join(CACHE, b.split("/")[1])): sys.exit(f"cannot read {b} at {sha}")
+            if not unpack(sha, os.path.join(where, b.split("/")[1])): sys.exit(f"cannot read {b} at {sha}")
         json.dump(snap, open(have, "w"))
-    return [os.path.join(CACHE, b.split("/")[1], "data/pool") for b in snap]
+    return [os.path.join(where, b.split("/")[1], "data/pool") for b in snap]
 
 
 def plain(t):

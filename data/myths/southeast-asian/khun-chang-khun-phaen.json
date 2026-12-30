@@ -1,0 +1,120 @@
+{
+  "id": "khun-chang-khun-phaen",
+  "title": "Khun Chang Khun Phaen",
+  "tradition": "southeast-asian",
+  "tradition_name": "Southeast Asian (Philippine, Malay, Indonesian, Thai, Khmer, Vietnamese)",
+  "region": "Southeast Asia",
+  "people": "Thai",
+  "period": "Oral entertainment from around the 17th century; first printed in 1872",
+  "standing": "living folk and literary traditions",
+  "care": null,
+  "wikipedia_url": "https://en.wikipedia.org/wiki/Khun_Chang_Khun_Phaen",
+  "page": {
+    "title": "Khun Chang Khun Phaen",
+    "url": "https://en.wikipedia.org/w/index.php?oldid=1384277851",
+    "revid": 1384277851,
+    "revised": "2026-11-07T13:31:24Z",
+    "fetched": "2026-12-30",
+    "dump": "2026-12-01"
+  },
+  "licence": "Source page: CC BY-SA 4.0, by the contributors to the Wikipedia page listed. No wording of the page is kept here.",
+  "summary": "In Suphanburi, poor, handsome Phlai Kaeo, later Khun Phaen, and rich, ugly Khun Chang both love their childhood friend Phim, later called Wanthong. She marries Phlai Kaeo, but Khun Chang has him sent to war and says he is dead. When he comes back with another wife, Wanthong quarrels with him and goes to Khun Chang. Khun Phaen later carries her off to the forest. He is cleared of a false charge of rebellion, then jailed for offending the king. Khun Chang seizes Wanthong again and tries to kill her son Phlai Ngam. In the end the king condemns her to death for not choosing between the men.",
+  "codes": [],
+  "labels": {
+    "booker": "tragedy",
+    "thompson": [
+      "T",
+      "K"
+    ],
+    "journey": "no"
+  },
+  "pilot": {
+    "named": {
+      "who": "Wanthong is a young beauty, and Khun Phaen and Khun Chang are the childhood friends who both love her.",
+      "where": "The story is set in the town of Suphanburi, the forest and the royal court of Ayutthaya.",
+      "wants": "Khun Phaen and Khun Chang each want Wanthong for themselves.",
+      "obstacle": "Khun Phaen is poor and often sent away, while Khun Chang is rich and has the king's ear.",
+      "repeats": "One man wins Wanthong, and the other schemes, abducts her or goes to court to take her back.",
+      "opening": "Wanthong, a young beauty of Suphanburi, who is loved by two childhood friends, the poor and handsome Khun Phaen and the rich and ugly Khun Chang, and who passes between them through wars, abductions and cases at the king's court."
+    },
+    "masked": {
+      "who": "Someone is a young beauty, and someone and someone are the childhood friends who both love her.",
+      "where": "The story is set in the town of somewhere, the forest and the royal court of somewhere.",
+      "wants": "Someone and someone each want someone for themselves.",
+      "obstacle": "Someone is poor and often sent away, while someone is rich and has the king's ear.",
+      "repeats": "One man wins someone, and the other schemes, abducts her or goes to court to take her back.",
+      "opening": "Someone, a young beauty of somewhere, who is loved by two childhood friends, the poor and handsome someone and the rich and ugly someone, and who passes between them through wars, abductions and cases at the king's court."
+    }
+  },
+  "evidence": {
+    "page": {
+      "tag": "fact",
+      "source": "https://en.wikipedia.org/w/index.php?oldid=1384277851",
+      "date": "2026-12-30",
+      "reason": "The source of every field tagged fact."
+    },
+    "title": {
+      "tag": "fact"
+    },
+    "wikipedia_url": {
+      "tag": "fact"
+    },
+    "tradition": {
+      "tag": "judged",
+      "by": "a language model, writer writer-16",
+      "reason": "The lane's grouping of the page, see scripts/myths/candidates.json."
+    },
+    "tradition_name": {
+      "tag": "judged",
+      "by": "a language model, writer writer-16",
+      "reason": "As tradition."
+    },
+    "region": {
+      "tag": "judged",
+      "by": "a language model, writer writer-16",
+      "reason": "As tradition."
+    },
+    "people": {
+      "tag": "judged",
+      "by": "a language model, writer writer-16",
+      "reason": "Read off the page text by the writer; null when the text names none."
+    },
+    "period": {
+      "tag": "judged",
+      "by": "a language model, writer writer-16",
+      "reason": "Only when the page text states it."
+    },
+    "standing": {
+      "tag": "judged",
+      "by": "a language model, writer writer-16",
+      "reason": "The lane's note on whether the tradition is living; a caution, not a finding."
+    },
+    "care": {
+      "tag": "judged",
+      "by": "a language model, writer writer-16",
+      "reason": "The lane's caution for the tradition, plus what the writer found the page to say about sacred or restricted material."
+    },
+    "licence": {
+      "tag": "fact"
+    },
+    "summary": {
+      "tag": "judged",
+      "by": "a language model, writer writer-16",
+      "reason": "A writer's paraphrase of the page's lead and story sections, told to add nothing from elsewhere. Prompt: data/myths/asked/writer.md."
+    },
+    "codes": {
+      "tag": "fact",
+      "reason": "Tale-type and motif numbers the page itself states, each with the words that state it. A code Wikipedia gives is Wikipedia's claim about the index, not checked against the index."
+    },
+    "labels": {
+      "tag": "judged",
+      "by": "a language model, writer writer-16",
+      "reason": "The writer's own sorting into Booker's seven plots, Thompson's chapters and a journey shape. Labels only."
+    },
+    "pilot": {
+      "tag": "judged",
+      "by": "a language model, writer writer-16",
+      "reason": "The story restated as the opening situation of a series, and again with names masked, by the same writer from the same text."
+    }
+  }
+}

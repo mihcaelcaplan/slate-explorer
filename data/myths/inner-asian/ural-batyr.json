@@ -1,0 +1,121 @@
+{
+  "id": "ural-batyr",
+  "title": "Ural-batyr",
+  "tradition": "inner-asian",
+  "tradition_name": "Turkic, Mongolian and Tibetan epic",
+  "region": "Central and Inner Asia",
+  "people": "Bashkir",
+  "period": "Oral song, written down in 1910",
+  "standing": "living epic performance traditions",
+  "care": null,
+  "wikipedia_url": "https://en.wikipedia.org/wiki/Ural-batyr",
+  "page": {
+    "title": "Ural-batyr",
+    "url": "https://en.wikipedia.org/w/index.php?oldid=1364060364",
+    "revid": 1364060364,
+    "revised": "2026-07-14T06:39:46Z",
+    "fetched": "2026-12-30",
+    "dump": "2026-12-01"
+  },
+  "licence": "Source page: CC BY-SA 4.0, by the contributors to the Wikipedia page listed. No wording of the page is kept here.",
+  "summary": "Ural, born to the old couple Yanbike and Yanberdi, is brave, honest and kind, unlike his treacherous brother Shulgan. When grown, he sets out to find Death and destroy him. Long adventures delay him. On his winged stallion Akbuthat he rescues young people whom the tyrant Shah Katil means to sacrifice, tames a wild bull, kills great numbers of devs and marries the swan-maid Humai. He strikes down the chief dev, Azraka, whose body becomes Mount Yaman-tau. In his last fight the devs hide in a lake; Ural has to drink it all and dies, leaving his sons to carry on.",
+  "codes": [],
+  "labels": {
+    "booker": "the quest",
+    "thompson": [
+      "A",
+      "F",
+      "G"
+    ],
+    "journey": "partly"
+  },
+  "pilot": {
+    "named": {
+      "who": "Ural is a brave young man with a cunning, treacherous brother, Shulgan, and a winged stallion, Akbuthat.",
+      "where": "The land of the Ural Mountains, in a time of tyrants, demons and legendary creatures.",
+      "wants": "He wants to find Death and destroy him.",
+      "obstacle": "Armies of demons led by Azraka stand against him, and one long adventure after another draws him off his path.",
+      "repeats": "On the road he keeps meeting people in danger or a new evil, and he stops to save lives before riding on.",
+      "opening": "Ural, a brave and kind-hearted young man, who rides a winged stallion in search of Death, meaning to destroy him, and keeps turning aside to save people from tyrants, wild beasts and the demons of Azraka."
+    },
+    "masked": {
+      "who": "Someone is a brave young man with a cunning, treacherous brother, someone, and a winged stallion, someone.",
+      "where": "The land of somewhere, in a time of tyrants, demons and legendary creatures.",
+      "wants": "He wants to find Death and destroy him.",
+      "obstacle": "Armies of demons led by someone stand against him, and one long adventure after another draws him off his path.",
+      "repeats": "On the road he keeps meeting people in danger or a new evil, and he stops to save lives before riding on.",
+      "opening": "Someone, a brave and kind-hearted young man, who rides a winged stallion in search of Death, meaning to destroy him, and keeps turning aside to save people from tyrants, wild beasts and the demons of someone."
+    }
+  },
+  "evidence": {
+    "page": {
+      "tag": "fact",
+      "source": "https://en.wikipedia.org/w/index.php?oldid=1364060364",
+      "date": "2026-12-30",
+      "reason": "The source of every field tagged fact."
+    },
+    "title": {
+      "tag": "fact"
+    },
+    "wikipedia_url": {
+      "tag": "fact"
+    },
+    "tradition": {
+      "tag": "judged",
+      "by": "a language model, writer writer-12",
+      "reason": "The lane's grouping of the page, see scripts/myths/candidates.json."
+    },
+    "tradition_name": {
+      "tag": "judged",
+      "by": "a language model, writer writer-12",
+      "reason": "As tradition."
+    },
+    "region": {
+      "tag": "judged",
+      "by": "a language model, writer writer-12",
+      "reason": "As tradition."
+    },
+    "people": {
+      "tag": "judged",
+      "by": "a language model, writer writer-12",
+      "reason": "Read off the page text by the writer; null when the text names none."
+    },
+    "period": {
+      "tag": "judged",
+      "by": "a language model, writer writer-12",
+      "reason": "Only when the page text states it."
+    },
+    "standing": {
+      "tag": "judged",
+      "by": "a language model, writer writer-12",
+      "reason": "The lane's note on whether the tradition is living; a caution, not a finding."
+    },
+    "care": {
+      "tag": "judged",
+      "by": "a language model, writer writer-12",
+      "reason": "The lane's caution for the tradition, plus what the writer found the page to say about sacred or restricted material."
+    },
+    "licence": {
+      "tag": "fact"
+    },
+    "summary": {
+      "tag": "judged",
+      "by": "a language model, writer writer-12",
+      "reason": "A writer's paraphrase of the page's lead and story sections, told to add nothing from elsewhere. Prompt: data/myths/asked/writer.md."
+    },
+    "codes": {
+      "tag": "fact",
+      "reason": "Tale-type and motif numbers the page itself states, each with the words that state it. A code Wikipedia gives is Wikipedia's claim about the index, not checked against the index."
+    },
+    "labels": {
+      "tag": "judged",
+      "by": "a language model, writer writer-12",
+      "reason": "The writer's own sorting into Booker's seven plots, Thompson's chapters and a journey shape. Labels only."
+    },
+    "pilot": {
+      "tag": "judged",
+      "by": "a language model, writer writer-12",
+      "reason": "The story restated as the opening situation of a series, and again with names masked, by the same writer from the same text."
+    }
+  }
+}

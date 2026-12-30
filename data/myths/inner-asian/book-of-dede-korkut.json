@@ -1,0 +1,120 @@
+{
+  "id": "book-of-dede-korkut",
+  "title": "Bamsi Beyrek of the Grey Horse (Book of Dede Korkut)",
+  "tradition": "inner-asian",
+  "tradition_name": "Turkic, Mongolian and Tibetan epic",
+  "region": "Central and Inner Asia",
+  "people": "Oghuz Turks",
+  "period": "written down after the Oghuz Turks became Muslim; 16th-century manuscript",
+  "standing": "living epic performance traditions",
+  "care": null,
+  "wikipedia_url": "https://en.wikipedia.org/wiki/Book_of_Dede_Korkut",
+  "page": {
+    "title": "Book of Dede Korkut",
+    "url": "https://en.wikipedia.org/w/index.php?oldid=1383696139",
+    "revid": 1383696139,
+    "revised": "2026-11-04T05:58:41Z",
+    "fetched": "2026-12-30",
+    "dump": "2026-12-01"
+  },
+  "licence": "Source page: CC BY-SA 4.0, by the contributors to the Wikipedia page listed. No wording of the page is kept here.",
+  "summary": "In one of the twelve tales linked by the bard and soothsayer Dede Korkut, the young son of Prince Bay Büre shows what he is worth and earns the name Bamsi Beyrek, which Korkut himself gives him. He seeks to marry Lady Chichek, but her brother Crazy Karchar stands against it, and Korkut helps Beyrek get the better of him. Then King Shökli's men carry Beyrek off and keep him prisoner for sixteen years. When he hears that Lady Chichek is about to be promised to someone else, he breaks free, returns and wins her again.",
+  "codes": [],
+  "labels": {
+    "booker": "voyage and return",
+    "thompson": [
+      "R",
+      "T"
+    ],
+    "journey": "partly"
+  },
+  "pilot": {
+    "named": {
+      "who": "Bamsi Beyrek, a young prince's son, Lady Chichek, whom he means to marry, and Dede Korkut, the old bard who named him.",
+      "where": "The camps and pastures of the Oghuz, a herding people at war with neighbouring kings.",
+      "wants": "Beyrek wants to prove his worth and to marry Lady Chichek.",
+      "obstacle": "Her brother Crazy Karchar opposes the match, and King Shökli's raiders take captives.",
+      "repeats": "Raids, captures and contests of strength keep parting him from her, and the old bard turns up to advise and to tell the tale.",
+      "opening": "Bamsi Beyrek, a young nobleman who earned his name through an early feat and wants to marry Lady Chichek, has to get past her fierce brother Crazy Karchar and then survive capture by the raiders of an enemy king."
+    },
+    "masked": {
+      "who": "Someone, a young prince's son, someone, a lady whom he means to marry, and someone, the old bard who named him.",
+      "where": "The camps and pastures of a group, a herding people at war with neighbouring kings.",
+      "wants": "Someone wants to prove his worth and to marry someone.",
+      "obstacle": "Her brother someone opposes the match, and an enemy king's raiders take captives.",
+      "repeats": "Raids, captures and contests of strength keep parting him from her, and the old bard turns up to advise and to tell the tale.",
+      "opening": "Someone, a young nobleman who earned his name through an early feat and wants to marry someone, has to get past her fierce brother someone and then survive capture by the raiders of an enemy king."
+    }
+  },
+  "evidence": {
+    "page": {
+      "tag": "fact",
+      "source": "https://en.wikipedia.org/w/index.php?oldid=1383696139",
+      "date": "2026-12-30",
+      "reason": "The source of every field tagged fact."
+    },
+    "title": {
+      "tag": "fact"
+    },
+    "wikipedia_url": {
+      "tag": "fact"
+    },
+    "tradition": {
+      "tag": "judged",
+      "by": "a language model, writer writer-05",
+      "reason": "The lane's grouping of the page, see scripts/myths/candidates.json."
+    },
+    "tradition_name": {
+      "tag": "judged",
+      "by": "a language model, writer writer-05",
+      "reason": "As tradition."
+    },
+    "region": {
+      "tag": "judged",
+      "by": "a language model, writer writer-05",
+      "reason": "As tradition."
+    },
+    "people": {
+      "tag": "judged",
+      "by": "a language model, writer writer-05",
+      "reason": "Read off the page text by the writer; null when the text names none."
+    },
+    "period": {
+      "tag": "judged",
+      "by": "a language model, writer writer-05",
+      "reason": "Only when the page text states it."
+    },
+    "standing": {
+      "tag": "judged",
+      "by": "a language model, writer writer-05",
+      "reason": "The lane's note on whether the tradition is living; a caution, not a finding."
+    },
+    "care": {
+      "tag": "judged",
+      "by": "a language model, writer writer-05",
+      "reason": "The lane's caution for the tradition, plus what the writer found the page to say about sacred or restricted material."
+    },
+    "licence": {
+      "tag": "fact"
+    },
+    "summary": {
+      "tag": "judged",
+      "by": "a language model, writer writer-05",
+      "reason": "A writer's paraphrase of the page's lead and story sections, told to add nothing from elsewhere. Prompt: data/myths/asked/writer.md."
+    },
+    "codes": {
+      "tag": "fact",
+      "reason": "Tale-type and motif numbers the page itself states, each with the words that state it. A code Wikipedia gives is Wikipedia's claim about the index, not checked against the index."
+    },
+    "labels": {
+      "tag": "judged",
+      "by": "a language model, writer writer-05",
+      "reason": "The writer's own sorting into Booker's seven plots, Thompson's chapters and a journey shape. Labels only."
+    },
+    "pilot": {
+      "tag": "judged",
+      "by": "a language model, writer writer-05",
+      "reason": "The story restated as the opening situation of a series, and again with names masked, by the same writer from the same text."
+    }
+  }
+}

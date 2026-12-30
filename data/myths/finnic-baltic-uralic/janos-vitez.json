@@ -1,0 +1,121 @@
+{
+  "id": "janos-vitez",
+  "title": "János vitéz (John the Valiant)",
+  "tradition": "finnic-baltic-uralic",
+  "tradition_name": "Finnic, Baltic, Hungarian and Sámi",
+  "region": "Northern and Eastern Europe",
+  "people": "Hungarian",
+  "period": "written in 1844 by Sándor Petőfi",
+  "standing": "historical literature and living folk tradition",
+  "care": "Sámi narratives belong to a living Indigenous people. Only what the public page tells is used.",
+  "wikipedia_url": "https://en.wikipedia.org/wiki/János_vitéz",
+  "page": {
+    "title": "János vitéz",
+    "url": "https://en.wikipedia.org/w/index.php?oldid=1383797628",
+    "revid": 1383797628,
+    "revised": "2026-11-04T22:55:59Z",
+    "fetched": "2026-12-30",
+    "dump": "2026-12-01"
+  },
+  "licence": "Source page: CC BY-SA 4.0, by the contributors to the Wikipedia page listed. No wording of the page is kept here.",
+  "summary": "Jancsi, a foundling shepherd, loves the orphan Iluska, but his master chases him away after sheep go missing. He joins the hussars, rescues the French princess and is offered her hand. He refuses for Iluska's sake, and the king rewards him with gold and the name János vitéz. At home he learns that Iluska's stepmother has worked her to death, and he takes a rose from her grave. Seeking a glorious death, he conquers giants, destroys witches, the stepmother among them, and kills a dragon. In the Land of the Fairies he throws the rose into a lake, which holds the Water of Life. Iluska rises, and they marry.",
+  "codes": [],
+  "labels": {
+    "booker": "the quest",
+    "thompson": [
+      "T",
+      "G",
+      "E"
+    ],
+    "journey": "partly"
+  },
+  "pilot": {
+    "named": {
+      "who": "János is a foundling shepherd turned soldier who loves the orphan girl Iluska.",
+      "where": "The story runs from a Hungarian village through distant kingdoms to lands of giants, witches and fairies.",
+      "wants": "He wants to be with Iluska.",
+      "obstacle": "He has been driven from home, and her cruel stepmother works her to death while he is away.",
+      "repeats": "In each new land he faces a stronger enemy, refuses to forget her and moves on.",
+      "opening": "János, a foundling shepherd driven from his village, who becomes a soldier and wanders through lands of giants, witches and fairies, always faithful to Iluska, the orphan girl he loved and had to leave behind."
+    },
+    "masked": {
+      "who": "Someone is a foundling shepherd turned soldier who loves the orphan girl someone.",
+      "where": "The story runs from a village somewhere through distant kingdoms to lands of giants, witches and magical beings.",
+      "wants": "He wants to be with someone.",
+      "obstacle": "He has been driven from home, and her cruel stepmother works her to death while he is away.",
+      "repeats": "In each new land he faces a stronger enemy, refuses to forget her and moves on.",
+      "opening": "Someone, a foundling shepherd driven from his village, who becomes a soldier and wanders through lands of giants, witches and magical beings, always faithful to someone, the orphan girl he loved and had to leave behind."
+    }
+  },
+  "evidence": {
+    "page": {
+      "tag": "fact",
+      "source": "https://en.wikipedia.org/w/index.php?oldid=1383797628",
+      "date": "2026-12-30",
+      "reason": "The source of every field tagged fact."
+    },
+    "title": {
+      "tag": "fact"
+    },
+    "wikipedia_url": {
+      "tag": "fact"
+    },
+    "tradition": {
+      "tag": "judged",
+      "by": "a language model, writer writer-19",
+      "reason": "The lane's grouping of the page, see scripts/myths/candidates.json."
+    },
+    "tradition_name": {
+      "tag": "judged",
+      "by": "a language model, writer writer-19",
+      "reason": "As tradition."
+    },
+    "region": {
+      "tag": "judged",
+      "by": "a language model, writer writer-19",
+      "reason": "As tradition."
+    },
+    "people": {
+      "tag": "judged",
+      "by": "a language model, writer writer-19",
+      "reason": "Read off the page text by the writer; null when the text names none."
+    },
+    "period": {
+      "tag": "judged",
+      "by": "a language model, writer writer-19",
+      "reason": "Only when the page text states it."
+    },
+    "standing": {
+      "tag": "judged",
+      "by": "a language model, writer writer-19",
+      "reason": "The lane's note on whether the tradition is living; a caution, not a finding."
+    },
+    "care": {
+      "tag": "judged",
+      "by": "a language model, writer writer-19",
+      "reason": "The lane's caution for the tradition, plus what the writer found the page to say about sacred or restricted material."
+    },
+    "licence": {
+      "tag": "fact"
+    },
+    "summary": {
+      "tag": "judged",
+      "by": "a language model, writer writer-19",
+      "reason": "A writer's paraphrase of the page's lead and story sections, told to add nothing from elsewhere. Prompt: data/myths/asked/writer.md."
+    },
+    "codes": {
+      "tag": "fact",
+      "reason": "Tale-type and motif numbers the page itself states, each with the words that state it. A code Wikipedia gives is Wikipedia's claim about the index, not checked against the index."
+    },
+    "labels": {
+      "tag": "judged",
+      "by": "a language model, writer writer-19",
+      "reason": "The writer's own sorting into Booker's seven plots, Thompson's chapters and a journey shape. Labels only."
+    },
+    "pilot": {
+      "tag": "judged",
+      "by": "a language model, writer writer-19",
+      "reason": "The story restated as the opening situation of a series, and again with names masked, by the same writer from the same text."
+    }
+  }
+}

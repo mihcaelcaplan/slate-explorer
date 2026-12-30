@@ -1,0 +1,120 @@
+{
+  "id": "amaterasu",
+  "title": "Amaterasu and Susanoo",
+  "tradition": "japanese",
+  "tradition_name": "Japanese",
+  "region": "East Asia",
+  "people": "Japanese (Shinto)",
+  "period": "Recorded in the Kojiki and the Nihon Shoki (720 CE)",
+  "standing": "living tradition (Shinto narratives) and folk tales",
+  "care": "Kojiki and Nihon Shoki narratives remain part of Shinto. Described from public encyclopaedic text only. Amaterasu is a chief deity of Shinto, a living religion, and these narratives remain part of it.",
+  "wikipedia_url": "https://en.wikipedia.org/wiki/Amaterasu",
+  "page": {
+    "title": "Amaterasu",
+    "url": "https://en.wikipedia.org/w/index.php?oldid=1388534863",
+    "revid": 1388534863,
+    "revised": "2026-11-28T17:32:49Z",
+    "fetched": "2026-12-30",
+    "dump": "2026-12-01"
+  },
+  "licence": "Source page: CC BY-SA 4.0, by the contributors to the Wikipedia page listed. No wording of the page is kept here.",
+  "summary": "The god Izanagi makes his daughter Amaterasu, the sun, ruler of the heavenly plain and gives the seas to her brother Susanoo. Susanoo will not stop crying for his dead mother, Izanami, and his father banishes him. He goes up to heaven to say goodbye, but Amaterasu distrusts him and meets him in armour. He offers a trial by pledge, in which each chews and spits out something of the other's, and new gods are born. Claiming victory, he ruins her rice fields and fouls her palace. She is patient at first, but he grows worse and finally throws a flayed horse through the roof of her weaving hall.",
+  "codes": [],
+  "labels": {
+    "booker": "none of these",
+    "thompson": [
+      "A",
+      "H"
+    ],
+    "journey": "no"
+  },
+  "pilot": {
+    "named": {
+      "who": "Amaterasu is the sun goddess who rules heaven, and Susanoo is her unruly younger brother, a storm god.",
+      "where": "They are in the heavenly realm of Takamagahara, with its rice fields, palace and weaving hall.",
+      "wants": "Amaterasu wants to keep order in her realm without casting off her brother.",
+      "obstacle": "Susanoo has been banished by their father, claims to have won their trial and will not behave.",
+      "repeats": "Susanoo does new damage in heaven, and Amaterasu must decide how much more she will tolerate.",
+      "opening": "Amaterasu, the sun goddess and ruler of heaven, who receives a visit from her banished brother, the storm god Susanoo, and tries to put up with him as he destroys her fields and fouls her palace."
+    },
+    "masked": {
+      "who": "Someone is the sun goddess who rules heaven, and someone is her unruly younger brother, a storm god.",
+      "where": "They are in the heavenly realm of somewhere, with its rice fields, palace and weaving hall.",
+      "wants": "Someone wants to keep order in her realm without casting off her brother.",
+      "obstacle": "Someone has been banished by their father, claims to have won their trial and will not behave.",
+      "repeats": "Someone does new damage in heaven, and someone must decide how much more she will tolerate.",
+      "opening": "Someone, the sun goddess and ruler of heaven, who receives a visit from her banished brother, the storm god someone, and tries to put up with him as he destroys her fields and fouls her palace."
+    }
+  },
+  "evidence": {
+    "page": {
+      "tag": "fact",
+      "source": "https://en.wikipedia.org/w/index.php?oldid=1388534863",
+      "date": "2026-12-30",
+      "reason": "The source of every field tagged fact."
+    },
+    "title": {
+      "tag": "fact"
+    },
+    "wikipedia_url": {
+      "tag": "fact"
+    },
+    "tradition": {
+      "tag": "judged",
+      "by": "a language model, writer writer-09",
+      "reason": "The lane's grouping of the page, see scripts/myths/candidates.json."
+    },
+    "tradition_name": {
+      "tag": "judged",
+      "by": "a language model, writer writer-09",
+      "reason": "As tradition."
+    },
+    "region": {
+      "tag": "judged",
+      "by": "a language model, writer writer-09",
+      "reason": "As tradition."
+    },
+    "people": {
+      "tag": "judged",
+      "by": "a language model, writer writer-09",
+      "reason": "Read off the page text by the writer; null when the text names none."
+    },
+    "period": {
+      "tag": "judged",
+      "by": "a language model, writer writer-09",
+      "reason": "Only when the page text states it."
+    },
+    "standing": {
+      "tag": "judged",
+      "by": "a language model, writer writer-09",
+      "reason": "The lane's note on whether the tradition is living; a caution, not a finding."
+    },
+    "care": {
+      "tag": "judged",
+      "by": "a language model, writer writer-09",
+      "reason": "The lane's caution for the tradition, plus what the writer found the page to say about sacred or restricted material."
+    },
+    "licence": {
+      "tag": "fact"
+    },
+    "summary": {
+      "tag": "judged",
+      "by": "a language model, writer writer-09",
+      "reason": "A writer's paraphrase of the page's lead and story sections, told to add nothing from elsewhere. Prompt: data/myths/asked/writer.md."
+    },
+    "codes": {
+      "tag": "fact",
+      "reason": "Tale-type and motif numbers the page itself states, each with the words that state it. A code Wikipedia gives is Wikipedia's claim about the index, not checked against the index."
+    },
+    "labels": {
+      "tag": "judged",
+      "by": "a language model, writer writer-09",
+      "reason": "The writer's own sorting into Booker's seven plots, Thompson's chapters and a journey shape. Labels only."
+    },
+    "pilot": {
+      "tag": "judged",
+      "by": "a language model, writer writer-09",
+      "reason": "The story restated as the opening situation of a series, and again with names masked, by the same writer from the same text."
+    }
+  }
+}

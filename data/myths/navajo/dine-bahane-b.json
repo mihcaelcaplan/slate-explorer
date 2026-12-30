@@ -1,0 +1,120 @@
+{
+  "id": "dine-bahane-b",
+  "title": "The Second World",
+  "tradition": "navajo",
+  "tradition_name": "Navajo (Diné)",
+  "region": "North America (Southwest)",
+  "people": "Navajo (Diné)",
+  "period": null,
+  "standing": "living tradition; sacred, with seasonal and ceremonial restrictions on telling",
+  "care": "Diné narratives are sacred; many are traditionally told only in winter and ceremonial detail is restricted. Only the outline on the public page is used, no ceremonial detail, and accounts of witchcraft are left out. Diné narratives are sacred, many are traditionally told only in winter and ceremonial detail is restricted, so only the public outline is given here.",
+  "wikipedia_url": "https://en.wikipedia.org/wiki/Diné_Bahaneʼ",
+  "page": {
+    "title": "Diné Bahaneʼ",
+    "url": "https://en.wikipedia.org/w/index.php?oldid=1388756998",
+    "revid": 1388756998,
+    "revised": "2026-11-29T23:28:08Z",
+    "fetched": "2026-12-30",
+    "dump": "2026-12-01"
+  },
+  "licence": "Source page: CC BY-SA 4.0, by the contributors to the Wikipedia page listed. No wording of the page is kept here.",
+  "summary": "First Man, First Woman, the two Coyotes and the Air-Spirit People climb into the blue second world. Locust scouts search four times and find nobody, but then the Swallow people visit the camp and welcome them. For twenty-three days all live together like one tribe. On the next night one of the newcomers approaches the Swallow Chief's wife. The chief says they have repaid kindness badly and must go, adding that food is too scarce there anyway. Wind calls to them from the south and leads them to a slit in the hard sky. First Man makes a wand, and they cross on it into the third world.",
+  "codes": [],
+  "labels": {
+    "booker": "none of these",
+    "thompson": [
+      "A",
+      "Q"
+    ],
+    "journey": "partly"
+  },
+  "pilot": {
+    "named": {
+      "who": "First Man and First Woman travel with the Air-Spirit People, who have been driven from an earlier world.",
+      "where": "They arrive on a broad blue plain where the Swallow people live in cone-shaped blue houses.",
+      "wants": "They want a place where they can settle and be treated as kin.",
+      "obstacle": "One of them wrongs the Swallow Chief, and there is too little food for everyone.",
+      "repeats": "The newcomers send out scouts, try to live in peace with their hosts, and risk their welcome each time one of them misbehaves.",
+      "opening": "First Man, a leader among the Air-Spirit People driven from their old world, who finds a welcome with the Swallow people on a blue plain, until one traveller's offence against the chief forces them all to seek another world."
+    },
+    "masked": {
+      "who": "Someone and someone travel with a group, who have been driven from an earlier world.",
+      "where": "They arrive on a broad blue plain where a group live in cone-shaped blue houses.",
+      "wants": "They want a place where they can settle and be treated as kin.",
+      "obstacle": "One of them wrongs a chief, and there is too little food for everyone.",
+      "repeats": "The newcomers send out scouts, try to live in peace with their hosts, and risk their welcome each time one of them misbehaves.",
+      "opening": "Someone, a leader among a group driven from their old world, who finds a welcome with a group on a blue plain, until one traveller's offence against the chief forces them all to seek another world."
+    }
+  },
+  "evidence": {
+    "page": {
+      "tag": "fact",
+      "source": "https://en.wikipedia.org/w/index.php?oldid=1388756998",
+      "date": "2026-12-30",
+      "reason": "The source of every field tagged fact."
+    },
+    "title": {
+      "tag": "fact"
+    },
+    "wikipedia_url": {
+      "tag": "fact"
+    },
+    "tradition": {
+      "tag": "judged",
+      "by": "a language model, writer writer-23",
+      "reason": "The lane's grouping of the page, see scripts/myths/candidates.json."
+    },
+    "tradition_name": {
+      "tag": "judged",
+      "by": "a language model, writer writer-23",
+      "reason": "As tradition."
+    },
+    "region": {
+      "tag": "judged",
+      "by": "a language model, writer writer-23",
+      "reason": "As tradition."
+    },
+    "people": {
+      "tag": "judged",
+      "by": "a language model, writer writer-23",
+      "reason": "Read off the page text by the writer; null when the text names none."
+    },
+    "period": {
+      "tag": "judged",
+      "by": "a language model, writer writer-23",
+      "reason": "Only when the page text states it."
+    },
+    "standing": {
+      "tag": "judged",
+      "by": "a language model, writer writer-23",
+      "reason": "The lane's note on whether the tradition is living; a caution, not a finding."
+    },
+    "care": {
+      "tag": "judged",
+      "by": "a language model, writer writer-23",
+      "reason": "The lane's caution for the tradition, plus what the writer found the page to say about sacred or restricted material."
+    },
+    "licence": {
+      "tag": "fact"
+    },
+    "summary": {
+      "tag": "judged",
+      "by": "a language model, writer writer-23",
+      "reason": "A writer's paraphrase of the page's lead and story sections, told to add nothing from elsewhere. Prompt: data/myths/asked/writer.md."
+    },
+    "codes": {
+      "tag": "fact",
+      "reason": "Left empty: the page holds several stories and its codes cannot be tied to one of them."
+    },
+    "labels": {
+      "tag": "judged",
+      "by": "a language model, writer writer-23",
+      "reason": "The writer's own sorting into Booker's seven plots, Thompson's chapters and a journey shape. Labels only."
+    },
+    "pilot": {
+      "tag": "judged",
+      "by": "a language model, writer writer-23",
+      "reason": "The story restated as the opening situation of a series, and again with names masked, by the same writer from the same text."
+    }
+  }
+}

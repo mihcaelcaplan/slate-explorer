@@ -1,0 +1,120 @@
+{
+  "id": "ara-the-handsome",
+  "title": "Ara the Handsome and Semiramis",
+  "tradition": "caucasian",
+  "tradition_name": "Armenian, Georgian and North Caucasian",
+  "region": "Caucasus",
+  "people": "Armenian",
+  "period": null,
+  "standing": "historical literature and living epic tradition",
+  "care": null,
+  "wikipedia_url": "https://en.wikipedia.org/wiki/Ara_the_Handsome",
+  "page": {
+    "title": "Ara the Handsome",
+    "url": "https://en.wikipedia.org/w/index.php?oldid=1343831826",
+    "revid": 1343831826,
+    "revised": "2026-03-16T17:35:56Z",
+    "fetched": "2026-12-30",
+    "dump": "2026-12-01"
+  },
+  "licence": "Source page: CC BY-SA 4.0, by the contributors to the Wikipedia page listed. No wording of the page is kept here.",
+  "summary": "Ara the Handsome is a legendary king of Armenia, son of King Aram and descendant of the patriarch Hayk. The Assyrian queen Semiramis, called Shamiram in Armenian, desires him and goes to war against Armenia in order to seize him and carry him back to her living. Instead Ara is killed in the fighting. Semiramis then tries to restore him to life. Related traditions tell of the arlezes, mythical beings who lick a fallen hero's wounds to revive him, and a village named Lezk near Van was held to be the place where Ara rose again.",
+  "codes": [],
+  "labels": {
+    "booker": "tragedy",
+    "thompson": [
+      "T",
+      "E"
+    ],
+    "journey": "no"
+  },
+  "pilot": {
+    "named": {
+      "who": "Ara, a handsome king of Armenia, and Semiramis, the queen of Assyria who desires him.",
+      "where": "The kingdoms of Armenia and Assyria in a legendary age of the forefathers.",
+      "wants": "The queen wants the king taken alive and brought to her, while he wants to keep himself and his kingdom free.",
+      "obstacle": "He will not come willingly, so she can reach him only through a war that may kill him.",
+      "repeats": "Each time the queen makes a new attempt to capture the king and he and his people hold her off.",
+      "opening": "Ara, a king of Armenia famed for his beauty, who is desired by Semiramis, queen of Assyria, and must defend his country when she sends her armies with orders to capture him and bring him back alive."
+    },
+    "masked": {
+      "who": "Someone, a handsome king of somewhere, and someone, the queen of somewhere who desires him.",
+      "where": "The kingdoms of somewhere and somewhere in a legendary age of the forefathers.",
+      "wants": "The queen wants the king taken alive and brought to her, while he wants to keep himself and his kingdom free.",
+      "obstacle": "He will not come willingly, so she can reach him only through a war that may kill him.",
+      "repeats": "Each time the queen makes a new attempt to capture the king and he and his people hold her off.",
+      "opening": "Someone, a king of somewhere famed for his beauty, who is desired by someone, queen of somewhere, and must defend his country when she sends her armies with orders to capture him and bring him back alive."
+    }
+  },
+  "evidence": {
+    "page": {
+      "tag": "fact",
+      "source": "https://en.wikipedia.org/w/index.php?oldid=1343831826",
+      "date": "2026-12-30",
+      "reason": "The source of every field tagged fact."
+    },
+    "title": {
+      "tag": "fact"
+    },
+    "wikipedia_url": {
+      "tag": "fact"
+    },
+    "tradition": {
+      "tag": "judged",
+      "by": "a language model, writer writer-07",
+      "reason": "The lane's grouping of the page, see scripts/myths/candidates.json."
+    },
+    "tradition_name": {
+      "tag": "judged",
+      "by": "a language model, writer writer-07",
+      "reason": "As tradition."
+    },
+    "region": {
+      "tag": "judged",
+      "by": "a language model, writer writer-07",
+      "reason": "As tradition."
+    },
+    "people": {
+      "tag": "judged",
+      "by": "a language model, writer writer-07",
+      "reason": "Read off the page text by the writer; null when the text names none."
+    },
+    "period": {
+      "tag": "judged",
+      "by": "a language model, writer writer-07",
+      "reason": "Only when the page text states it."
+    },
+    "standing": {
+      "tag": "judged",
+      "by": "a language model, writer writer-07",
+      "reason": "The lane's note on whether the tradition is living; a caution, not a finding."
+    },
+    "care": {
+      "tag": "judged",
+      "by": "a language model, writer writer-07",
+      "reason": "The lane's caution for the tradition, plus what the writer found the page to say about sacred or restricted material."
+    },
+    "licence": {
+      "tag": "fact"
+    },
+    "summary": {
+      "tag": "judged",
+      "by": "a language model, writer writer-07",
+      "reason": "A writer's paraphrase of the page's lead and story sections, told to add nothing from elsewhere. Prompt: data/myths/asked/writer.md."
+    },
+    "codes": {
+      "tag": "fact",
+      "reason": "Tale-type and motif numbers the page itself states, each with the words that state it. A code Wikipedia gives is Wikipedia's claim about the index, not checked against the index."
+    },
+    "labels": {
+      "tag": "judged",
+      "by": "a language model, writer writer-07",
+      "reason": "The writer's own sorting into Booker's seven plots, Thompson's chapters and a journey shape. Labels only."
+    },
+    "pilot": {
+      "tag": "judged",
+      "by": "a language model, writer writer-07",
+      "reason": "The story restated as the opening situation of a series, and again with names masked, by the same writer from the same text."
+    }
+  }
+}

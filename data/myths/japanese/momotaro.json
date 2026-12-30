@@ -1,0 +1,122 @@
+{
+  "id": "momotaro",
+  "title": "Momotarō (Peach Boy)",
+  "tradition": "japanese",
+  "tradition_name": "Japanese",
+  "region": "East Asia",
+  "people": "Japanese",
+  "period": "Written and printed since the early Edo period; the usual form was fixed by Meiji period schoolbooks",
+  "standing": "living tradition (Shinto narratives) and folk tales",
+  "care": "Kojiki and Nihon Shoki narratives remain part of Shinto. Described from public encyclopaedic text only. The page says the claim that Momotarō is a local hero of Okayama Prefecture was invented in modern times and is not agreed by scholars.",
+  "wikipedia_url": "https://en.wikipedia.org/wiki/Momotarō",
+  "page": {
+    "title": "Momotarō",
+    "url": "https://en.wikipedia.org/w/index.php?oldid=1386415230",
+    "revid": 1386415230,
+    "revised": "2026-11-18T11:39:52Z",
+    "fetched": "2026-12-30",
+    "dump": "2026-12-01"
+  },
+  "licence": "Source page: CC BY-SA 4.0, by the contributors to the Wikipedia page listed. No wording of the page is kept here.",
+  "summary": "An old woman with no children is washing clothes when a huge peach drifts down the river. She and her husband go to open it and find a boy, who says the gods have sent him to be their son. They name him Momotarō. He is so strong that at five he fells a large tree with an old knife. As a youth he sets out against the Oni, ogres who raid the land from a far island. A dog, a monkey and a pheasant join him in return for millet dumplings. Together they defeat the ogres and go home with the treasure and the captured chief.",
+  "codes": [],
+  "labels": {
+    "booker": "overcoming the monster",
+    "thompson": [
+      "G",
+      "B",
+      "T",
+      "F"
+    ],
+    "journey": "yes"
+  },
+  "pilot": {
+    "named": {
+      "who": "Momotarō is a strong boy found in a giant peach and raised by an old couple, and a talking dog, monkey and pheasant are his friends.",
+      "where": "The story takes place in a country raided by ogres called Oni, who live on the distant island of Onigashima.",
+      "wants": "Momotarō wants to stop the Oni from raiding his land.",
+      "obstacle": "The Oni are a whole band in a fort on a far island.",
+      "repeats": "On the road he can meet another animal, share his millet dumplings, and face another danger with his friends.",
+      "opening": "Momotarō, a boy of great strength who was found inside a giant peach by a childless old couple, who leaves home with a talking dog, monkey and pheasant to fight the Oni, ogres who raid his country from an island."
+    },
+    "masked": {
+      "who": "Someone is a strong boy found in a giant fruit and raised by an old couple, and a talking dog, monkey and bird are his friends.",
+      "where": "The story takes place in a country raided by ogres called something, who live on the distant island of somewhere.",
+      "wants": "Someone wants to stop the ogres from raiding his land.",
+      "obstacle": "The ogres are a whole band in a fort on a far island.",
+      "repeats": "On the road he can meet another animal, share his food, and face another danger with his friends.",
+      "opening": "Someone, a boy of great strength who was found inside a giant fruit by a childless old couple, who leaves home with a talking dog, monkey and bird to fight something, ogres who raid his country from an island."
+    }
+  },
+  "evidence": {
+    "page": {
+      "tag": "fact",
+      "source": "https://en.wikipedia.org/w/index.php?oldid=1386415230",
+      "date": "2026-12-30",
+      "reason": "The source of every field tagged fact."
+    },
+    "title": {
+      "tag": "fact"
+    },
+    "wikipedia_url": {
+      "tag": "fact"
+    },
+    "tradition": {
+      "tag": "judged",
+      "by": "a language model, writer writer-11",
+      "reason": "The lane's grouping of the page, see scripts/myths/candidates.json."
+    },
+    "tradition_name": {
+      "tag": "judged",
+      "by": "a language model, writer writer-11",
+      "reason": "As tradition."
+    },
+    "region": {
+      "tag": "judged",
+      "by": "a language model, writer writer-11",
+      "reason": "As tradition."
+    },
+    "people": {
+      "tag": "judged",
+      "by": "a language model, writer writer-11",
+      "reason": "Read off the page text by the writer; null when the text names none."
+    },
+    "period": {
+      "tag": "judged",
+      "by": "a language model, writer writer-11",
+      "reason": "Only when the page text states it."
+    },
+    "standing": {
+      "tag": "judged",
+      "by": "a language model, writer writer-11",
+      "reason": "The lane's note on whether the tradition is living; a caution, not a finding."
+    },
+    "care": {
+      "tag": "judged",
+      "by": "a language model, writer writer-11",
+      "reason": "The lane's caution for the tradition, plus what the writer found the page to say about sacred or restricted material."
+    },
+    "licence": {
+      "tag": "fact"
+    },
+    "summary": {
+      "tag": "judged",
+      "by": "a language model, writer writer-11",
+      "reason": "A writer's paraphrase of the page's lead and story sections, told to add nothing from elsewhere. Prompt: data/myths/asked/writer.md."
+    },
+    "codes": {
+      "tag": "fact",
+      "reason": "Tale-type and motif numbers the page itself states, each with the words that state it. A code Wikipedia gives is Wikipedia's claim about the index, not checked against the index."
+    },
+    "labels": {
+      "tag": "judged",
+      "by": "a language model, writer writer-11",
+      "reason": "The writer's own sorting into Booker's seven plots, Thompson's chapters and a journey shape. Labels only."
+    },
+    "pilot": {
+      "tag": "judged",
+      "by": "a language model, writer writer-11",
+      "reason": "The story restated as the opening situation of a series, and again with names masked, by the same writer from the same text."
+    }
+  }
+}
