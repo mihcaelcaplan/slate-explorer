@@ -95,7 +95,7 @@ def main():
     uk = {"bbc", "itv", "channel-4", "sky"}; clean = np.array([not R[i]["leaks"] and R[i]["text_from"] == "opening_text" for i in I]); isuk = np.array([o in uk for o in net]); stream = np.array([o in ("netflix", "amazon", "disney-plus", "hulu", "peacock", "paramount-plus", "apple") for o in net])
     for n_, m in (("no run words in the opening", clean), ("UK broadcasters", isuk), ("US networks and cable", ~isuk & ~stream), ("streamers", stream), ("2000 on", np.array([R[i]["year"] >= 2000 for i in I]))):
         if m.sum() > 150 and 20 < y[m].sum() < m.sum() - 20: out[f"parent's run, {n_}"] = dict(shows=int(m.sum()), **gain(y[m], base2[m], run[m], 60), groups=groups(y[m], g[m], np.where(~H[q], "unknown", np.where(hy[q] > 0, "parent ran 3+", "parent ran 1-2"))[m]))
-    st, codes = words.store(), coding.read(coding.CODES).get("s1", {}); mv = [codes.get(words.key(R[i]["text"], R[P[i]]["text"])) if i in P else None for i in I]; J = np.array([j for j, m in enumerate(mv) if m], int)
+    st, codes = words.store(), {k: v[0] for k, v in coding.settled().items() if v[0] != "none"}; mv = [codes.get(words.key(R[i]["text"], R[P[i]]["text"])) if i in P else None for i in I]; J = np.array([j for j, m in enumerate(mv) if m], int)
     if len(J) >= 200:
         l = np.array([mv[j] for j in J]); big = {m for m, c in collections.Counter(l.tolist()).items() if c >= 12}; l = np.where(np.isin(l, list(big)), l, "a rarer move"); T = np.array([[m == x for x in sorted(big)] for m in l], float)
         out["c_moves"] = dict(shows=len(J), over_facts_and_genre=gain(y[J], base2[J], T), groups=groups(y[J], g[J], l))

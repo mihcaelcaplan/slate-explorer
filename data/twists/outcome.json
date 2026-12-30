@@ -737,6 +737,139 @@
      "p_all_groups": 0.186
     }
    }
+  },
+  "c_moves": {
+   "shows": 352,
+   "over_facts_and_genre": {
+    "facts": 0.565,
+    "with_it": 0.557,
+    "adds": -0.008,
+    "by_chance_95": 0.034,
+    "p": 0.525
+   },
+   "groups": {
+    "a rarer move": {
+     "shows": 159,
+     "ran_long": 0.409,
+     "expected": 0.329,
+     "p": 0.248,
+     "p_all_groups": 0.963
+    },
+    "choice-to-forced": {
+     "shows": 15,
+     "ran_long": 0.133,
+     "expected": 0.291,
+     "p": 0.076,
+     "p_all_groups": 0.522
+    },
+    "drift-to-purpose": {
+     "shows": 16,
+     "ran_long": 0.062,
+     "expected": 0.302,
+     "p": 0.013,
+     "p_all_groups": 0.14
+    },
+    "event-to-aftermath": {
+     "shows": 15,
+     "ran_long": 0.467,
+     "expected": 0.339,
+     "p": 0.482,
+     "p_all_groups": 0.999
+    },
+    "insider-to-newcomer": {
+     "shows": 27,
+     "ran_long": 0.37,
+     "expected": 0.333,
+     "p": 0.863,
+     "p_all_groups": 1.0
+    },
+    "many-to-one-lead": {
+     "shows": 24,
+     "ran_long": 0.417,
+     "expected": 0.34,
+     "p": 0.777,
+     "p_all_groups": 1.0
+    },
+    "one-to-many-leads": {
+     "shows": 21,
+     "ran_long": 0.429,
+     "expected": 0.311,
+     "p": 0.537,
+     "p_all_groups": 1.0
+    },
+    "outside-to-inside": {
+     "shows": 18,
+     "ran_long": 0.333,
+     "expected": 0.327,
+     "p": 0.74,
+     "p_all_groups": 1.0
+    },
+    "personal-to-public": {
+     "shows": 15,
+     "ran_long": 0.4,
+     "expected": 0.344,
+     "p": 0.83,
+     "p_all_groups": 1.0
+    },
+    "public-to-personal": {
+     "shows": 16,
+     "ran_long": 0.312,
+     "expected": 0.326,
+     "p": 0.605,
+     "p_all_groups": 1.0
+    },
+    "same-setup-moved": {
+     "shows": 12,
+     "ran_long": 0.25,
+     "expected": 0.31,
+     "p": 0.423,
+     "p_all_groups": 0.994
+    },
+    "straight-to-stylised": {
+     "shows": 14,
+     "ran_long": 0.5,
+     "expected": 0.276,
+     "p": 0.152,
+     "p_all_groups": 0.911
+    }
+   },
+   "by_parent_kind": {
+    "drift-to-purpose from comedy": {
+     "shows": 12,
+     "ran_long": 0.083,
+     "expected": 0.295,
+     "p": 0.03,
+     "p_all_groups": 0.166
+    },
+    "insider-to-newcomer from comedy": {
+     "shows": 15,
+     "ran_long": 0.333,
+     "expected": 0.288,
+     "p": 0.934,
+     "p_all_groups": 1.0
+    },
+    "many-to-one-lead from comedy": {
+     "shows": 10,
+     "ran_long": 0.5,
+     "expected": 0.319,
+     "p": 0.428,
+     "p_all_groups": 0.867
+    },
+    "one-to-many-leads from comedy": {
+     "shows": 12,
+     "ran_long": 0.333,
+     "expected": 0.27,
+     "p": 0.969,
+     "p_all_groups": 1.0
+    },
+    "other": {
+     "shows": 303,
+     "ran_long": 0.383,
+     "expected": 0.33,
+     "p": 0.559,
+     "p_all_groups": 0.959
+    }
+   }
   }
  }
 }

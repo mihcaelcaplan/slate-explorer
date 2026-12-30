@@ -40,6 +40,13 @@ Write a JSON object to the file you were told to write, with every number: {{ "1
 """
 
 
+def settled(C=None):
+    """One move per sentence from two sorters: {key: (move, both agree)}. Where one says "none" the other's move stands,
+    unconfirmed; where they name different moves the second sorter's stands, unconfirmed (it left fewer unsorted)."""
+    C = C or read(CODES); a, b = C.get("s1", {}), C.get("s2", {})
+    return {k: (b[k] if b[k] != "none" else a[k], a[k] == b[k] != "none") for k in a if k in b}
+
+
 def everything():
     """[(key, writer, move)]: key alone for the first writer, key+'/2' for the second."""
     return [(k, v["move"]) for k, v in words.store().items()] + [(k + "/2", v["move"]) for k, v in read(AGAIN).items()]

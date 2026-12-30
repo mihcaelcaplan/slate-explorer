@@ -1,38 +1,56 @@
-# Parents and twists: files for the proposer lane
+# Parents and twists
 
-**Second version, still from the roster alone (278 usable shows, Apple and HBO).** The method is settled; ids, counts and
-cells will change when the wider pool lands. Read them from the files, do not copy them.
+**Rebuilt on the wide pool.** Snapshot: `snapshot.json` (pool-a c93d697, pool-b c4351dd) and the roster: 7,299 shows, 5,544 with
+enough story text. 1,000 of them have a worded twist: the usable roster, every show with a stated parent, an even draw of the rest
+since 1990. The WB, UPN and Syfy came later and are not in.
 
 | File | What is in it |
 |---|---|
-| `vocabulary.json` | `twists[]`: `id`, `name`, `description`, `axis` (moves come in opposed pairs), `kind` (`story` or `format`), `holds`, `tests`, `examples` (both sorters agreed first). `plain_facts`: can genre, year and format predict the move? |
-| `shows.json` | `shows[]`: `parents[]` (best first; `how` is `stated: ...` or `found`), `plain_changes` (format, language, decade, genre: kept apart from the twist), `twist`: `id`, `clear` (both readers agree), `sentence` ("Like A, but ..."), `move`, `keeps`. `id` is `unlisted` when no move fits |
-| `grid.json` | `cells[]`: `parent_kind` by `twist`, with `shows`, `expected`, `p`, `state`. **Use only `empty`**, not `empty, perhaps impossible`: a comedy with no investigator cannot have its investigator accused |
-| `tone.json` | is there a tone half to a twist? Tests, below |
-| `studios.json` | per studio: share of each twist and parent kind, against the same years in the pool |
-| `reliable.json` | do two sorters, and two writers, see the same twist? |
-| `tests.json` | clustering of every twist representation, against random parents and dealt-out numbers |
-| `statements.json`, `statements-second-writer.json`, `books.json`, `codes.json`, `asked/` | the raw judged material: what was written, by whom, from exactly which prompt |
+| `vocabulary.json` | 33 moves: `id`, `name`, `description`, `axis`, `kind` (`story` or `format`), `needs` (what the parent must have), `drawn_up_by`, `holds`, `tests`, `examples`. The last entry, `unlisted`, is the twists no move fits |
+| `shows.json` | the 1,000 shows: `parents[]` with `how` (`stated`, `read`, `found`), `twist` (`id`, `clear`, `sentence`, `move`, `keeps`), `plain_changes` (format, language, decade, genre), `tone_change` |
+| `graph.json` | a parent for 5,511 shows, keyed on Wikipedia address, with the reader's `confidence` 0 to 3. **Take examples of "parent plus twist" from 2 and 3** |
+| `grid.json` | parent kind by move: `shows`, `both_readers`, `expected`, `p`, `needs`, `state`. Read `empty_cells_against_luck` first |
+| `studios.json` | each network's moves and parent kinds against the same years in the pool |
+| `parents.json`, `picks-score.json`, `critics.json` | how often the right parent is found, on three answer keys |
+| `reliable.json`, `tests.json`, `tone.json`, `outcome.json` | the tests behind the statements below |
+| `statements*.json`, `books.json`, `codes.json`, `picks.json`, `asked/` | the raw judged material and the exact prompts. In `books.json`, `M` is the list in use; `A1`, `B1`, `M1` are the roster's |
 
-**For a new pitch:** `npm run -s twist -- pitches.json [--out file]`, with
-`[{ "id", "text", "genres"?, "parent"?, "move"?, "twist_id"? }]`. You get `parents`, `nearest` and `twist`.
-A twist can only be read by comparing in words, so it takes a language model twice: without `move` you get `to_write` (ask a fresh
-model, keep its `move`); with `move` you get `to_sort` (ask a fresh model, keep the id as `twist_id`) and a quick guess that is right
-only about 3 times in 10. When you built the pitch from a parent, pass its id as `parent`.
+**For a new pitch:** `npm run -s twist -- pitches.json [--out file]` with `[{ "id", "text", "genres"?, "parent"?, "move"?, "twist_id"? }]`.
+Without `move` you get `to_write` (ask a fresh model, keep its `move`); with it you get `to_sort` (ask a fresh model, keep the id as
+`twist_id`). The quick guess given meanwhile is right about 1 time in 4. If the pitch was built from a parent and a move, pass both ids.
+**The blind parent reader on any list** (shows, myths): `npm run twists -- reader`, usage in `scripts/twists/reader.py`.
 
-## What the roster says so far
-- Subtracting the parent's vector does not work: the differences cluster worse than against a random show.
-- In words it works better. Two sorters agree on the move 81% of the time (9% by chance). Two writers who never saw each other
-  agree on it 69% of the time for the found parent and 55% for a random earlier show (15% and 8% by chance).
-- Against the found parent, moves come in another mix than against a random show, and fewer of them are changes of sheer scale.
-- About three in ten real twists are on no list. The list will be redrawn from the wide pool.
+## What holds
+- **The reader beats the finder.** Right parent first, on 310 shows with a stated one: reader 27%, finder 15%, same genre and nearest
+  year 6%, random 0%. When the reader says "looks like a remake or spin-off" it is right 81% of the time, "that show with a change" 42%,
+  "loose likeness" 7%. It calls three shows in four a loose likeness.
+- **Moves can be told apart.** When two sorters both name a move they agree 84% of the time (4% by chance). 24 of 33 hold: the sorters
+  agree at least 6 times in 10, five or more different parents, no genre has half of it.
+- **A move belongs to no genre or decade.** Genre, year and format of child and parent name it no better than chance (10% against 10%).
+- **Real parents call for another mix of moves than random ones** (p < 0.001): less "ordinary turns dangerous" and "the impossible goes".
 
-- **Tone does not form twists of its own.** Only `wonder` and `dread` can be read (maps lane), and a clear change in either shows in
-  about 5 of 248 pairs. The changes are one smooth cloud, not groups, and no story move brings one with it. `tone_change` in
-  `shows.json` is there to describe a pair; do not build on it. "A comedy now" comes from the listed genre: a plain fact.
+## What does not
+- **Subtracting vectors.** Against the real parent the differences cluster worse than against a random show, on both passes.
+- **Clustering the worded moves.** Real and random parents cluster alike (0.41 and 0.37 on the second model).
+- **Writers do not agree more about a real parent than a random one** (48% and 51% same move). An earlier version said they did; that
+  came from the shorter roster list and is withdrawn.
+- **Studios do not differ in the moves they buy** (p = 0.59, 12 networks). They differ in the kinds of parent, and that is the genre
+  of their shows: with the child's genre held fixed it goes (p = 0.77).
+- **The parent's run** predicts nothing once the child's own text is known. No move goes with longer or shorter runs (352 shows).
+- **Tone** forms no twists of its own.
+- **Critics' parents are not found.** Of 26 shows, the finder puts a critic's parent first for 1. It finds like premises, not what a
+  show feels like to watch.
 
-## What cannot count yet
-- A parent can only be an earlier Apple or HBO show, so most real parents are missing.
-- Four shows have a stated origin in the pool: too few to say how often the parent finder is right.
-- Both empty cells of note are `perhaps impossible`. No studio differs from the other in its twists beyond chance.
-- Every writer, list-maker and sorter is a language model of one family. Agreement between them is not agreement with people.
+## The empty cells
+Three: science fiction told another way (parody, interviews), a crime parent whose ordinary troubles turn dangerous, a drama parent
+whose drifting lead takes charge. Luck alone would leave about one (p = 0.06). **Treat them as leads, not gaps in the market.** The crime
+one makes little sense, since a crime parent rarely starts from ordinary life: check `needs`. Four comedy cells are `thin` and
+rest on more shows: parent comedies rarely become personal (3 against 11 expected), single-plot (4 against 10), told from the side (2
+against 7) or told from the beginning (2 against 7).
+
+## What cannot be trusted
+- Everything judged comes from language models of one family. Their agreement is not agreement with people, and nobody has checked it.
+- Most parents are neighbours, not ancestors. Only a stated parent, or confidence 3 and partly 2, points at descent.
+- Texts are 35 masked words from pages written after the fact.
+- Sorters differ on when to say "no move fits" (43% and 14% of real twists; both, 13%).
+- A cell usually holds under ten shows.

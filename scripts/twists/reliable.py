@@ -33,7 +33,8 @@ def main():
         if len(r) == 1: back[m["id"]] = r[0]
     out = {}; both = [k for k in a if k in b]
     out["sorters"] = dict(move=agree([a[k] for k in both], [b[k] for k in both]), move_when_both_name_one=agree(*zip(*[(a[k], b[k]) for k in both if "none" not in (a[k], b[k])])), axis=agree([axis[a[k]] for k in both], [axis[b[k]] for k in both]), none=float(np.mean([a[k] == "none" for k in both] + [b[k] == "none" for k in both])))
-    out["per_move"] = {m["id"]: dict(sorted=sum(a[k] == m["id"] for k in both), agreed=sum(a[k] == b[k] == m["id"] for k in both) / max(1, sum(a[k] == m["id"] or b[k] == m["id"] for k in both))) for m in M}
+    out["per_move"] = {m["id"]: dict(sorted=sum(a[k] == m["id"] for k in both), agreed=sum(a[k] == b[k] == m["id"] for k in both) / max(1, sum(a[k] == m["id"] or b[k] == m["id"] for k in both)),
+        agreed_when_both_name_one=sum(a[k] == b[k] == m["id"] for k in both) / max(1, sum((a[k] == m["id"] or b[k] == m["id"]) and "none" not in (a[k], b[k]) for k in both))) for m in M}
     for s, want in (("real", True), ("random", False)):
         K = [k for k in second if real.get(k) == want and k in first and k in a and k + "/2" in a]
         x, y = [a[k] for k in K], [a[k + "/2"] for k in K]; e = dict(move=agree(x, y), axis=agree([axis[i] for i in x], [axis[i] for i in y]), opposite=float(np.mean([back.get(i) == j for i, j in zip(x, y)])))

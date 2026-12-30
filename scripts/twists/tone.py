@@ -34,7 +34,7 @@ def change(T, child, parent):
 
 
 def main():
-    T, src = readings(); d = pairs.setup(); R = d["R"]; C = coding.read(coding.CODES).get("s1", {}); out = dict(source=src, evidence=dict(tag="calculated", method="data/tone readings of child less parent"))
+    T, src = readings(); d = pairs.setup(); R = d["R"]; C = {k: v[0] for k, v in coding.settled().items()}; out = dict(source=src, evidence=dict(tag="calculated", method="data/tone readings of child less parent"))
     has = [c for c in pairs.sample(d) if look(T, R[c])]; z = lambda i, f: look(T, R[i])[f]["z"]; rng = np.random.default_rng(0)
     for f in FEEL:
         K = [c for c in has if look(T, R[d["parent"][c]]) and look(T, R[d["random"][c]])]; k = np.array([z(c, f) for c in K]); p = np.array([z(d["parent"][c], f) for c in K]); q = np.array([z(d["random"][c], f) for c in K])

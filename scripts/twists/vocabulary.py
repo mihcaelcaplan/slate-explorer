@@ -51,11 +51,11 @@ def facts_say(R, kids, P, a, V, X0, rounds=30):
 
 
 def main():
-    d = pairs.setup(); R = d["R"]; st = words.store(); C = coding.read(coding.CODES); one, two = C["s1"], C["s2"]; M_ = coding.read(coding.BOOKS)[BOOK]
+    d = pairs.setup(); R = d["R"]; st = words.store(); C = coding.read(coding.CODES); both_ = coding.settled(C); one, two = {k: v[0] for k, v in both_.items()}, C["s1"]; sure_ = {k: v[1] for k, v in both_.items()}; M_ = coding.read(coding.BOOKS)[BOOK]
     key = lambda c, p: words.key(R[c]["text"], R[p]["text"]); done = lambda q: q in st and q in one and q in two
     kids = [c for c in d["kids"] if done(key(c, d["parent"][c]))]; Kq = [key(c, d["parent"][c]) for c in kids]; S = [st[q] for q in Kq]; P = np.array([d["parent"][c] for c in kids])
     names = [m["id"] for m in M_] + ["unlisted"]; k = len(names); num = {n: i for i, n in enumerate(names)} | {"none": k - 1}
-    a, a2 = np.array([num[one[q]] for q in Kq]), np.array([num[two[q]] for q in Kq]); clear = (a == a2) & (a < k - 1)
+    a, a2 = np.array([num[one[q]] for q in Kq]), np.array([num[two[q]] for q in Kq]); clear = np.array([sure_[q] for q in Kq])
     rel = coding.read(os.path.join(pool.OUT, "reliable.json")); X0 = pool.embed("minilm", [s["move"] for s in S]); mu = X0.mean(0); U = unit(X0 - mu)
     rq = [key(c, d["random"][c]) for c in kids]; rq = [q for q in rq if done(q)]; b = np.array([num[one[q]] for q in rq])
     both = np.r_[a, b]; which = np.r_[np.zeros(len(a), int), np.ones(len(b), int)]; ctrl = {c for c in kids if done(key(c, d["random"][c]))}; paired = np.array([c in ctrl for c in kids])      # the same children on both sides
@@ -70,14 +70,14 @@ def main():
         m = a == c
         if not m.any(): voc.append(dict(id=names[c], **({q: M_[c][q] for q in ("name", "description", "axis", "kind", "needs")} if c < k - 1 else {}), shows=0, holds=False, examples=[])); continue
         i = np.flatnonzero(m); i = i[np.lexsort((-fit[i, c], ~clear[i]))]; n = np.array(list(collections.Counter(P[m].tolist()).values())); worth = float(1 / ((n / n.sum()) ** 2).sum())
-        agreed = rel["per_move"].get(names[c], {}).get("agreed"); g, dd = lean(ck, m), lean(dec, m); e = M_[c] if c < k - 1 else dict(name="On no list", description="The change is none of the moves.", axis=None, kind=None, source=None)
+        agreed = rel["per_move"].get(names[c], {}).get("agreed_when_both_name_one"); g, dd = lean(ck, m), lean(dec, m); e = M_[c] if c < k - 1 else dict(name="On no list", description="The change is none of the moves.", axis=None, kind=None, source=None)
         voc.append(dict(id=names[c], name=e["name"], description=e["description"], axis=e["axis"], kind=e["kind"], drawn_up_by=e["source"], needs=e.get("needs"), name_evidence=dict(tag="judged", by="language models reading the worded moves without titles, genres or platforms"),
             shows=int(m.sum()), share=float(m.mean()), holds=bool(c < k - 1 and agreed is not None and agreed >= AGREED and worth >= PARENTS and g["share"] < GENRE),
             tests=dict(sorters_agree=agreed), different_parents=dict(parents=len(n), worth=worth), child_genre=g, parent_genre=lean(pk, m), decade=dd,
             against_random_parent=dict(real_share=float((a[paired] == c).mean()), random_share=float((b == c).mean()), p=float(pc[0, c])),
             examples=[dict(child=R[kids[j]]["id"], title=R[kids[j]]["title"], parent=R[P[j]]["id"], parent_title=R[P[j]]["title"], twist=S[j]["twist"], move=S[j]["move"], both_sorters=bool(clear[j])) for j in i[:12]]))
     fs = facts_say(R, kids, P, a, d["V"]["minilm"], X0)
-    method = f"{len(kids)} worded comparisons sorted into a list of {k - 1} moves by two blind readers; the first reader's choice is used, `clear` says whether the second agreed. scripts/twists/README.md"
+    method = f"{len(kids)} worded comparisons sorted into a list of {k - 1} moves by two blind readers; settled as coding.settled says; `clear`: both chose it. scripts/twists/README.md"
     pool.save("vocabulary.json", dict(evidence=dict(names="judged", tag="calculated", method=method), pool=pairs.about_pool(R), real_against_random=dict(p=pall, reads="Small: a real parent calls for other moves than a random earlier show."),
         plain_facts=fs, twists=voc))
     T, _ = tone.readings(); byid = {r["id"]: r for r in R}; at = {c: j for j, c in enumerate(kids)}; rows = []
@@ -87,7 +87,7 @@ def main():
             parents=[dict(id=R[p]["id"], title=R[p]["title"], year=R[p]["year"], kind=main_kind(R[p]), how=h, score=float(d["F"][pairs.CHOSEN][c, p])) for p, h in d["ranked"][c]],
             plain_changes=[t for t, x in (("animated now", R[c]["animated"] and not R[p0]["animated"]), ("live action now", R[p0]["animated"] and not R[c]["animated"]), ("another language", R[c]["non_english"] != R[p0]["non_english"]), ("ten years or more later", R[c]["year"] - R[p0]["year"] >= 10), ("another genre", not set(R[c]["kinds"]) & set(R[p0]["kinds"]))) if x],
             tone_change=tone.change(T, R[c], R[p0]),
-            twist=None if s is None else dict(id=names[a[j]], second_reader=names[a2[j]], clear=bool(clear[j]), sentence=s["twist"], move=s["move"], keeps=s["keeps"], evidence=s["evidence"])))
+            twist=None if s is None else dict(id=names[a[j]], first_reader=names[a2[j]], clear=bool(clear[j]), sentence=s["twist"], move=s["move"], keeps=s["keeps"], evidence=s["evidence"])))
     pool.save("shows.json", dict(evidence=dict(tag="calculated", method="parents.py and vocabulary.py; sentence, move, keeps and the sorting are judged; plain_changes come from the records"), pool=pairs.about_pool(R), shows=rows))
 
     kinds = [x for x in tests.MAIN if (pk == x).sum() >= 5]; ok = np.isin(pk, kinds); ri = np.array([kinds.index(x) for x in pk[ok]])
@@ -100,8 +100,13 @@ def main():
         for c in range(k - 1):
             here = [R[kids[j]]["id"] for j in np.flatnonzero((pk == x) & (a == c))]
             low = M[i, c] == 0 and E[i, c] >= LEAST_CELL
-            cells.append(dict(parent_kind=x, twist=names[c], needs=M_[c]["needs"], shows=int(M[i, c]), expected=float(E[i, c]), p=float(p1[i, c]), p_all_cells=float(pc[i, c]), seen_from_random_parents=int(can[i, c]), state=("empty" if can[i, c] else "empty, perhaps impossible") if low else "too few to say" if M[i, c] == 0 else "crowded" if p1[i, c] < .05 and M[i, c] > E[i, c] else "thin" if p1[i, c] < .05 else "as expected", ids=here))
-    pool.save("grid.json", dict(evidence=dict(tag="calculated", method=method), pool=pairs.about_pool(R), whole_grid_p=pall, parent_kinds=kinds, twists=names[:-1],
+            cells.append(dict(parent_kind=x, twist=names[c], needs=M_[c]["needs"], shows=int(M[i, c]), both_readers=int(((pk == x) & (a == c) & clear).sum()), expected=float(E[i, c]), p=float(p1[i, c]), p_all_cells=float(pc[i, c]), seen_from_random_parents=int(can[i, c]), state=("empty" if can[i, c] else "empty, perhaps impossible") if low else "too few to say" if M[i, c] == 0 else "crowded" if p1[i, c] < .05 and M[i, c] > E[i, c] else "thin" if p1[i, c] < .05 else "as expected", ids=here))
+    big = E[:, :k - 1] >= LEAST_CELL; rng = np.random.default_rng(5); none_ = []       # how many cells of that size stay empty when twists are dealt out?
+    for _ in range(2000):
+        Z = np.zeros((len(kinds), k)); np.add.at(Z, (ri, rng.permutation(a[ok])), 1); none_.append(int(((Z[:, :k - 1] == 0) & big).sum()))
+    real_none = int(((M[:, :k - 1] == 0) & big).sum()); luck = dict(cells_large_enough=int(big.sum()), empty=real_none, empty_by_luck=float(np.mean(none_)), p=float((1 + sum(x >= real_none for x in none_)) / 2001))
+    print("empty cells against luck", luck)
+    pool.save("grid.json", dict(empty_cells_against_luck=luck, evidence=dict(tag="calculated", method=method), pool=pairs.about_pool(R), whole_grid_p=pall, parent_kinds=kinds, twists=names[:-1],
         reads=f"empty: no show, though {LEAST_CELL:.0f} or more were to be expected if parents and twists had nothing to do with each other, and the move does occur from such a parent to a random later show. 'empty, perhaps impossible': it does not occur there either, so that kind of parent may simply lack what the move changes. p is for one cell; p_all_cells allows for looking at all of them.", cells=cells))
 
     own = np.array([R[c]["owner"] for c in kids]); owners = [o for o, n in collections.Counter(own.tolist()).most_common() if n >= 20]; ok = np.isin(own, owners); oi = np.array([owners.index(x) for x in own[ok]])
