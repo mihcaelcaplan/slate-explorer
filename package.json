@@ -15,7 +15,8 @@
     "axes": "node scripts/axes/index.mjs",
     "judge": "node scripts/axes/judge.mjs",
     "twists": "node scripts/twists/run.mjs",
-    "twist": "node scripts/twists/run.mjs ask"
+    "twist": "node scripts/twists/run.mjs ask",
+    "shapes": "node scripts/shapes/index.mjs"
   },
   "dependencies": {
     "three": "^0.188.0"
