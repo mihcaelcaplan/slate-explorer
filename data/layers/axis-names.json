@@ -1,0 +1,1857 @@
+{
+ "evidence": {
+  "tag": "judged",
+  "by": "Claude Sonnet",
+  "reason": "Words proposed from the 9 best-known of the 48 shows furthest out at each end and the words more common there than at the other end. Tested by a second model that saw only the words and 12 other shows drawn at random from the outer tenth at each end, mixed and without titles: right counts how many it put at their own end. Clear means at least 75%."
+ },
+ "axes": {
+  "whole/refit3/0": {
+   "clear": true,
+   "right": 12,
+   "of": 12,
+   "low": {
+    "word": "household",
+    "shows": [
+     "https://en.wikipedia.org/wiki/That_'70s_Show",
+     "https://en.wikipedia.org/wiki/Bob's_Burgers",
+     "https://en.wikipedia.org/wiki/Happy_Days",
+     "https://en.wikipedia.org/wiki/Family_Guy",
+     "https://en.wikipedia.org/wiki/Leave_It_to_Beaver",
+     "https://en.wikipedia.org/wiki/Outnumbered_(British_TV_series)",
+     "https://en.wikipedia.org/wiki/The_Flintstones",
+     "https://en.wikipedia.org/wiki/Parenthood_(2010_TV_series)",
+     "https://en.wikipedia.org/wiki/The_Young_Ones_(TV_series)"
+    ]
+   },
+   "high": {
+    "word": "criminal",
+    "shows": [
+     "https://en.wikipedia.org/wiki/Perry_Mason_(2020_TV_series)",
+     "https://en.wikipedia.org/wiki/Nikita_(TV_series)",
+     "https://en.wikipedia.org/wiki/Luther_(TV_series)",
+     "https://en.wikipedia.org/wiki/Perry_Mason_(1957_TV_series)",
+     "https://en.wikipedia.org/wiki/The_Shield",
+     "https://en.wikipedia.org/wiki/Line_of_Duty",
+     "https://en.wikipedia.org/wiki/Killing_Eve",
+     "https://en.wikipedia.org/wiki/Reacher_(TV_series)",
+     "https://en.wikipedia.org/wiki/Person_of_Interest_(TV_series)"
+    ]
+   }
+  },
+  "whole/refit3/1": {
+   "clear": true,
+   "right": 11,
+   "of": 12,
+   "low": {
+    "word": "romantic",
+    "shows": [
+     "https://en.wikipedia.org/wiki/Pachinko_(TV_series)",
+     "https://en.wikipedia.org/wiki/Shrinking",
+     "https://en.wikipedia.org/wiki/Cougar_Town",
+     "https://en.wikipedia.org/wiki/Trying_(TV_series)",
+     "https://en.wikipedia.org/wiki/The_Affair_(TV_series)",
+     "https://en.wikipedia.org/wiki/Reba_(TV_series)",
+     "https://en.wikipedia.org/wiki/Poldark_(2015_TV_series)",
+     "https://en.wikipedia.org/wiki/Mildred_Pierce_(miniseries)",
+     "https://en.wikipedia.org/wiki/The_Changeling_(TV_series)"
+    ]
+   },
+   "high": {
+    "word": "playful",
+    "shows": [
+     "https://en.wikipedia.org/wiki/Futurama",
+     "https://en.wikipedia.org/wiki/Teenage_Mutant_Ninja_Turtles_(1987_TV_series)",
+     "https://en.wikipedia.org/wiki/Sesame_Street",
+     "https://en.wikipedia.org/wiki/Whose_Line_Is_It_Anyway?_(American_TV_series)",
+     "https://en.wikipedia.org/wiki/Danger_Mouse_(1981_TV_series)",
+     "https://en.wikipedia.org/wiki/Alas_Smith_and_Jones",
+     "https://en.wikipedia.org/wiki/...on_Television",
+     "https://en.wikipedia.org/wiki/Barney_&_Friends",
+     "https://en.wikipedia.org/wiki/Spitting_Image"
+    ]
+   }
+  },
+  "whole/refit3/2": {
+   "clear": true,
+   "right": 11,
+   "of": 12,
+   "low": {
+    "word": "workplace",
+    "shows": [
+     "https://en.wikipedia.org/wiki/The_Office_(American_TV_series)",
+     "https://en.wikipedia.org/wiki/The_Drew_Carey_Show",
+     "https://en.wikipedia.org/wiki/The_Larry_Sanders_Show",
+     "https://en.wikipedia.org/wiki/The_King_of_Queens",
+     "https://en.wikipedia.org/wiki/Cagney_&_Lacey",
+     "https://en.wikipedia.org/wiki/Dream_On_(TV_series)",
+     "https://en.wikipedia.org/wiki/The_Bill",
+     "https://en.wikipedia.org/wiki/L.A._Law",
+     "https://en.wikipedia.org/wiki/Superstore_(TV_series)"
+    ]
+   },
+   "high": {
+    "word": "fantastical",
+    "shows": [
+     "https://en.wikipedia.org/wiki/Falling_Skies",
+     "https://en.wikipedia.org/wiki/See_(TV_series)",
+     "https://en.wikipedia.org/wiki/His_Dark_Materials_(TV_series)",
+     "https://en.wikipedia.org/wiki/The_Witcher_(TV_series)",
+     "https://en.wikipedia.org/wiki/Legacies_(TV_series)",
+     "https://en.wikipedia.org/wiki/The_Wheel_of_Time_(TV_series)",
+     "https://en.wikipedia.org/wiki/Avatar:_The_Last_Airbender_(2024_TV_series)",
+     "https://en.wikipedia.org/wiki/DreamWorks_Dragons:_The_Nine_Realms",
+     "https://en.wikipedia.org/wiki/Dinosaur_Train"
+    ]
+   }
+  },
+  "whole/fixed3/0": {
+   "clear": true,
+   "right": 10,
+   "of": 12,
+   "low": {
+    "word": "healing",
+    "shows": [
+     "https://en.wikipedia.org/wiki/Severance_(TV_series)",
+     "https://en.wikipedia.org/wiki/The_Pitt",
+     "https://en.wikipedia.org/wiki/Somebody_Somewhere_(TV_series)",
+     "https://en.wikipedia.org/wiki/Shrinking",
+     "https://en.wikipedia.org/wiki/Sunny_(TV_series)",
+     "https://en.wikipedia.org/wiki/Nurse_Jackie",
+     "https://en.wikipedia.org/wiki/Enlightened_(TV_series)",
+     "https://en.wikipedia.org/wiki/Servant_(TV_series)",
+     "https://en.wikipedia.org/wiki/Mom_(TV_series)"
+    ]
+   },
+   "high": {
+    "word": "combat",
+    "shows": [
+     "https://en.wikipedia.org/wiki/For_All_Mankind_(TV_series)",
+     "https://en.wikipedia.org/wiki/A_Knight_of_the_Seven_Kingdoms_(TV_series)",
+     "https://en.wikipedia.org/wiki/Star_City_(TV_series)",
+     "https://en.wikipedia.org/wiki/Game_of_Thrones",
+     "https://en.wikipedia.org/wiki/Peaky_Blinders",
+     "https://en.wikipedia.org/wiki/Spooks_(TV_series)",
+     "https://en.wikipedia.org/wiki/Mission:_Impossible_(1966_TV_series)",
+     "https://en.wikipedia.org/wiki/Line_of_Duty",
+     "https://en.wikipedia.org/wiki/Babylon_Berlin"
+    ]
+   }
+  },
+  "whole/fixed3/1": {
+   "clear": true,
+   "right": 10,
+   "of": 12,
+   "low": {
+    "word": "family",
+    "shows": [
+     "https://en.wikipedia.org/wiki/House_of_the_Dragon",
+     "https://en.wikipedia.org/wiki/Pachinko_(TV_series)",
+     "https://en.wikipedia.org/wiki/Constellation_(TV_series)",
+     "https://en.wikipedia.org/wiki/Falling_Skies",
+     "https://en.wikipedia.org/wiki/This_Is_Us",
+     "https://en.wikipedia.org/wiki/See_(TV_series)",
+     "https://en.wikipedia.org/wiki/His_Dark_Materials_(TV_series)",
+     "https://en.wikipedia.org/wiki/Thunderbirds_(TV_series)",
+     "https://en.wikipedia.org/wiki/Charmed_(2018_TV_series)"
+    ]
+   },
+   "high": {
+    "word": "business",
+    "shows": [
+     "https://en.wikipedia.org/wiki/Winning_Time:_The_Rise_of_the_Lakers_Dynasty",
+     "https://en.wikipedia.org/wiki/The_Studio_(TV_series)",
+     "https://en.wikipedia.org/wiki/The_Idol_(TV_series)",
+     "https://en.wikipedia.org/wiki/Curb_Your_Enthusiasm",
+     "https://en.wikipedia.org/wiki/Silicon_Valley_(TV_series)",
+     "https://en.wikipedia.org/wiki/Call_My_Agent!",
+     "https://en.wikipedia.org/wiki/Mad_Men",
+     "https://en.wikipedia.org/wiki/The_Office_(British_TV_series)",
+     "https://en.wikipedia.org/wiki/Extras_(TV_series)"
+    ]
+   }
+  },
+  "whole/fixed3/2": {
+   "clear": true,
+   "right": 10,
+   "of": 12,
+   "low": {
+    "word": "espionage",
+    "shows": [
+     "https://en.wikipedia.org/wiki/Slow_Horses",
+     "https://en.wikipedia.org/wiki/Silo_(TV_series)",
+     "https://en.wikipedia.org/wiki/Star_City_(TV_series)",
+     "https://en.wikipedia.org/wiki/Westworld_(TV_series)",
+     "https://en.wikipedia.org/wiki/MacGyver_(1985_TV_series)",
+     "https://en.wikipedia.org/wiki/Spooks_(TV_series)",
+     "https://en.wikipedia.org/wiki/Mission:_Impossible_(1966_TV_series)",
+     "https://en.wikipedia.org/wiki/Without_a_Trace",
+     "https://en.wikipedia.org/wiki/Person_of_Interest_(TV_series)"
+    ]
+   },
+   "high": {
+    "word": "dynastic",
+    "shows": [
+     "https://en.wikipedia.org/wiki/House_of_the_Dragon",
+     "https://en.wikipedia.org/wiki/A_Knight_of_the_Seven_Kingdoms_(TV_series)",
+     "https://en.wikipedia.org/wiki/Game_of_Thrones",
+     "https://en.wikipedia.org/wiki/One_Tree_Hill_(TV_series)",
+     "https://en.wikipedia.org/wiki/7th_Heaven_(TV_series)",
+     "https://en.wikipedia.org/wiki/Elizabeth_I_(2005_TV_series)",
+     "https://en.wikipedia.org/wiki/See_(TV_series)",
+     "https://en.wikipedia.org/wiki/Victoria_(British_TV_series)",
+     "https://en.wikipedia.org/wiki/Merlin_(miniseries)"
+    ]
+   }
+  },
+  "whole/fixed2/0": {
+   "clear": true,
+   "right": 12,
+   "of": 12,
+   "low": {
+    "word": "grief",
+    "shows": [
+     "https://en.wikipedia.org/wiki/Somebody_Somewhere_(TV_series)",
+     "https://en.wikipedia.org/wiki/Pachinko_(TV_series)",
+     "https://en.wikipedia.org/wiki/Shrinking",
+     "https://en.wikipedia.org/wiki/Constellation_(TV_series)",
+     "https://en.wikipedia.org/wiki/Servant_(TV_series)",
+     "https://en.wikipedia.org/wiki/The_Golden_Girls",
+     "https://en.wikipedia.org/wiki/Trying_(TV_series)",
+     "https://en.wikipedia.org/wiki/Everwood",
+     "https://en.wikipedia.org/wiki/Outlander_(TV_series)"
+    ]
+   },
+   "high": {
+    "word": "ambition",
+    "shows": [
+     "https://en.wikipedia.org/wiki/Winning_Time:_The_Rise_of_the_Lakers_Dynasty",
+     "https://en.wikipedia.org/wiki/Star_City_(TV_series)",
+     "https://en.wikipedia.org/wiki/Silicon_Valley_(TV_series)",
+     "https://en.wikipedia.org/wiki/Billions_(TV_series)",
+     "https://en.wikipedia.org/wiki/Hustle_(TV_series)",
+     "https://en.wikipedia.org/wiki/Suits_(American_TV_series)",
+     "https://en.wikipedia.org/wiki/Line_of_Duty",
+     "https://en.wikipedia.org/wiki/Boardwalk_Empire",
+     "https://en.wikipedia.org/wiki/Acapulco_(2021_TV_series)"
+    ]
+   }
+  },
+  "whole/fixed2/1": {
+   "clear": true,
+   "right": 11,
+   "of": 12,
+   "low": {
+    "word": "science-fiction",
+    "shows": [
+     "https://en.wikipedia.org/wiki/For_All_Mankind_(TV_series)",
+     "https://en.wikipedia.org/wiki/Silo_(TV_series)",
+     "https://en.wikipedia.org/wiki/Constellation_(TV_series)",
+     "https://en.wikipedia.org/wiki/Star_City_(TV_series)",
+     "https://en.wikipedia.org/wiki/Spooks_(TV_series)",
+     "https://en.wikipedia.org/wiki/Mission:_Impossible_(1966_TV_series)",
+     "https://en.wikipedia.org/wiki/Tinker_Tailor_Soldier_Spy_(TV_series)",
+     "https://en.wikipedia.org/wiki/Thunderbirds_(TV_series)",
+     "https://en.wikipedia.org/wiki/Stargate_Universe"
+    ]
+   },
+   "high": {
+    "word": "social",
+    "shows": [
+     "https://en.wikipedia.org/wiki/Winning_Time:_The_Rise_of_the_Lakers_Dynasty",
+     "https://en.wikipedia.org/wiki/The_Studio_(TV_series)",
+     "https://en.wikipedia.org/wiki/The_Idol_(TV_series)",
+     "https://en.wikipedia.org/wiki/Curb_Your_Enthusiasm",
+     "https://en.wikipedia.org/wiki/Mad_Men",
+     "https://en.wikipedia.org/wiki/Californication_(TV_series)",
+     "https://en.wikipedia.org/wiki/2_Broke_Girls",
+     "https://en.wikipedia.org/wiki/Entourage_(American_TV_series)",
+     "https://en.wikipedia.org/wiki/New_Girl"
+    ]
+   }
+  },
+  "hook/refit3/0": {
+   "clear": true,
+   "right": 11,
+   "of": 12,
+   "low": {
+    "word": "crimefighting",
+    "shows": [
+     "https://en.wikipedia.org/wiki/24_(TV_series)",
+     "https://en.wikipedia.org/wiki/The_Flash_(2014_TV_series)",
+     "https://en.wikipedia.org/wiki/Watchmen_(TV_series)",
+     "https://en.wikipedia.org/wiki/Line_of_Duty",
+     "https://en.wikipedia.org/wiki/Homeland_(TV_series)",
+     "https://en.wikipedia.org/wiki/Killing_Eve",
+     "https://en.wikipedia.org/wiki/Babylon_Berlin",
+     "https://en.wikipedia.org/wiki/Tinker_Tailor_Soldier_Spy_(TV_series)",
+     "https://en.wikipedia.org/wiki/Brooklyn_Nine-Nine"
+    ]
+   },
+   "high": {
+    "word": "domestic",
+    "shows": [
+     "https://en.wikipedia.org/wiki/Gilmore_Girls",
+     "https://en.wikipedia.org/wiki/The_New_Adventures_of_Old_Christine",
+     "https://en.wikipedia.org/wiki/The_Golden_Girls",
+     "https://en.wikipedia.org/wiki/The_Affair_(TV_series)",
+     "https://en.wikipedia.org/wiki/The_Brady_Bunch",
+     "https://en.wikipedia.org/wiki/Cold_Feet",
+     "https://en.wikipedia.org/wiki/Reba_(TV_series)",
+     "https://en.wikipedia.org/wiki/Yes,_Dear",
+     "https://en.wikipedia.org/wiki/Lark_Rise_to_Candleford_(TV_series)"
+    ]
+   }
+  },
+  "hook/refit3/1": {
+   "clear": true,
+   "right": 11,
+   "of": 12,
+   "low": {
+    "word": "adventure",
+    "shows": [
+     "https://en.wikipedia.org/wiki/Avatar:_The_Last_Airbender_(2024_TV_series)",
+     "https://en.wikipedia.org/wiki/Mighty_Morphin_Power_Rangers",
+     "https://en.wikipedia.org/wiki/Bakugan:_Battle_Planet",
+     "https://en.wikipedia.org/wiki/DreamWorks_Dragons:_The_Nine_Realms",
+     "https://en.wikipedia.org/wiki/Dinosaur_Train",
+     "https://en.wikipedia.org/wiki/Jurassic_World_Camp_Cretaceous",
+     "https://en.wikipedia.org/wiki/Defying_Gravity_(TV_series)",
+     "https://en.wikipedia.org/wiki/The_Young_Indiana_Jones_Chronicles",
+     "https://en.wikipedia.org/wiki/Dungeons_&_Dragons_(TV_series)"
+    ]
+   },
+   "high": {
+    "word": "detective",
+    "shows": [
+     "https://en.wikipedia.org/wiki/Perry_Mason_(2020_TV_series)",
+     "https://en.wikipedia.org/wiki/The_Good_Wife",
+     "https://en.wikipedia.org/wiki/Luther_(TV_series)",
+     "https://en.wikipedia.org/wiki/Prime_Suspect",
+     "https://en.wikipedia.org/wiki/Monk_(TV_series)",
+     "https://en.wikipedia.org/wiki/Perry_Mason_(1957_TV_series)",
+     "https://en.wikipedia.org/wiki/Vera_(TV_series)",
+     "https://en.wikipedia.org/wiki/Soap_(TV_series)",
+     "https://en.wikipedia.org/wiki/Ally_McBeal"
+    ]
+   }
+  },
+  "hook/refit3/2": {
+   "clear": true,
+   "right": 11,
+   "of": 12,
+   "low": {
+    "word": "friends",
+    "shows": [
+     "https://en.wikipedia.org/wiki/The_Idol_(TV_series)",
+     "https://en.wikipedia.org/wiki/GLOW_(TV_series)",
+     "https://en.wikipedia.org/wiki/The_Comeback_(TV_series)",
+     "https://en.wikipedia.org/wiki/The_Big_Bang_Theory",
+     "https://en.wikipedia.org/wiki/30_Rock",
+     "https://en.wikipedia.org/wiki/Dawson's_Creek",
+     "https://en.wikipedia.org/wiki/Felicity_(TV_series)",
+     "https://en.wikipedia.org/wiki/How_to_Make_It_in_America",
+     "https://en.wikipedia.org/wiki/Ugly_Betty"
+    ]
+   },
+   "high": {
+    "word": "dynastic",
+    "shows": [
+     "https://en.wikipedia.org/wiki/Game_of_Thrones",
+     "https://en.wikipedia.org/wiki/Dexter_(TV_series)",
+     "https://en.wikipedia.org/wiki/Kung_Fu_(1972_TV_series)",
+     "https://en.wikipedia.org/wiki/Poldark_(2015_TV_series)",
+     "https://en.wikipedia.org/wiki/The_Family_Man_(American_TV_series)",
+     "https://en.wikipedia.org/wiki/The_Son_(TV_series)",
+     "https://en.wikipedia.org/wiki/Tyrant_(TV_series)",
+     "https://en.wikipedia.org/wiki/He-Man_and_the_Masters_of_the_Universe_(2021_TV_series)",
+     "https://en.wikipedia.org/wiki/Camelot_(TV_series)"
+    ]
+   }
+  },
+  "hook/fixed3/0": {
+   "clear": true,
+   "right": 9,
+   "of": 12,
+   "low": {
+    "word": "intimate",
+    "shows": [
+     "https://en.wikipedia.org/wiki/The_White_Lotus",
+     "https://en.wikipedia.org/wiki/Severance_(TV_series)",
+     "https://en.wikipedia.org/wiki/The_Pitt",
+     "https://en.wikipedia.org/wiki/Somebody_Somewhere_(TV_series)",
+     "https://en.wikipedia.org/wiki/Shrinking",
+     "https://en.wikipedia.org/wiki/Constellation_(TV_series)",
+     "https://en.wikipedia.org/wiki/Sunny_(TV_series)",
+     "https://en.wikipedia.org/wiki/Nurse_Jackie",
+     "https://en.wikipedia.org/wiki/Enlightened_(TV_series)"
+    ]
+   },
+   "high": {
+    "word": "epic",
+    "shows": [
+     "https://en.wikipedia.org/wiki/For_All_Mankind_(TV_series)",
+     "https://en.wikipedia.org/wiki/A_Knight_of_the_Seven_Kingdoms_(TV_series)",
+     "https://en.wikipedia.org/wiki/Star_City_(TV_series)",
+     "https://en.wikipedia.org/wiki/Game_of_Thrones",
+     "https://en.wikipedia.org/wiki/Foundation_(TV_series)",
+     "https://en.wikipedia.org/wiki/The_Expanse_(TV_series)",
+     "https://en.wikipedia.org/wiki/He-Man_and_the_Masters_of_the_Universe",
+     "https://en.wikipedia.org/wiki/The_Borgias_(2011_TV_series)",
+     "https://en.wikipedia.org/wiki/The_Pacific_(miniseries)"
+    ]
+   }
+  },
+  "hook/fixed3/1": {
+   "clear": true,
+   "right": 10,
+   "of": 12,
+   "low": {
+    "word": "parental",
+    "shows": [
+     "https://en.wikipedia.org/wiki/The_Last_of_Us_(TV_series)",
+     "https://en.wikipedia.org/wiki/Pachinko_(TV_series)",
+     "https://en.wikipedia.org/wiki/Constellation_(TV_series)",
+     "https://en.wikipedia.org/wiki/Sunny_(TV_series)",
+     "https://en.wikipedia.org/wiki/See_(TV_series)",
+     "https://en.wikipedia.org/wiki/Charmed_(2018_TV_series)",
+     "https://en.wikipedia.org/wiki/Five_Days_(TV_series)",
+     "https://en.wikipedia.org/wiki/Penny_Dreadful_(TV_series)",
+     "https://en.wikipedia.org/wiki/Obi-Wan_Kenobi_(miniseries)"
+    ]
+   },
+   "high": {
+    "word": "professional",
+    "shows": [
+     "https://en.wikipedia.org/wiki/Ted_Lasso",
+     "https://en.wikipedia.org/wiki/Winning_Time:_The_Rise_of_the_Lakers_Dynasty",
+     "https://en.wikipedia.org/wiki/The_Studio_(TV_series)",
+     "https://en.wikipedia.org/wiki/The_Idol_(TV_series)",
+     "https://en.wikipedia.org/wiki/Power_(TV_series)",
+     "https://en.wikipedia.org/wiki/Better_Call_Saul",
+     "https://en.wikipedia.org/wiki/Perry_Mason_(1957_TV_series)",
+     "https://en.wikipedia.org/wiki/The_Office_(British_TV_series)",
+     "https://en.wikipedia.org/wiki/Vinyl_(TV_series)"
+    ]
+   }
+  },
+  "hook/fixed3/2": {
+   "clear": true,
+   "right": 11,
+   "of": 12,
+   "low": {
+    "word": "science-fiction",
+    "shows": [
+     "https://en.wikipedia.org/wiki/For_All_Mankind_(TV_series)",
+     "https://en.wikipedia.org/wiki/Constellation_(TV_series)",
+     "https://en.wikipedia.org/wiki/Star_City_(TV_series)",
+     "https://en.wikipedia.org/wiki/The_100_(TV_series)",
+     "https://en.wikipedia.org/wiki/Heroes_(American_TV_series)",
+     "https://en.wikipedia.org/wiki/FlashForward",
+     "https://en.wikipedia.org/wiki/Under_the_Dome_(TV_series)",
+     "https://en.wikipedia.org/wiki/Tinker_Tailor_Soldier_Spy_(TV_series)",
+     "https://en.wikipedia.org/wiki/Wayward_Pines"
+    ]
+   },
+   "high": {
+    "word": "fantasy",
+    "shows": [
+     "https://en.wikipedia.org/wiki/House_of_the_Dragon",
+     "https://en.wikipedia.org/wiki/The_Penguin_(TV_series)",
+     "https://en.wikipedia.org/wiki/A_Knight_of_the_Seven_Kingdoms_(TV_series)",
+     "https://en.wikipedia.org/wiki/Dexter_(TV_series)",
+     "https://en.wikipedia.org/wiki/She-Ra_and_the_Princesses_of_Power",
+     "https://en.wikipedia.org/wiki/The_Witcher_(TV_series)",
+     "https://en.wikipedia.org/wiki/Merlin_(2008_TV_series)",
+     "https://en.wikipedia.org/wiki/He-Man_and_the_Masters_of_the_Universe",
+     "https://en.wikipedia.org/wiki/Mirzapur_(TV_series)"
+    ]
+   }
+  },
+  "hook/fixed2/0": {
+   "clear": true,
+   "right": 10,
+   "of": 12,
+   "low": {
+    "word": "domestic",
+    "shows": [
+     "https://en.wikipedia.org/wiki/Somebody_Somewhere_(TV_series)",
+     "https://en.wikipedia.org/wiki/Constellation_(TV_series)",
+     "https://en.wikipedia.org/wiki/Sunny_(TV_series)",
+     "https://en.wikipedia.org/wiki/Charmed",
+     "https://en.wikipedia.org/wiki/Enlightened_(TV_series)",
+     "https://en.wikipedia.org/wiki/Servant_(TV_series)",
+     "https://en.wikipedia.org/wiki/The_Golden_Girls",
+     "https://en.wikipedia.org/wiki/Star_(TV_series)",
+     "https://en.wikipedia.org/wiki/IZombie_(TV_series)"
+    ]
+   },
+   "high": {
+    "word": "competitive",
+    "shows": [
+     "https://en.wikipedia.org/wiki/Ted_Lasso",
+     "https://en.wikipedia.org/wiki/For_All_Mankind_(TV_series)",
+     "https://en.wikipedia.org/wiki/Winning_Time:_The_Rise_of_the_Lakers_Dynasty",
+     "https://en.wikipedia.org/wiki/A_Knight_of_the_Seven_Kingdoms_(TV_series)",
+     "https://en.wikipedia.org/wiki/Star_City_(TV_series)",
+     "https://en.wikipedia.org/wiki/Game_of_Thrones",
+     "https://en.wikipedia.org/wiki/Hustle_(TV_series)",
+     "https://en.wikipedia.org/wiki/Peaky_Blinders",
+     "https://en.wikipedia.org/wiki/Twenty_Twelve"
+    ]
+   }
+  },
+  "hook/fixed2/1": {
+   "clear": true,
+   "right": 10,
+   "of": 12,
+   "low": {
+    "word": "otherworldly",
+    "shows": [
+     "https://en.wikipedia.org/wiki/For_All_Mankind_(TV_series)",
+     "https://en.wikipedia.org/wiki/Constellation_(TV_series)",
+     "https://en.wikipedia.org/wiki/Star_City_(TV_series)",
+     "https://en.wikipedia.org/wiki/The_100_(TV_series)",
+     "https://en.wikipedia.org/wiki/Falling_Skies",
+     "https://en.wikipedia.org/wiki/Heroes_(American_TV_series)",
+     "https://en.wikipedia.org/wiki/Under_the_Dome_(TV_series)",
+     "https://en.wikipedia.org/wiki/Battlestar_Galactica_(2004_TV_series)",
+     "https://en.wikipedia.org/wiki/Solar_Opposites"
+    ]
+   },
+   "high": {
+    "word": "workaday",
+    "shows": [
+     "https://en.wikipedia.org/wiki/The_Pitt",
+     "https://en.wikipedia.org/wiki/Winning_Time:_The_Rise_of_the_Lakers_Dynasty",
+     "https://en.wikipedia.org/wiki/The_Studio_(TV_series)",
+     "https://en.wikipedia.org/wiki/The_Idol_(TV_series)",
+     "https://en.wikipedia.org/wiki/Better_Call_Saul",
+     "https://en.wikipedia.org/wiki/Perry_Mason_(1957_TV_series)",
+     "https://en.wikipedia.org/wiki/NYPD_Blue",
+     "https://en.wikipedia.org/wiki/Barry_(TV_series)",
+     "https://en.wikipedia.org/wiki/Moonlighting_(TV_series)"
+    ]
+   }
+  },
+  "genre/refit3/0": {
+   "clear": true,
+   "right": 12,
+   "of": 12,
+   "low": {
+    "word": "comic",
+    "shows": [
+     "https://en.wikipedia.org/wiki/Modern_Family",
+     "https://en.wikipedia.org/wiki/All_in_the_Family",
+     "https://en.wikipedia.org/wiki/The_King_of_Queens",
+     "https://en.wikipedia.org/wiki/Leave_It_to_Beaver",
+     "https://en.wikipedia.org/wiki/Last_Man_Standing_(American_TV_series)",
+     "https://en.wikipedia.org/wiki/The_Nanny",
+     "https://en.wikipedia.org/wiki/The_Bernie_Mac_Show",
+     "https://en.wikipedia.org/wiki/Fresh_Off_the_Boat",
+     "https://en.wikipedia.org/wiki/Family_Matters"
+    ]
+   },
+   "high": {
+    "word": "tense",
+    "shows": [
+     "https://en.wikipedia.org/wiki/Constellation_(TV_series)",
+     "https://en.wikipedia.org/wiki/Prime_Target_(TV_series)",
+     "https://en.wikipedia.org/wiki/The_Prisoner_(2009_miniseries)",
+     "https://en.wikipedia.org/wiki/Damages_(TV_series)",
+     "https://en.wikipedia.org/wiki/12_Monkeys_(TV_series)",
+     "https://en.wikipedia.org/wiki/Mosaic_(murder_mystery)",
+     "https://en.wikipedia.org/wiki/The_Night_Manager_(Indian_TV_series)",
+     "https://en.wikipedia.org/wiki/The_Night_Agent",
+     "https://en.wikipedia.org/wiki/Jack_Ryan_(TV_series)"
+    ]
+   }
+  },
+  "genre/refit3/1": {
+   "clear": true,
+   "right": 11,
+   "of": 12,
+   "low": {
+    "word": "childlike",
+    "shows": [
+     "https://en.wikipedia.org/wiki/Swamp_Thing_(1991_TV_series)",
+     "https://en.wikipedia.org/wiki/Winx_Club",
+     "https://en.wikipedia.org/wiki/Cyberchase",
+     "https://en.wikipedia.org/wiki/Dora_the_Explorer_(TV_series)",
+     "https://en.wikipedia.org/wiki/Dinotrux",
+     "https://en.wikipedia.org/wiki/Dinosaur_Train",
+     "https://en.wikipedia.org/wiki/Jurassic_World_Camp_Cretaceous",
+     "https://en.wikipedia.org/wiki/Free_Willy_(TV_series)",
+     "https://en.wikipedia.org/wiki/ThunderCats_(1985_TV_series)"
+    ]
+   },
+   "high": {
+    "word": "criminal",
+    "shows": [
+     "https://en.wikipedia.org/wiki/Waking_the_Dead_(TV_series)",
+     "https://en.wikipedia.org/wiki/Power_(TV_series)",
+     "https://en.wikipedia.org/wiki/Cagney_&_Lacey",
+     "https://en.wikipedia.org/wiki/The_Wire",
+     "https://en.wikipedia.org/wiki/New_Tricks",
+     "https://en.wikipedia.org/wiki/The_Shadow_Line_(TV_series)",
+     "https://en.wikipedia.org/wiki/Dempsey_and_Makepeace",
+     "https://en.wikipedia.org/wiki/Bosch_(TV_series)",
+     "https://en.wikipedia.org/wiki/Snowfall_(TV_series)"
+    ]
+   }
+  },
+  "genre/refit3/2": {
+   "clear": true,
+   "right": 10,
+   "of": 12,
+   "low": {
+    "word": "science-fiction",
+    "shows": [
+     "https://en.wikipedia.org/wiki/The_X-Files",
+     "https://en.wikipedia.org/wiki/The_Mentalist",
+     "https://en.wikipedia.org/wiki/Person_of_Interest_(TV_series)",
+     "https://en.wikipedia.org/wiki/Black_Lightning_(TV_series)",
+     "https://en.wikipedia.org/wiki/Dollhouse_(TV_series)",
+     "https://en.wikipedia.org/wiki/Wayward_Pines",
+     "https://en.wikipedia.org/wiki/Sugar_(2024_TV_series)",
+     "https://en.wikipedia.org/wiki/Shining_Girls",
+     "https://en.wikipedia.org/wiki/Threshold_(TV_series)"
+    ]
+   },
+   "high": {
+    "word": "historical",
+    "shows": [
+     "https://en.wikipedia.org/wiki/Elizabeth_I_(2005_TV_series)",
+     "https://en.wikipedia.org/wiki/Victoria_(British_TV_series)",
+     "https://en.wikipedia.org/wiki/Cranford_(TV_series)",
+     "https://en.wikipedia.org/wiki/Home_Fires_(British_TV_series)",
+     "https://en.wikipedia.org/wiki/Bridgerton",
+     "https://en.wikipedia.org/wiki/Parade's_End_(TV_series)",
+     "https://en.wikipedia.org/wiki/Bleak_House_(2005_serial)",
+     "https://en.wikipedia.org/wiki/Lark_Rise_to_Candleford_(TV_series)",
+     "https://en.wikipedia.org/wiki/The_White_Queen_(TV_series)"
+    ]
+   }
+  },
+  "genre/fixed3/0": {
+   "clear": true,
+   "right": 10,
+   "of": 12,
+   "low": {
+    "word": "comic",
+    "shows": [
+     "https://en.wikipedia.org/wiki/Roseanne",
+     "https://en.wikipedia.org/wiki/Married..._with_Children",
+     "https://en.wikipedia.org/wiki/Will_&_Grace",
+     "https://en.wikipedia.org/wiki/Shameless_(American_TV_series)",
+     "https://en.wikipedia.org/wiki/Friends",
+     "https://en.wikipedia.org/wiki/Parenthood_(2010_TV_series)",
+     "https://en.wikipedia.org/wiki/Family_Matters",
+     "https://en.wikipedia.org/wiki/Happy_Endings_(TV_series)",
+     "https://en.wikipedia.org/wiki/United_States_of_Tara"
+    ]
+   },
+   "high": {
+    "word": "tense",
+    "shows": [
+     "https://en.wikipedia.org/wiki/Industry_(TV_series)",
+     "https://en.wikipedia.org/wiki/Constellation_(TV_series)",
+     "https://en.wikipedia.org/wiki/Star_City_(TV_series)",
+     "https://en.wikipedia.org/wiki/Spooks_(TV_series)",
+     "https://en.wikipedia.org/wiki/The_Night_Manager_(Indian_TV_series)",
+     "https://en.wikipedia.org/wiki/Jack_Ryan_(TV_series)",
+     "https://en.wikipedia.org/wiki/The_Night_Manager_(British_TV_series)",
+     "https://en.wikipedia.org/wiki/Suspicion_(2022_TV_series)",
+     "https://en.wikipedia.org/wiki/The_Fall_(TV_series)"
+    ]
+   }
+  },
+  "genre/fixed3/1": {
+   "clear": true,
+   "right": 10,
+   "of": 12,
+   "low": {
+    "word": "apocalyptic",
+    "shows": [
+     "https://en.wikipedia.org/wiki/The_Last_of_Us_(TV_series)",
+     "https://en.wikipedia.org/wiki/House_of_the_Dragon",
+     "https://en.wikipedia.org/wiki/Silo_(TV_series)",
+     "https://en.wikipedia.org/wiki/The_100_(TV_series)",
+     "https://en.wikipedia.org/wiki/Game_of_Thrones",
+     "https://en.wikipedia.org/wiki/Falling_Skies",
+     "https://en.wikipedia.org/wiki/The_Handmaid's_Tale_(TV_series)",
+     "https://en.wikipedia.org/wiki/See_(TV_series)",
+     "https://en.wikipedia.org/wiki/Fear_the_Walking_Dead"
+    ]
+   },
+   "high": {
+    "word": "comic",
+    "shows": [
+     "https://en.wikipedia.org/wiki/Ted_Lasso",
+     "https://en.wikipedia.org/wiki/Slow_Horses",
+     "https://en.wikipedia.org/wiki/Winning_Time:_The_Rise_of_the_Lakers_Dynasty",
+     "https://en.wikipedia.org/wiki/The_Studio_(TV_series)",
+     "https://en.wikipedia.org/wiki/Call_My_Agent!",
+     "https://en.wikipedia.org/wiki/Men_Behaving_Badly",
+     "https://en.wikipedia.org/wiki/Crashing_(American_TV_series)",
+     "https://en.wikipedia.org/wiki/Miranda_(TV_series)",
+     "https://en.wikipedia.org/wiki/Absolutely_Fabulous"
+    ]
+   }
+  },
+  "genre/fixed3/2": {
+   "clear": true,
+   "right": 10,
+   "of": 12,
+   "low": {
+    "word": "conspiracy",
+    "shows": [
+     "https://en.wikipedia.org/wiki/Severance_(TV_series)",
+     "https://en.wikipedia.org/wiki/Star_City_(TV_series)",
+     "https://en.wikipedia.org/wiki/24_(TV_series)",
+     "https://en.wikipedia.org/wiki/The_X-Files",
+     "https://en.wikipedia.org/wiki/The_Americans",
+     "https://en.wikipedia.org/wiki/Nikita_(TV_series)",
+     "https://en.wikipedia.org/wiki/House_of_Cards_(American_TV_series)",
+     "https://en.wikipedia.org/wiki/The_Blacklist",
+     "https://en.wikipedia.org/wiki/Altered_Carbon_(TV_series)"
+    ]
+   },
+   "high": {
+    "word": "fantasy",
+    "shows": [
+     "https://en.wikipedia.org/wiki/House_of_the_Dragon",
+     "https://en.wikipedia.org/wiki/A_Knight_of_the_Seven_Kingdoms_(TV_series)",
+     "https://en.wikipedia.org/wiki/Game_of_Thrones",
+     "https://en.wikipedia.org/wiki/Merlin_(2008_TV_series)",
+     "https://en.wikipedia.org/wiki/Disenchantment_(TV_series)",
+     "https://en.wikipedia.org/wiki/Xena:_Warrior_Princess",
+     "https://en.wikipedia.org/wiki/The_Legend_of_Vox_Machina",
+     "https://en.wikipedia.org/wiki/The_Tudors",
+     "https://en.wikipedia.org/wiki/Camelot_(TV_series)"
+    ]
+   }
+  },
+  "genre/fixed2/0": {
+   "clear": true,
+   "right": 11,
+   "of": 12,
+   "low": {
+    "word": "legendary",
+    "shows": [
+     "https://en.wikipedia.org/wiki/House_of_the_Dragon",
+     "https://en.wikipedia.org/wiki/A_Knight_of_the_Seven_Kingdoms_(TV_series)",
+     "https://en.wikipedia.org/wiki/Game_of_Thrones",
+     "https://en.wikipedia.org/wiki/Hercules:_The_Legendary_Journeys",
+     "https://en.wikipedia.org/wiki/Merlin_(miniseries)",
+     "https://en.wikipedia.org/wiki/The_Witcher_(TV_series)",
+     "https://en.wikipedia.org/wiki/Merlin_(2008_TV_series)",
+     "https://en.wikipedia.org/wiki/The_Dragon_Prince",
+     "https://en.wikipedia.org/wiki/Disenchantment_(TV_series)"
+    ]
+   },
+   "high": {
+    "word": "modern",
+    "shows": [
+     "https://en.wikipedia.org/wiki/Severance_(TV_series)",
+     "https://en.wikipedia.org/wiki/Pluribus_(TV_series)",
+     "https://en.wikipedia.org/wiki/The_Studio_(TV_series)",
+     "https://en.wikipedia.org/wiki/The_Office_(American_TV_series)",
+     "https://en.wikipedia.org/wiki/Cagney_&_Lacey",
+     "https://en.wikipedia.org/wiki/Burn_Notice",
+     "https://en.wikipedia.org/wiki/The_Rockford_Files",
+     "https://en.wikipedia.org/wiki/Orphan_Black",
+     "https://en.wikipedia.org/wiki/NewsRadio"
+    ]
+   }
+  },
+  "genre/fixed2/1": {
+   "clear": true,
+   "right": 12,
+   "of": 12,
+   "low": {
+    "word": "eerie",
+    "shows": [
+     "https://en.wikipedia.org/wiki/Silo_(TV_series)",
+     "https://en.wikipedia.org/wiki/Constellation_(TV_series)",
+     "https://en.wikipedia.org/wiki/Star_City_(TV_series)",
+     "https://en.wikipedia.org/wiki/The_X-Files",
+     "https://en.wikipedia.org/wiki/Under_the_Dome_(TV_series)",
+     "https://en.wikipedia.org/wiki/Wayward_Pines",
+     "https://en.wikipedia.org/wiki/The_Prisoner_(2009_miniseries)",
+     "https://en.wikipedia.org/wiki/12_Monkeys_(TV_series)",
+     "https://en.wikipedia.org/wiki/Mosaic_(murder_mystery)"
+    ]
+   },
+   "high": {
+    "word": "funny",
+    "shows": [
+     "https://en.wikipedia.org/wiki/Ted_Lasso",
+     "https://en.wikipedia.org/wiki/Winning_Time:_The_Rise_of_the_Lakers_Dynasty",
+     "https://en.wikipedia.org/wiki/The_Practice",
+     "https://en.wikipedia.org/wiki/The_King_of_Queens",
+     "https://en.wikipedia.org/wiki/Louie_(American_TV_series)",
+     "https://en.wikipedia.org/wiki/Eastbound_&_Down",
+     "https://en.wikipedia.org/wiki/Crashing_(American_TV_series)",
+     "https://en.wikipedia.org/wiki/Cobra_Kai",
+     "https://en.wikipedia.org/wiki/Survivor's_Remorse"
+    ]
+   }
+  },
+  "engine/refit3/0": {
+   "clear": true,
+   "right": 12,
+   "of": 12,
+   "low": {
+    "word": "threats",
+    "shows": [
+     "https://en.wikipedia.org/wiki/Star_City_(TV_series)",
+     "https://en.wikipedia.org/wiki/Waking_the_Dead_(TV_series)",
+     "https://en.wikipedia.org/wiki/The_Boys_(TV_series)",
+     "https://en.wikipedia.org/wiki/Arrow_(TV_series)",
+     "https://en.wikipedia.org/wiki/The_Shield",
+     "https://en.wikipedia.org/wiki/Line_of_Duty",
+     "https://en.wikipedia.org/wiki/Homeland_(TV_series)",
+     "https://en.wikipedia.org/wiki/FlashForward",
+     "https://en.wikipedia.org/wiki/Jack_Ryan_(TV_series)"
+    ]
+   },
+   "high": {
+    "word": "household",
+    "shows": [
+     "https://en.wikipedia.org/wiki/Roseanne",
+     "https://en.wikipedia.org/wiki/Modern_Family",
+     "https://en.wikipedia.org/wiki/The_King_of_Queens",
+     "https://en.wikipedia.org/wiki/Cougar_Town",
+     "https://en.wikipedia.org/wiki/Miranda_(TV_series)",
+     "https://en.wikipedia.org/wiki/Mad_About_You",
+     "https://en.wikipedia.org/wiki/Yes,_Dear",
+     "https://en.wikipedia.org/wiki/The_Summer_I_Turned_Pretty_(TV_series)",
+     "https://en.wikipedia.org/wiki/Better_Things_(TV_series)"
+    ]
+   }
+  },
+  "engine/refit3/1": {
+   "clear": true,
+   "right": 11,
+   "of": 12,
+   "low": {
+    "word": "ongoing",
+    "shows": [
+     "https://en.wikipedia.org/wiki/Ted_Lasso",
+     "https://en.wikipedia.org/wiki/Somebody_Somewhere_(TV_series)",
+     "https://en.wikipedia.org/wiki/Winning_Time:_The_Rise_of_the_Lakers_Dynasty",
+     "https://en.wikipedia.org/wiki/Grange_Hill",
+     "https://en.wikipedia.org/wiki/Game_of_Thrones",
+     "https://en.wikipedia.org/wiki/Glee_(TV_series)",
+     "https://en.wikipedia.org/wiki/Gomorrah_(TV_series)",
+     "https://en.wikipedia.org/wiki/Downton_Abbey",
+     "https://en.wikipedia.org/wiki/7th_Heaven_(TV_series)"
+    ]
+   },
+   "high": {
+    "word": "casework",
+    "shows": [
+     "https://en.wikipedia.org/wiki/Spooks_(TV_series)",
+     "https://en.wikipedia.org/wiki/Rizzoli_&_Isles",
+     "https://en.wikipedia.org/wiki/The_Bill",
+     "https://en.wikipedia.org/wiki/Three's_Company",
+     "https://en.wikipedia.org/wiki/A_Touch_of_Frost",
+     "https://en.wikipedia.org/wiki/Burn_Notice",
+     "https://en.wikipedia.org/wiki/Foyle's_War",
+     "https://en.wikipedia.org/wiki/The_Rockford_Files",
+     "https://en.wikipedia.org/wiki/Chuck_(TV_series)"
+    ]
+   }
+  },
+  "engine/refit3/2": {
+   "clear": true,
+   "right": 9,
+   "of": 12,
+   "low": {
+    "word": "adventure",
+    "shows": [
+     "https://en.wikipedia.org/wiki/Stargate_SG-1",
+     "https://en.wikipedia.org/wiki/Sanctuary_(Canadian_TV_series)",
+     "https://en.wikipedia.org/wiki/Adventure_Time",
+     "https://en.wikipedia.org/wiki/Dinotrux",
+     "https://en.wikipedia.org/wiki/Dinosaur_Train",
+     "https://en.wikipedia.org/wiki/Jurassic_World_Camp_Cretaceous",
+     "https://en.wikipedia.org/wiki/Tree_Fu_Tom",
+     "https://en.wikipedia.org/wiki/Beast_Wars:_Transformers",
+     "https://en.wikipedia.org/wiki/Conan_the_Adventurer_(1992_TV_series)"
+    ]
+   },
+   "high": {
+    "word": "investigation",
+    "shows": [
+     "https://en.wikipedia.org/wiki/The_Good_Wife",
+     "https://en.wikipedia.org/wiki/Billions_(TV_series)",
+     "https://en.wikipedia.org/wiki/Prime_Suspect",
+     "https://en.wikipedia.org/wiki/Vera_(TV_series)",
+     "https://en.wikipedia.org/wiki/The_Practice",
+     "https://en.wikipedia.org/wiki/Homeland_(TV_series)",
+     "https://en.wikipedia.org/wiki/Dexter_(TV_series)",
+     "https://en.wikipedia.org/wiki/Unforgotten",
+     "https://en.wikipedia.org/wiki/The_Good_Fight"
+    ]
+   }
+  },
+  "engine/fixed3/0": {
+   "clear": true,
+   "right": 10,
+   "of": 12,
+   "low": {
+    "word": "workplace",
+    "shows": [
+     "https://en.wikipedia.org/wiki/The_White_Lotus",
+     "https://en.wikipedia.org/wiki/The_Pitt",
+     "https://en.wikipedia.org/wiki/ER_(TV_series)",
+     "https://en.wikipedia.org/wiki/House_(TV_series)",
+     "https://en.wikipedia.org/wiki/Doogie_Howser,_M.D.",
+     "https://en.wikipedia.org/wiki/The_Good_Doctor_(American_TV_series)",
+     "https://en.wikipedia.org/wiki/In_Treatment_(Italian_TV_series)",
+     "https://en.wikipedia.org/wiki/Private_Practice_(TV_series)",
+     "https://en.wikipedia.org/wiki/Martin_(TV_series)"
+    ]
+   },
+   "high": {
+    "word": "conflict",
+    "shows": [
+     "https://en.wikipedia.org/wiki/Slow_Horses",
+     "https://en.wikipedia.org/wiki/House_of_the_Dragon",
+     "https://en.wikipedia.org/wiki/Silo_(TV_series)",
+     "https://en.wikipedia.org/wiki/A_Knight_of_the_Seven_Kingdoms_(TV_series)",
+     "https://en.wikipedia.org/wiki/Star_City_(TV_series)",
+     "https://en.wikipedia.org/wiki/Game_of_Thrones",
+     "https://en.wikipedia.org/wiki/Arrow_(TV_series)",
+     "https://en.wikipedia.org/wiki/Peaky_Blinders",
+     "https://en.wikipedia.org/wiki/Peacemaker_(TV_series)"
+    ]
+   }
+  },
+  "engine/fixed3/1": {
+   "clear": true,
+   "right": 9,
+   "of": 12,
+   "low": {
+    "word": "deadly",
+    "shows": [
+     "https://en.wikipedia.org/wiki/The_Pitt",
+     "https://en.wikipedia.org/wiki/House_of_the_Dragon",
+     "https://en.wikipedia.org/wiki/Perry_Mason_(2020_TV_series)",
+     "https://en.wikipedia.org/wiki/Law_&_Order",
+     "https://en.wikipedia.org/wiki/CSI:_Crime_Scene_Investigation",
+     "https://en.wikipedia.org/wiki/CSI:_Miami",
+     "https://en.wikipedia.org/wiki/Rizzoli_&_Isles",
+     "https://en.wikipedia.org/wiki/Inspector_Morse_(TV_series)",
+     "https://en.wikipedia.org/wiki/Chicago_Med"
+    ]
+   },
+   "high": {
+    "word": "personal",
+    "shows": [
+     "https://en.wikipedia.org/wiki/Ted_Lasso",
+     "https://en.wikipedia.org/wiki/Winning_Time:_The_Rise_of_the_Lakers_Dynasty",
+     "https://en.wikipedia.org/wiki/The_Idol_(TV_series)",
+     "https://en.wikipedia.org/wiki/Silicon_Valley_(TV_series)",
+     "https://en.wikipedia.org/wiki/Glee_(TV_series)",
+     "https://en.wikipedia.org/wiki/Mad_Men",
+     "https://en.wikipedia.org/wiki/Friday_Night_Lights_(TV_series)",
+     "https://en.wikipedia.org/wiki/Looking_(TV_series)",
+     "https://en.wikipedia.org/wiki/The_Duchess_of_Duke_Street"
+    ]
+   }
+  },
+  "engine/fixed3/2": {
+   "clear": true,
+   "right": 9,
+   "of": 12,
+   "low": {
+    "word": "solitary",
+    "shows": [
+     "https://en.wikipedia.org/wiki/The_Studio_(TV_series)",
+     "https://en.wikipedia.org/wiki/Sunny_(TV_series)",
+     "https://en.wikipedia.org/wiki/Life_on_Mars_(British_TV_series)",
+     "https://en.wikipedia.org/wiki/Hung_(TV_series)",
+     "https://en.wikipedia.org/wiki/Alias_(TV_series)",
+     "https://en.wikipedia.org/wiki/The_Changeling_(TV_series)",
+     "https://en.wikipedia.org/wiki/Birds_of_Prey_(TV_series)",
+     "https://en.wikipedia.org/wiki/Baby_Reindeer",
+     "https://en.wikipedia.org/wiki/Unbelievable_(miniseries)"
+    ]
+   },
+   "high": {
+    "word": "communal",
+    "shows": [
+     "https://en.wikipedia.org/wiki/Ted_Lasso",
+     "https://en.wikipedia.org/wiki/For_All_Mankind_(TV_series)",
+     "https://en.wikipedia.org/wiki/Succession_(TV_series)",
+     "https://en.wikipedia.org/wiki/Somebody_Somewhere_(TV_series)",
+     "https://en.wikipedia.org/wiki/Pachinko_(TV_series)",
+     "https://en.wikipedia.org/wiki/Winning_Time:_The_Rise_of_the_Lakers_Dynasty",
+     "https://en.wikipedia.org/wiki/Shrinking",
+     "https://en.wikipedia.org/wiki/Grange_Hill",
+     "https://en.wikipedia.org/wiki/Gomorrah_(TV_series)"
+    ]
+   }
+  },
+  "engine/fixed2/0": {
+   "clear": true,
+   "right": 9,
+   "of": 12,
+   "low": {
+    "word": "healing",
+    "shows": [
+     "https://en.wikipedia.org/wiki/The_Pitt",
+     "https://en.wikipedia.org/wiki/Constellation_(TV_series)",
+     "https://en.wikipedia.org/wiki/ER_(TV_series)",
+     "https://en.wikipedia.org/wiki/Casualty_(TV_series)",
+     "https://en.wikipedia.org/wiki/House_(TV_series)",
+     "https://en.wikipedia.org/wiki/Chicago_Med",
+     "https://en.wikipedia.org/wiki/Three's_Company",
+     "https://en.wikipedia.org/wiki/Doogie_Howser,_M.D.",
+     "https://en.wikipedia.org/wiki/In_Treatment"
+    ]
+   },
+   "high": {
+    "word": "fighting",
+    "shows": [
+     "https://en.wikipedia.org/wiki/Ted_Lasso",
+     "https://en.wikipedia.org/wiki/Silo_(TV_series)",
+     "https://en.wikipedia.org/wiki/Winning_Time:_The_Rise_of_the_Lakers_Dynasty",
+     "https://en.wikipedia.org/wiki/Game_of_Thrones",
+     "https://en.wikipedia.org/wiki/The_Boys_(TV_series)",
+     "https://en.wikipedia.org/wiki/Sons_of_Anarchy",
+     "https://en.wikipedia.org/wiki/Peaky_Blinders",
+     "https://en.wikipedia.org/wiki/Gomorrah_(TV_series)",
+     "https://en.wikipedia.org/wiki/Friday_Night_Lights_(TV_series)"
+    ]
+   }
+  },
+  "engine/fixed2/1": {
+   "clear": true,
+   "right": 10,
+   "of": 12,
+   "low": {
+    "word": "criminal",
+    "shows": [
+     "https://en.wikipedia.org/wiki/Sunny_(TV_series)",
+     "https://en.wikipedia.org/wiki/The_Blacklist",
+     "https://en.wikipedia.org/wiki/Rizzoli_&_Isles",
+     "https://en.wikipedia.org/wiki/Burn_Notice",
+     "https://en.wikipedia.org/wiki/Columbo",
+     "https://en.wikipedia.org/wiki/Homicide:_Life_on_the_Street",
+     "https://en.wikipedia.org/wiki/Suspicion_(2022_TV_series)",
+     "https://en.wikipedia.org/wiki/Birds_of_Prey_(TV_series)",
+     "https://en.wikipedia.org/wiki/Forever_(2014_TV_series)"
+    ]
+   },
+   "high": {
+    "word": "ordinary",
+    "shows": [
+     "https://en.wikipedia.org/wiki/Ted_Lasso",
+     "https://en.wikipedia.org/wiki/Succession_(TV_series)",
+     "https://en.wikipedia.org/wiki/The_White_Lotus",
+     "https://en.wikipedia.org/wiki/Severance_(TV_series)",
+     "https://en.wikipedia.org/wiki/Somebody_Somewhere_(TV_series)",
+     "https://en.wikipedia.org/wiki/Winning_Time:_The_Rise_of_the_Lakers_Dynasty",
+     "https://en.wikipedia.org/wiki/Shrinking",
+     "https://en.wikipedia.org/wiki/Silicon_Valley_(TV_series)",
+     "https://en.wikipedia.org/wiki/ER_(TV_series)"
+    ]
+   }
+  },
+  "character_question/refit3/0": {
+   "clear": true,
+   "right": 12,
+   "of": 12,
+   "low": {
+    "word": "lawman",
+    "shows": [
+     "https://en.wikipedia.org/wiki/Perry_Mason_(2020_TV_series)",
+     "https://en.wikipedia.org/wiki/Hawaii_Five-O_(1968_TV_series)",
+     "https://en.wikipedia.org/wiki/The_Blacklist",
+     "https://en.wikipedia.org/wiki/Perry_Mason_(1957_TV_series)",
+     "https://en.wikipedia.org/wiki/Midsomer_Murders",
+     "https://en.wikipedia.org/wiki/A_Touch_of_Frost",
+     "https://en.wikipedia.org/wiki/Life_on_Mars_(British_TV_series)",
+     "https://en.wikipedia.org/wiki/Columbo",
+     "https://en.wikipedia.org/wiki/Life_on_Mars_(American_TV_series)"
+    ]
+   },
+   "high": {
+    "word": "household",
+    "shows": [
+     "https://en.wikipedia.org/wiki/Little_House_on_the_Prairie_(1974_TV_series)",
+     "https://en.wikipedia.org/wiki/Full_House",
+     "https://en.wikipedia.org/wiki/Good_Times",
+     "https://en.wikipedia.org/wiki/The_Golden_Girls",
+     "https://en.wikipedia.org/wiki/Parenthood_(2010_TV_series)",
+     "https://en.wikipedia.org/wiki/Gavin_&_Stacey",
+     "https://en.wikipedia.org/wiki/Laverne_&_Shirley",
+     "https://en.wikipedia.org/wiki/Years_and_Years_(TV_series)",
+     "https://en.wikipedia.org/wiki/The_Odd_Couple_(2015_TV_series)"
+    ]
+   }
+  },
+  "character_question/refit3/1": {
+   "clear": true,
+   "right": 12,
+   "of": 12,
+   "low": {
+    "word": "crew",
+    "shows": [
+     "https://en.wikipedia.org/wiki/Dad's_Army",
+     "https://en.wikipedia.org/wiki/Stargate_SG-1",
+     "https://en.wikipedia.org/wiki/Mythic_Quest",
+     "https://en.wikipedia.org/wiki/Torchwood",
+     "https://en.wikipedia.org/wiki/The_Pacific_(miniseries)",
+     "https://en.wikipedia.org/wiki/The_Legend_of_Vox_Machina",
+     "https://en.wikipedia.org/wiki/V_(1984_TV_series)",
+     "https://en.wikipedia.org/wiki/Teenage_Mutant_Ninja_Turtles_(2003_TV_series)",
+     "https://en.wikipedia.org/wiki/The_Lord_of_the_Rings:_The_Rings_of_Power"
+    ]
+   },
+   "high": {
+    "word": "woman",
+    "shows": [
+     "https://en.wikipedia.org/wiki/Shrinking",
+     "https://en.wikipedia.org/wiki/Constellation_(TV_series)",
+     "https://en.wikipedia.org/wiki/The_Good_Wife",
+     "https://en.wikipedia.org/wiki/Judging_Amy",
+     "https://en.wikipedia.org/wiki/Crazy_Ex-Girlfriend",
+     "https://en.wikipedia.org/wiki/Loot_(TV_series)",
+     "https://en.wikipedia.org/wiki/Virgin_River_(TV_series)",
+     "https://en.wikipedia.org/wiki/Ashes_to_Ashes_(British_TV_series)",
+     "https://en.wikipedia.org/wiki/Physical_(TV_series)"
+    ]
+   }
+  },
+  "character_question/refit3/2": {
+   "clear": true,
+   "right": 11,
+   "of": 12,
+   "low": {
+    "word": "maturing",
+    "shows": [
+     "https://en.wikipedia.org/wiki/All_in_the_Family",
+     "https://en.wikipedia.org/wiki/Invincible_(TV_series)",
+     "https://en.wikipedia.org/wiki/Leave_It_to_Beaver",
+     "https://en.wikipedia.org/wiki/Crashing_(American_TV_series)",
+     "https://en.wikipedia.org/wiki/Cobra_Kai",
+     "https://en.wikipedia.org/wiki/Young_Sheldon",
+     "https://en.wikipedia.org/wiki/Acapulco_(2021_TV_series)",
+     "https://en.wikipedia.org/wiki/The_Politician_(TV_series)",
+     "https://en.wikipedia.org/wiki/Avatar:_The_Last_Airbender_(2024_TV_series)"
+    ]
+   },
+   "high": {
+    "word": "investigating",
+    "shows": [
+     "https://en.wikipedia.org/wiki/Rizzoli_&_Isles",
+     "https://en.wikipedia.org/wiki/Cagney_&_Lacey",
+     "https://en.wikipedia.org/wiki/New_Tricks",
+     "https://en.wikipedia.org/wiki/Watchmen_(TV_series)",
+     "https://en.wikipedia.org/wiki/Cold_Case",
+     "https://en.wikipedia.org/wiki/Charlie's_Angels",
+     "https://en.wikipedia.org/wiki/The_Closer",
+     "https://en.wikipedia.org/wiki/Down_Cemetery_Road",
+     "https://en.wikipedia.org/wiki/The_No._1_Ladies'_Detective_Agency_(TV_series)"
+    ]
+   }
+  },
+  "character_question/fixed3/0": {
+   "clear": true,
+   "right": 12,
+   "of": 12,
+   "low": {
+    "word": "personal",
+    "shows": [
+     "https://en.wikipedia.org/wiki/Ted_Lasso",
+     "https://en.wikipedia.org/wiki/Severance_(TV_series)",
+     "https://en.wikipedia.org/wiki/Pluribus_(TV_series)",
+     "https://en.wikipedia.org/wiki/Shrinking",
+     "https://en.wikipedia.org/wiki/Constellation_(TV_series)",
+     "https://en.wikipedia.org/wiki/Frasier",
+     "https://en.wikipedia.org/wiki/Californication_(TV_series)",
+     "https://en.wikipedia.org/wiki/Everwood",
+     "https://en.wikipedia.org/wiki/Pushing_Daisies"
+    ]
+   },
+   "high": {
+    "word": "professional",
+    "shows": [
+     "https://en.wikipedia.org/wiki/For_All_Mankind_(TV_series)",
+     "https://en.wikipedia.org/wiki/Winning_Time:_The_Rise_of_the_Lakers_Dynasty",
+     "https://en.wikipedia.org/wiki/Star_City_(TV_series)",
+     "https://en.wikipedia.org/wiki/NCIS_(TV_series)",
+     "https://en.wikipedia.org/wiki/Stargate_SG-1",
+     "https://en.wikipedia.org/wiki/Spooks_(TV_series)",
+     "https://en.wikipedia.org/wiki/Mission:_Impossible_(1966_TV_series)",
+     "https://en.wikipedia.org/wiki/Babylon_Berlin",
+     "https://en.wikipedia.org/wiki/Charlie's_Angels"
+    ]
+   }
+  },
+  "character_question/fixed3/1": {
+   "clear": false,
+   "right": 8,
+   "of": 12,
+   "low": {
+    "word": "truth",
+    "shows": [
+     "https://en.wikipedia.org/wiki/Constellation_(TV_series)",
+     "https://en.wikipedia.org/wiki/Sunny_(TV_series)",
+     "https://en.wikipedia.org/wiki/Alias_(TV_series)",
+     "https://en.wikipedia.org/wiki/Ashes_to_Ashes_(British_TV_series)",
+     "https://en.wikipedia.org/wiki/Down_Cemetery_Road",
+     "https://en.wikipedia.org/wiki/Russian_Doll_(TV_series)",
+     "https://en.wikipedia.org/wiki/The_Act_(TV_series)",
+     "https://en.wikipedia.org/wiki/Veronica_Mars",
+     "https://en.wikipedia.org/wiki/Sanditon_(TV_series)"
+    ]
+   },
+   "high": {
+    "word": "respect",
+    "shows": [
+     "https://en.wikipedia.org/wiki/Ted_Lasso",
+     "https://en.wikipedia.org/wiki/Winning_Time:_The_Rise_of_the_Lakers_Dynasty",
+     "https://en.wikipedia.org/wiki/The_Studio_(TV_series)",
+     "https://en.wikipedia.org/wiki/The_Penguin_(TV_series)",
+     "https://en.wikipedia.org/wiki/The_Office_(British_TV_series)",
+     "https://en.wikipedia.org/wiki/Twenty_Twelve",
+     "https://en.wikipedia.org/wiki/Eastbound_&_Down",
+     "https://en.wikipedia.org/wiki/Squid_Game",
+     "https://en.wikipedia.org/wiki/Mythic_Quest"
+    ]
+   }
+  },
+  "character_question/fixed3/2": {
+   "clear": true,
+   "right": 10,
+   "of": 12,
+   "low": {
+    "word": "expertise",
+    "shows": [
+     "https://en.wikipedia.org/wiki/The_Pitt",
+     "https://en.wikipedia.org/wiki/Silo_(TV_series)",
+     "https://en.wikipedia.org/wiki/Star_City_(TV_series)",
+     "https://en.wikipedia.org/wiki/ER_(TV_series)",
+     "https://en.wikipedia.org/wiki/Monk_(TV_series)",
+     "https://en.wikipedia.org/wiki/House_(TV_series)",
+     "https://en.wikipedia.org/wiki/Scrubs_(2001_TV_series)",
+     "https://en.wikipedia.org/wiki/Life_on_Mars_(British_TV_series)",
+     "https://en.wikipedia.org/wiki/New_Amsterdam_(2018_TV_series)"
+    ]
+   },
+   "high": {
+    "word": "love",
+    "shows": [
+     "https://en.wikipedia.org/wiki/The_Last_of_Us_(TV_series)",
+     "https://en.wikipedia.org/wiki/Industry_(TV_series)",
+     "https://en.wikipedia.org/wiki/House_of_the_Dragon",
+     "https://en.wikipedia.org/wiki/Somebody_Somewhere_(TV_series)",
+     "https://en.wikipedia.org/wiki/Winning_Time:_The_Rise_of_the_Lakers_Dynasty",
+     "https://en.wikipedia.org/wiki/The_Idol_(TV_series)",
+     "https://en.wikipedia.org/wiki/Dallas_(TV_series)",
+     "https://en.wikipedia.org/wiki/The_Handmaid's_Tale_(TV_series)",
+     "https://en.wikipedia.org/wiki/Eastbound_&_Down"
+    ]
+   }
+  },
+  "character_question/fixed2/0": {
+   "clear": true,
+   "right": 12,
+   "of": 12,
+   "low": {
+    "word": "motherhood",
+    "shows": [
+     "https://en.wikipedia.org/wiki/Severance_(TV_series)",
+     "https://en.wikipedia.org/wiki/Pluribus_(TV_series)",
+     "https://en.wikipedia.org/wiki/Shrinking",
+     "https://en.wikipedia.org/wiki/Constellation_(TV_series)",
+     "https://en.wikipedia.org/wiki/Cougar_Town",
+     "https://en.wikipedia.org/wiki/Ashes_to_Ashes_(British_TV_series)",
+     "https://en.wikipedia.org/wiki/Reba_(TV_series)",
+     "https://en.wikipedia.org/wiki/The_Devil's_Hour",
+     "https://en.wikipedia.org/wiki/Mildred_Pierce_(miniseries)"
+    ]
+   },
+   "high": {
+    "word": "mission",
+    "shows": [
+     "https://en.wikipedia.org/wiki/For_All_Mankind_(TV_series)",
+     "https://en.wikipedia.org/wiki/Winning_Time:_The_Rise_of_the_Lakers_Dynasty",
+     "https://en.wikipedia.org/wiki/Star_City_(TV_series)",
+     "https://en.wikipedia.org/wiki/Star_Trek:_The_Original_Series",
+     "https://en.wikipedia.org/wiki/Call_My_Agent!",
+     "https://en.wikipedia.org/wiki/Spooks_(TV_series)",
+     "https://en.wikipedia.org/wiki/Mission:_Impossible_(1966_TV_series)",
+     "https://en.wikipedia.org/wiki/Mythic_Quest",
+     "https://en.wikipedia.org/wiki/Band_of_Brothers_(miniseries)"
+    ]
+   }
+  },
+  "character_question/fixed2/1": {
+   "clear": true,
+   "right": 12,
+   "of": 12,
+   "low": {
+    "word": "truth",
+    "shows": [
+     "https://en.wikipedia.org/wiki/Silo_(TV_series)",
+     "https://en.wikipedia.org/wiki/Sunny_(TV_series)",
+     "https://en.wikipedia.org/wiki/Star_City_(TV_series)",
+     "https://en.wikipedia.org/wiki/NCIS_(TV_series)",
+     "https://en.wikipedia.org/wiki/Perry_Mason_(1957_TV_series)",
+     "https://en.wikipedia.org/wiki/Spooks_(TV_series)",
+     "https://en.wikipedia.org/wiki/Agatha_Christie's_Poirot",
+     "https://en.wikipedia.org/wiki/New_Tricks",
+     "https://en.wikipedia.org/wiki/3rd_Rock_from_the_Sun"
+    ]
+   },
+   "high": {
+    "word": "love",
+    "shows": [
+     "https://en.wikipedia.org/wiki/The_Last_of_Us_(TV_series)",
+     "https://en.wikipedia.org/wiki/Industry_(TV_series)",
+     "https://en.wikipedia.org/wiki/Somebody_Somewhere_(TV_series)",
+     "https://en.wikipedia.org/wiki/Winning_Time:_The_Rise_of_the_Lakers_Dynasty",
+     "https://en.wikipedia.org/wiki/The_Studio_(TV_series)",
+     "https://en.wikipedia.org/wiki/The_Idol_(TV_series)",
+     "https://en.wikipedia.org/wiki/The_Penguin_(TV_series)",
+     "https://en.wikipedia.org/wiki/Glee_(TV_series)",
+     "https://en.wikipedia.org/wiki/Dallas_(TV_series)"
+    ]
+   }
+  },
+  "theme/refit3/0": {
+   "clear": true,
+   "right": 11,
+   "of": 12,
+   "low": {
+    "word": "friendship",
+    "shows": [
+     "https://en.wikipedia.org/wiki/That_'70s_Show",
+     "https://en.wikipedia.org/wiki/Last_of_the_Summer_Wine",
+     "https://en.wikipedia.org/wiki/Happy_Days",
+     "https://en.wikipedia.org/wiki/The_Summer_I_Turned_Pretty_(TV_series)",
+     "https://en.wikipedia.org/wiki/Spaced",
+     "https://en.wikipedia.org/wiki/Sweet_Magnolias",
+     "https://en.wikipedia.org/wiki/What_I_Like_About_You_(TV_series)",
+     "https://en.wikipedia.org/wiki/On_My_Block",
+     "https://en.wikipedia.org/wiki/How_I_Met_Your_Father"
+    ]
+   },
+   "high": {
+    "word": "power",
+    "shows": [
+     "https://en.wikipedia.org/wiki/24_(TV_series)",
+     "https://en.wikipedia.org/wiki/Billions_(TV_series)",
+     "https://en.wikipedia.org/wiki/Line_of_Duty",
+     "https://en.wikipedia.org/wiki/Narcos",
+     "https://en.wikipedia.org/wiki/Person_of_Interest_(TV_series)",
+     "https://en.wikipedia.org/wiki/House_of_Cards_(British_TV_series)",
+     "https://en.wikipedia.org/wiki/Southland_(TV_series)",
+     "https://en.wikipedia.org/wiki/Torchwood",
+     "https://en.wikipedia.org/wiki/Jack_Ryan_(TV_series)"
+    ]
+   }
+  },
+  "theme/refit3/1": {
+   "clear": true,
+   "right": 11,
+   "of": 12,
+   "low": {
+    "word": "family",
+    "shows": [
+     "https://en.wikipedia.org/wiki/Everybody_Loves_Raymond",
+     "https://en.wikipedia.org/wiki/Trying_(TV_series)",
+     "https://en.wikipedia.org/wiki/Animal_Kingdom_(TV_series)",
+     "https://en.wikipedia.org/wiki/Wynonna_Earp_(TV_series)",
+     "https://en.wikipedia.org/wiki/Sneaky_Pete",
+     "https://en.wikipedia.org/wiki/Iron_Fist_(TV_series)",
+     "https://en.wikipedia.org/wiki/Catastrophe_(2015_TV_series)",
+     "https://en.wikipedia.org/wiki/Tyrant_(TV_series)",
+     "https://en.wikipedia.org/wiki/Titans_(2000_TV_series)"
+    ]
+   },
+   "high": {
+    "word": "imagination",
+    "shows": [
+     "https://en.wikipedia.org/wiki/Mythic_Quest",
+     "https://en.wikipedia.org/wiki/Love,_Death_&_Robots",
+     "https://en.wikipedia.org/wiki/High_Potential",
+     "https://en.wikipedia.org/wiki/The_Orville",
+     "https://en.wikipedia.org/wiki/Brass_Eye",
+     "https://en.wikipedia.org/wiki/Garth_Marenghi's_Darkplace",
+     "https://en.wikipedia.org/wiki/Beavis_and_Butt-Head",
+     "https://en.wikipedia.org/wiki/Sesame_Street",
+     "https://en.wikipedia.org/wiki/Whose_Line_Is_It_Anyway?_(American_TV_series)"
+    ]
+   }
+  },
+  "theme/refit3/2": {
+   "clear": false,
+   "right": 6,
+   "of": 12,
+   "low": {
+    "word": "private",
+    "shows": [
+     "https://en.wikipedia.org/wiki/Shrinking",
+     "https://en.wikipedia.org/wiki/Luther_(TV_series)",
+     "https://en.wikipedia.org/wiki/The_Leftovers_(TV_series)",
+     "https://en.wikipedia.org/wiki/Westworld_(TV_series)",
+     "https://en.wikipedia.org/wiki/Angel_(1999_TV_series)",
+     "https://en.wikipedia.org/wiki/Servant_(TV_series)",
+     "https://en.wikipedia.org/wiki/The_Vampire_Diaries",
+     "https://en.wikipedia.org/wiki/NYPD_Blue",
+     "https://en.wikipedia.org/wiki/Swamp_Thing_(1990_TV_series)"
+    ]
+   },
+   "high": {
+    "word": "public",
+    "shows": [
+     "https://en.wikipedia.org/wiki/For_All_Mankind_(TV_series)",
+     "https://en.wikipedia.org/wiki/Parks_and_Recreation",
+     "https://en.wikipedia.org/wiki/Bob's_Burgers",
+     "https://en.wikipedia.org/wiki/Elite_(TV_series)",
+     "https://en.wikipedia.org/wiki/Twenty_Twelve",
+     "https://en.wikipedia.org/wiki/A_Touch_of_Frost",
+     "https://en.wikipedia.org/wiki/Friday_Night_Lights_(TV_series)",
+     "https://en.wikipedia.org/wiki/Chicago_Hope",
+     "https://en.wikipedia.org/wiki/New_Amsterdam_(2018_TV_series)"
+    ]
+   }
+  },
+  "theme/fixed3/0": {
+   "clear": true,
+   "right": 11,
+   "of": 12,
+   "low": {
+    "word": "friendship",
+    "shows": [
+     "https://en.wikipedia.org/wiki/Somebody_Somewhere_(TV_series)",
+     "https://en.wikipedia.org/wiki/Sunny_(TV_series)",
+     "https://en.wikipedia.org/wiki/Frasier",
+     "https://en.wikipedia.org/wiki/Full_House",
+     "https://en.wikipedia.org/wiki/The_Middle_(TV_series)",
+     "https://en.wikipedia.org/wiki/The_Golden_Girls",
+     "https://en.wikipedia.org/wiki/Cold_Feet",
+     "https://en.wikipedia.org/wiki/Everwood",
+     "https://en.wikipedia.org/wiki/Grace_and_Frankie"
+    ]
+   },
+   "high": {
+    "word": "justice",
+    "shows": [
+     "https://en.wikipedia.org/wiki/Slow_Horses",
+     "https://en.wikipedia.org/wiki/Silo_(TV_series)",
+     "https://en.wikipedia.org/wiki/A_Knight_of_the_Seven_Kingdoms_(TV_series)",
+     "https://en.wikipedia.org/wiki/Billions_(TV_series)",
+     "https://en.wikipedia.org/wiki/Perry_Mason_(1957_TV_series)",
+     "https://en.wikipedia.org/wiki/Suits_(American_TV_series)",
+     "https://en.wikipedia.org/wiki/Mission:_Impossible_(1966_TV_series)",
+     "https://en.wikipedia.org/wiki/Line_of_Duty",
+     "https://en.wikipedia.org/wiki/The_Mentalist"
+    ]
+   }
+  },
+  "theme/fixed3/1": {
+   "clear": true,
+   "right": 12,
+   "of": 12,
+   "low": {
+    "word": "vengeance",
+    "shows": [
+     "https://en.wikipedia.org/wiki/The_Penguin_(TV_series)",
+     "https://en.wikipedia.org/wiki/Cold_Case",
+     "https://en.wikipedia.org/wiki/Battlestar_Galactica_(2004_TV_series)",
+     "https://en.wikipedia.org/wiki/Charmed_(2018_TV_series)",
+     "https://en.wikipedia.org/wiki/Reba_(TV_series)",
+     "https://en.wikipedia.org/wiki/Why_Women_Kill",
+     "https://en.wikipedia.org/wiki/Xena:_Warrior_Princess",
+     "https://en.wikipedia.org/wiki/Lupin_(French_TV_series)",
+     "https://en.wikipedia.org/wiki/Penny_Dreadful_(TV_series)"
+    ]
+   },
+   "high": {
+    "word": "business",
+    "shows": [
+     "https://en.wikipedia.org/wiki/For_All_Mankind_(TV_series)",
+     "https://en.wikipedia.org/wiki/Severance_(TV_series)",
+     "https://en.wikipedia.org/wiki/Winning_Time:_The_Rise_of_the_Lakers_Dynasty",
+     "https://en.wikipedia.org/wiki/The_Studio_(TV_series)",
+     "https://en.wikipedia.org/wiki/Star_City_(TV_series)",
+     "https://en.wikipedia.org/wiki/Chicago_Hope",
+     "https://en.wikipedia.org/wiki/Superstore_(TV_series)",
+     "https://en.wikipedia.org/wiki/Mythic_Quest",
+     "https://en.wikipedia.org/wiki/The_Deuce_(TV_series)"
+    ]
+   }
+  },
+  "theme/fixed3/2": {
+   "clear": true,
+   "right": 12,
+   "of": 12,
+   "low": {
+    "word": "ambition",
+    "shows": [
+     "https://en.wikipedia.org/wiki/Succession_(TV_series)",
+     "https://en.wikipedia.org/wiki/The_White_Lotus",
+     "https://en.wikipedia.org/wiki/Industry_(TV_series)",
+     "https://en.wikipedia.org/wiki/The_Studio_(TV_series)",
+     "https://en.wikipedia.org/wiki/The_Idol_(TV_series)",
+     "https://en.wikipedia.org/wiki/Animaniacs",
+     "https://en.wikipedia.org/wiki/DuckTales_(1987_TV_series)",
+     "https://en.wikipedia.org/wiki/Vinyl_(TV_series)",
+     "https://en.wikipedia.org/wiki/Mythic_Quest"
+    ]
+   },
+   "high": {
+    "word": "duty",
+    "shows": [
+     "https://en.wikipedia.org/wiki/Slow_Horses",
+     "https://en.wikipedia.org/wiki/The_Pitt",
+     "https://en.wikipedia.org/wiki/Silo_(TV_series)",
+     "https://en.wikipedia.org/wiki/Sunny_(TV_series)",
+     "https://en.wikipedia.org/wiki/24_(TV_series)",
+     "https://en.wikipedia.org/wiki/Matlock_(1986_TV_series)",
+     "https://en.wikipedia.org/wiki/ER_(TV_series)",
+     "https://en.wikipedia.org/wiki/Casualty_(TV_series)",
+     "https://en.wikipedia.org/wiki/Black_Mirror"
+    ]
+   }
+  },
+  "theme/fixed2/0": {
+   "clear": true,
+   "right": 10,
+   "of": 12,
+   "low": {
+    "word": "grief",
+    "shows": [
+     "https://en.wikipedia.org/wiki/Somebody_Somewhere_(TV_series)",
+     "https://en.wikipedia.org/wiki/Shrinking",
+     "https://en.wikipedia.org/wiki/Constellation_(TV_series)",
+     "https://en.wikipedia.org/wiki/Full_House",
+     "https://en.wikipedia.org/wiki/The_Vampire_Diaries",
+     "https://en.wikipedia.org/wiki/This_Is_Us",
+     "https://en.wikipedia.org/wiki/Ghost_Whisperer",
+     "https://en.wikipedia.org/wiki/Cold_Feet",
+     "https://en.wikipedia.org/wiki/Everwood"
+    ]
+   },
+   "high": {
+    "word": "ambition",
+    "shows": [
+     "https://en.wikipedia.org/wiki/For_All_Mankind_(TV_series)",
+     "https://en.wikipedia.org/wiki/Winning_Time:_The_Rise_of_the_Lakers_Dynasty",
+     "https://en.wikipedia.org/wiki/The_Studio_(TV_series)",
+     "https://en.wikipedia.org/wiki/Star_City_(TV_series)",
+     "https://en.wikipedia.org/wiki/Silicon_Valley_(TV_series)",
+     "https://en.wikipedia.org/wiki/Suits_(American_TV_series)",
+     "https://en.wikipedia.org/wiki/Benson_(TV_series)",
+     "https://en.wikipedia.org/wiki/30_Rock",
+     "https://en.wikipedia.org/wiki/Mythic_Quest"
+    ]
+   }
+  },
+  "theme/fixed2/1": {
+   "clear": true,
+   "right": 11,
+   "of": 12,
+   "low": {
+    "word": "justice",
+    "shows": [
+     "https://en.wikipedia.org/wiki/Silo_(TV_series)",
+     "https://en.wikipedia.org/wiki/A_Knight_of_the_Seven_Kingdoms_(TV_series)",
+     "https://en.wikipedia.org/wiki/Matlock_(1986_TV_series)",
+     "https://en.wikipedia.org/wiki/Perry_Mason_(1957_TV_series)",
+     "https://en.wikipedia.org/wiki/Line_of_Duty",
+     "https://en.wikipedia.org/wiki/Person_of_Interest_(TV_series)",
+     "https://en.wikipedia.org/wiki/Chuck_(TV_series)",
+     "https://en.wikipedia.org/wiki/His_Dark_Materials_(TV_series)",
+     "https://en.wikipedia.org/wiki/Tinker_Tailor_Soldier_Spy_(TV_series)"
+    ]
+   },
+   "high": {
+    "word": "friendship",
+    "shows": [
+     "https://en.wikipedia.org/wiki/For_All_Mankind_(TV_series)",
+     "https://en.wikipedia.org/wiki/The_White_Lotus",
+     "https://en.wikipedia.org/wiki/Somebody_Somewhere_(TV_series)",
+     "https://en.wikipedia.org/wiki/Winning_Time:_The_Rise_of_the_Lakers_Dynasty",
+     "https://en.wikipedia.org/wiki/The_Studio_(TV_series)",
+     "https://en.wikipedia.org/wiki/Red_Dwarf",
+     "https://en.wikipedia.org/wiki/Bob's_Burgers",
+     "https://en.wikipedia.org/wiki/Last_of_the_Summer_Wine",
+     "https://en.wikipedia.org/wiki/The_Drew_Carey_Show"
+    ]
+   }
+  },
+  "story/refit3/0": {
+   "clear": true,
+   "right": 12,
+   "of": 12,
+   "low": {
+    "word": "police",
+    "shows": [
+     "https://en.wikipedia.org/wiki/NCIS_(TV_series)",
+     "https://en.wikipedia.org/wiki/CSI:_Miami",
+     "https://en.wikipedia.org/wiki/The_Blacklist",
+     "https://en.wikipedia.org/wiki/Perry_Mason_(1957_TV_series)",
+     "https://en.wikipedia.org/wiki/Spooks_(TV_series)",
+     "https://en.wikipedia.org/wiki/Chicago_P.D._(TV_series)",
+     "https://en.wikipedia.org/wiki/The_Shield",
+     "https://en.wikipedia.org/wiki/A_Touch_of_Frost",
+     "https://en.wikipedia.org/wiki/Line_of_Duty"
+    ]
+   },
+   "high": {
+    "word": "family",
+    "shows": [
+     "https://en.wikipedia.org/wiki/Modern_Family",
+     "https://en.wikipedia.org/wiki/Full_House",
+     "https://en.wikipedia.org/wiki/7th_Heaven_(TV_series)",
+     "https://en.wikipedia.org/wiki/The_Golden_Girls",
+     "https://en.wikipedia.org/wiki/Cougar_Town",
+     "https://en.wikipedia.org/wiki/Trying_(TV_series)",
+     "https://en.wikipedia.org/wiki/Party_of_Five",
+     "https://en.wikipedia.org/wiki/Step_by_Step_(TV_series)",
+     "https://en.wikipedia.org/wiki/Parenthood_(2010_TV_series)"
+    ]
+   }
+  },
+  "story/refit3/1": {
+   "clear": true,
+   "right": 10,
+   "of": 12,
+   "low": {
+    "word": "playful",
+    "shows": [
+     "https://en.wikipedia.org/wiki/South_Park",
+     "https://en.wikipedia.org/wiki/Animaniacs_(2020_TV_series)",
+     "https://en.wikipedia.org/wiki/Star_Trek:_Strange_New_Worlds",
+     "https://en.wikipedia.org/wiki/Love,_Death_&_Robots",
+     "https://en.wikipedia.org/wiki/The_Orville",
+     "https://en.wikipedia.org/wiki/Mighty_Morphin_Power_Rangers",
+     "https://en.wikipedia.org/wiki/Teacup_(TV_series)",
+     "https://en.wikipedia.org/wiki/Sesame_Street",
+     "https://en.wikipedia.org/wiki/Tiswas"
+    ]
+   },
+   "high": {
+    "word": "emotional",
+    "shows": [
+     "https://en.wikipedia.org/wiki/The_Good_Wife",
+     "https://en.wikipedia.org/wiki/Nurse_Jackie",
+     "https://en.wikipedia.org/wiki/Dream_On_(TV_series)",
+     "https://en.wikipedia.org/wiki/The_Mary_Tyler_Moore_Show",
+     "https://en.wikipedia.org/wiki/Elizabeth_I_(2005_TV_series)",
+     "https://en.wikipedia.org/wiki/The_Big_C_(TV_series)",
+     "https://en.wikipedia.org/wiki/Ally_McBeal",
+     "https://en.wikipedia.org/wiki/The_Duchess_of_Duke_Street",
+     "https://en.wikipedia.org/wiki/Queen_of_the_South_(TV_series)"
+    ]
+   }
+  },
+  "story/refit3/2": {
+   "clear": true,
+   "right": 11,
+   "of": 12,
+   "low": {
+    "word": "everyday",
+    "shows": [
+     "https://en.wikipedia.org/wiki/Dalziel_and_Pascoe_(TV_series)",
+     "https://en.wikipedia.org/wiki/CSI:_Crime_Scene_Investigation",
+     "https://en.wikipedia.org/wiki/Castle_(TV_series)",
+     "https://en.wikipedia.org/wiki/Rizzoli_&_Isles",
+     "https://en.wikipedia.org/wiki/Inspector_Morse_(TV_series)",
+     "https://en.wikipedia.org/wiki/Three's_Company",
+     "https://en.wikipedia.org/wiki/Ally_McBeal",
+     "https://en.wikipedia.org/wiki/Hart_to_Hart",
+     "https://en.wikipedia.org/wiki/Ghosts_(American_TV_series)"
+    ]
+   },
+   "high": {
+    "word": "epic",
+    "shows": [
+     "https://en.wikipedia.org/wiki/The_Mandalorian",
+     "https://en.wikipedia.org/wiki/Game_of_Thrones",
+     "https://en.wikipedia.org/wiki/Buffy_the_Vampire_Slayer",
+     "https://en.wikipedia.org/wiki/Invincible_(TV_series)",
+     "https://en.wikipedia.org/wiki/See_(TV_series)",
+     "https://en.wikipedia.org/wiki/His_Dark_Materials_(TV_series)",
+     "https://en.wikipedia.org/wiki/Samurai_Jack",
+     "https://en.wikipedia.org/wiki/All_American_(TV_series)",
+     "https://en.wikipedia.org/wiki/Legacies_(TV_series)"
+    ]
+   }
+  },
+  "story/fixed3/0": {
+   "clear": true,
+   "right": 12,
+   "of": 12,
+   "low": {
+    "word": "mission",
+    "shows": [
+     "https://en.wikipedia.org/wiki/For_All_Mankind_(TV_series)",
+     "https://en.wikipedia.org/wiki/Slow_Horses",
+     "https://en.wikipedia.org/wiki/Silo_(TV_series)",
+     "https://en.wikipedia.org/wiki/Winning_Time:_The_Rise_of_the_Lakers_Dynasty",
+     "https://en.wikipedia.org/wiki/Star_City_(TV_series)",
+     "https://en.wikipedia.org/wiki/NCIS_(TV_series)",
+     "https://en.wikipedia.org/wiki/Spooks_(TV_series)",
+     "https://en.wikipedia.org/wiki/Suits_(American_TV_series)",
+     "https://en.wikipedia.org/wiki/Mission:_Impossible_(1966_TV_series)"
+    ]
+   },
+   "high": {
+    "word": "home",
+    "shows": [
+     "https://en.wikipedia.org/wiki/Shrinking",
+     "https://en.wikipedia.org/wiki/Constellation_(TV_series)",
+     "https://en.wikipedia.org/wiki/Gilmore_Girls",
+     "https://en.wikipedia.org/wiki/The_New_Adventures_of_Old_Christine",
+     "https://en.wikipedia.org/wiki/Full_House",
+     "https://en.wikipedia.org/wiki/Cougar_Town",
+     "https://en.wikipedia.org/wiki/Reba_(TV_series)",
+     "https://en.wikipedia.org/wiki/Mildred_Pierce_(miniseries)",
+     "https://en.wikipedia.org/wiki/Mum_(TV_series)"
+    ]
+   }
+  },
+  "story/fixed3/1": {
+   "clear": true,
+   "right": 12,
+   "of": 12,
+   "low": {
+    "word": "violent",
+    "shows": [
+     "https://en.wikipedia.org/wiki/House_of_the_Dragon",
+     "https://en.wikipedia.org/wiki/Perry_Mason_(2020_TV_series)",
+     "https://en.wikipedia.org/wiki/Game_of_Thrones",
+     "https://en.wikipedia.org/wiki/The_Boys_(TV_series)",
+     "https://en.wikipedia.org/wiki/Justified_(TV_series)",
+     "https://en.wikipedia.org/wiki/The_Handmaid's_Tale_(TV_series)",
+     "https://en.wikipedia.org/wiki/Foyle's_War",
+     "https://en.wikipedia.org/wiki/See_(TV_series)",
+     "https://en.wikipedia.org/wiki/His_Dark_Materials_(TV_series)"
+    ]
+   },
+   "high": {
+    "word": "workplace",
+    "shows": [
+     "https://en.wikipedia.org/wiki/The_White_Lotus",
+     "https://en.wikipedia.org/wiki/Severance_(TV_series)",
+     "https://en.wikipedia.org/wiki/The_Pitt",
+     "https://en.wikipedia.org/wiki/ER_(TV_series)",
+     "https://en.wikipedia.org/wiki/Red_Dwarf",
+     "https://en.wikipedia.org/wiki/Casualty_(TV_series)",
+     "https://en.wikipedia.org/wiki/The_Office_(American_TV_series)",
+     "https://en.wikipedia.org/wiki/2_Broke_Girls",
+     "https://en.wikipedia.org/wiki/St._Elsewhere"
+    ]
+   }
+  },
+  "story/fixed3/2": {
+   "clear": true,
+   "right": 11,
+   "of": 12,
+   "low": {
+    "word": "aspiring",
+    "shows": [
+     "https://en.wikipedia.org/wiki/For_All_Mankind_(TV_series)",
+     "https://en.wikipedia.org/wiki/Industry_(TV_series)",
+     "https://en.wikipedia.org/wiki/Winning_Time:_The_Rise_of_the_Lakers_Dynasty",
+     "https://en.wikipedia.org/wiki/Glee_(TV_series)",
+     "https://en.wikipedia.org/wiki/Entourage_(American_TV_series)",
+     "https://en.wikipedia.org/wiki/All_American_(TV_series)",
+     "https://en.wikipedia.org/wiki/Sports_Night",
+     "https://en.wikipedia.org/wiki/Dynasty_(2017_TV_series)",
+     "https://en.wikipedia.org/wiki/The_League"
+    ]
+   },
+   "high": {
+    "word": "investigating",
+    "shows": [
+     "https://en.wikipedia.org/wiki/Silo_(TV_series)",
+     "https://en.wikipedia.org/wiki/Sunny_(TV_series)",
+     "https://en.wikipedia.org/wiki/CSI:_Crime_Scene_Investigation",
+     "https://en.wikipedia.org/wiki/Perry_Mason_(1957_TV_series)",
+     "https://en.wikipedia.org/wiki/House_(TV_series)",
+     "https://en.wikipedia.org/wiki/Spooks_(TV_series)",
+     "https://en.wikipedia.org/wiki/Watchmen_(TV_series)",
+     "https://en.wikipedia.org/wiki/The_Mentalist",
+     "https://en.wikipedia.org/wiki/Cold_Case"
+    ]
+   }
+  },
+  "story/fixed2/0": {
+   "clear": true,
+   "right": 12,
+   "of": 12,
+   "low": {
+    "word": "mission",
+    "shows": [
+     "https://en.wikipedia.org/wiki/For_All_Mankind_(TV_series)",
+     "https://en.wikipedia.org/wiki/Slow_Horses",
+     "https://en.wikipedia.org/wiki/Silo_(TV_series)",
+     "https://en.wikipedia.org/wiki/Winning_Time:_The_Rise_of_the_Lakers_Dynasty",
+     "https://en.wikipedia.org/wiki/Star_City_(TV_series)",
+     "https://en.wikipedia.org/wiki/NCIS_(TV_series)",
+     "https://en.wikipedia.org/wiki/Spooks_(TV_series)",
+     "https://en.wikipedia.org/wiki/Suits_(American_TV_series)",
+     "https://en.wikipedia.org/wiki/Mission:_Impossible_(1966_TV_series)"
+    ]
+   },
+   "high": {
+    "word": "home",
+    "shows": [
+     "https://en.wikipedia.org/wiki/Shrinking",
+     "https://en.wikipedia.org/wiki/Constellation_(TV_series)",
+     "https://en.wikipedia.org/wiki/Gilmore_Girls",
+     "https://en.wikipedia.org/wiki/The_New_Adventures_of_Old_Christine",
+     "https://en.wikipedia.org/wiki/Full_House",
+     "https://en.wikipedia.org/wiki/Cougar_Town",
+     "https://en.wikipedia.org/wiki/Reba_(TV_series)",
+     "https://en.wikipedia.org/wiki/Mildred_Pierce_(miniseries)",
+     "https://en.wikipedia.org/wiki/Mum_(TV_series)"
+    ]
+   }
+  },
+  "story/fixed2/1": {
+   "clear": true,
+   "right": 11,
+   "of": 12,
+   "low": {
+    "word": "violent",
+    "shows": [
+     "https://en.wikipedia.org/wiki/House_of_the_Dragon",
+     "https://en.wikipedia.org/wiki/Perry_Mason_(2020_TV_series)",
+     "https://en.wikipedia.org/wiki/Game_of_Thrones",
+     "https://en.wikipedia.org/wiki/The_Boys_(TV_series)",
+     "https://en.wikipedia.org/wiki/Justified_(TV_series)",
+     "https://en.wikipedia.org/wiki/The_Handmaid's_Tale_(TV_series)",
+     "https://en.wikipedia.org/wiki/Foyle's_War",
+     "https://en.wikipedia.org/wiki/See_(TV_series)",
+     "https://en.wikipedia.org/wiki/His_Dark_Materials_(TV_series)"
+    ]
+   },
+   "high": {
+    "word": "workplace",
+    "shows": [
+     "https://en.wikipedia.org/wiki/The_White_Lotus",
+     "https://en.wikipedia.org/wiki/Severance_(TV_series)",
+     "https://en.wikipedia.org/wiki/The_Pitt",
+     "https://en.wikipedia.org/wiki/ER_(TV_series)",
+     "https://en.wikipedia.org/wiki/Red_Dwarf",
+     "https://en.wikipedia.org/wiki/Casualty_(TV_series)",
+     "https://en.wikipedia.org/wiki/The_Office_(American_TV_series)",
+     "https://en.wikipedia.org/wiki/2_Broke_Girls",
+     "https://en.wikipedia.org/wiki/St._Elsewhere"
+    ]
+   }
+  }
+ }
+}
