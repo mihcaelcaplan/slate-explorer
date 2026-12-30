@@ -18,7 +18,7 @@ async function start() {
   // An address may name a show from the full rosters, which only Patterns loads; the tooltip says so.
 
   const gone = ARCHIVE[store.get().tab]; // an old note may point at an archived tab
-  if (gone) store.set({ tab: gone.now, filters: gone.filters });
+  if (gone) store.set({ tab: gone.now, filters: gone.filters }, { quiet: true });
 
   const nav = h('nav', { 'aria-label': 'Tabs' });
   const older = h('details', { class: 'older' });
