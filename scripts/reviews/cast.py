@@ -1,19 +1,16 @@
 """Main cast of each first season and what they had done before it -> data/cast/<show>.json, data/cast/profiles.json
 
   cast.py --pages    reads show, performer and filmography pages from Wikipedia's bulk dump of 1 December 2026 (dump.py), resumes
-  cast.py --views    asks Wikimedia for monthly page views before the premiere (one page a request, resumes from the cache)
+  cast.py --views    samples Wikimedia's bulk hourly counts for readers before the premiere (hours.py), resumes
   cast.py            builds the files from the caches; asks for nothing
 
 Facts are credited work only; nothing about private life is read or stored. A profile is a kind of casting, judged from those
 facts by the rules below, with the inputs beside it. Profiles hold no names: a proposal may ask for a kind, never for a person.
 """
-import collections, datetime as D, glob, json, os, re, statistics, sys, time, urllib.error, urllib.parse, urllib.request
-import credits as C, dump, find as F
-from pull import AGENT
+import collections, datetime as D, glob, json, os, re, statistics, sys, time, urllib.parse
+import credits as C, dump, find as F, hours
 
-LEADS, TOP, OUT = 8, 4, os.path.join(F.ROOT, "data", "cast")
-VIEWS = "https://wikimedia.org/api/rest_v1/metrics/pageviews/per-article/en.wikipedia/all-access/user/{}/monthly/{}/{}"
-VPATH = os.path.join(F.CACHE, "views.json")
+LEADS, OUT = 8, os.path.join(F.ROOT, "data", "cast")
 LINK = r"\[\[([^\]|#]+)(?:\|([^\]]+))?\]\]"
 FAME = [(5000, "little known"), (30000, "known to some"), (100000, "well known"), (10 ** 9, "very well known")]       # page views a month before the premiere
 js = lambda p: json.load(open(p))
@@ -99,31 +96,10 @@ def alphabetical(c):
     last = [x["name"].split()[-1].lower() for x in c]; return len(c) >= 4 and last == sorted(last)      # such billing says nothing about who leads
 
 
-def front(c): return c if alphabetical(c) else c[:TOP]
-
-
 def window(premiere):
     """The 12 months that end two months before the premiere; Wikimedia counts start in July 2015."""
     end = (D.date.fromisoformat(premiere).replace(day=1) - D.timedelta(days=32)).replace(day=1); start = max(end.replace(year=end.year - 1), D.date(2015, 7, 1))
     return (start, end) if (end - start).days > 85 else None
-
-
-def fetch_views(todo):
-    store = js(VPATH) if os.path.exists(VPATH) else {}; todo = [t for t in dict.fromkeys(todo) if "|".join(map(str, t)) not in store]; print(len(todo), "to ask", flush=True); gap = 6            # without a contact address Wikimedia allows about 10 a minute
-    for n, (page, start, end) in enumerate(todo):
-        time.sleep(gap); url = VIEWS.format(urllib.parse.quote(page.replace(" ", "_"), safe=""), start.strftime("%Y%m%d00"), (end - D.timedelta(days=1)).strftime("%Y%m%d00"))
-        for i in range(8):
-            try:
-                with urllib.request.urlopen(urllib.request.Request(url, headers={"User-Agent": AGENT}), timeout=30) as r: got = [x["views"] for x in json.load(r)["items"]]; break
-            except urllib.error.HTTPError as e:
-                if e.code == 404: got = []; break
-                if e.code not in (429, 503): raise
-                time.sleep(int(e.headers.get("Retry-After") or 20) + 2 + 5 * i)
-            except (TimeoutError, urllib.error.URLError, ConnectionError): time.sleep(10)
-        else: raise SystemExit("Wikimedia keeps refusing. Try again later; do not work around it.")
-        store[f"{page}|{start}|{end}"] = got
-        if n % 10 == 0 or n == len(todo) - 1: json.dump(store, open(VPATH + ".new", "w")); os.replace(VPATH + ".new", VPATH); print(n, time.strftime("%T"), flush=True)
-    json.dump(store, open(VPATH, "w"))
 
 
 def kind(x, comedy):
@@ -147,13 +123,13 @@ def fame(x):
     v = x["views_before"]
     if v: return next(n for top, n in FAME if v["monthly_mean"] < top)
     if x["page"] is None: return "little known"
-    if x["views_asked"] and x["before"] and x["before"]["films"] + x["before"]["series"] <= 12: return "little known"      # no page under this title yet, and little work
+    if x["views_asked"] and x["before"] and x["before"]["films"] + x["before"]["series"] <= 30: return "little known"      # no reader in any sampled hour: no page yet. With more work than this the page may have been renamed
     return None
 
 
 def profile(cast, animated):
     """The kind of casting, as judged."""
-    face = front(cast); known = [x for x in face if x["fame"]]; order = [n for _, n in FAME]; level = lambda x: order.index(x["fame"]); v = [(x["views_before"] or {}).get("monthly_mean", 0) for x in known]
+    face = cast; known = [x for x in face if x["fame"]]; order = [n for _, n in FAME]; level = lambda x: order.index(x["fame"]); v = [(x["views_before"] or {}).get("monthly_mean", 0) for x in known]
     if not cast: return None
     if len(known) < max(1, len(face) * 0.7): shape = None
     elif len(known) == 1: shape = "one lead"
@@ -177,9 +153,9 @@ def main():
     if ask:
         got = read(people); read(sorted({s for p in got.values() if p and (s := C.subpage(p["text"], p["title"]))})); store = js(path)
     if "--views" in sys.argv:
-        order = sorted(cast, key=lambda s: todo[s]["list"] != "the 24")
-        fetch_views([(store[x["page"]]["title"], *w) for s in order if (w := window(todo[s]["premiere"])) for x in front(cast[s][0]) if x["page"] and store.get(x["page"])])
-    seen = js(VPATH) if os.path.exists(VPATH) else {}; os.makedirs(OUT, exist_ok=True); brief, waiting = {}, 0
+        ends = [w[1] for s in cast if (w := window(todo[s]["premiere"]))]; end = max(ends) - D.timedelta(days=1)
+        hours.fetch({t for c, _ in cast.values() for x in c if x["page"] and store.get(x["page"]) for t in (x["page"], store[x["page"]]["title"])}, (end.year, end.month))
+    seen = js(hours.PATH) if os.path.exists(hours.PATH) else dict(files={}, titles=[]); os.makedirs(OUT, exist_ok=True); brief, waiting = {}, 0
     for sid, (c, src) in cast.items():
         v = todo[sid]; year, w, out = int(v["premiere"][:4]), window(v["premiere"]), []
         if not c or src is None: continue
@@ -187,14 +163,14 @@ def main():
         for i, x in enumerate(c, 1):
             p = store.get(x["page"]) if x["page"] else None; real = p["title"] if p else None
             if real and re.search(r"\|\s*num_episodes\s*=|\{\{\s*(?:disambig|hndis|human name disambiguation|infobox television)\b", p["text"], re.I): continue        # not a person
-            sub = C.subpage(p["text"], real) if p else None; q = store.get(sub) if sub else None; key = f"{real}|{w[0]}|{w[1]}" if w else None
-            n = seen.get(key); b = C.before((q or p)["text"], year, bool(q)) if p else None
+            sub = C.subpage(p["text"], real) if p else None; q = store.get(sub) if sub else None; n = hours.estimate(seen, {real, x["page"]}, *w) if w and real in seen["titles"] else None
+            b = C.before((q or p)["text"], year, bool(q)) if p else None
             fact = {"tag": "fact", "source": "https://en.wikipedia.org/w/index.php?oldid=%d" % (q or p or src)["revid"], "date": (q or p or src)["fetched"]}
             r = dict(billing=i, name=x["name"], page=real, first_season=x["first_season"], calling=C.calling(p["text"]) if p else None, named_before=C.named(p["text"], year, F.plain) if p else [], before=b, views_asked=n is not None,
-                     views_before=dict(monthly_mean=round(statistics.mean(n)), months=len(n), start=str(w[0]), end=str(w[1])) if n else None)
+                     views_before=dict(monthly_mean=n[0], hours_sampled=n[1], readers_counted=n[2], start=str(w[0]), end=str(w[1])) if n and n[2] else None)
             r["fame"] = fame(r); r["kind"], r["marks"] = kind(r, v["comedy"])
             r["evidence"] = dict(before={"tag": "calculated", "method": "Rows of the film and television tables or lists dated before the premiere year. A main part is one the page calls main, lead or regular, or 8 or more episodes a year.", "source": fact["source"]}, calling={**fact, "reason": "Words from the page's first sentence as it stands today, so they may describe later fame."},
-                                 views_before={"tag": "fact", "source": "https://wikimedia.org/api/rest_v1/", "date": "2026-12-30", "reason": "Mean monthly readers of the English page before the premiere." if n else "No count under today's title: no page yet, or it was moved." if n == [] else "Wikimedia has no counts before July 2015." if not w else "Not asked: only the first four billed are asked for." if x not in front(c) else "Not asked yet."},
+                                 views_before={"tag": "calculated", "source": "https://dumps.wikimedia.org/other/pageviews/", "method": "Readers of the English page in one sampled hour of each month of the year that ends two months before the premiere, times 730. An estimate, good for the wide bands only." if n else "Wikimedia has no counts before July 2015." if not w else "Not read yet."},
                                  kind={"tag": "judged", "reason": "Sorted by the rules in scripts/reviews/cast.py from the counts beside it."}, fame={"tag": "judged", "reason": "Cut at 5,000, 30,000 and 100,000 readers a month; cut-offs chosen by hand."})
             out.append(r)
         if not out: continue

@@ -18,7 +18,7 @@ Run in this order, with Python and `scripts/embed/requirements.txt` plus `lxml`:
 | `parents.py` | checks and counts the earlier works critics name (`pairs.txt`) | `parents.json` |
 | `truth.py` | the same parents as a scoring set, with ids in the pools (`meant.txt`), beside what Wikipedia states (`stated.txt`) | `parent_truth.json` |
 | `alike.py` | is a child nearer to its parent than to other shows, in their reviews? 23 links | `alike.json` |
-| `cast.py`, `credits.py` | what each lead had done before the premiere, and the kind of casting that makes. 312 shows. **Reader counts are still arriving**, so most profiles cannot yet say how well known the cast was | `data/cast/` |
+| `cast.py`, `credits.py`, `dump.py`, `hours.py` | what each lead had done before the premiere, and the kind of casting that makes. 312 shows | `data/cast/` |
 
 **What is read.** Not paid outlets, not pages marked as not free, and not outlets whose robots file bars this script or
 `Claude-User`, or reserves text and data mining. One request at a time per outlet, 4 seconds apart. A refusal is remembered
@@ -48,6 +48,8 @@ weight, since the second was partly chosen because critics had named it. 17 pare
 facts are in `<show>.json`. Limits: billing order is not always who leads (alphabetical billing is marked); a page that does
 not mark seasons can list later regulars; `calling` uses today's words; a main part is only counted where the page says so,
 or for 8 or more episodes a year, so "first main part" can miss an unlabelled miniseries; stage work is not counted.
+Readers are an estimate from one bulk hourly file a month (`hours.py`): against 43 exact counts it correlates 0.99, runs 10%
+low and gives the same band 36 times. There are no counts before July 2015, so 56 older shows have no `shape`.
 Seven shows, mostly anthologies, list no regular cast and have no file.
 
 **Known limits.** Labels were given by a language model and await a person. The held-out set was scored a few times as

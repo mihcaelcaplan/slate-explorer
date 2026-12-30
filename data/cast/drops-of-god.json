@@ -21,7 +21,7 @@
       ],
       "named_before": [],
       "before": null,
-      "views_asked": false,
+      "views_asked": true,
       "views_before": null,
       "fame": null,
       "kind": "work before not listed",
@@ -39,10 +39,9 @@
           "reason": "Words from the page's first sentence as it stands today, so they may describe later fame."
         },
         "views_before": {
-          "tag": "fact",
-          "source": "https://wikimedia.org/api/rest_v1/",
-          "date": "2026-12-30",
-          "reason": "Not asked yet."
+          "tag": "calculated",
+          "source": "https://dumps.wikimedia.org/other/pageviews/",
+          "method": "Readers of the English page in one sampled hour of each month of the year that ends two months before the premiere, times 730. An estimate, good for the wide bands only."
         },
         "kind": {
           "tag": "judged",
@@ -99,9 +98,15 @@
         "main_parts_in_series": 21,
         "first_year": 1996
       },
-      "views_asked": false,
-      "views_before": null,
-      "fame": null,
+      "views_asked": true,
+      "views_before": {
+        "monthly_mean": 12836,
+        "hours_sampled": 12,
+        "readers_counted": 211,
+        "start": "2022-02-01",
+        "end": "2023-02-01"
+      },
+      "fame": "known to some",
       "kind": "series regular many times over",
       "marks": [
         "also a music performer"
@@ -119,10 +124,9 @@
           "reason": "Words from the page's first sentence as it stands today, so they may describe later fame."
         },
         "views_before": {
-          "tag": "fact",
-          "source": "https://wikimedia.org/api/rest_v1/",
-          "date": "2026-12-30",
-          "reason": "Not asked yet."
+          "tag": "calculated",
+          "source": "https://dumps.wikimedia.org/other/pageviews/",
+          "method": "Readers of the English page in one sampled hour of each month of the year that ends two months before the premiere, times 730. An estimate, good for the wide bands only."
         },
         "kind": {
           "tag": "judged",

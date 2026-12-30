@@ -352,5 +352,568 @@
    "source": "B",
    "kind": "story"
   }
+ ],
+ "A": [
+  {
+   "id": "one-to-many-leads",
+   "name": "One lead becomes a pair or group",
+   "description": "From a single central person to two or more who share the centre, up to a whole community. It is about how many people carry the story; if the number of storylines or cases changes instead, use one-story-to-many."
+  },
+  {
+   "id": "many-to-one-lead",
+   "name": "A group becomes one lead or pair",
+   "description": "From an ensemble, team or community to one person or one couple who carries the story. If the cast stays but separate cases merge into a single plot, use many-stories-to-one."
+  },
+  {
+   "id": "many-stories-to-one",
+   "name": "Many separate stories become one",
+   "description": "From a run of cases, episodes, topics or subplots to one continuing matter that everything serves. The count of plots changes, not the count of leads (many-to-one-lead)."
+  },
+  {
+   "id": "one-story-to-many",
+   "name": "One story becomes many separate ones",
+   "description": "From a single continuing plot or target to a string of cases, routine problems, pieces or topics. The count of plots changes, not the count of leads (one-to-many-leads)."
+  },
+  {
+   "id": "expert-to-novice",
+   "name": "The insider becomes an outsider or beginner",
+   "description": "From a lead who is skilled, established or privileged to one who is new, unqualified, overlooked or low in rank. It is about standing and competence; if the lead is mainly younger, use older-to-younger."
+  },
+  {
+   "id": "novice-to-expert",
+   "name": "The beginner becomes an insider or master",
+   "description": "From a lead who is new, ordinary or powerless to one who is trained, established, privileged or in charge. It is about where the lead stands from the start; if the change is that they are grown up rather than young, use younger-to-older."
+  },
+  {
+   "id": "older-to-younger",
+   "name": "The adults become young people",
+   "description": "From grown or older characters to children, teenagers or people just starting out in life. Choose it when age or stage of life is the point, not lack of skill (expert-to-novice)."
+  },
+  {
+   "id": "younger-to-older",
+   "name": "The young become adults or elders",
+   "description": "From children or young people to grown, ageing or parental characters, including a lead who now gives care instead of receiving it. Choose it when age or stage of life is the point, not skill or rank (novice-to-expert)."
+  },
+  {
+   "id": "centre-to-bystander",
+   "name": "The view shifts to someone alongside",
+   "description": "From the main actor, culprit or famous figure to a relative, companion, witness, minor character or other side of the same events. The events stay much the same and the eyes change; if a former onlooker is now the one hit, use onlooker-to-affected."
+  },
+  {
+   "id": "onlooker-to-affected",
+   "name": "The helper becomes the one in trouble",
+   "description": "From a lead who watches, judges, investigates or helps with other people's trouble to one who is the victim, the patient, the accused or the hunted. The lead's role in the trouble flips; if the lead still acts but now out of private grief or grievance, use duty-to-personal."
+  },
+  {
+   "id": "affected-to-pursuer",
+   "name": "The one in trouble becomes the pursuer",
+   "description": "From a lead who suffers, flees, hides or is suspected to one who investigates, fights back, decides or helps others. It is the reverse of onlooker-to-affected; if the lead was merely drifting or idle rather than in trouble, use chance-to-choice."
+  },
+  {
+   "id": "duty-to-personal",
+   "name": "A duty becomes a personal matter",
+   "description": "From an assignment, public struggle or general mission to a private motive such as a loss, a grudge, family or the lead's own past. The lead still acts, but the reason is now their own; if the obstacle is the lead's own character or mind, use outer-to-inner-conflict."
+  },
+  {
+   "id": "personal-to-public",
+   "name": "A private matter becomes a public one",
+   "description": "From one person's or family's concern to a threat, wrong or upheaval that touches many people or powerful institutions. It is about the reach of the conflict, not the number of leads (one-to-many-leads)."
+  },
+  {
+   "id": "outer-to-inner-conflict",
+   "name": "The trouble now comes from within",
+   "description": "From an outside enemy, event or misfortune to the lead's own flaw, desire, doubt, choices or identity. If the trouble comes from someone close rather than from the lead, use bond-to-rift."
+  },
+  {
+   "id": "inner-to-outer-conflict",
+   "name": "The trouble now comes from outside",
+   "description": "From the lead's own flaw, mood, guilt or choice to an enemy, accident, system or event that forces itself on them. It is about the source of the trouble; if what changes is only whether the lead sought the adventure, use choice-to-chance."
+  },
+  {
+   "id": "bond-to-rift",
+   "name": "A bond turns into conflict",
+   "description": "From people who are united, loving or cooperating to people who compete, quarrel, betray, exploit or drift apart. The relationship itself becomes the problem; if a new love story is simply added, use work-to-romance."
+  },
+  {
+   "id": "rift-to-bond",
+   "name": "Rivals or strangers form a bond",
+   "description": "From competition, estrangement or going it alone to people who join forces, share a home or an obligation, or support each other. The point is the tie that forms, not merely that there are more leads (one-to-many-leads)."
+  },
+  {
+   "id": "work-to-romance",
+   "name": "Love or private life takes over",
+   "description": "From work, a task or a shared pastime to romance, sex or domestic life as the main driver. If an existing relationship breaks or sours, use bond-to-rift."
+  },
+  {
+   "id": "choice-to-chance",
+   "name": "A chosen path becomes an accident",
+   "description": "From a lead who sets out on purpose to one who is swept in by coincidence, mistake, inheritance, a sudden arrival or a discovery. It is about how the story starts; if it is about who or what causes the continuing trouble, use inner-to-outer-conflict."
+  },
+  {
+   "id": "chance-to-choice",
+   "name": "An accident becomes a chosen pursuit",
+   "description": "From a lead who drifts, waits or has things happen to them to one who deliberately pursues a goal, quest, plan or contest. If the lead was already a victim or suspect and now strikes back, use affected-to-pursuer."
+  },
+  {
+   "id": "event-to-aftermath",
+   "name": "The event gives way to its aftermath",
+   "description": "From the event or its first days to a later point: living with it, looking back on it, or a next generation. The story's place in time moves later; if it is a continuation of an earlier show with its characters, use new-to-known-work."
+  },
+  {
+   "id": "aftermath-to-beginning",
+   "name": "The story starts earlier, before the outcome",
+   "description": "From the aftermath or the finished state to the build-up, the origin, or the event itself as it happens. The story's place in time moves earlier; if a whole life shrinks to one stretch of it, use wide-to-narrow-span."
+  },
+  {
+   "id": "wide-to-narrow-span",
+   "name": "A long span shrinks to one moment",
+   "description": "From a whole life, many years or a broad survey to one night, crisis, deadline or phase. The amount of time or ground covered shrinks, while in many-stories-to-one separate plots merge."
+  },
+  {
+   "id": "open-to-confined",
+   "name": "Free movement becomes confinement or hiding",
+   "description": "From a lead who moves and acts openly to one who is locked in, stranded, bound by strict rules, or forced to act under a false identity. It is about limits on where the lead can go or who they can be, not about being hurt or hunted (onlooker-to-affected)."
+  },
+  {
+   "id": "new-to-known-work",
+   "name": "A new work builds on another",
+   "description": "From a stand-alone invention to a remake, continuation, offshoot or retelling of an existing show, story or real case. Choose it when the tie to earlier material is the point; if only the tone or format changes, use plain-to-stylised-telling."
+  },
+  {
+   "id": "plain-to-stylised-telling",
+   "name": "Straight telling becomes mocking or unusual",
+   "description": "From playing the matter straight to parody, darkness, exaggeration or an unusual format such as interviews, imagined scenes, one performer in many roles or audience choice. The change is in how it is presented, not in what it is based on (new-to-known-work)."
+  }
+ ],
+ "B": [
+  {
+   "id": "group-to-one",
+   "name": "A group becomes one lead",
+   "description": "From a story shared by many people to one that rests on a single person. Only the number of leads shrinks; if the point is that this person is new to the place, use settled-to-newcomer."
+  },
+  {
+   "id": "one-to-group",
+   "name": "One lead becomes a group",
+   "description": "From one person, one pair or one household to three or more people, a team or many separate lives sharing the focus. If the focus lands on exactly two people, use focus-to-bond."
+  },
+  {
+   "id": "focus-to-bond",
+   "name": "A bond between two takes the centre",
+   "description": "From a lone lead or a wide cast to two people whose partnership, love or friendship carries the story. If the two are mainly set against each other, use allies-to-opponents."
+  },
+  {
+   "id": "top-to-bottom",
+   "name": "From those in charge to those below",
+   "description": "From the leader, expert or powerful figure to the staff, followers, helpers or overlooked people around them. It is about rank, not about how long someone has been there (settled-to-newcomer)."
+  },
+  {
+   "id": "bottom-to-top",
+   "name": "From those below to those in charge",
+   "description": "From ordinary or low-ranking people to someone who holds, or is handed, power, command or high standing. If the person is still working their way up, use loss-to-climb or drift-to-purpose."
+  },
+  {
+   "id": "settled-to-newcomer",
+   "name": "An insider gives way to a newcomer",
+   "description": "From people who already belong or know the ropes to a beginner, outsider or stranger entering their world. If the newcomer is dragged in against their will, use choice-to-compulsion."
+  },
+  {
+   "id": "newcomer-to-veteran",
+   "name": "A beginner gives way to a veteran",
+   "description": "From someone young, new or just starting to someone experienced, established, retired or past their best. It is about experience, not about rank (bottom-to-top)."
+  },
+  {
+   "id": "unrelated-to-family",
+   "name": "Family ties replace other ties",
+   "description": "From colleagues, friends, strangers or lovers to parents, children, siblings or other relatives as the relationship that matters. If a relative matters only as the reason for taking on a task, use duty-to-personal."
+  },
+  {
+   "id": "family-to-unrelated",
+   "name": "Other ties replace family ties",
+   "description": "From relatives or one household to friends, colleagues or strangers who are linked by chance, a shared place or a shared aim. If only the number of people grows, use one-to-group."
+  },
+  {
+   "id": "choice-to-compulsion",
+   "name": "A free choice becomes forced",
+   "description": "From a lead who chooses the path to one who is coerced, trapped, punished or pushed into it by others or by need. If something is simply taken away and nothing is demanded, use climb-to-loss."
+  },
+  {
+   "id": "drift-to-purpose",
+   "name": "Being swept along becomes deliberate action",
+   "description": "From a lead who endures, drifts, stumbles in or is recruited to one who sets a goal and acts on it unprompted. If the goal is to recover from a setback, use loss-to-climb."
+  },
+  {
+   "id": "duty-to-personal",
+   "name": "A task becomes personal",
+   "description": "From an assignment, a routine job or other people's problems to a matter that touches the lead's own past, loved ones or wounds. If the danger comes from someone close or from the lead's own mind, use outside-to-inside."
+  },
+  {
+   "id": "private-to-public",
+   "name": "A private matter becomes a public one",
+   "description": "From feelings, home life or a personal concern to work, an institution, a community or the whole of society. It is about the reach of the subject, not the number of leads (one-to-group)."
+  },
+  {
+   "id": "outside-to-inside",
+   "name": "The threat moves inside",
+   "description": "From an outside enemy, accident or pressure to trouble that comes from within: a friend, a relative, the group itself, or the lead's own mind, memory or body. If no threat is involved and the matter only becomes closer to home, use duty-to-personal."
+  },
+  {
+   "id": "ordinary-to-danger",
+   "name": "Ordinary or light troubles turn dangerous",
+   "description": "From everyday life, small problems or a playful tone to a sudden shock, an outside attack, violence or serious peril. If the damage is a lost position or person rather than danger, use climb-to-loss."
+  },
+  {
+   "id": "danger-to-ordinary",
+   "name": "Drama gives way to everyday life",
+   "description": "From crisis, danger, extraordinary events or a grave tone to daily problems, realistic efforts or laughs. It is the reverse of ordinary-to-danger."
+  },
+  {
+   "id": "climb-to-loss",
+   "name": "A rise becomes a fall",
+   "description": "From gaining, succeeding or being secure to losing a person, a livelihood, a reputation or a position, or struggling to hang on to it. If the story is mainly about recovering afterwards, use loss-to-climb."
+  },
+  {
+   "id": "loss-to-climb",
+   "name": "A fall becomes a climb",
+   "description": "From decline, defeat or comfortable standing still to building, repairing, proving oneself or winning something back. The lead starts low or damaged; if the lead merely gains a clear aim, use drift-to-purpose."
+  },
+  {
+   "id": "innocent-to-culprit",
+   "name": "The wronged become the wrongdoers",
+   "description": "From a victim, investigator or decent person to someone who did the wrong, takes part in it or is openly selfish. The moral side of the lead changes; if two sides are shown against each other, use allies-to-opponents."
+  },
+  {
+   "id": "culprit-to-righter",
+   "name": "The focus moves to righting wrongs",
+   "description": "From those who do wrong, scheme or merely suffer it to someone honest who exposes, pursues, defends or avenges. It is the reverse of innocent-to-culprit; if what matters is that the facts are unknown, use known-to-mystery."
+  },
+  {
+   "id": "known-to-mystery",
+   "name": "Something known becomes a mystery",
+   "description": "From a situation whose causes, people or rules are clear to one where the truth is hidden, forgotten or doubted and has to be found out. If the lead is the one keeping the secret, choose by what the secret does to them instead."
+  },
+  {
+   "id": "allies-to-opponents",
+   "name": "Harmony becomes a clash of sides",
+   "description": "From people who get along, share a side or accept the order to rivals, divided loyalties or opposing camps contesting something. If one of their own turns into the danger, use outside-to-inside."
+  },
+  {
+   "id": "event-to-aftermath",
+   "name": "The events give way to their aftermath",
+   "description": "From living through something as it happens to a later time: looking back on it, coping long afterwards, or returning to the same people or place years on. If the time moves earlier, use later-to-beginning."
+  },
+  {
+   "id": "later-to-beginning",
+   "name": "The story goes back to the beginning",
+   "description": "From an established state or a long-finished event to how it started: origins, early years, or the crisis while it is still unfolding. It is the reverse of event-to-aftermath."
+  },
+  {
+   "id": "same-setup-moved",
+   "name": "The same setup, new people or place",
+   "description": "From the original version to a remake, successor or transplant that keeps the premise and changes the cast, country, era or surroundings. Use it only when the premise itself is largely unchanged."
+  },
+  {
+   "id": "form-remade",
+   "name": "The way of telling changes",
+   "description": "From one format to another: separate episodes to one continuous story or the reverse, a long stretch to a single day, invented scenes to real people or improvisation. Use it when the difference lies in how it is told, not in who or what it is about."
+  }
+ ],
+ "M": [
+  {
+   "id": "one-to-many-leads",
+   "name": "One lead becomes a pair or group",
+   "description": "From one central person to two or more who share the centre, up to a whole community. If the point is the tie that forms between them, use rift-to-bond.",
+   "axis": "leads",
+   "kind": "story",
+   "source": "A, B, roster",
+   "needs": "one lead"
+  },
+  {
+   "id": "many-to-one-lead",
+   "name": "A group becomes one lead",
+   "description": "From an ensemble, team, community or pair to one person who carries the story. If the cast stays but separate cases merge into one plot, use many-stories-to-one.",
+   "axis": "leads",
+   "kind": "story",
+   "source": "A, B, roster",
+   "needs": "a group or pair"
+  },
+  {
+   "id": "insider-to-newcomer",
+   "name": "The insider becomes an outsider or beginner",
+   "description": "From a lead who is skilled, established, privileged or in charge to one who is new, unqualified, overlooked or low in rank. If the point is that the lead is younger, use grown-to-young.",
+   "axis": "standing",
+   "kind": "story",
+   "source": "A, B, roster",
+   "needs": "someone established or in charge"
+  },
+  {
+   "id": "newcomer-to-insider",
+   "name": "The beginner becomes an insider or master",
+   "description": "From a lead who is new, ordinary or powerless to one who is experienced, privileged or in charge. If the point is that the lead is older, use young-to-grown.",
+   "axis": "standing",
+   "kind": "story",
+   "source": "A, B, roster",
+   "needs": "a beginner or someone powerless"
+  },
+  {
+   "id": "grown-to-young",
+   "name": "The adults become young people",
+   "description": "From grown characters to children, teenagers or people just starting out in life. Only when age or stage of life is the point.",
+   "axis": "age",
+   "kind": "story",
+   "source": "A, roster",
+   "needs": "adult leads"
+  },
+  {
+   "id": "young-to-grown",
+   "name": "The young become adults or elders",
+   "description": "From children or young people to grown, ageing or parental characters. Only when age or stage of life is the point.",
+   "axis": "age",
+   "kind": "story",
+   "source": "A, roster",
+   "needs": "young leads"
+  },
+  {
+   "id": "centre-to-bystander",
+   "name": "The view shifts to someone alongside",
+   "description": "From the main actor, culprit or famous figure to a relative, companion, witness, servant or the other side of the same events. The events stay much the same; the eyes change.",
+   "axis": "whose eyes",
+   "kind": "story",
+   "source": "A",
+   "needs": "a central figure others live beside"
+  },
+  {
+   "id": "helper-to-implicated",
+   "name": "The one looking in becomes the one in trouble",
+   "description": "From a lead who investigates, judges, helps or watches other people's trouble to one who is the victim, the accused, the hunted or the wrongdoer.",
+   "axis": "side of the trouble",
+   "kind": "story",
+   "source": "A, B, roster",
+   "needs": "someone who investigates, judges or helps"
+  },
+  {
+   "id": "implicated-to-pursuer",
+   "name": "The one in trouble becomes the one who acts",
+   "description": "From a lead who suffers, flees, is suspected or did wrong to one who investigates, fights back, defends or sets things right. If the lead was merely idle, use drift-to-purpose.",
+   "axis": "side of the trouble",
+   "kind": "story",
+   "source": "A, B, roster",
+   "needs": "a victim, suspect or wrongdoer"
+  },
+  {
+   "id": "public-to-personal",
+   "name": "A duty or public matter becomes personal",
+   "description": "From an assignment, a job or a struggle of society to the lead's own loss, grudge, past, or the lives of a few people. If trouble starts to come from someone close or from the lead's own mind, use outside-to-inside.",
+   "axis": "reach",
+   "kind": "story",
+   "source": "A, B, roster",
+   "needs": "a job, mission or public struggle"
+  },
+  {
+   "id": "personal-to-public",
+   "name": "A private matter becomes a public one",
+   "description": "From one person's or family's concern to work, institutions or an upheaval that touches many. It is about the reach of the conflict, not the number of leads.",
+   "axis": "reach",
+   "kind": "story",
+   "source": "A, B, roster",
+   "needs": "a private concern"
+  },
+  {
+   "id": "outside-to-inside",
+   "name": "The trouble now comes from within",
+   "description": "From an outside enemy, accident or pressure to the lead's own mind, flaw or body, or to a friend, a relative or the group itself.",
+   "axis": "source of trouble",
+   "kind": "story",
+   "source": "A, B",
+   "needs": "an outside enemy or pressure"
+  },
+  {
+   "id": "inside-to-outside",
+   "name": "The trouble now comes from outside",
+   "description": "From the lead's own flaw, mood, guilt or choices, or trouble among the leads, to an enemy, accident, system or event that forces itself on them.",
+   "axis": "source of trouble",
+   "kind": "story",
+   "source": "A",
+   "needs": "a lead who is their own problem"
+  },
+  {
+   "id": "bond-to-rift",
+   "name": "A bond turns into conflict",
+   "description": "From people who are united, loving or cooperating to people who compete, betray, exploit or drift apart, or to opposing camps.",
+   "axis": "between people",
+   "kind": "story",
+   "source": "A, B",
+   "needs": "people on one side"
+  },
+  {
+   "id": "rift-to-bond",
+   "name": "Rivals or strangers form a bond",
+   "description": "From competition, estrangement or going it alone to a partnership, friendship or love that carries the story.",
+   "axis": "between people",
+   "kind": "story",
+   "source": "A, B",
+   "needs": "rivals, strangers or a loner"
+  },
+  {
+   "id": "ties-to-family",
+   "name": "Family and private life take over",
+   "description": "From colleagues, work, friends or strangers to parents, children, siblings, a household or a love life as what matters.",
+   "axis": "kind of tie",
+   "kind": "story",
+   "source": "A in part, B",
+   "needs": "colleagues, friends or strangers"
+  },
+  {
+   "id": "family-to-other-ties",
+   "name": "Other ties replace family",
+   "description": "From relatives or one household to friends, colleagues or strangers linked by chance, a place or a shared aim.",
+   "axis": "kind of tie",
+   "kind": "story",
+   "source": "B",
+   "needs": "a family or household"
+  },
+  {
+   "id": "choice-to-forced",
+   "name": "A free choice becomes forced",
+   "description": "From a lead who chooses the path to one who is swept in by accident, coerced, trapped, stranded, confined or made to hide.",
+   "axis": "will",
+   "kind": "story",
+   "source": "A, B",
+   "needs": "a lead who acts freely"
+  },
+  {
+   "id": "drift-to-purpose",
+   "name": "Being swept along becomes deliberate action",
+   "description": "From a lead who drifts, waits, is recruited or has things happen to them to one who sets a goal and pursues it. If the goal is to recover from a setback, use loss-to-climb.",
+   "axis": "will",
+   "kind": "story",
+   "source": "A, B",
+   "needs": "a lead who drifts or is pushed"
+  },
+  {
+   "id": "ordinary-to-danger",
+   "name": "Ordinary troubles turn dangerous",
+   "description": "From everyday life, small problems or play to violence, crime or serious peril. If the damage is a lost person or position, use climb-to-loss; if the danger is unreal, use real-to-impossible.",
+   "axis": "danger",
+   "kind": "story",
+   "source": "B, roster",
+   "needs": "everyday life"
+  },
+  {
+   "id": "danger-to-ordinary",
+   "name": "Danger gives way to everyday life",
+   "description": "From crisis, crime or extraordinary events to daily problems, small efforts and laughs.",
+   "axis": "danger",
+   "kind": "story",
+   "source": "B, roster",
+   "needs": "danger or crisis"
+  },
+  {
+   "id": "climb-to-loss",
+   "name": "A rise becomes a fall",
+   "description": "From gaining, chasing success or being secure to losing a person, a livelihood or a reputation, or struggling to hang on.",
+   "axis": "fortune",
+   "kind": "story",
+   "source": "B, roster",
+   "needs": "someone rising or secure"
+  },
+  {
+   "id": "loss-to-climb",
+   "name": "A fall becomes a climb",
+   "description": "From grief, decline or defeat to building, repairing, proving oneself or winning something back.",
+   "axis": "fortune",
+   "kind": "story",
+   "source": "B, roster",
+   "needs": "someone low, grieving or defeated"
+  },
+  {
+   "id": "known-to-mystery",
+   "name": "Something known becomes a mystery",
+   "description": "From a situation whose causes, people or rules are clear to one where the truth is hidden, forgotten or doubted and has to be found out.",
+   "axis": "knowledge",
+   "kind": "story",
+   "source": "B",
+   "needs": "causes that are plain"
+  },
+  {
+   "id": "real-to-impossible",
+   "name": "The real world gains something impossible",
+   "description": "From a world that works like ours to one with an unnatural being, device, ability, place or rule.",
+   "axis": "rules of the world",
+   "kind": "story",
+   "source": "roster",
+   "needs": "a realistic world"
+  },
+  {
+   "id": "impossible-to-real",
+   "name": "The impossible gives way to the real world",
+   "description": "From a world with an unnatural being, device, ability or rule to one that works like ours.",
+   "axis": "rules of the world",
+   "kind": "story",
+   "source": "roster",
+   "needs": "an impossible element"
+  },
+  {
+   "id": "event-to-aftermath",
+   "name": "The event gives way to its aftermath",
+   "description": "From living through something as it happens to a later time: coping long afterwards, looking back, a next generation.",
+   "axis": "time",
+   "kind": "story",
+   "source": "A, B, roster",
+   "needs": "an event under way"
+  },
+  {
+   "id": "aftermath-to-beginning",
+   "name": "The story starts earlier",
+   "description": "From an established state, a finished event or its aftermath to the origin, the build-up or the event as it happens.",
+   "axis": "time",
+   "kind": "story",
+   "source": "A, B, roster in part",
+   "needs": "an outcome or settled state"
+  },
+  {
+   "id": "one-story-to-many",
+   "name": "One story becomes many separate ones",
+   "description": "From a single continuing plot with the same people to a string of cases, episodes, pieces or new people each time.",
+   "axis": "form",
+   "kind": "format",
+   "source": "A, roster",
+   "needs": "one continuing plot"
+  },
+  {
+   "id": "many-stories-to-one",
+   "name": "Many separate stories become one",
+   "description": "From a run of cases, sketches or episodes to one continuing matter that everything serves.",
+   "axis": "form",
+   "kind": "format",
+   "source": "A, roster",
+   "needs": "separate cases or pieces"
+  },
+  {
+   "id": "wide-to-narrow-span",
+   "name": "A long span shrinks to one moment",
+   "description": "From a whole life, many years or a broad survey to one night, crisis, deadline or phase.",
+   "axis": "form",
+   "kind": "format",
+   "source": "A",
+   "needs": "years or a broad survey"
+  },
+  {
+   "id": "straight-to-stylised",
+   "name": "The way of telling changes",
+   "description": "From playing it straight to parody, exaggeration, interviews, performers as themselves, one performer in many roles, or a retelling of real people.",
+   "axis": "form",
+   "kind": "format",
+   "source": "A, B, roster in part",
+   "needs": "a straight telling"
+  },
+  {
+   "id": "same-setup-moved",
+   "name": "The same setup, new people or place",
+   "description": "A remake, successor, offshoot or transplant that keeps the premise and changes the cast, country, era or surroundings. Only when the premise itself is largely unchanged.",
+   "axis": "form",
+   "kind": "format",
+   "source": "A, B",
+   "needs": "any premise"
+  }
  ]
 }

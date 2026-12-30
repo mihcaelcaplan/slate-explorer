@@ -37,10 +37,9 @@
           "reason": "Words from the page's first sentence as it stands today, so they may describe later fame."
         },
         "views_before": {
-          "tag": "fact",
-          "source": "https://wikimedia.org/api/rest_v1/",
-          "date": "2026-12-30",
-          "reason": "Not asked yet."
+          "tag": "calculated",
+          "source": "https://dumps.wikimedia.org/other/pageviews/",
+          "method": "Not read yet."
         },
         "kind": {
           "tag": "judged",
@@ -69,8 +68,9 @@
       },
       "views_asked": true,
       "views_before": {
-        "monthly_mean": 8366,
-        "months": 12,
+        "monthly_mean": 7787,
+        "hours_sampled": 12,
+        "readers_counted": 128,
         "start": "2021-01-01",
         "end": "2022-01-01"
       },
@@ -90,10 +90,9 @@
           "reason": "Words from the page's first sentence as it stands today, so they may describe later fame."
         },
         "views_before": {
-          "tag": "fact",
-          "source": "https://wikimedia.org/api/rest_v1/",
-          "date": "2026-12-30",
-          "reason": "Mean monthly readers of the English page before the premiere."
+          "tag": "calculated",
+          "source": "https://dumps.wikimedia.org/other/pageviews/",
+          "method": "Readers of the English page in one sampled hour of each month of the year that ends two months before the premiere, times 730. An estimate, good for the wide bands only."
         },
         "kind": {
           "tag": "judged",
@@ -131,8 +130,9 @@
       },
       "views_asked": true,
       "views_before": {
-        "monthly_mean": 2040,
-        "months": 12,
+        "monthly_mean": 2372,
+        "hours_sampled": 12,
+        "readers_counted": 39,
         "start": "2021-01-01",
         "end": "2022-01-01"
       },
@@ -152,10 +152,9 @@
           "reason": "Words from the page's first sentence as it stands today, so they may describe later fame."
         },
         "views_before": {
-          "tag": "fact",
-          "source": "https://wikimedia.org/api/rest_v1/",
-          "date": "2026-12-30",
-          "reason": "Mean monthly readers of the English page before the premiere."
+          "tag": "calculated",
+          "source": "https://dumps.wikimedia.org/other/pageviews/",
+          "method": "Readers of the English page in one sampled hour of each month of the year that ends two months before the premiere, times 730. An estimate, good for the wide bands only."
         },
         "kind": {
           "tag": "judged",
@@ -193,10 +192,9 @@
           "reason": "Words from the page's first sentence as it stands today, so they may describe later fame."
         },
         "views_before": {
-          "tag": "fact",
-          "source": "https://wikimedia.org/api/rest_v1/",
-          "date": "2026-12-30",
-          "reason": "Not asked yet."
+          "tag": "calculated",
+          "source": "https://dumps.wikimedia.org/other/pageviews/",
+          "method": "Not read yet."
         },
         "kind": {
           "tag": "judged",
@@ -226,8 +224,9 @@
       },
       "views_asked": true,
       "views_before": {
-        "monthly_mean": 10829,
-        "months": 12,
+        "monthly_mean": 10889,
+        "hours_sampled": 12,
+        "readers_counted": 179,
         "start": "2021-01-01",
         "end": "2022-01-01"
       },
@@ -247,10 +246,9 @@
           "reason": "Words from the page's first sentence as it stands today, so they may describe later fame."
         },
         "views_before": {
-          "tag": "fact",
-          "source": "https://wikimedia.org/api/rest_v1/",
-          "date": "2026-12-30",
-          "reason": "Mean monthly readers of the English page before the premiere."
+          "tag": "calculated",
+          "source": "https://dumps.wikimedia.org/other/pageviews/",
+          "method": "Readers of the English page in one sampled hour of each month of the year that ends two months before the premiere, times 730. An estimate, good for the wide bands only."
         },
         "kind": {
           "tag": "judged",
@@ -295,10 +293,9 @@
           "reason": "Words from the page's first sentence as it stands today, so they may describe later fame."
         },
         "views_before": {
-          "tag": "fact",
-          "source": "https://wikimedia.org/api/rest_v1/",
-          "date": "2026-12-30",
-          "reason": "No count under today's title: no page yet, or it was moved."
+          "tag": "calculated",
+          "source": "https://dumps.wikimedia.org/other/pageviews/",
+          "method": "Readers of the English page in one sampled hour of each month of the year that ends two months before the premiere, times 730. An estimate, good for the wide bands only."
         },
         "kind": {
           "tag": "judged",
@@ -349,8 +346,9 @@
       },
       "views_asked": true,
       "views_before": {
-        "monthly_mean": 55614,
-        "months": 12,
+        "monthly_mean": 46659,
+        "hours_sampled": 12,
+        "readers_counted": 767,
         "start": "2021-01-01",
         "end": "2022-01-01"
       },
@@ -372,10 +370,9 @@
           "reason": "Words from the page's first sentence as it stands today, so they may describe later fame."
         },
         "views_before": {
-          "tag": "fact",
-          "source": "https://wikimedia.org/api/rest_v1/",
-          "date": "2026-12-30",
-          "reason": "Mean monthly readers of the English page before the premiere."
+          "tag": "calculated",
+          "source": "https://dumps.wikimedia.org/other/pageviews/",
+          "method": "Readers of the English page in one sampled hour of each month of the year that ends two months before the premiere, times 730. An estimate, good for the wide bands only."
         },
         "kind": {
           "tag": "judged",
@@ -404,12 +401,13 @@
       },
       "views_asked": true,
       "views_before": {
-        "monthly_mean": 5059,
-        "months": 12,
+        "monthly_mean": 4806,
+        "hours_sampled": 12,
+        "readers_counted": 79,
         "start": "2021-01-01",
         "end": "2022-01-01"
       },
-      "fame": "known to some",
+      "fame": "little known",
       "kind": "working actor, earlier main parts not stated",
       "marks": [],
       "evidence": {
@@ -425,10 +423,9 @@
           "reason": "Words from the page's first sentence as it stands today, so they may describe later fame."
         },
         "views_before": {
-          "tag": "fact",
-          "source": "https://wikimedia.org/api/rest_v1/",
-          "date": "2026-12-30",
-          "reason": "Mean monthly readers of the English page before the premiere."
+          "tag": "calculated",
+          "source": "https://dumps.wikimedia.org/other/pageviews/",
+          "method": "Readers of the English page in one sampled hour of each month of the year that ends two months before the premiere, times 730. An estimate, good for the wide bands only."
         },
         "kind": {
           "tag": "judged",

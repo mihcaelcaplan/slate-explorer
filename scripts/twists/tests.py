@@ -67,22 +67,22 @@ def forms(d, st):
     """name -> sort -> (first model, second model, children, parents, batches). Only children written up for both sorts."""
     R = d["R"]; out = {}
     get = lambda c, p: st.get(words.key(R[c]["text"], R[p]["text"]))
-    kids = [c for c in d["kids"] if get(c, d["found"][c][0]) and get(c, d["random"][c])] or d["kids"]
+    kids = [c for c in d["kids"] if get(c, d["parent"][c]) and get(c, d["random"][c])] or d["kids"]
     U = {m: unit(v - v.mean(0)) for m, v in d["V"].items()}; m0, m1 = "minilm", "bge-small"
     for sort in ("real", "random"):
-        P = [d["found"][c][0] if sort == "real" else d["random"][c] for c in kids]
+        P = [d["parent"][c] if sort == "real" else d["random"][c] for c in kids]
         out.setdefault("arithmetic, one parent", {})[sort] = (*(U[m][kids] - U[m][P] for m in (m0, m1)), kids, P, None)
         rows = [get(c, p) for c, p in zip(kids, P)]
         if all(rows):
             for f in ("move", "twist"):
                 T = [r[f] for r in rows]; T = [t.split(", but ", 1)[1] if f == "twist" else t for t in T]
                 out.setdefault(f"words, {f}", {})[sort] = (*(pool.embed(m, T) for m in (m0, m1)), kids, P, [r["batch"] for r in rows])
-    P3 = [d["found"][c] for c in kids]
+    P3 = [[p for p, _ in d["ranked"][c]] for c in kids]
     rng = np.random.default_rng(3); Q3 = [rng.choice(np.flatnonzero(d["B"][c]), 3, replace=False) for c in kids]
     for sort, PP in (("real", P3), ("random", Q3)):
         out.setdefault("arithmetic, three parents", {})[sort] = (*(np.stack([U[m][c] - U[m][list(p)].mean(0) for c, p in zip(kids, PP)]) for m in (m0, m1)), kids, [p[0] for p in PP], None)
-    out["control: the child alone"] = {"real": (U[m0][kids], U[m1][kids], kids, [d["found"][c][0] for c in kids], None)}
-    out["control: the parent alone"] = {"real": (U[m0][[d["found"][c][0] for c in kids]] + 1e-4 * rng.normal(size=(len(kids), 384)), U[m1][[d["found"][c][0] for c in kids]] + 1e-4 * rng.normal(size=(len(kids), 384)), kids, [d["found"][c][0] for c in kids], None)}
+    out["control: the child alone"] = {"real": (U[m0][kids], U[m1][kids], kids, [d["parent"][c] for c in kids], None)}
+    out["control: the parent alone"] = {"real": (U[m0][[d["parent"][c] for c in kids]] + 1e-4 * rng.normal(size=(len(kids), 384)), U[m1][[d["parent"][c] for c in kids]] + 1e-4 * rng.normal(size=(len(kids), 384)), kids, [d["parent"][c] for c in kids], None)}
     return out, kids
 
 

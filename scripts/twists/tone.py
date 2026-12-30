@@ -20,7 +20,7 @@ def readings():
 
 
 def look(T, r):
-    x = T["shows"].get(r["id"]) or T["shows"].get(r["sid"]) if r["source"] == "roster" else T["shows"].get(r["id"]) or T["shows"].get(r["id"].replace("/", "-"))
+    x = T["shows"].get(r["id"]) or T["shows"].get(r["sid"]) if r["source"] == "roster" else T["shows"].get(r["id"]) or next((T["shows"][k] for k in (*r["alias"], *("pool/" + a for a in r["alias"]), r["sid"]) if k in T["shows"]), None)
     return (x or {}).get("from_opening") if x else None
 
 
@@ -35,7 +35,7 @@ def change(T, child, parent):
 
 def main():
     T, src = readings(); d = pairs.setup(); R = d["R"]; C = coding.read(coding.CODES).get("s1", {}); out = dict(source=src, evidence=dict(tag="calculated", method="data/tone readings of child less parent"))
-    has = [c for c in d["kids"] if look(T, R[c])]; z = lambda i, f: look(T, R[i])[f]["z"]; rng = np.random.default_rng(0)
+    has = [c for c in pairs.sample(d) if look(T, R[c])]; z = lambda i, f: look(T, R[i])[f]["z"]; rng = np.random.default_rng(0)
     for f in FEEL:
         K = [c for c in has if look(T, R[d["parent"][c]]) and look(T, R[d["random"][c]])]; k = np.array([z(c, f) for c in K]); p = np.array([z(d["parent"][c], f) for c in K]); q = np.array([z(d["random"][c], f) for c in K])
         same = lambda g: np.array([("comedy" in R[a]["kinds"]) == ("comedy" in R[b]["kinds"]) for a, b in g])

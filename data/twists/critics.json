@@ -1,0 +1,387 @@
+{
+ "evidence": {
+  "tag": "calculated",
+  "method": "Hits only; a child counts once, any critic-named parent is right."
+ },
+ "pairs_not_in_snapshot": 7,
+ "tests": {
+  "all": {
+   "pairs": 44,
+   "children": 26,
+   "tests": {
+    "text": {
+     "shows": 26,
+     "top1": 0.0,
+     "top3": 0.038,
+     "top10": 0.077,
+     "mean_reciprocal_rank": 0.034,
+     "median_place": 499.5,
+     "candidates": 4133.5
+    },
+    "three models and genre": {
+     "shows": 26,
+     "top1": 0.038,
+     "top3": 0.038,
+     "top10": 0.077,
+     "mean_reciprocal_rank": 0.052,
+     "median_place": 242.5,
+     "candidates": 4133.5
+    },
+    "names left in (cheating)": {
+     "shows": 26,
+     "top1": 0.0,
+     "top3": 0.0,
+     "top10": 0.038,
+     "mean_reciprocal_rank": 0.017,
+     "median_place": 336.5,
+     "candidates": 4133.5
+    },
+    "baseline: same genre, nearest year": {
+     "shows": 26,
+     "top1": 0.0,
+     "top3": 0.077,
+     "top10": 0.077,
+     "mean_reciprocal_rank": 0.051,
+     "median_place": 259.5,
+     "candidates": 4133.5
+    },
+    "baseline: random earlier show": {
+     "shows": 26,
+     "top1": 0.0,
+     "top3": 0.001,
+     "top10": 0.005
+    },
+    "blind reader": {
+     "shows": 23,
+     "top1": 0.087,
+     "first_two": 0.087,
+     "parent_on_the_list": 0.087
+    }
+   }
+  },
+  "whole show": {
+   "pairs": 27,
+   "children": 18,
+   "tests": {
+    "text": {
+     "shows": 18,
+     "top1": 0.0,
+     "top3": 0.056,
+     "top10": 0.111,
+     "mean_reciprocal_rank": 0.048,
+     "median_place": 429.0,
+     "candidates": 4133.5
+    },
+    "three models and genre": {
+     "shows": 18,
+     "top1": 0.056,
+     "top3": 0.056,
+     "top10": 0.111,
+     "mean_reciprocal_rank": 0.073,
+     "median_place": 109.5,
+     "candidates": 4133.5
+    },
+    "names left in (cheating)": {
+     "shows": 18,
+     "top1": 0.0,
+     "top3": 0.0,
+     "top10": 0.056,
+     "mean_reciprocal_rank": 0.021,
+     "median_place": 391.0,
+     "candidates": 4133.5
+    },
+    "baseline: same genre, nearest year": {
+     "shows": 18,
+     "top1": 0.0,
+     "top3": 0.056,
+     "top10": 0.056,
+     "mean_reciprocal_rank": 0.045,
+     "median_place": 127.0,
+     "candidates": 4133.5
+    },
+    "baseline: random earlier show": {
+     "shows": 18,
+     "top1": 0.0,
+     "top3": 0.001,
+     "top10": 0.005
+    },
+    "blind reader": {
+     "shows": 16,
+     "top1": 0.125,
+     "first_two": 0.125,
+     "parent_on_the_list": 0.125
+    }
+   }
+  },
+  "one part": {
+   "pairs": 17,
+   "children": 15,
+   "tests": {
+    "text": {
+     "shows": 15,
+     "top1": 0.0,
+     "top3": 0.0,
+     "top10": 0.067,
+     "mean_reciprocal_rank": 0.014,
+     "median_place": 527.0,
+     "candidates": 4120.0
+    },
+    "three models and genre": {
+     "shows": 15,
+     "top1": 0.0,
+     "top3": 0.0,
+     "top10": 0.0,
+     "mean_reciprocal_rank": 0.006,
+     "median_place": 483.0,
+     "candidates": 4120.0
+    },
+    "names left in (cheating)": {
+     "shows": 15,
+     "top1": 0.0,
+     "top3": 0.0,
+     "top10": 0.0,
+     "mean_reciprocal_rank": 0.006,
+     "median_place": 368.0,
+     "candidates": 4120.0
+    },
+    "baseline: same genre, nearest year": {
+     "shows": 15,
+     "top1": 0.0,
+     "top3": 0.067,
+     "top10": 0.067,
+     "mean_reciprocal_rank": 0.036,
+     "median_place": 753.0,
+     "candidates": 4120.0
+    },
+    "baseline: random earlier show": {
+     "shows": 15,
+     "top1": 0.0,
+     "top3": 0.001,
+     "top10": 0.003
+    },
+    "blind reader": {
+     "shows": 13,
+     "top1": 0.0,
+     "first_two": 0.0,
+     "parent_on_the_list": 0.0
+    }
+   }
+  },
+  "no shared maker": {
+   "pairs": 35,
+   "children": 23,
+   "tests": {
+    "text": {
+     "shows": 23,
+     "top1": 0.0,
+     "top3": 0.043,
+     "top10": 0.087,
+     "mean_reciprocal_rank": 0.034,
+     "median_place": 527.0,
+     "candidates": 4120.0
+    },
+    "three models and genre": {
+     "shows": 23,
+     "top1": 0.0,
+     "top3": 0.0,
+     "top10": 0.087,
+     "mean_reciprocal_rank": 0.02,
+     "median_place": 365.0,
+     "candidates": 4120.0
+    },
+    "names left in (cheating)": {
+     "shows": 23,
+     "top1": 0.0,
+     "top3": 0.0,
+     "top10": 0.043,
+     "mean_reciprocal_rank": 0.015,
+     "median_place": 382.0,
+     "candidates": 4120.0
+    },
+    "baseline: same genre, nearest year": {
+     "shows": 23,
+     "top1": 0.0,
+     "top3": 0.043,
+     "top10": 0.043,
+     "mean_reciprocal_rank": 0.035,
+     "median_place": 267.0,
+     "candidates": 4120.0
+    },
+    "baseline: random earlier show": {
+     "shows": 23,
+     "top1": 0.0,
+     "top3": 0.001,
+     "top10": 0.005
+    },
+    "blind reader": {
+     "shows": 20,
+     "top1": 0.05,
+     "first_two": 0.05,
+     "parent_on_the_list": 0.1
+    }
+   }
+  },
+  "shared maker": {
+   "pairs": 9,
+   "children": 7,
+   "tests": {
+    "text": {
+     "shows": 7,
+     "top1": 0.0,
+     "top3": 0.0,
+     "top10": 0.0,
+     "mean_reciprocal_rank": 0.014,
+     "median_place": 361.0,
+     "candidates": 4444.0
+    },
+    "three models and genre": {
+     "shows": 7,
+     "top1": 0.143,
+     "top3": 0.143,
+     "top10": 0.143,
+     "mean_reciprocal_rank": 0.149,
+     "median_place": 123.0,
+     "candidates": 4444.0
+    },
+    "names left in (cheating)": {
+     "shows": 7,
+     "top1": 0.0,
+     "top3": 0.0,
+     "top10": 0.0,
+     "mean_reciprocal_rank": 0.014,
+     "median_place": 377.0,
+     "candidates": 4444.0
+    },
+    "baseline: same genre, nearest year": {
+     "shows": 7,
+     "top1": 0.0,
+     "top3": 0.286,
+     "top10": 0.286,
+     "mean_reciprocal_rank": 0.127,
+     "median_place": 64.0,
+     "candidates": 4444.0
+    },
+    "baseline: random earlier show": {
+     "shows": 7,
+     "top1": 0.0,
+     "top3": 0.001,
+     "top10": 0.003
+    },
+    "blind reader": {
+     "shows": 7,
+     "top1": 0.143,
+     "first_two": 0.143,
+     "parent_on_the_list": 0.143
+    }
+   }
+  },
+  "about tone": {
+   "pairs": 23,
+   "children": 16,
+   "tests": {
+    "text": {
+     "shows": 16,
+     "top1": 0.0,
+     "top3": 0.0,
+     "top10": 0.125,
+     "mean_reciprocal_rank": 0.025,
+     "median_place": 374.0,
+     "candidates": 4108.0
+    },
+    "three models and genre": {
+     "shows": 16,
+     "top1": 0.0,
+     "top3": 0.0,
+     "top10": 0.062,
+     "mean_reciprocal_rank": 0.021,
+     "median_place": 153.0,
+     "candidates": 4108.0
+    },
+    "names left in (cheating)": {
+     "shows": 16,
+     "top1": 0.0,
+     "top3": 0.0,
+     "top10": 0.062,
+     "mean_reciprocal_rank": 0.022,
+     "median_place": 274.0,
+     "candidates": 4108.0
+    },
+    "baseline: same genre, nearest year": {
+     "shows": 16,
+     "top1": 0.0,
+     "top3": 0.125,
+     "top10": 0.125,
+     "mean_reciprocal_rank": 0.074,
+     "median_place": 143.0,
+     "candidates": 4108.0
+    },
+    "baseline: random earlier show": {
+     "shows": 16,
+     "top1": 0.0,
+     "top3": 0.001,
+     "top10": 0.005
+    },
+    "blind reader": {
+     "shows": 14,
+     "top1": 0.0,
+     "first_two": 0.0,
+     "parent_on_the_list": 0.071
+    }
+   }
+  },
+  "about story": {
+   "pairs": 27,
+   "children": 19,
+   "tests": {
+    "text": {
+     "shows": 19,
+     "top1": 0.0,
+     "top3": 0.053,
+     "top10": 0.053,
+     "mean_reciprocal_rank": 0.038,
+     "median_place": 1032.0,
+     "candidates": 4183.0
+    },
+    "three models and genre": {
+     "shows": 19,
+     "top1": 0.053,
+     "top3": 0.053,
+     "top10": 0.105,
+     "mean_reciprocal_rank": 0.065,
+     "median_place": 478.0,
+     "candidates": 4183.0
+    },
+    "names left in (cheating)": {
+     "shows": 19,
+     "top1": 0.0,
+     "top3": 0.0,
+     "top10": 0.053,
+     "mean_reciprocal_rank": 0.015,
+     "median_place": 484.0,
+     "candidates": 4183.0
+    },
+    "baseline: same genre, nearest year": {
+     "shows": 19,
+     "top1": 0.0,
+     "top3": 0.053,
+     "top10": 0.053,
+     "mean_reciprocal_rank": 0.039,
+     "median_place": 812.0,
+     "candidates": 4183.0
+    },
+    "baseline: random earlier show": {
+     "shows": 19,
+     "top1": 0.0,
+     "top3": 0.001,
+     "top10": 0.004
+    },
+    "blind reader": {
+     "shows": 18,
+     "top1": 0.111,
+     "first_two": 0.111,
+     "parent_on_the_list": 0.111
+    }
+   }
+  }
+ }
+}

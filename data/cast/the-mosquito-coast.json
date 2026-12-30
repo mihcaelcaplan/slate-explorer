@@ -87,9 +87,15 @@
         "main_parts_in_series": 2,
         "first_year": 1995
       },
-      "views_asked": false,
-      "views_before": null,
-      "fame": null,
+      "views_asked": true,
+      "views_before": {
+        "monthly_mean": 157011,
+        "hours_sampled": 12,
+        "readers_counted": 2581,
+        "start": "2020-02-01",
+        "end": "2021-02-01"
+      },
+      "fame": "very well known",
       "kind": "film actor who has had main parts in series",
       "marks": [],
       "evidence": {
@@ -105,10 +111,9 @@
           "reason": "Words from the page's first sentence as it stands today, so they may describe later fame."
         },
         "views_before": {
-          "tag": "fact",
-          "source": "https://wikimedia.org/api/rest_v1/",
-          "date": "2026-12-30",
-          "reason": "Not asked yet."
+          "tag": "calculated",
+          "source": "https://dumps.wikimedia.org/other/pageviews/",
+          "method": "Readers of the English page in one sampled hour of each month of the year that ends two months before the premiere, times 730. An estimate, good for the wide bands only."
         },
         "kind": {
           "tag": "judged",
@@ -156,9 +161,15 @@
         "main_parts_in_series": 9,
         "first_year": 1993
       },
-      "views_asked": false,
-      "views_before": null,
-      "fame": null,
+      "views_asked": true,
+      "views_before": {
+        "monthly_mean": 43070,
+        "hours_sampled": 12,
+        "readers_counted": 708,
+        "start": "2020-02-01",
+        "end": "2021-02-01"
+      },
+      "fame": "well known",
       "kind": "series regular many times over",
       "marks": [],
       "evidence": {
@@ -174,10 +185,9 @@
           "reason": "Words from the page's first sentence as it stands today, so they may describe later fame."
         },
         "views_before": {
-          "tag": "fact",
-          "source": "https://wikimedia.org/api/rest_v1/",
-          "date": "2026-12-30",
-          "reason": "Not asked yet."
+          "tag": "calculated",
+          "source": "https://dumps.wikimedia.org/other/pageviews/",
+          "method": "Readers of the English page in one sampled hour of each month of the year that ends two months before the premiere, times 730. An estimate, good for the wide bands only."
         },
         "kind": {
           "tag": "judged",
@@ -204,9 +214,9 @@
         "main_parts_in_series": 0,
         "first_year": 2006
       },
-      "views_asked": false,
+      "views_asked": true,
       "views_before": null,
-      "fame": null,
+      "fame": "little known",
       "kind": "film actor in a first main part in a series",
       "marks": [],
       "evidence": {
@@ -222,10 +232,9 @@
           "reason": "Words from the page's first sentence as it stands today, so they may describe later fame."
         },
         "views_before": {
-          "tag": "fact",
-          "source": "https://wikimedia.org/api/rest_v1/",
-          "date": "2026-12-30",
-          "reason": "Not asked yet."
+          "tag": "calculated",
+          "source": "https://dumps.wikimedia.org/other/pageviews/",
+          "method": "Readers of the English page in one sampled hour of each month of the year that ends two months before the premiere, times 730. An estimate, good for the wide bands only."
         },
         "kind": {
           "tag": "judged",
@@ -277,9 +286,15 @@
         "main_parts_in_series": 1,
         "first_year": 2012
       },
-      "views_asked": false,
-      "views_before": null,
-      "fame": null,
+      "views_asked": true,
+      "views_before": {
+        "monthly_mean": 31877,
+        "hours_sampled": 12,
+        "readers_counted": 524,
+        "start": "2020-02-01",
+        "end": "2021-02-01"
+      },
+      "fame": "well known",
       "kind": "series regular before",
       "marks": [],
       "evidence": {
@@ -295,10 +310,9 @@
           "reason": "Words from the page's first sentence as it stands today, so they may describe later fame."
         },
         "views_before": {
-          "tag": "fact",
-          "source": "https://wikimedia.org/api/rest_v1/",
-          "date": "2026-12-30",
-          "reason": "Not asked yet."
+          "tag": "calculated",
+          "source": "https://dumps.wikimedia.org/other/pageviews/",
+          "method": "Readers of the English page in one sampled hour of each month of the year that ends two months before the premiere, times 730. An estimate, good for the wide bands only."
         },
         "kind": {
           "tag": "judged",
@@ -312,15 +326,15 @@
     }
   ],
   "profile": {
-    "shape": null,
+    "shape": "ensemble of well-known faces",
     "first_lead": "film actor who has had main parts in series",
-    "first_lead_known": null,
+    "first_lead_known": "very well known",
     "new_to_screen": 0,
     "leads": 4,
     "marks": [],
     "commonest_kind": null,
     "billing_alphabetical": false,
-    "text": "How well known they were cannot be told. First billed: film actor who has had main parts in series."
+    "text": "Ensemble of well-known faces. First billed: film actor who has had main parts in series, very well known."
   },
   "evidence": {
     "leads": {

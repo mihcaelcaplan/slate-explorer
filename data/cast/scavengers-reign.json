@@ -33,9 +33,15 @@
         "main_parts_in_series": 1,
         "first_year": 2012
       },
-      "views_asked": false,
-      "views_before": null,
-      "fame": null,
+      "views_asked": true,
+      "views_before": {
+        "monthly_mean": 16851,
+        "hours_sampled": 12,
+        "readers_counted": 277,
+        "start": "2022-08-01",
+        "end": "2023-08-01"
+      },
+      "fame": "known to some",
       "kind": "series regular before",
       "marks": [
         "comedy performer in a drama"
@@ -53,10 +59,9 @@
           "reason": "Words from the page's first sentence as it stands today, so they may describe later fame."
         },
         "views_before": {
-          "tag": "fact",
-          "source": "https://wikimedia.org/api/rest_v1/",
-          "date": "2026-12-30",
-          "reason": "Not asked yet."
+          "tag": "calculated",
+          "source": "https://dumps.wikimedia.org/other/pageviews/",
+          "method": "Readers of the English page in one sampled hour of each month of the year that ends two months before the premiere, times 730. An estimate, good for the wide bands only."
         },
         "kind": {
           "tag": "judged",
@@ -100,9 +105,15 @@
         "main_parts_in_series": 1,
         "first_year": 2006
       },
-      "views_asked": false,
-      "views_before": null,
-      "fame": null,
+      "views_asked": true,
+      "views_before": {
+        "monthly_mean": 25793,
+        "hours_sampled": 12,
+        "readers_counted": 424,
+        "start": "2022-08-01",
+        "end": "2023-08-01"
+      },
+      "fame": "known to some",
       "kind": "series regular before",
       "marks": [],
       "evidence": {
@@ -118,10 +129,9 @@
           "reason": "Words from the page's first sentence as it stands today, so they may describe later fame."
         },
         "views_before": {
-          "tag": "fact",
-          "source": "https://wikimedia.org/api/rest_v1/",
-          "date": "2026-12-30",
-          "reason": "Not asked yet."
+          "tag": "calculated",
+          "source": "https://dumps.wikimedia.org/other/pageviews/",
+          "method": "Readers of the English page in one sampled hour of each month of the year that ends two months before the premiere, times 730. An estimate, good for the wide bands only."
         },
         "kind": {
           "tag": "judged",
@@ -157,9 +167,15 @@
         "main_parts_in_series": 4,
         "first_year": 1999
       },
-      "views_asked": false,
-      "views_before": null,
-      "fame": null,
+      "views_asked": true,
+      "views_before": {
+        "monthly_mean": 72878,
+        "hours_sampled": 12,
+        "readers_counted": 1198,
+        "start": "2022-08-01",
+        "end": "2023-08-01"
+      },
+      "fame": "well known",
       "kind": "series regular many times over",
       "marks": [],
       "evidence": {
@@ -175,10 +191,9 @@
           "reason": "Words from the page's first sentence as it stands today, so they may describe later fame."
         },
         "views_before": {
-          "tag": "fact",
-          "source": "https://wikimedia.org/api/rest_v1/",
-          "date": "2026-12-30",
-          "reason": "Not asked yet."
+          "tag": "calculated",
+          "source": "https://dumps.wikimedia.org/other/pageviews/",
+          "method": "Readers of the English page in one sampled hour of each month of the year that ends two months before the premiere, times 730. An estimate, good for the wide bands only."
         },
         "kind": {
           "tag": "judged",
@@ -207,9 +222,15 @@
         "main_parts_in_series": 2,
         "first_year": 1995
       },
-      "views_asked": false,
-      "views_before": null,
-      "fame": null,
+      "views_asked": true,
+      "views_before": {
+        "monthly_mean": 2068,
+        "hours_sampled": 12,
+        "readers_counted": 34,
+        "start": "2022-08-01",
+        "end": "2023-08-01"
+      },
+      "fame": "little known",
       "kind": "series regular before",
       "marks": [],
       "evidence": {
@@ -225,10 +246,9 @@
           "reason": "Words from the page's first sentence as it stands today, so they may describe later fame."
         },
         "views_before": {
-          "tag": "fact",
-          "source": "https://wikimedia.org/api/rest_v1/",
-          "date": "2026-12-30",
-          "reason": "Not asked yet."
+          "tag": "calculated",
+          "source": "https://dumps.wikimedia.org/other/pageviews/",
+          "method": "Readers of the English page in one sampled hour of each month of the year that ends two months before the premiere, times 730. An estimate, good for the wide bands only."
         },
         "kind": {
           "tag": "judged",
@@ -266,10 +286,9 @@
           "reason": "Words from the page's first sentence as it stands today, so they may describe later fame."
         },
         "views_before": {
-          "tag": "fact",
-          "source": "https://wikimedia.org/api/rest_v1/",
-          "date": "2026-12-30",
-          "reason": "Not asked yet."
+          "tag": "calculated",
+          "source": "https://dumps.wikimedia.org/other/pageviews/",
+          "method": "Not read yet."
         },
         "kind": {
           "tag": "judged",
@@ -283,9 +302,9 @@
     }
   ],
   "profile": {
-    "shape": null,
-    "first_lead": "no page of their own",
-    "first_lead_known": "little known",
+    "shape": "a few well-known names among lesser-known players",
+    "first_lead": "series regular many times over",
+    "first_lead_known": "well known",
     "new_to_screen": 1,
     "leads": 5,
     "marks": [
@@ -293,7 +312,7 @@
     ],
     "commonest_kind": "series regular before",
     "billing_alphabetical": true,
-    "text": "How well known they were cannot be told. Best known (billing is alphabetical): no page of their own, little known. Among the first three: comedy performer in a drama. Voice cast."
+    "text": "A few well-known names among lesser-known players. Best known (billing is alphabetical): series regular many times over, well known. Among the first three: comedy performer in a drama. Voice cast."
   },
   "evidence": {
     "leads": {
