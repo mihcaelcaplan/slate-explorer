@@ -2,7 +2,7 @@
 // Puts every check beside its pitch and writes data/proposals/checked.json and public/data/proposals.json.
 import { existsSync, readFileSync, writeFileSync } from 'node:fs';
 import { join } from 'node:path';
-import { OUT, ROOT } from './plan.mjs';
+import { OUT, ROOT, TONES } from './plan.mjs';
 import { source } from './source.mjs';
 import { readback } from './readback.mjs';
 import { rank } from '../../src/tabs/propose/rank.js';
@@ -39,8 +39,8 @@ if (existsSync(join(OUT, 'voice.json'))) report.voice = read('voice.json');
 const done = P.map(p => ({ ...p, checks: checks[p.id] }));
 writeFileSync(join(OUT, 'checked.json'), JSON.stringify({ ...file, report, pitches: done }, null, 1) + '\n');
 // The app gets the proposals for empty cells. The control batches stay in data/proposals.
-const proposals = rank(done.filter(p => p.arm === 'cell')).map(({ batch, arm, run, aimed_twist, ...p }) => p);
+const proposals = rank(done.filter(p => ['cell', 'other_tone'].includes(p.arm))).map(({ batch, arm, run, aimed_twist, ...p }) => p);
 const kinds = src.kinds, twists = src.twists;
-writeFileSync(join(ROOT, 'public/data/proposals.json'), JSON.stringify({ standin: !!src.standin, vocabulary: src.source, evidence: src.evidence, kinds, twists, shows: src.shows, proposals }, null, 1) + '\n');
+writeFileSync(join(ROOT, 'public/data/proposals.json'), JSON.stringify({ standin: !!src.standin, vocabulary: src.source, evidence: src.evidence, kinds, twists, tones: TONES, shows: src.shows, proposals }, null, 1) + '\n');
 console.log(JSON.stringify(report, (k, v) => (k === 'each' || k === 'voice' ? undefined : v), 1));
 console.log(`${proposals.length} proposals, ${proposals.filter(p => p.checks.copy?.is_copy).length} copies`);

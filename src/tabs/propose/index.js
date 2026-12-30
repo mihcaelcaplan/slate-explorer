@@ -84,6 +84,12 @@ export function mount(el, ctx) {
       ' ', h('button', { type: 'button', class: 'link', onclick: () => set({ 'propose.kind': x.kind, 'propose.twist': twistsOf(x)[0] || null, 'propose.pick': null }) }, 'show its cell'));
   }
 
+  const toneName = id => P.tones?.find(t => t.id === id)?.name || human(id);
+  function flip(p) { // same parent, opposite tone
+    const want = P.tones?.find(t => t.id === p.tone)?.opposite, l = P.proposals.filter(q => q.kind === p.kind && q.tone === want);
+    return l.find(q => q.twist === p.twist) || l[0];
+  }
+
   function card(p, sl, open) {
     const c = p.checks || {}, has = sl && sl.known.length ? sl : null;
     const doubt = [
@@ -92,6 +98,7 @@ export function mount(el, ctx) {
       c.nearest?.too_close ? ['Close to an existing show: ', `${c.nearest.title}.`, c.nearest.evidence] : null,
       c.readback && !c.readback.twist_hit ? ['The twist does not come through: ', `read back as ${[c.readback.twist].flat().map(t => name('twists', t).toLowerCase()).join(', ') || 'no twist'}.`, c.readback.evidence] : null,
       c.readback && c.readback.parent_hit === false ? ['The parent does not come through: ', `read back as ${name('kinds', c.readback.kind).toLowerCase()}.`, c.readback.evidence] : null,
+      c.tone && !c.tone.hit ? ['The tone does not come through: ', `asked for ${toneName(p.tone)}, ${c.tone.text}.`, c.tone.evidence] : null,
       c.why_empty ? [c.why_empty.kind === 'none' ? 'Why nobody has made it: ' : 'Why it may be empty: ', c.why_empty.text, c.why_empty.evidence] : null,
     ].filter(Boolean);
     return h('article', { class: `proposal${open ? ' on' : ''}${c.copy?.is_copy ? ' copy' : ''}`, 'data-pick': p.id },
@@ -104,12 +111,13 @@ export function mount(el, ctx) {
         h('dl', {}, Object.entries(LAYER_NAMES).map(([k, n]) => p.layers?.[k] ? [h('dt', {}, n), h('dd', {}, p.layers[k])] : null)), tag(p.evidence?.layers),
         c.nearest ? h('p', {}, 'Nearest existing show: ', c.nearest.id && (P.shows[c.nearest.id] || data.shows[c.nearest.id]) ? show(c.nearest.id) : c.nearest.title, ` closeness ${Number(c.nearest.sim).toFixed(2)} `, tag(c.nearest.evidence)) : null] : null,
       h('p', { class: 'controls' }, h('button', { type: 'button', onclick: () => { store.set({ filters: { 'propose.pick': p.id } }); notes.open({ about: `Proposal ${p.id}: ${p.lineage}` }); } }, 'Keep with a sentence'),
+        p.tone ? flip(p) ? h('button', { type: 'button', onclick: () => { const q = flip(p); set({ 'propose.kind': q.kind, 'propose.twist': q.twist, 'propose.tone': null, 'propose.pick': q.id }, true); } }, `Same parent, opposite tone${flip(p).twist === p.twist ? '' : ', another twist'}`) : h('span', { class: 'muted' }, 'No proposal yet with the opposite tone') : null,
         open ? null : h('button', { type: 'button', onclick: () => store.set({ filters: { 'propose.pick': p.id } }) }, 'More')));
   }
 
   function list(st, sl) {
     const K = st.filters['propose.kind'], T = st.filters['propose.twist'], pick = st.filters['propose.pick'];
-    const here = P.proposals.filter(p => (!K || p.kind === K) && (!T || p.twist === T)), has = sl?.known.length ? sl : null;
+    const here = P.proposals.filter(p => (!K || p.kind === K) && (!T || p.twist === T) && (!st.filters['propose.tone'] || p.tone === st.filters['propose.tone'])), has = sl?.known.length ? sl : null;
     let rows = rank(here, has);
     const chosen = P.proposals.find(p => p.id === pick);
     if (chosen) rows = [chosen, ...rows.filter(p => p !== chosen)]; // a reopened note shows its proposal first
@@ -133,7 +141,8 @@ export function mount(el, ctx) {
       P.standin ? h('p', { class: 'standin' }, 'Stand-in vocabulary, made up to build this view. Do not read anything into it.') : null,
       h('div', { class: 'controls' },
         picker('Parent', [['', 'any'], ...P.kinds.map(k => [k.id, k.name])], st.filters['propose.kind'] || '', v => set({ 'propose.kind': v || null, 'propose.pick': null })),
-        picker('Twist', [['', 'any'], ...P.twists.map(t => [t.id, t.name])], st.filters['propose.twist'] || '', v => set({ 'propose.twist': v || null, 'propose.pick': null }))),
+        picker('Twist', [['', 'any'], ...P.twists.map(t => [t.id, t.name])], st.filters['propose.twist'] || '', v => set({ 'propose.twist': v || null, 'propose.pick': null })),
+        P.tones ? picker('Tone', [['', 'any'], ...P.tones.map(t => [t.id, t.name])], st.filters['propose.tone'] || '', v => set({ 'propose.tone': v || null, 'propose.pick': null })) : null),
       slateBox(st, sl), st.sel.map(lineage),
       h('details', { class: 'gridwrap', open: st.filters['propose.grid'] !== 'off', ontoggle: e => { const off = !e.target.open; if (off !== (store.get().filters['propose.grid'] === 'off')) store.set({ filters: { 'propose.grid': off ? 'off' : null } }); } }, h('summary', {}, 'The grid: what has been made, and what has not'), grid(st)),
       h('div', { class: 'proposals' }, list(st, sl)));

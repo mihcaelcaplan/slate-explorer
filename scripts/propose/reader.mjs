@@ -8,7 +8,7 @@ import { OUT } from './plan.mjs';
 
 const dir = process.argv[2], read = f => JSON.parse(readFileSync(join(OUT, f), 'utf8'));
 // The empty-cell proposals, and the unconditioned batches to compare with.
-const pitches = read('pitches.json').pitches.filter(p => ['cell', 'nothing'].includes(p.arm)).map(p => ({ id: p.id, text: p.text }));
+const pitches = read('pitches.json').pitches.filter(p => ['cell', 'other_tone', 'nothing'].includes(p.arm)).map(p => ({ id: p.id, text: p.text }));
 const plants = read('plants.json').plants.map(p => ({ id: `plant:${p.id}`, text: p.text }));
 const NEW = 12, OLD = 4;
 let s = 4711; const rnd = () => (s = (s * 48271) % 2147483647) / 2147483647;

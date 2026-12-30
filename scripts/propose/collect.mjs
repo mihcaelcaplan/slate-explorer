@@ -14,7 +14,7 @@ for (const [batch, b] of Object.entries(idx.batches)) {
     if (b.arm !== 'nothing' && !p.lineage) bad.push(`${id}: no lineage`);
     for (const k of LAYERS) if (!p.layers?.[k]) bad.push(`${id}: no ${k}`);
     const by = 'a language model, fresh for this batch', reason = `Invented from ${b.prompt}. Fiction: not a real or planned show.`;
-    pitches.push({ id, batch, arm: b.arm, run: b.run, kind: c.kind ?? null, twist: c.given ?? null, aimed_twist: c.twist ?? null, lineage: p.lineage || null, text: p.text.trim(),
+    pitches.push({ id, batch, arm: b.arm, run: b.run, kind: c.kind ?? null, twist: c.given ?? null, aimed_twist: c.twist ?? null, tone: c.tone ?? null, lineage: p.lineage || null, text: p.text.trim(),
       layers: Object.fromEntries(LAYERS.map(k => [k, p.layers?.[k]])), evidence: { text: { tag: 'judged', by, reason }, lineage: { tag: 'judged', by, reason }, layers: { tag: 'judged', by, reason: 'Its own reading of its pitch.' } } });
   });
 }

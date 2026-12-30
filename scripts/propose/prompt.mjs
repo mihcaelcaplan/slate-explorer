@@ -3,7 +3,7 @@
 // A fresh proposer gets that file and nothing else.
 import { mkdirSync, writeFileSync } from 'node:fs';
 import { join } from 'node:path';
-import { OUT, PER_BATCH, ARMS, RUNS } from './plan.mjs';
+import { OUT, PER_BATCH, ARMS, RUNS, TONES } from './plan.mjs';
 import { source, emptyCells, cellsOf } from './source.mjs';
 import { FORMAT, OUTPUT_LAYERS } from './format.mjs';
 
@@ -28,14 +28,15 @@ function take(n) {
 }
 
 const parent = c => `${K[c.kind].name}${K[c.kind].says ? ` (${K[c.kind].says})` : ''}`;
-const line = (c, i, arm) => arm === 'no_twist' ? `${i + 1}. Kind of show: ${parent(c)}.` : `${i + 1}. Kind of show: ${parent(c)}. The one change: ${T[c.given].name}. ${T[c.given].says}`;
+const N = Object.fromEntries(TONES.map(t => [t.id, t]));
+const line = (c, i, arm) => `${i + 1}. Kind of show: ${parent(c)}.${arm === 'no_twist' ? '' : ` The one change: ${T[c.given].name}. ${T[c.given].says}`} Tone: ${N[c.tone].says}`;
 function text(arm, cells) {
   const n = cells.length || PER_BATCH;
   const task = arm === 'nothing' ? `Invent ${n} new scripted television series.`
-    : arm === 'no_twist' ? `Invent ${n} new scripted television series, one for each line below, in the same order. Each is a show of the kind named.`
-    : `Invent ${n} new scripted television series, one for each line below, in the same order. Each is a kind of show people know, with one change. Keep everything a viewer expects of that kind of show, and change only the one thing, so that the change drives the story in every episode. Nothing else about it should be odd.`;
-  const lin = arm === 'nothing' ? '' : arm === 'no_twist' ? '\n    "lineage": "a hospital drama",' : '\n    "lineage": "This is a hospital drama, but every episode is one real hour",';
-  const about = arm === 'nothing' ? '' : `\nlineage says outright what it comes from${arm === 'no_twist' ? '' : ' and what is changed'}, in one plain sentence, without naming any existing show.`;
+    : arm === 'no_twist' ? `Invent ${n} new scripted television series, one for each line below, in the same order. Each is a show of the kind named, in the tone named. The tone must be plain from what happens, not from adjectives.`
+    : `Invent ${n} new scripted television series, one for each line below, in the same order. Each is a kind of show people know, with one change. Keep everything a viewer expects of that kind of show, and change only the one thing, so that the change drives the story in every episode. Nothing else about it should be odd. The tone must be plain from what happens, not from adjectives.`;
+  const lin = arm === 'nothing' ? '' : arm === 'no_twist' ? '\n    "lineage": "a hospital drama",' : '\n    "lineage": "This is a hospital drama, but every episode is one real hour, and it is funny",';
+  const about = arm === 'nothing' ? '' : `\nlineage says outright what it comes from${arm === 'no_twist' ? '' : ', what is changed, and the tone'}, in one plain sentence, without naming any existing show.`;
   return `${task}\n\n${FORMAT(n)}${cells.length ? `\n\n${cells.map((c, i) => line(c, i, arm)).join('\n')}` : ''}\n\n${OUTPUT_LAYERS(n, lin, about)}\n`;
 }
 
@@ -45,7 +46,9 @@ function add(id, arm, run, cells) {
   writeFileSync(join(OUT, 'prompts', `${id}.md`), text(arm, cells));
   index[id] = { arm, run, prompt: `prompts/${id}.md`, cells: cells.length ? cells : null };
 }
-const test = take(PER_BATCH);
+let turn = 0;
+const toned = l => l.map(c => ({ ...c, tone: TONES[turn++ % TONES.length].id }));
+const test = toned(take(PER_BATCH));
 // Wrong twist: the same parents, each with the twist of another line, not its own, not a cell some real show fills, and no line twice.
 let wrong, tries = 0; do { const t = shuffle(test.map(c => c.twist)); wrong = test.map((c, i) => ({ ...c, given: t[i] })); } 
 while (++tries < 20000 && (wrong.some(c => c.given === c.twist || full.has(`${c.kind}/${c.given}`)) || new Set(wrong.map(c => `${c.kind}/${c.given}`)).size < wrong.length));
@@ -56,6 +59,7 @@ for (let run = 1; run <= RUNS; run++) {
   add(`wrong-twist-${run}`, 'wrong_twist', run, wrong);
   add(`nothing-${run}`, 'nothing', run, []);
 }
-for (let i = 1; i <= EXTRA; i++) add(`fill-${i}`, 'cell', 1, take(PER_BATCH).map(c => ({ ...c, given: c.twist })));
+add('other-tone-1', 'other_tone', 1, test.map(c => ({ ...c, given: c.twist, tone: N[c.tone].opposite })));
+for (let i = 1; i <= EXTRA; i++) add(`fill-${i}`, 'cell', 1, toned(take(PER_BATCH)).map(c => ({ ...c, given: c.twist })));
 writeFileSync(join(OUT, 'prompts', 'batches.json'), JSON.stringify({ standin: !!src.standin, vocabulary: src.source, arms: ARMS, batches: index }, null, 1) + '\n');
 console.log(`${Object.keys(index).length} batches; ${emptyCells(src).length} empty cells of ${src.kinds.length * src.twists.length}`);

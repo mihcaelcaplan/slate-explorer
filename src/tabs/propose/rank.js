@@ -6,6 +6,7 @@ export const CHECKS = [
   ['copy', 'Not a renamed show', p => (p.checks?.copy ? !p.checks.copy.is_copy : null)],
   ['far', 'Not close to an existing show', p => (p.checks?.nearest ? !p.checks.nearest.too_close : null)],
   ['parent', 'Parent can be read back', p => p.checks?.readback?.parent_hit ?? null],
+  ['tone', 'Tone reads back', p => p.checks?.tone?.hit ?? null],
   ['twist', 'Twist can be read back', p => p.checks?.readback?.twist_hit ?? null],
 ];
 export const passes = p => CHECKS.filter(([, , f]) => f(p) === true).length;
