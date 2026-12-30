@@ -1,4 +1,4 @@
-"""Which shows get layer texts, best known first.  python scripts/layers/pick.py OUT_DIR HOW_MANY PER_BATCH
+"""Which shows get layer texts, best known first.  python scripts/layers/pick.py OUT_DIR HOW_MANY PER_BATCH [pool folders, comma between]
 Nobody records how well known a show is, so it is guessed from what the files hold: seasons run, being named by Wikipedia as another show's
 parent, being named by critics as one, a long page, being on the Apple or HBO roster, and a judged list of titles (well-known.txt). No network or decade may take more than its share.
 Shows that already have texts are left out, so running it again carries on. Writes batch files for the writers, mixed so that shows by one
@@ -21,7 +21,8 @@ def known(u):
     return min(12, s) + 3 * min(5, parent[u]) + (3 * min(4, named[d["title"]]) if twice[d["title"]] == 1 else 0) + 2 * math.log2(1 + len((d.get("premise_text") or "").split()) / 60) + (4 if roster(d) else 0) + (30 if bare(d['title']) in asked else 0)
 
 
-usable = [u for u, d in R.items() if u not in done and d.get("title") and len(T[u].split()) >= 30 and not re.search(r"\bfilm\b|\bshort\b|miniature|game show|talk show|reality", f"{d['title']} {d.get('format')}", re.I) and not (roster(d) and d.get("id") in detailed)]
+only = set(sys.argv[4].split(",")) if len(sys.argv) > 4 else None
+usable = [u for u, d in R.items() if u not in done and (not only or d["_net"] in only) and d.get("title") and len(T[u].split()) >= 30 and not re.search(r"\bfilm\b|\bshort\b|miniature|game show|talk show|reality", f"{d['title']} {d.get('format')}", re.I) and not (roster(d) and d.get("id") in detailed)]
 usable.sort(key=lambda u: (-known(u), u)); per_net, per_dec, take = collections.Counter(), collections.Counter(), []
 for u in usable:
     n, d = R[u]["_net"], decade(R[u])
