@@ -51,6 +51,7 @@ export function between(lab) {
   }
   return {
     controls: bar, wants: ['layer'], colours: false, lists: true, quiet: true, nofar: true,
+    pickWord: () => (stepping ? 'Take the step from this show' : null),
     pick(i) { if (!stepping) return false; if (i === a || i === b || !S.has[i]) return true; c = i; build(); return true; },
     pose([space], i) { S = space; b = i; const p = lab.pins(); a = p.length > 1 ? p[0] : lab.find(['ted-lasso', 'severance'].find(x => lab.find(x) !== i)); if (!S.has[a]) a = S.near(b).order.at(-1); if (c === a || c === b || c != null && !S.has[c]) { c = null; stepping = false; } build(); },
     touch: () => clearTimeout(timer), end: () => clearTimeout(timer),

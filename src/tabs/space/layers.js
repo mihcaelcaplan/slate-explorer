@@ -1,6 +1,7 @@
 // Experiment 3: one show held still while its surroundings change from one layer to another.
 import { h, picker, tag } from '../../core/dom.js';
-import { legend, SPACES, swatch } from '../../lib3d/map.js';
+import { legend, swatch } from '../../lib3d/map.js';
+import { LAYERS, SHORT } from '../meaning/explain.js';
 import { KEEP, RANK, rgb } from './spaces.js';
 import { common } from './knots.js';
 import { pca } from './maths.js';
@@ -8,10 +9,9 @@ import { morphScene } from './morph.js';
 import { lay } from './two.js';
 
 export const other = (lab, from) => { const to = lab.get('to'); return lab.layers.includes(to) && to !== from ? to : from === 'theme' ? 'genre' : 'theme'; };
-export const target = (lab, from) => picker('to', SPACES.filter(([l]) => lab.layers.includes(l) && l !== from), other(lab, from), v => lab.put('to', v));
+export const target = (lab, from) => picker('to', lab.layers.filter(l => l !== from).map(l => [l, SHORT[l]]), other(lab, from), v => lab.put('to', v));
 
-const NEAR = { whole: 'the shows are alike as a whole', hook: 'the stories begin alike', genre: 'the same sort of show in the same sort of world', engine: 'the stories run the same way', character_question: 'the leads face the same inner problem', theme: 'the shows ask the same thing underneath', story: 'the same story, whatever the setting' };
-const WAY = { whole: 'taken whole', hook: 'by hook', genre: 'by genre', engine: 'by engine', character_question: 'by question', theme: 'by theme', story: 'by engine, question and theme' }, cap = t => t[0].toUpperCase() + t.slice(1);
+const WAY = { whole: 'by the whole story', hook: 'by opening', genre: 'by kind and place', engine: 'by drive', character_question: 'by question', theme: 'by theme', story: 'by drive, question and theme' }, cap = t => t[0].toUpperCase() + t.slice(1);
 const some = (l, n = 3) => (l.length <= n ? l.length > 1 ? `${l.slice(0, -1).join(', ')} and ${l.at(-1)}` : l[0] : `${l.slice(0, n).join(', ')} and ${l.length - n} more`);
 
 export function layers(lab) {
@@ -25,14 +25,14 @@ export function layers(lab) {
     lines = [[`${cap(nm(A))}, the ${n} shows nearest to ${lab.name(i)} `, ...words(share(A, a)), '.'], [h('b', { style: `color:${KEEP.leave}` }, sets.leave.length ? `${sets.leave.length} leave: ` : 'None leaves. '), sets.leave.length ? `${names(sets.leave)} ${sets.leave.length > 1 ? 'are' : 'is'} near ${nm(A)} only.` : ''],
       [h('b', { style: `color:${KEEP.stay}` }, sets.stay.length ? `${sets.stay.length} stay${sets.stay.length === 1 ? 's' : ''}: ` : 'None stays. '), sets.stay.length ? `${names(sets.stay)}, near both ways.` : `No show is near both ${nm(A)} and ${nm(B)}.`], [h('b', { style: `color:${KEEP.come}` }, `${sets.come.length} arrive: `), sets.come.length ? `${names(sets.come)} ${sets.come.length > 1 ? 'are' : 'is'} near ${nm(B)} only.` : 'nobody new.'],
       [`${cap(nm(B))}, the ${n} nearest `, ...words(share(B, b)), `. ${sets.stay.length ? `${sets.stay.length} of them ${sets.stay.length > 1 ? 'were' : 'was'} near ${nm(A)} too` : `None was near ${nm(A)}`}.`]];
-    endsRow.replaceChildren(...[[A, `${n} near ${nm(A)}`], [B, `${sets.stay.length} of them still near ${nm(B)}`]].map(([S, count]) => h('div', {}, h('b', {}, lab.layerName(S.id)), h('span', {}, ` near means ${NEAR[S.id]}`), h('span', { class: 'muted' }, count)))); lab.stage.show(M.scene, t); tick(t); draw(); if (loop) timer = setTimeout(sway, t ? 300 : 1600);
+    endsRow.replaceChildren(...[[A, `${n} near ${nm(A)}`], [B, `${sets.stay.length} of them still near ${nm(B)}`]].map(([S, count]) => h('div', {}, h('b', {}, cap(lab.layerName(S.id))), h('span', {}, ` near: ${LAYERS[S.id][1].replace(/[.]$/, '')}`), h('span', { class: 'muted' }, count)))); lab.stage.show(M.scene, t); tick(t); draw(); if (loop) timer = setTimeout(sway, t ? 300 : 1600);
   }
   const N = 50, bar = h('div'); let pair = null, pin = null, loop = true, timer = 0, sets = null;
   const now = () => (lab.layers.includes(lab.layer_()) ? lab.layer_() : 'whole');
   function sway() { clearTimeout(timer); if (loop) lab.stage.play(lab.stage.t() > .5 ? 0 : 1, lab.titles.wanted() ? 7000 : 3400, () => { timer = setTimeout(sway, lab.titles.wanted() ? 2600 : 1300); }); }
   const stop = () => { loop = false; clearTimeout(timer); draw(); };
   function draw() {
-    if (!pair || !sets) return; const [A, B] = pair, nm = l => lab.layerName(l).toLowerCase(), a = nm(A.id), b = nm(B.id);
+    if (!pair || !sets) return; const [A, B] = pair, nm = l => lab.layerName(l), a = nm(A.id), b = nm(B.id);
     bar.replaceChildren(h('div', { class: 'controls' }, target(lab, A.id), h('button', { type: 'button', class: 'go', 'aria-pressed': String(loop), onclick: () => { loop = !loop; if (loop) sway(); else { clearTimeout(timer); lab.stage.stop(); } draw(); } }, loop ? 'Stop the loop' : 'Loop')));
     if (lab.titles.wanted()) { lab.say(['The ring holds the same number of shows in both layers. How far a dot stands from the middle follows its true distance, stretched so that the near ones spread out; which way it stands is only a projection. ', tag({ tag: 'calculated', method: `Distance between the full vectors of each layer (${A.dims} and ${B.dims} numbers a show). Direction: how a neighbour differs from the average neighbour, along the two widest contrasts of both sets together, the second layer turned to fit the first. A few dots are nudged sideways so that they do not hide each other.` })]); lab.list([['stay', 'Near in both'], ['leave', `Near by ${a} only`], ['come', `Near by ${b} only`]].map(([k, t]) => [h('h2', { style: `color:${KEEP[k]}` }, `${t} (${sets[k].length})`), sets[k].map(lab.button)])); return lab.key(''); }
     lab.say([h('b', {}, `${sets.stay.length} of the 50 shows nearest in ${a} are still among the 50 nearest in ${b}`), ` (chance alone: about ${(N * N / A.rows.length).toFixed(1)}). Here shows really move: another text of theirs is compared. The new layer was first turned as a whole to fit the old one around ${lab.name(pin)}, so what moves has moved against the rest.`]);

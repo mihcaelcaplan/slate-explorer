@@ -27,7 +27,7 @@ export function flows(lab) {
   async function alike() {
     const [A, B] = pair, mine = ++ask, L = own(pin), find = await lab.moves(A, B); if (mine !== ask || !same) return; const near = find(pin), ra = A.near(pin).rank, rb = B.near(pin).rank, kind = j => (ra[j] <= 200 ? 'start' : rb[j] <= 200 ? 'end' : 'away'), top = near.slice(0, 12), away = near.filter(q => kind(q.i) === 'away').slice(0, 12), on = new Map([...away, ...top].map(q => [q.i, kind(q.i)]));
     const both = A.rows.filter(j => B.has[j]), size = new Float32Array(lab.n).fill(1.3), streak = new Float32Array(lab.n), phase = Float32Array.from({ length: lab.n }, (_, j) => (j * .618034) % 1); for (const j of on.keys()) { size[j] = 4; streak[j] = 0; } size[pin] = 6;
-    const a = lab.layerName(A.id).toLowerCase(), b = lab.layerName(B.id).toLowerCase(), named = [...new Map([...away.slice(0, 8), ...top].map(q => [q.i, q])).values()];
+    const a = lab.layerName(A.id), b = lab.layerName(B.id), named = [...new Map([...away.slice(0, 8), ...top].map(q => [q.i, q])).values()];
     scene = { flow: false, calm: true, order: both.filter(j => !on.has(j) && j !== pin), trueS: null, at: t => ({ ...L.at(t), S: scale }), load: { P: L.P, Q: L.Q, size, streak, phase, color: () => rgb(RANK.rest, .16), dist: [], has: [A.has, B.has] },
       marks(kit, t) {
         const g = kit.g, at = v => kit.shot(kit.turned(v).map(x => x * kit.S)), step = j => { const p = L.spot(j, 0), q = L.spot(j, 1); return [at(p), at(q), at(p.map((x, k) => x + (q[k] - x) * t))]; }; g.lineCap = 'round';
@@ -54,7 +54,7 @@ export function flows(lab) {
     lab.stage.show(scene, scene.flow ? 0 : lab.stage.t()); draw();
   }
   function draw() {
-    const [A, B] = pair, a = lab.layerName(A.id).toLowerCase(), b = lab.layerName(B.id).toLowerCase(), mine = list.find(f => f.rows.includes(pin)), inAll = list.reduce((t, f) => t + f.rows.length, 0), total = A.rows.filter(i => B.has[i]).length;
+    const [A, B] = pair, a = lab.layerName(A.id), b = lab.layerName(B.id), mine = list.find(f => f.rows.includes(pin)), inAll = list.reduce((t, f) => t + f.rows.length, 0), total = A.rows.filter(i => B.has[i]).length;
     const twin = h('button', { type: 'button', 'aria-pressed': String(same), onclick: () => { same = !same; only = null; if (same) lab.stage.home(); build(); } }, 'Same move');
     if (same) return bar.replaceChildren(h('div', { class: 'controls' }, target(lab, A.id), twin));
     bar.replaceChildren(h('div', { class: 'controls' }, target(lab, A.id), twin, h('button', { type: 'button', class: 'go', 'aria-pressed': String(drift), onclick: () => { drift = !drift; build(); } }, drift ? 'Stop the drift' : 'Drift'), only == null ? '' : h('button', { type: 'button', onclick: () => { only = null; build(); } }, 'All flows')));
@@ -69,6 +69,6 @@ export function flows(lab) {
       build();
     },
     bare(from) { ask++; pair = null; bar.replaceChildren(h('div', { class: 'controls' }, target(lab, from))); },
-    replay: () => { if (same) { lab.stage.seek(0); return lab.stage.play(1, 4200); } drift = !drift; build(); }, touch: () => { if (scene?.flow) { drift = scene.flow = false; draw(); } }, end() {},
+    replay: () => { if (same) { lab.stage.seek(0); return lab.stage.play(1, 4200); } if (scene?.flow) { drift = false; build(); } if (lab.stage.t() > .98) lab.stage.seek(0); lab.stage.play(1, 4200); }, touch: () => { if (scene?.flow) { drift = scene.flow = false; draw(); } }, end() {},
   };
 }
