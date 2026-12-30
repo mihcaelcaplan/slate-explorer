@@ -13,7 +13,9 @@
     "corpus": "node scripts/corpus/index.mjs",
     "clusters": "node scripts/clusters/index.mjs",
     "axes": "node scripts/axes/index.mjs",
-    "judge": "node scripts/axes/judge.mjs"
+    "judge": "node scripts/axes/judge.mjs",
+    "twists": "node scripts/twists/run.mjs",
+    "twist": "node scripts/twists/run.mjs ask"
   },
   "dependencies": {
     "three": "^0.188.0"
