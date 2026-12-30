@@ -1,0 +1,560 @@
+{
+ "evidence": {
+  "tag": "calculated",
+  "method": "Passages about experience, craft and performance from eight outlets; names, show-only words and the praise direction removed; k-means; same tests as scripts/clusters."
+ },
+ "passages": 763,
+ "shows": 24,
+ "panel": [
+  "variety.com",
+  "indiewire.com",
+  "tvguide.com",
+  "thewrap.com",
+  "pastemagazine.com",
+  "slantmagazine.com",
+  "avclub.com",
+  "denofgeek.com"
+ ],
+ "ladder": [
+  {
+   "step": "As written",
+   "show_explains": 0.199,
+   "same_world": 0.736
+  },
+  {
+   "step": "Names masked",
+   "show_explains": 0.109,
+   "same_world": 0.318
+  },
+  {
+   "step": "Words of one show masked too",
+   "show_explains": 0.088,
+   "same_world": 0.217
+  },
+  {
+   "step": "Verdict directions out too",
+   "show_explains": 0.087,
+   "same_world": 0.22
+  }
+ ],
+ "explained_by": {
+  "show": 0.088,
+  "outlet": 0.018,
+  "review": 0.217,
+  "show_by_chance": 0.03,
+  "outlet_by_chance": 0.009
+ },
+ "sweep": [
+  {
+   "k": 3,
+   "holds": 1,
+   "covers": 0.421,
+   "second_model": 0.395
+  },
+  {
+   "k": 4,
+   "holds": 1,
+   "covers": 0.312,
+   "second_model": 0.406
+  },
+  {
+   "k": 5,
+   "holds": 2,
+   "covers": 0.342,
+   "second_model": 0.438
+  },
+  {
+   "k": 6,
+   "holds": 2,
+   "covers": 0.312,
+   "second_model": 0.374
+  },
+  {
+   "k": 7,
+   "holds": 2,
+   "covers": 0.29,
+   "second_model": 0.386
+  },
+  {
+   "k": 8,
+   "holds": 1,
+   "covers": 0.127,
+   "second_model": 0.375
+  },
+  {
+   "k": 10,
+   "holds": 0,
+   "covers": 0.0,
+   "second_model": 0.303
+  }
+ ],
+ "sweep_with_verdict": [
+  {
+   "k": 3,
+   "holds": 2,
+   "covers": 0.663,
+   "second_model": 0.478
+  },
+  {
+   "k": 4,
+   "holds": 1,
+   "covers": 0.343,
+   "second_model": 0.403
+  },
+  {
+   "k": 5,
+   "holds": 1,
+   "covers": 0.25,
+   "second_model": 0.391
+  },
+  {
+   "k": 6,
+   "holds": 0,
+   "covers": 0.0,
+   "second_model": 0.356
+  },
+  {
+   "k": 7,
+   "holds": 0,
+   "covers": 0.0,
+   "second_model": 0.363
+  },
+  {
+   "k": 8,
+   "holds": 0,
+   "covers": 0.0,
+   "second_model": 0.32
+  },
+  {
+   "k": 10,
+   "holds": 0,
+   "covers": 0.0,
+   "second_model": 0.273
+  }
+ ],
+ "sweep_show_removed": [
+  {
+   "k": 3,
+   "holds": 1,
+   "covers": 0.439,
+   "second_model": 0.356
+  },
+  {
+   "k": 4,
+   "holds": 1,
+   "covers": 0.246,
+   "second_model": 0.391
+  },
+  {
+   "k": 5,
+   "holds": 0,
+   "covers": 0.0,
+   "second_model": 0.374
+  },
+  {
+   "k": 6,
+   "holds": 1,
+   "covers": 0.183,
+   "second_model": 0.305
+  },
+  {
+   "k": 7,
+   "holds": 1,
+   "covers": 0.163,
+   "second_model": 0.321
+  },
+  {
+   "k": 8,
+   "holds": 0,
+   "covers": 0.0,
+   "second_model": 0.31
+  },
+  {
+   "k": 10,
+   "holds": 0,
+   "covers": 0.0,
+   "second_model": 0.271
+  }
+ ],
+ "shuffled": [
+  {
+   "holds": 0,
+   "covers": 0.0
+  },
+  {
+   "holds": 0,
+   "covers": 0.0
+  },
+  {
+   "holds": 0,
+   "covers": 0.0
+  },
+  {
+   "holds": 0,
+   "covers": 0.0
+  }
+ ],
+ "chosen": 3,
+ "clusters": [
+  {
+   "id": 0,
+   "size": 321,
+   "holds": true,
+   "words": [
+    "show",
+    "episode",
+    "season",
+    "first",
+    "episodes",
+    "story",
+    "viewers",
+    "opening",
+    "game",
+    "end",
+    "away",
+    "itself",
+    "one",
+    "back"
+   ],
+   "judging": 0.651,
+   "about": {
+    "E": 0.316,
+    "C": 0.614,
+    "P": 0.069
+   },
+   "tests": {
+    "reseed": 0.884,
+    "second_model": 0.552,
+    "show_only": 0.296,
+    "quarter_dropped": 0.783,
+    "worlds": 14.033
+   },
+   "top_shows": [
+    "silo",
+    "for-all-mankind",
+    "industry",
+    "the-last-of-us",
+    "a-knight-of-the-seven-kingdoms"
+   ]
+  },
+  {
+   "id": 1,
+   "size": 326,
+   "holds": false,
+   "words": [
+    "plays",
+    "role",
+    "performance",
+    "actor",
+    "star",
+    "comedy",
+    "brings",
+    "cast",
+    "charm",
+    "characters",
+    "despite",
+    "supporting",
+    "whose",
+    "features"
+   ],
+   "judging": 0.658,
+   "about": {
+    "E": 0.113,
+    "C": 0.407,
+    "P": 0.48
+   },
+   "tests": {
+    "reseed": 0.924,
+    "second_model": 0.469,
+    "show_only": 0.277,
+    "quarter_dropped": 0.835,
+    "worlds": 19.012
+   },
+   "top_shows": [
+    "somebody-somewhere",
+    "ted-lasso",
+    "the-penguin",
+    "the-idol",
+    "sunny"
+   ]
+  },
+  {
+   "id": 2,
+   "size": 116,
+   "holds": false,
+   "words": [
+    "instead",
+    "thriller",
+    "did",
+    "perhaps",
+    "toward",
+    "plenty",
+    "action",
+    "your",
+    "course",
+    "space",
+    "people",
+    "lead",
+    "new",
+    "true"
+   ],
+   "judging": 0.615,
+   "about": {
+    "E": 0.199,
+    "C": 0.675,
+    "P": 0.125
+   },
+   "tests": {
+    "reseed": 0.751,
+    "second_model": 0.162,
+    "show_only": 0.146,
+    "quarter_dropped": 0.563,
+    "worlds": 11.327
+   },
+   "top_shows": [
+    "winning-time",
+    "the-pitt",
+    "constellation",
+    "house-of-the-dragon",
+    "star-city"
+   ]
+  }
+ ],
+ "against_feelings": {
+  "elements": [
+   "warmth",
+   "amusement",
+   "wonder",
+   "hope",
+   "longing",
+   "grief",
+   "shame",
+   "anger",
+   "dread",
+   "tension"
+  ],
+  "rho": [
+   [
+    -0.149,
+    -0.622,
+    0.56,
+    -0.027,
+    0.268,
+    0.309,
+    -0.328,
+    0.381,
+    0.299,
+    0.417
+   ],
+   [
+    0.275,
+    0.548,
+    -0.701,
+    0.051,
+    -0.122,
+    -0.186,
+    0.366,
+    -0.258,
+    -0.354,
+    -0.486
+   ],
+   [
+    -0.368,
+    -0.06,
+    0.56,
+    -0.128,
+    -0.234,
+    -0.146,
+    -0.29,
+    0.028,
+    0.271,
+    0.272
+   ]
+  ],
+  "p": [
+   [
+    1.0,
+    0.044,
+    0.125,
+    1.0,
+    0.985,
+    0.943,
+    0.908,
+    0.743,
+    0.957,
+    0.599
+   ],
+   [
+    0.979,
+    0.151,
+    0.006,
+    1.0,
+    1.0,
+    1.0,
+    0.797,
+    0.991,
+    0.84,
+    0.324
+   ],
+   [
+    0.786,
+    1.0,
+    0.125,
+    1.0,
+    0.998,
+    1.0,
+    0.969,
+    1.0,
+    0.984,
+    0.983
+   ]
+  ],
+  "whole_r": 0.238,
+  "whole_p": 0.011,
+  "shows": 24
+ },
+ "direct_reading": {
+  "minilm": {
+   "rho": {
+    "warmth": 0.26,
+    "amusement": 0.781,
+    "wonder": 0.686,
+    "hope": 0.273,
+    "longing": 0.079,
+    "grief": 0.306,
+    "shame": 0.136,
+    "anger": 0.364,
+    "dread": 0.686,
+    "tension": 0.178
+   },
+   "mean": 0.375,
+   "p_mean": 0.0,
+   "p_each": {
+    "warmth": 0.649,
+    "amusement": 0.0,
+    "wonder": 0.001,
+    "hope": 0.605,
+    "longing": 0.981,
+    "grief": 0.494,
+    "shame": 0.934,
+    "anger": 0.327,
+    "dread": 0.001,
+    "tension": 0.866
+   }
+  },
+  "bge-small": {
+   "rho": {
+    "warmth": 0.371,
+    "amusement": 0.807,
+    "wonder": 0.617,
+    "hope": 0.479,
+    "longing": 0.228,
+    "grief": 0.456,
+    "shame": 0.247,
+    "anger": 0.244,
+    "dread": 0.721,
+    "tension": 0.241
+   },
+   "mean": 0.441,
+   "p_mean": 0.0,
+   "p_each": {
+    "warmth": 0.302,
+    "amusement": 0.0,
+    "wonder": 0.007,
+    "hope": 0.087,
+    "longing": 0.732,
+    "grief": 0.117,
+    "shame": 0.675,
+    "anger": 0.683,
+    "dread": 0.0,
+    "tension": 0.691
+   }
+  }
+ },
+ "separation": {
+  "evidence": {
+   "tag": "calculated",
+   "method": "Trained on 459 labelled sentences, scored on 119 random ones it never saw. Labels were given by a language model, not a person."
+  },
+  "held_out": {
+   "topic": {
+    "right": 0.63,
+    "always_commonest": 0.403,
+    "per_kind": {
+     "B": {
+      "in_sample": 18,
+      "found": 11,
+      "called": 22
+     },
+     "C": {
+      "in_sample": 26,
+      "found": 18,
+      "called": 36
+     },
+     "E": {
+      "in_sample": 6,
+      "found": 2,
+      "called": 8
+     },
+     "J": {
+      "in_sample": 4,
+      "found": 2,
+      "called": 3
+     },
+     "P": {
+      "in_sample": 10,
+      "found": 9,
+      "called": 11
+     },
+     "S": {
+      "in_sample": 48,
+      "found": 32,
+      "called": 35
+     },
+     "V": {
+      "in_sample": 7,
+      "found": 1,
+      "called": 4
+     }
+    }
+   },
+   "three groups": {
+    "right": 0.756,
+    "always_commonest": 0.588,
+    "per_kind": {
+     "experience, craft or performance": {
+      "in_sample": 42,
+      "found": 34,
+      "called": 53
+     },
+     "story, background or furniture": {
+      "in_sample": 70,
+      "found": 55,
+      "called": 62
+     },
+     "verdict": {
+      "in_sample": 7,
+      "found": 1,
+      "called": 4
+     }
+    }
+   },
+   "judges": {
+    "right": 0.832,
+    "always_commonest": 0.706,
+    "per_kind": {
+     "False": {
+      "in_sample": 84,
+      "found": 69,
+      "called": 74
+     },
+     "True": {
+      "in_sample": 35,
+      "found": 30,
+      "called": 45
+     }
+    }
+   }
+  }
+ }
+}

@@ -1,0 +1,171 @@
+{
+  "show": "succession",
+  "premiere": "2018-06-03",
+  "reviews": [
+    {
+      "id": "a3ab2e4b07c18f74",
+      "outlet": "variety.com",
+      "critic": "Michael Tedder",
+      "date": "2018-05-23",
+      "days_from_premiere": -11,
+      "url": "https://variety.com/2018/scene/news/brian-cox-hbo-succession-premiere-1202819933/",
+      "retrieved": "2026-12-30",
+      "sha256": "93c47091290b9fad3650725412529cf8252c75601949e6306b7d04035f366540",
+      "words": 423,
+      "found_through": "wikipedia",
+      "panel": true,
+      "mentions_renewal": false,
+      "shares": {
+        "story": 0.56,
+        "performance": 0.06,
+        "experience": 0.0,
+        "craft": 0.11,
+        "background": 0.28,
+        "verdict": 0.0
+      },
+      "judging": 0.17,
+      "performers": [
+        "Kieran Culkin"
+      ],
+      "evidence": {
+        "date": {
+          "tag": "fact",
+          "source": "https://variety.com/2018/scene/news/brian-cox-hbo-succession-premiere-1202819933/",
+          "reason": "Publication date from the page itself, checked against the premiere."
+        },
+        "shares": {
+          "tag": "calculated",
+          "method": "Sentences sorted by a small classifier trained on data/reviews/labels.json; held-out accuracy is in findings.json."
+        },
+        "judging": {
+          "tag": "calculated",
+          "method": "Sentences sorted by a small classifier trained on data/reviews/labels.json; held-out accuracy is in findings.json."
+        },
+        "performers": {
+          "tag": "calculated",
+          "method": "Sentences sorted by a small classifier trained on data/reviews/labels.json; held-out accuracy is in findings.json."
+        }
+      }
+    },
+    {
+      "id": "450624b521aa5a68",
+      "outlet": "tvguide.com",
+      "critic": "Liam Mathews",
+      "date": "2018-06-01",
+      "days_from_premiere": -2,
+      "url": "https://www.tvguide.com/news/succession-hbo-review/",
+      "retrieved": "2026-12-30",
+      "sha256": "694d30f3b945def64932117d143e572a08a9534f1090bce9749ba3dfa79d359e",
+      "words": 1059,
+      "found_through": "search",
+      "panel": true,
+      "mentions_renewal": false,
+      "shares": {
+        "story": 0.46,
+        "performance": 0.03,
+        "experience": 0.08,
+        "craft": 0.27,
+        "background": 0.14,
+        "verdict": 0.03
+      },
+      "judging": 0.38,
+      "performers": [
+        "Jeremy Strong"
+      ],
+      "evidence": {
+        "date": {
+          "tag": "fact",
+          "source": "https://www.tvguide.com/news/succession-hbo-review/",
+          "reason": "Publication date from the page itself, checked against the premiere."
+        },
+        "shares": {
+          "tag": "calculated",
+          "method": "Sentences sorted by a small classifier trained on data/reviews/labels.json; held-out accuracy is in findings.json."
+        },
+        "judging": {
+          "tag": "calculated",
+          "method": "Sentences sorted by a small classifier trained on data/reviews/labels.json; held-out accuracy is in findings.json."
+        },
+        "performers": {
+          "tag": "calculated",
+          "method": "Sentences sorted by a small classifier trained on data/reviews/labels.json; held-out accuracy is in findings.json."
+        }
+      }
+    },
+    {
+      "id": "36f57a2869b3a139",
+      "outlet": "denofgeek.com",
+      "critic": null,
+      "date": "2018-06-04",
+      "days_from_premiere": 1,
+      "url": "https://www.denofgeek.com/tv/succession-review-hbo-satire-of-wealthy-elite-more-dark-than-comical/",
+      "retrieved": "2026-12-30",
+      "sha256": "a12adbc3e307a5f97dbcf2124cc5d90bca561fbc3618454750e5e4e5121af516",
+      "words": 638,
+      "found_through": "search",
+      "panel": true,
+      "mentions_renewal": false,
+      "shares": {
+        "story": 0.21,
+        "performance": 0.04,
+        "experience": 0.17,
+        "craft": 0.33,
+        "background": 0.17,
+        "verdict": 0.08
+      },
+      "judging": 0.42,
+      "performers": [
+        "Jeffrey Tambor"
+      ],
+      "evidence": {
+        "date": {
+          "tag": "fact",
+          "source": "https://www.denofgeek.com/tv/succession-review-hbo-satire-of-wealthy-elite-more-dark-than-comical/",
+          "reason": "Publication date from the page itself, checked against the premiere."
+        },
+        "shares": {
+          "tag": "calculated",
+          "method": "Sentences sorted by a small classifier trained on data/reviews/labels.json; held-out accuracy is in findings.json."
+        },
+        "judging": {
+          "tag": "calculated",
+          "method": "Sentences sorted by a small classifier trained on data/reviews/labels.json; held-out accuracy is in findings.json."
+        },
+        "performers": {
+          "tag": "calculated",
+          "method": "Sentences sorted by a small classifier trained on data/reviews/labels.json; held-out accuracy is in findings.json."
+        }
+      }
+    }
+  ],
+  "performers": [
+    {
+      "name": "Kieran Culkin",
+      "reviews": 1,
+      "judged_in": 1,
+      "words": [
+        "oily",
+        "charismatic"
+      ]
+    },
+    {
+      "name": "Jeffrey Tambor",
+      "reviews": 1,
+      "judged_in": 1,
+      "words": [
+        "funny"
+      ]
+    }
+  ],
+  "evidence": {
+    "premiere": {
+      "tag": "fact",
+      "source": "https://en.wikipedia.org/wiki/Succession_(TV_series)"
+    },
+    "performers": {
+      "tag": "calculated",
+      "method": "Sentences sorted by a small classifier trained on data/reviews/labels.json; held-out accuracy is in findings.json.",
+      "reason": "How many reviews discuss a performer, in how many of them with a judgement, and which words from a fixed list stand in sentences about that performer alone. The words are not always praise."
+    }
+  }
+}

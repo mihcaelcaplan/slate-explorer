@@ -1,0 +1,188 @@
+{
+  "show": "the-idol",
+  "premiere": "2023-06-04",
+  "reviews": [
+    {
+      "id": "15e9482bed0abd3a",
+      "outlet": "variety.com",
+      "critic": "Peter Debruge",
+      "date": "2023-05-23",
+      "days_from_premiere": -12,
+      "url": "https://variety.com/2023/tv/reviews/the-idol-review-the-weeknd-lily-rose-depp-1235622311/",
+      "retrieved": "2026-12-30",
+      "sha256": "40d51eb8aa9a50a3fb2b47a3611519bf274122a0a63a11e1dfc17c45774755a8",
+      "words": 940,
+      "found_through": "search",
+      "panel": true,
+      "mentions_renewal": false,
+      "shares": {
+        "story": 0.36,
+        "performance": 0.18,
+        "experience": 0.03,
+        "craft": 0.33,
+        "background": 0.09,
+        "verdict": 0.0
+      },
+      "judging": 0.39,
+      "performers": [
+        "Lily-Rose Depp",
+        "The Weeknd"
+      ],
+      "evidence": {
+        "date": {
+          "tag": "fact",
+          "source": "https://variety.com/2023/tv/reviews/the-idol-review-the-weeknd-lily-rose-depp-1235622311/",
+          "reason": "Publication date from the page itself, checked against the premiere."
+        },
+        "shares": {
+          "tag": "calculated",
+          "method": "Sentences sorted by a small classifier trained on data/reviews/labels.json; held-out accuracy is in findings.json."
+        },
+        "judging": {
+          "tag": "calculated",
+          "method": "Sentences sorted by a small classifier trained on data/reviews/labels.json; held-out accuracy is in findings.json."
+        },
+        "performers": {
+          "tag": "calculated",
+          "method": "Sentences sorted by a small classifier trained on data/reviews/labels.json; held-out accuracy is in findings.json."
+        }
+      }
+    },
+    {
+      "id": "4d0aaf59b5f2a422",
+      "outlet": "pastemagazine.com",
+      "critic": "Rory Doherty",
+      "date": "2023-06-02",
+      "days_from_premiere": -2,
+      "url": "https://www.pastemagazine.com/tv/hbo/the-idol-review",
+      "retrieved": "2026-12-30",
+      "sha256": "9e4d4956eb611f07ed450b32c99f69382f79b71e6509d0695f73dac1918984f9",
+      "words": 1024,
+      "found_through": "search",
+      "panel": true,
+      "mentions_renewal": false,
+      "shares": {
+        "story": 0.29,
+        "performance": 0.26,
+        "experience": 0.03,
+        "craft": 0.39,
+        "background": 0.0,
+        "verdict": 0.0
+      },
+      "judging": 0.42,
+      "performers": [
+        "Abel Tesfaye",
+        "Dan Levy",
+        "Hank Azaria",
+        "Jane Adams",
+        "Lily-Rose Depp",
+        "Rachel Sennott",
+        "The Weeknd"
+      ],
+      "evidence": {
+        "date": {
+          "tag": "fact",
+          "source": "https://www.pastemagazine.com/tv/hbo/the-idol-review",
+          "reason": "Publication date from the page itself, checked against the premiere."
+        },
+        "shares": {
+          "tag": "calculated",
+          "method": "Sentences sorted by a small classifier trained on data/reviews/labels.json; held-out accuracy is in findings.json."
+        },
+        "judging": {
+          "tag": "calculated",
+          "method": "Sentences sorted by a small classifier trained on data/reviews/labels.json; held-out accuracy is in findings.json."
+        },
+        "performers": {
+          "tag": "calculated",
+          "method": "Sentences sorted by a small classifier trained on data/reviews/labels.json; held-out accuracy is in findings.json."
+        }
+      }
+    },
+    {
+      "id": "cf7802502342ab28",
+      "outlet": "tvguide.com",
+      "critic": "Amber Dowling",
+      "date": "2023-06-05",
+      "days_from_premiere": 1,
+      "url": "https://www.tvguide.com/news/hbo-the-idol-lily-rose-depp-the-weeknd/",
+      "retrieved": "2026-12-30",
+      "sha256": "7cd14c8b8ffcc7f7b993f19f2399b66efbebddbf8b75e717fa775730863e97a9",
+      "words": 1436,
+      "found_through": "search",
+      "panel": true,
+      "mentions_renewal": false,
+      "shares": {
+        "story": 0.47,
+        "performance": 0.04,
+        "experience": 0.04,
+        "craft": 0.13,
+        "background": 0.27,
+        "verdict": 0.04
+      },
+      "judging": 0.21,
+      "performers": [
+        "Hank Azaria",
+        "Lily-Rose Depp"
+      ],
+      "evidence": {
+        "date": {
+          "tag": "fact",
+          "source": "https://www.tvguide.com/news/hbo-the-idol-lily-rose-depp-the-weeknd/",
+          "reason": "Publication date from the page itself, checked against the premiere."
+        },
+        "shares": {
+          "tag": "calculated",
+          "method": "Sentences sorted by a small classifier trained on data/reviews/labels.json; held-out accuracy is in findings.json."
+        },
+        "judging": {
+          "tag": "calculated",
+          "method": "Sentences sorted by a small classifier trained on data/reviews/labels.json; held-out accuracy is in findings.json."
+        },
+        "performers": {
+          "tag": "calculated",
+          "method": "Sentences sorted by a small classifier trained on data/reviews/labels.json; held-out accuracy is in findings.json."
+        }
+      }
+    }
+  ],
+  "performers": [
+    {
+      "name": "Lily-Rose Depp",
+      "reviews": 3,
+      "judged_in": 2,
+      "words": []
+    },
+    {
+      "name": "The Weeknd",
+      "reviews": 2,
+      "judged_in": 2,
+      "words": []
+    },
+    {
+      "name": "Hank Azaria",
+      "reviews": 2,
+      "judged_in": 1,
+      "words": []
+    },
+    {
+      "name": "Abel Tesfaye",
+      "reviews": 1,
+      "judged_in": 1,
+      "words": [
+        "flat"
+      ]
+    }
+  ],
+  "evidence": {
+    "premiere": {
+      "tag": "fact",
+      "source": "https://en.wikipedia.org/wiki/The_Idol_(TV_series)"
+    },
+    "performers": {
+      "tag": "calculated",
+      "method": "Sentences sorted by a small classifier trained on data/reviews/labels.json; held-out accuracy is in findings.json.",
+      "reason": "How many reviews discuss a performer, in how many of them with a judgement, and which words from a fixed list stand in sentences about that performer alone. The words are not always praise."
+    }
+  }
+}

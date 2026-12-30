@@ -1,0 +1,106 @@
+{
+  "show": "silo",
+  "premiere": "2023-05-05",
+  "reviews": [
+    {
+      "id": "c7faad9f2f2d74be",
+      "outlet": "chicago.suntimes.com",
+      "critic": "Richard Roeper",
+      "date": "2023-05-04",
+      "days_from_premiere": -1,
+      "url": "https://chicago.suntimes.com/movies-and-tv/2023/5/4/23709661/silo-review-apple-series-rebecca-ferguson-hugh-howey",
+      "retrieved": "2026-12-30",
+      "sha256": "ca37fbd34f277d28cf925ca63d6eb25c5ec78ad7b6a4c2a10368b65af1133754",
+      "words": 817,
+      "found_through": "wikipedia",
+      "panel": false,
+      "mentions_renewal": true,
+      "shares": {
+        "story": 0.54,
+        "performance": 0.0,
+        "experience": 0.08,
+        "craft": 0.17,
+        "background": 0.17,
+        "verdict": 0.04
+      },
+      "judging": 0.25,
+      "performers": [],
+      "evidence": {
+        "date": {
+          "tag": "fact",
+          "source": "https://chicago.suntimes.com/movies-and-tv/2023/5/4/23709661/silo-review-apple-series-rebecca-ferguson-hugh-howey",
+          "reason": "Publication date from the page itself, checked against the premiere."
+        },
+        "shares": {
+          "tag": "calculated",
+          "method": "Sentences sorted by a small classifier trained on data/reviews/labels.json; held-out accuracy is in findings.json."
+        },
+        "judging": {
+          "tag": "calculated",
+          "method": "Sentences sorted by a small classifier trained on data/reviews/labels.json; held-out accuracy is in findings.json."
+        },
+        "performers": {
+          "tag": "calculated",
+          "method": "Sentences sorted by a small classifier trained on data/reviews/labels.json; held-out accuracy is in findings.json."
+        }
+      }
+    },
+    {
+      "id": "436ad34937b2cc0c",
+      "outlet": "slantmagazine.com",
+      "critic": null,
+      "date": "2023-05-04",
+      "days_from_premiere": -1,
+      "url": "https://www.slantmagazine.com/tv/silo-review-rebecca-ferguson/",
+      "retrieved": "2026-12-30",
+      "sha256": "ec1102c0bef991902b0251c8ab88e34f25c627cfcf84f80831a09cb20f549ef1",
+      "words": 590,
+      "found_through": "search",
+      "panel": true,
+      "mentions_renewal": false,
+      "shares": {
+        "story": 0.24,
+        "performance": 0.06,
+        "experience": 0.06,
+        "craft": 0.65,
+        "background": 0.0,
+        "verdict": 0.0
+      },
+      "judging": 0.41,
+      "performers": [
+        "Rebecca Ferguson"
+      ],
+      "evidence": {
+        "date": {
+          "tag": "fact",
+          "source": "https://www.slantmagazine.com/tv/silo-review-rebecca-ferguson/",
+          "reason": "Publication date from the page itself, checked against the premiere."
+        },
+        "shares": {
+          "tag": "calculated",
+          "method": "Sentences sorted by a small classifier trained on data/reviews/labels.json; held-out accuracy is in findings.json."
+        },
+        "judging": {
+          "tag": "calculated",
+          "method": "Sentences sorted by a small classifier trained on data/reviews/labels.json; held-out accuracy is in findings.json."
+        },
+        "performers": {
+          "tag": "calculated",
+          "method": "Sentences sorted by a small classifier trained on data/reviews/labels.json; held-out accuracy is in findings.json."
+        }
+      }
+    }
+  ],
+  "performers": [],
+  "evidence": {
+    "premiere": {
+      "tag": "fact",
+      "source": "https://en.wikipedia.org/wiki/Silo_(TV_series)"
+    },
+    "performers": {
+      "tag": "calculated",
+      "method": "Sentences sorted by a small classifier trained on data/reviews/labels.json; held-out accuracy is in findings.json.",
+      "reason": "How many reviews discuss a performer, in how many of them with a judgement, and which words from a fixed list stand in sentences about that performer alone. The words are not always praise."
+    }
+  }
+}

@@ -1,0 +1,138 @@
+{
+ "evidence": {
+  "tag": "calculated",
+  "method": "Rank correlation across shows between closeness to a plain sentence for each feeling and the first-period hand score. Names masked, praise direction removed. Draws leave out a quarter of the shows."
+ },
+ "caution": "The hand scores were written by language models that may have read these reviews in training, so agreement is not independent proof.",
+ "shows": [
+  "a-knight-of-the-seven-kingdoms",
+  "constellation",
+  "for-all-mankind",
+  "house-of-the-dragon",
+  "industry",
+  "pachinko",
+  "perry-mason",
+  "pluribus",
+  "severance",
+  "shrinking",
+  "silo",
+  "slow-horses",
+  "star-city",
+  "succession",
+  "sunny",
+  "ted-lasso",
+  "the-idol",
+  "the-last-of-us",
+  "the-penguin",
+  "the-pitt",
+  "the-studio",
+  "the-white-lotus"
+ ],
+ "comedies": 9,
+ "models": {
+  "minilm": {
+   "reviews": {
+    "warmth": 0.282,
+    "amusement": 0.788,
+    "wonder": 0.727,
+    "hope": 0.256,
+    "longing": 0.187,
+    "grief": 0.363,
+    "shame": 0.323,
+    "anger": 0.329,
+    "dread": 0.669,
+    "tension": -0.018
+   },
+   "plots": {
+    "warmth": 0.316,
+    "amusement": 0.318,
+    "wonder": 0.682,
+    "hope": 0.398,
+    "longing": 0.549,
+    "grief": 0.638,
+    "shame": 0.541,
+    "anger": 0.503,
+    "dread": 0.384,
+    "tension": 0.407
+   },
+   "reviews_mean": 0.391,
+   "plots_mean": 0.474,
+   "reviews_ahead_share_of_draws": {
+    "warmth": 0.374,
+    "amusement": 1.0,
+    "wonder": 0.679,
+    "hope": 0.241,
+    "longing": 0.0,
+    "grief": 0.044,
+    "shame": 0.038,
+    "anger": 0.121,
+    "dread": 0.969,
+    "tension": 0.005
+   },
+   "reviews_with_comedy_label_held_fixed": {
+    "warmth": 0.29,
+    "amusement": 0.481,
+    "wonder": 0.743,
+    "hope": 0.32,
+    "longing": 0.061,
+    "grief": 0.318,
+    "shame": 0.259,
+    "anger": 0.305,
+    "dread": 0.648,
+    "tension": -0.034
+   }
+  },
+  "bge-small": {
+   "reviews": {
+    "warmth": 0.345,
+    "amusement": 0.812,
+    "wonder": 0.624,
+    "hope": 0.473,
+    "longing": 0.187,
+    "grief": 0.481,
+    "shame": 0.529,
+    "anger": 0.242,
+    "dread": 0.699,
+    "tension": 0.183
+   },
+   "plots": {
+    "warmth": 0.411,
+    "amusement": 0.527,
+    "wonder": 0.787,
+    "hope": 0.457,
+    "longing": 0.648,
+    "grief": 0.702,
+    "shame": 0.453,
+    "anger": 0.316,
+    "dread": 0.517,
+    "tension": 0.582
+   },
+   "reviews_mean": 0.458,
+   "plots_mean": 0.54,
+   "reviews_ahead_share_of_draws": {
+    "warmth": 0.331,
+    "amusement": 0.989,
+    "wonder": 0.08,
+    "hope": 0.516,
+    "longing": 0.0,
+    "grief": 0.032,
+    "shame": 0.659,
+    "anger": 0.24,
+    "dread": 0.93,
+    "tension": 0.005
+   },
+   "reviews_with_comedy_label_held_fixed": {
+    "warmth": 0.289,
+    "amusement": 0.468,
+    "wonder": 0.578,
+    "hope": 0.464,
+    "longing": 0.049,
+    "grief": 0.449,
+    "shame": 0.564,
+    "anger": 0.195,
+    "dread": 0.694,
+    "tension": 0.079
+   }
+  }
+ }
+}
