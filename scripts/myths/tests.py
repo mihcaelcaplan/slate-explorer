@@ -124,6 +124,9 @@ def regions():
     real, D = pull(lab), []; G = []
     for _ in range(1000): l = g.permutation(lab); D.append(pull(l)); G.append(gather(l))
     D, G = np.array(D), np.array(G); near_c = np.array([(A @ parents.unit(B[lab == r].mean(0)[None]).T)[:, 0] for r in range(k)]).T; home = near_c.argmax(1)
+    # The harder control. Any tight group of stories stands out against scattered ones, so ask again against tight groups: a random
+    # story and its nearest neighbours, as many as the region has.
+    BB = B @ B.T; hits = np.bincount(N.ravel(), minlength=len(M)) / N.size; tight = np.array([[hits[np.argsort(-BB[c])[:size[r]]].sum() / (size[r] / len(M)) for r in range(k)] for c in range(len(M))])
     other = {}                                   # the same question asked in each model alone
     for m in MODELS:
         a, b = (lambda X: parents.unit(X - X.mean(0)))(pool.embed(m, [r["text"] for r in d])), (lambda X: parents.unit(X - X.mean(0)))(pool.embed(m, [x["text"] for x in M])); T = a @ b.T; T = 2 * T - np.sort(T, 1)[:, -10:].mean(1)[:, None] - np.sort(T, 0)[-10:].mean(0)[None]
@@ -134,14 +137,14 @@ def regions():
     for r in np.argsort(-real):
         I = np.flatnonzero(lab == r); mid = I[np.argsort(-(B[I] @ parents.unit(B[I].mean(0)[None]).T)[:, 0])]; H = home == r; hi, lo = (1 + (D[:, r] >= real[r]).sum()) / 1001, (1 + (D[:, r] <= real[r]).sum()) / 1001
         kk = collections.Counter(q for i in np.flatnonzero(H) for q in d[i]["kinds"]); fam = lambda f: {a: round(b / len(I), 2) for a, b in collections.Counter(f(M[i]) for i in I).most_common(4)}
-        out.append(dict(region=int(r), name=(names.get(str(int(r))) or {}).get("name"), myths=len(I), traditions=len({M[i]["tradition"] for i in I}), pull=float(real[r]), pull_if_random=[float(np.quantile(D[:, r], .025)), float(np.quantile(D[:, r], .975))], p=float(min(1, 2 * min(hi, lo))), pull_by_model={m: float(v[r]) for m, v in other.items()},
-            state="shows gather here" if hi < .025 / k and all(v[r] > 1 for v in other.values()) else "shows stay away" if lo < .025 / k and all(v[r] < 1 for v in other.values()) else "no different from a random group",
+        out.append(dict(region=int(r), name=(names.get(str(int(r))) or {}).get("name"), myths=len(I), traditions=len({M[i]["tradition"] for i in I}), pull=float(real[r]), pull_if_random=[float(np.quantile(D[:, r], .025)), float(np.quantile(D[:, r], .975))], p=float(min(1, 2 * min(hi, lo))), pull_if_random_and_as_tight=[float(np.quantile(tight[:, r], .025)), float(np.quantile(tight[:, r], .975))], share_of_tight_groups_with_less_pull=float((tight[:, r] < real[r]).mean()), pull_by_model={m: float(v[r]) for m, v in other.items()},
+            state="shows gather here" if hi < .025 / k and all(v[r] > 1 for v in other.values()) and (tight[:, r] < real[r]).mean() > .975 else "shows stay away" if lo < .025 / k and all(v[r] < 1 for v in other.values()) and (tight[:, r] < real[r]).mean() < .025 else "leans towards shows" if hi < .025 / k and all(v[r] > 1 for v in other.values()) else "leans away from shows" if lo < .025 / k and all(v[r] < 1 for v in other.values()) else "no different from a random group",
             kinds_of_show={q: float(kk[q] / max(1, H.sum()) / (kinds[q] / len(d))) for q, n in kinds.most_common() if n >= 100}, booker=fam(lambda m: m["labels"]["booker"]), tradition=fam(lambda m: m["tradition"]), centre=[M[i]["id"] for i in mid[:6]], members=[M[i]["id"] for i in sorted(I, key=lambda i: M[i]["id"])], shows=[d[i]["id"] for i in np.flatnonzero(H)[np.argsort(-near_c[H, r])][:12]]))
     P = [spearmanr(other[a], other[b])[0] for a, b in ((MODELS[0], MODELS[1]), (MODELS[0], MODELS[2]), (MODELS[1], MODELS[2]))]; lb = lambda f: float(ari(np.unique([f(m) for m in M], return_inverse=True)[1], lab))
     J = dict(evidence=dict(tag="calculated", method="scripts/myths/tests.py regions. Myths grouped by k-means in a shared space of masked opening words; the number of groups is where regrouping without a fifth of the stories holds best against dealt-out numbers. pull: a region's share of every show's five nearest myths, over its share of the myths. Random: 1,000 groupings of the same sizes. Closeness in words, not proof of descent."),
         shows=len(d), myths=len(M), regions=k, tries=tries, gather=dict(real=gather(lab), random=float(G.mean()), p=float((1 + (G >= gather(lab)).sum()) / 1001), note="Do a show's five nearest myths sit in one region? 0 is none, 1 is all."), models_agree_on_pull=[float(x) for x in P], region_matches_label=dict(tradition=lb(lambda m: m["tradition"]), booker=lb(lambda m: m["labels"]["booker"]), note="0 is chance, 1 is the same grouping"), names=names, list=out)
     save("regions.json", J); print(json.dumps(pool.tidy({q: v for q, v in J.items() if q not in ("list", "evidence", "names")}, 3)))
-    for r in out: print(r["region"], r["name"], r["myths"], r["traditions"], round(r["pull"], 2), [round(x, 2) for x in r["pull_if_random"]], r["state"], r["centre"][:4])
+    for r in out: print(r["region"], r["name"], r["myths"], r["traditions"], round(r["pull"], 2), [round(x, 2) for x in r["pull_if_random"]], [round(x, 2) for x in r["pull_if_random_and_as_tight"]], [round(x, 2) for x in r["pull_by_model"].values()], r["state"], r["centre"][:4])
 
 
 PLACE = """Below are {k} groups of old stories, each shown by a few of its members, and then {n} television shows. The texts are the opening words
@@ -249,11 +252,12 @@ def kappa(a, b): a, b = np.array(a), np.array(b); return dict(agree=float((a == 
 def score():
     from scipy.stats import binomtest
     out = dict(evidence=dict(tag="calculated", method="scripts/myths/tests.py score, from data/myths/asked and the readers' answers in data/myths/answers.json. Readers are language models of one family; agreement between them is not agreement with people."))
-    K = key("pick"); rows = []
+    K = key("pick"); rows, lone = [], []
     for n, rs in K.items():
         A = [{x["show"]: x for x in answer(f"{n}-{w}") or []} for w in "ab"]
         for r in rs:
             g = [a.get(r["show"]) for a in A]
+            if sum(map(bool, g)) == 1: lone += [(r["list"][x["best"] - 1][0]) for x in g if x]
             if all(g): rows.append(dict(r, best=[r["list"][x["best"] - 1] for x in g], second=[r["list"][x["second"] - 1] for x in g], fit=[x["fit"] for x in g]))
     if rows:
         sorts = ("near show", "random show", "near myth", "random myth"); rate = lambda W: {s: float(np.mean([b[0] == s for r in W for b in r["best"]])) for s in sorts} | {"shows": len(W), "a myth": float(np.mean([b[0].endswith("myth") for r in W for b in r["best"]]))}
@@ -262,7 +266,7 @@ def score():
         fits = [(b[0].endswith("myth"), f) for r in rows for b, f in zip(r["best"], r["fit"])]
         told = [dict(show=r["child"], stated=STATED[r["child"]], picked=[x[1] for x in r["best"]], listed=any(hit(STATED[r["child"]], x[1]) for x in r["list"]), right=[hit(STATED[r["child"]], x[1]) for x in r["best"]]) for r in rows if r["sort"] == "stated myth"]
         own = [r for r in rows if r["sort"] == "stated show"]
-        out["a_pick"] = dict(shows=len(rows), chance="each sort fills 4 of 16 places, so 0.25 each and 0.5 for a myth", overall=rate(rows), by_sort={s: rate([r for r in rows if r["sort"] == s]) for s in ("none stated", "stated show", "stated myth")},
+        out["a_pick"] = dict(shows=len(rows), sheets="Shows were dealt to four sheets at random. Only sheets both readers finished are counted; the rest were not read twice.", read_once=dict(shows=len(lone)) | {q: lone.count(q) / max(1, len(lone)) for q in sorts}, chance="each sort fills 4 of 16 places, so 0.25 each and 0.5 for a myth", overall=rate(rows), by_sort={s: rate([r for r in rows if r["sort"] == s]) for s in ("none stated", "stated show", "stated myth")},
             near_against_random_myth=dict(near=nm, random=rm, p=float(binomtest(nm, nm + rm).pvalue) if nm + rm else None), two_readers_same_story=dict(agree=float(np.mean([x == y for x, y in zip(a, b)])), chance=1 / 16), two_readers_same_answer_to_myth_or_show=kappa(my(0), my(1)),
             both_readers_same_story=dict(shows=len(both), a_myth=float(np.mean([r["best"][0][0].endswith("myth") for r in both]))), fit={("myth" if q else "show"): {str(f): sum(1 for z, w in fits if z == q and w == f) for f in range(4)} for q in (False, True)},
             by_kind={k: rate([r for r in rows if k in r["kinds"]]) for k, n in kinds.most_common() if n >= 12}, stated_show_found=dict(shows=len(own), picked=float(np.mean([b[1] in r["parent"] for r in own for b in r["best"]]))), stated_myth=told,

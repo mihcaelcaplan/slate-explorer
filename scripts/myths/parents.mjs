@@ -15,6 +15,7 @@ const json = f => JSON.parse(readFileSync(f, 'utf8')), save = (f, d) => writeFil
 mkdirSync(PILOT, { recursive: true });
 // Stories held by particular peoples, clans or custodians: there to be read and compared, not to be turned into a show without asking them.
 const ASK = new Set(['aboriginal-australian', 'navajo', 'pacific-northwest', 'pueblo-plains-woodlands', 'maori', 'hawaiian', 'ainu-ryukyuan']);
+const REAL = new Set(['igbo-landing', 'flying-africans']); // the remembered deaths of real, enslaved people: a record to read, not material
 const dirs = readdirSync(OUT, { withFileTypes: true }).filter(d => d.isDirectory() && !['asked', 'pilot'].includes(d.name)).map(d => d.name);
 const myths = () => dirs.flatMap(d => readdirSync(join(OUT, d)).filter(f => f.endsWith('.json')).map(f => json(join(OUT, d, f))));
 const full = p => ['who', 'where', 'wants', 'obstacle', 'repeats'].map(k => p[k].trim().replace(/[.]?$/, '.')).join(' ');
@@ -26,7 +27,7 @@ function file() {
   for (const m of myths()) {
     const r = at[m.id];
     shows[`myth/${m.id}`] = { title: m.title, platform: null, year: null, studio: null, url: m.wikipedia_url, text: full(m.pilot.named), masked: full(m.pilot.masked), opening: m.pilot.masked.opening, seasons: null, status: null, cast: [], own_kind: 'myth', kind: null, twist: null, parents: [],
-      myth: { tradition: m.tradition, region: r ? { id: r.region, name: r.name, state: r.state } : null, care: m.care, ask_first: ASK.has(m.tradition) || /secret|restricted|initiat/i.test(m.evidence.care && m.care || '') },
+      myth: { tradition: m.tradition, region: r ? { id: r.region, name: r.name, state: r.state } : null, care: m.care, ask_first: ASK.has(m.tradition) || REAL.has(m.id) || /secret|restricted|initiat/i.test(m.evidence.care && m.care || '') },
       evidence: { tag: 'judged', reason: `The story restated as the opening situation of a series by a language model, from ${m.page.url}` } };
   }
   save(join(OUT, 'parents.json'), { note: 'Merge `shows` into source().shows in scripts/propose/source.mjs. `text` is what premise() reads. ask_first: stories held by particular peoples or partly restricted; leave them out of proposals unless someone has asked.', evidence: { ask_first: { tag: 'judged', reason: "The lane's caution, by tradition and by what the page says; not a ruling by any community." } }, shows });
