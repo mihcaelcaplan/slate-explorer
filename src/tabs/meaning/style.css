@@ -21,6 +21,8 @@
 .tick { display: flex; align-items: center; gap: 8px; min-height: 38px; font-size: 15px; } .tick input { width: 20px; height: 20px; margin: 0; } .note { font-size: 13px; color: var(--ink2); margin: 4px 0; }
 .shut { position: absolute; right: 8px; top: 6px; border: 0 !important; font-size: 20px; line-height: 1; min-width: 38px; }
 .foot { display: none; }
+.mine { display: flex; justify-content: space-between; align-items: center; gap: 8px; margin: 4px 0; } .mine .as-link { text-align: left; min-width: 0; overflow-wrap: anywhere; } .mine select { flex: 0 0 116px; } .mine .dot { display: inline-block; width: 11px; height: 11px; border-radius: 50%; margin-right: 6px; }
+#dock .seg button { min-height: 36px; } #dock .pick input { flex: 1; min-width: 0; min-height: 36px; padding: 4px 8px; border: 1px solid #8a8a8a; border-radius: 6px; }
 
 .tells { flex: none; font-size: 13px; margin: 0 0 5px; max-width: none; }
 .seat { flex: none; position: relative; z-index: 3; height: 0; } .map-key { position: absolute; left: 8px; bottom: 8px; max-width: min(620px, 70%); max-height: 58vh; overflow: auto; background: #fffe; border: 1px solid var(--line); border-radius: 6px; padding: 6px 10px; font-size: 13px; }
