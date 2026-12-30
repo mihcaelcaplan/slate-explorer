@@ -14,8 +14,8 @@ def first(text, rules, other=None): return next((n for n, r in rules if re.searc
 
 # ---- the run ----
 whole = lambda v: v if isinstance(v, int) and v > 0 else None
-scale("seasons", "Run", "seasons", [whole(d.get("seasons")) for d in D], ["one season", "many seasons"], "seasons so far")
-scale("episodes", "Run", "episodes", [whole(d.get("episodes")) for d in D], ["few episodes", "many episodes"], "episodes so far")
+scale("seasons", "Run", "seasons", [n if (n := whole(d.get("seasons"))) and n < 100 else None for d in D], ["one season", "many seasons"], "seasons so far")
+scale("episodes", "Run", "episodes", [whole(d.get("episodes")) for d in D], ["few episodes", "many episodes"], "episodes so far"); out["episodes"]["transform"] = "log"      # how sizes.js turns the number into the size of a dot
 scale("first", "Run", "first year", [x.get("year") for x in P], ["older", "newer"], "year of first release")
 status = lambda d: "still running" if d.get("running") is True or d.get("status_kind") in ("running", "current", "upcoming") else "ended" if d.get("running") is False or d.get("status_kind") else None
 classes("running", "Run", "still running", ["still running", "ended"], [status(d) for d in D], "as Wikipedia had it when read")
