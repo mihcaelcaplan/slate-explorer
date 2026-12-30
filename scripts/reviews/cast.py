@@ -145,8 +145,8 @@ def profile(cast, animated):
     return dict(shape=shape, first_lead=lead["kind"], first_lead_known=lead["fame"], new_to_screen=new, leads=len(cast), marks=marks, commonest_kind=most if n > 1 else None, billing_alphabetical=abc, text=text)
 
 
-def main():
-    todo = shows(); path = os.path.join(F.CACHE, "pages.json"); ask = "--pages" in sys.argv
+def main(todo=None, OUT=OUT, small=False):
+    todo = todo or shows(); path = os.path.join(F.CACHE, "pages.json"); ask = "--pages" in sys.argv
     if ask: read(sorted({v["page"] for v in todo.values()} | {v["base"] + " season 1" for v in todo.values() if v["list"] == "the 24" or not v["animated"]}))
     store = js(path); cast = {s: leads([store[k] for k in (v["base"] + " season 1", v["page"]) if store.get(k)]) for s, v in todo.items()}
     people = sorted({x["page"] for c, _ in cast.values() for x in c if x["page"]})
@@ -172,13 +172,15 @@ def main():
             r["evidence"] = dict(before={"tag": "calculated", "method": "Rows of the film and television tables or lists dated before the premiere year. A main part is one the page calls main, lead or regular, or 8 or more episodes a year.", "source": fact["source"]}, calling={**fact, "reason": "Words from the page's first sentence as it stands today, so they may describe later fame."},
                                  views_before={"tag": "calculated", "source": "https://dumps.wikimedia.org/other/pageviews/", "method": "Readers of the English page in one sampled hour of each month of the year that ends two months before the premiere, times 730. An estimate, good for the wide bands only." if n else "Wikimedia has no counts before July 2015." if not w else "Not read yet."},
                                  kind={"tag": "judged", "reason": "Sorted by the rules in scripts/reviews/cast.py from the counts beside it."}, fame={"tag": "judged", "reason": "Cut at 5,000, 30,000 and 100,000 readers a month; cut-offs chosen by hand."})
+            if small: del r["evidence"]                                   # said once for all in the README of that folder
             out.append(r)
         if not out: continue
         pr = profile(out, v["animated"]); doc = dict(show=sid, title=v["title"], premiere=v["premiere"], list=v["list"], animated=v["animated"], comedy=v["comedy"],
                    source=dict(page=src["title"], url="https://en.wikipedia.org/w/index.php?oldid=%d" % src["revid"], fetched=src["fetched"]), leads=out, profile=pr,
                    evidence={"leads": {"tag": "fact", "source": "https://en.wikipedia.org/w/index.php?oldid=%d" % src["revid"], "date": src["fetched"], "reason": f"Billing order on the page, at most {LEADS}. first_season is null where the page does not say; then later regulars may be among them."},
                              "profile": {"tag": "judged", "reason": "A kind of casting read off the leads by the rules in scripts/reviews/cast.py.", "inputs": "leads"}})
-        json.dump(doc, open(os.path.join(OUT, sid + ".json"), "w"), indent=2, ensure_ascii=False); brief[sid] = dict(pr, year=year, comedy=v["comedy"], list=v["list"])
+        json.dump(doc, open(os.path.join(OUT, sid + ".json"), "w"), indent=None if small else 2, ensure_ascii=False); brief[sid] = dict(pr, year=year, comedy=v["comedy"], list=v["list"])
+    if small: return brief
     json.dump(dict(evidence={"tag": "judged", "reason": "Kinds of casting, no names. Inputs are in data/cast/<show>.json."}, kinds=dict(collections.Counter(x["first_lead"] for x in brief.values()).most_common()), shapes=dict(collections.Counter(str(x["shape"]) for x in brief.values()).most_common()), shows=brief),
               open(os.path.join(OUT, "profiles.json"), "w"), indent=1, ensure_ascii=False)
     print(len(brief), "shows built,", waiting, "wait for pages,", sum(not c for c, _ in cast.values()), "without a readable cast"); print(collections.Counter(x["shape"] for x in brief.values()))
