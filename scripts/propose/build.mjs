@@ -69,12 +69,21 @@ report.why_empty = { proposals: reasons, unprompted: reasons0 };
 if (existsSync(join(OUT, 'voice.json'))) report.voice = read('voice.json');
 
 const done = P.map(p => ({ ...p, checks: checks[p.id] }));
-if (existsSync(join(OUT, 'second/read.json'))) report.second = second(done);
+const failed = c => ({ copy: c.copy.is_copy, close: c.nearest.too_close, parent: !c.readback.parent_hit, twist: !c.readback.twist_hit, tone: !c.tone.hit });
+const missed = c => Object.entries(failed(c)).filter(([, v]) => v).map(([k]) => k);
+// Rewrites are made in rounds (second/, third/), all held to the same brake. For each proposal the app shows the best of them: one that
+// stands, then one whose objection is gone, then the one that misses fewest checks. The report keeps the rounds apart.
+const ROUNDS = ['second', 'third'].filter(r => existsSync(join(OUT, r, 'read.json')) && existsSync(join(OUT, r, 'readback.json')));
+const tries = {};
+for (const r of ROUNDS) report[r] = rewritten(done, r, tries);
+if (ROUNDS.length) report.rewrite = choose(done, tries);
 
 // The rewrite that answers the reader's objection (rewrite.mjs), checked by other readers. Beside the first version, never over it.
-function second(list) {
-  const get = f => read(`second/${f}`), rw = get('pitches.json').pitches, { readers, judges } = get('read.json'), near = get('found.json'), rb = get('readback.json'), voice = get('voice.json');
-  const by = Object.fromEntries(list.map(p => [p.id, p])), fresh = n => ({ tag: 'judged', by: `a fresh reader (second round, ${n}), a language model shown only the text` });
+// The brake: the first version stands if the rewrite is a copy or too close, or if the change or the parent, read back from the first
+// version, no longer reads back.
+function rewritten(list, folder, tries) {
+  const get = f => read(`${folder}/${f}`), rw = get('pitches.json').pitches.filter(p => p.arm !== 'first_again'), { readers, judges } = get('read.json'), near = get('found.json'), rb = get('readback.json'), voice = get('voice.json');
+  const by = Object.fromEntries(list.map(p => [p.id, p])), fresh = n => ({ tag: 'judged', by: `a fresh reader (${folder} round, ${n}), a language model shown only the text` });
   const check = (p, id) => { const a = readers[id], n = near.found[id].nearest[0], f = near.found[id].parents, b = rb.read[id], named = !!a.title && plain(a.title) === plain(title(p.parent)), j = judges[id], sure = +a.sure || 0, tone = String(a.tone || '').toLowerCase().replace(/[^a-z]/g, '');
     return { copy: { title: a.title || null, sure, is_copy: !!a.title && sure >= SURE, evidence: { ...fresh(a.by), reason: `Asked which real show this is. ${SURE}% sure or more counts as a copy.` } },
       nearest: { id: n.id, title: n.title, sim: n.score, too_close: n.score > near.real_nearest.p95, is_parent: n.id === p.parent, evidence: by[p.of].checks.nearest.evidence },
@@ -83,30 +92,49 @@ function second(list) {
       why_empty: { text: a.why_not, kind: a.kind, evidence: { ...fresh(a.by), reason: 'Asked, supposing nobody has made it, why not. Had not seen the first version or its objection.' } },
       objection: { holds: j.holds, because: j.because, evidence: { tag: 'judged', by: `a judge (${j.by}), a language model shown the pitch and the old objection, not which version it was`, reason: 'Asked whether the objection holds for the pitch as written.' } } }; };
   const all = rw.map(p => ({ ...p, checks: check(p, p.id) })), told = all.filter(p => p.arm === 'answered');
-  const failed = c => ({ copy: c.copy.is_copy, close: c.nearest.too_close, parent: !c.readback.parent_hit, twist: !c.readback.twist_hit, tone: !c.tone.hit });
+  const braked = {};
   for (const { id, of, batch, arm, run, kind, parent, twist, tone, aimed_twist, ...v } of told) {
     const p = by[of], x = failed(v.checks);
-    p.second = { ...v, casting: casting({ id, parent }, near) };
-    p.stands = x.copy || x.close ? 'first' : 'second'; // the brake: a rewrite that became a copy, or came too close, does not replace anything
+    const y = failed(p.checks), why = [x.copy && 'it became a copy', x.close && 'it came too close to an existing show', x.twist && !y.twist && 'its change no longer reads back', x.parent && !y.parent && 'its parent no longer reads back'].filter(Boolean);
+    braked[of] = why; // the brake: a rewrite that loses what made the pitch does not replace anything
+    (tries[of] ??= []).push({ ...v, round: folder, braked: why, casting: casting({ id, parent }, near) });
   }
   const holds = l => ({ n: l.length, gone: l.filter(j => j.holds === 'no').length, partly: l.filter(j => j.holds === 'partly').length }), part = s => Object.entries(judges).filter(([id]) => id.endsWith(s)).map(([, j]) => j);
   const none = s => { const l = Object.entries(readers).filter(([id]) => id.endsWith(s)); return { n: l.length, no_objection: l.filter(([, r]) => r.kind === 'none').length }; };
   const keys = ['copy', 'close', 'parent', 'twist', 'tone'], moved = l => Object.fromEntries(keys.map(k => [k, { fails_before: l.filter(p => failed(by[p.of].checks)[k]).length, fails_after: l.filter(p => failed(p.checks)[k]).length, newly: l.filter(p => failed(p.checks)[k] && !failed(by[p.of].checks)[k]).length }]));
   const mean = (v, ok) => { const l = Object.entries(v.batches).filter(([b, x]) => ok(b, x)).map(([, x]) => x); return { voice: +(l.reduce((a, x) => a + x.voice, 0) / l.length).toFixed(3), variety: +(l.reduce((a, x) => a + x.variety, 0) / l.length).toFixed(3) }; };
 
-  // The shortlist: rewrites whose objection is gone and that are neither copies nor too close. Those that pass all five checks come
-  // first, then those that miss one, a lost parent before a lost change. Within that, first where a fresh reader sees no objection
-  // at all, then by distance from existing shows. One for each parent and two for each change at most, or one good idea fills it.
-  const misses = p => Object.entries(failed(p.checks)).filter(([, v]) => v).map(([k]) => k), can = told.filter(p => p.checks.objection.holds === 'no' && by[p.of].stands === 'second' && misses(p).length <= 1), usedP = {}, usedT = {}, ten = [];
-  const cost = p => { const m = misses(p); return m.length ? (m[0] === 'parent' ? 1 : 2) : 0; };
-  for (const p of [...can].sort((a, b) => cost(a) - cost(b) || (b.checks.why_empty.kind === 'none') - (a.checks.why_empty.kind === 'none') || a.checks.nearest.sim - b.checks.nearest.sim)) {
-    if (ten.length === 10 || usedP[p.parent] || (usedT[p.twist] || 0) >= 2) continue;
-    usedP[p.parent] = 1; usedT[p.twist] = (usedT[p.twist] || 0) + 1; ten.push(p.of);
-  }
-  const pass = can.filter(p => !misses(p).length);
+  // What a reader of the tab gets after the brake: the rewrite where it stands, the first version where not.
+  function standingNumbers() { const l = told.map(p => (braked[p.of].length ? by[p.of] : p)); return { n: l.length, twist: l.filter(p => p.checks.readback.twist_hit).length, parent: l.filter(p => p.checks.readback.parent_hit).length, tone: l.filter(p => p.checks.tone.hit).length, objection_gone: told.filter(p => !braked[p.of].length && p.checks.objection.holds === 'no').length }; }
+  // The untouched first versions through the same read-back once more: how much of a lost change is only the reading.
+  function again() { const l = get('pitches.json').pitches.filter(p => p.arm === 'first_again'); if (!l.length) return null; const hit = p => rb.read[p.id].twist === p.twist, was = l.filter(p => by[p.of].checks.readback.twist_hit), not = l.filter(p => !by[p.of].checks.readback.twist_hit);
+    return { read_back_before: was.length, still: was.filter(hit).length, now_too: not.filter(hit).length, n: l.length }; }
+
   return { objection: { rewritten_with_it: holds(part('~a')), rewritten_without_it: holds(part('~p')), left_alone: holds(part('~1')) }, fresh_readers: { rewritten_with_it: none('~a'), rewritten_without_it: none('~p'), left_alone: none('~1') },
-    checks: moved(told), checks_without_it: moved(all.filter(p => p.arm === 'polished')), stopped_by_the_brake: told.filter(p => by[p.of].stands === 'first').map(p => p.of),
-    voice: { first: mean(read('voice.json'), (b, x) => ['cell', 'other_tone'].includes(x.arm)), rewritten_with_it: mean(voice, b => b.startsWith('answered')), rewritten_without_it: mean(voice, b => b.startsWith('polished')) }, pass_everything: pass.length, shortlist: ten };
+    checks: moved(told), checks_without_it: moved(all.filter(p => p.arm === 'polished')), stopped_by_the_brake: { n: Object.values(braked).filter(w => w.length).length, copy_or_close: Object.values(braked).filter(w => w.some(x => /copy|close/.test(x))).length, twist: Object.values(braked).filter(w => w.some(x => /change/.test(x))).length, parent: Object.values(braked).filter(w => w.some(x => /parent/.test(x))).length, ids: Object.keys(braked).filter(id => braked[id].length) },
+    standing: standingNumbers(), first_read_again: again(),
+    voice: { first: mean(read('voice.json'), (b, x) => ['cell', 'other_tone'].includes(x.arm)), rewritten_with_it: mean(voice, b => b.startsWith('answered')), ...(rw.some(p => p.arm === 'polished') ? { rewritten_without_it: mean(voice, b => b.startsWith('polished')) } : {}) }, pass_everything: told.filter(p => !braked[p.of].length && !missed(p.checks).length && p.checks.objection.holds === 'no').length };
+}
+
+function choose(list, tries) {
+  const held = v => ['no', 'partly', 'yes'].indexOf(v.checks.objection.holds), could = [];
+  for (const p of list) if (tries[p.id]) {
+    const [best] = [...tries[p.id]].sort((a, b) => !!a.braked.length - !!b.braked.length || held(a) - held(b) || missed(a.checks).length - missed(b.checks).length || (a.round < b.round ? 1 : -1));
+    p.second = best; p.braked = best.braked; p.stands = best.braked.length ? 'first' : 'second'; could.push(p);
+  }
+  // The shortlist: rewrites that stand and whose objection is gone. Those that pass all five checks come first, then those that miss
+  // one, a lost parent before a lost change. Within that, first where a fresh reader sees no objection at all, then by distance from
+  // existing shows. One for each parent and two for each change at most, or one good idea fills it.
+  const can = could.filter(p => p.stands === 'second' && p.second.checks.objection.holds === 'no' && missed(p.second.checks).length <= 1), usedP = {}, usedT = {}, ten = [];
+  const cost = p => { const m = missed(p.second.checks); return m.length ? (m[0] === 'parent' ? 1 : 2) : 0; };
+  for (const p of [...can].sort((a, b) => cost(a) - cost(b) || (b.second.checks.why_empty.kind === 'none') - (a.second.checks.why_empty.kind === 'none') || a.second.checks.nearest.sim - b.second.checks.nearest.sim)) {
+    if (ten.length === 10 || usedP[p.parent] || (usedT[p.twist] || 0) >= 2) continue;
+    usedP[p.parent] = 1; usedT[p.twist] = (usedT[p.twist] || 0) + 1; ten.push(p.id);
+  }
+  const st = could.map(p => (p.stands === 'second' ? p.second : p));
+  return { n: could.length, stands: could.filter(p => p.stands === 'second').length, from: Object.fromEntries(ROUNDS.map(r => [r, could.filter(p => p.stands === 'second' && p.second.round === r).length])),
+    objection_gone: could.filter(p => p.stands === 'second' && p.second.checks.objection.holds === 'no').length, twist: st.filter(p => p.checks.readback.twist_hit).length, parent: st.filter(p => p.checks.readback.parent_hit).length, tone: st.filter(p => p.checks.tone.hit).length,
+    pass_everything: can.filter(p => !missed(p.second.checks).length).length, shortlist: ten };
 }
 writeFileSync(join(OUT, 'checked.json'), JSON.stringify({ ...file, report, pitches: done }, null, 1) + '\n');
 // The app gets the proposals for empty cells. The control batches stay in data/proposals.
@@ -115,6 +143,6 @@ const proposals = rank(done.filter(p => ['cell', 'other_tone'].includes(p.arm)).
 const now = new Set(proposals.map(p => p.id)), archive = existsSync(join(OUT, 'archive')) ? readdirSync(join(OUT, 'archive')).filter(f => f.endsWith('.json')).map(f => read(`archive/${f}`)) : [];
 const archived = archive.flatMap(a => a.proposals.filter(p => !now.has(p.id)).map(p => ({ ...p, set: a.name })));
 const kinds = src.kinds, twists = src.twists;
-writeFileSync(join(ROOT, 'public/data/proposals.json'), JSON.stringify({ vocabulary: src.source, pool: src.pool, evidence: src.evidence, kinds, twists, tones: TONES, cells: src.cells, match: read('match.json').cells.filter(c => !c.parent).map(c => `${c.kind}/${c.twist}`), report: { ...report, readers: undefined, voice: undefined }, shows: Object.fromEntries(Object.entries(src.shows).map(([id, { cast, ...x }]) => [id, x])), shortlist: report.second?.shortlist || [], proposals, archived }, null, 1) + '\n');
+writeFileSync(join(ROOT, 'public/data/proposals.json'), JSON.stringify({ vocabulary: src.source, pool: src.pool, evidence: src.evidence, kinds, twists, tones: TONES, cells: src.cells, match: read('match.json').cells.filter(c => !c.parent).map(c => `${c.kind}/${c.twist}`), report: { ...report, readers: undefined, voice: undefined }, shows: Object.fromEntries(Object.entries(src.shows).map(([id, { cast, ...x }]) => [id, x])), shortlist: report.rewrite?.shortlist || [], proposals, archived }, null, 1) + '\n');
 console.log(JSON.stringify(report, (k, v) => (k === 'each' || k === 'voice' ? undefined : v), 1));
 console.log(`${proposals.length} proposals, ${proposals.filter(p => standing(p).checks.copy?.is_copy).length} copies among the versions that stand`);

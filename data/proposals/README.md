@@ -83,4 +83,27 @@ version or the objection. A separate judge was shown each version with the old o
 - **The price is the lineage.** The wanted change reads back in 26 of 78, down from 45, and the voice moves back towards the generator's
   own: 0.055 to 0.073 (0.067 when not told; unprompted 0.085). Without the objection the twist suffers as well (21 to 14 of 40).
 - **An objection answered is often replaced by another:** 63 of 78 rewrites still get one, though rarely "already tried" (2, from 17).
-- **Shortlist.** Only 6 rewrites pass all five checks with the objection gone. The other four miss one, named on the card.
+
+## Third round: keep the change and the parent (30 December 2026)
+`third/`. The writer is told that the change must drive the story and the parent must show, and to change as little as the objection needs.
+The brake is stricter: the first version also stands if the change or the parent, read back from it, no longer reads back. Both rounds are
+held to it now.
+
+| Of 78 | second round | third round | best of both, in the app |
+|---|---|---|---|
+| Objection gone (partly) | 56 (22) | 29 (48) | |
+| Twist reads back (first versions: 45) | 26 | 35 | |
+| Parent reads back (first versions: 54) | 32 | 45 | |
+| Voice (first versions 0.055) | 0.073 | 0.063 | |
+| Stopped by the strict brake | 43 | 33 | 28 |
+| ... for a lost twist / a lost parent / copy or too close | 23 / 25 / 3 | 19 / 12 / 5 | |
+| Rewrite in use and objection gone | 22 | 17 | 29 |
+| ... and all five checks passed | 6 | 10 | 12 |
+
+- **Protecting the twist costs answers.** The careful writer keeps more of the pitch and removes half as many objections.
+- **The brake is partly noise.** The untouched first versions went through the same read-back again: 10 of the 45 twists that had been read
+  back were "lost" with nothing changed, and 3 of the other 33 appeared. So about half of the 19 lost twists may be the reading. One reading
+  is too few to reject a rewrite on; two that agree would be fairer.
+- **Two tries beat one stricter try.** `npm run propose` takes, for each proposal, the best rewrite that stands from either round. Choosing the
+  better of two also favours lucky readings, so the last column flatters a little.
+- **Shortlist.** All ten now pass the five checks with the objection gone: eight from the third round, two from the second.

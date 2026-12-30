@@ -1,0 +1,59 @@
+{
+  "id": "nbc--this-is-us",
+  "wikipedia_url": "https://en.wikipedia.org/wiki/This_Is_Us",
+  "pool_id": "nbc/this-is-us",
+  "first_release": "2016-09-20",
+  "seasons": 6,
+  "page_then": "article",
+  "as_of_premiere": true,
+  "revision": {
+    "revid": 739924578,
+    "date": "2016-09-17T23:30:18Z",
+    "when": "before",
+    "url": "https://en.wikipedia.org/w/index.php?oldid=739924578"
+  },
+  "premise_text": "The series tells the story of people born on the same day.",
+  "premise_from": "section: plot",
+  "premise_words": 12,
+  "opening_text": "This Is Us is an upcoming American drama television series\nThe series tells the story of people born on the same day.",
+  "opening_parts": [
+    {
+      "source": "lead",
+      "words": 10,
+      "cut": true
+    },
+    {
+      "source": "section: plot",
+      "words": 12,
+      "cut": false
+    }
+  ],
+  "opening_words": 22,
+  "opening_leaks": [],
+  "page_words": 196,
+  "licence": "CC BY-SA 4.0, by the contributors to the Wikipedia page listed",
+  "changes": "Markup, links and footnotes removed. Wording unchanged. Whole sentences, except where opening_parts says a sentence was cut short.",
+  "evidence": {
+    "page": {
+      "tag": "fact",
+      "source": "https://en.wikipedia.org/w/index.php?oldid=739924578",
+      "date": "2026-12-30",
+      "reason": "The text as it stood at that revision."
+    },
+    "opening_text": {
+      "tag": "fact"
+    },
+    "premise_text": {
+      "tag": "fact"
+    },
+    "seasons": {
+      "tag": "fact",
+      "source": "https://en.wikipedia.org/wiki/This_Is_Us",
+      "reason": "From the pool record, as the page stands in December 2026."
+    },
+    "page_then": {
+      "tag": "calculated",
+      "method": "From the page's revision history. A page created later, or moved over from a draft, reads as 'no page yet'."
+    }
+  }
+}

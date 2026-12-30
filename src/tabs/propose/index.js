@@ -121,7 +121,7 @@ export function mount(el, ctx) {
     return h('article', { class: `proposal${open ? ' on' : ''}${c.copy?.is_copy ? ' copy' : ''}`, 'data-pick': p.id },
       h('h3', {}, h('button', { type: 'button', class: 'plain', 'data-k': `p-${p.id}`, 'aria-expanded': String(open), onclick: () => store.set({ filters: { 'propose.pick': open ? null : p.id } }) }, v.lineage)),
       h('p', { class: 'from' }, h('b', { class: 'fiction' }, 'Fiction'), ' From ', show(p.parent), ` · ${name('twists', p.twist)} · ${toneName(p.tone)} `, tag(v.evidence?.lineage)),
-      open && p.second ? [p.stands === 'first' ? h('p', {}, h('strong', {}, 'The rewrite was stopped: '), 'it became a copy or came too close to an existing show, so the first version stands.') : null, versions(p)]
+      open && p.second ? [p.stands === 'first' ? h('p', {}, h('strong', {}, 'The rewrite was stopped: '), `${(p.braked || []).join(', and ')}. The first version stands.`) : null, versions(p)]
         : [h('p', {}, v.text, ' ', tag(v.evidence?.text)), h('p', { class: 'marks' }, marks(v), has ? h('span', { class: 'fit' }, ['has both the parent and the twist already', !has.kinds[p.kind]?.length ? 'new kind of parent for it' : 'new twist for it', 'new parent and new twist for it'][fit(p, has)]) : null)],
       !open && p.second && p.stands === 'second' ? h('p', { class: 'muted' }, `Rewritten once. The objection, “${p.checks.why_empty.text}”, is ${{ no: 'gone', partly: 'partly answered', yes: 'still there' }[c.objection.holds]}. `, tag(c.objection.evidence)) : null,
       doubtList(doubts(p, v)),
@@ -139,7 +139,7 @@ export function mount(el, ctx) {
 
   const leadKind = p => { const c = standing(p).casting || p.casting; return c?.known ? `${c.film} of ${c.known} near shows had a lead known from film` : 'not known'; };
   function shortlist(st) {
-    const ten = (P.shortlist || []).map(id => P.proposals.find(p => p.id === id)).filter(Boolean), r = P.report?.second;
+    const ten = (P.shortlist || []).map(id => P.proposals.find(p => p.id === id)).filter(Boolean), r = P.report?.rewrite, plain = P.report?.second;
     if (!ten.length) return null;
     const clean = ten.filter(p => passes(standing(p)) === CHECKS.length).length;
     return h('details', { class: 'shortlist', open: st.filters['propose.short'] !== 'off', ontoggle: e => { const off = !e.target.open; if (off !== (store.get().filters['propose.short'] === 'off')) store.set({ filters: { 'propose.short': off ? 'off' : null } }); } },
@@ -152,7 +152,7 @@ export function mount(el, ctx) {
         h('dl', {}, h('dt', {}, 'Parent'), h('dd', {}, show(p.parent)), h('dt', {}, 'Twist'), h('dd', {}, name('twists', p.twist)), h('dt', {}, 'Tone'), h('dd', {}, toneName(p.tone)),
           h('dt', {}, 'Answered'), h('dd', {}, p.checks.why_empty.text, ' ', tag(p.checks.why_empty.evidence)), h('dt', {}, 'Still said'), h('dd', {}, v.checks.why_empty.text, ' ', tag(v.checks.why_empty.evidence)),
           h('dt', {}, 'Lead'), h('dd', {}, `${leadKind(p)} `, tag((v.casting || p.casting).evidence)), h('dt', {}, 'Checks'), h('dd', {}, miss.length ? h('span', { class: 'marks' }, h('span', { class: 'no' }, `✗ ${miss.join(', ')}`)) : '✓ all five'))); })),
-      r ? h('p', { class: 'muted' }, `The rewrite: told the objection, ${r.objection.rewritten_with_it.gone} of ${r.objection.rewritten_with_it.n} lost it, against ${r.objection.rewritten_without_it.gone} of ${r.objection.rewritten_without_it.n} rewritten without being told. The price: the change now reads back in ${r.objection.rewritten_with_it.n - r.checks.twist.fails_after} of ${r.objection.rewritten_with_it.n}, down from ${r.objection.rewritten_with_it.n - r.checks.twist.fails_before}.`) : null);
+      r ? h('p', { class: 'muted' }, `Of ${r.n} pitches with an objection, each rewritten twice, ${r.stands} have a rewrite in use; for ${r.objection_gone} the objection is gone. Elsewhere the rewrite lost the change or the parent, or came too close to a real show, and the first version stands. Rewritten without being told the objection, ${plain.objection.rewritten_without_it.gone} of ${plain.objection.rewritten_without_it.n} lost it.`) : null);
   }
 
   // A proposal from an earlier set, reached from a kept note.
