@@ -10,7 +10,7 @@ MON = "|".join(MONTHS)
 L0, L1, L2, IT, REF = "\ue000", "\ue001", "\ue002", "\ue003", "\ue004"
 
 
-def no_comments(t): return re.sub(r"<!--.*?-->", "", t, flags=re.S)
+def no_comments(t): return re.sub(r"</?(?:onlyinclude|noinclude|includeonly|section[^>]*)/?>", "", re.sub(r"<!--.*?-->", "", t, flags=re.S), flags=re.I)
 
 
 def strip_refs(t, mark=""):
@@ -43,7 +43,7 @@ def rich(wt):
     wt = re.sub(r"\{\{\s*(?:ill|interlanguage link|illm)\s*\|\s*([^|{}]+)[^{}]*\}\}", inter, wt, flags=re.I)
     wt = wt.replace("'''''", IT).replace("'''", "")
     wt = re.sub(r"''", IT, wt)
-    t = corpus.plain(wt)
+    t = re.sub(r"\{\{|\}\}|\[\[|\]\]|\[https?:[^\s\]]*\s?|</?ref[^>]*>", "", corpus.plain(wt))        # brackets the page itself left open
     t = re.sub(r"\(\s*[;,]?\s*\)", "", t); t = re.sub(r"\(\s*[;,]\s*", "(", t); t = re.sub(r"\s+", " ", t); t = re.sub(rf"\s+(?=[{REF}{IT}{L2}]*[,.;:])", "", t)
     out, links, ital, refs, i, open_l, open_i = [], [], [], [], 0, None, None; n = 0
     while i < len(t):
@@ -182,7 +182,7 @@ def cut_blocks(t):
 
 
 def paragraphs(raw):
-    raw = cut_blocks(raw); out = []
+    raw = cut_blocks(strip_refs(no_comments(raw), REF)); out = []           # footnotes first: some hold lists and blank lines
     for p in re.split(r"\n\s*\n|\n(?=[*#:;])", raw):
         if re.match(r"\s*[*#:;|!]", p): continue
         r = rich(p)
@@ -285,14 +285,14 @@ def form(paras):
     if not s: return None
     m = re.search(r"\b(?:is|was|are|were)\s+(?:an?|the|one of the|two)\s+(.+)", s.text)
     if not m: return None
-    t = re.split(r"\s*(?:,(?! (?:\w+[- ]){0,3}(?:drama|comedy|sitcom|series|television))|;|\()|\s+(?:created|developed|that|which|starring|based|produced|written|aired|broadcast|about|set|on|for|from|by|in|featuring|and (?:the|a) |loosely|directed|centered|centred|following|where|who|inspired|adapted|premiered|airing|hosted|spun|with|conceived|presented|co-produced|filmed|made|using|to|adaptation|remake|spin-off)\b", m[1])[0].strip(" .,")
+    t = re.split(r"\s*(?:,(?! (?:\w+[- ]){0,3}(?:drama|comedy|sitcom|series|television))|;|\()|\s+(?:created|developed|that|which|starring|based|produced|written|aired|broadcast|about|set|on|for|from|by|in|featuring|and (?:the|a) |loosely|directed|centered|centred|following|where|who|inspired|adapted|premiered|airing|hosted|spun|with|conceived|presented|co-produced|filmed|made(?!-)|using|to|adaptation|remake|spin-off)\b", m[1])[0].strip(" .,")
     return t if t and len(t.split()) <= 14 else None
 
 
 # ---- where the show came from -------------------------------------------------------------------------------------
 
 LINKS = [
-    ("spin_off_of", r"\b(?:spin-?off|spinoff|offshoot)(?: (?:television |TV |drama |comedy |animated |sitcom |prequel |sequel )*(?:series|show|sitcom|miniseries))?(?:,| and (?:sequel|prequel|continuation))? (?:of|from|to)\b|\bspun[- ]off (?:of|from)\b"),
+    ("spin_off_of", r"\b(?:spin-?off|spinoff|offshoot)(?: (?:television |TV |drama |comedy |animated |sitcom |prequel |sequel )*(?:series|show|sitcom|miniseries|continuation))?(?:,| and (?:sequel|prequel|continuation))? (?:of|from|to)\b|\bspun[- ]off (?:of|from)\b"),
     ("remake_of", r"\bremake of\b|\b(?:American|U\.?S\.?|English-language|Americanized) (?:version|adaptation|remake) of\b|\bre-?make of\b"),
     ("reboot_of", r"\b(?:reboot|re-?imagining|reimagined version|modern update|updated version)(?: (?:and \w+|series))? of\b"),
     ("revival_of", r"\b(?:revival|continuation) (?:series )?of\b|\brevives\b"),
@@ -305,7 +305,7 @@ LINKS = [
 ]
 MEDIA = r"\b(graphic novels?|comic (?:book|strip)s?|comics?|webcomic|manga|novellas?|novels?|short stor(?:y|ies)|book series|books?|memoirs?|biograph(?:y|ies)|feature film|films?|movies?|telenovelas?|web series|television series|TV series|television show|miniseries|sitcoms?|series|show|video games?|stage play|plays?|musical|podcasts?|radio (?:program|show|series|drama)|toy line|toys?|characters?|stand-up(?: comedy)?|article|poems?|format|true (?:story|events)|real[- ]life|life of|sketch(?:es)?|board game|song|short|franchise|universe)\b"
 # Linked words that describe the source and do not name it.
-GENERIC = re.compile(r"^(?:(?:the )?(?:novel|book|film|movie|comic|comic book|comics|comic strip|manga|graphic novel|short story|memoir|television|television series|tv series|miniseries|sitcom|web series|telenovela|podcast|video game|play|musical|toy|toy line|radio|franchise|media franchise|character|fictional character|stand-up comedy|spin-off \(media\)|remake|sequel|prequel|reboot \(fiction\)|parody|satire|novella|trilogy|book series|novel series|film series|play \(theatre\)|biography|autobiography|animated series|animation|anime|science fiction|fantasy|western|western fiction|drama|comedy|crime|soap opera|cartoon|series|united states|united kingdom|british|israel|israeli|australia|australian|canada|canadian|colombia|spain|mexico|argentina|germany|sweden|denmark|norway|france|new zealand|england|the netherlands|netherlands|turkey|south korea|japan|dc comics|marvel comics|dark horse comics|image comics|vertigo \(comics\)|vertigo comics|sword and sorcery|swords and sorcery|superhero|dc vertigo|marvel|dc|wildstorm|disney|hanna-barbera|warner bros\.?|nintendo|hasbro|mattel|bible|character \(arts\)|book trilogy|web comic|webcomic|visual novel|light novel|syndicated|documentary|documentary film|the wb|upn|the wb television network|bbc america|netflix|archie comics|nbc|abc|cbs|fox|hbo|bbc|bbc one|bbc two|itv|channel 4|bbc three|the cw|showtime|fx|usa network|american broadcasting company|fox broadcasting company|fictional universe|shared universe|continuity \(fiction\)|canon \(fiction\)|series fiction|film|feature film|horror film|animated film|television show|television program|television sitcom|television film|british sitcom|british television|television in \w+|true crime|column|magazine|short film|non-fiction|true story|list of .*|.* language|.* people|\d{4} in .*)(?: \((?:tv network|network|tv channel|tv|genre|film|literature|broadcast)\))?)$", re.I)
+GENERIC = re.compile(r"^(?:(?:the )?(?:novel|book|film|movie|comic|comic book|comics|comic strip|manga|graphic novel|short story|memoir|television|television series|tv series|miniseries|sitcom|web series|telenovela|podcast|video game|play|musical|toy|toy line|radio|franchise|media franchise|character|fictional character|stand-up comedy|spin-off \(media\)|remake|sequel|prequel|reboot \(fiction\)|parody|satire|novella|trilogy|book series|novel series|film series|play \(theatre\)|biography|autobiography|animated series|animation|anime|science fiction|fantasy|western|western fiction|drama|comedy|crime|soap opera|cartoon|series|united states|united kingdom|british|israel|israeli|australia|australian|canada|canadian|colombia|spain|mexico|argentina|germany|sweden|denmark|norway|france|new zealand|england|the netherlands|netherlands|turkey|south korea|japan|dc comics|marvel comics|dark horse comics|image comics|vertigo \(comics\)|vertigo comics|sword and sorcery|monster movie|b movie|slasher film|film noir|sitcoms|swords and sorcery|superhero|dc vertigo|marvel|dc|wildstorm|disney|hanna-barbera|warner bros\.?|nintendo|hasbro|mattel|bible|character \(arts\)|book trilogy|web comic|webcomic|visual novel|light novel|syndicated|documentary|documentary film|the wb|upn|the wb television network|bbc america|netflix|archie comics|nbc|abc|cbs|fox|hbo|bbc|bbc one|bbc two|itv|channel 4|bbc three|the cw|showtime|fx|usa network|american broadcasting company|fox broadcasting company|fictional universe|shared universe|continuity \(fiction\)|canon \(fiction\)|series fiction|film|feature film|horror film|animated film|television show|television program|television sitcom|television film|british sitcom|british television|television in \w+|true crime|column|magazine|short film|non-fiction|true story|list of .*|.* language|.* people|\d{4} in .*)(?: \((?:tv network|network|tv channel|tv|genre|film|literature|broadcast)\))?)$", re.I)
 SELFWORD = r"\b(?:the|this|its|their) (?:original |same |main |parent )?(?:series|show|program|sitcom|title|name)\b"
 
 
@@ -342,6 +342,7 @@ def works_named_after(s, at, me):
     t = re.search(r"\b(?:titled|entitled|called|named)\s+", s.text[at:at + 90])
     if not t or re.search(r"[,;]|\bwhich\b", s.text[at:at + t.start()].rstrip(", ")): return False
     y = next((x for x in title_spans(s) if abs(x[0] - at - t.end()) < 4), None)
+    if not any(x[0] < at + t.start() and x[1] > at and x[4] for x in title_spans(s)): return False       # "spin-off of the shorts called X"
     return bool(y) and not is_self(y[2], y[3], me) and norm(y[2]) not in me["names"]
 
 
@@ -357,14 +358,16 @@ def from_lead(paras, me, log):
                     before, spans = s.text[:m.start()], title_spans(s)
                     why = None
                     ident = pi == 0 and si == 0
-                    others = [x for x in spans if x[1] <= m.start() and x[4] and not is_self(x[2], x[3], me) and norm(x[2]) not in me["names"]]
+                    others = [x for x in spans if x[1] <= m.start() and x[4] and not is_self(x[2], x[3], me) and norm(x[2]) not in me["names"] and not (x[3] is None and " " in norm(x[2]) and norm(me["title"]).endswith(norm(x[2])))]
                     if others and not ident: why = "another title is the subject"
                     if ident and re.search(r"\b(?:which|itself|who|whose)\b[^,]*$", before) and others: why = "another title is the subject"
                     if re.search(r"\b(?:which (?:is|was|were|are) (?:itself|in turn|also|loosely)?|itself|in turn)\s*$", before) and others: why = "another title is the subject"
                     if others and not ident and re.match(r"\W*(?:It|The (?:[\w-]+ )?(?:series|show|sitcom|program|miniseries)|" + re.escape(me["title"]) + r")\b", s.text) and AND.search(s.text[others[-1][1]:m.start()]): why = None      # "It is a prequel to X and based on Y"
+                    if others and not ident and re.search(r",\s*(?:it|the (?:series|show|sitcom|program|miniseries)|" + re.escape(me["title"]) + r")\s+(?:is|was|serves|acts)\b[^,]*$", before): why = None      # "Part of the X franchise, it is a spin-off of X"
                     if re.search(r"^(?:An?|Another|Two|Three|Several|Its|In \w+(?: \d+)?, an?|On .*?, an?) (?:[\w-]+ ){0,5}$", before) and kind not in ("based_on", "inspired_by", "parody_of"): why = "sentence is about a later show"
-                    if re.search(r"\b(?:led to|spawned|produced|followed by|resulted in|received|inspired|launched|had|has|have|generated|get|got|announced|developing|development|planned|proposed|considered|discuss\w*|attempt\w*|with|there (?:was|were)|as well as|including)\s+(?:an? |two |three |several |its |the )?(?:[\w-]+ ){0,4}$", before) and kind not in ("based_on", "inspired_by"): why = "sentence is about a later show"
+                    if re.search(r"\b(?:led to|spawned|produced(?! as)|followed by|resulted in|received|inspired|launched|had|has|have|generated|get|got|announced|developing|development|planned|proposed|considered|discuss\w*|attempt\w*|with|there (?:was|were)|as well as|including)\s+(?:an? |two |three |several |its |the )?(?:[\w-]+ ){0,4}$", before) and kind not in ("based_on", "inspired_by"): why = "sentence is about a later show"
                     if re.search(r"\b(?:characters?|theme(?: song| music)?|song|episodes?|title|pilot|role|name|films?|movies?|novels?|books?|seasons?|storylines?|spin-?offs?|plots?|house|set|setting|town|format|video games?|comics?|version|remakes?|adaptation|scripts?|stories|cases|some|many|several|most|segments?|sketch(?:es)?|games?)\b(?: [\w'’-]+){0,6}? (?:is|was|are|were|being|been)(?: \w+)?\s*$", before, re.I) and not re.search(r"^\W*(?:the |this )?(?:(?!of |for |to |from )[\w-]+ ){0,2}(?:series|show|program|sitcom|miniseries)\b", before, re.I): why = "the sentence is about a part of the show"
+                    if re.search(r"\b(?:theme songs?|songs?|games?|toys?|books?|novels?|segments?|unrelated \w+)\s*$", before, re.I): why = "the sentence is about a part of the show"
                     if re.search(r"\b(?:itself|in turn|themselves)\b(?: \w+){0,3}\s*$", before): why = "another title is the subject"
                     if kind not in ("based_on", "inspired_by") and works_named_after(s, m.end(), me): why = "sentence is about a later show"
                     if re.search(r"\bnot\b(?: \w+){0,2}\s*$", before): why = "denied"
@@ -395,7 +398,7 @@ def from_lead(paras, me, log):
                         works = [(m.end(), m.end() + same.end(), me["title"], None, False)]; same_by = [who[2]] if who else [named[1].strip()] if named else None
                     else: same_by = None
                     if why == "sentence is about a later show" and re.match(r"(?:An?|Another)\b", before) and works and not re.match(rf"\s*{SELFWORD}", s.text[m.end():works[0][0]] + " x") or why == "sentence is about a later show" and works and re.match(r"An? ", before) and "original" in s.text[m.end():works[0][0]]:
-                        if re.search(r",\s*(?:the (?:[\w-]+ )?(?:series|show|sitcom|program|miniseries)|it|this|" + "|".join(map(re.escape, [me["title"], me["title"].split(": ")[-1]])) + r")(?!\w)", s.text[works[-1][1]:]): why = None     # "A spin-off of X, the series follows ..."
+                        if re.search(r",\s*(?:the (?:[\w-]+ )?(?:series|show|sitcom|program|miniseries|revival|remake|reboot|spin-?off|sequel|prequel|version|drama|comedy|cartoon)|it|this|each episode|" + "|".join(map(re.escape, [me["title"], *me["title"].split(": ")])) + r")(?!\w)", s.text[works[-1][1]:]): why = None     # "A spin-off of X, the series follows ..."
                     said = s.text[m.start():min(len(s.text), (works[-1][1] if works else min(end, m.end() + 90)))]
                     if works and re.match(rf"\s*{SELFWORD}[^,]{{0,12}}(?:,| titled| called| named)", s.text[m.end():works[0][0]]) and not ident: why = why or "sentence is about a later show"
                     sourced = any(r >= m.start() for r in s.refs)
@@ -430,7 +433,7 @@ def franchises(paras, me, log):
 
 
 # "An original idea by X", "Characters created by X": a credit, not an earlier work.
-CREDIT = re.compile(r"\W*(?:(?:an?|the|his|her|their) )?(?:original )?(?:ideas?|concepts?|creation|created|format created|screenplay|teleplay|script|stand-?up (?:comedy|act|material|routines?)|life|lives|experiences?|(?:real[- ])?life (?:story|experiences?)|true (?:story|events)|(?:actual|real) events?)\b(?! (?:of|&))", re.I)
+CREDIT = re.compile(r"\W*(?:(?:an?|the|his|her|their) )?(?:original )?(?:ideas?|concepts?|creation|created|formats?|screenplay|teleplay|script|stand-?up (?:comedy|act|material|routines?)|life|lives|experiences?|(?:real[- ])?life (?:story|experiences?)|true (?:story|events)|(?:actual|real) events?)\b(?! (?:of|&))", re.I)
 
 
 def from_box(box, me):

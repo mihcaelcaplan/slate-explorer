@@ -59,28 +59,30 @@ def read(job):
     out = lambda why: ("out", page["title"], nets, why, fr)
     if re.search(r"\([^()]*\b(?:film|movie|play|TV special)\)$", page["title"]): return out("television film, special or programming block")
     if form and re.match(r"(?:\w+ )?(?:set|group|collection|umbrella|shared universe|block|brand|banner|line)\b[^,]* (?:of|title|for)\b", form + " of"): return out("a group of shows or a brand, not one show")
+    if re.search(r"Movie of the Week", page["title"]): return out("television film, special or programming block")
     film = r"\b(?:television|TV|made-for-TV|made-for-television|cable|drama|comedy|biographical|animated|thriller|short) (?:film|movie)\b|\b(?:television|TV|Christmas|holiday|musical|variety|animated|Halloween|comedy|concert) special\b|\btelefilm\b|\bspecials?\b|\bfilms?\b|\bblock\b|\bmovies?\b"
     if form and re.search(r"(?:television|TV|Christmas|Halloween|holiday) special\b", form, re.I): return out("television film, special or programming block")
     if form and re.search(film, form, re.I) and not re.search(r"series|sitcom|serial|soap", form, re.I): return out("television film, special or programming block")
     if form and re.search(r"\bpilot\b", form) or re.search(r"unsold|unaired (?:television )?pilot|television pilots not picked up", catline + " " + (form or ""), re.I): return out("pilot that was not picked up")
     if form and re.search(r"\b(?:book|novel|comic|comics|manga|magazine|video game|franchise|character|toys?|comedy troupe|band|play|album)s?\b", form, re.I) and not re.search(r"series|sitcom|television|program|show|soap|cartoon", form, re.I): return out("the page is about the source or a franchise, not the show: " + form)
-    gs = [x for x in genres if re.search(SCRIPTED, x, re.I) and not re.search(UNSCRIPTED, x, re.I)]; gu = [x for x in genres if re.search(UNSCRIPTED, x, re.I)]
-    kc = [c for c in cats if re.search(r"television series|sitcoms|television shows|miniseries|soap operas|game shows|programs", c)]
+    unscripted = lambda x: re.search(UNSCRIPTED, x, re.I) and not re.search(r"drama|sitcom|fiction|soap|mockumentary|^sports comedy", re.sub(r".*court show.*|.*non-fiction.*", "", x, flags=re.I), re.I)      # "Sports drama" is a drama
+    gs = [x for x in genres if re.search(SCRIPTED, x, re.I) and not unscripted(x)]; gu = [x for x in genres if unscripted(x)]
+    kc = [c for c in cats if re.search(r"television series|sitcoms|television shows|miniseries|soap operas|game shows|programs", c) and not re.search(r"\bfilms?\b|specials", c)]
     cs = [c for c in kc if re.search(r"sitcom|drama|comedy|soap opera|miniseries|animated|science fiction|fantasy|horror|Western|crime|police|legal|medical|thriller|action|adventure|superhero|anthology|mystery|sketch", c) and not re.search(UNSCRIPTED, c, re.I)]
-    cu = [c for c in kc if re.search(r"reality|game shows|talk shows|news|documentary|variety|sports|quiz|court shows|dating", c)]
+    cu = [c for c in kc if re.search(r"reality|game shows|talk shows|news|documentary|variety|sports|quiz|court shows|dating", c) and "based on" not in c and not re.search("drama|comedy television", c)]
     sketch = re.search(r"sketch|docudrama|mockumentary", head + catline, re.I)
-    if form and re.search(r"talk (?:show|and)|unscripted|\bdocumentary|docuseries|\breality\b|\bnews\b|game show|video clip|competition|panel show|storytelling (?:series|show|television)|\bhosted\b|country music|comedy and music show|educational program|stand-?up|quiz", form, re.I): return out("not scripted: " + form)
+    if form and re.search(r"talk (?:show|and)|unscripted|\bdocumentary|docuseries|\breality\b|\bnews\b|game show|video clip|competition|panel show|storytelling (?:series|show|television)|\bhosted\b|country music|comedy and music show|educational program|stand-?up|quiz|court show|\bvariety\b|how-to|music video", form, re.I) and not re.search("sketch", form + g, re.I) and not re.search(r"animated.*parody|sitcom", form, re.I): return out("not scripted: " + form)
     if genres and all(re.fullmatch(r"true crime|legal|crime", x, re.I) for x in genres) and re.search("true crime", g, re.I) and not re.search(r"drama|anthology|scripted", f"{form} {catline}", re.I): return out("not scripted: " + g)
     vague = all(re.fullmatch(r"comedy|action|adventure|paranormal|satire|crime|mystery|horror|educat\w+|black comedy|dark humou?r|entertainment|family|music|docudrama|kids", x, re.I) for x in genres)
     told = [c for c in kc if re.search(r"drama|sitcom|miniseries|anthology|animated|sketch|soap|puppet|web series|science fiction", c)]
     if vague and not told and not re.search(r"drama|sitcom|sketch|animated|puppet|miniseries|scripted|satirical|parody|fantasy|fiction|adventure|soap|children", form or "", re.I):
-        said = cu + [c for c in cats if re.search(r"paranormal television|reality|stand-up|hosted|documentary|talk show|non-fiction|clip show|music television|late-night", c)] + gu
+        said = cu + [c for c in cats if re.search(r"paranormal television|reality|stand-up|hosted|documentary|talk show|non-fiction|clip show|music television|late-night", c) and "based on" not in c] + gu
         if said: return out("not scripted: " + said[0])
     if gu and not sketch and (not gs or cu or (form and re.search(UNSCRIPTED, form, re.I))): return out("not scripted: " + ", ".join(gu))
-    if not gs and form and re.search(UNSCRIPTED, form, re.I) and not sketch: return out("not scripted: " + form)
+    if not gs and form and re.search(UNSCRIPTED, form, re.I) and not sketch and not re.search(r"sitcom|animated.*parody", form, re.I): return out("not scripted: " + form)
     kf = any(re.search(r"\bfilms\b", c) for c in cats)
     if kf and not kc and P.number(box.get("num_seasons")) is None and (P.number(box.get("num_episodes")) or 1) == 1: return out("television film, special or programming block")
-    if not gs and not cs and not (form and re.search(r"(?<!documentary )miniseries", form)) and not (form and re.search(SCRIPTED, form, re.I)): return out("nothing on the page says it is scripted: " + (form or "no form stated"))
+    if not gs and not cs and not (form and re.search(r"(?<!documentary )(?:miniseries|limited series)", form)) and not (form and re.search(SCRIPTED, form, re.I)): return out("nothing on the page says it is scripted: " + (form or "no form stated"))
     if cu and not gs and not cs: return out("not scripted: " + cu[0])
     if not fr: return out("no first broadcast date on the page (often never aired)")
     if fr > TODAY: return out("not released yet")
@@ -145,7 +147,7 @@ def read(job):
     if rec.get("pool_overlap"): ev["pool_overlap"] = calc("Networks in the infobox that pool B covers.")
     if networks and not any(re.search(p, networks[0], re.I) for p in MINE.values()):
         rec["first_network_elsewhere"] = networks[0]; ev["first_network_elsewhere"] = calc("The first network in the infobox is not one of pool A's; ours came later or shared it.")
-    if old: rec["ended_before_1980"] = True; ev["ended_before_1980"] = calc("Kept only because another record's lineage names it.")
+    if old: rec["ended_before_1980"] = True; ev["ended_before_1980"] = calc("Kept only because another record names it, in lineage, in 'related' or as unsourced inspiration.")
     rec["evidence"] = ev
     return "keep", rec, nets, log, page["title"]
 
@@ -256,13 +258,20 @@ def main():
         linked = targets_of(recs); true = {}
         for d in pool.imap_unordered(one_redirect, [(f.replace(".tv.jsonl", ".redir.tsv"), linked) for f in files]): true.update(d)
     named = {true.get(t, t) for r in recs if not r.get("ended_before_1980") for x in r["lineage"] if x["link"] for t in [x["link"].split("#")[0].strip()] for t in [t[:1].upper() + t[1:]]}
-    for r in [r for r in recs if r.get("ended_before_1980") and r["page"]["title"] not in named]: outs.append(dict(title=r["page"]["title"], networks=[r["network"]], why="ended before 1980 and no record names it as its source", first=r["first_release"]))
+    named |= {true.get(t, t) for r in recs if not r.get("ended_before_1980") for x in r["related"] + r["inspired_by_unsourced"] if x["link"] for t in [x["link"].split("#")[0].strip()] for t in [t[:1].upper() + t[1:]]}
+    for r in [r for r in recs if r.get("ended_before_1980") and r["page"]["title"] not in named]: outs.append(dict(title=r["page"]["title"], networks=[r["network"]], why="ended before 1980 and no record names it", first=r["first_release"]))
     gone = {o["title"] for o in outs}; recs = [r for r in recs if r["page"]["title"] not in gone]; logs = [l for l in logs if l["show"] not in gone]
     recs.sort(key=lambda r: (r["network"], r["first_release"], r["page"]["title"])); used = set()
     for r in recs:
         if (r["network"], r["id"]) in used and not r["id"].endswith(r["first_release"][:4]): r["id"] += "-" + r["first_release"][:4]
         while (r["network"], r["id"]) in used: r["id"] += "-b"
         used.add((r["network"], r["id"]))
+    began = {r["page"]["title"]: r["first_release"][:4] for r in recs}
+    for r in recs:                                                 # "a sequel to X" where X began later: the page is telling its afterlife
+        for x in list(r["lineage"]):
+            t = (x["link"] or "").split("#")[0].strip(); t = t[:1].upper() + t[1:]; t = true.get(t, t)
+            if x["kind"] not in ("same_universe_as", "part_of_franchise") and began.get(t, "0") > r["first_release"][:4] and t != r["page"]["title"]:
+                r["lineage"].remove(x); logs.append(dict(show=r["page"]["title"], kind=x["kind"], why="the named show began later", sentence=x.get("sentence") or x["stated"]))
     ids = {**others(), **{r["page"]["title"]: f"{r['network']}/{r['id']}" for r in recs}}; keep = set()
     for r in recs:
         tidy_links(r, true, ids, shows)
