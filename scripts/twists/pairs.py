@@ -1,5 +1,5 @@
 """Which pairs we look at: every child with its found (or stated) parent, and the same child with a random earlier show."""
-import collections
+import collections, json, os
 import numpy as np
 import parents, pool
 
@@ -20,15 +20,36 @@ def setup(limit=None):
     other = {}
     for c in kids:
         g = np.random.default_rng(int.from_bytes(R[c]["id"].encode()[-6:], "big")); o = [p for p in np.flatnonzero(B[c]) if p not in found[c]]
-        other[int(c)] = int(g.choice(o))
-    # A stated origin beats a found one. `parent` is the one the twist is worded against; `ranked` is what we publish.
-    ranked = {}
+        other[int(c)] = int(g.choice(o))        # drawn from what came before, so it changes when the pool grows; settle the pool first
+    # A blind reader's choice from the finder's shortlist beats the finder; a stated origin beats both. `parent` is the one the twist is worded against; `ranked` is what we publish.
+    at = {r["id"]: i for i, r in enumerate(R)}; f = os.path.join(pool.OUT, "picks.json"); picks = json.load(open(f)) if os.path.exists(f) else {}; ranked, fit = {}, {}
     for c in found:
+        x = picks.get(R[c]["id"]); read = [at[p] for p in (x["best"], x["second"]) if p in at and B[c, at[p]]] if x else []; fit[c] = x["fit"] if x else None
         first = sorted(lin.get(c, {}), key=lambda p: -S[c, p])[:1]
-        ranked[c] = [(p, "stated: " + lin[c][p]) for p in first] + [(p, "found") for p in found[c] if p not in first][:parents.TOP - len(first)]
-    return dict(R=R, B=B, F=F, V=V, z=parents.Z, lin=lin, lost=lost, kids=[int(c) for c in kids], found=found, random=other, ranked=ranked, parent={c: r[0][0] for c, r in ranked.items()})
+        L = [(p, "stated: " + lin[c][p]) for p in first] + [(p, "read") for p in read] + [(p, "found") for p in found[c]]
+        ranked[c] = [q for i, q in enumerate(L) if q[0] not in [z[0] for z in L[:i]]][:parents.TOP]
+    return dict(R=R, B=B, F=F, V=V, z=parents.Z, lin=lin, lost=lost, kids=[int(c) for c in kids], found=found, random=other, ranked=ranked, fit=fit, picks=picks, parent={c: r[0][0] for c, r in ranked.items()})
+
+
+SINCE, MANY, CONTROLS = 1990, 1000, 300
+
+
+def sample(d):
+    """Which shows get a worded twist: every roster show, every show with a stated parent, and an even draw of the rest of
+    the pool since 1990 (no pages for children), the same share from every network. Fixed by a hash of the id, so it only grows."""
+    import hashlib
+    R = d["R"]; rank = lambda c: hashlib.sha1(("s" + R[c]["id"]).encode()).hexdigest()
+    must = [c for c in d["kids"] if R[c]["source"] == "roster" or c in d["lin"]]
+    rest = sorted((c for c in d["kids"] if c not in set(must) and R[c]["year"] >= SINCE and "family" not in R[c]["kinds"] and not R[c]["owner"].startswith("_")), key=rank)
+    return must + rest[:max(0, MANY - len(must))]
 
 
 def plan():
-    d = setup()
-    return d["R"], [(c, d["found"][c][0], "real") for c in d["kids"]] + [(c, d["parent"][c], "stated") for c in d["kids"] if d["parent"][c] != d["found"][c][0]] + [(c, d["random"][c], "random") for c in d["kids"]]
+    """Every sampled show against its parent; the first ones also against a random earlier show."""
+    d = setup(); S = sample(d); order = np.random.default_rng(1).permutation(len(S)) if len(S) < CONTROLS else sorted(range(len(S)), key=lambda i: hash_of(d["R"][S[i]]["id"]))
+    return d["R"], [(c, d["parent"][c], "real") for c in S] + [(S[i], d["random"][S[i]], "random") for i in order[:CONTROLS]]
+
+
+def hash_of(t):
+    import hashlib
+    return hashlib.sha1(("c" + t).encode()).hexdigest()

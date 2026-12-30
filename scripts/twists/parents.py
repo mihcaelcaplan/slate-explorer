@@ -46,7 +46,7 @@ def finders(R, B, rng=np.random.default_rng(0)):
 
 
 SHOWS = re.compile(r"\b(series|show|sitcom|miniseries|programme|program|serial|soap|television|tv|franchise)\b", re.I); NOT = re.compile(r"\b(novels?|books?|film|movie|play|radio|comics?|manga|podcast|video game|memoir|web series)\b", re.I)
-KIN = ("spin_off_of", "sequel_to", "prequel_to", "remake_of", "reboot_of", "revival_of", "part_of_franchise", "same universe")
+KIN = ("spin_off_of", "sequel_to", "prequel_to", "remake_of", "reboot_of", "revival_of", "part_of_franchise", "same_universe_as", "preceded_by", "parody_of")
 
 
 def stated(R):
@@ -56,7 +56,8 @@ def stated(R):
     by, at = collections.defaultdict(list), {}
     for i, r in enumerate(R):
         by[plain(r["title"])].append(i)
-        for a in r["alias"]: at[a] = i
+        for a in r["alias"]: at[a] = at["roster/" + a] = at["roster/" + a.split("/")[1]] = i
+    pages = {r["url"].split("#")[0]: [i] for i, r in enumerate(R) if r["url"]}
     out = collections.defaultdict(dict); lost = []; w, works = collections.defaultdict(list), collections.defaultdict(set)
     link = lambda c, p, k: out[c].setdefault(p, k) if c != p and pool.earlier(R[p]["when"], R[c]["when"]) else None
     for i, r in enumerate(R):
@@ -66,10 +67,11 @@ def stated(R):
         for l in (x for x in r["lineage"] if isinstance(x, dict)):
             k, what = l.get("kind") or "stated", f"{l.get('target_type') or ''} {l.get('target_description') or ''}"
             if l.get("pool_id") in at: link(i, at[l["pool_id"]], k); continue
-            kin = k in KIN or (SHOWS.search(what) and not NOT.search(what))
+            kin = l.get("target_is_show") or k in KIN or (l.get("target_is_show") is None and SHOWS.search(what) and not NOT.search(what))
             if kin and not (NOT.search(what) and not SHOWS.search(l.get("target_type") or "")):
-                hit = [j for j in by.get(plain(l.get("title")), []) if j != i]
-                hit = [j for j in hit if pool.earlier(R[j]["when"], r["when"])]
+                page = (l.get("wikipedia_url") or "").split("#")[0]
+                hit = pages.get(page) or [j for j in by.get(plain(l.get("title")), []) if j != i and not page]      # a page we do not hold is another show
+                hit = [j for j in hit if pool.earlier(R[j]["when"], r["when"]) and (page or r["year"] - R[j]["year"] <= 15)]      # by title alone, only a recent namesake
                 if not hit: lost.append((r["title"], k, l.get("title")))
                 for j in hit: link(i, j, k)
             elif l.get("title"): works[(plain(l["title"]), plain((l.get("by") or [""])[0]))].add(i)
@@ -122,6 +124,7 @@ def main():
     for n, t in T.items():
         print("==", n)
         for k, v in t.items(): print(f"   {k:42s}", {a: round(b, 2) for a, b in v.items()})
+    pool.save("parents.json", dict(evidence=dict(tag="calculated", method="Places of the stated parent among all strictly earlier shows, from masked opening words. `resembles`: our own judged pairs from data/relations."), pool=len(R), snapshot=json.load(open(os.path.join(pool.OUT, "snapshot.json"))), stated_by_kind=dict(collections.Counter(k for v in lin.values() for k in v.values())), tests=T))
     return R, B, F, V, lin, lost, res, T
 
 

@@ -16,6 +16,7 @@ Run in this order, with Python and `scripts/embed/requirements.txt` plus `lxml`:
 | `control.py` | the same reading made from plot summaries instead | `control.json` |
 | `coverage.py` | counts by studio side, outcome and year | `coverage.json` |
 | `parents.py` | checks and counts the earlier works critics name (`pairs.txt`) | `parents.json` |
+| `truth.py` | the same parents as a scoring set, with ids in the pools (`meant.txt`), beside what Wikipedia states (`stated.txt`) | `parent_truth.json` |
 | `alike.py` | is a child nearer to its parent than to other shows, in their reviews? 23 links | `alike.json` |
 | `cast.py`, `credits.py` | what each lead had done before the premiere, and the kind of casting that makes. 312 shows. **Reader counts are still arriving**, so most profiles cannot yet say how well known the cast was | `data/cast/` |
 
