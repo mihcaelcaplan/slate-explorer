@@ -16,7 +16,7 @@ export function oneScene(lab, S, { path, from, to, local = 0, fit, axes, note })
   const F0 = path.at(0), F1 = path.at(1), D = span([...F0, ...F1]), P = S.coords(D), A = S.near(from), B = S.near(to), look = nearLook(lab, S, to, { local }), xa = S.vec(from), xb = S.vec(to), same = from === to;
   const rowsOf = (i, l) => (l ? S.near(i).order.slice(0, l) : S.rows), s0 = fit?.[0] ?? reach(S, F0, xa, rowsOf(from, local)), s1 = fit?.[1] ?? reach(S, F1, xb, rowsOf(to, local)), named = B.order.slice(0, 22);
   return {
-    order: look.order, load: { P, Q: null, size: look.size, streak: look.streak, color: look.color, dist: [A.dist, B.dist], has: [S.has, S.has] }, trueS: 1 / B.far, fit: [s0, s1],
+    order: look.order, load: { P, Q: null, size: look.size, streak: look.streak, color: look.color, dist: [A.dist, B.dist], has: [S.has, S.has] }, trueS: 1 / B.far, inside: { states: [[S, from], [S, to]] }, fit: [s0, s1],
     at(t) { const F = path.at(t), e = same ? 1 : t, c = F.map(f => (same ? dot(f, xb) : dot(f, xa) * (1 - e) + dot(f, xb) * e)); return { M: matrix(F, D), c, S: s0 ** (1 - t) * s1 ** t }; },
     names: [{ i: to, text: lab.name(to), strong: true }, ...(same ? [] : [{ i: from, text: lab.name(from), strong: true, color: '#666666' }]), ...named.filter(i => i !== from).map((i, k) => ({ i, text: lab.name(i), color: k < 12 ? RANK.near : '#8a4a1f' }))],
     ties: named.slice(0, 12).map(i => ({ i, color: RANK.near })), rings: [{ i: to, r: 11, color: RANK.pin }], centre: same ? null : t => { const F = path.at(t); return F.map(f => (dot(f, xb) - dot(f, xa)) * (1 - t)); },

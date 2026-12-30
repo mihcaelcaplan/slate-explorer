@@ -1,7 +1,7 @@
 """Words for the ends of axes 4 to 12 of each layer (1 to 3 have theirs from scripts/map/axes.py, whose way of asking and testing this follows).
   names.py ask DIR    writes DIR/name-N.txt for a model to name, and DIR/key.json
   names.py test DIR   reads DIR/names-N.json, writes DIR/sort-N.txt (held-back shows, mixed, for a second model) and DIR-answers.json beside it
-  names.py mark DIR   reads DIR/sorted-N.json, writes data/space/axis-names.json. Then run directions.py."""
+  names.py mark DIR   reads DIR/sorted-N.json, writes data/space/axis-names.json and axis-marks.json (run it on the same directions that ask used). Then run build.sh."""
 import collections, json, os, random, re, sys
 import numpy as np
 HERE = os.path.dirname(os.path.abspath(__file__)); sys.path[:0] = [HERE, os.path.join(HERE, "..", "map")]
@@ -30,6 +30,10 @@ def mark(d):
     for a, w in N.items():
         want = order.get(a); g = list(got.get(a, "")); assert not want or len(g) == len(want), a; right = sum(x == y for x, y in zip(g, want)) if want else None
         out[a] = dict(clear=bool(want) and right / len(want) >= A.RIGHT, right=right, of=len(want) if want else None, **{e: dict(word=w[e] or None, shows=key[a][e]["shows"]) for e in ("low", "high")})
+    p = D.load("pool-shows.json")["shows"]; pick = sorted(random.Random(5).sample(range(len(p)), 400)); raw = np.fromfile(os.path.join(D.D, "space-directions.bin"), "<i2"); start = 0; marks = {}      # where 400 shows lie on each named axis, to know it again
+    for l, x in D.load("space.json")["layers"].items():
+        U = raw[start:start + D.K * x["dims"]].reshape(D.K, -1) / 32767; start += D.K * x["dims"]; Z = D.vectors(l, len(p))[pick] @ U.T; gone = set(D.load(f"map-{l}.json")["without"]); marks |= {f"{l}/{k}": [None if i in gone else round(1000 * float(z)) for i, z in zip(pick, Z[:, k])] for k in range(3, D.K) if out.get(f"{l}/{k}", {}).get("clear")}
+    os.makedirs(os.path.join(D.ROOT, "data/space"), exist_ok=True); json.dump(dict(note="Where 400 shows lay (thousandths) on each axis when its words were tested. directions.py gives an axis its words back only where these agree.", shows=[p[i]["id"] for i in pick], at=marks), open(os.path.join(D.ROOT, "data/space/axis-marks.json"), "w"), separators=(",", ":"))
     ev = dict(tag="judged", by="Claude Sonnet", reason=f"Words proposed from {GIVE} well-known shows far out at each end and the words more common there. Tested by a second model that saw only the words and {2 * HOLD} other shows from the outer tenths, mixed and without titles. Kept when it put at least {A.RIGHT:.0%} at their own end; guessing gives half.")
     os.makedirs(os.path.join(D.ROOT, "data/space"), exist_ok=True); json.dump(dict(evidence=ev, axes=out), open(os.path.join(D.ROOT, "data/space/axis-names.json"), "w"), ensure_ascii=False, indent=1); print(sum(x["clear"] for x in out.values()), "clear of", len(out))
 

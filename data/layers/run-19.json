@@ -1,0 +1,975 @@
+{
+ "evidence": {
+  "tag": "judged",
+  "by": "Claude Sonnet",
+  "reason": "Written from longer sections of the show's Wikipedia page (lead, episode summaries, who the characters are), because the pool record says too little; title, performers and credits withheld (scripts/layers/longer.py, BRIEF.md). Rougher than the other runs. Tone and theme are the writer's judgement. A layer the text says nothing about is empty."
+ },
+ "shows": {
+  "https://en.wikipedia.org/wiki/Ad_Vitam_(TV_series)": {
+   "hook": "The story starts when a police officer and a rebellious young woman investigate the suicides of seven teenagers in a world where ageing can be cured.",
+   "genre": "It is a science fiction drama set in a future with a treatment against ageing. The tone is dark and mysterious.",
+   "engine": "Each episode follows the inquiry into the deaths. New trouble comes from the society built around the treatment and what it hides.",
+   "character_question": "The main characters are a police officer and a defiant young woman. The question is whether they can learn why the teenagers died.",
+   "theme": "It is about youth and mortality. It asks what becomes of the young in a world where the old need not age."
+  },
+  "https://en.wikipedia.org/wiki/Agatha_Christie's_Seven_Dials": {
+   "hook": "The story starts when a guest at a country house party is found dead after a prank with alarm clocks, and his hosts' daughter refuses to believe it was suicide.",
+   "genre": "It is a period murder mystery set in an English country estate and its surroundings in 1925. The tone is brisk, suspenseful and intriguing.",
+   "engine": "Each episode follows an aristocratic young woman deeper into the meaning of a mysterious warning left by the dead man. New trouble comes from followers, warnings and another shooting.",
+   "character_question": "The main character is a determined young aristocrat who had hoped for a proposal from the dead man. The question is whether she can uncover the truth before she is silenced.",
+   "theme": "It is about secrets and persistence. It asks what a person will risk when the easy explanation does not satisfy her."
+  },
+  "https://en.wikipedia.org/wiki/Agent_from_Above": {
+   "hook": "",
+   "genre": "It is a fantasy series set in the modern world, where gods, demons and ghosts act among people. The tone is supernatural and adventurous.",
+   "engine": "Each episode draws on a reformed criminal serving as a god's vessel. New trouble comes from a rich heir out to overthrow the human world, demons and a con man posing as a priest.",
+   "character_question": "The main character is a former criminal who now serves as the vessel of a god. The question is whether he can redeem himself and defend the human world.",
+   "theme": "It is about redemption and faith. It asks whether someone with a criminal past can be a worthy instrument of good."
+  },
+  "https://en.wikipedia.org/wiki/Akuma-kun#Akuma-kun": {
+   "hook": "",
+   "genre": "It is an animated fantasy series about a schoolboy steeped in demons and the occult. The tone is adventurous and supernatural.",
+   "engine": "Each episode draws on a boy's deep knowledge of demons. New trouble comes from the world of spirits and devils that he is destined to deal with.",
+   "character_question": "The main character is a fifth-grade boy obsessed with the occult who is said to be a once in ten thousand years messiah. The question is whether he can bring peace to the world.",
+   "theme": "It is about destiny and peace. It asks whether a child with strange interests can be the one the world has waited for."
+  },
+  "https://en.wikipedia.org/wiki/Alley_Cats_(TV_series)": {
+   "hook": "The story starts when a gang of alley cats meets a lost kitten and agrees to help her find her home.",
+   "genre": "It is an adult animated black comedy set on city streets among stray cats. The tone is crude, cynical and morbid.",
+   "engine": "Each episode follows the gang through aimless schemes and hunts. New trouble comes from their own bad ideas and from death, which keeps catching up with the animals around them.",
+   "character_question": "The main character is a lazy, cynical ginger tom who leads a ragged group of strays. The question is whether an innocent kitten can bring out some care in him.",
+   "theme": "It is about death and innocence. It asks how to explain a harsh world to someone too young to know it."
+  },
+  "https://en.wikipedia.org/wiki/Almost_Happy_(TV_series)": {
+   "hook": "",
+   "genre": "It is a comedy about the life of a radio host. The tone is light and comic.",
+   "engine": "Each season follows a radio host at work and at home. New trouble comes from the mix of his professional and personal life.",
+   "character_question": "The main character is a radio host. The question is whether he can manage both his job and his private life.",
+   "theme": ""
+  },
+  "https://en.wikipedia.org/wiki/Archive_81": {
+   "hook": "The story starts when a video conservator is hired by a mysterious company to restore damaged tapes of a student's documentary about an apartment building that burned down.",
+   "genre": "It is a supernatural mystery thriller set at a remote research campus in the present and a city apartment block in 1994. The tone is eerie and paranoid.",
+   "engine": "Each episode restores more tapes and reveals more of what the student found. New trouble comes from a secret cult, a missing child and an employer who is watching him.",
+   "character_question": "The main character is a lonely conservator with a history of mental illness who lost his family in a fire. The question is whether he can trust what he sees and learn the truth.",
+   "theme": "It is about memory and obsession. It asks what recordings preserve of the dead, and what it costs to go looking."
+  },
+  "https://en.wikipedia.org/wiki/Asura_(TV_series)": {
+   "hook": "",
+   "genre": "It is a family drama about four sisters, their parents and the people in their lives. The tone is intimate and serious.",
+   "engine": "",
+   "character_question": "The main characters are four sisters, among their husbands, lovers and parents, with a private detective also in the picture. The question is whether the family's ties can hold.",
+   "theme": "It is about family and love. It asks how well relatives really know one another."
+  },
+  "https://en.wikipedia.org/wiki/Aunty_Donna's_Big_Ol'_House_of_Fun": {
+   "hook": "",
+   "genre": "It is a sketch comedy set in and around a shared apartment of three comedians. The tone is absurdist, musical and manic.",
+   "engine": "Each episode takes a simple household premise and spins it into sketches and songs. New trouble comes from strange visitors, talking appliances, treasure hunts and the friends' own schemes.",
+   "character_question": "The main characters are three housemates who are comedians. The question is whether their friendship survives each ridiculous turn.",
+   "theme": "It is about friendship and nonsense. It asks how far an everyday situation can be pushed before it stops making any sense."
+  },
+  "https://en.wikipedia.org/wiki/Bad_Dinosaurs": {
+   "hook": "",
+   "genre": "It is an animated preschool comedy about dinosaurs. The tone is playful and light.",
+   "engine": "",
+   "character_question": "",
+   "theme": ""
+  },
+  "https://en.wikipedia.org/wiki/Baki_(TV_series)": {
+   "hook": "The story starts when five violent death row convicts escape from prisons around the world and all head to Tokyo to face a young fighting champion.",
+   "genre": "It is an animated martial arts series set in present-day Tokyo and its underground fighting arena. The tone is brutal, intense and over the top.",
+   "engine": "Each season builds fights between extraordinary combatants. New trouble comes from convicts who attack without rules, anywhere, including the people close to the champion.",
+   "character_question": "The main character is a schoolboy who is also the arena's champion. The question is whether he and other fighters can defeat opponents who will do anything to win.",
+   "theme": "It is about strength and defeat. It asks what separates a true fighter from a man who is only violent."
+  },
+  "https://en.wikipedia.org/wiki/Bakugan_(TV_series)": {
+   "hook": "The story starts when creatures from another galaxy, thrown through a rip in space and time by a war, crash on Earth and a boy meets one of them.",
+   "genre": "It is an animated action comedy set on present-day Earth after alien creatures have arrived. The tone is lively, light and adventurous.",
+   "engine": "Each episode follows a boy, his two best friends and the creatures now stuck among humans. New trouble comes from an uneasy truce between creatures who were recently at war.",
+   "character_question": "The main character is a boy who has never found anything to be passionate about. The question is whether his bond with a stranded creature can give him that.",
+   "theme": "It is about friendship and belonging. It asks whether beings stuck together by accident can learn to live side by side."
+  },
+  "https://en.wikipedia.org/wiki/Balaraw:_Blood_Island": {
+   "hook": "The story starts when a woman searching for her missing mother finds herself on a sinister island.",
+   "genre": "It is a folk horror mystery thriller set on a sinister island. The tone is eerie and tense.",
+   "engine": "Each episode draws the woman further into the island's mystery. New trouble comes from the place itself and what it hides about her mother.",
+   "character_question": "The main character is a daughter looking for her mother. The question is whether she can find the truth and get away.",
+   "theme": ""
+  },
+  "https://en.wikipedia.org/wiki/Bass_X_Machina": {
+   "hook": "The story starts when a Black bounty hunter, cheated of his pay, accepts a lucrative job to rescue a weapons engineer from a dangerous territory.",
+   "genre": "It is a steampunk western with supernatural elements set in an alternate America after the Civil War. The tone is gritty and adventurous.",
+   "engine": "Each episode takes the rescue further into the wild territory. New trouble comes from outlaws, enemies who want the engineer's weapons, mystics with elemental powers and a headstrong teenage companion.",
+   "character_question": "The main character is a war veteran with a robotic arm who wants to retire to his family. The question is whether he can finish one last job and do right.",
+   "theme": "It is about justice and family. It asks what a man owes others in a country that does not pay or treat him fairly."
+  },
+  "https://en.wikipedia.org/wiki/Best.Worst.Weekend.Ever.": {
+   "hook": "The story starts when three comic book fans learn that their town is hosting its first ever comic convention and scheme to get there.",
+   "genre": "It is a coming-of-age comedy set in a small town. The tone is goofy and energetic.",
+   "engine": "Each episode follows the friends through a new plan to reach their favourite author. New trouble comes from their lies and schemes, which spiral into bans, wild parties and wrecked houses.",
+   "character_question": "The main characters are three devoted comic book fans with more enthusiasm than sense. The question is whether they can get their hero to see the comic issue he left behind.",
+   "theme": "It is about fandom and friendship. It asks how far young people will go for a story they love."
+  },
+  "https://en.wikipedia.org/wiki/Black_Space": {
+   "hook": "The story starts when masked gunmen attack a high school memorial day service and kill four students, and a detective proves the shooters were pupils.",
+   "genre": "It is a crime thriller set around a high school in present-day Israel. The tone is grim and suspenseful.",
+   "engine": "Each season investigates violence among students at the same school. New trouble comes from secret messaging apps, hidden assaults, revenge killings and pupils who protect their secrets.",
+   "character_question": "The main characters are police investigators and students with things to hide. The question is whether the truth about who did what can come out before more die.",
+   "theme": "It is about secrets and revenge. It asks what adults miss in teenagers' lives and what happens when victims get no justice."
+  },
+  "https://en.wikipedia.org/wiki/Blockbuster_(TV_series)": {
+   "hook": "The story starts when a video store manager learns that the company is going under and his shop will be the last of its chain in the world.",
+   "genre": "It is a workplace comedy set at a video rental store in a Michigan strip mall. The tone is warm, nostalgic and jokey.",
+   "engine": "Each episode follows the staff's efforts to keep the shop alive. New trouble comes from money shortages, possible firings, crushes and the employees' private lives.",
+   "character_question": "The main character is a film-loving dreamer who manages the store and has long loved a co-worker. The question is whether he can save the shop and speak up for what he wants.",
+   "theme": "It is about nostalgia and community. It asks whether a local shop and its people still matter after the world has moved on."
+  },
+  "https://en.wikipedia.org/wiki/Boo,_Bitch": {
+   "hook": "The story starts when an unpopular final-year student wakes after a party, finds what looks like her own corpse and concludes that she is a ghost.",
+   "genre": "It is a supernatural teen comedy set around a high school in the present day. The tone is goofy, lively and youthful.",
+   "engine": "Each episode follows the girl and her best friend as they try to finish her unfinished business. New trouble comes from crushes, rivals and amateur ghost hunters.",
+   "character_question": "The main character is a senior who regrets not having lived fully. The question is whether she can make her mark and get the boy before it is too late.",
+   "theme": "It is about popularity and regret. It asks what a young person would do differently if her chance seemed already gone."
+  },
+  "https://en.wikipedia.org/wiki/Brand_New_Cherry_Flavor": {
+   "hook": "The story starts when a young filmmaker who came to Hollywood to meet an interested producer is left feeling powerless and turns to a witch for revenge.",
+   "genre": "It is a horror drama set in 1990s Hollywood. The tone is dark, strange and vengeful.",
+   "engine": "Each episode follows the filmmaker's quest for payback after her deal. New trouble comes from the witch's bargain and the powerful man she is after.",
+   "character_question": "The main character is an ambitious young director who chooses supernatural revenge. The question is whether getting even will cost her more than she lost.",
+   "theme": "It is about power and revenge. It asks what a person will trade to strike back at someone who holds all the cards."
+  },
+  "https://en.wikipedia.org/wiki/Brews_Brothers": {
+   "hook": "",
+   "genre": "It is a workplace sitcom set at a small brewery in Van Nuys, California. The tone is light and quirky.",
+   "engine": "Each episode turns on the daily running of the brewery and the people around it. New trouble comes from an odd staff, loyal regulars, a pretentious brother and the food truck parked outside.",
+   "character_question": "The main character is a brewery owner and brewmaster surrounded by eccentric staff, regulars and family. The question is whether he can keep his small business going among them.",
+   "theme": ""
+  },
+  "https://en.wikipedia.org/wiki/Cagaster_of_an_Insect_Cage#Cagaster_of_an_Insect_Cage": {
+   "hook": "The story starts when a virus begins turning humans into giant insects that feed on people.",
+   "genre": "It is an animated science fiction series set in a post-apocalyptic world. The tone is grim and violent.",
+   "engine": "Each episode follows survivors in a ruined world. New trouble comes from the virus and the huge carnivorous insects it makes out of human beings.",
+   "character_question": "",
+   "theme": "It is about survival and humanity. It asks how people live when anyone may become a monster that feeds on them."
+  },
+  "https://en.wikipedia.org/wiki/Cannon_Busters#Cannon_Busters": {
+   "hook": "The story starts when two robots arrive in a frontier town seeking a notorious immortal outlaw to escort them to where a prince is held.",
+   "genre": "It is a science fantasy western adventure set in a desert land of robots and bounty hunters. The tone is wild, violent and playful.",
+   "engine": "Each episode is a stage of a dangerous road journey. New trouble comes from bounty hunters, royal hunter droids, breakdowns and murderous strangers along the way.",
+   "character_question": "The main characters are a young female android, her robot companion and an outlaw who cannot stay dead. The question is whether this unlikely crew can reach the prince.",
+   "theme": "It is about loyalty and mortality. It asks whether a man who has died many times can come to care about a cause."
+  },
+  "https://en.wikipedia.org/wiki/Chosen_(Danish_TV_series)": {
+   "hook": "The story starts when a troubled seventeen-year-old joins a group of young people who suspect the meteorite that hit their town was really a spaceship.",
+   "genre": "It is a coming-of-age science fiction mystery set in an economically depressed Danish town. The tone is uneasy and suspenseful.",
+   "engine": "Each episode digs further into the strange happenings around the impact site. New trouble comes from vanishing evidence, a masked attacker, alien plant life and a new marine company that may be a cover.",
+   "character_question": "The main character is a troubled girl who works at the meteorite tourist attraction. The question is whether she can uncover the truth when even her new friends doubt her.",
+   "theme": "It is about trust and belonging. It asks how you know who is on your side when anyone near you may be something else."
+  },
+  "https://en.wikipedia.org/wiki/Chromosome_21_(TV_series)": {
+   "hook": "The story starts when a young man with Down syndrome becomes involved in a murder because of his older brother.",
+   "genre": "It is a police crime drama with political threads set in present-day Chile. The tone is serious and tense.",
+   "engine": "Each episode follows homicide detectives as they piece together what happened at a factory. New trouble comes from family loyalties and from the people around the young man and his fiancee.",
+   "character_question": "The main character is a young man with Down syndrome caught up in a killing. The question is whether the truth about his part can be found and fairly judged.",
+   "theme": "It is about loyalty and justice. It asks how the law treats a vulnerable person who has been used by someone he trusts."
+  },
+  "https://en.wikipedia.org/wiki/Chumbak_(TV_series)": {
+   "hook": "",
+   "genre": "It is a drama about a circle of married and divorced couples and their families in India. The tone is unclear from so little.",
+   "engine": "",
+   "character_question": "The main characters are several couples, a former couple and their parents and children.",
+   "theme": ""
+  },
+  "https://en.wikipedia.org/wiki/Clark_(TV_series)": {
+   "hook": "The story starts when a teenage delinquent in 1965 breaks into a summer villa that turns out to belong to the Prime Minister.",
+   "genre": "It is a crime drama set in Sweden in the 1960s. The tone is brash, romantic and dangerous.",
+   "engine": "Each episode follows a young criminal from one break-in, escape or con to the next. New trouble comes from the police, violent partners and his wish to impress a wealthy young woman.",
+   "character_question": "The main character is a charming, reckless thief who cons his way into people's lives. The question is whether love can change him or only drive him to bigger crimes.",
+   "theme": "It is about fame and self-invention. It asks how far charm can carry a young man before the harm he causes catches up with him."
+  },
+  "https://en.wikipedia.org/wiki/Country_Comfort_(TV_series)": {
+   "hook": "The story starts when a stranded country singer, dumped by her boyfriend and band, knocks at a ranch for help and is taken on as the family's nanny.",
+   "genre": "It is a family comedy set on a ranch in present-day rural America. The tone is warm, musical and light.",
+   "engine": "Each episode follows an inexperienced nanny learning to look after five children and their widowed father. New trouble comes from grief for their mother and a jealous girlfriend.",
+   "character_question": "The main character is a singer with no experience of childcare and a broken career. The question is whether she can find a home with a family still in mourning.",
+   "theme": "It is about loss and belonging. It asks whether someone new can be let in without replacing the one who is gone."
+  },
+  "https://en.wikipedia.org/wiki/Crime_Diaries:_The_Search": {
+   "hook": "",
+   "genre": "It is a drama based on real events, with characters modelled on television journalists. The tone is light and comic.",
+   "engine": "",
+   "character_question": "",
+   "theme": ""
+  },
+  "https://en.wikipedia.org/wiki/D.P._(TV_series)": {
+   "hook": "The story starts when a South Korean army private joins a military police team whose job is to catch deserters.",
+   "genre": "It is a military action drama set in South Korea in 2014. The tone is harsh, gripping and humane.",
+   "engine": "Each episode follows the hunt for a soldier who has run. New trouble comes from bullying, hazing, abuse by superiors, corruption and an institution that protects itself.",
+   "character_question": "The main characters are a private and a corporal who track down deserters. The question is whether they can help the people they are sent to catch.",
+   "theme": "It is about abuse and responsibility. It asks whether the army is to blame when the soldiers it mistreats break down or turn violent."
+  },
+  "https://en.wikipedia.org/wiki/Dad_Stop_Embarrassing_Me!": {
+   "hook": "The story starts when a teenage girl moves from Chicago to Atlanta to live with her businessman father after her mother's death.",
+   "genre": "It is a family sitcom set in present-day Atlanta. The tone is warm and comic.",
+   "engine": "Each episode mixes home life with work at a family cosmetics company. New trouble comes from single fatherhood, a teenage daughter, a father and sister close at hand and visiting relatives.",
+   "character_question": "The main character is a single father running the cosmetics company he inherited from his mother. The question is whether he can be the parent his grieving daughter needs.",
+   "theme": "It is about family and fresh starts. It asks how a household rebuilds itself across three generations."
+  },
+  "https://en.wikipedia.org/wiki/Daniel_Spellbound": {
+   "hook": "The story starts when a teenage orphan must find a rare magical item to settle his debt with an evil pie maker.",
+   "genre": "It is an animated fantasy adventure set in a magical world hidden from humans. The tone is lively, comic and adventurous.",
+   "engine": "Each episode sends the friends hunting for a magical object. New trouble comes from debts, rival trackers, magical law officers, gremlins and risky bargains.",
+   "character_question": "The main character is a young tracker who finds magical ingredients, helped by a talking pig. The question is whether he can get free and choose his own path.",
+   "theme": "It is about debt and friendship. It asks whether an orphan who trades to survive can find people to stand by him."
+  },
+  "https://en.wikipedia.org/wiki/Dive_Club": {
+   "hook": "The story starts when a storm hits a small coastal town and one of a group of teenage divers disappears.",
+   "genre": "It is a teen mystery drama set in a small coastal town. The tone is urgent and adventurous.",
+   "engine": "Each episode follows the friends as they race to find the missing girl. New trouble comes from the sea and whatever the storm has left behind.",
+   "character_question": "The main characters are feisty teenage divers. The question is whether they can find their best friend in time.",
+   "theme": "It is about friendship and loyalty. It asks how far friends will go for one of their own."
+  },
+  "https://en.wikipedia.org/wiki/Dragon's_Dogma_(TV_series)": {
+   "hook": "The story starts when a dragon destroys a hunter's village, and after being revived by a magical companion he sets out to slay it and take revenge.",
+   "genre": "It is a dark fantasy adventure set in a world of ruined villages, caverns and monsters. The tone is grim, violent and mournful.",
+   "engine": "Each episode brings the hunter and his companion to a new place and a new monster on the road to the dragon. New trouble comes from beasts and painful memories.",
+   "character_question": "The main character is a man who has lost his wife and home and lives for revenge. The question is whether vengeance can give him anything back.",
+   "theme": "It is about loss and revenge. It asks what drives a person on when everything he was protecting is gone."
+  },
+  "https://en.wikipedia.org/wiki/Easy_(TV_series)": {
+   "hook": "The story starts when people in Chicago, such as a long-married couple whose passion has run out, try something new to fix or find their love lives.",
+   "genre": "It is an anthology comedy drama set in present-day Chicago. The tone is intimate, candid and wry.",
+   "engine": "Each episode tells a mostly standalone story of modern love, with a few couples returning. New trouble comes from experiments with roles, values and open relationships that have unexpected effects.",
+   "character_question": "The main characters are ordinary city people looking for closeness, sex and a sense of who they are. The question is whether honesty can survive what they want.",
+   "theme": "It is about intimacy and compromise. It asks how much people should change to keep another person."
+  },
+  "https://en.wikipedia.org/wiki/Exploding_Kittens_(TV_series)": {
+   "hook": "The story starts when God wrecks part of Heaven and is sent to Earth in a cat's body to answer a family's prayer and repair his image.",
+   "genre": "It is an animated fantasy slapstick comedy set in a family home, Heaven and Hell. The tone is silly and irreverent.",
+   "engine": "Each episode mixes family problems with divine mischief. New trouble comes from the cat's limited powers, a devil sent to Earth as a rival cat and supernatural accidents.",
+   "character_question": "The main character is a careless God stuck living as a family pet. The question is whether he can learn to care about humans and earn back his reputation.",
+   "theme": "It is about responsibility and family. It asks whether even the almighty can learn something from living close to ordinary people."
+  },
+  "https://en.wikipedia.org/wiki/Extracurricular_(TV_series)": {
+   "hook": "The story starts when a top student who secretly runs security for a prostitution business takes a day off, and a classmate who works there walks into a trap.",
+   "genre": "It is a coming-of-age crime thriller set among high school students in present-day South Korea. The tone is bleak, tense and unsettling.",
+   "engine": "Each episode tightens the pressure on the boy's double life. New trouble comes from violent clients, police attention and a classmate he likes getting close to the secret.",
+   "character_question": "The main character is an abandoned, studious teenager who makes his money from crime. The question is whether he can keep a normal future while doing terrible things.",
+   "theme": "It is about money and guilt. It asks what a young person left to fend for himself will justify."
+  },
+  "https://en.wikipedia.org/wiki/Family_Secrets_(2022_TV_series)": {
+   "hook": "The story starts when a couple's wedding day turns chaotic as their families' secrets and lies begin to come out.",
+   "genre": "It is a comedy drama set around a family wedding in Poland. The tone is chaotic, wry and emotional.",
+   "engine": "Each episode unravels more of what relatives have hidden. New trouble comes from one lie exposing another on a day that was meant to be happy.",
+   "character_question": "The main characters are a bride, a groom and their tangled families. The question is whether the marriage can survive the truth.",
+   "theme": "It is about honesty and family. It asks whether a new life can begin on top of old lies."
+  },
+  "https://en.wikipedia.org/wiki/Fast_&_Furious_Spy_Racers": {
+   "hook": "The story starts when a young street racer and his friends are recruited by a government agency to infiltrate a criminal group that uses racing as a front.",
+   "genre": "It is an animated spy action series set in the world of underground street racing. The tone is flashy, fast and fun.",
+   "engine": "Each season sends the young crew on a new undercover mission. New trouble comes from criminal leaders, rival racers, stolen cars and high-tech schemes.",
+   "character_question": "The main character is a young racer who wants to prove himself, backed by a team of friends. The question is whether they can succeed as secret agents.",
+   "theme": "It is about teamwork and proving oneself. It asks whether young outsiders can be trusted with a serious job."
+  },
+  "https://en.wikipedia.org/wiki/Football_Parents": {
+   "hook": "",
+   "genre": "It is a comedy set on the sidelines of football matches among players' parents. The tone is comic and satirical.",
+   "engine": "Each episode watches parents react to a match. New trouble comes from their over-reactions on the touchline.",
+   "character_question": "The main characters are parents watching their children play football. The question is whether they can behave like adults.",
+   "theme": "It is about parenthood and competition. It asks why grown-ups lose their sense of proportion over children's games."
+  },
+  "https://en.wikipedia.org/wiki/Free_Rein": {
+   "hook": "The story starts when a girl from Los Angeles spends the summer in her mother's English home town and forms a bond with the wildest horse at a local stable.",
+   "genre": "It is a youth drama set around a riding stable in the present-day English countryside. The tone is wholesome, warm and gently mysterious.",
+   "engine": "Each episode follows the girl as she makes friends, learns to ride and looks into what adults hide. New trouble comes from her mother's ban on riding and jealous riders.",
+   "character_question": "The main character is a fifteen-year-old who can calm a horse that nobody else can. The question is whether she can learn why her mother keeps her from riding.",
+   "theme": "It is about trust and family secrets. It asks whether a child can claim a passion that a parent fears."
+  },
+  "https://en.wikipedia.org/wiki/Freeridge": {
+   "hook": "",
+   "genre": "It is a teen comedy drama about a tight group of friends in an American neighbourhood. The tone is lively and heartfelt.",
+   "engine": "Each season follows the friends and their families. New trouble comes from old crushes, sisters, a newcomer and someone who wants a box the group holds.",
+   "character_question": "The main characters are teenage friends led by a girl with a younger sister and a widowed father. The question is whether the group can stay loyal to one another.",
+   "theme": "It is about friendship and family. It asks how young people hold together through loss, love and secrets."
+  },
+  "https://en.wikipedia.org/wiki/Godless_(miniseries)": {
+   "hook": "The story starts when a wounded young outlaw, running from the gang leader who raised him in crime, takes shelter at a ranch near a town of mostly women.",
+   "genre": "It is a western drama set in New Mexico and Colorado in 1884. The tone is grim, tense and sweeping.",
+   "engine": "Each episode brings the vengeful gang closer to a town whose men mostly died in a mine. New trouble comes from stolen money, massacres and the lawmen on the trail.",
+   "character_question": "The main characters are a repentant outlaw and an independent widow who nurses him. The question is whether he can escape what he has done and the man he served.",
+   "theme": "It is about redemption and survival. It asks whether people can defend a home after violence has taken so much."
+  },
+  "https://en.wikipedia.org/wiki/Green_Eggs_and_Ham_(TV_series)": {
+   "hook": "The story starts when a failed inventor and a cheerful stranger swap identical briefcases, one of which holds a rare chicken-giraffe rescued from a zoo.",
+   "genre": "It is an animated adventure comedy road trip set in a whimsical cartoon land. The tone is silly, bouncy and warm.",
+   "engine": "Each episode moves the travellers further towards returning the animal to the wild. New trouble comes from a rich poacher, hired agents and the clashing natures of the companions.",
+   "character_question": "The main characters are a gloomy inventor who has given up and a relentlessly cheerful animal rescuer. The question is whether the grump can open up to friendship.",
+   "theme": "It is about friendship and trying new things. It asks whether someone beaten down by failure can learn to say yes again."
+  },
+  "https://en.wikipedia.org/wiki/Gyeongseong_Creature": {
+   "hook": "The story starts when a wealthy pawnshop owner and a woman tracking her missing mother face a creature born of secret experiments in a hospital.",
+   "genre": "It is a historical horror thriller set in Japanese-occupied Seoul in 1945, later moving to the present day. The tone is grim, tense and violent.",
+   "engine": "Each season follows people drawn into the secrets of human experimentation. New trouble comes from the occupying military, the monster it made and, decades later, a biotech company.",
+   "character_question": "The main characters are a shrewd pawnbroker and a skilled tracker who must rely on each other. The question is whether they can survive and finish what lies unresolved between them.",
+   "theme": "It is about cruelty and resistance. It asks what turns people into monsters and whether the past can ever be settled."
+  },
+  "https://en.wikipedia.org/wiki/Gypsy_(TV_series)": {
+   "hook": "The story starts when a therapist crosses a professional line and, under a false name, befriends the former lover that one of her patients cannot get over.",
+   "genre": "It is a psychological thriller set in present-day New York and Connecticut. The tone is uneasy, seductive and tense.",
+   "engine": "Each episode draws the therapist further into the lives of people close to her patients. New trouble comes from her lies, her marriage and accusations from a former patient.",
+   "character_question": "The main character is a psychologist with a comfortable family life who manipulates the people she studies. The question is whether her double life will destroy the real one.",
+   "theme": "It is about obsession and control. It asks what happens when someone trusted to help people starts to rewrite their lives."
+  },
+  "https://en.wikipedia.org/wiki/H2O:_Mermaid_Adventures": {
+   "hook": "The story starts when three very different girls become mermaids and each gains a power over water.",
+   "genre": "It is a teen fantasy adventure series set in a seaside world where ordinary girls turn into mermaids. The tone is bright and adventurous.",
+   "engine": "Each episode follows the girls through a new adventure with their powers. New trouble comes from keeping their secret and from calls for help about dangers in the ocean.",
+   "character_question": "The main characters are a rebel, a sensible former swimmer and a shy lover of marine biology. The question is whether they can handle their new powers and stay close.",
+   "theme": "It is about friendship and secrets. It asks how friends hold together when something extraordinary sets them apart from everyone else."
+  },
+  "https://en.wikipedia.org/wiki/Hasmukh": {
+   "hook": "The story starts when a struggling comedy student kills the famous comedian who kept refusing him a break, then takes the stage in his place and triumphs.",
+   "genre": "It is a crime dark comedy set in a small town and its stand-up comedy circuit. The tone is bleak, grotesque and funny.",
+   "engine": "Each episode follows the young comic and his new manager hunting for another great performance. New trouble comes from the discovery that he only seems to shine after a killing.",
+   "character_question": "The main character is a downtrodden young man, beaten and abused at home, who finds confidence through murder. The question is whether he can succeed without killing again.",
+   "theme": "It is about ambition and violence. It asks what a humiliated person will do to feel powerful and be applauded."
+  },
+  "https://en.wikipedia.org/wiki/Historical_Roasts": {
+   "hook": "",
+   "genre": "It is a comedy roast show in which famous figures from history are mocked by other historical characters on stage. The tone is crude and irreverent.",
+   "engine": "Each episode roasts one historical figure, with guests drawn from that person's life and from other eras. New trouble comes from insults that spare neither heroes nor tragedies.",
+   "character_question": "",
+   "theme": "It is about reputation and taboo. It asks what can be joked about when even revered or tragic figures are fair game."
+  },
+  "https://en.wikipedia.org/wiki/Homemade_(TV_series)": {
+   "hook": "The story starts when the COVID-19 pandemic and its lockdowns cut people off from their ordinary lives in countries around the world.",
+   "genre": "It is an anthology of short dramas and comedies set in many countries during the 2020 pandemic. The tone is intimate, wistful and wry.",
+   "engine": "Each episode tells a separate story made under lockdown. New trouble comes from isolation, distance and loneliness, which push people to reach out in unexpected ways.",
+   "character_question": "The main characters are different in each story, from a mother to a man in a nursing home. The question is whether they can find connection while shut away.",
+   "theme": "It is about loneliness and connection. It asks what being confined reveals about what people had been missing."
+  },
+  "https://en.wikipedia.org/wiki/How_to_Ruin_Christmas": {
+   "hook": "The story starts when a young woman who does not want to be a bridesmaid arrives the day before her sister's traditional wedding and upsets almost everyone.",
+   "genre": "It is a family comedy drama set at Christmas gatherings in South Africa. The tone is lively, messy and warm.",
+   "engine": "Each season gathers two families for another Christmas. New trouble comes from let-slip secrets, money worries, funerals and a daughter who keeps ruining the holiday.",
+   "character_question": "The main character is an outspoken young woman who is always in her family's bad books. The question is whether she can face herself and find her way back to them.",
+   "theme": "It is about family and belonging. It asks whether relatives can forgive the one who keeps saying and doing the wrong thing."
+  },
+  "https://en.wikipedia.org/wiki/I_Like_to_Watch": {
+   "hook": "",
+   "genre": "It is a comedy web series set on the sofa, where two drag queens watch films and shows and talk over them. The tone is playful and irreverent.",
+   "engine": "Each episode puts a different film or series in front of the two hosts. New trouble comes from whatever is on screen, sometimes with a greeting from one of its stars.",
+   "character_question": "The main characters are two drag queens who act as hosts and viewers. The question is whether the thing they are watching can survive their commentary.",
+   "theme": "It is about fandom and friendship. It asks what makes watching something together more fun than watching it alone."
+  },
+  "https://en.wikipedia.org/wiki/I_Think_You_Should_Leave_with_Tim_Robinson": {
+   "hook": "",
+   "genre": "It is a sketch comedy set in everyday places such as offices, parties and interviews. The tone is surreal, awkward and absurd.",
+   "engine": "Each episode strings together short unrelated sketches. New trouble comes from small social mistakes that people refuse to drop until they spiral out of control.",
+   "character_question": "",
+   "theme": "It is about embarrassment and social rules. It asks how far someone will go rather than admit they are in the wrong."
+  },
+  "https://en.wikipedia.org/wiki/Intimacy_(TV_series)": {
+   "hook": "The story starts when a sex tape of a politician is leaked while she is running for mayor of Bilbao.",
+   "genre": "It is a political drama set in present-day Bilbao. The tone is serious and tense.",
+   "engine": "",
+   "character_question": "The main character is a politician whose private life is made public in the middle of a campaign. The question is whether she can survive the scandal.",
+   "theme": "It is about privacy and power. It asks what a public woman can withstand when her intimate life is turned into a weapon."
+  },
+  "https://en.wikipedia.org/wiki/Jimmy:_The_True_Story_of_a_True_Idiot": {
+   "hook": "The story starts when a simple-minded young man meets a comedy legend, takes a new name and sets out to become a comic star.",
+   "genre": "It is a biographical comedy drama set in the Japanese entertainment world. The tone is silly, warm and dramatic.",
+   "engine": "Each episode follows the newcomer as he learns to be a performer. New trouble comes from his own simplicity and from the drama behind the laughs.",
+   "character_question": "The main character is a naive, clumsy young man with a gift for slapstick. The question is whether he can turn his foolishness into a career.",
+   "theme": "It is about talent and mentorship. It asks how someone others might dismiss can find his place by making people laugh."
+  },
+  "https://en.wikipedia.org/wiki/Ju-On:_Origins": {
+   "hook": "The story starts when young people visit a haunted house where a ghostly woman in white carrying a baby begins to afflict those who enter.",
+   "genre": "It is a horror mystery set in Japan in 1988. The tone is disturbing, grim and frightening.",
+   "engine": "Each episode follows people touched by the house as the curse spreads. New trouble comes from possession, sudden death, disappearances and cruelty among the living.",
+   "character_question": "The main characters are a paranormal investigator, an actress and a schoolgirl caught by abuse and haunting. The question is whether anyone can escape the house's hold.",
+   "theme": "It is about violence and curses. It asks how human cruelty and a haunting feed each other."
+  },
+  "https://en.wikipedia.org/wiki/Julie_and_the_Phantoms": {
+   "hook": "The story starts when a grieving teenage musician plays an old CD and summons the ghosts of three band members who died in 1995.",
+   "genre": "It is a musical comedy drama set in present-day Los Angeles around a high school and a music studio. The tone is upbeat, warm and youthful.",
+   "engine": "Each episode follows the girl and the ghostly boys as they make music together. New trouble comes from hiding the ghosts, crushes across life and death and old losses.",
+   "character_question": "The main character is a girl who has been unable to play since her mother died. The question is whether making music with ghosts can bring her back to life.",
+   "theme": "It is about grief and music. It asks whether playing with others can help someone face a loss."
+  },
+  "https://en.wikipedia.org/wiki/Junji_Ito_Maniac:_Japanese_Tales_of_the_Macabre": {
+   "hook": "",
+   "genre": "It is an animated horror anthology set in Japanese homes and towns. The tone is eerie, surreal and grotesque.",
+   "engine": "Each episode tells one or two separate horror stories. New trouble comes from strange phenomena such as giant floating heads, sinister children, living hair and creeping mold.",
+   "character_question": "The main characters are ordinary people who differ from story to story. The question is whether any of them can escape the bizarre thing that has fixed on them.",
+   "theme": "It is about obsession and dread. It asks what happens when private fears and fixations take on a body."
+  },
+  "https://en.wikipedia.org/wiki/Kaala_Paani": {
+   "hook": "The story starts when a mysterious illness breaks out in the Andaman Islands just as a huge festival brings thousands of tourists to Port Blair.",
+   "genre": "It is a survival thriller set in the Andaman Islands during an epidemic. The tone is urgent, grim and emotional.",
+   "engine": "Each episode follows doctors, officials and families as the outbreak spreads and the islands lock down. New trouble comes from delayed warnings, scarce supplies, buried pasts and the hunt for a cure.",
+   "character_question": "The main characters are medics, officials, parents and visitors trapped by the outbreak. The question is whether they can survive, and what they will sacrifice to save others.",
+   "theme": "It is about survival and responsibility. It asks who pays when authorities hide the truth and whether a cure justifies what it costs others."
+  },
+  "https://en.wikipedia.org/wiki/Kayko_and_Kokosh_(TV_series)": {
+   "hook": "",
+   "genre": "It is a comic adventure series set in a legendary medieval land of knights, dragons and forest spirits. The tone is light and playful.",
+   "engine": "Each episode sends the people of a small settlement into a new adventure. New trouble comes from a villainous leader of rogue knights and his men.",
+   "character_question": "The main characters are a colourful band including a castellan, a lovable thief, a rhyming knight and a dragon. The question is whether they can defeat the knights who threaten them.",
+   "theme": ""
+  },
+  "https://en.wikipedia.org/wiki/Kong:_King_of_the_Apes": {
+   "hook": "The story starts when a giant gorilla who was befriended as a baby by a young animal lover is framed by the boy's scheming twin brother.",
+   "genre": "It is an animated science fantasy adventure in which a giant ape and his friends live as fugitives. The tone is exciting and family friendly.",
+   "engine": "Each episode pits the gorilla and his friends against the twin's latest plan. New trouble comes from the brother's evil schemes and from being wanted by the law.",
+   "character_question": "The main characters are a wildlife lover and a huge gorilla with the mind of a small child. The question is whether they can stop the brother and clear the ape's name.",
+   "theme": "It is about loyalty and blame. It asks whether true friendship can hold when the world believes the worst."
+  },
+  "https://en.wikipedia.org/wiki/Kotaro_Lives_Alone#Kotaro_Lives_Alone": {
+   "hook": "The story starts when a very small boy who has fled an abusive father moves into an apartment on his own, next door to a struggling manga artist.",
+   "genre": "It is a comedy set in a run-down apartment building in present-day Japan. The tone is gentle, funny and sad.",
+   "engine": "Each episode follows the boy's daily life and the neighbours who start to look after him. New trouble comes from the past he does not fully know and a father still searching.",
+   "character_question": "The main character is a self-sufficient little boy who talks like a samurai and does not know his mother is dead. The question is whether he can let others care for him.",
+   "theme": "It is about neglect and care. It asks whether neighbours can become the family a child lacks."
+  },
+  "https://en.wikipedia.org/wiki/Kuş_Uçuşu": {
+   "hook": "",
+   "genre": "",
+   "engine": "",
+   "character_question": "",
+   "theme": ""
+  },
+  "https://en.wikipedia.org/wiki/Larva_(TV_series)": {
+   "hook": "",
+   "genre": "It is a wordless animated slapstick comedy set in the tiny world of two larvae. The tone is zany and gross.",
+   "engine": "Each episode is a miniature adventure in their small world. New trouble comes from greed, hunger, rivalry and other little creatures.",
+   "character_question": "The main characters are a greedy, hot-tempered larva and a dim, cheerful, food-mad one. The question is whether their quarrelsome friendship survives each scrape.",
+   "theme": "It is about greed and friendship. It asks what keeps two squabbling companions together."
+  },
+  "https://en.wikipedia.org/wiki/Leanne_(TV_series)": {
+   "hook": "The story starts when a wife learns by email that her husband of thirty-three years is leaving her for another woman.",
+   "genre": "It is a family sitcom set in present-day Knoxville, Tennessee. The tone is warm, comic and rueful.",
+   "engine": "Each episode follows her attempts to start again with her sister at her side. New trouble comes from needy elderly parents, children, church gossip and a husband who keeps turning up.",
+   "character_question": "The main character is a devoted wife and mother whose life has suddenly fallen apart. The question is whether she can build a life of her own.",
+   "theme": "It is about starting over and sisterhood. It asks who a woman is once the marriage that defined her ends."
+  },
+  "https://en.wikipedia.org/wiki/Light_the_Night": {
+   "hook": "The story starts when teenagers find a dead body in the woods in 1988, months after two madams at a nightclub were struggling with the men in their lives.",
+   "genre": "It is a mystery suspense drama set in a hostess bar in the late 1980s. The tone is moody, secretive and tense.",
+   "engine": "Each season unpicks the lives behind a death. New trouble comes from lovers, husbands, past crimes, prison histories and rivalries among the women who work at the bar.",
+   "character_question": "The main characters are two women who run a nightclub and the hostesses around them. The question is who among them was killed, and by whom.",
+   "theme": "It is about friendship and betrayal. It asks what women sacrifice for unworthy men and what they will do for one another."
+  },
+  "https://en.wikipedia.org/wiki/Lilyhammer": {
+   "hook": "The story starts when a New York mobster testifies against his new boss and asks witness protection to hide him in a small town in Norway.",
+   "genre": "It is a black comedy crime drama set in present-day Norway. The tone is dry, wry and sometimes violent.",
+   "engine": "Each season follows the mobster building businesses under a false name in a new country. New trouble comes from Norwegian bureaucracy, police, bikers and hitmen from home.",
+   "character_question": "The main character is a former underboss who handles every problem the old mob way. The question is whether he can make a new life without his past finding him.",
+   "theme": "It is about reinvention and culture clash. It asks whether a man can change his name and place without changing himself."
+  },
+  "https://en.wikipedia.org/wiki/Long_Story_Short_(TV_series)": {
+   "hook": "",
+   "genre": "It is an adult animated family comedy drama set in California, moving between the 1990s and later decades. The tone is wry, nostalgic and tender.",
+   "engine": "Each episode jumps to a different time in one family's life. New trouble comes from funerals, religious occasions, sibling fights, awkward partners and a sharp-tongued mother.",
+   "character_question": "The main characters are three siblings from a middle-class Jewish family, seen as children and adults. The question is whether they can understand how their childhood shaped them.",
+   "theme": "It is about family and memory. It asks how old quarrels, faith and love follow people into adulthood."
+  },
+  "https://en.wikipedia.org/wiki/Marvel's_Netflix_television_series": {
+   "hook": "The story starts when a lawyer, blinded as a boy and left with heightened senses, fights crime by night as a crime lord rises in his neighbourhood.",
+   "genre": "It is a superhero crime drama set on the streets of present-day Hell's Kitchen, New York. The tone is dark, violent and serious.",
+   "engine": "Each season sets the masked lawyer against new threats in the city. New trouble comes from the crime lord, a far deadlier vigilante and an old girlfriend who returns.",
+   "character_question": "The main character is a lawyer by day and vigilante by night. The question is whether he should give up the mask or embrace the life of a hero.",
+   "theme": "It is about justice and violence. It asks how far a man may go outside the law he serves."
+  },
+  "https://en.wikipedia.org/wiki/Masameer_County": {
+   "hook": "",
+   "genre": "It is an adult animated black comedy satirising life in present-day Saudi Arabia. The tone is mischievous, absurd and biting.",
+   "engine": "Each episode follows the misadventures of various residents. New trouble comes from petty obsessions, lost jobs, fan rivalries, run-ins with the law and schemes that escalate wildly.",
+   "character_question": "The main characters are mischievous residents, including a spoiled man in a mansion and a hapless job seeker. The question is whether they can get out of the messes they make.",
+   "theme": "It is about society and folly. It asks what public passions, work and authority look like when pushed to absurdity."
+  },
+  "https://en.wikipedia.org/wiki/Max_Steel_(2013_TV_series)": {
+   "hook": "The story starts when a teenager moves to a small town, begins giving off a powerful energy and joins a secret organisation linked to his father.",
+   "genre": "It is a science fiction superhero adventure set in a small town under threat from villains and invaders. The tone is energetic, bright and action-packed.",
+   "engine": "Each episode sends the boy and his machine partner to combine into one hero against a new enemy. New trouble comes from villains, a looming invasion and secrets about the past.",
+   "character_question": "The main character is a sixteen-year-old who must link with a robotic ally to control his power. The question is whether he can learn the truth his guardians keep from him.",
+   "theme": "It is about identity and partnership. It asks what a son inherits from a father he does not fully know about."
+  },
+  "https://en.wikipedia.org/wiki/Medical_Police": {
+   "hook": "The story starts when two doctors at a children's hospital find a world-threatening virus and are drawn into a global race to find a cure.",
+   "genre": "It is a comic crime thriller set in the present day, moving from São Paulo to Berlin and beyond. The tone is absurd, fast and jokey.",
+   "engine": "Each episode sends the two doctors further along the trail of the outbreak. New trouble comes from hijackers, police and a deep conspiracy behind the disease.",
+   "character_question": "The main characters are a hard-working doctor and her much less serious colleague, turned agents. The question is whether they can unmask the plot and stop the virus.",
+   "theme": "It is about conspiracy and duty. It asks whether unlikely heroes can cope when a medical problem turns into a spy story."
+  },
+  "https://en.wikipedia.org/wiki/Million-Follower_Detective": {
+   "hook": "The story starts when a mysterious woman correctly foretells the murders of several social media influencers and becomes a famous influencer herself.",
+   "genre": "It is a crime thriller set in present-day Taiwan among police and online celebrities. The tone is dark and suspenseful.",
+   "engine": "Each episode follows the investigation into the killings. New trouble comes from fresh predictions, online fame and influencers who live in front of large audiences.",
+   "character_question": "The main characters include a lone-wolf police detective and a popular influencer. The question is whether the killings can be stopped and the prophet explained.",
+   "theme": "It is about fame and attention. It asks what people will do, and believe, for a huge online following."
+  },
+  "https://en.wikipedia.org/wiki/Miracles_of_the_ER": {
+   "hook": "",
+   "genre": "It is a medical drama set in a hospital emergency department. The tone is serious and urgent.",
+   "engine": "Each episode draws on the work of an emergency department. New trouble comes from the urgent cases that arrive there.",
+   "character_question": "",
+   "theme": ""
+  },
+  "https://en.wikipedia.org/wiki/My_Husband_Won't_Fit": {
+   "hook": "The story starts when a couple who met in college discover that they are physically unable to consummate their relationship.",
+   "genre": "It is a romantic drama set in Japan. The tone is intimate and melancholy.",
+   "engine": "Each episode follows the couple through their relationship and marriage. New trouble comes from a physical incompatibility that they cannot overcome.",
+   "character_question": "The main characters are a woman and a man who love each other but cannot have sex. The question is whether their marriage can survive it.",
+   "theme": "It is about intimacy and marriage. It asks what holds two people together when something expected of a couple is impossible."
+  },
+  "https://en.wikipedia.org/wiki/My_Life_with_the_Walter_Boys": {
+   "hook": "The story starts when a fifteen-year-old girl loses her family in a car crash and moves from Manhattan to a Colorado ranch to live with a large family.",
+   "genre": "It is a teen romantic drama set on a ranch and in a small town in rural Colorado. The tone is heartfelt and romantic.",
+   "engine": "Each season follows her life among the many children of her new household. New trouble comes from rival brothers who like her, pranks, school jealousies and her own grief.",
+   "character_question": "The main character is an orphaned city girl trying to fit into a crowded country home. The question is whether she can heal and belong there.",
+   "theme": "It is about grief and belonging. It asks whether a new family can hold someone who has lost her own."
+  },
+  "https://en.wikipedia.org/wiki/Olympo": {
+   "hook": "The story starts when a young heptathlete with a secret reluctantly joins an elite training centre and wins a coveted fashion brand sponsorship, angering her new rivals.",
+   "genre": "It is a teen sports drama with mystery, set at a high performance training school in the Spanish Pyrenees. The tone is competitive, sultry and tense.",
+   "engine": "Each season follows young athletes competing for places and sponsorships. New trouble comes from injuries, lies, secret romances, pushy parents and friends ready to replace one another.",
+   "character_question": "The main characters are ambitious young athletes, among them a newcomer and a duet swimmer. The question is whether they can win without betraying the people closest to them.",
+   "theme": "It is about ambition and loyalty. It asks what young people will sacrifice or hide to be the best."
+  },
+  "https://en.wikipedia.org/wiki/One_Hundred_Years_of_Solitude_(TV_series)": {
+   "hook": "The story starts when married cousins, haunted by the ghost of a man the husband killed in a duel, leave home and found a new village.",
+   "genre": "It is a magical realist family drama set in an isolated village that grows into a town in Latin America. The tone is dreamlike, grand and fateful.",
+   "engine": "Each season follows the founding family and its town across generations. New trouble comes from obsessions, desire, visiting outsiders and fears about marriage between relatives.",
+   "character_question": "The main characters are a strong-willed mother, her visionary husband and their children. The question is whether the family can escape the fears and faults it started with.",
+   "theme": "It is about family and fate. It asks whether later generations are bound to repeat what their founders did."
+  },
+  "https://en.wikipedia.org/wiki/Onmyōji_(literary_series)#Anime": {
+   "hook": "",
+   "genre": "It is a historical fantasy set in Japan's Heian period, around a master of traditional cosmology and magic. The tone is mystical and old-world.",
+   "engine": "",
+   "character_question": "The main character is a fictionalised court master of the occult arts. The question is whether his skill can deal with what others cannot understand.",
+   "theme": ""
+  },
+  "https://en.wikipedia.org/wiki/Operation_Safed_Sagar_(TV_series)": {
+   "hook": "",
+   "genre": "It is a war drama about an Indian Air Force squadron during the Kargil War of 1999. The tone is serious and patriotic.",
+   "engine": "Each episode follows the squadron's air operations in the conflict. New trouble comes from the dangers of combat and decisions made by commanders and leaders.",
+   "character_question": "The main characters are the officers and pilots of one squadron. The question is whether they can carry out their missions and bring one another home.",
+   "theme": "It is about duty and comradeship. It asks what service in war demands of those who fly and those they leave at home."
+  },
+  "https://en.wikipedia.org/wiki/Over_Christmas": {
+   "hook": "",
+   "genre": "It is a romantic comedy drama about a young musician and his family. The tone is light and bittersweet.",
+   "engine": "Each episode follows his love life and family ties. New trouble comes from an ex-girlfriend who is now with his brother and a new romance.",
+   "character_question": "The main character is an aspiring musician who works at a call center. The question is whether he can move on and make something of his music.",
+   "theme": "It is about love and family. It asks how someone moves forward when the past stays at the family table."
+  },
+  "https://en.wikipedia.org/wiki/Paava_Kadhaigal#Paava_Kadhaigal": {
+   "hook": "",
+   "genre": "It is a drama anthology set in India, with one story in a small town in the early 1980s. The tone is serious and emotional.",
+   "engine": "Each episode tells a separate story of complicated love. New trouble comes from pride, honour and sin, including families who oppose a match across religions.",
+   "character_question": "The main characters are different people in each story, such as a trans woman who loves her childhood friend. The question is whether love can survive family and social judgement.",
+   "theme": "It is about love and honour. It asks what families will destroy to protect their sense of pride."
+  },
+  "https://en.wikipedia.org/wiki/Partner_Track": {
+   "hook": "The story starts when an ambitious lawyer competes with a rival for partnership just as a past one-night stand transfers into her office.",
+   "genre": "It is a legal romantic drama set at a prestigious law firm in present-day New York. The tone is glossy, brisk and romantic.",
+   "engine": "Each season follows the race to make partner through high-stakes deals. New trouble comes from a ruthless rival, competing love interests, a wayward sister and leaks that threaten a major acquisition.",
+   "character_question": "The main character is a driven mergers lawyer determined to make partner. The question is whether she can win at work without giving up love, friends or her own judgement.",
+   "theme": "It is about ambition and desire. It asks what a person must trade to get ahead in a firm where connections count."
+  },
+  "https://en.wikipedia.org/wiki/Persona_(TV_series)": {
+   "hook": "",
+   "genre": "It is an anthology drama told in four separate stories. The tone is varied.",
+   "engine": "Each episode belongs to one of four segments, each telling its own story.",
+   "character_question": "",
+   "theme": ""
+  },
+  "https://en.wikipedia.org/wiki/Pitta_Kathalu#Pitta_Kathalu": {
+   "hook": "",
+   "genre": "It is a Telugu-language anthology drama set in present-day India, including small-town Telangana. The tone is intense and bittersweet.",
+   "engine": "Each episode tells a separate story. New trouble comes from love, betrayal and people who exploit others' private lives for their own gain.",
+   "character_question": "The main characters differ in each story, including a small-town young woman left by her boyfriend. The question is whether love can survive deceit and ambition.",
+   "theme": "It is about love and betrayal. It asks what happens to intimacy when revenge and public exposure take hold of it."
+  },
+  "https://en.wikipedia.org/wiki/Pretty_Smart_(TV_series)": {
+   "hook": "",
+   "genre": "It is a sitcom about young roommates sharing a home. The tone is light and comic.",
+   "engine": "Each episode follows the roommates' work and love lives. New trouble comes from an ex living under the same roof, a demanding job, family estrangement and new relationships.",
+   "character_question": "The main characters are a waitress, her ambitious sister and their friends, including a healer and an influencer. The question is whether they can sort out their lives together.",
+   "theme": "It is about friendship and reinvention. It asks who young adults are trying to become."
+  },
+  "https://en.wikipedia.org/wiki/Raising_Dion": {
+   "hook": "The story starts when a widow discovers that her young son can move things with his mind and has other powers.",
+   "genre": "It is a superhero family drama set in present-day America. The tone is warm, anxious and adventurous.",
+   "engine": "Each season follows a mother raising a gifted boy and tracing the source of his powers. New trouble comes from powers he cannot control, school life and people who want to exploit him.",
+   "character_question": "The main character is a grieving single mother who has lost a job and must hide her son's gifts. The question is whether she can protect him while letting him grow up.",
+   "theme": "It is about motherhood and grief. It asks how a parent keeps a child safe when what makes him special also puts him in danger."
+  },
+  "https://en.wikipedia.org/wiki/Rana_Naidu": {
+   "hook": "",
+   "genre": "It is a crime action drama set in present-day India among film stars, politicians and a troubled family. The tone is gritty, tense and volatile.",
+   "engine": "Each episode follows a man who works for the powerful while dealing with his own family. New trouble comes from his father, his brothers and the clients' secrets.",
+   "character_question": "The main character is a fixer for a politician and an actor, with a wife, children and a difficult father. The question is whether he can protect his family from its own past.",
+   "theme": "It is about family and loyalty. It asks whether a man who cleans up other people's messes can deal with his own."
+  },
+  "https://en.wikipedia.org/wiki/Ranma_½_(2024_TV_series)": {
+   "hook": "The story starts when a martial artist engaged by his father to marry a dojo owner's daughter arrives, and cold water turns him into a girl.",
+   "genre": "It is an animated martial arts romantic comedy set in 1980s Tokyo. The tone is zany, energetic and romantic.",
+   "engine": "Each episode brings new fights and romantic confusion. New trouble comes from curses that change people's bodies with water and from an arranged engagement neither partner chose.",
+   "character_question": "The main characters are a cursed young fighter and a hot-tempered girl pushed to marry. The question is whether these two stubborn people can admit what they feel.",
+   "theme": "It is about love and identity. It asks whether affection can grow under family pressure and when a person is not what they seem."
+  },
+  "https://en.wikipedia.org/wiki/Real_Detective_(TV_series)": {
+   "hook": "",
+   "genre": "It is a police crime docudrama anthology set in various American cities. The tone is grim, personal and tense.",
+   "engine": "Each episode follows one detective on a real-seeming murder case. New trouble comes from elusive killers, powerful interference and the toll the case takes on the investigator.",
+   "character_question": "The main character is a different detective each time who grows too close to a case. The question is whether they can solve it without losing themselves.",
+   "theme": "It is about obsession and justice. It asks what hunting killers does to the people who do it."
+  },
+  "https://en.wikipedia.org/wiki/Real_Rob": {
+   "hook": "",
+   "genre": "It is a sitcom set in the home and working life of a comic actor in present-day Los Angeles. The tone is awkward, raunchy and self-mocking.",
+   "engine": "Each episode puts the actor in a new embarrassment at home or in business. New trouble comes from his wife's plans, an incompetent assistant, a stalker and the price of fame.",
+   "character_question": "The main character is a semi-famous comedian playing himself. The question is whether he can enjoy the perks of celebrity without being made a fool by them.",
+   "theme": "It is about fame and self-interest. It asks what minor celebrity really buys a person."
+  },
+  "https://en.wikipedia.org/wiki/Reality_Z": {
+   "hook": "The story starts when a zombie apocalypse takes over Rio de Janeiro and interrupts a reality show, leaving its cast and crew locked inside the studios.",
+   "genre": "It is a zombie horror series set in a television studio in Rio de Janeiro. The tone is frantic, bloody and satirical.",
+   "engine": "Each episode tests the trapped contestants and staff against the outbreak. New trouble comes from monsters breaking in and from people who were thrown together to compete.",
+   "character_question": "The main characters are reality contestants and a production runner who leads the fight. The question is whether they can stop performing and work together to survive.",
+   "theme": "It is about spectacle and survival. It asks who proves useful when a staged contest turns into a real one."
+  },
+  "https://en.wikipedia.org/wiki/Rebelde_(2022_TV_series)": {
+   "hook": "",
+   "genre": "It is a teen musical drama set at an elite private school with students from across the Americas. The tone is glossy, romantic and dramatic.",
+   "engine": "Each season follows students who want to make it in music and love. New trouble comes from secrets, hidden attractions, class differences and a music producer with a plan of his own.",
+   "character_question": "The main characters are rich, poor and ambitious students, including a pop star, a gifted pianist and a would-be rapper. The question is whether they can be themselves and succeed.",
+   "theme": "It is about ambition and identity. It asks what young people hide in order to belong."
+  },
+  "https://en.wikipedia.org/wiki/Rilakkuma_and_Kaoru": {
+   "hook": "",
+   "genre": "It is a stop-motion slice-of-life series set in an office worker's apartment in present-day Japan. The tone is gentle, cosy and a little wistful.",
+   "engine": "Each episode covers a month in her life with two toy-like bears and a chick. New trouble comes from loneliness, work gossip, bad weather and her own self-doubt.",
+   "character_question": "The main character is a serious, indecisive office worker who lives with lazy and lovable animal friends. The question is whether she can learn to feel content with her life.",
+   "theme": "It is about loneliness and contentment. It asks whether small comforts and companions are enough to make a person feel lucky."
+  },
+  "https://en.wikipedia.org/wiki/Roman_Empire_(TV_series)": {
+   "hook": "",
+   "genre": "It is a historical docudrama anthology set in ancient Rome, with a new ruler each season. The tone is bloody and dramatic.",
+   "engine": "Each season tells the story of a different Roman leader. New trouble comes from plots, rival senators, family treachery, marriages of convenience and the ruler's own appetites.",
+   "character_question": "The main character is a powerful Roman ruler, such as an emperor who fights as a gladiator. The question is whether he can keep power before his enemies or excesses destroy him.",
+   "theme": "It is about power and corruption. It asks what absolute authority does to a man and those around him."
+  },
+  "https://en.wikipedia.org/wiki/School_Tales_The_Series": {
+   "hook": "",
+   "genre": "It is a horror anthology set in a Thai school after dark and during the school day. The tone is creepy and suspenseful.",
+   "engine": "Each episode tells a separate school horror story. New trouble comes from curses, ghosts and students whose jealousy, bullying or curiosity sets something terrible loose.",
+   "character_question": "The main characters are different students in each story. The question is whether they can escape the consequences of what they wish on others or insist on uncovering.",
+   "theme": "It is about envy and revenge. It asks what cruelty among classmates can summon and who ends up paying for it."
+  },
+  "https://en.wikipedia.org/wiki/Sharkdog": {
+   "hook": "The story starts when a boy meets a young shark, finds a new best friend in it and has to work out how to keep it secret.",
+   "genre": "It is a children's comedy set around a boy's family home. The tone is cheerful, silly and friendly.",
+   "engine": "Each episode follows the boy and his unusual pet through another scrape. New trouble comes from a playful creature that makes messes and is hard to hide.",
+   "character_question": "The main character is a boy who calls on two best friends for help. The question is whether he can keep his lively new friend out of sight.",
+   "theme": "It is about friendship and responsibility. It asks what it takes to look after a friend who is a handful."
+  },
+  "https://en.wikipedia.org/wiki/She's_Gotta_Have_It_(TV_series)": {
+   "hook": "The story starts when a young artist in Brooklyn tries to keep three open relationships going on her own terms, while the three men struggle to accept them.",
+   "genre": "It is a comedy drama set in gentrified present-day Brooklyn among artists, lovers and friends. The tone is frank, stylish and playful.",
+   "engine": "Each episode follows the artist through her art, friendships and three very different lovers. New trouble comes from men who want more claim on her than she will give.",
+   "character_question": "The main character is a sexually free painter who insists on her independence. The question is whether she can stay her own person while others try to define her.",
+   "theme": "It is about freedom and desire. It asks whether a woman can set the rules of her own love life without paying for it."
+  },
+  "https://en.wikipedia.org/wiki/Skylines_(TV_series)": {
+   "hook": "The story starts when a hip-hop producer in Frankfurt signs to a record label and finds that music and organised crime meet there.",
+   "genre": "It is a crime drama set in the hip-hop scene of present-day Frankfurt, Germany. The tone is gritty and tense.",
+   "engine": "Each episode pulls the producer further into the label's world. New trouble comes from the criminal business behind the music.",
+   "character_question": "The main character is a producer trying to make his way in music. The question is whether he can succeed without being swallowed by crime.",
+   "theme": "It is about ambition and compromise. It asks what an artist will accept in exchange for a chance."
+  },
+  "https://en.wikipedia.org/wiki/Splatter_(web_series)": {
+   "hook": "The story starts when a washed-up rocker takes his own life and then returns from the grave to torment the five people who betrayed him.",
+   "genre": "It is a horror series about a ghostly rock musician's revenge. The tone is grim and playful.",
+   "engine": "Each episode puts the people who wronged him in his power. New trouble comes from a vengeful dead man and from an audience that votes on who lives and who dies.",
+   "character_question": "The main character is a failed rocker back from the dead to settle scores. The question is whether each of those who betrayed him will survive.",
+   "theme": "It is about betrayal and revenge. It asks who deserves punishment, and hands part of that judgement to the viewer."
+  },
+  "https://en.wikipedia.org/wiki/Super_Drags": {
+   "hook": "",
+   "genre": "It is an adult animated superhero action comedy set in an LGBTQ pop and nightlife scene. The tone is campy, raunchy and defiant.",
+   "engine": "Each episode sends a team of queer heroes on a new mission. New trouble comes from a homophobic villain who drains people's energy, her monsters and prejudice at home.",
+   "character_question": "The main characters are gay friends who double as superheroes. The question is whether they can protect their community while facing their own wounds about looks and family.",
+   "theme": "It is about pride and self-worth. It asks how people shine when others want to shame or change them."
+  },
+  "https://en.wikipedia.org/wiki/Super_Subbu": {
+   "hook": "The story starts when a timid man ruled by his strict father is sent to work as a sex education officer in a village, and lies to his family about it.",
+   "genre": "It is a comedy drama set in present-day small-town India. The tone is comic and frank.",
+   "engine": "Each episode follows a reluctant officer trying to do an awkward job. New trouble comes from village ignorance about sex and family planning, his own lie, a domineering father and a pending wedding.",
+   "character_question": "The main character is a young man kept under his father's thumb since being caught with an adult magazine. The question is whether he can grow up and speak openly.",
+   "theme": "It is about shame and independence. It asks what silence about sex costs families and whole communities."
+  },
+  "https://en.wikipedia.org/wiki/The_Break_(TV_series)": {
+   "hook": "The story starts when a widowed Brussels detective moves to his childhood town with his daughter and a young footballer's body is pulled from the river.",
+   "genre": "It is a crime drama set in a small present-day Belgian town. The tone is dark, brooding and suspicious.",
+   "engine": "Each season follows a murder case that others are ready to close or pin on the wrong person. New trouble comes from corruption, a fight over a dam and strange signs.",
+   "character_question": "The main character is a grieving detective who will not accept the easy answer. The question is whether he can find the truth without losing his daughter.",
+   "theme": "It is about truth and corruption. It asks what a small town will sacrifice or overlook to protect its own interests."
+  },
+  "https://en.wikipedia.org/wiki/The_Doll_(TV_series)": {
+   "hook": "The story starts when a shop owner who has made a fortune decides to use it to marry an aristocrat's daughter and pays a woman to spy on her.",
+   "genre": "It is a historical drama set in nineteenth-century Poland among the nobility, tradespeople and brothels. The tone is elegant, tense and romantic.",
+   "engine": "Each episode follows the courtship against a noble family's failing finances. New trouble comes from a drinking father, pressure to marry, social rank and a maid who is secretly reporting back.",
+   "character_question": "The main characters are a proud young noblewoman who wants to write and a self-made merchant set on winning her. The question is whether either can get what they want.",
+   "theme": "It is about class and money. It asks whether love and independence can be had in a society where marriage is a transaction."
+  },
+  "https://en.wikipedia.org/wiki/The_Duchess_(TV_series)": {
+   "hook": "The story starts when a mother visits a fertility clinic, wanting to give her nine-year-old daughter a sibling with help from a sperm donor.",
+   "genre": "It is a comedy drama set around parents and schools in present-day Britain. The tone is frank, funny and warm.",
+   "engine": "Each season follows her attempts to have another child. New trouble comes from an ex-partner who once sang in a boy band, a new boyfriend, school mothers and failed plans.",
+   "character_question": "The main character is a ceramics artist who shares a daughter with her ex and dates an orthodontist. The question is whether she can control the chaos and build the family she wants.",
+   "theme": "It is about motherhood and modern family. It asks how much a person can plan a family when other people's lives keep intruding."
+  },
+  "https://en.wikipedia.org/wiki/The_Eddy": {
+   "hook": "The story starts when the estranged teenage daughter of an American pianist arrives at his struggling Paris jazz club just before his business partner is murdered.",
+   "genre": "It is a musical drama with a crime thread, set in a present-day Paris jazz club. The tone is moody, tense and soulful.",
+   "engine": "Each episode follows the club, its band and the people around them. New trouble comes from criminals, money the owner knew nothing about, police suspicion, band quarrels and a troubled daughter.",
+   "character_question": "The main character is a former star pianist who left his career after his son's death to run a club. The question is whether he can hold on to the band and his daughter.",
+   "theme": "It is about grief and family. It asks whether music and a second chance at fatherhood can repair what loss has broken."
+  },
+  "https://en.wikipedia.org/wiki/The_Good_Cop_(American_TV_series)": {
+   "hook": "The story starts when an ex-detective jailed for corruption is paroled on condition that he live with his son, a rule-abiding police lieutenant.",
+   "genre": "It is a comedy police procedural set in present-day Queens, New York. The tone is light, wisecracking and warm.",
+   "engine": "Each episode brings a new homicide for the son that the father cannot stay out of. New trouble comes from the parole rules, old grudges and the father's methods.",
+   "character_question": "The main characters are a streetwise convicted father and his scrupulously honest son. The question is whether they can work and live together without breaking the rules.",
+   "theme": "It is about family and integrity. It asks whether a by-the-book man and a bent one can learn from each other."
+  },
+  "https://en.wikipedia.org/wiki/The_Helicopter_Heist_(miniseries)": {
+   "hook": "",
+   "genre": "It is an action thriller about a robbery crew, with characters based on real people, including a helicopter pilot. The tone is tense and fast.",
+   "engine": "",
+   "character_question": "The main characters are the organisers, a robber and a pilot involved in a heist. The question is whether they can pull it off.",
+   "theme": ""
+  },
+  "https://en.wikipedia.org/wiki/The_Hollow_(TV_series)": {
+   "hook": "The story starts when three teenagers wake in a locked room with no memory of themselves or each other, with only their names on slips of paper.",
+   "genre": "It is a fantasy adventure mystery set in an underground bunker, a deep forest and other strange regions. The tone is eerie, playful and adventurous.",
+   "engine": "Each episode drops the three into a new place full of puzzles and dangers. New trouble comes from strange creatures, traps and an odd figure who teleports them elsewhere whenever they ask for help.",
+   "character_question": "The main characters are three teenagers with no past who must rely on one another. The question is whether they can learn who they are and find their way home.",
+   "theme": "It is about identity and trust. It asks who you are, and whom you can rely on, when every memory is gone."
+  },
+  "https://en.wikipedia.org/wiki/The_Iliza_Shlesinger_Sketch_Show": {
+   "hook": "",
+   "genre": "It is a sketch comedy show about modern life, with many sketches centred on women. The tone is absurd and satirical.",
+   "engine": "Each episode strings together unrelated sketches. New trouble comes from dating, marriage, work, family, politics and showbusiness, each pushed to a ridiculous extreme.",
+   "character_question": "",
+   "theme": "It is about social habits and how people present themselves. It asks what is ridiculous in the way people behave today, especially around gender and fame."
+  },
+  "https://en.wikipedia.org/wiki/The_Innocents_(TV_series)": {
+   "hook": "The story starts when two teenagers run away from troubled homes together, and the girl begins to change shape into other people.",
+   "genre": "It is a supernatural drama with horror, set on the road, in London and in remote Scandinavia. The tone is dark, tense and romantic.",
+   "engine": "Each episode tightens the chase as the young couple try to understand her power. New trouble comes from uncontrolled transformations, a dangerous stranger, worried parents and a doctor experimenting on people like her.",
+   "character_question": "The main characters are a teenage shapeshifter and the boyfriend who fled with her. The question is whether their love can survive a power that takes her out of herself.",
+   "theme": "It is about identity and control. It asks whether you can love someone who may not stay the same person, and who gets to decide what she is."
+  },
+  "https://en.wikipedia.org/wiki/The_Kirlian_Frequency": {
+   "hook": "",
+   "genre": "It is a supernatural horror series set in a remote small town in Buenos Aires Province. The tone is macabre, eerie and nocturnal.",
+   "engine": "Each episode brings a new strange case in a town watched over by a night-time radio show. New trouble comes from dark forces, unwelcome visitors and residents with secrets.",
+   "character_question": "The main character is a radio host who broadcasts only at night and takes the town's calls. The question is whether the town's darkness can be faced or only endured.",
+   "theme": "It is about secrets and evil. It asks whether people who come into a dark place can resist it or must submit."
+  },
+  "https://en.wikipedia.org/wiki/The_Last_Bus_(TV_series)": {
+   "hook": "The story starts when a famous scientist unveils orbs meant to save the world, and they vaporise almost everyone, leaving a group of schoolchildren behind.",
+   "genre": "It is a science fiction adventure set after a sudden apocalypse in present-day Britain. The tone is tense, emotional and funny.",
+   "engine": "Each episode follows the children as they struggle to stay alive together. New trouble comes from a hostile machine intelligence and from the quarrels and betrayals among classmates.",
+   "character_question": "The main characters are mismatched children, including a gifted boy who idolised the scientist, his sister and a bully. The question is whether they can band together.",
+   "theme": "It is about courage and trust. It asks whether children who dislike each other can rely on one another when adults and their promises are gone."
+  },
+  "https://en.wikipedia.org/wiki/The_Last_Czars": {
+   "hook": "The story starts when the Russian emperor dies unexpectedly in 1894 and his young son takes the throne, vowing to rule as an autocrat.",
+   "genre": "It is a historical docudrama set in imperial Russia from 1894 to 1918. The tone is grave and tragic.",
+   "engine": "Each episode follows a stage of the last emperor's reign. New trouble comes from war, massacre, unrest, a sick heir and a holy man's influence over the royal family.",
+   "character_question": "The main character is a young emperor determined to keep absolute power. The question is whether he can save his family and throne while refusing to change.",
+   "theme": "It is about autocracy and downfall. It asks how a ruler's stubbornness and private fears can bring down a dynasty."
+  },
+  "https://en.wikipedia.org/wiki/The_Last_Kids_on_Earth_(TV_series)": {
+   "hook": "The story starts when monsters and zombies overrun a town and a thirteen-year-old orphan is left there on his own.",
+   "genre": "It is an animated post-apocalyptic adventure comedy set in a monster-infested town. The tone is upbeat, silly and heartfelt.",
+   "engine": "Each episode sends a band of children on a new mission against monsters. New trouble comes from deadly creatures and from jealousy, bickering and hurt feelings within the team.",
+   "character_question": "The main character is a thirteen-year-old gamer who turns hero and gathers friends around him. The question is whether he can lead them and keep them together as a family.",
+   "theme": "It is about friendship and belonging. It asks whether lonely children can make a family and find fun at the end of the world."
+  },
+  "https://en.wikipedia.org/wiki/The_Mess_You_Leave_Behind": {
+   "hook": "The story starts when a literature teacher takes a substitute job in a small Galician town and learns that her predecessor died mysteriously.",
+   "genre": "It is a thriller drama set in a school in a small town in rural Galicia. The tone is tense, secretive and brooding.",
+   "engine": "Each episode uncovers more about the dead teacher's ties to students and townspeople. New trouble comes from hostile pupils, a drug-addicted husband, an old affair and criminal connections.",
+   "character_question": "The main character is a new teacher with a shaky marriage who starts asking what happened. The question is whether she will share her predecessor's fate.",
+   "theme": "It is about secrets and guilt. It asks what a small community will hide, and whether private weaknesses leave people exposed."
+  },
+  "https://en.wikipedia.org/wiki/The_Queen_of_Flow": {
+   "hook": "The story starts when a teenage girl with a gift for reggaeton rhymes joins a music group, while a drug trafficker murders her parents for refusing to pay protection money.",
+   "genre": "It is a musical telenovela set in Colombia among young reggaeton performers. The tone is romantic, youthful and dramatic.",
+   "engine": "Each episode follows her music and her tangled love life. New trouble comes from a love triangle, a boy jealous of her talent and his powerful uncle, who buys off the police.",
+   "character_question": "The main character is a seventeen-year-old songwriter in love with a neighbour who envies her gift. The question is whether she can make her voice heard despite him and his family.",
+   "theme": "It is about talent and justice. It asks whether art can carry someone past grief, jealousy and the power of criminals."
+  },
+  "https://en.wikipedia.org/wiki/The_Stranded_(TV_series)": {
+   "hook": "The story starts when a powerful tsunami hits an island and strands a group of privileged students who were about to part ways.",
+   "genre": "It is a fantasy survival drama set on a remote tropical island. The tone is mysterious, tense and dreamlike.",
+   "engine": "Each episode follows the students as hope of rescue fades. New trouble comes from strange dreams, jungle secrets, a puzzling professor, a poem to decode and mistrust among themselves.",
+   "character_question": "The main characters are students used to comfort who are each haunted by something. The question is whether they can work together, solve the island's mystery and get home.",
+   "theme": "It is about memory and trust. It asks what people must face in themselves before they can escape."
+  },
+  "https://en.wikipedia.org/wiki/The_Vince_Staples_Show": {
+   "hook": "",
+   "genre": "It is a surreal, satirical dark comedy set in and around Long Beach. The tone is deadpan, absurd and biting.",
+   "engine": "Each episode sends a man into an ordinary errand or outing that goes badly wrong. New trouble comes from police, robberies, old enemies and tense family gatherings.",
+   "character_question": "The main character is a man who cannot get through a loan application, reunion or theme park visit without chaos. The question is whether he can get what he needs while staying out of trouble.",
+   "theme": "It is about bad luck and survival. It asks how a person keeps calm when everyday life keeps turning strange and hostile."
+  },
+  "https://en.wikipedia.org/wiki/The_Who_Was?_Show": {
+   "hook": "",
+   "genre": "It is a historical sketch comedy set across many periods, from ancient Egypt to the age of aviation. The tone is silly and irreverent.",
+   "engine": "Each episode strings together comic sketches about famous figures from history. New trouble comes from treating their lives with modern habits, such as job coaching and reality television.",
+   "character_question": "",
+   "theme": "It is about history and how people remember it. It asks what great figures look like when their struggles are as petty and silly as anyone's."
+  },
+  "https://en.wikipedia.org/wiki/The_Woman_in_the_House_Across_the_Street_from_the_Girl_in_the_Window": {
+   "hook": "The story starts when a grieving divorced woman who drinks on medication becomes caught up with her new neighbours and believes she has witnessed a murder.",
+   "genre": "It is a dark comedy mystery satirising psychological thrillers, set on a suburban street. The tone is absurd, wry and suspenseful.",
+   "engine": "Each episode deepens a mystery seen from her window. New trouble comes from hallucinations, strange noises in the attic, a handsome neighbour and people who do not believe her.",
+   "character_question": "The main character is a lonely woman mourning her daughter who cannot trust her own eyes. The question is whether what she saw really happened and whether she can recover.",
+   "theme": "It is about grief and doubt. It asks whether a woman dismissed as unstable can be believed, even by herself."
+  },
+  "https://en.wikipedia.org/wiki/The_Åre_Murders": {
+   "hook": "The story starts when a detective leaves Stockholm for a remote mountain town and finds a case of a missing girl.",
+   "genre": "It is a Nordic noir crime drama set in the remote Swedish mountain town. The tone is cold, moody and suspenseful.",
+   "engine": "Each season follows a criminal investigation in the town. New trouble comes from crimes that expose what people there keep hidden.",
+   "character_question": "The main character is a detective newly arrived from the city. The question is whether she can solve the case in a place she does not know.",
+   "theme": ""
+  },
+  "https://en.wikipedia.org/wiki/Three_Days_of_Christmas": {
+   "hook": "The story starts when, after the Spanish Civil War, three young sisters hide a teenage girl in their shed on Christmas morning and risk their family's lives.",
+   "genre": "It is a period family drama set in Spain after the Civil War, told across three time periods. The tone is emotional, tense and secretive.",
+   "engine": "Each episode moves between eras as revelations surface. New trouble comes from a big family secret and the drastic steps taken to cover it up.",
+   "character_question": "The main characters are sisters bound by what they did as children. The question is whether their bond can withstand the truth coming out years later.",
+   "theme": "It is about secrets and loyalty. It asks what one brave or reckless act does to a family over a lifetime."
+  },
+  "https://en.wikipedia.org/wiki/Trailer_Park_Boys:_The_Animated_Series": {
+   "hook": "The story starts when three trailer park friends, back in jail and high on mushrooms, find themselves turned into cartoons.",
+   "genre": "It is an adult animated mockumentary comedy set in a trailer park in Nova Scotia. The tone is crude, chaotic and absurd.",
+   "engine": "Each episode follows the three friends into a new scheme or mission now that cartoon rules apply. New trouble comes from money-making plans, drugs, rivals and wild animals.",
+   "character_question": "The main characters are three lifelong friends and small-time offenders. The question is whether any new scheme of theirs can end without disaster.",
+   "theme": "It is about friendship and bad choices. It asks how long loyalty can survive a life of hustles."
+  },
+  "https://en.wikipedia.org/wiki/Transformers:_War_for_Cybertron_Trilogy": {
+   "hook": "",
+   "genre": "It is an animated science fiction war series about two factions of transforming robots. The tone is grave, martial and action-driven.",
+   "engine": "Each season follows the war as both sides chase energy and a mythical source of power. New trouble comes from traps, torture, dissent among allies and doubtful plans.",
+   "character_question": "The main characters are the leaders of two robot armies and their followers. The question is whether the outmatched side can keep its hope and unity and escape defeat.",
+   "theme": "It is about war and leadership. It asks what leaders will risk when peace is offered only on the enemy's terms."
+  },
+  "https://en.wikipedia.org/wiki/Trese_(TV_series)": {
+   "hook": "The story starts when a ghost turns up dead and train passengers go missing, and a protector of humans from underworld beings investigates.",
+   "genre": "It is an animated supernatural crime thriller set in a city where creatures of Filipino myth live among people. The tone is dark and action-packed.",
+   "engine": "Each episode gives the heroine a new supernatural case. New trouble comes from monster clans, corrupt officials, curses, bombings and a hidden hand manipulating events towards a larger war.",
+   "character_question": "The main character is a young woman who guards humanity against the underworld, as her father did. The question is whether she can face her destiny and the truth about him.",
+   "theme": "It is about duty and inheritance. It asks whether someone can keep the peace between worlds while learning what her family has hidden."
+  },
+  "https://en.wikipedia.org/wiki/Trinity_(2026_TV_series)": {
+   "hook": "The story starts when a nuclear submarine seems to come under attack near Antarctica, and its second officer delays her captain's counterstrike until the threat proves false.",
+   "genre": "It is a military conspiracy thriller set between a submarine and the Pentagon as world powers fight over Antarctic gas. The tone is urgent and paranoid.",
+   "engine": "Each episode uncovers more of a secret weapons project. New trouble comes from cover-ups, rival powers, official investigations, political donors and people willing to kidnap to protect it.",
+   "character_question": "The main characters are a principled naval commander and a defence secretary who came from the tech industry. The question is whether they can trust each other enough to prevent disaster.",
+   "theme": "It is about technology and truth. It asks what happens when war can be triggered by what machines show and leaders hide."
+  },
+  "https://en.wikipedia.org/wiki/True_Story_(miniseries)": {
+   "hook": "The story starts when a famous comedian's tour stops in Philadelphia and turns into a matter of life and death.",
+   "genre": "It is a crime thriller drama set in the world of touring stand-up comedy in Philadelphia. The tone is tense and dark.",
+   "engine": "Each episode follows the consequences of a deadly night on tour. New trouble comes from family resentment, an obsessive fan and the pressures of fame.",
+   "character_question": "The main characters are a rising comedy star, his older brother who failed in business and a devoted superfan. The question is whether the star can protect his life and career.",
+   "theme": "It is about fame and envy. It asks what success costs, and what those close to a star believe they are owed."
+  },
+  "https://en.wikipedia.org/wiki/Undercover_Law": {
+   "hook": "",
+   "genre": "",
+   "engine": "",
+   "character_question": "",
+   "theme": ""
+  },
+  "https://en.wikipedia.org/wiki/Unit_42": {
+   "hook": "The story starts when several women are found dead and naked in front of their computer screens, with signs that someone has hacked in.",
+   "genre": "It is a crime drama set in present-day Belgium inside a federal police cybercrime unit. The tone is dark and tense.",
+   "engine": "Each season sets two detectives against a new kind of crime online. New trouble comes from killers and recruiters who use computers to mislead police and spread propaganda.",
+   "character_question": "The main characters are two federal police investigators chasing criminals who hide behind screens. The question is whether they can find the truth before there is another victim.",
+   "theme": "It is about technology and manipulation. It asks what the online world can push people to do, and how much of what it shows can be believed."
+  },
+  "https://en.wikipedia.org/wiki/VeggieTales_in_the_City": {
+   "hook": "",
+   "genre": "It is an animated Christian children's comedy about a town of talking vegetables. The tone is silly, friendly and wholesome.",
+   "engine": "Each episode puts the vegetable friends into a new scrape or game. New trouble comes from envy, disobedience, quarrels and a scheming pirate.",
+   "character_question": "The main characters are a sensible tomato and a childlike cucumber who are best friends and roommates. The question is whether friends can put things right when they differ.",
+   "theme": "It is about friendship and learning lessons. It asks how to behave well when envy or greed gets in the way."
+  },
+  "https://en.wikipedia.org/wiki/VeggieTales_in_the_House": {
+   "hook": "",
+   "genre": "It is an animated Christian children's comedy set in a town of talking vegetables and fruit. The tone is silly, friendly and wholesome.",
+   "engine": "Each episode follows a group of vegetable friends through work and daily life. New trouble comes from fights, personal problems and crime that one friend secretly battles as a superhero.",
+   "character_question": "The main characters are a sensible tomato and a scatterbrained cucumber who are best friends and roommates. The question is whether friends can sort out their problems together.",
+   "theme": "It is about friendship and doing right. It asks how to treat others well when disagreements arise."
+  },
+  "https://en.wikipedia.org/wiki/W/_Bob_&_David": {
+   "hook": "",
+   "genre": "It is a sketch comedy show led by two comedians with a regular supporting cast. The tone is absurd, quick and irreverent.",
+   "engine": "Each episode strings together new sketches. New trouble comes from odd premises involving censors, police, religion and salesmen, and from the two hosts disagreeing.",
+   "character_question": "The main characters are two comedians playing themselves and many others. The question is whether their bickering partnership can get the show made their way.",
+   "theme": "It is about authority and absurdity. It asks how silly everyday rules and institutions look when pushed a little further."
+  },
+  "https://en.wikipedia.org/wiki/We_the_People_(2021_TV_series)": {
+   "hook": "",
+   "genre": "It is an animated musical civics series with a different singer for each song. The tone is bright and educational.",
+   "engine": "Each episode explains one part of American government or civic life through a song. New subjects include rights, taxes, the branches of government, immigration and state power.",
+   "character_question": "",
+   "theme": "It is about citizenship and rights. It asks young people to understand how their government works and what it means for them."
+  },
+  "https://en.wikipedia.org/wiki/Weak_Hero": {
+   "hook": "The story starts when a class bully targets a quiet top student, who fights back and wins.",
+   "genre": "It is a coming-of-age action thriller set in and around a South Korean high school. The tone is tense, violent and raw.",
+   "engine": "Each episode raises the stakes of a fight that began in the classroom. New trouble comes from a bully seeking revenge, a violent gang and demands for money under threat of death.",
+   "character_question": "The main character is a physically weak, withdrawn student who fights with his wits. The question is whether he can protect his new friends without being consumed by violence.",
+   "theme": "It is about violence and friendship. It asks what a young person can do when bullying escalates and no one safe steps in."
+  },
+  "https://en.wikipedia.org/wiki/Welcome_to_Eden": {
+   "hook": "The story starts when a young woman fleeing a troubled home accepts an invitation to a secret island festival and wakes to find that almost everyone has gone.",
+   "genre": "It is a mystery thriller set on a secluded island run by a secretive foundation. The tone is tense, sinister and glossy.",
+   "engine": "Each episode reveals more of what the island community does to those who stay. New trouble comes from leaders who punish disobedience with torture and death, and from a missing friend.",
+   "character_question": "The main characters are a few young guests invited to stay, led by a girl worried about her best friend. The question is whether they can see the trap and escape.",
+   "theme": "It is about belonging and control. It asks what lonely people will overlook when offered a paradise."
+  },
+  "https://en.wikipedia.org/wiki/Wet_Hot_American_Summer:_First_Day_of_Camp": {
+   "hook": "The story starts when counselors at a summer camp prepare for the first day of the season, while men are secretly dumping toxic chemicals in the woods.",
+   "genre": "It is a satirical comedy set at an American summer camp. The tone is absurd, silly and nostalgic.",
+   "engine": "Each episode follows the counselors through camp life. New trouble comes from tangled crushes, a theatre production, a snobby rival camp, toxic waste, money problems and a conspiracy.",
+   "character_question": "The main characters are camp counselors with outsized romantic hopes. The question is whether they can win the people they want and save the camp.",
+   "theme": "It is about youth and belonging. It asks why one summer's loves and rivalries feel so enormous."
+  },
+  "https://en.wikipedia.org/wiki/Wet_Hot_American_Summer:_Ten_Years_Later": {
+   "hook": "The story starts when former counselors and campers of a summer camp travel to Maine in 1991 for a long-awaited reunion.",
+   "genre": "It is a satirical comedy set at an American summer camp in the early 1990s. The tone is absurd, silly and nostalgic.",
+   "engine": "Each episode follows old friends picking up where they left off. New trouble comes from rekindled romances, new rivals, a suspicious nanny and a sinister plot against the camp.",
+   "character_question": "The main characters are grown-up counselors comparing who they became with who they were. The question is whether they can settle old longings and save the camp.",
+   "theme": "It is about nostalgia and growing up. It asks whether adults ever really leave behind the people they were one summer."
+  },
+  "https://en.wikipedia.org/wiki/Yeh_Kaali_Kaali_Ankhein": {
+   "hook": "",
+   "genre": "It is a crime thriller involving a kidnapping. The tone is dark and tense.",
+   "engine": "",
+   "character_question": "",
+   "theme": ""
+  }
+ }
+}
