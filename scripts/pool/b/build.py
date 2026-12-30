@@ -67,6 +67,8 @@ def read(page):
     how = None
     if byname and byname[0] == "roster": return out("HBO or Apple TV first: covered by data/roster")
     if byname and byname[0]: net = byname[0]
+    elif networks and re.search(US, networks[0]) and [k for k in bycat if k not in ("bbc", "itv", "channel-4", "sky") or k in byname]:
+        net = next((k for k in byname if k in bycat), bycat[0]); how = f"The infobox names {networks[0]} first; the page's categories file it as an original of this network. Kept because pool A does not hold it."
     elif networks and re.search(US, networks[0]): return out("pool A: first network in the infobox is a US channel")
     elif networks:
         listed = [k for k in byname if k and k != "roster"]
@@ -337,9 +339,11 @@ def main():
     with multiprocessing.Pool(4) as pool: got = [x for l in pool.imap_unordered(work, files, chunksize=1) for x in l]
     roster = {json.load(open(f)).get("wikipedia_url"): f for f in glob.glob(os.path.join(ROOT, "data", "roster", "*", "*.json"))}
     recs, outs, logs = [], [x[1] for x in got if x[0] == "out"], []
+    elsewhere = other_pools()
     for x in got:
         if x[0] != "keep": continue
         if x[1]["wikipedia_url"] in roster: outs.append(dict(title=x[1]["page"]["title"], networks=x[1]["networks"], first=x[1]["first_release"], why="already in data/roster")); continue
+        if x[1]["elsewhere_first"] and re.search(US, x[1]["networks"][0]) and x[1]["wikipedia_url"] in elsewhere: outs.append(dict(title=x[1]["page"]["title"], networks=x[1]["networks"], first=x[1]["first_release"], why="US channel first, and pool A holds it")); continue
         recs.append(x[1]); logs += x[2]
     recs.sort(key=lambda r: (r["first_release"], r["page"]["title"])); used = set()
     for r in recs:                          # ids are unique across all our networks, not only within one folder
@@ -347,7 +351,7 @@ def main():
         while r["id"] in used: r["id"] += "-b"
         used.add(r["id"])
     true = resolve({up(x["link"]) for r in recs for x in r["lineage"] + r["related"] + r["inspired_by_unsourced"] if x["link"]})
-    ids = {u.split("/wiki/")[1].replace("_", " "): v for u, v in other_pools().items()}
+    ids = {u.split("/wiki/")[1].replace("_", " "): v for u, v in elsewhere.items()}
     ids.update({r["page"]["title"]: f"{r['network']}/{r['id']}" for r in recs})
     for r in recs: tidy_links(r, true, ids, logs)
     # shows named as a parent that no pool holds get a stub, so a declared parent can always be found
