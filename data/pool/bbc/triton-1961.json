@@ -1,0 +1,186 @@
+{
+  "id": "triton-1961",
+  "title": "Triton",
+  "network": "bbc",
+  "networks": [
+    "BBC One"
+  ],
+  "elsewhere_first": false,
+  "first_release": "1961-06-04",
+  "last_release": "1961-06-25",
+  "running": false,
+  "seasons": 1,
+  "episodes": 4,
+  "genres": [
+    "Historical"
+  ],
+  "format": "British period television drama series",
+  "short_description": null,
+  "country": [
+    "United Kingdom"
+  ],
+  "language": [
+    "English"
+  ],
+  "childrens": false,
+  "animated": false,
+  "non_english": false,
+  "wikipedia_url": "https://en.wikipedia.org/wiki/Triton_(1961_TV_series)",
+  "premise_text": "Set during the Napoleonic Wars, two Royal Navy officers go on an undercover mission to France discover Napoleon's secret weapon for his planned invasion of Britain.",
+  "premise_from": "lead",
+  "premise_words": 26,
+  "opening_text": "Triton is a British period television drama series\nSet during the Napoleonic Wars, two Royal Navy officers go on an undercover mission to France discover Napoleon's secret weapon for his planned invasion of Britain.",
+  "opening_parts": [
+    {
+      "source": "lead",
+      "words": 8,
+      "cut": true
+    },
+    {
+      "source": "lead",
+      "words": 26,
+      "cut": false
+    }
+  ],
+  "opening_words": 34,
+  "opening_about": true,
+  "opening_leaks": [],
+  "lineage": [],
+  "inspired_by_unsourced": [],
+  "related": [],
+  "lineage_categories": [],
+  "page": {
+    "title": "Triton (1961 TV series)",
+    "url": "https://en.wikipedia.org/w/index.php?oldid=1387308423",
+    "revid": 1387308423,
+    "revised": "2026-11-23T10:12:19Z",
+    "fetched": "2026-12-30",
+    "dump": "2026-12-01"
+  },
+  "licence": "CC BY-SA 4.0, by the contributors to the Wikipedia page listed",
+  "changes": "Markup, links and footnotes removed. Wording unchanged. Whole sentences, except where opening_parts says a sentence was cut short.",
+  "ended_before_1980": true,
+  "evidence": {
+    "page": {
+      "tag": "fact",
+      "source": "https://en.wikipedia.org/w/index.php?oldid=1387308423",
+      "date": "2026-12-30",
+      "reason": "The source of every field tagged fact, unless it names another."
+    },
+    "title": {
+      "tag": "fact"
+    },
+    "wikipedia_url": {
+      "tag": "fact"
+    },
+    "networks": {
+      "tag": "fact"
+    },
+    "network": {
+      "tag": "fact"
+    },
+    "seasons": {
+      "tag": "fact"
+    },
+    "episodes": {
+      "tag": "fact"
+    },
+    "genres": {
+      "tag": "fact"
+    },
+    "running": {
+      "tag": "fact"
+    },
+    "country": {
+      "tag": "fact"
+    },
+    "language": {
+      "tag": "fact"
+    },
+    "short_description": {
+      "tag": "fact"
+    },
+    "first_release": {
+      "tag": "fact"
+    },
+    "last_release": {
+      "tag": "fact"
+    },
+    "format": {
+      "tag": "fact",
+      "reason": "The words after 'is a' or 'was a' in the first sentence of the lead."
+    },
+    "childrens": {
+      "tag": "calculated",
+      "method": "A word in the page's own Wikipedia categories, genres, format or channel."
+    },
+    "animated": {
+      "tag": "calculated",
+      "method": "A word in the page's own Wikipedia categories, genres, format or channel."
+    },
+    "elsewhere_first": {
+      "tag": "calculated",
+      "method": "True when the infobox lists a network outside this pool before ours: a co-production, or a show that moved here."
+    },
+    "non_english": {
+      "tag": "calculated",
+      "method": "True when the infobox names languages and English is not one of them."
+    },
+    "premise_text": {
+      "tag": "fact"
+    },
+    "opening_text": {
+      "tag": "fact",
+      "reason": "Copied from the page; which sentences, and where the first is cut, is decided by the word rules in scripts/pool/b/parse.py."
+    },
+    "premise_from": {
+      "tag": "calculated",
+      "method": "Recorded by scripts/pool/b while copying the text."
+    },
+    "premise_words": {
+      "tag": "calculated",
+      "method": "Recorded by scripts/pool/b while copying the text."
+    },
+    "opening_parts": {
+      "tag": "calculated",
+      "method": "Recorded by scripts/pool/b while copying the text."
+    },
+    "opening_words": {
+      "tag": "calculated",
+      "method": "Recorded by scripts/pool/b while copying the text."
+    },
+    "opening_about": {
+      "tag": "calculated",
+      "method": "Recorded by scripts/pool/b while copying the text."
+    },
+    "opening_leaks": {
+      "tag": "calculated",
+      "method": "Recorded by scripts/pool/b while copying the text."
+    },
+    "lineage": {
+      "tag": "fact",
+      "reason": "Only links the infobox or lead states, or a footnoted 'inspired by' further down; each entry carries the words that state it."
+    },
+    "inspired_by_unsourced": {
+      "tag": "fact",
+      "reason": "The lead says 'inspired by' without a footnote, so it is kept out of lineage."
+    },
+    "related": {
+      "tag": "fact",
+      "reason": "Infobox 'related' and 'followed by': Wikipedia gives no direction, so these are not parents."
+    },
+    "lineage_categories": {
+      "tag": "fact",
+      "reason": "The page's own categories about where the show came from."
+    },
+    "ended_before_1980": {
+      "tag": "calculated",
+      "method": "Last (or only) broadcast date is before 1980. Kept as a possible parent."
+    },
+    "parent_named_in": {
+      "tag": "calculated",
+      "method": "A title from lineage appears in that text. Mask it before testing a parent finder."
+    }
+  },
+  "parent_named_in": []
+}

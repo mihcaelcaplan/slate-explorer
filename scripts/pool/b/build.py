@@ -102,7 +102,7 @@ def read(page):
     if not fr: return out("no first broadcast date on the page")
     if fr > DUMPED and form and re.search(r"\bupcoming\b|\bforthcoming\b", form + " " + ident.text) or form and re.match(r"upcoming|forthcoming", form): return out("not released yet when the dump was made")
     if fr > TODAY[:len(fr)]: return out("not released yet")
-    if (la or ("9999" if running else fr)) < "1980": return out("ended before 1980")
+    old = (la or ("9999" if running else fr)) < "1980"
 
     rev = f"https://en.wikipedia.org/w/index.php?oldid={page['revid']}"
     fact = lambda **k: dict(tag="fact", **k)            # the source of every fact is evidence["page"]
@@ -133,6 +133,7 @@ def read(page):
                opening_leaks=P.leaks(op), lineage=lin, inspired_by_unsourced=unsourced, related=related, lineage_categories=[c for c in cats if KINCAT.search(c)],
                page=dict(title=page["title"], url=rev, revid=page["revid"], revised=page["timestamp"], fetched=TODAY, dump=DUMPED), licence=LICENCE, changes=CHANGES)
     other = [n for n in networks if re.search(US, n)]
+    if old: rec["ended_before_1980"] = True
     if other: rec["pool_overlap"] = other
     calc = lambda m: dict(tag="calculated", method=m)
     ev = {k: fact() for k in ("title", "wikipedia_url", "networks", "network", "seasons", "episodes", "genres", "running", "country", "language", "short_description")}
@@ -152,6 +153,7 @@ def read(page):
     ev["inspired_by_unsourced"] = fact(reason="The lead says 'inspired by' without a footnote, so it is kept out of lineage.")
     ev["related"] = fact(reason="Infobox 'related' and 'followed by': Wikipedia gives no direction, so these are not parents.")
     ev["lineage_categories"] = fact(reason="The page's own categories about where the show came from.")
+    if old: ev["ended_before_1980"] = calc("Last (or only) broadcast date is before 1980. Kept as a possible parent.")
     if other: ev["pool_overlap"] = calc("US networks in the infobox, which pool A covers.")
     rec["evidence"] = {"page": dict(tag="fact", source=rev, date=TODAY, reason="The source of every field tagged fact, unless it names another."), **ev}
     return "keep", rec, [dict(show=page["title"], **x) for x in log]

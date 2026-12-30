@@ -1,7 +1,7 @@
-Below are 248 one-sentence descriptions of how one television show differs from an earlier one. Draw up a list of the moves
+Below are 380 one-sentence descriptions of how one television show differs from an earlier one. Draw up a list of the moves
 they are made of: a vocabulary of twists.
 
-- 12 to 18 moves. Each must fit many shows of any genre; none may name a genre, setting, job or period.
+- 18 to 26 moves. Each must fit many shows of any genre; none may name a genre, setting, job or period.
 - A move has a direction ("one lead becomes a group" and "a group becomes one lead" are two moves, unless one of them is rare).
 - The moves should not overlap: a stranger must be able to pick one for almost every sentence. Together they should cover at least
   nine in ten of the sentences.
@@ -10,251 +10,383 @@ they are made of: a vocabulary of twists.
 Write a JSON list to the file you were told to write:
 [ { "id": "short-kebab-id", "name": "at most 7 plain words", "description": "one or two sentences: from what to what, and where the border with the closest other move lies" } ]
 
-- Instead of officials hunting the guilty, an unofficial outsider questions whether the wrong person was blamed.
-- Instead of survival after total ruin against a dangerous enemy, ordinary family and work pressures are the trouble.
-- Instead of keeping a crime within a small close community, ties it to a sprawling citywide conspiracy.
-- Instead of ordinary household life with everyone present, a bereaved lead tackles a violent crime.
-- Instead of looking back from custody at the culprit's past, pursuers race to catch a culprit still free.
-- Instead of following a principled defender of others, follows schemers whose own zeal destroys their side.
-- Instead of everyday personal growth, the group must survive a ruined world and a deadly enemy.
-- Instead of one person chasing success with an invention, entangles several people together in a deadly inquiry.
-- Instead of the lead uncovering others' corruption, the lead commits crimes to hold on to what they had.
-- Instead of ordinary relatives with private worries, one person's new fame draws them into secret dangerous work.
-- Instead of exploring a contained mystery through two people, pieces together a global crisis from many strangers' voices.
-- Instead of everyday growing pains, a hidden tormentor who knows things targets the whole group.
-- Instead of the lead's troubles coming from outside circumstances, they come from guilt over their own violent acts.
-- Instead of one person's bid to redeem themselves, follows many generations of a family through history.
-- Instead of a realistic strain between friends, an impossible malevolent intruder takes over the lead's life.
-- Instead of characters building something of their own, they are trapped and altered by a menacing institution.
-- Instead of following an ambitious beginner on the way up, follows a fallen veteran pulled back in.
-- Instead of a hired outsider solving someone else's mystery, the leads cause their own danger by stealing.
-- Instead of centring on the investigators, centres on the romantic entanglement of those who end up as the case.
-- Instead of light casework wrapped around a romance, one dark hunt consumes the leads for many years.
-- Instead of centring on one person's bond with a relative, mixes many strangers sharing one place for a short time.
-- Instead of two mismatched partners reopening a past case, two partners race to stop ongoing harm.
-- Instead of following one person after success fades, follows two friends when one starts working for the other.
-- Instead of ordinary family troubles, a powerful organization imposes an unnatural rule dividing people's selves.
-- Instead of a mysterious arrival upending a community, one person goes out on a small quest.
-- Instead of an entrenched ruling order, shows a new order taking shape after a great war.
-- Instead of centering one sudden disaster, traces slow change as old ways meet new.
-- Instead of tracking one person's career slump over time, a single gathering traps a group together.
-- Instead of following the same pair throughout, each story brings new people around a shared theme.
-- Instead of surveying a whole competitive world, follows a tight romantic knot around one unsolved vanishing.
-- Instead of the lead digging into a past crime, the lead promotes a place under a supernatural threat.
-- Instead of many ordinary people facing a threat to everyone, one trained specialist targets a single villain.
-- Instead of mourning someone else's death, the lead lives with an unsolved harm done to themselves.
-- Instead of several couples working on intimacy, one person fights for professional worth amid an old friendship.
-- Instead of exploring social and personal struggles, it asks whether people's choices are truly their own.
-- Instead of the lead digging for hidden truth, the lead seeks healing with fellow sufferers.
-- Instead of a sudden alarming event driving the lead, quiet daily longing and hardship drive the story.
-- Instead of portraying a broad time of change, hangs the story on one puzzling death.
-- Instead of keeping the stakes inside private relationships, the story puts an entire civilisation under its rulers' control.
-- Instead of a gifted creator building something valuable, loyal fixers wreck the very thing they guard.
-- Instead of uniting opposites to build an enterprise, it unites them through love and caring for a child.
-- Instead of one person trying to regain lost standing, a group is thrust into a mission affecting everyone.
-- Instead of one self-playing lead with others in support, two friends share the lead under strained cohabitation.
-- Instead of mourning one devastating loss, the lead chafes under the ordinary weight of a full life.
-- Instead of the lead's family being under suspicion, the lead pursues the culprit while mourning a partner.
-- Instead of living through the blow as it happens, picks up long after, when people threaten each other.
-- Instead of survivors lacking an ability everyone once had, survivors face the afflicted as a constant danger.
-- Instead of an official investigating a fresh crime, a private person with an audience reopens an old one.
-- Instead of chasing success from a breakthrough, the lead goes back to face a loss.
-- Instead of a hidden truth threatening the lead, outright lies land the lead in custody.
-- Instead of tracking the lead's own ambition, the lead links a changing set of other people's stories.
-- Instead of one damaged person probing others' deaths, a group of friends faces a threat to themselves.
-- Instead of chance calamity bringing grief, one person's calculated deceit drives the harm.
-- Instead of one passive person stuck in decline, several linked people move toward tragedy before a looming upheaval.
-- Instead of following the same strivers toward a goal, it tells separate stories about many different people.
-- Instead of one person's self-appointed mission, a strange outside device prompts a whole community to change.
-- Instead of following ambitious outsiders trying to break in, it looks inside an already privileged closed circle.
-- Instead of a passive person with little to lose, ambitious relatives fight over enormous power.
-- Instead of one grieving lead on a fresh case, two mismatched partners revisit a stale one.
-- Instead of performers playing themselves, new characters inhabit a shared fictional world from an earlier story.
-- Instead of following young people's shared lives, one investigator follows a violent death.
-- Instead of workers coping amid an emergency, a household lives with its aftermath.
-- Instead of a single invented person's fresh start, it recreates a real group's shared history.
-- Instead of a solitary lead who kills and suffers guilt, a mentor and novice pursue a killer.
-- Instead of pursuing the attacker after the fact, the leads are the targets of an ongoing attack.
-- Instead of one young person's everyday troubles, a whole altered society wrestles with violence and law.
-- Instead of chasing an ordinary dream in the real world, friends trade in something bizarre where strangeness abounds.
-- Instead of performers playing many other people, they play versions of themselves in one ongoing story.
-- Instead of a youngster patiently uncovering an old secret, trained adults race to stop a present danger.
-- Instead of several friends enduring repeated rejections, one determined lead fights rivals to build something.
-- Instead of winking at the performers' real selves, it tells of one person invading another's life.
-- Instead of the lead dealing with a relative's illness, the lead carries their own wound from an unknown attacker.
-- Instead of a young person sent away by a parent, a grown person abandons routine to honour an old pact.
-- Instead of portraying people already inside an exclusive place, follows an outsider fighting to get in.
-- Instead of trouble arising by accident on a confined trip, the lead sets out deliberately to find someone.
-- Instead of loved ones standing beside an accused child, the accused is the adult suspected of harming family.
-- Instead of two partners eagerly building their fortune, one person is forced to fend for themselves.
-- Instead of power struggles between large organisations, keeps the stakes inside a few people's tangled romance.
-- Instead of a shared external accident changing the future, one person's blank past must be pieced together.
-- Instead of touching on the unreal and mysterious, it sticks to harsh real crime with the leads complicit.
-- Instead of one respected insider handling a grave duty, several brash newcomers shake up the establishment.
-- Instead of leads chasing a goal by their own effort, a strange device makes a whole community question their lives.
-- Instead of chasing a comeback to past glory, the lead fights to keep a threatened livelihood going.
-- Instead of freely chasing their own dreams, the lead is made to serve a mysterious organization.
-- Instead of a conflict between two camps, it tells one beloved person's life story.
-- Instead of recounting the life of the one who died, follows those left behind uncovering hidden secrets.
-- Instead of comparing several couples' troubles, the show goes deep into one pair's single devastating loss.
-- Instead of a lead who knowingly holds secrets, the lead is an outsider drawn into unseen watching.
-- Instead of talking through one contained standoff, the lead chases dangers scattered loose across a community.
-- Instead of rebuilding after an ordinary betrayal, the lead battles an impossible copy of themselves for what they had.
-- Instead of many different relationships across a life, one bond is followed during a crisis.
-- Instead of showing an established expert taking a big case, it shows how that expert began.
-- Instead of a young group exploring life together, one older, stifled person remakes herself in secret.
-- Instead of a struggle over one person's influence, faces everyone with an outside threat to survival.
-- Instead of chasing a freshly vanished partner, the lead confronts a long-unresolved loss of their own child.
-- Instead of following one person's fallen career, the show follows neighbouring households' shared home life.
-- Instead of one person meddling in another's private life, a leader heads a team hunting violent criminals.
-- Instead of portraying broad social change, hooks everything on one grisly discovery and a disgraced person pursuing it.
-- Instead of grounding itself in an exclusive community, is driven by abstract questions about free will.
-- Instead of a catastrophe threatening everyone, aims a hidden enemy's personal scheme at a few.
-- Instead of the lead being the object of others' devotion, the lead is drawn to someone who commands it.
-- Instead of following beginners through one long day, the show follows their new leader over time.
-- Instead of leads living parallel personal lives, the lead builds a bold enterprise with an unlikely ally.
-- Instead of people choosing help for private problems, a whole population lives under imposed rules with hidden purposes.
-- Instead of craving something lost and accepting a substitute, the lead is saddled with something unwanted and monstrous.
-- Instead of a family guarding an unusual way of life, relatives fight each other over who rules.
-- Instead of following the fixers who work for power, follows the powerful one shut away at the centre.
-- Instead of sprawling rule by visible overlords, a sealed community obeys rules whose purpose is doubtful.
-- Instead of treating weighty personal issues earnestly, it makes irreverent fun of powerful public figures.
-- Instead of a pair chasing fame in a new land, one person fights to be the first of their kind to rise.
-- Instead of a disaster with a known cause, it deals with one nobody can explain.
-- Instead of mainly private growing pains, a lethal wider threat closes in on the characters.
-- Instead of scheming for personal advancement, the lead investigates a deadly threat to the public.
-- Instead of two friends sharing the lead in the present, one figure leads in a bygone time.
-- Instead of a young person forced somewhere as punishment, a young person strives to reach a position never held before.
-- Instead of several people drawn into tragic attachments, one newcomer is suddenly given the highest power.
-- Instead of a huge public rivalry that changes history, follows a private entanglement with a manipulative person.
-- Instead of the lead digging into others' pasts, has the lead unable to recall their own.
-- Instead of continuing earlier characters' story, it tells a separate one about new people in the same world.
-- Instead of blurring magic into reality, it pits reason against belief until the community turns on the newcomer.
-- Instead of jumping among many exaggerated characters, stays with one person's painful attempt to begin again.
-- Instead of striving to beat a rival, leaves people stuck coping with a journey gone wrong.
-- Instead of a lead shaped by a family member's cruelty, a lead shaped by her own hopes.
-- Instead of young outsiders trying to break in, a veteran begins a second career serving former peers.
-- Instead of dealing with sweeping public change, it plays with one couple's private and business antics.
-- Instead of friction among relatives on an outing, a death brings in someone investigating from outside.
-- Instead of several people facing an accusation from outside, one person wrestles with an inner lack of meaning.
-- Instead of portraying real people realistically, it views human life through invented nonhuman beings.
-- Instead of one family facing a private crisis, scattered strangers face a world-ending one, told only through conversations.
-- Instead of standalone pieces with no link between them, a running storyline ties the pieces together.
-- Instead of powerful factions fighting for succession, a few ordinary people reach breaking point over mistreatment.
-- Instead of rebuilding after a betrayal, the lead drifts while unable to let go of a relationship.
-- Instead of following the culprits as trouble closes in, follows those assigned to catch such culprits.
-- Instead of following the powerful player at the center, it follows bystanders living under someone else's rise.
-- Instead of one performer playing many for laughs, several people are bound by one grave accusation.
-- Instead of fleeing with family after a partner vanishes, the lead is trapped alone by a partner's trick.
-- Instead of newcomers trying to fit into a powerful institution, unlikely allies create something that defies convention.
-- Instead of relatives and friends on one occasion, strangers of unequal standing are thrown together as customers and workers.
-- Instead of watching a powerful system collapse, a carefree person takes on responsibility for someone dependent.
-- Instead of a powerless person trying to matter among family, a powerful person depends on an entourage.
-- Instead of casting invented characters, it has the performers play fictionalised versions of themselves.
-- Instead of the elder's messy relationships leading, the child's urgent money and parenthood troubles lead.
-- Instead of following a real transition in the past, imagines artificial beings built to serve people's desires.
-- Instead of widening its own world, it mirrors existing leads with versions of the opposite gender.
-- Instead of an eerie hold drawing in a lone lead, practical ruin drives a family to flee.
-- Instead of the powerful defending their authority, an ordinary bystander is pulled into danger by what they witness.
-- Instead of the concern being who one ends up loving, the concern is staying alive after everything collapsed.
-- Instead of newcomers discovering a puzzling place, a figure shut inside a familiar one watches control collapse.
-- Instead of a ruler who inherited power resisting advisers, an unexpected newcomer is chosen by others to lead.
-- Instead of a pair facing an outside struggle to succeed, one person battles their own self-doubt.
-- Instead of sharing the story among relatives' everyday worries, one person carries a secret divided allegiance.
-- Instead of guardians shaping the future of a people, one person faces the consequences of their own wrongdoing.
-- Instead of newcomers striving to get ahead, a trusted insider pursues whoever killed their leader.
-- Instead of one ambitious adult in a single era, a mixed band including children jumps between eras.
-- Instead of one lead's one entanglement, each instalment gives a new person's journey from first love to last.
-- Instead of a team revolving around one important boss, a team shares duty to a stream of needy people.
-- Instead of following one creator's big break, it surveys a whole community of hopefuls and those around them.
-- Instead of the lead's own secret being exposed, the lead goes digging to find a vanished loved one.
-- Instead of a rotating series of brief encounters, one person follows a continuing journey of self-discovery.
-- Instead of a couple clinging to a substitute child, a lone person falls under a place's spell.
-- Instead of separate short bits of varying length, follows one family's personal changes continuously.
-- Instead of dramatising a weighty moral duty, performers play themselves in a self-referential way.
-- Instead of chasing acceptance into an elite circle, the lead is sought out by someone with unexplained knowledge.
-- Instead of separate stories of many people, follows one person using a new platform for a hidden purpose.
-- Instead of people reacting to one sudden catastrophe, people deliberately head into danger again and again.
-- Instead of strangeness seeping into ordinary life, everything happens inside a manufactured world built for visitors.
-- Instead of a few performers playing many characters, one story tracks one person worming into another's life.
-- Instead of fighting neighbours to revive inherited property, the lead uses a new public platform to share expertise.
-- Instead of one person on a secret mission, several newcomers share the lead and the view keeps widening.
-- Instead of fearing a loved one did harm, the lead investigates harm done to one, despite failing faculties.
-- Instead of one ordinary person's small embarrassments, follows a wealthy family whose empire comes under threat.
-- Instead of harmless mishaps while longing for romance, self-destructive habits drag the lead into serious danger.
-- Instead of piling mishaps on a settled life, the show strips that life away and starts over from nothing.
-- Instead of a passive lead stuck in slow decline, the lead fights an opponent to win a rich prize.
-- Instead of rival powers competing for a historic first, one person desperately searches for a loved one.
-- Instead of portraying routine daily struggles, it puts the workplace through a single catastrophe.
-- Instead of a household getting by on modest wages, friends strain their bond when one starts paying the other.
-- Instead of showcasing performers in many guises, explores how everyone lives with one vast unexplained loss.
-- Instead of ordinary people watching great events sweep over them, a rule-breaker makes the trouble and gets chased.
-- Instead of the lead seeking a fresh start, the lead struggles to hold on as the world changes around them.
-- Instead of several newcomers facing a lone predator, one pioneer with an unlikely ally faces an organization.
-- Instead of friends bound by chasing the same ambition, friends are bound by their community while pursuing separate paths.
-- Instead of a lead stuck unable to get ahead, the lead suddenly holds something extremely valuable.
-- Instead of quietly mourning a loss, the survivors are suspected of having a hand in it.
-- Instead of living in the aftermath of an impossible catastrophe, newcomers compete to make their way.
-- Instead of focusing on personal and social issues, adds rival factions scheming for power and hiding wrongdoing.
-- Instead of learning to stand on one's own when starting out, copes with a loved one's coveted legacy.
-- Instead of unconnected short bits, one story in linked parts invites the audience to step inside it.
-- Instead of working within the known world's rules, it rewrites a basic human ability for everyone.
-- Instead of testing a friendship with a job hierarchy, it follows a sibling-like bond from childhood.
-- Instead of following a successful lead with a loyal friend, it follows a failing lead whose former friend resurfaces.
-- Instead of one gathering going wrong, traces a person's life against the wider culture of their time.
-- Instead of a struggle over power and authority, a damaged parent confronts a personal loss.
-- Instead of charting a whole scene in upheaval, stays with one person's everyday pressures.
-- Instead of following a large crowd of interacting people, the show follows one intimate pair.
-- Instead of a loner serving scattered clients, the lead keeps one large collective project from falling apart.
-- Instead of struggles over an organisation's growth, the struggle is over what people believe about one person.
-- Instead of exploring a manufactured world and its beings, it digs into one damaged person's own past.
-- Instead of many relatives with ordinary worries, one nonhuman outsider hides a secret amid constant danger.
-- Instead of the leads examining others' guilt, the lead is personally suspected and entangled.
-- Instead of staying with one strong personality, it passes through the lives of many people the lead visits.
-- Instead of the lead pursuing wrongdoers on behalf of authority, the lead is a wrongdoer being pursued.
-- Instead of one seasoned lead pursuing a single mystery, several beginners face many problems within hours.
-- Instead of an outside force tormenting the lead, a loved one commits the terrible act and vanishes.
-- Instead of many relatives each with their own worries, two mismatched strangers need each other to save their careers.
-- Instead of many factions competing for power, one person alone seeks the truth about a personal loss.
-- Instead of a whole sealed society under rules, one bereaved person at home gets an unusual companion.
-- Instead of everyday life among a young group, puts one adult on the run from powerful pursuers.
-- Instead of a personal quest for a lost loved one, it is a job of stopping culprits.
-- Instead of driving the story with a violent crime to solve, the story rests on a growing bond between two people.
-- Instead of an invitation placing the lead somewhere unfamiliar, a leap across time strands him there.
-- Instead of enduring after everything has fallen, probes a hidden organisation while searching for a lost relative.
-- Instead of one person seeking social acceptance, gathers misfits to carry out dangerous missions.
-- Instead of a newly revealed group seeking acceptance, revisits a long-banned group years after its heyday.
-- Instead of danger coming from others in a ruined world, the danger is the lead's slipping sense of self.
-- Instead of hunting an unknown culprit, the lead faces a known enemy who is still causing harm.
-- Instead of staying inside one familiar, sheltered setting, moves between several realities.
-- Instead of the lead being suspected of the crime, the lead is the one digging into it.
-- Instead of one bumbling person in awkward scrapes, two loyal friends share an earnest view of their lives.
-- Instead of the privileged world of those being served, shows the daily grind of someone serving the ordinary public.
-- Instead of chasing lost public glory, the lead seeks a new private self within family life.
-- Instead of the harm falling inside the household, it falls on an outsider entangled through an affair.
-- Instead of following family of the accused, follows the wanted person on the run.
-- Instead of trying to win back a former role, moves into looking after those who now hold it.
-- Instead of ordinary domestic troubles, the lead lives with deadly violence and its guilt.
-- Instead of inventing an impossible world with magic rules, the show dramatizes things that actually happened.
-- Instead of loyal helpers whom the leader depends on, the closest helper is secretly betraying the leader.
-- Instead of building on something truly valuable, has its people hustle to sell something dubious.
-- Instead of a whole society living under a strange condition, one person uses a strange ability on a personal mystery.
-- Instead of a lead with limitless means to drift, the lead is squeezed by ordinary obligations.
-- Instead of people stuck together in a vessel drifting off course, scattered survivors fight a hostile environment.
-- Instead of characters chasing outward success, they are working out who they are and whom they love.
-- Instead of telling separate fanciful story arcs, follows the people running a creative business.
-- Instead of newcomers climbing within an institution, a lone person attacks such institutions and runs away.
-- Instead of a wrong spurring the lead to build something, a wrong leaves the lead accused.
-- Instead of linking people through a helper they consult, links them by sharing a home.
-- Instead of characters coping with how they are judged, characters reach the point of refusing to take it.
-- Instead of wandering after a lost trinket, desperate people cross moral lines to find a lost loved one.
-- Instead of showing how the lead came to defend the accused, it shows the lead as the accused.
-- Instead of the danger coming mainly from within the family, outside attackers also move against them.
-- Instead of a newcomer pulling a couple apart, the couple face outside obstacles to a shared goal together.
-- Instead of intruding on one person's life, the lead's personal pain makes them drop restraint with everyone.
-- Instead of the lead drawing on firsthand experience in a new role, the lead has none at all.
-- Instead of staying with one person's struggle, gives each instalment a new person facing a shared question.
-- Instead of workers serving the needy in a poor place, the workers themselves are rejects being punished.
-- Instead of probing secrets while staying in one place, sends the lead travelling, fighting to survive.
-- Instead of blind mishap stranding many people, one person is deliberately hunted by someone who knows them intimately.
-- Instead of a world long adapted to a loss, shows people confronting the upheaval as it first unfolds.
+- Instead of just enduring the squeeze, the lead deliberately tries to remake himself.
+- Instead of focusing on two households' feelings, it widens to society-wide questions.
+- Instead of a lead clinging to past glory, B's lead loves others' work and runs a business.
+- Instead of moving established work somewhere new, the lead begins an entirely new pursuit.
+- Instead of bonding through a shared home, the young people are thrown together by one ruthless employer.
+- Instead of a sudden rescuing instinct, the rescuer is someone the rescued one also saves.
+- Instead of a family member being kept in the dark, the whole family knowingly runs from authority together.
+- Instead of a living parent dragging their child into odd cases, a parent's suspicious death pulls the child in.
+- Instead of using one set of famous faces, remakes the same setup with another country's.
+- Instead of a settled couple swapping roles, a separated partner is drawn back into the household.
+- Instead of one person facing conviction, several young people share the ordeal.
+- Instead of a jaded group not trying, an earnest pair drives a romance.
+- Instead of recounting two planned jobs through one member, one huge job unravels from within.
+- Instead of a novice leading a whole team, a has-been risks all on one talent.
+- Instead of following the neglected spouse who strays, a relative comes to repair another's marriage.
+- Instead of a lone riser dodging scandals, the lead's obstacle is their own parent.
+- Instead of deliberate sabotage, ordinary daily problems fall on one overworked person.
+- Instead of showing the lead's early struggles, it revisits the same place decades later with roles changed.
+- Instead of centring the person who runs things, it centres the whole team who carry them out.
+- Instead of rival factions fighting for control, one bond between an heir and an outsider drives it.
+- Instead of a conflict driven by commanders' ambition to conquer, the conflict starts from two people falling in love.
+- Instead of the expected kind of person facing the predicament, someone for whom it should be impossible faces it.
+- Instead of the original version, it retells the same gathering with adjusted people in a new production.
+- Instead of ranging across a whole body's issues, centres on one needy boss and their helpers.
+- Instead of following the investigator of a death, it follows a group of people caught up in it.
+- Instead of getting away with offensive material, its offensiveness gets it taken off.
+- Instead of a question of winning a case, the accused openly admits and morally justifies the wrong.
+- Instead of looking back on a criminal career in comfort, a reformed lead faces a devastating loss.
+- Instead of starting from nothing after betrayal, an already successful person tries to repair a bond.
+- Instead of dramatising the accused's path, investigates afterwards to overturn who seemed guilty.
+- Instead of the special few being accepted fixtures, they are banned, long after an original story ended.
+- Instead of struggling to keep up with change, the lead chooses to reinvent herself.
+- Instead of a lead running from expectations, the lead strives hard to break a barrier.
+- Instead of seeking a safe place a parent spoke of, a parent seeks their lost child.
+- Instead of just-split partners serving a shared punishment, a stale couple stumbles into a mystery.
+- Instead of dealing with monsters from outside, it shows how a friend became the enemy.
+- Instead of standing alone with a shifting reality, it is one part of a larger linked series.
+- Instead of events serving as scattered references, they directly test a central couple.
+- Instead of unofficial help and a lighter touch, makes the helpers official partners and turns up the comedy.
+- Instead of the original workplace, it transplants the premise to a new local setting with new people.
+- Instead of a new thing entering everyday society, it is sealed inside a playground for indulgence.
+- Instead of life centred on a home and relatives, the lead is pushed into an unfamiliar role.
+- Instead of briefly showing many participants, devotes everything to a single one.
+- Instead of two unwilling partners solving many grand mysteries, one person pursues one personal lost item.
+- Instead of only present dangers, B also has buried past pain resurfacing.
+- Instead of dramatising one rising period, it spans an entire life from childhood onward.
+- Instead of gaining a gift by accident, the lead builds a method and aims it at a personal mystery.
+- Instead of struggling to keep a secret hidden, the lead must cope after it is exposed.
+- Instead of rebuilding after a partner's disgrace, a quirky expert solves cases with unusual insight.
+- Instead of one shock throwing lives into chaos, gradual maturing changes what the friends' lives are.
+- Instead of one forceful parent dominating, the whole quarrelsome household shares the focus.
+- Instead of an opportunity changing their lives, anger at wrongs pushes the leads to act.
+- Instead of following one fixed team, each instalment offers a separate creator's fresh view.
+- Instead of four friends with ordinary worries, one friend recovering from crisis leads.
+- Instead of a trio with defined paths, a bigger group struggles with today's adult problems.
+- Instead of following a fight against unfair treatment, it follows a community recovering from loss.
+- Instead of pairing a self-absorbed lead with a sensible foil, the lead dominates everyone around them.
+- Instead of long survival in an open ruined world, people are confined in one vessel as the disaster begins.
+- Instead of insiders probing one death, an outsider is initiated into an unfamiliar society.
+- Instead of the lovers being each other's threat, the lovers plot together against a third person.
+- Instead of following someone who uncovers a friend's betrayal, it follows the betrayer at risk of exposure.
+- Instead of following someone as they fall into trouble, the story looks back on their disappearance.
+- Instead of an original telling, B remakes the same setup with little change.
+- Instead of one member within a gang, the lead is the boss protected by those in power.
+- Instead of one family digging into its past, a crime ties together unrelated people.
+- Instead of a fixed pair trying to improve themselves, one host is besieged by assorted callers.
+- Instead of a settled team making the material, it keeps opening the floor to newcomers.
+- Instead of one home under one roof, follows relatives' separate relationships and worries.
+- Instead of a person forcing the others into danger, a natural anomaly does.
+- Instead of seeing an outsider through a settled person's friendship, the outsider takes the lead.
+- Instead of portraying a life of creating work, B portrays a life of physical combat.
+- Instead of clinging to power across generations, a leader trying to leave sparks a contest.
+- Instead of chasing one current threat, the leads study past offenders to build a method.
+- Instead of one leader heading the team, two share the lead.
+- Instead of one lead joining an old flame's work, two partners start their own independent venture.
+- Instead of idle day-to-day routine, the staff are striving to rescue something that is failing.
+- Instead of going into hiding to infiltrate, the team exposes people who use false selves.
+- Instead of a new leader arriving to modernise, the changed organisation faces buried wrongdoing and self-doubt.
+- Instead of the founder leading, the team carries on after losing them.
+- Instead of ordinary personal problems, the lead suffers the same kind of condition they are meant to treat.
+- Instead of friends with separate working lives, they share one mission that throws them together.
+- Instead of following friends who gain sudden fame, it follows the struggling relative left behind by it.
+- Instead of a capable team operating within the established order, one novice's mistake rearranges that whole order.
+- Instead of relatives with a shared past, B pairs relatives who are strangers.
+- Instead of an assigned covert mission against organised wrongdoers, a personal puzzle arises next door.
+- Instead of a modest inventor's promising rise, self-serving figures face disgrace for wrongdoing.
+- Instead of a famous victim and many suspects, B has ordinary victims and years without resolution.
+- Instead of playing the premise lightly, it digs seriously into the tensions underneath.
+- Instead of a whole society under past rule, it narrows to one prisoner's questioning in a future.
+- Instead of the lead juggling cases and separation, the lead's private life becomes the crime itself.
+- Instead of two equals clashing over beliefs, one is an amateur learning for a personal motive.
+- Instead of the original bright telling, it remakes the same discovery with danger and older leads.
+- Instead of a young hopeful getting a lucky break, a stalled adult takes a fallback job.
+- Instead of the struggle to open something up to outsiders, it follows a successful group's lives.
+- Instead of the workplace causing restlessness, a secure private life causes it.
+- Instead of relocating nearby soon after loss, B moves the family somewhere far more foreign.
+- Instead of retelling a known story closely, it invents what happened before a character first appeared.
+- Instead of staying within one world, B lets the leads travel between many.
+- Instead of an ordinary person turning to vengeance, someone who trusts the rules has to fight through them.
+- Instead of treating young learners' experiences as drama, it treats them for laughs.
+- Instead of a hidden group pulling strings, the mystery lies inside one person's mind.
+- Instead of returning acquaintances enjoying routine, mismatched strangers clash.
+- Instead of several settled couples living apart, a couple shares a roof with a split pair.
+- Instead of the lead coping alone, B adds a hired helper as a second lead.
+- Instead of the present lives of two strivers, looks back at an earlier time through several people.
+- Instead of open friction inside the family, the lead hides each side from the other with lies.
+- Instead of establishing the lead's working life, it opens a new romantic attachment for the same lead.
+- Instead of many strangers marooned together, a lone lead is trapped among figures from their own past.
+- Instead of following a life through several partners, it centres on one union others try to force.
+- Instead of a specialised team in peacetime conditions, the team works amid a war.
+- Instead of strangers learning to work together, old friends become boss and employee.
+- Instead of one individual's tale, two families' experiences are traced together.
+- Instead of presenting cleverness as a way out of trouble, it makes restraint a stated principle.
+- Instead of a new alternative each time, it develops a single alternative into a continuing quest.
+- Instead of the camera revealing someone from the lead's past, it shows a new acquaintance in danger.
+- Instead of loosely following the lead's doubts, each installment follows a fixed weekly rota of people.
+- Instead of one insider recounting carefully prepared jobs, it centres a tense standoff among clashing personalities.
+- Instead of joining a shady trade, the pair prey on it by impersonating authority.
+- Instead of troubles the lead causes through poor choices, B gives him a frightening health threat.
+- Instead of the original group, follows a newcomer in a far-off place after the earlier events.
+- Instead of a crowded household already together, a strained relationship must be repaired under one roof.
+- Instead of a leader governing on his own agenda, B hits him with a sudden outside crisis.
+- Instead of a broad ensemble, one family hiding a person at home is followed through one member.
+- Instead of a lead displaced from home by disaster, a vengeful intruder disrupts the leads' settled life.
+- Instead of following each case through two stages, follows one wounded person joining a team.
+- Instead of keeping a quiet friendship secret, the group acts against enemies and becomes caught in killing.
+- Instead of a fight over control after an owner's death, a timid helper faces a new challenge.
+- Instead of officials leading the inquiry, an outsider investigator and an activist carry it.
+- Instead of drifting in a job below one's education, the lead strives for a specific dream.
+- Instead of starting from a fresh breakup, B has old wounds reopened by a relative's happy news.
+- Instead of following the founding elders, it follows their child coming of age.
+- Instead of charting how someone was condemned, it follows their struggle to overturn it.
+- Instead of two parallel people caught in an unfolding attack, one empowered authority hunts those responsible after mass death.
+- Instead of one household trying to survive, many separate people deal with loss at once.
+- Instead of a seasoned misfit crew, one unqualified beginner abandons comfort to try the trade.
+- Instead of a team pulling new tricks, it traces why one person deceived until caught.
+- Instead of the leads being the victims of the opening attack, they arrive as avengers of others.
+- Instead of a new worker trying to improve things, B brings in a vulnerable outsider as a friend.
+- Instead of knowing exactly who the enemy is, the lead is drawn into a mystery about their own rescue.
+- Instead of the family's rising fortunes, one child's different way of being is the centre.
+- Instead of following the people who have problems, it follows the workplace of those assigned to them.
+- Instead of one person's private doubt causing the crisis, buried secrets on both sides cause it.
+- Instead of teaming with a late colleague's child, the lead reconnects with their own child through work.
+- Instead of learning to juggle what they already are, the lead is thrust into a far higher station.
+- Instead of copying one particular early lineup, it builds on the group's general founding purpose.
+- Instead of merely believing they are dangerous, the lead truly has an uncontrollable power.
+- Instead of a bodily limit cutting the lead off from others, a past loss does.
+- Instead of a pair of failures chasing success together, one host's home frames a loose string of sketches.
+- Instead of the lead's own past threatening his family, his duty pits him against a loved one's child.
+- Instead of planned running plots, everything is invented in the moment.
+- Instead of starting once the danger has passed, it begins while the lead pair are still under it.
+- Instead of young friends recruited into secrecy, settled partners juggle secret duties with parenting.
+- Instead of one person's private escape, two strangers are thrown through imagined worlds together by an experiment.
+- Instead of telling it in the past, the same place is revisited now with different people.
+- Instead of a sprawling household across three generations, it shows a tighter family of two generations.
+- Instead of a hard enforcer defined by his own justice, the lead is defined by affection for home.
+- Instead of following the fallout of a stranger's secret, it builds an unlikely bond between two people left behind.
+- Instead of following those in charge of an organisation, it follows the failures it has cast aside.
+- Instead of following the aggressor and those stranded afterwards, follows a mediator defusing the crisis as it happens.
+- Instead of a lead already in command, a young novice fights to be accepted.
+- Instead of a rejected individual building a rival group, an existing weak group climbs together.
+- Instead of a gentle connection with one lonely person, a disguised threat entangles several.
+- Instead of joining someone else's struggling outfit, the lead builds their own around a breakthrough.
+- Instead of an accident splitting people across a wide world, someone deliberately confines them together.
+- Instead of one person's return after trouble, an ensemble's everyday issues carry the story.
+- Instead of following the group as a whole, it hands the lead to a new person each time.
+- Instead of showing selected days of an inquiry, it centres on a leader reuniting with an old partner.
+- Instead of an ordinary dismissal, a family rupture after a death forces the fresh start.
+- Instead of an invented veteran settled at home, a true-life wrongdoer on the run.
+- Instead of getting ahead by breaking rules, the lead gets ahead through honest skill.
+- Instead of following one person trying to reunite with family, B spreads across a mostly new group.
+- Instead of starting on the right side, the leads start by serving the enemy.
+- Instead of three friends mainly chasing desire, two friends share the focus between work and love.
+- Instead of a grown person waking to lost years, a child does, still young in a transformed world.
+- Instead of the lead being recruited by authorities to spy, B's lead takes it on herself.
+- Instead of a team carrying on its mission, B has the lead coerced into joining one.
+- Instead of following the parent's struggle, it follows the grown child's own crisis.
+- Instead of a far-future revival of old legends, it sets the genius among doubters in the present.
+- Instead of a plain star-led team story, it imitates real footage and shows the work in detail.
+- Instead of a plot mishap driving things, it rests on pure curiosity about how people behave.
+- Instead of lying low under a false name, the lead goes searching and is hunted.
+- Instead of professionals on many sides, a reluctant civilian is forced into one dangerous mission.
+- Instead of a beginner fighting to start, a has-been is stirred from comfortable retirement.
+- Instead of staying rooted in one tight community, the lead drifts between separate households.
+- Instead of quarrels beneath everyday work, a hidden truth blows up a life and launches an investigation.
+- Instead of private secrets among neighbours, the lead exposes rot in how the place is run.
+- Instead of a new couple's whirlwind, three weary adults tangle, with a technology connecting them to the crime.
+- Instead of camaraderie among unrelated colleagues, the core group is bound by family.
+- Instead of a unit handling new assignments, one household's continuing personal story pulls them back in.
+- Instead of one loyal unit on a clear mission, many people's allegiances waver and shift.
+- Instead of a couple grieving together under one roof, one must track down the other.
+- Instead of a technology affecting a whole family and society, one person is personally hunted through it.
+- Instead of outsiders circling a family's prize, it traces how heirs cope after a key builder dies.
+- Instead of events unfolding as they happen, the lead recounts them while on trial.
+- Instead of losing his place through a bargain he chose, the lead is seized and fights for his loved ones.
+- Instead of the woman being the killer, she helps killers and the chase takes over.
+- Instead of many reporters covering varied stories, a single opinionated person rants about pet peeves.
+- Instead of gaining children, the couple must cope with losing one.
+- Instead of light outings with friends, a single compromising incident reshapes the lead's life.
+- Instead of one person's private crisis, a parent and child relationship takes the centre.
+- Instead of the victim being an unknown private person, B's victim is famous and the public is watching.
+- Instead of a studio revival planned by executives, it goes out to the public and features untrained people.
+- Instead of ordinary cases from a gruff veteran, one historically weighty defence tests the lead.
+- Instead of an heir and elders fighting after the boss's arrest, a minor player is caught between rivals.
+- Instead of a lead surrounded by a settled household, the lead's own history cannot be trusted.
+- Instead of the lead being wrongly blamed for the deed, the lead really did it.
+- Instead of starting long after the collapse, B starts at its beginning with a family split apart.
+- Instead of a surprise with a known accidental cause, the surprise is a total mystery.
+- Instead of a leader choosing to reform the family, B forces change by removing a member.
+- Instead of celebrating fighters' key moments, it profiles women who ruled.
+- Instead of family pressures straining a couple of different backgrounds, the lovers sit on opposing sides.
+- Instead of a companion with a possessive, vindictive streak, the pair simply enjoy each other's company.
+- Instead of a team in its prime, one veteran continues alone, supposedly retired.
+- Instead of covering any prominent case, B's team serves one particular community.
+- Instead of fighting for respect inside an institution, the lead acts outside it without permission.
+- Instead of knowing who the betrayers are, the lead must also uncover who did it.
+- Instead of the lead choosing a humbler calling, B has it imposed as punishment.
+- Instead of dealing with many foes for its own ends, the group serves a larger cause.
+- Instead of shelter being accepted as protection, the rules of the shelter are themselves suspect.
+- Instead of a sympathetic lead juggling duties, B's lead is selfish and gets knocked down.
+- Instead of a rule change opening the lead's opportunity, B has it destroying their livelihood.
+- Instead of a local discovering a hidden world, outsiders fleeing their own world land in the ordinary one.
+- Instead of ordinary office troubles around a beloved boss, people cannot know their own lives outside.
+- Instead of centring on crimes themselves, sees a sinister household through a vulnerable new arrival.
+- Instead of a helper merely coping with problems, B has the helper seek help.
+- Instead of the employer pulling the outsider into a game, the outsider arrives with their own agenda.
+- Instead of trying shaky but legitimate schemes, the lead breaks the law to hide the fall.
+- Instead of the earlier comfortable-to-fictional-town premise, it redefines it against a predecessor's image.
+- Instead of blaming coercion and poor defence, it shows a star felled by others' lies.
+- Instead of dwelling on the accusation itself, puts a betrayal that supplies a motive at the centre.
+- Instead of sharing focus across a whole staff, one employee's troubles and romances lead.
+- Instead of starting over late after being discarded, an aspiring lead is just trying to get established.
+- Instead of recruits conditioned to obey, captives are forced to serve by a threat they know about.
+- Instead of already leading a secret double life, the lead is only being courted for one.
+- Instead of separate self-contained stories, one story is revisited through the accused person's eyes.
+- Instead of several people steering events from the shadows, two partners hold authority openly and must balance it with their bond.
+- Instead of staying inside one institution, B follows its young people out into adult life.
+- Instead of wondering what happened elsewhere, the lead was there and has lost the memory.
+- Instead of the case threatening the lead's new love, the case runs alongside the lead's bereavement.
+- Instead of one family's members, follows a bond between an insider and someone from outside it.
+- Instead of following one capable hero, B follows many forces that will decide a region's future.
+- Instead of living through a powerful person's story, a relative traces their past on their behalf.
+- Instead of the matter of where it can be watched, it tells of creating unity among divided peoples.
+- Instead of a reunion among old friends, a reckless outing spirals into disaster.
+- Instead of treating a dangerous situation as drama, B plays it for comedy.
+- Instead of a helper-backed troubleshooter, a sole expert is called only when others fail.
+- Instead of following the one who exposed wrongdoing, it follows one who committed it.
+- Instead of the first run, a successor carries on the same characters with more trouble-making.
+- Instead of many new relatives arriving, one stranger compels the lead to share a last journey.
+- Instead of following the immediate aftermath of a brief shock, it follows lives long after a permanent loss.
+- Instead of viewing the powerful through opponents and influences, it puts the powerful one at the centre.
+- Instead of trouble from the lead's hidden past undercover, a jailed outside killer strikes the town.
+- Instead of grieving siblings joining rival camps, a lone lead infiltrates to find a missing relative.
+- Instead of many factions competing to fill a gap, one returning figure sets out to reclaim what was lost.
+- Instead of bizarre bad luck driving things, ordinary home and work life drives them.
+- Instead of seizing a chance at a dream, the lead performs out of financial necessity.
+- Instead of covering an open-ended stretch of training, it compresses everything into one long day.
+- Instead of hunting the culprits to clear their own name, the lead hunts a prize to save a loved one.
+- Instead of strangers auditioning into someone else's venture, friends build their own act out of their backgrounds.
+- Instead of a lead borrowing a parent's job on a whim, B's lead does it for a living.
+- Instead of a decent newcomer surrounded by odd schemers, the lead is the worst schemer.
+- Instead of widening the circle around a popular persona, a camera trails a failing one as if real.
+- Instead of clashing with one parent's values, the child navigates bad advice from many adults.
+- Instead of following the person in a questionable situation, B follows a relative trying to break it up.
+- Instead of the original large cast, old favourites return decades later with the siblings centred.
+- Instead of exploring in a stable order, the leads rebuild after that order broke down.
+- Instead of colleagues competing to advance, one lead takes on a personal case for a friend.
+- Instead of a demoted insider kept on, B's lead is out entirely and pulled back by a discovery.
+- Instead of a team's work in general, B centres on one leader who has forgotten recent years.
+- Instead of lives simply intertwining, one outside helper connects them and hears their problems.
+- Instead of centring a new arrival taking charge, it centres the established team.
+- Instead of the lead reforming a whole institution, B's lead manages one small struggling part of it.
+- Instead of following a clear search step by step, the story jumps about and withholds its shape.
+- Instead of two drifting chancers scraping a living, two partners are tied to one failing business.
+- Instead of revenge on a powerful clan with secrets, B avenges childhood cruelty through the tormentor's child.
+- Instead of a newcomer taking up a post to stay, B's newcomer is just visiting.
+- Instead of ordinary people resisting those in charge, those in charge race to prepare for a threat.
+- Instead of a few colleagues stuck together, one person's strange view of life leads.
+- Instead of a group of colleagues sharing the story, one harsh boss is transformed by nearly dying.
+- Instead of resuming an established career, the lead starts almost from scratch after years at home.
+- Instead of relatives under mass assault, old friends out for sport suddenly become the hunted.
+- Instead of a greedy, simple pet among neighbours, the pet has a rich inner life and possessive feelings.
+- Instead of centring one unconventional commander, many crews facing repeated danger share the story.
+- Instead of a newcomer's history disrupting the group, a violent loss within it exposes secrets.
+- Instead of a group bonded around one meeting place, B builds on a bond between two mismatched people.
+- Instead of showing rescues with known outcomes, it poses open questions and argues an answer.
+- Instead of following an established team, a leader must build a new one after a disaster.
+- Instead of a team simply carrying out missions, a marginalised team fights to be taken seriously.
+- Instead of focusing purely on the case, B also follows the investigator's other struggles.
+- Instead of a wide ensemble around a conflict, it tracks three people in the fighting itself.
+- Instead of losing a helper, the lead loses a partner and their former standard of living.
+- Instead of inventing a team and its cases, it observes real people doing the work.
+- Instead of peril from exposing wrongdoing, the peril comes from taking part in it.
+- Instead of one continuous story, linked separate stories follow different people across decades.
+- Instead of a broad ensemble of top professionals, it centres the daily work of one small unit and its support staff.
+- Instead of only fighting outlaws, the heroes also fight rot among those in power.
+- Instead of tying to its predecessor through one location, it shares only a wider world.
+- Instead of suspecting a parent's guilt, the lead knows it and faces the parent's return.
+- Instead of two people jointly navigating a split, one of them breaks loose with vast new resources.
+- Instead of absurd escapades in ever-changing settings, it follows realistic efforts to succeed.
+- Instead of defending a claimed standing, the lead sets out from the bottom to earn one.
+- Instead of leaving the family's own survival at stake, ties their journey to everyone's survival.
+- Instead of ordinary life as it is, a sudden windfall upends the lead's circumstances.
+- Instead of handling a string of separate problems, one tangled problem intrudes on the leads' own lives.
+- Instead of strangers being picked off for past sins, relatives and acquaintances are caught up in one crime.
+- Instead of several outsiders to the work learning together, one newcomer's mission is tied to their own roots.
+- Instead of the lead's own mistake trapping them, a loved one's arrest is used to coerce them.
+- Instead of playing a secret for laughs, it plays the secret with real danger.
+- Instead of laying out a lead and their work, B keeps its contents secret.
+- Instead of centring one disastrous person in charge, it centres a group of ordinary front-line staff.
+- Instead of one managing another's career, two estranged friends chase the goal side by side.
+- Instead of showing the climb and its opponents, B shows the winners trying to hang on.
+- Instead of one person left out of a universal trait, B gives a new power to one whole group.
+- Instead of a lead serving a small community, B gives the lead supreme power.
+- Instead of people being sealed in together, B drops some of them into a separate place.
+- Instead of comedy from a pair's scams, a whole team's bond under deadly danger drives it.
+- Instead of describing imaginative adventures, it reports the work's removal from availability.
+- Instead of equals negotiating to keep peace, a self-perpetuating few rule everyone by force.
+- Instead of a rival within the family wanting the top spot, someone outside the family line disrupts authority.
+- Instead of following a life in general, it puts the lead on trial for past actions.
+- Instead of only living relatives crowding the household, B adds a supernatural housemate.
+- Instead of a lead with a gift for seeing the threat, B's newcomers slowly suspect their neighbours.
+- Instead of describing its premise, it only points ahead to what comes next.
+- Instead of waiting for a chosen heir to be named, the fight starts after someone is shut out.
+- Instead of an outside exposure wrecking the lead's life, the lead's own grip on identity dissolves.
+- Instead of officials failing against an outside enemy, B shows harm spreading through ordinary homes.
+- Instead of the lead finding herself within a team, B's lead unravels privately and secretly.
+- Instead of secret playtime escapes with toys, a parentless child is caught up in a large connected world.
+- Instead of following one family through a conflict, it juggles many rival houses competing for supreme power.
+- Instead of following the standard weekly formula, it sets out to rework that formula.
+- Instead of a bitter, show-off misfit, the lead is a simple, unassuming worker among friends.
+- Instead of a newcomer being an object of pursuit, the outsider is a partner who objects to the pair's habits.
+- Instead of the original time, the same unaged characters live in a different era.
+- Instead of charting the rise alone, it surveys a whole long life, scandals included.
+- Instead of stumbling into trouble by accident, the lead is a seasoned hand with a long record.
+- Instead of lives joined by survival choices, B joins them by a claimed shared ancestry.
+- Instead of ongoing life among regulars, it compresses everything into a single night of meetings.
+- Instead of one person's personal sacrifice for love, a team becomes a lens on society's problems.
+- Instead of being trapped by an accident and quarrelling, companions are turned by something that infects them.
+- Instead of a whole group facing monsters constantly, one parent faces a threat from someone close.
+- Instead of the lead engineering a clever ruse, the lead is pushed out by events.
+- Instead of people with inherited histories, the characters are made on demand for a task.
+- Instead of people already related, strangers are linked by a single accident.
+- Instead of holding authority over a land, the lead must win outsiders over to a cause.
+- Instead of two friends' personal romances, it mocks an industry that trades in matches.
+- Instead of a respected master at work, it shows how the lead began, struggling and unknown.
+- Instead of a band of outlaws roaming freely, one self-important authority escorts a prisoner to judgment.
+- Instead of weighing whether more story remains, a tiny clue sparks an obsessive suspicion.
+- Instead of showing how people manage everyday living together, B follows them pursuing outside goals.
+- Instead of personal quirks alone complicating the cases, a personal enemy with shared history haunts the lead.
+- Instead of secrets surfacing amid an adult's scheme, a young outsider doggedly reopens an old wrong.
+- Instead of a selfish lead suddenly losing everything, a decent lead is trapped serving someone dangerous.
+- Instead of rebels fighting to keep their jobs, B's loyalists destroy their own side by overzealousness.
+- Instead of two friends on the same side, two opposing perspectives are set against each other.
+- Instead of a mother avenging a son, B has a father seeking justice for a daughter.
+- Instead of an ageing familiar figure changing surroundings, a new kind of person arrives in a role long closed to them.
+- Instead of dividing into parallel storylines for separate characters, it tells one through-line built around a question.
+- Instead of the lead being posted somewhere unwillingly, B's lead follows love there.
+- Instead of being disgraced by a spouse, the lead is ruined by a swindle tied to someone they mentor.
+- Instead of the ruler at the top, follows a rank-and-file member drawn from real life.
+- Instead of a mercenary working jobs, a long-hidden protector returns out of personal duty.
+- Instead of fending off takeover from within the family, the lead counters outside thieves with a new venture.
+- Instead of knowing who they are but being unable to leave, the lead does not know who they are.
+- Instead of an open-ended fib, a countdown forces the lead to make the lie true.
+- Instead of puzzling over romance with the other side, the leads fight to belong among them.
+- Instead of spreading across a whole community's ages, it follows one circle of young friends questioning norms.
+- Instead of being caught between life and death, the lead controls it under strict rules.
+- Instead of destructive misfits, the central group is cheerful and well-intentioned.
+- Instead of a few individuals privately trying to fit in, B makes integration a society-wide conflict.
+- Instead of a group of newcomers chasing a break, an established veteran and a novice need each other.
+- Instead of being rescued by a double, the lead comes back alone to restore himself.
+- Instead of a divide between a household's masters and staff, B pits old elite against newcomers.
+- Instead of rebuilding life after a breakup with an ordinary job, the lead pursues a lofty mission others doubt.
+- Instead of a professional meeting a patient after a death, a parent investigates their own child's death.
+- Instead of covering a gap with a spoken lie, the lead actively hunts for someone to fill it.
+- Instead of one newcomer's effort, a group of roommates share the story.
+- Instead of showcasing talents on their way up, it loses a central one as time passes.
+- Instead of healing among fellow sufferers, the lead returns to an intimate partner and doubts the past.
+- Instead of pursuing one dangerous enemy, the lead becomes romantically entangled while hiding who they are.
+- Instead of drifting into a dead person's circle, friends turn their shared passion into a service for hire.

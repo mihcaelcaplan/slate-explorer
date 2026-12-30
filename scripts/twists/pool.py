@@ -76,7 +76,8 @@ def records():
                  when=when, year=when and when[0], genres=g, list_genre=d.get("list_genre") or d.get("list_section"), world=d.get("world"), related=d.get("related"),
                  lineage=d.get("lineage") or [], premise=(d.get("premise_text") or "").strip(), opening_raw=(d.get("opening_text") or "").strip(),
                  platform=d.get("platform") or d.get("network"), url=d.get("wikipedia_url"), animated=bool(d.get("animated")), non_english=bool(d.get("non_english")),
-                 status=d.get("status_kind"), seasons=d.get("seasons") if isinstance(d.get("seasons"), int) else None)
+                 status=d.get("status_kind"), last=month(d.get("last_release")), running=bool(d.get("running")), episodes=d.get("episodes") if isinstance(d.get("episodes"), int) else None, childrens=bool(d.get("childrens")), leaks=d.get("opening_leaks") or [],
+                 limited=d.get("status_kind") == "limited" or bool(re.search(r"mini-?series|limited series|television film|serial\b|(?:two|three|four|five|six)-part|one-off", f"{d.get('format')} {d.get('short_description')} {' '.join(g)}", re.I)), seasons=d.get("seasons") if isinstance(d.get("seasons"), int) else None)
         out.append(r); seen[key] = r
         if page: pages[page] = r
     return out

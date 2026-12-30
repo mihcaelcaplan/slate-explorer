@@ -8,8 +8,10 @@ several sessions share one. The dump holds every article with its revision id. `
 day it was read. Anything Wikipedia changed in December 2026 is not here.
 
 **Which shows.** Every article with a television infobox whose first network, or whose categories, belong to these networks.
-Left out, with the reason, in `excluded.json`: not scripted, films and single plays, preschool, ended before 1980, not released yet,
+Left out, with the reason, in `excluded.json`: not scripted, films and single plays, preschool, not released yet,
 HBO or Apple first, US channel first (pool A), pages about a book or franchise that only contain the show.
+
+Shows that ended before 1980 are kept as possible parents and marked `ended_before_1980`; leave them out of anything that tests outcomes.
 
 **Text.** No text is written by hand or by a model.
 - `premise_text`: the premise, plot or synopsis section up to its first sub-heading, else the lead sentences that say what the show is about.
