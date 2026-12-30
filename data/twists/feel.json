@@ -230,5 +230,33 @@
  "feel closer than premise, critics": {
   "gain": -0.015,
   "p": 0.641
+ },
+ "reader, right parent put on the list": {
+  "stated by Wikipedia": {
+   "shows": 60,
+   "blind_pick": 0.067,
+   "both_questions_same_answer": 0.717,
+   "premise": {
+    "right_first": 0.517,
+    "right_in_two": 0.567
+   },
+   "feel": {
+    "right_first": 0.433,
+    "right_in_two": 0.483
+   }
+  },
+  "named by critics": {
+   "shows": 26,
+   "blind_pick": 0.067,
+   "both_questions_same_answer": 0.423,
+   "premise": {
+    "right_first": 0.231,
+    "right_in_two": 0.385
+   },
+   "feel": {
+    "right_first": 0.192,
+    "right_in_two": 0.385
+   }
+  }
  }
 }

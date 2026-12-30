@@ -88,7 +88,7 @@ def keep(who):
         for i in (1, 2):
             for x in json.load(open(os.path.join(words.ANSWERS, f"feel-{q}-{i}.json"))): got[(q, x["show"])] = x
     for k in key:
-        for q in ("premise", "feel"): x = got[(q, k["show"])]; k[q] = dict(best=k["list"][x["best"] - 1], second=k["list"][x["second"] - 1], fit=x.get("fit"))
+        for q in ("premise", "feel"): x = got[(q, k["show"])]; at = lambda n: k["list"][n - 1] if isinstance(n, int) and 1 <= n <= len(k["list"]) else None; k[q] = dict(best=at(x["best"]), second=at(x["second"]), fit=x.get("fit"))      # a number off the list is no answer: a miss
     json.dump(dict(evidence=dict(tag="judged", by=who, reason="Two fresh readers per question, same shuffled lists, masked opening words."), reads=key), open(LISTS, "w"), indent=0); print(len(key), "kept")
 
 
