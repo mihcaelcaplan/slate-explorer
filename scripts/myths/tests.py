@@ -38,7 +38,7 @@ def answer(name):
 
 
 def myths():
-    M = [json.load(open(f)) for f in sorted(glob.glob(os.path.join(OUT, "*", "*.json"))) if not f.startswith(ASKED)]
+    M = [json.load(open(f)) for f in sorted(glob.glob(os.path.join(OUT, "*", "*.json"))) if os.path.basename(os.path.dirname(f)) not in ("asked", "pilot")]
     for m in M: m["text"] = roster.opening(m["pilot"]["masked"]["opening"], pool.WORDS)
     return M
 
@@ -296,7 +296,18 @@ def score():
     save("tests.json", out); short = json.loads(json.dumps(pool.tidy(out, 2))); short.get("c_labels", {}).pop("statements", None); print(json.dumps(short, indent=0, ensure_ascii=False)[:9000])
 
 
+def voice():
+    """Is the gap in voice between the pilot's two arms more than chance? Same texts, model and formula as scripts/propose/voice.py."""
+    m = np.load(os.path.join(ROOT, "scripts", "axes", "model.npz")); meta = json.loads(str(m["meta"])); low = collections.Counter(meta["low"]); raw = {x["id"]: x for x in roster.read(None)}; ids = [i for i in meta["ids"] if i in raw]
+    P = json.load(open(os.path.join(OUT, "pilot", "pitches.json")))["pitches"]; old = [p["text"] for p in json.load(open(os.path.join(ROOT, "data/generated/round-0.json")))["pitches"] if p["batch"] == "r0-nothing"]
+    real = roster.masked([raw[i]["raw"] for i in ids], [raw[i]["world"] for i in ids], low, [raw[i]["title"] for i in ids]); new = roster.masked([p["text"] for p in P] + old, [p["id"] for p in P] + ["old"] * len(old), low)
+    E = pool.embed("mpnet", [(t or "something")[:1500] for t in real + new]); n = len(real); G = E[n:n + len(P)]; v = (G @ E[n + len(P):].T).mean(1) - (G @ E[:n].T).mean(1); a = np.array([p["arm"] == "myth" for p in P]); g = np.random.default_rng(0)
+    gap = float(v[a].mean() - v[~a].mean()); d = np.array([(lambda q: v[q].mean() - v[~q].mean())(g.permutation(a)) for _ in range(10000)])
+    out = dict(evidence=dict(tag="calculated", method=voice.__doc__), myth_parents=float(v[a].mean()), show_parents=float(v[~a].mean()), gap=gap, p=float((1 + (abs(d) >= abs(gap)).sum()) / 10001), each=int(a.sum()))
+    save("pilot/voice-gap.json", out); print(out)
+
+
 def hit(want, got): return any(w == got for w in [want]) if not want.endswith("/") else os.path.exists(os.path.join(OUT, want, got + ".json"))
 
 
-if __name__ == "__main__": dict(pool=pool_, pick=pick, regions=regions, place=place, twists=twists, sort=sort, score=score)[sys.argv[1]]()
+if __name__ == "__main__": dict(pool=pool_, pick=pick, regions=regions, place=place, twists=twists, sort=sort, score=score, voice=voice)[sys.argv[1]]()

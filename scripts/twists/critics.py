@@ -16,8 +16,19 @@ def main():
         c = at.get(e["child_ref"]); P = [at[p] for p in e["parent_refs"] if p in at]; P = [p for p in P if c is not None and pool.earlier(R[p]["when"], R[c]["when"])]
         if c is None or not P: lost += 1; continue
         E.append(dict(c=c, P=P, grade=e["grade"], maker=bool(e["same_source_franchise_or_maker"]), about=e["about"]))
+    kids = sorted({e["c"] for e in E}); side_key = os.path.join(pool.OUT, "asked", "critics-side-key.json")
+    if "--ask" in sys.argv:          # the premise question, over the finder's first fifteen, for these children on this snapshot
+        import pick
+        rows = [(f"s{j + 1:03d}", c, pick.shortlist(d, c)) for j, c in enumerate(kids)]
+        open(side_key.replace("-key.json", ".md"), "w").write(pick.PROMPT.format(n=len(rows), k=pick.LIST, shows="\n".join(f"{s}\nB: {R[c]['text']}\n" + "\n".join(f"{q + 1}. {R[p]['text']}" for q, p in enumerate(L)) + "\n" for s, c, L in rows)))
+        json.dump([dict(show=s, child=R[c]["id"], list=[R[p]["id"] for p in L]) for s, c, L in rows], open(side_key, "w"), indent=0); print("asked", len(rows))
+    ans = os.path.join(pool.CACHE, "answers", "critics-side.json")
+    if side: d["picks"] = {}
+    if side and os.path.exists(ans):
+        A = {x["show"]: x for x in json.load(open(ans))}; at_ = lambda L, n: L[n - 1] if isinstance(n, int) and 1 <= n <= len(L) else None
+        d["picks"] = {k["child"]: dict(best=at_(k["list"], A[k["show"]]["best"]), second=at_(k["list"], A[k["show"]]["second"]), list=k["list"]) for k in json.load(open(side_key)) if k["show"] in A}
     out = {}
-    if "--stated" in sys.argv: t = parents.test({k: S for k, S in d["F"].items() if k in (pairs.CHOSEN, "baseline: same genre, nearest year")}, d["lin"]); print("stated", len(d["lin"]), "pool", len(R), pool.tidy(t, 2)); out["stated by Wikipedia"] = dict(children=len(d["lin"]), tests=t)
+    if "--stated" in sys.argv: t = parents.test({k: S for k, S in d["F"].items() if k in ("text", pairs.CHOSEN, "baseline: same genre, nearest year")}, d["lin"]); print("stated", len(d["lin"]), "pool", len(R), pool.tidy(t, 2)); out["stated by Wikipedia"] = dict(children=len(d["lin"]), tests=t)
     for name, W in (("all", E), ("whole show", [e for e in E if e["grade"] == "whole"]), ("one part", [e for e in E if e["grade"] == "part"]), ("no shared maker", [e for e in E if not e["maker"]]), ("shared maker", [e for e in E if e["maker"]]), ("about tone", [e for e in E if "tone" in e["about"]]), ("about story", [e for e in E if "story" in e["about"]])):
         truth = collections.defaultdict(set); [truth[e["c"]].update(e["P"]) for e in W]
         if not truth: continue
@@ -27,7 +38,7 @@ def main():
         out[name] = dict(pairs=len(W), children=len(truth), tests=t)
     pool.save("critics-complete-pools.json" if side else "critics.json", dict(evidence=dict(tag="calculated", method="Hits only; a child counts once, any critic-named parent is right."), pairs_not_in_snapshot=lost, tests=out))
     for n, o in out.items():
-        print("==", n, o["pairs"], "pairs", o["children"], "children")
+        print("==", n, o.get("pairs", ""), "pairs", o["children"], "children")
         for k, v in o["tests"].items(): print(f"   {k:38s}", {a: round(b, 2) for a, b in v.items() if a not in ("mean_reciprocal_rank",)})
     print("lost", lost)
 

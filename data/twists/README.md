@@ -40,6 +40,8 @@ Without `move` you get `to_write` (ask a fresh model, keep its `move`); with it 
 - **Tone** forms no twists of its own.
 - **Critics' parents are not found.** Of 26 shows, the finder puts a critic's parent first for 1. It finds like premises, not what a
   show feels like to watch.
+  Same picture on the complete pools (`critics-complete-pools.json`, 7,989 usable shows, 30 children): the finder puts none first. The
+  stated test there covers 554 shows: finder first 13%, same genre and nearest year 5%.
 - **A "feel" finder does not find them either** (`feel.json`: tone, genre and treatment instead of premise). Right parent in its first
   fifteen: critics' 12% (premise finder 8%), stated 26% (premise finder 40%). Tone alone is close to useless. With the right parent
   put on a list of fifteen, a reader asked about feel picks a critic's parent 5 times in 26 and one asked about premise 6 in 26 (chance:

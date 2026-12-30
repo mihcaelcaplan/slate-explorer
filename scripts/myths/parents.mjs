@@ -76,7 +76,7 @@ function collect() {
     l.forEach((p, i) => pitches.push({ id: `${batch}-${String(i + 1).padStart(2, '0')}`, batch, arm: b.arm, kind: null, ...b.cells[i], lineage: p.lineage, text: p.text.trim(), layers: p.layers, evidence: { tag: 'judged', by: 'a language model, fresh for this batch', reason: `Invented from data/myths/pilot/${batch}.md. Fiction: not a real or planned show.` } }));
   }
   save(join(PILOT, 'pitches.json'), { note: 'Fiction, invented to test the method. Not real or planned shows.', pitches });
-  const ask = readFileSync(join(ROOT, 'data/proposals/prompts/reader-01.md'), 'utf8').split(/\n1\. /)[0]; // the same questions the app lane's readers get
+  const ask = readFileSync(join(ROOT, 'data/proposals/prompts/reader-01.md'), 'utf8').split('} ]\n')[0] + '} ]\n'; // the same questions the app lane's readers get
   const L = [...pitches, ...json(join(ROOT, 'data/proposals/plants.json')).plants.slice(0, 8).map(p => ({ id: `plant:${p.id}`, text: p.text }))].sort((a, b) => (h('r' + a.id) < h('r' + b.id) ? -1 : 1));
   writeFileSync(join(PILOT, 'reader.md'), `${ask}\n${L.map((p, i) => `${i + 1}. ${p.text}`).join('\n\n')}\n`); save(join(PILOT, 'reader-key.json'), L.map(p => p.id)); console.log(pitches.length, L.length);
 }
