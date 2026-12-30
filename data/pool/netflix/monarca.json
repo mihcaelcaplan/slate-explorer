@@ -1,0 +1,180 @@
+{
+  "id": "monarca",
+  "title": "Monarca",
+  "network": "netflix",
+  "networks": [],
+  "elsewhere_first": false,
+  "first_release": "2019-09-13",
+  "last_release": "2021-01-01",
+  "running": false,
+  "seasons": 2,
+  "episodes": 18,
+  "genres": [
+    "Drama"
+  ],
+  "format": "Mexican drama television series",
+  "short_description": "2019 Spanish-language television series",
+  "country": [
+    "Mexico"
+  ],
+  "language": [
+    "Spanish"
+  ],
+  "childrens": false,
+  "animated": false,
+  "non_english": true,
+  "wikipedia_url": "https://en.wikipedia.org/wiki/Monarca",
+  "premise_text": "The plot revolves around a billionaire tequila magnate and his family in the corrupt world of Mexico's business elites riddled with scandal and violence.",
+  "premise_from": "lead",
+  "premise_words": 24,
+  "opening_text": "Monarca is a Mexican drama television series created and produced by Diego Gutiérrez.\nThe plot revolves around a billionaire tequila magnate and his family in the corrupt world of Mexico's business elites riddled with scandal and violence.",
+  "opening_parts": [
+    {
+      "source": "lead",
+      "words": 13,
+      "cut": false
+    },
+    {
+      "source": "lead",
+      "words": 24,
+      "cut": false
+    }
+  ],
+  "opening_words": 37,
+  "opening_about": true,
+  "opening_leaks": [],
+  "lineage": [],
+  "inspired_by_unsourced": [],
+  "related": [],
+  "lineage_categories": [],
+  "page": {
+    "title": "Monarca",
+    "url": "https://en.wikipedia.org/w/index.php?oldid=1375269853",
+    "revid": 1375269853,
+    "revised": "2026-09-16T20:40:25Z",
+    "fetched": "2026-12-30",
+    "dump": "2026-12-01"
+  },
+  "licence": "CC BY-SA 4.0, by the contributors to the Wikipedia page listed",
+  "changes": "Markup, links and footnotes removed. Wording unchanged. Whole sentences, except where opening_parts says a sentence was cut short.",
+  "evidence": {
+    "page": {
+      "tag": "fact",
+      "source": "https://en.wikipedia.org/w/index.php?oldid=1375269853",
+      "date": "2026-12-30",
+      "reason": "The source of every field tagged fact, unless it names another."
+    },
+    "title": {
+      "tag": "fact"
+    },
+    "wikipedia_url": {
+      "tag": "fact"
+    },
+    "networks": {
+      "tag": "fact"
+    },
+    "network": {
+      "tag": "fact",
+      "reason": "Filed by Wikipedia category; the infobox does not name a network."
+    },
+    "seasons": {
+      "tag": "fact"
+    },
+    "episodes": {
+      "tag": "fact"
+    },
+    "genres": {
+      "tag": "fact"
+    },
+    "running": {
+      "tag": "fact"
+    },
+    "country": {
+      "tag": "fact"
+    },
+    "language": {
+      "tag": "fact"
+    },
+    "short_description": {
+      "tag": "fact"
+    },
+    "first_release": {
+      "tag": "fact"
+    },
+    "last_release": {
+      "tag": "fact"
+    },
+    "format": {
+      "tag": "fact",
+      "reason": "The words after 'is a' or 'was a' in the first sentence of the lead."
+    },
+    "childrens": {
+      "tag": "calculated",
+      "method": "A word in the page's own Wikipedia categories, genres, format or channel."
+    },
+    "animated": {
+      "tag": "calculated",
+      "method": "A word in the page's own Wikipedia categories, genres, format or channel."
+    },
+    "elsewhere_first": {
+      "tag": "calculated",
+      "method": "True when the infobox lists a network outside this pool before ours: a co-production, or a show that moved here."
+    },
+    "non_english": {
+      "tag": "calculated",
+      "method": "True when the infobox names languages and English is not one of them."
+    },
+    "premise_text": {
+      "tag": "fact"
+    },
+    "opening_text": {
+      "tag": "fact",
+      "reason": "Copied from the page; which sentences, and where the first is cut, is decided by the word rules in scripts/pool/b/parse.py."
+    },
+    "premise_from": {
+      "tag": "calculated",
+      "method": "Recorded by scripts/pool/b while copying the text."
+    },
+    "premise_words": {
+      "tag": "calculated",
+      "method": "Recorded by scripts/pool/b while copying the text."
+    },
+    "opening_parts": {
+      "tag": "calculated",
+      "method": "Recorded by scripts/pool/b while copying the text."
+    },
+    "opening_words": {
+      "tag": "calculated",
+      "method": "Recorded by scripts/pool/b while copying the text."
+    },
+    "opening_about": {
+      "tag": "calculated",
+      "method": "Recorded by scripts/pool/b while copying the text."
+    },
+    "opening_leaks": {
+      "tag": "calculated",
+      "method": "Recorded by scripts/pool/b while copying the text."
+    },
+    "lineage": {
+      "tag": "fact",
+      "reason": "Only links the infobox or lead states, or a footnoted 'inspired by' further down; each entry carries the words that state it."
+    },
+    "inspired_by_unsourced": {
+      "tag": "fact",
+      "reason": "The lead says 'inspired by' without a footnote, so it is kept out of lineage."
+    },
+    "related": {
+      "tag": "fact",
+      "reason": "Infobox 'related' and 'followed by': Wikipedia gives no direction, so these are not parents."
+    },
+    "lineage_categories": {
+      "tag": "fact",
+      "reason": "The page's own categories about where the show came from."
+    },
+    "parent_named_in": {
+      "tag": "calculated",
+      "method": "A title from lineage appears in that text. Mask it before testing a parent finder."
+    }
+  },
+  "parent_named_in": []
+}

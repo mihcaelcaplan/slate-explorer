@@ -1,0 +1,73 @@
+{
+  "id": "anne-of-green-gables",
+  "title": "Anne of Green Gables",
+  "network": "_targets",
+  "networks": [],
+  "first_release": "1972-02-20",
+  "genres": [],
+  "format": "1972 British television miniseries",
+  "wikipedia_url": "https://en.wikipedia.org/wiki/Anne_of_Green_Gables_(miniseries)",
+  "opening_text": "Anne of Green Gables is a 1972 British television miniseries directed by Joan Craft, based on the 1908 novel Anne of Green Gables by Lucy Maud Montgomery.",
+  "opening_parts": [
+    {
+      "source": "lead",
+      "words": 27,
+      "cut": false
+    }
+  ],
+  "opening_leaks": [],
+  "named_by": [
+    "bbc/anne-of-avonlea-1975-film"
+  ],
+  "page": {
+    "title": "Anne of Green Gables (miniseries)",
+    "url": "https://en.wikipedia.org/w/index.php?oldid=1384167748",
+    "revid": 1384167748,
+    "revised": "2026-11-06T23:11:44Z",
+    "fetched": "2026-12-30",
+    "dump": "2026-12-01"
+  },
+  "licence": "CC BY-SA 4.0, by the contributors to the Wikipedia page listed",
+  "changes": "Markup, links and footnotes removed. Wording unchanged. Whole sentences, except where opening_parts says a sentence was cut short.",
+  "evidence": {
+    "page": {
+      "tag": "fact",
+      "source": "https://en.wikipedia.org/w/index.php?oldid=1384167748",
+      "date": "2026-12-30",
+      "reason": "The source of every field tagged fact."
+    },
+    "title": {
+      "tag": "fact"
+    },
+    "networks": {
+      "tag": "fact"
+    },
+    "first_release": {
+      "tag": "fact"
+    },
+    "genres": {
+      "tag": "fact"
+    },
+    "format": {
+      "tag": "fact"
+    },
+    "wikipedia_url": {
+      "tag": "fact"
+    },
+    "opening_text": {
+      "tag": "fact"
+    },
+    "opening_parts": {
+      "tag": "calculated",
+      "method": "Recorded by scripts/pool/b while copying the text."
+    },
+    "opening_leaks": {
+      "tag": "calculated",
+      "method": "Word list in scripts/pool/b/parse.py."
+    },
+    "named_by": {
+      "tag": "calculated",
+      "method": "Records in this pool whose lineage names this show."
+    }
+  }
+}

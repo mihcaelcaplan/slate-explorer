@@ -1,0 +1,59 @@
+{
+  "id": "cbs--elementary",
+  "wikipedia_url": "https://en.wikipedia.org/wiki/Elementary_(TV_series)",
+  "pool_id": "cbs/elementary",
+  "first_release": "2012-09-27",
+  "seasons": 7,
+  "page_then": "article",
+  "as_of_premiere": true,
+  "revision": {
+    "revid": 514180219,
+    "date": "2012-09-23T16:08:44Z",
+    "when": "before",
+    "url": "https://en.wikipedia.org/w/index.php?oldid=514180219"
+  },
+  "premise_text": "It presents a contemporary update of Sir Arthur Conan Doyle's Sherlock Holmes detective stories set in the United States.",
+  "premise_from": "lead",
+  "premise_words": 19,
+  "opening_text": "Elementary is an upcoming American television series\nIt presents a contemporary update of Sir Arthur Conan Doyle's Sherlock Holmes detective stories set in the United States.",
+  "opening_parts": [
+    {
+      "source": "lead",
+      "words": 7,
+      "cut": true
+    },
+    {
+      "source": "lead",
+      "words": 19,
+      "cut": false
+    }
+  ],
+  "opening_words": 26,
+  "opening_leaks": [],
+  "page_words": 503,
+  "licence": "CC BY-SA 4.0, by the contributors to the Wikipedia page listed",
+  "changes": "Markup, links and footnotes removed. Wording unchanged. Whole sentences, except where opening_parts says a sentence was cut short.",
+  "evidence": {
+    "page": {
+      "tag": "fact",
+      "source": "https://en.wikipedia.org/w/index.php?oldid=514180219",
+      "date": "2026-12-30",
+      "reason": "The text as it stood at that revision."
+    },
+    "opening_text": {
+      "tag": "fact"
+    },
+    "premise_text": {
+      "tag": "fact"
+    },
+    "seasons": {
+      "tag": "fact",
+      "source": "https://en.wikipedia.org/wiki/Elementary_(TV_series)",
+      "reason": "From the pool record, as the page stands in December 2026."
+    },
+    "page_then": {
+      "tag": "calculated",
+      "method": "From the page's revision history. A page created later, or moved over from a draft, reads as 'no page yet'."
+    }
+  }
+}

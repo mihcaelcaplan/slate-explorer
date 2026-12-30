@@ -1,0 +1,220 @@
+{
+  "id": "cats-eyes",
+  "title": "Cat's Eyes",
+  "network": "amazon",
+  "networks": [
+    "TF1 (France)",
+    "Amazon Prime Video (international",
+    "season 1)",
+    "Hulu (international",
+    "season 2)"
+  ],
+  "elsewhere_first": true,
+  "first_release": "2024-11-11",
+  "last_release": null,
+  "running": true,
+  "seasons": 2,
+  "episodes": 16,
+  "genres": [
+    "Heist",
+    "Crime drama",
+    "Thriller",
+    "Mystery"
+  ],
+  "format": "French heist crime drama television series",
+  "short_description": "Mystery television series",
+  "country": [
+    "France"
+  ],
+  "language": [
+    "French"
+  ],
+  "childrens": false,
+  "animated": false,
+  "non_english": true,
+  "wikipedia_url": "https://en.wikipedia.org/wiki/Cat's_Eyes_(TV_series)",
+  "premise_text": "Cat's Eyes is set in Paris where Tamara Chamade, along with her older sister Sylia and her younger sister Alexia, lead a double life as a trio of art thieves, stealing works of art which primarily belonged to their long-missing father, Michaël Heinz, who was a famous art collector who died during a mysterious fire in his art gallery, while trying to discover the real reasons behind his disappearance. They often have to escape a special unit of the BRB, led by Quentin Chapuis, Tamara's ex-boyfriend, who is investigating the Cat's Eye case.",
+  "premise_from": "section: premise",
+  "premise_words": 93,
+  "opening_text": "Cat's Eyes is a French heist crime drama television series created by Michel Catz, and produced by Big Band Story for TF1, in association with Amazon Prime Video\nThe series, set in Paris, follows the three Chamade sisters who are art thieves trying to collect all the works belonging to their missing father.\nIt stars Camille Lou, Constance Labbé, and Claire Romain as the sisters alongside an ensemble cast.",
+  "opening_parts": [
+    {
+      "source": "lead",
+      "words": 28,
+      "cut": true
+    },
+    {
+      "source": "lead",
+      "words": 25,
+      "cut": false
+    },
+    {
+      "source": "lead",
+      "words": 16,
+      "cut": false
+    }
+  ],
+  "opening_words": 69,
+  "opening_about": true,
+  "opening_leaks": [],
+  "lineage": [
+    {
+      "kind": "based_on",
+      "title": "Cat's Eye",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Cat's_Eye_(manga)",
+      "by": [
+        "Tsukasa Hojo"
+      ],
+      "target_type": "manga",
+      "target_description": "Japanese manga series by Tsukasa Hojo",
+      "title_from": null,
+      "stated": "Cat's Eye by Tsukasa Hojo",
+      "sentence": "It is based on the 1981–85 manga series Cat's Eye by Tsukasa Hojo.",
+      "where": [
+        "infobox",
+        "lead"
+      ],
+      "sourced": false,
+      "pool_id": null,
+      "target_is_show": false
+    }
+  ],
+  "inspired_by_unsourced": [],
+  "related": [],
+  "lineage_categories": [
+    "Television shows based on manga",
+    "Live-action television shows based on comics"
+  ],
+  "page": {
+    "title": "Cat's Eyes (TV series)",
+    "url": "https://en.wikipedia.org/w/index.php?oldid=1386330453",
+    "revid": 1386330453,
+    "revised": "2026-11-17T23:53:02Z",
+    "fetched": "2026-12-30",
+    "dump": "2026-12-01"
+  },
+  "licence": "CC BY-SA 4.0, by the contributors to the Wikipedia page listed",
+  "changes": "Markup, links and footnotes removed. Wording unchanged. Whole sentences, except where opening_parts says a sentence was cut short.",
+  "evidence": {
+    "page": {
+      "tag": "fact",
+      "source": "https://en.wikipedia.org/w/index.php?oldid=1386330453",
+      "date": "2026-12-30",
+      "reason": "The source of every field tagged fact, unless it names another."
+    },
+    "title": {
+      "tag": "fact"
+    },
+    "wikipedia_url": {
+      "tag": "fact"
+    },
+    "networks": {
+      "tag": "fact"
+    },
+    "network": {
+      "tag": "fact",
+      "reason": "The infobox names TF1 (France) first; the page's categories file it under this network too."
+    },
+    "seasons": {
+      "tag": "fact"
+    },
+    "episodes": {
+      "tag": "fact"
+    },
+    "genres": {
+      "tag": "fact"
+    },
+    "running": {
+      "tag": "fact"
+    },
+    "country": {
+      "tag": "fact"
+    },
+    "language": {
+      "tag": "fact"
+    },
+    "short_description": {
+      "tag": "fact"
+    },
+    "first_release": {
+      "tag": "fact"
+    },
+    "last_release": {
+      "tag": "fact"
+    },
+    "format": {
+      "tag": "fact",
+      "reason": "The words after 'is a' or 'was a' in the first sentence of the lead."
+    },
+    "childrens": {
+      "tag": "calculated",
+      "method": "A word in the page's own Wikipedia categories, genres, format or channel."
+    },
+    "animated": {
+      "tag": "calculated",
+      "method": "A word in the page's own Wikipedia categories, genres, format or channel."
+    },
+    "elsewhere_first": {
+      "tag": "calculated",
+      "method": "True when the infobox lists a network outside this pool before ours: a co-production, or a show that moved here."
+    },
+    "non_english": {
+      "tag": "calculated",
+      "method": "True when the infobox names languages and English is not one of them."
+    },
+    "premise_text": {
+      "tag": "fact"
+    },
+    "opening_text": {
+      "tag": "fact",
+      "reason": "Copied from the page; which sentences, and where the first is cut, is decided by the word rules in scripts/pool/b/parse.py."
+    },
+    "premise_from": {
+      "tag": "calculated",
+      "method": "Recorded by scripts/pool/b while copying the text."
+    },
+    "premise_words": {
+      "tag": "calculated",
+      "method": "Recorded by scripts/pool/b while copying the text."
+    },
+    "opening_parts": {
+      "tag": "calculated",
+      "method": "Recorded by scripts/pool/b while copying the text."
+    },
+    "opening_words": {
+      "tag": "calculated",
+      "method": "Recorded by scripts/pool/b while copying the text."
+    },
+    "opening_about": {
+      "tag": "calculated",
+      "method": "Recorded by scripts/pool/b while copying the text."
+    },
+    "opening_leaks": {
+      "tag": "calculated",
+      "method": "Recorded by scripts/pool/b while copying the text."
+    },
+    "lineage": {
+      "tag": "fact",
+      "reason": "Only links the infobox or lead states, or a footnoted 'inspired by' further down; each entry carries the words that state it."
+    },
+    "inspired_by_unsourced": {
+      "tag": "fact",
+      "reason": "The lead says 'inspired by' without a footnote, so it is kept out of lineage."
+    },
+    "related": {
+      "tag": "fact",
+      "reason": "Infobox 'related' and 'followed by': Wikipedia gives no direction, so these are not parents."
+    },
+    "lineage_categories": {
+      "tag": "fact",
+      "reason": "The page's own categories about where the show came from."
+    },
+    "parent_named_in": {
+      "tag": "calculated",
+      "method": "A title from lineage appears in that text. Mask it before testing a parent finder."
+    }
+  },
+  "parent_named_in": [
+    "premise_text"
+  ]
+}

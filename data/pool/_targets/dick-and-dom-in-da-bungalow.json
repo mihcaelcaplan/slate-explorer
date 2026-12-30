@@ -1,0 +1,85 @@
+{
+  "id": "dick-and-dom-in-da-bungalow",
+  "title": "Dick & Dom in da Bungalow",
+  "network": "_targets",
+  "networks": [
+    "CBBC",
+    "BBC One",
+    "BBC Two"
+  ],
+  "first_release": "2002-08-31",
+  "genres": [
+    "Children's"
+  ],
+  "format": "British children's television series",
+  "wikipedia_url": "https://en.wikipedia.org/wiki/Dick_&_Dom_in_da_Bungalow",
+  "opening_text": "Dick & Dom in da Bungalow is a British children's television series presented by the duo Dick and Dom (Richard McCourt and Dominic Wood).\nDick & Dom in da Bungalow is a children's television show presented by the duo Dick and Dom (Richard McCourt and Dominic Wood).",
+  "opening_parts": [
+    {
+      "source": "lead",
+      "words": 24,
+      "cut": false
+    },
+    {
+      "source": "section: premise",
+      "words": 23,
+      "cut": false
+    }
+  ],
+  "opening_leaks": [],
+  "named_by": [
+    "bbc/diddy-movies",
+    "bbc/diddy-tv"
+  ],
+  "page": {
+    "title": "Dick & Dom in da Bungalow",
+    "url": "https://en.wikipedia.org/w/index.php?oldid=1389003869",
+    "revid": 1389003869,
+    "revised": "2026-12-01T08:09:22Z",
+    "fetched": "2026-12-30",
+    "dump": "2026-12-01"
+  },
+  "licence": "CC BY-SA 4.0, by the contributors to the Wikipedia page listed",
+  "changes": "Markup, links and footnotes removed. Wording unchanged. Whole sentences, except where opening_parts says a sentence was cut short.",
+  "evidence": {
+    "page": {
+      "tag": "fact",
+      "source": "https://en.wikipedia.org/w/index.php?oldid=1389003869",
+      "date": "2026-12-30",
+      "reason": "The source of every field tagged fact."
+    },
+    "title": {
+      "tag": "fact"
+    },
+    "networks": {
+      "tag": "fact"
+    },
+    "first_release": {
+      "tag": "fact"
+    },
+    "genres": {
+      "tag": "fact"
+    },
+    "format": {
+      "tag": "fact"
+    },
+    "wikipedia_url": {
+      "tag": "fact"
+    },
+    "opening_text": {
+      "tag": "fact"
+    },
+    "opening_parts": {
+      "tag": "calculated",
+      "method": "Recorded by scripts/pool/b while copying the text."
+    },
+    "opening_leaks": {
+      "tag": "calculated",
+      "method": "Word list in scripts/pool/b/parse.py."
+    },
+    "named_by": {
+      "tag": "calculated",
+      "method": "Records in this pool whose lineage names this show."
+    }
+  }
+}

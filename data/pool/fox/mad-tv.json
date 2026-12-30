@@ -1,0 +1,225 @@
+{
+  "id": "mad-tv",
+  "title": "Mad TV",
+  "network": "fox",
+  "networks": [
+    "Fox"
+  ],
+  "first_release": "1995-10-14",
+  "last_release": "2009-05-16",
+  "running": false,
+  "seasons": 14,
+  "episodes": 321,
+  "genres": [
+    "Sketch comedy",
+    "Parody",
+    "Satire"
+  ],
+  "format": "American sketch comedy television series",
+  "childrens": false,
+  "animated": false,
+  "non_english": false,
+  "wikipedia_url": "https://en.wikipedia.org/wiki/Mad_TV",
+  "premise_text": "Many of its sketches featured the show's cast members playing recurring original characters and doing celebrity impressions.",
+  "premise_from": "lead",
+  "premise_words": 17,
+  "opening_text": "Mad TV (stylized as MADtv) is an American sketch comedy television series created by David Salzman, Fax Bahr, and Adam Small.\nMany of its sketches featured the show's cast members playing recurring original characters and doing celebrity impressions.",
+  "opening_parts": [
+    {
+      "source": "lead",
+      "words": 21,
+      "cut": false
+    },
+    {
+      "source": "lead",
+      "words": 17,
+      "cut": false
+    }
+  ],
+  "opening_words": 38,
+  "opening_about": true,
+  "opening_leaks": [],
+  "lineage": [
+    {
+      "kind": "based_on",
+      "title": "Mad",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Mad_(magazine)",
+      "by": [
+        "EC Comics"
+      ],
+      "target_type": null,
+      "stated": "Mad by EC Comics",
+      "sentence": "Loosely based on the humor magazine Mad, Mad TV's pre-taped satirical sketches were primarily parodies of popular culture and occasionally politics.",
+      "where": [
+        "infobox",
+        "lead"
+      ],
+      "sourced": false,
+      "target_is_show": false,
+      "pool_id": null
+    }
+  ],
+  "inspired_by_unsourced": [],
+  "related": [
+    {
+      "title": "Mad",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Mad_(TV_series)",
+      "note": "2010–2013",
+      "field": "related",
+      "stated": "Mad (2010–2013)",
+      "pool_id": null
+    }
+  ],
+  "lineage_categories": [
+    "American television series revived after cancellation",
+    "Television shows based on DC Comics",
+    "Television shows based on magazines"
+  ],
+  "page": {
+    "title": "Mad TV",
+    "url": "https://en.wikipedia.org/w/index.php?oldid=1387291852",
+    "revid": 1387291852,
+    "revised": "2026-11-23T08:37:49Z",
+    "fetched": "2026-12-30",
+    "dump": "enwiki-20261201"
+  },
+  "licence": "CC BY-SA 4.0, by the contributors to the Wikipedia page listed",
+  "changes": "Markup, links and footnotes removed. Wording unchanged. Whole sentences, except where opening_parts says a sentence was cut short.",
+  "evidence": {
+    "title": {
+      "tag": "fact",
+      "source": "https://en.wikipedia.org/w/index.php?oldid=1387291852",
+      "date": "2026-12-30"
+    },
+    "wikipedia_url": {
+      "tag": "fact",
+      "source": "https://en.wikipedia.org/w/index.php?oldid=1387291852",
+      "date": "2026-12-30"
+    },
+    "networks": {
+      "tag": "fact",
+      "source": "https://en.wikipedia.org/w/index.php?oldid=1387291852",
+      "date": "2026-12-30"
+    },
+    "network": {
+      "tag": "fact",
+      "source": "https://en.wikipedia.org/w/index.php?oldid=1387291852",
+      "date": "2026-12-30"
+    },
+    "seasons": {
+      "tag": "fact",
+      "source": "https://en.wikipedia.org/w/index.php?oldid=1387291852",
+      "date": "2026-12-30"
+    },
+    "episodes": {
+      "tag": "fact",
+      "source": "https://en.wikipedia.org/w/index.php?oldid=1387291852",
+      "date": "2026-12-30"
+    },
+    "genres": {
+      "tag": "fact",
+      "source": "https://en.wikipedia.org/w/index.php?oldid=1387291852",
+      "date": "2026-12-30"
+    },
+    "running": {
+      "tag": "fact",
+      "source": "https://en.wikipedia.org/w/index.php?oldid=1387291852",
+      "date": "2026-12-30"
+    },
+    "first_release": {
+      "tag": "fact",
+      "source": "https://en.wikipedia.org/w/index.php?oldid=1387291852",
+      "date": "2026-12-30"
+    },
+    "last_release": {
+      "tag": "fact",
+      "source": "https://en.wikipedia.org/w/index.php?oldid=1387291852",
+      "date": "2026-12-30"
+    },
+    "format": {
+      "tag": "fact",
+      "source": "https://en.wikipedia.org/w/index.php?oldid=1387291852",
+      "date": "2026-12-30",
+      "reason": "The words after 'is a' or 'was a' in the first sentence of the lead."
+    },
+    "childrens": {
+      "tag": "calculated",
+      "method": "A word in the page's own Wikipedia categories, genres or format."
+    },
+    "animated": {
+      "tag": "calculated",
+      "method": "A word in the page's own Wikipedia categories, genres or format."
+    },
+    "non_english": {
+      "tag": "calculated",
+      "method": "True when the infobox names languages and English is not one of them."
+    },
+    "premise_text": {
+      "tag": "fact",
+      "source": "https://en.wikipedia.org/w/index.php?oldid=1387291852",
+      "date": "2026-12-30"
+    },
+    "opening_text": {
+      "tag": "fact",
+      "source": "https://en.wikipedia.org/w/index.php?oldid=1387291852",
+      "date": "2026-12-30",
+      "reason": "Copied from the page; which sentences, and where the first is cut, is decided by the word rules in scripts/pool/a/parse.py."
+    },
+    "premise_from": {
+      "tag": "calculated",
+      "method": "Recorded by scripts/pool/a while copying the text."
+    },
+    "premise_words": {
+      "tag": "calculated",
+      "method": "Recorded by scripts/pool/a while copying the text."
+    },
+    "opening_parts": {
+      "tag": "calculated",
+      "method": "Recorded by scripts/pool/a while copying the text."
+    },
+    "opening_words": {
+      "tag": "calculated",
+      "method": "Recorded by scripts/pool/a while copying the text."
+    },
+    "opening_about": {
+      "tag": "calculated",
+      "method": "Recorded by scripts/pool/a while copying the text."
+    },
+    "opening_leaks": {
+      "tag": "calculated",
+      "method": "Recorded by scripts/pool/a while copying the text."
+    },
+    "lineage": {
+      "tag": "fact",
+      "source": "https://en.wikipedia.org/w/index.php?oldid=1387291852",
+      "date": "2026-12-30",
+      "reason": "Only links the infobox or lead states; each entry carries the words that state it.",
+      "also": "target_is_show and pool_id are calculated: the target page has a television series infobox; it is in pool A, pool B or the roster."
+    },
+    "related": {
+      "tag": "fact",
+      "source": "https://en.wikipedia.org/w/index.php?oldid=1387291852",
+      "date": "2026-12-30",
+      "reason": "Infobox 'related' and 'followed by': Wikipedia gives no direction, so these are not parents."
+    },
+    "inspired_by_unsourced": {
+      "tag": "fact",
+      "source": "https://en.wikipedia.org/w/index.php?oldid=1387291852",
+      "date": "2026-12-30",
+      "reason": "The lead says 'inspired by' without a footnote, so it is kept out of lineage."
+    },
+    "lineage_categories": {
+      "tag": "fact",
+      "source": "https://en.wikipedia.org/w/index.php?oldid=1387291852",
+      "date": "2026-12-30",
+      "reason": "The page's own categories about where the show came from."
+    },
+    "parent_named_in": {
+      "tag": "calculated",
+      "method": "A title from lineage appears in that text. Mask it before testing a parent finder."
+    }
+  },
+  "parent_named_in": [
+    "opening_text"
+  ]
+}

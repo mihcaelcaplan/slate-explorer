@@ -1,0 +1,676 @@
+{
+ "evidence": {
+  "tag": "calculated",
+  "method": "Synthetic taste sets, no person's marks. Half of each set liked, half hidden, 10 random halves; sequels, spin-offs and related pages of liked shows left out. Random: the average for a draw from shows sharing a genre with the liked half."
+ },
+ "built_on": "Stand-in vectors for 5,514 shows, made from scripts/twists/model.npz while the maps lane builds the full pool. To be rerun on the real file.",
+ "tuning": "The weight of genres was chosen (from 0.2, 0.3, 0.4, 0.6 and 0.8) on pairs of shows by the same maker, some of them in these sets, so the maker rows flatter it a little.",
+ "reading": "closest is what the app uses; text_only leaves genres out; middle measures from the average of the liked shows.",
+ "pool": 5514,
+ "dims": 128,
+ "maker": {
+  "sets": 46,
+  "shows": 241,
+  "share_of_hidden_found": {
+   "closest": {
+    "top_20": 0.027,
+    "top_50": 0.101
+   },
+   "text_only": {
+    "top_20": 0.025,
+    "top_50": 0.053
+   },
+   "middle": {
+    "top_20": 0.057,
+    "top_50": 0.13
+   },
+   "random": {
+    "top_20": 0.007,
+    "top_50": 0.018
+   }
+  },
+  "sets_with_no_hit_in_top_50": 25,
+  "same_genre_shows": 2549,
+  "tighter_than_random_sets": 0.842,
+  "each": [
+   {
+    "set": "credited to Aitor Gabilondo",
+    "shows": 5,
+    "closest_top_20": 0,
+    "closest_top_50": 0,
+    "random_top_50": 0.006,
+    "tighter_than": 0.975
+   },
+   {
+    "set": "credited to Alan Plater",
+    "shows": 4,
+    "closest_top_20": 0.154,
+    "closest_top_50": 0.154,
+    "random_top_50": 0.021,
+    "tighter_than": 0.585
+   },
+   {
+    "set": "credited to Amy Sherman-Palladino",
+    "shows": 4,
+    "closest_top_20": 0,
+    "closest_top_50": 0,
+    "random_top_50": 0.018,
+    "tighter_than": 0.725
+   },
+   {
+    "set": "credited to Ben Elton",
+    "shows": 8,
+    "closest_top_20": 0,
+    "closest_top_50": 0.111,
+    "random_top_50": 0.019,
+    "tighter_than": 0.745
+   },
+   {
+    "set": "credited to Bob Larbey",
+    "shows": 4,
+    "closest_top_20": 0,
+    "closest_top_50": 0,
+    "random_top_50": 0.018,
+    "tighter_than": 0.96
+   },
+   {
+    "set": "credited to Brad Falchuk",
+    "shows": 4,
+    "closest_top_20": 0,
+    "closest_top_50": 0,
+    "random_top_50": 0.01,
+    "tighter_than": 0.425
+   },
+   {
+    "set": "credited to Bruce Helford",
+    "shows": 4,
+    "closest_top_20": 0.05,
+    "closest_top_50": 0.55,
+    "random_top_50": 0.021,
+    "tighter_than": 0.995
+   },
+   {
+    "set": "credited to Bryan Fuller",
+    "shows": 4,
+    "closest_top_20": 0,
+    "closest_top_50": 0,
+    "random_top_50": 0.014,
+    "tighter_than": 0.785
+   },
+   {
+    "set": "credited to Charlie Brooker",
+    "shows": 4,
+    "closest_top_20": 0,
+    "closest_top_50": 0.2,
+    "random_top_50": 0.018,
+    "tighter_than": 0.96
+   },
+   {
+    "set": "credited to Chuck Lorre",
+    "shows": 5,
+    "closest_top_20": 0.2,
+    "closest_top_50": 0.3,
+    "random_top_50": 0.021,
+    "tighter_than": 0.94
+   },
+   {
+    "set": "credited to Danny Brocklehurst",
+    "shows": 8,
+    "closest_top_20": 0,
+    "closest_top_50": 0.025,
+    "random_top_50": 0.013,
+    "tighter_than": 0.98
+   },
+   {
+    "set": "credited to Darren Star",
+    "shows": 4,
+    "closest_top_20": 0,
+    "closest_top_50": 0.1,
+    "random_top_50": 0.02,
+    "tighter_than": 0.99
+   },
+   {
+    "set": "credited to Dave Filoni",
+    "shows": 4,
+    "closest_top_20": 0.3,
+    "closest_top_50": 0.4,
+    "random_top_50": 0.029,
+    "tighter_than": 0.985
+   },
+   {
+    "set": "credited to David Croft",
+    "shows": 5,
+    "closest_top_20": 0,
+    "closest_top_50": 0,
+    "random_top_50": 0.021,
+    "tighter_than": 0.93
+   },
+   {
+    "set": "credited to David E. Kelley",
+    "shows": 10,
+    "closest_top_20": 0,
+    "closest_top_50": 0,
+    "random_top_50": 0.01,
+    "tighter_than": 0.98
+   },
+   {
+    "set": "credited to Debbie Horsfield",
+    "shows": 4,
+    "closest_top_20": 0,
+    "closest_top_50": 0,
+    "random_top_50": 0.007,
+    "tighter_than": 0.905
+   },
+   {
+    "set": "credited to Dennis Potter",
+    "shows": 4,
+    "closest_top_20": 0,
+    "closest_top_50": 0,
+    "random_top_50": 0.02,
+    "tighter_than": 0.515
+   },
+   {
+    "set": "credited to Dick Wolf",
+    "shows": 4,
+    "closest_top_20": 0,
+    "closest_top_50": 0.45,
+    "random_top_50": 0.046,
+    "tighter_than": 1
+   },
+   {
+    "set": "credited to George Kay",
+    "shows": 8,
+    "closest_top_20": 0,
+    "closest_top_50": 0,
+    "random_top_50": 0.02,
+    "tighter_than": 1
+   },
+   {
+    "set": "credited to Greg Berlanti",
+    "shows": 4,
+    "closest_top_20": 0,
+    "closest_top_50": 0,
+    "random_top_50": 0.01,
+    "tighter_than": 0.44
+   },
+   {
+    "set": "credited to Greg Daniels",
+    "shows": 4,
+    "closest_top_20": 0,
+    "closest_top_50": 0.15,
+    "random_top_50": 0.02,
+    "tighter_than": 0.785
+   },
+   {
+    "set": "credited to Jack Thorne",
+    "shows": 11,
+    "closest_top_20": 0.025,
+    "closest_top_50": 0.175,
+    "random_top_50": 0.013,
+    "tighter_than": 0.96
+   },
+   {
+    "set": "credited to Jim Field Smith",
+    "shows": 5,
+    "closest_top_20": 0,
+    "closest_top_50": 0,
+    "random_top_50": 0,
+    "tighter_than": 1
+   },
+   {
+    "set": "credited to Jimmy McGovern",
+    "shows": 9,
+    "closest_top_20": 0,
+    "closest_top_50": 0.083,
+    "random_top_50": 0.019,
+    "tighter_than": 0.92
+   },
+   {
+    "set": "credited to John Sullivan",
+    "shows": 4,
+    "closest_top_20": 0,
+    "closest_top_50": 0,
+    "random_top_50": 0.021,
+    "tighter_than": 0.785
+   },
+   {
+    "set": "credited to Josh Schwartz",
+    "shows": 4,
+    "closest_top_20": 0,
+    "closest_top_50": 0,
+    "random_top_50": 0.034,
+    "tighter_than": 0.925
+   },
+   {
+    "set": "credited to Kurt Sutter",
+    "shows": 4,
+    "closest_top_20": 0,
+    "closest_top_50": 0,
+    "random_top_50": 0.022,
+    "tighter_than": 0.84
+   },
+   {
+    "set": "credited to Laurence Marks",
+    "shows": 4,
+    "closest_top_20": 0,
+    "closest_top_50": 0,
+    "random_top_50": 0.02,
+    "tighter_than": 0.63
+   },
+   {
+    "set": "credited to Lynda La Plante",
+    "shows": 4,
+    "closest_top_20": 0,
+    "closest_top_50": 0,
+    "random_top_50": 0.027,
+    "tighter_than": 0.995
+   },
+   {
+    "set": "credited to Manolo Caro",
+    "shows": 4,
+    "closest_top_20": 0,
+    "closest_top_50": 0.25,
+    "random_top_50": 0.007,
+    "tighter_than": 0.99
+   },
+   {
+    "set": "credited to Matt Nix",
+    "shows": 4,
+    "closest_top_20": 0,
+    "closest_top_50": 0,
+    "random_top_50": 0.014,
+    "tighter_than": 0.96
+   },
+   {
+    "set": "credited to Matthew Graham",
+    "shows": 4,
+    "closest_top_20": 0,
+    "closest_top_50": 0,
+    "random_top_50": 0,
+    "tighter_than": 0.445
+   },
+   {
+    "set": "credited to Maurice Gran",
+    "shows": 4,
+    "closest_top_20": 0,
+    "closest_top_50": 0,
+    "random_top_50": 0.02,
+    "tighter_than": 0.63
+   },
+   {
+    "set": "credited to Mick Ford",
+    "shows": 4,
+    "closest_top_20": 0,
+    "closest_top_50": 0,
+    "random_top_50": 0.011,
+    "tighter_than": 0.785
+   },
+   {
+    "set": "credited to Mike Flanagan",
+    "shows": 6,
+    "closest_top_20": 0,
+    "closest_top_50": 0.179,
+    "random_top_50": 0.025,
+    "tighter_than": 0.995
+   },
+   {
+    "set": "credited to Neeraj Pandey",
+    "shows": 5,
+    "closest_top_20": 0,
+    "closest_top_50": 0.333,
+    "random_top_50": 0.024,
+    "tighter_than": 1
+   },
+   {
+    "set": "credited to Paul Abbott",
+    "shows": 7,
+    "closest_top_20": 0,
+    "closest_top_50": 0,
+    "random_top_50": 0.009,
+    "tighter_than": 0.56
+   },
+   {
+    "set": "credited to Paula Milne",
+    "shows": 5,
+    "closest_top_20": 0,
+    "closest_top_50": 0,
+    "random_top_50": 0.016,
+    "tighter_than": 0.505
+   },
+   {
+    "set": "credited to Richard Curtis",
+    "shows": 5,
+    "closest_top_20": 0,
+    "closest_top_50": 0.3,
+    "random_top_50": 0.021,
+    "tighter_than": 0.915
+   },
+   {
+    "set": "credited to Ricky Gervais",
+    "shows": 4,
+    "closest_top_20": 0.45,
+    "closest_top_50": 0.45,
+    "random_top_50": 0.021,
+    "tighter_than": 0.85
+   },
+   {
+    "set": "credited to Roy Clarke",
+    "shows": 8,
+    "closest_top_20": 0,
+    "closest_top_50": 0.025,
+    "random_top_50": 0.018,
+    "tighter_than": 0.985
+   },
+   {
+    "set": "credited to Ryan Murphy",
+    "shows": 8,
+    "closest_top_20": 0,
+    "closest_top_50": 0,
+    "random_top_50": 0.009,
+    "tighter_than": 0.73
+   },
+   {
+    "set": "credited to Sally Wainwright",
+    "shows": 5,
+    "closest_top_20": 0,
+    "closest_top_50": 0,
+    "random_top_50": 0.004,
+    "tighter_than": 0.98
+   },
+   {
+    "set": "credited to Stephen Poliakoff",
+    "shows": 4,
+    "closest_top_20": 0,
+    "closest_top_50": 0.214,
+    "random_top_50": 0.043,
+    "tighter_than": 0.99
+   },
+   {
+    "set": "credited to Steven Knight",
+    "shows": 7,
+    "closest_top_20": 0,
+    "closest_top_50": 0.033,
+    "random_top_50": 0.02,
+    "tighter_than": 0.795
+   },
+   {
+    "set": "credited to Taylor Sheridan",
+    "shows": 7,
+    "closest_top_20": 0.043,
+    "closest_top_50": 0.174,
+    "random_top_50": 0.01,
+    "tighter_than": 0.955
+   }
+  ]
+ },
+ "critic": {
+  "sets": 4,
+  "shows": 20,
+  "share_of_hidden_found": {
+   "closest": {
+    "top_20": 0.038,
+    "top_50": 0.083
+   },
+   "text_only": {
+    "top_20": 0.025,
+    "top_50": 0.1
+   },
+   "middle": {
+    "top_20": 0,
+    "top_50": 0.05
+   },
+   "random": {
+    "top_20": 0.005,
+    "top_50": 0.012
+   }
+  },
+  "sets_with_no_hit_in_top_50": 2,
+  "same_genre_shows": 3953,
+  "tighter_than_random_sets": 0.889,
+  "each": [
+   {
+    "set": "critics link Industry and 4 more",
+    "shows": 5,
+    "closest_top_20": 0.15,
+    "closest_top_50": 0.3,
+    "random_top_50": 0.01,
+    "tighter_than": 0.98
+   },
+   {
+    "set": "critics link Slow Horses and 3 more",
+    "shows": 4,
+    "closest_top_20": 0,
+    "closest_top_50": 0,
+    "random_top_50": 0.015,
+    "tighter_than": 0.795
+   },
+   {
+    "set": "critics link Severance and 5 more",
+    "shows": 6,
+    "closest_top_20": 0,
+    "closest_top_50": 0.033,
+    "random_top_50": 0.01,
+    "tighter_than": 0.805
+   },
+   {
+    "set": "critics link The Last of Us and 4 more",
+    "shows": 5,
+    "closest_top_20": 0,
+    "closest_top_50": 0,
+    "random_top_50": 0.012,
+    "tighter_than": 0.975
+   }
+  ]
+ },
+ "mixed": {
+  "sets": 23,
+  "shows": 241,
+  "share_of_hidden_found": {
+   "closest": {
+    "top_20": 0.019,
+    "top_50": 0.069
+   },
+   "text_only": {
+    "top_20": 0.021,
+    "top_50": 0.037
+   },
+   "middle": {
+    "top_20": 0.019,
+    "top_50": 0.053
+   },
+   "random": {
+    "top_20": 0.005,
+    "top_50": 0.012
+   }
+  },
+  "sets_with_no_hit_in_top_50": 12,
+  "same_genre_shows": 3641,
+  "tighter_than_random_sets": 0.871,
+  "each": [
+   {
+    "set": "credited to Aitor Gabilondo + Alan Plater",
+    "shows": 9,
+    "closest_top_20": 0.086,
+    "closest_top_50": 0.086,
+    "random_top_50": 0.007,
+    "tighter_than": 0.925
+   },
+   {
+    "set": "credited to Amy Sherman-Palladino + Ben Elton",
+    "shows": 12,
+    "closest_top_20": 0.02,
+    "closest_top_50": 0.041,
+    "random_top_50": 0.017,
+    "tighter_than": 0.87
+   },
+   {
+    "set": "credited to Bob Larbey + Brad Falchuk",
+    "shows": 8,
+    "closest_top_20": 0,
+    "closest_top_50": 0,
+    "random_top_50": 0.013,
+    "tighter_than": 0.56
+   },
+   {
+    "set": "credited to Bruce Helford + Bryan Fuller",
+    "shows": 8,
+    "closest_top_20": 0.05,
+    "closest_top_50": 0.225,
+    "random_top_50": 0.01,
+    "tighter_than": 0.96
+   },
+   {
+    "set": "credited to Charlie Brooker + Chuck Lorre",
+    "shows": 9,
+    "closest_top_20": 0.125,
+    "closest_top_50": 0.175,
+    "random_top_50": 0.018,
+    "tighter_than": 0.885
+   },
+   {
+    "set": "credited to Danny Brocklehurst + Darren Star",
+    "shows": 12,
+    "closest_top_20": 0,
+    "closest_top_50": 0,
+    "random_top_50": 0.009,
+    "tighter_than": 0.83
+   },
+   {
+    "set": "credited to Dave Filoni + David Croft",
+    "shows": 9,
+    "closest_top_20": 0,
+    "closest_top_50": 0.125,
+    "random_top_50": 0.014,
+    "tighter_than": 0.955
+   },
+   {
+    "set": "credited to David E. Kelley + Debbie Horsfield",
+    "shows": 14,
+    "closest_top_20": 0,
+    "closest_top_50": 0,
+    "random_top_50": 0.01,
+    "tighter_than": 0.99
+   },
+   {
+    "set": "credited to Dennis Potter + Dick Wolf",
+    "shows": 8,
+    "closest_top_20": 0.057,
+    "closest_top_50": 0.143,
+    "random_top_50": 0.019,
+    "tighter_than": 0.985
+   },
+   {
+    "set": "credited to George Kay + Greg Berlanti",
+    "shows": 12,
+    "closest_top_20": 0,
+    "closest_top_50": 0,
+    "random_top_50": 0.01,
+    "tighter_than": 1
+   },
+   {
+    "set": "credited to Greg Daniels + Jack Thorne",
+    "shows": 15,
+    "closest_top_20": 0,
+    "closest_top_50": 0.081,
+    "random_top_50": 0.009,
+    "tighter_than": 0.92
+   },
+   {
+    "set": "credited to Jim Field Smith + Jimmy McGovern",
+    "shows": 14,
+    "closest_top_20": 0,
+    "closest_top_50": 0.182,
+    "random_top_50": 0.013,
+    "tighter_than": 1
+   },
+   {
+    "set": "credited to John Sullivan + Josh Schwartz",
+    "shows": 8,
+    "closest_top_20": 0,
+    "closest_top_50": 0,
+    "random_top_50": 0.015,
+    "tighter_than": 0.87
+   },
+   {
+    "set": "credited to Kurt Sutter + Laurence Marks",
+    "shows": 8,
+    "closest_top_20": 0,
+    "closest_top_50": 0,
+    "random_top_50": 0.01,
+    "tighter_than": 0.55
+   },
+   {
+    "set": "credited to Lynda La Plante + Manolo Caro",
+    "shows": 8,
+    "closest_top_20": 0,
+    "closest_top_50": 0,
+    "random_top_50": 0.014,
+    "tighter_than": 0.505
+   },
+   {
+    "set": "credited to Matt Nix + Matthew Graham",
+    "shows": 8,
+    "closest_top_20": 0,
+    "closest_top_50": 0,
+    "random_top_50": 0.008,
+    "tighter_than": 0.83
+   },
+   {
+    "set": "credited to Maurice Gran + Mick Ford",
+    "shows": 8,
+    "closest_top_20": 0,
+    "closest_top_50": 0,
+    "random_top_50": 0.01,
+    "tighter_than": 0.865
+   },
+   {
+    "set": "credited to Mike Flanagan + Neeraj Pandey",
+    "shows": 11,
+    "closest_top_20": 0,
+    "closest_top_50": 0,
+    "random_top_50": 0.016,
+    "tighter_than": 0.93
+   },
+   {
+    "set": "credited to Paul Abbott + Paula Milne",
+    "shows": 12,
+    "closest_top_20": 0,
+    "closest_top_50": 0,
+    "random_top_50": 0.009,
+    "tighter_than": 0.94
+   },
+   {
+    "set": "credited to Richard Curtis + Ricky Gervais",
+    "shows": 9,
+    "closest_top_20": 0.032,
+    "closest_top_50": 0.258,
+    "random_top_50": 0.021,
+    "tighter_than": 0.795
+   },
+   {
+    "set": "credited to Roy Clarke + Ryan Murphy",
+    "shows": 16,
+    "closest_top_20": 0,
+    "closest_top_50": 0,
+    "random_top_50": 0.01,
+    "tighter_than": 0.94
+   },
+   {
+    "set": "credited to Sally Wainwright + Stephen Poliakoff",
+    "shows": 9,
+    "closest_top_20": 0.057,
+    "closest_top_50": 0.229,
+    "random_top_50": 0.009,
+    "tighter_than": 0.99
+   },
+   {
+    "set": "credited to Steven Knight + Taylor Sheridan",
+    "shows": 14,
+    "closest_top_20": 0,
+    "closest_top_50": 0.045,
+    "random_top_50": 0.014,
+    "tighter_than": 0.945
+   }
+  ]
+ }
+}

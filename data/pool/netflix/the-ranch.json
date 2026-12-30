@@ -1,0 +1,182 @@
+{
+  "id": "the-ranch",
+  "title": "The Ranch",
+  "network": "netflix",
+  "networks": [
+    "Netflix"
+  ],
+  "elsewhere_first": false,
+  "first_release": "2016-04-01",
+  "last_release": "2020-01-24",
+  "running": false,
+  "seasons": 4,
+  "episodes": 80,
+  "genres": [
+    "Sitcom",
+    "Comedy drama"
+  ],
+  "format": "American television sitcom",
+  "short_description": "2016 American sitcom",
+  "country": [
+    "United States"
+  ],
+  "language": [
+    "English"
+  ],
+  "childrens": false,
+  "animated": false,
+  "non_english": false,
+  "wikipedia_url": "https://en.wikipedia.org/wiki/The_Ranch",
+  "premise_text": "The show takes place on Iron River Ranch, near the fictitious small town of Garrison, Colorado (population 512, as displayed on a sign in the opening credits). Dialogue places the town in southwestern Colorado (near the real town of Ouray, Colorado), about a six hour drive from Denver. The series details the life of the Bennetts, a dysfunctional family consisting of brothers Colt and Rooster, their father Beau, and their mother Maggie who owns the local bar.",
+  "premise_from": "section: premise",
+  "premise_words": 77,
+  "opening_text": "The Ranch is an American television sitcom created by Don Reo and Jim Patterson.\nIt also starred Debra Winger as their mother Maggie, a local bar owner, and Elisha Cuthbert as Colt's love interest Abby, a local schoolteacher.",
+  "opening_parts": [
+    {
+      "source": "lead",
+      "words": 14,
+      "cut": false
+    },
+    {
+      "source": "lead",
+      "words": 24,
+      "cut": false
+    }
+  ],
+  "opening_words": 38,
+  "opening_about": true,
+  "opening_leaks": [],
+  "lineage": [],
+  "inspired_by_unsourced": [],
+  "related": [],
+  "lineage_categories": [],
+  "page": {
+    "title": "The Ranch",
+    "url": "https://en.wikipedia.org/w/index.php?oldid=1388546580",
+    "revid": 1388546580,
+    "revised": "2026-11-28T18:36:00Z",
+    "fetched": "2026-12-30",
+    "dump": "2026-12-01"
+  },
+  "licence": "CC BY-SA 4.0, by the contributors to the Wikipedia page listed",
+  "changes": "Markup, links and footnotes removed. Wording unchanged. Whole sentences, except where opening_parts says a sentence was cut short.",
+  "evidence": {
+    "page": {
+      "tag": "fact",
+      "source": "https://en.wikipedia.org/w/index.php?oldid=1388546580",
+      "date": "2026-12-30",
+      "reason": "The source of every field tagged fact, unless it names another."
+    },
+    "title": {
+      "tag": "fact"
+    },
+    "wikipedia_url": {
+      "tag": "fact"
+    },
+    "networks": {
+      "tag": "fact"
+    },
+    "network": {
+      "tag": "fact"
+    },
+    "seasons": {
+      "tag": "fact"
+    },
+    "episodes": {
+      "tag": "fact"
+    },
+    "genres": {
+      "tag": "fact"
+    },
+    "running": {
+      "tag": "fact"
+    },
+    "country": {
+      "tag": "fact"
+    },
+    "language": {
+      "tag": "fact"
+    },
+    "short_description": {
+      "tag": "fact"
+    },
+    "first_release": {
+      "tag": "fact"
+    },
+    "last_release": {
+      "tag": "fact"
+    },
+    "format": {
+      "tag": "fact",
+      "reason": "The words after 'is a' or 'was a' in the first sentence of the lead."
+    },
+    "childrens": {
+      "tag": "calculated",
+      "method": "A word in the page's own Wikipedia categories, genres, format or channel."
+    },
+    "animated": {
+      "tag": "calculated",
+      "method": "A word in the page's own Wikipedia categories, genres, format or channel."
+    },
+    "elsewhere_first": {
+      "tag": "calculated",
+      "method": "True when the infobox lists a network outside this pool before ours: a co-production, or a show that moved here."
+    },
+    "non_english": {
+      "tag": "calculated",
+      "method": "True when the infobox names languages and English is not one of them."
+    },
+    "premise_text": {
+      "tag": "fact"
+    },
+    "opening_text": {
+      "tag": "fact",
+      "reason": "Copied from the page; which sentences, and where the first is cut, is decided by the word rules in scripts/pool/b/parse.py."
+    },
+    "premise_from": {
+      "tag": "calculated",
+      "method": "Recorded by scripts/pool/b while copying the text."
+    },
+    "premise_words": {
+      "tag": "calculated",
+      "method": "Recorded by scripts/pool/b while copying the text."
+    },
+    "opening_parts": {
+      "tag": "calculated",
+      "method": "Recorded by scripts/pool/b while copying the text."
+    },
+    "opening_words": {
+      "tag": "calculated",
+      "method": "Recorded by scripts/pool/b while copying the text."
+    },
+    "opening_about": {
+      "tag": "calculated",
+      "method": "Recorded by scripts/pool/b while copying the text."
+    },
+    "opening_leaks": {
+      "tag": "calculated",
+      "method": "Recorded by scripts/pool/b while copying the text."
+    },
+    "lineage": {
+      "tag": "fact",
+      "reason": "Only links the infobox or lead states, or a footnoted 'inspired by' further down; each entry carries the words that state it."
+    },
+    "inspired_by_unsourced": {
+      "tag": "fact",
+      "reason": "The lead says 'inspired by' without a footnote, so it is kept out of lineage."
+    },
+    "related": {
+      "tag": "fact",
+      "reason": "Infobox 'related' and 'followed by': Wikipedia gives no direction, so these are not parents."
+    },
+    "lineage_categories": {
+      "tag": "fact",
+      "reason": "The page's own categories about where the show came from."
+    },
+    "parent_named_in": {
+      "tag": "calculated",
+      "method": "A title from lineage appears in that text. Mask it before testing a parent finder."
+    }
+  },
+  "parent_named_in": []
+}

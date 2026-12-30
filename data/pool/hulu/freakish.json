@@ -1,0 +1,181 @@
+{
+  "id": "freakish",
+  "title": "Freakish",
+  "network": "hulu",
+  "networks": [
+    "Hulu"
+  ],
+  "elsewhere_first": false,
+  "first_release": "2016-10-10",
+  "last_release": "2017-10-18",
+  "running": false,
+  "seasons": 2,
+  "episodes": 20,
+  "genres": [
+    "Horror"
+  ],
+  "format": "American horror television series",
+  "short_description": "2010s American horror TV series",
+  "country": [
+    "United States"
+  ],
+  "language": [
+    "English"
+  ],
+  "childrens": false,
+  "animated": false,
+  "non_english": false,
+  "wikipedia_url": "https://en.wikipedia.org/wiki/Freakish_(TV_series)",
+  "premise_text": "The series follows a group of students who gather for school detention on a Saturday at Kent High. Other students are on campus as well, but involved in various activities (basketball, debate prep, music, etc.). When a nearby chemical plant explodes, they must work together to find a way to survive with only limited resources and protect themselves from those who have turned into freakish zombie-like creatures as a result of the fallout.",
+  "premise_from": "section: premise",
+  "premise_words": 73,
+  "opening_text": "Freakish is an American horror television series\nThe series features several high-profile social-media stars and celebrities—including Liza Koshy, Hayes Grier, Meghan Rienks, Leo Howard, and Aislinn Paul—and focuses on a group of high-school students who are trapped inside their school when a nearby chemical plant explodes, resulting in residents and other infected students turning into mutated freaks.",
+  "opening_parts": [
+    {
+      "source": "lead",
+      "words": 7,
+      "cut": true
+    },
+    {
+      "source": "lead",
+      "words": 50,
+      "cut": false
+    }
+  ],
+  "opening_words": 57,
+  "opening_about": true,
+  "opening_leaks": [],
+  "lineage": [],
+  "inspired_by_unsourced": [],
+  "related": [],
+  "lineage_categories": [],
+  "page": {
+    "title": "Freakish (TV series)",
+    "url": "https://en.wikipedia.org/w/index.php?oldid=1387212516",
+    "revid": 1387212516,
+    "revised": "2026-11-23T01:28:34Z",
+    "fetched": "2026-12-30",
+    "dump": "2026-12-01"
+  },
+  "licence": "CC BY-SA 4.0, by the contributors to the Wikipedia page listed",
+  "changes": "Markup, links and footnotes removed. Wording unchanged. Whole sentences, except where opening_parts says a sentence was cut short.",
+  "evidence": {
+    "page": {
+      "tag": "fact",
+      "source": "https://en.wikipedia.org/w/index.php?oldid=1387212516",
+      "date": "2026-12-30",
+      "reason": "The source of every field tagged fact, unless it names another."
+    },
+    "title": {
+      "tag": "fact"
+    },
+    "wikipedia_url": {
+      "tag": "fact"
+    },
+    "networks": {
+      "tag": "fact"
+    },
+    "network": {
+      "tag": "fact"
+    },
+    "seasons": {
+      "tag": "fact"
+    },
+    "episodes": {
+      "tag": "fact"
+    },
+    "genres": {
+      "tag": "fact"
+    },
+    "running": {
+      "tag": "fact"
+    },
+    "country": {
+      "tag": "fact"
+    },
+    "language": {
+      "tag": "fact"
+    },
+    "short_description": {
+      "tag": "fact"
+    },
+    "first_release": {
+      "tag": "fact"
+    },
+    "last_release": {
+      "tag": "fact"
+    },
+    "format": {
+      "tag": "fact",
+      "reason": "The words after 'is a' or 'was a' in the first sentence of the lead."
+    },
+    "childrens": {
+      "tag": "calculated",
+      "method": "A word in the page's own Wikipedia categories, genres, format or channel."
+    },
+    "animated": {
+      "tag": "calculated",
+      "method": "A word in the page's own Wikipedia categories, genres, format or channel."
+    },
+    "elsewhere_first": {
+      "tag": "calculated",
+      "method": "True when the infobox lists a network outside this pool before ours: a co-production, or a show that moved here."
+    },
+    "non_english": {
+      "tag": "calculated",
+      "method": "True when the infobox names languages and English is not one of them."
+    },
+    "premise_text": {
+      "tag": "fact"
+    },
+    "opening_text": {
+      "tag": "fact",
+      "reason": "Copied from the page; which sentences, and where the first is cut, is decided by the word rules in scripts/pool/b/parse.py."
+    },
+    "premise_from": {
+      "tag": "calculated",
+      "method": "Recorded by scripts/pool/b while copying the text."
+    },
+    "premise_words": {
+      "tag": "calculated",
+      "method": "Recorded by scripts/pool/b while copying the text."
+    },
+    "opening_parts": {
+      "tag": "calculated",
+      "method": "Recorded by scripts/pool/b while copying the text."
+    },
+    "opening_words": {
+      "tag": "calculated",
+      "method": "Recorded by scripts/pool/b while copying the text."
+    },
+    "opening_about": {
+      "tag": "calculated",
+      "method": "Recorded by scripts/pool/b while copying the text."
+    },
+    "opening_leaks": {
+      "tag": "calculated",
+      "method": "Recorded by scripts/pool/b while copying the text."
+    },
+    "lineage": {
+      "tag": "fact",
+      "reason": "Only links the infobox or lead states, or a footnoted 'inspired by' further down; each entry carries the words that state it."
+    },
+    "inspired_by_unsourced": {
+      "tag": "fact",
+      "reason": "The lead says 'inspired by' without a footnote, so it is kept out of lineage."
+    },
+    "related": {
+      "tag": "fact",
+      "reason": "Infobox 'related' and 'followed by': Wikipedia gives no direction, so these are not parents."
+    },
+    "lineage_categories": {
+      "tag": "fact",
+      "reason": "The page's own categories about where the show came from."
+    },
+    "parent_named_in": {
+      "tag": "calculated",
+      "method": "A title from lineage appears in that text. Mask it before testing a parent finder."
+    }
+  },
+  "parent_named_in": []
+}

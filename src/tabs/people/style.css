@@ -8,5 +8,4 @@
 .work { stroke: var(--axis); } .work.on { stroke: var(--blue); stroke-width: 2; } .again { fill: none; stroke: var(--orange); stroke-width: 2; }
 .both { display: grid; grid-template-columns: 1fr 1fr; gap: 0 14px; } .profile { font-size: 14px; overflow-wrap: anywhere; } .profile p { margin: 8px 0; }
 .scores span { display: inline-block; font-size: 12px; border: 1px solid var(--axis); border-radius: 3px; padding: 1px 5px; margin: 0 4px 4px 0; }
-.switch button[aria-pressed=true] { background: var(--ink); color: #fff; } .choices { display: flex; flex-wrap: wrap; gap: 6px; } .link { border: 0; padding: 4px; color: #1757ac; text-decoration: underline; }
 .tab-people summary { padding: 10px 0; cursor: pointer; } .tab-people li { margin: 4px 0; }

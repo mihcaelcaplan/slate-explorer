@@ -1,0 +1,230 @@
+{
+  "id": "historia-de-un-clan",
+  "title": "Historia de un clan",
+  "network": "netflix",
+  "networks": [
+    "Telefe"
+  ],
+  "elsewhere_first": true,
+  "first_release": "2015-09-09",
+  "last_release": "2015-11-18",
+  "running": false,
+  "seasons": 1,
+  "episodes": 11,
+  "genres": [
+    "Drama"
+  ],
+  "format": "Argentine television series",
+  "short_description": null,
+  "country": [
+    "Argentina"
+  ],
+  "language": [
+    "Spanish"
+  ],
+  "childrens": false,
+  "animated": false,
+  "non_english": true,
+  "wikipedia_url": "https://en.wikipedia.org/wiki/Historia_de_un_clan",
+  "premise_text": "The Puccio are apparently a family like any other: Arquímedes (Alejandro Awada), the father, has a plan in hand, for which he needs the help of his family. This is how he reunites his children, Alejandro (Chino Darín) and Daniel (Nazareno Casero), to help him bring about the company. Arquímedes house would become the center of operations, maintaining a life of contrasts. The story tells the family organization of the crime, the connections of Arquímedes Puccio with other criminal gangs and the unsustainable innocence of this story based on real events.",
+  "premise_from": "section: plot",
+  "premise_words": 91,
+  "opening_text": "Historia de un clan is an Argentine television series made\nThe Puccio are apparently a family like any other: Arquímedes (Alejandro Awada), the father, has a plan in hand, for which he needs the help of his family.\nThis is how he reunites his children, Alejandro (Chino Darín) and Daniel (Nazareno Casero), to help him bring about the company.\nArquímedes house would become the center of operations, maintaining a life of contrasts.",
+  "opening_parts": [
+    {
+      "source": "lead",
+      "words": 10,
+      "cut": true
+    },
+    {
+      "source": "section: plot",
+      "words": 28,
+      "cut": false
+    },
+    {
+      "source": "section: plot",
+      "words": 21,
+      "cut": false
+    },
+    {
+      "source": "section: plot",
+      "words": 13,
+      "cut": false
+    }
+  ],
+  "opening_words": 72,
+  "opening_about": true,
+  "opening_leaks": [],
+  "lineage": [
+    {
+      "kind": "based_on",
+      "title": "Puccio family",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Puccio_family",
+      "by": null,
+      "target_type": "life of a person",
+      "target_description": "Argentine criminal family",
+      "title_from": null,
+      "stated": "Puccio family",
+      "sentence": "It is based on the 1980s exploits of the real-life Puccio family.",
+      "where": [
+        "infobox",
+        "lead"
+      ],
+      "sourced": false,
+      "pool_id": null,
+      "target_is_show": false
+    }
+  ],
+  "inspired_by_unsourced": [],
+  "related": [
+    {
+      "title": "Fronteras",
+      "wikipedia_url": null,
+      "target_description": null,
+      "note": null,
+      "field": "related",
+      "stated": "Fronteras",
+      "pool_id": null
+    },
+    {
+      "title": "Un gallo para Esculapio",
+      "wikipedia_url": null,
+      "target_description": null,
+      "note": null,
+      "field": "related",
+      "stated": "Un gallo para Esculapio",
+      "pool_id": null
+    }
+  ],
+  "lineage_categories": [],
+  "page": {
+    "title": "Historia de un clan",
+    "url": "https://en.wikipedia.org/w/index.php?oldid=1382736314",
+    "revid": 1382736314,
+    "revised": "2026-10-30T00:56:13Z",
+    "fetched": "2026-12-30",
+    "dump": "2026-12-01"
+  },
+  "licence": "CC BY-SA 4.0, by the contributors to the Wikipedia page listed",
+  "changes": "Markup, links and footnotes removed. Wording unchanged. Whole sentences, except where opening_parts says a sentence was cut short.",
+  "evidence": {
+    "page": {
+      "tag": "fact",
+      "source": "https://en.wikipedia.org/w/index.php?oldid=1382736314",
+      "date": "2026-12-30",
+      "reason": "The source of every field tagged fact, unless it names another."
+    },
+    "title": {
+      "tag": "fact"
+    },
+    "wikipedia_url": {
+      "tag": "fact"
+    },
+    "networks": {
+      "tag": "fact"
+    },
+    "network": {
+      "tag": "fact",
+      "reason": "The infobox names Telefe first; the page's categories file it under this network too."
+    },
+    "seasons": {
+      "tag": "fact"
+    },
+    "episodes": {
+      "tag": "fact"
+    },
+    "genres": {
+      "tag": "fact"
+    },
+    "running": {
+      "tag": "fact"
+    },
+    "country": {
+      "tag": "fact"
+    },
+    "language": {
+      "tag": "fact"
+    },
+    "short_description": {
+      "tag": "fact"
+    },
+    "first_release": {
+      "tag": "fact"
+    },
+    "last_release": {
+      "tag": "fact"
+    },
+    "format": {
+      "tag": "fact",
+      "reason": "The words after 'is a' or 'was a' in the first sentence of the lead."
+    },
+    "childrens": {
+      "tag": "calculated",
+      "method": "A word in the page's own Wikipedia categories, genres, format or channel."
+    },
+    "animated": {
+      "tag": "calculated",
+      "method": "A word in the page's own Wikipedia categories, genres, format or channel."
+    },
+    "elsewhere_first": {
+      "tag": "calculated",
+      "method": "True when the infobox lists a network outside this pool before ours: a co-production, or a show that moved here."
+    },
+    "non_english": {
+      "tag": "calculated",
+      "method": "True when the infobox names languages and English is not one of them."
+    },
+    "premise_text": {
+      "tag": "fact"
+    },
+    "opening_text": {
+      "tag": "fact",
+      "reason": "Copied from the page; which sentences, and where the first is cut, is decided by the word rules in scripts/pool/b/parse.py."
+    },
+    "premise_from": {
+      "tag": "calculated",
+      "method": "Recorded by scripts/pool/b while copying the text."
+    },
+    "premise_words": {
+      "tag": "calculated",
+      "method": "Recorded by scripts/pool/b while copying the text."
+    },
+    "opening_parts": {
+      "tag": "calculated",
+      "method": "Recorded by scripts/pool/b while copying the text."
+    },
+    "opening_words": {
+      "tag": "calculated",
+      "method": "Recorded by scripts/pool/b while copying the text."
+    },
+    "opening_about": {
+      "tag": "calculated",
+      "method": "Recorded by scripts/pool/b while copying the text."
+    },
+    "opening_leaks": {
+      "tag": "calculated",
+      "method": "Recorded by scripts/pool/b while copying the text."
+    },
+    "lineage": {
+      "tag": "fact",
+      "reason": "Only links the infobox or lead states, or a footnoted 'inspired by' further down; each entry carries the words that state it."
+    },
+    "inspired_by_unsourced": {
+      "tag": "fact",
+      "reason": "The lead says 'inspired by' without a footnote, so it is kept out of lineage."
+    },
+    "related": {
+      "tag": "fact",
+      "reason": "Infobox 'related' and 'followed by': Wikipedia gives no direction, so these are not parents."
+    },
+    "lineage_categories": {
+      "tag": "fact",
+      "reason": "The page's own categories about where the show came from."
+    },
+    "parent_named_in": {
+      "tag": "calculated",
+      "method": "A title from lineage appears in that text. Mask it before testing a parent finder."
+    }
+  },
+  "parent_named_in": []
+}

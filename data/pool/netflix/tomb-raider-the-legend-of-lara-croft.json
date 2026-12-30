@@ -1,0 +1,225 @@
+{
+  "id": "tomb-raider-the-legend-of-lara-croft",
+  "title": "Tomb Raider: The Legend of Lara Croft",
+  "network": "netflix",
+  "networks": [
+    "Netflix"
+  ],
+  "elsewhere_first": false,
+  "first_release": "2024-10-10",
+  "last_release": "2025-12-11",
+  "running": false,
+  "seasons": 2,
+  "episodes": 16,
+  "genres": [
+    "Action-adventure"
+  ],
+  "format": "American adult animated action-adventure television series",
+  "short_description": "2024 animated television series",
+  "country": [
+    "United States"
+  ],
+  "language": [
+    "English"
+  ],
+  "childrens": false,
+  "animated": true,
+  "non_english": false,
+  "wikipedia_url": "https://en.wikipedia.org/wiki/Tomb_Raider:_The_Legend_of_Lara_Croft",
+  "premise_text": "The series takes place after the  Tomb Raider Survivor trilogy, which concluded with Shadow of the Tomb Raider, and fills in the gap in the timeline, bridging the reboot trilogy to the original series of games.",
+  "premise_from": "section: premise",
+  "premise_words": 36,
+  "opening_text": "Tomb Raider: The Legend of Lara Croft is an American adult animated action-adventure television series based on the Tomb Raider video game series by Crystal Dynamics, starring Hayley Atwell as the voice of Lara Croft.\nThe series is set in the same continuity as the  Survivor trilogy that started in 2013, and takes place after the events of the 2018 game Shadow of the Tomb Raider.",
+  "opening_parts": [
+    {
+      "source": "lead",
+      "words": 35,
+      "cut": false
+    },
+    {
+      "source": "lead",
+      "words": 31,
+      "cut": false
+    }
+  ],
+  "opening_words": 66,
+  "opening_about": true,
+  "opening_leaks": [],
+  "lineage": [
+    {
+      "kind": "based_on",
+      "title": "Tomb Raider",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Tomb_Raider",
+      "by": [
+        "Crystal Dynamics"
+      ],
+      "target_type": "video game series",
+      "target_description": "Video game franchise",
+      "title_from": null,
+      "stated": "Tomb Raider by Crystal Dynamics",
+      "sentence": "Tomb Raider: The Legend of Lara Croft is an American adult animated action-adventure television series based on the Tomb Raider video game series by Crystal Dynamics, starring Hayley Atwell as the voice of Lara Croft.",
+      "where": [
+        "infobox",
+        "lead"
+      ],
+      "sourced": false,
+      "pool_id": null,
+      "target_is_show": false
+    },
+    {
+      "kind": "same_universe_as",
+      "title": "Tomb Raider",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Tomb_Raider_(2013_video_game)",
+      "by": null,
+      "target_type": "trilogy",
+      "target_description": "2013 video game",
+      "title_from": null,
+      "stated": "set in the same continuity as the  Survivor trilogy that started in 2013",
+      "sentence": "The series is set in the same continuity as the  Survivor trilogy that started in 2013, and takes place after the events of the 2018 game Shadow of the Tomb Raider.",
+      "where": [
+        "lead"
+      ],
+      "sourced": false,
+      "pool_id": null,
+      "target_is_show": false
+    }
+  ],
+  "inspired_by_unsourced": [],
+  "related": [],
+  "lineage_categories": [
+    "American television shows based on video games",
+    "Animated series based on video games"
+  ],
+  "page": {
+    "title": "Tomb Raider: The Legend of Lara Croft",
+    "url": "https://en.wikipedia.org/w/index.php?oldid=1387257199",
+    "revid": 1387257199,
+    "revised": "2026-11-23T04:58:54Z",
+    "fetched": "2026-12-30",
+    "dump": "2026-12-01"
+  },
+  "licence": "CC BY-SA 4.0, by the contributors to the Wikipedia page listed",
+  "changes": "Markup, links and footnotes removed. Wording unchanged. Whole sentences, except where opening_parts says a sentence was cut short.",
+  "evidence": {
+    "page": {
+      "tag": "fact",
+      "source": "https://en.wikipedia.org/w/index.php?oldid=1387257199",
+      "date": "2026-12-30",
+      "reason": "The source of every field tagged fact, unless it names another."
+    },
+    "title": {
+      "tag": "fact"
+    },
+    "wikipedia_url": {
+      "tag": "fact"
+    },
+    "networks": {
+      "tag": "fact"
+    },
+    "network": {
+      "tag": "fact"
+    },
+    "seasons": {
+      "tag": "fact"
+    },
+    "episodes": {
+      "tag": "fact"
+    },
+    "genres": {
+      "tag": "fact"
+    },
+    "running": {
+      "tag": "fact"
+    },
+    "country": {
+      "tag": "fact"
+    },
+    "language": {
+      "tag": "fact"
+    },
+    "short_description": {
+      "tag": "fact"
+    },
+    "first_release": {
+      "tag": "fact"
+    },
+    "last_release": {
+      "tag": "fact"
+    },
+    "format": {
+      "tag": "fact",
+      "reason": "The words after 'is a' or 'was a' in the first sentence of the lead."
+    },
+    "childrens": {
+      "tag": "calculated",
+      "method": "A word in the page's own Wikipedia categories, genres, format or channel."
+    },
+    "animated": {
+      "tag": "calculated",
+      "method": "A word in the page's own Wikipedia categories, genres, format or channel."
+    },
+    "elsewhere_first": {
+      "tag": "calculated",
+      "method": "True when the infobox lists a network outside this pool before ours: a co-production, or a show that moved here."
+    },
+    "non_english": {
+      "tag": "calculated",
+      "method": "True when the infobox names languages and English is not one of them."
+    },
+    "premise_text": {
+      "tag": "fact"
+    },
+    "opening_text": {
+      "tag": "fact",
+      "reason": "Copied from the page; which sentences, and where the first is cut, is decided by the word rules in scripts/pool/b/parse.py."
+    },
+    "premise_from": {
+      "tag": "calculated",
+      "method": "Recorded by scripts/pool/b while copying the text."
+    },
+    "premise_words": {
+      "tag": "calculated",
+      "method": "Recorded by scripts/pool/b while copying the text."
+    },
+    "opening_parts": {
+      "tag": "calculated",
+      "method": "Recorded by scripts/pool/b while copying the text."
+    },
+    "opening_words": {
+      "tag": "calculated",
+      "method": "Recorded by scripts/pool/b while copying the text."
+    },
+    "opening_about": {
+      "tag": "calculated",
+      "method": "Recorded by scripts/pool/b while copying the text."
+    },
+    "opening_leaks": {
+      "tag": "calculated",
+      "method": "Recorded by scripts/pool/b while copying the text."
+    },
+    "lineage": {
+      "tag": "fact",
+      "reason": "Only links the infobox or lead states, or a footnoted 'inspired by' further down; each entry carries the words that state it."
+    },
+    "inspired_by_unsourced": {
+      "tag": "fact",
+      "reason": "The lead says 'inspired by' without a footnote, so it is kept out of lineage."
+    },
+    "related": {
+      "tag": "fact",
+      "reason": "Infobox 'related' and 'followed by': Wikipedia gives no direction, so these are not parents."
+    },
+    "lineage_categories": {
+      "tag": "fact",
+      "reason": "The page's own categories about where the show came from."
+    },
+    "parent_named_in": {
+      "tag": "calculated",
+      "method": "A title from lineage appears in that text. Mask it before testing a parent finder."
+    }
+  },
+  "parent_named_in": [
+    "opening_text",
+    "premise_text"
+  ]
+}

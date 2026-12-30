@@ -1,0 +1,214 @@
+{
+  "id": "agatha-christies-marple",
+  "title": "Agatha Christie's Marple",
+  "network": "itv",
+  "networks": [
+    "ITV"
+  ],
+  "elsewhere_first": false,
+  "first_release": "2004-12-12",
+  "last_release": "2013-12-29",
+  "running": false,
+  "seasons": 6,
+  "episodes": 23,
+  "genres": [],
+  "format": "British ITV television programme",
+  "short_description": "British ITV television series",
+  "country": [
+    "United Kingdom"
+  ],
+  "language": [
+    "English"
+  ],
+  "childrens": false,
+  "animated": false,
+  "non_english": false,
+  "wikipedia_url": "https://en.wikipedia.org/wiki/Agatha_Christie's_Marple",
+  "premise_text": "Agatha Christie's Marple follows the adventures of Miss Jane Marple, an elderly spinster living in the quiet little village of St. Mary Mead. During her many visits to friends and relatives in other villages (and sometimes when simply being at home), Miss Marple often stumbles upon or hears about mysterious murders, which she helps solve. Although the police are sometimes reluctant to accept Miss Marple's help, her reputation and unparalleled powers of observation eventually win them over.\n\nDuring her adventures, Miss Marple is aided by close friends, relatives, or other allies that she meets, which include Tommy and Tuppence (protagonists of another series of Christie novels).",
+  "premise_from": "section: premise",
+  "premise_words": 106,
+  "opening_text": "Agatha Christie's Marple is a British ITV television programme loosely based on books and short stories by British crime novelist Agatha Christie.\nAgatha Christie's Marple follows the adventures of Miss Jane Marple, an elderly spinster living in the quiet little village of St. Mary Mead.\nDuring her many visits to friends and relatives in other villages (and sometimes when simply being at home), Miss Marple often stumbles upon or hears about mysterious murders, which she helps solve.",
+  "opening_parts": [
+    {
+      "source": "lead",
+      "words": 22,
+      "cut": false
+    },
+    {
+      "source": "section: premise",
+      "words": 23,
+      "cut": false
+    },
+    {
+      "source": "section: premise",
+      "words": 32,
+      "cut": false
+    }
+  ],
+  "opening_words": 77,
+  "opening_about": true,
+  "opening_leaks": [],
+  "lineage": [
+    {
+      "kind": "based_on",
+      "title": null,
+      "wikipedia_url": null,
+      "by": null,
+      "target_type": "books",
+      "target_description": null,
+      "title_from": null,
+      "stated": "loosely based on books and short stories by British crime novelist Agatha Christie",
+      "sentence": "Agatha Christie's Marple is a British ITV television programme loosely based on books and short stories by British crime novelist Agatha Christie.",
+      "where": [
+        "lead"
+      ],
+      "sourced": false,
+      "pool_id": null,
+      "target_is_show": false
+    }
+  ],
+  "inspired_by_unsourced": [],
+  "related": [
+    {
+      "title": "Miss Marple",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Miss_Marple_(TV_series)",
+      "target_description": "BBC adaptation of the novels by Agatha Christie starring Joan Hickson",
+      "note": null,
+      "field": "related",
+      "stated": "Miss Marple",
+      "pool_id": "bbc/miss-marple"
+    }
+  ],
+  "lineage_categories": [
+    "Television shows based on works by Agatha Christie"
+  ],
+  "page": {
+    "title": "Agatha Christie's Marple",
+    "url": "https://en.wikipedia.org/w/index.php?oldid=1387272709",
+    "revid": 1387272709,
+    "revised": "2026-11-23T06:45:00Z",
+    "fetched": "2026-12-30",
+    "dump": "2026-12-01"
+  },
+  "licence": "CC BY-SA 4.0, by the contributors to the Wikipedia page listed",
+  "changes": "Markup, links and footnotes removed. Wording unchanged. Whole sentences, except where opening_parts says a sentence was cut short.",
+  "evidence": {
+    "page": {
+      "tag": "fact",
+      "source": "https://en.wikipedia.org/w/index.php?oldid=1387272709",
+      "date": "2026-12-30",
+      "reason": "The source of every field tagged fact, unless it names another."
+    },
+    "title": {
+      "tag": "fact"
+    },
+    "wikipedia_url": {
+      "tag": "fact"
+    },
+    "networks": {
+      "tag": "fact"
+    },
+    "network": {
+      "tag": "fact"
+    },
+    "seasons": {
+      "tag": "fact"
+    },
+    "episodes": {
+      "tag": "fact"
+    },
+    "genres": {
+      "tag": "fact"
+    },
+    "running": {
+      "tag": "fact"
+    },
+    "country": {
+      "tag": "fact"
+    },
+    "language": {
+      "tag": "fact"
+    },
+    "short_description": {
+      "tag": "fact"
+    },
+    "first_release": {
+      "tag": "fact"
+    },
+    "last_release": {
+      "tag": "fact"
+    },
+    "format": {
+      "tag": "fact",
+      "reason": "The words after 'is a' or 'was a' in the first sentence of the lead."
+    },
+    "childrens": {
+      "tag": "calculated",
+      "method": "A word in the page's own Wikipedia categories, genres, format or channel."
+    },
+    "animated": {
+      "tag": "calculated",
+      "method": "A word in the page's own Wikipedia categories, genres, format or channel."
+    },
+    "elsewhere_first": {
+      "tag": "calculated",
+      "method": "True when the infobox lists a network outside this pool before ours: a co-production, or a show that moved here."
+    },
+    "non_english": {
+      "tag": "calculated",
+      "method": "True when the infobox names languages and English is not one of them."
+    },
+    "premise_text": {
+      "tag": "fact"
+    },
+    "opening_text": {
+      "tag": "fact",
+      "reason": "Copied from the page; which sentences, and where the first is cut, is decided by the word rules in scripts/pool/b/parse.py."
+    },
+    "premise_from": {
+      "tag": "calculated",
+      "method": "Recorded by scripts/pool/b while copying the text."
+    },
+    "premise_words": {
+      "tag": "calculated",
+      "method": "Recorded by scripts/pool/b while copying the text."
+    },
+    "opening_parts": {
+      "tag": "calculated",
+      "method": "Recorded by scripts/pool/b while copying the text."
+    },
+    "opening_words": {
+      "tag": "calculated",
+      "method": "Recorded by scripts/pool/b while copying the text."
+    },
+    "opening_about": {
+      "tag": "calculated",
+      "method": "Recorded by scripts/pool/b while copying the text."
+    },
+    "opening_leaks": {
+      "tag": "calculated",
+      "method": "Recorded by scripts/pool/b while copying the text."
+    },
+    "lineage": {
+      "tag": "fact",
+      "reason": "Only links the infobox or lead states, or a footnoted 'inspired by' further down; each entry carries the words that state it."
+    },
+    "inspired_by_unsourced": {
+      "tag": "fact",
+      "reason": "The lead says 'inspired by' without a footnote, so it is kept out of lineage."
+    },
+    "related": {
+      "tag": "fact",
+      "reason": "Infobox 'related' and 'followed by': Wikipedia gives no direction, so these are not parents."
+    },
+    "lineage_categories": {
+      "tag": "fact",
+      "reason": "The page's own categories about where the show came from."
+    },
+    "parent_named_in": {
+      "tag": "calculated",
+      "method": "A title from lineage appears in that text. Mask it before testing a parent finder."
+    }
+  },
+  "parent_named_in": []
+}

@@ -1,0 +1,15 @@
+{
+ "evidence": {
+  "tag": "calculated",
+  "method": "Does the opening text still predict a long run when it is the page as it stood BEFORE the premiere? Reads data/pool/_premiere (pool-b lane) and its fixed sample; writes data/twists/premiere.json.  The predictor learns from today's openings of other shows (the whole sample is held out), then scores each sampled show twice: on the text of before the premiere and on today's text, the SAME shows, story sentences only, tense and status words out, one length. Beside both: network, period and genre alone, and whether a page existed at all. Sample is balanced, so 0.5 is a coin."
+ },
+ "fetched": 9,
+ "of": 558,
+ "page_existed": {
+  "shows": 9,
+  "share": 0.889,
+  "auc": 0.6
+ },
+ "usable": 5,
+ "trained_on": 2080
+}

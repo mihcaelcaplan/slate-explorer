@@ -1,0 +1,219 @@
+{
+  "id": "star-trek-lower-decks",
+  "title": "Star Trek: Lower Decks",
+  "network": "paramount-plus",
+  "networks": [
+    "CBS All Access"
+  ],
+  "elsewhere_first": false,
+  "first_release": "2020-08-06",
+  "last_release": "2020-10-08",
+  "running": false,
+  "seasons": 5,
+  "episodes": 50,
+  "genres": [
+    "Adult animation",
+    "Adventure",
+    "Comedy",
+    "Science fiction"
+  ],
+  "format": "American adult animated science fiction television series",
+  "short_description": null,
+  "country": [
+    "United States"
+  ],
+  "language": [
+    "English"
+  ],
+  "childrens": false,
+  "animated": true,
+  "non_english": false,
+  "wikipedia_url": "https://en.wikipedia.org/wiki/Star_Trek:_Lower_Decks",
+  "premise_text": "Star Trek: Lower Decks is set in the late 24th century in the Star Trek universe, where Earth is part of the multi-species United Federation of Planets. The Federation's military and exploration division, Starfleet, operates a fleet of starships that travel the galaxy establishing contact with alien races; Lower Decks focuses on one of Starfleet's least important starships, the USS Cerritos. Unlike previous Star Trek series, whose principal characters are typically starship captains and other senior officers, Lower Decks focuses on the missions and adventures of the \"lower deckers\", low-ranking officers with menial jobs, while the captain and other senior staff appear as supporting characters.",
+  "premise_from": "section: premise",
+  "premise_words": 105,
+  "opening_text": "Star Trek: Lower Decks is an American adult animated science fiction television series created by Mike McMahan\nThe series features many connections and references to past Star Trek series.",
+  "opening_parts": [
+    {
+      "source": "lead",
+      "words": 17,
+      "cut": true
+    },
+    {
+      "source": "lead",
+      "words": 12,
+      "cut": false
+    }
+  ],
+  "opening_words": 29,
+  "opening_about": true,
+  "opening_leaks": [],
+  "lineage": [
+    {
+      "kind": "based_on",
+      "title": "Star Trek",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Star_Trek:_The_Original_Series",
+      "by": [
+        "Gene Roddenberry"
+      ],
+      "target_type": null,
+      "target_description": "American sci-fi TV series (1966–1969)",
+      "title_from": null,
+      "stated": "Star Trek by Gene Roddenberry",
+      "sentence": null,
+      "where": [
+        "infobox"
+      ],
+      "sourced": false,
+      "pool_id": "nbc/star-trek-the-original-series",
+      "target_is_show": true
+    }
+  ],
+  "inspired_by_unsourced": [],
+  "related": [
+    {
+      "title": "Star Trek",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/List_of_Star_Trek_television_series",
+      "target_description": "none",
+      "note": null,
+      "field": "related",
+      "stated": "Star Trek TV series",
+      "pool_id": null
+    }
+  ],
+  "lineage_categories": [
+    "Television shows based on works by Gene Roddenberry"
+  ],
+  "page": {
+    "title": "Star Trek: Lower Decks",
+    "url": "https://en.wikipedia.org/w/index.php?oldid=1387252699",
+    "revid": 1387252699,
+    "revised": "2026-11-23T04:35:06Z",
+    "fetched": "2026-12-30",
+    "dump": "2026-12-01"
+  },
+  "licence": "CC BY-SA 4.0, by the contributors to the Wikipedia page listed",
+  "changes": "Markup, links and footnotes removed. Wording unchanged. Whole sentences, except where opening_parts says a sentence was cut short.",
+  "evidence": {
+    "page": {
+      "tag": "fact",
+      "source": "https://en.wikipedia.org/w/index.php?oldid=1387252699",
+      "date": "2026-12-30",
+      "reason": "The source of every field tagged fact, unless it names another."
+    },
+    "title": {
+      "tag": "fact"
+    },
+    "wikipedia_url": {
+      "tag": "fact"
+    },
+    "networks": {
+      "tag": "fact"
+    },
+    "network": {
+      "tag": "fact"
+    },
+    "seasons": {
+      "tag": "fact"
+    },
+    "episodes": {
+      "tag": "fact"
+    },
+    "genres": {
+      "tag": "fact"
+    },
+    "running": {
+      "tag": "fact"
+    },
+    "country": {
+      "tag": "fact"
+    },
+    "language": {
+      "tag": "fact"
+    },
+    "short_description": {
+      "tag": "fact"
+    },
+    "first_release": {
+      "tag": "fact"
+    },
+    "last_release": {
+      "tag": "fact"
+    },
+    "format": {
+      "tag": "fact",
+      "reason": "The words after 'is a' or 'was a' in the first sentence of the lead."
+    },
+    "childrens": {
+      "tag": "calculated",
+      "method": "A word in the page's own Wikipedia categories, genres, format or channel."
+    },
+    "animated": {
+      "tag": "calculated",
+      "method": "A word in the page's own Wikipedia categories, genres, format or channel."
+    },
+    "elsewhere_first": {
+      "tag": "calculated",
+      "method": "True when the infobox lists a network outside this pool before ours: a co-production, or a show that moved here."
+    },
+    "non_english": {
+      "tag": "calculated",
+      "method": "True when the infobox names languages and English is not one of them."
+    },
+    "premise_text": {
+      "tag": "fact"
+    },
+    "opening_text": {
+      "tag": "fact",
+      "reason": "Copied from the page; which sentences, and where the first is cut, is decided by the word rules in scripts/pool/b/parse.py."
+    },
+    "premise_from": {
+      "tag": "calculated",
+      "method": "Recorded by scripts/pool/b while copying the text."
+    },
+    "premise_words": {
+      "tag": "calculated",
+      "method": "Recorded by scripts/pool/b while copying the text."
+    },
+    "opening_parts": {
+      "tag": "calculated",
+      "method": "Recorded by scripts/pool/b while copying the text."
+    },
+    "opening_words": {
+      "tag": "calculated",
+      "method": "Recorded by scripts/pool/b while copying the text."
+    },
+    "opening_about": {
+      "tag": "calculated",
+      "method": "Recorded by scripts/pool/b while copying the text."
+    },
+    "opening_leaks": {
+      "tag": "calculated",
+      "method": "Recorded by scripts/pool/b while copying the text."
+    },
+    "lineage": {
+      "tag": "fact",
+      "reason": "Only links the infobox or lead states, or a footnoted 'inspired by' further down; each entry carries the words that state it."
+    },
+    "inspired_by_unsourced": {
+      "tag": "fact",
+      "reason": "The lead says 'inspired by' without a footnote, so it is kept out of lineage."
+    },
+    "related": {
+      "tag": "fact",
+      "reason": "Infobox 'related' and 'followed by': Wikipedia gives no direction, so these are not parents."
+    },
+    "lineage_categories": {
+      "tag": "fact",
+      "reason": "The page's own categories about where the show came from."
+    },
+    "parent_named_in": {
+      "tag": "calculated",
+      "method": "A title from lineage appears in that text. Mask it before testing a parent finder."
+    }
+  },
+  "parent_named_in": [
+    "opening_text",
+    "premise_text"
+  ]
+}

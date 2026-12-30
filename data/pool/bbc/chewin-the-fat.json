@@ -1,0 +1,199 @@
+{
+  "id": "chewin-the-fat",
+  "title": "Chewin' the Fat",
+  "network": "bbc",
+  "networks": [
+    "BBC One"
+  ],
+  "elsewhere_first": false,
+  "first_release": "1999-01-13",
+  "last_release": "2005-12-31",
+  "running": false,
+  "seasons": 4,
+  "episodes": 30,
+  "genres": [],
+  "format": "Scottish comedy sketch show",
+  "short_description": "Scottish television series",
+  "country": [
+    "Scotland"
+  ],
+  "language": [
+    "Scots",
+    "English"
+  ],
+  "childrens": false,
+  "animated": false,
+  "non_english": false,
+  "wikipedia_url": "https://en.wikipedia.org/wiki/Chewin'_the_Fat",
+  "premise_text": "The series' name derives from the idiom \"to chew the fat\", meaning to chat casually but thoroughly about subjects of mutual interest.",
+  "premise_from": "lead",
+  "premise_words": 22,
+  "opening_text": "Chewin' the Fat is a Scottish comedy sketch show created by Ford Kiernan and Greg Hemphill and produced by Effingee Productions and the Comedy Unit for BBC Scotland.\nThe series' name derives from the idiom \"to chew the fat\", meaning to chat casually but thoroughly about subjects of mutual interest.",
+  "opening_parts": [
+    {
+      "source": "lead",
+      "words": 28,
+      "cut": false
+    },
+    {
+      "source": "lead",
+      "words": 22,
+      "cut": false
+    }
+  ],
+  "opening_words": 50,
+  "opening_about": true,
+  "opening_leaks": [],
+  "lineage": [],
+  "inspired_by_unsourced": [],
+  "related": [
+    {
+      "title": "Still Game",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Still_Game",
+      "target_description": "Scottish sitcom (2002–2019)",
+      "note": "2002–2007, 2016–2019",
+      "field": "related",
+      "stated": "Still Game (2002–2007, 2016–2019)",
+      "pool_id": "bbc/still-game"
+    },
+    {
+      "title": "The Karen Dunbar Show",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/The_Karen_Dunbar_Show",
+      "target_description": "Scottish comedy sketch show",
+      "note": "2003–2006",
+      "field": "related",
+      "stated": "The Karen Dunbar Show (2003–2006)",
+      "pool_id": "bbc/the-karen-dunbar-show"
+    }
+  ],
+  "lineage_categories": [],
+  "page": {
+    "title": "Chewin' the Fat",
+    "url": "https://en.wikipedia.org/w/index.php?oldid=1384695499",
+    "revid": 1384695499,
+    "revised": "2026-11-09T17:10:16Z",
+    "fetched": "2026-12-30",
+    "dump": "2026-12-01"
+  },
+  "licence": "CC BY-SA 4.0, by the contributors to the Wikipedia page listed",
+  "changes": "Markup, links and footnotes removed. Wording unchanged. Whole sentences, except where opening_parts says a sentence was cut short.",
+  "evidence": {
+    "page": {
+      "tag": "fact",
+      "source": "https://en.wikipedia.org/w/index.php?oldid=1384695499",
+      "date": "2026-12-30",
+      "reason": "The source of every field tagged fact, unless it names another."
+    },
+    "title": {
+      "tag": "fact"
+    },
+    "wikipedia_url": {
+      "tag": "fact"
+    },
+    "networks": {
+      "tag": "fact"
+    },
+    "network": {
+      "tag": "fact"
+    },
+    "seasons": {
+      "tag": "fact"
+    },
+    "episodes": {
+      "tag": "fact"
+    },
+    "genres": {
+      "tag": "fact"
+    },
+    "running": {
+      "tag": "fact"
+    },
+    "country": {
+      "tag": "fact"
+    },
+    "language": {
+      "tag": "fact"
+    },
+    "short_description": {
+      "tag": "fact"
+    },
+    "first_release": {
+      "tag": "fact"
+    },
+    "last_release": {
+      "tag": "fact"
+    },
+    "format": {
+      "tag": "fact",
+      "reason": "The words after 'is a' or 'was a' in the first sentence of the lead."
+    },
+    "childrens": {
+      "tag": "calculated",
+      "method": "A word in the page's own Wikipedia categories, genres, format or channel."
+    },
+    "animated": {
+      "tag": "calculated",
+      "method": "A word in the page's own Wikipedia categories, genres, format or channel."
+    },
+    "elsewhere_first": {
+      "tag": "calculated",
+      "method": "True when the infobox lists a network outside this pool before ours: a co-production, or a show that moved here."
+    },
+    "non_english": {
+      "tag": "calculated",
+      "method": "True when the infobox names languages and English is not one of them."
+    },
+    "premise_text": {
+      "tag": "fact"
+    },
+    "opening_text": {
+      "tag": "fact",
+      "reason": "Copied from the page; which sentences, and where the first is cut, is decided by the word rules in scripts/pool/b/parse.py."
+    },
+    "premise_from": {
+      "tag": "calculated",
+      "method": "Recorded by scripts/pool/b while copying the text."
+    },
+    "premise_words": {
+      "tag": "calculated",
+      "method": "Recorded by scripts/pool/b while copying the text."
+    },
+    "opening_parts": {
+      "tag": "calculated",
+      "method": "Recorded by scripts/pool/b while copying the text."
+    },
+    "opening_words": {
+      "tag": "calculated",
+      "method": "Recorded by scripts/pool/b while copying the text."
+    },
+    "opening_about": {
+      "tag": "calculated",
+      "method": "Recorded by scripts/pool/b while copying the text."
+    },
+    "opening_leaks": {
+      "tag": "calculated",
+      "method": "Recorded by scripts/pool/b while copying the text."
+    },
+    "lineage": {
+      "tag": "fact",
+      "reason": "Only links the infobox or lead states, or a footnoted 'inspired by' further down; each entry carries the words that state it."
+    },
+    "inspired_by_unsourced": {
+      "tag": "fact",
+      "reason": "The lead says 'inspired by' without a footnote, so it is kept out of lineage."
+    },
+    "related": {
+      "tag": "fact",
+      "reason": "Infobox 'related' and 'followed by': Wikipedia gives no direction, so these are not parents."
+    },
+    "lineage_categories": {
+      "tag": "fact",
+      "reason": "The page's own categories about where the show came from."
+    },
+    "parent_named_in": {
+      "tag": "calculated",
+      "method": "A title from lineage appears in that text. Mask it before testing a parent finder."
+    }
+  },
+  "parent_named_in": []
+}

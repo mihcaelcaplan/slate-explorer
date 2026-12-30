@@ -1,0 +1,4896 @@
+{
+ "evidence": {
+  "tag": "calculated",
+  "method": "Expected: the same years' shows from the whole pool, twists dealt out again. same_genre: dealt out within the child's genre as well."
+ },
+ "pool": {
+  "shows": 5544,
+  "by_owner": {
+   "bbc": 1191,
+   "netflix": 955,
+   "itv": 727,
+   "amazon": 303,
+   "channel-4": 273,
+   "cbs": 246,
+   "abc": 228,
+   "disney-plus": 226,
+   "nbc": 211,
+   "hbo": 178,
+   "fox": 137,
+   "_targets": 133,
+   "sky": 114,
+   "apple": 107,
+   "hulu": 101,
+   "paramount-plus": 78,
+   "fx": 62,
+   "showtime": 48,
+   "the-cw": 48,
+   "peacock": 44,
+   "usa": 43,
+   "amc": 36,
+   "tnt": 28,
+   "starz": 27
+  },
+  "wide": true
+ },
+ "twists": {
+  "whole_p": 0.594,
+  "whole_p_same_genre": 0.593,
+  "studios": {
+   "hbo": {
+    "one-to-many-leads": {
+     "shows": 8,
+     "share": 0.047,
+     "expected": 0.047,
+     "p": 1.0,
+     "p_all_cells": 1.0,
+     "p_same_genre": 1.0
+    },
+    "many-to-one-lead": {
+     "shows": 7,
+     "share": 0.041,
+     "expected": 0.046,
+     "p": 0.826,
+     "p_all_cells": 1.0,
+     "p_same_genre": 0.828
+    },
+    "insider-to-newcomer": {
+     "shows": 5,
+     "share": 0.03,
+     "expected": 0.071,
+     "p": 0.016,
+     "p_all_cells": 1.0,
+     "p_same_genre": 0.012
+    },
+    "newcomer-to-insider": {
+     "shows": 5,
+     "share": 0.03,
+     "expected": 0.027,
+     "p": 1.0,
+     "p_all_cells": 1.0,
+     "p_same_genre": 0.798
+    },
+    "grown-to-young": {
+     "shows": 3,
+     "share": 0.018,
+     "expected": 0.014,
+     "p": 0.704,
+     "p_all_cells": 1.0,
+     "p_same_genre": 0.719
+    },
+    "young-to-grown": {
+     "shows": 0,
+     "share": 0.0,
+     "expected": 0.006,
+     "p": 0.367,
+     "p_all_cells": 1.0,
+     "p_same_genre": 0.36
+    },
+    "centre-to-bystander": {
+     "shows": 2,
+     "share": 0.012,
+     "expected": 0.024,
+     "p": 0.282,
+     "p_all_cells": 1.0,
+     "p_same_genre": 0.747
+    },
+    "helper-to-implicated": {
+     "shows": 4,
+     "share": 0.024,
+     "expected": 0.028,
+     "p": 0.801,
+     "p_all_cells": 1.0,
+     "p_same_genre": 1.0
+    },
+    "implicated-to-pursuer": {
+     "shows": 3,
+     "share": 0.018,
+     "expected": 0.012,
+     "p": 0.419,
+     "p_all_cells": 1.0,
+     "p_same_genre": 0.389
+    },
+    "public-to-personal": {
+     "shows": 8,
+     "share": 0.047,
+     "expected": 0.035,
+     "p": 0.347,
+     "p_all_cells": 1.0,
+     "p_same_genre": 0.189
+    },
+    "personal-to-public": {
+     "shows": 6,
+     "share": 0.036,
+     "expected": 0.022,
+     "p": 0.235,
+     "p_all_cells": 1.0,
+     "p_same_genre": 0.224
+    },
+    "outside-to-inside": {
+     "shows": 12,
+     "share": 0.071,
+     "expected": 0.045,
+     "p": 0.09,
+     "p_all_cells": 1.0,
+     "p_same_genre": 0.208
+    },
+    "inside-to-outside": {
+     "shows": 5,
+     "share": 0.03,
+     "expected": 0.019,
+     "p": 0.344,
+     "p_all_cells": 1.0,
+     "p_same_genre": 0.761
+    },
+    "bond-to-rift": {
+     "shows": 5,
+     "share": 0.03,
+     "expected": 0.026,
+     "p": 0.787,
+     "p_all_cells": 1.0,
+     "p_same_genre": 1.0
+    },
+    "rift-to-bond": {
+     "shows": 4,
+     "share": 0.024,
+     "expected": 0.027,
+     "p": 1.0,
+     "p_all_cells": 1.0,
+     "p_same_genre": 0.583
+    },
+    "ties-to-family": {
+     "shows": 3,
+     "share": 0.018,
+     "expected": 0.022,
+     "p": 0.777,
+     "p_all_cells": 1.0,
+     "p_same_genre": 0.775
+    },
+    "family-to-other-ties": {
+     "shows": 7,
+     "share": 0.041,
+     "expected": 0.023,
+     "p": 0.079,
+     "p_all_cells": 1.0,
+     "p_same_genre": 0.155
+    },
+    "choice-to-forced": {
+     "shows": 4,
+     "share": 0.024,
+     "expected": 0.032,
+     "p": 0.618,
+     "p_all_cells": 1.0,
+     "p_same_genre": 0.785
+    },
+    "drift-to-purpose": {
+     "shows": 14,
+     "share": 0.083,
+     "expected": 0.05,
+     "p": 0.029,
+     "p_all_cells": 1.0,
+     "p_same_genre": 0.067
+    },
+    "ordinary-to-danger": {
+     "shows": 4,
+     "share": 0.024,
+     "expected": 0.027,
+     "p": 0.798,
+     "p_all_cells": 1.0,
+     "p_same_genre": 1.0
+    },
+    "danger-to-ordinary": {
+     "shows": 5,
+     "share": 0.03,
+     "expected": 0.013,
+     "p": 0.058,
+     "p_all_cells": 1.0,
+     "p_same_genre": 0.133
+    },
+    "climb-to-loss": {
+     "shows": 5,
+     "share": 0.03,
+     "expected": 0.018,
+     "p": 0.301,
+     "p_all_cells": 1.0,
+     "p_same_genre": 0.525
+    },
+    "loss-to-climb": {
+     "shows": 1,
+     "share": 0.006,
+     "expected": 0.012,
+     "p": 0.496,
+     "p_all_cells": 1.0,
+     "p_same_genre": 0.684
+    },
+    "known-to-mystery": {
+     "shows": 1,
+     "share": 0.006,
+     "expected": 0.017,
+     "p": 0.332,
+     "p_all_cells": 1.0,
+     "p_same_genre": 0.298
+    },
+    "real-to-impossible": {
+     "shows": 2,
+     "share": 0.012,
+     "expected": 0.018,
+     "p": 0.744,
+     "p_all_cells": 1.0,
+     "p_same_genre": 0.724
+    },
+    "impossible-to-real": {
+     "shows": 1,
+     "share": 0.006,
+     "expected": 0.009,
+     "p": 0.707,
+     "p_all_cells": 1.0,
+     "p_same_genre": 1.0
+    },
+    "event-to-aftermath": {
+     "shows": 7,
+     "share": 0.041,
+     "expected": 0.048,
+     "p": 0.692,
+     "p_all_cells": 1.0,
+     "p_same_genre": 0.678
+    },
+    "aftermath-to-beginning": {
+     "shows": 3,
+     "share": 0.018,
+     "expected": 0.023,
+     "p": 0.784,
+     "p_all_cells": 1.0,
+     "p_same_genre": 1.0
+    },
+    "one-story-to-many": {
+     "shows": 1,
+     "share": 0.006,
+     "expected": 0.013,
+     "p": 0.475,
+     "p_all_cells": 1.0,
+     "p_same_genre": 0.463
+    },
+    "many-stories-to-one": {
+     "shows": 7,
+     "share": 0.041,
+     "expected": 0.032,
+     "p": 0.446,
+     "p_all_cells": 1.0,
+     "p_same_genre": 0.589
+    },
+    "wide-to-narrow-span": {
+     "shows": 1,
+     "share": 0.006,
+     "expected": 0.014,
+     "p": 0.474,
+     "p_all_cells": 1.0,
+     "p_same_genre": 0.184
+    },
+    "straight-to-stylised": {
+     "shows": 2,
+     "share": 0.012,
+     "expected": 0.028,
+     "p": 0.191,
+     "p_all_cells": 1.0,
+     "p_same_genre": 0.24
+    },
+    "same-setup-moved": {
+     "shows": 1,
+     "share": 0.006,
+     "expected": 0.028,
+     "p": 0.068,
+     "p_all_cells": 1.0,
+     "p_same_genre": 0.14
+    },
+    "unlisted": {
+     "shows": 23,
+     "share": 0.136,
+     "expected": 0.122,
+     "p": 0.592,
+     "p_all_cells": 1.0,
+     "p_same_genre": 0.559
+    }
+   },
+   "bbc": {
+    "one-to-many-leads": {
+     "shows": 6,
+     "share": 0.04,
+     "expected": 0.06,
+     "p": 0.3,
+     "p_all_cells": 1.0,
+     "p_same_genre": 0.07
+    },
+    "many-to-one-lead": {
+     "shows": 13,
+     "share": 0.087,
+     "expected": 0.056,
+     "p": 0.049,
+     "p_all_cells": 1.0,
+     "p_same_genre": 0.022
+    },
+    "insider-to-newcomer": {
+     "shows": 9,
+     "share": 0.06,
+     "expected": 0.058,
+     "p": 1.0,
+     "p_all_cells": 1.0,
+     "p_same_genre": 0.82
+    },
+    "newcomer-to-insider": {
+     "shows": 6,
+     "share": 0.04,
+     "expected": 0.043,
+     "p": 1.0,
+     "p_all_cells": 1.0,
+     "p_same_genre": 1.0
+    },
+    "grown-to-young": {
+     "shows": 1,
+     "share": 0.007,
+     "expected": 0.01,
+     "p": 1.0,
+     "p_all_cells": 1.0,
+     "p_same_genre": 0.606
+    },
+    "young-to-grown": {
+     "shows": 3,
+     "share": 0.02,
+     "expected": 0.014,
+     "p": 0.605,
+     "p_all_cells": 1.0,
+     "p_same_genre": 0.544
+    },
+    "centre-to-bystander": {
+     "shows": 6,
+     "share": 0.04,
+     "expected": 0.023,
+     "p": 0.188,
+     "p_all_cells": 1.0,
+     "p_same_genre": 0.484
+    },
+    "helper-to-implicated": {
+     "shows": 2,
+     "share": 0.013,
+     "expected": 0.022,
+     "p": 0.54,
+     "p_all_cells": 1.0,
+     "p_same_genre": 0.728
+    },
+    "implicated-to-pursuer": {
+     "shows": 0,
+     "share": 0.0,
+     "expected": 0.01,
+     "p": 0.344,
+     "p_all_cells": 1.0,
+     "p_same_genre": 0.59
+    },
+    "public-to-personal": {
+     "shows": 5,
+     "share": 0.034,
+     "expected": 0.035,
+     "p": 1.0,
+     "p_all_cells": 1.0,
+     "p_same_genre": 1.0
+    },
+    "personal-to-public": {
+     "shows": 1,
+     "share": 0.007,
+     "expected": 0.017,
+     "p": 0.315,
+     "p_all_cells": 1.0,
+     "p_same_genre": 0.261
+    },
+    "outside-to-inside": {
+     "shows": 1,
+     "share": 0.007,
+     "expected": 0.038,
+     "p": 0.024,
+     "p_all_cells": 1.0,
+     "p_same_genre": 0.02
+    },
+    "inside-to-outside": {
+     "shows": 1,
+     "share": 0.007,
+     "expected": 0.015,
+     "p": 0.437,
+     "p_all_cells": 1.0,
+     "p_same_genre": 1.0
+    },
+    "bond-to-rift": {
+     "shows": 2,
+     "share": 0.013,
+     "expected": 0.024,
+     "p": 0.361,
+     "p_all_cells": 1.0,
+     "p_same_genre": 0.524
+    },
+    "rift-to-bond": {
+     "shows": 3,
+     "share": 0.02,
+     "expected": 0.02,
+     "p": 1.0,
+     "p_all_cells": 1.0,
+     "p_same_genre": 0.572
+    },
+    "ties-to-family": {
+     "shows": 5,
+     "share": 0.034,
+     "expected": 0.026,
+     "p": 0.538,
+     "p_all_cells": 1.0,
+     "p_same_genre": 1.0
+    },
+    "family-to-other-ties": {
+     "shows": 2,
+     "share": 0.013,
+     "expected": 0.025,
+     "p": 0.356,
+     "p_all_cells": 1.0,
+     "p_same_genre": 0.228
+    },
+    "choice-to-forced": {
+     "shows": 6,
+     "share": 0.04,
+     "expected": 0.027,
+     "p": 0.369,
+     "p_all_cells": 1.0,
+     "p_same_genre": 0.336
+    },
+    "drift-to-purpose": {
+     "shows": 5,
+     "share": 0.034,
+     "expected": 0.038,
+     "p": 0.814,
+     "p_all_cells": 1.0,
+     "p_same_genre": 1.0
+    },
+    "ordinary-to-danger": {
+     "shows": 6,
+     "share": 0.04,
+     "expected": 0.027,
+     "p": 0.358,
+     "p_all_cells": 1.0,
+     "p_same_genre": 0.168
+    },
+    "danger-to-ordinary": {
+     "shows": 1,
+     "share": 0.007,
+     "expected": 0.011,
+     "p": 0.69,
+     "p_all_cells": 1.0,
+     "p_same_genre": 1.0
+    },
+    "climb-to-loss": {
+     "shows": 2,
+     "share": 0.013,
+     "expected": 0.017,
+     "p": 0.723,
+     "p_all_cells": 1.0,
+     "p_same_genre": 1.0
+    },
+    "loss-to-climb": {
+     "shows": 1,
+     "share": 0.007,
+     "expected": 0.008,
+     "p": 1.0,
+     "p_all_cells": 1.0,
+     "p_same_genre": 0.673
+    },
+    "known-to-mystery": {
+     "shows": 3,
+     "share": 0.02,
+     "expected": 0.017,
+     "p": 0.703,
+     "p_all_cells": 1.0,
+     "p_same_genre": 1.0
+    },
+    "real-to-impossible": {
+     "shows": 2,
+     "share": 0.013,
+     "expected": 0.013,
+     "p": 1.0,
+     "p_all_cells": 1.0,
+     "p_same_genre": 1.0
+    },
+    "impossible-to-real": {
+     "shows": 2,
+     "share": 0.013,
+     "expected": 0.011,
+     "p": 1.0,
+     "p_all_cells": 1.0,
+     "p_same_genre": 0.56
+    },
+    "event-to-aftermath": {
+     "shows": 11,
+     "share": 0.074,
+     "expected": 0.048,
+     "p": 0.107,
+     "p_all_cells": 1.0,
+     "p_same_genre": 0.051
+    },
+    "aftermath-to-beginning": {
+     "shows": 2,
+     "share": 0.013,
+     "expected": 0.012,
+     "p": 1.0,
+     "p_all_cells": 1.0,
+     "p_same_genre": 1.0
+    },
+    "one-story-to-many": {
+     "shows": 0,
+     "share": 0.0,
+     "expected": 0.007,
+     "p": 0.372,
+     "p_all_cells": 1.0,
+     "p_same_genre": 0.571
+    },
+    "many-stories-to-one": {
+     "shows": 5,
+     "share": 0.034,
+     "expected": 0.031,
+     "p": 1.0,
+     "p_all_cells": 1.0,
+     "p_same_genre": 0.467
+    },
+    "wide-to-narrow-span": {
+     "shows": 2,
+     "share": 0.013,
+     "expected": 0.007,
+     "p": 0.605,
+     "p_all_cells": 1.0,
+     "p_same_genre": 1.0
+    },
+    "straight-to-stylised": {
+     "shows": 8,
+     "share": 0.054,
+     "expected": 0.062,
+     "p": 0.653,
+     "p_all_cells": 1.0,
+     "p_same_genre": 0.788
+    },
+    "same-setup-moved": {
+     "shows": 6,
+     "share": 0.04,
+     "expected": 0.025,
+     "p": 0.204,
+     "p_all_cells": 1.0,
+     "p_same_genre": 0.379
+    },
+    "unlisted": {
+     "shows": 21,
+     "share": 0.141,
+     "expected": 0.142,
+     "p": 1.0,
+     "p_all_cells": 1.0,
+     "p_same_genre": 1.0
+    }
+   },
+   "netflix": {
+    "one-to-many-leads": {
+     "shows": 4,
+     "share": 0.027,
+     "expected": 0.042,
+     "p": 0.351,
+     "p_all_cells": 1.0,
+     "p_same_genre": 0.318
+    },
+    "many-to-one-lead": {
+     "shows": 7,
+     "share": 0.047,
+     "expected": 0.037,
+     "p": 0.622,
+     "p_all_cells": 1.0,
+     "p_same_genre": 0.421
+    },
+    "insider-to-newcomer": {
+     "shows": 15,
+     "share": 0.101,
+     "expected": 0.085,
+     "p": 0.492,
+     "p_all_cells": 1.0,
+     "p_same_genre": 0.483
+    },
+    "newcomer-to-insider": {
+     "shows": 6,
+     "share": 0.041,
+     "expected": 0.021,
+     "p": 0.094,
+     "p_all_cells": 1.0,
+     "p_same_genre": 0.533
+    },
+    "grown-to-young": {
+     "shows": 3,
+     "share": 0.02,
+     "expected": 0.017,
+     "p": 1.0,
+     "p_all_cells": 1.0,
+     "p_same_genre": 0.685
+    },
+    "young-to-grown": {
+     "shows": 2,
+     "share": 0.014,
+     "expected": 0.007,
+     "p": 0.581,
+     "p_all_cells": 1.0,
+     "p_same_genre": 0.582
+    },
+    "centre-to-bystander": {
+     "shows": 4,
+     "share": 0.027,
+     "expected": 0.02,
+     "p": 0.743,
+     "p_all_cells": 1.0,
+     "p_same_genre": 0.72
+    },
+    "helper-to-implicated": {
+     "shows": 2,
+     "share": 0.014,
+     "expected": 0.03,
+     "p": 0.263,
+     "p_all_cells": 1.0,
+     "p_same_genre": 0.238
+    },
+    "implicated-to-pursuer": {
+     "shows": 3,
+     "share": 0.02,
+     "expected": 0.017,
+     "p": 1.0,
+     "p_all_cells": 1.0,
+     "p_same_genre": 1.0
+    },
+    "public-to-personal": {
+     "shows": 3,
+     "share": 0.02,
+     "expected": 0.035,
+     "p": 0.325,
+     "p_all_cells": 1.0,
+     "p_same_genre": 0.2
+    },
+    "personal-to-public": {
+     "shows": 7,
+     "share": 0.047,
+     "expected": 0.023,
+     "p": 0.027,
+     "p_all_cells": 1.0,
+     "p_same_genre": 0.11
+    },
+    "outside-to-inside": {
+     "shows": 2,
+     "share": 0.014,
+     "expected": 0.053,
+     "p": 0.018,
+     "p_all_cells": 0.999,
+     "p_same_genre": 0.033
+    },
+    "inside-to-outside": {
+     "shows": 2,
+     "share": 0.014,
+     "expected": 0.023,
+     "p": 0.532,
+     "p_all_cells": 1.0,
+     "p_same_genre": 0.525
+    },
+    "bond-to-rift": {
+     "shows": 6,
+     "share": 0.041,
+     "expected": 0.031,
+     "p": 0.58,
+     "p_all_cells": 1.0,
+     "p_same_genre": 0.382
+    },
+    "rift-to-bond": {
+     "shows": 6,
+     "share": 0.041,
+     "expected": 0.028,
+     "p": 0.395,
+     "p_all_cells": 1.0,
+     "p_same_genre": 0.029
+    },
+    "ties-to-family": {
+     "shows": 3,
+     "share": 0.02,
+     "expected": 0.021,
+     "p": 1.0,
+     "p_all_cells": 1.0,
+     "p_same_genre": 1.0
+    },
+    "family-to-other-ties": {
+     "shows": 2,
+     "share": 0.014,
+     "expected": 0.023,
+     "p": 0.532,
+     "p_all_cells": 1.0,
+     "p_same_genre": 1.0
+    },
+    "choice-to-forced": {
+     "shows": 6,
+     "share": 0.041,
+     "expected": 0.031,
+     "p": 0.575,
+     "p_all_cells": 1.0,
+     "p_same_genre": 0.577
+    },
+    "drift-to-purpose": {
+     "shows": 3,
+     "share": 0.02,
+     "expected": 0.047,
+     "p": 0.119,
+     "p_all_cells": 1.0,
+     "p_same_genre": 0.175
+    },
+    "ordinary-to-danger": {
+     "shows": 3,
+     "share": 0.02,
+     "expected": 0.027,
+     "p": 0.78,
+     "p_all_cells": 1.0,
+     "p_same_genre": 1.0
+    },
+    "danger-to-ordinary": {
+     "shows": 2,
+     "share": 0.014,
+     "expected": 0.011,
+     "p": 1.0,
+     "p_all_cells": 1.0,
+     "p_same_genre": 1.0
+    },
+    "climb-to-loss": {
+     "shows": 2,
+     "share": 0.014,
+     "expected": 0.022,
+     "p": 0.54,
+     "p_all_cells": 1.0,
+     "p_same_genre": 1.0
+    },
+    "loss-to-climb": {
+     "shows": 3,
+     "share": 0.02,
+     "expected": 0.014,
+     "p": 0.697,
+     "p_all_cells": 1.0,
+     "p_same_genre": 0.394
+    },
+    "known-to-mystery": {
+     "shows": 3,
+     "share": 0.02,
+     "expected": 0.018,
+     "p": 1.0,
+     "p_all_cells": 1.0,
+     "p_same_genre": 1.0
+    },
+    "real-to-impossible": {
+     "shows": 6,
+     "share": 0.041,
+     "expected": 0.018,
+     "p": 0.032,
+     "p_all_cells": 1.0,
+     "p_same_genre": 0.027
+    },
+    "impossible-to-real": {
+     "shows": 0,
+     "share": 0.0,
+     "expected": 0.009,
+     "p": 0.346,
+     "p_all_cells": 1.0,
+     "p_same_genre": 0.3
+    },
+    "event-to-aftermath": {
+     "shows": 8,
+     "share": 0.054,
+     "expected": 0.047,
+     "p": 0.662,
+     "p_all_cells": 1.0,
+     "p_same_genre": 1.0
+    },
+    "aftermath-to-beginning": {
+     "shows": 6,
+     "share": 0.041,
+     "expected": 0.026,
+     "p": 0.236,
+     "p_all_cells": 1.0,
+     "p_same_genre": 0.381
+    },
+    "one-story-to-many": {
+     "shows": 4,
+     "share": 0.027,
+     "expected": 0.014,
+     "p": 0.224,
+     "p_all_cells": 1.0,
+     "p_same_genre": 0.686
+    },
+    "many-stories-to-one": {
+     "shows": 0,
+     "share": 0.0,
+     "expected": 0.03,
+     "p": 0.02,
+     "p_all_cells": 0.999,
+     "p_same_genre": 0.075
+    },
+    "wide-to-narrow-span": {
+     "shows": 3,
+     "share": 0.02,
+     "expected": 0.015,
+     "p": 0.684,
+     "p_all_cells": 1.0,
+     "p_same_genre": 0.399
+    },
+    "straight-to-stylised": {
+     "shows": 3,
+     "share": 0.02,
+     "expected": 0.017,
+     "p": 1.0,
+     "p_all_cells": 1.0,
+     "p_same_genre": 0.382
+    },
+    "same-setup-moved": {
+     "shows": 3,
+     "share": 0.02,
+     "expected": 0.023,
+     "p": 1.0,
+     "p_all_cells": 1.0,
+     "p_same_genre": 0.758
+    },
+    "unlisted": {
+     "shows": 16,
+     "share": 0.108,
+     "expected": 0.118,
+     "p": 0.765,
+     "p_all_cells": 1.0,
+     "p_same_genre": 0.534
+    }
+   },
+   "apple": {
+    "one-to-many-leads": {
+     "shows": 3,
+     "share": 0.028,
+     "expected": 0.037,
+     "p": 0.768,
+     "p_all_cells": 1.0,
+     "p_same_genre": 0.776
+    },
+    "many-to-one-lead": {
+     "shows": 3,
+     "share": 0.028,
+     "expected": 0.04,
+     "p": 0.608,
+     "p_all_cells": 1.0,
+     "p_same_genre": 0.586
+    },
+    "insider-to-newcomer": {
+     "shows": 7,
+     "share": 0.065,
+     "expected": 0.079,
+     "p": 0.683,
+     "p_all_cells": 1.0,
+     "p_same_genre": 0.428
+    },
+    "newcomer-to-insider": {
+     "shows": 3,
+     "share": 0.028,
+     "expected": 0.017,
+     "p": 0.402,
+     "p_all_cells": 1.0,
+     "p_same_genre": 0.384
+    },
+    "grown-to-young": {
+     "shows": 2,
+     "share": 0.019,
+     "expected": 0.02,
+     "p": 1.0,
+     "p_all_cells": 1.0,
+     "p_same_genre": 1.0
+    },
+    "young-to-grown": {
+     "shows": 0,
+     "share": 0.0,
+     "expected": 0.01,
+     "p": 0.362,
+     "p_all_cells": 1.0,
+     "p_same_genre": 0.571
+    },
+    "centre-to-bystander": {
+     "shows": 3,
+     "share": 0.028,
+     "expected": 0.024,
+     "p": 1.0,
+     "p_all_cells": 1.0,
+     "p_same_genre": 1.0
+    },
+    "helper-to-implicated": {
+     "shows": 9,
+     "share": 0.084,
+     "expected": 0.032,
+     "p": 0.001,
+     "p_all_cells": 0.703,
+     "p_same_genre": 0.004
+    },
+    "implicated-to-pursuer": {
+     "shows": 2,
+     "share": 0.019,
+     "expected": 0.014,
+     "p": 1.0,
+     "p_all_cells": 1.0,
+     "p_same_genre": 1.0
+    },
+    "public-to-personal": {
+     "shows": 5,
+     "share": 0.047,
+     "expected": 0.037,
+     "p": 0.571,
+     "p_all_cells": 1.0,
+     "p_same_genre": 0.768
+    },
+    "personal-to-public": {
+     "shows": 0,
+     "share": 0.0,
+     "expected": 0.016,
+     "p": 0.22,
+     "p_all_cells": 1.0,
+     "p_same_genre": 0.231
+    },
+    "outside-to-inside": {
+     "shows": 8,
+     "share": 0.075,
+     "expected": 0.045,
+     "p": 0.113,
+     "p_all_cells": 1.0,
+     "p_same_genre": 0.054
+    },
+    "inside-to-outside": {
+     "shows": 4,
+     "share": 0.037,
+     "expected": 0.023,
+     "p": 0.275,
+     "p_all_cells": 1.0,
+     "p_same_genre": 0.254
+    },
+    "bond-to-rift": {
+     "shows": 4,
+     "share": 0.037,
+     "expected": 0.031,
+     "p": 0.752,
+     "p_all_cells": 1.0,
+     "p_same_genre": 0.509
+    },
+    "rift-to-bond": {
+     "shows": 1,
+     "share": 0.009,
+     "expected": 0.027,
+     "p": 0.333,
+     "p_all_cells": 1.0,
+     "p_same_genre": 0.29
+    },
+    "ties-to-family": {
+     "shows": 2,
+     "share": 0.019,
+     "expected": 0.013,
+     "p": 0.652,
+     "p_all_cells": 1.0,
+     "p_same_genre": 1.0
+    },
+    "family-to-other-ties": {
+     "shows": 2,
+     "share": 0.019,
+     "expected": 0.021,
+     "p": 1.0,
+     "p_all_cells": 1.0,
+     "p_same_genre": 0.728
+    },
+    "choice-to-forced": {
+     "shows": 3,
+     "share": 0.028,
+     "expected": 0.033,
+     "p": 0.775,
+     "p_all_cells": 1.0,
+     "p_same_genre": 0.562
+    },
+    "drift-to-purpose": {
+     "shows": 4,
+     "share": 0.037,
+     "expected": 0.056,
+     "p": 0.472,
+     "p_all_cells": 1.0,
+     "p_same_genre": 0.171
+    },
+    "ordinary-to-danger": {
+     "shows": 2,
+     "share": 0.019,
+     "expected": 0.025,
+     "p": 0.745,
+     "p_all_cells": 1.0,
+     "p_same_genre": 0.64
+    },
+    "danger-to-ordinary": {
+     "shows": 1,
+     "share": 0.009,
+     "expected": 0.011,
+     "p": 1.0,
+     "p_all_cells": 1.0,
+     "p_same_genre": 1.0
+    },
+    "climb-to-loss": {
+     "shows": 2,
+     "share": 0.019,
+     "expected": 0.019,
+     "p": 1.0,
+     "p_all_cells": 1.0,
+     "p_same_genre": 1.0
+    },
+    "loss-to-climb": {
+     "shows": 2,
+     "share": 0.019,
+     "expected": 0.016,
+     "p": 1.0,
+     "p_all_cells": 1.0,
+     "p_same_genre": 1.0
+    },
+    "known-to-mystery": {
+     "shows": 1,
+     "share": 0.009,
+     "expected": 0.022,
+     "p": 0.476,
+     "p_all_cells": 1.0,
+     "p_same_genre": 0.469
+    },
+    "real-to-impossible": {
+     "shows": 3,
+     "share": 0.028,
+     "expected": 0.022,
+     "p": 0.711,
+     "p_all_cells": 1.0,
+     "p_same_genre": 0.71
+    },
+    "impossible-to-real": {
+     "shows": 0,
+     "share": 0.0,
+     "expected": 0.007,
+     "p": 0.591,
+     "p_all_cells": 1.0,
+     "p_same_genre": 1.0
+    },
+    "event-to-aftermath": {
+     "shows": 3,
+     "share": 0.028,
+     "expected": 0.048,
+     "p": 0.329,
+     "p_all_cells": 1.0,
+     "p_same_genre": 0.44
+    },
+    "aftermath-to-beginning": {
+     "shows": 4,
+     "share": 0.037,
+     "expected": 0.03,
+     "p": 0.752,
+     "p_all_cells": 1.0,
+     "p_same_genre": 0.747
+    },
+    "one-story-to-many": {
+     "shows": 2,
+     "share": 0.019,
+     "expected": 0.013,
+     "p": 0.648,
+     "p_all_cells": 1.0,
+     "p_same_genre": 0.588
+    },
+    "many-stories-to-one": {
+     "shows": 6,
+     "share": 0.056,
+     "expected": 0.035,
+     "p": 0.227,
+     "p_all_cells": 1.0,
+     "p_same_genre": 0.209
+    },
+    "wide-to-narrow-span": {
+     "shows": 1,
+     "share": 0.009,
+     "expected": 0.017,
+     "p": 0.7,
+     "p_all_cells": 1.0,
+     "p_same_genre": 0.682
+    },
+    "straight-to-stylised": {
+     "shows": 2,
+     "share": 0.019,
+     "expected": 0.019,
+     "p": 1.0,
+     "p_all_cells": 1.0,
+     "p_same_genre": 1.0
+    },
+    "same-setup-moved": {
+     "shows": 1,
+     "share": 0.009,
+     "expected": 0.022,
+     "p": 0.495,
+     "p_all_cells": 1.0,
+     "p_same_genre": 0.692
+    },
+    "unlisted": {
+     "shows": 12,
+     "share": 0.112,
+     "expected": 0.118,
+     "p": 0.871,
+     "p_all_cells": 1.0,
+     "p_same_genre": 0.72
+    }
+   },
+   "itv": {
+    "one-to-many-leads": {
+     "shows": 5,
+     "share": 0.068,
+     "expected": 0.073,
+     "p": 1.0,
+     "p_all_cells": 1.0,
+     "p_same_genre": 0.744
+    },
+    "many-to-one-lead": {
+     "shows": 2,
+     "share": 0.027,
+     "expected": 0.054,
+     "p": 0.403,
+     "p_all_cells": 1.0,
+     "p_same_genre": 0.178
+    },
+    "insider-to-newcomer": {
+     "shows": 5,
+     "share": 0.068,
+     "expected": 0.06,
+     "p": 0.778,
+     "p_all_cells": 1.0,
+     "p_same_genre": 0.268
+    },
+    "newcomer-to-insider": {
+     "shows": 3,
+     "share": 0.041,
+     "expected": 0.042,
+     "p": 1.0,
+     "p_all_cells": 1.0,
+     "p_same_genre": 1.0
+    },
+    "grown-to-young": {
+     "shows": 1,
+     "share": 0.014,
+     "expected": 0.007,
+     "p": 1.0,
+     "p_all_cells": 1.0,
+     "p_same_genre": 0.214
+    },
+    "young-to-grown": {
+     "shows": 1,
+     "share": 0.014,
+     "expected": 0.01,
+     "p": 1.0,
+     "p_all_cells": 1.0,
+     "p_same_genre": 1.0
+    },
+    "centre-to-bystander": {
+     "shows": 2,
+     "share": 0.027,
+     "expected": 0.019,
+     "p": 0.627,
+     "p_all_cells": 1.0,
+     "p_same_genre": 0.595
+    },
+    "helper-to-implicated": {
+     "shows": 0,
+     "share": 0.0,
+     "expected": 0.022,
+     "p": 0.212,
+     "p_all_cells": 1.0,
+     "p_same_genre": 0.096
+    },
+    "implicated-to-pursuer": {
+     "shows": 2,
+     "share": 0.027,
+     "expected": 0.013,
+     "p": 0.225,
+     "p_all_cells": 1.0,
+     "p_same_genre": 1.0
+    },
+    "public-to-personal": {
+     "shows": 2,
+     "share": 0.027,
+     "expected": 0.043,
+     "p": 0.524,
+     "p_all_cells": 1.0,
+     "p_same_genre": 0.299
+    },
+    "personal-to-public": {
+     "shows": 0,
+     "share": 0.0,
+     "expected": 0.014,
+     "p": 0.391,
+     "p_all_cells": 1.0,
+     "p_same_genre": 0.375
+    },
+    "outside-to-inside": {
+     "shows": 4,
+     "share": 0.055,
+     "expected": 0.036,
+     "p": 0.458,
+     "p_all_cells": 1.0,
+     "p_same_genre": 0.45
+    },
+    "inside-to-outside": {
+     "shows": 0,
+     "share": 0.0,
+     "expected": 0.012,
+     "p": 0.601,
+     "p_all_cells": 1.0,
+     "p_same_genre": 0.66
+    },
+    "bond-to-rift": {
+     "shows": 3,
+     "share": 0.041,
+     "expected": 0.017,
+     "p": 0.111,
+     "p_all_cells": 1.0,
+     "p_same_genre": 0.094
+    },
+    "rift-to-bond": {
+     "shows": 2,
+     "share": 0.027,
+     "expected": 0.016,
+     "p": 0.613,
+     "p_all_cells": 1.0,
+     "p_same_genre": 0.574
+    },
+    "ties-to-family": {
+     "shows": 3,
+     "share": 0.041,
+     "expected": 0.036,
+     "p": 1.0,
+     "p_all_cells": 1.0,
+     "p_same_genre": 0.585
+    },
+    "family-to-other-ties": {
+     "shows": 4,
+     "share": 0.055,
+     "expected": 0.023,
+     "p": 0.067,
+     "p_all_cells": 1.0,
+     "p_same_genre": 0.117
+    },
+    "choice-to-forced": {
+     "shows": 1,
+     "share": 0.014,
+     "expected": 0.024,
+     "p": 0.695,
+     "p_all_cells": 1.0,
+     "p_same_genre": 0.696
+    },
+    "drift-to-purpose": {
+     "shows": 2,
+     "share": 0.027,
+     "expected": 0.04,
+     "p": 0.751,
+     "p_all_cells": 1.0,
+     "p_same_genre": 0.722
+    },
+    "ordinary-to-danger": {
+     "shows": 2,
+     "share": 0.027,
+     "expected": 0.025,
+     "p": 1.0,
+     "p_all_cells": 1.0,
+     "p_same_genre": 0.661
+    },
+    "danger-to-ordinary": {
+     "shows": 0,
+     "share": 0.0,
+     "expected": 0.009,
+     "p": 0.622,
+     "p_all_cells": 1.0,
+     "p_same_genre": 1.0
+    },
+    "climb-to-loss": {
+     "shows": 0,
+     "share": 0.0,
+     "expected": 0.011,
+     "p": 0.608,
+     "p_all_cells": 1.0,
+     "p_same_genre": 0.313
+    },
+    "loss-to-climb": {
+     "shows": 0,
+     "share": 0.0,
+     "expected": 0.01,
+     "p": 0.568,
+     "p_all_cells": 1.0,
+     "p_same_genre": 0.675
+    },
+    "known-to-mystery": {
+     "shows": 1,
+     "share": 0.014,
+     "expected": 0.012,
+     "p": 1.0,
+     "p_all_cells": 1.0,
+     "p_same_genre": 1.0
+    },
+    "real-to-impossible": {
+     "shows": 1,
+     "share": 0.014,
+     "expected": 0.012,
+     "p": 1.0,
+     "p_all_cells": 1.0,
+     "p_same_genre": 0.361
+    },
+    "impossible-to-real": {
+     "shows": 0,
+     "share": 0.0,
+     "expected": 0.009,
+     "p": 0.625,
+     "p_all_cells": 1.0,
+     "p_same_genre": 0.579
+    },
+    "event-to-aftermath": {
+     "shows": 3,
+     "share": 0.041,
+     "expected": 0.05,
+     "p": 0.784,
+     "p_all_cells": 1.0,
+     "p_same_genre": 0.419
+    },
+    "aftermath-to-beginning": {
+     "shows": 1,
+     "share": 0.014,
+     "expected": 0.008,
+     "p": 1.0,
+     "p_all_cells": 1.0,
+     "p_same_genre": 1.0
+    },
+    "one-story-to-many": {
+     "shows": 0,
+     "share": 0.0,
+     "expected": 0.005,
+     "p": 1.0,
+     "p_all_cells": 1.0,
+     "p_same_genre": 1.0
+    },
+    "many-stories-to-one": {
+     "shows": 1,
+     "share": 0.014,
+     "expected": 0.039,
+     "p": 0.282,
+     "p_all_cells": 1.0,
+     "p_same_genre": 0.419
+    },
+    "wide-to-narrow-span": {
+     "shows": 0,
+     "share": 0.0,
+     "expected": 0.004,
+     "p": 1.0,
+     "p_all_cells": 1.0,
+     "p_same_genre": 1.0
+    },
+    "straight-to-stylised": {
+     "shows": 7,
+     "share": 0.096,
+     "expected": 0.069,
+     "p": 0.419,
+     "p_all_cells": 1.0,
+     "p_same_genre": 1.0
+    },
+    "same-setup-moved": {
+     "shows": 2,
+     "share": 0.027,
+     "expected": 0.024,
+     "p": 1.0,
+     "p_all_cells": 1.0,
+     "p_same_genre": 1.0
+    },
+    "unlisted": {
+     "shows": 13,
+     "share": 0.178,
+     "expected": 0.151,
+     "p": 0.572,
+     "p_all_cells": 1.0,
+     "p_same_genre": 0.655
+    }
+   },
+   "disney-plus": {
+    "one-to-many-leads": {
+     "shows": 2,
+     "share": 0.035,
+     "expected": 0.036,
+     "p": 1.0,
+     "p_all_cells": 1.0,
+     "p_same_genre": 1.0
+    },
+    "many-to-one-lead": {
+     "shows": 3,
+     "share": 0.053,
+     "expected": 0.041,
+     "p": 0.72,
+     "p_all_cells": 1.0,
+     "p_same_genre": 0.71
+    },
+    "insider-to-newcomer": {
+     "shows": 6,
+     "share": 0.105,
+     "expected": 0.08,
+     "p": 0.619,
+     "p_all_cells": 1.0,
+     "p_same_genre": 0.405
+    },
+    "newcomer-to-insider": {
+     "shows": 1,
+     "share": 0.018,
+     "expected": 0.017,
+     "p": 1.0,
+     "p_all_cells": 1.0,
+     "p_same_genre": 1.0
+    },
+    "grown-to-young": {
+     "shows": 2,
+     "share": 0.035,
+     "expected": 0.02,
+     "p": 0.615,
+     "p_all_cells": 1.0,
+     "p_same_genre": 0.576
+    },
+    "young-to-grown": {
+     "shows": 0,
+     "share": 0.0,
+     "expected": 0.01,
+     "p": 0.648,
+     "p_all_cells": 1.0,
+     "p_same_genre": 1.0
+    },
+    "centre-to-bystander": {
+     "shows": 0,
+     "share": 0.0,
+     "expected": 0.023,
+     "p": 0.38,
+     "p_all_cells": 1.0,
+     "p_same_genre": 0.182
+    },
+    "helper-to-implicated": {
+     "shows": 2,
+     "share": 0.035,
+     "expected": 0.031,
+     "p": 1.0,
+     "p_all_cells": 1.0,
+     "p_same_genre": 1.0
+    },
+    "implicated-to-pursuer": {
+     "shows": 0,
+     "share": 0.0,
+     "expected": 0.015,
+     "p": 0.608,
+     "p_all_cells": 1.0,
+     "p_same_genre": 0.61
+    },
+    "public-to-personal": {
+     "shows": 1,
+     "share": 0.018,
+     "expected": 0.037,
+     "p": 0.502,
+     "p_all_cells": 1.0,
+     "p_same_genre": 0.482
+    },
+    "personal-to-public": {
+     "shows": 0,
+     "share": 0.0,
+     "expected": 0.016,
+     "p": 0.61,
+     "p_all_cells": 1.0,
+     "p_same_genre": 0.603
+    },
+    "outside-to-inside": {
+     "shows": 3,
+     "share": 0.053,
+     "expected": 0.045,
+     "p": 1.0,
+     "p_all_cells": 1.0,
+     "p_same_genre": 0.724
+    },
+    "inside-to-outside": {
+     "shows": 2,
+     "share": 0.035,
+     "expected": 0.023,
+     "p": 0.637,
+     "p_all_cells": 1.0,
+     "p_same_genre": 1.0
+    },
+    "bond-to-rift": {
+     "shows": 1,
+     "share": 0.018,
+     "expected": 0.032,
+     "p": 0.721,
+     "p_all_cells": 1.0,
+     "p_same_genre": 0.498
+    },
+    "rift-to-bond": {
+     "shows": 0,
+     "share": 0.0,
+     "expected": 0.026,
+     "p": 0.255,
+     "p_all_cells": 1.0,
+     "p_same_genre": 1.0
+    },
+    "ties-to-family": {
+     "shows": 0,
+     "share": 0.0,
+     "expected": 0.013,
+     "p": 0.611,
+     "p_all_cells": 1.0,
+     "p_same_genre": 0.643
+    },
+    "family-to-other-ties": {
+     "shows": 0,
+     "share": 0.0,
+     "expected": 0.021,
+     "p": 0.402,
+     "p_all_cells": 1.0,
+     "p_same_genre": 0.599
+    },
+    "choice-to-forced": {
+     "shows": 1,
+     "share": 0.018,
+     "expected": 0.033,
+     "p": 0.706,
+     "p_all_cells": 1.0,
+     "p_same_genre": 0.707
+    },
+    "drift-to-purpose": {
+     "shows": 3,
+     "share": 0.053,
+     "expected": 0.056,
+     "p": 1.0,
+     "p_all_cells": 1.0,
+     "p_same_genre": 0.719
+    },
+    "ordinary-to-danger": {
+     "shows": 1,
+     "share": 0.018,
+     "expected": 0.025,
+     "p": 1.0,
+     "p_all_cells": 1.0,
+     "p_same_genre": 0.33
+    },
+    "danger-to-ordinary": {
+     "shows": 0,
+     "share": 0.0,
+     "expected": 0.01,
+     "p": 0.643,
+     "p_all_cells": 1.0,
+     "p_same_genre": 1.0
+    },
+    "climb-to-loss": {
+     "shows": 2,
+     "share": 0.035,
+     "expected": 0.019,
+     "p": 0.618,
+     "p_all_cells": 1.0,
+     "p_same_genre": 0.155
+    },
+    "loss-to-climb": {
+     "shows": 0,
+     "share": 0.0,
+     "expected": 0.016,
+     "p": 0.61,
+     "p_all_cells": 1.0,
+     "p_same_genre": 0.579
+    },
+    "known-to-mystery": {
+     "shows": 2,
+     "share": 0.035,
+     "expected": 0.022,
+     "p": 0.617,
+     "p_all_cells": 1.0,
+     "p_same_genre": 0.616
+    },
+    "real-to-impossible": {
+     "shows": 0,
+     "share": 0.0,
+     "expected": 0.021,
+     "p": 0.396,
+     "p_all_cells": 1.0,
+     "p_same_genre": 0.205
+    },
+    "impossible-to-real": {
+     "shows": 1,
+     "share": 0.018,
+     "expected": 0.007,
+     "p": 0.327,
+     "p_all_cells": 1.0,
+     "p_same_genre": 0.32
+    },
+    "event-to-aftermath": {
+     "shows": 3,
+     "share": 0.053,
+     "expected": 0.048,
+     "p": 1.0,
+     "p_all_cells": 1.0,
+     "p_same_genre": 0.771
+    },
+    "aftermath-to-beginning": {
+     "shows": 2,
+     "share": 0.035,
+     "expected": 0.031,
+     "p": 1.0,
+     "p_all_cells": 1.0,
+     "p_same_genre": 1.0
+    },
+    "one-story-to-many": {
+     "shows": 1,
+     "share": 0.018,
+     "expected": 0.013,
+     "p": 1.0,
+     "p_all_cells": 1.0,
+     "p_same_genre": 1.0
+    },
+    "many-stories-to-one": {
+     "shows": 4,
+     "share": 0.07,
+     "expected": 0.036,
+     "p": 0.246,
+     "p_all_cells": 1.0,
+     "p_same_genre": 0.733
+    },
+    "wide-to-narrow-span": {
+     "shows": 3,
+     "share": 0.053,
+     "expected": 0.017,
+     "p": 0.053,
+     "p_all_cells": 1.0,
+     "p_same_genre": 0.011
+    },
+    "straight-to-stylised": {
+     "shows": 0,
+     "share": 0.0,
+     "expected": 0.019,
+     "p": 0.392,
+     "p_all_cells": 1.0,
+     "p_same_genre": 0.601
+    },
+    "same-setup-moved": {
+     "shows": 4,
+     "share": 0.07,
+     "expected": 0.023,
+     "p": 0.032,
+     "p_all_cells": 0.999,
+     "p_same_genre": 0.024
+    },
+    "unlisted": {
+     "shows": 7,
+     "share": 0.123,
+     "expected": 0.117,
+     "p": 1.0,
+     "p_all_cells": 1.0,
+     "p_same_genre": 0.798
+    }
+   },
+   "amazon": {
+    "one-to-many-leads": {
+     "shows": 5,
+     "share": 0.096,
+     "expected": 0.04,
+     "p": 0.048,
+     "p_all_cells": 1.0,
+     "p_same_genre": 0.018
+    },
+    "many-to-one-lead": {
+     "shows": 0,
+     "share": 0.0,
+     "expected": 0.037,
+     "p": 0.26,
+     "p_all_cells": 1.0,
+     "p_same_genre": 0.242
+    },
+    "insider-to-newcomer": {
+     "shows": 3,
+     "share": 0.058,
+     "expected": 0.082,
+     "p": 0.605,
+     "p_all_cells": 1.0,
+     "p_same_genre": 0.792
+    },
+    "newcomer-to-insider": {
+     "shows": 0,
+     "share": 0.0,
+     "expected": 0.019,
+     "p": 0.407,
+     "p_all_cells": 1.0,
+     "p_same_genre": 0.408
+    },
+    "grown-to-young": {
+     "shows": 1,
+     "share": 0.019,
+     "expected": 0.018,
+     "p": 1.0,
+     "p_all_cells": 1.0,
+     "p_same_genre": 0.606
+    },
+    "young-to-grown": {
+     "shows": 1,
+     "share": 0.019,
+     "expected": 0.009,
+     "p": 0.378,
+     "p_all_cells": 1.0,
+     "p_same_genre": 0.256
+    },
+    "centre-to-bystander": {
+     "shows": 1,
+     "share": 0.019,
+     "expected": 0.022,
+     "p": 1.0,
+     "p_all_cells": 1.0,
+     "p_same_genre": 1.0
+    },
+    "helper-to-implicated": {
+     "shows": 3,
+     "share": 0.058,
+     "expected": 0.03,
+     "p": 0.382,
+     "p_all_cells": 1.0,
+     "p_same_genre": 0.699
+    },
+    "implicated-to-pursuer": {
+     "shows": 0,
+     "share": 0.0,
+     "expected": 0.016,
+     "p": 0.617,
+     "p_all_cells": 1.0,
+     "p_same_genre": 0.646
+    },
+    "public-to-personal": {
+     "shows": 1,
+     "share": 0.019,
+     "expected": 0.036,
+     "p": 0.706,
+     "p_all_cells": 1.0,
+     "p_same_genre": 0.497
+    },
+    "personal-to-public": {
+     "shows": 0,
+     "share": 0.0,
+     "expected": 0.02,
+     "p": 0.41,
+     "p_all_cells": 1.0,
+     "p_same_genre": 0.386
+    },
+    "outside-to-inside": {
+     "shows": 5,
+     "share": 0.096,
+     "expected": 0.05,
+     "p": 0.167,
+     "p_all_cells": 1.0,
+     "p_same_genre": 0.155
+    },
+    "inside-to-outside": {
+     "shows": 0,
+     "share": 0.0,
+     "expected": 0.023,
+     "p": 0.389,
+     "p_all_cells": 1.0,
+     "p_same_genre": 0.397
+    },
+    "bond-to-rift": {
+     "shows": 0,
+     "share": 0.0,
+     "expected": 0.031,
+     "p": 0.249,
+     "p_all_cells": 1.0,
+     "p_same_genre": 0.216
+    },
+    "rift-to-bond": {
+     "shows": 4,
+     "share": 0.077,
+     "expected": 0.027,
+     "p": 0.043,
+     "p_all_cells": 1.0,
+     "p_same_genre": 0.241
+    },
+    "ties-to-family": {
+     "shows": 1,
+     "share": 0.019,
+     "expected": 0.017,
+     "p": 1.0,
+     "p_all_cells": 1.0,
+     "p_same_genre": 1.0
+    },
+    "family-to-other-ties": {
+     "shows": 0,
+     "share": 0.0,
+     "expected": 0.023,
+     "p": 0.4,
+     "p_all_cells": 1.0,
+     "p_same_genre": 0.601
+    },
+    "choice-to-forced": {
+     "shows": 1,
+     "share": 0.019,
+     "expected": 0.033,
+     "p": 0.722,
+     "p_all_cells": 1.0,
+     "p_same_genre": 0.47
+    },
+    "drift-to-purpose": {
+     "shows": 4,
+     "share": 0.077,
+     "expected": 0.05,
+     "p": 0.498,
+     "p_all_cells": 1.0,
+     "p_same_genre": 0.251
+    },
+    "ordinary-to-danger": {
+     "shows": 3,
+     "share": 0.058,
+     "expected": 0.026,
+     "p": 0.144,
+     "p_all_cells": 1.0,
+     "p_same_genre": 1.0
+    },
+    "danger-to-ordinary": {
+     "shows": 0,
+     "share": 0.0,
+     "expected": 0.011,
+     "p": 0.653,
+     "p_all_cells": 1.0,
+     "p_same_genre": 1.0
+    },
+    "climb-to-loss": {
+     "shows": 1,
+     "share": 0.019,
+     "expected": 0.021,
+     "p": 1.0,
+     "p_all_cells": 1.0,
+     "p_same_genre": 1.0
+    },
+    "loss-to-climb": {
+     "shows": 1,
+     "share": 0.019,
+     "expected": 0.015,
+     "p": 1.0,
+     "p_all_cells": 1.0,
+     "p_same_genre": 1.0
+    },
+    "known-to-mystery": {
+     "shows": 2,
+     "share": 0.038,
+     "expected": 0.02,
+     "p": 0.621,
+     "p_all_cells": 1.0,
+     "p_same_genre": 0.616
+    },
+    "real-to-impossible": {
+     "shows": 1,
+     "share": 0.019,
+     "expected": 0.02,
+     "p": 1.0,
+     "p_all_cells": 1.0,
+     "p_same_genre": 1.0
+    },
+    "impossible-to-real": {
+     "shows": 2,
+     "share": 0.038,
+     "expected": 0.008,
+     "p": 0.058,
+     "p_all_cells": 0.999,
+     "p_same_genre": 0.224
+    },
+    "event-to-aftermath": {
+     "shows": 2,
+     "share": 0.038,
+     "expected": 0.047,
+     "p": 1.0,
+     "p_all_cells": 1.0,
+     "p_same_genre": 1.0
+    },
+    "aftermath-to-beginning": {
+     "shows": 0,
+     "share": 0.0,
+     "expected": 0.028,
+     "p": 0.385,
+     "p_all_cells": 1.0,
+     "p_same_genre": 0.371
+    },
+    "one-story-to-many": {
+     "shows": 1,
+     "share": 0.019,
+     "expected": 0.014,
+     "p": 1.0,
+     "p_all_cells": 1.0,
+     "p_same_genre": 1.0
+    },
+    "many-stories-to-one": {
+     "shows": 1,
+     "share": 0.019,
+     "expected": 0.032,
+     "p": 0.718,
+     "p_all_cells": 1.0,
+     "p_same_genre": 0.397
+    },
+    "wide-to-narrow-span": {
+     "shows": 0,
+     "share": 0.0,
+     "expected": 0.016,
+     "p": 0.615,
+     "p_all_cells": 1.0,
+     "p_same_genre": 1.0
+    },
+    "straight-to-stylised": {
+     "shows": 2,
+     "share": 0.038,
+     "expected": 0.018,
+     "p": 0.226,
+     "p_all_cells": 1.0,
+     "p_same_genre": 0.616
+    },
+    "same-setup-moved": {
+     "shows": 2,
+     "share": 0.038,
+     "expected": 0.023,
+     "p": 0.628,
+     "p_all_cells": 1.0,
+     "p_same_genre": 0.606
+    },
+    "unlisted": {
+     "shows": 4,
+     "share": 0.077,
+     "expected": 0.119,
+     "p": 0.382,
+     "p_all_cells": 1.0,
+     "p_same_genre": 1.0
+    }
+   },
+   "channel-4": {
+    "one-to-many-leads": {
+     "shows": 1,
+     "share": 0.027,
+     "expected": 0.065,
+     "p": 0.49,
+     "p_all_cells": 1.0,
+     "p_same_genre": 0.433
+    },
+    "many-to-one-lead": {
+     "shows": 2,
+     "share": 0.054,
+     "expected": 0.06,
+     "p": 1.0,
+     "p_all_cells": 1.0,
+     "p_same_genre": 1.0
+    },
+    "insider-to-newcomer": {
+     "shows": 2,
+     "share": 0.054,
+     "expected": 0.058,
+     "p": 1.0,
+     "p_all_cells": 1.0,
+     "p_same_genre": 1.0
+    },
+    "newcomer-to-insider": {
+     "shows": 1,
+     "share": 0.027,
+     "expected": 0.036,
+     "p": 1.0,
+     "p_all_cells": 1.0,
+     "p_same_genre": 1.0
+    },
+    "grown-to-young": {
+     "shows": 0,
+     "share": 0.0,
+     "expected": 0.009,
+     "p": 1.0,
+     "p_all_cells": 1.0,
+     "p_same_genre": 1.0
+    },
+    "young-to-grown": {
+     "shows": 0,
+     "share": 0.0,
+     "expected": 0.008,
+     "p": 1.0,
+     "p_all_cells": 1.0,
+     "p_same_genre": 1.0
+    },
+    "centre-to-bystander": {
+     "shows": 1,
+     "share": 0.027,
+     "expected": 0.026,
+     "p": 1.0,
+     "p_all_cells": 1.0,
+     "p_same_genre": 1.0
+    },
+    "helper-to-implicated": {
+     "shows": 2,
+     "share": 0.054,
+     "expected": 0.023,
+     "p": 0.207,
+     "p_all_cells": 1.0,
+     "p_same_genre": 0.594
+    },
+    "implicated-to-pursuer": {
+     "shows": 0,
+     "share": 0.0,
+     "expected": 0.01,
+     "p": 1.0,
+     "p_all_cells": 1.0,
+     "p_same_genre": 1.0
+    },
+    "public-to-personal": {
+     "shows": 2,
+     "share": 0.054,
+     "expected": 0.039,
+     "p": 0.635,
+     "p_all_cells": 1.0,
+     "p_same_genre": 0.424
+    },
+    "personal-to-public": {
+     "shows": 0,
+     "share": 0.0,
+     "expected": 0.019,
+     "p": 0.632,
+     "p_all_cells": 1.0,
+     "p_same_genre": 1.0
+    },
+    "outside-to-inside": {
+     "shows": 2,
+     "share": 0.054,
+     "expected": 0.039,
+     "p": 0.639,
+     "p_all_cells": 1.0,
+     "p_same_genre": 1.0
+    },
+    "inside-to-outside": {
+     "shows": 1,
+     "share": 0.027,
+     "expected": 0.016,
+     "p": 1.0,
+     "p_all_cells": 1.0,
+     "p_same_genre": 1.0
+    },
+    "bond-to-rift": {
+     "shows": 1,
+     "share": 0.027,
+     "expected": 0.018,
+     "p": 1.0,
+     "p_all_cells": 1.0,
+     "p_same_genre": 1.0
+    },
+    "rift-to-bond": {
+     "shows": 0,
+     "share": 0.0,
+     "expected": 0.019,
+     "p": 0.64,
+     "p_all_cells": 1.0,
+     "p_same_genre": 1.0
+    },
+    "ties-to-family": {
+     "shows": 0,
+     "share": 0.0,
+     "expected": 0.025,
+     "p": 0.609,
+     "p_all_cells": 1.0,
+     "p_same_genre": 1.0
+    },
+    "family-to-other-ties": {
+     "shows": 0,
+     "share": 0.0,
+     "expected": 0.025,
+     "p": 0.614,
+     "p_all_cells": 1.0,
+     "p_same_genre": 0.619
+    },
+    "choice-to-forced": {
+     "shows": 1,
+     "share": 0.027,
+     "expected": 0.029,
+     "p": 1.0,
+     "p_all_cells": 1.0,
+     "p_same_genre": 1.0
+    },
+    "drift-to-purpose": {
+     "shows": 1,
+     "share": 0.027,
+     "expected": 0.045,
+     "p": 0.708,
+     "p_all_cells": 1.0,
+     "p_same_genre": 1.0
+    },
+    "ordinary-to-danger": {
+     "shows": 1,
+     "share": 0.027,
+     "expected": 0.029,
+     "p": 1.0,
+     "p_all_cells": 1.0,
+     "p_same_genre": 0.678
+    },
+    "danger-to-ordinary": {
+     "shows": 0,
+     "share": 0.0,
+     "expected": 0.012,
+     "p": 1.0,
+     "p_all_cells": 1.0,
+     "p_same_genre": 1.0
+    },
+    "climb-to-loss": {
+     "shows": 1,
+     "share": 0.027,
+     "expected": 0.013,
+     "p": 0.4,
+     "p_all_cells": 1.0,
+     "p_same_genre": 0.369
+    },
+    "loss-to-climb": {
+     "shows": 0,
+     "share": 0.0,
+     "expected": 0.009,
+     "p": 1.0,
+     "p_all_cells": 1.0,
+     "p_same_genre": 1.0
+    },
+    "known-to-mystery": {
+     "shows": 1,
+     "share": 0.027,
+     "expected": 0.013,
+     "p": 0.405,
+     "p_all_cells": 1.0,
+     "p_same_genre": 0.374
+    },
+    "real-to-impossible": {
+     "shows": 0,
+     "share": 0.0,
+     "expected": 0.013,
+     "p": 1.0,
+     "p_all_cells": 1.0,
+     "p_same_genre": 0.57
+    },
+    "impossible-to-real": {
+     "shows": 0,
+     "share": 0.0,
+     "expected": 0.011,
+     "p": 1.0,
+     "p_all_cells": 1.0,
+     "p_same_genre": 1.0
+    },
+    "event-to-aftermath": {
+     "shows": 3,
+     "share": 0.081,
+     "expected": 0.045,
+     "p": 0.399,
+     "p_all_cells": 1.0,
+     "p_same_genre": 1.0
+    },
+    "aftermath-to-beginning": {
+     "shows": 0,
+     "share": 0.0,
+     "expected": 0.01,
+     "p": 1.0,
+     "p_all_cells": 1.0,
+     "p_same_genre": 1.0
+    },
+    "one-story-to-many": {
+     "shows": 1,
+     "share": 0.027,
+     "expected": 0.006,
+     "p": 0.19,
+     "p_all_cells": 1.0,
+     "p_same_genre": 0.061
+    },
+    "many-stories-to-one": {
+     "shows": 5,
+     "share": 0.135,
+     "expected": 0.046,
+     "p": 0.02,
+     "p_all_cells": 0.993,
+     "p_same_genre": 0.114
+    },
+    "wide-to-narrow-span": {
+     "shows": 0,
+     "share": 0.0,
+     "expected": 0.006,
+     "p": 1.0,
+     "p_all_cells": 1.0,
+     "p_same_genre": 1.0
+    },
+    "straight-to-stylised": {
+     "shows": 4,
+     "share": 0.108,
+     "expected": 0.057,
+     "p": 0.251,
+     "p_all_cells": 1.0,
+     "p_same_genre": 0.134
+    },
+    "same-setup-moved": {
+     "shows": 2,
+     "share": 0.054,
+     "expected": 0.027,
+     "p": 0.619,
+     "p_all_cells": 1.0,
+     "p_same_genre": 0.609
+    },
+    "unlisted": {
+     "shows": 2,
+     "share": 0.054,
+     "expected": 0.133,
+     "p": 0.205,
+     "p_all_cells": 1.0,
+     "p_same_genre": 0.725
+    }
+   },
+   "paramount-plus": {
+    "one-to-many-leads": {
+     "shows": 1,
+     "share": 0.034,
+     "expected": 0.037,
+     "p": 1.0,
+     "p_all_cells": 1.0,
+     "p_same_genre": 1.0
+    },
+    "many-to-one-lead": {
+     "shows": 0,
+     "share": 0.0,
+     "expected": 0.041,
+     "p": 0.401,
+     "p_all_cells": 1.0,
+     "p_same_genre": 0.611
+    },
+    "insider-to-newcomer": {
+     "shows": 3,
+     "share": 0.103,
+     "expected": 0.08,
+     "p": 0.716,
+     "p_all_cells": 1.0,
+     "p_same_genre": 0.707
+    },
+    "newcomer-to-insider": {
+     "shows": 0,
+     "share": 0.0,
+     "expected": 0.018,
+     "p": 0.682,
+     "p_all_cells": 1.0,
+     "p_same_genre": 0.655
+    },
+    "grown-to-young": {
+     "shows": 0,
+     "share": 0.0,
+     "expected": 0.02,
+     "p": 0.662,
+     "p_all_cells": 1.0,
+     "p_same_genre": 0.67
+    },
+    "young-to-grown": {
+     "shows": 1,
+     "share": 0.034,
+     "expected": 0.01,
+     "p": 0.254,
+     "p_all_cells": 1.0,
+     "p_same_genre": 0.212
+    },
+    "centre-to-bystander": {
+     "shows": 1,
+     "share": 0.034,
+     "expected": 0.024,
+     "p": 1.0,
+     "p_all_cells": 1.0,
+     "p_same_genre": 1.0
+    },
+    "helper-to-implicated": {
+     "shows": 0,
+     "share": 0.0,
+     "expected": 0.031,
+     "p": 0.619,
+     "p_all_cells": 1.0,
+     "p_same_genre": 0.612
+    },
+    "implicated-to-pursuer": {
+     "shows": 0,
+     "share": 0.0,
+     "expected": 0.014,
+     "p": 1.0,
+     "p_all_cells": 1.0,
+     "p_same_genre": 1.0
+    },
+    "public-to-personal": {
+     "shows": 0,
+     "share": 0.0,
+     "expected": 0.038,
+     "p": 0.395,
+     "p_all_cells": 1.0,
+     "p_same_genre": 0.615
+    },
+    "personal-to-public": {
+     "shows": 1,
+     "share": 0.034,
+     "expected": 0.016,
+     "p": 0.391,
+     "p_all_cells": 1.0,
+     "p_same_genre": 0.28
+    },
+    "outside-to-inside": {
+     "shows": 1,
+     "share": 0.034,
+     "expected": 0.045,
+     "p": 1.0,
+     "p_all_cells": 1.0,
+     "p_same_genre": 1.0
+    },
+    "inside-to-outside": {
+     "shows": 1,
+     "share": 0.034,
+     "expected": 0.022,
+     "p": 1.0,
+     "p_all_cells": 1.0,
+     "p_same_genre": 1.0
+    },
+    "bond-to-rift": {
+     "shows": 0,
+     "share": 0.0,
+     "expected": 0.031,
+     "p": 0.618,
+     "p_all_cells": 1.0,
+     "p_same_genre": 1.0
+    },
+    "rift-to-bond": {
+     "shows": 0,
+     "share": 0.0,
+     "expected": 0.028,
+     "p": 0.629,
+     "p_all_cells": 1.0,
+     "p_same_genre": 0.315
+    },
+    "ties-to-family": {
+     "shows": 1,
+     "share": 0.034,
+     "expected": 0.014,
+     "p": 0.343,
+     "p_all_cells": 1.0,
+     "p_same_genre": 0.326
+    },
+    "family-to-other-ties": {
+     "shows": 1,
+     "share": 0.034,
+     "expected": 0.022,
+     "p": 1.0,
+     "p_all_cells": 1.0,
+     "p_same_genre": 1.0
+    },
+    "choice-to-forced": {
+     "shows": 1,
+     "share": 0.034,
+     "expected": 0.032,
+     "p": 1.0,
+     "p_all_cells": 1.0,
+     "p_same_genre": 1.0
+    },
+    "drift-to-purpose": {
+     "shows": 5,
+     "share": 0.172,
+     "expected": 0.055,
+     "p": 0.016,
+     "p_all_cells": 0.985,
+     "p_same_genre": 0.044
+    },
+    "ordinary-to-danger": {
+     "shows": 1,
+     "share": 0.034,
+     "expected": 0.025,
+     "p": 1.0,
+     "p_all_cells": 1.0,
+     "p_same_genre": 1.0
+    },
+    "danger-to-ordinary": {
+     "shows": 1,
+     "share": 0.034,
+     "expected": 0.011,
+     "p": 0.282,
+     "p_all_cells": 1.0,
+     "p_same_genre": 0.351
+    },
+    "climb-to-loss": {
+     "shows": 0,
+     "share": 0.0,
+     "expected": 0.019,
+     "p": 0.673,
+     "p_all_cells": 1.0,
+     "p_same_genre": 0.67
+    },
+    "loss-to-climb": {
+     "shows": 2,
+     "share": 0.069,
+     "expected": 0.016,
+     "p": 0.075,
+     "p_all_cells": 1.0,
+     "p_same_genre": 0.065
+    },
+    "known-to-mystery": {
+     "shows": 0,
+     "share": 0.0,
+     "expected": 0.021,
+     "p": 0.656,
+     "p_all_cells": 1.0,
+     "p_same_genre": 0.621
+    },
+    "real-to-impossible": {
+     "shows": 0,
+     "share": 0.0,
+     "expected": 0.022,
+     "p": 0.647,
+     "p_all_cells": 1.0,
+     "p_same_genre": 0.617
+    },
+    "impossible-to-real": {
+     "shows": 1,
+     "share": 0.034,
+     "expected": 0.007,
+     "p": 0.177,
+     "p_all_cells": 1.0,
+     "p_same_genre": 0.413
+    },
+    "event-to-aftermath": {
+     "shows": 2,
+     "share": 0.069,
+     "expected": 0.047,
+     "p": 0.631,
+     "p_all_cells": 1.0,
+     "p_same_genre": 1.0
+    },
+    "aftermath-to-beginning": {
+     "shows": 1,
+     "share": 0.034,
+     "expected": 0.03,
+     "p": 1.0,
+     "p_all_cells": 1.0,
+     "p_same_genre": 1.0
+    },
+    "one-story-to-many": {
+     "shows": 0,
+     "share": 0.0,
+     "expected": 0.013,
+     "p": 1.0,
+     "p_all_cells": 1.0,
+     "p_same_genre": 1.0
+    },
+    "many-stories-to-one": {
+     "shows": 0,
+     "share": 0.0,
+     "expected": 0.035,
+     "p": 0.424,
+     "p_all_cells": 1.0,
+     "p_same_genre": 0.371
+    },
+    "wide-to-narrow-span": {
+     "shows": 0,
+     "share": 0.0,
+     "expected": 0.017,
+     "p": 0.67,
+     "p_all_cells": 1.0,
+     "p_same_genre": 1.0
+    },
+    "straight-to-stylised": {
+     "shows": 0,
+     "share": 0.0,
+     "expected": 0.018,
+     "p": 0.669,
+     "p_all_cells": 1.0,
+     "p_same_genre": 1.0
+    },
+    "same-setup-moved": {
+     "shows": 0,
+     "share": 0.0,
+     "expected": 0.023,
+     "p": 0.645,
+     "p_all_cells": 1.0,
+     "p_same_genre": 1.0
+    },
+    "unlisted": {
+     "shows": 4,
+     "share": 0.138,
+     "expected": 0.118,
+     "p": 0.763,
+     "p_all_cells": 1.0,
+     "p_same_genre": 1.0
+    }
+   },
+   "cbs": {
+    "one-to-many-leads": {
+     "shows": 2,
+     "share": 0.071,
+     "expected": 0.061,
+     "p": 1.0,
+     "p_all_cells": 1.0,
+     "p_same_genre": 1.0
+    },
+    "many-to-one-lead": {
+     "shows": 2,
+     "share": 0.071,
+     "expected": 0.042,
+     "p": 0.638,
+     "p_all_cells": 1.0,
+     "p_same_genre": 0.239
+    },
+    "insider-to-newcomer": {
+     "shows": 4,
+     "share": 0.143,
+     "expected": 0.082,
+     "p": 0.275,
+     "p_all_cells": 1.0,
+     "p_same_genre": 0.1
+    },
+    "newcomer-to-insider": {
+     "shows": 0,
+     "share": 0.0,
+     "expected": 0.032,
+     "p": 0.612,
+     "p_all_cells": 1.0,
+     "p_same_genre": 0.36
+    },
+    "grown-to-young": {
+     "shows": 0,
+     "share": 0.0,
+     "expected": 0.015,
+     "p": 1.0,
+     "p_all_cells": 1.0,
+     "p_same_genre": 1.0
+    },
+    "young-to-grown": {
+     "shows": 0,
+     "share": 0.0,
+     "expected": 0.002,
+     "p": 1.0,
+     "p_all_cells": 1.0,
+     "p_same_genre": 1.0
+    },
+    "centre-to-bystander": {
+     "shows": 0,
+     "share": 0.0,
+     "expected": 0.018,
+     "p": 0.678,
+     "p_all_cells": 1.0,
+     "p_same_genre": 1.0
+    },
+    "helper-to-implicated": {
+     "shows": 0,
+     "share": 0.0,
+     "expected": 0.019,
+     "p": 0.676,
+     "p_all_cells": 1.0,
+     "p_same_genre": 0.609
+    },
+    "implicated-to-pursuer": {
+     "shows": 1,
+     "share": 0.036,
+     "expected": 0.013,
+     "p": 0.298,
+     "p_all_cells": 1.0,
+     "p_same_genre": 1.0
+    },
+    "public-to-personal": {
+     "shows": 3,
+     "share": 0.107,
+     "expected": 0.034,
+     "p": 0.071,
+     "p_all_cells": 1.0,
+     "p_same_genre": 0.091
+    },
+    "personal-to-public": {
+     "shows": 1,
+     "share": 0.036,
+     "expected": 0.018,
+     "p": 1.0,
+     "p_all_cells": 1.0,
+     "p_same_genre": 0.273
+    },
+    "outside-to-inside": {
+     "shows": 1,
+     "share": 0.036,
+     "expected": 0.046,
+     "p": 1.0,
+     "p_all_cells": 1.0,
+     "p_same_genre": 0.722
+    },
+    "inside-to-outside": {
+     "shows": 0,
+     "share": 0.0,
+     "expected": 0.014,
+     "p": 1.0,
+     "p_all_cells": 1.0,
+     "p_same_genre": 1.0
+    },
+    "bond-to-rift": {
+     "shows": 1,
+     "share": 0.036,
+     "expected": 0.03,
+     "p": 1.0,
+     "p_all_cells": 1.0,
+     "p_same_genre": 1.0
+    },
+    "rift-to-bond": {
+     "shows": 1,
+     "share": 0.036,
+     "expected": 0.025,
+     "p": 1.0,
+     "p_all_cells": 1.0,
+     "p_same_genre": 1.0
+    },
+    "ties-to-family": {
+     "shows": 0,
+     "share": 0.0,
+     "expected": 0.025,
+     "p": 0.637,
+     "p_all_cells": 1.0,
+     "p_same_genre": 1.0
+    },
+    "family-to-other-ties": {
+     "shows": 1,
+     "share": 0.036,
+     "expected": 0.033,
+     "p": 1.0,
+     "p_all_cells": 1.0,
+     "p_same_genre": 1.0
+    },
+    "choice-to-forced": {
+     "shows": 1,
+     "share": 0.036,
+     "expected": 0.032,
+     "p": 1.0,
+     "p_all_cells": 1.0,
+     "p_same_genre": 1.0
+    },
+    "drift-to-purpose": {
+     "shows": 0,
+     "share": 0.0,
+     "expected": 0.043,
+     "p": 0.397,
+     "p_all_cells": 1.0,
+     "p_same_genre": 0.382
+    },
+    "ordinary-to-danger": {
+     "shows": 1,
+     "share": 0.036,
+     "expected": 0.032,
+     "p": 1.0,
+     "p_all_cells": 1.0,
+     "p_same_genre": 1.0
+    },
+    "danger-to-ordinary": {
+     "shows": 0,
+     "share": 0.0,
+     "expected": 0.009,
+     "p": 1.0,
+     "p_all_cells": 1.0,
+     "p_same_genre": 0.496
+    },
+    "climb-to-loss": {
+     "shows": 1,
+     "share": 0.036,
+     "expected": 0.013,
+     "p": 0.321,
+     "p_all_cells": 1.0,
+     "p_same_genre": 0.391
+    },
+    "loss-to-climb": {
+     "shows": 0,
+     "share": 0.0,
+     "expected": 0.009,
+     "p": 1.0,
+     "p_all_cells": 1.0,
+     "p_same_genre": 1.0
+    },
+    "known-to-mystery": {
+     "shows": 1,
+     "share": 0.036,
+     "expected": 0.017,
+     "p": 0.404,
+     "p_all_cells": 1.0,
+     "p_same_genre": 1.0
+    },
+    "real-to-impossible": {
+     "shows": 0,
+     "share": 0.0,
+     "expected": 0.014,
+     "p": 1.0,
+     "p_all_cells": 1.0,
+     "p_same_genre": 1.0
+    },
+    "impossible-to-real": {
+     "shows": 0,
+     "share": 0.0,
+     "expected": 0.008,
+     "p": 1.0,
+     "p_all_cells": 1.0,
+     "p_same_genre": 1.0
+    },
+    "event-to-aftermath": {
+     "shows": 1,
+     "share": 0.036,
+     "expected": 0.049,
+     "p": 1.0,
+     "p_all_cells": 1.0,
+     "p_same_genre": 1.0
+    },
+    "aftermath-to-beginning": {
+     "shows": 0,
+     "share": 0.0,
+     "expected": 0.017,
+     "p": 1.0,
+     "p_all_cells": 1.0,
+     "p_same_genre": 0.64
+    },
+    "one-story-to-many": {
+     "shows": 0,
+     "share": 0.0,
+     "expected": 0.009,
+     "p": 1.0,
+     "p_all_cells": 1.0,
+     "p_same_genre": 1.0
+    },
+    "many-stories-to-one": {
+     "shows": 0,
+     "share": 0.0,
+     "expected": 0.039,
+     "p": 0.4,
+     "p_all_cells": 1.0,
+     "p_same_genre": 0.358
+    },
+    "wide-to-narrow-span": {
+     "shows": 0,
+     "share": 0.0,
+     "expected": 0.009,
+     "p": 1.0,
+     "p_all_cells": 1.0,
+     "p_same_genre": 1.0
+    },
+    "straight-to-stylised": {
+     "shows": 2,
+     "share": 0.071,
+     "expected": 0.039,
+     "p": 0.619,
+     "p_all_cells": 1.0,
+     "p_same_genre": 0.581
+    },
+    "same-setup-moved": {
+     "shows": 0,
+     "share": 0.0,
+     "expected": 0.025,
+     "p": 0.633,
+     "p_all_cells": 1.0,
+     "p_same_genre": 1.0
+    },
+    "unlisted": {
+     "shows": 4,
+     "share": 0.143,
+     "expected": 0.126,
+     "p": 1.0,
+     "p_all_cells": 1.0,
+     "p_same_genre": 1.0
+    }
+   },
+   "abc": {
+    "one-to-many-leads": {
+     "shows": 5,
+     "share": 0.192,
+     "expected": 0.066,
+     "p": 0.022,
+     "p_all_cells": 0.998,
+     "p_same_genre": 0.217
+    },
+    "many-to-one-lead": {
+     "shows": 0,
+     "share": 0.0,
+     "expected": 0.053,
+     "p": 0.381,
+     "p_all_cells": 1.0,
+     "p_same_genre": 0.623
+    },
+    "insider-to-newcomer": {
+     "shows": 2,
+     "share": 0.077,
+     "expected": 0.062,
+     "p": 1.0,
+     "p_all_cells": 1.0,
+     "p_same_genre": 1.0
+    },
+    "newcomer-to-insider": {
+     "shows": 1,
+     "share": 0.038,
+     "expected": 0.043,
+     "p": 1.0,
+     "p_all_cells": 1.0,
+     "p_same_genre": 0.594
+    },
+    "grown-to-young": {
+     "shows": 0,
+     "share": 0.0,
+     "expected": 0.007,
+     "p": 1.0,
+     "p_all_cells": 1.0,
+     "p_same_genre": 1.0
+    },
+    "young-to-grown": {
+     "shows": 0,
+     "share": 0.0,
+     "expected": 0.011,
+     "p": 1.0,
+     "p_all_cells": 1.0,
+     "p_same_genre": 1.0
+    },
+    "centre-to-bystander": {
+     "shows": 0,
+     "share": 0.0,
+     "expected": 0.018,
+     "p": 1.0,
+     "p_all_cells": 1.0,
+     "p_same_genre": 1.0
+    },
+    "helper-to-implicated": {
+     "shows": 0,
+     "share": 0.0,
+     "expected": 0.019,
+     "p": 1.0,
+     "p_all_cells": 1.0,
+     "p_same_genre": 1.0
+    },
+    "implicated-to-pursuer": {
+     "shows": 1,
+     "share": 0.038,
+     "expected": 0.012,
+     "p": 0.269,
+     "p_all_cells": 1.0,
+     "p_same_genre": 0.061
+    },
+    "public-to-personal": {
+     "shows": 2,
+     "share": 0.077,
+     "expected": 0.047,
+     "p": 0.614,
+     "p_all_cells": 1.0,
+     "p_same_genre": 0.112
+    },
+    "personal-to-public": {
+     "shows": 1,
+     "share": 0.038,
+     "expected": 0.021,
+     "p": 1.0,
+     "p_all_cells": 1.0,
+     "p_same_genre": 1.0
+    },
+    "outside-to-inside": {
+     "shows": 0,
+     "share": 0.0,
+     "expected": 0.045,
+     "p": 0.389,
+     "p_all_cells": 1.0,
+     "p_same_genre": 0.592
+    },
+    "inside-to-outside": {
+     "shows": 0,
+     "share": 0.0,
+     "expected": 0.014,
+     "p": 1.0,
+     "p_all_cells": 1.0,
+     "p_same_genre": 1.0
+    },
+    "bond-to-rift": {
+     "shows": 1,
+     "share": 0.038,
+     "expected": 0.019,
+     "p": 0.405,
+     "p_all_cells": 1.0,
+     "p_same_genre": 1.0
+    },
+    "rift-to-bond": {
+     "shows": 0,
+     "share": 0.0,
+     "expected": 0.021,
+     "p": 0.674,
+     "p_all_cells": 1.0,
+     "p_same_genre": 0.596
+    },
+    "ties-to-family": {
+     "shows": 1,
+     "share": 0.038,
+     "expected": 0.029,
+     "p": 1.0,
+     "p_all_cells": 1.0,
+     "p_same_genre": 1.0
+    },
+    "family-to-other-ties": {
+     "shows": 1,
+     "share": 0.038,
+     "expected": 0.021,
+     "p": 1.0,
+     "p_all_cells": 1.0,
+     "p_same_genre": 1.0
+    },
+    "choice-to-forced": {
+     "shows": 2,
+     "share": 0.077,
+     "expected": 0.023,
+     "p": 0.115,
+     "p_all_cells": 1.0,
+     "p_same_genre": 0.577
+    },
+    "drift-to-purpose": {
+     "shows": 1,
+     "share": 0.038,
+     "expected": 0.037,
+     "p": 1.0,
+     "p_all_cells": 1.0,
+     "p_same_genre": 1.0
+    },
+    "ordinary-to-danger": {
+     "shows": 0,
+     "share": 0.0,
+     "expected": 0.03,
+     "p": 0.622,
+     "p_all_cells": 1.0,
+     "p_same_genre": 1.0
+    },
+    "danger-to-ordinary": {
+     "shows": 0,
+     "share": 0.0,
+     "expected": 0.011,
+     "p": 1.0,
+     "p_all_cells": 1.0,
+     "p_same_genre": 1.0
+    },
+    "climb-to-loss": {
+     "shows": 0,
+     "share": 0.0,
+     "expected": 0.015,
+     "p": 1.0,
+     "p_all_cells": 1.0,
+     "p_same_genre": 0.615
+    },
+    "loss-to-climb": {
+     "shows": 0,
+     "share": 0.0,
+     "expected": 0.007,
+     "p": 1.0,
+     "p_all_cells": 1.0,
+     "p_same_genre": 0.507
+    },
+    "known-to-mystery": {
+     "shows": 1,
+     "share": 0.038,
+     "expected": 0.011,
+     "p": 0.263,
+     "p_all_cells": 1.0,
+     "p_same_genre": 0.177
+    },
+    "real-to-impossible": {
+     "shows": 0,
+     "share": 0.0,
+     "expected": 0.009,
+     "p": 1.0,
+     "p_all_cells": 1.0,
+     "p_same_genre": 1.0
+    },
+    "impossible-to-real": {
+     "shows": 0,
+     "share": 0.0,
+     "expected": 0.01,
+     "p": 1.0,
+     "p_all_cells": 1.0,
+     "p_same_genre": 1.0
+    },
+    "event-to-aftermath": {
+     "shows": 0,
+     "share": 0.0,
+     "expected": 0.045,
+     "p": 0.396,
+     "p_all_cells": 1.0,
+     "p_same_genre": 0.597
+    },
+    "aftermath-to-beginning": {
+     "shows": 0,
+     "share": 0.0,
+     "expected": 0.012,
+     "p": 1.0,
+     "p_all_cells": 1.0,
+     "p_same_genre": 1.0
+    },
+    "one-story-to-many": {
+     "shows": 0,
+     "share": 0.0,
+     "expected": 0.009,
+     "p": 1.0,
+     "p_all_cells": 1.0,
+     "p_same_genre": 1.0
+    },
+    "many-stories-to-one": {
+     "shows": 0,
+     "share": 0.0,
+     "expected": 0.032,
+     "p": 0.605,
+     "p_all_cells": 1.0,
+     "p_same_genre": 1.0
+    },
+    "wide-to-narrow-span": {
+     "shows": 1,
+     "share": 0.038,
+     "expected": 0.008,
+     "p": 0.182,
+     "p_all_cells": 1.0,
+     "p_same_genre": 0.095
+    },
+    "straight-to-stylised": {
+     "shows": 1,
+     "share": 0.038,
+     "expected": 0.066,
+     "p": 0.708,
+     "p_all_cells": 1.0,
+     "p_same_genre": 1.0
+    },
+    "same-setup-moved": {
+     "shows": 1,
+     "share": 0.038,
+     "expected": 0.024,
+     "p": 1.0,
+     "p_all_cells": 1.0,
+     "p_same_genre": 1.0
+    },
+    "unlisted": {
+     "shows": 4,
+     "share": 0.154,
+     "expected": 0.145,
+     "p": 1.0,
+     "p_all_cells": 1.0,
+     "p_same_genre": 1.0
+    }
+   },
+   "fox": {
+    "one-to-many-leads": {
+     "shows": 3,
+     "share": 0.125,
+     "expected": 0.066,
+     "p": 0.376,
+     "p_all_cells": 1.0,
+     "p_same_genre": 0.116
+    },
+    "many-to-one-lead": {
+     "shows": 2,
+     "share": 0.083,
+     "expected": 0.038,
+     "p": 0.224,
+     "p_all_cells": 1.0,
+     "p_same_genre": 1.0
+    },
+    "insider-to-newcomer": {
+     "shows": 4,
+     "share": 0.167,
+     "expected": 0.075,
+     "p": 0.097,
+     "p_all_cells": 1.0,
+     "p_same_genre": 0.207
+    },
+    "newcomer-to-insider": {
+     "shows": 0,
+     "share": 0.0,
+     "expected": 0.042,
+     "p": 0.421,
+     "p_all_cells": 1.0,
+     "p_same_genre": 0.597
+    },
+    "grown-to-young": {
+     "shows": 0,
+     "share": 0.0,
+     "expected": 0.012,
+     "p": 1.0,
+     "p_all_cells": 1.0,
+     "p_same_genre": 1.0
+    },
+    "young-to-grown": {
+     "shows": 0,
+     "share": 0.0,
+     "expected": 0.005,
+     "p": 1.0,
+     "p_all_cells": 1.0,
+     "p_same_genre": 1.0
+    },
+    "centre-to-bystander": {
+     "shows": 0,
+     "share": 0.0,
+     "expected": 0.015,
+     "p": 1.0,
+     "p_all_cells": 1.0,
+     "p_same_genre": 1.0
+    },
+    "helper-to-implicated": {
+     "shows": 0,
+     "share": 0.0,
+     "expected": 0.02,
+     "p": 1.0,
+     "p_all_cells": 1.0,
+     "p_same_genre": 1.0
+    },
+    "implicated-to-pursuer": {
+     "shows": 0,
+     "share": 0.0,
+     "expected": 0.018,
+     "p": 1.0,
+     "p_all_cells": 1.0,
+     "p_same_genre": 1.0
+    },
+    "public-to-personal": {
+     "shows": 1,
+     "share": 0.042,
+     "expected": 0.037,
+     "p": 1.0,
+     "p_all_cells": 1.0,
+     "p_same_genre": 1.0
+    },
+    "personal-to-public": {
+     "shows": 0,
+     "share": 0.0,
+     "expected": 0.018,
+     "p": 1.0,
+     "p_all_cells": 1.0,
+     "p_same_genre": 1.0
+    },
+    "outside-to-inside": {
+     "shows": 1,
+     "share": 0.042,
+     "expected": 0.047,
+     "p": 1.0,
+     "p_all_cells": 1.0,
+     "p_same_genre": 1.0
+    },
+    "inside-to-outside": {
+     "shows": 1,
+     "share": 0.042,
+     "expected": 0.013,
+     "p": 0.268,
+     "p_all_cells": 1.0,
+     "p_same_genre": 0.124
+    },
+    "bond-to-rift": {
+     "shows": 0,
+     "share": 0.0,
+     "expected": 0.028,
+     "p": 0.628,
+     "p_all_cells": 1.0,
+     "p_same_genre": 1.0
+    },
+    "rift-to-bond": {
+     "shows": 1,
+     "share": 0.042,
+     "expected": 0.023,
+     "p": 1.0,
+     "p_all_cells": 1.0,
+     "p_same_genre": 0.285
+    },
+    "ties-to-family": {
+     "shows": 1,
+     "share": 0.042,
+     "expected": 0.03,
+     "p": 1.0,
+     "p_all_cells": 1.0,
+     "p_same_genre": 1.0
+    },
+    "family-to-other-ties": {
+     "shows": 1,
+     "share": 0.042,
+     "expected": 0.025,
+     "p": 1.0,
+     "p_all_cells": 1.0,
+     "p_same_genre": 1.0
+    },
+    "choice-to-forced": {
+     "shows": 0,
+     "share": 0.0,
+     "expected": 0.024,
+     "p": 0.66,
+     "p_all_cells": 1.0,
+     "p_same_genre": 1.0
+    },
+    "drift-to-purpose": {
+     "shows": 0,
+     "share": 0.0,
+     "expected": 0.035,
+     "p": 0.621,
+     "p_all_cells": 1.0,
+     "p_same_genre": 0.65
+    },
+    "ordinary-to-danger": {
+     "shows": 0,
+     "share": 0.0,
+     "expected": 0.028,
+     "p": 0.639,
+     "p_all_cells": 1.0,
+     "p_same_genre": 1.0
+    },
+    "danger-to-ordinary": {
+     "shows": 0,
+     "share": 0.0,
+     "expected": 0.009,
+     "p": 1.0,
+     "p_all_cells": 1.0,
+     "p_same_genre": 1.0
+    },
+    "climb-to-loss": {
+     "shows": 0,
+     "share": 0.0,
+     "expected": 0.017,
+     "p": 1.0,
+     "p_all_cells": 1.0,
+     "p_same_genre": 1.0
+    },
+    "loss-to-climb": {
+     "shows": 1,
+     "share": 0.042,
+     "expected": 0.011,
+     "p": 0.24,
+     "p_all_cells": 1.0,
+     "p_same_genre": 0.173
+    },
+    "known-to-mystery": {
+     "shows": 0,
+     "share": 0.0,
+     "expected": 0.017,
+     "p": 1.0,
+     "p_all_cells": 1.0,
+     "p_same_genre": 1.0
+    },
+    "real-to-impossible": {
+     "shows": 0,
+     "share": 0.0,
+     "expected": 0.01,
+     "p": 1.0,
+     "p_all_cells": 1.0,
+     "p_same_genre": 1.0
+    },
+    "impossible-to-real": {
+     "shows": 1,
+     "share": 0.042,
+     "expected": 0.009,
+     "p": 0.192,
+     "p_all_cells": 1.0,
+     "p_same_genre": 1.0
+    },
+    "event-to-aftermath": {
+     "shows": 0,
+     "share": 0.0,
+     "expected": 0.058,
+     "p": 0.378,
+     "p_all_cells": 1.0,
+     "p_same_genre": 0.344
+    },
+    "aftermath-to-beginning": {
+     "shows": 0,
+     "share": 0.0,
+     "expected": 0.017,
+     "p": 1.0,
+     "p_all_cells": 1.0,
+     "p_same_genre": 1.0
+    },
+    "one-story-to-many": {
+     "shows": 0,
+     "share": 0.0,
+     "expected": 0.01,
+     "p": 1.0,
+     "p_all_cells": 1.0,
+     "p_same_genre": 1.0
+    },
+    "many-stories-to-one": {
+     "shows": 1,
+     "share": 0.042,
+     "expected": 0.022,
+     "p": 1.0,
+     "p_all_cells": 1.0,
+     "p_same_genre": 0.289
+    },
+    "wide-to-narrow-span": {
+     "shows": 0,
+     "share": 0.0,
+     "expected": 0.011,
+     "p": 1.0,
+     "p_all_cells": 1.0,
+     "p_same_genre": 1.0
+    },
+    "straight-to-stylised": {
+     "shows": 1,
+     "share": 0.042,
+     "expected": 0.038,
+     "p": 1.0,
+     "p_all_cells": 1.0,
+     "p_same_genre": 0.644
+    },
+    "same-setup-moved": {
+     "shows": 0,
+     "share": 0.0,
+     "expected": 0.023,
+     "p": 0.661,
+     "p_all_cells": 1.0,
+     "p_same_genre": 1.0
+    },
+    "unlisted": {
+     "shows": 5,
+     "share": 0.208,
+     "expected": 0.148,
+     "p": 0.554,
+     "p_all_cells": 1.0,
+     "p_same_genre": 1.0
+    }
+   }
+  }
+ },
+ "parent_kinds": {
+  "whole_p": 0.0,
+  "whole_p_same_genre": 0.766,
+  "studios": {
+   "hbo": {
+    "medical": {
+     "shows": 3,
+     "share": 0.018,
+     "expected": 0.013,
+     "p": 0.69,
+     "p_all_cells": 1.0,
+     "p_same_genre": 0.154
+    },
+    "science fiction": {
+     "shows": 18,
+     "share": 0.107,
+     "expected": 0.118,
+     "p": 0.694,
+     "p_all_cells": 1.0,
+     "p_same_genre": 0.649
+    },
+    "fantasy": {
+     "shows": 9,
+     "share": 0.053,
+     "expected": 0.07,
+     "p": 0.398,
+     "p_all_cells": 1.0,
+     "p_same_genre": 0.627
+    },
+    "horror": {
+     "shows": 0,
+     "share": 0.0,
+     "expected": 0.008,
+     "p": 0.338,
+     "p_all_cells": 1.0,
+     "p_same_genre": 0.061
+    },
+    "political": {
+     "shows": 2,
+     "share": 0.012,
+     "expected": 0.021,
+     "p": 0.389,
+     "p_all_cells": 1.0,
+     "p_same_genre": 0.242
+    },
+    "crime": {
+     "shows": 23,
+     "share": 0.136,
+     "expected": 0.179,
+     "p": 0.109,
+     "p_all_cells": 1.0,
+     "p_same_genre": 0.869
+    },
+    "mystery": {
+     "shows": 1,
+     "share": 0.006,
+     "expected": 0.009,
+     "p": 0.694,
+     "p_all_cells": 1.0,
+     "p_same_genre": 1.0
+    },
+    "period": {
+     "shows": 12,
+     "share": 0.071,
+     "expected": 0.064,
+     "p": 0.719,
+     "p_all_cells": 1.0,
+     "p_same_genre": 0.022
+    },
+    "teen": {
+     "shows": 4,
+     "share": 0.024,
+     "expected": 0.026,
+     "p": 1.0,
+     "p_all_cells": 1.0,
+     "p_same_genre": 1.0
+    },
+    "thriller": {
+     "shows": 6,
+     "share": 0.036,
+     "expected": 0.058,
+     "p": 0.194,
+     "p_all_cells": 1.0,
+     "p_same_genre": 0.444
+    },
+    "musical": {
+     "shows": 0,
+     "share": 0.0,
+     "expected": 0.006,
+     "p": 0.361,
+     "p_all_cells": 1.0,
+     "p_same_genre": 1.0
+    },
+    "family": {
+     "shows": 1,
+     "share": 0.006,
+     "expected": 0.015,
+     "p": 0.318,
+     "p_all_cells": 1.0,
+     "p_same_genre": 0.688
+    },
+    "comedy": {
+     "shows": 65,
+     "share": 0.385,
+     "expected": 0.295,
+     "p": 0.003,
+     "p_all_cells": 0.807,
+     "p_same_genre": 0.279
+    },
+    "romance": {
+     "shows": 2,
+     "share": 0.012,
+     "expected": 0.017,
+     "p": 0.746,
+     "p_all_cells": 1.0,
+     "p_same_genre": 0.265
+    },
+    "drama": {
+     "shows": 18,
+     "share": 0.107,
+     "expected": 0.075,
+     "p": 0.091,
+     "p_all_cells": 1.0,
+     "p_same_genre": 0.365
+    },
+    "other": {
+     "shows": 5,
+     "share": 0.03,
+     "expected": 0.024,
+     "p": 0.778,
+     "p_all_cells": 1.0,
+     "p_same_genre": 0.663
+    }
+   },
+   "bbc": {
+    "medical": {
+     "shows": 2,
+     "share": 0.013,
+     "expected": 0.022,
+     "p": 0.499,
+     "p_all_cells": 1.0,
+     "p_same_genre": 0.508
+    },
+    "science fiction": {
+     "shows": 7,
+     "share": 0.047,
+     "expected": 0.072,
+     "p": 0.198,
+     "p_all_cells": 1.0,
+     "p_same_genre": 1.0
+    },
+    "fantasy": {
+     "shows": 5,
+     "share": 0.034,
+     "expected": 0.053,
+     "p": 0.297,
+     "p_all_cells": 1.0,
+     "p_same_genre": 1.0
+    },
+    "horror": {
+     "shows": 2,
+     "share": 0.013,
+     "expected": 0.003,
+     "p": 0.075,
+     "p_all_cells": 0.996,
+     "p_same_genre": 0.205
+    },
+    "political": {
+     "shows": 2,
+     "share": 0.013,
+     "expected": 0.019,
+     "p": 0.739,
+     "p_all_cells": 1.0,
+     "p_same_genre": 0.402
+    },
+    "crime": {
+     "shows": 16,
+     "share": 0.107,
+     "expected": 0.149,
+     "p": 0.104,
+     "p_all_cells": 1.0,
+     "p_same_genre": 0.196
+    },
+    "mystery": {
+     "shows": 3,
+     "share": 0.02,
+     "expected": 0.005,
+     "p": 0.027,
+     "p_all_cells": 0.83,
+     "p_same_genre": 0.153
+    },
+    "period": {
+     "shows": 14,
+     "share": 0.094,
+     "expected": 0.07,
+     "p": 0.173,
+     "p_all_cells": 1.0,
+     "p_same_genre": 0.76
+    },
+    "teen": {
+     "shows": 3,
+     "share": 0.02,
+     "expected": 0.016,
+     "p": 0.707,
+     "p_all_cells": 1.0,
+     "p_same_genre": 1.0
+    },
+    "thriller": {
+     "shows": 4,
+     "share": 0.027,
+     "expected": 0.037,
+     "p": 0.597,
+     "p_all_cells": 1.0,
+     "p_same_genre": 0.395
+    },
+    "musical": {
+     "shows": 0,
+     "share": 0.0,
+     "expected": 0.003,
+     "p": 1.0,
+     "p_all_cells": 1.0,
+     "p_same_genre": 0.525
+    },
+    "family": {
+     "shows": 3,
+     "share": 0.02,
+     "expected": 0.028,
+     "p": 0.518,
+     "p_all_cells": 1.0,
+     "p_same_genre": 0.16
+    },
+    "comedy": {
+     "shows": 60,
+     "share": 0.403,
+     "expected": 0.374,
+     "p": 0.399,
+     "p_all_cells": 1.0,
+     "p_same_genre": 1.0
+    },
+    "romance": {
+     "shows": 2,
+     "share": 0.013,
+     "expected": 0.017,
+     "p": 0.744,
+     "p_all_cells": 1.0,
+     "p_same_genre": 0.608
+    },
+    "drama": {
+     "shows": 18,
+     "share": 0.121,
+     "expected": 0.097,
+     "p": 0.246,
+     "p_all_cells": 1.0,
+     "p_same_genre": 0.799
+    },
+    "other": {
+     "shows": 8,
+     "share": 0.054,
+     "expected": 0.033,
+     "p": 0.108,
+     "p_all_cells": 1.0,
+     "p_same_genre": 0.048
+    }
+   },
+   "netflix": {
+    "medical": {
+     "shows": 1,
+     "share": 0.007,
+     "expected": 0.013,
+     "p": 0.681,
+     "p_all_cells": 1.0,
+     "p_same_genre": 1.0
+    },
+    "science fiction": {
+     "shows": 20,
+     "share": 0.135,
+     "expected": 0.133,
+     "p": 1.0,
+     "p_all_cells": 1.0,
+     "p_same_genre": 0.659
+    },
+    "fantasy": {
+     "shows": 20,
+     "share": 0.135,
+     "expected": 0.084,
+     "p": 0.014,
+     "p_all_cells": 0.983,
+     "p_same_genre": 0.399
+    },
+    "horror": {
+     "shows": 2,
+     "share": 0.014,
+     "expected": 0.01,
+     "p": 0.624,
+     "p_all_cells": 1.0,
+     "p_same_genre": 0.616
+    },
+    "political": {
+     "shows": 2,
+     "share": 0.014,
+     "expected": 0.018,
+     "p": 0.743,
+     "p_all_cells": 1.0,
+     "p_same_genre": 0.418
+    },
+    "crime": {
+     "shows": 30,
+     "share": 0.203,
+     "expected": 0.182,
+     "p": 0.463,
+     "p_all_cells": 1.0,
+     "p_same_genre": 0.369
+    },
+    "mystery": {
+     "shows": 1,
+     "share": 0.007,
+     "expected": 0.01,
+     "p": 0.712,
+     "p_all_cells": 1.0,
+     "p_same_genre": 1.0
+    },
+    "period": {
+     "shows": 9,
+     "share": 0.061,
+     "expected": 0.061,
+     "p": 1.0,
+     "p_all_cells": 1.0,
+     "p_same_genre": 0.2
+    },
+    "teen": {
+     "shows": 9,
+     "share": 0.061,
+     "expected": 0.031,
+     "p": 0.033,
+     "p_all_cells": 0.998,
+     "p_same_genre": 0.117
+    },
+    "thriller": {
+     "shows": 11,
+     "share": 0.074,
+     "expected": 0.079,
+     "p": 0.855,
+     "p_all_cells": 1.0,
+     "p_same_genre": 0.822
+    },
+    "musical": {
+     "shows": 1,
+     "share": 0.007,
+     "expected": 0.008,
+     "p": 1.0,
+     "p_all_cells": 1.0,
+     "p_same_genre": 1.0
+    },
+    "family": {
+     "shows": 3,
+     "share": 0.02,
+     "expected": 0.015,
+     "p": 0.692,
+     "p_all_cells": 1.0,
+     "p_same_genre": 0.673
+    },
+    "comedy": {
+     "shows": 29,
+     "share": 0.196,
+     "expected": 0.263,
+     "p": 0.048,
+     "p_all_cells": 1.0,
+     "p_same_genre": 0.478
+    },
+    "romance": {
+     "shows": 1,
+     "share": 0.007,
+     "expected": 0.013,
+     "p": 0.687,
+     "p_all_cells": 1.0,
+     "p_same_genre": 1.0
+    },
+    "drama": {
+     "shows": 8,
+     "share": 0.054,
+     "expected": 0.061,
+     "p": 0.701,
+     "p_all_cells": 1.0,
+     "p_same_genre": 0.79
+    },
+    "other": {
+     "shows": 1,
+     "share": 0.007,
+     "expected": 0.018,
+     "p": 0.3,
+     "p_all_cells": 1.0,
+     "p_same_genre": 1.0
+    }
+   },
+   "apple": {
+    "medical": {
+     "shows": 2,
+     "share": 0.019,
+     "expected": 0.015,
+     "p": 1.0,
+     "p_all_cells": 1.0,
+     "p_same_genre": 1.0
+    },
+    "science fiction": {
+     "shows": 15,
+     "share": 0.14,
+     "expected": 0.134,
+     "p": 0.876,
+     "p_all_cells": 1.0,
+     "p_same_genre": 0.642
+    },
+    "fantasy": {
+     "shows": 4,
+     "share": 0.037,
+     "expected": 0.08,
+     "p": 0.086,
+     "p_all_cells": 1.0,
+     "p_same_genre": 0.265
+    },
+    "horror": {
+     "shows": 1,
+     "share": 0.009,
+     "expected": 0.009,
+     "p": 1.0,
+     "p_all_cells": 1.0,
+     "p_same_genre": 1.0
+    },
+    "political": {
+     "shows": 1,
+     "share": 0.009,
+     "expected": 0.014,
+     "p": 1.0,
+     "p_all_cells": 1.0,
+     "p_same_genre": 0.674
+    },
+    "crime": {
+     "shows": 19,
+     "share": 0.178,
+     "expected": 0.185,
+     "p": 0.886,
+     "p_all_cells": 1.0,
+     "p_same_genre": 0.837
+    },
+    "mystery": {
+     "shows": 2,
+     "share": 0.019,
+     "expected": 0.014,
+     "p": 0.639,
+     "p_all_cells": 1.0,
+     "p_same_genre": 1.0
+    },
+    "period": {
+     "shows": 10,
+     "share": 0.093,
+     "expected": 0.07,
+     "p": 0.297,
+     "p_all_cells": 1.0,
+     "p_same_genre": 0.732
+    },
+    "teen": {
+     "shows": 0,
+     "share": 0.0,
+     "expected": 0.037,
+     "p": 0.038,
+     "p_all_cells": 0.998,
+     "p_same_genre": 0.068
+    },
+    "thriller": {
+     "shows": 19,
+     "share": 0.178,
+     "expected": 0.089,
+     "p": 0.002,
+     "p_all_cells": 0.362,
+     "p_same_genre": 0.064
+    },
+    "musical": {
+     "shows": 2,
+     "share": 0.019,
+     "expected": 0.007,
+     "p": 0.139,
+     "p_all_cells": 1.0,
+     "p_same_genre": 0.488
+    },
+    "family": {
+     "shows": 0,
+     "share": 0.0,
+     "expected": 0.012,
+     "p": 0.354,
+     "p_all_cells": 1.0,
+     "p_same_genre": 0.363
+    },
+    "comedy": {
+     "shows": 26,
+     "share": 0.243,
+     "expected": 0.24,
+     "p": 1.0,
+     "p_all_cells": 1.0,
+     "p_same_genre": 0.4
+    },
+    "romance": {
+     "shows": 0,
+     "share": 0.0,
+     "expected": 0.012,
+     "p": 0.353,
+     "p_all_cells": 1.0,
+     "p_same_genre": 1.0
+    },
+    "drama": {
+     "shows": 6,
+     "share": 0.056,
+     "expected": 0.07,
+     "p": 0.539,
+     "p_all_cells": 1.0,
+     "p_same_genre": 1.0
+    },
+    "other": {
+     "shows": 0,
+     "share": 0.0,
+     "expected": 0.012,
+     "p": 0.347,
+     "p_all_cells": 1.0,
+     "p_same_genre": 1.0
+    }
+   },
+   "itv": {
+    "medical": {
+     "shows": 3,
+     "share": 0.041,
+     "expected": 0.024,
+     "p": 0.367,
+     "p_all_cells": 1.0,
+     "p_same_genre": 0.567
+    },
+    "science fiction": {
+     "shows": 3,
+     "share": 0.041,
+     "expected": 0.057,
+     "p": 0.597,
+     "p_all_cells": 1.0,
+     "p_same_genre": 0.571
+    },
+    "fantasy": {
+     "shows": 2,
+     "share": 0.027,
+     "expected": 0.042,
+     "p": 0.564,
+     "p_all_cells": 1.0,
+     "p_same_genre": 0.508
+    },
+    "horror": {
+     "shows": 0,
+     "share": 0.0,
+     "expected": 0.002,
+     "p": 1.0,
+     "p_all_cells": 1.0,
+     "p_same_genre": 1.0
+    },
+    "political": {
+     "shows": 0,
+     "share": 0.0,
+     "expected": 0.016,
+     "p": 0.359,
+     "p_all_cells": 1.0,
+     "p_same_genre": 1.0
+    },
+    "crime": {
+     "shows": 22,
+     "share": 0.301,
+     "expected": 0.133,
+     "p": 0.0,
+     "p_all_cells": 0.085,
+     "p_same_genre": 0.279
+    },
+    "mystery": {
+     "shows": 0,
+     "share": 0.0,
+     "expected": 0.004,
+     "p": 1.0,
+     "p_all_cells": 1.0,
+     "p_same_genre": 1.0
+    },
+    "period": {
+     "shows": 5,
+     "share": 0.068,
+     "expected": 0.087,
+     "p": 0.637,
+     "p_all_cells": 1.0,
+     "p_same_genre": 0.428
+    },
+    "teen": {
+     "shows": 2,
+     "share": 0.027,
+     "expected": 0.014,
+     "p": 0.582,
+     "p_all_cells": 1.0,
+     "p_same_genre": 0.316
+    },
+    "thriller": {
+     "shows": 2,
+     "share": 0.027,
+     "expected": 0.033,
+     "p": 1.0,
+     "p_all_cells": 1.0,
+     "p_same_genre": 1.0
+    },
+    "musical": {
+     "shows": 0,
+     "share": 0.0,
+     "expected": 0.002,
+     "p": 1.0,
+     "p_all_cells": 1.0,
+     "p_same_genre": 1.0
+    },
+    "family": {
+     "shows": 3,
+     "share": 0.041,
+     "expected": 0.027,
+     "p": 0.431,
+     "p_all_cells": 1.0,
+     "p_same_genre": 0.38
+    },
+    "comedy": {
+     "shows": 23,
+     "share": 0.315,
+     "expected": 0.396,
+     "p": 0.135,
+     "p_all_cells": 1.0,
+     "p_same_genre": 0.786
+    },
+    "romance": {
+     "shows": 0,
+     "share": 0.0,
+     "expected": 0.026,
+     "p": 0.182,
+     "p_all_cells": 1.0,
+     "p_same_genre": 1.0
+    },
+    "drama": {
+     "shows": 6,
+     "share": 0.082,
+     "expected": 0.095,
+     "p": 0.82,
+     "p_all_cells": 1.0,
+     "p_same_genre": 0.705
+    },
+    "other": {
+     "shows": 2,
+     "share": 0.027,
+     "expected": 0.042,
+     "p": 0.53,
+     "p_all_cells": 1.0,
+     "p_same_genre": 0.427
+    }
+   },
+   "disney-plus": {
+    "medical": {
+     "shows": 1,
+     "share": 0.018,
+     "expected": 0.016,
+     "p": 1.0,
+     "p_all_cells": 1.0,
+     "p_same_genre": 1.0
+    },
+    "science fiction": {
+     "shows": 13,
+     "share": 0.228,
+     "expected": 0.132,
+     "p": 0.027,
+     "p_all_cells": 0.998,
+     "p_same_genre": 1.0
+    },
+    "fantasy": {
+     "shows": 7,
+     "share": 0.123,
+     "expected": 0.08,
+     "p": 0.297,
+     "p_all_cells": 1.0,
+     "p_same_genre": 0.536
+    },
+    "horror": {
+     "shows": 0,
+     "share": 0.0,
+     "expected": 0.009,
+     "p": 0.656,
+     "p_all_cells": 1.0,
+     "p_same_genre": 1.0
+    },
+    "political": {
+     "shows": 2,
+     "share": 0.035,
+     "expected": 0.013,
+     "p": 0.173,
+     "p_all_cells": 1.0,
+     "p_same_genre": 0.238
+    },
+    "crime": {
+     "shows": 10,
+     "share": 0.175,
+     "expected": 0.188,
+     "p": 0.864,
+     "p_all_cells": 1.0,
+     "p_same_genre": 0.131
+    },
+    "mystery": {
+     "shows": 1,
+     "share": 0.018,
+     "expected": 0.014,
+     "p": 1.0,
+     "p_all_cells": 1.0,
+     "p_same_genre": 1.0
+    },
+    "period": {
+     "shows": 1,
+     "share": 0.018,
+     "expected": 0.07,
+     "p": 0.161,
+     "p_all_cells": 1.0,
+     "p_same_genre": 0.634
+    },
+    "teen": {
+     "shows": 3,
+     "share": 0.053,
+     "expected": 0.037,
+     "p": 0.722,
+     "p_all_cells": 1.0,
+     "p_same_genre": 1.0
+    },
+    "thriller": {
+     "shows": 5,
+     "share": 0.088,
+     "expected": 0.091,
+     "p": 1.0,
+     "p_all_cells": 1.0,
+     "p_same_genre": 0.313
+    },
+    "musical": {
+     "shows": 1,
+     "share": 0.018,
+     "expected": 0.007,
+     "p": 0.344,
+     "p_all_cells": 1.0,
+     "p_same_genre": 0.425
+    },
+    "family": {
+     "shows": 1,
+     "share": 0.018,
+     "expected": 0.011,
+     "p": 1.0,
+     "p_all_cells": 1.0,
+     "p_same_genre": 0.387
+    },
+    "comedy": {
+     "shows": 6,
+     "share": 0.105,
+     "expected": 0.239,
+     "p": 0.012,
+     "p_all_cells": 0.987,
+     "p_same_genre": 0.592
+    },
+    "romance": {
+     "shows": 3,
+     "share": 0.053,
+     "expected": 0.013,
+     "p": 0.031,
+     "p_all_cells": 0.864,
+     "p_same_genre": 0.159
+    },
+    "drama": {
+     "shows": 3,
+     "share": 0.053,
+     "expected": 0.07,
+     "p": 0.785,
+     "p_all_cells": 1.0,
+     "p_same_genre": 1.0
+    },
+    "other": {
+     "shows": 0,
+     "share": 0.0,
+     "expected": 0.011,
+     "p": 0.636,
+     "p_all_cells": 1.0,
+     "p_same_genre": 1.0
+    }
+   },
+   "amazon": {
+    "medical": {
+     "shows": 0,
+     "share": 0.0,
+     "expected": 0.014,
+     "p": 0.614,
+     "p_all_cells": 1.0,
+     "p_same_genre": 1.0
+    },
+    "science fiction": {
+     "shows": 7,
+     "share": 0.135,
+     "expected": 0.135,
+     "p": 1.0,
+     "p_all_cells": 1.0,
+     "p_same_genre": 0.723
+    },
+    "fantasy": {
+     "shows": 5,
+     "share": 0.096,
+     "expected": 0.081,
+     "p": 0.787,
+     "p_all_cells": 1.0,
+     "p_same_genre": 0.746
+    },
+    "horror": {
+     "shows": 0,
+     "share": 0.0,
+     "expected": 0.009,
+     "p": 1.0,
+     "p_all_cells": 1.0,
+     "p_same_genre": 1.0
+    },
+    "political": {
+     "shows": 1,
+     "share": 0.019,
+     "expected": 0.015,
+     "p": 1.0,
+     "p_all_cells": 1.0,
+     "p_same_genre": 0.396
+    },
+    "crime": {
+     "shows": 7,
+     "share": 0.135,
+     "expected": 0.182,
+     "p": 0.457,
+     "p_all_cells": 1.0,
+     "p_same_genre": 0.761
+    },
+    "mystery": {
+     "shows": 0,
+     "share": 0.0,
+     "expected": 0.012,
+     "p": 0.64,
+     "p_all_cells": 1.0,
+     "p_same_genre": 0.238
+    },
+    "period": {
+     "shows": 2,
+     "share": 0.038,
+     "expected": 0.065,
+     "p": 0.568,
+     "p_all_cells": 1.0,
+     "p_same_genre": 1.0
+    },
+    "teen": {
+     "shows": 0,
+     "share": 0.0,
+     "expected": 0.034,
+     "p": 0.246,
+     "p_all_cells": 1.0,
+     "p_same_genre": 0.587
+    },
+    "thriller": {
+     "shows": 7,
+     "share": 0.135,
+     "expected": 0.083,
+     "p": 0.182,
+     "p_all_cells": 1.0,
+     "p_same_genre": 0.443
+    },
+    "musical": {
+     "shows": 0,
+     "share": 0.0,
+     "expected": 0.008,
+     "p": 1.0,
+     "p_all_cells": 1.0,
+     "p_same_genre": 1.0
+    },
+    "family": {
+     "shows": 2,
+     "share": 0.038,
+     "expected": 0.014,
+     "p": 0.162,
+     "p_all_cells": 1.0,
+     "p_same_genre": 0.133
+    },
+    "comedy": {
+     "shows": 13,
+     "share": 0.25,
+     "expected": 0.254,
+     "p": 1.0,
+     "p_all_cells": 1.0,
+     "p_same_genre": 0.608
+    },
+    "romance": {
+     "shows": 1,
+     "share": 0.019,
+     "expected": 0.013,
+     "p": 1.0,
+     "p_all_cells": 1.0,
+     "p_same_genre": 1.0
+    },
+    "drama": {
+     "shows": 6,
+     "share": 0.115,
+     "expected": 0.064,
+     "p": 0.128,
+     "p_all_cells": 1.0,
+     "p_same_genre": 0.09
+    },
+    "other": {
+     "shows": 1,
+     "share": 0.019,
+     "expected": 0.016,
+     "p": 1.0,
+     "p_all_cells": 1.0,
+     "p_same_genre": 0.541
+    }
+   },
+   "channel-4": {
+    "medical": {
+     "shows": 1,
+     "share": 0.027,
+     "expected": 0.022,
+     "p": 1.0,
+     "p_all_cells": 1.0,
+     "p_same_genre": 0.492
+    },
+    "science fiction": {
+     "shows": 0,
+     "share": 0.0,
+     "expected": 0.069,
+     "p": 0.087,
+     "p_all_cells": 1.0,
+     "p_same_genre": 0.199
+    },
+    "fantasy": {
+     "shows": 1,
+     "share": 0.027,
+     "expected": 0.045,
+     "p": 0.723,
+     "p_all_cells": 1.0,
+     "p_same_genre": 1.0
+    },
+    "horror": {
+     "shows": 1,
+     "share": 0.027,
+     "expected": 0.002,
+     "p": 0.087,
+     "p_all_cells": 0.734,
+     "p_same_genre": 0.364
+    },
+    "political": {
+     "shows": 2,
+     "share": 0.054,
+     "expected": 0.015,
+     "p": 0.102,
+     "p_all_cells": 1.0,
+     "p_same_genre": 1.0
+    },
+    "crime": {
+     "shows": 2,
+     "share": 0.054,
+     "expected": 0.16,
+     "p": 0.102,
+     "p_all_cells": 1.0,
+     "p_same_genre": 0.57
+    },
+    "mystery": {
+     "shows": 0,
+     "share": 0.0,
+     "expected": 0.006,
+     "p": 1.0,
+     "p_all_cells": 1.0,
+     "p_same_genre": 1.0
+    },
+    "period": {
+     "shows": 2,
+     "share": 0.054,
+     "expected": 0.083,
+     "p": 0.556,
+     "p_all_cells": 1.0,
+     "p_same_genre": 1.0
+    },
+    "teen": {
+     "shows": 0,
+     "share": 0.0,
+     "expected": 0.01,
+     "p": 1.0,
+     "p_all_cells": 1.0,
+     "p_same_genre": 1.0
+    },
+    "thriller": {
+     "shows": 0,
+     "share": 0.0,
+     "expected": 0.04,
+     "p": 0.353,
+     "p_all_cells": 1.0,
+     "p_same_genre": 1.0
+    },
+    "musical": {
+     "shows": 0,
+     "share": 0.0,
+     "expected": 0.002,
+     "p": 1.0,
+     "p_all_cells": 1.0,
+     "p_same_genre": 1.0
+    },
+    "family": {
+     "shows": 1,
+     "share": 0.027,
+     "expected": 0.023,
+     "p": 1.0,
+     "p_all_cells": 1.0,
+     "p_same_genre": 1.0
+    },
+    "comedy": {
+     "shows": 16,
+     "share": 0.432,
+     "expected": 0.357,
+     "p": 0.355,
+     "p_all_cells": 1.0,
+     "p_same_genre": 0.081
+    },
+    "romance": {
+     "shows": 5,
+     "share": 0.135,
+     "expected": 0.03,
+     "p": 0.003,
+     "p_all_cells": 0.173,
+     "p_same_genre": 0.087
+    },
+    "drama": {
+     "shows": 3,
+     "share": 0.081,
+     "expected": 0.09,
+     "p": 1.0,
+     "p_all_cells": 1.0,
+     "p_same_genre": 0.082
+    },
+    "other": {
+     "shows": 3,
+     "share": 0.081,
+     "expected": 0.044,
+     "p": 0.388,
+     "p_all_cells": 1.0,
+     "p_same_genre": 1.0
+    }
+   },
+   "paramount-plus": {
+    "medical": {
+     "shows": 0,
+     "share": 0.0,
+     "expected": 0.015,
+     "p": 1.0,
+     "p_all_cells": 1.0,
+     "p_same_genre": 1.0
+    },
+    "science fiction": {
+     "shows": 7,
+     "share": 0.241,
+     "expected": 0.132,
+     "p": 0.092,
+     "p_all_cells": 1.0,
+     "p_same_genre": 0.465
+    },
+    "fantasy": {
+     "shows": 4,
+     "share": 0.138,
+     "expected": 0.079,
+     "p": 0.272,
+     "p_all_cells": 1.0,
+     "p_same_genre": 0.172
+    },
+    "horror": {
+     "shows": 0,
+     "share": 0.0,
+     "expected": 0.008,
+     "p": 1.0,
+     "p_all_cells": 1.0,
+     "p_same_genre": 1.0
+    },
+    "political": {
+     "shows": 1,
+     "share": 0.034,
+     "expected": 0.014,
+     "p": 0.343,
+     "p_all_cells": 1.0,
+     "p_same_genre": 1.0
+    },
+    "crime": {
+     "shows": 4,
+     "share": 0.138,
+     "expected": 0.185,
+     "p": 0.63,
+     "p_all_cells": 1.0,
+     "p_same_genre": 0.654
+    },
+    "mystery": {
+     "shows": 0,
+     "share": 0.0,
+     "expected": 0.013,
+     "p": 1.0,
+     "p_all_cells": 1.0,
+     "p_same_genre": 1.0
+    },
+    "period": {
+     "shows": 4,
+     "share": 0.138,
+     "expected": 0.07,
+     "p": 0.251,
+     "p_all_cells": 1.0,
+     "p_same_genre": 0.583
+    },
+    "teen": {
+     "shows": 1,
+     "share": 0.034,
+     "expected": 0.037,
+     "p": 1.0,
+     "p_all_cells": 1.0,
+     "p_same_genre": 0.344
+    },
+    "thriller": {
+     "shows": 0,
+     "share": 0.0,
+     "expected": 0.088,
+     "p": 0.095,
+     "p_all_cells": 1.0,
+     "p_same_genre": 0.081
+    },
+    "musical": {
+     "shows": 0,
+     "share": 0.0,
+     "expected": 0.007,
+     "p": 1.0,
+     "p_all_cells": 1.0,
+     "p_same_genre": 1.0
+    },
+    "family": {
+     "shows": 0,
+     "share": 0.0,
+     "expected": 0.011,
+     "p": 1.0,
+     "p_all_cells": 1.0,
+     "p_same_genre": 1.0
+    },
+    "comedy": {
+     "shows": 7,
+     "share": 0.241,
+     "expected": 0.243,
+     "p": 1.0,
+     "p_all_cells": 1.0,
+     "p_same_genre": 0.175
+    },
+    "romance": {
+     "shows": 0,
+     "share": 0.0,
+     "expected": 0.013,
+     "p": 1.0,
+     "p_all_cells": 1.0,
+     "p_same_genre": 1.0
+    },
+    "drama": {
+     "shows": 0,
+     "share": 0.0,
+     "expected": 0.071,
+     "p": 0.148,
+     "p_all_cells": 1.0,
+     "p_same_genre": 0.595
+    },
+    "other": {
+     "shows": 1,
+     "share": 0.034,
+     "expected": 0.012,
+     "p": 0.308,
+     "p_all_cells": 1.0,
+     "p_same_genre": 0.429
+    }
+   },
+   "cbs": {
+    "medical": {
+     "shows": 0,
+     "share": 0.0,
+     "expected": 0.015,
+     "p": 1.0,
+     "p_all_cells": 1.0,
+     "p_same_genre": 1.0
+    },
+    "science fiction": {
+     "shows": 1,
+     "share": 0.036,
+     "expected": 0.082,
+     "p": 0.493,
+     "p_all_cells": 1.0,
+     "p_same_genre": 1.0
+    },
+    "fantasy": {
+     "shows": 0,
+     "share": 0.0,
+     "expected": 0.057,
+     "p": 0.257,
+     "p_all_cells": 1.0,
+     "p_same_genre": 1.0
+    },
+    "horror": {
+     "shows": 0,
+     "share": 0.0,
+     "expected": 0.004,
+     "p": 1.0,
+     "p_all_cells": 1.0,
+     "p_same_genre": 1.0
+    },
+    "political": {
+     "shows": 1,
+     "share": 0.036,
+     "expected": 0.022,
+     "p": 1.0,
+     "p_all_cells": 1.0,
+     "p_same_genre": 0.146
+    },
+    "crime": {
+     "shows": 11,
+     "share": 0.393,
+     "expected": 0.157,
+     "p": 0.002,
+     "p_all_cells": 0.379,
+     "p_same_genre": 0.569
+    },
+    "mystery": {
+     "shows": 0,
+     "share": 0.0,
+     "expected": 0.006,
+     "p": 1.0,
+     "p_all_cells": 1.0,
+     "p_same_genre": 1.0
+    },
+    "period": {
+     "shows": 1,
+     "share": 0.036,
+     "expected": 0.065,
+     "p": 0.712,
+     "p_all_cells": 1.0,
+     "p_same_genre": 1.0
+    },
+    "teen": {
+     "shows": 0,
+     "share": 0.0,
+     "expected": 0.014,
+     "p": 1.0,
+     "p_all_cells": 1.0,
+     "p_same_genre": 1.0
+    },
+    "thriller": {
+     "shows": 1,
+     "share": 0.036,
+     "expected": 0.046,
+     "p": 1.0,
+     "p_all_cells": 1.0,
+     "p_same_genre": 1.0
+    },
+    "musical": {
+     "shows": 0,
+     "share": 0.0,
+     "expected": 0.004,
+     "p": 1.0,
+     "p_all_cells": 1.0,
+     "p_same_genre": 1.0
+    },
+    "family": {
+     "shows": 0,
+     "share": 0.0,
+     "expected": 0.025,
+     "p": 0.623,
+     "p_all_cells": 1.0,
+     "p_same_genre": 1.0
+    },
+    "comedy": {
+     "shows": 11,
+     "share": 0.393,
+     "expected": 0.371,
+     "p": 0.835,
+     "p_all_cells": 1.0,
+     "p_same_genre": 1.0
+    },
+    "romance": {
+     "shows": 1,
+     "share": 0.036,
+     "expected": 0.02,
+     "p": 1.0,
+     "p_all_cells": 1.0,
+     "p_same_genre": 0.365
+    },
+    "drama": {
+     "shows": 1,
+     "share": 0.036,
+     "expected": 0.083,
+     "p": 0.491,
+     "p_all_cells": 1.0,
+     "p_same_genre": 1.0
+    },
+    "other": {
+     "shows": 0,
+     "share": 0.0,
+     "expected": 0.029,
+     "p": 0.619,
+     "p_all_cells": 1.0,
+     "p_same_genre": 0.637
+    }
+   },
+   "abc": {
+    "medical": {
+     "shows": 0,
+     "share": 0.0,
+     "expected": 0.014,
+     "p": 1.0,
+     "p_all_cells": 1.0,
+     "p_same_genre": 1.0
+    },
+    "science fiction": {
+     "shows": 2,
+     "share": 0.077,
+     "expected": 0.073,
+     "p": 1.0,
+     "p_all_cells": 1.0,
+     "p_same_genre": 1.0
+    },
+    "fantasy": {
+     "shows": 3,
+     "share": 0.115,
+     "expected": 0.057,
+     "p": 0.179,
+     "p_all_cells": 1.0,
+     "p_same_genre": 1.0
+    },
+    "horror": {
+     "shows": 0,
+     "share": 0.0,
+     "expected": 0.005,
+     "p": 1.0,
+     "p_all_cells": 1.0,
+     "p_same_genre": 1.0
+    },
+    "political": {
+     "shows": 0,
+     "share": 0.0,
+     "expected": 0.022,
+     "p": 0.656,
+     "p_all_cells": 1.0,
+     "p_same_genre": 1.0
+    },
+    "crime": {
+     "shows": 3,
+     "share": 0.115,
+     "expected": 0.144,
+     "p": 0.778,
+     "p_all_cells": 1.0,
+     "p_same_genre": 0.618
+    },
+    "mystery": {
+     "shows": 0,
+     "share": 0.0,
+     "expected": 0.003,
+     "p": 1.0,
+     "p_all_cells": 1.0,
+     "p_same_genre": 1.0
+    },
+    "period": {
+     "shows": 2,
+     "share": 0.077,
+     "expected": 0.068,
+     "p": 1.0,
+     "p_all_cells": 1.0,
+     "p_same_genre": 1.0
+    },
+    "teen": {
+     "shows": 1,
+     "share": 0.038,
+     "expected": 0.017,
+     "p": 0.381,
+     "p_all_cells": 1.0,
+     "p_same_genre": 0.238
+    },
+    "thriller": {
+     "shows": 1,
+     "share": 0.038,
+     "expected": 0.048,
+     "p": 1.0,
+     "p_all_cells": 1.0,
+     "p_same_genre": 1.0
+    },
+    "musical": {
+     "shows": 0,
+     "share": 0.0,
+     "expected": 0.004,
+     "p": 1.0,
+     "p_all_cells": 1.0,
+     "p_same_genre": 1.0
+    },
+    "family": {
+     "shows": 2,
+     "share": 0.077,
+     "expected": 0.032,
+     "p": 0.192,
+     "p_all_cells": 1.0,
+     "p_same_genre": 1.0
+    },
+    "comedy": {
+     "shows": 12,
+     "share": 0.462,
+     "expected": 0.361,
+     "p": 0.298,
+     "p_all_cells": 1.0,
+     "p_same_genre": 0.678
+    },
+    "romance": {
+     "shows": 0,
+     "share": 0.0,
+     "expected": 0.026,
+     "p": 0.617,
+     "p_all_cells": 1.0,
+     "p_same_genre": 1.0
+    },
+    "drama": {
+     "shows": 0,
+     "share": 0.0,
+     "expected": 0.086,
+     "p": 0.144,
+     "p_all_cells": 1.0,
+     "p_same_genre": 1.0
+    },
+    "other": {
+     "shows": 0,
+     "share": 0.0,
+     "expected": 0.038,
+     "p": 0.609,
+     "p_all_cells": 1.0,
+     "p_same_genre": 1.0
+    }
+   },
+   "fox": {
+    "medical": {
+     "shows": 2,
+     "share": 0.083,
+     "expected": 0.019,
+     "p": 0.068,
+     "p_all_cells": 0.991,
+     "p_same_genre": 1.0
+    },
+    "science fiction": {
+     "shows": 3,
+     "share": 0.125,
+     "expected": 0.083,
+     "p": 0.431,
+     "p_all_cells": 1.0,
+     "p_same_genre": 1.0
+    },
+    "fantasy": {
+     "shows": 1,
+     "share": 0.042,
+     "expected": 0.061,
+     "p": 1.0,
+     "p_all_cells": 1.0,
+     "p_same_genre": 1.0
+    },
+    "horror": {
+     "shows": 0,
+     "share": 0.0,
+     "expected": 0.006,
+     "p": 1.0,
+     "p_all_cells": 1.0,
+     "p_same_genre": 1.0
+    },
+    "political": {
+     "shows": 2,
+     "share": 0.083,
+     "expected": 0.027,
+     "p": 0.134,
+     "p_all_cells": 1.0,
+     "p_same_genre": 0.486
+    },
+    "crime": {
+     "shows": 5,
+     "share": 0.208,
+     "expected": 0.145,
+     "p": 0.363,
+     "p_all_cells": 1.0,
+     "p_same_genre": 0.675
+    },
+    "mystery": {
+     "shows": 0,
+     "share": 0.0,
+     "expected": 0.004,
+     "p": 1.0,
+     "p_all_cells": 1.0,
+     "p_same_genre": 1.0
+    },
+    "period": {
+     "shows": 0,
+     "share": 0.0,
+     "expected": 0.071,
+     "p": 0.234,
+     "p_all_cells": 1.0,
+     "p_same_genre": 0.556
+    },
+    "teen": {
+     "shows": 0,
+     "share": 0.0,
+     "expected": 0.019,
+     "p": 1.0,
+     "p_all_cells": 1.0,
+     "p_same_genre": 1.0
+    },
+    "thriller": {
+     "shows": 0,
+     "share": 0.0,
+     "expected": 0.036,
+     "p": 0.615,
+     "p_all_cells": 1.0,
+     "p_same_genre": 1.0
+    },
+    "musical": {
+     "shows": 1,
+     "share": 0.042,
+     "expected": 0.005,
+     "p": 0.114,
+     "p_all_cells": 0.969,
+     "p_same_genre": 1.0
+    },
+    "family": {
+     "shows": 1,
+     "share": 0.042,
+     "expected": 0.023,
+     "p": 1.0,
+     "p_all_cells": 1.0,
+     "p_same_genre": 1.0
+    },
+    "comedy": {
+     "shows": 7,
+     "share": 0.292,
+     "expected": 0.377,
+     "p": 0.393,
+     "p_all_cells": 1.0,
+     "p_same_genre": 1.0
+    },
+    "romance": {
+     "shows": 0,
+     "share": 0.0,
+     "expected": 0.011,
+     "p": 1.0,
+     "p_all_cells": 1.0,
+     "p_same_genre": 1.0
+    },
+    "drama": {
+     "shows": 1,
+     "share": 0.042,
+     "expected": 0.085,
+     "p": 0.522,
+     "p_all_cells": 1.0,
+     "p_same_genre": 0.42
+    },
+    "other": {
+     "shows": 1,
+     "share": 0.042,
+     "expected": 0.027,
+     "p": 1.0,
+     "p_all_cells": 1.0,
+     "p_same_genre": 1.0
+    }
+   }
+  }
+ }
+}

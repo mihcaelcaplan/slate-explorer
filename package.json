@@ -9,12 +9,17 @@
     "preview": "vite preview",
     "data": "node scripts/build-data.mjs",
     "check": "node scripts/check-data.mjs",
+    "check:taste": "node scripts/taste/check.mjs",
     "embed": "node scripts/embed/index.mjs",
     "corpus": "node scripts/corpus/index.mjs",
     "clusters": "node scripts/clusters/index.mjs",
     "axes": "node scripts/axes/index.mjs",
     "judge": "node scripts/axes/judge.mjs",
-    "shapes": "node scripts/shapes/index.mjs"
+    "propose": "node scripts/propose/build.mjs",
+    "shapes": "node scripts/shapes/index.mjs",
+    "twists": "node scripts/twists/run.mjs",
+    "twist": "node scripts/twists/run.mjs ask",
+    "tone": "node scripts/tone/index.mjs"
   },
   "dependencies": {
     "three": "^0.188.0"

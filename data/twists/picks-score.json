@@ -1,0 +1,41 @@
+{
+ "evidence": {
+  "tag": "calculated",
+  "method": "picks.json against stated lineage"
+ },
+ "shows": 310,
+ "on_the_list": 0.394,
+ "all": {
+  "reader_first": 0.268,
+  "finder_first": 0.152,
+  "reader_first_two": 0.306,
+  "finder_first_two": 0.223
+ },
+ "when_on_the_list": {
+  "shows": 122,
+  "reader_first": 0.68,
+  "finder_first": 0.385,
+  "blind_pick": 0.072
+ },
+ "reader_only": 43,
+ "finder_only": 7,
+ "p": 0.0,
+ "fit": {
+  "0": {
+   "shows": 22,
+   "right": 0.0
+  },
+  "1": {
+   "shows": 181,
+   "right": 0.072
+  },
+  "2": {
+   "shows": 43,
+   "right": 0.419
+  },
+  "3": {
+   "shows": 64,
+   "right": 0.812
+  }
+ }
+}

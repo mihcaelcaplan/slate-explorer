@@ -1,0 +1,196 @@
+{
+  "id": "black-spot",
+  "title": "Black Spot",
+  "network": "netflix",
+  "networks": [
+    "France 2"
+  ],
+  "elsewhere_first": true,
+  "first_release": "2017-04-10",
+  "last_release": "2019-02-25",
+  "running": false,
+  "seasons": 2,
+  "episodes": 16,
+  "genres": [
+    "Crime drama",
+    "Thriller",
+    "Procedural drama",
+    "Horror"
+  ],
+  "format": "French-Belgian television supernatural thriller",
+  "short_description": "French-Belgian supernatural thriller television series",
+  "country": [
+    "France",
+    "Belgium"
+  ],
+  "language": [
+    "French"
+  ],
+  "childrens": false,
+  "animated": false,
+  "non_english": true,
+  "wikipedia_url": "https://en.wikipedia.org/wiki/Black_Spot_(TV_series)",
+  "premise_text": "Police-Major Laurène Weiss is the head of the Gendarmerie (police) of her hometown of Villefranche, a small, isolated, fictional town surrounded by a forest in the mountains. Prosecutor Franck Siriani arrives to learn why the town's murder rate is six times the national average; he also has an interest in investigating the major's clouded past. The forest is a strange and exceptionally dangerous place, in which many of the murders take place.",
+  "premise_from": "section: plot",
+  "premise_words": 72,
+  "opening_text": "Black Spot is a French-Belgian television supernatural thriller\nPolice-Major Laurène Weiss is the head of the Gendarmerie (police) of her hometown of Villefranche, a small, isolated, fictional town surrounded by a forest in the mountains.\nProsecutor Franck Siriani arrives to learn why the town's murder rate is six times the national average; he also has an interest in investigating the major's clouded past.\nThe forest is a strange and exceptionally dangerous place, in which many of the murders take place.",
+  "opening_parts": [
+    {
+      "source": "lead",
+      "words": 8,
+      "cut": true
+    },
+    {
+      "source": "section: plot",
+      "words": 27,
+      "cut": false
+    },
+    {
+      "source": "section: plot",
+      "words": 28,
+      "cut": false
+    },
+    {
+      "source": "section: plot",
+      "words": 17,
+      "cut": false
+    }
+  ],
+  "opening_words": 80,
+  "opening_about": true,
+  "opening_leaks": [],
+  "lineage": [],
+  "inspired_by_unsourced": [],
+  "related": [],
+  "lineage_categories": [],
+  "page": {
+    "title": "Black Spot (TV series)",
+    "url": "https://en.wikipedia.org/w/index.php?oldid=1368469468",
+    "revid": 1368469468,
+    "revised": "2026-08-09T06:01:15Z",
+    "fetched": "2026-12-30",
+    "dump": "2026-12-01"
+  },
+  "licence": "CC BY-SA 4.0, by the contributors to the Wikipedia page listed",
+  "changes": "Markup, links and footnotes removed. Wording unchanged. Whole sentences, except where opening_parts says a sentence was cut short.",
+  "evidence": {
+    "page": {
+      "tag": "fact",
+      "source": "https://en.wikipedia.org/w/index.php?oldid=1368469468",
+      "date": "2026-12-30",
+      "reason": "The source of every field tagged fact, unless it names another."
+    },
+    "title": {
+      "tag": "fact"
+    },
+    "wikipedia_url": {
+      "tag": "fact"
+    },
+    "networks": {
+      "tag": "fact"
+    },
+    "network": {
+      "tag": "fact",
+      "reason": "The infobox names France 2 first; the page's categories file it under this network too."
+    },
+    "seasons": {
+      "tag": "fact"
+    },
+    "episodes": {
+      "tag": "fact"
+    },
+    "genres": {
+      "tag": "fact"
+    },
+    "running": {
+      "tag": "fact"
+    },
+    "country": {
+      "tag": "fact"
+    },
+    "language": {
+      "tag": "fact"
+    },
+    "short_description": {
+      "tag": "fact"
+    },
+    "first_release": {
+      "tag": "fact"
+    },
+    "last_release": {
+      "tag": "fact"
+    },
+    "format": {
+      "tag": "fact",
+      "reason": "The words after 'is a' or 'was a' in the first sentence of the lead."
+    },
+    "childrens": {
+      "tag": "calculated",
+      "method": "A word in the page's own Wikipedia categories, genres, format or channel."
+    },
+    "animated": {
+      "tag": "calculated",
+      "method": "A word in the page's own Wikipedia categories, genres, format or channel."
+    },
+    "elsewhere_first": {
+      "tag": "calculated",
+      "method": "True when the infobox lists a network outside this pool before ours: a co-production, or a show that moved here."
+    },
+    "non_english": {
+      "tag": "calculated",
+      "method": "True when the infobox names languages and English is not one of them."
+    },
+    "premise_text": {
+      "tag": "fact"
+    },
+    "opening_text": {
+      "tag": "fact",
+      "reason": "Copied from the page; which sentences, and where the first is cut, is decided by the word rules in scripts/pool/b/parse.py."
+    },
+    "premise_from": {
+      "tag": "calculated",
+      "method": "Recorded by scripts/pool/b while copying the text."
+    },
+    "premise_words": {
+      "tag": "calculated",
+      "method": "Recorded by scripts/pool/b while copying the text."
+    },
+    "opening_parts": {
+      "tag": "calculated",
+      "method": "Recorded by scripts/pool/b while copying the text."
+    },
+    "opening_words": {
+      "tag": "calculated",
+      "method": "Recorded by scripts/pool/b while copying the text."
+    },
+    "opening_about": {
+      "tag": "calculated",
+      "method": "Recorded by scripts/pool/b while copying the text."
+    },
+    "opening_leaks": {
+      "tag": "calculated",
+      "method": "Recorded by scripts/pool/b while copying the text."
+    },
+    "lineage": {
+      "tag": "fact",
+      "reason": "Only links the infobox or lead states, or a footnoted 'inspired by' further down; each entry carries the words that state it."
+    },
+    "inspired_by_unsourced": {
+      "tag": "fact",
+      "reason": "The lead says 'inspired by' without a footnote, so it is kept out of lineage."
+    },
+    "related": {
+      "tag": "fact",
+      "reason": "Infobox 'related' and 'followed by': Wikipedia gives no direction, so these are not parents."
+    },
+    "lineage_categories": {
+      "tag": "fact",
+      "reason": "The page's own categories about where the show came from."
+    },
+    "parent_named_in": {
+      "tag": "calculated",
+      "method": "A title from lineage appears in that text. Mask it before testing a parent finder."
+    }
+  },
+  "parent_named_in": []
+}

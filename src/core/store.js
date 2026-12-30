@@ -1,12 +1,14 @@
 // One state for the whole app, mirrored to the page address (after the #).
 //
-// sel   up to two pinned SHOW ids; the last one is the current show. Shared by all tabs.
+// sel   up to two pinned SHOW ids (a short id, or the Wikipedia address for shows of the wide pool); the last one is the current show. Shared by all tabs.
 // who   up to two pinned people in the People tab: "character:<show>/<id>" or "maker:<id>".
 // spoilers  the season the reader has seen up to. 0 hides everything that gives something away.
 // filters   free for tabs. Prefix a key with the tab id if only one tab uses it.
 const DEFAULTS = { tab: 'roster', sel: [], hover: null, year: null, layer: 'whole', flat: false, spoilers: 0, who: [], filters: {} };
 
-const list = v => (v ? v.split(',').filter(Boolean).slice(-2) : []);
+// Show ids may be Wikipedia addresses, and some of those hold a comma.
+const list = v => (v ? v.split(',').filter(Boolean).map(x => x.replaceAll('%2C', ',')).slice(-2) : []);
+const joined = l => l.map(x => x.replaceAll(',', '%2C')).join(',');
 
 export function parse(hash) {
   const p = new URLSearchParams(hash.replace(/^#/, ''));
@@ -25,7 +27,7 @@ export function parse(hash) {
 export function format(st) {
   const p = new URLSearchParams();
   p.set('tab', st.tab);
-  if (st.sel.length) p.set('sel', st.sel.join(','));
+  if (st.sel.length) p.set('sel', joined(st.sel));
   if (st.who.length) p.set('who', st.who.join(','));
   if (st.year) p.set('year', st.year);
   if (st.layer !== DEFAULTS.layer) p.set('layer', st.layer);

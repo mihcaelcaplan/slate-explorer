@@ -1,0 +1,246 @@
+{
+  "id": "call-my-agent",
+  "title": "Call My Agent!",
+  "network": "netflix",
+  "networks": [
+    "France 2"
+  ],
+  "elsewhere_first": true,
+  "first_release": "2015-10-14",
+  "last_release": "2020-11-04",
+  "running": false,
+  "seasons": 4,
+  "episodes": 24,
+  "genres": [
+    "Comedy drama"
+  ],
+  "format": "French comedy-drama television series",
+  "short_description": "French comedy-drama television series",
+  "country": [
+    "France"
+  ],
+  "language": [
+    "French"
+  ],
+  "childrens": false,
+  "animated": false,
+  "non_english": true,
+  "wikipedia_url": "https://en.wikipedia.org/wiki/Call_My_Agent!",
+  "premise_text": "The series follows four agents who jointly take control of a fictional talent agency (ASK, ) after the death of its founder and head. The agents attempt to manage film production crises arising from their stars' egos, financial and legal difficulties, and other complications, while also maintaining rivalries with one another for power and prestige. Most episodes focus on a single actor, their agent, and the production of a film in which they are starring. The series also depicts the agents' private lives, and how they are affected and often harmed by their busy and stressful professional lives.",
+  "premise_from": "section: overview",
+  "premise_words": 98,
+  "opening_text": "Call My Agent! is a French comedy-drama television series\nThe series depicts talent agents at the fictional agency ASK (Agence Samuel Kerr) and their relationships with their actor clients, who are real, mainly French, celebrities playing themselves.",
+  "opening_parts": [
+    {
+      "source": "lead",
+      "words": 9,
+      "cut": true
+    },
+    {
+      "source": "lead",
+      "words": 28,
+      "cut": false
+    }
+  ],
+  "opening_words": 37,
+  "opening_about": true,
+  "opening_leaks": [],
+  "lineage": [],
+  "inspired_by_unsourced": [],
+  "related": [
+    {
+      "title": "Behind Every Star",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Behind_Every_Star",
+      "target_description": "2022 South Korean television series",
+      "note": null,
+      "field": "related",
+      "stated": "Behind Every Star",
+      "pool_id": null
+    },
+    {
+      "title": "Call My Agent: Bollywood",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Call_My_Agent:_Bollywood",
+      "target_description": "Indian drama series",
+      "note": null,
+      "field": "related",
+      "stated": "Call My Agent: Bollywood",
+      "pool_id": "netflix/call-my-agent-bollywood"
+    },
+    {
+      "title": "Call My Agent - Italia",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Call_My_Agent_-_Italia",
+      "target_description": "Italian comedy-drama television series",
+      "note": null,
+      "field": "related",
+      "stated": "Call My Agent - Italia",
+      "pool_id": "sky/call-my-agent-italia"
+    },
+    {
+      "title": "Menajerimi Ara",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Menajerimi_Ara",
+      "target_description": "Turkish television series",
+      "note": null,
+      "field": "related",
+      "stated": "Menajerimi Ara",
+      "pool_id": null
+    },
+    {
+      "title": "Ten Percent",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Ten_Percent_(TV_series)",
+      "target_description": "2022 British TV comedy series",
+      "note": null,
+      "field": "related",
+      "stated": "Ten Percent",
+      "pool_id": "amazon/ten-percent"
+    },
+    {
+      "title": "The Talent Agency",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/The_Talent_Agency",
+      "target_description": "Indonesian comedy-drama streaming television series",
+      "note": null,
+      "field": "related",
+      "stated": "The Talent Agency",
+      "pool_id": "disney-plus/the-talent-agency"
+    },
+    {
+      "title": "Call My Manager",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Call_My_Manager",
+      "target_description": "Philippine comedy-drama television series",
+      "note": null,
+      "field": "related",
+      "stated": "Call My Manager",
+      "pool_id": null
+    }
+  ],
+  "lineage_categories": [],
+  "page": {
+    "title": "Call My Agent!",
+    "url": "https://en.wikipedia.org/w/index.php?oldid=1389219233",
+    "revid": 1389219233,
+    "revised": "2026-12-02T12:37:00Z",
+    "fetched": "2026-12-30",
+    "dump": "2026-12-01"
+  },
+  "licence": "CC BY-SA 4.0, by the contributors to the Wikipedia page listed",
+  "changes": "Markup, links and footnotes removed. Wording unchanged. Whole sentences, except where opening_parts says a sentence was cut short.",
+  "evidence": {
+    "page": {
+      "tag": "fact",
+      "source": "https://en.wikipedia.org/w/index.php?oldid=1389219233",
+      "date": "2026-12-30",
+      "reason": "The source of every field tagged fact, unless it names another."
+    },
+    "title": {
+      "tag": "fact"
+    },
+    "wikipedia_url": {
+      "tag": "fact"
+    },
+    "networks": {
+      "tag": "fact"
+    },
+    "network": {
+      "tag": "fact",
+      "reason": "The infobox names France 2 first; the page's categories file it under this network too."
+    },
+    "seasons": {
+      "tag": "fact"
+    },
+    "episodes": {
+      "tag": "fact"
+    },
+    "genres": {
+      "tag": "fact"
+    },
+    "running": {
+      "tag": "fact"
+    },
+    "country": {
+      "tag": "fact"
+    },
+    "language": {
+      "tag": "fact"
+    },
+    "short_description": {
+      "tag": "fact"
+    },
+    "first_release": {
+      "tag": "fact"
+    },
+    "last_release": {
+      "tag": "fact"
+    },
+    "format": {
+      "tag": "fact",
+      "reason": "The words after 'is a' or 'was a' in the first sentence of the lead."
+    },
+    "childrens": {
+      "tag": "calculated",
+      "method": "A word in the page's own Wikipedia categories, genres, format or channel."
+    },
+    "animated": {
+      "tag": "calculated",
+      "method": "A word in the page's own Wikipedia categories, genres, format or channel."
+    },
+    "elsewhere_first": {
+      "tag": "calculated",
+      "method": "True when the infobox lists a network outside this pool before ours: a co-production, or a show that moved here."
+    },
+    "non_english": {
+      "tag": "calculated",
+      "method": "True when the infobox names languages and English is not one of them."
+    },
+    "premise_text": {
+      "tag": "fact"
+    },
+    "opening_text": {
+      "tag": "fact",
+      "reason": "Copied from the page; which sentences, and where the first is cut, is decided by the word rules in scripts/pool/b/parse.py."
+    },
+    "premise_from": {
+      "tag": "calculated",
+      "method": "Recorded by scripts/pool/b while copying the text."
+    },
+    "premise_words": {
+      "tag": "calculated",
+      "method": "Recorded by scripts/pool/b while copying the text."
+    },
+    "opening_parts": {
+      "tag": "calculated",
+      "method": "Recorded by scripts/pool/b while copying the text."
+    },
+    "opening_words": {
+      "tag": "calculated",
+      "method": "Recorded by scripts/pool/b while copying the text."
+    },
+    "opening_about": {
+      "tag": "calculated",
+      "method": "Recorded by scripts/pool/b while copying the text."
+    },
+    "opening_leaks": {
+      "tag": "calculated",
+      "method": "Recorded by scripts/pool/b while copying the text."
+    },
+    "lineage": {
+      "tag": "fact",
+      "reason": "Only links the infobox or lead states, or a footnoted 'inspired by' further down; each entry carries the words that state it."
+    },
+    "inspired_by_unsourced": {
+      "tag": "fact",
+      "reason": "The lead says 'inspired by' without a footnote, so it is kept out of lineage."
+    },
+    "related": {
+      "tag": "fact",
+      "reason": "Infobox 'related' and 'followed by': Wikipedia gives no direction, so these are not parents."
+    },
+    "lineage_categories": {
+      "tag": "fact",
+      "reason": "The page's own categories about where the show came from."
+    },
+    "parent_named_in": {
+      "tag": "calculated",
+      "method": "A title from lineage appears in that text. Mask it before testing a parent finder."
+    }
+  },
+  "parent_named_in": []
+}

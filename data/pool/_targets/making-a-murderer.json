@@ -1,0 +1,83 @@
+{
+  "id": "making-a-murderer",
+  "title": "Making a Murderer",
+  "network": "_targets",
+  "networks": [
+    "Netflix"
+  ],
+  "first_release": "2015-12-18",
+  "genres": [
+    "True crime",
+    "Documentary"
+  ],
+  "format": "American true crime documentary television series",
+  "wikipedia_url": "https://en.wikipedia.org/wiki/Making_a_Murderer",
+  "opening_text": "Making a Murderer is an American true crime documentary television series written and directed by Laura Ricciardi and Moira Demos.\nIt also depicts the arrest, prosecution, and conviction of Dassey, focusing on the accusations of coercion and attorney ineptitude.",
+  "opening_parts": [
+    {
+      "source": "lead",
+      "words": 20,
+      "cut": false
+    },
+    {
+      "source": "lead",
+      "words": 19,
+      "cut": false
+    }
+  ],
+  "opening_leaks": [],
+  "named_by": [
+    "netflix/american-vandal"
+  ],
+  "page": {
+    "title": "Making a Murderer",
+    "url": "https://en.wikipedia.org/w/index.php?oldid=1388597290",
+    "revid": 1388597290,
+    "revised": "2026-11-28T23:52:22Z",
+    "fetched": "2026-12-30",
+    "dump": "2026-12-01"
+  },
+  "licence": "CC BY-SA 4.0, by the contributors to the Wikipedia page listed",
+  "changes": "Markup, links and footnotes removed. Wording unchanged. Whole sentences, except where opening_parts says a sentence was cut short.",
+  "evidence": {
+    "page": {
+      "tag": "fact",
+      "source": "https://en.wikipedia.org/w/index.php?oldid=1388597290",
+      "date": "2026-12-30",
+      "reason": "The source of every field tagged fact."
+    },
+    "title": {
+      "tag": "fact"
+    },
+    "networks": {
+      "tag": "fact"
+    },
+    "first_release": {
+      "tag": "fact"
+    },
+    "genres": {
+      "tag": "fact"
+    },
+    "format": {
+      "tag": "fact"
+    },
+    "wikipedia_url": {
+      "tag": "fact"
+    },
+    "opening_text": {
+      "tag": "fact"
+    },
+    "opening_parts": {
+      "tag": "calculated",
+      "method": "Recorded by scripts/pool/b while copying the text."
+    },
+    "opening_leaks": {
+      "tag": "calculated",
+      "method": "Word list in scripts/pool/b/parse.py."
+    },
+    "named_by": {
+      "tag": "calculated",
+      "method": "Records in this pool whose lineage names this show."
+    }
+  }
+}

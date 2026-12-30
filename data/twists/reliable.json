@@ -1,0 +1,636 @@
+{
+ "evidence": {
+  "tag": "calculated",
+  "method": "scripts/twists/reliable.py on judged statements and sortings"
+ },
+ "sorters": {
+  "move": {
+   "n": 1983,
+   "same": 0.616,
+   "by_chance": 0.057,
+   "kappa": 0.592,
+   "kappa_range": [
+    0.575,
+    0.611
+   ]
+  },
+  "move_when_both_name_one": {
+   "n": 1240,
+   "same": 0.84,
+   "by_chance": 0.038,
+   "kappa": 0.833,
+   "kappa_range": [
+    0.815,
+    0.848
+   ]
+  },
+  "axis": {
+   "n": 1983,
+   "same": 0.626,
+   "by_chance": 0.081,
+   "kappa": 0.593,
+   "kappa_range": [
+    0.576,
+    0.612
+   ]
+  },
+  "none": 0.233
+ },
+ "per_move": {
+  "one-to-many-leads": {
+   "sorted": 93,
+   "agreed": 0.626,
+   "agreed_when_both_name_one": 0.735
+  },
+  "many-to-one-lead": {
+   "sorted": 100,
+   "agreed": 0.643,
+   "agreed_when_both_name_one": 0.779
+  },
+  "insider-to-newcomer": {
+   "sorted": 72,
+   "agreed": 0.484,
+   "agreed_when_both_name_one": 0.711
+  },
+  "newcomer-to-insider": {
+   "sorted": 38,
+   "agreed": 0.462,
+   "agreed_when_both_name_one": 0.652
+  },
+  "grown-to-young": {
+   "sorted": 24,
+   "agreed": 0.639,
+   "agreed_when_both_name_one": 0.742
+  },
+  "young-to-grown": {
+   "sorted": 27,
+   "agreed": 0.595,
+   "agreed_when_both_name_one": 0.759
+  },
+  "centre-to-bystander": {
+   "sorted": 32,
+   "agreed": 0.581,
+   "agreed_when_both_name_one": 0.735
+  },
+  "helper-to-implicated": {
+   "sorted": 46,
+   "agreed": 0.479,
+   "agreed_when_both_name_one": 0.66
+  },
+  "implicated-to-pursuer": {
+   "sorted": 26,
+   "agreed": 0.5,
+   "agreed_when_both_name_one": 0.667
+  },
+  "public-to-personal": {
+   "sorted": 62,
+   "agreed": 0.55,
+   "agreed_when_both_name_one": 0.733
+  },
+  "personal-to-public": {
+   "sorted": 48,
+   "agreed": 0.569,
+   "agreed_when_both_name_one": 0.707
+  },
+  "outside-to-inside": {
+   "sorted": 39,
+   "agreed": 0.4,
+   "agreed_when_both_name_one": 0.596
+  },
+  "inside-to-outside": {
+   "sorted": 22,
+   "agreed": 0.286,
+   "agreed_when_both_name_one": 0.636
+  },
+  "bond-to-rift": {
+   "sorted": 20,
+   "agreed": 0.356,
+   "agreed_when_both_name_one": 0.593
+  },
+  "rift-to-bond": {
+   "sorted": 22,
+   "agreed": 0.465,
+   "agreed_when_both_name_one": 0.833
+  },
+  "ties-to-family": {
+   "sorted": 31,
+   "agreed": 0.436,
+   "agreed_when_both_name_one": 0.632
+  },
+  "family-to-other-ties": {
+   "sorted": 25,
+   "agreed": 0.396,
+   "agreed_when_both_name_one": 0.613
+  },
+  "choice-to-forced": {
+   "sorted": 39,
+   "agreed": 0.448,
+   "agreed_when_both_name_one": 0.667
+  },
+  "drift-to-purpose": {
+   "sorted": 35,
+   "agreed": 0.452,
+   "agreed_when_both_name_one": 0.733
+  },
+  "ordinary-to-danger": {
+   "sorted": 60,
+   "agreed": 0.52,
+   "agreed_when_both_name_one": 0.776
+  },
+  "danger-to-ordinary": {
+   "sorted": 24,
+   "agreed": 0.487,
+   "agreed_when_both_name_one": 0.655
+  },
+  "climb-to-loss": {
+   "sorted": 27,
+   "agreed": 0.364,
+   "agreed_when_both_name_one": 0.645
+  },
+  "loss-to-climb": {
+   "sorted": 7,
+   "agreed": 0.35,
+   "agreed_when_both_name_one": 0.5
+  },
+  "known-to-mystery": {
+   "sorted": 31,
+   "agreed": 0.423,
+   "agreed_when_both_name_one": 0.595
+  },
+  "real-to-impossible": {
+   "sorted": 32,
+   "agreed": 0.689,
+   "agreed_when_both_name_one": 0.838
+  },
+  "impossible-to-real": {
+   "sorted": 30,
+   "agreed": 0.73,
+   "agreed_when_both_name_one": 0.844
+  },
+  "event-to-aftermath": {
+   "sorted": 44,
+   "agreed": 0.513,
+   "agreed_when_both_name_one": 0.83
+  },
+  "aftermath-to-beginning": {
+   "sorted": 32,
+   "agreed": 0.69,
+   "agreed_when_both_name_one": 0.853
+  },
+  "one-story-to-many": {
+   "sorted": 28,
+   "agreed": 0.657,
+   "agreed_when_both_name_one": 0.767
+  },
+  "many-stories-to-one": {
+   "sorted": 45,
+   "agreed": 0.627,
+   "agreed_when_both_name_one": 0.808
+  },
+  "wide-to-narrow-span": {
+   "sorted": 23,
+   "agreed": 0.515,
+   "agreed_when_both_name_one": 0.68
+  },
+  "straight-to-stylised": {
+   "sorted": 45,
+   "agreed": 0.507,
+   "agreed_when_both_name_one": 0.75
+  },
+  "same-setup-moved": {
+   "sorted": 27,
+   "agreed": 0.667,
+   "agreed_when_both_name_one": 0.923
+  }
+ },
+ "writers, real": {
+  "move": {
+   "n": 100,
+   "same": 0.48,
+   "by_chance": 0.169,
+   "kappa": 0.375,
+   "kappa_range": [
+    0.277,
+    0.469
+   ]
+  },
+  "axis": {
+   "n": 100,
+   "same": 0.49,
+   "by_chance": 0.185,
+   "kappa": 0.375,
+   "kappa_range": [
+    0.276,
+    0.471
+   ]
+  },
+  "opposite": 0.0,
+  "move_when_both_name_one": {
+   "n": 42,
+   "same": 0.643,
+   "by_chance": 0.047,
+   "kappa": 0.626,
+   "kappa_range": [
+    0.494,
+    0.749
+   ]
+  },
+  "own_partner_first_minilm": 0.43,
+  "median_place_minilm": 2.0,
+  "own_partner_first_bge-small": 0.56,
+  "median_place_bge-small": 1.0
+ },
+ "writers, random": {
+  "move": {
+   "n": 100,
+   "same": 0.51,
+   "by_chance": 0.118,
+   "kappa": 0.444,
+   "kappa_range": [
+    0.338,
+    0.532
+   ]
+  },
+  "axis": {
+   "n": 100,
+   "same": 0.51,
+   "by_chance": 0.149,
+   "kappa": 0.425,
+   "kappa_range": [
+    0.314,
+    0.512
+   ]
+  },
+  "opposite": 0.0,
+  "move_when_both_name_one": {
+   "n": 56,
+   "same": 0.589,
+   "by_chance": 0.059,
+   "kappa": 0.564,
+   "kappa_range": [
+    0.451,
+    0.676
+   ]
+  },
+  "own_partner_first_minilm": 0.32,
+  "median_place_minilm": 2.0,
+  "own_partner_first_bge-small": 0.51,
+  "median_place_bge-small": 1.0
+ },
+ "descent": {
+  "first_sorter": {
+   "distance": 0.303,
+   "distance_by_chance": 0.126,
+   "p": 0.0,
+   "moves": {
+    "one-to-many-leads": {
+     "real": 0.037,
+     "random": 0.05,
+     "p_all": 1.0
+    },
+    "many-to-one-lead": {
+     "real": 0.047,
+     "random": 0.067,
+     "p_all": 0.997
+    },
+    "insider-to-newcomer": {
+     "real": 0.034,
+     "random": 0.04,
+     "p_all": 1.0
+    },
+    "newcomer-to-insider": {
+     "real": 0.016,
+     "random": 0.007,
+     "p_all": 1.0
+    },
+    "grown-to-young": {
+     "real": 0.01,
+     "random": 0.02,
+     "p_all": 0.999
+    },
+    "young-to-grown": {
+     "real": 0.009,
+     "random": 0.02,
+     "p_all": 0.985
+    },
+    "centre-to-bystander": {
+     "real": 0.019,
+     "random": 0.003,
+     "p_all": 0.87
+    },
+    "helper-to-implicated": {
+     "real": 0.016,
+     "random": 0.027,
+     "p_all": 1.0
+    },
+    "implicated-to-pursuer": {
+     "real": 0.012,
+     "random": 0.003,
+     "p_all": 0.999
+    },
+    "public-to-personal": {
+     "real": 0.021,
+     "random": 0.03,
+     "p_all": 1.0
+    },
+    "personal-to-public": {
+     "real": 0.014,
+     "random": 0.043,
+     "p_all": 0.079
+    },
+    "outside-to-inside": {
+     "real": 0.022,
+     "random": 0.007,
+     "p_all": 0.922
+    },
+    "inside-to-outside": {
+     "real": 0.011,
+     "random": 0.01,
+     "p_all": 1.0
+    },
+    "bond-to-rift": {
+     "real": 0.01,
+     "random": 0.007,
+     "p_all": 1.0
+    },
+    "rift-to-bond": {
+     "real": 0.013,
+     "random": 0.01,
+     "p_all": 1.0
+    },
+    "ties-to-family": {
+     "real": 0.012,
+     "random": 0.023,
+     "p_all": 0.998
+    },
+    "family-to-other-ties": {
+     "real": 0.01,
+     "random": 0.037,
+     "p_all": 0.062
+    },
+    "choice-to-forced": {
+     "real": 0.02,
+     "random": 0.027,
+     "p_all": 1.0
+    },
+    "drift-to-purpose": {
+     "real": 0.022,
+     "random": 0.007,
+     "p_all": 0.939
+    },
+    "ordinary-to-danger": {
+     "real": 0.014,
+     "random": 0.063,
+     "p_all": 0.0
+    },
+    "danger-to-ordinary": {
+     "real": 0.007,
+     "random": 0.017,
+     "p_all": 0.994
+    },
+    "climb-to-loss": {
+     "real": 0.013,
+     "random": 0.023,
+     "p_all": 1.0
+    },
+    "loss-to-climb": {
+     "real": 0.005,
+     "random": 0.003,
+     "p_all": 1.0
+    },
+    "known-to-mystery": {
+     "real": 0.013,
+     "random": 0.03,
+     "p_all": 0.789
+    },
+    "real-to-impossible": {
+     "real": 0.01,
+     "random": 0.023,
+     "p_all": 0.912
+    },
+    "impossible-to-real": {
+     "real": 0.006,
+     "random": 0.043,
+     "p_all": 0.001
+    },
+    "event-to-aftermath": {
+     "real": 0.029,
+     "random": 0.007,
+     "p_all": 0.515
+    },
+    "aftermath-to-beginning": {
+     "real": 0.018,
+     "random": 0.007,
+     "p_all": 0.997
+    },
+    "one-story-to-many": {
+     "real": 0.011,
+     "random": 0.007,
+     "p_all": 1.0
+    },
+    "many-stories-to-one": {
+     "real": 0.023,
+     "random": 0.017,
+     "p_all": 1.0
+    },
+    "wide-to-narrow-span": {
+     "real": 0.01,
+     "random": 0.013,
+     "p_all": 1.0
+    },
+    "straight-to-stylised": {
+     "real": 0.024,
+     "random": 0.037,
+     "p_all": 1.0
+    },
+    "same-setup-moved": {
+     "real": 0.021,
+     "random": 0.003,
+     "p_all": 0.676
+    },
+    "none": {
+     "real": 0.435,
+     "random": 0.27,
+     "p_all": 0.0
+    }
+   }
+  },
+  "second_sorter": {
+   "distance": 0.301,
+   "distance_by_chance": 0.146,
+   "p": 0.0,
+   "moves": {
+    "one-to-many-leads": {
+     "real": 0.048,
+     "random": 0.047,
+     "p_all": 1.0
+    },
+    "many-to-one-lead": {
+     "real": 0.047,
+     "random": 0.07,
+     "p_all": 0.989
+    },
+    "insider-to-newcomer": {
+     "real": 0.066,
+     "random": 0.043,
+     "p_all": 0.996
+    },
+    "newcomer-to-insider": {
+     "real": 0.025,
+     "random": 0.013,
+     "p_all": 1.0
+    },
+    "grown-to-young": {
+     "real": 0.016,
+     "random": 0.023,
+     "p_all": 1.0
+    },
+    "young-to-grown": {
+     "real": 0.012,
+     "random": 0.023,
+     "p_all": 0.997
+    },
+    "centre-to-bystander": {
+     "real": 0.019,
+     "random": 0.003,
+     "p_all": 0.846
+    },
+    "helper-to-implicated": {
+     "real": 0.023,
+     "random": 0.03,
+     "p_all": 1.0
+    },
+    "implicated-to-pursuer": {
+     "real": 0.014,
+     "random": 0.01,
+     "p_all": 1.0
+    },
+    "public-to-personal": {
+     "real": 0.037,
+     "random": 0.05,
+     "p_all": 1.0
+    },
+    "personal-to-public": {
+     "real": 0.024,
+     "random": 0.043,
+     "p_all": 0.95
+    },
+    "outside-to-inside": {
+     "real": 0.046,
+     "random": 0.017,
+     "p_all": 0.5
+    },
+    "inside-to-outside": {
+     "real": 0.018,
+     "random": 0.02,
+     "p_all": 1.0
+    },
+    "bond-to-rift": {
+     "real": 0.025,
+     "random": 0.01,
+     "p_all": 0.986
+    },
+    "rift-to-bond": {
+     "real": 0.024,
+     "random": 0.02,
+     "p_all": 1.0
+    },
+    "ties-to-family": {
+     "real": 0.021,
+     "random": 0.033,
+     "p_all": 1.0
+    },
+    "family-to-other-ties": {
+     "real": 0.023,
+     "random": 0.033,
+     "p_all": 1.0
+    },
+    "choice-to-forced": {
+     "real": 0.03,
+     "random": 0.043,
+     "p_all": 1.0
+    },
+    "drift-to-purpose": {
+     "real": 0.045,
+     "random": 0.017,
+     "p_all": 0.64
+    },
+    "ordinary-to-danger": {
+     "real": 0.024,
+     "random": 0.087,
+     "p_all": 0.0
+    },
+    "danger-to-ordinary": {
+     "real": 0.011,
+     "random": 0.02,
+     "p_all": 1.0
+    },
+    "climb-to-loss": {
+     "real": 0.02,
+     "random": 0.047,
+     "p_all": 0.317
+    },
+    "loss-to-climb": {
+     "real": 0.011,
+     "random": 0.017,
+     "p_all": 1.0
+    },
+    "known-to-mystery": {
+     "real": 0.018,
+     "random": 0.03,
+     "p_all": 1.0
+    },
+    "real-to-impossible": {
+     "real": 0.015,
+     "random": 0.03,
+     "p_all": 0.969
+    },
+    "impossible-to-real": {
+     "real": 0.008,
+     "random": 0.047,
+     "p_all": 0.001
+    },
+    "event-to-aftermath": {
+     "real": 0.047,
+     "random": 0.02,
+     "p_all": 0.769
+    },
+    "aftermath-to-beginning": {
+     "real": 0.021,
+     "random": 0.007,
+     "p_all": 0.976
+    },
+    "one-story-to-many": {
+     "real": 0.011,
+     "random": 0.013,
+     "p_all": 1.0
+    },
+    "many-stories-to-one": {
+     "real": 0.032,
+     "random": 0.033,
+     "p_all": 1.0
+    },
+    "wide-to-narrow-span": {
+     "real": 0.013,
+     "random": 0.013,
+     "p_all": 1.0
+    },
+    "straight-to-stylised": {
+     "real": 0.033,
+     "random": 0.047,
+     "p_all": 1.0
+    },
+    "same-setup-moved": {
+     "real": 0.025,
+     "random": 0.007,
+     "p_all": 0.791
+    },
+    "none": {
+     "real": 0.143,
+     "random": 0.033,
+     "p_all": 0.0
+    }
+   }
+  }
+ }
+}

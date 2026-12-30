@@ -1,0 +1,79 @@
+{
+  "id": "mickey-mouse",
+  "title": "Mickey Mouse",
+  "network": "_targets",
+  "networks": [
+    "Disney Channel"
+  ],
+  "first_release": "2013-06-28",
+  "genres": [
+    "Comedy",
+    "Slapstick"
+  ],
+  "format": "American animated television series",
+  "wikipedia_url": "https://en.wikipedia.org/wiki/Mickey_Mouse_(TV_series)",
+  "opening_text": "Mickey Mouse (also known as Mickey Mouse Shorts) is an American animated television series produced by Disney Television Animation.",
+  "opening_parts": [
+    {
+      "source": "lead",
+      "words": 19,
+      "cut": false
+    }
+  ],
+  "opening_leaks": [],
+  "named_by": [
+    "disney-plus/the-wonderful-world-of-mickey-mouse",
+    "disney-plus/the-wonderful-world-of-mickey-mouse"
+  ],
+  "page": {
+    "title": "Mickey Mouse (TV series)",
+    "url": "https://en.wikipedia.org/w/index.php?oldid=1388619931",
+    "revid": 1388619931,
+    "revised": "2026-11-29T02:04:02Z",
+    "fetched": "2026-12-30",
+    "dump": "2026-12-01"
+  },
+  "licence": "CC BY-SA 4.0, by the contributors to the Wikipedia page listed",
+  "changes": "Markup, links and footnotes removed. Wording unchanged. Whole sentences, except where opening_parts says a sentence was cut short.",
+  "evidence": {
+    "page": {
+      "tag": "fact",
+      "source": "https://en.wikipedia.org/w/index.php?oldid=1388619931",
+      "date": "2026-12-30",
+      "reason": "The source of every field tagged fact."
+    },
+    "title": {
+      "tag": "fact"
+    },
+    "networks": {
+      "tag": "fact"
+    },
+    "first_release": {
+      "tag": "fact"
+    },
+    "genres": {
+      "tag": "fact"
+    },
+    "format": {
+      "tag": "fact"
+    },
+    "wikipedia_url": {
+      "tag": "fact"
+    },
+    "opening_text": {
+      "tag": "fact"
+    },
+    "opening_parts": {
+      "tag": "calculated",
+      "method": "Recorded by scripts/pool/b while copying the text."
+    },
+    "opening_leaks": {
+      "tag": "calculated",
+      "method": "Word list in scripts/pool/b/parse.py."
+    },
+    "named_by": {
+      "tag": "calculated",
+      "method": "Records in this pool whose lineage names this show."
+    }
+  }
+}

@@ -1,0 +1,91 @@
+{
+  "id": "yellowstone",
+  "title": "Yellowstone",
+  "network": "_targets",
+  "networks": [
+    "Paramount Network"
+  ],
+  "first_release": "2018-06-20",
+  "genres": [
+    "Drama",
+    "Neo-Western"
+  ],
+  "format": "American neo-Western drama television series",
+  "wikipedia_url": "https://en.wikipedia.org/wiki/Yellowstone_(TV_series)",
+  "opening_text": "Yellowstone is an American neo-Western drama television series created by Taylor Sheridan and John Linson for Paramount Network.\nThe series follows the conflicts surrounding the Yellowstone Dutton Ranch along the borders of the neighboring Broken Rock Indian reservation, Yellowstone National Park, and land development interests, while also focusing on the Dutton family's internal conflicts.\nTaylor Sheridan began developing the series in 2013 after becoming dissatisfied with acting and shifting his focus to screenwriting.",
+  "opening_parts": [
+    {
+      "source": "lead",
+      "words": 18,
+      "cut": false
+    },
+    {
+      "source": "lead",
+      "words": 36,
+      "cut": false
+    },
+    {
+      "source": "lead",
+      "words": 19,
+      "cut": false
+    }
+  ],
+  "opening_leaks": [],
+  "named_by": [
+    "paramount-plus/1883",
+    "paramount-plus/1923",
+    "paramount-plus/1923",
+    "paramount-plus/dutton-ranch"
+  ],
+  "page": {
+    "title": "Yellowstone (TV series)",
+    "url": "https://en.wikipedia.org/w/index.php?oldid=1387262776",
+    "revid": 1387262776,
+    "revised": "2026-11-23T05:35:02Z",
+    "fetched": "2026-12-30",
+    "dump": "2026-12-01"
+  },
+  "licence": "CC BY-SA 4.0, by the contributors to the Wikipedia page listed",
+  "changes": "Markup, links and footnotes removed. Wording unchanged. Whole sentences, except where opening_parts says a sentence was cut short.",
+  "evidence": {
+    "page": {
+      "tag": "fact",
+      "source": "https://en.wikipedia.org/w/index.php?oldid=1387262776",
+      "date": "2026-12-30",
+      "reason": "The source of every field tagged fact."
+    },
+    "title": {
+      "tag": "fact"
+    },
+    "networks": {
+      "tag": "fact"
+    },
+    "first_release": {
+      "tag": "fact"
+    },
+    "genres": {
+      "tag": "fact"
+    },
+    "format": {
+      "tag": "fact"
+    },
+    "wikipedia_url": {
+      "tag": "fact"
+    },
+    "opening_text": {
+      "tag": "fact"
+    },
+    "opening_parts": {
+      "tag": "calculated",
+      "method": "Recorded by scripts/pool/b while copying the text."
+    },
+    "opening_leaks": {
+      "tag": "calculated",
+      "method": "Word list in scripts/pool/b/parse.py."
+    },
+    "named_by": {
+      "tag": "calculated",
+      "method": "Records in this pool whose lineage names this show."
+    }
+  }
+}

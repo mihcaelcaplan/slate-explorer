@@ -1,0 +1,242 @@
+{
+  "id": "la-reina-del-sur",
+  "title": "La Reina del Sur",
+  "network": "netflix",
+  "networks": [
+    "Telemundo"
+  ],
+  "elsewhere_first": true,
+  "first_release": "2011-02-28",
+  "last_release": "2023-01-16",
+  "running": false,
+  "seasons": 3,
+  "episodes": 183,
+  "genres": [
+    "Telenovela"
+  ],
+  "format": "Spanish-language telenovela",
+  "short_description": "Television series",
+  "country": [
+    "United States"
+  ],
+  "language": [
+    "Spanish",
+    "English"
+  ],
+  "childrens": false,
+  "animated": false,
+  "non_english": false,
+  "wikipedia_url": "https://en.wikipedia.org/wiki/La_Reina_del_Sur_(TV_series)",
+  "premise_text": "The series depicts the rise of Teresa Mendoza (Kate del Castillo), a young woman from Mexico who becomes the most powerful drug trafficker in southern Spain.",
+  "premise_from": "lead",
+  "premise_words": 26,
+  "opening_text": "La Reina del Sur is a Spanish-language telenovela based on a novel of the same name by Spanish author Arturo Pérez-Reverte.\nThe series depicts the rise of Teresa Mendoza (Kate del Castillo), a young woman from Mexico who becomes the most powerful drug trafficker in southern Spain.",
+  "opening_parts": [
+    {
+      "source": "lead",
+      "words": 21,
+      "cut": false
+    },
+    {
+      "source": "lead",
+      "words": 26,
+      "cut": false
+    }
+  ],
+  "opening_words": 47,
+  "opening_about": true,
+  "opening_leaks": [],
+  "lineage": [
+    {
+      "kind": "based_on",
+      "title": "La Reina del Sur",
+      "wikipedia_url": null,
+      "by": [
+        "Arturo Pérez-Reverte"
+      ],
+      "target_type": null,
+      "target_description": null,
+      "title_from": null,
+      "stated": "La Reina del Sur by Arturo Pérez-Reverte",
+      "sentence": null,
+      "where": [
+        "infobox"
+      ],
+      "sourced": false,
+      "pool_id": null,
+      "target_is_show": false
+    },
+    {
+      "kind": "based_on",
+      "title": "The Queen of the South",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/The_Queen_of_the_South_(novel)",
+      "by": null,
+      "target_type": null,
+      "target_description": "2002 novel by Arturo Pérez-Reverte",
+      "title_from": null,
+      "stated": "based on a novel of the same name",
+      "sentence": "La Reina del Sur is a Spanish-language telenovela based on a novel of the same name by Spanish author Arturo Pérez-Reverte.",
+      "where": [
+        "lead"
+      ],
+      "sourced": false,
+      "pool_id": null,
+      "target_is_show": false
+    }
+  ],
+  "inspired_by_unsourced": [],
+  "related": [
+    {
+      "title": "Queen of the South",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Queen_of_the_South_(TV_series)",
+      "target_description": "American crime drama television series",
+      "note": null,
+      "field": "related",
+      "stated": "Queen of the South",
+      "pool_id": "usa/queen-of-the-south"
+    }
+  ],
+  "lineage_categories": [
+    "American television series based on telenovelas",
+    "Telenovelas based on books",
+    "Television shows based on Spanish novels",
+    "Television shows based on works by Arturo Pérez-Reverte"
+  ],
+  "page": {
+    "title": "La Reina del Sur (TV series)",
+    "url": "https://en.wikipedia.org/w/index.php?oldid=1380173730",
+    "revid": 1380173730,
+    "revised": "2026-10-14T05:40:14Z",
+    "fetched": "2026-12-30",
+    "dump": "2026-12-01"
+  },
+  "licence": "CC BY-SA 4.0, by the contributors to the Wikipedia page listed",
+  "changes": "Markup, links and footnotes removed. Wording unchanged. Whole sentences, except where opening_parts says a sentence was cut short.",
+  "pool_overlap": [
+    "Telemundo"
+  ],
+  "evidence": {
+    "page": {
+      "tag": "fact",
+      "source": "https://en.wikipedia.org/w/index.php?oldid=1380173730",
+      "date": "2026-12-30",
+      "reason": "The source of every field tagged fact, unless it names another."
+    },
+    "title": {
+      "tag": "fact"
+    },
+    "wikipedia_url": {
+      "tag": "fact"
+    },
+    "networks": {
+      "tag": "fact"
+    },
+    "network": {
+      "tag": "fact",
+      "reason": "The infobox names Telemundo first; the page's categories file it as an original of this network. Kept because pool A does not hold it."
+    },
+    "seasons": {
+      "tag": "fact"
+    },
+    "episodes": {
+      "tag": "fact"
+    },
+    "genres": {
+      "tag": "fact"
+    },
+    "running": {
+      "tag": "fact"
+    },
+    "country": {
+      "tag": "fact"
+    },
+    "language": {
+      "tag": "fact"
+    },
+    "short_description": {
+      "tag": "fact"
+    },
+    "first_release": {
+      "tag": "fact"
+    },
+    "last_release": {
+      "tag": "fact"
+    },
+    "format": {
+      "tag": "fact",
+      "reason": "The words after 'is a' or 'was a' in the first sentence of the lead."
+    },
+    "childrens": {
+      "tag": "calculated",
+      "method": "A word in the page's own Wikipedia categories, genres, format or channel."
+    },
+    "animated": {
+      "tag": "calculated",
+      "method": "A word in the page's own Wikipedia categories, genres, format or channel."
+    },
+    "elsewhere_first": {
+      "tag": "calculated",
+      "method": "True when the infobox lists a network outside this pool before ours: a co-production, or a show that moved here."
+    },
+    "non_english": {
+      "tag": "calculated",
+      "method": "True when the infobox names languages and English is not one of them."
+    },
+    "premise_text": {
+      "tag": "fact"
+    },
+    "opening_text": {
+      "tag": "fact",
+      "reason": "Copied from the page; which sentences, and where the first is cut, is decided by the word rules in scripts/pool/b/parse.py."
+    },
+    "premise_from": {
+      "tag": "calculated",
+      "method": "Recorded by scripts/pool/b while copying the text."
+    },
+    "premise_words": {
+      "tag": "calculated",
+      "method": "Recorded by scripts/pool/b while copying the text."
+    },
+    "opening_parts": {
+      "tag": "calculated",
+      "method": "Recorded by scripts/pool/b while copying the text."
+    },
+    "opening_words": {
+      "tag": "calculated",
+      "method": "Recorded by scripts/pool/b while copying the text."
+    },
+    "opening_about": {
+      "tag": "calculated",
+      "method": "Recorded by scripts/pool/b while copying the text."
+    },
+    "opening_leaks": {
+      "tag": "calculated",
+      "method": "Recorded by scripts/pool/b while copying the text."
+    },
+    "lineage": {
+      "tag": "fact",
+      "reason": "Only links the infobox or lead states, or a footnoted 'inspired by' further down; each entry carries the words that state it."
+    },
+    "inspired_by_unsourced": {
+      "tag": "fact",
+      "reason": "The lead says 'inspired by' without a footnote, so it is kept out of lineage."
+    },
+    "related": {
+      "tag": "fact",
+      "reason": "Infobox 'related' and 'followed by': Wikipedia gives no direction, so these are not parents."
+    },
+    "lineage_categories": {
+      "tag": "fact",
+      "reason": "The page's own categories about where the show came from."
+    },
+    "pool_overlap": {
+      "tag": "calculated",
+      "method": "US networks in the infobox, which pool A covers."
+    },
+    "parent_named_in": {
+      "tag": "calculated",
+      "method": "A title from lineage appears in that text. Mask it before testing a parent finder."
+    }
+  },
+  "parent_named_in": []
+}

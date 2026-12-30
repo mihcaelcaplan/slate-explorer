@@ -1,0 +1,43 @@
+{
+ "source": "origin/lane/maps",
+ "evidence": {
+  "tag": "calculated",
+  "method": "data/tone readings of child less parent"
+ },
+ "wonder": {
+  "pairs": 70,
+  "gap_to_parent": 0.814,
+  "gap_to_random": 1.18,
+  "p": 0.004,
+  "says_against_parent": {
+   "same": 11,
+   "cannot say": 59
+  },
+  "says_against_random": {
+   "more": 2,
+   "less": 2,
+   "cannot say": 61,
+   "same": 5
+  }
+ },
+ "dread": {
+  "pairs": 70,
+  "gap_to_parent": 0.786,
+  "gap_to_random": 1.054,
+  "p": 0.02,
+  "says_against_parent": {
+   "cannot say": 62,
+   "same": 8
+  },
+  "says_against_random": {
+   "cannot say": 66,
+   "more": 2,
+   "same": 2
+  }
+ },
+ "groups": {
+  "silhouette": 0.35,
+  "smooth_cloud": 0.372,
+  "p": 0.935
+ }
+}

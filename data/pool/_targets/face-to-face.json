@@ -1,0 +1,94 @@
+{
+  "id": "face-to-face",
+  "title": "Face to Face",
+  "network": "_targets",
+  "networks": [
+    "TV3"
+  ],
+  "first_release": "2019-11-15",
+  "genres": [
+    "Crime drama",
+    "police procedural",
+    "Nordic noir"
+  ],
+  "format": "Danish television crime drama and police procedural",
+  "wikipedia_url": "https://en.wikipedia.org/wiki/Face_to_Face_(Danish_TV_series)",
+  "opening_text": "Face to Face or Forhøret (literally, The interrogation) is a Danish television crime drama and police procedural.\nIt is set 26 days after Christina's death.\nSusanne is the main protagonist, who learns her new patient, John (Olaf Johannessen), under hypnosis, recalls details of killing young women.\nHolger receives a video depicting Christina's murder, which leads him to question own family members and business associates.",
+  "opening_parts": [
+    {
+      "source": "lead",
+      "words": 17,
+      "cut": false
+    },
+    {
+      "source": "lead",
+      "words": 8,
+      "cut": false
+    },
+    {
+      "source": "lead",
+      "words": 21,
+      "cut": false
+    },
+    {
+      "source": "lead",
+      "words": 18,
+      "cut": false
+    }
+  ],
+  "opening_leaks": [],
+  "named_by": [
+    "channel-4/suspect"
+  ],
+  "page": {
+    "title": "Face to Face (Danish TV series)",
+    "url": "https://en.wikipedia.org/w/index.php?oldid=1388383085",
+    "revid": 1388383085,
+    "revised": "2026-11-27T23:34:16Z",
+    "fetched": "2026-12-30",
+    "dump": "2026-12-01"
+  },
+  "licence": "CC BY-SA 4.0, by the contributors to the Wikipedia page listed",
+  "changes": "Markup, links and footnotes removed. Wording unchanged. Whole sentences, except where opening_parts says a sentence was cut short.",
+  "evidence": {
+    "page": {
+      "tag": "fact",
+      "source": "https://en.wikipedia.org/w/index.php?oldid=1388383085",
+      "date": "2026-12-30",
+      "reason": "The source of every field tagged fact."
+    },
+    "title": {
+      "tag": "fact"
+    },
+    "networks": {
+      "tag": "fact"
+    },
+    "first_release": {
+      "tag": "fact"
+    },
+    "genres": {
+      "tag": "fact"
+    },
+    "format": {
+      "tag": "fact"
+    },
+    "wikipedia_url": {
+      "tag": "fact"
+    },
+    "opening_text": {
+      "tag": "fact"
+    },
+    "opening_parts": {
+      "tag": "calculated",
+      "method": "Recorded by scripts/pool/b while copying the text."
+    },
+    "opening_leaks": {
+      "tag": "calculated",
+      "method": "Word list in scripts/pool/b/parse.py."
+    },
+    "named_by": {
+      "tag": "calculated",
+      "method": "Records in this pool whose lineage names this show."
+    }
+  }
+}

@@ -147,3 +147,75 @@ What that changed in the approach:
 - No proposal score rests on order-based shape.
 - Casting enters as described profiles of leads from facts (data-hbo, `data/cast/`); never a real person on a proposal.
 - Critics' own "X meets Y" comparisons are collected as a second ground truth for parents.
+
+### 03:05 UTC: first proposer, on the roster alone
+Merged twists, tone, pilots (subtitles) and the proposer. Propose is a tab; Time is folded into Meaning.
+- **Twists.** Subtracting the parent's vector fails (worse than a random parent). Worded twists: two sorters agree 81%
+  (chance 9%); two writers agree 69% for the found parent, 55% for a random earlier show. 21 moves in opposed pairs;
+  about three in ten real twists fit none. Tone forms no twists of its own. Parent finding cannot be scored yet: four
+  stated parents inside the roster. No studio differs in its twists beyond chance.
+- **Proposer.** 80 proposals into empty cells. Parent and twist loosen the one voice (0.085 to 0.053, real shows -0.03),
+  most of it from the parent; twist against no twist is within noise. Wanted twist read back in 36 of 64. Copy check
+  found 40 of 40 disguised real shows; 2 of 80 proposals are copies, 5 too close to the parent, 27 pass every check.
+  23 of 117 empty cells are empty because no parent has what the change starts from. Readers see an obstacle in 78 of 80.
+- **Pilots.** 182 from the Helsinki research copy of OpenSubtitles (16 of the 24, nothing after 2023); no studio or
+  outcome difference in pace, shape or mood. The OpenSubtitles secret is still refused: host must be api.opensubtitles.com.
+- **Pools.** A 195, B 934 records from the 1 December 2026 dump, both still reading it. Not merged yet.
+
+### 03:25 UTC: orchestration moved to a cloud session
+The orchestrator now runs in the cloud beside the workers, so lanes can report to it directly. Merged data-apple, maps
+and data-hbo; pools and twists are still filling and stay unmerged.
+- **Pools.** A 643 records from 29 of 71 dump files; B 3,937 from 43 of 71 (BBC 1,204, Netflix 802, ITV 726, Amazon 296,
+  Channel 4 242, Disney+ 235). In B, 34% have a stated origin and 220 links run from one show to another.
+- **Parents (twists, not merged).** A blind reader finds the stated parent nearly twice as often as closeness does, on
+  139 shows with a stated parent. Full pass waits for pool A to pass 1,000 records.
+- **Tone (maps).** 1,487 shows read, pool included; two in three readings are "cannot say". Parent and child: 29 pairs,
+  too few for a rate (about 160 needed for wonder, 260 for dread). Most stated origins are books or films.
+- **Pilots (data-apple).** OpenSubtitles works for search; downloads need the login token and count 20 a day, not 100.
+  All 24 core shows now have pilot text, 200 usable pilots in all, 52 English-language shows left. Apple pilots use
+  slightly more positive words than HBO's; passes on one word list, misses on the other. Retest when the 52 are in.
+- **Reviews and cast (data-hbo).** Critic-named parents for 17 linked shows, 106 pairs. Casting is a partial build of
+  22 shows while pages are read from the dump.
+
+### 03:35 UTC: the parent finder works; the parent does not predict the run
+Person steering: follow the one signal that beats chance (parents), be creative, add myths as parents. Main now holds
+both pools (about 7,400 records; pool B complete, pool A at 59 of 71 dump files with The WB, UPN, Syfy, Comedy Central
+and syndication added), casting, the critics' scoring set and the parent graph.
+- **Parent finder.** 311 shows with a stated show parent, about 3,700 earlier candidates each: right parent first 15%
+  (same genre and nearest year 6%, random 0%), top ten 36%. A blind reader on the finder's first 15: 27% first. The
+  reader's own confidence sorts it: "remake or spin-off" 81% right, "that show with a change" 42%, "loose likeness" 7%,
+  and it calls 75% of all shows a loose likeness. Most found parents are neighbours, not ancestors.
+- **Outcome.** 2,461 shows 1980 to 2021, ran 3+ seasons, against network, period and genre, held out. Parent ran 3+:
+  child 37% against 32% expected (score 0.61 to 0.62; random parent nothing). With the child's own opening text in
+  first (0.645) the parent adds +0.001. Years between, number of earlier children: nothing. Same network as parent:
+  35% against 30%, one test of several. Stated links alone: spin-offs 42% against 27% (n=53), novels 11% against 30%.
+  Decision: no proposal is scored on its parent's run.
+- **Open.** Whether the opening text's 0.645 is real or written after the fact: pool B fetches pages as they stood
+  before premiere for about 500 shows, twists scores on those.
+- **Critics' parents (data-hbo).** 113 pairs from 39 shows, 51 usable. Critics and Wikipedia mostly name different
+  parents: Wikipedia states descent, critics say what a show is like to watch (tone in 20 of 30).
+- **Casting.** 312 shows by kind of lead; close stories agree on "lead from film or not" 59% against 53% by chance.
+  Proposals show kinds only.
+- **Pilots closed** at 200 (person's decision). Apple pilots use more positive words than HBO's, 0.35 to 0.46 SD,
+  borderline. Claims resting on sites that exclude the crawler stay (person's decision).
+- **Started.** Myths lane (comparative myths as masked pilot premises, a third kind of parent); objection-and-rewrite
+  round on the 80 proposals; film and book parents for tone; natural experiments on stated remakes and spin-offs.
+
+### 03:50 UTC: twists rebuilt on the wide pool; the person steers toward the maps
+- **Vocabulary.** 21 moves became 33, 24 hold; a move is not a genre in disguise (10% against 10%). 13% of real twists
+  fit none. Only 3 usable empty cells against about 1 by luck: nothing may be sold as "nobody has done this". Moves do
+  not predict run length; networks do not differ in moves. Withdrawn: writers agreeing more on a real parent.
+- **Critics' parents.** Finder 1 of 26, reader 2 of 23: it finds like premises, not what a show feels like. A second
+  finder for feel is being tried.
+- **Tone.** 287 stated pairs: a child keeps its parent's wonder (87%) and dread (97%); a same-genre stranger agrees
+  less than half as well. Opposite tone is the rare move.
+- **Casting.** Shape for 252 of 312 shows. English-language live action since 2019: little-known ensemble HBO 13 of
+  97, Apple 1 of 97. A lead; plan for 11 networks fixed before looking.
+- **Rewrites.** Told the objection, it goes in 56 of 78 (1 of 40 untold); twist read-back falls 45 to 26. Guarding the
+  twist halves that. Read-back itself loses 10 of 45 with nothing changed.
+- **Person steering, after using the UI:** only Meaning and Feeling work; they see their own taste in Meaning's PCA
+  and want more of the corpus there; proposals give them little; Feeling needs a better viewer. Proposal generation
+  stopped. Maps puts the wide pool into Meaning; app builds taste marking and nearest-unmarked; a new lane rebuilds
+  the Feeling viewer; myths become a layer on the map. A built copy of the app is kept as an artifact.
+- **Running.** Pages as they stood before premiere, 558 shows at about 2 a minute, to test whether opening text
+  predicts the run or was written after it.

@@ -1,0 +1,219 @@
+{
+  "id": "the-fosters",
+  "title": "The Fosters",
+  "network": "itv",
+  "networks": [
+    "ITV"
+  ],
+  "elsewhere_first": false,
+  "first_release": "1976-04-09",
+  "last_release": "1977-07-09",
+  "running": false,
+  "seasons": 2,
+  "episodes": 27,
+  "genres": [],
+  "format": "British television show",
+  "short_description": "British television series",
+  "country": [
+    "United Kingdom"
+  ],
+  "language": [
+    "English"
+  ],
+  "childrens": false,
+  "animated": false,
+  "non_english": false,
+  "wikipedia_url": "https://en.wikipedia.org/wiki/The_Fosters_(British_TV_series)",
+  "premise_text": "The Fosters is a British television sitcom that aired on ITV from 1976 to 1977. Created by Jon Watkins, the series was based on the American sitcom Good Times, developed by Norman Lear, Eric Monte, and Mike Evans. The Fosters featured an all-black cast, one of the first British television shows to do so, and paved the way for future series such as The Real McCoy, No Problem!, Desmond's and The Lenny Henry Show. The show starred Norman Beaton as Samuel Foster, a hard-working man supporting his family in a South London council flat, and Isabelle Lucas as his wife, Pearl. Other cast members included Carmen Munroe, Lenny Henry, Sharon Rosita, and Lawrie Mark. The show ran for two series and produced 27 episodes before its final broadcast on 9 July 1977.\n\nThe pop singer Linda Lewis appeared in the \"Take Your Partners\" episode in season 2.",
+  "premise_from": "section: overview",
+  "premise_words": 147,
+  "opening_text": "The Fosters is a British television show, produced by London Weekend Television\nThe series starred Norman Beaton as Samuel Foster, and also featured Lenny Henry in his first regular TV role.",
+  "opening_parts": [
+    {
+      "source": "lead",
+      "words": 12,
+      "cut": true
+    },
+    {
+      "source": "lead",
+      "words": 19,
+      "cut": false
+    }
+  ],
+  "opening_words": 31,
+  "opening_about": true,
+  "opening_leaks": [],
+  "lineage": [
+    {
+      "kind": "based_on",
+      "title": "Good Times",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Good_Times",
+      "by": [
+        "Mike Evans and Eric Monte"
+      ],
+      "target_type": "sitcom",
+      "target_description": "American television sitcom (1974–1979)",
+      "title_from": null,
+      "stated": "Good Times by Mike Evans and Eric Monte",
+      "sentence": "The show was based on the American sitcom Good Times, adapted by Watkins and developed by Norman Lear.",
+      "where": [
+        "infobox",
+        "lead"
+      ],
+      "sourced": false,
+      "pool_id": "cbs/good-times",
+      "target_is_show": true
+    }
+  ],
+  "inspired_by_unsourced": [],
+  "related": [
+    {
+      "title": "Good Times",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Good_Times",
+      "target_description": "American television sitcom (1974–1979)",
+      "note": null,
+      "field": "related",
+      "stated": "Good Times",
+      "pool_id": "cbs/good-times"
+    }
+  ],
+  "lineage_categories": [
+    "British television series based on American television series"
+  ],
+  "page": {
+    "title": "The Fosters (British TV series)",
+    "url": "https://en.wikipedia.org/w/index.php?oldid=1387283228",
+    "revid": 1387283228,
+    "revised": "2026-11-23T07:54:05Z",
+    "fetched": "2026-12-30",
+    "dump": "2026-12-01"
+  },
+  "licence": "CC BY-SA 4.0, by the contributors to the Wikipedia page listed",
+  "changes": "Markup, links and footnotes removed. Wording unchanged. Whole sentences, except where opening_parts says a sentence was cut short.",
+  "ended_before_1980": true,
+  "evidence": {
+    "page": {
+      "tag": "fact",
+      "source": "https://en.wikipedia.org/w/index.php?oldid=1387283228",
+      "date": "2026-12-30",
+      "reason": "The source of every field tagged fact, unless it names another."
+    },
+    "title": {
+      "tag": "fact"
+    },
+    "wikipedia_url": {
+      "tag": "fact"
+    },
+    "networks": {
+      "tag": "fact"
+    },
+    "network": {
+      "tag": "fact"
+    },
+    "seasons": {
+      "tag": "fact"
+    },
+    "episodes": {
+      "tag": "fact"
+    },
+    "genres": {
+      "tag": "fact"
+    },
+    "running": {
+      "tag": "fact"
+    },
+    "country": {
+      "tag": "fact"
+    },
+    "language": {
+      "tag": "fact"
+    },
+    "short_description": {
+      "tag": "fact"
+    },
+    "first_release": {
+      "tag": "fact"
+    },
+    "last_release": {
+      "tag": "fact"
+    },
+    "format": {
+      "tag": "fact",
+      "reason": "The words after 'is a' or 'was a' in the first sentence of the lead."
+    },
+    "childrens": {
+      "tag": "calculated",
+      "method": "A word in the page's own Wikipedia categories, genres, format or channel."
+    },
+    "animated": {
+      "tag": "calculated",
+      "method": "A word in the page's own Wikipedia categories, genres, format or channel."
+    },
+    "elsewhere_first": {
+      "tag": "calculated",
+      "method": "True when the infobox lists a network outside this pool before ours: a co-production, or a show that moved here."
+    },
+    "non_english": {
+      "tag": "calculated",
+      "method": "True when the infobox names languages and English is not one of them."
+    },
+    "premise_text": {
+      "tag": "fact"
+    },
+    "opening_text": {
+      "tag": "fact",
+      "reason": "Copied from the page; which sentences, and where the first is cut, is decided by the word rules in scripts/pool/b/parse.py."
+    },
+    "premise_from": {
+      "tag": "calculated",
+      "method": "Recorded by scripts/pool/b while copying the text."
+    },
+    "premise_words": {
+      "tag": "calculated",
+      "method": "Recorded by scripts/pool/b while copying the text."
+    },
+    "opening_parts": {
+      "tag": "calculated",
+      "method": "Recorded by scripts/pool/b while copying the text."
+    },
+    "opening_words": {
+      "tag": "calculated",
+      "method": "Recorded by scripts/pool/b while copying the text."
+    },
+    "opening_about": {
+      "tag": "calculated",
+      "method": "Recorded by scripts/pool/b while copying the text."
+    },
+    "opening_leaks": {
+      "tag": "calculated",
+      "method": "Recorded by scripts/pool/b while copying the text."
+    },
+    "lineage": {
+      "tag": "fact",
+      "reason": "Only links the infobox or lead states, or a footnoted 'inspired by' further down; each entry carries the words that state it."
+    },
+    "inspired_by_unsourced": {
+      "tag": "fact",
+      "reason": "The lead says 'inspired by' without a footnote, so it is kept out of lineage."
+    },
+    "related": {
+      "tag": "fact",
+      "reason": "Infobox 'related' and 'followed by': Wikipedia gives no direction, so these are not parents."
+    },
+    "lineage_categories": {
+      "tag": "fact",
+      "reason": "The page's own categories about where the show came from."
+    },
+    "ended_before_1980": {
+      "tag": "calculated",
+      "method": "Last (or only) broadcast date is before 1980. Kept as a possible parent."
+    },
+    "parent_named_in": {
+      "tag": "calculated",
+      "method": "A title from lineage appears in that text. Mask it before testing a parent finder."
+    }
+  },
+  "parent_named_in": [
+    "premise_text"
+  ]
+}

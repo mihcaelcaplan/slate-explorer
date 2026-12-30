@@ -1,0 +1,252 @@
+{
+  "id": "max-steel-2013",
+  "title": "Max Steel",
+  "network": "netflix",
+  "networks": [
+    "Disney XD (season 1)",
+    "Netflix (season 2)"
+  ],
+  "elsewhere_first": true,
+  "first_release": "2013-03-25",
+  "last_release": "2014-12-06",
+  "running": false,
+  "seasons": 2,
+  "episodes": 52,
+  "genres": [
+    "Superhero",
+    "Action-adventure",
+    "Science fiction"
+  ],
+  "format": "animated science fiction action-adventure superhero television series",
+  "short_description": "2013 animated series",
+  "country": [
+    "Canada",
+    "United Kingdom",
+    "United States"
+  ],
+  "language": [
+    "English"
+  ],
+  "childrens": true,
+  "animated": true,
+  "non_english": false,
+  "wikipedia_url": "https://en.wikipedia.org/wiki/Max_Steel_(2013_TV_series)",
+  "premise_text": null,
+  "premise_from": null,
+  "premise_words": 0,
+  "opening_text": "Max Steel is an animated science fiction action-adventure superhero television series co-produced by Mattel Playground Productions, Nerd Corps Entertainment and FremantleMedia Enterprises.",
+  "opening_parts": [
+    {
+      "source": "lead",
+      "words": 22,
+      "cut": false
+    }
+  ],
+  "opening_words": 22,
+  "opening_about": false,
+  "opening_leaks": [],
+  "lineage": [
+    {
+      "kind": "based_on",
+      "title": "Max Steel",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Max_Steel",
+      "by": [
+        "Mattel"
+      ],
+      "target_type": null,
+      "target_description": "Mattel media franchise",
+      "title_from": null,
+      "stated": "Max Steel by Mattel",
+      "sentence": "It is a reimagining of its predecessor of the same name, as well as being based on the Mattel action-figure also of the same name.",
+      "where": [
+        "infobox",
+        "lead"
+      ],
+      "sourced": true,
+      "pool_id": null,
+      "target_is_show": false
+    },
+    {
+      "kind": "reboot_of",
+      "title": "Max Steel",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Max_Steel_(2000_TV_series)",
+      "by": null,
+      "target_type": null,
+      "target_description": "2000 TV series",
+      "title_from": null,
+      "stated": "reimagining of its predecessor of the same name",
+      "sentence": "It is a reimagining of its predecessor of the same name, as well as being based on the Mattel action-figure also of the same name.",
+      "where": [
+        "lead"
+      ],
+      "sourced": true,
+      "pool_id": "the-wb/max-steel-2000",
+      "target_is_show": true
+    }
+  ],
+  "inspired_by_unsourced": [],
+  "related": [
+    {
+      "title": "Max Steel",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Max_Steel_(2000_TV_series)",
+      "target_description": "2000 TV series",
+      "note": "2000",
+      "field": "related",
+      "stated": "Max Steel (2000)",
+      "pool_id": "the-wb/max-steel-2000"
+    },
+    {
+      "title": "Max Steel",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Max_Steel_(film)",
+      "target_description": "2016 film by Stewart Hendler",
+      "note": "2016",
+      "field": "related",
+      "stated": "Max Steel (2016)",
+      "pool_id": null
+    }
+  ],
+  "lineage_categories": [
+    "American animated television series reboots",
+    "British television series reboots",
+    "Canadian animated television series reboots",
+    "Television shows based on Mattel toys"
+  ],
+  "page": {
+    "title": "Max Steel (2013 TV series)",
+    "url": "https://en.wikipedia.org/w/index.php?oldid=1387434717",
+    "revid": 1387434717,
+    "revised": "2026-11-23T22:55:38Z",
+    "fetched": "2026-12-30",
+    "dump": "2026-12-01"
+  },
+  "licence": "CC BY-SA 4.0, by the contributors to the Wikipedia page listed",
+  "changes": "Markup, links and footnotes removed. Wording unchanged. Whole sentences, except where opening_parts says a sentence was cut short.",
+  "pool_overlap": [
+    "Disney XD (season 1)"
+  ],
+  "evidence": {
+    "page": {
+      "tag": "fact",
+      "source": "https://en.wikipedia.org/w/index.php?oldid=1387434717",
+      "date": "2026-12-30",
+      "reason": "The source of every field tagged fact, unless it names another."
+    },
+    "title": {
+      "tag": "fact"
+    },
+    "wikipedia_url": {
+      "tag": "fact"
+    },
+    "networks": {
+      "tag": "fact"
+    },
+    "network": {
+      "tag": "fact",
+      "reason": "The infobox names Disney XD (season 1) first; the page's categories file it as an original of this network. Kept because pool A does not hold it."
+    },
+    "seasons": {
+      "tag": "fact"
+    },
+    "episodes": {
+      "tag": "fact"
+    },
+    "genres": {
+      "tag": "fact"
+    },
+    "running": {
+      "tag": "fact"
+    },
+    "country": {
+      "tag": "fact"
+    },
+    "language": {
+      "tag": "fact"
+    },
+    "short_description": {
+      "tag": "fact"
+    },
+    "first_release": {
+      "tag": "fact"
+    },
+    "last_release": {
+      "tag": "fact"
+    },
+    "format": {
+      "tag": "fact",
+      "reason": "The words after 'is a' or 'was a' in the first sentence of the lead."
+    },
+    "childrens": {
+      "tag": "calculated",
+      "method": "A word in the page's own Wikipedia categories, genres, format or channel."
+    },
+    "animated": {
+      "tag": "calculated",
+      "method": "A word in the page's own Wikipedia categories, genres, format or channel."
+    },
+    "elsewhere_first": {
+      "tag": "calculated",
+      "method": "True when the infobox lists a network outside this pool before ours: a co-production, or a show that moved here."
+    },
+    "non_english": {
+      "tag": "calculated",
+      "method": "True when the infobox names languages and English is not one of them."
+    },
+    "premise_text": {
+      "tag": "fact",
+      "reason": "The page has no premise section and no lead sentence that says what the show is about."
+    },
+    "opening_text": {
+      "tag": "fact",
+      "reason": "Copied from the page; which sentences, and where the first is cut, is decided by the word rules in scripts/pool/b/parse.py."
+    },
+    "premise_from": {
+      "tag": "calculated",
+      "method": "Recorded by scripts/pool/b while copying the text."
+    },
+    "premise_words": {
+      "tag": "calculated",
+      "method": "Recorded by scripts/pool/b while copying the text."
+    },
+    "opening_parts": {
+      "tag": "calculated",
+      "method": "Recorded by scripts/pool/b while copying the text."
+    },
+    "opening_words": {
+      "tag": "calculated",
+      "method": "Recorded by scripts/pool/b while copying the text."
+    },
+    "opening_about": {
+      "tag": "calculated",
+      "method": "Recorded by scripts/pool/b while copying the text."
+    },
+    "opening_leaks": {
+      "tag": "calculated",
+      "method": "Recorded by scripts/pool/b while copying the text."
+    },
+    "lineage": {
+      "tag": "fact",
+      "reason": "Only links the infobox or lead states, or a footnoted 'inspired by' further down; each entry carries the words that state it."
+    },
+    "inspired_by_unsourced": {
+      "tag": "fact",
+      "reason": "The lead says 'inspired by' without a footnote, so it is kept out of lineage."
+    },
+    "related": {
+      "tag": "fact",
+      "reason": "Infobox 'related' and 'followed by': Wikipedia gives no direction, so these are not parents."
+    },
+    "lineage_categories": {
+      "tag": "fact",
+      "reason": "The page's own categories about where the show came from."
+    },
+    "pool_overlap": {
+      "tag": "calculated",
+      "method": "US networks in the infobox, which pool A covers."
+    },
+    "parent_named_in": {
+      "tag": "calculated",
+      "method": "A title from lineage appears in that text. Mask it before testing a parent finder."
+    }
+  },
+  "parent_named_in": []
+}
