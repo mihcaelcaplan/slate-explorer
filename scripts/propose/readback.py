@@ -30,7 +30,12 @@ if step == "parents":
         a, b = os.path.join(t, "in.json"), os.path.join(t, "out.json"); allp = read("pitches.json")["pitches"]
         json.dump([{"id": p["id"], "text": p["text"], "genres": [p["layers"]["genre"]]} for p in allp], open(a, "w"))
         subprocess.run([sys.executable, os.path.join(ROOT, "scripts", "twists", "ask.py"), a, "--out", b], check=True, cwd=os.path.join(ROOT, "scripts", "twists"))
-        r = json.load(open(b)); save("found.json", {"pool": r["pool"], "found": {x["id"]: {"parents": x["parents"], "nearest": x["nearest"]} for x in r["asked"]}})
+        r = json.load(open(b)); import numpy as np
+        m = np.load(os.path.join(ROOT, "scripts", "twists", "model.npz")); S = 0      # how close real shows are to their own nearest, on the same scale
+        for k in ("minilm", "bge-small", "mpnet"):
+            V = m["V_" + k].astype(float); V = V - V.mean(0); V /= np.linalg.norm(V, axis=1, keepdims=True); S = S + V @ V.T / 3
+        np.fill_diagonal(S, -1); own = S.max(1)
+        save("found.json", {"pool": r["pool"], "real_nearest": {"median": round(float(np.median(own)), 3), "p95": round(float(np.quantile(own, .95)), 3)}, "found": {x["id"]: {"parents": x["parents"], "nearest": x["nearest"]} for x in r["asked"]}})
 elif step == "write":
     import pool, words
     from pool import roster
