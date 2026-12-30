@@ -90,14 +90,32 @@ GENRES = {       # broad kinds, from Wikipedia's genre labels; a show can have s
 GRE = {k: re.compile(v, re.I) for k, v in GENRES.items()}
 
 
+CAST = re.compile(r"^(?:\W*(?:it|the (?:series|show|programme|cast|drama|comedy|sitcom)|someone|something|also)\W+)?(?:also )?(?:stars?|starring|co-stars?|featur\w+ (?:an? )?(?:\w+ )?(?:ensemble|cast)|cast)\b", re.I)
+
+
+def telling(t):
+    """Sentences that say something: a list of masked names, or "It stars someone and someone", is no story. The start of a
+    sentence that goes on to a story ("It stars X as a widow who ...") stays."""
+    out = []
+    for x in roster.SENTENCE.split(t):
+        w = x.split(); empty = sum(q.strip(".,;()'\"").lower() in ("someone", "somewhere", "something", "group", "and", "as", "a", "the", "of", "in", "with") for q in w)
+        if not w or empty / len(w) > .6 or (CAST.search(x) and not re.search(r"\b(who|whose|when|after|story|must|tries|trying)\b", x)): continue
+        out.append(x)
+    return " ".join(out)
+
+
 def load():
     """Shows with a date and enough masked opening words. `text` is masked and cut; `named` is the same words unmasked."""
     R = [r for r in records() if r["when"] and (r["opening_raw"] or r["premise"])]
     # The pool's openings come line by line, one part per line, not always with a full stop; each part is its own sentence.
     raw = [re.sub(r"(?<![.!?\"”'’)])\s*\n+", ". ", r["opening_raw"] or r["premise"]).replace("\n", " ") for r in R]
+    # Where the opening says next to nothing, the start of the premise does, under the same cut (no seasons, nothing later).
+    more = [r["premise"].replace("\n", " ") if r["opening_raw"] else "" for r in R]
     M = roster.masked(raw, [r["id"] for r in R], titles=[r["title"] for r in R])
-    keep = []
-    for r, w, m in zip(R, raw, M):
+    N = roster.masked(more, [r["id"] for r in R], titles=[r["title"] for r in R]); keep = []
+    for r, w, m, n in zip(R, raw, M, N):
+        m = telling(m)
+        if len(roster.opening(m, WORDS).split()) < 20 and n: m = telling(n) if len(telling(n).split()) > len(m.split()) else m
         m = re.sub(r"\s*\((?:someone|something|somewhere|a group|[\s,&]|and|as)+\)", "", m)        # the cast in brackets, already masked
         r["text"] = roster.opening(m, WORDS); r["named"] = " ".join(w.split()[:WORDS])
         r["kinds"] = [k for k, e in GRE.items() if any(e.search(str(g)) for g in r["genres"] + [r["list_genre"] or ""])] or ["other"]
