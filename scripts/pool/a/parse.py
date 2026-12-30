@@ -285,7 +285,7 @@ def form(paras):
     if not s: return None
     m = re.search(r"\b(?:is|was|are|were)\s+(?:an?|the|one of the|two)\s+(.+)", s.text)
     if not m: return None
-    t = re.split(r"\s*(?:,(?! (?:\w+[- ]){0,3}(?:drama|comedy|sitcom|series|television))|;|\()|\s+(?:created|developed|that|which|starring|based|produced|written|aired|broadcast|about|set|on|for|from|by|in|featuring|and (?:the|a) |loosely|directed|centered|centred|following|where|who|inspired|adapted|premiered|airing|hosted|spun|with|adaptation|remake|spin-off)\b", m[1])[0].strip(" .,")
+    t = re.split(r"\s*(?:,(?! (?:\w+[- ]){0,3}(?:drama|comedy|sitcom|series|television))|;|\()|\s+(?:created|developed|that|which|starring|based|produced|written|aired|broadcast|about|set|on|for|from|by|in|featuring|and (?:the|a) |loosely|directed|centered|centred|following|where|who|inspired|adapted|premiered|airing|hosted|spun|with|conceived|presented|co-produced|filmed|made|using|to|adaptation|remake|spin-off)\b", m[1])[0].strip(" .,")
     return t if t and len(t.split()) <= 14 else None
 
 
