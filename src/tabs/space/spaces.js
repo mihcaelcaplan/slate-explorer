@@ -1,0 +1,38 @@
+// The layers as spaces: every show's full vector, the main directions, and who is truly near whom. Nearness here is the angle between
+// full vectors of one layer and nothing else (the Meaning lists add shared genres for the whole; a direction in space cannot).
+import { json } from '../../core/data.js';
+import { unpack } from '../../core/taste-maths.js';
+import { dot, unit } from './maths.js';
+
+export const AXIS = ['#c2410c', '#1d4ed8', '#0d9488'], RANK = { pin: '#191919', near: '#b3204d', close: '#e07a3f', wide: '#d9a866', rest: '#8b98ad' }, KEEP = { stay: '#0d9488', leave: '#c2410c', come: '#7a48bd' };
+export const rgb = (c, a = 1) => [1, 3, 5].map(k => parseInt(c.slice(k, k + 2), 16)).concat(Math.round(a * 255));
+
+export async function openSpaces(pool) {
+  const base = `${import.meta.env.BASE_URL}data/`, bytes = f => fetch(base + f).then(r => { if (!r.ok) throw new Error(`${f} is missing`); return r.arrayBuffer(); });
+  const [p, about, dirs, map] = await Promise.all([pool.load(), json('space.json'), bytes('space-directions.bin'), json('map.json')]);
+  if (!about || !map) throw new Error('The directions are not built yet (scripts/space/directions.py).');
+  const n = p.shows.length, made = {}, all = new Int16Array(dirs), first = {}; let at = 0; for (const [l, x] of Object.entries(about.layers)) { first[l] = at; at += x.dims * about.k; }
+  const tidy = g => String(g).toLowerCase().replace(/ (?:(?:television|tv) )?series$/, '').trim(), genres = p.shows.map(x => [...new Set((x.genres || []).map(tidy))]);
+
+  async function layer(l) {
+    return made[l] ??= (async () => {
+      const { dims, axes } = about.layers[l], [m, V] = await Promise.all([json(`map-${l}.json`), l === 'whole' ? p.vectors : bytes(`map-${l}.bin`).then(b => unpack(b, dims))]);
+      const has = new Float32Array(n).fill(1); for (const i of m.without) has[i] = 0;
+      const main = Array.from({ length: about.k }, (_, k) => unit(Float64Array.from({ length: dims }, (_, j) => all[first[l] + k * dims + j]))), vec = i => V.subarray(i * dims, (i + 1) * dims), sims = new Map();
+      const S = { id: l, dims, has, axes, main, vec, clusters: m.clusters, rows: Array.from(has.keys()).filter(i => has[i]) };
+      // cosine of every show with a vector given
+      S.along = q => { const s = new Float32Array(n); for (let i = 0; i < n; i++) { let t = 0; for (let k = 0, o = i * dims; k < dims; k++) t += V[o + k] * q[k]; s[i] = t; } return s; };
+      // a show's neighbours in the full vectors: order (nearest first, itself left out), rank per show, true distance per show
+      S.near = i => { if (!sims.has(i)) { const sim = S.along(vec(i)), order = S.rows.filter(j => j !== i).sort((a, b) => sim[b] - sim[a]), rank = new Int32Array(n).fill(1e6), dist = Float32Array.from(sim, x => Math.sqrt(Math.max(0, 2 - 2 * x))); dist[i] = 0; order.forEach((j, r) => { rank[j] = r + 1; }); rank[i] = 0; sims.set(i, { sim, order, rank, dist, far: dist[order[Math.floor(order.length * .9)]] }); if (sims.size > 30) sims.delete(sims.keys().next().value); } return sims.get(i); };
+      // the numbers of every show along up to 12 directions, 12 a show
+      S.coords = D => { const P = new Float32Array(12 * n); D.forEach((d, k) => { const s = S.along(d); for (let i = 0; i < n; i++) P[12 * i + k] = s[i]; }); return P; };
+      return S;
+    })().catch(e => { delete made[l]; throw e; });
+  }
+  // What sets one set of shows apart from another: the genre whose share differs most. null when nothing does.
+  const apart = (rows, others) => { const c = new Map(); for (const [R, w] of [[rows, 1 / rows.length], [others, -1 / others.length]]) for (const i of R) for (const g of genres[i]) c.set(g, (c.get(g) || 0) + w); const [g, d] = [...c].sort((a, b) => b[1] - a[1])[0] || []; return d > .14 ? g : null; };
+  return { p, n, map, names: about.names, layer, layers: ['whole', ...map.layers], apart, genres, rank: map.rank };
+}
+
+// How far out the usual show lies in a frame, seen from point c: the scale that fits them.
+export function reach(S, F, c, rows, q = .9) { const m = F.map(f => dot(f, c)), s = F.map(f => S.along(f)), d = rows.map(i => Math.hypot(...s.map((x, k) => x[i] - m[k]))).sort((a, b) => a - b); return 1 / (d[Math.floor(q * (d.length - 1))] || 1); }
