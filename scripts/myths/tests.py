@@ -132,7 +132,7 @@ def regions():
         a, b = (lambda X: parents.unit(X - X.mean(0)))(pool.embed(m, [r["text"] for r in d])), (lambda X: parents.unit(X - X.mean(0)))(pool.embed(m, [x["text"] for x in M])); T = a @ b.T; T = 2 * T - np.sort(T, 1)[:, -10:].mean(1)[:, None] - np.sort(T, 0)[-10:].mean(0)[None]
         n5 = np.argsort(-T, 1)[:, :5]; other[m] = np.bincount(lab[n5].ravel(), minlength=k) / n5.size / (size / len(M))
     from scipy.stats import spearmanr
-    kinds = collections.Counter(q for r in d for q in r["kinds"]); old = json.load(open(os.path.join(OUT, "regions.json"))) if os.path.exists(os.path.join(OUT, "regions.json")) else {}; names = old.get("names") or {}
+    kinds = collections.Counter(q for r in d for q in r["kinds"]); old = json.load(open(os.path.join(OUT, "regions-1.json"))) if os.path.exists(os.path.join(OUT, "regions-1.json")) else {}; names = old.get("names") or {}
     out = []
     for r in np.argsort(-real):
         I = np.flatnonzero(lab == r); mid = I[np.argsort(-(B[I] @ parents.unit(B[I].mean(0)[None]).T)[:, 0])]; H = home == r; hi, lo = (1 + (D[:, r] >= real[r]).sum()) / 1001, (1 + (D[:, r] <= real[r]).sum()) / 1001
@@ -143,7 +143,7 @@ def regions():
     P = [spearmanr(other[a], other[b])[0] for a, b in ((MODELS[0], MODELS[1]), (MODELS[0], MODELS[2]), (MODELS[1], MODELS[2]))]; lb = lambda f: float(ari(np.unique([f(m) for m in M], return_inverse=True)[1], lab))
     J = dict(evidence=dict(tag="calculated", method="scripts/myths/tests.py regions. Myths grouped by k-means in a shared space of masked opening words; the number of groups is where regrouping without a fifth of the stories holds best against dealt-out numbers. pull: a region's share of every show's five nearest myths, over its share of the myths. Random: 1,000 groupings of the same sizes. Closeness in words, not proof of descent."),
         shows=len(d), myths=len(M), regions=k, tries=tries, gather=dict(real=gather(lab), random=float(G.mean()), p=float((1 + (G >= gather(lab)).sum()) / 1001), note="Do a show's five nearest myths sit in one region? 0 is none, 1 is all."), models_agree_on_pull=[float(x) for x in P], region_matches_label=dict(tradition=lb(lambda m: m["tradition"]), booker=lb(lambda m: m["labels"]["booker"]), note="0 is chance, 1 is the same grouping"), names=names, list=out)
-    save("regions.json", J); print(json.dumps(pool.tidy({q: v for q, v in J.items() if q not in ("list", "evidence", "names")}, 3)))
+    save("regions-1.json", J); print(json.dumps(pool.tidy({q: v for q, v in J.items() if q not in ("list", "evidence", "names")}, 3)))
     for r in out: print(r["region"], r["name"], r["myths"], r["traditions"], round(r["pull"], 2), [round(x, 2) for x in r["pull_if_random"]], [round(x, 2) for x in r["pull_if_random_and_as_tight"]], [round(x, 2) for x in r["pull_by_model"].values()], r["state"], r["centre"][:4])
 
 
@@ -166,7 +166,7 @@ Write one JSON object to the file you were told to write:
 
 def place(n=80):
     """A blind reader names the regions and puts shows into them. Does the reader's region match the measured one?"""
-    J = json.load(open(os.path.join(OUT, "regions.json"))); M = {m["id"]: m for m in myths()}; R = [r for r in pool.load() if "family" not in r["kinds"]]; A, B = space(R, list(M.values())); at = {i: j for j, i in enumerate(M)}
+    J = json.load(open(os.path.join(OUT, "regions-1.json"))); M = {m["id"]: m for m in myths()}; R = [r for r in pool.load() if "family" not in r["kinds"]]; A, B = space(R, list(M.values())); at = {i: j for j, i in enumerate(M)}
     L = sorted(J["list"], key=lambda r: h("g" + str(r["region"]))); C = np.array([parents.unit(B[[at[i] for i in r["members"]]].mean(0)[None])[0] for r in L]); pickd = sorted(range(len(R)), key=lambda i: h("place" + R[i]["id"]))[:n]; T, K = [], []
     for j, i in enumerate(pickd): T.append(f"s{j + 1:02d}. {R[i]['text']}"); K.append(dict(show=f"s{j + 1:02d}", id=R[i]["id"], order=[L[q]["region"] for q in np.argsort(-(C @ A[i]))]))
     G = [f"Group {chr(65 + q)}\n" + "\n".join("- " + M[i]["text"] for i in r["centre"]) + "\n" for q, r in enumerate(L)]
@@ -273,12 +273,12 @@ def score():
             myths_picked_with_fit_2_or_more=[dict(show=r["child"], myth=b[1], fit=f, by=w) for r in rows for w, (b, f) in enumerate(zip(r["best"], r["fit"])) if b[0].endswith("myth") and f >= 2])
     q = [answer("place-a"), answer("place-b")]
     if all(q):
-        K, J = key("place"), json.load(open(os.path.join(OUT, "regions.json"))); G = [{x["show"]: x for x in z["shows"]} for z in q]; W = [r for r in K["shows"] if all(r["show"] in z for z in G)]; c = [[K["groups"].get(z[r["show"]]["group"], -1) for r in W] for z in G]; home = [r["order"][0] for r in W]; f = [[z[r["show"]]["fit"] for r in W] for z in G]
+        K, J = key("place"), json.load(open(os.path.join(OUT, "regions-1.json"))); G = [{x["show"]: x for x in z["shows"]} for z in q]; W = [r for r in K["shows"] if all(r["show"] in z for z in G)]; c = [[K["groups"].get(z[r["show"]]["group"], -1) for r in W] for z in G]; home = [r["order"][0] for r in W]; f = [[z[r["show"]]["fit"] for r in W] for z in G]
         both = [i for i in range(len(W)) if c[0][i] == c[1][i] and min(f[0][i], f[1][i]) >= 1]
         out["b_place"] = dict(shows=len(W), regions=len(K["groups"]), readers=kappa(*c), reader_against_measure=[kappa(x, home) for x in c], where_readers_agree=kappa([c[0][i] for i in both], [home[i] for i in both]) | {"shows": len(both)}, fit=[dict(collections.Counter(map(str, x))) for x in f])
         J["names"] = {str(v): dict(name=q[0]["groups"][k]["name"], drives=q[0]["groups"][k]["drives"], second_reader=q[1]["groups"][k]["name"], evidence=dict(tag="judged", by="a language model, blind", reason="Named from the six masked stories nearest the middle.")) for k, v in K["groups"].items()}
         for r in J["list"]: r["name"] = J["names"][str(r["region"])]["name"]
-        save("regions.json", J)
+        save("regions-1.json", J)
     X, s = statements(), [answer("sort-33-a"), answer("sort-33-b")]
     M = {m["id"]: m for m in myths()}
     if all(s):

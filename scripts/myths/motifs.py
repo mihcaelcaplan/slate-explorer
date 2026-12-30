@@ -47,6 +47,19 @@ Stories that share a page: {shared}
 """
 
 
+def ask2():
+    """The second round: only sentences that name a story added in the second pass, or stand on its page. All families in one sheet."""
+    D = load(os.path.join(WORK, "mentions.json")); by = D["by"]; new = {x["title"] for x in load(os.path.join(WORK, "extracts-2.json")) if not x.get("book")} & set(by); M = {m["id"]: m for m in layers.myths()}; F = load(os.path.join(HERE, "families.json"))["families"]; S = load(os.path.join(WORK, "stated.json"))["families"]; tr = {m["page"]["title"]: m["tradition"] for m in M.values()}
+    tag = lambda r: ", ".join(i for g in r["pages"] for i in by[g]); K = load(os.path.join(WORK, "motif-key.json")); rows, n = K["rows"], 2000; rows = {k: v for k, v in rows.items() if int(k) < 2000}; T, U = [], []; pages = {p for f in F for p in f[2]} | {p["title"] for p in load(os.path.join(WORK, "comparative.json")).values() if p}
+    for r in D["rows"]:
+        if not (new & set(r["pages"]) or r["page"] in new): continue
+        if r["page"] in pages and not r["about"]: n += 1; rows[str(n)] = r; T.append(f"{n}. [{r['page']}] {r['text']} ({tag(r)})")
+        if (r["about"] and COMPARE.search(r["text"]) and any(tr[g] != tr[r["page"]] for g in r["pages"])) or (not r["about"] and len({tr[g] for g in r["pages"]}) > 1): n += 1; rows[str(n)] = r; U.append(f"{n}. [{r['page']}{': ' + ', '.join(r['about']) if r['about'] else ''}] {r['text']} ({tag(r)})")
+    shared = "; ".join(f"{i} = {M[i]['title']}" for t, ids in by.items() if len(ids) > 1 for i in ids); body = "\n".join(f"=== {i}: {name}. {S[i]['description']}" for i, name, _ in F) + "\n\nThe sentences, for all families together:\n" + "\n".join(T)
+    open(os.path.join(PR, "motifs-6.md"), "w").write(FAM.format(body=body, shared=shared) + "\nThe descriptions are already written: leave \"description\" empty, and give only the families that get a member.\n"); open(os.path.join(PR, "parallels-3.md"), "w").write(PAIR.format(body="\n".join(U), shared=shared))
+    K["rows"] = rows; K["batches"]["motifs-6"] = []; json.dump(K, open(os.path.join(WORK, "motif-key.json"), "w"), ensure_ascii=False); print(len(T), len(U))
+
+
 def ask():
     D = load(os.path.join(WORK, "mentions.json")); by = D["by"]; F = load(os.path.join(HERE, "families.json"))["families"]; P = {k: v for k, v in load(os.path.join(WORK, "comparative.json")).items() if v}; M = {m["id"]: m for m in layers.myths()}; import lookup
     P |= {k: v for k, v in lookup.pages([p for f in F for p in f[2] if p not in P]).items() if v}; rows, n = {}, 0; per = 14
@@ -77,9 +90,10 @@ def keep():
                 r = rows.get(str(m["sentence"])); named = r and m["id"] in {i for g in r["pages"] for i in by[g]}
                 if named: ok.setdefault(m["id"], src(r))
                 else: bad.append((f["family"], m))
-            fam[f["family"]] = dict(description=f["description"], members=ok)
+            if f["family"] in fam: fam[f["family"]]["members"] |= {i: v for i, v in ok.items() if i not in fam[f["family"]]["members"]}
+            elif f["description"]: fam[f["family"]] = dict(description=f["description"], members=ok)
     pairs, seen = [], {}
-    for n in (1, 2):
+    for n in [n for n in (1, 2, 3) if os.path.exists(os.path.join(AN, f"parallels-{n}.json"))]:
         for x in load(os.path.join(AN, f"parallels-{n}.json")):
             r = rows.get(str(x["sentence"])); have = r and {i for g in r["pages"] for i in by[g]} | set(r["about"] or [])
             if not r or x["a"] not in have or x["b"] not in have or x["a"] == x["b"] or M[x["a"]]["tradition"] == M[x["b"]]["tradition"]: bad.append(("pair", x)); continue
@@ -92,4 +106,4 @@ def keep():
     for p in pairs[:14]: print(p["a"], "~", p["b"], "|", p["says"], "|", p["how"])
 
 
-if __name__ == "__main__": dict(ask=ask, keep=keep)[sys.argv[1]]()
+if __name__ == "__main__": dict(ask=ask, ask2=ask2, keep=keep)[sys.argv[1]]()

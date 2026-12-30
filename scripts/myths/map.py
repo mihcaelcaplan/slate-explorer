@@ -1,6 +1,6 @@
 """Myths as a layer on the Meaning map, and what a set of liked shows sits near.
 
-  map.py build [layer files of shows]     data/myths/map.json, and checks in data/myths/map-check.json (default: data/layers/*.json)
+  (first pass; backbone.py replaces it)  map.py build [layer files of shows]     data/myths/map.json, and checks in data/myths/map-check.json (default: data/layers/*.json)
   map.py taste <show> <show> ...          the regions of stories nearest to these shows, with a few examples from each
   map.py ask / score                      blind readers put 60 shows into the regions; does the measure agree?
 The space is concept: engine, character question and theme joined, all-MiniLM-L6-v2. Hook and genre are Meaning's too and are in the
@@ -111,4 +111,5 @@ def taste(asked, files=None):
 
 if __name__ == "__main__":
     a = sys.argv[1:]; f = [x for x in a[1:] if x.endswith(".json")]
+    if a[0] in ("build", "ask", "score"): sys.exit("First pass only (eight regions, git ba0d998b). map.json and the regions now come from backbone.py build.")
     build(f) if a[0] == "build" else sheet() if a[0] == "ask" else score() if a[0] == "score" else taste([x for x in a[1:] if not x.endswith(".json")], f)
