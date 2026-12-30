@@ -46,7 +46,18 @@ def reference(mask, n=16, draws=400):
     q = lambda v: {"mean": r3(np.mean(v)), "low": r3(np.quantile(v, .05)), "high": r3(np.quantile(v, .95))}
     return {"shows": int(mask.sum()), "variety": q([spread(R[d]) for d in D]), "nearest_in_batch": q([closest(R[d]).mean() for d in D]),
             "nearest_real": q([RR[d].max(1).mean() for d in D]), "apple_place": q([pct[d].mean() for d in D]),
+            "lean_to_apple_second_model": q([LEAN[d].mean() for d in D]),
             "axis_mean": {a: r3(m["F"][mask, k].mean()) for k, a in enumerate(AX)}, "axis_spread": {a: r3(m["F"][mask, k].std()) for k, a in enumerate(AX)}}
+
+
+# Not a classifier: how much closer, on average, a text is to Apple's shows than to HBO's, in the second model.
+# If pitches climb the judge's score but not this, they learned the judge and not the studio.
+A, H = real_studio == "apple", real_studio == "hbo"
+def lean(X, own=None):
+    S = X @ R.T
+    if own is not None: S[np.arange(len(own)), own] = np.nan
+    return np.nanmean(S[:, A], 1) - np.nanmean(S[:, H], 1)
+LEAN = lean(R, np.arange(len(ids)))
 
 
 refs = {"apple": reference(real_studio == "apple"), "hbo": reference(real_studio == "hbo"), "all": reference(real_studio != "")}
@@ -65,7 +76,7 @@ for r in rounds:
             apple_score=r3(apple.mean()), apple_place=r3(np.mean([x["studio"]["above_real_shows"] for x in v])),
             nearest_real_judge=r3(np.mean([x["nearest"][0]["sim"] for x in v])), onto_real_show=r3(np.mean([x["collapse"]["onto_real_show"] for x in v])),
             nearest_real=r3(S.max(1).mean()), nearest_in_batch=r3(closest(X).mean()), variety=r3(spread(X)),
-            different_nearest_shows=len(near), nearest_shows=near.most_common(4),
+            lean_to_apple_second_model=r3(lean(X).mean()), different_nearest_shows=len(near), nearest_shows=near.most_common(4),
             nearest_is_target_studio=None if t in (None, "neither") else r3(np.mean([x["nearest"][0]["studio"] == t for x in v])),
             axis_mean={a: r3(np.mean([x["axes"][a]["at"] for x in v])) for a in AX}, axis_spread={a: r3(np.std([x["axes"][a]["at"] for x in v])) for a in AX},
             words=[[w, r3(c / n), r3(real_words[w] / len(ids))] for w, c in cw.most_common(10) if c >= .25 * n])
