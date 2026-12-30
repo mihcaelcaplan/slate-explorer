@@ -24,24 +24,20 @@
   "animated": false,
   "non_english": false,
   "wikipedia_url": "https://en.wikipedia.org/wiki/Stella_Street",
-  "premise_text": "The show returned for a \"fifth\" series in 2008 on the comedy website log.tv, but this consists of only seven five-minute pieces of John Sessions, Phil Cornwell and Peter Richardson talking about featured clips from the original series.",
-  "premise_from": "lead",
-  "premise_words": 38,
-  "opening_text": "Stella Street is a British television comedy programme\nThe show returned for a \"fifth\" series in 2008 on the comedy website log.tv, but this consists of only seven five-minute pieces of John Sessions, Phil Cornwell and Peter Richardson talking about featured clips from the original series.",
+  "premise_text": null,
+  "premise_from": null,
+  "premise_words": 0,
+  "opening_text": "Stella Street is a British television comedy programme",
   "opening_parts": [
     {
       "source": "lead",
       "words": 8,
       "cut": true
-    },
-    {
-      "source": "lead",
-      "words": 38,
-      "cut": false
     }
   ],
-  "opening_words": 46,
-  "opening_about": true,
+  "opening_words": 8,
+  "opening_about": false,
+  "opening_leaks": [],
   "lineage": [
     {
       "kind": "based_on",
@@ -165,7 +161,8 @@
     "premise_text": {
       "tag": "fact",
       "source": "https://en.wikipedia.org/w/index.php?oldid=1387304960",
-      "date": "2026-12-30"
+      "date": "2026-12-30",
+      "reason": "The page has no premise section and no lead sentence that says what the show is about."
     },
     "opening_text": {
       "tag": "fact",
@@ -190,6 +187,10 @@
       "method": "Recorded by scripts/pool/b while copying the text."
     },
     "opening_about": {
+      "tag": "calculated",
+      "method": "Recorded by scripts/pool/b while copying the text."
+    },
+    "opening_leaks": {
       "tag": "calculated",
       "method": "Recorded by scripts/pool/b while copying the text."
     },

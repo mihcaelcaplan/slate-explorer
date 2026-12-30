@@ -79,7 +79,7 @@ def read(page):
     film = r"\bfilms?\b|\bmovies?\b|\btelefilm\b|\b(?:television|TV) plays?\b|\bspecials?\b|\bblock\b|\bshort\b|\bstrand\b"
     if form and re.search(film, form, re.I) and not re.search(series, form, re.I): return out("a film, single play, special or programming block")
     if not form and sd and re.search(film, sd, re.I) and not re.search(series, sd, re.I): return out("a film, single play, special or programming block")
-    if form and re.search(WORK, form, re.I) and not re.search(r"\b(?:television|TV|sitcom|serial|miniseries|streaming|soap|drama|comedy|anime|animated|web|children's|thriller|programme|show|sketch)\b", re.sub(r"radio (?:series|show|programme|play|sitcom|comedy|drama)|comic books?|musical comedy", "", form, flags=re.I), re.I): return out("the page is about a book, comic, game, person or franchise, with the show inside it")
+    if form and re.search(WORK, form, re.I) and not re.search(r"\b(?:television|TV|sitcom|serial|miniseries|streaming|soap|anime|animated|web series|programmes?|shows?|(?:drama|comedy|children's|crime|thriller|fantasy|sketch) (?:series|serial))\b", re.sub(r"radio (?:series|show|programme|play|sitcom|comedy|drama)|comic books?|musical comedy", "", form, flags=re.I), re.I): return out("the page is about a book, comic, game, person or franchise, with the show inside it")
     if form and re.search(r"\bpilot\b", form) or re.search(r"unsold|unaired (?:television )?pilot|pilots not picked up", catline + " " + (form or ""), re.I): return out("pilot that was not picked up")
     gs = [x for x in genres if re.search(SCRIPTED, x, re.I) and not re.search(UNSCRIPTED, x, re.I)]; gu = [x for x in genres if re.search(UNSCRIPTED, x, re.I)]
     kc = [c for c in cats if re.search(r"television (?:series|dramas?|comed(?:y|ies)|shows|programmes)|sitcoms|miniseries|soap operas|game shows|programs|anime", c)]
@@ -113,7 +113,7 @@ def read(page):
                premise_text=premise, premise_from=pfrom, premise_words=len(premise.split()) if premise else 0,
                opening_text=op, opening_parts=[dict(source=p["source"], words=len(p["text"].split()), cut=p["cut"]) for p in parts], opening_words=len(op.split()) if op else 0,
                opening_about=any(not i == 0 or not p["cut"] and re.search(P.ABOUT, p["text"], re.I) or p["source"] != "lead" for i, p in enumerate(parts)),
-               lineage=lin, related=related, lineage_categories=[c for c in cats if KINCAT.search(c)],
+               opening_leaks=P.leaks(op), lineage=lin, related=related, lineage_categories=[c for c in cats if KINCAT.search(c)],
                page=dict(title=page["title"], url=rev, revid=page["revid"], revised=page["timestamp"], fetched=TODAY, dump=DUMPED), licence=LICENCE, changes=CHANGES)
     other = [n for n in networks if re.search(US, n)]
     if other: rec["pool_overlap"] = other
@@ -130,7 +130,7 @@ def read(page):
     ev["non_english"] = calc("True when the infobox names languages and English is not one of them.")
     ev["premise_text"] = fact(**({} if premise else {"reason": "The page has no premise section and no lead sentence that says what the show is about."}))
     ev["opening_text"] = fact(reason="Copied from the page; which sentences, and where the first is cut, is decided by the word rules in scripts/pool/b/parse.py.")
-    for k in ("premise_from", "premise_words", "opening_parts", "opening_words", "opening_about"): ev[k] = calc("Recorded by scripts/pool/b while copying the text.")
+    for k in ("premise_from", "premise_words", "opening_parts", "opening_words", "opening_about", "opening_leaks"): ev[k] = calc("Recorded by scripts/pool/b while copying the text.")
     ev["lineage"] = fact(reason="Only links the infobox or lead states, or a footnoted 'inspired by' further down; each entry carries the words that state it.")
     ev["related"] = fact(reason="Infobox 'related' and 'followed by': Wikipedia gives no direction, so these are not parents.")
     ev["lineage_categories"] = fact(reason="The page's own categories about where the show came from.")

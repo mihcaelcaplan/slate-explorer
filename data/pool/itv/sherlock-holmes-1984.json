@@ -27,12 +27,12 @@
   "premise_text": "In the late Victorian era, Sherlock Holmes is the world's only consulting detective. His practice is largely with private clients, but he is also known to assist the police, often in the shape of Inspector Lestrade, when their cases overlap. His clients range from private citizens of modest means to members of royalty. His ability to spot clues easily overlooked by others, and to apply both specialist knowledge—chemistry, botany, anatomy—and deductive reasoning, enable him to solve the most complex cases. He is assisted in his work by military veteran Dr. John Watson, with whom he shares rooms at 221B Baker Street.\n\nHolmes craves mental stimulation, and is known to relapse into depression, and drug use when there are no sufficiently complex cases to engage him.",
   "premise_from": "section: plot",
   "premise_words": 125,
-  "opening_text": "Sherlock Holmes is the overall title given to the series of Sherlock Holmes adaptations produced by the British television company Granada Television between 24 April 1984 and 11 April 1994.\nIn the late Victorian era, Sherlock Holmes is the world's only consulting detective.\nHis practice is largely with private clients, but he is also known to assist the police, often in the shape of Inspector Lestrade, when their cases overlap.\nHis clients range from private citizens of modest means to members of royalty.",
+  "opening_text": "Sherlock Holmes is the overall title given to the series of Sherlock Holmes adaptations produced by the British television company Granada Television\nIn the late Victorian era, Sherlock Holmes is the world's only consulting detective.\nHis practice is largely with private clients, but he is also known to assist the police, often in the shape of Inspector Lestrade, when their cases overlap.\nHis clients range from private citizens of modest means to members of royalty.",
   "opening_parts": [
     {
       "source": "lead",
-      "words": 30,
-      "cut": false
+      "words": 22,
+      "cut": true
     },
     {
       "source": "section: plot",
@@ -50,8 +50,9 @@
       "cut": false
     }
   ],
-  "opening_words": 83,
+  "opening_words": 75,
   "opening_about": true,
+  "opening_leaks": [],
   "lineage": [],
   "related": [],
   "lineage_categories": [
@@ -183,6 +184,10 @@
       "method": "Recorded by scripts/pool/b while copying the text."
     },
     "opening_about": {
+      "tag": "calculated",
+      "method": "Recorded by scripts/pool/b while copying the text."
+    },
+    "opening_leaks": {
       "tag": "calculated",
       "method": "Recorded by scripts/pool/b while copying the text."
     },

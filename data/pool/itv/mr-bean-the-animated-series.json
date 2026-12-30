@@ -31,16 +31,17 @@
   "premise_text": null,
   "premise_from": null,
   "premise_words": 0,
-  "opening_text": "Mr. Bean: The Animated Series is a British animated sitcom produced by Tiger Aspect Productions in association with Richard Purdum Productions and Varga Holdings (for the first series).",
+  "opening_text": "Mr. Bean: The Animated Series is a British animated sitcom produced by Tiger Aspect Productions in association with Richard Purdum Productions and Varga Holdings",
   "opening_parts": [
     {
       "source": "lead",
-      "words": 28,
-      "cut": false
+      "words": 24,
+      "cut": true
     }
   ],
-  "opening_words": 28,
+  "opening_words": 24,
   "opening_about": false,
+  "opening_leaks": [],
   "lineage": [
     {
       "kind": "based_on",
@@ -209,6 +210,10 @@
       "method": "Recorded by scripts/pool/b while copying the text."
     },
     "opening_about": {
+      "tag": "calculated",
+      "method": "Recorded by scripts/pool/b while copying the text."
+    },
+    "opening_leaks": {
       "tag": "calculated",
       "method": "Recorded by scripts/pool/b while copying the text."
     },
