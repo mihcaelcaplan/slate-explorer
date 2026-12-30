@@ -47,3 +47,7 @@ single myth is drawn at the middle of its nearest shows; single myths only on th
 ## Build
 `scripts/layers/collect.py` checks and files a batch; `scripts/map/build.py` writes the map (PCA and UMAP, whole and per layer), the myths layer, the
 extra lines of the pinned card and the pool vectors; about 40 seconds.
+
+## Names of the axes (`axis-names.json`)
+
+`scripts/map/axes.py` lists, for each PCA axis of the map, nine well-known shows from the far end on each side and the words more common there. A model proposed one word per end. A second model, given only the two words and twelve other shows without titles (six from the outer tenth at each end, drawn at random), had to say which end each belongs to. An axis keeps its name when at least nine of twelve were right: 54 of 56 did. The two others say "no clear contrast". The words name the ends; a show lying that way need not be what the word says (Pachinko lies far towards "fantastical"). UMAP axes have no names.

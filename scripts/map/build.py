@@ -4,7 +4,7 @@ map-<whole or layer>.json (positions, clusters), map-<whole or layer>-links.bin 
 
 Three pictures of all-MiniLM-L6-v2 vectors, for the five layer texts joined and for each layer alone:
   fixed   PCA, the axes Meaning already had, fitted on the 24 detailed shows. The 24 stay exactly where they were.
-  refit   PCA axes fitted on every show here.
+  refit   PCA axes fitted on every show here; across is the axis of widest spread, up the next, depth the third.
   umap    keeps near neighbours together; fixed seed. Distances between groups mean nothing.
 Texts of the 24 come from data/shows/, judged in an earlier round; the rest were written by a model from Wikipedia (data/layers/). Closeness never uses the map.
 """
@@ -67,15 +67,15 @@ def main():
     with concurrent.futures.ProcessPoolExecutor(4) as pool: flat = {k: v for k, v in zip([(n, d) for n in jobs for d in (3, 2)], pool.map(umap_of, [(jobs[n][1], d) for n in jobs for d in (3, 2)]))}
     say("UMAP done")
     for name, (has, V) in jobs.items():
-        at24 = np.flatnonzero(has[:n24]); assert len(at24) == n24, name; W = V[:n24]; mu = W.mean(0); _, _, U = np.linalg.svd(W - mu, full_matrices=False); mid = V.mean(0); _, s, U2 = np.linalg.svd(V - mid, full_matrices=False); total = float(((V - mid) ** 2).sum()); pos, sh = {}, {}
+        at24 = np.flatnonzero(has[:n24]); assert len(at24) == n24, name; W = V[:n24]; mu = W.mean(0); _, _, U = np.linalg.svd(W - mu, full_matrices=False); mid = V.mean(0); _, s, U2 = np.linalg.svd(V - mid, full_matrices=False); total = float(((V - mid) ** 2).sum()); pos, sh = {}, {}; rows = np.flatnonzero(has)
         for d in (3, 2):
             base = (W - mu) @ U[:d].T; P = np.array([L["spaces"][name][f"pca{d}"][i] for i in ids]) if name in L["spaces"] else base / np.linalg.norm(base, axis=1).max()     # story has no committed picture to match
             A = np.linalg.lstsq(base, P, rcond=None)[0]; off = max(off, float(np.abs(base @ A - P).max()))
             pos[f"fixed{d}"] = (V - mu) @ U[:d].T @ A; pos[f"fixed{d}"][:n24] = P; sh[f"fixed{d}"] = float((((V - mid) @ U[:d].T) ** 2).sum()) / total
-            pos[f"refit{d}"] = M.turn_to((V - mid) @ U2[:d].T, pos[f"fixed{d}"]); sh[f"refit{d}"] = float((s[:d] ** 2).sum()) / total
+            pos[f"refit{d}"] = (V - mid) @ U2[:d].T * facing(name, V, U2[:3], rows, order)[:d]; sh[f"refit{d}"] = float((s[:d] ** 2).sum()) / total
             Z = flat[name, d]; pos[f"umap{d}"] = M.turn_to(Z / np.quantile(np.linalg.norm(Z, axis=1), .98), pos[f"refit{d}"])
         def full(p): q = np.zeros((len(has), p.shape[1])); q[has] = p; return r3(q).ravel().tolist()
-        share[name] = sh; dump(dict(radius={k: float(np.quantile(np.linalg.norm(p, axis=1), .98)) for k, p in pos.items()}, share=sh, without=np.flatnonzero(~has).tolist(), **{k: full(p) for k, p in pos.items()}, clusters=clusters(V, has, [spaces[name][i] for i in range(len(has))], [R[u].get("genres") or [] for u in order])), f"map-{name}.json")
+        share[name] = sh; dump(dict(radius={k: float(np.quantile(np.linalg.norm(p, axis=1), .98)) for k, p in pos.items()}, share=sh, axes=axes(name, pos, has, order), without=np.flatnonzero(~has).tolist(), **{k: full(p) for k, p in pos.items()}, clusters=clusters(V, has, [spaces[name][i] for i in range(len(has))], [R[u].get("genres") or [] for u in order])), f"map-{name}.json")
         if name != "whole":     # for the lists by one layer: 128 numbers a show are enough
             Y = unit(V @ U2[:128].T + 0) if len(V) > 128 else V; Q = np.zeros((len(has), Y.shape[1]), np.int8); Q[has] = np.round(Y * 127 / np.abs(Y).max(1, keepdims=True)); Q.tofile(os.path.join(OUT, f"map-{name}.bin"))
     for name, (has, V) in jobs.items():      # links: pairs of near neighbours, a byte of strength each
@@ -91,6 +91,32 @@ def main():
     res = dict(evidence=ev, families=[n for n, _ in KINDS], family=[sum(1 << k for k, (_, p) in enumerate(KINDS) if re.search(p, t)) for t in g], tier=tier, umap=UMAP, layers=[*M.LAYERS, "story"], rank=ranks(R, order), edges=lineage(order), **tone(R, order))
     dump(dict(evidence=ev, dims=X.shape[1], shows=shows), "pool-shows.json"); B.tofile(os.path.join(OUT, "pool-vectors.bin")); dump(res, "map.json"); my = myths(jobs); of = my.pop("of"); dump(my, "map-myths.json"); dump(cards(R, order) | dict(regions=[dict(name=r["name"], evidence=r["evidence"]) for r in my["regions"]], region=of), "map-cards.json")
     say(f"{len(res['edges'])} lineage edges; " + ", ".join(f"{f} {os.path.getsize(os.path.join(OUT, f)) // 1024} KB" for f in sorted(x for x in os.listdir(OUT) if x.startswith(("pool-", "map")))))
+
+
+NAMES = "data/layers/axis-names.json"      # written by scripts/map/axes.py
+
+
+def facing(name, V, U, rows, order):
+    """which way each PCA axis points: so that the shows that named its low end lie low, else (no name yet) so that its largest number is positive"""
+    said = load(NAMES)["axes"] if os.path.exists(os.path.join(ROOT, NAMES)) else {}; at = {order[r]: k for k, r in enumerate(rows)}; Z = V @ U.T; out = []
+    for k in range(3):
+        a = said.get(f"{name}/refit3/{k}"); side = np.mean([Z[at[u], k] for u in a["high"]["shows"] if u in at]) - np.mean([Z[at[u], k] for u in a["low"]["shows"] if u in at]) if a else U[k][np.abs(U[k]).argmax()]
+        out.append(1.0 if side > 0 else -1.0)
+    return np.array(out)
+
+
+def axes(name, pos, has, order):
+    """The words at the two ends of each axis, and the shows that gave them, from the names file. PCA pictures only: the directions of UMAP mean nothing.
+    An axis whose ends have moved since (its shows no longer lie apart) loses its name."""
+    if not os.path.exists(os.path.join(ROOT, NAMES)): return {}
+    said = load(NAMES)["axes"]; at = {order[r]: k for k, r in enumerate(np.flatnonzero(has))}; row = {u: i for i, u in enumerate(order)}; out = {}
+    for pic in ("refit3", "refit2", "fixed3", "fixed2"):
+        out[pic] = []
+        for k in range(int(pic[-1])):
+            a = said.get(f"{name}/{'refit3' if pic == 'refit2' else pic}/{k}"); lo, hi = ([pos[pic][at[u], k] for u in a[e]["shows"] if u in at] if a else [] for e in ("low", "high"))
+            ok = bool(a and a["clear"] and lo and hi and np.mean(hi) - np.mean(lo) > 2 * pos[pic][:, k].std())
+            out[pic].append(dict(clear=ok, right=a and a["right"], of=a and a["of"], **{e: dict(word=a[e]["word"] if ok else None, shows=[row[u] for u in a[e]["shows"] if u in at]) for e in ("low", "high") if a}))
+    return out
 
 
 def neighbours(V, k=4):

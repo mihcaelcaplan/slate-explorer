@@ -1,9 +1,10 @@
 // Thousands of points. Drag turns (3D) or moves (flat), pinch or wheel zooms, tap picks. Nothing per point in the page.
-//   const sky = createStars(el, { label, onpick(q, deep), onhover(q | null) })      q: { i } or { shape }; deep: a double tap
+//   const sky = createStars(el, { label, onpick(q, deep), onhover(q | null) })      q: { i }, { shape } or { pole: [axis, 0 low or 1 high] }; deep: a double tap
 //   sky.draw({ flat, pos: Int16 values, radius, shown: Uint8 per point, years: Float32 per point, groups: [{ color, size, alpha, points: [i] }],
 //              marks: [{ i, ring, color }], lines: [{ from, to, color, dash, width }], paths: [{ color, pts: [[x, y, z, year]] }],
 //              shapes: [{ xyz, color, on, r, text }] (diamonds), labels: see labels.js,
-//              links: { pairs: Uint16 (a, b, a, b …), strength: 0 to 1 per pair, color(a, b), quiet: fainter }, gain: 0 to 1,
+//              links: { pairs: Uint16 (a, b, a, b …), strength: 0 to 1 per pair, color(a, b), quiet: fainter,
+//                at: for ends that are not shows, Float32 x, y, z per end } or a list of such sets, gain: 0 to 1, axes: see axes.js,
 //              theme: { bg, ink, halo, glow, tone(color) }, under: [(g, view) => names of areas, see themes.js] })
 //   sky.fit(rows) shows them all; sky.goto(i, zoom) glides to one; sky.centre(i, all) moves the point the view turns around just far
 //   enough for it to stay in the frame through a full turn (all: onto the show); sky.release() forgets it; sky.year(y) lets the years run (null: all).
@@ -12,7 +13,8 @@
 // the map moves the names chosen last travel along; they are chosen again when it rests, or a few times a second while zooming.
 import { h } from '../core/dom.js';
 import { createGL } from './gl.js';
-import { free, measure, names, stamp, write } from './labels.js';
+import { poles, triad } from './axes.js';
+import { free, measure, names, stamp } from './labels.js';
 
 const ALL = 1e4, REST = 130;
 const bytes = c => (/^#\w{3}$/.test(c) ? [1, 2, 3].map(k => parseInt(c[k] + c[k], 16)) : [1, 3, 5].map(k => parseInt(c.slice(k, k + 2), 16)));
@@ -22,7 +24,7 @@ export function createStars(el, { label, onpick, onhover }) {
   const canvas = h('canvas', { role: 'img', 'aria-label': label, style: `${sheet};touch-action:none` });
   const box = h('div', { style: 'position:relative;height:var(--map-height,58vh);min-height:320px;border:1px solid var(--line);border-radius:4px;overflow:hidden' }, back, mid, canvas); el.append(box);
   const g = canvas.getContext('2d'), gb = back.getContext('2d'), INK = getComputedStyle(document.documentElement).getPropertyValue('--ink').trim() || '#191919';
-  let gl = createGL(mid), sc = null, W = 0, H = 0, frame = 0, rest = 0, moving = false, named = 0, tags = [], areas = [], drawn = null, grid = null, glide = 0;
+  let gl = createGL(mid), sc = null, W = 0, H = 0, frame = 0, rest = 0, moving = false, named = 0, tags = [], ends = [], areas = [], drawn = null, grid = null, glide = 0;
   let X = new Float32Array(0), Y = X, K = X, size = X, P = X;      // P: where the points are, in units of the picture's radius
   // The view: how it is turned, how near, C the point it turns around, and where on the screen that point sits.
   let v = { yaw: 0.5, pitch: 0.3, zoom: 1, C: [0, 0, 0], ox: 0, oy: 0 }, year = ALL, running = 0;
@@ -51,13 +53,13 @@ export function createStars(el, { label, onpick, onhover }) {
     const p = new Float32Array(3 * m), c = new Uint8Array(4 * m), a = new Float32Array(2 * m); let j = 0;
     for (const q of sc.groups) { const base = q.colors ? null : bytes(tone(q.color)); q.live.forEach((i, at) => { const col = base || bytes(tone(q.colors(i))); p[3 * j] = P[3 * i]; p[3 * j + 1] = P[3 * i + 1]; p[3 * j + 2] = P[3 * i + 2]; c.set(col, 4 * j); c[4 * j + 3] = 255 * q.alpha; a[2 * j] = q.size; a[2 * j + 1] = sc.years?.[i] ?? 0; j++; }); }
     gl.dots({ p, c, m: a, n: m });
-    const L = sc.links, e = []; if (L) for (let k = 0; k < L.strength.length; k++) if (sc.shown[L.pairs[2 * k]] && sc.shown[L.pairs[2 * k + 1]]) e.push(k);
-    const lp = new Float32Array(6 * e.length), lc = new Uint8Array(8 * e.length), lm = new Float32Array(4 * e.length);
-    e.forEach((k, at) => {
-      const A = L.pairs[2 * k], B = L.pairs[2 * k + 1], col = bytes(tone(L.color(A, B))), t = L.strength[k], when = Math.max(sc.years?.[A] ?? 0, sc.years?.[B] ?? 0);
-      [A, B].forEach((i, w) => { lp.set([P[3 * i], P[3 * i + 1], P[3 * i + 2]], 6 * at + 3 * w); lc.set([...col, (18 + 112 * t * t) * (L.quiet ? .4 : 1) * (sc.theme?.glow ? 1.5 : 1)], 8 * at + 4 * w); lm.set([t, when], 4 * at + 2 * w); });
-    });
-    gl.lines({ p: lp, c: lc, m: lm, n: 2 * e.length });
+    const sets = [].concat(sc.links || []).map(L => ({ L, e: Array.from(L.strength.keys()).filter(k => L.at || (sc.shown[L.pairs[2 * k]] && sc.shown[L.pairs[2 * k + 1]])) })), all = sets.reduce((t, q) => t + q.e.length, 0);
+    const lp = new Float32Array(6 * all), lc = new Uint8Array(8 * all), lm = new Float32Array(4 * all); let at = 0;
+    for (const { L, e } of sets) for (const k of e) {
+      const A = L.pairs[2 * k], B = L.pairs[2 * k + 1], Q = L.at || P, col = bytes(tone(L.color(A, B))), t = L.strength[k], when = L.at ? 0 : Math.max(sc.years?.[A] ?? 0, sc.years?.[B] ?? 0);
+      [A, B].forEach((i, w) => { lp.set([Q[3 * i], Q[3 * i + 1], Q[3 * i + 2]], 6 * at + 3 * w); lc.set([...col, (18 + 112 * t * t) * (L.quiet ? .4 : 1) * (sc.theme?.glow ? 1.5 : 1)], 8 * at + 4 * w); lm.set([t, when], 4 * at + 2 * w); }); at++;
+    }
+    gl.lines({ p: lp, c: lc, m: lm, n: 2 * all });
   }
 
   function dots2d(c) {      // without WebGL: the dots on the sheet behind, as before
@@ -91,10 +93,13 @@ export function createStars(el, { label, onpick, onhover }) {
       for (let k = 1; k < T.length; k++) { g.lineWidth = 1 + 2 * k / T.length; g.beginPath(); g.moveTo(T[k - 1][0], T[k - 1][1]); g.lineTo(T[k][0], T[k][1]); g.stroke(); }
       if (T.length) { const [x, y] = T.at(-1); g.fillRect(x - 6, y - 6, 12, 12); g.strokeStyle = halo; g.lineWidth = 1.5; g.strokeRect(x - 6, y - 6, 12, 12); }
     }
+    const taken = [], kit = { project, W, H, tone, halo, taken };
+    if (sc.axes) triad(g, sc.axes, { ...kit, turn: sc.flat ? (x, y) => [x, -y, 0] : (x, y, z) => { const cx = Math.cos(v.yaw), sx = Math.sin(v.yaw), cy = Math.cos(v.pitch), sy = Math.sin(v.pitch), b = -x * sx + z * cx; return [x * cx + z * sx, -(y * cy - b * sy), y * sy + b * cy]; } });
+    ends = sc.axes ? poles(g, sc.axes, kit) : [];
     sc.at = (sc.shapes || []).map(q => { const s = project(q.xyz[0], q.xyz[1], q.xyz[2] || 0), r = (q.r || 5) * s[2] * G; g.beginPath(); g.moveTo(s[0], s[1] - r); g.lineTo(s[0] + r, s[1]); g.lineTo(s[0], s[1] + r); g.lineTo(s[0] - r, s[1]); g.closePath(); g.fillStyle = q.fill ? tone(q.fill) : halo; g.fill(); g.strokeStyle = tone(q.color); g.lineWidth = q.on ? 2.5 : 1.5; g.stroke(); return s; });
     for (const m of sc.marks || []) { const s = of(m.i); g.strokeStyle = m.color ? tone(m.color) : ink; g.lineWidth = m.width || 2; g.beginPath(); g.arc(s[0], s[1], m.ring * G, 0, 7); g.stroke(); }
 
-    const taken = [], title = (text, font, x, y, c, w) => stamp(g, { text, font, w }, x, y, c, halo);
+    const title = (text, font, x, y, c, w) => stamp(g, { text, font, w }, x, y, c, halo);
     if (!fly || fresh) for (const a of areas) { a.font = `700 ${a.px || 14}px system-ui, sans-serif`; a.w = measure(g, a.font, a.text); const b = [a.x - a.w / 2 - 4, a.y - 10, a.x + a.w / 2 + 4, a.y + 10]; a.fits = free(taken, b, W, H); if (a.fits) taken.push(b); }
     const slip = drawn && back.style.transform ? new DOMMatrix(back.style.transform) : null;
     for (const a of areas) if (a.fits) { const q = slip ? slip.transformPoint({ x: a.x, y: a.y }) : a; title(a.text, a.font, q.x - a.w / 2, q.y, tone(a.color), a.w); }
@@ -114,7 +119,7 @@ export function createStars(el, { label, onpick, onhover }) {
   const CELL = 24;
   function squares() { place(); const w = Math.ceil(W / CELL) + 1, m = new Map(); for (let i = 0; i < X.length; i++) if (size[i] && visible(i)) { const k = Math.floor(Y[i] / CELL) * w + Math.floor(X[i] / CELL); if (!m.has(k)) m.set(k, []); m.get(k).push(i); } return { w, m }; }
   function pick(e, reach) {
-    const r = canvas.getBoundingClientRect(), x = e.clientX - r.left, y = e.clientY - r.top; let best = null, far = reach; const tagged = tags.find(t => x >= t.box?.[0] && x <= t.box[2] && y >= t.box[1] && y <= t.box[3]);
+    const r = canvas.getBoundingClientRect(), x = e.clientX - r.left, y = e.clientY - r.top; let best = null, far = reach; const end = ends.find(t => x >= t.box[0] && x <= t.box[2] && y >= t.box[1] && y <= t.box[3]); if (end) return { pole: end.pole }; const tagged = tags.find(t => x >= t.box?.[0] && x <= t.box[2] && y >= t.box[1] && y <= t.box[3]);
     (sc?.at || []).forEach((q, j) => { const d = Math.hypot(q[0] - x, q[1] - y); if (d < far) { far = d; best = { shape: j }; } });
     grid ||= squares(); const cx = Math.floor(x / CELL), cy = Math.floor(y / CELL);
     for (let a = cy - 1; a <= cy + 1; a++) for (let b = cx - 1; b <= cx + 1; b++) for (const i of grid.m.get(a * grid.w + b) || []) { const d = Math.hypot(X[i] - x, Y[i] - y) - (size[i] >= 3 ? 4 : 0); if (d < far) { far = d; best = { i }; } }      // the larger dots are easier to hit
@@ -194,6 +199,7 @@ export function createStars(el, { label, onpick, onhover }) {
       glideTo(start);
     },
     release() { held = null; },
+    poles: () => { const r = canvas.getBoundingClientRect(); return ends.map(t => ({ pole: t.pole, x: r.left + (t.box[0] + t.box[2]) / 2, y: r.top + (t.box[1] + t.box[3]) / 2 })); },
     named: () => tags.map(t => t.i),
     where: i => { const r = canvas.getBoundingClientRect(), s = of(i); return { x: r.left + s[0], y: r.top + s[1] }; }, whereShape: j => { const r = canvas.getBoundingClientRect(), s = sc.at[j]; return { x: r.left + s[0], y: r.top + s[1] }; },
     destroy() { cancelAnimationFrame(frame); cancelAnimationFrame(running); halt(); clearTimeout(rest); watch.disconnect(); box.remove(); },
