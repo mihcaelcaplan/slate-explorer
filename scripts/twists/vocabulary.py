@@ -58,7 +58,8 @@ def main():
     a, a2 = np.array([num[one[q]] for q in Kq]), np.array([num[two[q]] for q in Kq]); clear = (a == a2) & (a < k - 1)
     rel = coding.read(os.path.join(pool.OUT, "reliable.json")); X0 = pool.embed("minilm", [s["move"] for s in S]); mu = X0.mean(0); U = unit(X0 - mu)
     rq = [key(c, d["random"][c]) for c in kids]; rq = [q for q in rq if done(q)]; b = np.array([num[one[q]] for q in rq])
-    both = np.r_[a, b]; which = np.r_[np.zeros(len(a), int), np.ones(len(b), int)]; M, E, p1, pc, pall = table(which, both, 2, k)
+    both = np.r_[a, b]; which = np.r_[np.zeros(len(a), int), np.ones(len(b), int)]; ctrl = {c for c in kids if done(key(c, d["random"][c]))}; paired = np.array([c in ctrl for c in kids])      # the same children on both sides
+    both = np.r_[a[paired], b]; which = np.r_[np.zeros(int(paired.sum()), int), np.ones(len(b), int)]; M, E, p1, pc, pall = table(which, both, 2, k)
     mid = unit(np.stack([U[a == c].mean(0) if (a == c).any() else np.zeros(U.shape[1]) for c in range(k)])); fit = U @ mid.T
 
     ck = np.array([main_kind(R[c]) for c in kids]); pk = np.array([main_kind(R[p]) for p in P]); dec = np.array([R[c]["year"] // 10 * 10 for c in kids]); voc = []
@@ -67,20 +68,20 @@ def main():
         return dict(most=str(w), share=x / m.sum(), everywhere=n[w] / len(l))
     for c in range(k):
         m = a == c
-        if not m.any(): voc.append(dict(id=names[c], **({q: M_[c][q] for q in ("name", "description", "axis", "kind")} if c < k - 1 else {}), shows=0, holds=False, examples=[])); continue
+        if not m.any(): voc.append(dict(id=names[c], **({q: M_[c][q] for q in ("name", "description", "axis", "kind", "needs")} if c < k - 1 else {}), shows=0, holds=False, examples=[])); continue
         i = np.flatnonzero(m); i = i[np.lexsort((-fit[i, c], ~clear[i]))]; n = np.array(list(collections.Counter(P[m].tolist()).values())); worth = float(1 / ((n / n.sum()) ** 2).sum())
         agreed = rel["per_move"].get(names[c], {}).get("agreed"); g, dd = lean(ck, m), lean(dec, m); e = M_[c] if c < k - 1 else dict(name="On no list", description="The change is none of the moves.", axis=None, kind=None, source=None)
-        voc.append(dict(id=names[c], name=e["name"], description=e["description"], axis=e["axis"], kind=e["kind"], drawn_up_by=e["source"], name_evidence=dict(tag="judged", by="language models reading the worded moves without titles, genres or platforms"),
+        voc.append(dict(id=names[c], name=e["name"], description=e["description"], axis=e["axis"], kind=e["kind"], drawn_up_by=e["source"], needs=e.get("needs"), name_evidence=dict(tag="judged", by="language models reading the worded moves without titles, genres or platforms"),
             shows=int(m.sum()), share=float(m.mean()), holds=bool(c < k - 1 and agreed is not None and agreed >= AGREED and worth >= PARENTS and g["share"] < GENRE),
             tests=dict(sorters_agree=agreed), different_parents=dict(parents=len(n), worth=worth), child_genre=g, parent_genre=lean(pk, m), decade=dd,
-            against_random_parent=dict(real_share=float(m.mean()), random_share=float((b == c).mean()), p=float(pc[0, c])),
+            against_random_parent=dict(real_share=float((a[paired] == c).mean()), random_share=float((b == c).mean()), p=float(pc[0, c])),
             examples=[dict(child=R[kids[j]]["id"], title=R[kids[j]]["title"], parent=R[P[j]]["id"], parent_title=R[P[j]]["title"], twist=S[j]["twist"], move=S[j]["move"], both_sorters=bool(clear[j])) for j in i[:12]]))
     fs = facts_say(R, kids, P, a, d["V"]["minilm"], X0)
     method = f"{len(kids)} worded comparisons sorted into a list of {k - 1} moves by two blind readers; the first reader's choice is used, `clear` says whether the second agreed. scripts/twists/README.md"
     pool.save("vocabulary.json", dict(evidence=dict(names="judged", tag="calculated", method=method), pool=pairs.about_pool(R), real_against_random=dict(p=pall, reads="Small: a real parent calls for other moves than a random earlier show."),
         plain_facts=fs, twists=voc))
     T, _ = tone.readings(); byid = {r["id"]: r for r in R}; at = {c: j for j, c in enumerate(kids)}; rows = []
-    for c in d["kids"]:
+    for c in pairs.sample(d):
         s, j = (S[at[c]], at[c]) if c in at else (None, None); p0 = d["parent"][c]
         rows.append(dict(id=R[c]["id"], title=R[c]["title"], owner=R[c]["owner"], also=R[c]["also"], platform=R[c]["platform"], year=R[c]["year"], kind=main_kind(R[c]), kinds=R[c]["kinds"],
             parents=[dict(id=R[p]["id"], title=R[p]["title"], year=R[p]["year"], kind=main_kind(R[p]), how=h, score=float(d["F"][pairs.CHOSEN][c, p])) for p, h in d["ranked"][c]],
@@ -99,7 +100,7 @@ def main():
         for c in range(k - 1):
             here = [R[kids[j]]["id"] for j in np.flatnonzero((pk == x) & (a == c))]
             low = M[i, c] == 0 and E[i, c] >= LEAST_CELL
-            cells.append(dict(parent_kind=x, twist=names[c], shows=int(M[i, c]), expected=float(E[i, c]), p=float(p1[i, c]), p_all_cells=float(pc[i, c]), seen_from_random_parents=int(can[i, c]), state=("empty" if can[i, c] else "empty, perhaps impossible") if low else "too few to say" if M[i, c] == 0 else "crowded" if p1[i, c] < .05 and M[i, c] > E[i, c] else "thin" if p1[i, c] < .05 else "as expected", ids=here))
+            cells.append(dict(parent_kind=x, twist=names[c], needs=M_[c]["needs"], shows=int(M[i, c]), expected=float(E[i, c]), p=float(p1[i, c]), p_all_cells=float(pc[i, c]), seen_from_random_parents=int(can[i, c]), state=("empty" if can[i, c] else "empty, perhaps impossible") if low else "too few to say" if M[i, c] == 0 else "crowded" if p1[i, c] < .05 and M[i, c] > E[i, c] else "thin" if p1[i, c] < .05 else "as expected", ids=here))
     pool.save("grid.json", dict(evidence=dict(tag="calculated", method=method), pool=pairs.about_pool(R), whole_grid_p=pall, parent_kinds=kinds, twists=names[:-1],
         reads=f"empty: no show, though {LEAST_CELL:.0f} or more were to be expected if parents and twists had nothing to do with each other, and the move does occur from such a parent to a random later show. 'empty, perhaps impossible': it does not occur there either, so that kind of parent may simply lack what the move changes. p is for one cell; p_all_cells allows for looking at all of them.", cells=cells))
 

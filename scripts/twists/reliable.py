@@ -21,25 +21,29 @@ def agree(x, y, rounds=2000):
 def main():
     C = coding.read(coding.CODES); a, b = C["s1"], C["s2"]; first, second = words.store(), coding.read(coding.AGAIN)
     real = {}
-    for f in ("r1", "r2", "r3", "again"):
+    wide = set()
+    for f in ("r1", "again", "w1"):
         for v in coding.read(os.path.join(coding.ASKED, f + "-key.json")).values():
-            for x in v: real[x["key"]] = x["sort"] != "random"
+            for x in v:
+                real[x["key"]] = x["sort"] != "random"
+                if f == "w1": wide.add(x["key"])
     M = coding.read(coding.BOOKS)["M"]; axis = {m["id"]: m["axis"] for m in M} | {"none": "none"}; back = {}
     for m in M:
         s = m["id"].split("-to-"); r = [n["id"] for n in M if n["axis"] == m["axis"] and n["id"] != m["id"]]
         if len(r) == 1: back[m["id"]] = r[0]
     out = {}; both = [k for k in a if k in b]
-    out["sorters"] = dict(move=agree([a[k] for k in both], [b[k] for k in both]), axis=agree([axis[a[k]] for k in both], [axis[b[k]] for k in both]), none=float(np.mean([a[k] == "none" for k in both] + [b[k] == "none" for k in both])))
+    out["sorters"] = dict(move=agree([a[k] for k in both], [b[k] for k in both]), move_when_both_name_one=agree(*zip(*[(a[k], b[k]) for k in both if "none" not in (a[k], b[k])])), axis=agree([axis[a[k]] for k in both], [axis[b[k]] for k in both]), none=float(np.mean([a[k] == "none" for k in both] + [b[k] == "none" for k in both])))
     out["per_move"] = {m["id"]: dict(sorted=sum(a[k] == m["id"] for k in both), agreed=sum(a[k] == b[k] == m["id"] for k in both) / max(1, sum(a[k] == m["id"] or b[k] == m["id"] for k in both))) for m in M}
     for s, want in (("real", True), ("random", False)):
         K = [k for k in second if real.get(k) == want and k in first and k in a and k + "/2" in a]
         x, y = [a[k] for k in K], [a[k + "/2"] for k in K]; e = dict(move=agree(x, y), axis=agree([axis[i] for i in x], [axis[i] for i in y]), opposite=float(np.mean([back.get(i) == j for i, j in zip(x, y)])))
+        q = [(i, j) for i, j in zip(x, y) if "none" not in (i, j)]; e["move_when_both_name_one"] = agree(*zip(*q)) if len(q) > 10 else None
         for m in ("minilm", "bge-small"):
             U, W = (unit(pool.embed(m, [q[k]["move"] for k in K])) for q in (first, second)); mu = (U.mean(0) + W.mean(0)) / 2; S = unit(U - mu) @ unit(W - mu).T
             r = 1 + (S > np.diag(S)[:, None]).sum(1); e["own_partner_first_" + m] = float((r == 1).mean()); e["median_place_" + m] = float(np.median(r))
         out["writers, " + s] = e
     # descent
-    K = [k for k in first if k in a and k in real]; ids = [m["id"] for m in M] + ["none"]; R = np.array([real[k] for k in K]); L = np.array([ids.index(a[k]) for k in K]); L2 = np.array([ids.index(b[k]) for k in K])
+    K = [k for k in first if k in a and k in b and k in wide]; ids = [m["id"] for m in M] + ["none"]; R = np.array([real[k] for k in K]); L = np.array([ids.index(a[k]) for k in K]); L2 = np.array([ids.index(b[k]) for k in K])
     share = lambda l, w: np.bincount(l[w], minlength=len(ids)) / w.sum(); rng = np.random.default_rng(0)
     def test(l):
         d = share(l, R) - share(l, ~R); null = []
