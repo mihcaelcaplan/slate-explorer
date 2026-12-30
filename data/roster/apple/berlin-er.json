@@ -2,7 +2,8 @@
   "id": "berlin-er",
   "title": "Berlin ER",
   "platform": "Apple TV",
-  "first_release": "2025-02-26",
+  "first_release": "2025-02",
+  "premiere": "2025-02-26",
   "seasons": 1,
   "episodes": 8,
   "status": "Season 2 due to premiere on February 4, 2027",
@@ -16,14 +17,13 @@
   "related": null,
   "wikipedia_url": "https://en.wikipedia.org/wiki/Berlin_ER",
   "list_section": "Current programming / Co-productions",
+  "animated": false,
+  "non_english": true,
   "partner": "ZDFneo",
   "language": "German",
   "premise_text": "Dr. Suzanna \"Zanna\" Parker (Jones) begins her new job as head of the ER at a Berlin hospital after a personal issue drives her geriatrics job in Munich. She must lead an underfunded ER team, balancing the needs of her resistant staff and the management's drive for revenue, along with her own morals. Among the other doctors are Ben Weber (Popadić), a kind albeit rule-bending doctor who is privately struggling with opiod addiction and leans on his clubbing partner and fellow doctor Kian Amini (Radjaipour); Emina Ertan (Şengül), a wry yet exceedingly competent Turkish-German doctor, and Dominik Kohn (Tafreshian), an undertrained internal medicine resident who hides his mistakes. Patients are brought into the hospital by cynical EMT Olaf Hendel (Schütz) and his trainee Olivia Kropf (Breuer).",
-  "premise_from": {
-    "kind": "section",
-    "section": "Overview",
-    "words": 126
-  },
+  "premise_from": "section: Overview",
+  "premise_words": 126,
   "lead_premise_text": "The series follows emergency department staff at a fictional Neukölln hospital in Berlin as they face medical, interpersonal, and systematic issues.",
   "cast_names": [
     "Haley Louise Jones",
@@ -58,6 +58,21 @@
       "date": "2026-12-30"
     },
     "first_release": {
+      "tag": "fact",
+      "source": "https://en.wikipedia.org/w/index.php?oldid=1393246164",
+      "date": "2026-12-30"
+    },
+    "premiere": {
+      "tag": "fact",
+      "source": "https://en.wikipedia.org/w/index.php?oldid=1393246164",
+      "date": "2026-12-30"
+    },
+    "animated": {
+      "tag": "fact",
+      "source": "https://en.wikipedia.org/w/index.php?oldid=1393246164",
+      "date": "2026-12-30"
+    },
+    "non_english": {
       "tag": "fact",
       "source": "https://en.wikipedia.org/w/index.php?oldid=1393246164",
       "date": "2026-12-30"
@@ -101,6 +116,14 @@
       "tag": "fact",
       "source": "https://en.wikipedia.org/w/index.php?oldid=1393246164",
       "date": "2026-12-30"
+    },
+    "premise_from": {
+      "tag": "calculated",
+      "method": "Recorded by scripts/roster/apple/fetch.py while copying the text."
+    },
+    "premise_words": {
+      "tag": "calculated",
+      "method": "Recorded by scripts/roster/apple/fetch.py while copying the text."
     },
     "genres": {
       "tag": "fact",

@@ -2,7 +2,8 @@
   "id": "extrapolations",
   "title": "Extrapolations",
   "platform": "Apple TV",
-  "first_release": "2023-03-17",
+  "first_release": "2023-03",
+  "premiere": "2023-03-17",
   "seasons": 1,
   "episodes": 8,
   "status": "Miniseries, ended 2023-04-21",
@@ -19,12 +20,11 @@
   "related": null,
   "wikipedia_url": "https://en.wikipedia.org/wiki/Extrapolations_(TV_series)",
   "list_section": "Ended programming / Drama",
+  "animated": false,
+  "non_english": false,
   "premise_text": "An anthology series that depicts the effects of climate change on the planet through various different points of view through interconnected stories.\n\nThe series takes place from 2037 to 2070, a period of 33 years.",
-  "premise_from": {
-    "kind": "section",
-    "section": "Premise",
-    "words": 35
-  },
+  "premise_from": "section: Premise",
+  "premise_words": 35,
   "lead_premise_text": null,
   "cast_names": [],
   "leaks": [
@@ -53,6 +53,21 @@
       "date": "2026-12-30"
     },
     "first_release": {
+      "tag": "fact",
+      "source": "https://en.wikipedia.org/w/index.php?oldid=1393246164",
+      "date": "2026-12-30"
+    },
+    "premiere": {
+      "tag": "fact",
+      "source": "https://en.wikipedia.org/w/index.php?oldid=1393246164",
+      "date": "2026-12-30"
+    },
+    "animated": {
+      "tag": "fact",
+      "source": "https://en.wikipedia.org/w/index.php?oldid=1393246164",
+      "date": "2026-12-30"
+    },
+    "non_english": {
       "tag": "fact",
       "source": "https://en.wikipedia.org/w/index.php?oldid=1393246164",
       "date": "2026-12-30"
@@ -87,6 +102,14 @@
       "tag": "fact",
       "source": "https://en.wikipedia.org/w/index.php?oldid=1393246164",
       "date": "2026-12-30"
+    },
+    "premise_from": {
+      "tag": "calculated",
+      "method": "Recorded by scripts/roster/apple/fetch.py while copying the text."
+    },
+    "premise_words": {
+      "tag": "calculated",
+      "method": "Recorded by scripts/roster/apple/fetch.py while copying the text."
     },
     "genres": {
       "tag": "fact",

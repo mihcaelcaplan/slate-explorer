@@ -2,7 +2,8 @@
   "id": "surface",
   "title": "Surface",
   "platform": "Apple TV",
-  "first_release": "2022-07-29",
+  "first_release": "2022-07",
+  "premiere": "2022-07-29",
   "seasons": 2,
   "episodes": 16,
   "status": "Ended 2025-04-11",
@@ -15,12 +16,11 @@
   "related": null,
   "wikipedia_url": "https://en.wikipedia.org/wiki/Surface_(2022_TV_series)",
   "list_section": "Ended programming / Drama",
+  "animated": false,
+  "non_english": false,
   "premise_text": "After an apparent suicide attempt in which she jumps from a San Francisco ferry, Sophie Ellis has amnesia. She starts a new life with her husband, James, a venture capitalist, but struggles to recall the events that led to her memory loss. She discovers she had been having an affair with Thomas Baden, an undercover policeman. As Sophie’s recollections of her past life in England resurface she must return there to uncover more about herself.",
-  "premise_from": {
-    "kind": "section",
-    "section": "Synopsis",
-    "words": 75
-  },
+  "premise_from": "section: Synopsis",
+  "premise_words": 75,
   "lead_premise_text": null,
   "cast_names": [],
   "leaks": [],
@@ -47,6 +47,21 @@
       "date": "2026-12-30"
     },
     "first_release": {
+      "tag": "fact",
+      "source": "https://en.wikipedia.org/w/index.php?oldid=1393246164",
+      "date": "2026-12-30"
+    },
+    "premiere": {
+      "tag": "fact",
+      "source": "https://en.wikipedia.org/w/index.php?oldid=1393246164",
+      "date": "2026-12-30"
+    },
+    "animated": {
+      "tag": "fact",
+      "source": "https://en.wikipedia.org/w/index.php?oldid=1393246164",
+      "date": "2026-12-30"
+    },
+    "non_english": {
       "tag": "fact",
       "source": "https://en.wikipedia.org/w/index.php?oldid=1393246164",
       "date": "2026-12-30"
@@ -81,6 +96,14 @@
       "source": "https://en.wikipedia.org/w/index.php?oldid=1393246164",
       "date": "2026-12-30",
       "reason": "Listed as ended; its page has no sentence saying that it was cancelled. The list also calls a show ended after a year without renewal news."
+    },
+    "premise_from": {
+      "tag": "calculated",
+      "method": "Recorded by scripts/roster/apple/fetch.py while copying the text."
+    },
+    "premise_words": {
+      "tag": "calculated",
+      "method": "Recorded by scripts/roster/apple/fetch.py while copying the text."
     },
     "genres": {
       "tag": "fact",

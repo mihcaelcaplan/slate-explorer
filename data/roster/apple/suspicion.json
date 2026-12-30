@@ -2,7 +2,8 @@
   "id": "suspicion",
   "title": "Suspicion",
   "platform": "Apple TV",
-  "first_release": "2022-02-04",
+  "first_release": "2022-02",
+  "premiere": "2022-02-04",
   "seasons": 1,
   "episodes": 8,
   "status": "Ended 2022-03-18",
@@ -17,12 +18,11 @@
   "related": null,
   "wikipedia_url": "https://en.wikipedia.org/wiki/Suspicion_(2022_TV_series)",
   "list_section": "Ended programming / Drama",
+  "animated": false,
+  "non_english": false,
   "premise_text": "Five people – three men and two women – have their lives turned upside down after being identified by London police as suspects in the kidnapping and subsequent disappearance of American media mogul Katherine Newman's son Leonardo.",
-  "premise_from": {
-    "kind": "section",
-    "section": "Premise",
-    "words": 37
-  },
+  "premise_from": "section: Premise",
+  "premise_words": 37,
   "lead_premise_text": null,
   "cast_names": [],
   "leaks": [],
@@ -49,6 +49,21 @@
       "date": "2026-12-30"
     },
     "first_release": {
+      "tag": "fact",
+      "source": "https://en.wikipedia.org/w/index.php?oldid=1393246164",
+      "date": "2026-12-30"
+    },
+    "premiere": {
+      "tag": "fact",
+      "source": "https://en.wikipedia.org/w/index.php?oldid=1393246164",
+      "date": "2026-12-30"
+    },
+    "animated": {
+      "tag": "fact",
+      "source": "https://en.wikipedia.org/w/index.php?oldid=1393246164",
+      "date": "2026-12-30"
+    },
+    "non_english": {
       "tag": "fact",
       "source": "https://en.wikipedia.org/w/index.php?oldid=1393246164",
       "date": "2026-12-30"
@@ -83,6 +98,14 @@
       "source": "https://en.wikipedia.org/w/index.php?oldid=1387305719",
       "date": "2026-12-30",
       "reason": "The show's page says: The series was cancelled after one season."
+    },
+    "premise_from": {
+      "tag": "calculated",
+      "method": "Recorded by scripts/roster/apple/fetch.py while copying the text."
+    },
+    "premise_words": {
+      "tag": "calculated",
+      "method": "Recorded by scripts/roster/apple/fetch.py while copying the text."
     },
     "genres": {
       "tag": "fact",

@@ -2,7 +2,8 @@
   "id": "the-new-look",
   "title": "The New Look",
   "platform": "Apple TV",
-  "first_release": "2024-02-14",
+  "first_release": "2024-02",
+  "premiere": "2024-02-14",
   "seasons": 1,
   "episodes": 10,
   "status": "Ended 2024-04-03",
@@ -16,12 +17,11 @@
   "related": null,
   "wikipedia_url": "https://en.wikipedia.org/wiki/The_New_Look_(TV_series)",
   "list_section": "Ended programming / Drama",
+  "animated": false,
+  "non_english": false,
   "premise_text": "The series follows fashion designers Christian Dior and Coco Chanel through the World War II Nazi occupation of Paris and its aftermath.",
-  "premise_from": {
-    "kind": "section",
-    "section": "Plot",
-    "words": 22
-  },
+  "premise_from": "section: Plot",
+  "premise_words": 22,
   "lead_premise_text": null,
   "cast_names": [],
   "leaks": [
@@ -50,6 +50,21 @@
       "date": "2026-12-30"
     },
     "first_release": {
+      "tag": "fact",
+      "source": "https://en.wikipedia.org/w/index.php?oldid=1393246164",
+      "date": "2026-12-30"
+    },
+    "premiere": {
+      "tag": "fact",
+      "source": "https://en.wikipedia.org/w/index.php?oldid=1393246164",
+      "date": "2026-12-30"
+    },
+    "animated": {
+      "tag": "fact",
+      "source": "https://en.wikipedia.org/w/index.php?oldid=1393246164",
+      "date": "2026-12-30"
+    },
+    "non_english": {
       "tag": "fact",
       "source": "https://en.wikipedia.org/w/index.php?oldid=1393246164",
       "date": "2026-12-30"
@@ -84,6 +99,14 @@
       "source": "https://en.wikipedia.org/w/index.php?oldid=1393246164",
       "date": "2026-12-30",
       "reason": "Listed as ended; its page has no sentence saying that it was cancelled. The list also calls a show ended after a year without renewal news."
+    },
+    "premise_from": {
+      "tag": "calculated",
+      "method": "Recorded by scripts/roster/apple/fetch.py while copying the text."
+    },
+    "premise_words": {
+      "tag": "calculated",
+      "method": "Recorded by scripts/roster/apple/fetch.py while copying the text."
     },
     "genres": {
       "tag": "fact",

@@ -2,7 +2,8 @@
   "id": "time-bandits",
   "title": "Time Bandits",
   "platform": "Apple TV",
-  "first_release": "2024-07-24",
+  "first_release": "2024-07",
+  "premiere": "2024-07-24",
   "seasons": 1,
   "episodes": 10,
   "status": "Ended 2024-08-21",
@@ -17,12 +18,11 @@
   "related": null,
   "wikipedia_url": "https://en.wikipedia.org/wiki/Time_Bandits_(TV_series)",
   "list_section": "Ended programming / Comedy",
+  "animated": false,
+  "non_english": false,
   "premise_text": "A ragtag group of thieves, an eleven-year-old history nerd, and the boy's quirky younger sister journey into various points in Earth's history. While doing so, they are pursued by the original and rightful owner of a cosmic map of space and time, who might be God, as well as other more nefarious parties also seeking possession of the map.\n\nOn September 16, 2024, Apple TV+ canceled the series after one season, leaving the series hanging on a cliffhanger.",
-  "premise_from": {
-    "kind": "section",
-    "section": "Premise",
-    "words": 78
-  },
+  "premise_from": "section: Premise",
+  "premise_words": 78,
   "lead_premise_text": null,
   "cast_names": [],
   "leaks": [
@@ -57,6 +57,21 @@
       "source": "https://en.wikipedia.org/w/index.php?oldid=1393246164",
       "date": "2026-12-30"
     },
+    "premiere": {
+      "tag": "fact",
+      "source": "https://en.wikipedia.org/w/index.php?oldid=1393246164",
+      "date": "2026-12-30"
+    },
+    "animated": {
+      "tag": "fact",
+      "source": "https://en.wikipedia.org/w/index.php?oldid=1393246164",
+      "date": "2026-12-30"
+    },
+    "non_english": {
+      "tag": "fact",
+      "source": "https://en.wikipedia.org/w/index.php?oldid=1393246164",
+      "date": "2026-12-30"
+    },
     "seasons": {
       "tag": "fact",
       "source": "https://en.wikipedia.org/w/index.php?oldid=1393246164",
@@ -87,6 +102,14 @@
       "source": "https://en.wikipedia.org/w/index.php?oldid=1391978974",
       "date": "2026-12-30",
       "reason": "The show's page says: On September 16, 2024, the series was canceled after one season."
+    },
+    "premise_from": {
+      "tag": "calculated",
+      "method": "Recorded by scripts/roster/apple/fetch.py while copying the text."
+    },
+    "premise_words": {
+      "tag": "calculated",
+      "method": "Recorded by scripts/roster/apple/fetch.py while copying the text."
     },
     "genres": {
       "tag": "fact",

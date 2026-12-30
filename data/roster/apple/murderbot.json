@@ -2,7 +2,8 @@
   "id": "murderbot",
   "title": "Murderbot",
   "platform": "Apple TV",
-  "first_release": "2025-05-16",
+  "first_release": "2025-05",
+  "premiere": "2025-05-16",
   "seasons": 1,
   "episodes": 10,
   "status": "Renewed",
@@ -16,12 +17,11 @@
   "related": null,
   "wikipedia_url": "https://en.wikipedia.org/wiki/Murderbot_(TV_series)",
   "list_section": "Current programming / Comedy",
+  "animated": false,
+  "non_english": false,
   "premise_text": "A media-obsessed private security construct (manufactured from cloned human tissue and mechanical parts) calling itself Murderbot must hide its new autonomy while completing dangerous assignments and being simultaneously drawn to humans and appalled by their weaknesses.",
-  "premise_from": {
-    "kind": "section",
-    "section": "Premise",
-    "words": 36
-  },
+  "premise_from": "section: Premise",
+  "premise_words": 36,
   "lead_premise_text": null,
   "cast_names": [],
   "leaks": [],
@@ -48,6 +48,21 @@
       "date": "2026-12-30"
     },
     "first_release": {
+      "tag": "fact",
+      "source": "https://en.wikipedia.org/w/index.php?oldid=1393246164",
+      "date": "2026-12-30"
+    },
+    "premiere": {
+      "tag": "fact",
+      "source": "https://en.wikipedia.org/w/index.php?oldid=1393246164",
+      "date": "2026-12-30"
+    },
+    "animated": {
+      "tag": "fact",
+      "source": "https://en.wikipedia.org/w/index.php?oldid=1393246164",
+      "date": "2026-12-30"
+    },
+    "non_english": {
       "tag": "fact",
       "source": "https://en.wikipedia.org/w/index.php?oldid=1393246164",
       "date": "2026-12-30"
@@ -81,6 +96,14 @@
       "tag": "fact",
       "source": "https://en.wikipedia.org/w/index.php?oldid=1393246164",
       "date": "2026-12-30"
+    },
+    "premise_from": {
+      "tag": "calculated",
+      "method": "Recorded by scripts/roster/apple/fetch.py while copying the text."
+    },
+    "premise_words": {
+      "tag": "calculated",
+      "method": "Recorded by scripts/roster/apple/fetch.py while copying the text."
     },
     "genres": {
       "tag": "fact",

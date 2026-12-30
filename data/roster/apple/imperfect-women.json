@@ -2,7 +2,8 @@
   "id": "imperfect-women",
   "title": "Imperfect Women",
   "platform": "Apple TV",
-  "first_release": "2026-03-18",
+  "first_release": "2026-03",
+  "premiere": "2026-03-18",
   "seasons": 1,
   "episodes": 8,
   "status": "Renewed",
@@ -15,12 +16,11 @@
   "related": null,
   "wikipedia_url": "https://en.wikipedia.org/wiki/Imperfect_Women",
   "list_section": "Current programming / Drama",
+  "animated": false,
+  "non_english": false,
   "premise_text": "A devastating crime has an impact on a decades-long friendship of three women. As Eleanor (Kerry Washington) and Mary (Elisabeth Moss) process their grief and help the police investigate Nancy's (Kate Mara) murder, the investigation unravels a dark web of secrets.",
-  "premise_from": {
-    "kind": "section",
-    "section": "Premise",
-    "words": 41
-  },
+  "premise_from": "section: Premise",
+  "premise_words": 41,
   "lead_premise_text": null,
   "cast_names": [
     "Kerry Washington",
@@ -55,6 +55,21 @@
       "source": "https://en.wikipedia.org/w/index.php?oldid=1393246164",
       "date": "2026-12-30"
     },
+    "premiere": {
+      "tag": "fact",
+      "source": "https://en.wikipedia.org/w/index.php?oldid=1393246164",
+      "date": "2026-12-30"
+    },
+    "animated": {
+      "tag": "fact",
+      "source": "https://en.wikipedia.org/w/index.php?oldid=1393246164",
+      "date": "2026-12-30"
+    },
+    "non_english": {
+      "tag": "fact",
+      "source": "https://en.wikipedia.org/w/index.php?oldid=1393246164",
+      "date": "2026-12-30"
+    },
     "seasons": {
       "tag": "fact",
       "source": "https://en.wikipedia.org/w/index.php?oldid=1393246164",
@@ -84,6 +99,14 @@
       "tag": "fact",
       "source": "https://en.wikipedia.org/w/index.php?oldid=1393246164",
       "date": "2026-12-30"
+    },
+    "premise_from": {
+      "tag": "calculated",
+      "method": "Recorded by scripts/roster/apple/fetch.py while copying the text."
+    },
+    "premise_words": {
+      "tag": "calculated",
+      "method": "Recorded by scripts/roster/apple/fetch.py while copying the text."
     },
     "genres": {
       "tag": "fact",

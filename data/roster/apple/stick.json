@@ -2,7 +2,8 @@
   "id": "stick",
   "title": "Stick",
   "platform": "Apple TV",
-  "first_release": "2025-06-04",
+  "first_release": "2025-06",
+  "premiere": "2025-06-04",
   "seasons": 2,
   "episodes": 20,
   "status": "Season 2 ongoingRenewed",
@@ -15,12 +16,11 @@
   "related": null,
   "wikipedia_url": "https://en.wikipedia.org/wiki/Stick_(TV_series)",
   "list_section": "Current programming / Comedy",
+  "animated": false,
+  "non_english": false,
   "premise_text": "Pryce Cahill is a long-washed-up professional golfer who coaches and sells clubs at a range, where he encounters Santi Wheeler, a talented young player. After selling his house to obtain money, using the excuse that he needs to pay for his new prodigy's career, Pryce travels with Santi, his mother Elena, friend and former caddy Mitts, and club bartender-turned-caddy Zero Duffy by RV across the United States to help Santi rise to fame, improving Pryce's own life in the process.",
-  "premise_from": {
-    "kind": "section",
-    "section": "Premise",
-    "words": 80
-  },
+  "premise_from": "section: Premise",
+  "premise_words": 80,
   "lead_premise_text": "It stars Owen Wilson as a former professional golfer who takes a young prodigy, played by Peter Dager, under his wing to turn his life around.",
   "cast_names": [],
   "leaks": [],
@@ -47,6 +47,21 @@
       "date": "2026-12-30"
     },
     "first_release": {
+      "tag": "fact",
+      "source": "https://en.wikipedia.org/w/index.php?oldid=1393246164",
+      "date": "2026-12-30"
+    },
+    "premiere": {
+      "tag": "fact",
+      "source": "https://en.wikipedia.org/w/index.php?oldid=1393246164",
+      "date": "2026-12-30"
+    },
+    "animated": {
+      "tag": "fact",
+      "source": "https://en.wikipedia.org/w/index.php?oldid=1393246164",
+      "date": "2026-12-30"
+    },
+    "non_english": {
       "tag": "fact",
       "source": "https://en.wikipedia.org/w/index.php?oldid=1393246164",
       "date": "2026-12-30"
@@ -80,6 +95,14 @@
       "tag": "fact",
       "source": "https://en.wikipedia.org/w/index.php?oldid=1393246164",
       "date": "2026-12-30"
+    },
+    "premise_from": {
+      "tag": "calculated",
+      "method": "Recorded by scripts/roster/apple/fetch.py while copying the text."
+    },
+    "premise_words": {
+      "tag": "calculated",
+      "method": "Recorded by scripts/roster/apple/fetch.py while copying the text."
     },
     "genres": {
       "tag": "fact",

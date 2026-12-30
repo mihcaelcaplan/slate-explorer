@@ -2,7 +2,8 @@
   "id": "government-cheese",
   "title": "Government Cheese",
   "platform": "Apple TV",
-  "first_release": "2025-04-16",
+  "first_release": "2025-04",
+  "premiere": "2025-04-16",
   "seasons": 1,
   "episodes": 10,
   "status": "Ended 2025-05-28",
@@ -15,12 +16,11 @@
   "related": null,
   "wikipedia_url": "https://en.wikipedia.org/wiki/Government_Cheese_(TV_series)",
   "list_section": "Ended programming / Comedy",
+  "animated": false,
+  "non_english": false,
   "premise_text": "In 1969, Hampton Chambers, a convicted burglar, is released from prison and returns to his home in Chatsworth, Los Angeles, where he reunites with his family and tries to start over with a second chance by inventing the \"Bit Magician\", a self-sharpening power drill. However, the unconventional structure of the Chambers family formed in his absence, moments from his past, run-ins with shady and dangerous figures, and even instances of seeming divine intervention complicate matters.",
-  "premise_from": {
-    "kind": "section",
-    "section": "Premise",
-    "words": 75
-  },
+  "premise_from": "section: Premise",
+  "premise_words": 75,
   "lead_premise_text": "Set in 1969, the series follows the Chambers family, an African American family living in the San Fernando Valley, and the chaos that arises after burglar-turned-inventor Hampton Chambers returns from prison.",
   "cast_names": [],
   "leaks": [],
@@ -47,6 +47,21 @@
       "date": "2026-12-30"
     },
     "first_release": {
+      "tag": "fact",
+      "source": "https://en.wikipedia.org/w/index.php?oldid=1393246164",
+      "date": "2026-12-30"
+    },
+    "premiere": {
+      "tag": "fact",
+      "source": "https://en.wikipedia.org/w/index.php?oldid=1393246164",
+      "date": "2026-12-30"
+    },
+    "animated": {
+      "tag": "fact",
+      "source": "https://en.wikipedia.org/w/index.php?oldid=1393246164",
+      "date": "2026-12-30"
+    },
+    "non_english": {
       "tag": "fact",
       "source": "https://en.wikipedia.org/w/index.php?oldid=1393246164",
       "date": "2026-12-30"
@@ -81,6 +96,14 @@
       "source": "https://en.wikipedia.org/w/index.php?oldid=1393246164",
       "date": "2026-12-30",
       "reason": "Listed as ended; its page has no sentence saying that it was cancelled. The list also calls a show ended after a year without renewal news."
+    },
+    "premise_from": {
+      "tag": "calculated",
+      "method": "Recorded by scripts/roster/apple/fetch.py while copying the text."
+    },
+    "premise_words": {
+      "tag": "calculated",
+      "method": "Recorded by scripts/roster/apple/fetch.py while copying the text."
     },
     "genres": {
       "tag": "fact",

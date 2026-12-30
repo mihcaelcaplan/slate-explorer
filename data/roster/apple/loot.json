@@ -2,7 +2,8 @@
   "id": "loot",
   "title": "Loot",
   "platform": "Apple TV",
-  "first_release": "2022-06-24",
+  "first_release": "2022-06",
+  "premiere": "2022-06-24",
   "seasons": 3,
   "episodes": 30,
   "status": "Ended 2025-12-10",
@@ -15,12 +16,11 @@
   "related": null,
   "wikipedia_url": "https://en.wikipedia.org/wiki/Loot_(TV_series)",
   "list_section": "Ended programming / Comedy",
+  "animated": false,
+  "non_english": false,
   "premise_text": "Middle-aged Molly Wells divorces her tech billionaire husband of 20 years after he has an affair, and goes on a worldwide bender with her newfound $87 billion fortune, ending in an existential mid-life crisis. She decides to reengage with the charitable foundation she and her husband forgot they founded years earlier and to reconnect with the world outside the billionaire class, finding herself along the way.",
-  "premise_from": {
-    "kind": "section",
-    "section": "Synopsis",
-    "words": 66
-  },
+  "premise_from": "section: Synopsis",
+  "premise_words": 66,
   "lead_premise_text": "It follows newly single Molly Wells, whose divorce from her tech billionaire ex-husband has made her the third-wealthiest woman in the US, as she decides to run the day-to-day work of the charitable foundation she forgot she founded, much to its employees' chagrin.",
   "cast_names": [],
   "leaks": [],
@@ -47,6 +47,21 @@
       "date": "2026-12-30"
     },
     "first_release": {
+      "tag": "fact",
+      "source": "https://en.wikipedia.org/w/index.php?oldid=1393246164",
+      "date": "2026-12-30"
+    },
+    "premiere": {
+      "tag": "fact",
+      "source": "https://en.wikipedia.org/w/index.php?oldid=1393246164",
+      "date": "2026-12-30"
+    },
+    "animated": {
+      "tag": "fact",
+      "source": "https://en.wikipedia.org/w/index.php?oldid=1393246164",
+      "date": "2026-12-30"
+    },
+    "non_english": {
       "tag": "fact",
       "source": "https://en.wikipedia.org/w/index.php?oldid=1393246164",
       "date": "2026-12-30"
@@ -81,6 +96,14 @@
       "source": "https://en.wikipedia.org/w/index.php?oldid=1393229423",
       "date": "2026-12-30",
       "reason": "The show's page says: In December 2026, the series was reported to have been canceled after three seasons."
+    },
+    "premise_from": {
+      "tag": "calculated",
+      "method": "Recorded by scripts/roster/apple/fetch.py while copying the text."
+    },
+    "premise_words": {
+      "tag": "calculated",
+      "method": "Recorded by scripts/roster/apple/fetch.py while copying the text."
     },
     "genres": {
       "tag": "fact",

@@ -2,7 +2,8 @@
   "id": "wheres-wanda",
   "title": "Where's Wanda?",
   "platform": "Apple TV",
-  "first_release": "2024-10-02",
+  "first_release": "2024-10",
+  "premiere": "2024-10-02",
   "seasons": 2,
   "episodes": 16,
   "status": "Season 2 ongoing",
@@ -15,13 +16,12 @@
   "related": null,
   "wikipedia_url": "https://en.wikipedia.org/wiki/Where's_Wanda?",
   "list_section": "Current programming / Non-English language scripted",
+  "animated": false,
+  "non_english": true,
   "language": "German",
   "premise_text": "Dedo and Carlotta Klatt, who are desperate to find their missing daughter Wanda, take matters into their own hands, co-opting their son Ole and items from the dark web to start spying on their own town. The discoveries lead them to learn many of the town's hidden secrets, many of which have nothing to do with the whereabouts of their daughter.\n\nThe events unfold in and around the fictional town of Sundersheim, a quaint circular community with an annual festival centered on a local monster, which happens on the day Wanda goes missing.",
-  "premise_from": {
-    "kind": "section",
-    "section": "Premise",
-    "words": 93
-  },
+  "premise_from": "section: Premise",
+  "premise_words": 93,
   "lead_premise_text": null,
   "cast_names": [],
   "leaks": [],
@@ -48,6 +48,21 @@
       "date": "2026-12-30"
     },
     "first_release": {
+      "tag": "fact",
+      "source": "https://en.wikipedia.org/w/index.php?oldid=1393246164",
+      "date": "2026-12-30"
+    },
+    "premiere": {
+      "tag": "fact",
+      "source": "https://en.wikipedia.org/w/index.php?oldid=1393246164",
+      "date": "2026-12-30"
+    },
+    "animated": {
+      "tag": "fact",
+      "source": "https://en.wikipedia.org/w/index.php?oldid=1393246164",
+      "date": "2026-12-30"
+    },
+    "non_english": {
       "tag": "fact",
       "source": "https://en.wikipedia.org/w/index.php?oldid=1393246164",
       "date": "2026-12-30"
@@ -86,6 +101,14 @@
       "tag": "fact",
       "source": "https://en.wikipedia.org/w/index.php?oldid=1393246164",
       "date": "2026-12-30"
+    },
+    "premise_from": {
+      "tag": "calculated",
+      "method": "Recorded by scripts/roster/apple/fetch.py while copying the text."
+    },
+    "premise_words": {
+      "tag": "calculated",
+      "method": "Recorded by scripts/roster/apple/fetch.py while copying the text."
     },
     "genres": {
       "tag": "fact",

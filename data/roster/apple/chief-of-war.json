@@ -2,7 +2,8 @@
   "id": "chief-of-war",
   "title": "Chief of War",
   "platform": "Apple TV",
-  "first_release": "2025-08-01",
+  "first_release": "2025-08",
+  "premiere": "2025-08-01",
   "seasons": 1,
   "episodes": 9,
   "status": "Ended 2025-09-19",
@@ -15,12 +16,11 @@
   "related": null,
   "wikipedia_url": "https://en.wikipedia.org/wiki/Chief_of_War",
   "list_section": "Ended programming / Drama",
+  "animated": false,
+  "non_english": false,
   "premise_text": "Based on true events, the story begins at the end of the 18th century when the four major kingdoms of the Hawaiian Islands (Hawaiʻi, Maui, Oʻahu, and Kauaʻi) are in a state of war. The series follows Kaʻiana, a warrior chief of Maui who travels outside the islands, returns home, and joins a bloody campaign to unite the kingdoms under the prophesied rule of Kamehameha I.",
-  "premise_from": {
-    "kind": "section",
-    "section": "Premise",
-    "words": 66
-  },
+  "premise_from": "section: Premise",
+  "premise_words": 66,
   "lead_premise_text": null,
   "cast_names": [],
   "leaks": [
@@ -50,6 +50,21 @@
       "date": "2026-12-30"
     },
     "first_release": {
+      "tag": "fact",
+      "source": "https://en.wikipedia.org/w/index.php?oldid=1393246164",
+      "date": "2026-12-30"
+    },
+    "premiere": {
+      "tag": "fact",
+      "source": "https://en.wikipedia.org/w/index.php?oldid=1393246164",
+      "date": "2026-12-30"
+    },
+    "animated": {
+      "tag": "fact",
+      "source": "https://en.wikipedia.org/w/index.php?oldid=1393246164",
+      "date": "2026-12-30"
+    },
+    "non_english": {
       "tag": "fact",
       "source": "https://en.wikipedia.org/w/index.php?oldid=1393246164",
       "date": "2026-12-30"
@@ -84,6 +99,14 @@
       "source": "https://en.wikipedia.org/w/index.php?oldid=1393246164",
       "date": "2026-12-30",
       "reason": "Listed as ended; its page has no sentence saying that it was cancelled. The list also calls a show ended after a year without renewal news."
+    },
+    "premise_from": {
+      "tag": "calculated",
+      "method": "Recorded by scripts/roster/apple/fetch.py while copying the text."
+    },
+    "premise_words": {
+      "tag": "calculated",
+      "method": "Recorded by scripts/roster/apple/fetch.py while copying the text."
     },
     "genres": {
       "tag": "fact",

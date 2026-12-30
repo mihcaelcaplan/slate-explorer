@@ -2,7 +2,8 @@
   "id": "criminal-record",
   "title": "Criminal Record",
   "platform": "Apple TV",
-  "first_release": "2024-01-10",
+  "first_release": "2024-01",
+  "premiere": "2024-01-10",
   "seasons": 2,
   "episodes": 16,
   "status": "Pending",
@@ -15,12 +16,11 @@
   "related": null,
   "wikipedia_url": "https://en.wikipedia.org/wiki/Criminal_Record_(TV_series)",
   "list_section": "Current programming / Drama",
+  "animated": false,
+  "non_english": false,
   "premise_text": "Two detectives, one a seasoned veteran and the other early in her career, clash on an old murder case after an anonymous phone call draws them to it.",
-  "premise_from": {
-    "kind": "section",
-    "section": "Premise",
-    "words": 28
-  },
+  "premise_from": "section: Premise",
+  "premise_words": 28,
   "lead_premise_text": null,
   "cast_names": [],
   "leaks": [],
@@ -47,6 +47,21 @@
       "date": "2026-12-30"
     },
     "first_release": {
+      "tag": "fact",
+      "source": "https://en.wikipedia.org/w/index.php?oldid=1393246164",
+      "date": "2026-12-30"
+    },
+    "premiere": {
+      "tag": "fact",
+      "source": "https://en.wikipedia.org/w/index.php?oldid=1393246164",
+      "date": "2026-12-30"
+    },
+    "animated": {
+      "tag": "fact",
+      "source": "https://en.wikipedia.org/w/index.php?oldid=1393246164",
+      "date": "2026-12-30"
+    },
+    "non_english": {
       "tag": "fact",
       "source": "https://en.wikipedia.org/w/index.php?oldid=1393246164",
       "date": "2026-12-30"
@@ -80,6 +95,14 @@
       "tag": "fact",
       "source": "https://en.wikipedia.org/w/index.php?oldid=1393246164",
       "date": "2026-12-30"
+    },
+    "premise_from": {
+      "tag": "calculated",
+      "method": "Recorded by scripts/roster/apple/fetch.py while copying the text."
+    },
+    "premise_words": {
+      "tag": "calculated",
+      "method": "Recorded by scripts/roster/apple/fetch.py while copying the text."
     },
     "genres": {
       "tag": "fact",

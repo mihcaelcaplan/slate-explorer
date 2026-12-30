@@ -2,7 +2,8 @@
   "id": "tehran",
   "title": "Tehran",
   "platform": "Apple TV",
-  "first_release": "2020-09-25",
+  "first_release": "2020-09",
+  "premiere": "2020-09-25",
   "seasons": 3,
   "episodes": 24,
   "status": "Renewed",
@@ -17,14 +18,13 @@
   "related": null,
   "wikipedia_url": "https://en.wikipedia.org/wiki/Tehran_(TV_series)",
   "list_section": "Current programming / Co-productions",
+  "animated": false,
+  "non_english": true,
   "partner": "Kan 11",
   "language": "English, Hebrew, Persian",
   "premise_text": "Featuring dialogue in Hebrew, Persian, and English, the series follows an Israeli Mossad agent of Iranian Jewish descent on her first mission in Iran's capital Tehran, which is also her birthplace.",
-  "premise_from": {
-    "kind": "lead",
-    "section": null,
-    "words": 31
-  },
+  "premise_from": "lead",
+  "premise_words": 31,
   "lead_premise_text": "Featuring dialogue in Hebrew, Persian, and English, the series follows an Israeli Mossad agent of Iranian Jewish descent on her first mission in Iran's capital Tehran, which is also her birthplace.",
   "cast_names": [],
   "leaks": [
@@ -53,6 +53,21 @@
       "date": "2026-12-30"
     },
     "first_release": {
+      "tag": "fact",
+      "source": "https://en.wikipedia.org/w/index.php?oldid=1393246164",
+      "date": "2026-12-30"
+    },
+    "premiere": {
+      "tag": "fact",
+      "source": "https://en.wikipedia.org/w/index.php?oldid=1393246164",
+      "date": "2026-12-30"
+    },
+    "animated": {
+      "tag": "fact",
+      "source": "https://en.wikipedia.org/w/index.php?oldid=1393246164",
+      "date": "2026-12-30"
+    },
+    "non_english": {
       "tag": "fact",
       "source": "https://en.wikipedia.org/w/index.php?oldid=1393246164",
       "date": "2026-12-30"
@@ -96,6 +111,14 @@
       "tag": "fact",
       "source": "https://en.wikipedia.org/w/index.php?oldid=1393246164",
       "date": "2026-12-30"
+    },
+    "premise_from": {
+      "tag": "calculated",
+      "method": "Recorded by scripts/roster/apple/fetch.py while copying the text."
+    },
+    "premise_words": {
+      "tag": "calculated",
+      "method": "Recorded by scripts/roster/apple/fetch.py while copying the text."
     },
     "genres": {
       "tag": "fact",

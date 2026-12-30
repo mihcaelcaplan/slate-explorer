@@ -2,7 +2,8 @@
   "id": "masters-of-the-air",
   "title": "Masters of the Air",
   "platform": "Apple TV",
-  "first_release": "2024-01-26",
+  "first_release": "2024-01",
+  "premiere": "2024-01-26",
   "seasons": 1,
   "episodes": 9,
   "status": "Miniseries, ended 2024-03-15",
@@ -15,12 +16,11 @@
   "related": null,
   "wikipedia_url": "https://en.wikipedia.org/wiki/Masters_of_the_Air",
   "list_section": "Ended programming / Drama",
+  "animated": false,
+  "non_english": false,
   "premise_text": "Masters of the Air recounts the story of the 100th Bomb Group during World War II and follows bomber crews on dangerous missions to destroy targets inside German-occupied Europe.\n\nThe show portrays the intensity of war, the dangers the airmen face, and the friendships and relationships they develop.",
-  "premise_from": {
-    "kind": "section",
-    "section": "Premise",
-    "words": 48
-  },
+  "premise_from": "section: Premise",
+  "premise_words": 48,
   "lead_premise_text": "Miller and follows the actions of the 100th Bomb Group, a Boeing B-17 Flying Fortress heavy bomber unit in the Eighth Air Force in eastern England during World War II. The series is the final of three companion piece miniseries, following Band of Brothers (2001) and The Pacific (2010), and is the only one not to air on HBO.",
   "cast_names": [],
   "leaks": [],
@@ -47,6 +47,21 @@
       "date": "2026-12-30"
     },
     "first_release": {
+      "tag": "fact",
+      "source": "https://en.wikipedia.org/w/index.php?oldid=1393246164",
+      "date": "2026-12-30"
+    },
+    "premiere": {
+      "tag": "fact",
+      "source": "https://en.wikipedia.org/w/index.php?oldid=1393246164",
+      "date": "2026-12-30"
+    },
+    "animated": {
+      "tag": "fact",
+      "source": "https://en.wikipedia.org/w/index.php?oldid=1393246164",
+      "date": "2026-12-30"
+    },
+    "non_english": {
       "tag": "fact",
       "source": "https://en.wikipedia.org/w/index.php?oldid=1393246164",
       "date": "2026-12-30"
@@ -81,6 +96,14 @@
       "tag": "fact",
       "source": "https://en.wikipedia.org/w/index.php?oldid=1393246164",
       "date": "2026-12-30"
+    },
+    "premise_from": {
+      "tag": "calculated",
+      "method": "Recorded by scripts/roster/apple/fetch.py while copying the text."
+    },
+    "premise_words": {
+      "tag": "calculated",
+      "method": "Recorded by scripts/roster/apple/fetch.py while copying the text."
     },
     "genres": {
       "tag": "fact",

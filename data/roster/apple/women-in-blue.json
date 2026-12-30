@@ -2,7 +2,8 @@
   "id": "women-in-blue",
   "title": "Women in Blue",
   "platform": "Apple TV",
-  "first_release": "2024-07-31",
+  "first_release": "2024-07",
+  "premiere": "2024-07-31",
   "seasons": 2,
   "episodes": 18,
   "status": "Pending",
@@ -16,13 +17,12 @@
   "related": null,
   "wikipedia_url": "https://en.wikipedia.org/wiki/Women_in_Blue_(TV_series)",
   "list_section": "Current programming / Non-English language scripted",
+  "animated": false,
+  "non_english": true,
   "language": "Spanish",
   "premise_text": "Set in Mexico City in the early 1970s, the series follows four women who join the country's first female police corps while a serial killer stalks the capital.",
-  "premise_from": {
-    "kind": "lead",
-    "section": null,
-    "words": 28
-  },
+  "premise_from": "lead",
+  "premise_words": 28,
   "lead_premise_text": "Set in Mexico City in the early 1970s, the series follows four women who join the country's first female police corps while a serial killer stalks the capital.",
   "cast_names": [],
   "leaks": [
@@ -51,6 +51,21 @@
       "date": "2026-12-30"
     },
     "first_release": {
+      "tag": "fact",
+      "source": "https://en.wikipedia.org/w/index.php?oldid=1393246164",
+      "date": "2026-12-30"
+    },
+    "premiere": {
+      "tag": "fact",
+      "source": "https://en.wikipedia.org/w/index.php?oldid=1393246164",
+      "date": "2026-12-30"
+    },
+    "animated": {
+      "tag": "fact",
+      "source": "https://en.wikipedia.org/w/index.php?oldid=1393246164",
+      "date": "2026-12-30"
+    },
+    "non_english": {
       "tag": "fact",
       "source": "https://en.wikipedia.org/w/index.php?oldid=1393246164",
       "date": "2026-12-30"
@@ -89,6 +104,14 @@
       "tag": "fact",
       "source": "https://en.wikipedia.org/w/index.php?oldid=1393246164",
       "date": "2026-12-30"
+    },
+    "premise_from": {
+      "tag": "calculated",
+      "method": "Recorded by scripts/roster/apple/fetch.py while copying the text."
+    },
+    "premise_words": {
+      "tag": "calculated",
+      "method": "Recorded by scripts/roster/apple/fetch.py while copying the text."
     },
     "genres": {
       "tag": "fact",

@@ -2,7 +2,8 @@
   "id": "disclaimer",
   "title": "Disclaimer",
   "platform": "Apple TV",
-  "first_release": "2024-10-11",
+  "first_release": "2024-10",
+  "premiere": "2024-10-11",
   "seasons": 1,
   "episodes": 7,
   "status": "Miniseries, ended 2024-11-08",
@@ -17,12 +18,11 @@
   "related": null,
   "wikipedia_url": "https://en.wikipedia.org/wiki/Disclaimer_(TV_series)",
   "list_section": "Ended programming / Drama",
+  "animated": false,
+  "non_english": false,
   "premise_text": "Catherine Ravenscroft, a prominent British documentary-journalist, discovers she is a prominent character in a novel that purports to reveal a secret she has tried to keep hidden.\n\nThe story is revealed in a non-linear fashion with scenes alternating between a holiday in Italy (young Catherine’s encounter with Jonathan) and back home in London twenty years later (the truth emerges). The series also uses the technique of unreliable narrator in that the events in Italy are told twice: first from Nancy's speculative point of view and later from Catherine's first person experience.",
-  "premise_from": {
-    "kind": "section",
-    "section": "Premise",
-    "words": 91
-  },
+  "premise_from": "section: Premise",
+  "premise_words": 91,
   "lead_premise_text": "It stars Cate Blanchett and Leila George as documentarian Catherine Ravenscroft, and Kevin Kline as an elderly widower who forces Ravenscroft to confront her past.",
   "cast_names": [],
   "leaks": [
@@ -51,6 +51,21 @@
       "date": "2026-12-30"
     },
     "first_release": {
+      "tag": "fact",
+      "source": "https://en.wikipedia.org/w/index.php?oldid=1393246164",
+      "date": "2026-12-30"
+    },
+    "premiere": {
+      "tag": "fact",
+      "source": "https://en.wikipedia.org/w/index.php?oldid=1393246164",
+      "date": "2026-12-30"
+    },
+    "animated": {
+      "tag": "fact",
+      "source": "https://en.wikipedia.org/w/index.php?oldid=1393246164",
+      "date": "2026-12-30"
+    },
+    "non_english": {
       "tag": "fact",
       "source": "https://en.wikipedia.org/w/index.php?oldid=1393246164",
       "date": "2026-12-30"
@@ -85,6 +100,14 @@
       "tag": "fact",
       "source": "https://en.wikipedia.org/w/index.php?oldid=1393246164",
       "date": "2026-12-30"
+    },
+    "premise_from": {
+      "tag": "calculated",
+      "method": "Recorded by scripts/roster/apple/fetch.py while copying the text."
+    },
+    "premise_words": {
+      "tag": "calculated",
+      "method": "Recorded by scripts/roster/apple/fetch.py while copying the text."
     },
     "genres": {
       "tag": "fact",

@@ -2,7 +2,8 @@
   "id": "brothers",
   "title": "Brothers",
   "platform": "Apple TV",
-  "first_release": "2026-09-23",
+  "first_release": "2026-09",
+  "premiere": "2026-09-23",
   "seasons": 1,
   "episodes": 8,
   "status": "Ended 2026-11-04",
@@ -15,12 +16,11 @@
   "related": null,
   "wikipedia_url": "https://en.wikipedia.org/wiki/Brothers_(2026_TV_series)",
   "list_section": "Ended programming / Comedy",
+  "animated": false,
+  "non_english": false,
   "premise_text": "The series chronicles a fictional version of the lives of actors Matthew McConaughey and Woody Harrelson, whose strong friendship is put to the test when they decide to live together with their families at McConaughey's Texas ranch after Harrelson's daughter's wedding falls apart. While at the ranch, McConaughey and Harrelson uncover a family secret that the two might be brothers.",
-  "premise_from": {
-    "kind": "section",
-    "section": "Premise",
-    "words": 60
-  },
+  "premise_from": "section: Premise",
+  "premise_words": 60,
   "lead_premise_text": null,
   "cast_names": [
     "Woody Harrelson",
@@ -56,6 +56,21 @@
       "source": "https://en.wikipedia.org/w/index.php?oldid=1393246164",
       "date": "2026-12-30"
     },
+    "premiere": {
+      "tag": "fact",
+      "source": "https://en.wikipedia.org/w/index.php?oldid=1393246164",
+      "date": "2026-12-30"
+    },
+    "animated": {
+      "tag": "fact",
+      "source": "https://en.wikipedia.org/w/index.php?oldid=1393246164",
+      "date": "2026-12-30"
+    },
+    "non_english": {
+      "tag": "fact",
+      "source": "https://en.wikipedia.org/w/index.php?oldid=1393246164",
+      "date": "2026-12-30"
+    },
     "seasons": {
       "tag": "fact",
       "source": "https://en.wikipedia.org/w/index.php?oldid=1393246164",
@@ -86,6 +101,14 @@
       "source": "https://en.wikipedia.org/w/index.php?oldid=1393161735",
       "date": "2026-12-30",
       "reason": "The show's page says: In December 2026, the series was canceled after one season."
+    },
+    "premise_from": {
+      "tag": "calculated",
+      "method": "Recorded by scripts/roster/apple/fetch.py while copying the text."
+    },
+    "premise_words": {
+      "tag": "calculated",
+      "method": "Recorded by scripts/roster/apple/fetch.py while copying the text."
     },
     "genres": {
       "tag": "fact",

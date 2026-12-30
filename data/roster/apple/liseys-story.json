@@ -2,7 +2,8 @@
   "id": "liseys-story",
   "title": "Lisey's Story",
   "platform": "Apple TV",
-  "first_release": "2021-06-04",
+  "first_release": "2021-06",
+  "premiere": "2021-06-04",
   "seasons": 1,
   "episodes": 8,
   "status": "Miniseries, ended 2021-07-16",
@@ -16,12 +17,11 @@
   "related": null,
   "wikipedia_url": "https://en.wikipedia.org/wiki/Lisey's_Story_(miniseries)",
   "list_section": "Ended programming / Drama",
+  "animated": false,
+  "non_english": false,
   "premise_text": "Still grieving the loss of her famous author husband, Scott Landon, who died two years prior, Lisa \"Lisey\" Landon finds herself besieged by those eager to get their hands on his unpublished manuscripts. While sorting through Scott's possessions, Lisey stumbles upon a cryptic treasure hunt that Scott meticulously crafted for her. This unexpected journey compels her to revisit their shared past, unearthing forgotten, even suppressed, memories of Scott's unusual abilities. As she pursues this scavenger hunt, Lisey unwittingly draws the attention of a dangerous stalker who believes she's selfishly keeping Scott's genius from the world.",
-  "premise_from": {
-    "kind": "section",
-    "section": "Premise",
-    "words": 95
-  },
+  "premise_from": "section: Premise",
+  "premise_words": 95,
   "lead_premise_text": null,
   "cast_names": [],
   "leaks": [],
@@ -48,6 +48,21 @@
       "date": "2026-12-30"
     },
     "first_release": {
+      "tag": "fact",
+      "source": "https://en.wikipedia.org/w/index.php?oldid=1393246164",
+      "date": "2026-12-30"
+    },
+    "premiere": {
+      "tag": "fact",
+      "source": "https://en.wikipedia.org/w/index.php?oldid=1393246164",
+      "date": "2026-12-30"
+    },
+    "animated": {
+      "tag": "fact",
+      "source": "https://en.wikipedia.org/w/index.php?oldid=1393246164",
+      "date": "2026-12-30"
+    },
+    "non_english": {
       "tag": "fact",
       "source": "https://en.wikipedia.org/w/index.php?oldid=1393246164",
       "date": "2026-12-30"
@@ -82,6 +97,14 @@
       "tag": "fact",
       "source": "https://en.wikipedia.org/w/index.php?oldid=1393246164",
       "date": "2026-12-30"
+    },
+    "premise_from": {
+      "tag": "calculated",
+      "method": "Recorded by scripts/roster/apple/fetch.py while copying the text."
+    },
+    "premise_words": {
+      "tag": "calculated",
+      "method": "Recorded by scripts/roster/apple/fetch.py while copying the text."
     },
     "genres": {
       "tag": "fact",

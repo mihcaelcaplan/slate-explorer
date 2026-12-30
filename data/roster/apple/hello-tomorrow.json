@@ -2,7 +2,8 @@
   "id": "hello-tomorrow",
   "title": "Hello Tomorrow!",
   "platform": "Apple TV",
-  "first_release": "2023-02-17",
+  "first_release": "2023-02",
+  "premiere": "2023-02-17",
   "seasons": 1,
   "episodes": 10,
   "status": "Ended 2023-04-07",
@@ -16,12 +17,11 @@
   "related": null,
   "wikipedia_url": "https://en.wikipedia.org/wiki/Hello_Tomorrow!",
   "list_section": "Ended programming / Drama",
+  "animated": false,
+  "non_english": false,
   "premise_text": "In a retrofuturistic world, a huckster named Jack Billings runs a small business of traveling salesmen who go door to door (on Earth) selling timeshares on the moon. Jack pays his staff with the payments, pockets the rest, and then moves on from town to town, with the fictional rocket launch for his customers to be brought to their fictional new homes being delayed further and further.\n\nIn one of the towns Jack realizes he's found his son Joey, who doesn't know that Jack is his father. Jack hires Joey as a salesperson, decides to stay in this town for a while, and tries to find a way to tell Joey that they are father and son without driving him away, while also trying to keep the fraudulent business from crashing down around him.",
-  "premise_from": {
-    "kind": "section",
-    "section": "Plot",
-    "words": 134
-  },
+  "premise_from": "section: Plot",
+  "premise_words": 134,
   "lead_premise_text": null,
   "cast_names": [],
   "leaks": [],
@@ -48,6 +48,21 @@
       "date": "2026-12-30"
     },
     "first_release": {
+      "tag": "fact",
+      "source": "https://en.wikipedia.org/w/index.php?oldid=1393246164",
+      "date": "2026-12-30"
+    },
+    "premiere": {
+      "tag": "fact",
+      "source": "https://en.wikipedia.org/w/index.php?oldid=1393246164",
+      "date": "2026-12-30"
+    },
+    "animated": {
+      "tag": "fact",
+      "source": "https://en.wikipedia.org/w/index.php?oldid=1393246164",
+      "date": "2026-12-30"
+    },
+    "non_english": {
       "tag": "fact",
       "source": "https://en.wikipedia.org/w/index.php?oldid=1393246164",
       "date": "2026-12-30"
@@ -82,6 +97,14 @@
       "source": "https://en.wikipedia.org/w/index.php?oldid=1393246164",
       "date": "2026-12-30",
       "reason": "Listed as ended; its page has no sentence saying that it was cancelled. The list also calls a show ended after a year without renewal news."
+    },
+    "premise_from": {
+      "tag": "calculated",
+      "method": "Recorded by scripts/roster/apple/fetch.py while copying the text."
+    },
+    "premise_words": {
+      "tag": "calculated",
+      "method": "Recorded by scripts/roster/apple/fetch.py while copying the text."
     },
     "genres": {
       "tag": "fact",

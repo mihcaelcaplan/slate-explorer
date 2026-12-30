@@ -2,7 +2,8 @@
   "id": "calls",
   "title": "Calls",
   "platform": "Apple TV",
-  "first_release": "2021-03-19",
+  "first_release": "2021-03",
+  "premiere": "2021-03-19",
   "seasons": 1,
   "episodes": 9,
   "status": "Ended 2021-03-19",
@@ -15,14 +16,13 @@
   "related": null,
   "wikipedia_url": "https://en.wikipedia.org/wiki/Calls_(TV_series)",
   "list_section": "Ended programming / Co-productions",
+  "animated": false,
+  "non_english": false,
   "partner": "Canal+",
   "language": "English",
   "premise_text": "Told through a series of interconnected phone conversations, these conversations chronicle the mysterious story of a group of strangers whose lives are thrown into disarray in the lead-up to an apocalyptic event.\n\nCalls allows \"audiences to experience short stories through real-life audio sources and minimal visuals.\"",
-  "premise_from": {
-    "kind": "section",
-    "section": "Premise",
-    "words": 46
-  },
+  "premise_from": "section: Premise",
+  "premise_words": 46,
   "lead_premise_text": null,
   "cast_names": [],
   "leaks": [
@@ -51,6 +51,21 @@
       "date": "2026-12-30"
     },
     "first_release": {
+      "tag": "fact",
+      "source": "https://en.wikipedia.org/w/index.php?oldid=1393246164",
+      "date": "2026-12-30"
+    },
+    "premiere": {
+      "tag": "fact",
+      "source": "https://en.wikipedia.org/w/index.php?oldid=1393246164",
+      "date": "2026-12-30"
+    },
+    "animated": {
+      "tag": "fact",
+      "source": "https://en.wikipedia.org/w/index.php?oldid=1393246164",
+      "date": "2026-12-30"
+    },
+    "non_english": {
       "tag": "fact",
       "source": "https://en.wikipedia.org/w/index.php?oldid=1393246164",
       "date": "2026-12-30"
@@ -95,6 +110,14 @@
       "tag": "fact",
       "source": "https://en.wikipedia.org/w/index.php?oldid=1393246164",
       "date": "2026-12-30"
+    },
+    "premise_from": {
+      "tag": "calculated",
+      "method": "Recorded by scripts/roster/apple/fetch.py while copying the text."
+    },
+    "premise_words": {
+      "tag": "calculated",
+      "method": "Recorded by scripts/roster/apple/fetch.py while copying the text."
     },
     "genres": {
       "tag": "fact",

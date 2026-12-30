@@ -2,7 +2,8 @@
   "id": "dark-matter",
   "title": "Dark Matter",
   "platform": "Apple TV",
-  "first_release": "2024-05-08",
+  "first_release": "2024-05",
+  "premiere": "2024-05-08",
   "seasons": 2,
   "episodes": 19,
   "status": "Ended 2026-10-30",
@@ -17,12 +18,11 @@
   "related": null,
   "wikipedia_url": "https://en.wikipedia.org/wiki/Dark_Matter_(2024_TV_series)",
   "list_section": "Ended programming / Drama",
+  "animated": false,
+  "non_english": false,
   "premise_text": "A physicist in Chicago is kidnapped into an alternate version of his life, leaving him to fight to return to his life to prevent the alternate version of himself from taking over his family.",
-  "premise_from": {
-    "kind": "section",
-    "section": "Premise",
-    "words": 34
-  },
+  "premise_from": "section: Premise",
+  "premise_words": 34,
   "lead_premise_text": null,
   "cast_names": [],
   "leaks": [],
@@ -49,6 +49,21 @@
       "date": "2026-12-30"
     },
     "first_release": {
+      "tag": "fact",
+      "source": "https://en.wikipedia.org/w/index.php?oldid=1393246164",
+      "date": "2026-12-30"
+    },
+    "premiere": {
+      "tag": "fact",
+      "source": "https://en.wikipedia.org/w/index.php?oldid=1393246164",
+      "date": "2026-12-30"
+    },
+    "animated": {
+      "tag": "fact",
+      "source": "https://en.wikipedia.org/w/index.php?oldid=1393246164",
+      "date": "2026-12-30"
+    },
+    "non_english": {
       "tag": "fact",
       "source": "https://en.wikipedia.org/w/index.php?oldid=1393246164",
       "date": "2026-12-30"
@@ -83,6 +98,14 @@
       "source": "https://en.wikipedia.org/w/index.php?oldid=1393325163",
       "date": "2026-12-30",
       "reason": "The show's page says: Although receiving positive reviews from critics across two seasons, it was canceled in late December 2026."
+    },
+    "premise_from": {
+      "tag": "calculated",
+      "method": "Recorded by scripts/roster/apple/fetch.py while copying the text."
+    },
+    "premise_words": {
+      "tag": "calculated",
+      "method": "Recorded by scripts/roster/apple/fetch.py while copying the text."
     },
     "genres": {
       "tag": "fact",

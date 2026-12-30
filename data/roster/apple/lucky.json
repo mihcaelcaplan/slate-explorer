@@ -2,7 +2,8 @@
   "id": "lucky",
   "title": "Lucky",
   "platform": "Apple TV",
-  "first_release": "2026-07-15",
+  "first_release": "2026-07",
+  "premiere": "2026-07-15",
   "seasons": 1,
   "episodes": 7,
   "status": "Miniseries, ended 2026-08-19",
@@ -15,12 +16,11 @@
   "related": null,
   "wikipedia_url": "https://en.wikipedia.org/wiki/Lucky_(miniseries)",
   "list_section": "Ended programming / Drama",
+  "animated": false,
+  "non_english": false,
   "premise_text": "When a multimillion-dollar heist goes sideways, con artist Lucky (Taylor-Joy) is forced to go on the run. Pursued by both the FBI and a ruthless crime boss, Lucky must fight for her life — and a way out.",
-  "premise_from": {
-    "kind": "section",
-    "section": "Premise",
-    "words": 38
-  },
+  "premise_from": "section: Premise",
+  "premise_words": 38,
   "lead_premise_text": null,
   "cast_names": [
     "Anya Taylor-Joy"
@@ -49,6 +49,21 @@
       "date": "2026-12-30"
     },
     "first_release": {
+      "tag": "fact",
+      "source": "https://en.wikipedia.org/w/index.php?oldid=1393246164",
+      "date": "2026-12-30"
+    },
+    "premiere": {
+      "tag": "fact",
+      "source": "https://en.wikipedia.org/w/index.php?oldid=1393246164",
+      "date": "2026-12-30"
+    },
+    "animated": {
+      "tag": "fact",
+      "source": "https://en.wikipedia.org/w/index.php?oldid=1393246164",
+      "date": "2026-12-30"
+    },
+    "non_english": {
       "tag": "fact",
       "source": "https://en.wikipedia.org/w/index.php?oldid=1393246164",
       "date": "2026-12-30"
@@ -83,6 +98,14 @@
       "tag": "fact",
       "source": "https://en.wikipedia.org/w/index.php?oldid=1393246164",
       "date": "2026-12-30"
+    },
+    "premise_from": {
+      "tag": "calculated",
+      "method": "Recorded by scripts/roster/apple/fetch.py while copying the text."
+    },
+    "premise_words": {
+      "tag": "calculated",
+      "method": "Recorded by scripts/roster/apple/fetch.py while copying the text."
     },
     "genres": {
       "tag": "fact",

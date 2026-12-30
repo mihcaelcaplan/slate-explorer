@@ -2,7 +2,8 @@
   "id": "sugar",
   "title": "Sugar",
   "platform": "Apple TV",
-  "first_release": "2024-04-05",
+  "first_release": "2024-04",
+  "premiere": "2024-04-05",
   "seasons": 2,
   "episodes": 16,
   "status": "Ended 2026-08-07",
@@ -19,12 +20,11 @@
   "related": null,
   "wikipedia_url": "https://en.wikipedia.org/wiki/Sugar_(2024_TV_series)",
   "list_section": "Ended programming / Drama",
+  "animated": false,
+  "non_english": false,
   "premise_text": "Described as \"a genre-bending contemporary take on the private detective story set in Los Angeles\", the first season follows John Sugar, a private investigator recruited by a wealthy movie producer to investigate the disappearance of his granddaughter. In the second season, Sugar is hired to find the missing brother of a young boxing prodigy.",
-  "premise_from": {
-    "kind": "section",
-    "section": "Premise",
-    "words": 54
-  },
+  "premise_from": "section: Premise",
+  "premise_words": 54,
   "lead_premise_text": null,
   "cast_names": [],
   "leaks": [
@@ -53,6 +53,21 @@
       "date": "2026-12-30"
     },
     "first_release": {
+      "tag": "fact",
+      "source": "https://en.wikipedia.org/w/index.php?oldid=1393246164",
+      "date": "2026-12-30"
+    },
+    "premiere": {
+      "tag": "fact",
+      "source": "https://en.wikipedia.org/w/index.php?oldid=1393246164",
+      "date": "2026-12-30"
+    },
+    "animated": {
+      "tag": "fact",
+      "source": "https://en.wikipedia.org/w/index.php?oldid=1393246164",
+      "date": "2026-12-30"
+    },
+    "non_english": {
       "tag": "fact",
       "source": "https://en.wikipedia.org/w/index.php?oldid=1393246164",
       "date": "2026-12-30"
@@ -87,6 +102,14 @@
       "source": "https://en.wikipedia.org/w/index.php?oldid=1393795394",
       "date": "2026-12-30",
       "reason": "The show's page says: In December 2026, the series was canceled after two seasons."
+    },
+    "premise_from": {
+      "tag": "calculated",
+      "method": "Recorded by scripts/roster/apple/fetch.py while copying the text."
+    },
+    "premise_words": {
+      "tag": "calculated",
+      "method": "Recorded by scripts/roster/apple/fetch.py while copying the text."
     },
     "genres": {
       "tag": "fact",

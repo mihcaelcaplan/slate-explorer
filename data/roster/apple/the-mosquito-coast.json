@@ -2,7 +2,8 @@
   "id": "the-mosquito-coast",
   "title": "The Mosquito Coast",
   "platform": "Apple TV",
-  "first_release": "2021-04-30",
+  "first_release": "2021-04",
+  "premiere": "2021-04-30",
   "seasons": 2,
   "episodes": 17,
   "status": "Ended 2023-01-06",
@@ -17,12 +18,11 @@
   "related": null,
   "wikipedia_url": "https://en.wikipedia.org/wiki/The_Mosquito_Coast_(TV_series)",
   "list_section": "Ended programming / Drama",
+  "animated": false,
+  "non_english": false,
   "premise_text": "An idealistic inventor, disgusted with the corruption of the industrial world, uproots his family to Latin America. When the U.S. government tries to catch them, they take a dangerous quest through Mexico to flee from their pursuers and find safety.",
-  "premise_from": {
-    "kind": "section",
-    "section": "Premise",
-    "words": 40
-  },
+  "premise_from": "section: Premise",
+  "premise_words": 40,
   "lead_premise_text": null,
   "cast_names": [],
   "leaks": [],
@@ -49,6 +49,21 @@
       "date": "2026-12-30"
     },
     "first_release": {
+      "tag": "fact",
+      "source": "https://en.wikipedia.org/w/index.php?oldid=1393246164",
+      "date": "2026-12-30"
+    },
+    "premiere": {
+      "tag": "fact",
+      "source": "https://en.wikipedia.org/w/index.php?oldid=1393246164",
+      "date": "2026-12-30"
+    },
+    "animated": {
+      "tag": "fact",
+      "source": "https://en.wikipedia.org/w/index.php?oldid=1393246164",
+      "date": "2026-12-30"
+    },
+    "non_english": {
       "tag": "fact",
       "source": "https://en.wikipedia.org/w/index.php?oldid=1393246164",
       "date": "2026-12-30"
@@ -83,6 +98,14 @@
       "source": "https://en.wikipedia.org/w/index.php?oldid=1390556003",
       "date": "2026-12-30",
       "reason": "The show's page says: In January 2023, the series was cancelled after two seasons."
+    },
+    "premise_from": {
+      "tag": "calculated",
+      "method": "Recorded by scripts/roster/apple/fetch.py while copying the text."
+    },
+    "premise_words": {
+      "tag": "calculated",
+      "method": "Recorded by scripts/roster/apple/fetch.py while copying the text."
     },
     "genres": {
       "tag": "fact",

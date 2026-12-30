@@ -2,7 +2,8 @@
   "id": "central-park",
   "title": "Central Park",
   "platform": "Apple TV",
-  "first_release": "2020-05-29",
+  "first_release": "2020-05",
+  "premiere": "2020-05-29",
   "seasons": 3,
   "episodes": 39,
   "status": "Ended 2022-11-18",
@@ -16,12 +17,11 @@
   "related": null,
   "wikipedia_url": "https://en.wikipedia.org/wiki/Central_Park_(TV_series)",
   "list_section": "Ended programming / Animation / Adult animation",
+  "animated": true,
+  "non_english": false,
   "premise_text": "Told through the eyes of a fourth wall-aware busker narrator, named Birdie, the musical series tells the story of the Tillerman–Hunter family who live in Edendale Castle in Central Park. Patriarch Owen (the dorky manager of the park), his wife Paige (a journalist always stuck with writing fluff pieces who hopes to write a real story), their daughter Molly (loves drawing comics about herself and a boy she has a crush on) and their son Cole (an emotional young boy who loves animals).\n\nThe family's life changes when an elderly heiress and entrepreneur named Bitsy Brandenham and her frequently abused assistant Helen plot to buy up all the land in Central Park and turn it into more condominiums, shops, and restaurants as a way of getting back at the world. The Tillermans must also deal with their issues and save the park.",
-  "premise_from": {
-    "kind": "section",
-    "section": "Premise",
-    "words": 142
-  },
+  "premise_from": "section: Premise",
+  "premise_words": 142,
   "lead_premise_text": null,
   "cast_names": [],
   "leaks": [
@@ -50,6 +50,21 @@
       "date": "2026-12-30"
     },
     "first_release": {
+      "tag": "fact",
+      "source": "https://en.wikipedia.org/w/index.php?oldid=1393246164",
+      "date": "2026-12-30"
+    },
+    "premiere": {
+      "tag": "fact",
+      "source": "https://en.wikipedia.org/w/index.php?oldid=1393246164",
+      "date": "2026-12-30"
+    },
+    "animated": {
+      "tag": "fact",
+      "source": "https://en.wikipedia.org/w/index.php?oldid=1393246164",
+      "date": "2026-12-30"
+    },
+    "non_english": {
       "tag": "fact",
       "source": "https://en.wikipedia.org/w/index.php?oldid=1393246164",
       "date": "2026-12-30"
@@ -84,6 +99,14 @@
       "source": "https://en.wikipedia.org/w/index.php?oldid=1391475906",
       "date": "2026-12-30",
       "reason": "The show's page says: On December 3, 2023, Josh Gad revealed that the show had been cancelled after three seasons."
+    },
+    "premise_from": {
+      "tag": "calculated",
+      "method": "Recorded by scripts/roster/apple/fetch.py while copying the text."
+    },
+    "premise_words": {
+      "tag": "calculated",
+      "method": "Recorded by scripts/roster/apple/fetch.py while copying the text."
     },
     "genres": {
       "tag": "fact",

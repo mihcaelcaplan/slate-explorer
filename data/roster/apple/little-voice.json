@@ -2,7 +2,8 @@
   "id": "little-voice",
   "title": "Little Voice",
   "platform": "Apple TV",
-  "first_release": "2020-07-10",
+  "first_release": "2020-07",
+  "premiere": "2020-07-10",
   "seasons": 1,
   "episodes": 9,
   "status": "Ended 2020-08-21",
@@ -15,12 +16,11 @@
   "related": null,
   "wikipedia_url": "https://en.wikipedia.org/wiki/Little_Voice_(TV_series)",
   "list_section": "Ended programming / Drama",
+  "animated": false,
+  "non_english": false,
   "premise_text": "Little Voice follows Bess King (Brittany O'Grady), an aspiring singer-songwriter in New York City who supports herself by walking dogs, bartending and teaching music. After a poorly received performance, Bess loses confidence in her songwriting and becomes reluctant to perform her own material in public.\n\nWhile pursuing a career in music, Bess develops relationships with Ethan, an aspiring filmmaker, and Samuel, a guitarist interested in collaborating with her. She also cares for her autistic brother Louie. Her roommate Prisha struggles to discuss her sexuality with her family.",
-  "premise_from": {
-    "kind": "section",
-    "section": "Premise",
-    "words": 87
-  },
+  "premise_from": "section: Premise",
+  "premise_words": 87,
   "lead_premise_text": null,
   "cast_names": [
     "Brittany O'Grady"
@@ -49,6 +49,21 @@
       "date": "2026-12-30"
     },
     "first_release": {
+      "tag": "fact",
+      "source": "https://en.wikipedia.org/w/index.php?oldid=1393246164",
+      "date": "2026-12-30"
+    },
+    "premiere": {
+      "tag": "fact",
+      "source": "https://en.wikipedia.org/w/index.php?oldid=1393246164",
+      "date": "2026-12-30"
+    },
+    "animated": {
+      "tag": "fact",
+      "source": "https://en.wikipedia.org/w/index.php?oldid=1393246164",
+      "date": "2026-12-30"
+    },
+    "non_english": {
       "tag": "fact",
       "source": "https://en.wikipedia.org/w/index.php?oldid=1393246164",
       "date": "2026-12-30"
@@ -83,6 +98,14 @@
       "source": "https://en.wikipedia.org/w/index.php?oldid=1387868563",
       "date": "2026-12-30",
       "reason": "The show's page says: In August 2021, the series was canceled after one season."
+    },
+    "premise_from": {
+      "tag": "calculated",
+      "method": "Recorded by scripts/roster/apple/fetch.py while copying the text."
+    },
+    "premise_words": {
+      "tag": "calculated",
+      "method": "Recorded by scripts/roster/apple/fetch.py while copying the text."
     },
     "genres": {
       "tag": "fact",

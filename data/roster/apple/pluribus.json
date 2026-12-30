@@ -2,7 +2,8 @@
   "id": "pluribus",
   "title": "Pluribus",
   "platform": "Apple TV",
-  "first_release": "2025-11-07",
+  "first_release": "2025-11",
+  "premiere": "2025-11-07",
   "seasons": 1,
   "episodes": 9,
   "status": "Renewed",
@@ -19,12 +20,11 @@
   "related": null,
   "wikipedia_url": "https://en.wikipedia.org/wiki/Pluribus_(TV_series)",
   "list_section": "Current programming / Drama",
+  "animated": false,
+  "non_english": false,
   "premise_text": "Pluribus follows Albuquerque author Carol Sturka, who is one of only 13 people in the world immune to the effects of the \"Joining\", an event in which an extraterrestrial virus transformed the rest of humanity into a peaceful and content hive mind known as the \"Others\". The hive mind happily accommodates the wishes of those who remain unaffected, but admits that it will ultimately seek to assimilate them when it learns how to do so. Carol is adamantly against their efforts as she searches for a way to reverse the Joining.",
-  "premise_from": {
-    "kind": "section",
-    "section": "Premise",
-    "words": 91
-  },
+  "premise_from": "section: Premise",
+  "premise_words": 91,
   "lead_premise_text": "Set and filmed primarily in Albuquerque, New Mexico, the series follows novelist Carol Sturka (Rhea Seehorn), who finds herself isolated after an alien virus transforms the rest of humanity into a peaceful and content hive mind, which nevertheless seeks to assimilate her and other immune individuals.",
   "cast_names": [],
   "leaks": [],
@@ -51,6 +51,21 @@
       "date": "2026-12-30"
     },
     "first_release": {
+      "tag": "fact",
+      "source": "https://en.wikipedia.org/w/index.php?oldid=1393246164",
+      "date": "2026-12-30"
+    },
+    "premiere": {
+      "tag": "fact",
+      "source": "https://en.wikipedia.org/w/index.php?oldid=1393246164",
+      "date": "2026-12-30"
+    },
+    "animated": {
+      "tag": "fact",
+      "source": "https://en.wikipedia.org/w/index.php?oldid=1393246164",
+      "date": "2026-12-30"
+    },
+    "non_english": {
       "tag": "fact",
       "source": "https://en.wikipedia.org/w/index.php?oldid=1393246164",
       "date": "2026-12-30"
@@ -84,6 +99,14 @@
       "tag": "fact",
       "source": "https://en.wikipedia.org/w/index.php?oldid=1393246164",
       "date": "2026-12-30"
+    },
+    "premise_from": {
+      "tag": "calculated",
+      "method": "Recorded by scripts/roster/apple/fetch.py while copying the text."
+    },
+    "premise_words": {
+      "tag": "calculated",
+      "method": "Recorded by scripts/roster/apple/fetch.py while copying the text."
     },
     "genres": {
       "tag": "fact",

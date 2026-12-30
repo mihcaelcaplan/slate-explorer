@@ -2,7 +2,8 @@
   "id": "black-bird",
   "title": "Black Bird",
   "platform": "Apple TV",
-  "first_release": "2022-07-08",
+  "first_release": "2022-07",
+  "premiere": "2022-07-08",
   "seasons": 1,
   "episodes": 6,
   "status": "Miniseries, ended 2022-08-05",
@@ -16,12 +17,11 @@
   "related": null,
   "wikipedia_url": "https://en.wikipedia.org/wiki/Black_Bird_(miniseries)",
   "list_section": "Ended programming / Drama",
+  "animated": false,
+  "non_english": false,
   "premise_text": "James \"Jimmy\" Keene has evolved into a life of crime until he is arrested as part of a wider sting. Once a promising young football star with several scholarships lined up, he became involved in a narcotics business and decided to stay in the Chicago area to continue his education and sports and to stay close to his thriving business. He accepted a plea deal he believed to be only two years with an opportunity for parole, as opposed to fighting the charges and risking five. However at trial, Jimmy is sentenced to ten years without parole.\n\nLeveraging his persuasive skills, Jimmy was offered an opportunity for a fully commuted sentence with a clean record and no conditions by federal authorities. In exchange, Jimmy would have to transfer to a maximum-security facility for the criminally insane to befriend a suspected serial killer Larry Hall. His task there would be to elicit a confession from Hall regarding the burial sites of several young female victims before Hall's legal appeal is decided.",
-  "premise_from": {
-    "kind": "section",
-    "section": "Plot",
-    "words": 170
-  },
+  "premise_from": "section: Plot",
+  "premise_words": 170,
   "lead_premise_text": null,
   "cast_names": [],
   "leaks": [
@@ -50,6 +50,21 @@
       "date": "2026-12-30"
     },
     "first_release": {
+      "tag": "fact",
+      "source": "https://en.wikipedia.org/w/index.php?oldid=1393246164",
+      "date": "2026-12-30"
+    },
+    "premiere": {
+      "tag": "fact",
+      "source": "https://en.wikipedia.org/w/index.php?oldid=1393246164",
+      "date": "2026-12-30"
+    },
+    "animated": {
+      "tag": "fact",
+      "source": "https://en.wikipedia.org/w/index.php?oldid=1393246164",
+      "date": "2026-12-30"
+    },
+    "non_english": {
       "tag": "fact",
       "source": "https://en.wikipedia.org/w/index.php?oldid=1393246164",
       "date": "2026-12-30"
@@ -84,6 +99,14 @@
       "tag": "fact",
       "source": "https://en.wikipedia.org/w/index.php?oldid=1393246164",
       "date": "2026-12-30"
+    },
+    "premise_from": {
+      "tag": "calculated",
+      "method": "Recorded by scripts/roster/apple/fetch.py while copying the text."
+    },
+    "premise_words": {
+      "tag": "calculated",
+      "method": "Recorded by scripts/roster/apple/fetch.py while copying the text."
     },
     "genres": {
       "tag": "fact",

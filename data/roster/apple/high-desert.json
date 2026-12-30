@@ -2,7 +2,8 @@
   "id": "high-desert",
   "title": "High Desert",
   "platform": "Apple TV",
-  "first_release": "2023-05-17",
+  "first_release": "2023-05",
+  "premiere": "2023-05-17",
   "seasons": 1,
   "episodes": 8,
   "status": "Ended 2023-06-21",
@@ -15,12 +16,11 @@
   "related": null,
   "wikipedia_url": "https://en.wikipedia.org/wiki/High_Desert_(TV_series)",
   "list_section": "Ended programming / Comedy",
+  "animated": false,
+  "non_english": false,
   "premise_text": "The series follows Peggy (Patricia Arquette), an addict, who decides to make a fresh start after the death of her beloved mother with whom she lived in the small desert town of Yucca Valley, California. She makes a life-changing decision to become a private investigator.",
-  "premise_from": {
-    "kind": "section",
-    "section": "Premise",
-    "words": 45
-  },
+  "premise_from": "section: Premise",
+  "premise_words": 45,
   "lead_premise_text": null,
   "cast_names": [
     "Patricia Arquette"
@@ -55,6 +55,21 @@
       "source": "https://en.wikipedia.org/w/index.php?oldid=1393246164",
       "date": "2026-12-30"
     },
+    "premiere": {
+      "tag": "fact",
+      "source": "https://en.wikipedia.org/w/index.php?oldid=1393246164",
+      "date": "2026-12-30"
+    },
+    "animated": {
+      "tag": "fact",
+      "source": "https://en.wikipedia.org/w/index.php?oldid=1393246164",
+      "date": "2026-12-30"
+    },
+    "non_english": {
+      "tag": "fact",
+      "source": "https://en.wikipedia.org/w/index.php?oldid=1393246164",
+      "date": "2026-12-30"
+    },
     "seasons": {
       "tag": "fact",
       "source": "https://en.wikipedia.org/w/index.php?oldid=1393246164",
@@ -85,6 +100,14 @@
       "source": "https://en.wikipedia.org/w/index.php?oldid=1387219643",
       "date": "2026-12-30",
       "reason": "The show's page says: In July 2023, the series was cancelled after one season."
+    },
+    "premise_from": {
+      "tag": "calculated",
+      "method": "Recorded by scripts/roster/apple/fetch.py while copying the text."
+    },
+    "premise_words": {
+      "tag": "calculated",
+      "method": "Recorded by scripts/roster/apple/fetch.py while copying the text."
     },
     "genres": {
       "tag": "fact",

@@ -2,7 +2,8 @@
   "id": "see",
   "title": "See",
   "platform": "Apple TV",
-  "first_release": "2019-11-01",
+  "first_release": "2019-11",
+  "premiere": "2019-11-01",
   "seasons": 3,
   "episodes": 24,
   "status": "Ended 2022-10-14",
@@ -18,12 +19,11 @@
   "related": null,
   "wikipedia_url": "https://en.wikipedia.org/wiki/See_(TV_series)",
   "list_section": "Ended programming / Drama",
+  "animated": false,
+  "non_english": false,
   "premise_text": "In the 21st century, a virus wiped out most of humanity. Fewer than two million people survived, and all their descendants have lost their sense of sight. See takes place several centuries later, by which time society has found new ways to socially interact, build, hunt, and survive without vision, albeit at a much lower economic level; humanity has returned to tribal hunter-gatherer and medieval-type societies. Knowledge of the old, sighted world has become lost or distorted; it is believed that materials such as metal, concrete, and plastic were created supernaturally by gods. The concept of vision has become a myth, and any mention of it is considered heresy.\n\nSee's action takes place in an area contested by two rivals: the Payan Kingdom (capital city: Kanzua) and the Trivantian Republic (capital city: Trivantes). In the mountains, a pregnant woman named Maghra seeks shelter with the Alkenny tribe. The Chief of the Alkenny, Baba Voss, who has been unable to father children, marries her and adopts her children. Their biological father, Jerlamarel, is wanted by the Queen of the Payan Kingdom for the heresy of being \"sighted\" (the natural ability to see). Word spreads of Jerlamarel siring children, prompting a witch hunt for Jerlamarel and his offspring. Baba Voss must protect both his family and his tribe against the Queen's army.",
-  "premise_from": {
-    "kind": "section",
-    "section": "Premise",
-    "words": 220
-  },
+  "premise_from": "section: Premise",
+  "premise_words": 220,
   "lead_premise_text": "Set in a post-apocalyptic dystopia in the distant future where humanity's descendants have lost their sight, and the ability to see is considered to be a myth, the plot is set in motion by the birth of twin sighted children in a mountain tribe.",
   "cast_names": [],
   "leaks": [],
@@ -50,6 +50,21 @@
       "date": "2026-12-30"
     },
     "first_release": {
+      "tag": "fact",
+      "source": "https://en.wikipedia.org/w/index.php?oldid=1393246164",
+      "date": "2026-12-30"
+    },
+    "premiere": {
+      "tag": "fact",
+      "source": "https://en.wikipedia.org/w/index.php?oldid=1393246164",
+      "date": "2026-12-30"
+    },
+    "animated": {
+      "tag": "fact",
+      "source": "https://en.wikipedia.org/w/index.php?oldid=1393246164",
+      "date": "2026-12-30"
+    },
+    "non_english": {
       "tag": "fact",
       "source": "https://en.wikipedia.org/w/index.php?oldid=1393246164",
       "date": "2026-12-30"
@@ -84,6 +99,14 @@
       "source": "https://en.wikipedia.org/w/index.php?oldid=1393246164",
       "date": "2026-12-30",
       "reason": "Listed as ended; its page has no sentence saying that it was cancelled. The list also calls a show ended after a year without renewal news."
+    },
+    "premise_from": {
+      "tag": "calculated",
+      "method": "Recorded by scripts/roster/apple/fetch.py while copying the text."
+    },
+    "premise_words": {
+      "tag": "calculated",
+      "method": "Recorded by scripts/roster/apple/fetch.py while copying the text."
     },
     "genres": {
       "tag": "fact",

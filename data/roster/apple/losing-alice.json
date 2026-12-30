@@ -2,7 +2,8 @@
   "id": "losing-alice",
   "title": "Losing Alice",
   "platform": "Apple TV",
-  "first_release": "2021-01-22",
+  "first_release": "2021-01",
+  "premiere": "2021-01-22",
   "seasons": 1,
   "episodes": 8,
   "status": "Ended 2021-01-22",
@@ -15,14 +16,13 @@
   "related": null,
   "wikipedia_url": "https://en.wikipedia.org/wiki/Losing_Alice",
   "list_section": "Ended programming / Co-productions",
+  "animated": false,
+  "non_english": true,
   "partner": "Hot",
   "language": "Hebrew",
   "premise_text": "The series follows Alice Ginor (Ayelet Zurer), a 48-year-old esteemed filmmaker who feels stuck professionally, old externally, no longer relevant and tired in the face of the endless energy of her three daughters, whom she raises together with David (Gal Toren), a successful and coveted actor. One day, in a chance meeting on the train, Alice meets Sophie (Lihi Kornowski), a promising young femme fatale screenwriter in her 20s, who introduces herself as a fan of Alice and dreams that Alice will direct the script she wrote. Sophie's talent, youth and erupting sexuality arouse Alice, who develops an obsession with her and puts her into her professional, family and sexual life. In what appears to be a conscious choice, Alice is drawn into Sophie's dark and destructive world, and as the plot progresses and twists it is no longer clear who has penetrated whose life, who takes and who gives, and who will lead whom to the fatal end.",
-  "premise_from": {
-    "kind": "section",
-    "section": "Plot",
-    "words": 159
-  },
+  "premise_from": "section: Plot",
+  "premise_words": 159,
   "lead_premise_text": "The series follows a 48-year-old film director, Alice, whose career has slowed down while raising her three daughters, until she meets a young screenwriter, Sophie, with whom she quickly becomes obsessed.",
   "cast_names": [
     "Ayelet Zurer",
@@ -55,6 +55,21 @@
       "date": "2026-12-30"
     },
     "first_release": {
+      "tag": "fact",
+      "source": "https://en.wikipedia.org/w/index.php?oldid=1393246164",
+      "date": "2026-12-30"
+    },
+    "premiere": {
+      "tag": "fact",
+      "source": "https://en.wikipedia.org/w/index.php?oldid=1393246164",
+      "date": "2026-12-30"
+    },
+    "animated": {
+      "tag": "fact",
+      "source": "https://en.wikipedia.org/w/index.php?oldid=1393246164",
+      "date": "2026-12-30"
+    },
+    "non_english": {
       "tag": "fact",
       "source": "https://en.wikipedia.org/w/index.php?oldid=1393246164",
       "date": "2026-12-30"
@@ -99,6 +114,14 @@
       "tag": "fact",
       "source": "https://en.wikipedia.org/w/index.php?oldid=1393246164",
       "date": "2026-12-30"
+    },
+    "premise_from": {
+      "tag": "calculated",
+      "method": "Recorded by scripts/roster/apple/fetch.py while copying the text."
+    },
+    "premise_words": {
+      "tag": "calculated",
+      "method": "Recorded by scripts/roster/apple/fetch.py while copying the text."
     },
     "genres": {
       "tag": "fact",

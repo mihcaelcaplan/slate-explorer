@@ -2,7 +2,8 @@
   "id": "the-shrink-next-door",
   "title": "The Shrink Next Door",
   "platform": "Apple TV",
-  "first_release": "2021-11-12",
+  "first_release": "2021-11",
+  "premiere": "2021-11-12",
   "seasons": 1,
   "episodes": 8,
   "status": "Miniseries, ended 2021-12-17",
@@ -16,12 +17,11 @@
   "related": null,
   "wikipedia_url": "https://en.wikipedia.org/wiki/The_Shrink_Next_Door_(miniseries)",
   "list_section": "Ended programming / Drama",
+  "animated": false,
+  "non_english": false,
   "premise_text": "Psychiatrist Dr. Ike Herschkopf inserts himself into the life of one of his patients, Marty Markowitz.",
-  "premise_from": {
-    "kind": "section",
-    "section": "Premise",
-    "words": 16
-  },
+  "premise_from": "section: Premise",
+  "premise_words": 16,
   "lead_premise_text": "The podcast and TV series are both based on the real life story of psychologist Isaac Herschkopf, who in 2021 was determined by New York's Department of Health to have violated \"minimal acceptable standards of care in the psychotherapeutic relationship\".",
   "cast_names": [],
   "leaks": [],
@@ -48,6 +48,21 @@
       "date": "2026-12-30"
     },
     "first_release": {
+      "tag": "fact",
+      "source": "https://en.wikipedia.org/w/index.php?oldid=1393246164",
+      "date": "2026-12-30"
+    },
+    "premiere": {
+      "tag": "fact",
+      "source": "https://en.wikipedia.org/w/index.php?oldid=1393246164",
+      "date": "2026-12-30"
+    },
+    "animated": {
+      "tag": "fact",
+      "source": "https://en.wikipedia.org/w/index.php?oldid=1393246164",
+      "date": "2026-12-30"
+    },
+    "non_english": {
       "tag": "fact",
       "source": "https://en.wikipedia.org/w/index.php?oldid=1393246164",
       "date": "2026-12-30"
@@ -82,6 +97,14 @@
       "tag": "fact",
       "source": "https://en.wikipedia.org/w/index.php?oldid=1393246164",
       "date": "2026-12-30"
+    },
+    "premise_from": {
+      "tag": "calculated",
+      "method": "Recorded by scripts/roster/apple/fetch.py while copying the text."
+    },
+    "premise_words": {
+      "tag": "calculated",
+      "method": "Recorded by scripts/roster/apple/fetch.py while copying the text."
     },
     "genres": {
       "tag": "fact",

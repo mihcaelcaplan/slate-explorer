@@ -2,7 +2,8 @@
   "id": "before",
   "title": "Before",
   "platform": "Apple TV",
-  "first_release": "2024-10-25",
+  "first_release": "2024-10",
+  "premiere": "2024-10-25",
   "seasons": 1,
   "episodes": 10,
   "status": "Miniseries, ended 2024-12-20",
@@ -17,12 +18,11 @@
   "related": null,
   "wikipedia_url": "https://en.wikipedia.org/wiki/Before_(TV_series)",
   "list_section": "Ended programming / Drama",
+  "animated": false,
+  "non_english": false,
   "premise_text": "A recently widowed child psychiatrist named Eli meets with his next patient, Noah, who mysteriously shows up at his house and appears to know things about him. The child appears to have psychotic episodes that result in harm to himself or others, but the psychiatrist senses something in these episodes that appear to point to a \"source\" which the psychiatrist appears to relate to.",
-  "premise_from": {
-    "kind": "section",
-    "section": "Premise",
-    "words": 64
-  },
+  "premise_from": "section: Premise",
+  "premise_words": 64,
   "lead_premise_text": null,
   "cast_names": [],
   "leaks": [
@@ -51,6 +51,21 @@
       "date": "2026-12-30"
     },
     "first_release": {
+      "tag": "fact",
+      "source": "https://en.wikipedia.org/w/index.php?oldid=1393246164",
+      "date": "2026-12-30"
+    },
+    "premiere": {
+      "tag": "fact",
+      "source": "https://en.wikipedia.org/w/index.php?oldid=1393246164",
+      "date": "2026-12-30"
+    },
+    "animated": {
+      "tag": "fact",
+      "source": "https://en.wikipedia.org/w/index.php?oldid=1393246164",
+      "date": "2026-12-30"
+    },
+    "non_english": {
       "tag": "fact",
       "source": "https://en.wikipedia.org/w/index.php?oldid=1393246164",
       "date": "2026-12-30"
@@ -85,6 +100,14 @@
       "tag": "fact",
       "source": "https://en.wikipedia.org/w/index.php?oldid=1393246164",
       "date": "2026-12-30"
+    },
+    "premise_from": {
+      "tag": "calculated",
+      "method": "Recorded by scripts/roster/apple/fetch.py while copying the text."
+    },
+    "premise_words": {
+      "tag": "calculated",
+      "method": "Recorded by scripts/roster/apple/fetch.py while copying the text."
     },
     "genres": {
       "tag": "fact",

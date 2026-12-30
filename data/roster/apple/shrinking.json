@@ -2,7 +2,8 @@
   "id": "shrinking",
   "title": "Shrinking",
   "platform": "Apple TV",
-  "first_release": "2023-01-27",
+  "first_release": "2023-01",
+  "premiere": "2023-01-27",
   "seasons": 3,
   "episodes": 33,
   "status": "Renewed",
@@ -15,12 +16,11 @@
   "related": null,
   "wikipedia_url": "https://en.wikipedia.org/wiki/Shrinking",
   "list_section": "Current programming / Comedy",
+  "animated": false,
+  "non_english": false,
   "premise_text": "A therapist, Jimmy Laird, dealing with severe grief after his wife's death, begins to breach ethical barriers by telling his patients what he really thinks, resulting in massive changes to his and their lives.",
-  "premise_from": {
-    "kind": "section",
-    "section": "Premise",
-    "words": 34
-  },
+  "premise_from": "section: Premise",
+  "premise_words": 34,
   "lead_premise_text": "The series stars Segel as a grieving therapist who decides to become drastically more involved in his patients' lives.",
   "cast_names": [],
   "leaks": [],
@@ -47,6 +47,21 @@
       "date": "2026-12-30"
     },
     "first_release": {
+      "tag": "fact",
+      "source": "https://en.wikipedia.org/w/index.php?oldid=1393246164",
+      "date": "2026-12-30"
+    },
+    "premiere": {
+      "tag": "fact",
+      "source": "https://en.wikipedia.org/w/index.php?oldid=1393246164",
+      "date": "2026-12-30"
+    },
+    "animated": {
+      "tag": "fact",
+      "source": "https://en.wikipedia.org/w/index.php?oldid=1393246164",
+      "date": "2026-12-30"
+    },
+    "non_english": {
       "tag": "fact",
       "source": "https://en.wikipedia.org/w/index.php?oldid=1393246164",
       "date": "2026-12-30"
@@ -80,6 +95,14 @@
       "tag": "fact",
       "source": "https://en.wikipedia.org/w/index.php?oldid=1393246164",
       "date": "2026-12-30"
+    },
+    "premise_from": {
+      "tag": "calculated",
+      "method": "Recorded by scripts/roster/apple/fetch.py while copying the text."
+    },
+    "premise_words": {
+      "tag": "calculated",
+      "method": "Recorded by scripts/roster/apple/fetch.py while copying the text."
     },
     "genres": {
       "tag": "fact",

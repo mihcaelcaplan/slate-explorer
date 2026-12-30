@@ -2,7 +2,8 @@
   "id": "wecrashed",
   "title": "WeCrashed",
   "platform": "Apple TV",
-  "first_release": "2022-03-18",
+  "first_release": "2022-03",
+  "premiere": "2022-03-18",
   "seasons": 1,
   "episodes": 8,
   "status": "Miniseries, ended 2022-04-22",
@@ -16,12 +17,11 @@
   "related": null,
   "wikipedia_url": "https://en.wikipedia.org/wiki/WeCrashed",
   "list_section": "Ended programming / Drama",
+  "animated": false,
+  "non_english": false,
   "premise_text": "Based on the podcast WeCrashed: The Rise and Fall of WeWork by Wondery, it stars Jared Leto and Anne Hathaway as Adam and Rebekah Neumann, the married couple at the heart of WeWork, a coworking space company which claimed a valuation of $47 billion (in an internally produced prospectus) in 2019, before crashing as a result of financial revelations.",
-  "premise_from": {
-    "kind": "lead",
-    "section": null,
-    "words": 59
-  },
+  "premise_from": "lead",
+  "premise_words": 59,
   "lead_premise_text": "Based on the podcast WeCrashed: The Rise and Fall of WeWork by Wondery, it stars Jared Leto and Anne Hathaway as Adam and Rebekah Neumann, the married couple at the heart of WeWork, a coworking space company which claimed a valuation of $47 billion (in an internally produced prospectus) in 2019, before crashing as a result of financial revelations.",
   "cast_names": [
     "Jared Leto",
@@ -58,6 +58,21 @@
       "source": "https://en.wikipedia.org/w/index.php?oldid=1393246164",
       "date": "2026-12-30"
     },
+    "premiere": {
+      "tag": "fact",
+      "source": "https://en.wikipedia.org/w/index.php?oldid=1393246164",
+      "date": "2026-12-30"
+    },
+    "animated": {
+      "tag": "fact",
+      "source": "https://en.wikipedia.org/w/index.php?oldid=1393246164",
+      "date": "2026-12-30"
+    },
+    "non_english": {
+      "tag": "fact",
+      "source": "https://en.wikipedia.org/w/index.php?oldid=1393246164",
+      "date": "2026-12-30"
+    },
     "seasons": {
       "tag": "fact",
       "source": "https://en.wikipedia.org/w/index.php?oldid=1393246164",
@@ -88,6 +103,14 @@
       "tag": "fact",
       "source": "https://en.wikipedia.org/w/index.php?oldid=1393246164",
       "date": "2026-12-30"
+    },
+    "premise_from": {
+      "tag": "calculated",
+      "method": "Recorded by scripts/roster/apple/fetch.py while copying the text."
+    },
+    "premise_words": {
+      "tag": "calculated",
+      "method": "Recorded by scripts/roster/apple/fetch.py while copying the text."
     },
     "genres": {
       "tag": "fact",

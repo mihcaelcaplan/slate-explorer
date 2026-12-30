@@ -2,7 +2,8 @@
   "id": "presumed-innocent",
   "title": "Presumed Innocent",
   "platform": "Apple TV",
-  "first_release": "2024-06-12",
+  "first_release": "2024-06",
+  "premiere": "2024-06-12",
   "seasons": 1,
   "episodes": 8,
   "status": "Season 2 due to premiere on February 19, 2027",
@@ -16,12 +17,11 @@
   "related": null,
   "wikipedia_url": "https://en.wikipedia.org/wiki/Presumed_Innocent_(TV_series)",
   "list_section": "Current programming / Drama",
+  "animated": false,
+  "non_english": false,
   "premise_text": "The first season follows a prosecutor, who became the prime suspect in the murder of his colleague with whom he was having an affair.\n\nThe second season is about a defense attorney, who faces off against her district attorney husband in a murder case that threatens their career and marriage.",
-  "premise_from": {
-    "kind": "section",
-    "section": "Premise",
-    "words": 50
-  },
+  "premise_from": "section: Premise",
+  "premise_words": 50,
   "lead_premise_text": null,
   "cast_names": [],
   "leaks": [
@@ -50,6 +50,21 @@
       "date": "2026-12-30"
     },
     "first_release": {
+      "tag": "fact",
+      "source": "https://en.wikipedia.org/w/index.php?oldid=1393246164",
+      "date": "2026-12-30"
+    },
+    "premiere": {
+      "tag": "fact",
+      "source": "https://en.wikipedia.org/w/index.php?oldid=1393246164",
+      "date": "2026-12-30"
+    },
+    "animated": {
+      "tag": "fact",
+      "source": "https://en.wikipedia.org/w/index.php?oldid=1393246164",
+      "date": "2026-12-30"
+    },
+    "non_english": {
       "tag": "fact",
       "source": "https://en.wikipedia.org/w/index.php?oldid=1393246164",
       "date": "2026-12-30"
@@ -83,6 +98,14 @@
       "tag": "fact",
       "source": "https://en.wikipedia.org/w/index.php?oldid=1393246164",
       "date": "2026-12-30"
+    },
+    "premise_from": {
+      "tag": "calculated",
+      "method": "Recorded by scripts/roster/apple/fetch.py while copying the text."
+    },
+    "premise_words": {
+      "tag": "calculated",
+      "method": "Recorded by scripts/roster/apple/fetch.py while copying the text."
     },
     "genres": {
       "tag": "fact",

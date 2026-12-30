@@ -2,7 +2,8 @@
   "id": "the-morning-show",
   "title": "The Morning Show",
   "platform": "Apple TV",
-  "first_release": "2019-11-01",
+  "first_release": "2019-11",
+  "premiere": "2019-11-01",
   "seasons": 4,
   "episodes": 40,
   "status": "Final season due to premiere on March 31, 2027",
@@ -17,12 +18,11 @@
   "related": null,
   "wikipedia_url": "https://en.wikipedia.org/wiki/The_Morning_Show_(American_TV_series)",
   "list_section": "Current programming / Drama",
+  "animated": false,
+  "non_english": false,
   "premise_text": "Alex Levy co-anchors The Morning Show (TMS), a popular morning news program broadcast from Manhattan on the UBA network, which has excellent viewership ratings and is perceived to have changed the face of American television.\n\nIn the first season, after her on-air partner of 15 years, Mitch Kessler, is fired amid a sexual misconduct scandal, Alex fights to retain her job as a top news anchor while paired with a new partner, Bradley Jackson, a field reporter whose series of impulsive decisions increasingly threatens the network.\n\nIn the second season, the network CEO attempts to convince Alex to return to TMS as the COVID-19 pandemic engulfs the United States and the show itself. Meanwhile, Bradley deals with an identity crisis.\n\nIn the third season, the network struggles for viewers for its subscription service and contemplates a takeover by tech titan Paul Marks.\n\nIn the fourth season, the newly merged UBN attempts to further its ambitions, while Bradley investigates a cover-up at the hands of the former UBA.",
-  "premise_from": {
-    "kind": "section",
-    "section": "Premise",
-    "words": 167
-  },
+  "premise_from": "section: Premise",
+  "premise_words": 167,
   "lead_premise_text": "The show examines the characters and culture behind a network broadcast morning news program. Subsequent seasons focus on other political topics and current events, including the COVID-19 pandemic, racial inequality, the Capitol insurrection, and the Russian invasion of Ukraine.",
   "cast_names": [],
   "leaks": [
@@ -57,6 +57,21 @@
       "source": "https://en.wikipedia.org/w/index.php?oldid=1393246164",
       "date": "2026-12-30"
     },
+    "premiere": {
+      "tag": "fact",
+      "source": "https://en.wikipedia.org/w/index.php?oldid=1393246164",
+      "date": "2026-12-30"
+    },
+    "animated": {
+      "tag": "fact",
+      "source": "https://en.wikipedia.org/w/index.php?oldid=1393246164",
+      "date": "2026-12-30"
+    },
+    "non_english": {
+      "tag": "fact",
+      "source": "https://en.wikipedia.org/w/index.php?oldid=1393246164",
+      "date": "2026-12-30"
+    },
     "seasons": {
       "tag": "fact",
       "source": "https://en.wikipedia.org/w/index.php?oldid=1393246164",
@@ -86,6 +101,14 @@
       "tag": "fact",
       "source": "https://en.wikipedia.org/w/index.php?oldid=1393246164",
       "date": "2026-12-30"
+    },
+    "premise_from": {
+      "tag": "calculated",
+      "method": "Recorded by scripts/roster/apple/fetch.py while copying the text."
+    },
+    "premise_words": {
+      "tag": "calculated",
+      "method": "Recorded by scripts/roster/apple/fetch.py while copying the text."
     },
     "genres": {
       "tag": "fact",

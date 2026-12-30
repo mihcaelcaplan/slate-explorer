@@ -2,7 +2,8 @@
   "id": "silo",
   "title": "Silo",
   "platform": "Apple TV",
-  "first_release": "2023-05-05",
+  "first_release": "2023-05",
+  "premiere": "2023-05-05",
   "seasons": 3,
   "episodes": 30,
   "status": "Final season due to premiere on July 9, 2027",
@@ -17,12 +18,11 @@
   "related": null,
   "wikipedia_url": "https://en.wikipedia.org/wiki/Silo_(TV_series)",
   "list_section": "Current programming / Drama",
+  "animated": false,
+  "non_english": false,
   "premise_text": "In a dystopian future where a community exists in a giant silo extending 144 levels underground, 10,000 people live in a society bound by regulations they believe are meant to protect them.",
-  "premise_from": {
-    "kind": "section",
-    "section": "Premise",
-    "words": 32
-  },
+  "premise_from": "section: Premise",
+  "premise_words": 32,
   "lead_premise_text": "Set in a dystopian future where a community exists in a giant underground silo comprising 144 levels, it stars Rebecca Ferguson as Juliette Nichols, an engineer who becomes embroiled in the mysteries of its past and present.",
   "cast_names": [],
   "leaks": [],
@@ -49,6 +49,21 @@
       "date": "2026-12-30"
     },
     "first_release": {
+      "tag": "fact",
+      "source": "https://en.wikipedia.org/w/index.php?oldid=1393246164",
+      "date": "2026-12-30"
+    },
+    "premiere": {
+      "tag": "fact",
+      "source": "https://en.wikipedia.org/w/index.php?oldid=1393246164",
+      "date": "2026-12-30"
+    },
+    "animated": {
+      "tag": "fact",
+      "source": "https://en.wikipedia.org/w/index.php?oldid=1393246164",
+      "date": "2026-12-30"
+    },
+    "non_english": {
       "tag": "fact",
       "source": "https://en.wikipedia.org/w/index.php?oldid=1393246164",
       "date": "2026-12-30"
@@ -82,6 +97,14 @@
       "tag": "fact",
       "source": "https://en.wikipedia.org/w/index.php?oldid=1393246164",
       "date": "2026-12-30"
+    },
+    "premise_from": {
+      "tag": "calculated",
+      "method": "Recorded by scripts/roster/apple/fetch.py while copying the text."
+    },
+    "premise_words": {
+      "tag": "calculated",
+      "method": "Recorded by scripts/roster/apple/fetch.py while copying the text."
     },
     "genres": {
       "tag": "fact",

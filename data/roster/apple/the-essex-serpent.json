@@ -2,7 +2,8 @@
   "id": "the-essex-serpent",
   "title": "The Essex Serpent",
   "platform": "Apple TV",
-  "first_release": "2022-05-13",
+  "first_release": "2022-05",
+  "premiere": "2022-05-13",
   "seasons": 1,
   "episodes": 6,
   "status": "Miniseries, ended 2022-06-10",
@@ -15,12 +16,11 @@
   "related": null,
   "wikipedia_url": "https://en.wikipedia.org/wiki/The_Essex_Serpent_(TV_series)",
   "list_section": "Ended programming / Drama",
+  "animated": false,
+  "non_english": false,
   "premise_text": "The Essex Serpent follows London widow Cora Seaborne (Claire Danes) who moves to Essex to investigate reports of a mythical serpent. She forms a surprising bond of science and scepticism with the local parson (Tom Hiddleston). When tragedy strikes, locals accuse her of attracting the creature.",
-  "premise_from": {
-    "kind": "section",
-    "section": "Premise",
-    "words": 46
-  },
+  "premise_from": "section: Premise",
+  "premise_words": 46,
   "lead_premise_text": null,
   "cast_names": [
     "Claire Danes",
@@ -50,6 +50,21 @@
       "date": "2026-12-30"
     },
     "first_release": {
+      "tag": "fact",
+      "source": "https://en.wikipedia.org/w/index.php?oldid=1393246164",
+      "date": "2026-12-30"
+    },
+    "premiere": {
+      "tag": "fact",
+      "source": "https://en.wikipedia.org/w/index.php?oldid=1393246164",
+      "date": "2026-12-30"
+    },
+    "animated": {
+      "tag": "fact",
+      "source": "https://en.wikipedia.org/w/index.php?oldid=1393246164",
+      "date": "2026-12-30"
+    },
+    "non_english": {
       "tag": "fact",
       "source": "https://en.wikipedia.org/w/index.php?oldid=1393246164",
       "date": "2026-12-30"
@@ -84,6 +99,14 @@
       "tag": "fact",
       "source": "https://en.wikipedia.org/w/index.php?oldid=1393246164",
       "date": "2026-12-30"
+    },
+    "premise_from": {
+      "tag": "calculated",
+      "method": "Recorded by scripts/roster/apple/fetch.py while copying the text."
+    },
+    "premise_words": {
+      "tag": "calculated",
+      "method": "Recorded by scripts/roster/apple/fetch.py while copying the text."
     },
     "genres": {
       "tag": "fact",

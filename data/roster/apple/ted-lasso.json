@@ -2,7 +2,8 @@
   "id": "ted-lasso",
   "title": "Ted Lasso",
   "platform": "Apple TV",
-  "first_release": "2020-08-14",
+  "first_release": "2020-08",
+  "premiere": "2020-08-14",
   "seasons": 4,
   "episodes": 44,
   "status": "Renewed",
@@ -15,12 +16,11 @@
   "related": null,
   "wikipedia_url": "https://en.wikipedia.org/wiki/Ted_Lasso",
   "list_section": "Current programming / Comedy",
+  "animated": false,
+  "non_english": false,
   "premise_text": "Ted Lasso, an American college football coach, is unexpectedly recruited to coach a fictional English Premier League soccer team, A.F.C. Richmond, despite having no experience coaching soccer. The team's owner, Rebecca Welton, gained ownership of the team in a divorce from her unfaithful ex-husband, Rupert. She has hired Lasso, secretly hoping he will cause the team's downfall and devastate Rupert, who cared more about AFC Richmond than anything else. However, Ted's charm, personality, and humor begin to win over Rebecca, the team, and those who had been skeptical about his appointment.",
-  "premise_from": {
-    "kind": "section",
-    "section": "Premise",
-    "words": 91
-  },
+  "premise_from": "section: Premise",
+  "premise_words": 91,
   "lead_premise_text": "The show follows Ted Lasso, an American college football coach who is hired to coach an English football team, A.F.C.",
   "cast_names": [],
   "leaks": [],
@@ -47,6 +47,21 @@
       "date": "2026-12-30"
     },
     "first_release": {
+      "tag": "fact",
+      "source": "https://en.wikipedia.org/w/index.php?oldid=1393246164",
+      "date": "2026-12-30"
+    },
+    "premiere": {
+      "tag": "fact",
+      "source": "https://en.wikipedia.org/w/index.php?oldid=1393246164",
+      "date": "2026-12-30"
+    },
+    "animated": {
+      "tag": "fact",
+      "source": "https://en.wikipedia.org/w/index.php?oldid=1393246164",
+      "date": "2026-12-30"
+    },
+    "non_english": {
       "tag": "fact",
       "source": "https://en.wikipedia.org/w/index.php?oldid=1393246164",
       "date": "2026-12-30"
@@ -80,6 +95,14 @@
       "tag": "fact",
       "source": "https://en.wikipedia.org/w/index.php?oldid=1393246164",
       "date": "2026-12-30"
+    },
+    "premise_from": {
+      "tag": "calculated",
+      "method": "Recorded by scripts/roster/apple/fetch.py while copying the text."
+    },
+    "premise_words": {
+      "tag": "calculated",
+      "method": "Recorded by scripts/roster/apple/fetch.py while copying the text."
     },
     "genres": {
       "tag": "fact",

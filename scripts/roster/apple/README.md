@@ -9,9 +9,12 @@ scripted, co-productions (with `partner`), adult animation, running or ended.
 out is in `excluded.json` with the section it stood in.
 
 **`premise_text` is Wikipedia's wording, never ours.** One rule for every page:
-1. The Premise, Plot, Synopsis, Overview, Story or Summary section, up to its first sub-heading. `premise_from.kind` is `section`.
-2. If there is none, the sentences of the lead that say what the show is about, picked by a fixed word rule. `kind` is `lead`.
+1. The Premise, Plot, Synopsis, Overview, Story or Summary section, up to its first sub-heading. `premise_from` is `section: <heading>`.
+2. If there is none, the sentences of the lead that say what the show is about, picked by a fixed word rule. `premise_from` is `lead`.
 3. If there is neither, or no page, it is `null`.
+
+Fields shared with `data/roster/hbo` have the same names and shapes: `first_release` (YYYY-MM), `premise_from`,
+`premise_words`, `animated`, `non_english`. `premiere` keeps the exact day.
 
 **`lead_premise_text`** applies rule 2 to every page. Use it when all texts should come from the same place: sections
 run from one sentence to several hundred words, so length and level of detail differ between shows.

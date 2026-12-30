@@ -2,7 +2,8 @@
   "id": "the-big-cigar",
   "title": "The Big Cigar",
   "platform": "Apple TV",
-  "first_release": "2024-05-17",
+  "first_release": "2024-05",
+  "premiere": "2024-05-17",
   "seasons": 1,
   "episodes": 6,
   "status": "Miniseries, ended 2024-06-14",
@@ -16,12 +17,11 @@
   "related": null,
   "wikipedia_url": "https://en.wikipedia.org/wiki/The_Big_Cigar",
   "list_section": "Ended programming / Drama",
+  "animated": false,
+  "non_english": false,
   "premise_text": "Set in 1974, the series chronicles the manhunt for Huey P. Newton, the founder of the Black Panther Party, who seeks the help of film producer Bert Schneider as he tries to escape to Cuba.",
-  "premise_from": {
-    "kind": "section",
-    "section": "Premise",
-    "words": 35
-  },
+  "premise_from": "section: Premise",
+  "premise_words": 35,
   "lead_premise_text": "Following the events of the Black Panther Party in 1970s, the series is about party founder Huey P.",
   "cast_names": [],
   "leaks": [
@@ -50,6 +50,21 @@
       "date": "2026-12-30"
     },
     "first_release": {
+      "tag": "fact",
+      "source": "https://en.wikipedia.org/w/index.php?oldid=1393246164",
+      "date": "2026-12-30"
+    },
+    "premiere": {
+      "tag": "fact",
+      "source": "https://en.wikipedia.org/w/index.php?oldid=1393246164",
+      "date": "2026-12-30"
+    },
+    "animated": {
+      "tag": "fact",
+      "source": "https://en.wikipedia.org/w/index.php?oldid=1393246164",
+      "date": "2026-12-30"
+    },
+    "non_english": {
       "tag": "fact",
       "source": "https://en.wikipedia.org/w/index.php?oldid=1393246164",
       "date": "2026-12-30"
@@ -84,6 +99,14 @@
       "tag": "fact",
       "source": "https://en.wikipedia.org/w/index.php?oldid=1393246164",
       "date": "2026-12-30"
+    },
+    "premise_from": {
+      "tag": "calculated",
+      "method": "Recorded by scripts/roster/apple/fetch.py while copying the text."
+    },
+    "premise_words": {
+      "tag": "calculated",
+      "method": "Recorded by scripts/roster/apple/fetch.py while copying the text."
     },
     "genres": {
       "tag": "fact",

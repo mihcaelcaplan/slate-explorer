@@ -2,7 +2,8 @@
   "id": "down-cemetery-road",
   "title": "Down Cemetery Road",
   "platform": "Apple TV",
-  "first_release": "2025-10-29",
+  "first_release": "2025-10",
+  "premiere": "2025-10-29",
   "seasons": 1,
   "episodes": 8,
   "status": "Renewed",
@@ -15,12 +16,11 @@
   "related": null,
   "wikipedia_url": "https://en.wikipedia.org/wiki/Down_Cemetery_Road",
   "list_section": "Current programming / Drama",
+  "animated": false,
+  "non_english": false,
   "premise_text": "The show involves a woman who hires a private investigator after an explosion occurs and a girl goes missing on the same night in a quiet suburb of Oxford.",
-  "premise_from": {
-    "kind": "lead",
-    "section": null,
-    "words": 29
-  },
+  "premise_from": "lead",
+  "premise_words": 29,
   "lead_premise_text": "The show involves a woman who hires a private investigator after an explosion occurs and a girl goes missing on the same night in a quiet suburb of Oxford.",
   "cast_names": [],
   "leaks": [],
@@ -47,6 +47,21 @@
       "date": "2026-12-30"
     },
     "first_release": {
+      "tag": "fact",
+      "source": "https://en.wikipedia.org/w/index.php?oldid=1393246164",
+      "date": "2026-12-30"
+    },
+    "premiere": {
+      "tag": "fact",
+      "source": "https://en.wikipedia.org/w/index.php?oldid=1393246164",
+      "date": "2026-12-30"
+    },
+    "animated": {
+      "tag": "fact",
+      "source": "https://en.wikipedia.org/w/index.php?oldid=1393246164",
+      "date": "2026-12-30"
+    },
+    "non_english": {
       "tag": "fact",
       "source": "https://en.wikipedia.org/w/index.php?oldid=1393246164",
       "date": "2026-12-30"
@@ -80,6 +95,14 @@
       "tag": "fact",
       "source": "https://en.wikipedia.org/w/index.php?oldid=1393246164",
       "date": "2026-12-30"
+    },
+    "premise_from": {
+      "tag": "calculated",
+      "method": "Recorded by scripts/roster/apple/fetch.py while copying the text."
+    },
+    "premise_words": {
+      "tag": "calculated",
+      "method": "Recorded by scripts/roster/apple/fetch.py while copying the text."
     },
     "genres": {
       "tag": "fact",

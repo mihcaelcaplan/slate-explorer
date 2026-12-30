@@ -2,7 +2,8 @@
   "id": "monarch-legacy-of-monsters",
   "title": "Monarch: Legacy of Monsters",
   "platform": "Apple TV",
-  "first_release": "2023-11-17",
+  "first_release": "2023-11",
+  "premiere": "2023-11-17",
   "seasons": 2,
   "episodes": 20,
   "status": "Pending",
@@ -18,12 +19,11 @@
   "related": null,
   "wikipedia_url": "https://en.wikipedia.org/wiki/Monarch:_Legacy_of_Monsters",
   "list_section": "Current programming / Drama",
+  "animated": false,
+  "non_english": false,
   "premise_text": "In 2015, one year after the re-emergence of Godzilla, half-siblings Cate and Kentaro Randa investigate their missing father Hiroshi's connection to Monarch, the covert organization monitoring giant monsters known as Titans or MUTOs (\"Massive Unidentified Terrestrial Organisms\"). Two generations earlier, Bill Randa and Keiko Miura are scientists involved with the early development of Monarch. Former Army officer Lee Shaw becomes a close ally to the Randa family across both time periods.",
-  "premise_from": {
-    "kind": "section",
-    "section": "Premise",
-    "words": 71
-  },
+  "premise_from": "section: Premise",
+  "premise_words": 71,
   "lead_premise_text": "Following the events of Godzilla (2014), the series follows members of the Monarch organization as they encounter Godzilla and other monsters called Titans, across a half century.",
   "cast_names": [],
   "leaks": [],
@@ -50,6 +50,21 @@
       "date": "2026-12-30"
     },
     "first_release": {
+      "tag": "fact",
+      "source": "https://en.wikipedia.org/w/index.php?oldid=1393246164",
+      "date": "2026-12-30"
+    },
+    "premiere": {
+      "tag": "fact",
+      "source": "https://en.wikipedia.org/w/index.php?oldid=1393246164",
+      "date": "2026-12-30"
+    },
+    "animated": {
+      "tag": "fact",
+      "source": "https://en.wikipedia.org/w/index.php?oldid=1393246164",
+      "date": "2026-12-30"
+    },
+    "non_english": {
       "tag": "fact",
       "source": "https://en.wikipedia.org/w/index.php?oldid=1393246164",
       "date": "2026-12-30"
@@ -83,6 +98,14 @@
       "tag": "fact",
       "source": "https://en.wikipedia.org/w/index.php?oldid=1393246164",
       "date": "2026-12-30"
+    },
+    "premise_from": {
+      "tag": "calculated",
+      "method": "Recorded by scripts/roster/apple/fetch.py while copying the text."
+    },
+    "premise_words": {
+      "tag": "calculated",
+      "method": "Recorded by scripts/roster/apple/fetch.py while copying the text."
     },
     "genres": {
       "tag": "fact",

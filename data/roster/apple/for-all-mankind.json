@@ -2,7 +2,8 @@
   "id": "for-all-mankind",
   "title": "For All Mankind",
   "platform": "Apple TV",
-  "first_release": "2019-11-01",
+  "first_release": "2019-11",
+  "premiere": "2019-11-01",
   "seasons": 5,
   "episodes": 50,
   "status": "Renewed for final season",
@@ -17,12 +18,11 @@
   "related": "Star City",
   "wikipedia_url": "https://en.wikipedia.org/wiki/For_All_Mankind_(TV_series)",
   "list_section": "Current programming / Drama",
+  "animated": false,
+  "non_english": false,
   "premise_text": "In an alternate timeline in 1969, Soviet cosmonaut Alexei Leonov becomes the first human to land on the Moon. This outcome devastates morale at NASA but also catalyzes a U.S. effort to catch up. With the Soviet Union emphasizing equality by including a woman in subsequent landings, the United States is forced to match pace, equally training women and ethnic minorities (who were largely excluded from the initial decades of U.S. space exploration).\n\nPushed by higher competition, the Soviet and other blocs favor more competent leaders, modernizing earlier and on more rational ground. With sustained investments in technology, a broad, sustained, and global technological race takes place, with a wide range of dramatic civilian effects, such as early civil rights, electric vehicles, civilian fusion power, controlled CO2 production, and no climate crisis. Each subsequent season takes place about a decade later, with season two taking place in the 1980s, season three taking place in the 1990s, season four taking place in the 2000s, and season five taking place in the 2010s.\n\nRonald D. Moore explained how historical reality had been different from the series: \"Sergei Korolev was the father of the Soviet space program; in our reality, he died during an operation in Moscow (in 1966)... And after that point, their Moon program really never pulled together.... Our point of divergence was that Korolev lives,... and he made their Moon landing happen.\"",
-  "premise_from": {
-    "kind": "section",
-    "section": "Premise",
-    "words": 232
-  },
+  "premise_from": "section: Premise",
+  "premise_words": 232,
   "lead_premise_text": "The series dramatizes an alternate history depicting \"what would have happened if the global space race had never ended\" after the Soviet Union succeeds in the first crewed Moon landing ahead of the United States.",
   "cast_names": [],
   "leaks": [
@@ -56,6 +56,21 @@
       "source": "https://en.wikipedia.org/w/index.php?oldid=1393246164",
       "date": "2026-12-30"
     },
+    "premiere": {
+      "tag": "fact",
+      "source": "https://en.wikipedia.org/w/index.php?oldid=1393246164",
+      "date": "2026-12-30"
+    },
+    "animated": {
+      "tag": "fact",
+      "source": "https://en.wikipedia.org/w/index.php?oldid=1393246164",
+      "date": "2026-12-30"
+    },
+    "non_english": {
+      "tag": "fact",
+      "source": "https://en.wikipedia.org/w/index.php?oldid=1393246164",
+      "date": "2026-12-30"
+    },
     "seasons": {
       "tag": "fact",
       "source": "https://en.wikipedia.org/w/index.php?oldid=1393246164",
@@ -85,6 +100,14 @@
       "tag": "fact",
       "source": "https://en.wikipedia.org/w/index.php?oldid=1393246164",
       "date": "2026-12-30"
+    },
+    "premise_from": {
+      "tag": "calculated",
+      "method": "Recorded by scripts/roster/apple/fetch.py while copying the text."
+    },
+    "premise_words": {
+      "tag": "calculated",
+      "method": "Recorded by scripts/roster/apple/fetch.py while copying the text."
     },
     "genres": {
       "tag": "fact",

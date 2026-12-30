@@ -2,7 +2,8 @@
   "id": "the-hunt",
   "title": "The Hunt",
   "platform": "Apple TV",
-  "first_release": "2026-03-04",
+  "first_release": "2026-03",
+  "premiere": "2026-03-04",
   "seasons": 1,
   "episodes": 6,
   "status": "Pending",
@@ -15,13 +16,12 @@
   "related": null,
   "wikipedia_url": "https://en.wikipedia.org/wiki/The_Hunt_(2026_TV_series)",
   "list_section": "Current programming / Non-English language scripted",
+  "animated": false,
+  "non_english": true,
   "language": "French",
   "premise_text": "Franck and his longtime friends enjoy spending their weekends hunting together. One Sunday, one in their party is suddenly shot and wounded by an unknown assailant, and this is immediately followed by numerous shots against the rest of the group. The group shoots back and an attacker is hit and falls to the ground. This results in more shots from other assaliants, making it obvious that they have a fire fight with numerous people. Barely managing to escape, the four friends keep the event a secret, as they are convinced that the short attacker has been killed, which can lead to murder accusations. However, over the next few days, Franck starts to feel that he and his friends are being watched by another group of hunters hell-bent on revenge.",
-  "premise_from": {
-    "kind": "section",
-    "section": "Premise",
-    "words": 129
-  },
+  "premise_from": "section: Premise",
+  "premise_words": 129,
   "lead_premise_text": null,
   "cast_names": [],
   "leaks": [],
@@ -48,6 +48,21 @@
       "date": "2026-12-30"
     },
     "first_release": {
+      "tag": "fact",
+      "source": "https://en.wikipedia.org/w/index.php?oldid=1393246164",
+      "date": "2026-12-30"
+    },
+    "premiere": {
+      "tag": "fact",
+      "source": "https://en.wikipedia.org/w/index.php?oldid=1393246164",
+      "date": "2026-12-30"
+    },
+    "animated": {
+      "tag": "fact",
+      "source": "https://en.wikipedia.org/w/index.php?oldid=1393246164",
+      "date": "2026-12-30"
+    },
+    "non_english": {
       "tag": "fact",
       "source": "https://en.wikipedia.org/w/index.php?oldid=1393246164",
       "date": "2026-12-30"
@@ -86,6 +101,14 @@
       "tag": "fact",
       "source": "https://en.wikipedia.org/w/index.php?oldid=1393246164",
       "date": "2026-12-30"
+    },
+    "premise_from": {
+      "tag": "calculated",
+      "method": "Recorded by scripts/roster/apple/fetch.py while copying the text."
+    },
+    "premise_words": {
+      "tag": "calculated",
+      "method": "Recorded by scripts/roster/apple/fetch.py while copying the text."
     },
     "genres": {
       "tag": "fact",

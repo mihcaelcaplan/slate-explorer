@@ -186,22 +186,24 @@ def main():
         first_of = min([id] + inside, key=lambda x: next(y["first"] for y in take if (known.get(y["title"]) or slug(y["title"])) == x)) if inside else None
         world = worlds.get(id) or (first_of + "-world" if first_of else slug(fr[1]) if fr else None)
         cast = [c for c in (as_list(box.get("starring")) if box else []) if re.search(r"\b" + re.escape(c) + r"\b", text or "") or re.search(r"\([^)]*\b" + re.escape(c.split()[-1]) + r"\)", text or "")]
-        rec = dict(id=id, title=t["title"], platform="Apple TV", first_release=t["first"], seasons=int(ns[1]) if ns else 1, episodes=int(ne[1]) if ne else None,
+        rec = dict(id=id, title=t["title"], platform="Apple TV", first_release=t["first"][:7], premiere=t["first"], seasons=int(ns[1]) if ns else 1, episodes=int(ne[1]) if ne else None,
                    status=status, status_kind=kind, genres=genres or [names(r["Genre"])], list_genre=names(r["Genre"]), world=world, related=rel or None,
                    wikipedia_url="https://en.wikipedia.org/wiki/" + p["title"].replace(" ", "_") if p else None,
-                   list_section=" / ".join(t["path"]))
+                   list_section=" / ".join(t["path"]), animated=t["path"][-1] == "Adult animation",
+                   non_english=t["path"][-1].startswith("Non-English") or ("Partner" in r and names(r.get("Language", "")) != "English"))
         if "Partner" in r: rec["partner"] = names(r["Partner"])
         if "Language" in r: rec["language"] = names(r["Language"])
-        rec.update(premise_text=text, premise_from=dict(kind=source, section=sec, words=len(text.split())) if text else None, lead_premise_text=lead,
+        rec.update(premise_text=text, premise_from=("lead" if source == "lead" else f"section: {sec}") if text else None, premise_words=len(text.split()) if text else 0, lead_premise_text=lead,
                    cast_names=cast, leaks=sorted({m[0].lower() for m in re.finditer(PLATFORM, text or "", re.I)}),
                    licence=LICENCE, changes=CHANGES,
                    pages=[dict(title=p["title"], url=perma(p), revid=p["revid"], revised=p["timestamp"], fetched=p["fetched"])] if p else [])
-        ev = {k: dict(lf) for k in ("title", "platform", "first_release", "seasons", "episodes", "status", "list_genre", "list_section", "status_kind")}
+        ev = {k: dict(lf) for k in ("title", "platform", "first_release", "premiere", "animated", "non_english", "seasons", "episodes", "status", "list_genre", "list_section", "status_kind")}
         if "Partner" in r: ev["partner"] = dict(lf)
         if "Language" in r: ev["language"] = dict(lf)
         if mini and not ns: ev["seasons"]["reason"] = "The list gives episodes only; a miniseries is counted as one season."
         if c: ev["status_kind"] = dict(pf, reason="The show's page says: " + c[:300])
         elif kind == "ended": ev["status_kind"]["reason"] = "Listed as ended; its page has no sentence saying that it was cancelled. The list also calls a show ended after a year without renewal news."
+        for k in ("premise_from", "premise_words"): ev[k] = dict(tag="calculated", method="Recorded by scripts/roster/apple/fetch.py while copying the text.")
         ev["genres"] = dict(pf) if genres else dict(lf)
         if rec["world"]: ev["world"] = dict(pf, reason="The page names the related show on this roster." if inside or worlds.get(id) else f"The page's lead calls it part of the {fr[1]} franchise.")
         if rel: ev["related"] = dict(pf)
@@ -221,5 +223,5 @@ def main():
 
 if __name__ == "__main__":
     ix = main(); C = collections.Counter
-    print(len(ix), "shows", C(r["status_kind"] for r in ix), C((r["premise_from"] or {}).get("kind") for r in ix))
-    for r in ix: print(f"{r['id'][:34]:35}{r['first_release']} s{r['seasons']} e{r['episodes']} {r['status_kind']:9} {str(r['premise_from'] and (r['premise_from']['kind'], r['premise_from']['words'])):18} {len((r['lead_premise_text'] or '').split()):4} {','.join(r['genres'])[:60]}")
+    print(len(ix), "shows", C(r["status_kind"] for r in ix), C((r["premise_from"] or "none").split(":")[0] for r in ix))
+    for r in ix: print(f"{r['id'][:34]:35}{r['first_release']} s{r['seasons']} e{r['episodes']} {r['status_kind']:9} {str(r['premise_from']):20} {r['premise_words']:4} {len((r['lead_premise_text'] or '').split()):4} {','.join(r['genres'])[:60]}")

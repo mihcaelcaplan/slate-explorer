@@ -2,7 +2,8 @@
   "id": "the-completely-made-up-adventures-of-dick-turpin",
   "title": "The Completely Made-Up Adventures of Dick Turpin",
   "platform": "Apple TV",
-  "first_release": "2024-03-01",
+  "first_release": "2024-03",
+  "premiere": "2024-03-01",
   "seasons": 1,
   "episodes": 7,
   "status": "Ended 2025-10-15",
@@ -15,12 +16,11 @@
   "related": null,
   "wikipedia_url": "https://en.wikipedia.org/wiki/The_Completely_Made-Up_Adventures_of_Dick_Turpin",
   "list_section": "Ended programming / Comedy",
+  "animated": false,
+  "non_english": false,
   "premise_text": "A fictional take on the life of Dick Turpin, leader of the Essex Gang, who commits numerous petty crimes with the hope of becoming England's greatest highwayman while being pursued by the thief-taker Jonathan Wilde and the secretive criminal organisation The Syndicate.",
-  "premise_from": {
-    "kind": "section",
-    "section": "Premise",
-    "words": 42
-  },
+  "premise_from": "section: Premise",
+  "premise_words": 42,
   "lead_premise_text": null,
   "cast_names": [],
   "leaks": [],
@@ -47,6 +47,21 @@
       "date": "2026-12-30"
     },
     "first_release": {
+      "tag": "fact",
+      "source": "https://en.wikipedia.org/w/index.php?oldid=1393246164",
+      "date": "2026-12-30"
+    },
+    "premiere": {
+      "tag": "fact",
+      "source": "https://en.wikipedia.org/w/index.php?oldid=1393246164",
+      "date": "2026-12-30"
+    },
+    "animated": {
+      "tag": "fact",
+      "source": "https://en.wikipedia.org/w/index.php?oldid=1393246164",
+      "date": "2026-12-30"
+    },
+    "non_english": {
       "tag": "fact",
       "source": "https://en.wikipedia.org/w/index.php?oldid=1393246164",
       "date": "2026-12-30"
@@ -81,6 +96,14 @@
       "source": "https://en.wikipedia.org/w/index.php?oldid=1387278636",
       "date": "2026-12-30",
       "reason": "The show's page says: The series was deemed unsalvageable and was then cancelled."
+    },
+    "premise_from": {
+      "tag": "calculated",
+      "method": "Recorded by scripts/roster/apple/fetch.py while copying the text."
+    },
+    "premise_words": {
+      "tag": "calculated",
+      "method": "Recorded by scripts/roster/apple/fetch.py while copying the text."
     },
     "genres": {
       "tag": "fact",

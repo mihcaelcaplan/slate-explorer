@@ -2,7 +2,8 @@
   "id": "prime-target",
   "title": "Prime Target",
   "platform": "Apple TV",
-  "first_release": "2025-01-22",
+  "first_release": "2025-01",
+  "premiere": "2025-01-22",
   "seasons": 1,
   "episodes": 8,
   "status": "Ended 2025-03-05",
@@ -15,12 +16,11 @@
   "related": null,
   "wikipedia_url": "https://en.wikipedia.org/wiki/Prime_Target_(TV_series)",
   "list_section": "Ended programming / Drama",
+  "animated": false,
+  "non_english": false,
   "premise_text": "Edward Brooks is a doctoral student at the University of Cambridge. The subject of his dissertation is an analysis of patterns in the sequence of prime numbers. His academic supervisor, Robert Mallinder, is being monitored by NSA agents, including Taylah Sanders, who keep watch on anyone who might make advances in this field given its importance to cryptography. When Mallinder realises the subject of Brooks' work, he warns him off the project and destroys his student's research. Shortly afterwards Mallinder appears to kill himself. Around about the same time, Sanders' colleague is assassinated and she flees to find Brooks. They travel to Baghdad to continue his research in a newly discovered historical site that may contain information from early Islamic mathematicians. Sanders finds that her supervisor has approved Brooks' assassination. Eventually Brooks is detained by the NSA and is able to develop a prime finder that will aid codebreaking.\n\nBrooks realizes that Professor James Alderman has been the one ruthlessly pursuing the prime finder and will keep ordering killings in order to find it. Brooks kills him and goes on the run while Sanders is apprehended by the police.",
-  "premise_from": {
-    "kind": "section",
-    "section": "Synopsis",
-    "words": 189
-  },
+  "premise_from": "section: Synopsis",
+  "premise_words": 189,
   "lead_premise_text": null,
   "cast_names": [],
   "leaks": [],
@@ -47,6 +47,21 @@
       "date": "2026-12-30"
     },
     "first_release": {
+      "tag": "fact",
+      "source": "https://en.wikipedia.org/w/index.php?oldid=1393246164",
+      "date": "2026-12-30"
+    },
+    "premiere": {
+      "tag": "fact",
+      "source": "https://en.wikipedia.org/w/index.php?oldid=1393246164",
+      "date": "2026-12-30"
+    },
+    "animated": {
+      "tag": "fact",
+      "source": "https://en.wikipedia.org/w/index.php?oldid=1393246164",
+      "date": "2026-12-30"
+    },
+    "non_english": {
       "tag": "fact",
       "source": "https://en.wikipedia.org/w/index.php?oldid=1393246164",
       "date": "2026-12-30"
@@ -81,6 +96,14 @@
       "source": "https://en.wikipedia.org/w/index.php?oldid=1393229194",
       "date": "2026-12-30",
       "reason": "The show's page says: In December 2026, the series was reported to have been canceled after one season."
+    },
+    "premise_from": {
+      "tag": "calculated",
+      "method": "Recorded by scripts/roster/apple/fetch.py while copying the text."
+    },
+    "premise_words": {
+      "tag": "calculated",
+      "method": "Recorded by scripts/roster/apple/fetch.py while copying the text."
     },
     "genres": {
       "tag": "fact",

@@ -2,7 +2,8 @@
   "id": "12-12-12",
   "title": "12 12 12",
   "platform": "Apple TV",
-  "first_release": "2026-11-13",
+  "first_release": "2026-11",
+  "premiere": "2026-11-13",
   "seasons": 1,
   "episodes": 8,
   "status": "Pending",
@@ -15,12 +16,11 @@
   "related": null,
   "wikipedia_url": "https://en.wikipedia.org/wiki/12_12_12",
   "list_section": "Current programming / Drama",
+  "animated": false,
+  "non_english": false,
   "premise_text": "The series covers three separate stages surrounding a heist in Zurich: the 12 months of planning leading up to the heist, the 12 hours during the heist itself, and the 12 days following the heist. Throughout, the United States Federal Bureau of Investigation pursues the criminal mastermind across Europe.",
-  "premise_from": {
-    "kind": "section",
-    "section": "Premise",
-    "words": 49
-  },
+  "premise_from": "section: Premise",
+  "premise_words": 49,
   "lead_premise_text": null,
   "cast_names": [],
   "leaks": [
@@ -49,6 +49,21 @@
       "date": "2026-12-30"
     },
     "first_release": {
+      "tag": "fact",
+      "source": "https://en.wikipedia.org/w/index.php?oldid=1393246164",
+      "date": "2026-12-30"
+    },
+    "premiere": {
+      "tag": "fact",
+      "source": "https://en.wikipedia.org/w/index.php?oldid=1393246164",
+      "date": "2026-12-30"
+    },
+    "animated": {
+      "tag": "fact",
+      "source": "https://en.wikipedia.org/w/index.php?oldid=1393246164",
+      "date": "2026-12-30"
+    },
+    "non_english": {
       "tag": "fact",
       "source": "https://en.wikipedia.org/w/index.php?oldid=1393246164",
       "date": "2026-12-30"
@@ -82,6 +97,14 @@
       "tag": "fact",
       "source": "https://en.wikipedia.org/w/index.php?oldid=1393246164",
       "date": "2026-12-30"
+    },
+    "premise_from": {
+      "tag": "calculated",
+      "method": "Recorded by scripts/roster/apple/fetch.py while copying the text."
+    },
+    "premise_words": {
+      "tag": "calculated",
+      "method": "Recorded by scripts/roster/apple/fetch.py while copying the text."
     },
     "genres": {
       "tag": "fact",

@@ -2,7 +2,8 @@
   "id": "side-quest",
   "title": "Side Quest",
   "platform": "Apple TV",
-  "first_release": "2025-03-26",
+  "first_release": "2025-03",
+  "premiere": "2025-03-26",
   "seasons": 1,
   "episodes": 4,
   "status": "Miniseries, ended 2025-03-26",
@@ -16,12 +17,11 @@
   "related": "Mythic Quest",
   "wikipedia_url": "https://en.wikipedia.org/wiki/Side_Quest_(TV_series)",
   "list_section": "Ended programming / Comedy",
+  "animated": false,
+  "non_english": false,
   "premise_text": "In an anthology format, each episode explores the lives of employees, players, and fans of the video game Mythic Quest.",
-  "premise_from": {
-    "kind": "section",
-    "section": "Premise",
-    "words": 20
-  },
+  "premise_from": "section: Premise",
+  "premise_words": 20,
   "lead_premise_text": null,
   "cast_names": [],
   "leaks": [
@@ -50,6 +50,21 @@
       "date": "2026-12-30"
     },
     "first_release": {
+      "tag": "fact",
+      "source": "https://en.wikipedia.org/w/index.php?oldid=1393246164",
+      "date": "2026-12-30"
+    },
+    "premiere": {
+      "tag": "fact",
+      "source": "https://en.wikipedia.org/w/index.php?oldid=1393246164",
+      "date": "2026-12-30"
+    },
+    "animated": {
+      "tag": "fact",
+      "source": "https://en.wikipedia.org/w/index.php?oldid=1393246164",
+      "date": "2026-12-30"
+    },
+    "non_english": {
       "tag": "fact",
       "source": "https://en.wikipedia.org/w/index.php?oldid=1393246164",
       "date": "2026-12-30"
@@ -84,6 +99,14 @@
       "tag": "fact",
       "source": "https://en.wikipedia.org/w/index.php?oldid=1393246164",
       "date": "2026-12-30"
+    },
+    "premise_from": {
+      "tag": "calculated",
+      "method": "Recorded by scripts/roster/apple/fetch.py while copying the text."
+    },
+    "premise_words": {
+      "tag": "calculated",
+      "method": "Recorded by scripts/roster/apple/fetch.py while copying the text."
     },
     "genres": {
       "tag": "fact",

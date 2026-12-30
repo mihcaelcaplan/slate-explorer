@@ -2,7 +2,8 @@
   "id": "the-afterparty",
   "title": "The Afterparty",
   "platform": "Apple TV",
-  "first_release": "2022-01-28",
+  "first_release": "2022-01",
+  "premiere": "2022-01-28",
   "seasons": 2,
   "episodes": 18,
   "status": "Ended 2023-09-06",
@@ -17,12 +18,11 @@
   "related": null,
   "wikipedia_url": "https://en.wikipedia.org/wiki/The_Afterparty_(TV_series)",
   "list_section": "Ended programming / Comedy",
+  "animated": false,
+  "non_english": false,
   "premise_text": "The first season takes place at a high school reunion after-party with each episode a different character's perspective of what happened that night. Critic Olivia Rutigliano noted that it is an example of \"the millennial whodunnit\", a new subgenre of murder mystery in which the investigation is a vehicle for characters to find second chances, personal fulfillment, and a departure from boring or oppressive daily life (through the feeling that their life has become a new genre).\n\nThe second season takes place the day after a wedding, following the same formula of each guest's perspective of the preceding after-party and the events leading up to it.",
-  "premise_from": {
-    "kind": "section",
-    "section": "Premise",
-    "words": 106
-  },
+  "premise_from": "section: Premise",
+  "premise_words": 106,
   "lead_premise_text": null,
   "cast_names": [],
   "leaks": [
@@ -52,6 +52,21 @@
       "date": "2026-12-30"
     },
     "first_release": {
+      "tag": "fact",
+      "source": "https://en.wikipedia.org/w/index.php?oldid=1393246164",
+      "date": "2026-12-30"
+    },
+    "premiere": {
+      "tag": "fact",
+      "source": "https://en.wikipedia.org/w/index.php?oldid=1393246164",
+      "date": "2026-12-30"
+    },
+    "animated": {
+      "tag": "fact",
+      "source": "https://en.wikipedia.org/w/index.php?oldid=1393246164",
+      "date": "2026-12-30"
+    },
+    "non_english": {
       "tag": "fact",
       "source": "https://en.wikipedia.org/w/index.php?oldid=1393246164",
       "date": "2026-12-30"
@@ -86,6 +101,14 @@
       "source": "https://en.wikipedia.org/w/index.php?oldid=1388756786",
       "date": "2026-12-30",
       "reason": "The show's page says: On October 13, 2023, it was revealed that Apple TV+ had cancelled the series and would not order a third season."
+    },
+    "premise_from": {
+      "tag": "calculated",
+      "method": "Recorded by scripts/roster/apple/fetch.py while copying the text."
+    },
+    "premise_words": {
+      "tag": "calculated",
+      "method": "Recorded by scripts/roster/apple/fetch.py while copying the text."
     },
     "genres": {
       "tag": "fact",

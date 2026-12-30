@@ -2,7 +2,8 @@
   "id": "dear-edward",
   "title": "Dear Edward",
   "platform": "Apple TV",
-  "first_release": "2023-02-03",
+  "first_release": "2023-02",
+  "premiere": "2023-02-03",
   "seasons": 1,
   "episodes": 10,
   "status": "Ended 2023-03-24",
@@ -15,12 +16,11 @@
   "related": null,
   "wikipedia_url": "https://en.wikipedia.org/wiki/Dear_Edward_(TV_series)",
   "list_section": "Ended programming / Drama",
+  "animated": false,
+  "non_english": false,
   "premise_text": "Young Edward Adler is the lone survivor of a plane crash that takes the lives of his family. He and others affected by the tragedy connect with one another to cope with their respective losses and pain.",
-  "premise_from": {
-    "kind": "section",
-    "section": "Premise",
-    "words": 37
-  },
+  "premise_from": "section: Premise",
+  "premise_words": 37,
   "lead_premise_text": null,
   "cast_names": [],
   "leaks": [],
@@ -47,6 +47,21 @@
       "date": "2026-12-30"
     },
     "first_release": {
+      "tag": "fact",
+      "source": "https://en.wikipedia.org/w/index.php?oldid=1393246164",
+      "date": "2026-12-30"
+    },
+    "premiere": {
+      "tag": "fact",
+      "source": "https://en.wikipedia.org/w/index.php?oldid=1393246164",
+      "date": "2026-12-30"
+    },
+    "animated": {
+      "tag": "fact",
+      "source": "https://en.wikipedia.org/w/index.php?oldid=1393246164",
+      "date": "2026-12-30"
+    },
+    "non_english": {
       "tag": "fact",
       "source": "https://en.wikipedia.org/w/index.php?oldid=1393246164",
       "date": "2026-12-30"
@@ -81,6 +96,14 @@
       "source": "https://en.wikipedia.org/w/index.php?oldid=1388229509",
       "date": "2026-12-30",
       "reason": "The show's page says: In April 2023, the series was canceled after one season."
+    },
+    "premise_from": {
+      "tag": "calculated",
+      "method": "Recorded by scripts/roster/apple/fetch.py while copying the text."
+    },
+    "premise_words": {
+      "tag": "calculated",
+      "method": "Recorded by scripts/roster/apple/fetch.py while copying the text."
     },
     "genres": {
       "tag": "fact",

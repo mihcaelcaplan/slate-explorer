@@ -2,7 +2,8 @@
   "id": "star-city",
   "title": "Star City",
   "platform": "Apple TV",
-  "first_release": "2026-05-29",
+  "first_release": "2026-05",
+  "premiere": "2026-05-29",
   "seasons": 1,
   "episodes": 8,
   "status": "Ended 2026-07-10",
@@ -18,12 +19,11 @@
   "related": "For All Mankind",
   "wikipedia_url": "https://en.wikipedia.org/wiki/Star_City_(TV_series)",
   "list_section": "Ended programming / Drama",
+  "animated": false,
+  "non_english": false,
   "premise_text": "It is a spin-off of For All Mankind with a focus on the Soviet Union.",
-  "premise_from": {
-    "kind": "lead",
-    "section": null,
-    "words": 15
-  },
+  "premise_from": "lead",
+  "premise_words": 15,
   "lead_premise_text": "It is a spin-off of For All Mankind with a focus on the Soviet Union.",
   "cast_names": [],
   "leaks": [],
@@ -50,6 +50,21 @@
       "date": "2026-12-30"
     },
     "first_release": {
+      "tag": "fact",
+      "source": "https://en.wikipedia.org/w/index.php?oldid=1393246164",
+      "date": "2026-12-30"
+    },
+    "premiere": {
+      "tag": "fact",
+      "source": "https://en.wikipedia.org/w/index.php?oldid=1393246164",
+      "date": "2026-12-30"
+    },
+    "animated": {
+      "tag": "fact",
+      "source": "https://en.wikipedia.org/w/index.php?oldid=1393246164",
+      "date": "2026-12-30"
+    },
+    "non_english": {
       "tag": "fact",
       "source": "https://en.wikipedia.org/w/index.php?oldid=1393246164",
       "date": "2026-12-30"
@@ -84,6 +99,14 @@
       "source": "https://en.wikipedia.org/w/index.php?oldid=1393229053",
       "date": "2026-12-30",
       "reason": "The show's page says: It was canceled in December 2026 after one season."
+    },
+    "premise_from": {
+      "tag": "calculated",
+      "method": "Recorded by scripts/roster/apple/fetch.py while copying the text."
+    },
+    "premise_words": {
+      "tag": "calculated",
+      "method": "Recorded by scripts/roster/apple/fetch.py while copying the text."
     },
     "genres": {
       "tag": "fact",

@@ -2,7 +2,8 @@
   "id": "manhunt",
   "title": "Manhunt",
   "platform": "Apple TV",
-  "first_release": "2024-03-15",
+  "first_release": "2024-03",
+  "premiere": "2024-03-15",
   "seasons": 1,
   "episodes": 7,
   "status": "Miniseries, ended 2024-04-19",
@@ -16,12 +17,11 @@
   "related": null,
   "wikipedia_url": "https://en.wikipedia.org/wiki/Manhunt_(miniseries)",
   "list_section": "Ended programming / Drama",
+  "animated": false,
+  "non_english": false,
   "premise_text": "After President Abraham Lincoln's assassination, his secretary of war and friend Edwin Stanton begins the manhunt to track down Lincoln's assassin John Wilkes Booth.",
-  "premise_from": {
-    "kind": "section",
-    "section": "Premise",
-    "words": 24
-  },
+  "premise_from": "section: Premise",
+  "premise_words": 24,
   "lead_premise_text": "The series follows Edwin Stanton's search for John Wilkes Booth in the aftermath of Abraham Lincoln's assassination.",
   "cast_names": [],
   "leaks": [],
@@ -48,6 +48,21 @@
       "date": "2026-12-30"
     },
     "first_release": {
+      "tag": "fact",
+      "source": "https://en.wikipedia.org/w/index.php?oldid=1393246164",
+      "date": "2026-12-30"
+    },
+    "premiere": {
+      "tag": "fact",
+      "source": "https://en.wikipedia.org/w/index.php?oldid=1393246164",
+      "date": "2026-12-30"
+    },
+    "animated": {
+      "tag": "fact",
+      "source": "https://en.wikipedia.org/w/index.php?oldid=1393246164",
+      "date": "2026-12-30"
+    },
+    "non_english": {
       "tag": "fact",
       "source": "https://en.wikipedia.org/w/index.php?oldid=1393246164",
       "date": "2026-12-30"
@@ -82,6 +97,14 @@
       "tag": "fact",
       "source": "https://en.wikipedia.org/w/index.php?oldid=1393246164",
       "date": "2026-12-30"
+    },
+    "premise_from": {
+      "tag": "calculated",
+      "method": "Recorded by scripts/roster/apple/fetch.py while copying the text."
+    },
+    "premise_words": {
+      "tag": "calculated",
+      "method": "Recorded by scripts/roster/apple/fetch.py while copying the text."
     },
     "genres": {
       "tag": "fact",

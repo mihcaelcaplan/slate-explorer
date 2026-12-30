@@ -2,7 +2,8 @@
   "id": "truth-be-told",
   "title": "Truth Be Told",
   "platform": "Apple TV",
-  "first_release": "2019-12-06",
+  "first_release": "2019-12",
+  "premiere": "2019-12-06",
   "seasons": 3,
   "episodes": 28,
   "status": "Ended 2023-03-24",
@@ -16,12 +17,11 @@
   "related": null,
   "wikipedia_url": "https://en.wikipedia.org/wiki/Truth_Be_Told_(2019_TV_series)",
   "list_section": "Ended programming / Drama",
+  "animated": false,
+  "non_english": false,
   "premise_text": "In season 1, Oakland journalist Poppy Parnell restarts the true crime podcast that made her famous and reopens the 1999 murder case of Stanford professor Chuck Buhrman after new evidence suggests Warren Cave, the man she helped put behind bars, was wrongly convicted.\n\nIn season 2, Poppy investigates the murder of a controversial filmmaker at the request of his wife Micah, an equally controversial wellness guru whose friendship with Poppy compromises her judgment.\n\nIn season 3, Poppy works with a high school principal to investigate the disappearances of several young black girls in Oakland whose cases lack mainstream media attention. Meanwhile, a mayoral candidate uses a white girl's disappearance for his campaign.",
-  "premise_from": {
-    "kind": "section",
-    "section": "Premise",
-    "words": 112
-  },
+  "premise_from": "section: Premise",
+  "premise_words": 112,
   "lead_premise_text": "Unlike the book, Poppy Parnell (Octavia Spencer) plays the main role, as a podcaster who revisits the case that made her famous with the hope of finally getting to the truth.",
   "cast_names": [],
   "leaks": [
@@ -50,6 +50,21 @@
       "date": "2026-12-30"
     },
     "first_release": {
+      "tag": "fact",
+      "source": "https://en.wikipedia.org/w/index.php?oldid=1393246164",
+      "date": "2026-12-30"
+    },
+    "premiere": {
+      "tag": "fact",
+      "source": "https://en.wikipedia.org/w/index.php?oldid=1393246164",
+      "date": "2026-12-30"
+    },
+    "animated": {
+      "tag": "fact",
+      "source": "https://en.wikipedia.org/w/index.php?oldid=1393246164",
+      "date": "2026-12-30"
+    },
+    "non_english": {
       "tag": "fact",
       "source": "https://en.wikipedia.org/w/index.php?oldid=1393246164",
       "date": "2026-12-30"
@@ -84,6 +99,14 @@
       "source": "https://en.wikipedia.org/w/index.php?oldid=1387258333",
       "date": "2026-12-30",
       "reason": "The show's page says: In April 2023, the series was canceled after three seasons."
+    },
+    "premise_from": {
+      "tag": "calculated",
+      "method": "Recorded by scripts/roster/apple/fetch.py while copying the text."
+    },
+    "premise_words": {
+      "tag": "calculated",
+      "method": "Recorded by scripts/roster/apple/fetch.py while copying the text."
     },
     "genres": {
       "tag": "fact",

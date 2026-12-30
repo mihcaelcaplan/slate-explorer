@@ -2,7 +2,8 @@
   "id": "the-crowded-room",
   "title": "The Crowded Room",
   "platform": "Apple TV",
-  "first_release": "2023-06-09",
+  "first_release": "2023-06",
+  "premiere": "2023-06-09",
   "seasons": 1,
   "episodes": 10,
   "status": "Miniseries, ended 2023-07-28",
@@ -16,12 +17,11 @@
   "related": null,
   "wikipedia_url": "https://en.wikipedia.org/wiki/The_Crowded_Room",
   "list_section": "Ended programming / Drama",
+  "animated": false,
+  "non_english": false,
   "premise_text": "The series follows Danny Sullivan (Holland) after he was arrested for his involvement in a New York City shooting in 1979. Danny unveils his life through a series of interviews with interrogator Rya Goodwin (Seyfried), and slowly details to Rya, and the audience, his mysterious past that led him to the fateful incident. As Danny retrospectively examines his life, he reckons with his past and a few pivotal moments, ultimately leading him to uncover a life-altering revelation.",
-  "premise_from": {
-    "kind": "lead",
-    "section": null,
-    "words": 77
-  },
+  "premise_from": "lead",
+  "premise_words": 77,
   "lead_premise_text": "The series follows Danny Sullivan (Holland) after he was arrested for his involvement in a New York City shooting in 1979. Danny unveils his life through a series of interviews with interrogator Rya Goodwin (Seyfried), and slowly details to Rya, and the audience, his mysterious past that led him to the fateful incident. As Danny retrospectively examines his life, he reckons with his past and a few pivotal moments, ultimately leading him to uncover a life-altering revelation.",
   "cast_names": [
     "Tom Holland",
@@ -57,6 +57,21 @@
       "source": "https://en.wikipedia.org/w/index.php?oldid=1393246164",
       "date": "2026-12-30"
     },
+    "premiere": {
+      "tag": "fact",
+      "source": "https://en.wikipedia.org/w/index.php?oldid=1393246164",
+      "date": "2026-12-30"
+    },
+    "animated": {
+      "tag": "fact",
+      "source": "https://en.wikipedia.org/w/index.php?oldid=1393246164",
+      "date": "2026-12-30"
+    },
+    "non_english": {
+      "tag": "fact",
+      "source": "https://en.wikipedia.org/w/index.php?oldid=1393246164",
+      "date": "2026-12-30"
+    },
     "seasons": {
       "tag": "fact",
       "source": "https://en.wikipedia.org/w/index.php?oldid=1393246164",
@@ -87,6 +102,14 @@
       "tag": "fact",
       "source": "https://en.wikipedia.org/w/index.php?oldid=1393246164",
       "date": "2026-12-30"
+    },
+    "premise_from": {
+      "tag": "calculated",
+      "method": "Recorded by scripts/roster/apple/fetch.py while copying the text."
+    },
+    "premise_words": {
+      "tag": "calculated",
+      "method": "Recorded by scripts/roster/apple/fetch.py while copying the text."
     },
     "genres": {
       "tag": "fact",

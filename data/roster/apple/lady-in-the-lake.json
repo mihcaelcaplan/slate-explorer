@@ -2,7 +2,8 @@
   "id": "lady-in-the-lake",
   "title": "Lady in the Lake",
   "platform": "Apple TV",
-  "first_release": "2024-07-19",
+  "first_release": "2024-07",
+  "premiere": "2024-07-19",
   "seasons": 1,
   "episodes": 7,
   "status": "Miniseries, ended 2024-08-23",
@@ -16,12 +17,11 @@
   "related": null,
   "wikipedia_url": "https://en.wikipedia.org/wiki/Lady_in_the_Lake_(TV_series)",
   "list_section": "Ended programming / Drama",
+  "animated": false,
+  "non_english": false,
   "premise_text": "In 1960s Baltimore, Maddie Schwartz, an investigative journalist working on an unsolved murder, clashes with a woman working to advance the agenda of the city's Black community. Maddie leaves her overbearing husband and Pikesville home to pursue a career as a newspaper reporter.\n\nShe becomes obsessed with unraveling the mystery of two separate killings: those of eleven-year-old Tessie Durst and a bartender named Cleo Johnson.",
-  "premise_from": {
-    "kind": "section",
-    "section": "Premise",
-    "words": 65
-  },
+  "premise_from": "section: Premise",
+  "premise_words": 65,
   "lead_premise_text": "Set during the 1960s, Lady in the Lake begins in Baltimore, with the disappearance of a young Jewish girl, Tessie Durst, at a Christmas parade.",
   "cast_names": [],
   "leaks": [],
@@ -48,6 +48,21 @@
       "date": "2026-12-30"
     },
     "first_release": {
+      "tag": "fact",
+      "source": "https://en.wikipedia.org/w/index.php?oldid=1393246164",
+      "date": "2026-12-30"
+    },
+    "premiere": {
+      "tag": "fact",
+      "source": "https://en.wikipedia.org/w/index.php?oldid=1393246164",
+      "date": "2026-12-30"
+    },
+    "animated": {
+      "tag": "fact",
+      "source": "https://en.wikipedia.org/w/index.php?oldid=1393246164",
+      "date": "2026-12-30"
+    },
+    "non_english": {
       "tag": "fact",
       "source": "https://en.wikipedia.org/w/index.php?oldid=1393246164",
       "date": "2026-12-30"
@@ -82,6 +97,14 @@
       "tag": "fact",
       "source": "https://en.wikipedia.org/w/index.php?oldid=1393246164",
       "date": "2026-12-30"
+    },
+    "premise_from": {
+      "tag": "calculated",
+      "method": "Recorded by scripts/roster/apple/fetch.py while copying the text."
+    },
+    "premise_words": {
+      "tag": "calculated",
+      "method": "Recorded by scripts/roster/apple/fetch.py while copying the text."
     },
     "genres": {
       "tag": "fact",

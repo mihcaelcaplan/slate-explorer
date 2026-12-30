@@ -2,7 +2,8 @@
   "id": "bad-sisters",
   "title": "Bad Sisters",
   "platform": "Apple TV",
-  "first_release": "2022-08-19",
+  "first_release": "2022-08",
+  "premiere": "2022-08-19",
   "seasons": 2,
   "episodes": 18,
   "status": "Ended 2024-12-24",
@@ -16,12 +17,11 @@
   "related": "Clan",
   "wikipedia_url": "https://en.wikipedia.org/wiki/Bad_Sisters",
   "list_section": "Ended programming / Drama",
+  "animated": false,
+  "non_english": false,
   "premise_text": "The five Garvey sisters—Eva, Grace, Ursula, Bibi, and Becka—live in Dublin. After Grace's abusive, controlling husband John Paul dies unexpectedly, the sisters find themselves at the centre of a life insurance investigation. The series flips between timelines, one before John Paul's death, in which Grace's sisters plot to murder their repulsive brother-in-law and another after his death, in which a determined insurance agent tries to prove the sisters' malicious involvement to save his struggling business.",
-  "premise_from": {
-    "kind": "section",
-    "section": "Premise",
-    "words": 75
-  },
+  "premise_from": "section: Premise",
+  "premise_words": 75,
   "lead_premise_text": "Set in Dublin and filmed on location in Ireland and England, it is based on the Belgian series Clan, which was created by Malin-Sarah Gozin.",
   "cast_names": [],
   "leaks": [
@@ -50,6 +50,21 @@
       "date": "2026-12-30"
     },
     "first_release": {
+      "tag": "fact",
+      "source": "https://en.wikipedia.org/w/index.php?oldid=1393246164",
+      "date": "2026-12-30"
+    },
+    "premiere": {
+      "tag": "fact",
+      "source": "https://en.wikipedia.org/w/index.php?oldid=1393246164",
+      "date": "2026-12-30"
+    },
+    "animated": {
+      "tag": "fact",
+      "source": "https://en.wikipedia.org/w/index.php?oldid=1393246164",
+      "date": "2026-12-30"
+    },
+    "non_english": {
       "tag": "fact",
       "source": "https://en.wikipedia.org/w/index.php?oldid=1393246164",
       "date": "2026-12-30"
@@ -84,6 +99,14 @@
       "source": "https://en.wikipedia.org/w/index.php?oldid=1393366808",
       "date": "2026-12-30",
       "reason": "The show's page says: In December 2026, the series was reported to have been canceled after two seasons."
+    },
+    "premise_from": {
+      "tag": "calculated",
+      "method": "Recorded by scripts/roster/apple/fetch.py while copying the text."
+    },
+    "premise_words": {
+      "tag": "calculated",
+      "method": "Recorded by scripts/roster/apple/fetch.py while copying the text."
     },
     "genres": {
       "tag": "fact",

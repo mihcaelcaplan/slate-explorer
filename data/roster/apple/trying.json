@@ -2,7 +2,8 @@
   "id": "trying",
   "title": "Trying",
   "platform": "Apple TV",
-  "first_release": "2020-05-01",
+  "first_release": "2020-05",
+  "premiere": "2020-05-01",
   "seasons": 5,
   "episodes": 40,
   "status": "Pending",
@@ -15,12 +16,11 @@
   "related": null,
   "wikipedia_url": "https://en.wikipedia.org/wiki/Trying_(TV_series)",
   "list_section": "Current programming / Comedy",
+  "animated": false,
+  "non_english": false,
   "premise_text": "The series follows Nikki and Jason, a couple who really want to become parents but who struggle with conceiving a child. In order to have a baby they decide to adopt, only to face a whole list of new challenges and surprises that come with the adoption process. Additionally, Series 4 begins with a six year time-jump and focuses on Nikki and Jason as they deal with life as parents and all the trials and tribulations that come with it.",
-  "premise_from": {
-    "kind": "section",
-    "section": "Premise",
-    "words": 80
-  },
+  "premise_from": "section: Premise",
+  "premise_words": 80,
   "lead_premise_text": "The series stars Esther Smith and Rafe Spall as couple Nikki and Jason, respectively, and initially focuses on their desire to become parents.",
   "cast_names": [],
   "leaks": [
@@ -49,6 +49,21 @@
       "date": "2026-12-30"
     },
     "first_release": {
+      "tag": "fact",
+      "source": "https://en.wikipedia.org/w/index.php?oldid=1393246164",
+      "date": "2026-12-30"
+    },
+    "premiere": {
+      "tag": "fact",
+      "source": "https://en.wikipedia.org/w/index.php?oldid=1393246164",
+      "date": "2026-12-30"
+    },
+    "animated": {
+      "tag": "fact",
+      "source": "https://en.wikipedia.org/w/index.php?oldid=1393246164",
+      "date": "2026-12-30"
+    },
+    "non_english": {
       "tag": "fact",
       "source": "https://en.wikipedia.org/w/index.php?oldid=1393246164",
       "date": "2026-12-30"
@@ -82,6 +97,14 @@
       "tag": "fact",
       "source": "https://en.wikipedia.org/w/index.php?oldid=1393246164",
       "date": "2026-12-30"
+    },
+    "premise_from": {
+      "tag": "calculated",
+      "method": "Recorded by scripts/roster/apple/fetch.py while copying the text."
+    },
+    "premise_words": {
+      "tag": "calculated",
+      "method": "Recorded by scripts/roster/apple/fetch.py while copying the text."
     },
     "genres": {
       "tag": "fact",

@@ -2,7 +2,8 @@
   "id": "love-you-to-death",
   "title": "Love You to Death",
   "platform": "Apple TV",
-  "first_release": "2025-02-05",
+  "first_release": "2025-02",
+  "premiere": "2025-02-05",
   "seasons": 1,
   "episodes": 7,
   "status": "Ended 2025-03-12",
@@ -15,13 +16,12 @@
   "related": null,
   "wikipedia_url": "https://en.wikipedia.org/wiki/Love_You_to_Death_(Spanish_TV_series)",
   "list_section": "Ended programming / Non-English language scripted",
+  "animated": false,
+  "non_english": true,
   "language": "Spanish",
   "premise_text": "The plot follows the relationship of Raúl, a risk-averse young man recently diagnosed with heart cancer and dumped by his girlfriend Georgina for being a pushover, with lively and madcap childhood friend Marta, who has just found out to be pregnant.",
-  "premise_from": {
-    "kind": "section",
-    "section": "Synopsis",
-    "words": 41
-  },
+  "premise_from": "section: Synopsis",
+  "premise_words": 41,
   "lead_premise_text": null,
   "cast_names": [],
   "leaks": [],
@@ -48,6 +48,21 @@
       "date": "2026-12-30"
     },
     "first_release": {
+      "tag": "fact",
+      "source": "https://en.wikipedia.org/w/index.php?oldid=1393246164",
+      "date": "2026-12-30"
+    },
+    "premiere": {
+      "tag": "fact",
+      "source": "https://en.wikipedia.org/w/index.php?oldid=1393246164",
+      "date": "2026-12-30"
+    },
+    "animated": {
+      "tag": "fact",
+      "source": "https://en.wikipedia.org/w/index.php?oldid=1393246164",
+      "date": "2026-12-30"
+    },
+    "non_english": {
       "tag": "fact",
       "source": "https://en.wikipedia.org/w/index.php?oldid=1393246164",
       "date": "2026-12-30"
@@ -87,6 +102,14 @@
       "tag": "fact",
       "source": "https://en.wikipedia.org/w/index.php?oldid=1393246164",
       "date": "2026-12-30"
+    },
+    "premise_from": {
+      "tag": "calculated",
+      "method": "Recorded by scripts/roster/apple/fetch.py while copying the text."
+    },
+    "premise_words": {
+      "tag": "calculated",
+      "method": "Recorded by scripts/roster/apple/fetch.py while copying the text."
     },
     "genres": {
       "tag": "fact",

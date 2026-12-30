@@ -2,7 +2,8 @@
   "id": "still-up",
   "title": "Still Up",
   "platform": "Apple TV",
-  "first_release": "2023-09-22",
+  "first_release": "2023-09",
+  "premiere": "2023-09-22",
   "seasons": 1,
   "episodes": 8,
   "status": "Ended 2023-10-27",
@@ -15,12 +16,11 @@
   "related": null,
   "wikipedia_url": "https://en.wikipedia.org/wiki/Still_Up",
   "list_section": "Ended programming / Comedy",
+  "animated": false,
+  "non_english": false,
   "premise_text": "Still Up follows the fluctuating late-night relationship of free-spirited illustrator Lisa (Antonia Thomas) and Danny (Craig Roberts), an agoraphobic journalist. Lisa and Danny are both insomniacs, and while the world sleeps, they stay connected and talk for hours despite having only met once.",
-  "premise_from": {
-    "kind": "section",
-    "section": "Premise",
-    "words": 43
-  },
+  "premise_from": "section: Premise",
+  "premise_words": 43,
   "lead_premise_text": null,
   "cast_names": [
     "Antonia Thomas",
@@ -50,6 +50,21 @@
       "date": "2026-12-30"
     },
     "first_release": {
+      "tag": "fact",
+      "source": "https://en.wikipedia.org/w/index.php?oldid=1393246164",
+      "date": "2026-12-30"
+    },
+    "premiere": {
+      "tag": "fact",
+      "source": "https://en.wikipedia.org/w/index.php?oldid=1393246164",
+      "date": "2026-12-30"
+    },
+    "animated": {
+      "tag": "fact",
+      "source": "https://en.wikipedia.org/w/index.php?oldid=1393246164",
+      "date": "2026-12-30"
+    },
+    "non_english": {
       "tag": "fact",
       "source": "https://en.wikipedia.org/w/index.php?oldid=1393246164",
       "date": "2026-12-30"
@@ -84,6 +99,14 @@
       "source": "https://en.wikipedia.org/w/index.php?oldid=1387305069",
       "date": "2026-12-30",
       "reason": "The show's page says: In May 2024, the series was cancelled after one season."
+    },
+    "premise_from": {
+      "tag": "calculated",
+      "method": "Recorded by scripts/roster/apple/fetch.py while copying the text."
+    },
+    "premise_words": {
+      "tag": "calculated",
+      "method": "Recorded by scripts/roster/apple/fetch.py while copying the text."
     },
     "genres": {
       "tag": "fact",

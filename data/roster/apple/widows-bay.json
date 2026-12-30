@@ -2,7 +2,8 @@
   "id": "widows-bay",
   "title": "Widow's Bay",
   "platform": "Apple TV",
-  "first_release": "2026-04-29",
+  "first_release": "2026-04",
+  "premiere": "2026-04-29",
   "seasons": 1,
   "episodes": 10,
   "status": "Renewed",
@@ -18,12 +19,11 @@
   "related": null,
   "wikipedia_url": "https://en.wikipedia.org/wiki/Widow's_Bay",
   "list_section": "Current programming / Comedy",
+  "animated": false,
+  "non_english": false,
   "premise_text": "Set on a remote New England island town plagued by a centuries-old curse, the series stars Matthew Rhys as Tom Loftis, the town's mayor who attempts to revive the local economy by turning the island into a tourist destination.",
-  "premise_from": {
-    "kind": "lead",
-    "section": null,
-    "words": 39
-  },
+  "premise_from": "lead",
+  "premise_words": 39,
   "lead_premise_text": "Set on a remote New England island town plagued by a centuries-old curse, the series stars Matthew Rhys as Tom Loftis, the town's mayor who attempts to revive the local economy by turning the island into a tourist destination.",
   "cast_names": [
     "Matthew Rhys"
@@ -59,6 +59,21 @@
       "source": "https://en.wikipedia.org/w/index.php?oldid=1393246164",
       "date": "2026-12-30"
     },
+    "premiere": {
+      "tag": "fact",
+      "source": "https://en.wikipedia.org/w/index.php?oldid=1393246164",
+      "date": "2026-12-30"
+    },
+    "animated": {
+      "tag": "fact",
+      "source": "https://en.wikipedia.org/w/index.php?oldid=1393246164",
+      "date": "2026-12-30"
+    },
+    "non_english": {
+      "tag": "fact",
+      "source": "https://en.wikipedia.org/w/index.php?oldid=1393246164",
+      "date": "2026-12-30"
+    },
     "seasons": {
       "tag": "fact",
       "source": "https://en.wikipedia.org/w/index.php?oldid=1393246164",
@@ -88,6 +103,14 @@
       "tag": "fact",
       "source": "https://en.wikipedia.org/w/index.php?oldid=1393246164",
       "date": "2026-12-30"
+    },
+    "premise_from": {
+      "tag": "calculated",
+      "method": "Recorded by scripts/roster/apple/fetch.py while copying the text."
+    },
+    "premise_words": {
+      "tag": "calculated",
+      "method": "Recorded by scripts/roster/apple/fetch.py while copying the text."
     },
     "genres": {
       "tag": "fact",

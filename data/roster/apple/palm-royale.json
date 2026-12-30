@@ -2,7 +2,8 @@
   "id": "palm-royale",
   "title": "Palm Royale",
   "platform": "Apple TV",
-  "first_release": "2024-03-20",
+  "first_release": "2024-03",
+  "premiere": "2024-03-20",
   "seasons": 2,
   "episodes": 20,
   "status": "Ended 2026-01-14",
@@ -15,12 +16,11 @@
   "related": null,
   "wikipedia_url": "https://en.wikipedia.org/wiki/Palm_Royale",
   "list_section": "Ended programming / Comedy",
+  "animated": false,
+  "non_english": false,
   "premise_text": "Set in 1969, outsider Maxine Dellacorte-Simmons (Kristen Wiig) strives to attain a place in the high society of Palm Beach, Florida, through the town's most exclusive country club, the Palm Royale, in the process learning what she will and won't do to achieve this.",
-  "premise_from": {
-    "kind": "section",
-    "section": "Premise",
-    "words": 44
-  },
+  "premise_from": "section: Premise",
+  "premise_words": 44,
   "lead_premise_text": null,
   "cast_names": [
     "Kristen Wiig"
@@ -49,6 +49,21 @@
       "date": "2026-12-30"
     },
     "first_release": {
+      "tag": "fact",
+      "source": "https://en.wikipedia.org/w/index.php?oldid=1393246164",
+      "date": "2026-12-30"
+    },
+    "premiere": {
+      "tag": "fact",
+      "source": "https://en.wikipedia.org/w/index.php?oldid=1393246164",
+      "date": "2026-12-30"
+    },
+    "animated": {
+      "tag": "fact",
+      "source": "https://en.wikipedia.org/w/index.php?oldid=1393246164",
+      "date": "2026-12-30"
+    },
+    "non_english": {
       "tag": "fact",
       "source": "https://en.wikipedia.org/w/index.php?oldid=1393246164",
       "date": "2026-12-30"
@@ -83,6 +98,14 @@
       "source": "https://en.wikipedia.org/w/index.php?oldid=1387242830",
       "date": "2026-12-30",
       "reason": "The show's page says: In March 2026, the series was cancelled after its second season."
+    },
+    "premise_from": {
+      "tag": "calculated",
+      "method": "Recorded by scripts/roster/apple/fetch.py while copying the text."
+    },
+    "premise_words": {
+      "tag": "calculated",
+      "method": "Recorded by scripts/roster/apple/fetch.py while copying the text."
     },
     "genres": {
       "tag": "fact",

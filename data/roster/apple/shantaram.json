@@ -2,7 +2,8 @@
   "id": "shantaram",
   "title": "Shantaram",
   "platform": "Apple TV",
-  "first_release": "2022-10-14",
+  "first_release": "2022-10",
+  "premiere": "2022-10-14",
   "seasons": 1,
   "episodes": 12,
   "status": "Ended 2022-12-16",
@@ -16,12 +17,11 @@
   "related": null,
   "wikipedia_url": "https://en.wikipedia.org/wiki/Shantaram_(TV_series)",
   "list_section": "Ended programming / Drama",
+  "animated": false,
+  "non_english": false,
   "premise_text": "The story drew inspiration from Roberts' own life, which is about a bank robber from Australia who flees the country to India.",
-  "premise_from": {
-    "kind": "lead",
-    "section": null,
-    "words": 22
-  },
+  "premise_from": "lead",
+  "premise_words": 22,
   "lead_premise_text": "The story drew inspiration from Roberts' own life, which is about a bank robber from Australia who flees the country to India.",
   "cast_names": [],
   "leaks": [],
@@ -48,6 +48,21 @@
       "date": "2026-12-30"
     },
     "first_release": {
+      "tag": "fact",
+      "source": "https://en.wikipedia.org/w/index.php?oldid=1393246164",
+      "date": "2026-12-30"
+    },
+    "premiere": {
+      "tag": "fact",
+      "source": "https://en.wikipedia.org/w/index.php?oldid=1393246164",
+      "date": "2026-12-30"
+    },
+    "animated": {
+      "tag": "fact",
+      "source": "https://en.wikipedia.org/w/index.php?oldid=1393246164",
+      "date": "2026-12-30"
+    },
+    "non_english": {
       "tag": "fact",
       "source": "https://en.wikipedia.org/w/index.php?oldid=1393246164",
       "date": "2026-12-30"
@@ -82,6 +97,14 @@
       "source": "https://en.wikipedia.org/w/index.php?oldid=1391770756",
       "date": "2026-12-30",
       "reason": "The show's page says: In December 2022, the series was cancelled after one season."
+    },
+    "premise_from": {
+      "tag": "calculated",
+      "method": "Recorded by scripts/roster/apple/fetch.py while copying the text."
+    },
+    "premise_words": {
+      "tag": "calculated",
+      "method": "Recorded by scripts/roster/apple/fetch.py while copying the text."
     },
     "genres": {
       "tag": "fact",

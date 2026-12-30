@@ -2,7 +2,8 @@
   "id": "your-friends-and-neighbors",
   "title": "Your Friends & Neighbors",
   "platform": "Apple TV",
-  "first_release": "2025-04-11",
+  "first_release": "2025-04",
+  "premiere": "2025-04-11",
   "seasons": 2,
   "episodes": 19,
   "status": "Renewed",
@@ -16,12 +17,11 @@
   "related": null,
   "wikipedia_url": "https://en.wikipedia.org/wiki/Your_Friends_&_Neighbors_(TV_series)",
   "list_section": "Current programming / Drama",
+  "animated": false,
+  "non_english": false,
   "premise_text": "Coop is a New York hedge fund manager who is recently divorced and becomes unemployed. He uses criminal methods to maintain his lifestyle and keep his family living at the standard to which they have become accustomed.",
-  "premise_from": {
-    "kind": "section",
-    "section": "Premise",
-    "words": 37
-  },
+  "premise_from": "section: Premise",
+  "premise_words": 37,
   "lead_premise_text": null,
   "cast_names": [],
   "leaks": [],
@@ -48,6 +48,21 @@
       "date": "2026-12-30"
     },
     "first_release": {
+      "tag": "fact",
+      "source": "https://en.wikipedia.org/w/index.php?oldid=1393246164",
+      "date": "2026-12-30"
+    },
+    "premiere": {
+      "tag": "fact",
+      "source": "https://en.wikipedia.org/w/index.php?oldid=1393246164",
+      "date": "2026-12-30"
+    },
+    "animated": {
+      "tag": "fact",
+      "source": "https://en.wikipedia.org/w/index.php?oldid=1393246164",
+      "date": "2026-12-30"
+    },
+    "non_english": {
       "tag": "fact",
       "source": "https://en.wikipedia.org/w/index.php?oldid=1393246164",
       "date": "2026-12-30"
@@ -81,6 +96,14 @@
       "tag": "fact",
       "source": "https://en.wikipedia.org/w/index.php?oldid=1393246164",
       "date": "2026-12-30"
+    },
+    "premise_from": {
+      "tag": "calculated",
+      "method": "Recorded by scripts/roster/apple/fetch.py while copying the text."
+    },
+    "premise_words": {
+      "tag": "calculated",
+      "method": "Recorded by scripts/roster/apple/fetch.py while copying the text."
     },
     "genres": {
       "tag": "fact",

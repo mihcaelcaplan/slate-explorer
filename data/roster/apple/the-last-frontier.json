@@ -2,7 +2,8 @@
   "id": "the-last-frontier",
   "title": "The Last Frontier",
   "platform": "Apple TV",
-  "first_release": "2025-10-10",
+  "first_release": "2025-10",
+  "premiere": "2025-10-10",
   "seasons": 1,
   "episodes": 10,
   "status": "Ended 2025-12-05",
@@ -16,12 +17,11 @@
   "related": null,
   "wikipedia_url": "https://en.wikipedia.org/wiki/The_Last_Frontier_(2025_TV_series)",
   "list_section": "Ended programming / Drama",
+  "animated": false,
+  "non_english": false,
   "premise_text": "A U.S. Marshal in the outskirts of Fairbanks, Alaska must protect his town while he investigates the plane crash that set free multiple fugitives, now on the loose.",
-  "premise_from": {
-    "kind": "section",
-    "section": "Premise",
-    "words": 28
-  },
+  "premise_from": "section: Premise",
+  "premise_words": 28,
   "lead_premise_text": null,
   "cast_names": [],
   "leaks": [],
@@ -48,6 +48,21 @@
       "date": "2026-12-30"
     },
     "first_release": {
+      "tag": "fact",
+      "source": "https://en.wikipedia.org/w/index.php?oldid=1393246164",
+      "date": "2026-12-30"
+    },
+    "premiere": {
+      "tag": "fact",
+      "source": "https://en.wikipedia.org/w/index.php?oldid=1393246164",
+      "date": "2026-12-30"
+    },
+    "animated": {
+      "tag": "fact",
+      "source": "https://en.wikipedia.org/w/index.php?oldid=1393246164",
+      "date": "2026-12-30"
+    },
+    "non_english": {
       "tag": "fact",
       "source": "https://en.wikipedia.org/w/index.php?oldid=1393246164",
       "date": "2026-12-30"
@@ -82,6 +97,14 @@
       "source": "https://en.wikipedia.org/w/index.php?oldid=1388009892",
       "date": "2026-12-30",
       "reason": "The show's page says: In December 2025, the series was canceled after one season."
+    },
+    "premise_from": {
+      "tag": "calculated",
+      "method": "Recorded by scripts/roster/apple/fetch.py while copying the text."
+    },
+    "premise_words": {
+      "tag": "calculated",
+      "method": "Recorded by scripts/roster/apple/fetch.py while copying the text."
     },
     "genres": {
       "tag": "fact",

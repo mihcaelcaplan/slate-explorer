@@ -2,7 +2,8 @@
   "id": "the-buccaneers",
   "title": "The Buccaneers",
   "platform": "Apple TV",
-  "first_release": "2023-11-08",
+  "first_release": "2023-11",
+  "premiere": "2023-11-08",
   "seasons": 2,
   "episodes": 16,
   "status": "Renewed",
@@ -15,12 +16,11 @@
   "related": null,
   "wikipedia_url": "https://en.wikipedia.org/wiki/The_Buccaneers_(2023_TV_series)",
   "list_section": "Current programming / Drama",
+  "animated": false,
+  "non_english": false,
   "premise_text": "In the 1870s, the \"Buccaneers\" are five ambitious young women and daughters of the American nouveau riche—Nan and Jinny St. George, Conchita Closson, and Lizzy and Mabel Elmsworth. Following Conchita's wedding to Lord Richard Marable, the women are invited to London in the midst of debutante season in the hopes of securing husbands and titles. The women's eccentric and extroverted nature contrasts with English high society and centuries of tradition as they navigate cultural clashes and strict social codes while dealing with interpersonal relationships and potential suitors.",
-  "premise_from": {
-    "kind": "section",
-    "section": "Premise",
-    "words": 87
-  },
+  "premise_from": "section: Premise",
+  "premise_words": 87,
   "lead_premise_text": "Set in the 1870s during the Gilded Age, it revolves around five wealthy and ambitious American women and their experiences in London high society as they deal with culture clashes, differing approaches to tradition, friendship, and love.",
   "cast_names": [],
   "leaks": [
@@ -49,6 +49,21 @@
       "date": "2026-12-30"
     },
     "first_release": {
+      "tag": "fact",
+      "source": "https://en.wikipedia.org/w/index.php?oldid=1393246164",
+      "date": "2026-12-30"
+    },
+    "premiere": {
+      "tag": "fact",
+      "source": "https://en.wikipedia.org/w/index.php?oldid=1393246164",
+      "date": "2026-12-30"
+    },
+    "animated": {
+      "tag": "fact",
+      "source": "https://en.wikipedia.org/w/index.php?oldid=1393246164",
+      "date": "2026-12-30"
+    },
+    "non_english": {
       "tag": "fact",
       "source": "https://en.wikipedia.org/w/index.php?oldid=1393246164",
       "date": "2026-12-30"
@@ -82,6 +97,14 @@
       "tag": "fact",
       "source": "https://en.wikipedia.org/w/index.php?oldid=1393246164",
       "date": "2026-12-30"
+    },
+    "premise_from": {
+      "tag": "calculated",
+      "method": "Recorded by scripts/roster/apple/fetch.py while copying the text."
+    },
+    "premise_words": {
+      "tag": "calculated",
+      "method": "Recorded by scripts/roster/apple/fetch.py while copying the text."
     },
     "genres": {
       "tag": "fact",

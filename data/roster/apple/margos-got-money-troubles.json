@@ -2,7 +2,8 @@
   "id": "margos-got-money-troubles",
   "title": "Margo's Got Money Troubles",
   "platform": "Apple TV",
-  "first_release": "2026-04-15",
+  "first_release": "2026-04",
+  "premiere": "2026-04-15",
   "seasons": 1,
   "episodes": 8,
   "status": "Renewed",
@@ -15,12 +16,11 @@
   "related": null,
   "wikipedia_url": "https://en.wikipedia.org/wiki/Margo's_Got_Money_Troubles",
   "list_section": "Current programming / Comedy",
+  "animated": false,
+  "non_english": false,
   "premise_text": "Margo's Got Money Troubles centers on Margo Millet (Elle Fanning), the daughter of a Hooters waitress, Shyanne (Michelle Pfeiffer), and a former professional wrestler, Jinx (Nick Offerman). After becoming pregnant by her English professor (Michael Angarano), Margo turns to OnlyFans to financially support herself with the help of her estranged father, who tries to share wisdom gleaned from his wrestling days.",
-  "premise_from": {
-    "kind": "section",
-    "section": "Premise",
-    "words": 61
-  },
+  "premise_from": "section: Premise",
+  "premise_words": 61,
   "lead_premise_text": null,
   "cast_names": [
     "Elle Fanning",
@@ -56,6 +56,21 @@
       "source": "https://en.wikipedia.org/w/index.php?oldid=1393246164",
       "date": "2026-12-30"
     },
+    "premiere": {
+      "tag": "fact",
+      "source": "https://en.wikipedia.org/w/index.php?oldid=1393246164",
+      "date": "2026-12-30"
+    },
+    "animated": {
+      "tag": "fact",
+      "source": "https://en.wikipedia.org/w/index.php?oldid=1393246164",
+      "date": "2026-12-30"
+    },
+    "non_english": {
+      "tag": "fact",
+      "source": "https://en.wikipedia.org/w/index.php?oldid=1393246164",
+      "date": "2026-12-30"
+    },
     "seasons": {
       "tag": "fact",
       "source": "https://en.wikipedia.org/w/index.php?oldid=1393246164",
@@ -85,6 +100,14 @@
       "tag": "fact",
       "source": "https://en.wikipedia.org/w/index.php?oldid=1393246164",
       "date": "2026-12-30"
+    },
+    "premise_from": {
+      "tag": "calculated",
+      "method": "Recorded by scripts/roster/apple/fetch.py while copying the text."
+    },
+    "premise_words": {
+      "tag": "calculated",
+      "method": "Recorded by scripts/roster/apple/fetch.py while copying the text."
     },
     "genres": {
       "tag": "fact",

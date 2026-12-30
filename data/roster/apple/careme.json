@@ -2,7 +2,8 @@
   "id": "careme",
   "title": "Carême",
   "platform": "Apple TV",
-  "first_release": "2025-04-30",
+  "first_release": "2025-04",
+  "premiere": "2025-04-30",
   "seasons": 1,
   "episodes": 8,
   "status": "Renewed",
@@ -16,13 +17,12 @@
   "related": null,
   "wikipedia_url": "https://en.wikipedia.org/wiki/Carême_(TV_series)",
   "list_section": "Current programming / Non-English language scripted",
+  "animated": false,
+  "non_english": true,
   "language": "French",
   "premise_text": "The biographical television series follows the life of Antonin Carême, who rises from humble beginnings to become known as one of the world's first celebrity chefs during the Napoleonic era. However, his newfound celebrity places him in the gaze of politicians who want to use him as a spy.",
-  "premise_from": {
-    "kind": "section",
-    "section": "Premise",
-    "words": 49
-  },
+  "premise_from": "section: Premise",
+  "premise_words": 49,
   "lead_premise_text": null,
   "cast_names": [],
   "leaks": [
@@ -52,6 +52,21 @@
       "date": "2026-12-30"
     },
     "first_release": {
+      "tag": "fact",
+      "source": "https://en.wikipedia.org/w/index.php?oldid=1393246164",
+      "date": "2026-12-30"
+    },
+    "premiere": {
+      "tag": "fact",
+      "source": "https://en.wikipedia.org/w/index.php?oldid=1393246164",
+      "date": "2026-12-30"
+    },
+    "animated": {
+      "tag": "fact",
+      "source": "https://en.wikipedia.org/w/index.php?oldid=1393246164",
+      "date": "2026-12-30"
+    },
+    "non_english": {
       "tag": "fact",
       "source": "https://en.wikipedia.org/w/index.php?oldid=1393246164",
       "date": "2026-12-30"
@@ -90,6 +105,14 @@
       "tag": "fact",
       "source": "https://en.wikipedia.org/w/index.php?oldid=1393246164",
       "date": "2026-12-30"
+    },
+    "premise_from": {
+      "tag": "calculated",
+      "method": "Recorded by scripts/roster/apple/fetch.py while copying the text."
+    },
+    "premise_words": {
+      "tag": "calculated",
+      "method": "Recorded by scripts/roster/apple/fetch.py while copying the text."
     },
     "genres": {
       "tag": "fact",
