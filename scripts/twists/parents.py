@@ -46,7 +46,7 @@ def finders(R, B, rng=np.random.default_rng(0)):
 
 
 SHOWS = re.compile(r"\b(series|show|sitcom|miniseries|programme|program|serial|soap|television|tv|franchise)\b", re.I); NOT = re.compile(r"\b(novels?|books?|film|movie|play|radio|comics?|manga|podcast|video game|memoir|web series)\b", re.I)
-KIN = ("spin_off_of", "sequel_to", "prequel_to", "remake_of", "reboot_of", "revival_of", "part_of_franchise", "same universe")
+KIN = ("spin_off_of", "sequel_to", "prequel_to", "remake_of", "reboot_of", "revival_of", "part_of_franchise", "same_universe_as", "preceded_by", "parody_of")
 
 
 def stated(R):
@@ -56,7 +56,7 @@ def stated(R):
     by, at = collections.defaultdict(list), {}
     for i, r in enumerate(R):
         by[plain(r["title"])].append(i)
-        for a in r["alias"]: at[a] = i
+        for a in r["alias"]: at[a] = at["roster/" + a] = at["roster/" + a.split("/")[1]] = i
     out = collections.defaultdict(dict); lost = []; w, works = collections.defaultdict(list), collections.defaultdict(set)
     link = lambda c, p, k: out[c].setdefault(p, k) if c != p and pool.earlier(R[p]["when"], R[c]["when"]) else None
     for i, r in enumerate(R):
@@ -66,7 +66,7 @@ def stated(R):
         for l in (x for x in r["lineage"] if isinstance(x, dict)):
             k, what = l.get("kind") or "stated", f"{l.get('target_type') or ''} {l.get('target_description') or ''}"
             if l.get("pool_id") in at: link(i, at[l["pool_id"]], k); continue
-            kin = k in KIN or (SHOWS.search(what) and not NOT.search(what))
+            kin = l.get("target_is_show") or k in KIN or (SHOWS.search(what) and not NOT.search(what))
             if kin and not (NOT.search(what) and not SHOWS.search(l.get("target_type") or "")):
                 hit = [j for j in by.get(plain(l.get("title")), []) if j != i]
                 hit = [j for j in hit if pool.earlier(R[j]["when"], r["when"])]
