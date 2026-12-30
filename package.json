@@ -9,7 +9,9 @@
     "preview": "vite preview",
     "data": "node scripts/build-data.mjs",
     "check": "node scripts/check-data.mjs",
-    "embed": "node scripts/embed/index.mjs"
+    "embed": "node scripts/embed/index.mjs",
+    "corpus": "node scripts/corpus/index.mjs",
+    "clusters": "node scripts/clusters/index.mjs"
   },
   "dependencies": {
     "three": "^0.188.0"

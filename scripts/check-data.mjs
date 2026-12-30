@@ -241,6 +241,31 @@ export function validate({ files, errors, warnings }) {
   return { errors, warnings };
 }
 
+// data/corpus/<source>/<show>.json: text we did not write. Kept out of the bundle; checked here all the same.
+export function checkCorpus({ files, errors }) {
+  const dir = join(DATA, 'corpus');
+  let n = 0;
+  for (const source of existsSync(dir) ? readdirSync(dir) : []) for (const f of readdirSync(join(dir, source)).filter(f => f.endsWith('.json'))) {
+    const file = `data/corpus/${source}/${f}`, need = (ok, field, msg) => { if (!ok) errors.push({ file, field, msg }); };
+    let x;
+    try { x = JSON.parse(readFileSync(join(dir, source, f), 'utf8')); } catch (e) { need(false, '(whole file)', `not valid JSON: ${e.message}`); continue; }
+    need(files.shows[x.show] && `${x.show}.json` === f, 'show', 'no show with this id, or not the file name');
+    need(x.source === source, 'source', 'expected the folder name');
+    need(!empty(x.licence), 'licence', 'missing');
+    if (!Array.isArray(x.passages) || !Array.isArray(x.pages)) { need(false, 'passages', 'expected lists of pages and passages'); continue; }
+    x.pages.forEach((p, i) => need(url(p.url) && p.revid && day(p.fetched), `pages.${i}`, 'needs url, revid and fetched'));
+    if (x.passages.length) need(x.evidence?.passages?.tag === 'fact' && url(x.evidence.passages.source), 'evidence.passages', 'expected a fact with a source URL');
+    const seen = new Set(), count = {};
+    for (const p of x.passages) {
+      need(p.id && !seen.has(p.id), p.id || 'passages', 'id missing or used twice'); seen.add(p.id);
+      need(!empty(p.text) && x.pages[p.page], p.id, 'needs text and a page');
+      count[p.season] = (count[p.season] || 0) + 1; n++;
+    }
+    for (const [k, c] of Object.entries(x.coverage || {})) need((count[k] || 0) === c.passages, `coverage.${k}`, `says ${c.passages} passages, found ${count[k] || 0}`);
+  }
+  return n;
+}
+
 export function report({ files, errors, warnings }) {
   const p = (l, w) => l.forEach(e => console.log(`${w}  ${e.file}  ${e.field}: ${e.msg}`));
   p(warnings, 'warning'); p(errors, 'ERROR  ');
@@ -249,6 +274,9 @@ export function report({ files, errors, warnings }) {
 
 if (import.meta.url === pathToFileURL(process.argv[1] || '').href) {
   const d = readData();
-  validate(d); report(d);
+  validate(d);
+  const passages = checkCorpus(d);
+  report(d);
+  console.log(`${passages} corpus passages.`);
   process.exit(d.errors.length ? 1 : 0);
 }

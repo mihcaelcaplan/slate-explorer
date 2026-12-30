@@ -4,7 +4,8 @@ const EMPTY = {
   relations: [], claims: [], roles: {}, meta: { years: [], default_year: null, slates: [], rosters: [] },
 };
 
-async function json(name) {
+// Big files a single tab needs are read by that tab: json('clusters.json').
+export async function json(name) {
   const r = await fetch(`${import.meta.env.BASE_URL}data/${name}`);
   // The dev server answers a missing file with index.html, so look at the type too.
   if (!r.ok || !(r.headers.get('content-type') || '').includes('json')) return null;

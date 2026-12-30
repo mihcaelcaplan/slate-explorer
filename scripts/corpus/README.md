@@ -1,7 +1,6 @@
 # Corpus: text we did not write
 
-`python3 scripts/corpus/fetch.py` (needs `mwparserfromhell`; `npm run clusters -- --fetch` does both steps) writes
-`data/corpus/<source>/<show>.json`. The only source so far is `wikipedia`: episode plot summaries.
+`npm run corpus` writes `data/corpus/<source>/<show>.json`. The only source so far is `wikipedia`: episode plot summaries.
 
 ```json
 { "show": "severance", "source": "wikipedia", "kind": "plot summary", "licence": "", "changes": "",

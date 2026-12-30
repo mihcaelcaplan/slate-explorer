@@ -3,12 +3,13 @@
 //   npm run data -- --partial    leaves the wrong files out and says which; for work in progress only
 import { writeFileSync, mkdirSync } from 'node:fs';
 import { join } from 'node:path';
-import { ROOT, readData, validate, report, listOf } from './check-data.mjs';
+import { ROOT, readData, validate, checkCorpus, report, listOf } from './check-data.mjs';
 import { calculateRoles } from './roles.mjs';
 
 const partial = process.argv.includes('--partial');
 let d = readData();
 validate(d);
+checkCorpus(d);
 report(d);
 const dropped = new Set();
 if (d.errors.length && !partial) {
