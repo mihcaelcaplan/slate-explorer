@@ -24,9 +24,10 @@ export function createBar(root, a) {
       on > 1 ? tick('myall', 'Only shows in all of them', a.raw('myall') === 'on', v => a.put('myall', v ? 'on' : null)) : null, l.length ? null : note('None yet. Right-click a border region, a group, a knot or a line of the key and choose “Keep …”.'), a.lostSets() ? note('A group in this address was made on an older set of shows and cannot be read.') : null,
       h('div', { class: 'seg' }, a.filters() ? h('button', { type: 'button', 'data-k': 'keepshown', onclick: a.keepShown }, 'Keep what is shown') : null, a.likes() ? h('button', { type: 'button', 'data-k': 'keepliked', onclick: a.keepLiked }, 'Keep my liked shows') : null)];
   }
+  const size = () => pick('size', 'Size', [['', 'same'], ...a.amounts], a.raw('size'), v => a.put('size', v));
   const MENUS = {
     layer: () => [title('Placed by'), seg('layer', 'Placed by', a.layers().map(l => [l, NAMES[l]]), a.layer(), a.setLayer)],
-    colour: () => a.colours().map(([g, l]) => [title(g), seg('by', g, l, a.by(), a.setBy)]),
+    colour: () => [title('Size of the dots'), size(), ...a.colours().map(([g, l]) => [title(g), seg('by', g, l, a.by(), a.setBy)])],
     filters() {
       const k = a.kinds(), { nets, decs, fams } = a.lists;
       return [title('Show only'), pick('of', 'Shows', [['', 'all'], ['24', 'the 24 in detail'], ['two', 'Apple and HBO']], a.raw('of'), v => a.put('of', v)), pick('net', 'Network', [['', 'all'], ...nets], a.raw('net'), v => a.put('net', v)), pick('decade', 'Decade', [['', 'all'], ...decs], a.raw('decade'), v => a.put('decade', v)), pick('genre', 'Genre', [['', 'all'], ...fams], a.raw('genre'), v => a.put('genre', v)),
@@ -59,9 +60,9 @@ export function createBar(root, a) {
   const opener = (m, text, k = m) => h('button', { type: 'button', class: 'opens', 'data-k': `open:${k}`, 'aria-expanded': String(menu === m), onclick: () => open(m, `open:${k}`) }, text);
   function draw() {
     const n = a.filters(), F = `Filters${n ? ` (${n})` : ''}`, on = a.chips(), [shown, all] = a.count();
-    redraw(read, pick('layer', 'Placed by', a.layers().map(l => [l, SHORT[l]]), a.layer(), a.setLayer), pick('by', 'Colour', a.colours(), a.by(), a.setBy), opener('filters', F), h('span', { class: 'gap' }), opener('look', 'Look'), opener('add', 'Add'), opener('analyse', 'Analyse'));
+    redraw(read, pick('layer', 'Placed by', a.layers().map(l => [l, SHORT[l]]), a.layer(), a.setLayer), pick('by', 'Colour', a.colours(), a.by(), a.setBy), h('span', { class: 'pick-size' }, size()), opener('filters', F), h('span', { class: 'gap' }), opener('look', 'Look'), opener('add', 'Add'), opener('analyse', 'Analyse'));
     redraw(chips, h('strong', { role: 'status', class: shown === all ? 'whole' : null }, shown === all ? `${all.toLocaleString('en')} shows` : `${shown.toLocaleString('en')} of ${all.toLocaleString('en')}`), on.map(c => h('button', { type: 'button', class: `on-chip${c.waits ? ' waits' : ''}`, 'data-k': `chip:${c.k}`, 'aria-label': `Remove ${c.text}`, title: c.waits ? 'Waits while you compare' : c.note || null, onclick: c.off }, c.text, h('span', { 'aria-hidden': 'true' }, ' ×'))).map((b, n) => a.label(b, 'chip', on[n].k)), a.slot(), on.length > 1 ? h('button', { type: 'button', class: 'as-link', 'data-k': 'clear', onclick: a.clear }, 'Clear all') : null);
-    redraw(foot, opener('layer', 'Placed by', 'f1'), opener('colour', 'Colour', 'f2'), opener('filters', F, 'f3'), opener('more', 'More', 'f4'));
+    redraw(foot, opener('layer', 'Placed by', 'f1'), opener('colour', 'Colour, size', 'f2'), opener('filters', F, 'f3'), opener('more', 'More', 'f4'));
     pop.hidden = !menu; if (menu) { pop.className = `pop pop-${menu}`; const at = pop.scrollTop; redraw(pop, h('button', { type: 'button', class: 'shut', 'data-k': 'shut', 'aria-label': 'Close', onclick: () => close(true) }, '×'), MENUS[menu]()); pop.scrollTop = at; } else pop.replaceChildren();
   }
   const outside = e => { if (menu && !pop.contains(e.target) && !e.target.closest?.('.opens')) close(); };
