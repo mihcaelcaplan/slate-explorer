@@ -120,16 +120,17 @@ export function createStars(el, { label, onpick, onhover, onmenu }) {
       for (const y of [y0 - 16, y0 + 17, y0 - 32, y0 + 33]) { const b = [x - 2, y - 8, x + w + 2, y + 8]; if (free(taken, b, W, H)) { taken.push(b); sc.titled.push({ shape: j, text: q.text, box: b }); title(q.text, font, x, y, tone(q.color), w); break; } }
     });
     if (sc.over?.length) { place(); const was = taken.length, view = { W, H, zoom: v.zoom, X, Y, K, visible, alive, project, gain: sc.gain ?? 1, rest: !busy, P, year, flat: sc.flat, taken, moving: busy, tone, halo, ink }, made = sc.over.map(f => f(g, view) || []); hits = made.filter(m => m.hit); overs = [...made.filter(m => !m.hit).flat(), ...hits.flatMap(m => (m.rows || []).map(i => ({ i }))), ...(hits.length ? taken.slice(was).map(box => ({ box })) : [])]; for (const o of overs) if (o.box) taken.push(o.box); g.globalAlpha = 1; g.setLineDash([]); } else overs = hits = [];
-    const told_ = new Set(overs.map(o => o.i)); if (!sc.labels) tags = [];
-    else if (!fly || (!fingers.size && !running && !sliding && now - named > (moving ? 260 : 1400))) { named = now; place(); grid = null; tags = names(g, sc.labels, { X, Y, K, visible: i => visible(i) && !told_.has(i) && (!sc.labels.now || sc.labels.now(i, year)), dot: i => size[i] * K[i] * G }, { W, H, zoom: v.zoom, flat: sc.flat, taken, before: new Set(tags.map(t => t.i)) }); }
-    for (const t of tags) { const s = of(t.i); t.box = [s[0] + t.dx - 3, s[1] + t.dy - 8, s[0] + t.dx + t.w + 3, s[1] + t.dy + 8]; if (alive(t.i) && sc.shown[t.i] && !told_.has(t.i) && !(fly && covered(t.box))) stamp(g, t, s[0] + t.dx, s[1] + t.dy, sc.labels.quiet && !t.strong ? (th.bg ? '#8b98ad' : '#767676') : ink, halo); else t.box = null; }
+    const told_ = new Set(overs.map(o => o.i)); let ride = true; if (!sc.labels) tags = [];
+    else if (!fly || (!fingers.size && !running && !sliding && now - named > (moving ? 260 : 1400))) { named = now; ride = false; place(); grid = null; tags = names(g, sc.labels, { X, Y, K, visible: i => visible(i) && !told_.has(i) && (!sc.labels.now || sc.labels.now(i, year)), dot: i => size[i] * K[i] * G }, { W, H, zoom: v.zoom, flat: sc.flat, taken, before: new Set(tags.map(t => t.i)) }); }
+    // Names that ride along drift into each other and over the edge: the lesser one steps aside. In the idle turn it stays away until the next choice, so nothing flickers.
+    for (const t of tags) { const s = of(t.i); t.box = [s[0] + t.dx - 3, s[1] + t.dy - 8, s[0] + t.dx + t.w + 3, s[1] + t.dy + 8]; if (alive(t.i) && sc.shown[t.i] && !told_.has(t.i) && !(ride && (t.off || !free(taken, t.box, W, H)))) { if (ride) taken.push(t.box); stamp(g, t, s[0] + t.dx, s[1] + t.dy, sc.labels.quiet && !t.strong ? (th.bg ? '#8b98ad' : '#767676') : ink, halo); } else { t.box = null; if (idle.turning()) t.off = true; } }
     const me = aim && document.activeElement === canvas && labels().find(same); if (me) { const b = me.box; g.lineWidth = 2; g.strokeStyle = ink; g.strokeRect(b[0] - 2, b[1] - 2, b[2] - b[0] + 4, b[3] - b[1] + 4); }
   }
   const queue = () => { frame ||= requestAnimationFrame(paint); };
   let sliding = 0, jump = false;      // sliding: shows glide between two pictures; jump: the view is set at once
   let over_ = null, shy = null;      // an element that lies on the map, such as the key, and its place there: no names under it
   const cover = () => { if (!over_?.offsetParent) return null; const a = over_.getBoundingClientRect(), b = canvas.getBoundingClientRect(); return [a.left - b.left - 4, a.top - b.top - 4, a.right - b.left + 4, a.bottom - b.top + 4]; };
-  let overs = [], hits = []; const covered = b => overs.some(({ box: o }) => o && b[0] < o[2] && b[2] > o[0] && b[1] < o[3] && b[3] > o[1]);      // labels drawn by others; while the map moves its own names give way to them
+  let overs = [], hits = [];      // labels drawn by others
   let inked = false;      // something stands on the sheet behind; only wiping it resets this
   let kept = false;      // a zoom is under way that must keep the held show in the frame
   function stir() { moving = true; clearTimeout(rest); rest = setTimeout(() => { if (fingers.size) return stir(); moving = false; if (kept && !glide) { kept = false; if (held != null) centre(held); } queue(); }, REST); queue(); }

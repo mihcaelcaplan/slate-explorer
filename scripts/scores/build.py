@@ -2,11 +2,10 @@
   critics    Rotten Tomatoes (share of good reviews) and Metacritic (average mark), as the show's Wikipedia page states them; seasons averaged first
   audience   TVmaze's rating times ten; the private copy (private.py) averages it with IMDb's
 IMDb ratings may be used personally and not republished, so they stay out of git."""
-import collections, glob, gzip, json, os, re, sqlite3, sys, unicodedata
+import collections, glob, gzip, json, os, re, sqlite3, sys
 from parse import critics
-from pages import ROOT, title
+from pages import ROOT, norm, title
 HERE = os.path.dirname(os.path.abspath(__file__)); C = os.path.join(HERE, ".cache"); VOTES = 25
-norm = lambda s: re.sub(r"^the ", "", re.sub(r"[^a-z0-9]+", " ", unicodedata.normalize("NFKD", re.sub("['’]", "", s.lower().replace("&", "and"))).encode("ascii", "ignore").decode()).strip())
 mean = lambda v: sum(v) / len(v)
 
 shows = json.load(open(os.path.join(ROOT, "public/data/pool-shows.json")))["shows"]
