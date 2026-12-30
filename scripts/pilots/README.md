@@ -56,7 +56,8 @@ Nothing after about 2023 is in it.
 
 - **OpenSubtitles API** (`opensubtitles.py`): fills what the open copy lacks. The environment adds `Api-Key` and
   `Authorization: Bearer <login token>` for host `api.opensubtitles.com`; both are needed to download. The account allows
-  20 a day, renewed at midnight UTC. Run it again on another day and it goes on where it stopped. First day: 20 pilots,
+  20 a day, renewed at midnight UTC. One day's allowance was used, and the person steering chose to stop there:
+  52 English-language pilots stay without text. What was fetched: 20 pilots,
   18 usable, with all 8 core shows that were missing.
 - **Assrt** (assrt.net, China): official API, free for personal use with credit to the site, 20 calls a minute, one key as
   `Authorization: Bearer ...` on `api.assrt.net`. Not used yet: it needs an account. It may fill 2024-2026.
