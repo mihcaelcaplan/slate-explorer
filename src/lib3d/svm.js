@@ -32,7 +32,7 @@ export function boundaries(xy, y, n) {
   for (let t = 0; t < 4; t++) { const W = fit(F, y, real.filter(i => fold[i] !== t), n); for (const i of real) if (fold[i] === t && says(W, F, i) === y[i]) hit[y[i]]++; }
   const W = fit(F, y, real, n), at = new Float32Array(2 * GRID * GRID); for (let j = 0; j < GRID; j++) for (let i = 0; i < GRID; i++) { at[2 * (j * GRID + i)] = (i / (GRID - 1) * 2 - 1) * SIDE; at[2 * (j * GRID + i) + 1] = (1 - j / (GRID - 1) * 2) * SIDE; }
   const G = lift(at, GRID * GRID), score = W.map(w => { if (!w) return null; const v = new Float32Array(GRID * GRID); for (let k = 0; k < v.length; k++) { let f = 0; for (let d = 0; d < D; d++) f += w[d] * G[k * D + d]; v[k] = f; } return v; });
-  return { right: hit.reduce((t, x, c) => t + (size[c] >= 4 ? x / size[c] : 0), 0) / live, chance: 1 / live, score };
+  return { placed: Array.from({ length: N }, (_, i) => says(W, F, i)), right: hit.reduce((t, x, c) => t + (size[c] >= 4 ? x / size[c] : 0), 0) / live, chance: 1 / live, score };
 }
 
 // The layer behind the dots: each region in a light tint of its class, a line where two meet.

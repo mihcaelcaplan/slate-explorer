@@ -59,7 +59,7 @@ export function createStars(el, { label, onpick, onhover }) {
     const lp = new Float32Array(6 * all), lc = new Uint8Array(8 * all), lm = new Float32Array(4 * all); let at = 0;
     for (const k of e) {
       const A = L.pairs[2 * k], B = L.pairs[2 * k + 1], col = bytes(tone(L.color(A, B))), t = L.strength[k], when = Math.max(sc.years?.[A] ?? 0, sc.years?.[B] ?? 0);
-      [A, B].forEach((i, w) => { lp.set([P[3 * i], P[3 * i + 1], P[3 * i + 2]], 6 * at + 3 * w); lc.set([...col, (18 + 112 * t * t) * (L.quiet ? .4 : 1) * (sc.theme?.glow ? 1.5 : 1)], 8 * at + 4 * w); lm.set([t, when], 4 * at + 2 * w); }); at++;
+      [A, B].forEach((i, w) => { lp.set([A[3 * i], A[3 * i + 1], A[3 * i + 2]], 6 * at + 3 * w); lc.set([...col, (18 + 112 * t * t) * (L.quiet ? .4 : 1) * (sc.theme?.glow ? 1.5 : 1)], 8 * at + 4 * w); lm.set([t, when], 4 * at + 2 * w); }); at++;
     }
     gl.lines({ p: lp, c: lc, m: lm, n: 2 * all });
   }
@@ -86,7 +86,7 @@ export function createStars(el, { label, onpick, onhover }) {
         drawn = { look, t: now, zoom: v.zoom, C: [...v.C], ox: v.ox, oy: v.oy };
       }
     } else if (!has && inked) { inked = false; back.style.transform = ''; gb.setTransform(1, 0, 0, 1, 0, 0); gb.clearRect(0, 0, back.width, back.height); drawn = null; areas = []; }
-    gl?.render({ ...v, W, H, R: scale(), asp: wide(), flat: sc.flat, year, grow: G, dpr, glow: !!th.glow, mix: sc.other ? t_ : 0, fade: sc.fade ? sc.fade(v.zoom) : 1, gain: sc.bundled?.(v.zoom) ? 0 : sc.gain ?? 1, cut: Math.max(0, .62 - .26 * Math.log2(Math.max(.6, v.zoom)) - .5 * (sc.gain ?? 0)) });
+    gl?.render({ ...v, W, H, R: scale(), asp: wide(), flat: sc.flat, year, grow: G, dpr, glow: !!th.glow, mix: sc.other ? t_ : 0, fade: sc.fade ? sc.fade(v.zoom) : 1, gain: sc.bundled?.(v.zoom) || sliding ? 0 : sc.gain ?? 1, cut: Math.max(0, .62 - .26 * Math.log2(Math.max(.6, v.zoom)) - .5 * (sc.gain ?? 0)) });
 
     // In front: marks, own lines, shapes, names.
     g.setTransform(dpr, 0, 0, dpr, 0, 0); g.globalAlpha = 1; g.clearRect(0, 0, W, H);
@@ -116,6 +116,7 @@ export function createStars(el, { label, onpick, onhover }) {
     for (const t of tags) { const s = of(t.i); t.box = [s[0] + t.dx - 3, s[1] + t.dy - 8, s[0] + t.dx + t.w + 3, s[1] + t.dy + 8]; if (alive(t.i)) stamp(g, t, s[0] + t.dx, s[1] + t.dy, ink, halo); }
   }
   const queue = () => { frame ||= requestAnimationFrame(paint); };
+  let sliding = 0, jump = false;      // sliding: shows glide between two pictures; jump: the view is set at once
   let inked = false;      // something stands on the sheet behind; only wiping it resets this
   let kept = false;      // a zoom is under way that must keep the held show in the frame
   function stir() { moving = true; clearTimeout(rest); rest = setTimeout(() => { if (fingers.size) return stir(); moving = false; if (kept && !glide) { kept = false; if (held != null) centre(held); } queue(); }, REST); queue(); }
@@ -161,8 +162,9 @@ export function createStars(el, { label, onpick, onhover }) {
     const r = canvas.getBoundingClientRect(), t = (canvas.closest('#tab') || document.documentElement).getBoundingClientRect(), a = [Math.max(0, t.left - r.left), Math.max(0, t.top - r.top), Math.min(W, t.right - r.left), Math.min(H, t.bottom - r.top)];
     return a[2] - a[0] > 80 && a[3] - a[1] > 80 ? a : [0, 0, W, H];
   }
+  const still_ = () => matchMedia('(prefers-reduced-motion: reduce)').matches;
   function glideTo(to) {
-    halt(); const from = { ...v, C: [...v.C] }, t0 = performance.now(), still = matchMedia('(prefers-reduced-motion: reduce)').matches; to = { ...from, ...to };
+    if (jump) { v = { ...v, ...to }; return; } halt(); const from = { ...v, C: [...v.C] }, t0 = performance.now(), still = matchMedia('(prefers-reduced-motion: reduce)').matches; to = { ...from, ...to };
     const step = t => {
       const k = still ? 1 : Math.min(1, Math.max(0, (t - t0) / 420)), e = k * k * (3 - 2 * k), mix = (a, b) => a + (b - a) * e;
       v = { yaw: mix(from.yaw, to.yaw), pitch: mix(from.pitch, to.pitch), zoom: from.zoom * (to.zoom / from.zoom) ** e, C: from.C.map((c, n) => mix(c, to.C[n])), ox: mix(from.ox, to.ox), oy: mix(from.oy, to.oy) }; stir(); glide = k < 1 ? requestAnimationFrame(step) : 0;
@@ -190,7 +192,16 @@ export function createStars(el, { label, onpick, onhover }) {
 
   return {
     box, zoomed: () => v.zoom, gl: () => !!gl, view: () => ({ ...v }), centre, goto: (i, z = 4) => centre(i, false, Math.max(v.zoom, z)),
-    draw(next) { if (sc && sc.flat !== next.flat) v = { ...v, zoom: 1, C: [0, 0, 0], ox: 0, oy: 0 }; sc = next; load(); drawn = null; grid = null; queue(); }, again() { drawn = null; queue(); },      // what stands behind has changed by itself
+    // slide: { keep: row or null, rows }: the picture is another one. The shows glide from where they stand on the screen to their new places; the
+    // view is chosen at once so that the show to keep stays in the frame, else so that all rows fit.
+    draw(next, slide = null) {
+      const from = slide && sc && W && !next.other ? (place(), { X: X.slice(), Y: Y.slice() }) : null; cancelAnimationFrame(sliding); sliding = 0;
+      if (sc && sc.flat !== next.flat) v = { ...v, zoom: 1, C: [0, 0, 0], ox: 0, oy: 0 }; sc = next; if (from) t_ = 0; load();
+      if (from) {
+        halt(); const now_ = still_(); jump = true; if (slide.keep != null) { const k = slide.keep; v = { ...v, zoom: Math.min(v.zoom, 6) }; if (sc.flat) v.C = [P[3 * k], P[3 * k + 1], 0]; else centre(k); } else this.fit(slide.rows); jump = false;
+        if (!now_) { const R = scale(), n = P.length / 3, o = new Float32Array(3 * n); for (let i = 0; i < n; i++) { const s = across((from.X[i] - W / 2 - v.ox) / R, (from.Y[i] - H / 2 - v.oy) / R); for (let k = 0; k < 3; k++) o[3 * i + k] = v.C[k] + s[k]; }
+          sc.other = o; t_ = 1; load(); const t0 = performance.now(), go = t => { const k = Math.min(1, Math.max(0, (t - t0) / 1100)); t_ = 1 - k * k * (3 - 2 * k); if (k >= 1) { t_ = 0; sc.other = null; sliding = 0; load(); } else { blend(); sliding = requestAnimationFrame(go); } stir(); }; sliding = requestAnimationFrame(go); }
+      } drawn = null; grid = null; queue(); }, again() { drawn = null; queue(); },      // what stands behind has changed by itself
     mix(t) { t_ = t; blend(); stir(); },      // 0: where the shows are; 1: where sc.other puts them
     gain(x) { if (sc) { sc.gain = x; queue(); } },
     year(y, ms = 600) {      // the shader does the fading; the names wait until the years pause
@@ -198,6 +209,8 @@ export function createStars(el, { label, onpick, onhover }) {
       if (year === ALL) { year = y; return queue(); } const from = year, t0 = performance.now(); cancelAnimationFrame(running);
       const step = t => { const k = Math.min(1, (t - t0) / ms); year = from + (y - from) * k; running = k < 1 ? requestAnimationFrame(step) : 0; stir(); }; running = requestAnimationFrame(step);
     },
+    // Glides to the rows when few of them are in sight, as after a filter.
+    frame(rows) { if (!W || !rows.length) return; place(); const r = room(), seen = rows.filter(i => X[i] > r[0] && X[i] < r[2] && Y[i] > r[1] && Y[i] < r[3]).length; if (seen < Math.min(4, rows.length) || seen < rows.length * .25) this.fit(rows); },
     fit(rows) {
       held = null; rows = rows.filter(i => sc?.shown[i]); if (!W || !rows.length) return; const C = [0, 1, 2].map(k => rows.reduce((a, i) => a + P[3 * i + k], 0) / rows.length), start = { yaw: 0.5, pitch: 0.3, zoom: 1, C, ox: 0, oy: 0 }, q = (l, p) => l[Math.min(l.length - 1, Math.floor(p * l.length))];
       given(start, () => { const S = rows.map(of), xs = S.map(s => s[0]).sort((a, b) => a - b), ys = S.map(s => s[1]).sort((a, b) => a - b), b = [q(xs, .01), q(ys, .01), q(xs, .99), q(ys, .99)], R = scale(), s = across(((b[0] + b[2]) / 2 - W / 2) / R, ((b[1] + b[3]) / 2 - H / 2) / R);
@@ -209,6 +222,6 @@ export function createStars(el, { label, onpick, onhover }) {
     poles: () => { const r = canvas.getBoundingClientRect(); return ends.filter(t => t.pole).map(t => ({ pole: t.pole, x: r.left + (t.box[0] + t.box[2]) / 2, y: r.top + (t.box[1] + t.box[3]) / 2 })); },
     named: () => tags.map(t => t.i),
     where: i => { const r = canvas.getBoundingClientRect(), s = of(i); return { x: r.left + s[0], y: r.top + s[1] }; }, whereShape: j => { const r = canvas.getBoundingClientRect(), s = sc.at[j]; return { x: r.left + s[0], y: r.top + s[1] }; },
-    destroy() { cancelAnimationFrame(frame); cancelAnimationFrame(running); halt(); clearTimeout(rest); watch.disconnect(); box.remove(); },
+    destroy() { cancelAnimationFrame(frame); cancelAnimationFrame(sliding); cancelAnimationFrame(running); halt(); clearTimeout(rest); watch.disconnect(); box.remove(); },
   };
 }
