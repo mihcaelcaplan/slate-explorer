@@ -1,5 +1,5 @@
 """The wide map: every show with layer texts, on the Meaning axes.
--> public/data/pool-shows.json, pool-vectors.bin (read by src/core/pool.js) and map.json (positions, lineage), all in one order.
+-> public/data/map-myths.json (regions of myth among the shows nearest to them), pool-shows.json, pool-vectors.bin (read by src/core/pool.js) and map.json (positions, lineage), all in one order.
 
 Two sets of axes, both PCA of all-MiniLM-L6-v2 vectors of the five layer texts joined:
   fixed   the axes Meaning already had, fitted on the 24 detailed shows. The 24 stay exactly where they were.
@@ -65,8 +65,26 @@ def main():
     ev = dict(tag="calculated", method=f"Five layer texts per show joined and embedded with {vectors.MODELS['minilm']['id']}. The texts are judged: by hand for the 24, by {' and '.join(sorted(by))} from the Wikipedia opening and premise for the rest.")
     res = dict(evidence=ev, families=[n for n, _ in KINDS], family=[sum(1 << k for k, (_, p) in enumerate(KINDS) if re.search(p, t)) for t in g], tier=tier, share=share, radius=radius, check=check, edges=lineage(order), **{k: r3(p).ravel().tolist() for k, p in pos.items()})
     dump = lambda o, f: json.dump(M.tidy(o), open(os.path.join(OUT, f), "w"), ensure_ascii=False, separators=(",", ":"))
-    dump(dict(evidence=ev, dims=X.shape[1], shows=shows), "pool-shows.json"); B.tofile(os.path.join(OUT, "pool-vectors.bin")); dump(res, "map.json")
-    say(f"{len(res['edges'])} lineage edges; " + ", ".join(f"{f} {os.path.getsize(os.path.join(OUT, f)) // 1024} KB" for f in ("pool-shows.json", "pool-vectors.bin", "map.json")))
+    dump(dict(evidence=ev, dims=X.shape[1], shows=shows), "pool-shows.json"); B.tofile(os.path.join(OUT, "pool-vectors.bin")); dump(res, "map.json"); my = myths(X, pos); dump(my, "map-myths.json"); say(f"{my['count']} myths; how gathered each region's shows are " + ", ".join(f"{r['gathered']:.2f}" for r in my["regions"]))
+    say(f"{len(res['edges'])} lineage edges; " + ", ".join(f"{f} {os.path.getsize(os.path.join(OUT, f)) // 1024} KB" for f in ("pool-shows.json", "pool-vectors.bin", "map.json", "map-myths.json")))
+
+
+def myths(X, pos):
+    """Regions of myth (data/myths/regions.json), each put where the shows nearest to it are.
+    Laid on the axes directly, the myths fall into one heap: the axes are made of what tells shows apart. So nearness is taken in the full
+    vectors, shows and myths each measured from their own middle because they are told in different registers, and a region or a myth is
+    drawn at the middle of its nearest shows. `gathered`: how close together those shows are on the map beside as many drawn at random
+    (1 = no closer). The 88 stories marked ask_first are left out."""
+    reg = load("data/myths/regions.json"); ask = {k.split("/", 1)[1] for k, v in load("data/myths/parents.json")["shows"].items() if v["myth"].get("ask_first")}; own = {m: x["region"] for x in reg["list"] for m in x["members"]}
+    R = [json.load(open(f)) for f in sorted(glob.glob(os.path.join(ROOT, "data/myths/*/*.json")))]; R = [m for m in R if isinstance(m, dict) and m.get("id") in own and m.get("pilot") and m["id"] not in ask]
+    Y = vectors.embed("minilm", [" ".join(m["pilot"]["masked"][k] for k in ("who", "where", "wants", "obstacle", "repeats")) for m in R], MODEL_DIR, 4).astype(float); Y /= np.linalg.norm(Y, axis=1, keepdims=True)
+    unit = lambda Z: Z / np.linalg.norm(Z, axis=-1, keepdims=True); S = unit(X - X.mean(0)); Y = unit(Y - Y.mean(0)); g = np.array([own[m["id"]] for m in R]); C = {k: unit(Y[g == k].mean(0)) for k in set(g)}
+    at = lambda near: {k: np.round(p[near].mean(0) * 1000).astype(int).tolist() for k, p in pos.items()}; rng = np.random.default_rng(0); wide = lambda n: float(np.linalg.norm(pos["refit3"][n] - pos["refit3"][n].mean(0), axis=1).mean()); usual = float(np.mean([wide(rng.choice(len(X), 40, replace=False)) for _ in range(200)])); out = []
+    for x in reg["list"]:
+        k = x["region"]; near = np.argsort(-(S @ C[k]))[:40]; mine = np.flatnonzero(g == k); mine = mine[np.argsort(-(Y[mine] @ C[k]))]; n = reg["names"][str(k)]
+        out.append(dict(id=k, name=x["name"], drives=n["drives"], evidence=n["evidence"], state=x["state"], pull=x["pull"], pull_if_random=x["pull_if_random"], near=near.tolist(), gathered=wide(near) / usual, **at(near[:20]),
+                        myths=[dict(title=R[i]["title"], tradition=R[i]["tradition_name"], url=R[i]["wikipedia_url"], opening=R[i]["pilot"]["named"]["opening"], **at(np.argsort(-(S @ Y[i]))[:10])) for i in mine]))
+    return dict(evidence=dict(tag="calculated", method="Masked opening situations of the myths and layer texts of the shows, one embedding model, each kind measured from its own middle; closeness in words, not proof of descent. The regions and their names are from data/myths/regions.json. The openings are judged: written by a language model from one Wikipedia page each."), count=len(R), left_out_ask_first=len(ask), regions=out)
 
 
 def lineage(order):

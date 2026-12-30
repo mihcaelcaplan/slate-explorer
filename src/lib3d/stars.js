@@ -1,7 +1,7 @@
 // Thousands of points on one canvas. Drag turns (3D) or moves (flat), pinch or wheel zooms, tap picks. Nothing per point in the page.
 //   const sky = createStars(el, { label, onpick(i), onhover(i | null, event) })
 //   sky.draw({ flat, pos: Int16 values, radius, shown: Uint8 per point, groups: [{ color, size, alpha, points: [i] }],
-//              marks: [{ i, ring, color }], lines: [{ from, to, color, dash, width }], names: () => [[i, text, strong]], shapes: [{ xyz, color, on }] })
+//              marks: [{ i, ring, color }], lines: [{ from, to, color, dash, width }], names: () => [[i, text, strong]], shapes: [{ xyz, color, on, r, text }] })      shapes are diamonds
 import { h } from '../core/dom.js';
 
 export function createStars(el, { label, onpick, onhover }) {
@@ -35,9 +35,17 @@ export function createStars(el, { label, onpick, onhover }) {
     }
     for (const l of sc.lines || []) { g.globalAlpha = l.alpha ?? 1; g.strokeStyle = l.color; g.lineWidth = l.width || 1; g.setLineDash(l.dash || []); g.beginPath(); g.moveTo(X[l.from], Y[l.from]); g.lineTo(X[l.to], Y[l.to]); g.stroke(); }
     g.setLineDash([]); g.globalAlpha = 1;
-    sc.at = (sc.shapes || []).map(q => { const p = put(q.xyz[0], q.xyz[1], q.xyz[2] || 0), r = 5 * p[2] * grow; g.beginPath(); g.moveTo(p[0], p[1] - r); g.lineTo(p[0] + r, p[1]); g.lineTo(p[0], p[1] + r); g.lineTo(p[0] - r, p[1]); g.closePath(); g.fillStyle = q.fill || '#fff'; g.fill(); g.strokeStyle = q.color; g.lineWidth = q.on ? 2.5 : 1.5; g.stroke(); return p; });
+    sc.at = (sc.shapes || []).map(q => { const p = put(q.xyz[0], q.xyz[1], q.xyz[2] || 0), r = (q.r || 5) * p[2] * grow; g.beginPath(); g.moveTo(p[0], p[1] - r); g.lineTo(p[0] + r, p[1]); g.lineTo(p[0], p[1] + r); g.lineTo(p[0] - r, p[1]); g.closePath(); g.fillStyle = q.fill || '#fff'; g.fill(); g.strokeStyle = q.color; g.lineWidth = q.on ? 2.5 : 1.5; g.stroke(); return p; });
     for (const m of sc.marks || []) { g.strokeStyle = m.color || ink; g.lineWidth = m.width || 2; g.beginPath(); g.arc(X[m.i], Y[m.i], m.ring * grow, 0, 7); g.stroke(); }
     const taken = [], gap = 5 + 5.5 * grow; g.textBaseline = 'middle';
+    sc.shapes?.forEach((q, j) => {      // their names come first, kept inside the frame
+      if (!q.text) return;
+      g.font = '600 13px system-ui, sans-serif'; const w = g.measureText(q.text).width, [px0, py0] = sc.at[j], x = Math.max(4, Math.min(W - w - 4, px0 - w / 2));
+      for (const y of [py0 - 16, py0 + 17, py0 - 32, py0 + 33]) {
+        const b = [x - 2, y - 8, x + w + 2, y + 8]; if (b[1] < 0 || b[3] > H || taken.some(t => b[0] < t[2] && b[2] > t[0] && b[1] < t[3] && b[3] > t[1])) continue;
+        taken.push(b); g.lineWidth = 4; g.strokeStyle = '#fff'; g.strokeText(q.text, x, y); g.fillStyle = q.color; g.fillText(q.text, x, y); break;
+      }
+    });
     for (const [i, text, strong] of sc.names?.() || []) {
       if (!strong && !visible(i)) continue;
       g.font = `${strong ? 600 : 400} 12px system-ui, sans-serif`; const w = g.measureText(text).width;
