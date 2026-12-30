@@ -21,7 +21,7 @@
   "premise_text": "Based on the memoirs of LGBT activist Cleve Jones, When We Rise chronicles the personal and political struggles, set-backs, and triumphs of a diverse group of LGBTQ+ individuals who helped pioneer a portion of the civil rights movement from its infancy in the 20th century to the successes of today. The saga covers 41 years – starting in 1972, shortly after the Stonewall riots – and tells the evolving history of the modern gay rights movement.",
   "premise_from": "section: plot",
   "premise_words": 76,
-  "opening_text": "When We Rise is an eight-part American docudrama miniseries about the history of LGBTQ rights advocacy in the United States\nThe saga covers 41 years – starting in 1972, shortly after the Stonewall riots – and tells the evolving history of the modern gay rights movement.",
+  "opening_text": "When We Rise is an eight-part American docudrama miniseries about the history of LGBTQ rights advocacy in the United States\nBased on the memoirs of LGBT activist Cleve Jones, When We Rise chronicles the personal and political struggles, set-backs, and triumphs of a diverse group of LGBTQ+ individuals who helped pioneer a portion of the civil rights movement from its infancy in the 20th century to the successes of today.\nThe saga covers 41 years – starting in 1972, shortly after the Stonewall riots – and tells the evolving history of the modern gay rights movement.",
   "opening_parts": [
     {
       "source": "lead",
@@ -30,14 +30,20 @@
     },
     {
       "source": "section: plot",
+      "words": 50,
+      "cut": false
+    },
+    {
+      "source": "section: plot",
       "words": 26,
       "cut": false
     }
   ],
-  "opening_words": 46,
+  "opening_words": 96,
   "opening_about": true,
   "opening_leaks": [],
   "lineage": [],
+  "inspired_by_unsourced": [],
   "related": [],
   "lineage_categories": [],
   "page": {
@@ -167,6 +173,12 @@
       "source": "https://en.wikipedia.org/w/index.php?oldid=1388137782",
       "date": "2026-12-30",
       "reason": "Infobox 'related' and 'followed by': Wikipedia gives no direction, so these are not parents."
+    },
+    "inspired_by_unsourced": {
+      "tag": "fact",
+      "source": "https://en.wikipedia.org/w/index.php?oldid=1388137782",
+      "date": "2026-12-30",
+      "reason": "The lead says 'inspired by' without a footnote, so it is kept out of lineage."
     },
     "lineage_categories": {
       "tag": "fact",

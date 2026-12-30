@@ -21,16 +21,31 @@
   "premise_text": "Hellcats follows Marti Perkins, a pre-law college student at Lancer University, who lost her scholarship and has no other choice but to join the college's cheer squad, the Hellcats, in order to obtain a new one. There she meets her new roommate and team captain Savannah Monroe, the injured flyer Alice Verdura, her new partner Lewis Flynn and the Hellcats coach Vanessa Lodge who hopes to win nationals, otherwise the cheer leading program will be cut. All the while, Marti also has to deal with her financially unstable and sometimes irresponsible mother, Wanda Perkins, whom she often has to bail out of difficult situations, and her best friend Dan Patch.",
   "premise_from": "section: series overview",
   "premise_words": 110,
-  "opening_text": "Hellcats is an American cheerleading comedy-drama television series",
+  "opening_text": "Hellcats is an American cheerleading comedy-drama television series\nHellcats follows Marti Perkins, a pre-law college student at Lancer University, who lost her scholarship and has no other choice but to join the college's cheer squad, the Hellcats, in order to obtain a new one.\nThere she meets her new roommate and team captain Savannah Monroe, the injured flyer Alice Verdura, her new partner Lewis Flynn and the Hellcats coach Vanessa Lodge who hopes to win nationals, otherwise the cheer leading program will be cut.\nAll the while, Marti also has to deal with her financially unstable and sometimes irresponsible mother, Wanda Perkins, whom she often has to bail out of difficult situations, and her best friend Dan Patch.",
   "opening_parts": [
     {
       "source": "lead",
       "words": 8,
       "cut": true
+    },
+    {
+      "source": "section: series overview",
+      "words": 36,
+      "cut": false
+    },
+    {
+      "source": "section: series overview",
+      "words": 40,
+      "cut": false
+    },
+    {
+      "source": "section: series overview",
+      "words": 34,
+      "cut": false
     }
   ],
-  "opening_words": 8,
-  "opening_about": false,
+  "opening_words": 118,
+  "opening_about": true,
   "opening_leaks": [],
   "lineage": [
     {
@@ -52,6 +67,7 @@
       "pool_id": null
     }
   ],
+  "inspired_by_unsourced": [],
   "related": [],
   "lineage_categories": [],
   "page": {
@@ -180,6 +196,12 @@
       "source": "https://en.wikipedia.org/w/index.php?oldid=1388424815",
       "date": "2026-12-30",
       "reason": "Infobox 'related' and 'followed by': Wikipedia gives no direction, so these are not parents."
+    },
+    "inspired_by_unsourced": {
+      "tag": "fact",
+      "source": "https://en.wikipedia.org/w/index.php?oldid=1388424815",
+      "date": "2026-12-30",
+      "reason": "The lead says 'inspired by' without a footnote, so it is kept out of lineage."
     },
     "lineage_categories": {
       "tag": "fact",

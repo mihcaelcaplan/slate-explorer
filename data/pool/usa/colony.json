@@ -23,11 +23,16 @@
   "premise_text": "The series begins less than a year after the arrival of aliens who occupy Earth. It follows the Bowmans and their extended family in Los Angeles. Their son, Charlie, was on a school sports trip and was separated from them when alien walls sectioned off part of the city. The father, Will Bowman, is a former FBI agent and retired Army Ranger who reluctantly joins the Redhats (humans collaborating with the aliens) and is tasked with tracking down members of the Resistance, after being threatened that he and his family would be sent to \"the Factory\" if he did not comply. Unbeknownst to Will, his wife, Katie, is an operative in the Resistance. She later reveals this, and they begin to trade information. Their son, Bram, discovers a way under the wall, and later joins a rival resistance group.",
   "premise_from": "section: plot",
   "premise_words": 139,
-  "opening_text": "Colony is an American science fiction drama television series created by Carlton Cuse and Ryan J. Condal, starring Josh Holloway and Sarah Wayne Callies.\nIt follows the Bowmans and their extended family in Los Angeles.\nTheir son, Charlie, was on a school sports trip and was separated from them when alien walls sectioned off part of the city.\nThe father, Will Bowman, is a former FBI agent and retired Army Ranger who reluctantly joins the Redhats (humans collaborating with the aliens) and is tasked with tracking down members of the Resistance, after being threatened that he and his family would be sent to \"the Factory\" if he did not comply.",
+  "opening_text": "Colony is an American science fiction drama television series created by Carlton Cuse and Ryan J. Condal, starring Josh Holloway and Sarah Wayne Callies.\nThe series begins less than a year after the arrival of aliens who occupy Earth.\nIt follows the Bowmans and their extended family in Los Angeles.\nTheir son, Charlie, was on a school sports trip and was separated from them when alien walls sectioned off part of the city.",
   "opening_parts": [
     {
       "source": "lead",
       "words": 24,
+      "cut": false
+    },
+    {
+      "source": "section: plot",
+      "words": 15,
       "cut": false
     },
     {
@@ -39,17 +44,13 @@
       "source": "section: plot",
       "words": 23,
       "cut": false
-    },
-    {
-      "source": "section: plot",
-      "words": 52,
-      "cut": false
     }
   ],
-  "opening_words": 110,
+  "opening_words": 73,
   "opening_about": true,
   "opening_leaks": [],
   "lineage": [],
+  "inspired_by_unsourced": [],
   "related": [],
   "lineage_categories": [],
   "page": {
@@ -178,6 +179,12 @@
       "source": "https://en.wikipedia.org/w/index.php?oldid=1387199992",
       "date": "2026-12-30",
       "reason": "Infobox 'related' and 'followed by': Wikipedia gives no direction, so these are not parents."
+    },
+    "inspired_by_unsourced": {
+      "tag": "fact",
+      "source": "https://en.wikipedia.org/w/index.php?oldid=1387199992",
+      "date": "2026-12-30",
+      "reason": "The lead says 'inspired by' without a footnote, so it is kept out of lineage."
     },
     "lineage_categories": {
       "tag": "fact",

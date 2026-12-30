@@ -32,23 +32,8 @@
   "opening_words": 18,
   "opening_about": false,
   "opening_leaks": [],
-  "lineage": [
-    {
-      "kind": "sequel_to",
-      "title": "Young Sheldon",
-      "wikipedia_url": "https://en.wikipedia.org/wiki/Young_Sheldon",
-      "by": null,
-      "target_type": null,
-      "stated": "sequel to Young Sheldon",
-      "sentence": "The third series in the franchise, a sequel to Young Sheldon titled Georgie & Mandy's First Marriage, premiered in October 2024 and follows Sheldon's older brother, Georgie, and his wife, Mandy.",
-      "where": [
-        "lead"
-      ],
-      "sourced": false,
-      "target_is_show": false,
-      "pool_id": null
-    }
-  ],
+  "lineage": [],
+  "inspired_by_unsourced": [],
   "related": [
     {
       "title": "Young Sheldon",
@@ -56,7 +41,7 @@
       "note": null,
       "field": "related",
       "stated": "Young Sheldon",
-      "pool_id": null
+      "pool_id": "cbs/young-sheldon"
     },
     {
       "title": "Georgie & Mandy's First Marriage",
@@ -203,6 +188,12 @@
       "source": "https://en.wikipedia.org/w/index.php?oldid=1388888869",
       "date": "2026-12-30",
       "reason": "Infobox 'related' and 'followed by': Wikipedia gives no direction, so these are not parents."
+    },
+    "inspired_by_unsourced": {
+      "tag": "fact",
+      "source": "https://en.wikipedia.org/w/index.php?oldid=1388888869",
+      "date": "2026-12-30",
+      "reason": "The lead says 'inspired by' without a footnote, so it is kept out of lineage."
     },
     "lineage_categories": {
       "tag": "fact",

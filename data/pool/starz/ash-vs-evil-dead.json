@@ -24,7 +24,7 @@
   "premise_text": "The series is set approximately 30 years after Ash Williams returned from 1300 AD at the end of Army of Darkness (1992). He works at the \"Value Stop\" as a simple stock boy. Also working at the store is his friend Pablo and the object of Pablo's affections, Kelly. Ash has seemingly done very little with his life since his battles with the Deadites and lives in a trailer and drinks alone in bars. However, Ash must soon renounce his routine existence and become a hero once more by taking up arms and facing the titular Evil Dead. Pablo and Kelly decide to join him on his quest to save humanity.",
   "premise_from": "section: premise",
   "premise_words": 111,
-  "opening_text": "Ash vs Evil Dead is an American comedy horror television series developed by Sam Raimi, Ivan Raimi, and Tom Spezialy for Starz.\nAsh has seemingly done very little with his life since his battles with the Deadites and lives in a trailer and drinks alone in bars.",
+  "opening_text": "Ash vs Evil Dead is an American comedy horror television series developed by Sam Raimi, Ivan Raimi, and Tom Spezialy for Starz.\nThe series is set approximately 30 years after Ash Williams returned from 1300 AD at the end of Army of Darkness (1992).\nHe works at the \"Value Stop\" as a simple stock boy.\nAlso working at the store is his friend Pablo and the object of Pablo's affections, Kelly.",
   "opening_parts": [
     {
       "source": "lead",
@@ -33,13 +33,25 @@
     },
     {
       "source": "section: premise",
-      "words": 25,
+      "words": 22,
+      "cut": false
+    },
+    {
+      "source": "section: premise",
+      "words": 11,
+      "cut": false
+    },
+    {
+      "source": "section: premise",
+      "words": 16,
       "cut": false
     }
   ],
-  "opening_words": 47,
+  "opening_words": 71,
   "opening_about": true,
-  "opening_leaks": [],
+  "opening_leaks": [
+    "returned"
+  ],
   "lineage": [
     {
       "kind": "based_on",
@@ -74,6 +86,7 @@
       "pool_id": null
     }
   ],
+  "inspired_by_unsourced": [],
   "related": [
     {
       "title": "The Evil Dead",
@@ -231,6 +244,12 @@
       "source": "https://en.wikipedia.org/w/index.php?oldid=1387628922",
       "date": "2026-12-30",
       "reason": "Infobox 'related' and 'followed by': Wikipedia gives no direction, so these are not parents."
+    },
+    "inspired_by_unsourced": {
+      "tag": "fact",
+      "source": "https://en.wikipedia.org/w/index.php?oldid=1387628922",
+      "date": "2026-12-30",
+      "reason": "The lead says 'inspired by' without a footnote, so it is kept out of lineage."
     },
     "lineage_categories": {
       "tag": "fact",

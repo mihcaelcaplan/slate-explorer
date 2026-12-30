@@ -22,15 +22,20 @@
   "premise_text": "The events of the series take place 15 years after the last season of the original Mission: Impossible television series. After his protégé and successor as leader of the top-secret Impossible Missions Force is killed, Jim Phelps is called out of retirement and asked to form a new IMF team and track down the assassin.\n\nHis team consists of:\n\nAfter finding the killer, Jim decides to stay on and keep the team together. Midway through season 1, Casey is killed during a mission (becoming the first ongoing IMF agent to be disavowed on screen), and Secret Service agent Shannon Reed succeeds her for the remainder of the series. With the exception of this cast change, Phelps's team remains constant throughout the series.",
   "premise_from": "section: plot",
   "premise_words": 122,
-  "opening_text": "Mission: Impossible is an American television series that chronicles the missions of a team of secret American government agents known as the Impossible Missions Force (IMF).",
+  "opening_text": "Mission: Impossible is an American television series that chronicles the missions of a team of secret American government agents known as the Impossible Missions Force (IMF).\nAfter his protégé and successor as leader of the top-secret Impossible Missions Force is killed, Jim Phelps is called out of retirement and asked to form a new IMF team and track down the assassin.",
   "opening_parts": [
     {
       "source": "lead",
       "words": 26,
       "cut": false
+    },
+    {
+      "source": "section: plot",
+      "words": 35,
+      "cut": false
     }
   ],
-  "opening_words": 26,
+  "opening_words": 61,
   "opening_about": true,
   "opening_leaks": [],
   "lineage": [
@@ -50,6 +55,7 @@
       "pool_id": null
     }
   ],
+  "inspired_by_unsourced": [],
   "related": [
     {
       "title": "Mission: Impossible",
@@ -189,6 +195,12 @@
       "source": "https://en.wikipedia.org/w/index.php?oldid=1387237105",
       "date": "2026-12-30",
       "reason": "Infobox 'related' and 'followed by': Wikipedia gives no direction, so these are not parents."
+    },
+    "inspired_by_unsourced": {
+      "tag": "fact",
+      "source": "https://en.wikipedia.org/w/index.php?oldid=1387237105",
+      "date": "2026-12-30",
+      "reason": "The lead says 'inspired by' without a footnote, so it is kept out of lineage."
     },
     "lineage_categories": {
       "tag": "fact",

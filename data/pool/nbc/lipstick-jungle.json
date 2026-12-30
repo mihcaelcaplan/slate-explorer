@@ -21,12 +21,17 @@
   "premise_text": "Lipstick Jungle is a dramedy following the professional and personal lives of three best friends, all of whom are top professionals in their respective careers. Victory Ford (Lindsay Price) is a fashion designer, Nico Reilly (Kim Raver) is the editor-in-chief of Bonfire magazine, and Wendy Healy (Brooke Shields) is the former president of Parador Pictures, currently producing independently. These three powerful women are always there to support one another and navigate the crazy, romantic, and sometimes scary world that is New York City.",
   "premise_from": "section: plot",
   "premise_words": 83,
-  "opening_text": "Lipstick Jungle is an American comedy-drama television series developed by DeAnn Heline and Eileen Heisler\nVictory Ford (Lindsay Price) is a fashion designer, Nico Reilly (Kim Raver) is the editor-in-chief of Bonfire magazine, and Wendy Healy (Brooke Shields) is the former president of Parador Pictures, currently producing independently.\nThese three powerful women are always there to support one another and navigate the crazy, romantic, and sometimes scary world that is New York City.",
+  "opening_text": "Lipstick Jungle is an American comedy-drama television series developed by DeAnn Heline and Eileen Heisler\nLipstick Jungle is a dramedy following the professional and personal lives of three best friends, all of whom are top professionals in their respective careers.\nVictory Ford (Lindsay Price) is a fashion designer, Nico Reilly (Kim Raver) is the editor-in-chief of Bonfire magazine, and Wendy Healy (Brooke Shields) is the former president of Parador Pictures, currently producing independently.\nThese three powerful women are always there to support one another and navigate the crazy, romantic, and sometimes scary world that is New York City.",
   "opening_parts": [
     {
       "source": "lead",
       "words": 15,
       "cut": true
+    },
+    {
+      "source": "section: plot",
+      "words": 25,
+      "cut": false
     },
     {
       "source": "section: plot",
@@ -39,7 +44,7 @@
       "cut": false
     }
   ],
-  "opening_words": 73,
+  "opening_words": 98,
   "opening_about": true,
   "opening_leaks": [],
   "lineage": [
@@ -62,6 +67,7 @@
       "pool_id": null
     }
   ],
+  "inspired_by_unsourced": [],
   "related": [],
   "lineage_categories": [],
   "page": {
@@ -190,6 +196,12 @@
       "source": "https://en.wikipedia.org/w/index.php?oldid=1387375366",
       "date": "2026-12-30",
       "reason": "Infobox 'related' and 'followed by': Wikipedia gives no direction, so these are not parents."
+    },
+    "inspired_by_unsourced": {
+      "tag": "fact",
+      "source": "https://en.wikipedia.org/w/index.php?oldid=1387375366",
+      "date": "2026-12-30",
+      "reason": "The lead says 'inspired by' without a footnote, so it is kept out of lineage."
     },
     "lineage_categories": {
       "tag": "fact",

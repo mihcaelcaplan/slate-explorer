@@ -55,6 +55,8 @@ def read(job):
         if not la and "released" in box and not box.get("last_aired"): la, last_from = max((d for d in P.dates(box["released"]) if d != "present"), default=None), "infobox"
     head = f"{form or ''} | {g}"
     out = lambda why: ("out", page["title"], nets, why, fr)
+    if re.search(r"\([^()]*\b(?:film|movie|play|TV special)\)$", page["title"]): return out("television film, special or programming block")
+    if form and re.match(r"(?:\w+ )?(?:set|group|collection|umbrella|shared universe|block|brand|banner|line)\b[^,]* (?:of|title|for)\b", form + " of"): return out("a group of shows or a brand, not one show")
     film = r"\b(?:television|TV|made-for-TV|made-for-television|cable|drama|comedy|biographical|animated|thriller|short) (?:film|movie)\b|\b(?:television|TV|Christmas|holiday|musical|variety|animated|Halloween|comedy|concert) special\b|\btelefilm\b|\bspecials?\b|\bfilms?\b|\bblock\b|\bmovies?\b"
     if form and re.search(film, form, re.I) and not re.search(r"series|sitcom|serial|soap", form, re.I): return out("television film, special or programming block")
     if form and re.search(r"\bpilot\b", form) or re.search(r"unsold|unaired (?:television )?pilot|television pilots not picked up", catline + " " + (form or ""), re.I): return out("pilot that was not picked up")
@@ -64,9 +66,12 @@ def read(job):
     cs = [c for c in kc if re.search(r"sitcom|drama|comedy|soap opera|miniseries|animated|science fiction|fantasy|horror|Western|crime|police|legal|medical|thriller|action|adventure|superhero|anthology|mystery|sketch", c) and not re.search(UNSCRIPTED, c, re.I)]
     cu = [c for c in kc if re.search(r"reality|game shows|talk shows|news|documentary|variety|sports|quiz|court shows|dating", c)]
     sketch = re.search(r"sketch|docudrama|mockumentary", head + catline, re.I)
+    if form and re.search(r"talk show|unscripted|\bdocumentary|docuseries|\breality\b|\bnews\b|game show|video clip|educational program|stand-?up|quiz", form, re.I): return out("not scripted: " + form)
     if gu and not sketch and (not gs or cu or (form and re.search(UNSCRIPTED, form, re.I))): return out("not scripted: " + ", ".join(gu))
     if not gs and form and re.search(UNSCRIPTED, form, re.I) and not sketch: return out("not scripted: " + form)
-    if not gs and not cs and not (form and re.search(SCRIPTED, form, re.I)): return out("nothing on the page says it is scripted: " + (form or "no form stated"))
+    kf = any(re.search(r"\bfilms\b", c) for c in cats)
+    if kf and not kc and P.number(box.get("num_seasons")) is None and (P.number(box.get("num_episodes")) or 1) == 1: return out("television film, special or programming block")
+    if not gs and not cs and not (form and re.search(r"(?<!documentary )miniseries", form)) and not (form and re.search(SCRIPTED, form, re.I)): return out("nothing on the page says it is scripted: " + (form or "no form stated"))
     if cu and not gs and not cs: return out("not scripted: " + cu[0])
     if not fr: return out("no first broadcast date on the page (often never aired)")
     if fr > TODAY: return out("not released yet")
@@ -80,7 +85,7 @@ def read(job):
 
     rev = f"https://en.wikipedia.org/w/index.php?oldid={page['revid']}"
     fact = lambda **k: dict(tag="fact", source=rev, date=page["fetched"], **k)
-    me = dict(page=page["title"], names={P.norm(title), P.norm(P.text_of(box.get("show_name") or box.get("name") or title))})
+    me = dict(page=page["title"], title=title, names={P.norm(title), P.norm(P.text_of(box.get("show_name") or box.get("name") or title))})
     log = []
     boxed, related = P.from_box(box, me)
     lin = boxed + P.from_lead(paras, me, log) + P.franchises(paras, me, log)
@@ -91,6 +96,8 @@ def read(job):
         if x["link"] and x["title"]: linked.setdefault(P.norm(x["title"]), x["link"])
     for x in lin:
         if x["title"] and not x["link"]: x["link"] = linked.get(P.norm(x["title"]))
+    unsourced = [dict(title=t, link=l, sentence=x["sentence"]) for x in log if x["why"].startswith("inspired by") for t, l in x.get("titles", [])]
+    for x in log: x.pop("titles", None)
     sec = P.premise_section(text)
     lp = P.lead_premise(paras)
     premise, pfrom = ("\n\n".join(p.text for p in sec[1]), f"section: {sec[0]}") if sec[1] else (lp, "lead" if lp else None)
@@ -105,7 +112,7 @@ def read(job):
                premise_text=premise, premise_from=pfrom, premise_words=len(premise.split()) if premise else 0,
                opening_text=op, opening_parts=[dict(source=p["source"], words=len(p["text"].split()), cut=p["cut"]) for p in parts], opening_words=len(op.split()) if op else 0,
                opening_about=any(not i == 0 or not p["cut"] and re.search(P.ABOUT, p["text"], re.I) or p["source"] != "lead" for i, p in enumerate(parts)),
-               opening_leaks=P.leaks(op), lineage=lin, related=related, lineage_categories=[c for c in cats if KINCAT.search(c)],
+               opening_leaks=P.leaks(op), lineage=lin, inspired_by_unsourced=unsourced, related=related, lineage_categories=[c for c in cats if KINCAT.search(c)],
                page=dict(title=page["title"], url=rev, revid=page["revid"], revised=page["timestamp"], fetched=page["fetched"], dump=DUMP), licence=LICENCE, changes=CHANGES)
     if foreign or any(re.search(STREAM_UK, n, re.I) for n in networks): rec["pool_overlap"] = [n for n in networks if re.search(STREAM_UK, n, re.I)]
     calc = lambda m: dict(tag="calculated", method=m)
@@ -124,6 +131,7 @@ def read(job):
     ev["lineage"] = fact(reason="Only links the infobox or lead states; each entry carries the words that state it.")
     ev["lineage"]["also"] = "target_is_show and pool_id are calculated: the target page has a television series infobox; it is in pool A, pool B or the roster."
     ev["related"] = fact(reason="Infobox 'related' and 'followed by': Wikipedia gives no direction, so these are not parents.")
+    ev["inspired_by_unsourced"] = fact(reason="The lead says 'inspired by' without a footnote, so it is kept out of lineage.")
     ev["lineage_categories"] = fact(reason="The page's own categories about where the show came from.")
     if rec.get("pool_overlap"): ev["pool_overlap"] = calc("Networks in the infobox that pool B covers.")
     if networks and not any(re.search(p, networks[0], re.I) for p in MINE.values()):
@@ -160,6 +168,8 @@ def tidy_links(rec, true, ids, shows):
         if page and page == rec["page"]["title"]: continue
         rel.append(dict(title=x["title"], wikipedia_url="https://en.wikipedia.org/wiki/" + page.replace(" ", "_") if page else None, note=x["note"], field=x["field"], stated=x["stated"], pool_id=ids.get(page) if page else None))
     rec["related"] = rel
+    for x in rec["inspired_by_unsourced"]:
+        page = target(x); x.pop("link", None); x["wikipedia_url"] = "https://en.wikipedia.org/wiki/" + page.replace(" ", "_") if page else None; x["pool_id"] = ids.get(page) if page else None
     names = {P.norm(x["title"]) for x in rec["lineage"] if x["title"] and len(P.norm(x["title"])) > 2} - {P.norm(rec["title"])}
     says = lambda t: any(re.search(rf"\b{re.escape(n)}\b", P.norm(t or "")) for n in names)
     rec["parent_named_in"] = [k for k in ("opening_text", "premise_text") if says(rec[k])]
@@ -213,7 +223,7 @@ def others():
 
 
 def targets_of(rows):
-    return {t[:1].upper() + t[1:] for r in rows for x in r["lineage"] + r["related"] if x["link"] for t in [x["link"].split("#")[0].strip()] if t}
+    return {t[:1].upper() + t[1:] for r in rows for x in r["lineage"] + r["related"] + r["inspired_by_unsourced"] if x["link"] for t in [x["link"].split("#")[0].strip()] if t}
 
 
 def one_redirect(job):
@@ -227,7 +237,6 @@ def one_redirect(job):
 
 def main():
     files = sorted(glob.glob(os.path.join(DUMPS, "*.tv.jsonl.gz"))); start = time.time()
-    whole = len(files) == 71
     with multiprocessing.Pool() as pool:
         got = [g for l in pool.imap_unordered(one_file, sorted(files, key=os.path.getsize, reverse=True), chunksize=1) for g in l]
         recs, outs, logs = [], [], []
@@ -252,7 +261,7 @@ def main():
         with open(f, "w") as h: h.write(json.dumps(r, indent=2, ensure_ascii=False) + "\n")
     for n in CATS:                                                 # records this script wrote earlier under another name
         d = os.path.join(OUT, n)
-        for f in os.listdir(d) if whole and os.path.isdir(d) else []:
+        for f in os.listdir(d) if os.path.isdir(d) else []:
             if os.path.join(d, f) not in keep: os.remove(os.path.join(d, f)); print("dropped", n, f)
     json.dump(sorted(outs, key=lambda x: (x["networks"][0], x["title"])), open(os.path.join(P.HERE, "excluded.json"), "w"), indent=1, ensure_ascii=False)
     json.dump(sorted(logs, key=lambda x: (x["show"], x["kind"])), open(os.path.join(P.HERE, "lineage_rejected.json"), "w"), indent=1, ensure_ascii=False)

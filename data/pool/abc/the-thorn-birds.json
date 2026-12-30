@@ -22,16 +22,21 @@
   "premise_text": "The series centres on the lives of the Cleary family from the 1920s until the 1960s, who are brought from New Zealand to the Australian outback to help run the ranch of their aunt Mary Carson, and the forbidden love between Meggie Cleary and the family's priest, Father Ralph de Bricassart.",
   "premise_from": "section: plot",
   "premise_words": 51,
-  "opening_text": "The Thorn Birds is an Australian romantic drama television miniseries",
+  "opening_text": "The Thorn Birds is an Australian romantic drama television miniseries\nThe series centres on the lives of the Cleary family from the 1920s until the 1960s, who are brought from New Zealand to the Australian outback to help run the ranch of their aunt Mary Carson, and the forbidden love between Meggie Cleary and the family's priest, Father Ralph de Bricassart.",
   "opening_parts": [
     {
       "source": "lead",
       "words": 10,
       "cut": true
+    },
+    {
+      "source": "section: plot",
+      "words": 51,
+      "cut": false
     }
   ],
-  "opening_words": 10,
-  "opening_about": false,
+  "opening_words": 61,
+  "opening_about": true,
   "opening_leaks": [],
   "lineage": [
     {
@@ -53,6 +58,7 @@
       "pool_id": null
     }
   ],
+  "inspired_by_unsourced": [],
   "related": [
     {
       "title": "The Thorn Birds: The Missing Years",
@@ -193,6 +199,12 @@
       "source": "https://en.wikipedia.org/w/index.php?oldid=1383550300",
       "date": "2026-12-30",
       "reason": "Infobox 'related' and 'followed by': Wikipedia gives no direction, so these are not parents."
+    },
+    "inspired_by_unsourced": {
+      "tag": "fact",
+      "source": "https://en.wikipedia.org/w/index.php?oldid=1383550300",
+      "date": "2026-12-30",
+      "reason": "The lead says 'inspired by' without a footnote, so it is kept out of lineage."
     },
     "lineage_categories": {
       "tag": "fact",

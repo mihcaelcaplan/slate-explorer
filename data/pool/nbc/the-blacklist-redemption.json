@@ -44,7 +44,24 @@
   "opening_words": 65,
   "opening_about": true,
   "opening_leaks": [],
-  "lineage": [],
+  "lineage": [
+    {
+      "kind": "spin_off_of",
+      "title": "The Blacklist",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/The_Blacklist",
+      "by": null,
+      "target_type": "series",
+      "stated": "spin-off from the NBC series The Blacklist",
+      "sentence": "A spin-off from the NBC series The Blacklist, The Blacklist: Redemption stars Famke Janssen as Susan Scott \"Scottie\" Hargrave, president of Halcyon Aegis, a private military company with teams of corporate operatives, and Ryan Eggold as Tom Keen.",
+      "where": [
+        "lead"
+      ],
+      "sourced": false,
+      "target_is_show": false,
+      "pool_id": null
+    }
+  ],
+  "inspired_by_unsourced": [],
   "related": [
     {
       "title": "The Blacklist",
@@ -185,6 +202,12 @@
       "date": "2026-12-30",
       "reason": "Infobox 'related' and 'followed by': Wikipedia gives no direction, so these are not parents."
     },
+    "inspired_by_unsourced": {
+      "tag": "fact",
+      "source": "https://en.wikipedia.org/w/index.php?oldid=1387194142",
+      "date": "2026-12-30",
+      "reason": "The lead says 'inspired by' without a footnote, so it is kept out of lineage."
+    },
     "lineage_categories": {
       "tag": "fact",
       "source": "https://en.wikipedia.org/w/index.php?oldid=1387194142",
@@ -196,5 +219,8 @@
       "method": "A title from lineage appears in that text. Mask it before testing a parent finder."
     }
   },
-  "parent_named_in": []
+  "parent_named_in": [
+    "opening_text",
+    "premise_text"
+  ]
 }

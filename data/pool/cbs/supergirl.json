@@ -25,7 +25,7 @@
   "premise_text": "Kara Zor-El was sent to Earth from Krypton as a 13-year-old by her parents, Zor-El and Alura. Kara was tasked with protecting her infant cousin, Kal-El, but her spacecraft was knocked off course and trapped in the Phantom Zone for 24 years. By the time her spacecraft crash-landed on Earth, Kal-El had already grown up and become Superman. The series begins 12 years later, with Kara embracing her superhuman powers and adopting the superhero alias \"Supergirl\".\n\nSeason 1\n\nIn Season 1, Kara reveals her powers to become National City's protector. She discovers that numerous criminals her mother imprisoned have escaped to Earth, including her aunt Astra and her uncle Non. Kara works with her adoptive sister Alex Danvers, the Green Martian J'onn J'onzz, James Olsen, and tech genius Winn Schott to fight these threats.\n\nSeason 2\n\nIn Season 2, Kara and her allies face tensions between humans and extraterrestrials while investigating Project Cadmus, run by Lillian Luthor, Lex Luthor's mother. Kara befriends Lena Luthor, Lillian's adoptive daughter, and navigates her romantic feelings for Mon-El, a prince from Daxam, Krypton's neighboring planet. Meanwhile, James becomes the vigilante Guardian, Alex begins dating Maggie Sawyer, and J'onn forms a bond with M'gann M'orzz, a White Martian.\n\nSeason 3\n\nIn Season 3, Kara grapples with Mon-El's departure, only for him to return from the 31st century, where he has founded the Legion and married Imra Ardeen. J'onn reunites with his father, M'yrnn J'onzz, and Kara's new friend, Samantha Arias, unknowingly transforms into the world-killing weapon Reign.\n\nSeason 4\n\nIn Season 4, Kara confronts rising anti-alien sentiments fueled by Lex Luthor, who manipulates Ben Lockwood into forming a human-first group, the Children of Liberty, forcing her to fight against prejudice and for the civil and political rights of aliens. Meanwhile, a Kara clone, dubbed Red Daughter, trains in Kasnia to fight Supergirl at Lex's request. Tensions arise as Col. Lauren Haley joins the DEO, demanding that Supergirl reveal her identity, which she refuses to do.\n\nSeason 5\n\nIn Season 5, Kara and her friends face a new threat, Leviathan, while adjusting to life on the newly created Earth-Prime following the multiverse-altering Crisis on Infinite Earths. Kara also faces challenges working under Lex Luthor, as Leviathan continues their covert operations.\n\nSeason 6\n\nIn Season 6, the final season, Lex seeks to continue the Anti-Monitor's work by conquering the multiverse and imprisons Kara in the Phantom Zone, where she discovers her father is also trapped. After being rescued, Kara and her team face the fifth-dimensional imp Nyxlygsptlnz, who escaped the Phantom Zone and seeks revenge on her father. Lex eventually allies with Nyxlygsptlnz, leading to the final showdown in the series.",
   "premise_from": "section: series overview",
   "premise_words": 444,
-  "opening_text": "Supergirl is an American superhero drama television series developed by Ali Adler, Greg Berlanti and Andrew Kreisberg\nKara Zor-El was sent to Earth from Krypton as a 13-year-old by her parents, Zor-El and Alura.\nKara was tasked with protecting her infant cousin, Kal-El, but her spacecraft was knocked off course and trapped in the Phantom Zone for 24 years.",
+  "opening_text": "Supergirl is an American superhero drama television series developed by Ali Adler, Greg Berlanti and Andrew Kreisberg\nKara Zor-El was sent to Earth from Krypton as a 13-year-old by her parents, Zor-El and Alura.\nKara was tasked with protecting her infant cousin, Kal-El, but her spacecraft was knocked off course and trapped in the Phantom Zone for 24 years.\nBy the time her spacecraft crash-landed on Earth, Kal-El had already grown up and become Superman.",
   "opening_parts": [
     {
       "source": "lead",
@@ -41,9 +41,14 @@
       "source": "section: series overview",
       "words": 25,
       "cut": false
+    },
+    {
+      "source": "section: series overview",
+      "words": 16,
+      "cut": false
     }
   ],
-  "opening_words": 59,
+  "opening_words": 75,
   "opening_about": true,
   "opening_leaks": [],
   "lineage": [
@@ -68,6 +73,7 @@
       "pool_id": null
     }
   ],
+  "inspired_by_unsourced": [],
   "related": [
     {
       "title": "Arrowverse",
@@ -83,7 +89,7 @@
       "note": null,
       "field": "related",
       "stated": "Superman & Lois",
-      "pool_id": null
+      "pool_id": "the-cw/superman-and-lois"
     }
   ],
   "lineage_categories": [
@@ -216,6 +222,12 @@
       "source": "https://en.wikipedia.org/w/index.php?oldid=1387254331",
       "date": "2026-12-30",
       "reason": "Infobox 'related' and 'followed by': Wikipedia gives no direction, so these are not parents."
+    },
+    "inspired_by_unsourced": {
+      "tag": "fact",
+      "source": "https://en.wikipedia.org/w/index.php?oldid=1387254331",
+      "date": "2026-12-30",
+      "reason": "The lead says 'inspired by' without a footnote, so it is kept out of lineage."
     },
     "lineage_categories": {
       "tag": "fact",

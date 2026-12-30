@@ -21,18 +21,26 @@
   "premise_text": "Do Not Disturb focuses on the going-ons at a once-popular New York City hotel as seen through the eyes of its employees. Fox ordered 13 episodes, with Jason Bateman directing the pilot.\n\nAfter three episodes aired, the show was rumored to be cancelled on September 23, 2008. Fox officially cancelled the sitcom the following day, making it the first cancellation of the 2008–09 season.",
   "premise_from": "section: synopsis",
   "premise_words": 64,
-  "opening_text": "Do Not Disturb (previously known as The Inn) is an American sitcom",
+  "opening_text": "Do Not Disturb (previously known as The Inn) is an American sitcom\nDo Not Disturb focuses on the going-ons at a once-popular New York City hotel as seen through the eyes of its employees.",
   "opening_parts": [
     {
       "source": "lead",
       "words": 12,
       "cut": true
+    },
+    {
+      "source": "section: synopsis",
+      "words": 22,
+      "cut": false
     }
   ],
-  "opening_words": 12,
-  "opening_about": false,
-  "opening_leaks": [],
+  "opening_words": 34,
+  "opening_about": true,
+  "opening_leaks": [
+    "popular"
+  ],
   "lineage": [],
+  "inspired_by_unsourced": [],
   "related": [],
   "lineage_categories": [],
   "page": {
@@ -161,6 +169,12 @@
       "source": "https://en.wikipedia.org/w/index.php?oldid=1387204639",
       "date": "2026-12-30",
       "reason": "Infobox 'related' and 'followed by': Wikipedia gives no direction, so these are not parents."
+    },
+    "inspired_by_unsourced": {
+      "tag": "fact",
+      "source": "https://en.wikipedia.org/w/index.php?oldid=1387204639",
+      "date": "2026-12-30",
+      "reason": "The lead says 'inspired by' without a footnote, so it is kept out of lineage."
     },
     "lineage_categories": {
       "tag": "fact",

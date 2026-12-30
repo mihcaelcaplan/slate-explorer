@@ -23,7 +23,7 @@
   "premise_text": "Eleventh Hour follows Dr. Jacob Hood (Rufus Sewell), a brilliant biophysicist and Special Science Adviser for the FBI who is brought in to investigate crimes of a scientific nature that other agents may be unable to solve. Hood is the government's last line of defense, and it is his mission to keep scientific advances out of the hands of those with nefarious intentions. Special Agent Rachel Young (Marley Shelton), of the FBI's executive protection detail, is assigned to protect Hood. Both Dr. Hood and Special Agent Young are assisted by Special Agent Felix Lee (Omar Benson Miller), towards the end of the series.",
   "premise_from": "section: plot",
   "premise_words": 103,
-  "opening_text": "Eleventh Hour is an American science-based drama television series, which is based on the 2006 British series of the same name.\nEleventh Hour follows Dr. Jacob Hood (Rufus Sewell), a brilliant biophysicist and Special Science Adviser for the FBI who is brought in to investigate crimes of a scientific nature that other agents may be unable to solve.",
+  "opening_text": "Eleventh Hour is an American science-based drama television series, which is based on the 2006 British series of the same name.\nEleventh Hour follows Dr. Jacob Hood (Rufus Sewell), a brilliant biophysicist and Special Science Adviser for the FBI who is brought in to investigate crimes of a scientific nature that other agents may be unable to solve.\nHood is the government's last line of defense, and it is his mission to keep scientific advances out of the hands of those with nefarious intentions.\nSpecial Agent Rachel Young (Marley Shelton), of the FBI's executive protection detail, is assigned to protect Hood.",
   "opening_parts": [
     {
       "source": "lead",
@@ -34,9 +34,19 @@
       "source": "section: plot",
       "words": 37,
       "cut": false
+    },
+    {
+      "source": "section: plot",
+      "words": 26,
+      "cut": false
+    },
+    {
+      "source": "section: plot",
+      "words": 17,
+      "cut": false
     }
   ],
-  "opening_words": 58,
+  "opening_words": 101,
   "opening_about": true,
   "opening_leaks": [],
   "lineage": [
@@ -59,6 +69,7 @@
       "pool_id": "itv/eleventh-hour"
     }
   ],
+  "inspired_by_unsourced": [],
   "related": [
     {
       "title": "Eleventh Hour",
@@ -198,6 +209,12 @@
       "source": "https://en.wikipedia.org/w/index.php?oldid=1388467773",
       "date": "2026-12-30",
       "reason": "Infobox 'related' and 'followed by': Wikipedia gives no direction, so these are not parents."
+    },
+    "inspired_by_unsourced": {
+      "tag": "fact",
+      "source": "https://en.wikipedia.org/w/index.php?oldid=1388467773",
+      "date": "2026-12-30",
+      "reason": "The lead says 'inspired by' without a footnote, so it is kept out of lineage."
     },
     "lineage_categories": {
       "tag": "fact",

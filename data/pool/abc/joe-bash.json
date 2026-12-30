@@ -21,12 +21,17 @@
   "premise_text": "A darkly urban comedy-drama shot without a studio audience or laugh track, the series starred Peter Boyle as a veteran, semi-corrupt cop marking time until retirement, and Andrew Rubin as his naive rookie partner, Officer Willie Smith. Series creator Danny Arnold described the lead character as \"a beat patrolman with thirty years on the force. He's become so completely disillusioned and such a terrible cynic that he's written off the world.\" In recurring roles were DeLane Matthews as streetwalker Lorna, the only person with whom the misanthropic Bash could be even somewhat close; Val Bisoglio as Sgt. Carmine DiSalvo; Michael Cavanaugh as Lt. Pendleton; and Larry Hankin as diner-owner Stu. It was set in the 33rd Precinct in Manhattan, represented via a deliberately theatrical set reminiscent of a stage play.\n\nAs Arnold described it, \"The show came out to be sort of strange.... ABC said, 'What kind of show is this? We don't know how to sell it.'... 'Joe Bash' is not a situation comedy and it's not a drama. It's a behavioral comedy, a comedy whose roots are in drama.\" He chose the name \"Bash\" because it \"sounded like an aggressive hitter, a victim who is striking back and totally cynical because he's accomplished nothing in his life.\"",
   "premise_from": "section: synopsis",
   "premise_words": 209,
-  "opening_text": "Joe Bash is an American comedy-drama television series\nSeries creator Danny Arnold described the lead character as \"a beat patrolman with thirty years on the force.\nHe's become so completely disillusioned and such a terrible cynic that he's written off the world.\"\nIn recurring roles were DeLane Matthews as streetwalker Lorna, the only person with whom the misanthropic Bash could be even somewhat close; Val Bisoglio as Sgt. Carmine DiSalvo; Michael Cavanaugh as Lt. Pendleton; and Larry Hankin as diner-owner Stu.",
+  "opening_text": "Joe Bash is an American comedy-drama television series\nA darkly urban comedy-drama shot without a studio audience or laugh track, the series starred Peter Boyle as a veteran, semi-corrupt cop marking time until retirement, and Andrew Rubin as his naive rookie partner, Officer Willie Smith.\nSeries creator Danny Arnold described the lead character as \"a beat patrolman with thirty years on the force.\nHe's become so completely disillusioned and such a terrible cynic that he's written off the world.\"",
   "opening_parts": [
     {
       "source": "lead",
       "words": 8,
       "cut": true
+    },
+    {
+      "source": "section: synopsis",
+      "words": 37,
+      "cut": false
     },
     {
       "source": "section: synopsis",
@@ -37,17 +42,13 @@
       "source": "section: synopsis",
       "words": 16,
       "cut": false
-    },
-    {
-      "source": "section: synopsis",
-      "words": 39,
-      "cut": false
     }
   ],
-  "opening_words": 81,
+  "opening_words": 79,
   "opening_about": true,
   "opening_leaks": [],
   "lineage": [],
+  "inspired_by_unsourced": [],
   "related": [],
   "lineage_categories": [],
   "page": {
@@ -176,6 +177,12 @@
       "source": "https://en.wikipedia.org/w/index.php?oldid=1388003647",
       "date": "2026-12-30",
       "reason": "Infobox 'related' and 'followed by': Wikipedia gives no direction, so these are not parents."
+    },
+    "inspired_by_unsourced": {
+      "tag": "fact",
+      "source": "https://en.wikipedia.org/w/index.php?oldid=1388003647",
+      "date": "2026-12-30",
+      "reason": "The lead says 'inspired by' without a footnote, so it is kept out of lineage."
     },
     "lineage_categories": {
       "tag": "fact",

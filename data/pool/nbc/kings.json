@@ -42,7 +42,7 @@
     {
       "kind": "based_on",
       "title": "King David",
-      "wikipedia_url": "https://en.wikipedia.org/wiki/King_David",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/David",
       "by": null,
       "target_type": null,
       "stated": "loosely based on the biblical story of King David",
@@ -55,6 +55,7 @@
       "pool_id": null
     }
   ],
+  "inspired_by_unsourced": [],
   "related": [],
   "lineage_categories": [],
   "page": {
@@ -183,6 +184,12 @@
       "source": "https://en.wikipedia.org/w/index.php?oldid=1387228164",
       "date": "2026-12-30",
       "reason": "Infobox 'related' and 'followed by': Wikipedia gives no direction, so these are not parents."
+    },
+    "inspired_by_unsourced": {
+      "tag": "fact",
+      "source": "https://en.wikipedia.org/w/index.php?oldid=1387228164",
+      "date": "2026-12-30",
+      "reason": "The lead says 'inspired by' without a footnote, so it is kept out of lineage."
     },
     "lineage_categories": {
       "tag": "fact",

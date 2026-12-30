@@ -19,7 +19,7 @@
   "premise_text": "Although the television miniseries shares its name with the book sequel to Gone with the Wind, the plots between the two differ dramatically. The miniseries begins with many similarities to the book in characters, location, and plot, but it departs more and more until the plot is nearly unrecognizable near the end, including a lengthy prison arc and multiple scenes of violent rape.\n\nThe series begins with Scarlett attending the funeral of Melanie Wilkes, her late sister-in-law and rival for Ashley Wilkes' affection, at which her estranged husband, Rhett Butler, is not present. Heartbroken that he left her, Scarlett sets out for Tara and is saddened when she learns that Mammy, her mainstay since birth, is dying. When she arrives, she sends a telegram to notify Rhett about Mammy under the name of Will Benteen (her sister Suellen's husband), because she knows that Rhett won't come if he suspects she is there. Before Mammy passes away, she makes Rhett swear to look after \"her lamb\", Miss Scarlett. He agrees, although he has no intention of honoring the request. After Mammy dies, Rhett and Scarlett have another hostile encounter, which culminates in him leaving and her returning to the Atlanta house, determined to win him back.",
   "premise_from": "section: synopsis",
   "premise_words": 205,
-  "opening_text": "Scarlett is a 1994 American six-hour television miniseries loosely based on the 1991 book of the same name written by Alexandra Ripley as a sequel to Margaret Mitchell's 1936 novel Gone with the Wind.\nThe miniseries begins with many similarities to the book in characters, location, and plot, but it departs more and more until the plot is nearly unrecognizable near the end, including a lengthy prison arc and multiple scenes of violent rape.",
+  "opening_text": "Scarlett is a 1994 American six-hour television miniseries loosely based on the 1991 book of the same name written by Alexandra Ripley as a sequel to Margaret Mitchell's 1936 novel Gone with the Wind.\nAlthough the television miniseries shares its name with the book sequel to Gone with the Wind, the plots between the two differ dramatically.\nThe miniseries begins with many similarities to the book in characters, location, and plot, but it departs more and more until the plot is nearly unrecognizable near the end, including a lengthy prison arc and multiple scenes of violent rape.",
   "opening_parts": [
     {
       "source": "lead",
@@ -28,11 +28,16 @@
     },
     {
       "source": "section: synopsis",
+      "words": 23,
+      "cut": false
+    },
+    {
+      "source": "section: synopsis",
       "words": 40,
       "cut": false
     }
   ],
-  "opening_words": 74,
+  "opening_words": 97,
   "opening_about": true,
   "opening_leaks": [],
   "lineage": [
@@ -70,6 +75,7 @@
       "pool_id": null
     }
   ],
+  "inspired_by_unsourced": [],
   "related": [],
   "lineage_categories": [
     "Films based on American novels",
@@ -204,6 +210,12 @@
       "source": "https://en.wikipedia.org/w/index.php?oldid=1379579020",
       "date": "2026-12-30",
       "reason": "Infobox 'related' and 'followed by': Wikipedia gives no direction, so these are not parents."
+    },
+    "inspired_by_unsourced": {
+      "tag": "fact",
+      "source": "https://en.wikipedia.org/w/index.php?oldid=1379579020",
+      "date": "2026-12-30",
+      "reason": "The lead says 'inspired by' without a footnote, so it is kept out of lineage."
     },
     "lineage_categories": {
       "tag": "fact",

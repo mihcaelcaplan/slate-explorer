@@ -22,16 +22,21 @@
   "premise_text": "Season 1 of tells the story of \"how a romance with the charismatic John Meehan spiraled into secrets, denial, manipulation, and ultimately, survival – with horrific consequences for an entire family.\"\n\nSeason 2 follows the breakdown of Betty Broderick's marriage to childhood sweetheart Dan Broderick and the devastating effects of the emotional toll it took on Betty.",
   "premise_from": "section: premise",
   "premise_words": 57,
-  "opening_text": "Dirty John (also known as Dirty John: The John Meehan Story in its first season) is an American true crime anthology television series, based on the podcast of the same name by Christopher Goffard",
+  "opening_text": "Dirty John (also known as Dirty John: The John Meehan Story in its first season) is an American true crime anthology television series, based on the podcast of the same name by Christopher Goffard\nSeason 1 of tells the story of \"how a romance with the charismatic John Meehan spiraled into secrets, denial, manipulation, and ultimately, survival – with horrific consequences for an entire family.\"",
   "opening_parts": [
     {
       "source": "lead",
       "words": 34,
       "cut": true
+    },
+    {
+      "source": "section: premise",
+      "words": 31,
+      "cut": false
     }
   ],
-  "opening_words": 34,
-  "opening_about": false,
+  "opening_words": 65,
+  "opening_about": true,
   "opening_leaks": [
     "season"
   ],
@@ -55,6 +60,7 @@
       "pool_id": null
     }
   ],
+  "inspired_by_unsourced": [],
   "related": [],
   "lineage_categories": [
     "Television shows based on podcasts"
@@ -187,6 +193,12 @@
       "source": "https://en.wikipedia.org/w/index.php?oldid=1387204337",
       "date": "2026-12-30",
       "reason": "Infobox 'related' and 'followed by': Wikipedia gives no direction, so these are not parents."
+    },
+    "inspired_by_unsourced": {
+      "tag": "fact",
+      "source": "https://en.wikipedia.org/w/index.php?oldid=1387204337",
+      "date": "2026-12-30",
+      "reason": "The lead says 'inspired by' without a footnote, so it is kept out of lineage."
     },
     "lineage_categories": {
       "tag": "fact",

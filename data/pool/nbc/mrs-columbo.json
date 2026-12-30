@@ -21,7 +21,7 @@
   "premise_text": "Kate Columbo (later renamed Kate Callahan) is originally presented as the wife of Lieutenant Columbo, the title character from the television series Columbo. Kate is a news reporter who solves crimes while raising her daughter.",
   "premise_from": "section: series overview",
   "premise_words": 35,
-  "opening_text": "Mrs. Columbo (later called Kate Columbo, Kate the Detective, and Kate Loves a Mystery) is an American crime drama television series, initially based on the wife of Lieutenant Columbo, the title character from the television series Columbo.\nKate is a news reporter who solves crimes while raising her daughter.",
+  "opening_text": "Mrs. Columbo (later called Kate Columbo, Kate the Detective, and Kate Loves a Mystery) is an American crime drama television series, initially based on the wife of Lieutenant Columbo, the title character from the television series Columbo.\nKate Columbo (later renamed Kate Callahan) is originally presented as the wife of Lieutenant Columbo, the title character from the television series Columbo.\nKate is a news reporter who solves crimes while raising her daughter.",
   "opening_parts": [
     {
       "source": "lead",
@@ -30,11 +30,16 @@
     },
     {
       "source": "section: series overview",
+      "words": 23,
+      "cut": false
+    },
+    {
+      "source": "section: series overview",
       "words": 12,
       "cut": false
     }
   ],
-  "opening_words": 49,
+  "opening_words": 72,
   "opening_about": true,
   "opening_leaks": [],
   "lineage": [
@@ -69,6 +74,7 @@
       "pool_id": null
     }
   ],
+  "inspired_by_unsourced": [],
   "related": [
     {
       "title": "Columbo",
@@ -208,6 +214,12 @@
       "source": "https://en.wikipedia.org/w/index.php?oldid=1381147249",
       "date": "2026-12-30",
       "reason": "Infobox 'related' and 'followed by': Wikipedia gives no direction, so these are not parents."
+    },
+    "inspired_by_unsourced": {
+      "tag": "fact",
+      "source": "https://en.wikipedia.org/w/index.php?oldid=1381147249",
+      "date": "2026-12-30",
+      "reason": "The lead says 'inspired by' without a footnote, so it is kept out of lineage."
     },
     "lineage_categories": {
       "tag": "fact",

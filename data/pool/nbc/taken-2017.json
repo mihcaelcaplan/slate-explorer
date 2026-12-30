@@ -24,16 +24,21 @@
   "premise_text": "Former Green Beret Bryan Mills must overcome a personal tragedy in order to get revenge while becoming a CIA superspy.",
   "premise_from": "section: premise",
   "premise_words": 20,
-  "opening_text": "Taken is an action-thriller television series based on the Taken film series.",
+  "opening_text": "Taken is an action-thriller television series based on the Taken film series.\nFormer Green Beret Bryan Mills must overcome a personal tragedy in order to get revenge while becoming a CIA superspy.",
   "opening_parts": [
     {
       "source": "lead",
       "words": 12,
       "cut": false
+    },
+    {
+      "source": "section: premise",
+      "words": 20,
+      "cut": false
     }
   ],
-  "opening_words": 12,
-  "opening_about": false,
+  "opening_words": 32,
+  "opening_about": true,
   "opening_leaks": [],
   "lineage": [
     {
@@ -55,6 +60,7 @@
       "pool_id": null
     }
   ],
+  "inspired_by_unsourced": [],
   "related": [],
   "lineage_categories": [
     "Live action television shows based on films",
@@ -190,6 +196,12 @@
       "source": "https://en.wikipedia.org/w/index.php?oldid=1387255004",
       "date": "2026-12-30",
       "reason": "Infobox 'related' and 'followed by': Wikipedia gives no direction, so these are not parents."
+    },
+    "inspired_by_unsourced": {
+      "tag": "fact",
+      "source": "https://en.wikipedia.org/w/index.php?oldid=1387255004",
+      "date": "2026-12-30",
+      "reason": "The lead says 'inspired by' without a footnote, so it is kept out of lineage."
     },
     "lineage_categories": {
       "tag": "fact",

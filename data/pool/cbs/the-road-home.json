@@ -21,18 +21,26 @@
   "premise_text": "The series focuses on Alison Matson and her family who returned home to North Carolina from Detroit to run her family's shrimp boat business.",
   "premise_from": "section: premise",
   "premise_words": 24,
-  "opening_text": "The Road Home is an American family drama television series created by Bruce Paltrow and John Tinker.",
+  "opening_text": "The Road Home is an American family drama television series created by Bruce Paltrow and John Tinker.\nThe series focuses on Alison Matson and her family who returned home to North Carolina from Detroit to run her family's shrimp boat business.",
   "opening_parts": [
     {
       "source": "lead",
       "words": 17,
       "cut": false
+    },
+    {
+      "source": "section: premise",
+      "words": 24,
+      "cut": false
     }
   ],
-  "opening_words": 17,
-  "opening_about": false,
-  "opening_leaks": [],
+  "opening_words": 41,
+  "opening_about": true,
+  "opening_leaks": [
+    "returned"
+  ],
   "lineage": [],
+  "inspired_by_unsourced": [],
   "related": [],
   "lineage_categories": [],
   "page": {
@@ -161,6 +169,12 @@
       "source": "https://en.wikipedia.org/w/index.php?oldid=1387247168",
       "date": "2026-12-30",
       "reason": "Infobox 'related' and 'followed by': Wikipedia gives no direction, so these are not parents."
+    },
+    "inspired_by_unsourced": {
+      "tag": "fact",
+      "source": "https://en.wikipedia.org/w/index.php?oldid=1387247168",
+      "date": "2026-12-30",
+      "reason": "The lead says 'inspired by' without a footnote, so it is kept out of lineage."
     },
     "lineage_categories": {
       "tag": "fact",

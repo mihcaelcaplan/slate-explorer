@@ -22,18 +22,24 @@
   "premise_text": "The show is based on real-life criminal defense attorney Mark Geragos and Larry King Live news producer Wendy Walker.",
   "premise_from": "section: plot",
   "premise_words": 19,
-  "opening_text": "Notorious is an American crime and legal drama television series",
+  "opening_text": "Notorious is an American crime and legal drama television series\nThe show is based on real-life criminal defense attorney Mark Geragos and Larry King Live news producer Wendy Walker.",
   "opening_parts": [
     {
       "source": "lead",
       "words": 10,
       "cut": true
+    },
+    {
+      "source": "section: plot",
+      "words": 19,
+      "cut": false
     }
   ],
-  "opening_words": 10,
-  "opening_about": false,
+  "opening_words": 29,
+  "opening_about": true,
   "opening_leaks": [],
   "lineage": [],
+  "inspired_by_unsourced": [],
   "related": [],
   "lineage_categories": [],
   "page": {
@@ -162,6 +168,12 @@
       "source": "https://en.wikipedia.org/w/index.php?oldid=1387241166",
       "date": "2026-12-30",
       "reason": "Infobox 'related' and 'followed by': Wikipedia gives no direction, so these are not parents."
+    },
+    "inspired_by_unsourced": {
+      "tag": "fact",
+      "source": "https://en.wikipedia.org/w/index.php?oldid=1387241166",
+      "date": "2026-12-30",
+      "reason": "The lead says 'inspired by' without a footnote, so it is kept out of lineage."
     },
     "lineage_categories": {
       "tag": "fact",

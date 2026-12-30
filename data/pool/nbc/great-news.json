@@ -21,18 +21,24 @@
   "premise_text": "The series, set in the world of television news, follows an up-and-coming news producer who finds herself dealing with a new intern: her mother.",
   "premise_from": "section: premise",
   "premise_words": 24,
-  "opening_text": "Great News is an American sitcom television series created and written by Tracey Wigfield, and executive produced by Wigfield alongside Tina Fey, Robert Carlock, and David Miner for 3 Arts Entertainment, Little Stranger and Universal Television.",
+  "opening_text": "Great News is an American sitcom television series created and written by Tracey Wigfield, and executive produced by Wigfield alongside Tina Fey, Robert Carlock, and David Miner for 3 Arts Entertainment, Little Stranger and Universal Television.\nThe series, set in the world of television news, follows an up-and-coming news producer who finds herself dealing with a new intern: her mother.",
   "opening_parts": [
     {
       "source": "lead",
       "words": 36,
       "cut": false
+    },
+    {
+      "source": "section: premise",
+      "words": 24,
+      "cut": false
     }
   ],
-  "opening_words": 36,
-  "opening_about": false,
+  "opening_words": 60,
+  "opening_about": true,
   "opening_leaks": [],
   "lineage": [],
+  "inspired_by_unsourced": [],
   "related": [],
   "lineage_categories": [],
   "page": {
@@ -161,6 +167,12 @@
       "source": "https://en.wikipedia.org/w/index.php?oldid=1387216433",
       "date": "2026-12-30",
       "reason": "Infobox 'related' and 'followed by': Wikipedia gives no direction, so these are not parents."
+    },
+    "inspired_by_unsourced": {
+      "tag": "fact",
+      "source": "https://en.wikipedia.org/w/index.php?oldid=1387216433",
+      "date": "2026-12-30",
+      "reason": "The lead says 'inspired by' without a footnote, so it is kept out of lineage."
     },
     "lineage_categories": {
       "tag": "fact",

@@ -23,7 +23,7 @@
   "premise_text": "The series follows the employees at Trial Analysis Corporation (TAC), a jury consulting firm headed by Dr. Jason Bull, who is a psychologist and trial-science expert. Bull uses his skills and those of his team not only to select the right jurors for his clients, but also to help his clients' lawyers decide which type of argument will win over jurors best. Bull is inspired by the early career of Dr. Phil McGraw, who also serves as an executive producer.\n\nIn the first several episodes, the series had an opening monologue narrated by lead actor Michael Weatherly. The narration was as follows:\n\n\"I'm Dr. Jason Bull. I'm not a lawyer. I'm an expert in what's called Trial Science. I study the jury's behavioral patterns. I know what they're thinking before they do. Everything my team learns gets plugged into a matrix, which allows us to assemble a shadow jury that is scary in its predictive efficiency. The verdict you get depends on me. And that's no bull.\"",
   "premise_from": "section: premise",
   "premise_words": 167,
-  "opening_text": "Bull is an American legal drama television series created by Phil McGraw and Paul Attanasio and starring Michael Weatherly.\nThe series follows the employees at Trial Analysis Corporation (TAC), a jury consulting firm headed by Dr. Jason Bull, who is a psychologist and trial-science expert.",
+  "opening_text": "Bull is an American legal drama television series created by Phil McGraw and Paul Attanasio and starring Michael Weatherly.\nThe series follows the employees at Trial Analysis Corporation (TAC), a jury consulting firm headed by Dr. Jason Bull, who is a psychologist and trial-science expert.\nBull uses his skills and those of his team not only to select the right jurors for his clients, but also to help his clients' lawyers decide which type of argument will win over jurors best.\nBull is inspired by the early career of Dr. Phil McGraw, who also serves as an executive producer.",
   "opening_parts": [
     {
       "source": "lead",
@@ -34,12 +34,23 @@
       "source": "section: premise",
       "words": 26,
       "cut": false
+    },
+    {
+      "source": "section: premise",
+      "words": 36,
+      "cut": false
+    },
+    {
+      "source": "section: premise",
+      "words": 18,
+      "cut": false
     }
   ],
-  "opening_words": 45,
+  "opening_words": 99,
   "opening_about": true,
   "opening_leaks": [],
   "lineage": [],
+  "inspired_by_unsourced": [],
   "related": [],
   "lineage_categories": [],
   "page": {
@@ -168,6 +179,12 @@
       "source": "https://en.wikipedia.org/w/index.php?oldid=1388002867",
       "date": "2026-12-30",
       "reason": "Infobox 'related' and 'followed by': Wikipedia gives no direction, so these are not parents."
+    },
+    "inspired_by_unsourced": {
+      "tag": "fact",
+      "source": "https://en.wikipedia.org/w/index.php?oldid=1388002867",
+      "date": "2026-12-30",
+      "reason": "The lead says 'inspired by' without a footnote, so it is kept out of lineage."
     },
     "lineage_categories": {
       "tag": "fact",

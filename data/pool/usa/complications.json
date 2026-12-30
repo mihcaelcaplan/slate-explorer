@@ -22,7 +22,7 @@
   "premise_text": "An exhausted and disillusioned suburban ER doctor witnesses a drive-by shooting in which a little boy is seriously injured. While attending to the child's wounds, the doctor shoots and kills a street gang member in order to save the lives of himself and the boy. This one act, seen by some to make him a hero, leads to unexpected complications in his personal and professional life, which forces him to re-evaluate his beliefs about medicine and helping others.",
   "premise_from": "section: premise",
   "premise_words": 78,
-  "opening_text": "Complications is an American drama television series created by Matt Nix.\nAn exhausted and disillusioned suburban ER doctor witnesses a drive-by shooting in which a little boy is seriously injured.",
+  "opening_text": "Complications is an American drama television series created by Matt Nix.\nAn exhausted and disillusioned suburban ER doctor witnesses a drive-by shooting in which a little boy is seriously injured.\nWhile attending to the child's wounds, the doctor shoots and kills a street gang member in order to save the lives of himself and the boy.\nThis one act, seen by some to make him a hero, leads to unexpected complications in his personal and professional life, which forces him to re-evaluate his beliefs about medicine and helping others.",
   "opening_parts": [
     {
       "source": "lead",
@@ -33,12 +33,23 @@
       "source": "section: premise",
       "words": 19,
       "cut": false
+    },
+    {
+      "source": "section: premise",
+      "words": 26,
+      "cut": false
+    },
+    {
+      "source": "section: premise",
+      "words": 33,
+      "cut": false
     }
   ],
-  "opening_words": 30,
+  "opening_words": 89,
   "opening_about": true,
   "opening_leaks": [],
   "lineage": [],
+  "inspired_by_unsourced": [],
   "related": [],
   "lineage_categories": [],
   "page": {
@@ -167,6 +178,12 @@
       "source": "https://en.wikipedia.org/w/index.php?oldid=1387200311",
       "date": "2026-12-30",
       "reason": "Infobox 'related' and 'followed by': Wikipedia gives no direction, so these are not parents."
+    },
+    "inspired_by_unsourced": {
+      "tag": "fact",
+      "source": "https://en.wikipedia.org/w/index.php?oldid=1387200311",
+      "date": "2026-12-30",
+      "reason": "The lead says 'inspired by' without a footnote, so it is kept out of lineage."
     },
     "lineage_categories": {
       "tag": "fact",

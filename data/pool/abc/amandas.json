@@ -56,7 +56,15 @@
         "infobox"
       ],
       "sourced": false,
-      "target_is_show": false,
+      "target_is_show": true,
+      "pool_id": null
+    }
+  ],
+  "inspired_by_unsourced": [
+    {
+      "title": "Fawlty Towers",
+      "sentence": "It was loosely inspired by the 1970s British sitcom Fawlty Towers, although it is not officially a direct remake of the show despite numerous similarities.",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Fawlty_Towers",
       "pool_id": null
     }
   ],
@@ -199,6 +207,12 @@
       "source": "https://en.wikipedia.org/w/index.php?oldid=1388742898",
       "date": "2026-12-30",
       "reason": "Infobox 'related' and 'followed by': Wikipedia gives no direction, so these are not parents."
+    },
+    "inspired_by_unsourced": {
+      "tag": "fact",
+      "source": "https://en.wikipedia.org/w/index.php?oldid=1388742898",
+      "date": "2026-12-30",
+      "reason": "The lead says 'inspired by' without a footnote, so it is kept out of lineage."
     },
     "lineage_categories": {
       "tag": "fact",

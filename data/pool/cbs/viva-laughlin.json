@@ -22,11 +22,16 @@
   "premise_text": "Viva Laughlin is a mystery drama musical about businessman Ripley Holden, whose ambition is to run a casino in Laughlin, Nevada. It occasionally has the actors break into contemporary song. Ripley has invested all his money into opening a casino that is nowhere near completion, when his financing suddenly falls through. Needing an investor, Ripley approaches his rival, wealthy casino owner Nicky Fontana; but Fontana wants to own the casino himself, and Ripley turns down the deal. Ripley becomes embroiled in a murder investigation after the body of his ex-business partner is found at his casino.",
   "premise_from": "section: plot",
   "premise_words": 96,
-  "opening_text": "Viva Laughlin is an American musical comedy drama television series adapted by Bob Lowry and Peter Bowker (creator of the original series) from the popular BBC serial Blackpool, and taking its name from the latter program's sequel Viva Blackpool.\nIt occasionally has the actors break into contemporary song.\nRipley has invested all his money into opening a casino that is nowhere near completion, when his financing suddenly falls through.\nNeeding an investor, Ripley approaches his rival, wealthy casino owner Nicky Fontana; but Fontana wants to own the casino himself, and Ripley turns down the deal.",
+  "opening_text": "Viva Laughlin is an American musical comedy drama television series adapted by Bob Lowry and Peter Bowker (creator of the original series) from the popular BBC serial Blackpool, and taking its name from the latter program's sequel Viva Blackpool.\nViva Laughlin is a mystery drama musical about businessman Ripley Holden, whose ambition is to run a casino in Laughlin, Nevada.\nIt occasionally has the actors break into contemporary song.\nRipley has invested all his money into opening a casino that is nowhere near completion, when his financing suddenly falls through.",
   "opening_parts": [
     {
       "source": "lead",
       "words": 39,
+      "cut": false
+    },
+    {
+      "source": "section: plot",
+      "words": 21,
       "cut": false
     },
     {
@@ -38,19 +43,15 @@
       "source": "section: plot",
       "words": 21,
       "cut": false
-    },
-    {
-      "source": "section: plot",
-      "words": 26,
-      "cut": false
     }
   ],
-  "opening_words": 95,
+  "opening_words": 90,
   "opening_about": true,
   "opening_leaks": [
     "popular"
   ],
   "lineage": [],
+  "inspired_by_unsourced": [],
   "related": [],
   "lineage_categories": [
     "American television series based on British television series"
@@ -181,6 +182,12 @@
       "source": "https://en.wikipedia.org/w/index.php?oldid=1388107630",
       "date": "2026-12-30",
       "reason": "Infobox 'related' and 'followed by': Wikipedia gives no direction, so these are not parents."
+    },
+    "inspired_by_unsourced": {
+      "tag": "fact",
+      "source": "https://en.wikipedia.org/w/index.php?oldid=1388107630",
+      "date": "2026-12-30",
+      "reason": "The lead says 'inspired by' without a footnote, so it is kept out of lineage."
     },
     "lineage_categories": {
       "tag": "fact",

@@ -19,7 +19,7 @@
   "premise_text": "Based on the exploits of a real police unit in New York City formed in 1971 and operated secretly for twenty years, it was headquartered behind a print shop on Prince Street. These NYPD officers did not carry any badges, did not wear uniforms, and constantly worked in disguise in order to break up some of the roughest criminal organizations in the city.",
   "premise_from": "section: premise",
   "premise_words": 63,
-  "opening_text": "Prince Street is an American police drama television series\nBased on the exploits of a real police unit in New York City formed in 1971 and operated secretly for twenty years, it was headquartered behind a print shop on Prince Street.",
+  "opening_text": "Prince Street is an American police drama television series\nBased on the exploits of a real police unit in New York City formed in 1971 and operated secretly for twenty years, it was headquartered behind a print shop on Prince Street.\nThese NYPD officers did not carry any badges, did not wear uniforms, and constantly worked in disguise in order to break up some of the roughest criminal organizations in the city.",
   "opening_parts": [
     {
       "source": "lead",
@@ -30,12 +30,18 @@
       "source": "section: premise",
       "words": 32,
       "cut": false
+    },
+    {
+      "source": "section: premise",
+      "words": 31,
+      "cut": false
     }
   ],
-  "opening_words": 41,
+  "opening_words": 72,
   "opening_about": true,
   "opening_leaks": [],
   "lineage": [],
+  "inspired_by_unsourced": [],
   "related": [],
   "lineage_categories": [],
   "page": {
@@ -164,6 +170,12 @@
       "source": "https://en.wikipedia.org/w/index.php?oldid=1387244996",
       "date": "2026-12-30",
       "reason": "Infobox 'related' and 'followed by': Wikipedia gives no direction, so these are not parents."
+    },
+    "inspired_by_unsourced": {
+      "tag": "fact",
+      "source": "https://en.wikipedia.org/w/index.php?oldid=1387244996",
+      "date": "2026-12-30",
+      "reason": "The lead says 'inspired by' without a footnote, so it is kept out of lineage."
     },
     "lineage_categories": {
       "tag": "fact",
