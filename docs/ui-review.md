@@ -1,5 +1,66 @@
 # Meaning view: review of options and filters
 
+**This page has two parts.** The second pass, on the new layout, comes first. The first pass, on the old layout, follows as the record it was checked against.
+
+# Second pass: the new layout
+
+Seen at 1280 x 900 and 390 x 800 on a build of main (`1d23db7b`) with the renderer changes of this branch: every menu, the chips, the phone's bar and sheets, borders, Compare, the slate bubble, and switching each off again. The context menu and the idle turn were tested in a trial copy, because the view does not offer them yet.
+
+**In short:** all twelve faults are fixed, and the new layout works. The map now fills most of the screen at both sizes, and everything switched on shows as a chip. What is left is mostly small.
+
+## Worth fixing now
+
+| | Steps | What happened | Severity | Fix | Where |
+|---|---|---|---|---|---|
+| N1 | Theme groups on. Open Look, then click the × of the "groups" chip, or "Clear all". | The menu closes and nothing else happens. A second click works. | broken | Pressing outside the menu redraws the chips before the click arrives, so the clicked button is gone. Close the menu on `click` instead, or do not redraw the chips when only the menu closes. | `bar.js` |
+| N2 | Zoom in with Links on. | No links at all; they came back only from afar. [picture](ui-review/09-links-lost-when-zoomed.png), main on the left | broken | **Fixed on this branch.** | `lib3d` |
+| N3 | Groups on, 1280 wide. | The legend covers show names and the axis word "romantic". [picture](ui-review/12-legend-over-names.png), before and after | confusing | **Ready on this branch:** `sky.avoid(key)`. It needs one call. | `lib3d`, then `wide.js` |
+| N4 | Add: choose a slate, remove its chip, then tick "Run through the years". | Years opens on 2026 with everything already there, not on 1990. The slate left its year behind. | confusing | Clear `wide.year` when the slate lent the years. | `wide.js` |
+| N5 | Analyse: Borders, then Nothing. | The map stays flat, though it was 3D before. A "flat" chip appears that nobody asked for. | confusing | Go back to 3D if Borders was what flattened it, as the slate already does with the years. | `wide.js` |
+| N6 | Open a menu with the keyboard, press Escape. | Focus falls to the page, so Tab starts from the top. | broken for keyboard users | Give focus back to the button that opened it. | `bar.js` |
+
+## Polish
+
+- **Filters:** the "Shows" row is narrower than the rows below, because the × pushes it in.
+- **Bar with a card open:** "Placed by" and "Colour" lose their labels, and values are cut to "what drives each". Shorter names would help: opening, kind, drive, question, theme.
+- **Phone chips** run off the right edge without a sign, and "Clear all" is the last of them. Put it first, or fade the edge.
+- **Phone Compare:** the right-hand name wraps under the slider, so the slider seems to have one end.
+- **Phone slate:** the bubble's map is 280 high, and the second slate's numbers are out of sight below. Start with the numbers folded.
+- **Phone touch sizes:** the "?" is 26 x 26, "more" 39 x 26, and the top bar's buttons 33 to 36 high. The rest reach 44.
+- **Myths:** region names still pile up in the middle of the map. Show the six largest, and the others on zoom.
+- **After pinning,** the map narrows under a still mouse, and the hover card of some other show can open over the pinned one.
+- **An unknown slate in the address** (`f.wide.b1=zzz`) makes a chip "slate: ZZZ". Every other unknown value is ignored.
+
+## The twelve faults
+
+| | Now | Checked by |
+|---|---|---|
+| F1 filter while zoomed | fixed | zoomed to the upper left, only the 24: 22 of 24 named in the frame |
+| F2 colour by network | fixed | Groups on, then network: menu, dots and legend agree |
+| F3 legend and cards out of sight | fixed | legend on the map; a group's card opens in the side panel |
+| F4 borders during Compare | fixed | borders and myths wait; their chips are struck through, and they return afterwards |
+| F5 pinned show lost | fixed | Severance stayed in the frame through three layers while zoomed |
+| F6 Compare with the current layer | fixed | Compare is cleared, and so is the address |
+| F7 no shows match | fixed | message on the map, with "Clear the filters" |
+| F8 focus after a change | fixed for the controls | menus: see N6 |
+| F9 links slider from afar | fixed | clear difference between its two ends |
+| F10 Year in the top bar | fixed | appears only when colouring by feeling |
+| F11 borders on a scale | fixed | regions in light and dark blue, like the dots |
+| F12 unknown values in the address | fixed | eight tried; all opened |
+
+Of the judgements, these were taken up: the grouping, one choice behind the dots, chips, the legend on the map, sheets on the phone, the glide between layers, the words, and the counts in the colour menu.
+
+## New in the renderer, waiting to be offered
+
+- **Idle turn** (`sky.idle`): 7.5 degrees a second. It stops at once under a hand and resumes after 1.5 seconds. It was still in flat view, in Compare, while years play, with a menu open, and under reduced motion.
+- **Context menu** (`onmenu`): right-click, long press and the menu key report the right label. A right-drag still moves the map, and a long press neither turns it nor pins.
+- **Keys on the map:** arrows go from label to label, Enter opens one, + and - zoom. This answers the first pass's point that the map could not be used by keyboard.
+- **Weighted titles** (`labels.weight`): near shows bold, the rest quieter but readable.
+
+Not tried in this pass: the Space tab, a real phone, a screen reader, and speed (the container imitates a graphics card).
+
+# First pass: the old layout
+
 Seen in a browser at 1280 x 900 and 390 x 800 (touch), first on main `fdb2377f`, then again on main `b3805ea0`, which added the grouped colour menu, the myth controls and the Space tab. Everything below was present on `b3805ea0` unless it says otherwise. The Space tab was not reviewed. **Fault** means it reproduces with the steps given. **Judgement** means it works as built and I think it should change. Causes in brackets come from reading the code; no fix was tried.
 
 ## The five things most worth fixing
@@ -14,7 +75,7 @@ What works: titles stay readable in the person's own test (Network BBC, Genre dr
 
 ### Already fixed
 
-Whatever was drawn behind the dots stayed after it was switched off: Groups, Density, Night, Links and Boundaries, with no Layer change needed. It was reported early, and main now clears it (`43630135`). I repeated Groups, Density and Night to Plain, Links off, and Boundaries then 3D: all clear. ([before the fix](ui-review/09-stale-night-fixed-since.png): Night above, then "Plain" below)
+Whatever was drawn behind the dots stayed after it was switched off: Groups, Density, Night, Links and Boundaries, with no Layer change needed. It was reported early, and main now clears it (`43630135`). I repeated Groups, Density and Night to Plain, Links off, and Boundaries then 3D: all clear.
 
 ## Faults
 

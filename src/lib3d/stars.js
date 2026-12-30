@@ -6,6 +6,7 @@
 //              links: { pairs: Uint16 (a, b, a, b …), strength: 0 to 1 per pair, color(a, b), quiet: fainter }, gain: 0 to 1, axes: see axes.js,
 //              theme: { bg, ink, halo, glow, tone(color) }, under: [(g, view) => names of areas, see themes.js], quick: these are cheap, draw them every frame, settle: draw them once more when the map rests, live: they follow the year closely,
 //              other: Float32 x, y, z per point, to mix with (see mix), arrows(zoom), bundled(zoom): links are drawn as bundles, fade(zoom) of small dots })
+//   sky.avoid(el): names keep clear of this element, which lies on the map.
 //   sky.idle(on): the slow turn while nobody touches the map (idle.js); without a value it says whether it is wanted.
 //   onmenu(kind, id, x, y): right click, long press, or the menu key on the focused label. kind: show (row), group, slate or region (node), axis (pole), myth (shape), map (null); x, y in the window.
 //   Keys on the map: arrows go from label to label, Enter picks, + and - zoom, Escape leaves the label.
@@ -101,7 +102,7 @@ export function createStars(el, { label, onpick, onhover, onmenu }) {
       for (let k = 1; k < T.length; k++) { g.lineWidth = 1 + 2 * k / T.length; g.beginPath(); g.moveTo(T[k - 1][0], T[k - 1][1]); g.lineTo(T[k][0], T[k][1]); g.stroke(); }
       if (T.length) { const [x, y] = T.at(-1); g.fillRect(x - 6, y - 6, 12, 12); g.strokeStyle = halo; g.lineWidth = 1.5; g.strokeRect(x - 6, y - 6, 12, 12); }
     }
-    const taken = [], kit = { project, W, H, tone, halo, taken };
+    if (!fly) shy = cover(); const taken = shy ? [shy] : [], kit = { project, W, H, tone, halo, taken };
     if (sc.axes) triad(g, sc.axes, { ...kit, turn: sc.flat ? (x, y) => [x, -y, 0] : (x, y, z) => { const cx = Math.cos(v.yaw), sx = Math.sin(v.yaw), cy = Math.cos(v.pitch), sy = Math.sin(v.pitch), b = -x * sx + z * cx; return [x * cx + z * sx, -(y * cy - b * sy), y * sy + b * cy]; } });
     ends = sc.axes ? poles(g, sc.axes, kit) : []; if (sc.arrows) ends.push(...arrows(g, sc.arrows(v.zoom), kit));
     sc.at = (sc.shapes || []).map(q => { const s = project(q.xyz[0], q.xyz[1], q.xyz[2] || 0), r = (q.r || 5) * s[2] * G; g.beginPath(); g.moveTo(s[0], s[1] - r); g.lineTo(s[0] + r, s[1]); g.lineTo(s[0], s[1] + r); g.lineTo(s[0] - r, s[1]); g.closePath(); g.fillStyle = q.fill ? tone(q.fill) : halo; g.fill(); g.strokeStyle = tone(q.color); g.lineWidth = q.on ? 2.5 : 1.5; g.stroke(); return s; });
@@ -122,6 +123,8 @@ export function createStars(el, { label, onpick, onhover, onmenu }) {
   }
   const queue = () => { frame ||= requestAnimationFrame(paint); };
   let sliding = 0, jump = false;      // sliding: shows glide between two pictures; jump: the view is set at once
+  let over_ = null, shy = null;      // an element that lies on the map, such as the key, and its place there: no names under it
+  const cover = () => { if (!over_?.offsetParent) return null; const a = over_.getBoundingClientRect(), b = canvas.getBoundingClientRect(); return [a.left - b.left - 4, a.top - b.top - 4, a.right - b.left + 4, a.bottom - b.top + 4]; };
   let inked = false;      // something stands on the sheet behind; only wiping it resets this
   let kept = false;      // a zoom is under way that must keep the held show in the frame
   function stir() { moving = true; clearTimeout(rest); rest = setTimeout(() => { if (fingers.size) return stir(); moving = false; if (kept && !glide) { kept = false; if (held != null) centre(held); } queue(); }, REST); queue(); }
@@ -187,6 +190,7 @@ export function createStars(el, { label, onpick, onhover, onmenu }) {
     e.preventDefault(); idle.touch(); queue();
   });
   for (const t of ['focus', 'blur']) canvas.addEventListener(t, () => queue());
+  const look_ = new ResizeObserver(() => queue());
   const watch = new ResizeObserver(() => { W = box.clientWidth; H = box.clientHeight; const d = devicePixelRatio; for (const c of [canvas, back]) { c.width = W * d; c.height = H * d; } gl?.size(W * d, H * d); drawn = null; grid = null; queue(); }); watch.observe(box);
 
   // The part of the map one can see: not what is scrolled away or under the card.
@@ -237,7 +241,7 @@ export function createStars(el, { label, onpick, onhover, onmenu }) {
           sc.other = o; t_ = 1; load(); const t0 = performance.now(), go = t => { const k = Math.min(1, Math.max(0, (t - t0) / 1100)); t_ = 1 - k * k * (3 - 2 * k); if (k >= 1) { t_ = 0; sc.other = null; sliding = 0; load(); } else { blend(); sliding = requestAnimationFrame(go); } stir(); }; sliding = requestAnimationFrame(go); }
       } drawn = null; grid = null; queue(); idle.wake(); }, again() { drawn = null; queue(); },      // what stands behind has changed by itself
     mix(t) { t_ = t; blend(); stir(); },      // 0: where the shows are; 1: where sc.other puts them
-    idle(on) { if (on != null) idle.set(on); return idle.on(); }, turning: () => idle.turning(),
+    idle(on) { if (on != null) idle.set(on); return idle.on(); }, turning: () => idle.turning(), avoid(el) { over_ = el; look_.disconnect(); if (el) look_.observe(el); queue(); },
     gain(x) { if (sc) { sc.gain = x; queue(); } },
     year(y, ms = 600) {
       if (y != null && y !== year) idle.touch();      // the shader does the fading; the names wait until the years pause
@@ -258,6 +262,6 @@ export function createStars(el, { label, onpick, onhover, onmenu }) {
     poles: () => { const r = canvas.getBoundingClientRect(); return ends.filter(t => t.pole).map(t => ({ pole: t.pole, x: r.left + (t.box[0] + t.box[2]) / 2, y: r.top + (t.box[1] + t.box[3]) / 2 })); },
     named: () => tags.map(t => t.i),
     where: i => { const r = canvas.getBoundingClientRect(), s = of(i); return { x: r.left + s[0], y: r.top + s[1] }; }, whereShape: j => { const r = canvas.getBoundingClientRect(), s = sc.at[j]; return { x: r.left + s[0], y: r.top + s[1] }; },
-    destroy() { idle.end(); clearTimeout(press); cancelAnimationFrame(frame); cancelAnimationFrame(sliding); cancelAnimationFrame(running); halt(); clearTimeout(rest); watch.disconnect(); box.remove(); },
+    destroy() { idle.end(); look_.disconnect(); clearTimeout(press); cancelAnimationFrame(frame); cancelAnimationFrame(sliding); cancelAnimationFrame(running); halt(); clearTimeout(rest); watch.disconnect(); box.remove(); },
   };
 }

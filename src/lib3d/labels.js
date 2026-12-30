@@ -36,7 +36,7 @@ export function names(g, labels, at, { W, H, zoom, flat, taken, before }) {
     const top = tags.length < most / 4, font = own == null ? `${strong ? 700 : top ? 600 : 400} ${strong || top ? 13 : 12}px ${FONT}` : `${strong || own > .66 ? 700 : own > .33 ? 600 : 400} ${strong ? 14 : own < 0 ? 11 : 12 + Math.round(2 * own)}px ${FONT}`, text = labels.name(i), w = measure(g, font, text), x0 = at.X[i], y0 = at.Y[i], gap = at.dot(i) + 4 + labels.off(i);
     for (const [x, y] of [[x0 + gap, y0], [x0 - gap - w, y0], [x0 - w / 2, y0 - gap - 6], [x0 - w / 2, y0 + gap + 6]]) {
       const b = [x - 3, y - 8, x + w + 3, y + 8]; if (!free(taken, b, W, H)) continue;
-      taken.push(b); tags.push({ i, text, font, w, dx: x - x0, dy: y - y0, strong, alpha: own == null || strong ? 1 : own < 0 ? .45 : .7 + .3 * own }); break;
+      taken.push(b); tags.push({ i, text, font, w, dx: x - x0, dy: y - y0, strong, alpha: own == null || strong ? 1 : own < 0 ? .62 : .8 + .2 * own }); break;
     }
   }
   return tags;
