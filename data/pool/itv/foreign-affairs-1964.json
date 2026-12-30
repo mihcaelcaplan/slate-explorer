@@ -1,0 +1,229 @@
+{
+  "id": "foreign-affairs-1964",
+  "title": "Foreign Affairs",
+  "network": "itv",
+  "networks": [
+    "ITV"
+  ],
+  "elsewhere_first": false,
+  "first_release": "1964-01-02",
+  "last_release": "1964-02-20",
+  "running": false,
+  "seasons": 1,
+  "episodes": 8,
+  "genres": [
+    "Sitcom"
+  ],
+  "format": "British sitcom",
+  "short_description": "1964 British TV sitcom",
+  "country": [
+    "United Kingdom"
+  ],
+  "language": [],
+  "childrens": false,
+  "animated": false,
+  "non_english": false,
+  "wikipedia_url": "https://en.wikipedia.org/wiki/Foreign_Affairs_(1964_TV_series)",
+  "premise_text": "Bootsie and Snudge are now employed by the diplomatic service and work at the British Embassy in the fictional Bosnik, somewhere in Europe. Snudge believes he is ambassador material whilst Bootsie is the security officer.",
+  "premise_from": "section: plot",
+  "premise_words": 35,
+  "opening_text": "Foreign Affairs is a British sitcom\nBootsie and Snudge are now employed by the diplomatic service and work at the British Embassy in the fictional Bosnik, somewhere in Europe.\nSnudge believes he is ambassador material whilst Bootsie is the security officer.",
+  "opening_parts": [
+    {
+      "source": "lead",
+      "words": 6,
+      "cut": true
+    },
+    {
+      "source": "section: plot",
+      "words": 23,
+      "cut": false
+    },
+    {
+      "source": "section: plot",
+      "words": 12,
+      "cut": false
+    }
+  ],
+  "opening_words": 41,
+  "opening_about": true,
+  "opening_leaks": [],
+  "lineage": [
+    {
+      "kind": "spin_off_of",
+      "title": "Bootsie and Snudge",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Bootsie_and_Snudge",
+      "by": null,
+      "target_type": null,
+      "target_description": "British TV sitcom (1960–1974)",
+      "title_from": null,
+      "stated": "spin-off of Bootsie and Snudge",
+      "sentence": "It is a spin-off of Bootsie and Snudge, itself a spin-off of The Army Game and starred Alfie Bass and Bill Fraser as the main characters.",
+      "where": [
+        "lead"
+      ],
+      "sourced": false,
+      "pool_id": "itv/bootsie-and-snudge",
+      "target_is_show": true
+    }
+  ],
+  "inspired_by_unsourced": [],
+  "related": [
+    {
+      "title": "Bootsie and Snudge",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Bootsie_and_Snudge",
+      "target_description": "British TV sitcom (1960–1974)",
+      "note": null,
+      "field": "related",
+      "stated": "Bootsie and Snudge",
+      "pool_id": "itv/bootsie-and-snudge"
+    },
+    {
+      "title": "The Army Game",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/The_Army_Game",
+      "target_description": "British TV sitcom (1957–1961)",
+      "note": null,
+      "field": "related",
+      "stated": "The Army Game",
+      "pool_id": "itv/the-army-game"
+    }
+  ],
+  "lineage_categories": [],
+  "page": {
+    "title": "Foreign Affairs (1964 TV series)",
+    "url": "https://en.wikipedia.org/w/index.php?oldid=1387283104",
+    "revid": 1387283104,
+    "revised": "2026-11-23T07:53:23Z",
+    "fetched": "2026-12-30",
+    "dump": "2026-12-01"
+  },
+  "licence": "CC BY-SA 4.0, by the contributors to the Wikipedia page listed",
+  "changes": "Markup, links and footnotes removed. Wording unchanged. Whole sentences, except where opening_parts says a sentence was cut short.",
+  "ended_before_1980": true,
+  "evidence": {
+    "page": {
+      "tag": "fact",
+      "source": "https://en.wikipedia.org/w/index.php?oldid=1387283104",
+      "date": "2026-12-30",
+      "reason": "The source of every field tagged fact, unless it names another."
+    },
+    "title": {
+      "tag": "fact"
+    },
+    "wikipedia_url": {
+      "tag": "fact"
+    },
+    "networks": {
+      "tag": "fact"
+    },
+    "network": {
+      "tag": "fact"
+    },
+    "seasons": {
+      "tag": "fact"
+    },
+    "episodes": {
+      "tag": "fact"
+    },
+    "genres": {
+      "tag": "fact"
+    },
+    "running": {
+      "tag": "fact"
+    },
+    "country": {
+      "tag": "fact"
+    },
+    "language": {
+      "tag": "fact"
+    },
+    "short_description": {
+      "tag": "fact"
+    },
+    "first_release": {
+      "tag": "fact"
+    },
+    "last_release": {
+      "tag": "fact"
+    },
+    "format": {
+      "tag": "fact",
+      "reason": "The words after 'is a' or 'was a' in the first sentence of the lead."
+    },
+    "childrens": {
+      "tag": "calculated",
+      "method": "A word in the page's own Wikipedia categories, genres, format or channel."
+    },
+    "animated": {
+      "tag": "calculated",
+      "method": "A word in the page's own Wikipedia categories, genres, format or channel."
+    },
+    "elsewhere_first": {
+      "tag": "calculated",
+      "method": "True when the infobox lists a network outside this pool before ours: a co-production, or a show that moved here."
+    },
+    "non_english": {
+      "tag": "calculated",
+      "method": "True when the infobox names languages and English is not one of them."
+    },
+    "premise_text": {
+      "tag": "fact"
+    },
+    "opening_text": {
+      "tag": "fact",
+      "reason": "Copied from the page; which sentences, and where the first is cut, is decided by the word rules in scripts/pool/b/parse.py."
+    },
+    "premise_from": {
+      "tag": "calculated",
+      "method": "Recorded by scripts/pool/b while copying the text."
+    },
+    "premise_words": {
+      "tag": "calculated",
+      "method": "Recorded by scripts/pool/b while copying the text."
+    },
+    "opening_parts": {
+      "tag": "calculated",
+      "method": "Recorded by scripts/pool/b while copying the text."
+    },
+    "opening_words": {
+      "tag": "calculated",
+      "method": "Recorded by scripts/pool/b while copying the text."
+    },
+    "opening_about": {
+      "tag": "calculated",
+      "method": "Recorded by scripts/pool/b while copying the text."
+    },
+    "opening_leaks": {
+      "tag": "calculated",
+      "method": "Recorded by scripts/pool/b while copying the text."
+    },
+    "lineage": {
+      "tag": "fact",
+      "reason": "Only links the infobox or lead states, or a footnoted 'inspired by' further down; each entry carries the words that state it."
+    },
+    "inspired_by_unsourced": {
+      "tag": "fact",
+      "reason": "The lead says 'inspired by' without a footnote, so it is kept out of lineage."
+    },
+    "related": {
+      "tag": "fact",
+      "reason": "Infobox 'related' and 'followed by': Wikipedia gives no direction, so these are not parents."
+    },
+    "lineage_categories": {
+      "tag": "fact",
+      "reason": "The page's own categories about where the show came from."
+    },
+    "ended_before_1980": {
+      "tag": "calculated",
+      "method": "Last (or only) broadcast date is before 1980. Kept as a possible parent."
+    },
+    "parent_named_in": {
+      "tag": "calculated",
+      "method": "A title from lineage appears in that text. Mask it before testing a parent finder."
+    }
+  },
+  "parent_named_in": [
+    "opening_text",
+    "premise_text"
+  ]
+}
