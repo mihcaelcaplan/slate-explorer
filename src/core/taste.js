@@ -41,6 +41,17 @@ export function createTaste() {
   return {
     ...api('liked'), seen: api('seen'),
     marks: () => structuredClone(marks),
+    // Marks from an exported file, added to those here. A show already marked keeps the mark it has. Returns how many were new.
+    merge(file) {
+      const next = structuredClone(marks), had = new Set(KINDS.flatMap(k => next[k].map(x => x.id))); let n = 0;
+      for (const k of KINDS) for (const x of Array.isArray(file?.[k]) ? file[k] : []) {
+        const id = typeof x?.id === 'string' && x.id ? canon(x.id) : null;
+        if (!id || had.has(id)) continue;
+        had.add(id); next[k].push({ id, at: typeof x.at === 'string' ? x.at : new Date().toISOString() }); n++;
+      }
+      if (n) write(next);
+      return n;
+    },
     subscribe(fn) { fns.add(fn); return () => fns.delete(fn); },
     settle(map) {
       short = map;
