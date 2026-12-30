@@ -1,6 +1,5 @@
 /* The map fills the tab; the lists follow below it. */
 #tab:has(> .tab-meaning) { overflow: hidden auto; } .tab-meaning { height: 100%; padding: 0; }
-body:has(.tab-meaning) .question { display: none; }
 .first { height: 100%; min-height: 440px; display: flex; flex-direction: column; position: relative; padding: 8px 12px; gap: 6px; }
 .below { padding: 0 12px 24px; }
 .board { flex: 1; min-height: 0; display: flex; flex-direction: column; position: relative; --map-height: 100%; }
@@ -20,7 +19,7 @@ body:has(.tab-meaning) .question { display: none; }
 .pop h4 { margin: 12px 0 5px; font-size: 14px; } .pop h4:first-of-type { margin-top: 2px; } .pop .pick { margin: 6px 0; justify-content: space-between; } .pop .pick select { flex: 0 1 190px; min-width: 0; }
 .seg { display: flex; flex-wrap: wrap; gap: 6px; margin: 6px 0; } .seg button[aria-pressed=true] { background: var(--ink); color: #fff; border-color: var(--ink); }
 .tick { display: flex; align-items: center; gap: 8px; min-height: 38px; font-size: 15px; } .tick input { width: 20px; height: 20px; margin: 0; } .note { font-size: 13px; color: var(--ink2); margin: 4px 0; }
-.shut { float: right; border: 0 !important; font-size: 20px; line-height: 1; min-width: 38px; }
+.shut { position: absolute; right: 8px; top: 6px; border: 0 !important; font-size: 20px; line-height: 1; min-width: 38px; }
 .foot { display: none; }
 
 .tells { flex: none; font-size: 13px; margin: 0 0 5px; max-width: none; }
@@ -38,7 +37,7 @@ body:has(.tab-meaning) .question { display: none; }
 @container (max-width: 1080px) { .bar .pick > span { display: none; } .find { flex-basis: 150px; } .bar .pick select { max-width: 150px; } .bar, .dyn { gap: 6px; } .bar button { padding: 4px 8px; } }
 @media (max-width: 760px) {
   .first { padding: 6px 8px 0; } .dyn { display: none; } .find { flex: 1; } .bar input, .bar button { min-height: 44px; }
-  .on-line { flex-wrap: nowrap; overflow-x: auto; scrollbar-width: none; } .on-line > * { flex: none; } .on-chip { min-height: 36px; }
+  .on-line .as-link { order: -1; } .on-line strong { order: -2; } .on-line { flex-wrap: nowrap; overflow-x: auto; scrollbar-width: none; } .on-line > * { flex: none; } .on-chip { min-height: 36px; }
   .foot { display: flex; margin: 0 -8px; border-top: 1px solid var(--axis); } .foot button { flex: 1; border: 0; border-radius: 0; min-height: 50px; padding: 2px; border-top: 3px solid transparent; } .foot button[aria-expanded=true] { border-top-color: var(--ink); font-weight: 600; }
   .pop { top: auto; bottom: 51px; left: 0 !important; right: 0; width: auto; height: 45%; max-height: none; border-width: 1px 0 0; border-radius: 12px 12px 0 0; } .pop button, .pop select { min-height: 44px; }
   .tells .told { display: none; } .tells > strong::after { content: '.'; } .seat { height: auto; } .map-key { position: static; max-width: none; max-height: 34vh; border: 0; padding: 5px 2px; }

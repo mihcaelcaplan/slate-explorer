@@ -1,30 +1,32 @@
-// Neighbours on the map: every show within a radius of the pinned one, in the full vectors of the layer, with its title. The picture squashes distances, so
-// true neighbours lie scattered: showing that is the point. Who is near, the knots and the titles are the Space tab's (src/tabs/space).
+// Neighbours on the map: the shows nearest to the pinned one in the full vectors of the layer, each with its title. The picture squashes distances, so true
+// neighbours lie scattered: showing that is the point. Who is near, the knots and the places of the names come from src/tabs/space/neighbours.js.
 import { h } from '../../core/dom.js';
-import { openSpaces } from '../space/spaces.js';
-import { createTitles } from '../space/titles.js';
+import { measure, stamp } from '../../lib3d/labels.js';
+import { blob, drawNames, neighbours, openSpaces, placeNames } from '../space/neighbours.js';
 
-export function createAround({ pool, name, year, n, pins, pick, get, put, changed }) {
-  const lab = { p: null, n, name, year, pins, pick }, word = h('span', {}, ''), bar = h('input', { type: 'range', min: 0, max: 1000, 'data-k': 'radius', 'aria-label': 'Radius of the neighbourhood' }), slot = h('span', { class: 'radius' }, bar, word);
-  let spaces = null, layers = {}, titles = null, S = null, i = null, span = [0, 1.4], said = null;
-  const say = q => { word.textContent = q.main.members.length ? `${q.main.members.length} shows within ${q.main.R.toFixed(2)}` : ''; };
-  // Loads the space of a layer when first wanted; returns null meanwhile.
-  function ready(layer) {
-    if (layers[layer]) return layers[layer] === 'waits' ? null : layers[layer]; layers[layer] = 'waits';
-    spaces ||= openSpaces(pool); spaces.then(async all => { lab.p = all.p; titles ||= createTitles(lab, { onchange(q, { slider }) { said = q; span = slider; if (document.activeElement !== bar || !bar.matches(':active')) bar.value = 1000 * (q.main.R - span[0]) / (span[1] - span[0]); say(q); } }); layers[layer] = await all.layer(layer); changed(); }).catch(e => { console.error(e); layers[layer] = 'waits'; });
-    return null;
-  }
-  const kit = (g, w) => ({ ...w, g, t: 0, near: 0, R: 1, S: 1, place: k => [w.X[k], w.Y[k], w.K[k]] });
-  // -> null while loading, or the neighbourhood of row k: { members: [{ i, d }], groups: [{ rows, color, text }], of, R }
-  function around(layer, k) {
-    S = ready(layer); i = k; if (!S || !S.has[k]) return null; const [l, r] = get().split(':'); titles.radius(l === layer && +r > 0 ? +r : null, layer); titles.scene({ inside: { states: [[S, k], [S, k]] } }); const q = titles.state(S, k); return q;
-  }
-  const widen = r => { const x = Math.max(span[0], Math.min(span[1], r)); titles.radius(x, S.id); return x; };
-  let wait = 0; bar.addEventListener('input', () => { const x = widen(span[0] + (span[1] - span[0]) * bar.value / 1000); say({ main: titles.state(S, i) }); clearTimeout(wait); wait = setTimeout(() => put(`${S.id}:${x.toFixed(3)}`), 160); });
+const FROM = 5, TO = 150, USUAL = 25;
+// count(): how many shows, as kept in the address, or null. A number of shows is kept and not a radius, since distances run differently in each layer.
+export function createAround({ pool, count, put, changed, again }) {
+  const word = h('span'), bar = h('input', { type: 'range', min: FROM, max: TO, 'data-k': 'radius', 'aria-label': 'Radius of the neighbourhood, as a number of shows' }), slot = h('span', { class: 'radius' }, bar, word);
+  const layers = {}, memory = new Map(); let near = null, other = null, names = null, when = 0, open = null, held = null, wait = 0;
+  const many = () => held ?? Math.max(FROM, Math.min(TO, count() || USUAL)), say = () => { bar.value = many(); word.textContent = near?.members.length ? `${near.members.length} shows within ${near.R.toFixed(2)}` : ''; };
+  // null while a layer loads; false if it cannot be had
+  function space(l) { if (layers[l] === undefined) { layers[l] = null; openSpaces(pool).then(all => all.layer(l)).then(x => { layers[l] = x; changed(); }, e => { console.warn('No neighbours:', e.message); layers[l] = false; }); } return layers[l]; }
+  bar.addEventListener('input', () => { held = +bar.value; clearTimeout(wait); wait = setTimeout(() => { const v = held; held = null; put(v === USUAL ? null : v); }, 140); word.textContent = `${held} shows`; });
+  const at = w => i => [w.X[i], w.Y[i]];
   return {
-    around, slot, under: (g, w) => { titles.under(kit(g, w)); return []; },
-    over: (g, w) => { titles.over(kit(g, w), performance.now()); return { hit(x, y) { const t = titles.hit(x, y); return !t ? null : t.knot ? { node: ['knot', t.knot.id] } : { i: t.i }; } }; },
-    // By a tenth of the scale wider or narrower.
-    step: d => { if (S && said) put(`${S.id}:${widen(said.main.R + d * (span[1] - span[0]) / 10).toFixed(3)}`); }, press: id => { const G = said?.main.groups.find(q => q.id === id); if (G) titles.press(G); }, stop: () => clearTimeout(wait),
+    slot, stop: () => clearTimeout(wait), step: d => put(Math.max(FROM, Math.min(TO, Math.round(many() * (d > 0 ? 1.5 : 1 / 1.5))))), press(id) { open = open === id ? null : id; when = 0; again(); },
+    // k: the pinned row; second: another pinned row, whose own neighbours are named faintly. -> null, or what neighbours() returns, plus `second`
+    around(layer, k, second) {
+      const S = space(layer); if (!S || !S.has[k]) return near = null; if (near?.i !== k || near.S !== S) { open = null; memory.clear(); } near = neighbours(S, k, { count: many(), was: near }); other = second != null && S.has[second] ? neighbours(S, second, { count: many() }) : null; when = 0; say(); return { ...near, second: other };
+    },
+    under: (g, w) => { if (near) for (const G of near.groups) blob(g, G.rows.map(at(w)), { color: w.tone ? w.tone(G.color) : G.color, alpha: open == null || open === G.id ? .13 : .04 }); return []; },
+    over(g, w) {
+      if (!near) return []; const now = performance.now(), own = [];
+      for (const i of [near.i, other?.i]) if (i != null) {      // the pinned shows' own titles come first, beside their dots
+        const t = { text: near.S.title(i), font: '700 14px system-ui, sans-serif' }; t.w = measure(g, t.font, t.text); const x = w.X[i] + 14 + t.w < w.W ? w.X[i] + 14 : w.X[i] - 14 - t.w, y = w.Y[i], b = [x - 3, y - 9, x + t.w + 3, y + 9]; w.taken.push(b, [w.X[i] - 11, y - 11, w.X[i] + 11, y + 11]); own.push({ box: b, i, t, x, y }); } if (!w.moving || !names || now - when > 330) { names = placeNames({ g, W: w.W, H: w.H, near, at: at(w), taken: w.taken, skip: new Set(own.map(q => q.i)), second: other, open, memory }); when = now; }
+      const boxes = drawNames({ g, names, at: at(w), open, paper: w.halo, tone: w.tone }).map(b => (b.knot ? { box: b.box, node: ['knot', b.knot.id], text: b.knot.text } : { box: b.box, i: b.i })); g.globalAlpha = 1;
+      for (const q of own) stamp(g, q.t, q.x, q.y, w.ink || '#191919', w.halo || '#fff'); return [...own.map(q => ({ box: q.box, i: q.i })), ...boxes];
+    },
   };
 }
