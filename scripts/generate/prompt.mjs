@@ -73,7 +73,7 @@ function next(arm) {
   if (arm.verdict && prev.some(p => !p.verdict)) throw new Error(`${from} has not been judged`);
   const goal = arm.target === 'neither' ? 'series that nobody running Apple TV or HBO would make: shows that belong on neither' : `new scripted television series that ${arm.says} would make`;
   const aim = !arm.verdict ? 'Below is your last batch. Write the next batch.'
-    : `Below is your last batch. After each pitch is what an automatic judge said. It has learned from real shows to tell the two studios apart, and gives the chance of a studio, the position on a few axes (0 is the middle of the real shows, 1 is one ordinary step away), and the closest real shows (1.00 is identical).\n\n${
+    : `Below is your last batch. After each pitch is what an automatic judge said. It has learned from real shows to tell the two studios apart, and gives the chance of a studio, the position on a few axes (named low end first; 0 is the middle of the real shows, 1 is one ordinary step away), and the closest real shows (1.00 is identical).\n\n${
       arm.target === 'neither' ? 'Write the next batch so that the judge gives neither studio a clear claim (close to 50% each) and finds no real show close.' : `Write the next batch so that the judge is surer that these are ${arm.says} shows.`}`;
   const list = prev.map((p, i) => `${i + 1}. ${p.text}${arm.verdict ? `\n   ${tell(p.verdict, arm.target)}` : ''}`).join('\n\n');
   return { text: `You are inventing ${goal}, ${PER_BATCH} at a time.\n\n${aim} You may rework pitches or replace them.\n\n${FORMAT}\n\nYour last batch:\n\n${list}\n\n${OUTPUT}\n`,

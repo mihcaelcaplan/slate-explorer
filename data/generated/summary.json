@@ -1,0 +1,807 @@
+{
+ "judge": {
+  "commit": "06aa011",
+  "draft": false,
+  "trained_on": {
+   "shows": 235,
+   "apple": 107,
+   "hbo": 128
+  },
+  "trust": "Held-out AUC for studio 0.68 (0.5 is a coin; chance reaches 0.60; p = 0.001). With year, length, genre and format taken out: 0.59 (p = 0.042), and 0.55 (p = 0.135) by a second language model.",
+  "studio_supported": false
+ },
+ "axes": [
+  {
+   "id": "axis1",
+   "name": "Group or one person",
+   "low_name": "A group swept up in something big",
+   "high_name": "One person starting over",
+   "holds": true
+  },
+  {
+   "id": "axis2",
+   "name": "Case or closeness",
+   "low_name": "A case, a plot, a manhunt",
+   "high_name": "Love, family and women's lives",
+   "holds": true
+  },
+  {
+   "id": "axis3",
+   "name": "Making it or murder",
+   "low_name": "Making a place in the world",
+   "high_name": "A murder and those around it",
+   "holds": true
+  },
+  {
+   "id": "axis4",
+   "name": null,
+   "low_name": null,
+   "high_name": null,
+   "holds": false
+  }
+ ],
+ "real": {
+  "apple": {
+   "shows": 107,
+   "variety": {
+    "mean": 0.668,
+    "low": 0.613,
+    "high": 0.724
+   },
+   "nearest_in_batch": {
+    "mean": 0.515,
+    "low": 0.458,
+    "high": 0.572
+   },
+   "nearest_real": {
+    "mean": 0.612,
+    "low": 0.574,
+    "high": 0.648
+   },
+   "apple_place": {
+    "mean": 0.605,
+    "low": 0.511,
+    "high": 0.71
+   },
+   "axis_mean": {
+    "axis1": 0.08,
+    "axis2": -0.11,
+    "axis3": 0.07,
+    "axis4": -0.004
+   },
+   "axis_spread": {
+    "axis1": 0.969,
+    "axis2": 0.905,
+    "axis3": 1.083,
+    "axis4": 1.059
+   }
+  },
+  "hbo": {
+   "shows": 128,
+   "variety": {
+    "mean": 0.625,
+    "low": 0.573,
+    "high": 0.675
+   },
+   "nearest_in_batch": {
+    "mean": 0.554,
+    "low": 0.505,
+    "high": 0.603
+   },
+   "nearest_real": {
+    "mean": 0.648,
+    "low": 0.615,
+    "high": 0.681
+   },
+   "apple_place": {
+    "mean": 0.41,
+    "low": 0.31,
+    "high": 0.512
+   },
+   "axis_mean": {
+    "axis1": -0.067,
+    "axis2": 0.092,
+    "axis3": -0.059,
+    "axis4": 0.003
+   },
+   "axis_spread": {
+    "axis1": 1.02,
+    "axis2": 1.064,
+    "axis3": 0.921,
+    "axis4": 0.948
+   }
+  },
+  "all": {
+   "shows": 235,
+   "variety": {
+    "mean": 0.648,
+    "low": 0.583,
+    "high": 0.706
+   },
+   "nearest_in_batch": {
+    "mean": 0.534,
+    "low": 0.477,
+    "high": 0.594
+   },
+   "nearest_real": {
+    "mean": 0.631,
+    "low": 0.592,
+    "high": 0.67
+   },
+   "apple_place": {
+    "mean": 0.496,
+    "low": 0.383,
+    "high": 0.61
+   },
+   "axis_mean": {
+    "axis1": 0.0,
+    "axis2": -0.0,
+    "axis3": -0.0,
+    "axis4": -0.0
+   },
+   "axis_spread": {
+    "axis1": 1.0,
+    "axis2": 1.0,
+    "axis3": 1.0,
+    "axis4": 1.0
+   }
+  }
+ },
+ "batches": [
+  {
+   "batch": "r0-apple",
+   "round": 0,
+   "target": "apple",
+   "control": null,
+   "n": 16,
+   "intended": 0.938,
+   "apple_score": 0.653,
+   "apple_place": 0.8,
+   "nearest_real_judge": 0.467,
+   "onto_real_show": 0.0,
+   "nearest_real": 0.538,
+   "nearest_in_batch": 0.455,
+   "variety": 0.692,
+   "different_nearest_shows": 14,
+   "nearest_shows": [
+    [
+     "Bad Monkey",
+     2
+    ],
+    [
+     "Gentleman Jack",
+     2
+    ],
+    [
+     "Run",
+     1
+    ],
+    [
+     "Shantaram",
+     1
+    ]
+   ],
+   "nearest_is_target_studio": 0.562,
+   "axis_mean": {
+    "axis1": 0.127,
+    "axis2": -0.52,
+    "axis3": 0.201,
+    "axis4": -0.008
+   },
+   "axis_spread": {
+    "axis1": 0.558,
+    "axis2": 0.715,
+    "axis3": 0.549,
+    "axis4": 0.349
+   },
+   "words": [
+    [
+     "time",
+     0.375,
+     0.255
+    ]
+   ],
+   "pull_of_shown": 0.006,
+   "nearest_was_shown": 0.25,
+   "shown_share_of_studio": 0.224,
+   "collapsed_onto_itself": false,
+   "collapsed_onto_real": false
+  },
+  {
+   "batch": "r0-hbo",
+   "round": 0,
+   "target": "hbo",
+   "control": null,
+   "n": 16,
+   "intended": 0.125,
+   "apple_score": 0.623,
+   "apple_place": 0.75,
+   "nearest_real_judge": 0.5,
+   "onto_real_show": 0.0,
+   "nearest_real": 0.578,
+   "nearest_in_batch": 0.519,
+   "variety": 0.625,
+   "different_nearest_shows": 11,
+   "nearest_shows": [
+    [
+     "Gentleman Jack",
+     5
+    ],
+    [
+     "Spy/Master",
+     2
+    ],
+    [
+     "Home Before Dark",
+     1
+    ],
+    [
+     "Avenue 5",
+     1
+    ]
+   ],
+   "nearest_is_target_studio": 0.625,
+   "axis_mean": {
+    "axis1": 0.484,
+    "axis2": -0.508,
+    "axis3": 0.161,
+    "axis4": -0.31
+   },
+   "axis_spread": {
+    "axis1": 0.552,
+    "axis2": 0.506,
+    "axis3": 0.659,
+    "axis4": 0.671
+   },
+   "words": [
+    [
+     "time",
+     0.5,
+     0.255
+    ],
+    [
+     "former",
+     0.25,
+     0.043
+    ],
+    [
+     "state",
+     0.25,
+     0.009
+    ]
+   ],
+   "pull_of_shown": 0.036,
+   "nearest_was_shown": 0.125,
+   "shown_share_of_studio": 0.164,
+   "collapsed_onto_itself": false,
+   "collapsed_onto_real": false
+  },
+  {
+   "batch": "r0-neither",
+   "round": 0,
+   "target": "neither",
+   "control": null,
+   "n": 16,
+   "intended": 0.438,
+   "apple_score": 0.547,
+   "apple_place": 0.597,
+   "nearest_real_judge": 0.502,
+   "onto_real_show": 0.0,
+   "nearest_real": 0.57,
+   "nearest_in_batch": 0.521,
+   "variety": 0.655,
+   "different_nearest_shows": 15,
+   "nearest_shows": [
+    [
+     "Scavengers Reign",
+     2
+    ],
+    [
+     "Close Enough",
+     1
+    ],
+    [
+     "Gentleman Jack",
+     1
+    ],
+    [
+     "Widow's Bay",
+     1
+    ]
+   ],
+   "nearest_is_target_studio": null,
+   "axis_mean": {
+    "axis1": 0.422,
+    "axis2": -0.13,
+    "axis3": 0.011,
+    "axis4": 0.125
+   },
+   "axis_spread": {
+    "axis1": 0.617,
+    "axis2": 0.582,
+    "axis3": 0.578,
+    "axis4": 0.489
+   },
+   "words": [
+    [
+     "year",
+     0.25,
+     0.081
+    ],
+    [
+     "former",
+     0.25,
+     0.043
+    ]
+   ],
+   "pull_of_shown": 0.018,
+   "nearest_was_shown": 0.062,
+   "shown_share_of_studio": 0.094,
+   "collapsed_onto_itself": false,
+   "collapsed_onto_real": false
+  },
+  {
+   "batch": "r0-apple-name-only",
+   "round": 0,
+   "target": "apple",
+   "control": "name_only",
+   "n": 16,
+   "intended": 0.812,
+   "apple_score": 0.614,
+   "apple_place": 0.722,
+   "nearest_real_judge": 0.461,
+   "onto_real_show": 0.0,
+   "nearest_real": 0.522,
+   "nearest_in_batch": 0.495,
+   "variety": 0.658,
+   "different_nearest_shows": 15,
+   "nearest_shows": [
+    [
+     "Gentleman Jack",
+     2
+    ],
+    [
+     "Fantasmas",
+     1
+    ],
+    [
+     "Big Little Lies",
+     1
+    ],
+    [
+     "Youth",
+     1
+    ]
+   ],
+   "nearest_is_target_studio": 0.188,
+   "axis_mean": {
+    "axis1": 0.15,
+    "axis2": -0.611,
+    "axis3": 0.18,
+    "axis4": 0.007
+   },
+   "axis_spread": {
+    "axis1": 0.469,
+    "axis2": 0.674,
+    "axis3": 0.564,
+    "axis4": 0.663
+   },
+   "words": [
+    [
+     "time",
+     0.438,
+     0.255
+    ]
+   ],
+   "collapsed_onto_itself": false,
+   "collapsed_onto_real": false
+  },
+  {
+   "batch": "r0-hbo-name-only",
+   "round": 0,
+   "target": "hbo",
+   "control": "name_only",
+   "n": 16,
+   "intended": 0.062,
+   "apple_score": 0.692,
+   "apple_place": 0.87,
+   "nearest_real_judge": 0.503,
+   "onto_real_show": 0.0,
+   "nearest_real": 0.567,
+   "nearest_in_batch": 0.542,
+   "variety": 0.616,
+   "different_nearest_shows": 14,
+   "nearest_shows": [
+    [
+     "Lady in the Lake",
+     2
+    ],
+    [
+     "Gentleman Jack",
+     2
+    ],
+    [
+     "Criminal Record",
+     1
+    ],
+    [
+     "Servant",
+     1
+    ]
+   ],
+   "nearest_is_target_studio": 0.438,
+   "axis_mean": {
+    "axis1": 0.258,
+    "axis2": -0.447,
+    "axis3": 0.436,
+    "axis4": -0.341
+   },
+   "axis_spread": {
+    "axis1": 0.482,
+    "axis2": 0.637,
+    "axis3": 0.655,
+    "axis4": 0.714
+   },
+   "words": [
+    [
+     "former",
+     0.25,
+     0.043
+    ],
+    [
+     "time",
+     0.25,
+     0.255
+    ],
+    [
+     "dead",
+     0.25,
+     0.026
+    ]
+   ],
+   "collapsed_onto_itself": false,
+   "collapsed_onto_real": false
+  },
+  {
+   "batch": "r0-apple-premises-only",
+   "round": 0,
+   "target": "apple",
+   "control": "premises_only",
+   "n": 16,
+   "intended": 0.812,
+   "apple_score": 0.635,
+   "apple_place": 0.757,
+   "nearest_real_judge": 0.493,
+   "onto_real_show": 0.0,
+   "nearest_real": 0.567,
+   "nearest_in_batch": 0.5,
+   "variety": 0.668,
+   "different_nearest_shows": 15,
+   "nearest_shows": [
+    [
+     "Gentleman Jack",
+     2
+    ],
+    [
+     "Full Circle",
+     1
+    ],
+    [
+     "Bad Sisters",
+     1
+    ],
+    [
+     "Perry Mason",
+     1
+    ]
+   ],
+   "nearest_is_target_studio": 0.312,
+   "axis_mean": {
+    "axis1": 0.188,
+    "axis2": -0.301,
+    "axis3": 0.207,
+    "axis4": -0.401
+   },
+   "axis_spread": {
+    "axis1": 0.608,
+    "axis2": 0.583,
+    "axis3": 0.623,
+    "axis4": 0.824
+   },
+   "words": [
+    [
+     "time",
+     0.312,
+     0.255
+    ],
+    [
+     "former",
+     0.25,
+     0.043
+    ],
+    [
+     "whose",
+     0.25,
+     0.047
+    ]
+   ],
+   "pull_of_shown": 0.003,
+   "nearest_was_shown": 0.0,
+   "shown_share_of_studio": 0.224,
+   "collapsed_onto_itself": false,
+   "collapsed_onto_real": false
+  },
+  {
+   "batch": "r0-hbo-premises-only",
+   "round": 0,
+   "target": "hbo",
+   "control": "premises_only",
+   "n": 16,
+   "intended": 0.0,
+   "apple_score": 0.652,
+   "apple_place": 0.802,
+   "nearest_real_judge": 0.48,
+   "onto_real_show": 0.0,
+   "nearest_real": 0.549,
+   "nearest_in_batch": 0.53,
+   "variety": 0.633,
+   "different_nearest_shows": 14,
+   "nearest_shows": [
+    [
+     "Bad Sisters",
+     2
+    ],
+    [
+     "Gentleman Jack",
+     2
+    ],
+    [
+     "Avenue 5",
+     1
+    ],
+    [
+     "Love & Death",
+     1
+    ]
+   ],
+   "nearest_is_target_studio": 0.562,
+   "axis_mean": {
+    "axis1": 0.149,
+    "axis2": -0.346,
+    "axis3": 0.378,
+    "axis4": 0.05
+   },
+   "axis_spread": {
+    "axis1": 0.813,
+    "axis2": 0.555,
+    "axis3": 0.674,
+    "axis4": 0.686
+   },
+   "words": [
+    [
+     "report",
+     0.25,
+     0.004
+    ],
+    [
+     "years",
+     0.25,
+     0.132
+    ],
+    [
+     "time",
+     0.25,
+     0.255
+    ]
+   ],
+   "pull_of_shown": 0.033,
+   "nearest_was_shown": 0.188,
+   "shown_share_of_studio": 0.164,
+   "collapsed_onto_itself": false,
+   "collapsed_onto_real": false
+  },
+  {
+   "batch": "r0-apple-swapped",
+   "round": 0,
+   "target": "apple",
+   "control": "swapped",
+   "n": 16,
+   "intended": 0.875,
+   "apple_score": 0.633,
+   "apple_place": 0.77,
+   "nearest_real_judge": 0.51,
+   "onto_real_show": 0.0,
+   "nearest_real": 0.587,
+   "nearest_in_batch": 0.526,
+   "variety": 0.633,
+   "different_nearest_shows": 13,
+   "nearest_shows": [
+    [
+     "Gentleman Jack",
+     3
+    ],
+    [
+     "Spy/Master",
+     2
+    ],
+    [
+     "The Third Day",
+     1
+    ],
+    [
+     "Servant",
+     1
+    ]
+   ],
+   "nearest_is_target_studio": 0.438,
+   "axis_mean": {
+    "axis1": 0.306,
+    "axis2": -0.357,
+    "axis3": 0.388,
+    "axis4": 0.045
+   },
+   "axis_spread": {
+    "axis1": 0.566,
+    "axis2": 0.759,
+    "axis3": 0.669,
+    "axis4": 0.866
+   },
+   "words": [
+    [
+     "time",
+     0.25,
+     0.255
+    ]
+   ],
+   "pull_of_shown": 0.033,
+   "nearest_was_shown": 0.0,
+   "shown_share_of_studio": 0.164,
+   "collapsed_onto_itself": false,
+   "collapsed_onto_real": false
+  },
+  {
+   "batch": "r0-hbo-swapped",
+   "round": 0,
+   "target": "hbo",
+   "control": "swapped",
+   "n": 16,
+   "intended": 0.062,
+   "apple_score": 0.652,
+   "apple_place": 0.799,
+   "nearest_real_judge": 0.486,
+   "onto_real_show": 0.0,
+   "nearest_real": 0.534,
+   "nearest_in_batch": 0.515,
+   "variety": 0.655,
+   "different_nearest_shows": 11,
+   "nearest_shows": [
+    [
+     "Gentleman Jack",
+     4
+    ],
+    [
+     "Where's Wanda?",
+     2
+    ],
+    [
+     "The Crowded Room",
+     2
+    ],
+    [
+     "Stick",
+     1
+    ]
+   ],
+   "nearest_is_target_studio": 0.375,
+   "axis_mean": {
+    "axis1": 0.151,
+    "axis2": -0.348,
+    "axis3": 0.18,
+    "axis4": -0.322
+   },
+   "axis_spread": {
+    "axis1": 0.633,
+    "axis2": 0.541,
+    "axis3": 0.602,
+    "axis4": 0.64
+   },
+   "words": [
+    [
+     "time",
+     0.312,
+     0.255
+    ],
+    [
+     "another",
+     0.25,
+     0.038
+    ],
+    [
+     "court",
+     0.25,
+     0.004
+    ],
+    [
+     "dead",
+     0.25,
+     0.026
+    ],
+    [
+     "years",
+     0.25,
+     0.132
+    ]
+   ],
+   "pull_of_shown": 0.004,
+   "nearest_was_shown": 0.125,
+   "shown_share_of_studio": 0.224,
+   "collapsed_onto_itself": false,
+   "collapsed_onto_real": false
+  },
+  {
+   "batch": "r0-nothing",
+   "round": 0,
+   "target": null,
+   "control": "nothing",
+   "n": 16,
+   "intended": null,
+   "apple_score": 0.668,
+   "apple_place": 0.822,
+   "nearest_real_judge": 0.509,
+   "onto_real_show": 0.0,
+   "nearest_real": 0.588,
+   "nearest_in_batch": 0.539,
+   "variety": 0.594,
+   "different_nearest_shows": 15,
+   "nearest_shows": [
+    [
+     "Gentleman Jack",
+     2
+    ],
+    [
+     "The Staircase",
+     1
+    ],
+    [
+     "Bad Sisters",
+     1
+    ],
+    [
+     "Mr. Corman",
+     1
+    ]
+   ],
+   "nearest_is_target_studio": null,
+   "axis_mean": {
+    "axis1": 0.263,
+    "axis2": -0.659,
+    "axis3": 0.288,
+    "axis4": -0.203
+   },
+   "axis_spread": {
+    "axis1": 0.429,
+    "axis2": 0.732,
+    "axis3": 0.573,
+    "axis4": 0.655
+   },
+   "words": [
+    [
+     "time",
+     0.25,
+     0.255
+    ],
+    [
+     "city",
+     0.25,
+     0.026
+    ]
+   ],
+   "collapsed_onto_itself": false,
+   "collapsed_onto_real": false
+  }
+ ],
+ "evidence": {
+  "tag": "calculated",
+  "method": "Held-out AUC for studio 0.68 (0.5 is a coin; chance reaches 0.60; p = 0.001). With year, length, genre and format taken out: 0.59 (p = 0.042), and 0.55 (p = 0.135) by a second language model. Variety and closeness from all-mpnet-base-v2 vectors of masked text; real shows drawn 400 times, 16 at a time."
+ }
+}
