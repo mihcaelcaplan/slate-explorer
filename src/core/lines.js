@@ -1,0 +1,160 @@
+// What the tooltip says. Pure: takes data, returns lines, draws nothing.
+// line = { label, parts: [ { text, ev, link? } ] }
+import { ELEMENTS, evidenceFor, human } from './evidence.js';
+
+const join = (...a) => a.filter(Boolean).join(' · ');
+const none = text => ({ text, ev: null, empty: true });
+
+export function yearsOf(data, id) {
+  const show = data.shows[id];
+  const from = (show?.first_release || '').slice(0, 4);
+  const dated = (data.seasons[id]?.seasons || []).map(x => (x.end || x.start || '').slice(0, 4)).filter(Boolean).sort();
+  const to = dated.at(-1) || from;
+  if (!from) return '';
+  return show.status_kind === 'running' ? `${from}–` : from === to ? from : `${from}–${to}`;
+}
+
+// The feeling period in force in a year: the one covering the latest season started by then.
+export function mainPeriod(data, id, year = data.meta.default_year) {
+  const periods = data.feelings[id]?.periods || [];
+  const n = (data.seasons[id]?.seasons || []).filter(x => x.start && +x.start.slice(0, 4) <= year).at(-1)?.n;
+  if (n == null) return periods.at(-1) || null;
+  return periods.find(p => { const [a, b = a] = p.seasons.split('-').map(Number); return p.seasons === 'all' || (n >= a && n <= b); }) || periods.at(-1) || null;
+}
+
+export function periodEvidence(file, period, field) {
+  // On the file, evidence may be per season range ("periods.2-3") or for all periods.
+  return evidenceFor(period, field) || evidenceFor(file, field) || evidenceFor(file, `periods.${period.seasons}.${field}`);
+}
+
+export const currentYear = (data, st) => st.year ?? data.meta.default_year;
+
+export function platformSlate(data, id) {
+  const slates = data.shows[id]?.slates || [];
+  return data.meta.slates.find(sl => sl.kind === 'platform' && sl.shows.includes(id))?.id || slates[0]?.owner || null;
+}
+
+export function roleOf(data, id, year, slate = platformSlate(data, id)) {
+  return data.roles[id]?.[slate]?.[year] || null;
+}
+
+export function nearest(data, layouts, id) {
+  const n = layouts?.spaces?.whole?.neighbours?.[id]?.[0];
+  if (n && data.shows[n.id]) {
+    return { id: n.id, layer: n.shared_layer, sim: n.sim,
+      ev: { tag: 'calculated', method: `Cosine similarity ${(+n.sim).toFixed(2)} between text vectors (${layouts.model}), taken before the layout.` } };
+  }
+  const r = data.relations.find(r => r.type === 'resembles' && (r.from === id || r.to === id));
+  return r ? { id: r.from === id ? r.to : r.from, layer: r.layer, note: r.note, ev: { tag: r.tag, reason: r.reason, source: r.source } } : null;
+}
+
+// For a show that is over by this year: the last role it had.
+function lastRoleOf(data, id, year) {
+  const byYear = data.roles[id]?.[platformSlate(data, id)] || {};
+  const y = Object.keys(byYear).filter(y => +y < year && byYear[y].primary).sort().at(-1);
+  return y ? { text: `Last role, ${y}: ${human(byYear[y].primary)}. ${byYear[y].matched[0].rule}`, ev: roleEvidence(byYear[y]) } : null;
+}
+
+const roleEvidence = role => ({ tag: 'calculated',
+  method: `Rule applied to ${role.matched[0].inputs.map(i => `${i.name} = ${i.value} (${i.tag})`).join('; ')}.`
+    + (role.matched.length > 1 ? ` Also matched: ${role.matched.slice(1).map(m => human(m.role)).join(', ')}.` : '') });
+
+function showLines({ data, layouts }, st, id) {
+  const show = data.shows[id];
+  if (!show) return [{ label: 'Show', parts: [none(`Unknown show: ${id}`)] }];
+  const ev = f => evidenceFor(show, f);
+  const file = data.feelings[id];
+  const year = currentYear(data, st);
+  const per = mainPeriod(data, id, year);
+  const role = roleOf(data, id, year);
+  const lastRole = lastRoleOf(data, id, year);
+  const near = nearest(data, layouts, id);
+  const claims = data.claims.filter(c => (c.about || []).includes(id));
+  const roster = data.meta.rosters.find(r => r.shows.includes(id));
+  const claim = claims[0] || data.claims.find(c => roster && (c.about || []).includes(`slate:${roster.id}`));
+
+  return [
+    { label: 'Title', parts: [
+      { text: join(show.title, yearsOf(data, id)), ev: ev('first_release'), strong: true },
+      { text: show.platform, ev: ev('platform') },
+      show.studios?.length ? { text: show.studios.join(', '), ev: ev('studios') } : none('studio not recorded'),
+    ] },
+    { label: 'Concept', parts: [
+      show.concept ? { text: show.concept, ev: ev('concept') } : none('no concept yet'),
+      per ? { text: `Leads with ${per.lead}, countered by ${per.counter}`
+          + (per.seasons && per.seasons !== 'all' ? ` (season ${per.seasons})` : ''),
+        ev: periodEvidence(file, per, 'lead') } : none('feelings not scored yet'),
+    ] },
+    { label: `Role in ${year}`, parts: [
+      !role ? none(`not on the slate in ${year}`)
+        : role.primary ? { text: `${human(role.primary)}: ${role.matched[0].rule}`, ev: roleEvidence(role) }
+        : { text: 'no rule matched', ev: { tag: 'calculated', method: 'Every rule in data/roles/rules.json was tried; none matched.' } },
+      !role ? lastRole : null,
+    ].filter(Boolean) },
+    { label: 'Nearest', parts: [
+      near ? { text: `${data.shows[near.id]?.title || near.id}, sharing ${human(near.layer) || 'no named layer'}${near.note ? `: ${near.note}` : ''}`, ev: near.ev }
+        : none('no neighbour calculated yet'),
+    ] },
+    { label: 'Claim', parts: [
+      claim ? { text: `${claim.speaker}${claims.length ? '' : ' (about the whole slate)'}: ${claim.paraphrase}${claim.quote ? ` “${claim.quote}”` : ''}`,
+        ev: { tag: 'said', by: join(claim.speaker, claim.role, claim.org), date: claim.date, reason: claim.outlet, source: claim.source_url } }
+        : none('no sourced claim'),
+    ] },
+  ];
+}
+
+const total = els => Object.values(els || {}).reduce((a, b) => a + (typeof b === 'number' ? b : b?.score || 0), 0);
+export const tieStrength = t => total(t.from_elements) + total(t.to_elements);
+export const tieSpoiler = t => t.spoiler_season || 0;
+
+export function tiesOf(data, showId, charId) {
+  return (data.ties[showId] || []).filter(t => t.from === charId || t.to === charId).sort((a, b) => tieStrength(b) - tieStrength(a));
+}
+
+// The value of a character's field, or null and the season that gives it away.
+export function spoilerGate(char, field, seen) {
+  const n = char.spoiler?.[field] || 0;
+  return n > seen ? { hidden: true, season: n } : { hidden: false, value: char[field] };
+}
+
+const hiddenPart = n => ({ text: `hidden: gives away season ${n}`, ev: null, empty: true });
+
+function characterLines({ data }, st, id) {
+  const [showId, cid] = id.split('/');
+  const c = (data.characters[showId] || []).find(x => x.id === cid);
+  if (!c) return [{ label: 'Character', parts: [none(`Unknown character: ${id}`)] }];
+  const part = f => {
+    const g = spoilerGate(c, f, st.spoilers);
+    return g.hidden ? hiddenPart(g.season) : g.value ? { text: g.value, ev: evidenceFor(c, f) } : none('empty');
+  };
+  const name = cid2 => data.characters[showId].find(x => x.id === cid2)?.name || human(cid2);
+  const all = tiesOf(data, showId, cid);
+  const t = all.find(t => tieSpoiler(t) <= st.spoilers);
+  return [
+    { label: 'Character', parts: [{ text: `${c.name} · ${data.shows[showId]?.title || showId}`, ev: evidenceFor(c, 'name'), strong: true }, part('who')] },
+    { label: 'Summary', parts: [part('summary')] },
+    { label: 'Strongest tie', parts: [t
+      ? { text: `${name(t.from === cid ? t.to : t.from)} (${t.bond}): ${t.open_question || ''}`,
+        ev: { tag: 'calculated', method: `Highest sum of element scores in both directions (${tieStrength(t)}) among ${all.length} recorded ties; the scores are judged.` } }
+      : all.length ? hiddenPart(Math.min(...all.map(tieSpoiler))) : none('no tie recorded')] },
+  ];
+}
+
+function makerLines({ data }, st, id) {
+  const p = data.people[id];
+  if (!p) return [{ label: 'Maker', parts: [none(`Unknown maker: ${id}`)] }];
+  const claims = data.claims.filter(c => (p.claims || []).includes(c.id) || c.speaker === p.name);
+  const rep = (p.repeat_collaborators || []).map(r => data.people[r]?.name || human(r));
+  return [
+    { label: 'Maker', parts: [{ text: p.name, ev: evidenceFor(p, 'name') || evidenceFor(p, 'shows'), strong: true }] },
+    { label: 'Shows', parts: p.shows.length ? p.shows.map(x => ({
+      text: `${data.shows[x.show]?.title || x.show}: ${x.role}${x.seasons ? `, seasons ${x.seasons}` : ''}`, ev: x.ev || evidenceFor(p, 'shows') })) : [none('none recorded')] },
+    { label: 'Works again with', parts: [rep.length ? { text: rep.join(', '), ev: evidenceFor(p, 'repeat_collaborators') } : none('nobody recorded in this dataset')] },
+    { label: 'Says', parts: claims.length ? claims.map(c => ({ text: c.paraphrase + (c.quote ? ` “${c.quote}”` : ''),
+      ev: { tag: 'said', by: c.speaker, date: c.date, reason: c.outlet, source: c.source_url } })) : [none('no sourced claim')] },
+  ];
+}
+
+export const linesFor = (ctx, st, kind, id) =>
+  ({ show: showLines, character: characterLines, maker: makerLines })[kind](ctx, st, id);
+export { ELEMENTS };

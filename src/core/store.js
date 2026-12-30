@@ -1,0 +1,74 @@
+// One state for the whole app, mirrored to the page address (after the #).
+//
+// sel   up to two pinned SHOW ids; the last one is the current show. Shared by all tabs.
+// who   up to two pinned people in the People tab: "character:<show>/<id>" or "maker:<id>".
+// spoilers  the season the reader has seen up to. 0 hides everything that gives something away.
+// filters   free for tabs. Prefix a key with the tab id if only one tab uses it.
+const DEFAULTS = { tab: 'roster', sel: [], hover: null, year: null, layer: 'whole', flat: false, spoilers: 0, who: [], filters: {} };
+
+const list = v => (v ? v.split(',').filter(Boolean).slice(-2) : []);
+
+export function parse(hash) {
+  const p = new URLSearchParams(hash.replace(/^#/, ''));
+  const st = structuredClone(DEFAULTS);
+  if (p.get('tab')) st.tab = p.get('tab');
+  st.sel = list(p.get('sel'));
+  st.who = list(p.get('who'));
+  if (/^\d{4}$/.test(p.get('year') || '')) st.year = +p.get('year');
+  if (p.get('layer')) st.layer = p.get('layer');
+  st.flat = p.get('flat') === '1';
+  st.spoilers = Math.max(0, parseInt(p.get('seen'), 10) || 0);
+  for (const [k, v] of p) if (k.startsWith('f.')) st.filters[k.slice(2)] = v;
+  return st;
+}
+
+export function format(st) {
+  const p = new URLSearchParams();
+  p.set('tab', st.tab);
+  if (st.sel.length) p.set('sel', st.sel.join(','));
+  if (st.who.length) p.set('who', st.who.join(','));
+  if (st.year) p.set('year', st.year);
+  if (st.layer !== DEFAULTS.layer) p.set('layer', st.layer);
+  if (st.flat) p.set('flat', '1');
+  if (st.spoilers) p.set('seen', st.spoilers);
+  for (const [k, v] of Object.entries(st.filters)) if (v != null && v !== '') p.set(`f.${k}`, v);
+  return '#' + p.toString().replace(/%2C/g, ',').replace(/%2F/g, '/').replace(/%3A/g, ':');
+}
+
+export function createStore() {
+  let state = parse(location.hash);
+  const fns = new Set();
+
+  // Subscribers get (state, changedKeys).
+  function apply(next, write) {
+    const changed = Object.keys(DEFAULTS).filter(k => JSON.stringify(state[k]) !== JSON.stringify(next[k]));
+    if (!changed.length) return;
+    state = next;
+    if (write && changed.some(k => k !== 'hover')) {
+      const url = format(state);
+      if (changed.includes('tab')) history.pushState(null, '', url);
+      else history.replaceState(null, '', url);
+    }
+    for (const f of [...fns]) if (fns.has(f)) f(state, changed);
+  }
+
+  const fromAddress = () => apply({ ...parse(location.hash), hover: null }, false);
+  addEventListener('popstate', fromAddress);
+  addEventListener('hashchange', fromAddress);
+
+  return {
+    get: () => state,
+    // filters are merged key by key; set a key to null to drop it.
+    set(patch) {
+      const next = { ...state, ...patch };
+      if (patch.filters) {
+        next.filters = { ...state.filters, ...patch.filters };
+        for (const k in next.filters) if (next.filters[k] == null) delete next.filters[k];
+      }
+      if (patch.sel) next.sel = [...new Set(patch.sel)].slice(-2);
+      if (patch.who) next.who = [...new Set(patch.who)].slice(-2);
+      apply(next, true);
+    },
+    subscribe(fn) { fns.add(fn); return () => fns.delete(fn); },
+  };
+}
