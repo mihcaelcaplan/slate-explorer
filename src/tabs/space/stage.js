@@ -39,7 +39,7 @@ export function createStage(el, { label, onpick, titles, onradius, onhover, onpl
     if (near !== wantNear) { near += Math.sign(wantNear - near) * Math.min(Math.abs(wantNear - near), dt * 1.4); busy = true; }
     if (back) { const k = Math.min(1, dt * 7); zoom += (back.zoom - zoom) * k; ox += (back.ox - ox) * k; oy += (back.oy - oy) * k; if (Math.abs(zoom - back.zoom) + Math.abs(ox - back.ox) / 200 + Math.abs(oy - back.oy) / 200 < .002) { ({ zoom, ox, oy } = back); back = null; } busy = true; }
     if (!fingers.size && Math.hypot(spinX, spinY) > .02) { O = spin(O, spinX * dt, spinY * dt); const f = Math.exp(-dt * 2.6); spinX *= f; spinY *= f; busy = true; } else if (!fingers.size) spinX = spinY = 0;
-    if (turns()) { if (free(at)) { pace = Math.min(1, pace + dt / 1.2); O = spin(O, dt * .13 * ease(pace), 0); busy = true; } else { pace = 0; watchful(); } } else pace = 0;
+    if (turns()) { if (unheld(at)) { pace = Math.min(1, pace + dt / 1.2); O = spin(O, dt * .13 * ease(pace), 0); busy = true; } else { pace = 0; watchful(); } } else pace = 0;
     if (sc.flow && flowing) { time += dt / 3.4; busy = true; }
     if (fingers.size) busy = true;
     if (!sc) return; const p = now_ = baked(t); past.push({ at, p }); while (past.length > 2 && at - past[1].at > 110) past.shift(); const old = past[0].p, grow = Math.min(2.4, Math.max(.8, zoom ** .45)) * (W < 500 ? .85 : 1);
@@ -48,9 +48,11 @@ export function createStage(el, { label, onpick, titles, onradius, onhover, onpl
     front(p, at, busy || !!titles?.moving()); if (titles?.moving()) busy = true; if (busy) { clearTimeout(resting); resting = 0; ask(); } else { past = [{ at, p }]; last = 0; if (!resting) resting = setTimeout(() => { resting = 0; onrest?.(); }, 150); }
   }
 
+  let said = [];
   function front(p, at_ = 0, busy_ = false) {
+    said = [];
     const dpr = devicePixelRatio, taken = []; g.setTransform(dpr, 0, 0, dpr, 0, 0); g.globalAlpha = 1; g.clearRect(0, 0, W, H); const zero = shot(sc.centre ? turned(sc.centre(t)).map(x => x * p.S) : [0, 0, 0]);
-    const kit = { g, W, H, shot, turned, S: p.S, taken, place: i => shot(place(i, p)), free: b => free(taken, b, W, H), text(text, x, y, { color = INK, bold = 600, size = 13 } = {}) { const font = `${bold} ${size}px ${FONT}`, w = measure(g, font, text); x = Math.max(4, Math.min(W - w - 4, x - w / 2)); y = Math.max(10, Math.min(H - 10, y)); const b = [x - 3, y - 8, x + w + 3, y + 8]; if (!free(taken, b, W, H)) return false; taken.push(b); stamp(g, { text, font, w }, x, y, color, '#fff'); return true; } };
+    const kit = { g, W, H, shot, turned, S: p.S, taken, place: i => shot(place(i, p)), free: b => free(taken, b, W, H), text(text, x, y, { color = INK, bold = 600, size = 13 } = {}) { const font = `${bold} ${size}px ${FONT}`, w = measure(g, font, text); x = Math.max(4, Math.min(W - w - 4, x - w / 2)); y = Math.max(10, Math.min(H - 10, y)); const b = [x - 3, y - 8, x + w + 3, y + 8]; if (!free(taken, b, W, H)) return false; taken.push(b); said.push(text); stamp(g, { text, font, w }, x, y, color, '#fff'); return true; } };
     for (const a of sc.axes?.(t) || []) {      // an axis shows as long as it is in the picture's plane; one that turns away shrinks to the centre
       const d = turned(a.d), l = Math.hypot(d[0], d[1]); if (Math.hypot(...a.d) < .04) continue; const ends = [-1, 1].map(s => shot(d.map(x => x * s * 1.02 / zoom))); g.globalAlpha = .15 + .4 * Math.hypot(...a.d); g.strokeStyle = a.color; g.lineWidth = 1.3; g.beginPath(); g.moveTo(...ends[0].slice(0, 2)); g.lineTo(...ends[1].slice(0, 2)); g.stroke(); g.globalAlpha = 1;
       if (l > .22) [a.low, a.high].forEach((w, e) => { if (w) { g.globalAlpha = Math.min(1, (Math.hypot(...a.d) - .04) * 2); for (const f of [1.06, .94, .82, .7]) { const s = shot(d.map(x => x * (e ? 1 : -1) * f / zoom)); if (kit.text(w, s[0], s[1], { color: a.color, bold: 700 })) break; } g.globalAlpha = 1; } });
@@ -65,7 +67,7 @@ export function createStage(el, { label, onpick, titles, onradius, onhover, onpl
     for (const q of (typeof sc.names === 'function' ? sc.names(t) : sc.names) || []) {
       if (inside && !q.strong) continue;
       if (n >= most && !q.strong) break; const a = there(q.i) * (q.fade ? q.fade(t) : 1); if (a < .3) continue; const s = kit.place(q.i), font = `${q.strong ? 700 : 500} ${q.strong ? 14 : 12.5}px ${FONT}`, w = measure(g, font, q.text), r = L().size[q.i] * s[2] + 4, side = [[r, 0], [-r - w, 0], [-w / 2, -r - 7], [-w / 2, r + 7]], had = tags.get(q.i);
-      for (const j of had == null ? [0, 1, 2, 3] : [had, ...[0, 1, 2, 3].filter(x => x !== had)]) { const x = s[0] + side[j][0], y = s[1] + side[j][1], b = [x - 2, y - 8, x + w + 2, y + 8]; if (!free(taken, b, W, H)) continue; taken.push(b); g.globalAlpha = Math.min(1, a); stamp(g, { text: q.text, font, w }, x, y, q.color || INK, '#fff'); g.globalAlpha = 1; seen.set(q.i, j); boxes.set(q.i, b); n++; break; }
+      for (const j of had == null ? [0, 1, 2, 3] : [had, ...[0, 1, 2, 3].filter(x => x !== had)]) { const x = s[0] + side[j][0], y = s[1] + side[j][1], b = [x - 2, y - 8, x + w + 2, y + 8]; if (!free(taken, b, W, H)) continue; taken.push(b); g.globalAlpha = Math.min(1, a); stamp(g, { text: q.text, font, w }, x, y, q.color || INK, '#fff'); g.globalAlpha = 1; seen.set(q.i, j); if (q.strong) said.push(q.text); boxes.set(q.i, b); n++; break; }
     }
     if (inside) titles.over({ ...kit, t, moving: busy_ }, at_);
     tags = seen; for (const i of [...boxes.keys()]) if (!seen.has(i)) boxes.delete(i);
@@ -74,8 +76,8 @@ export function createStage(el, { label, onpick, titles, onradius, onhover, onpl
   // the angle it was left at, once nothing has moved for QUIET milliseconds.
   const QUIET = 1500, turns = () => idle && !!sc && !sc.flat && !sc.calm; let pace = 0, handled = -1e9, down = false, chosen = null, waiting = 0, flipped = -1e9;
   const inUse = () => { const f = document.activeElement; return document.hidden || !!document.querySelector('dialog[open], details.older[open]') || !!f && f !== chosen && (f.matches('select, input[type=search], input[type=text]') || !!f.closest('#dock')); };
-  const free = at => !down && !fingers.size && at - handled > QUIET && !inUse();
-  const watchful = () => { waiting ||= setTimeout(() => { waiting = 0; if (!turns()) return; if (free(performance.now())) ask(); else watchful(); }, 200); };      // held: looks again now and then, without drawing
+  const unheld = at => !down && !fingers.size && at - handled > QUIET && !inUse();
+  const watchful = () => { waiting ||= setTimeout(() => { waiting = 0; if (!turns()) return; if (unheld(performance.now())) ask(); else watchful(); }, 200); };      // held: looks again now and then, without drawing
   const touched = () => { handled = performance.now(); pace = 0; if (turns()) watchful(); };
   const boxes = new Map(); let flowing = true;
   const ask = () => { frame ||= requestAnimationFrame(paint); };
@@ -112,7 +114,7 @@ export function createStage(el, { label, onpick, titles, onradius, onhover, onpl
     // Runs the playhead to a place; then is called when it gets there and nothing else was started meanwhile.
     play(to, ms = 1600, then) { if (still()) ms = 1; run = { from: t, to, ms: Math.max(1, ms * Math.abs(to - t)), k: 0, then }; ask(); },
     stop() { run = null; onplay?.(t, false); }, seek(x) { run = null; t = x; onplay?.(t, false); ask(); }, playing: () => !!run, t: () => t, ask,
-    idle(on) { if (on != null) { idle = on; pace = 0; handled = -1e9; flipped = performance.now(); ask(); } return idle; }, turning: () => pace > 0, free: () => free(performance.now()),
+    idle(on) { if (on != null) { idle = on; pace = 0; handled = -1e9; flipped = performance.now(); ask(); } return idle; }, turning: () => pace > 0, free: () => unheld(performance.now()),
     // The rest of the tab says when a hand is on it (held: until let go), and when a menu has been answered.
     touched, scrolled() { if (performance.now() - flipped > 400) touched(); },      // the page settling after the toggle was pressed is not a hand
     held(on) { down = on; touched(); }, answered(f) { chosen = f; if (f) touched(); }, trails(on) { trails = on; ask(); }, near(on) { if (on != null) { wantNear = on ? 1 : 0; if (still()) near = wantNear; ask(); } return !!wantNear; }, flowing(on) { flowing = on; ask(); },
@@ -120,6 +122,7 @@ export function createStage(el, { label, onpick, titles, onradius, onhover, onpl
     // The shows drawn nearest to row i, in the plane of the picture as seen now.
     around(i, n) { if (!sc || !now_) return []; const s = shot(place(i, now_)); return sc.order.filter(j => j !== i && there(j) > .25).map(j => { const q = shot(place(j, now_)); return [Math.hypot(q[0] - s[0], q[1] - s[1]), j]; }).sort((a, b) => a[0] - b[0]).slice(0, n).map(x => x[1]); },
     where: i => { const r = canvas.getBoundingClientRect(), s = shot(place(i, now_)); return { x: r.left + s[0], y: r.top + s[1] }; },
+    words: () => said.slice(),      // the axis words and strong names drawn in the last frame, for checks
     speed: () => { const f = [...frames].sort((a, b) => a - b); return f.length ? 1000 / f[f.length >> 1] : 0; },
     destroy() { cancelAnimationFrame(frame); cancelAnimationFrame(over); clearTimeout(resting); clearTimeout(waiting); sc = null; watch.disconnect(); gl.end(); box.remove(); },
   };

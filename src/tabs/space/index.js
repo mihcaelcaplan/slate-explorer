@@ -94,7 +94,8 @@ export function mount(el, ctx) {
       const [id, , make] = drawTabs(), mine = ++turn;
       if (running !== id) { exp?.end?.(); exp = make(lab); running = id; own.replaceChildren(exp.controls || ''); under.replaceChildren(exp.under || ''); words.replaceChildren(exp.caption || ''); el.classList.toggle('says', !!exp.caption); below.replaceChildren(); hits.replaceChildren(); said.replaceChildren(); space = null; }
       drawTop(); const need = exp.layers?.() || [layerOf(store.get().layer)], got = await Promise.all(need.map(sp.layer)); if (dead || mine !== turn) return;
-      const i = pinned(), gone = got.find(S => !S.has[i]); if (gone) { said.replaceChildren(`${lab.name(i)} has no text for ${layerName(gone.id).toLowerCase()}, so it has no place there. Pin another show or choose another layer.`); return; }
+      const i = pinned(), gone = got.find(S => !S.has[i]); if (gone) { said.replaceChildren(`${lab.name(i)} has no text for ${layerName(gone.id).toLowerCase()}, so it has no place there. Pin another show or choose another layer.`); exp.bare?.(got[0].id); stage.box.classList.add('stale'); honest.replaceChildren(); knotList.replaceChildren(); counts.replaceChildren(); below.replaceChildren(); return; }
+      stage.box.classList.remove('stale');
       space = got; if (exp.colours !== false) keyOf(); if (!exp.lists) nearList(got[0]); exp.pose(got, i, changed); drawTop(); later();
     }
     { const [l, r] = get('radius').split(':'); if (+r > 0) titles.radius(+r, l); titles.set(get('titles') !== 'off'); ringed(); }

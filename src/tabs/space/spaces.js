@@ -10,7 +10,9 @@ export const rgb = (c, a = 1) => [1, 3, 5].map(k => parseInt(c.slice(k, k + 2), 
 const TABLE = Uint32Array.from({ length: 256 }, (_, n) => { for (let k = 0; k < 8; k++) n = n & 1 ? 0xedb88320 ^ (n >>> 1) : n >>> 1; return n; });
 const crc = b => { let c = -1; for (let i = 0; i < b.length; i++) c = TABLE[(c ^ b[i]) & 255] ^ (c >>> 8); return (c ^ -1) >>> 0; };
 
-export async function openSpaces(pool) {
+const opened = new WeakMap();
+export function openSpaces(pool) { if (!opened.has(pool)) opened.set(pool, open(pool).catch(e => { opened.delete(pool); throw e; })); return opened.get(pool); }
+async function open(pool) {
   const base = `${import.meta.env.BASE_URL}data/`, bytes = f => fetch(base + f).then(r => { if (!r.ok) throw new Error(`${f} is missing`); return r.arrayBuffer(); });
   const [p, about, dirs, map] = await Promise.all([pool.load(), json('space.json'), bytes('space-directions.bin'), json('map.json')]);
   if (!about || !map) throw new Error('The directions are not built yet (scripts/space/directions.py).');
@@ -22,12 +24,15 @@ export async function openSpaces(pool) {
 
   for (const g of genres) for (const x of g) common.set(x, (common.get(x) || 0) + 1 / n);
 
+  // A show's title, with its year where another show has the same one.
+  const twice = new Map(); p.shows.forEach(x => twice.set(x.title, (twice.get(x.title) || 0) + 1)); const title = i => p.shows[i].title + (twice.get(p.shows[i].title) > 1 && p.shows[i].year ? ` (${p.shows[i].year})` : '');
+
   async function layer(l) {
     return made[l] ??= (async () => {
       const { dims, axes } = about.layers[l], [m, said, V] = await Promise.all([json(`map-${l}.json`), bytes(`space-words-${l}.bin`).then(b => new Uint16Array(b)), l === 'whole' ? p.vectors : bytes(`map-${l}.bin`).then(b => { if (crc(new Uint8Array(b)) !== about.made_from.files[`map-${l}.bin`]) throw new Error(stale); return unpack(b, dims); })]);
       const has = new Float32Array(n).fill(1); for (const i of m.without) has[i] = 0;
       const main = Array.from({ length: about.k }, (_, k) => unit(Float64Array.from({ length: dims }, (_, j) => all[first[l] + k * dims + j]))), vec = i => V.subarray(i * dims, (i + 1) * dims), sims = new Map();
-      const S = { id: l, dims, has, axes, main, vec, clusters: m.clusters, rows: Array.from(has.keys()).filter(i => has[i]) };
+      const S = { id: l, title, dims, has, axes, main, vec, clusters: m.clusters, rows: Array.from(has.keys()).filter(i => has[i]) };
       // the words and genres of a show in this layer, and how common a word is among all shows
       const W = words.layers[l], often = new Map(W.words.map((w, k) => [w, W.share[k]])); S.terms = i => { const o = [...genres[i]]; for (let k = i * W.per; k < (i + 1) * W.per && said[k] < 65535; k++) o.push(W.words[said[k]]); return o; }; S.often = t => Math.max(often.get(t) || 0, common.get(t) || 0);
       // cosine of every show with a vector given
@@ -51,7 +56,7 @@ export async function openSpaces(pool) {
   })();
   // What sets one set of shows apart from another: the genre whose share differs most. null when nothing does.
   const apart = (rows, others) => { const c = new Map(); for (const [R, w] of [[rows, 1 / rows.length], [others, -1 / others.length]]) for (const i of R) for (const g of genres[i]) c.set(g, (c.get(g) || 0) + w); const [g, d] = [...c].sort((a, b) => b[1] - a[1])[0] || []; return d > .14 ? g : null; };
-  return { p, n, map, names: about.names, layer, moves, layers: ['whole', ...map.layers], apart, genres, rank: map.rank };
+  return { p, n, title, map, names: about.names, layer, moves, layers: ['whole', ...map.layers], apart, genres, rank: map.rank };
 }
 
 // How far out the usual show lies in a frame, seen from point c: the scale that fits them.

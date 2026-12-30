@@ -51,6 +51,8 @@ export function layers(lab) {
         names: [{ i, text: lab.name(i), strong: true }, ...mixed], rings: [{ i, r: 11 }], ties: ['stay', 'leave', 'come'].flatMap(k => sets[k].slice(0, 12).map(j => ({ i: j, color: KEEP[k], fade: fade[k] }))) }, 0);
       draw(); if (loop) timer = setTimeout(sway, 900);
     },
+    // The show has no text in one of the layers: the menu to choose another stays.
+    bare(from) { clearTimeout(timer); lab.stage.stop(); pair = lines = null; endsRow.replaceChildren(); caption.replaceChildren(); bar.replaceChildren(h('div', { class: 'controls' }, target(lab, from))); },
     replay: () => { loop = true; sway(); draw(); }, touch: () => { if (loop) stop(); }, halt: stop, end: () => clearTimeout(timer),
   };
 }
