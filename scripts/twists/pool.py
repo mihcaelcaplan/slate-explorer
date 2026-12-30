@@ -66,12 +66,13 @@ def records():
         key = (plain(d["title"]), when and when[0])
         twin = seen.get(key) or (pages.get(page) if page else None)
         if twin:                           # one show, two lists: keep the first, add what only the second knows
-            twin["lineage"] = twin["lineage"] or d.get("lineage") or []; twin["also"].append(owner)
+            twin["lineage"] = twin["lineage"] or d.get("lineage") or []; twin["also"].append(owner); twin["alias"].append(f"{owner}/{d['id']}")
             twin["opening_raw"] = twin["opening_raw"] or (d.get("opening_text") or "")
             continue
-        g = d.get("genres") or d.get("genre") or []
-        r = dict(id=d["id"] if src == "roster" else f"{owner}/{d['id']}", sid=d["id"], title=d["title"], owner=owner, source=src, also=[],
-                 when=when, year=when and when[0], genres=[g] if isinstance(g, str) else g, list_genre=d.get("list_genre") or d.get("list_section"), world=d.get("world"), related=d.get("related"),
+        g = d.get("genres") or d.get("genre") or []; g = [g] if isinstance(g, str) else list(g)
+        if src == "pool": g += [x for x in (d.get("format"), d.get("short_description"), "children's" if d.get("childrens") else None) if x]
+        r = dict(id=d["id"] if src == "roster" else f"{owner}/{d['id']}", sid=d["id"], title=d["title"], owner=owner, source=src, also=[], alias=[f"{owner}/{d['id']}"],
+                 when=when, year=when and when[0], genres=g, list_genre=d.get("list_genre") or d.get("list_section"), world=d.get("world"), related=d.get("related"),
                  lineage=d.get("lineage") or [], premise=(d.get("premise_text") or "").strip(), opening_raw=(d.get("opening_text") or "").strip(),
                  platform=d.get("platform") or d.get("network"), url=d.get("wikipedia_url"), animated=bool(d.get("animated")), non_english=bool(d.get("non_english")),
                  status=d.get("status_kind"), seasons=d.get("seasons") if isinstance(d.get("seasons"), int) else None)
@@ -85,14 +86,15 @@ GENRES = {       # broad kinds, from Wikipedia's genre labels; a show can have s
     "mystery": r"myster", "thriller": r"thriller|suspense|spy|espionage|action|conspiracy", "science fiction": r"sci-?fi|science[- ]fiction|dystop|apocalyp|cyberpunk|space|time travel|alternate hist",
     "fantasy": r"fantas|supernatural|superhero|fairy|myth|paranormal|sword", "horror": r"horror|slasher|zombie|vampire|gothic", "romance": r"roman|soap|telenovela",
     "period": r"histor|period|western|war|biograph|biopic|docudrama|costume|true crime", "medical": r"medical|hospital", "teen": r"teen|coming[- ]of|young adult|high school",
-    "family": r"famil|children|kids", "musical": r"music", "political": r"politic", "drama": r"drama"}
+    "family": r"family (?:drama|comedy|show|film)|children|kids|preschool", "musical": r"music", "political": r"politic", "drama": r"drama"}
 GRE = {k: re.compile(v, re.I) for k, v in GENRES.items()}
 
 
 def load():
     """Shows with a date and enough masked opening words. `text` is masked and cut; `named` is the same words unmasked."""
     R = [r for r in records() if r["when"] and (r["opening_raw"] or r["premise"])]
-    raw = [r["opening_raw"] or r["premise"] for r in R]
+    # The pool's openings come line by line, one part per line, not always with a full stop; each part is its own sentence.
+    raw = [re.sub(r"(?<![.!?\"”'’)])\s*\n+", ". ", r["opening_raw"] or r["premise"]).replace("\n", " ") for r in R]
     M = roster.masked(raw, [r["id"] for r in R], titles=[r["title"] for r in R])
     keep = []
     for r, w, m in zip(R, raw, M):

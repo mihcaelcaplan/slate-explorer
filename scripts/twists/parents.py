@@ -3,7 +3,7 @@
 A finder scores every strictly earlier show for a child. It never sees titles, names, platforms or the stated origins; those
 are the held-out answers. Tested on: stated lineage (spin-off, remake, same world) and our own `resembles` judgements.
 """
-import collections, glob, json, os
+import collections, glob, json, os, re
 import numpy as np
 import pool
 from pool import plain
@@ -45,34 +45,38 @@ def finders(R, B, rng=np.random.default_rng(0)):
     return F, V
 
 
+SHOWS = re.compile(r"\b(series|show|sitcom|miniseries|programme|program|serial|soap|television|tv|franchise)\b", re.I); NOT = re.compile(r"\b(novels?|books?|film|movie|play|radio|comics?|manga|podcast|video game|memoir|web series)\b", re.I)
+KIN = ("spin_off_of", "sequel_to", "prequel_to", "remake_of", "reboot_of", "revival_of", "part_of_franchise", "same universe")
+
+
 def stated(R):
-    """Held-out answers: {child: {parent: kind}} from what Wikipedia states. Same-world pairs count for any earlier member."""
-    by = collections.defaultdict(list)
-    for i, r in enumerate(R): by[plain(r["title"])].append(i)
-    out = collections.defaultdict(dict); lost = []
+    """Held-out answers: {child: {parent: kind}} from what Wikipedia states. "Based on" counts only when what it is based on
+    is itself a show: a novel that shares its title with an older show is not that show. Two shows based on the same named
+    work are kept as a kind of their own. Same-world pairs come from the rosters."""
+    by, at = collections.defaultdict(list), {}
+    for i, r in enumerate(R):
+        by[plain(r["title"])].append(i)
+        for a in r["alias"]: at[a] = i
+    out = collections.defaultdict(dict); lost = []; w, works = collections.defaultdict(list), collections.defaultdict(set)
     link = lambda c, p, k: out[c].setdefault(p, k) if c != p and pool.earlier(R[p]["when"], R[c]["when"]) else None
-    w = collections.defaultdict(list)
     for i, r in enumerate(R):
         if r["world"]: w[r["world"]].append(i)
-        for t in ([r["related"]] if r["related"] else []):
+        for t in ([r["related"]] if isinstance(r["related"], str) else []):
             for j in by.get(plain(t), []): link(i, j, "related"); link(j, i, "related")
-        for l in r["lineage"]:
-            for t, k in lineage_titles(l):
-                hit = [j for j in by.get(plain(t), []) if j != i]
-                if not hit: lost.append((r["title"], k, t))
-                for j in hit: link(i, j, k); link(j, i, k)
-    for m in w.values():
+        for l in (x for x in r["lineage"] if isinstance(x, dict)):
+            k, what = l.get("kind") or "stated", f"{l.get('target_type') or ''} {l.get('target_description') or ''}"
+            if l.get("pool_id") in at: link(i, at[l["pool_id"]], k); continue
+            kin = k in KIN or (SHOWS.search(what) and not NOT.search(what))
+            if kin and not (NOT.search(what) and not SHOWS.search(l.get("target_type") or "")):
+                hit = [j for j in by.get(plain(l.get("title")), []) if j != i]
+                hit = [j for j in hit if pool.earlier(R[j]["when"], r["when"])]
+                if not hit: lost.append((r["title"], k, l.get("title")))
+                for j in hit: link(i, j, k)
+            elif l.get("title"): works[(plain(l["title"]), plain((l.get("by") or [""])[0]))].add(i)
+    for n, m in (*((("same world"), m) for m in w.values()), *(("same source work", m) for (t, b), m in works.items() if b)):
         for i in m:
-            for j in m: link(i, j, "same world")
+            for j in m: link(i, j, n)
     return out, lost
-
-
-def lineage_titles(l):
-    """The pool lanes' lineage entries: a type, and a title of the source. Anything that is not a dict is ignored."""
-    if not isinstance(l, dict): return []
-    k = str(l.get("type") or l.get("kind") or l.get("relation") or "stated")
-    ts = [l.get(f) for f in ("title", "to_title", "source_title", "of", "to", "name", "show", "work")]
-    return [(t, k) for t in dict.fromkeys(str(t) for t in ts if t)][:2]
 
 
 def resembles(R):
