@@ -18,7 +18,7 @@ def lists(p):
     t = p["text"]; own = base(p["title"]); f = lambda L: {x for x in (html(m) for m in L) if own in x.lower()}
     return sorted(f(re.findall(r"(List of [^|\]\n{}#]{2,80} episodes)", t))), sorted(f(re.findall(r"(?:\|\s*link\d+\s*=\s*|\{\{\s*Main\s*\|\s*|\[\[)([^|\]\n{}#]*(?:season|series) \d+\)?)", t)), key=lambda x: int(re.findall(r"\d+", x)[-1]))
 html = lambda s: s.replace("&nbsp;", " ").strip()
-STREAM = {"netflix", "amazon", "hulu", "apple-tv", "disney-plus", "peacock", "paramount-plus", "hbo-max", "max"}
+STREAM = {"netflix", "amazon", "hulu", "apple", "disney-plus", "peacock", "paramount-plus", "hbo-max", "max"}
 NUM = r"(\d{1,3}(?:\.\d+)?)"
 def ratings(t):
     """{{Television season ratings|viewers1=7.6|...}}: the stated average of each season, in millions."""
