@@ -25,11 +25,14 @@ MEET = ["engine", "character_question", "theme"]     # setting keeps myths and s
 story = lambda t: " ".join(t[l].strip() for l in MEET if t[l].strip())
 
 
+ENDS = load("data/layers/last-year.json")["dates"] if os.path.exists(os.path.join(ROOT, "data/layers/last-year.json")) else {}      # scripts/map/last.py
+
+
 def record(u, d, slug=None):
     """the fields src/core reads; a field with no value is left out"""
-    text = d.get("opening_text") or d.get("premise_text") or ""; first = re.split(r"(?<=[.!?])\s+|\n+", text)
+    found = ENDS.get(u, {}); text = d.get("opening_text") or d.get("premise_text") or ""; first = re.split(r"(?<=[.!?])\s+|\n+", text)
     story = next((s for s in first if not source.MAKING.search(s) and len(s.split()) > 6), first[0]).split()
-    x = dict(id=u, slug=slug, title=d["title"], year=year(d.get("first_release")), last=year(d.get("last_release")), running=d.get("running") or None, network={"apple": "apple", "hbo": "hbo"}.get(d["_net"], (d.get("network") or d["_net"]).lstrip("_")),
+    x = dict(id=u, slug=slug, title=d["title"], year=year(d.get("first_release")), last=year(d.get("last_release")) or found.get("last"), running=d.get("running") or d.get("status_kind") == "running" or found.get("running") or None, network={"apple": "apple", "hbo": "hbo"}.get(d["_net"], (d.get("network") or d["_net"]).lstrip("_")),
              genres=d.get("genres") or None, seasons=d["seasons"] if isinstance(d.get("seasons"), int) else None, episodes=d["episodes"] if isinstance(d.get("episodes"), int) else None, opening=" ".join(story[:35]) + (" …" if len(story) > 35 else ""))
     return {k: v for k, v in x.items() if v not in (None, "", [])}
 
