@@ -1,6 +1,49 @@
 # Meaning view: review of options and filters
 
-**This page has two parts.** The second pass, on the new layout, comes first. The first pass, on the old layout, follows as the record it was checked against.
+**This page has three parts,** newest first: the third pass on what was added since, the second on the new layout, the first on the old layout.
+
+# Third pass: right-click, idle turn, neighbours, saved groups, Space
+
+Seen on a build of main `3d6ea1d7` with the renderer changes of this branch. Mostly at 1280 x 900; neighbours and two of the Space experiments also at 390 x 800.
+
+**In short:** the new parts work together, and no script errors appeared. Saved groups are the strongest addition. What needs work is mostly in Space, where two controls do nothing for much of their range.
+
+## Worth fixing now
+
+| | Steps | What happened | Severity | Fix | Where |
+|---|---|---|---|---|---|
+| T1 | Click a show and keep the mouse still. | The side panel opens, the map narrows, and the hover card of some other show opens over it: 5 of 6 quick clicks on main. | broken | **Fixed on this branch:** 0 of 6. Nothing is hovered until the mouse has moved 4 pixels. | `lib3d` |
+| T2 | Pin a show and move the neighbours slider to 60. | When the map comes to rest, its own titles lie across the names of the knots. [picture](ui-review/13-titles-across-knots.png), main on the left | broken | **Fixed on this branch.** | `lib3d` |
+| T3 | Space, Turn the axes: drag Radius from the left. | "0 shows" for the first 60% of the slider; then 7, 28, 73, 150. | broken | Let the slider count shows, 5 to 150, as in Meaning. | `space/index.js` |
+| T4 | Space, Flows: press Play. | The drift stops. The slider stays at 0 and the button still says Play. A second press starts the drift again. | broken | In Flows, let Play run the slider, or hide it and keep only "Drift". | `space/flows.js` |
+| T5 | Space: right-click a show. | Nothing. In Meaning the same show offers eleven actions. | confusing | `ctx.menu.at('show', id, x, y)` from the stage. The shared actions then come by themselves. | `space/stage.js` |
+
+## Judgement
+
+- **The radius number.** "25 shows within 0.85" means nothing to a reader. Write "25 nearest shows" and keep 0.85 for the "calculated" note.
+- **The neighbours slider has no label,** only a name for screen readers, and unlike everything else that is on, neighbours have no chip. The one way off is in the Add menu or by right-click. Put a × beside the slider.
+- **150 neighbours is a pile of names.** Stop at about 60, or name only the nearest 30.
+- **Two vocabularies.** Space says "Layer: Whole, Theme" where Meaning says "Placed by: whole story, about". Use Meaning's words in both.
+- **Space, Turn the axes:** the pinned show is centred, so the cloud is cut off at the top while the lower third stays empty. Shift the picture so that both fit.
+- **Space, the honest sentence** ("0 of the 12 shows drawn nearest …") is the most useful line on the page. At 900 high it is cut in half by the edge of the screen.
+- **Space on a phone:** the last two experiments are out of sight to the right, with no sign that the row scrolls. The question line takes two lines above the picture.
+
+## Polish
+
+- Filters lists "Genre" twice when the map is coloured by genre, and the × still touches the "Shows" box.
+- A group kept with BBC on and then set to "only these" gives two chips, "BBC" and "BBC (filter)". Offer to swap the filter for the group.
+- A saved group's card says "Open Our Friends in the North in Space". Say why that show: "Open its most typical show in Space".
+- "Read 1 groups" after an import.
+
+## Checked, and fine
+
+- **Right-click:** shows, groups, border regions, axis words, slate bubbles, myth regions, knots and the empty map each open their own menu with fitting actions. Reached by the menu key; for the pointer, the hit test is the same one. I did not go through the lines of the key or the chips.
+- **Idle turn in Meaning:** it starts once a show is pinned, holds while a menu is open, and the choice survives a reload. About 50 frames a second here, with neighbours on.
+- **Neighbours** follow a change of layer.
+- **Saved groups:** kept a border region (703 shows) and a filter (509), showed only these, combined the two (86), coloured by one. The address opened the same 86 in a fresh browser. Export and import carried a group over.
+- **Space:** all five experiments draw. Focus, the pin search and Between two work, and Back undoes a pin.
+
+Not tried: a real phone, a screen reader, or whether the calculated statements in Space are right.
 
 # Second pass: the new layout
 
@@ -13,7 +56,7 @@ Seen at 1280 x 900 and 390 x 800 on a build of main (`1d23db7b`) with the render
 | | Steps | What happened | Severity | Fix | Where |
 |---|---|---|---|---|---|
 | N1 | Theme groups on. Open Look, then click the × of the "groups" chip, or "Clear all". | The menu closes and nothing else happens. A second click works. | broken | Pressing outside the menu redraws the chips before the click arrives, so the clicked button is gone. Close the menu on `click` instead, or do not redraw the chips when only the menu closes. | `bar.js` |
-| N2 | Zoom in with Links on. | No links at all; they came back only from afar. [picture](ui-review/09-links-lost-when-zoomed.png), main on the left | broken | **Fixed**, and in main. | `lib3d` |
+| N2 | Zoom in with Links on. | No links at all; they came back only from afar. | broken | **Fixed**, and in main. | `lib3d` |
 | N3 | Groups on, 1280 wide. | The legend covers show names and the axis word "romantic". [picture](ui-review/12-legend-over-names.png), before and after | confusing | **Ready on this branch:** `sky.avoid(key)`. It needs one call. | `lib3d`, then `wide.js` |
 | N4 | Add: choose a slate, remove its chip, then tick "Run through the years". | Years opens on 2026 with everything already there, not on 1990. The slate left its year behind. | confusing | Clear `wide.year` when the slate lent the years. | `wide.js` |
 | N5 | Analyse: Borders, then Nothing. | The map stays flat, though it was 3D before. A "flat" chip appears that nobody asked for. | confusing | Go back to 3D if Borders was what flattened it, as the slate already does with the years. | `wide.js` |
