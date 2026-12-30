@@ -23,7 +23,7 @@ def parents_of(rows):
         for l in (x for x in (r["record"].get("lineage") or []) if isinstance(x, dict)):
             j = byid.get(l.get("pool_id"));
             if j is None and page(l.get("wikipedia_url")): j = bypage.get(page(l["wikipedia_url"]))
-            if j is None and l.get("kind") in TV:
+            if j is None and (l.get("kind") in TV or l.get("target_is_show")):
                 c = [x for x in bytitle.get(norm(l.get("title")), []) if x != i and year(rows[x]) <= year(r)]; j = c[0] if len(c) == 1 else None
             if j is not None and j != i and year(rows[j]) <= year(r): out.setdefault((i, j), l.get("kind"))
     return [(a, b, k) for (a, b), k in out.items()]
@@ -78,6 +78,8 @@ def main():
         for kind, n in out["kinds"].items():
             q = [p for p in pairs if p[2] == kind]
             if n >= 25: out["by_kind"].setdefault(kind, {})[e] = {x: v for x, v in compare(Z[:, f], q, g, year, (s1[:, f], s2[:, f]), rng, says).items() if x in ("pairs", "families", "alike", "alike_low", "alike_high", "share_of_tone_kept", "clear_pairs", "clear_flips", "shift")}
+    for v in out["feelings"].values(): v["pairs_needed"] = int(np.ceil((1.645 / (.3 * v["same_show"])) ** 2))        # for the share kept to be known within 0.3 either way
+    out["enough"] = all(v["pairs"] >= v["pairs_needed"] for v in out["feelings"].values()); out["reads_as"] = "A rate." if out["enough"] else "Too few pairs for a rate: do not use these numbers as one."
     tidy = lambda x: {k: tidy(v) for k, v in x.items()} if isinstance(x, dict) else round(x, 3) if isinstance(x, float) else x
     out = tidy(dict(out, kinds=dict(out["kinds"]))); json.dump(out, open(os.path.join(views.OUT, "lineage.json"), "w"), indent=1); [print(e, r) for e, r in out["feelings"].items()]; [print(kd, r) for kd, r in out["by_kind"].items()]
 
