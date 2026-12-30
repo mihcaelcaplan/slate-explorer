@@ -59,3 +59,6 @@ live in `data/axes/names.json` with the shows that were read; a name is dropped 
 `python scripts/axes/check.py` runs the test on made-up shows where the answer is known. Taking the facts out of all
 shows at once, the tempting way, scores 0.45 where the truth is 0.50; the way used here scores 0.52 and still finds
 real signals.
+
+**Do not run two judges at once** in one checkout: they share a cache file. Give a whole round in one file when you can;
+one run of 160 pitches takes about 7 seconds.

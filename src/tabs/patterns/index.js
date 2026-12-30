@@ -43,7 +43,8 @@ function pitchesIn(gen, axes) {
   const walk = (x, round) => {
     if (Array.isArray(x)) x.forEach(v => walk(v, round));
     else if (x && typeof x === 'object') {
-      if (typeof x.text === 'string' && x.studio?.apple != null && x.axes) out.push({ id: String(x.id), title: x.title || String(x.id), text: x.text, apple: x.studio.apple, at: axes.map(a => x.axes[a.id]?.at ?? null), near: x.nearest || [], onto: x.collapse?.onto_real_show, round: x.round ?? round ?? null, aim: x.target || x.aim || null });
+      const v = x.verdict || x;           // the generator files the judge's answer under "verdict"
+      if (typeof x.text === 'string' && v.studio?.apple != null && v.axes) out.push({ id: String(x.id), title: x.title || String(x.id), text: x.text, apple: v.studio.apple, at: axes.map(a => v.axes[a.id]?.at ?? null), near: v.nearest || [], onto: v.collapse?.onto_real_show, round: x.round ?? round ?? null, aim: x.target || null, control: x.control || null });
       else for (const [k, v] of Object.entries(x)) if (v && typeof v === 'object') walk(v, x.round ?? x.n ?? round);
     }
   };
@@ -116,7 +117,7 @@ function drawAxes(el, { data, store, tooltip }, ax, gen) {
       const on = !s.pitch && st.sel.includes(s.id), hot = hover === s || (hover && hover.id === s.id);
       g.globalAlpha = on || hot || !any ? 0.9 : 0.35;
       g.beginPath();
-      if (s.pitch) { const r = 7; g.moveTo(x, y - r); g.lineTo(x + r, y); g.lineTo(x, y + r); g.lineTo(x - r, y); g.closePath(); g.fillStyle = '#fff'; g.fill(); g.strokeStyle = '#191919'; g.lineWidth = s.onto ? 1 : 2; g.setLineDash(s.onto ? [2, 2] : []); g.stroke(); g.setLineDash([]); }
+      if (s.pitch) { const r = pitches.length > 40 ? 5 : 7; g.moveTo(x, y - r); g.lineTo(x + r, y); g.lineTo(x, y + r); g.lineTo(x - r, y); g.closePath(); g.fillStyle = '#fff'; g.fill(); g.strokeStyle = hot ? '#191919' : color[s.aim] || '#666'; g.lineWidth = 2; g.setLineDash(s.onto ? [2, 2] : []); g.stroke(); g.setLineDash([]); }
       else { g.arc(x, y, on ? 7 : 5, 0, 7); g.fillStyle = color[s.studio]; g.fill(); g.strokeStyle = on || hot ? '#191919' : '#fff'; g.lineWidth = on ? 2.5 : 1; g.stroke(); }
     }
     g.globalAlpha = 1; g.textBaseline = 'middle'; g.fillStyle = '#666'; g.font = '12px system-ui, sans-serif';
@@ -134,7 +135,8 @@ function drawAxes(el, { data, store, tooltip }, ax, gen) {
     }
     const weak = [X, Y].filter(c => !c.ok);
     put(key, h('p', { class: 'pt-legend muted' }, h('span', {}, h('span', { class: 'pt-key', style: `border-radius:50%;background:${color.apple}` }), 'Apple'), h('span', {}, h('span', { class: 'pt-key', style: `border-radius:50%;background:${color.hbo}` }), 'HBO'),
-      pitches.length ? h('span', {}, `◇ generated pitch (${pitches.length}), dashed when nearly an existing show`) : h('span', {}, 'No generated pitches yet')),
+      pitches.length ? h('span', {}, `◇ generated pitch (${pitches.length}), coloured by the studio it was aimed at, grey for neither; dashed when nearly an existing show`) : h('span', {}, 'No generated pitches yet')),
+      pitches.length ? h('p', {}, h('strong', {}, 'Do pitches land where they were aimed? '), ['apple', 'hbo'].map(k => { const l = pitches.filter(p => p.aim === k && !p.control); return l.length ? `Aimed at ${studioName[k]}: read as ${pct(l.reduce((n, p) => n + p.apple, 0) / l.length)} Apple (${l.length}). ` : ''; }), tag({ tag: 'calculated', method: 'Average studio score from the judge, pitches written as controls left out.' })) : null,
       weak.length ? h('p', {}, h('strong', {}, 'Do not trust: '), weak.map(c => (c.id === 'studio' ? 'the studio score, which has no firm support beyond plain facts such as year and format' : `“${c.name}”, which did not hold in the tests`)).join('; '), '.') : null,
       [X, Y].some(c => c.id === 'studio') ? h('p', { class: 'muted' }, 'Each real show’s studio score comes from a program that had not seen that show.') : null);
   }
@@ -147,7 +149,7 @@ function drawAxes(el, { data, store, tooltip }, ax, gen) {
   function drawPicked() {
     const p = openPitch, sel = store.get().sel.filter(id => ax.shows[id]);
     put(picked, p ? [h('h2', {}, `Generated: ${p.title} `, tag({ tag: 'calculated', method: 'Written by the generator, scored by the judge. Not a real show.' })), h('p', {}, p.text),
-      h('p', { class: 'muted' }, `Reads ${pct(p.apple)} Apple. Nearest real show: `, p.near[0] ? (ax.shows[p.near[0].id] ? showButton(p.near[0].id) : p.near[0].title) : 'none', p.onto ? ' It is nearly that show.' : '')] : null,
+      h('p', { class: 'muted' }, `${p.aim ? `Aimed at ${studioName[p.aim] || p.aim}. ` : ''}${p.control ? `A control: ${String(p.control).replace(/[-_]/g, ' ')}. ` : ''}Reads ${pct(p.apple)} Apple. Nearest real show: `, p.near[0] ? (ax.shows[p.near[0].id] ? showButton(p.near[0].id) : p.near[0].title) : 'none', p.onto ? ' It is nearly that show.' : '')] : null,
     sel.map(id => { const s = ax.shows[id]; return [h('h2', {}, `${s.title}: reads ${pct(Math.max(s.apple, 1 - s.apple))} ${s.apple >= 0.5 ? 'Apple' : 'HBO'}, and is ${studioName[s.studio]} `, tag(ax.evidence)),
       h('p', {}, 'Closest premises: ', s.near.map(([n]) => showButton(n))), h('details', {}, h('summary', { class: 'muted' }, 'What the program read'), h('p', {}, s.masked))]; }));
   }
