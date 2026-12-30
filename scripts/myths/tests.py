@@ -203,7 +203,7 @@ def statements():
 
 def sort():
     X = statements(); book = "\n".join(f"- {t['id']}: {t['name']}. {t['description']}" for t in vocabulary())
-    ask("sort", coding.SORT.format(book=book, n=len(X), rows="\n".join(f"{i + 1}. {x['move']}" for i, x in enumerate(X)))); print(len(X))
+    ask("sort-33", coding.SORT.format(book=book, n=len(X), rows="\n".join(f"{i + 1}. {x['move']}" for i, x in enumerate(X)))); print(len(X))
 
 
 def nmi_test(a, b, n=2000):
@@ -279,7 +279,7 @@ def score():
         J["names"] = {str(v): dict(name=q[0]["groups"][k]["name"], drives=q[0]["groups"][k]["drives"], second_reader=q[1]["groups"][k]["name"], evidence=dict(tag="judged", by="a language model, blind", reason="Named from the six masked stories nearest the middle.")) for k, v in K["groups"].items()}
         for r in J["list"]: r["name"] = J["names"][str(r["region"])]["name"]
         save("regions.json", J)
-    X, s = statements(), [answer("sort-a"), answer("sort-b")]
+    X, s = statements(), [answer("sort-33-a"), answer("sort-33-b")]
     M = {m["id"]: m for m in myths()}
     if all(s):
         for i, x in enumerate(X): x["codes"] = [z.get(str(i + 1), "none") for z in s]; x["id"] = x["codes"][0]
