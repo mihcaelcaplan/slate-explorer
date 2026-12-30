@@ -1,0 +1,215 @@
+{
+  "id": "lost-in-austen",
+  "title": "Lost in Austen",
+  "network": "itv",
+  "networks": [
+    "ITV"
+  ],
+  "elsewhere_first": false,
+  "first_release": "2008-09-03",
+  "last_release": "2008-09-24",
+  "running": false,
+  "seasons": 1,
+  "episodes": 4,
+  "genres": [
+    "Comedy-drama",
+    "Fantasy",
+    "Romance"
+  ],
+  "format": "four-part 2008 British television series",
+  "short_description": "2008 British television fantasy series",
+  "country": [
+    "United Kingdom"
+  ],
+  "language": [
+    "English"
+  ],
+  "childrens": false,
+  "animated": false,
+  "non_english": false,
+  "wikipedia_url": "https://en.wikipedia.org/wiki/Lost_in_Austen",
+  "premise_text": "Amanda Price's workplace was filmed in Wakefield at the disused Yorkshire Bank building on Westgate. The Beluga Lounge on Market Street, also in Wakefield, was the set of a London wine bar. Several areas inside and outside Cannon Hall at Cannon Hall Museum, near Barnsley, feature in the production, including the oak-panelled ballroom. Leeds-based Screen Yorkshire told production company Mammoth Screen of the potential of some landscapes in the Wetherby district as the setting for Lost in Austen. Filming took place at locations including Bramham Park, parts of York, and Leeds City Markets. Harewood House, near to Leeds, was the setting for Pemberley.",
+  "premise_from": "section: setting",
+  "premise_words": 103,
+  "opening_text": "Lost in Austen is a four-part 2008 British television series for the ITV network, written by Guy Andrews as a fantasy adaptation of the 1813 novel Pride and Prejudice by Jane Austen.\nAmanda Price's workplace was filmed in Wakefield at the disused Yorkshire Bank building on Westgate.\nThe Beluga Lounge on Market Street, also in Wakefield, was the set of a London wine bar.\nSeveral areas inside and outside Cannon Hall at Cannon Hall Museum, near Barnsley, feature in the production, including the oak-panelled ballroom.",
+  "opening_parts": [
+    {
+      "source": "lead",
+      "words": 32,
+      "cut": false
+    },
+    {
+      "source": "section: setting",
+      "words": 15,
+      "cut": false
+    },
+    {
+      "source": "section: setting",
+      "words": 17,
+      "cut": false
+    },
+    {
+      "source": "section: setting",
+      "words": 21,
+      "cut": false
+    }
+  ],
+  "opening_words": 85,
+  "opening_about": true,
+  "opening_leaks": [],
+  "lineage": [
+    {
+      "kind": "based_on",
+      "title": "Pride and Prejudice",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Pride_and_Prejudice",
+      "by": null,
+      "target_type": "novel",
+      "target_description": "1813 novel by Jane Austen",
+      "title_from": null,
+      "stated": "adaptation of the 1813 novel Pride and Prejudice",
+      "sentence": "Lost in Austen is a four-part 2008 British television series for the ITV network, written by Guy Andrews as a fantasy adaptation of the 1813 novel Pride and Prejudice by Jane Austen.",
+      "where": [
+        "lead"
+      ],
+      "sourced": false,
+      "pool_id": null,
+      "target_is_show": false
+    }
+  ],
+  "inspired_by_unsourced": [],
+  "related": [],
+  "lineage_categories": [
+    "Television series based on Pride and Prejudice"
+  ],
+  "page": {
+    "title": "Lost in Austen",
+    "url": "https://en.wikipedia.org/w/index.php?oldid=1387500696",
+    "revid": 1387500696,
+    "revised": "2026-11-24T06:14:32Z",
+    "fetched": "2026-12-30",
+    "dump": "2026-12-01"
+  },
+  "licence": "CC BY-SA 4.0, by the contributors to the Wikipedia page listed",
+  "changes": "Markup, links and footnotes removed. Wording unchanged. Whole sentences, except where opening_parts says a sentence was cut short.",
+  "evidence": {
+    "page": {
+      "tag": "fact",
+      "source": "https://en.wikipedia.org/w/index.php?oldid=1387500696",
+      "date": "2026-12-30",
+      "reason": "The source of every field tagged fact, unless it names another."
+    },
+    "title": {
+      "tag": "fact"
+    },
+    "wikipedia_url": {
+      "tag": "fact"
+    },
+    "networks": {
+      "tag": "fact"
+    },
+    "network": {
+      "tag": "fact"
+    },
+    "seasons": {
+      "tag": "fact"
+    },
+    "episodes": {
+      "tag": "fact"
+    },
+    "genres": {
+      "tag": "fact"
+    },
+    "running": {
+      "tag": "fact"
+    },
+    "country": {
+      "tag": "fact"
+    },
+    "language": {
+      "tag": "fact"
+    },
+    "short_description": {
+      "tag": "fact"
+    },
+    "first_release": {
+      "tag": "fact"
+    },
+    "last_release": {
+      "tag": "fact"
+    },
+    "format": {
+      "tag": "fact",
+      "reason": "The words after 'is a' or 'was a' in the first sentence of the lead."
+    },
+    "childrens": {
+      "tag": "calculated",
+      "method": "A word in the page's own Wikipedia categories, genres, format or channel."
+    },
+    "animated": {
+      "tag": "calculated",
+      "method": "A word in the page's own Wikipedia categories, genres, format or channel."
+    },
+    "elsewhere_first": {
+      "tag": "calculated",
+      "method": "True when the infobox lists a network outside this pool before ours: a co-production, or a show that moved here."
+    },
+    "non_english": {
+      "tag": "calculated",
+      "method": "True when the infobox names languages and English is not one of them."
+    },
+    "premise_text": {
+      "tag": "fact"
+    },
+    "opening_text": {
+      "tag": "fact",
+      "reason": "Copied from the page; which sentences, and where the first is cut, is decided by the word rules in scripts/pool/b/parse.py."
+    },
+    "premise_from": {
+      "tag": "calculated",
+      "method": "Recorded by scripts/pool/b while copying the text."
+    },
+    "premise_words": {
+      "tag": "calculated",
+      "method": "Recorded by scripts/pool/b while copying the text."
+    },
+    "opening_parts": {
+      "tag": "calculated",
+      "method": "Recorded by scripts/pool/b while copying the text."
+    },
+    "opening_words": {
+      "tag": "calculated",
+      "method": "Recorded by scripts/pool/b while copying the text."
+    },
+    "opening_about": {
+      "tag": "calculated",
+      "method": "Recorded by scripts/pool/b while copying the text."
+    },
+    "opening_leaks": {
+      "tag": "calculated",
+      "method": "Recorded by scripts/pool/b while copying the text."
+    },
+    "lineage": {
+      "tag": "fact",
+      "reason": "Only links the infobox or lead states, or a footnoted 'inspired by' further down; each entry carries the words that state it."
+    },
+    "inspired_by_unsourced": {
+      "tag": "fact",
+      "reason": "The lead says 'inspired by' without a footnote, so it is kept out of lineage."
+    },
+    "related": {
+      "tag": "fact",
+      "reason": "Infobox 'related' and 'followed by': Wikipedia gives no direction, so these are not parents."
+    },
+    "lineage_categories": {
+      "tag": "fact",
+      "reason": "The page's own categories about where the show came from."
+    },
+    "parent_named_in": {
+      "tag": "calculated",
+      "method": "A title from lineage appears in that text. Mask it before testing a parent finder."
+    }
+  },
+  "parent_named_in": [
+    "opening_text"
+  ]
+}

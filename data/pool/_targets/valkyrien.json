@@ -1,0 +1,94 @@
+{
+  "id": "valkyrien",
+  "title": "Valkyrien",
+  "network": "_targets",
+  "networks": [
+    "NRK1"
+  ],
+  "first_release": "2017-01-01",
+  "genres": [
+    "Thriller",
+    "Medical drama",
+    "Crime drama"
+  ],
+  "format": "2017 Norwegian TV series",
+  "wikipedia_url": "https://en.wikipedia.org/wiki/Valkyrien",
+  "opening_text": "Valkyrien (English: Valkyrie) is a 2017 Norwegian TV series\nSurgeon Ravn Eikanger becomes furious when his supervisors do not allow him to test experimental medical procedures on his dying wife.\nIn desperation, Eikander fakes her death as an apparent suicide and brings her to a makeshift clinic in the abandoned subway station Valkyrie.\nHe is aided by Leif Lien, a paranoid prepper, who allows Ravn stay hidden if he operates an underground hospital where those who do not trust the Norwegian health care services can seek help.",
+  "opening_parts": [
+    {
+      "source": "lead",
+      "words": 9,
+      "cut": true
+    },
+    {
+      "source": "section: premise",
+      "words": 21,
+      "cut": false
+    },
+    {
+      "source": "section: premise",
+      "words": 23,
+      "cut": false
+    },
+    {
+      "source": "section: premise",
+      "words": 34,
+      "cut": false
+    }
+  ],
+  "opening_leaks": [],
+  "named_by": [
+    "sky/temple"
+  ],
+  "page": {
+    "title": "Valkyrien",
+    "url": "https://en.wikipedia.org/w/index.php?oldid=1329275157",
+    "revid": 1329275157,
+    "revised": "2025-12-24T23:10:13Z",
+    "fetched": "2026-12-30",
+    "dump": "2026-12-01"
+  },
+  "licence": "CC BY-SA 4.0, by the contributors to the Wikipedia page listed",
+  "changes": "Markup, links and footnotes removed. Wording unchanged. Whole sentences, except where opening_parts says a sentence was cut short.",
+  "evidence": {
+    "page": {
+      "tag": "fact",
+      "source": "https://en.wikipedia.org/w/index.php?oldid=1329275157",
+      "date": "2026-12-30",
+      "reason": "The source of every field tagged fact."
+    },
+    "title": {
+      "tag": "fact"
+    },
+    "networks": {
+      "tag": "fact"
+    },
+    "first_release": {
+      "tag": "fact"
+    },
+    "genres": {
+      "tag": "fact"
+    },
+    "format": {
+      "tag": "fact"
+    },
+    "wikipedia_url": {
+      "tag": "fact"
+    },
+    "opening_text": {
+      "tag": "fact"
+    },
+    "opening_parts": {
+      "tag": "calculated",
+      "method": "Recorded by scripts/pool/b while copying the text."
+    },
+    "opening_leaks": {
+      "tag": "calculated",
+      "method": "Word list in scripts/pool/b/parse.py."
+    },
+    "named_by": {
+      "tag": "calculated",
+      "method": "Records in this pool whose lineage names this show."
+    }
+  }
+}

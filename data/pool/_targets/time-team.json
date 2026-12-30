@@ -1,0 +1,92 @@
+{
+  "id": "time-team",
+  "title": "Time Team",
+  "network": "_targets",
+  "networks": [
+    "Channel 4"
+  ],
+  "first_release": "1994-01-16",
+  "genres": [
+    "Documentary"
+  ],
+  "format": "British television programme",
+  "wikipedia_url": "https://en.wikipedia.org/wiki/Time_Team",
+  "opening_text": "Time Team is a British television programme\nAt the start of the programme, Tony Robinson explains, in an opening \"piece to camera\", the reasons for the team's visit to the site.\nDuring the dig, he enthusiastically encourages the archaeologists to explain their decisions, discoveries and conclusions, while trying to ensure that everything is comprehensible to the archaeologically uninitiated.\nThe site is frequently suggested by a member of the viewing public.",
+  "opening_parts": [
+    {
+      "source": "lead",
+      "words": 7,
+      "cut": true
+    },
+    {
+      "source": "section: format",
+      "words": 24,
+      "cut": false
+    },
+    {
+      "source": "section: format",
+      "words": 27,
+      "cut": false
+    },
+    {
+      "source": "section: format",
+      "words": 12,
+      "cut": false
+    }
+  ],
+  "opening_leaks": [],
+  "named_by": [
+    "bbc/we-are-history"
+  ],
+  "page": {
+    "title": "Time Team",
+    "url": "https://en.wikipedia.org/w/index.php?oldid=1387307376",
+    "revid": 1387307376,
+    "revised": "2026-11-23T10:06:14Z",
+    "fetched": "2026-12-30",
+    "dump": "2026-12-01"
+  },
+  "licence": "CC BY-SA 4.0, by the contributors to the Wikipedia page listed",
+  "changes": "Markup, links and footnotes removed. Wording unchanged. Whole sentences, except where opening_parts says a sentence was cut short.",
+  "evidence": {
+    "page": {
+      "tag": "fact",
+      "source": "https://en.wikipedia.org/w/index.php?oldid=1387307376",
+      "date": "2026-12-30",
+      "reason": "The source of every field tagged fact."
+    },
+    "title": {
+      "tag": "fact"
+    },
+    "networks": {
+      "tag": "fact"
+    },
+    "first_release": {
+      "tag": "fact"
+    },
+    "genres": {
+      "tag": "fact"
+    },
+    "format": {
+      "tag": "fact"
+    },
+    "wikipedia_url": {
+      "tag": "fact"
+    },
+    "opening_text": {
+      "tag": "fact"
+    },
+    "opening_parts": {
+      "tag": "calculated",
+      "method": "Recorded by scripts/pool/b while copying the text."
+    },
+    "opening_leaks": {
+      "tag": "calculated",
+      "method": "Word list in scripts/pool/b/parse.py."
+    },
+    "named_by": {
+      "tag": "calculated",
+      "method": "Records in this pool whose lineage names this show."
+    }
+  }
+}

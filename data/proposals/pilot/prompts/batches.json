@@ -1,0 +1,1114 @@
+{
+ "vocabulary": {
+  "from": "data/twists",
+  "pool": {
+   "shows": 278,
+   "by_owner": {
+    "hbo": 171,
+    "apple": 107
+   },
+   "wide": false
+  }
+ },
+ "arms": {
+  "cell": "parent and twist of an empty cell",
+  "no_twist": "the same parents, no twist",
+  "wrong_twist": "the same parents, with a twist dealt from another cell",
+  "other_tone": "the same cells with the opposite tone",
+  "nothing": "no parent, no twist, no tone"
+ },
+ "batches": {
+  "cell-1": {
+   "arm": "cell",
+   "run": 1,
+   "prompt": "prompts/cell-1.md",
+   "cells": [
+    {
+     "kind": "comedy",
+     "twist": "t10",
+     "state": "empty",
+     "parent": "girls",
+     "tone": "amusement",
+     "given": "t10"
+    },
+    {
+     "kind": "crime",
+     "twist": "t04",
+     "state": "empty",
+     "parent": "boardwalk-empire",
+     "tone": "dread",
+     "given": "t04"
+    },
+    {
+     "kind": "science fiction",
+     "twist": "t06",
+     "state": "too few to say",
+     "parent": "for-all-mankind",
+     "tone": "wonder",
+     "given": "t06"
+    },
+    {
+     "kind": "period",
+     "twist": "t02",
+     "state": "too few to say",
+     "parent": "the-gilded-age",
+     "tone": "amusement",
+     "given": "t02"
+    },
+    {
+     "kind": "thriller",
+     "twist": "t03",
+     "state": "too few to say",
+     "parent": "slow-horses",
+     "tone": "dread",
+     "given": "t03"
+    },
+    {
+     "kind": "political",
+     "twist": "t05",
+     "state": "too few to say",
+     "parent": "veep",
+     "tone": "wonder",
+     "given": "t05"
+    },
+    {
+     "kind": "horror",
+     "twist": "t01",
+     "state": "too few to say",
+     "parent": "servant",
+     "tone": "amusement",
+     "given": "t01"
+    },
+    {
+     "kind": "drama",
+     "twist": "t12",
+     "state": "too few to say",
+     "parent": "big-love",
+     "tone": "dread",
+     "given": "t12"
+    },
+    {
+     "kind": "fantasy",
+     "twist": "t08",
+     "state": "too few to say",
+     "parent": "game-of-thrones",
+     "tone": "wonder",
+     "given": "t08"
+    },
+    {
+     "kind": "crime",
+     "twist": "t09",
+     "state": "too few to say",
+     "parent": "barry",
+     "tone": "amusement",
+     "given": "t09"
+    },
+    {
+     "kind": "science fiction",
+     "twist": "t07",
+     "state": "too few to say",
+     "parent": "westworld",
+     "tone": "dread",
+     "given": "t07"
+    },
+    {
+     "kind": "period",
+     "twist": "t11",
+     "state": "too few to say",
+     "parent": "dickinson",
+     "tone": "wonder",
+     "given": "t11"
+    },
+    {
+     "kind": "thriller",
+     "twist": "t13",
+     "state": "too few to say",
+     "parent": "industry",
+     "tone": "amusement",
+     "given": "t13"
+    },
+    {
+     "kind": "drama",
+     "twist": "t02",
+     "state": "too few to say",
+     "parent": "in-treatment",
+     "tone": "dread",
+     "given": "t02"
+    },
+    {
+     "kind": "political",
+     "twist": "t03",
+     "state": "too few to say",
+     "parent": "succession",
+     "tone": "wonder",
+     "given": "t03"
+    },
+    {
+     "kind": "fantasy",
+     "twist": "t04",
+     "state": "too few to say",
+     "parent": "true-blood",
+     "tone": "amusement",
+     "given": "t04"
+    }
+   ]
+  },
+  "no-twist-1": {
+   "arm": "no_twist",
+   "run": 1,
+   "prompt": "prompts/no-twist-1.md",
+   "cells": [
+    {
+     "kind": "comedy",
+     "twist": "t10",
+     "state": "empty",
+     "parent": "girls",
+     "tone": "amusement",
+     "given": null
+    },
+    {
+     "kind": "crime",
+     "twist": "t04",
+     "state": "empty",
+     "parent": "boardwalk-empire",
+     "tone": "dread",
+     "given": null
+    },
+    {
+     "kind": "science fiction",
+     "twist": "t06",
+     "state": "too few to say",
+     "parent": "for-all-mankind",
+     "tone": "wonder",
+     "given": null
+    },
+    {
+     "kind": "period",
+     "twist": "t02",
+     "state": "too few to say",
+     "parent": "the-gilded-age",
+     "tone": "amusement",
+     "given": null
+    },
+    {
+     "kind": "thriller",
+     "twist": "t03",
+     "state": "too few to say",
+     "parent": "slow-horses",
+     "tone": "dread",
+     "given": null
+    },
+    {
+     "kind": "political",
+     "twist": "t05",
+     "state": "too few to say",
+     "parent": "veep",
+     "tone": "wonder",
+     "given": null
+    },
+    {
+     "kind": "horror",
+     "twist": "t01",
+     "state": "too few to say",
+     "parent": "servant",
+     "tone": "amusement",
+     "given": null
+    },
+    {
+     "kind": "drama",
+     "twist": "t12",
+     "state": "too few to say",
+     "parent": "big-love",
+     "tone": "dread",
+     "given": null
+    },
+    {
+     "kind": "fantasy",
+     "twist": "t08",
+     "state": "too few to say",
+     "parent": "game-of-thrones",
+     "tone": "wonder",
+     "given": null
+    },
+    {
+     "kind": "crime",
+     "twist": "t09",
+     "state": "too few to say",
+     "parent": "barry",
+     "tone": "amusement",
+     "given": null
+    },
+    {
+     "kind": "science fiction",
+     "twist": "t07",
+     "state": "too few to say",
+     "parent": "westworld",
+     "tone": "dread",
+     "given": null
+    },
+    {
+     "kind": "period",
+     "twist": "t11",
+     "state": "too few to say",
+     "parent": "dickinson",
+     "tone": "wonder",
+     "given": null
+    },
+    {
+     "kind": "thriller",
+     "twist": "t13",
+     "state": "too few to say",
+     "parent": "industry",
+     "tone": "amusement",
+     "given": null
+    },
+    {
+     "kind": "drama",
+     "twist": "t02",
+     "state": "too few to say",
+     "parent": "in-treatment",
+     "tone": "dread",
+     "given": null
+    },
+    {
+     "kind": "political",
+     "twist": "t03",
+     "state": "too few to say",
+     "parent": "succession",
+     "tone": "wonder",
+     "given": null
+    },
+    {
+     "kind": "fantasy",
+     "twist": "t04",
+     "state": "too few to say",
+     "parent": "true-blood",
+     "tone": "amusement",
+     "given": null
+    }
+   ]
+  },
+  "wrong-twist-1": {
+   "arm": "wrong_twist",
+   "run": 1,
+   "prompt": "prompts/wrong-twist-1.md",
+   "cells": [
+    {
+     "kind": "comedy",
+     "twist": "t10",
+     "state": "empty",
+     "parent": "girls",
+     "tone": "amusement",
+     "given": "t08"
+    },
+    {
+     "kind": "crime",
+     "twist": "t04",
+     "state": "empty",
+     "parent": "boardwalk-empire",
+     "tone": "dread",
+     "given": "t09"
+    },
+    {
+     "kind": "science fiction",
+     "twist": "t06",
+     "state": "too few to say",
+     "parent": "for-all-mankind",
+     "tone": "wonder",
+     "given": "t07"
+    },
+    {
+     "kind": "period",
+     "twist": "t02",
+     "state": "too few to say",
+     "parent": "the-gilded-age",
+     "tone": "amusement",
+     "given": "t11"
+    },
+    {
+     "kind": "thriller",
+     "twist": "t03",
+     "state": "too few to say",
+     "parent": "slow-horses",
+     "tone": "dread",
+     "given": "t05"
+    },
+    {
+     "kind": "political",
+     "twist": "t05",
+     "state": "too few to say",
+     "parent": "veep",
+     "tone": "wonder",
+     "given": "t13"
+    },
+    {
+     "kind": "horror",
+     "twist": "t01",
+     "state": "too few to say",
+     "parent": "servant",
+     "tone": "amusement",
+     "given": "t03"
+    },
+    {
+     "kind": "drama",
+     "twist": "t12",
+     "state": "too few to say",
+     "parent": "big-love",
+     "tone": "dread",
+     "given": "t06"
+    },
+    {
+     "kind": "fantasy",
+     "twist": "t08",
+     "state": "too few to say",
+     "parent": "game-of-thrones",
+     "tone": "wonder",
+     "given": "t02"
+    },
+    {
+     "kind": "crime",
+     "twist": "t09",
+     "state": "too few to say",
+     "parent": "barry",
+     "tone": "amusement",
+     "given": "t10"
+    },
+    {
+     "kind": "science fiction",
+     "twist": "t07",
+     "state": "too few to say",
+     "parent": "westworld",
+     "tone": "dread",
+     "given": "t04"
+    },
+    {
+     "kind": "period",
+     "twist": "t11",
+     "state": "too few to say",
+     "parent": "dickinson",
+     "tone": "wonder",
+     "given": "t12"
+    },
+    {
+     "kind": "thriller",
+     "twist": "t13",
+     "state": "too few to say",
+     "parent": "industry",
+     "tone": "amusement",
+     "given": "t02"
+    },
+    {
+     "kind": "drama",
+     "twist": "t02",
+     "state": "too few to say",
+     "parent": "in-treatment",
+     "tone": "dread",
+     "given": "t03"
+    },
+    {
+     "kind": "political",
+     "twist": "t03",
+     "state": "too few to say",
+     "parent": "succession",
+     "tone": "wonder",
+     "given": "t04"
+    },
+    {
+     "kind": "fantasy",
+     "twist": "t04",
+     "state": "too few to say",
+     "parent": "true-blood",
+     "tone": "amusement",
+     "given": "t01"
+    }
+   ]
+  },
+  "nothing-1": {
+   "arm": "nothing",
+   "run": 1,
+   "prompt": "prompts/nothing-1.md",
+   "cells": null
+  },
+  "cell-2": {
+   "arm": "cell",
+   "run": 2,
+   "prompt": "prompts/cell-2.md",
+   "cells": [
+    {
+     "kind": "comedy",
+     "twist": "t10",
+     "state": "empty",
+     "parent": "girls",
+     "tone": "amusement",
+     "given": "t10"
+    },
+    {
+     "kind": "crime",
+     "twist": "t04",
+     "state": "empty",
+     "parent": "boardwalk-empire",
+     "tone": "dread",
+     "given": "t04"
+    },
+    {
+     "kind": "science fiction",
+     "twist": "t06",
+     "state": "too few to say",
+     "parent": "for-all-mankind",
+     "tone": "wonder",
+     "given": "t06"
+    },
+    {
+     "kind": "period",
+     "twist": "t02",
+     "state": "too few to say",
+     "parent": "the-gilded-age",
+     "tone": "amusement",
+     "given": "t02"
+    },
+    {
+     "kind": "thriller",
+     "twist": "t03",
+     "state": "too few to say",
+     "parent": "slow-horses",
+     "tone": "dread",
+     "given": "t03"
+    },
+    {
+     "kind": "political",
+     "twist": "t05",
+     "state": "too few to say",
+     "parent": "veep",
+     "tone": "wonder",
+     "given": "t05"
+    },
+    {
+     "kind": "horror",
+     "twist": "t01",
+     "state": "too few to say",
+     "parent": "servant",
+     "tone": "amusement",
+     "given": "t01"
+    },
+    {
+     "kind": "drama",
+     "twist": "t12",
+     "state": "too few to say",
+     "parent": "big-love",
+     "tone": "dread",
+     "given": "t12"
+    },
+    {
+     "kind": "fantasy",
+     "twist": "t08",
+     "state": "too few to say",
+     "parent": "game-of-thrones",
+     "tone": "wonder",
+     "given": "t08"
+    },
+    {
+     "kind": "crime",
+     "twist": "t09",
+     "state": "too few to say",
+     "parent": "barry",
+     "tone": "amusement",
+     "given": "t09"
+    },
+    {
+     "kind": "science fiction",
+     "twist": "t07",
+     "state": "too few to say",
+     "parent": "westworld",
+     "tone": "dread",
+     "given": "t07"
+    },
+    {
+     "kind": "period",
+     "twist": "t11",
+     "state": "too few to say",
+     "parent": "dickinson",
+     "tone": "wonder",
+     "given": "t11"
+    },
+    {
+     "kind": "thriller",
+     "twist": "t13",
+     "state": "too few to say",
+     "parent": "industry",
+     "tone": "amusement",
+     "given": "t13"
+    },
+    {
+     "kind": "drama",
+     "twist": "t02",
+     "state": "too few to say",
+     "parent": "in-treatment",
+     "tone": "dread",
+     "given": "t02"
+    },
+    {
+     "kind": "political",
+     "twist": "t03",
+     "state": "too few to say",
+     "parent": "succession",
+     "tone": "wonder",
+     "given": "t03"
+    },
+    {
+     "kind": "fantasy",
+     "twist": "t04",
+     "state": "too few to say",
+     "parent": "true-blood",
+     "tone": "amusement",
+     "given": "t04"
+    }
+   ]
+  },
+  "no-twist-2": {
+   "arm": "no_twist",
+   "run": 2,
+   "prompt": "prompts/no-twist-2.md",
+   "cells": [
+    {
+     "kind": "comedy",
+     "twist": "t10",
+     "state": "empty",
+     "parent": "girls",
+     "tone": "amusement",
+     "given": null
+    },
+    {
+     "kind": "crime",
+     "twist": "t04",
+     "state": "empty",
+     "parent": "boardwalk-empire",
+     "tone": "dread",
+     "given": null
+    },
+    {
+     "kind": "science fiction",
+     "twist": "t06",
+     "state": "too few to say",
+     "parent": "for-all-mankind",
+     "tone": "wonder",
+     "given": null
+    },
+    {
+     "kind": "period",
+     "twist": "t02",
+     "state": "too few to say",
+     "parent": "the-gilded-age",
+     "tone": "amusement",
+     "given": null
+    },
+    {
+     "kind": "thriller",
+     "twist": "t03",
+     "state": "too few to say",
+     "parent": "slow-horses",
+     "tone": "dread",
+     "given": null
+    },
+    {
+     "kind": "political",
+     "twist": "t05",
+     "state": "too few to say",
+     "parent": "veep",
+     "tone": "wonder",
+     "given": null
+    },
+    {
+     "kind": "horror",
+     "twist": "t01",
+     "state": "too few to say",
+     "parent": "servant",
+     "tone": "amusement",
+     "given": null
+    },
+    {
+     "kind": "drama",
+     "twist": "t12",
+     "state": "too few to say",
+     "parent": "big-love",
+     "tone": "dread",
+     "given": null
+    },
+    {
+     "kind": "fantasy",
+     "twist": "t08",
+     "state": "too few to say",
+     "parent": "game-of-thrones",
+     "tone": "wonder",
+     "given": null
+    },
+    {
+     "kind": "crime",
+     "twist": "t09",
+     "state": "too few to say",
+     "parent": "barry",
+     "tone": "amusement",
+     "given": null
+    },
+    {
+     "kind": "science fiction",
+     "twist": "t07",
+     "state": "too few to say",
+     "parent": "westworld",
+     "tone": "dread",
+     "given": null
+    },
+    {
+     "kind": "period",
+     "twist": "t11",
+     "state": "too few to say",
+     "parent": "dickinson",
+     "tone": "wonder",
+     "given": null
+    },
+    {
+     "kind": "thriller",
+     "twist": "t13",
+     "state": "too few to say",
+     "parent": "industry",
+     "tone": "amusement",
+     "given": null
+    },
+    {
+     "kind": "drama",
+     "twist": "t02",
+     "state": "too few to say",
+     "parent": "in-treatment",
+     "tone": "dread",
+     "given": null
+    },
+    {
+     "kind": "political",
+     "twist": "t03",
+     "state": "too few to say",
+     "parent": "succession",
+     "tone": "wonder",
+     "given": null
+    },
+    {
+     "kind": "fantasy",
+     "twist": "t04",
+     "state": "too few to say",
+     "parent": "true-blood",
+     "tone": "amusement",
+     "given": null
+    }
+   ]
+  },
+  "wrong-twist-2": {
+   "arm": "wrong_twist",
+   "run": 2,
+   "prompt": "prompts/wrong-twist-2.md",
+   "cells": [
+    {
+     "kind": "comedy",
+     "twist": "t10",
+     "state": "empty",
+     "parent": "girls",
+     "tone": "amusement",
+     "given": "t08"
+    },
+    {
+     "kind": "crime",
+     "twist": "t04",
+     "state": "empty",
+     "parent": "boardwalk-empire",
+     "tone": "dread",
+     "given": "t09"
+    },
+    {
+     "kind": "science fiction",
+     "twist": "t06",
+     "state": "too few to say",
+     "parent": "for-all-mankind",
+     "tone": "wonder",
+     "given": "t07"
+    },
+    {
+     "kind": "period",
+     "twist": "t02",
+     "state": "too few to say",
+     "parent": "the-gilded-age",
+     "tone": "amusement",
+     "given": "t11"
+    },
+    {
+     "kind": "thriller",
+     "twist": "t03",
+     "state": "too few to say",
+     "parent": "slow-horses",
+     "tone": "dread",
+     "given": "t05"
+    },
+    {
+     "kind": "political",
+     "twist": "t05",
+     "state": "too few to say",
+     "parent": "veep",
+     "tone": "wonder",
+     "given": "t13"
+    },
+    {
+     "kind": "horror",
+     "twist": "t01",
+     "state": "too few to say",
+     "parent": "servant",
+     "tone": "amusement",
+     "given": "t03"
+    },
+    {
+     "kind": "drama",
+     "twist": "t12",
+     "state": "too few to say",
+     "parent": "big-love",
+     "tone": "dread",
+     "given": "t06"
+    },
+    {
+     "kind": "fantasy",
+     "twist": "t08",
+     "state": "too few to say",
+     "parent": "game-of-thrones",
+     "tone": "wonder",
+     "given": "t02"
+    },
+    {
+     "kind": "crime",
+     "twist": "t09",
+     "state": "too few to say",
+     "parent": "barry",
+     "tone": "amusement",
+     "given": "t10"
+    },
+    {
+     "kind": "science fiction",
+     "twist": "t07",
+     "state": "too few to say",
+     "parent": "westworld",
+     "tone": "dread",
+     "given": "t04"
+    },
+    {
+     "kind": "period",
+     "twist": "t11",
+     "state": "too few to say",
+     "parent": "dickinson",
+     "tone": "wonder",
+     "given": "t12"
+    },
+    {
+     "kind": "thriller",
+     "twist": "t13",
+     "state": "too few to say",
+     "parent": "industry",
+     "tone": "amusement",
+     "given": "t02"
+    },
+    {
+     "kind": "drama",
+     "twist": "t02",
+     "state": "too few to say",
+     "parent": "in-treatment",
+     "tone": "dread",
+     "given": "t03"
+    },
+    {
+     "kind": "political",
+     "twist": "t03",
+     "state": "too few to say",
+     "parent": "succession",
+     "tone": "wonder",
+     "given": "t04"
+    },
+    {
+     "kind": "fantasy",
+     "twist": "t04",
+     "state": "too few to say",
+     "parent": "true-blood",
+     "tone": "amusement",
+     "given": "t01"
+    }
+   ]
+  },
+  "nothing-2": {
+   "arm": "nothing",
+   "run": 2,
+   "prompt": "prompts/nothing-2.md",
+   "cells": null
+  },
+  "other-tone-1": {
+   "arm": "other_tone",
+   "run": 1,
+   "prompt": "prompts/other-tone-1.md",
+   "cells": [
+    {
+     "kind": "comedy",
+     "twist": "t10",
+     "state": "empty",
+     "parent": "girls",
+     "tone": "dread",
+     "given": "t10"
+    },
+    {
+     "kind": "crime",
+     "twist": "t04",
+     "state": "empty",
+     "parent": "boardwalk-empire",
+     "tone": "amusement",
+     "given": "t04"
+    },
+    {
+     "kind": "science fiction",
+     "twist": "t06",
+     "state": "too few to say",
+     "parent": "for-all-mankind",
+     "tone": "dread",
+     "given": "t06"
+    },
+    {
+     "kind": "period",
+     "twist": "t02",
+     "state": "too few to say",
+     "parent": "the-gilded-age",
+     "tone": "dread",
+     "given": "t02"
+    },
+    {
+     "kind": "thriller",
+     "twist": "t03",
+     "state": "too few to say",
+     "parent": "slow-horses",
+     "tone": "amusement",
+     "given": "t03"
+    },
+    {
+     "kind": "political",
+     "twist": "t05",
+     "state": "too few to say",
+     "parent": "veep",
+     "tone": "dread",
+     "given": "t05"
+    },
+    {
+     "kind": "horror",
+     "twist": "t01",
+     "state": "too few to say",
+     "parent": "servant",
+     "tone": "dread",
+     "given": "t01"
+    },
+    {
+     "kind": "drama",
+     "twist": "t12",
+     "state": "too few to say",
+     "parent": "big-love",
+     "tone": "amusement",
+     "given": "t12"
+    },
+    {
+     "kind": "fantasy",
+     "twist": "t08",
+     "state": "too few to say",
+     "parent": "game-of-thrones",
+     "tone": "dread",
+     "given": "t08"
+    },
+    {
+     "kind": "crime",
+     "twist": "t09",
+     "state": "too few to say",
+     "parent": "barry",
+     "tone": "dread",
+     "given": "t09"
+    },
+    {
+     "kind": "science fiction",
+     "twist": "t07",
+     "state": "too few to say",
+     "parent": "westworld",
+     "tone": "amusement",
+     "given": "t07"
+    },
+    {
+     "kind": "period",
+     "twist": "t11",
+     "state": "too few to say",
+     "parent": "dickinson",
+     "tone": "dread",
+     "given": "t11"
+    },
+    {
+     "kind": "thriller",
+     "twist": "t13",
+     "state": "too few to say",
+     "parent": "industry",
+     "tone": "dread",
+     "given": "t13"
+    },
+    {
+     "kind": "drama",
+     "twist": "t02",
+     "state": "too few to say",
+     "parent": "in-treatment",
+     "tone": "amusement",
+     "given": "t02"
+    },
+    {
+     "kind": "political",
+     "twist": "t03",
+     "state": "too few to say",
+     "parent": "succession",
+     "tone": "dread",
+     "given": "t03"
+    },
+    {
+     "kind": "fantasy",
+     "twist": "t04",
+     "state": "too few to say",
+     "parent": "true-blood",
+     "tone": "dread",
+     "given": "t04"
+    }
+   ]
+  },
+  "fill-1": {
+   "arm": "cell",
+   "run": 1,
+   "prompt": "prompts/fill-1.md",
+   "cells": [
+    {
+     "kind": "horror",
+     "twist": "t06",
+     "state": "too few to say",
+     "parent": "true-detective",
+     "tone": "dread",
+     "given": "t06"
+    },
+    {
+     "kind": "crime",
+     "twist": "t11",
+     "state": "too few to say",
+     "parent": "the-righteous-gemstones",
+     "tone": "wonder",
+     "given": "t11"
+    },
+    {
+     "kind": "period",
+     "twist": "t01",
+     "state": "too few to say",
+     "parent": "the-deuce",
+     "tone": "amusement",
+     "given": "t01"
+    },
+    {
+     "kind": "thriller",
+     "twist": "t07",
+     "state": "too few to say",
+     "parent": "tehran",
+     "tone": "dread",
+     "given": "t07"
+    },
+    {
+     "kind": "political",
+     "twist": "t09",
+     "state": "too few to say",
+     "parent": "careme",
+     "tone": "wonder",
+     "given": "t09"
+    },
+    {
+     "kind": "fantasy",
+     "twist": "t05",
+     "state": "too few to say",
+     "parent": "close-enough",
+     "tone": "amusement",
+     "given": "t05"
+    },
+    {
+     "kind": "horror",
+     "twist": "t08",
+     "state": "too few to say",
+     "parent": "pretty-little-liars",
+     "tone": "dread",
+     "given": "t08"
+    },
+    {
+     "kind": "drama",
+     "twist": "t13",
+     "state": "too few to say",
+     "parent": "treme",
+     "tone": "wonder",
+     "given": "t13"
+    },
+    {
+     "kind": "science fiction",
+     "twist": "t04",
+     "state": "too few to say",
+     "parent": "foundation",
+     "tone": "amusement",
+     "given": "t04"
+    },
+    {
+     "kind": "crime",
+     "twist": "t12",
+     "state": "too few to say",
+     "parent": "euphoria",
+     "tone": "dread",
+     "given": "t12"
+    },
+    {
+     "kind": "thriller",
+     "twist": "t10",
+     "state": "too few to say",
+     "parent": "adventure-time-fionna-and-cake",
+     "tone": "wonder",
+     "given": "t10"
+    },
+    {
+     "kind": "science fiction",
+     "twist": "t11",
+     "state": "too few to say",
+     "parent": "invasion",
+     "tone": "amusement",
+     "given": "t11"
+    },
+    {
+     "kind": "political",
+     "twist": "t02",
+     "state": "too few to say",
+     "parent": "suspicion",
+     "tone": "dread",
+     "given": "t02"
+    },
+    {
+     "kind": "period",
+     "twist": "t08",
+     "state": "too few to say",
+     "parent": "gentleman-jack",
+     "tone": "wonder",
+     "given": "t08"
+    },
+    {
+     "kind": "fantasy",
+     "twist": "t06",
+     "state": "too few to say",
+     "parent": "his-dark-materials",
+     "tone": "amusement",
+     "given": "t06"
+    },
+    {
+     "kind": "horror",
+     "twist": "t09",
+     "state": "too few to say",
+     "parent": "velma",
+     "tone": "dread",
+     "given": "t09"
+    }
+   ]
+  }
+ }
+}

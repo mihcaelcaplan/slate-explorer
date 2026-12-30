@@ -1,0 +1,215 @@
+{
+  "id": "criminal-minds",
+  "title": "Criminal Minds",
+  "network": "paramount-plus",
+  "networks": [
+    "CBS"
+  ],
+  "elsewhere_first": true,
+  "first_release": "2005-09-22",
+  "last_release": "2020-02-19",
+  "running": false,
+  "seasons": 19,
+  "episodes": 364,
+  "genres": [
+    "Police procedural",
+    "Thriller",
+    "Crime drama",
+    "Mystery",
+    "Detective"
+  ],
+  "format": "American police procedural crime drama television series",
+  "short_description": "2005 American police procedural drama television series",
+  "country": [
+    "United States"
+  ],
+  "language": [
+    "English"
+  ],
+  "childrens": false,
+  "animated": false,
+  "non_english": false,
+  "wikipedia_url": "https://en.wikipedia.org/wiki/Criminal_Minds",
+  "premise_text": "The series follows a group of criminal profilers who work for the FBI as members of its Behavioral Analysis Unit (BAU) using behavioral analysis and profiling to help investigate crimes and find the suspect known as the unsub (unknown subject).\n\nThe team is supervised by Unit Chief Aaron Hotchner, and later Emily Prentiss. The team included Jason Gideon, the founder of the BAU, who was known as the best profiler in the Bureau; Derek Morgan, an ex-Chicago Police officer who is an expert on obsessional crimes; Spencer Reid, an expert on geographic profiling; Jennifer Jareau (JJ), the team's communications liaison, who later becomes a profiler; Elle Greenaway, an expert on sex crimes; David Rossi, one of the original BAU agents who is also an expert in criminal profiling; Ashley Seaver, a rookie FBI agent; Alex Blake, a linguistics specialist helping with nuances in communication; Kate Callahan, a seasoned undercover agent; Tara Lewis, a forensic psychologist; Luke Alvez, an expert fugitive tracker who becomes a profiler on the team; Stephen Walker, an expert on counterintelligence; and Matt Simmons, an expert profiler who joins the team from the FBI International Response Team.",
+  "premise_from": "section: premise",
+  "premise_words": 190,
+  "opening_text": "Criminal Minds is an American police procedural crime drama television series created by Jeff Davis\nIt follows a group of criminal profilers who work for the FBI as members of its Behavioral Analysis Unit (BAU).",
+  "opening_parts": [
+    {
+      "source": "lead",
+      "words": 15,
+      "cut": true
+    },
+    {
+      "source": "lead",
+      "words": 20,
+      "cut": false
+    }
+  ],
+  "opening_words": 35,
+  "opening_about": true,
+  "opening_leaks": [],
+  "lineage": [],
+  "inspired_by_unsourced": [],
+  "related": [
+    {
+      "title": "Criminal Minds: Suspect Behavior",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Criminal_Minds:_Suspect_Behavior",
+      "target_description": "2011 American police procedural drama television series",
+      "note": null,
+      "field": "related",
+      "stated": "Criminal Minds: Suspect Behavior",
+      "pool_id": "cbs/criminal-minds-suspect-behavior"
+    },
+    {
+      "title": "Criminal Minds: Beyond Borders",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Criminal_Minds:_Beyond_Borders",
+      "target_description": "American police procedural television series",
+      "note": null,
+      "field": "related",
+      "stated": "Criminal Minds: Beyond Borders",
+      "pool_id": "cbs/criminal-minds-beyond-borders"
+    }
+  ],
+  "lineage_categories": [
+    "American television series revived after cancellation",
+    "Non-American television series based on American television series"
+  ],
+  "page": {
+    "title": "Criminal Minds",
+    "url": "https://en.wikipedia.org/w/index.php?oldid=1387201369",
+    "revid": 1387201369,
+    "revised": "2026-11-23T00:44:16Z",
+    "fetched": "2026-12-30",
+    "dump": "2026-12-01"
+  },
+  "licence": "CC BY-SA 4.0, by the contributors to the Wikipedia page listed",
+  "changes": "Markup, links and footnotes removed. Wording unchanged. Whole sentences, except where opening_parts says a sentence was cut short.",
+  "pool_overlap": [
+    "CBS"
+  ],
+  "evidence": {
+    "page": {
+      "tag": "fact",
+      "source": "https://en.wikipedia.org/w/index.php?oldid=1387201369",
+      "date": "2026-12-30",
+      "reason": "The source of every field tagged fact, unless it names another."
+    },
+    "title": {
+      "tag": "fact"
+    },
+    "wikipedia_url": {
+      "tag": "fact"
+    },
+    "networks": {
+      "tag": "fact"
+    },
+    "network": {
+      "tag": "fact",
+      "reason": "The infobox names CBS first; the page's categories file it as an original of this network. Kept because pool A does not hold it."
+    },
+    "seasons": {
+      "tag": "fact"
+    },
+    "episodes": {
+      "tag": "fact"
+    },
+    "genres": {
+      "tag": "fact"
+    },
+    "running": {
+      "tag": "fact"
+    },
+    "country": {
+      "tag": "fact"
+    },
+    "language": {
+      "tag": "fact"
+    },
+    "short_description": {
+      "tag": "fact"
+    },
+    "first_release": {
+      "tag": "fact"
+    },
+    "last_release": {
+      "tag": "fact"
+    },
+    "format": {
+      "tag": "fact",
+      "reason": "The words after 'is a' or 'was a' in the first sentence of the lead."
+    },
+    "childrens": {
+      "tag": "calculated",
+      "method": "A word in the page's own Wikipedia categories, genres, format or channel."
+    },
+    "animated": {
+      "tag": "calculated",
+      "method": "A word in the page's own Wikipedia categories, genres, format or channel."
+    },
+    "elsewhere_first": {
+      "tag": "calculated",
+      "method": "True when the infobox lists a network outside this pool before ours: a co-production, or a show that moved here."
+    },
+    "non_english": {
+      "tag": "calculated",
+      "method": "True when the infobox names languages and English is not one of them."
+    },
+    "premise_text": {
+      "tag": "fact"
+    },
+    "opening_text": {
+      "tag": "fact",
+      "reason": "Copied from the page; which sentences, and where the first is cut, is decided by the word rules in scripts/pool/b/parse.py."
+    },
+    "premise_from": {
+      "tag": "calculated",
+      "method": "Recorded by scripts/pool/b while copying the text."
+    },
+    "premise_words": {
+      "tag": "calculated",
+      "method": "Recorded by scripts/pool/b while copying the text."
+    },
+    "opening_parts": {
+      "tag": "calculated",
+      "method": "Recorded by scripts/pool/b while copying the text."
+    },
+    "opening_words": {
+      "tag": "calculated",
+      "method": "Recorded by scripts/pool/b while copying the text."
+    },
+    "opening_about": {
+      "tag": "calculated",
+      "method": "Recorded by scripts/pool/b while copying the text."
+    },
+    "opening_leaks": {
+      "tag": "calculated",
+      "method": "Recorded by scripts/pool/b while copying the text."
+    },
+    "lineage": {
+      "tag": "fact",
+      "reason": "Only links the infobox or lead states, or a footnoted 'inspired by' further down; each entry carries the words that state it."
+    },
+    "inspired_by_unsourced": {
+      "tag": "fact",
+      "reason": "The lead says 'inspired by' without a footnote, so it is kept out of lineage."
+    },
+    "related": {
+      "tag": "fact",
+      "reason": "Infobox 'related' and 'followed by': Wikipedia gives no direction, so these are not parents."
+    },
+    "lineage_categories": {
+      "tag": "fact",
+      "reason": "The page's own categories about where the show came from."
+    },
+    "pool_overlap": {
+      "tag": "calculated",
+      "method": "US networks in the infobox, which pool A covers."
+    },
+    "parent_named_in": {
+      "tag": "calculated",
+      "method": "A title from lineage appears in that text. Mask it before testing a parent finder."
+    }
+  },
+  "parent_named_in": []
+}

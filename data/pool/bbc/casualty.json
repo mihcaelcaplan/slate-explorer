@@ -1,0 +1,219 @@
+{
+  "id": "casualty",
+  "title": "Casualty",
+  "network": "bbc",
+  "networks": [
+    "BBC One",
+    "BBC iPlayer"
+  ],
+  "elsewhere_first": false,
+  "first_release": "1986-09-06",
+  "last_release": null,
+  "running": true,
+  "seasons": 40,
+  "episodes": 1403,
+  "genres": [
+    "Medical drama"
+  ],
+  "format": "British medical drama series",
+  "short_description": "British medical drama series (since 1986)",
+  "country": [
+    "United Kingdom"
+  ],
+  "language": [
+    "English"
+  ],
+  "childrens": false,
+  "animated": false,
+  "non_english": false,
+  "wikipedia_url": "https://en.wikipedia.org/wiki/Casualty_(TV_series)",
+  "premise_text": "Casualty and Holby City are both set in the fictional Holby City Hospital, located in the fictional county of Wyvern in the southwest of England. From the show's inception until Series 26, episode 16, exterior shots of the city were filmed in Bristol, featuring iconic landmarks such as the floating harbour and Clifton Suspension Bridge.\n\nOn 20 May 2025, the BBC released a tender notice, inviting production companies to bid for the opportunity to produce the next three series of Casualty. It was confirmed on 17 December 2025 that the contract had been awarded to BBC Studios, who will continue to produce the next three series. It was then confirmed that the setting will move to a new fictional hospital based in Wales to reflect the Welsh NHS, as well as to align the setting with the production location. The changes are expected to take place in 2027.",
+  "premise_from": "section: setting",
+  "premise_words": 148,
+  "opening_text": "Casualty (stylised as CASUALY since 1997) is a British medical drama series\nThe show is set in the fictional Holby City Hospital, focusing on the staff and patients in the Emergency department.",
+  "opening_parts": [
+    {
+      "source": "lead",
+      "words": 12,
+      "cut": true
+    },
+    {
+      "source": "lead",
+      "words": 20,
+      "cut": false
+    }
+  ],
+  "opening_words": 32,
+  "opening_about": true,
+  "opening_leaks": [],
+  "lineage": [],
+  "inspired_by_unsourced": [],
+  "related": [
+    {
+      "title": "Holby City",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Holby_City",
+      "target_description": "British medical drama television series (1999–2022)",
+      "note": null,
+      "field": "related",
+      "stated": "Holby City",
+      "pool_id": "bbc/holby-city"
+    },
+    {
+      "title": "HolbyBlue",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/HolbyBlue",
+      "target_description": "British police procedural drama series",
+      "note": null,
+      "field": "related",
+      "stated": "HolbyBlue",
+      "pool_id": "bbc/holbyblue"
+    },
+    {
+      "title": "Casualty 1900s",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Casualty_1900s",
+      "target_description": "British hospital drama spin-off miniseries",
+      "note": null,
+      "field": "related",
+      "stated": "Casualty 1900s",
+      "pool_id": "bbc/casualty-1900s"
+    },
+    {
+      "title": "Casualty@Holby City",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Casualty@Holby_City",
+      "target_description": "British television series",
+      "note": null,
+      "field": "related",
+      "stated": "Casualty@Holby City",
+      "pool_id": "bbc/casualty-holby-city"
+    }
+  ],
+  "lineage_categories": [],
+  "page": {
+    "title": "Casualty (TV series)",
+    "url": "https://en.wikipedia.org/w/index.php?oldid=1387500040",
+    "revid": 1387500040,
+    "revised": "2026-11-24T06:07:18Z",
+    "fetched": "2026-12-30",
+    "dump": "2026-12-01"
+  },
+  "licence": "CC BY-SA 4.0, by the contributors to the Wikipedia page listed",
+  "changes": "Markup, links and footnotes removed. Wording unchanged. Whole sentences, except where opening_parts says a sentence was cut short.",
+  "evidence": {
+    "page": {
+      "tag": "fact",
+      "source": "https://en.wikipedia.org/w/index.php?oldid=1387500040",
+      "date": "2026-12-30",
+      "reason": "The source of every field tagged fact, unless it names another."
+    },
+    "title": {
+      "tag": "fact"
+    },
+    "wikipedia_url": {
+      "tag": "fact"
+    },
+    "networks": {
+      "tag": "fact"
+    },
+    "network": {
+      "tag": "fact"
+    },
+    "seasons": {
+      "tag": "fact"
+    },
+    "episodes": {
+      "tag": "fact"
+    },
+    "genres": {
+      "tag": "fact"
+    },
+    "running": {
+      "tag": "fact"
+    },
+    "country": {
+      "tag": "fact"
+    },
+    "language": {
+      "tag": "fact"
+    },
+    "short_description": {
+      "tag": "fact"
+    },
+    "first_release": {
+      "tag": "fact"
+    },
+    "last_release": {
+      "tag": "fact"
+    },
+    "format": {
+      "tag": "fact",
+      "reason": "The words after 'is a' or 'was a' in the first sentence of the lead."
+    },
+    "childrens": {
+      "tag": "calculated",
+      "method": "A word in the page's own Wikipedia categories, genres, format or channel."
+    },
+    "animated": {
+      "tag": "calculated",
+      "method": "A word in the page's own Wikipedia categories, genres, format or channel."
+    },
+    "elsewhere_first": {
+      "tag": "calculated",
+      "method": "True when the infobox lists a network outside this pool before ours: a co-production, or a show that moved here."
+    },
+    "non_english": {
+      "tag": "calculated",
+      "method": "True when the infobox names languages and English is not one of them."
+    },
+    "premise_text": {
+      "tag": "fact"
+    },
+    "opening_text": {
+      "tag": "fact",
+      "reason": "Copied from the page; which sentences, and where the first is cut, is decided by the word rules in scripts/pool/b/parse.py."
+    },
+    "premise_from": {
+      "tag": "calculated",
+      "method": "Recorded by scripts/pool/b while copying the text."
+    },
+    "premise_words": {
+      "tag": "calculated",
+      "method": "Recorded by scripts/pool/b while copying the text."
+    },
+    "opening_parts": {
+      "tag": "calculated",
+      "method": "Recorded by scripts/pool/b while copying the text."
+    },
+    "opening_words": {
+      "tag": "calculated",
+      "method": "Recorded by scripts/pool/b while copying the text."
+    },
+    "opening_about": {
+      "tag": "calculated",
+      "method": "Recorded by scripts/pool/b while copying the text."
+    },
+    "opening_leaks": {
+      "tag": "calculated",
+      "method": "Recorded by scripts/pool/b while copying the text."
+    },
+    "lineage": {
+      "tag": "fact",
+      "reason": "Only links the infobox or lead states, or a footnoted 'inspired by' further down; each entry carries the words that state it."
+    },
+    "inspired_by_unsourced": {
+      "tag": "fact",
+      "reason": "The lead says 'inspired by' without a footnote, so it is kept out of lineage."
+    },
+    "related": {
+      "tag": "fact",
+      "reason": "Infobox 'related' and 'followed by': Wikipedia gives no direction, so these are not parents."
+    },
+    "lineage_categories": {
+      "tag": "fact",
+      "reason": "The page's own categories about where the show came from."
+    },
+    "parent_named_in": {
+      "tag": "calculated",
+      "method": "A title from lineage appears in that text. Mask it before testing a parent finder."
+    }
+  },
+  "parent_named_in": []
+}

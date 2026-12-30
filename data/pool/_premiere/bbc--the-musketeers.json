@@ -1,0 +1,59 @@
+{
+  "id": "bbc--the-musketeers",
+  "wikipedia_url": "https://en.wikipedia.org/wiki/The_Musketeers",
+  "pool_id": "bbc/the-musketeers",
+  "first_release": "2014-01-19",
+  "seasons": 3,
+  "page_then": "article",
+  "as_of_premiere": true,
+  "revision": {
+    "revid": 591137996,
+    "date": "2014-01-17T16:14:51Z",
+    "when": "before",
+    "url": "https://en.wikipedia.org/w/index.php?oldid=591137996"
+  },
+  "premise_text": "Set in 17th century Paris, D'Artagan (Pasqualino), Athos (Burke), Aramis (Cabrera) and Porthos (Charles) fight for what is just and are heroes in the truest and most abiding sense – men we can trust and believe in to do the right thing regardless of personal risk.",
+  "premise_from": "section: plot",
+  "premise_words": 46,
+  "opening_text": "The Musketeers is a BBC television drama series based on The Three Musketeers and co-produced by BBC One and BBC America.\nSet in 17th century Paris, D'Artagan (Pasqualino), Athos (Burke), Aramis (Cabrera) and Porthos (Charles) fight for what is just and are heroes in the truest and most abiding sense – men we can trust and believe in to do the right thing regardless of personal risk.",
+  "opening_parts": [
+    {
+      "source": "lead",
+      "words": 21,
+      "cut": false
+    },
+    {
+      "source": "section: plot",
+      "words": 46,
+      "cut": false
+    }
+  ],
+  "opening_words": 67,
+  "opening_leaks": [],
+  "page_words": 282,
+  "licence": "CC BY-SA 4.0, by the contributors to the Wikipedia page listed",
+  "changes": "Markup, links and footnotes removed. Wording unchanged. Whole sentences, except where opening_parts says a sentence was cut short.",
+  "evidence": {
+    "page": {
+      "tag": "fact",
+      "source": "https://en.wikipedia.org/w/index.php?oldid=591137996",
+      "date": "2026-12-30",
+      "reason": "The text as it stood at that revision."
+    },
+    "opening_text": {
+      "tag": "fact"
+    },
+    "premise_text": {
+      "tag": "fact"
+    },
+    "seasons": {
+      "tag": "fact",
+      "source": "https://en.wikipedia.org/wiki/The_Musketeers",
+      "reason": "From the pool record, as the page stands in December 2026."
+    },
+    "page_then": {
+      "tag": "calculated",
+      "method": "From the page's revision history. A page created later, or moved over from a draft, reads as 'no page yet'."
+    }
+  }
+}

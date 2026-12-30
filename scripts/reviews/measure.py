@@ -5,7 +5,7 @@ data/reviews/pulled.json         every address tried and why it was not read or 
 data/reviews/vectors.npz         one vector per passage (names masked), no text
 data/reviews/findings.json       does anything appear across shows?
 """
-import collections, hashlib, html, json, os, re, sys, time
+import collections, glob, hashlib, html, json, os, re, sys, time
 os.environ.setdefault("OMP_NUM_THREADS", "1")
 import numpy as np
 import find as F, sort as Z, text
@@ -23,6 +23,7 @@ BAD = ["This is terrible.", "It is awful and a complete failure.", "A dull, weak
 FEEL = {"warmth": "It is warm, kind and affectionate.", "amusement": "It is funny and makes you laugh.", "wonder": "It is full of awe and wonder.", "hope": "It is hopeful and uplifting.",
         "longing": "It is full of longing and yearning.", "grief": "It is about grief and loss, and very sad.", "shame": "It is embarrassing and humiliating to watch, full of shame.",
         "anger": "It is angry and makes you furious at injustice.", "dread": "It is eerie, ominous and full of dread.", "tension": "It is tense, gripping and suspenseful."}
+CORE = {os.path.basename(f)[:-5] for f in glob.glob(os.path.join(F.ROOT, "data/shows/*.json"))}
 sha = lambda t: hashlib.sha256(t.encode()).hexdigest()
 
 
@@ -81,10 +82,10 @@ def main():
                              shares={k: round(sum(topic[i] == t for i in ii) / n, 2) for t, k in dict(S="story", P="performance", E="experience", C="craft", B="background", V="verdict").items()},
                              judging=round(float(np.mean([judges[i] for i in ii])), 2), performers=sorted(named),
                              evidence={"date": {"tag": "fact", "source": r["url"], "reason": f"Publication date from {r['date_from']}, checked against the premiere."}, "shares": how, "judging": how, "performers": how}))
-        singled = [dict(name=k, reviews=len(v["reviews"]), judged_in=len(v["judged"]), words=[w for w, c in v["words"].most_common(6)]) for k, v in sorted(people.items(), key=lambda kv: -len(kv[1]["reviews"])) if len(v["reviews"]) > 1 or v["words"]]
+        singled = [dict(name=k, reviews=len(v["reviews"]), judged_in=len(v["judged"]), words=[w for w, c in sorted(v["words"].items(), key=lambda kv: (-kv[1], kv[0]))[:6]]) for k, v in sorted(people.items(), key=lambda kv: (-len(kv[1]["reviews"]), kv[0])) if len(v["reviews"]) > 1 or v["words"]]
         prem = json.load(open(os.path.join(F.CACHE, "found.json")))[sid]["premiere"]
         json.dump(dict(show=sid, premiere=prem, reviews=sorted(rows, key=lambda r: r["date"]), performers=singled,
-                       evidence={"premiere": {"tag": "fact", "source": json.load(open(os.path.join(F.ROOT, f"data/shows/{sid}.json")))["evidence"]["title"]["source"]},
+                       in_the_24=sid in CORE, evidence={"premiere": {"tag": "fact", "source": json.load(open(os.path.join(F.ROOT, f"data/shows/{sid}.json")))["evidence"]["title"]["source"]} if sid in CORE else {"tag": "fact", "source": min((r for r in rows), key=lambda r: abs(r["days_from_premiere"]))["url"], "reason": "Date from scripts/reviews/extra.json, held against the dates of the reviews; not yet checked on Wikipedia."},
                                  "performers": {**how, "reason": "How many reviews discuss a performer, in how many of them with a judgement, and which words from a fixed list stand in sentences about that performer alone. The words are not always praise."}}),
                   open(os.path.join(OUT, "shows", sid + ".json"), "w"), indent=2, ensure_ascii=False)
     pulled = [dict(show=r["show"], url=r["url"], outlet=r["outlet"], counts=not r["why"], why=r["why"]) for r in every] + \
@@ -94,6 +95,8 @@ def main():
     # ---- the unsupervised step: panel outlets only, so no show has more than eight reviews ----
     panel = {r["id"] for r in R if r["outlet"] in PANEL}
     keep = [t in "ECP" and s["review"] in panel for t, s in zip(topic, S)]; P = passages(S, keep)
+    json.dump([(p[0]["show"], p[0]["outlet"], " ".join(x["text"] for x in p)) for p in P], open(os.path.join(F.CACHE, "passages_all.json"), "w"), ensure_ascii=False)
+    P = [p for p in P if p[0]["show"] in CORE]             # the findings stay on the 24 shows that have hand scores
     masked = dict(zip([s["id"] for s in S], M)); shows = np.array([p[0]["show"] for p in P]); rev = np.array([p[0]["review"] for p in P]); outlet = np.array([p[0]["outlet"] for p in P])
     world = {s: json.load(open(os.path.join(F.ROOT, f"data/shows/{s}.json"))).get("world") or s for s in set(shows)}; worlds = np.array([world[s] for s in shows])
     names = [" ".join(" ".join(masked[x["id"]] for x in p).split()[:200]) for p in P]; own = mask.own_words(names, worlds); words = mask.mask_words(names, own)

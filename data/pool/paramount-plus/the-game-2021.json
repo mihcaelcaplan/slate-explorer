@@ -1,0 +1,217 @@
+{
+  "id": "the-game-2021",
+  "title": "The Game",
+  "network": "paramount-plus",
+  "networks": [
+    "Paramount+"
+  ],
+  "elsewhere_first": false,
+  "first_release": "2021-11-11",
+  "last_release": "2023-02-09",
+  "running": false,
+  "seasons": 2,
+  "episodes": 20,
+  "genres": [
+    "Comedy drama",
+    "Sports drama"
+  ],
+  "format": "American comedy drama television series",
+  "short_description": "American comedy drama created by Mara Brock Akil",
+  "country": [
+    "United States"
+  ],
+  "language": [
+    "English"
+  ],
+  "childrens": false,
+  "animated": false,
+  "non_english": false,
+  "wikipedia_url": "https://en.wikipedia.org/wiki/The_Game_(2021_TV_series)",
+  "premise_text": "The series relocates from San Diego to Las Vegas and sees new players offer a modern-day examination of Black culture through the prism of American pro football. The team tackles issues like racism, sexism, classism and more as they fight for fame, fortune, respect and love – all while trying to maintain their souls as they each play The Game.",
+  "premise_from": "section: premise",
+  "premise_words": 60,
+  "opening_text": "The Game is an American comedy drama television series created by Mara Brock Akil.\nThe series relocates from San Diego to Las Vegas and sees new players offer a modern-day examination of Black culture through the prism of American pro football.\nThe team tackles issues like racism, sexism, classism and more as they fight for fame, fortune, respect and love – all while trying to maintain their souls as they each play The Game.",
+  "opening_parts": [
+    {
+      "source": "lead",
+      "words": 14,
+      "cut": false
+    },
+    {
+      "source": "section: premise",
+      "words": 27,
+      "cut": false
+    },
+    {
+      "source": "section: premise",
+      "words": 33,
+      "cut": false
+    }
+  ],
+  "opening_words": 74,
+  "opening_about": true,
+  "opening_leaks": [],
+  "lineage": [
+    {
+      "kind": "based_on",
+      "title": "The Game",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/The_Game_(2006_TV_series)",
+      "by": null,
+      "target_type": null,
+      "target_description": "American comedy-drama television series",
+      "title_from": null,
+      "stated": "based on her 2006–2015 series of the same name",
+      "sentence": "It premiered on Paramount+ on November 11, 2021, as a revival and sequel series based on her 2006–2015 series of the same name which aired on The CW and then BET.",
+      "where": [
+        "lead"
+      ],
+      "sourced": true,
+      "pool_id": "_targets/the-game-2006",
+      "target_is_show": true
+    }
+  ],
+  "inspired_by_unsourced": [],
+  "related": [
+    {
+      "title": "The Game",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/The_Game_(2006_TV_series)",
+      "target_description": "American comedy-drama television series",
+      "note": "2006",
+      "field": "related",
+      "stated": "The Game (2006)",
+      "pool_id": null
+    }
+  ],
+  "lineage_categories": [
+    "American sequel television series"
+  ],
+  "page": {
+    "title": "The Game (2021 TV series)",
+    "url": "https://en.wikipedia.org/w/index.php?oldid=1387213607",
+    "revid": 1387213607,
+    "revised": "2026-11-23T01:33:19Z",
+    "fetched": "2026-12-30",
+    "dump": "2026-12-01"
+  },
+  "licence": "CC BY-SA 4.0, by the contributors to the Wikipedia page listed",
+  "changes": "Markup, links and footnotes removed. Wording unchanged. Whole sentences, except where opening_parts says a sentence was cut short.",
+  "evidence": {
+    "page": {
+      "tag": "fact",
+      "source": "https://en.wikipedia.org/w/index.php?oldid=1387213607",
+      "date": "2026-12-30",
+      "reason": "The source of every field tagged fact, unless it names another."
+    },
+    "title": {
+      "tag": "fact"
+    },
+    "wikipedia_url": {
+      "tag": "fact"
+    },
+    "networks": {
+      "tag": "fact"
+    },
+    "network": {
+      "tag": "fact"
+    },
+    "seasons": {
+      "tag": "fact"
+    },
+    "episodes": {
+      "tag": "fact"
+    },
+    "genres": {
+      "tag": "fact"
+    },
+    "running": {
+      "tag": "fact"
+    },
+    "country": {
+      "tag": "fact"
+    },
+    "language": {
+      "tag": "fact"
+    },
+    "short_description": {
+      "tag": "fact"
+    },
+    "first_release": {
+      "tag": "fact"
+    },
+    "last_release": {
+      "tag": "fact"
+    },
+    "format": {
+      "tag": "fact",
+      "reason": "The words after 'is a' or 'was a' in the first sentence of the lead."
+    },
+    "childrens": {
+      "tag": "calculated",
+      "method": "A word in the page's own Wikipedia categories, genres, format or channel."
+    },
+    "animated": {
+      "tag": "calculated",
+      "method": "A word in the page's own Wikipedia categories, genres, format or channel."
+    },
+    "elsewhere_first": {
+      "tag": "calculated",
+      "method": "True when the infobox lists a network outside this pool before ours: a co-production, or a show that moved here."
+    },
+    "non_english": {
+      "tag": "calculated",
+      "method": "True when the infobox names languages and English is not one of them."
+    },
+    "premise_text": {
+      "tag": "fact"
+    },
+    "opening_text": {
+      "tag": "fact",
+      "reason": "Copied from the page; which sentences, and where the first is cut, is decided by the word rules in scripts/pool/b/parse.py."
+    },
+    "premise_from": {
+      "tag": "calculated",
+      "method": "Recorded by scripts/pool/b while copying the text."
+    },
+    "premise_words": {
+      "tag": "calculated",
+      "method": "Recorded by scripts/pool/b while copying the text."
+    },
+    "opening_parts": {
+      "tag": "calculated",
+      "method": "Recorded by scripts/pool/b while copying the text."
+    },
+    "opening_words": {
+      "tag": "calculated",
+      "method": "Recorded by scripts/pool/b while copying the text."
+    },
+    "opening_about": {
+      "tag": "calculated",
+      "method": "Recorded by scripts/pool/b while copying the text."
+    },
+    "opening_leaks": {
+      "tag": "calculated",
+      "method": "Recorded by scripts/pool/b while copying the text."
+    },
+    "lineage": {
+      "tag": "fact",
+      "reason": "Only links the infobox or lead states, or a footnoted 'inspired by' further down; each entry carries the words that state it."
+    },
+    "inspired_by_unsourced": {
+      "tag": "fact",
+      "reason": "The lead says 'inspired by' without a footnote, so it is kept out of lineage."
+    },
+    "related": {
+      "tag": "fact",
+      "reason": "Infobox 'related' and 'followed by': Wikipedia gives no direction, so these are not parents."
+    },
+    "lineage_categories": {
+      "tag": "fact",
+      "reason": "The page's own categories about where the show came from."
+    },
+    "parent_named_in": {
+      "tag": "calculated",
+      "method": "A title from lineage appears in that text. Mask it before testing a parent finder."
+    }
+  },
+  "parent_named_in": []
+}

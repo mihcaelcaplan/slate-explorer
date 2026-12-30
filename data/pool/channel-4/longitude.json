@@ -1,0 +1,206 @@
+{
+  "id": "longitude",
+  "title": "Longitude",
+  "network": "channel-4",
+  "networks": [
+    "Channel 4"
+  ],
+  "elsewhere_first": false,
+  "first_release": "2000-01-02",
+  "last_release": "2000-01-03",
+  "running": false,
+  "seasons": null,
+  "episodes": 2,
+  "genres": [
+    "Period drama"
+  ],
+  "format": "2000 TV drama",
+  "short_description": "2000 British docudrama miniseries",
+  "country": [
+    "United Kingdom"
+  ],
+  "language": [],
+  "childrens": false,
+  "animated": false,
+  "non_english": false,
+  "wikipedia_url": "https://en.wikipedia.org/wiki/Longitude_(TV_series)",
+  "premise_text": "Longitude presents the story of Harrison's efforts to develop the marine chronometer and thereby win the Longitude prize in the 18th century. This is interwoven with the story of Gould, a retired naval officer, who is restoring Harrison's four chronometers and popularises his achievements in the early twentieth century.",
+  "premise_from": "section: plot",
+  "premise_words": 49,
+  "opening_text": "Longitude is a 2000 TV drama produced by Granada Television and the A&E Network for Channel 4\nLongitude presents the story of Harrison's efforts to develop the marine chronometer and thereby win the Longitude prize in the 18th century.\nThis is interwoven with the story of Gould, a retired naval officer, who is restoring Harrison's four chronometers and popularises his achievements in the early twentieth century.",
+  "opening_parts": [
+    {
+      "source": "lead",
+      "words": 17,
+      "cut": true
+    },
+    {
+      "source": "section: plot",
+      "words": 22,
+      "cut": false
+    },
+    {
+      "source": "section: plot",
+      "words": 27,
+      "cut": false
+    }
+  ],
+  "opening_words": 66,
+  "opening_about": true,
+  "opening_leaks": [],
+  "lineage": [
+    {
+      "kind": "based_on",
+      "title": "Longitude",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Longitude_(book)",
+      "by": [
+        "Dava Sobel"
+      ],
+      "target_type": null,
+      "target_description": "1995 popular science book",
+      "title_from": null,
+      "stated": "Longitude by Dava Sobel",
+      "sentence": "Longitude is a 2000 TV drama produced by Granada Television and the A&E Network for Channel 4, first broadcast between 2 and 3 January 2000 in the UK on Channel 4 and the US on A&E. It is a dramatisation of the 1995 book of the same title by Dava Sobel.",
+      "where": [
+        "infobox",
+        "lead"
+      ],
+      "sourced": false,
+      "pool_id": null,
+      "target_is_show": false
+    }
+  ],
+  "inspired_by_unsourced": [],
+  "related": [],
+  "lineage_categories": [],
+  "page": {
+    "title": "Longitude (TV series)",
+    "url": "https://en.wikipedia.org/w/index.php?oldid=1387292461",
+    "revid": 1387292461,
+    "revised": "2026-11-23T08:41:48Z",
+    "fetched": "2026-12-30",
+    "dump": "2026-12-01"
+  },
+  "licence": "CC BY-SA 4.0, by the contributors to the Wikipedia page listed",
+  "changes": "Markup, links and footnotes removed. Wording unchanged. Whole sentences, except where opening_parts says a sentence was cut short.",
+  "evidence": {
+    "page": {
+      "tag": "fact",
+      "source": "https://en.wikipedia.org/w/index.php?oldid=1387292461",
+      "date": "2026-12-30",
+      "reason": "The source of every field tagged fact, unless it names another."
+    },
+    "title": {
+      "tag": "fact"
+    },
+    "wikipedia_url": {
+      "tag": "fact"
+    },
+    "networks": {
+      "tag": "fact"
+    },
+    "network": {
+      "tag": "fact"
+    },
+    "seasons": {
+      "tag": "fact",
+      "reason": "Not stated in the infobox."
+    },
+    "episodes": {
+      "tag": "fact"
+    },
+    "genres": {
+      "tag": "fact"
+    },
+    "running": {
+      "tag": "fact"
+    },
+    "country": {
+      "tag": "fact"
+    },
+    "language": {
+      "tag": "fact"
+    },
+    "short_description": {
+      "tag": "fact"
+    },
+    "first_release": {
+      "tag": "fact"
+    },
+    "last_release": {
+      "tag": "fact"
+    },
+    "format": {
+      "tag": "fact",
+      "reason": "The words after 'is a' or 'was a' in the first sentence of the lead."
+    },
+    "childrens": {
+      "tag": "calculated",
+      "method": "A word in the page's own Wikipedia categories, genres, format or channel."
+    },
+    "animated": {
+      "tag": "calculated",
+      "method": "A word in the page's own Wikipedia categories, genres, format or channel."
+    },
+    "elsewhere_first": {
+      "tag": "calculated",
+      "method": "True when the infobox lists a network outside this pool before ours: a co-production, or a show that moved here."
+    },
+    "non_english": {
+      "tag": "calculated",
+      "method": "True when the infobox names languages and English is not one of them."
+    },
+    "premise_text": {
+      "tag": "fact"
+    },
+    "opening_text": {
+      "tag": "fact",
+      "reason": "Copied from the page; which sentences, and where the first is cut, is decided by the word rules in scripts/pool/b/parse.py."
+    },
+    "premise_from": {
+      "tag": "calculated",
+      "method": "Recorded by scripts/pool/b while copying the text."
+    },
+    "premise_words": {
+      "tag": "calculated",
+      "method": "Recorded by scripts/pool/b while copying the text."
+    },
+    "opening_parts": {
+      "tag": "calculated",
+      "method": "Recorded by scripts/pool/b while copying the text."
+    },
+    "opening_words": {
+      "tag": "calculated",
+      "method": "Recorded by scripts/pool/b while copying the text."
+    },
+    "opening_about": {
+      "tag": "calculated",
+      "method": "Recorded by scripts/pool/b while copying the text."
+    },
+    "opening_leaks": {
+      "tag": "calculated",
+      "method": "Recorded by scripts/pool/b while copying the text."
+    },
+    "lineage": {
+      "tag": "fact",
+      "reason": "Only links the infobox or lead states, or a footnoted 'inspired by' further down; each entry carries the words that state it."
+    },
+    "inspired_by_unsourced": {
+      "tag": "fact",
+      "reason": "The lead says 'inspired by' without a footnote, so it is kept out of lineage."
+    },
+    "related": {
+      "tag": "fact",
+      "reason": "Infobox 'related' and 'followed by': Wikipedia gives no direction, so these are not parents."
+    },
+    "lineage_categories": {
+      "tag": "fact",
+      "reason": "The page's own categories about where the show came from."
+    },
+    "parent_named_in": {
+      "tag": "calculated",
+      "method": "A title from lineage appears in that text. Mask it before testing a parent finder."
+    }
+  },
+  "parent_named_in": []
+}

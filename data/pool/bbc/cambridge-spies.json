@@ -1,0 +1,207 @@
+{
+  "id": "cambridge-spies",
+  "title": "Cambridge Spies",
+  "network": "bbc",
+  "networks": [
+    "BBC Two"
+  ],
+  "elsewhere_first": false,
+  "first_release": "2003-05-09",
+  "last_release": "2003-05-30",
+  "running": false,
+  "seasons": null,
+  "episodes": 4,
+  "genres": [
+    "Historical drama"
+  ],
+  "format": "four-part British drama",
+  "short_description": "2003 British television drama series",
+  "country": [
+    "United Kingdom"
+  ],
+  "language": [
+    "English"
+  ],
+  "childrens": false,
+  "animated": false,
+  "non_english": false,
+  "wikipedia_url": "https://en.wikipedia.org/wiki/Cambridge_Spies",
+  "premise_text": "The series is set from 1934 to 1951 and follows the lives of the quartet of Cambridge Five Soviet spies, Guy Burgess, Kim Philby, Anthony Blunt and Donald Maclean, who whilst studying at the University of Cambridge are courted by Soviet agents and recruited into a world of covert intelligence and espionage. Fuelled by idealism, a passion for social justice, a talent for lying and a hatred for fascism, the four take personal risks to pass Britain's biggest secrets to Moscow. Across almost twenty years of spying and treachery, the four are bound by their beliefs, the secrets they know about one another, and the knowledge that they stand or fall together.",
+  "premise_from": "section: plot",
+  "premise_words": 112,
+  "opening_text": "Cambridge Spies is a four-part British drama written by Peter Moffat and directed by Tim Fywell\nThe series is set from 1934 to 1951 and follows the lives of the quartet of Cambridge Five Soviet spies, Guy Burgess, Kim Philby, Anthony Blunt and Donald Maclean, who whilst studying at the University of Cambridge are courted by Soviet agents and recruited into a world of covert intelligence and espionage.\nFuelled by idealism, a passion for social justice, a talent for lying and a hatred for fascism, the four take personal risks to pass Britain's biggest secrets to Moscow.",
+  "opening_parts": [
+    {
+      "source": "lead",
+      "words": 16,
+      "cut": true
+    },
+    {
+      "source": "section: plot",
+      "words": 52,
+      "cut": false
+    },
+    {
+      "source": "section: plot",
+      "words": 29,
+      "cut": false
+    }
+  ],
+  "opening_words": 97,
+  "opening_about": true,
+  "opening_leaks": [],
+  "lineage": [
+    {
+      "kind": "based_on",
+      "title": "Cambridge University",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/University_of_Cambridge",
+      "by": null,
+      "target_type": "true story",
+      "target_description": "Public collegiate university in England",
+      "title_from": null,
+      "stated": "based on the true story of four Cambridge University",
+      "sentence": "Cambridge Spies is a four-part British drama written by Peter Moffat and directed by Tim Fywell, that was first broadcast on BBC Two in May 2003 and is based on the true story of four Cambridge University students who are recruited in 1934 to spy for the Soviet Union.",
+      "where": [
+        "lead"
+      ],
+      "sourced": false,
+      "pool_id": null,
+      "target_is_show": false
+    }
+  ],
+  "inspired_by_unsourced": [],
+  "related": [],
+  "lineage_categories": [
+    "Television series based on actual events"
+  ],
+  "page": {
+    "title": "Cambridge Spies",
+    "url": "https://en.wikipedia.org/w/index.php?oldid=1387276852",
+    "revid": 1387276852,
+    "revised": "2026-11-23T07:13:38Z",
+    "fetched": "2026-12-30",
+    "dump": "2026-12-01"
+  },
+  "licence": "CC BY-SA 4.0, by the contributors to the Wikipedia page listed",
+  "changes": "Markup, links and footnotes removed. Wording unchanged. Whole sentences, except where opening_parts says a sentence was cut short.",
+  "evidence": {
+    "page": {
+      "tag": "fact",
+      "source": "https://en.wikipedia.org/w/index.php?oldid=1387276852",
+      "date": "2026-12-30",
+      "reason": "The source of every field tagged fact, unless it names another."
+    },
+    "title": {
+      "tag": "fact"
+    },
+    "wikipedia_url": {
+      "tag": "fact"
+    },
+    "networks": {
+      "tag": "fact"
+    },
+    "network": {
+      "tag": "fact"
+    },
+    "seasons": {
+      "tag": "fact",
+      "reason": "Not stated in the infobox."
+    },
+    "episodes": {
+      "tag": "fact"
+    },
+    "genres": {
+      "tag": "fact"
+    },
+    "running": {
+      "tag": "fact"
+    },
+    "country": {
+      "tag": "fact"
+    },
+    "language": {
+      "tag": "fact"
+    },
+    "short_description": {
+      "tag": "fact"
+    },
+    "first_release": {
+      "tag": "fact"
+    },
+    "last_release": {
+      "tag": "fact"
+    },
+    "format": {
+      "tag": "fact",
+      "reason": "The words after 'is a' or 'was a' in the first sentence of the lead."
+    },
+    "childrens": {
+      "tag": "calculated",
+      "method": "A word in the page's own Wikipedia categories, genres, format or channel."
+    },
+    "animated": {
+      "tag": "calculated",
+      "method": "A word in the page's own Wikipedia categories, genres, format or channel."
+    },
+    "elsewhere_first": {
+      "tag": "calculated",
+      "method": "True when the infobox lists a network outside this pool before ours: a co-production, or a show that moved here."
+    },
+    "non_english": {
+      "tag": "calculated",
+      "method": "True when the infobox names languages and English is not one of them."
+    },
+    "premise_text": {
+      "tag": "fact"
+    },
+    "opening_text": {
+      "tag": "fact",
+      "reason": "Copied from the page; which sentences, and where the first is cut, is decided by the word rules in scripts/pool/b/parse.py."
+    },
+    "premise_from": {
+      "tag": "calculated",
+      "method": "Recorded by scripts/pool/b while copying the text."
+    },
+    "premise_words": {
+      "tag": "calculated",
+      "method": "Recorded by scripts/pool/b while copying the text."
+    },
+    "opening_parts": {
+      "tag": "calculated",
+      "method": "Recorded by scripts/pool/b while copying the text."
+    },
+    "opening_words": {
+      "tag": "calculated",
+      "method": "Recorded by scripts/pool/b while copying the text."
+    },
+    "opening_about": {
+      "tag": "calculated",
+      "method": "Recorded by scripts/pool/b while copying the text."
+    },
+    "opening_leaks": {
+      "tag": "calculated",
+      "method": "Recorded by scripts/pool/b while copying the text."
+    },
+    "lineage": {
+      "tag": "fact",
+      "reason": "Only links the infobox or lead states, or a footnoted 'inspired by' further down; each entry carries the words that state it."
+    },
+    "inspired_by_unsourced": {
+      "tag": "fact",
+      "reason": "The lead says 'inspired by' without a footnote, so it is kept out of lineage."
+    },
+    "related": {
+      "tag": "fact",
+      "reason": "Infobox 'related' and 'followed by': Wikipedia gives no direction, so these are not parents."
+    },
+    "lineage_categories": {
+      "tag": "fact",
+      "reason": "The page's own categories about where the show came from."
+    },
+    "parent_named_in": {
+      "tag": "calculated",
+      "method": "A title from lineage appears in that text. Mask it before testing a parent finder."
+    }
+  },
+  "parent_named_in": []
+}

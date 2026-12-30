@@ -1,0 +1,78 @@
+{
+  "id": "this-is-your-life",
+  "title": "This Is Your Life",
+  "network": "_targets",
+  "networks": [
+    "NBC"
+  ],
+  "first_release": "1952-10-01",
+  "genres": [
+    "Reality",
+    "Documentary"
+  ],
+  "format": "American reality documentary series",
+  "wikipedia_url": "https://en.wikipedia.org/wiki/This_Is_Your_Life_(American_TV_series)",
+  "opening_text": "This Is Your Life is an American reality documentary series",
+  "opening_parts": [
+    {
+      "source": "lead",
+      "words": 10,
+      "cut": true
+    }
+  ],
+  "opening_leaks": [],
+  "named_by": [
+    "bbc/this-is-your-life"
+  ],
+  "page": {
+    "title": "This Is Your Life (American TV series)",
+    "url": "https://en.wikipedia.org/w/index.php?oldid=1387256457",
+    "revid": 1387256457,
+    "revised": "2026-11-23T04:54:21Z",
+    "fetched": "2026-12-30",
+    "dump": "2026-12-01"
+  },
+  "licence": "CC BY-SA 4.0, by the contributors to the Wikipedia page listed",
+  "changes": "Markup, links and footnotes removed. Wording unchanged. Whole sentences, except where opening_parts says a sentence was cut short.",
+  "evidence": {
+    "page": {
+      "tag": "fact",
+      "source": "https://en.wikipedia.org/w/index.php?oldid=1387256457",
+      "date": "2026-12-30",
+      "reason": "The source of every field tagged fact."
+    },
+    "title": {
+      "tag": "fact"
+    },
+    "networks": {
+      "tag": "fact"
+    },
+    "first_release": {
+      "tag": "fact"
+    },
+    "genres": {
+      "tag": "fact"
+    },
+    "format": {
+      "tag": "fact"
+    },
+    "wikipedia_url": {
+      "tag": "fact"
+    },
+    "opening_text": {
+      "tag": "fact"
+    },
+    "opening_parts": {
+      "tag": "calculated",
+      "method": "Recorded by scripts/pool/b while copying the text."
+    },
+    "opening_leaks": {
+      "tag": "calculated",
+      "method": "Word list in scripts/pool/b/parse.py."
+    },
+    "named_by": {
+      "tag": "calculated",
+      "method": "Records in this pool whose lineage names this show."
+    }
+  }
+}

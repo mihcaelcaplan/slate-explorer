@@ -1,0 +1,227 @@
+{
+  "id": "the-testaments",
+  "title": "The Testaments",
+  "network": "hulu",
+  "networks": [
+    "Hulu"
+  ],
+  "elsewhere_first": false,
+  "first_release": "2026-04-08",
+  "last_release": null,
+  "running": true,
+  "seasons": 1,
+  "episodes": 10,
+  "genres": [
+    "Drama",
+    "Dystopia"
+  ],
+  "format": "American dystopian drama television series",
+  "short_description": "American dystopian television series",
+  "country": [
+    "United States"
+  ],
+  "language": [
+    "English"
+  ],
+  "childrens": false,
+  "animated": false,
+  "non_english": false,
+  "wikipedia_url": "https://en.wikipedia.org/wiki/The_Testaments_(TV_series)",
+  "premise_text": "The series is set in the dystopian theocracy of Gilead, serving as a sequel to The Handmaid's Tale. It follows a new generation of young women, including Agnes, who has grown up entirely within Gilead, and Daisy, a newcomer from beyond its borders. Facing arranged marriages and lives of strict obedience, the series follows their coming of age under Gilead's rigid rule.",
+  "premise_from": "section: premise",
+  "premise_words": 62,
+  "opening_text": "The Testaments is an American dystopian drama television series produced for Hulu, based on the 2019 novel The Testaments by Margaret Atwood.\nThe series is set in the dystopian theocracy of Gilead, serving as a sequel to The Handmaid's Tale.\nIt follows a new generation of young women, including Agnes, who has grown up entirely within Gilead, and Daisy, a newcomer from beyond its borders.\nFacing arranged marriages and lives of strict obedience, the series follows their coming of age under Gilead's rigid rule.",
+  "opening_parts": [
+    {
+      "source": "lead",
+      "words": 22,
+      "cut": false
+    },
+    {
+      "source": "section: premise",
+      "words": 18,
+      "cut": false
+    },
+    {
+      "source": "section: premise",
+      "words": 25,
+      "cut": false
+    },
+    {
+      "source": "section: premise",
+      "words": 19,
+      "cut": false
+    }
+  ],
+  "opening_words": 84,
+  "opening_about": true,
+  "opening_leaks": [],
+  "lineage": [
+    {
+      "kind": "based_on",
+      "title": "The Testaments",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/The_Testaments",
+      "by": [
+        "Margaret Atwood"
+      ],
+      "target_type": "novel",
+      "target_description": "2019 novel by Margaret Atwood",
+      "title_from": null,
+      "stated": "The Testaments by Margaret Atwood",
+      "sentence": "The Testaments is an American dystopian drama television series produced for Hulu, based on the 2019 novel The Testaments by Margaret Atwood.",
+      "where": [
+        "infobox",
+        "lead"
+      ],
+      "sourced": false,
+      "pool_id": null,
+      "target_is_show": false
+    }
+  ],
+  "inspired_by_unsourced": [],
+  "related": [
+    {
+      "title": "The Handmaid's Tale",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/The_Handmaid's_Tale_(TV_series)",
+      "target_description": "American dystopian television series",
+      "note": null,
+      "field": "related",
+      "stated": "The Handmaid's Tale",
+      "pool_id": "hulu/the-handmaids-tale"
+    }
+  ],
+  "lineage_categories": [
+    "Adaptations of works by Margaret Atwood",
+    "American sequel television series",
+    "Television shows based on Canadian novels"
+  ],
+  "page": {
+    "title": "The Testaments (TV series)",
+    "url": "https://en.wikipedia.org/w/index.php?oldid=1389189844",
+    "revid": 1389189844,
+    "revised": "2026-12-02T07:16:55Z",
+    "fetched": "2026-12-30",
+    "dump": "2026-12-01"
+  },
+  "licence": "CC BY-SA 4.0, by the contributors to the Wikipedia page listed",
+  "changes": "Markup, links and footnotes removed. Wording unchanged. Whole sentences, except where opening_parts says a sentence was cut short.",
+  "evidence": {
+    "page": {
+      "tag": "fact",
+      "source": "https://en.wikipedia.org/w/index.php?oldid=1389189844",
+      "date": "2026-12-30",
+      "reason": "The source of every field tagged fact, unless it names another."
+    },
+    "title": {
+      "tag": "fact"
+    },
+    "wikipedia_url": {
+      "tag": "fact"
+    },
+    "networks": {
+      "tag": "fact"
+    },
+    "network": {
+      "tag": "fact"
+    },
+    "seasons": {
+      "tag": "fact"
+    },
+    "episodes": {
+      "tag": "fact"
+    },
+    "genres": {
+      "tag": "fact"
+    },
+    "running": {
+      "tag": "fact"
+    },
+    "country": {
+      "tag": "fact"
+    },
+    "language": {
+      "tag": "fact"
+    },
+    "short_description": {
+      "tag": "fact"
+    },
+    "first_release": {
+      "tag": "fact"
+    },
+    "last_release": {
+      "tag": "fact"
+    },
+    "format": {
+      "tag": "fact",
+      "reason": "The words after 'is a' or 'was a' in the first sentence of the lead."
+    },
+    "childrens": {
+      "tag": "calculated",
+      "method": "A word in the page's own Wikipedia categories, genres, format or channel."
+    },
+    "animated": {
+      "tag": "calculated",
+      "method": "A word in the page's own Wikipedia categories, genres, format or channel."
+    },
+    "elsewhere_first": {
+      "tag": "calculated",
+      "method": "True when the infobox lists a network outside this pool before ours: a co-production, or a show that moved here."
+    },
+    "non_english": {
+      "tag": "calculated",
+      "method": "True when the infobox names languages and English is not one of them."
+    },
+    "premise_text": {
+      "tag": "fact"
+    },
+    "opening_text": {
+      "tag": "fact",
+      "reason": "Copied from the page; which sentences, and where the first is cut, is decided by the word rules in scripts/pool/b/parse.py."
+    },
+    "premise_from": {
+      "tag": "calculated",
+      "method": "Recorded by scripts/pool/b while copying the text."
+    },
+    "premise_words": {
+      "tag": "calculated",
+      "method": "Recorded by scripts/pool/b while copying the text."
+    },
+    "opening_parts": {
+      "tag": "calculated",
+      "method": "Recorded by scripts/pool/b while copying the text."
+    },
+    "opening_words": {
+      "tag": "calculated",
+      "method": "Recorded by scripts/pool/b while copying the text."
+    },
+    "opening_about": {
+      "tag": "calculated",
+      "method": "Recorded by scripts/pool/b while copying the text."
+    },
+    "opening_leaks": {
+      "tag": "calculated",
+      "method": "Recorded by scripts/pool/b while copying the text."
+    },
+    "lineage": {
+      "tag": "fact",
+      "reason": "Only links the infobox or lead states, or a footnoted 'inspired by' further down; each entry carries the words that state it."
+    },
+    "inspired_by_unsourced": {
+      "tag": "fact",
+      "reason": "The lead says 'inspired by' without a footnote, so it is kept out of lineage."
+    },
+    "related": {
+      "tag": "fact",
+      "reason": "Infobox 'related' and 'followed by': Wikipedia gives no direction, so these are not parents."
+    },
+    "lineage_categories": {
+      "tag": "fact",
+      "reason": "The page's own categories about where the show came from."
+    },
+    "parent_named_in": {
+      "tag": "calculated",
+      "method": "A title from lineage appears in that text. Mask it before testing a parent finder."
+    }
+  },
+  "parent_named_in": []
+}

@@ -1,0 +1,234 @@
+{
+  "id": "mendua",
+  "title": "Mendua",
+  "network": "disney-plus",
+  "networks": [
+    "Disney+ Hotstar"
+  ],
+  "elsewhere_first": false,
+  "first_release": "2022-12-17",
+  "last_release": "2023-02-04",
+  "running": false,
+  "seasons": 1,
+  "episodes": 8,
+  "genres": [
+    "Thriller",
+    "Melodrama",
+    "Family",
+    "Romantic"
+  ],
+  "format": "Indonesian television series",
+  "short_description": "2022 Indonesian drama streaming television series",
+  "country": [
+    "Indonesia"
+  ],
+  "language": [
+    "Indonesian"
+  ],
+  "childrens": false,
+  "animated": false,
+  "non_english": true,
+  "wikipedia_url": "https://en.wikipedia.org/wiki/Mendua",
+  "premise_text": "The life of Sekar, a successful doctor with a peaceful life because she has a small, happy family. She lives in an elite area of Jakarta with her husband, Ivan and their son, Dennis. The marriage has also been running for 15 years without encountering any major problems. However, a complicated situation occurs when Sekar accidentally notices her husband's suspicious movements. This suspicion sparked a big problem that Sekar had never imagined before. She has to face a dilemma full of problems because Ivan is having an affair. Sekar's life, which was initially calm and perfect, is shattered in an instant due to her husband's affair with a young socialite named Bella. Sekar finally tries to uncover Ivan's deception, which has so far been overlooked. However, that effort actually brought Sekar to a situation that was far from what he expected because it was full of betrayal. This condition triggers Sekar to do various unusual things that threaten her career, family, and even herself. Not only uncovering her husband's affair, Sekar also has to strategize to deal with the traitors around him.",
+  "premise_from": "section: plot",
+  "premise_words": 182,
+  "opening_text": "Mendua is an Indonesian television series produced by Screenplay Films and BBC Studios\nThe life of Sekar, a successful doctor with a peaceful life because she has a small, happy family.\nShe lives in an elite area of Jakarta with her husband, Ivan and their son, Dennis.\nThe marriage has also been running for 15 years without encountering any major problems.",
+  "opening_parts": [
+    {
+      "source": "lead",
+      "words": 13,
+      "cut": true
+    },
+    {
+      "source": "section: plot",
+      "words": 18,
+      "cut": false
+    },
+    {
+      "source": "section: plot",
+      "words": 16,
+      "cut": false
+    },
+    {
+      "source": "section: plot",
+      "words": 14,
+      "cut": false
+    }
+  ],
+  "opening_words": 61,
+  "opening_about": true,
+  "opening_leaks": [],
+  "lineage": [
+    {
+      "kind": "based_on",
+      "title": "Doctor Foster",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Doctor_Foster_(TV_series)",
+      "by": [
+        "Mike Bartlett"
+      ],
+      "target_type": "series",
+      "target_description": "British television drama series (2015–)",
+      "title_from": null,
+      "stated": "Doctor Foster by Mike Bartlett",
+      "sentence": "The series based on remake of the series Doctor Foster by Mike Bartlett.",
+      "where": [
+        "infobox",
+        "lead"
+      ],
+      "sourced": true,
+      "pool_id": "bbc/doctor-foster",
+      "target_is_show": true
+    },
+    {
+      "kind": "remake_of",
+      "title": "Doctor Foster",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Doctor_Foster_(TV_series)",
+      "by": null,
+      "target_type": "series",
+      "target_description": "British television drama series (2015–)",
+      "title_from": null,
+      "stated": "remake of the series Doctor Foster",
+      "sentence": "The series based on remake of the series Doctor Foster by Mike Bartlett.",
+      "where": [
+        "lead"
+      ],
+      "sourced": true,
+      "pool_id": "bbc/doctor-foster",
+      "target_is_show": true
+    }
+  ],
+  "inspired_by_unsourced": [],
+  "related": [],
+  "lineage_categories": [
+    "Indonesian television series based on British television series"
+  ],
+  "page": {
+    "title": "Mendua",
+    "url": "https://en.wikipedia.org/w/index.php?oldid=1356599161",
+    "revid": 1356599161,
+    "revised": "2026-05-28T19:14:20Z",
+    "fetched": "2026-12-30",
+    "dump": "2026-12-01"
+  },
+  "licence": "CC BY-SA 4.0, by the contributors to the Wikipedia page listed",
+  "changes": "Markup, links and footnotes removed. Wording unchanged. Whole sentences, except where opening_parts says a sentence was cut short.",
+  "evidence": {
+    "page": {
+      "tag": "fact",
+      "source": "https://en.wikipedia.org/w/index.php?oldid=1356599161",
+      "date": "2026-12-30",
+      "reason": "The source of every field tagged fact, unless it names another."
+    },
+    "title": {
+      "tag": "fact"
+    },
+    "wikipedia_url": {
+      "tag": "fact"
+    },
+    "networks": {
+      "tag": "fact"
+    },
+    "network": {
+      "tag": "fact"
+    },
+    "seasons": {
+      "tag": "fact"
+    },
+    "episodes": {
+      "tag": "fact"
+    },
+    "genres": {
+      "tag": "fact"
+    },
+    "running": {
+      "tag": "fact"
+    },
+    "country": {
+      "tag": "fact"
+    },
+    "language": {
+      "tag": "fact"
+    },
+    "short_description": {
+      "tag": "fact"
+    },
+    "first_release": {
+      "tag": "fact"
+    },
+    "last_release": {
+      "tag": "fact"
+    },
+    "format": {
+      "tag": "fact",
+      "reason": "The words after 'is a' or 'was a' in the first sentence of the lead."
+    },
+    "childrens": {
+      "tag": "calculated",
+      "method": "A word in the page's own Wikipedia categories, genres, format or channel."
+    },
+    "animated": {
+      "tag": "calculated",
+      "method": "A word in the page's own Wikipedia categories, genres, format or channel."
+    },
+    "elsewhere_first": {
+      "tag": "calculated",
+      "method": "True when the infobox lists a network outside this pool before ours: a co-production, or a show that moved here."
+    },
+    "non_english": {
+      "tag": "calculated",
+      "method": "True when the infobox names languages and English is not one of them."
+    },
+    "premise_text": {
+      "tag": "fact"
+    },
+    "opening_text": {
+      "tag": "fact",
+      "reason": "Copied from the page; which sentences, and where the first is cut, is decided by the word rules in scripts/pool/b/parse.py."
+    },
+    "premise_from": {
+      "tag": "calculated",
+      "method": "Recorded by scripts/pool/b while copying the text."
+    },
+    "premise_words": {
+      "tag": "calculated",
+      "method": "Recorded by scripts/pool/b while copying the text."
+    },
+    "opening_parts": {
+      "tag": "calculated",
+      "method": "Recorded by scripts/pool/b while copying the text."
+    },
+    "opening_words": {
+      "tag": "calculated",
+      "method": "Recorded by scripts/pool/b while copying the text."
+    },
+    "opening_about": {
+      "tag": "calculated",
+      "method": "Recorded by scripts/pool/b while copying the text."
+    },
+    "opening_leaks": {
+      "tag": "calculated",
+      "method": "Recorded by scripts/pool/b while copying the text."
+    },
+    "lineage": {
+      "tag": "fact",
+      "reason": "Only links the infobox or lead states, or a footnoted 'inspired by' further down; each entry carries the words that state it."
+    },
+    "inspired_by_unsourced": {
+      "tag": "fact",
+      "reason": "The lead says 'inspired by' without a footnote, so it is kept out of lineage."
+    },
+    "related": {
+      "tag": "fact",
+      "reason": "Infobox 'related' and 'followed by': Wikipedia gives no direction, so these are not parents."
+    },
+    "lineage_categories": {
+      "tag": "fact",
+      "reason": "The page's own categories about where the show came from."
+    },
+    "parent_named_in": {
+      "tag": "calculated",
+      "method": "A title from lineage appears in that text. Mask it before testing a parent finder."
+    }
+  },
+  "parent_named_in": []
+}

@@ -1,0 +1,210 @@
+{
+  "id": "jekyll-and-hyde",
+  "title": "Jekyll and Hyde",
+  "network": "itv",
+  "networks": [
+    "ITV"
+  ],
+  "elsewhere_first": false,
+  "first_release": "2015-10-25",
+  "last_release": "2015-12-27",
+  "running": false,
+  "seasons": 1,
+  "episodes": 10,
+  "genres": [
+    "Fantasy",
+    "Action",
+    "Drama",
+    "Thriller",
+    "Horror"
+  ],
+  "format": "British television fantasy drama",
+  "short_description": "British fantasy drama television series",
+  "country": [
+    "United Kingdom"
+  ],
+  "language": [
+    "English"
+  ],
+  "childrens": false,
+  "animated": false,
+  "non_english": false,
+  "wikipedia_url": "https://en.wikipedia.org/wiki/Jekyll_and_Hyde_(TV_series)",
+  "premise_text": "Dr. Robert Jekyll has just finished his studies and is happy to be working as a doctor in the medical practice of his adoptive father Dr. Najaran in Sri Lanka. One day he unexpectedly receives a letter from England from the lawyer Maxwell Utterson about an inheritance case. While Robert is on his way to England, a gang of thugs from the Tenebrae organization led by the shady Captain Dance visits the Najaran family and kills everyone except their teenage son Ravi, who manages to escape.\n\nUnsuspecting, Robert visits Utterson in London, who explains to him that his grandfather left behind some property, including a house. Since Henry Jekyll was his father Gabriel Utterson's friend, Max feels obliged to settle the inheritance matter in Robert's favor.\n\nRobert learns for the first time the name of his father Louis, who went missing when Robert was still small. Now he hopes to be able to find out more about his family. He sets out to search with Max and his assistant Hils and soon comes across a hidden laboratory and people who know about the strange case of his grandfather and his \"friend\" Edward Hyde. He also meets two women, Lily Clark and Isabella Charming, who fascinate him in very different ways.\n\nDanger threatens from the Tenebrae organization, which will use any means necessary to get its hands on Robert and the Jekylls' secret knowledge. The secret service MI0, on the other hand, fights against monsters and supernatural phenomena of all kinds.",
+  "premise_from": "section: plot",
+  "premise_words": 250,
+  "opening_text": "Jekyll and Hyde is a British television fantasy drama based loosely on Robert Louis Stevenson's 1886 novella Strange Case of Dr Jekyll and Mr Hyde.\nSet in 1930s London and Ceylon, it follows the character of Dr. Robert Jekyll, a grandson of the Victorian Dr. Henry Jekyll, who has inherited his grandfather's split personality and violent alter-ego.",
+  "opening_parts": [
+    {
+      "source": "lead",
+      "words": 25,
+      "cut": false
+    },
+    {
+      "source": "lead",
+      "words": 32,
+      "cut": false
+    }
+  ],
+  "opening_words": 57,
+  "opening_about": true,
+  "opening_leaks": [],
+  "lineage": [
+    {
+      "kind": "based_on",
+      "title": "Strange Case of Dr. Jekyll and Mr. Hyde",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Strange_Case_of_Dr_Jekyll_and_Mr_Hyde",
+      "by": [
+        "Robert Louis Stevenson"
+      ],
+      "target_type": "novella",
+      "target_description": "1886 novella by Robert Louis Stevenson",
+      "title_from": null,
+      "stated": "Strange Case of Dr. Jekyll and Mr. Hyde by Robert Louis Stevenson",
+      "sentence": "Jekyll and Hyde is a British television fantasy drama based loosely on Robert Louis Stevenson's 1886 novella Strange Case of Dr Jekyll and Mr Hyde.",
+      "where": [
+        "infobox",
+        "lead"
+      ],
+      "sourced": false,
+      "pool_id": null,
+      "target_is_show": false
+    }
+  ],
+  "inspired_by_unsourced": [],
+  "related": [],
+  "lineage_categories": [
+    "Television series based on Strange Case of Dr Jekyll and Mr Hyde"
+  ],
+  "page": {
+    "title": "Jekyll and Hyde (TV series)",
+    "url": "https://en.wikipedia.org/w/index.php?oldid=1387290006",
+    "revid": 1387290006,
+    "revised": "2026-11-23T08:26:34Z",
+    "fetched": "2026-12-30",
+    "dump": "2026-12-01"
+  },
+  "licence": "CC BY-SA 4.0, by the contributors to the Wikipedia page listed",
+  "changes": "Markup, links and footnotes removed. Wording unchanged. Whole sentences, except where opening_parts says a sentence was cut short.",
+  "evidence": {
+    "page": {
+      "tag": "fact",
+      "source": "https://en.wikipedia.org/w/index.php?oldid=1387290006",
+      "date": "2026-12-30",
+      "reason": "The source of every field tagged fact, unless it names another."
+    },
+    "title": {
+      "tag": "fact"
+    },
+    "wikipedia_url": {
+      "tag": "fact"
+    },
+    "networks": {
+      "tag": "fact"
+    },
+    "network": {
+      "tag": "fact"
+    },
+    "seasons": {
+      "tag": "fact"
+    },
+    "episodes": {
+      "tag": "fact"
+    },
+    "genres": {
+      "tag": "fact"
+    },
+    "running": {
+      "tag": "fact"
+    },
+    "country": {
+      "tag": "fact"
+    },
+    "language": {
+      "tag": "fact"
+    },
+    "short_description": {
+      "tag": "fact"
+    },
+    "first_release": {
+      "tag": "fact"
+    },
+    "last_release": {
+      "tag": "fact"
+    },
+    "format": {
+      "tag": "fact",
+      "reason": "The words after 'is a' or 'was a' in the first sentence of the lead."
+    },
+    "childrens": {
+      "tag": "calculated",
+      "method": "A word in the page's own Wikipedia categories, genres, format or channel."
+    },
+    "animated": {
+      "tag": "calculated",
+      "method": "A word in the page's own Wikipedia categories, genres, format or channel."
+    },
+    "elsewhere_first": {
+      "tag": "calculated",
+      "method": "True when the infobox lists a network outside this pool before ours: a co-production, or a show that moved here."
+    },
+    "non_english": {
+      "tag": "calculated",
+      "method": "True when the infobox names languages and English is not one of them."
+    },
+    "premise_text": {
+      "tag": "fact"
+    },
+    "opening_text": {
+      "tag": "fact",
+      "reason": "Copied from the page; which sentences, and where the first is cut, is decided by the word rules in scripts/pool/b/parse.py."
+    },
+    "premise_from": {
+      "tag": "calculated",
+      "method": "Recorded by scripts/pool/b while copying the text."
+    },
+    "premise_words": {
+      "tag": "calculated",
+      "method": "Recorded by scripts/pool/b while copying the text."
+    },
+    "opening_parts": {
+      "tag": "calculated",
+      "method": "Recorded by scripts/pool/b while copying the text."
+    },
+    "opening_words": {
+      "tag": "calculated",
+      "method": "Recorded by scripts/pool/b while copying the text."
+    },
+    "opening_about": {
+      "tag": "calculated",
+      "method": "Recorded by scripts/pool/b while copying the text."
+    },
+    "opening_leaks": {
+      "tag": "calculated",
+      "method": "Recorded by scripts/pool/b while copying the text."
+    },
+    "lineage": {
+      "tag": "fact",
+      "reason": "Only links the infobox or lead states, or a footnoted 'inspired by' further down; each entry carries the words that state it."
+    },
+    "inspired_by_unsourced": {
+      "tag": "fact",
+      "reason": "The lead says 'inspired by' without a footnote, so it is kept out of lineage."
+    },
+    "related": {
+      "tag": "fact",
+      "reason": "Infobox 'related' and 'followed by': Wikipedia gives no direction, so these are not parents."
+    },
+    "lineage_categories": {
+      "tag": "fact",
+      "reason": "The page's own categories about where the show came from."
+    },
+    "parent_named_in": {
+      "tag": "calculated",
+      "method": "A title from lineage appears in that text. Mask it before testing a parent finder."
+    }
+  },
+  "parent_named_in": [
+    "opening_text"
+  ]
+}

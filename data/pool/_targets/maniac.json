@@ -1,0 +1,92 @@
+{
+  "id": "maniac",
+  "title": "Maniac",
+  "network": "_targets",
+  "networks": [],
+  "first_release": "2015-12-01",
+  "genres": [
+    "Comedy drama"
+  ],
+  "format": "Norwegian comedy-drama series",
+  "wikipedia_url": "https://en.wikipedia.org/wiki/Maniac_(Norwegian_TV_series)",
+  "opening_text": "Maniac is a Norwegian comedy-drama series\nEspen is a man in his thirties who is beloved by all.\nHe experiences each day as a party with limitless opportunities.\nAll this, however, happens only in his imagination.",
+  "opening_parts": [
+    {
+      "source": "lead",
+      "words": 6,
+      "cut": true
+    },
+    {
+      "source": "section: premise",
+      "words": 12,
+      "cut": false
+    },
+    {
+      "source": "section: premise",
+      "words": 10,
+      "cut": false
+    },
+    {
+      "source": "section: premise",
+      "words": 8,
+      "cut": false
+    }
+  ],
+  "opening_leaks": [
+    "beloved"
+  ],
+  "named_by": [
+    "netflix/maniac"
+  ],
+  "page": {
+    "title": "Maniac (Norwegian TV series)",
+    "url": "https://en.wikipedia.org/w/index.php?oldid=1381178435",
+    "revid": 1381178435,
+    "revised": "2026-10-20T13:54:20Z",
+    "fetched": "2026-12-30",
+    "dump": "2026-12-01"
+  },
+  "licence": "CC BY-SA 4.0, by the contributors to the Wikipedia page listed",
+  "changes": "Markup, links and footnotes removed. Wording unchanged. Whole sentences, except where opening_parts says a sentence was cut short.",
+  "evidence": {
+    "page": {
+      "tag": "fact",
+      "source": "https://en.wikipedia.org/w/index.php?oldid=1381178435",
+      "date": "2026-12-30",
+      "reason": "The source of every field tagged fact."
+    },
+    "title": {
+      "tag": "fact"
+    },
+    "networks": {
+      "tag": "fact"
+    },
+    "first_release": {
+      "tag": "fact"
+    },
+    "genres": {
+      "tag": "fact"
+    },
+    "format": {
+      "tag": "fact"
+    },
+    "wikipedia_url": {
+      "tag": "fact"
+    },
+    "opening_text": {
+      "tag": "fact"
+    },
+    "opening_parts": {
+      "tag": "calculated",
+      "method": "Recorded by scripts/pool/b while copying the text."
+    },
+    "opening_leaks": {
+      "tag": "calculated",
+      "method": "Word list in scripts/pool/b/parse.py."
+    },
+    "named_by": {
+      "tag": "calculated",
+      "method": "Records in this pool whose lineage names this show."
+    }
+  }
+}

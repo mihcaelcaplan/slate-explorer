@@ -1,0 +1,215 @@
+{
+  "id": "apaches",
+  "title": "Apaches",
+  "network": "netflix",
+  "networks": [
+    "Netflix"
+  ],
+  "elsewhere_first": false,
+  "first_release": "2017-09-08",
+  "last_release": "2017",
+  "running": false,
+  "seasons": 1,
+  "episodes": 12,
+  "genres": [
+    "Crime drama",
+    "Thriller"
+  ],
+  "format": "Spanish drama television series",
+  "short_description": "Spanish television series",
+  "country": [
+    "Spain"
+  ],
+  "language": [
+    "Spanish"
+  ],
+  "childrens": false,
+  "animated": false,
+  "non_english": true,
+  "wikipedia_url": "https://en.wikipedia.org/wiki/Apaches_(TV_series)",
+  "premise_text": "The story is set in the 1990s, in the \"gritty\" district of Tetuán, Madrid. Miguel (Alberto Ammann) has left the working-class neighborhood behind and has become a promising journalist based on the centre of Madrid, living with Cris (Elena Ballesteros), a lawyer. However, after his father becomes the victim of a fraud that ruined him, Miguel is forced to return to the neighborhood and turn into a criminal in order to save his family and avenge his father. There he meets his childhood friend Sastre (Eloy Azorín), a lowkey criminal in a relationship with Miranda (Ingrid García-Jonsson), and the two friends enter a rampage of robberies and burglaries. Everything goes as planned until the emergence of Carol (Verónica Echegui), the girlfriend of the dangerous criminal boss \"El Chatarrero\" (Paco Tous), threatens to jeopardise their plans.",
+  "premise_from": "section: premise",
+  "premise_words": 135,
+  "opening_text": "Apaches is a Spanish drama television series starring Alberto Ammann, Eloy Azorín and Verónica Echegui.\nThe story is set in the 1990s, in the \"gritty\" district of Tetuán, Madrid.\nMiguel (Alberto Ammann) has left the working-class neighborhood behind and has become a promising journalist based on the centre of Madrid, living with Cris (Elena Ballesteros), a lawyer.\nHowever, after his father becomes the victim of a fraud that ruined him, Miguel is forced to return to the neighborhood and turn into a criminal in order to save his family and avenge his father.",
+  "opening_parts": [
+    {
+      "source": "lead",
+      "words": 15,
+      "cut": false
+    },
+    {
+      "source": "section: premise",
+      "words": 14,
+      "cut": false
+    },
+    {
+      "source": "section: premise",
+      "words": 28,
+      "cut": false
+    },
+    {
+      "source": "section: premise",
+      "words": 36,
+      "cut": false
+    }
+  ],
+  "opening_words": 93,
+  "opening_about": true,
+  "opening_leaks": [],
+  "lineage": [
+    {
+      "kind": "based_on",
+      "title": "Apaches",
+      "wikipedia_url": null,
+      "by": [
+        "Miguel Sáez Carral"
+      ],
+      "target_type": null,
+      "target_description": null,
+      "title_from": null,
+      "stated": "Apaches by Miguel Sáez Carral",
+      "sentence": null,
+      "where": [
+        "infobox"
+      ],
+      "sourced": false,
+      "pool_id": null,
+      "target_is_show": false
+    }
+  ],
+  "inspired_by_unsourced": [],
+  "related": [],
+  "lineage_categories": [
+    "Television shows based on Spanish novels"
+  ],
+  "page": {
+    "title": "Apaches (TV series)",
+    "url": "https://en.wikipedia.org/w/index.php?oldid=1375318306",
+    "revid": 1375318306,
+    "revised": "2026-09-17T02:34:54Z",
+    "fetched": "2026-12-30",
+    "dump": "2026-12-01"
+  },
+  "licence": "CC BY-SA 4.0, by the contributors to the Wikipedia page listed",
+  "changes": "Markup, links and footnotes removed. Wording unchanged. Whole sentences, except where opening_parts says a sentence was cut short.",
+  "evidence": {
+    "page": {
+      "tag": "fact",
+      "source": "https://en.wikipedia.org/w/index.php?oldid=1375318306",
+      "date": "2026-12-30",
+      "reason": "The source of every field tagged fact, unless it names another."
+    },
+    "title": {
+      "tag": "fact"
+    },
+    "wikipedia_url": {
+      "tag": "fact"
+    },
+    "networks": {
+      "tag": "fact"
+    },
+    "network": {
+      "tag": "fact"
+    },
+    "seasons": {
+      "tag": "fact"
+    },
+    "episodes": {
+      "tag": "fact"
+    },
+    "genres": {
+      "tag": "fact"
+    },
+    "running": {
+      "tag": "fact"
+    },
+    "country": {
+      "tag": "fact"
+    },
+    "language": {
+      "tag": "fact"
+    },
+    "short_description": {
+      "tag": "fact"
+    },
+    "first_release": {
+      "tag": "fact"
+    },
+    "last_release": {
+      "tag": "fact",
+      "reason": "Year only, from the page's 'endings' category."
+    },
+    "format": {
+      "tag": "fact",
+      "reason": "The words after 'is a' or 'was a' in the first sentence of the lead."
+    },
+    "childrens": {
+      "tag": "calculated",
+      "method": "A word in the page's own Wikipedia categories, genres, format or channel."
+    },
+    "animated": {
+      "tag": "calculated",
+      "method": "A word in the page's own Wikipedia categories, genres, format or channel."
+    },
+    "elsewhere_first": {
+      "tag": "calculated",
+      "method": "True when the infobox lists a network outside this pool before ours: a co-production, or a show that moved here."
+    },
+    "non_english": {
+      "tag": "calculated",
+      "method": "True when the infobox names languages and English is not one of them."
+    },
+    "premise_text": {
+      "tag": "fact"
+    },
+    "opening_text": {
+      "tag": "fact",
+      "reason": "Copied from the page; which sentences, and where the first is cut, is decided by the word rules in scripts/pool/b/parse.py."
+    },
+    "premise_from": {
+      "tag": "calculated",
+      "method": "Recorded by scripts/pool/b while copying the text."
+    },
+    "premise_words": {
+      "tag": "calculated",
+      "method": "Recorded by scripts/pool/b while copying the text."
+    },
+    "opening_parts": {
+      "tag": "calculated",
+      "method": "Recorded by scripts/pool/b while copying the text."
+    },
+    "opening_words": {
+      "tag": "calculated",
+      "method": "Recorded by scripts/pool/b while copying the text."
+    },
+    "opening_about": {
+      "tag": "calculated",
+      "method": "Recorded by scripts/pool/b while copying the text."
+    },
+    "opening_leaks": {
+      "tag": "calculated",
+      "method": "Recorded by scripts/pool/b while copying the text."
+    },
+    "lineage": {
+      "tag": "fact",
+      "reason": "Only links the infobox or lead states, or a footnoted 'inspired by' further down; each entry carries the words that state it."
+    },
+    "inspired_by_unsourced": {
+      "tag": "fact",
+      "reason": "The lead says 'inspired by' without a footnote, so it is kept out of lineage."
+    },
+    "related": {
+      "tag": "fact",
+      "reason": "Infobox 'related' and 'followed by': Wikipedia gives no direction, so these are not parents."
+    },
+    "lineage_categories": {
+      "tag": "fact",
+      "reason": "The page's own categories about where the show came from."
+    },
+    "parent_named_in": {
+      "tag": "calculated",
+      "method": "A title from lineage appears in that text. Mask it before testing a parent finder."
+    }
+  },
+  "parent_named_in": []
+}
