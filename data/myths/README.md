@@ -16,7 +16,7 @@ readers here are language models of one family, and their agreement is not agree
 
 - **1,140 memberships**, 272 of them stated by a page. 52 families span five traditions or more. 110 stories have no family, which is allowed.
 - **334 of the first 506 stories changed region.** The number of regions and the weights (0.4 on motifs) were chosen by looking, and the borders are soft.
-- **A stated link** means the page makes the comparison. Often it is one scholar's suggestion, not agreed fact. The 45 sentences behind "same story" and ten others drawn at random were read back against the claim and held.
+- **A stated link** means the page makes the comparison. Often it is one scholar's suggestion, not agreed fact. The 43 sentences behind "same story" and ten others drawn at random were read back against the claim and held.
 - **A lens is one scholar's reading.** For Müller, Lévi-Strauss, Eliade and Witzel the pages read gave no clear objection to the theory, and the file says so.
 - **Shows and motifs are matched by closeness in words** on engine, question and theme. It is not a claim that a show comes from a story, and nothing
   in this pass was tested. Families about how the world came to be are kept off show cards. 174 of 3,746 shows have none close.
