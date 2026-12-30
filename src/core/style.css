@@ -47,3 +47,12 @@ nav button[aria-current] { border-color: transparent transparent var(--ink); bor
   .top .picker span { display: none; }
 }
 .switch button[aria-pressed=true] { background: var(--ink); color: #fff; }
+.like[aria-pressed=true], .for-you [aria-pressed=true] { background: #fbe3ea; border-color: #c2456b; }
+.pin .like { border: 1px solid var(--axis); background: #fff; font-weight: 400; margin-left: 6px; min-height: 32px; } .pin .like[aria-pressed=true] { background: #fbe3ea; border-color: #c2456b; }
+.for-you { width: min(720px, 96vw); height: 92dvh; max-height: 92dvh; border: 1px solid var(--axis); border-radius: 6px; padding: 0 14px 20px; overflow-x: hidden; }
+.for-you > .top { position: sticky; top: 0; background: #fff; justify-content: space-between; padding: 8px 0; z-index: 1; } .for-you h2 { margin: 0; }
+.for-you > input { width: 100%; padding: 8px; } .for-you ul, .for-you ol { list-style: none; padding: 0; margin: 0; }
+.for-you li { display: flex; gap: 10px; padding: 8px 0; border-top: 1px solid var(--line); font-size: 14px; } .for-you .what { flex: 1; min-width: 0; overflow-wrap: anywhere; }
+.for-you .marks { display: flex; flex-direction: column; gap: 4px; } .for-you .marks button { min-height: 36px; white-space: nowrap; }
+.for-you .plain { border: 0; background: none; padding: 0; font-weight: 600; text-align: left; } .for-you .opening { display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden; }
+.chips { display: flex; flex-wrap: wrap; gap: 6px; } .chips button { min-height: 36px; text-align: left; }
