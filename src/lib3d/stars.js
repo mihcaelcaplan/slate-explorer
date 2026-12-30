@@ -5,8 +5,8 @@
 //              shapes: [{ xyz, color, on, r, text }] (diamonds), labels: see labels.js,
 //              links: { pairs: Uint16 (a, b, a, b …), strength: 0 to 1 per pair, color(a, b), quiet: fainter }, gain: 0 to 1,
 //              theme: { bg, ink, halo, glow, tone(color) }, under: [(g, view) => names of areas, see themes.js] })
-//   sky.fit(rows) shows them all; sky.goto(i, zoom) glides to one; sky.centre(i, share) moves the point the view turns around towards it;
-//   sky.reveal(i) moves the map only if the card or the edge hides it; sky.year(y) lets the years run (null: all).
+//   sky.fit(rows) shows them all; sky.goto(i, zoom) glides to one; sky.centre(i, all) moves the point the view turns around just far
+//   enough for it to stay in the frame through a full turn (all: onto the show); sky.release() forgets it; sky.year(y) lets the years run (null: all).
 //
 // Three sheets: areas behind (2D canvas), dots and links (gl.js), names, marks and shapes in front (2D canvas). It draws only on change. While
 // the map moves the names chosen last travel along; they are chosen again when it rests, or a few times a second while zooming.
@@ -107,7 +107,8 @@ export function createStars(el, { label, onpick, onhover }) {
     for (const t of tags) { const s = of(t.i); t.box = [s[0] + t.dx - 3, s[1] + t.dy - 8, s[0] + t.dx + t.w + 3, s[1] + t.dy + 8]; if (alive(t.i)) stamp(g, t, s[0] + t.dx, s[1] + t.dy, ink, halo); }
   }
   const queue = () => { frame ||= requestAnimationFrame(paint); };
-  function stir() { moving = true; clearTimeout(rest); rest = setTimeout(() => { if (fingers.size) return stir(); moving = false; queue(); }, REST); queue(); }
+  let kept = false;      // a zoom is under way that must keep the held show in the frame
+  function stir() { moving = true; clearTimeout(rest); rest = setTimeout(() => { if (fingers.size) return stir(); moving = false; if (kept && !glide) { kept = false; if (held != null) centre(held); } queue(); }, REST); queue(); }
 
   // ---- picking: points sorted into squares of the screen, made when the map rests ----
   const CELL = 24;
@@ -122,7 +123,7 @@ export function createStars(el, { label, onpick, onhover }) {
 
   // ---- moving ----
   const fingers = new Map(); let moved = 0, spread = 0, middle = null, slide = false, tapped = { t: 0 };      // slide: shift or the right button moves the map in 3D
-  function zoomAt(f, x, y) { const z = Math.min(40, Math.max(0.4, v.zoom * f)), k = z / v.zoom, R = scale(), a = (x - W / 2 - v.ox) / R, d = (y - H / 2 - v.oy) / R, s = across(a - a / k, d - d / k); v.zoom = z; v.C = v.C.map((c, n) => c + s[n]); }
+  function zoomAt(f, x, y) { if (!kept) kept = seen(); const z = Math.min(40, Math.max(0.4, v.zoom * f)), k = z / v.zoom, R = scale(), a = (x - W / 2 - v.ox) / R, d = (y - H / 2 - v.oy) / R, s = across(a - a / k, d - d / k); v.zoom = z; v.C = v.C.map((c, n) => c + s[n]); }
   const halt = () => { cancelAnimationFrame(glide); glide = 0; };
   canvas.addEventListener('contextmenu', e => e.preventDefault());
   canvas.addEventListener('pointerdown', e => { halt(); slide = e.shiftKey || e.button === 2; fingers.set(e.pointerId, [e.clientX, e.clientY]); canvas.setPointerCapture(e.pointerId); if (fingers.size === 1) moved = 0; else { moved = 99; spread = 0; } });
@@ -159,14 +160,26 @@ export function createStars(el, { label, onpick, onhover }) {
     glide = requestAnimationFrame(step);
   }
   const given = (to, use) => { const keep = v; v = { ...v, ...to }; const out = use(); v = keep; return out; };      // how things would look from there
-  // Moves the turning point part of the way to a show, and makes sure the show can be seen from there.
-  function centre(i, share = 2 / 3, zoom = v.zoom) {
-    if (!sc || !W) return; const C = v.C.map((c, k) => c + (P[3 * i + k] - c) * share), r = room(), to = { C, zoom, ox: (r[0] + r[2]) / 2 - W / 2, oy: (r[1] + r[3]) / 2 - H / 2 }, m = 40;
-    const [x, y] = given(to, () => of(i)); to.ox += Math.min(r[2] - m, Math.max(r[0] + m, x)) - x; to.oy += Math.min(r[3] - m, Math.max(r[1] + m, y)) - y; glideTo(to);
+  // Does point i stay in the frame while the view turns all the way round and tilts all the way up and down?
+  function stays(i, to, r, m) {
+    return given(to, () => { for (let t = -1.5; t <= 1.51; t += .5) for (let a = 0; a < 48; a++) { v.pitch = t; v.yaw = a / 48 * 2 * Math.PI; const [x, y] = of(i); if (x < r[0] + m || x > r[2] - m || y < r[1] + m || y > r[3] - m) return false; } return true; });
   }
+  // Moves the turning point towards a show only as far as needed for it to stay in the frame through every turn: at its widest it touches the
+  // edge. The rest of the map then swings as much as it can. all: turn around the show itself. Flat, the map only slides the show into view.
+  let held = null;
+  function centre(i, all = false, zoom = v.zoom) {
+    if (!sc || !W) return; held = i; const r = room(), m = 26, to = { zoom, ox: (r[0] + r[2]) / 2 - W / 2, oy: (r[1] + r[3]) / 2 - H / 2 }, at = t => v.C.map((c, k) => c + (P[3 * i + k] - c) * t);
+    if (all || sc.flat && zoom !== v.zoom) return glideTo({ ...to, C: at(1) });
+    if (sc.flat) return reveal(i);
+    let lo = 0, hi = 1; if (stays(i, { ...to, C: at(0) }, r, m)) hi = 0; else for (let n = 0; n < 14; n++) { const t = (lo + hi) / 2; if (stays(i, { ...to, C: at(t) }, r, m)) hi = t; else lo = t; }
+    if (hi || zoom !== v.zoom || Math.abs(to.ox - v.ox) + Math.abs(to.oy - v.oy) > 1) glideTo({ ...to, C: at(hi) });
+  }
+  function reveal(i) { if (!sc || !W) return; const r = room(), m = 36, [x, y] = of(i), dx = Math.min(r[2] - m, Math.max(r[0] + m, x)) - x, dy = Math.min(r[3] - m, Math.max(r[1] + m, y)) - y; if (Math.abs(dx) + Math.abs(dy) > 1) glideTo({ ox: v.ox + dx, oy: v.oy + dy }); }
+  // After a zoom: if the show the view was centred for was in sight when the zoom began, keep it from leaving in a turn.
+  const seen = () => { if (held == null || !sc || sc.flat) return false; const [x, y] = of(held), r = room(); return x > r[0] && y > r[1] && x < r[2] && y < r[3]; };
 
   return {
-    box, zoomed: () => v.zoom, gl: () => !!gl, view: () => ({ ...v }), centre, goto: (i, z = 4) => centre(i, 2 / 3, Math.max(v.zoom, z)),
+    box, zoomed: () => v.zoom, gl: () => !!gl, view: () => ({ ...v }), centre, goto: (i, z = 4) => centre(i, false, Math.max(v.zoom, z)),
     draw(next) { if (sc && sc.flat !== next.flat) v = { ...v, zoom: 1, C: [0, 0, 0], ox: 0, oy: 0 }; sc = next; load(); drawn = null; grid = null; queue(); }, again: queue,
     gain(x) { if (sc) { sc.gain = x; queue(); } },
     year(y, ms = 600) {      // the shader does the fading; the names wait until the years pause
@@ -175,12 +188,12 @@ export function createStars(el, { label, onpick, onhover }) {
       const step = t => { const k = Math.min(1, (t - t0) / ms); year = from + (y - from) * k; running = k < 1 ? requestAnimationFrame(step) : 0; stir(); }; running = requestAnimationFrame(step);
     },
     fit(rows) {
-      rows = rows.filter(i => sc?.shown[i]); if (!W || !rows.length) return; const C = [0, 1, 2].map(k => rows.reduce((a, i) => a + P[3 * i + k], 0) / rows.length), start = { yaw: 0.5, pitch: 0.3, zoom: 1, C, ox: 0, oy: 0 }, q = (l, p) => l[Math.min(l.length - 1, Math.floor(p * l.length))];
+      held = null; rows = rows.filter(i => sc?.shown[i]); if (!W || !rows.length) return; const C = [0, 1, 2].map(k => rows.reduce((a, i) => a + P[3 * i + k], 0) / rows.length), start = { yaw: 0.5, pitch: 0.3, zoom: 1, C, ox: 0, oy: 0 }, q = (l, p) => l[Math.min(l.length - 1, Math.floor(p * l.length))];
       given(start, () => { const S = rows.map(of), xs = S.map(s => s[0]).sort((a, b) => a - b), ys = S.map(s => s[1]).sort((a, b) => a - b), b = [q(xs, .01), q(ys, .01), q(xs, .99), q(ys, .99)], R = scale(), s = across(((b[0] + b[2]) / 2 - W / 2) / R, ((b[1] + b[3]) / 2 - H / 2) / R);
         start.C = C.map((c, k) => c + s[k]); start.zoom = Math.min(12, Math.max(.6, Math.min(W * .88 / Math.max(20, b[2] - b[0]), H * .88 / Math.max(20, b[3] - b[1])))); });
       glideTo(start);
     },
-    reveal(i) { if (!sc || !W) return; const r = room(), m = 36, [x, y] = of(i), dx = Math.min(r[2] - m, Math.max(r[0] + m, x)) - x, dy = Math.min(r[3] - m, Math.max(r[1] + m, y)) - y; if (Math.abs(dx) + Math.abs(dy) > 1) glideTo({ ox: v.ox + dx, oy: v.oy + dy }); },
+    release() { held = null; },
     named: () => tags.map(t => t.i),
     where: i => { const r = canvas.getBoundingClientRect(), s = of(i); return { x: r.left + s[0], y: r.top + s[1] }; }, whereShape: j => { const r = canvas.getBoundingClientRect(), s = sc.at[j]; return { x: r.left + s[0], y: r.top + s[1] }; },
     destroy() { cancelAnimationFrame(frame); cancelAnimationFrame(running); halt(); clearTimeout(rest); watch.disconnect(); box.remove(); },
