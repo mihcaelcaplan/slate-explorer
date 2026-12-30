@@ -78,7 +78,24 @@ def main():
             for name, T in (("today", B), ("before the premiere", Cc)): Z = pca.transform(pool.embed(m, T)) / sd; S[f"{m}, {name}"] = clf.decision_function(Z); S[f"{m} with facts, {name}"] = mix.decision_function(np.c_[Z, fs])
         rng = np.random.default_rng(0); boots = [q for q in (rng.integers(0, len(y), len(y)) for _ in range(1000)) if 0 < y[q].sum() < len(q)]
         seg = {"all": np.ones(len(y), bool), "UK": np.array([R[i]["owner"] in UK for i in J]), "streamers": np.array([R[i]["owner"] in STREAM for i in J])}; seg["US networks and cable"] = ~seg["UK"] & ~seg["streamers"]
+        seg["page strictly before the premiere"] = np.array([(G[j].get("revision") or {}).get("when") == "before" for j in use])
+        mate = {}                                       # the sample lists matched pairs one after the other: same network, near years, one of each outcome
+        for q in range(0, len(sample) - 1, 2): mate[sample[q]["wikipedia_url"]] = sample[q + 1]["wikipedia_url"]; mate[sample[q + 1]["wikipedia_url"]] = sample[q]["wikipedia_url"]
+        U = [G[j]["wikipedia_url"] for j in use]; seg["both halves of the matched pair"] = np.array([mate.get(u) in set(U) for u in U])
         out["scores"] = {g: dict(shows=int(m.sum()), ran_long=int(y[m].sum()), **{k: dict(auc=auc(y[m], s[m]), low_high=[float(v) for v in np.quantile([roc_auc_score(y[q], s[q]) for q in boots], [.05, .95])] if g == "all" else None) for k, s in S.items()}) for g, m in seg.items() if m.sum() >= 20}
+        from sklearn.model_selection import StratifiedKFold; within = {}          # trained on these texts alone, so no change of style between training and test; few shows
+        for m in ("bge-small", "minilm"):
+            for name, T in (("today", B), ("before the premiere", Cc)):
+                E = pool.embed(m, T); sc = []
+                for r_ in range(20):
+                    o = np.zeros(len(y))
+                    for tr_, te in StratifiedKFold(5, shuffle=True, random_state=r_).split(E, y): p_ = PCA(10, random_state=0).fit(E[tr_]); Z = p_.transform(E); o[te] = LogisticRegression(C=.3, max_iter=1000).fit(Z[tr_] / Z[tr_].std(0), y[tr_]).decision_function(Z[te] / Z[tr_].std(0))
+                    sc.append(roc_auc_score(y, o))
+                within[f"{m}, {name}"] = float(np.mean(sc))
+        out["trained_within_these_shows"] = within; print("within", pool.tidy(within))
+        out["overlap_of_the_two_texts"] = float(np.mean([len(set(x.lower().split()) & set(z.lower().split())) / len(set(x.lower().split()) | set(z.lower().split())) for x, z in zip(B, Cc)])); print("same words in both texts", round(out["overlap_of_the_two_texts"], 2))
+        k = [c for c, r in enumerate(d["R"]) if ok(r) and r["url"] not in held]; from sklearn.model_selection import cross_val_predict
+        X = pca.transform(pool.embed("minilm", [a[q] for q in keep])); out["the predictor on its own training shows, held out"] = float(roc_auc_score(yt[keep], cross_val_predict(LogisticRegression(C=.3, max_iter=2000), X / X.std(0), yt[keep], cv=10, method="decision_function"))); print("held out, today's texts, training shows", round(out["the predictor on its own training shows, held out"], 3))
         out["change"] = {m: dict(today_less_before=auc(y, S[f"{m}, today"]) - auc(y, S[f"{m}, before the premiere"]), low_high=[float(v) for v in np.quantile([roc_auc_score(y[q], S[f"{m}, today"][q]) - roc_auc_score(y[q], S[f"{m}, before the premiere"][q]) for q in boots], [.05, .95])]) for m in ("bge-small", "minilm")}
         for g, v in out["scores"].items(): print("==", g, v["shows"], v["ran_long"]); [print(f"   {k:44s}", pool.tidy(x)) for k, x in v.items() if isinstance(x, dict)]
         print(pool.tidy(out["change"]))
