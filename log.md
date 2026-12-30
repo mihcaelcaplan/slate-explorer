@@ -1,0 +1,103 @@
+# Log
+
+## Round one, 30 December 2026
+
+Built by four parallel cloud sessions (two data lanes, app, maps) against `CONTRACT.md`, merged and checked by the
+orchestrator. Everything judged in the data is a first draft by one model and **has not been reviewed by a person yet**.
+That review is the first thing owed before round two.
+
+### What exists
+- **Data:** 24 shows (12 Apple TV, 11 HBO, 1 HBO Max), every season dated, feelings for all 24 (10 split by season),
+  characters and ties for 6 shows (36 characters, 38 ties), 3 worlds, 102 makers, 57 relations, 56 claims.
+  1,717 evidence tags: 862 fact, 769 judged, 62 said, 24 calculated. Validator: 0 errors, 0 warnings.
+- **Tabs:** Roster, Meaning, Time (4D), Feeling, People. One selection, one five-line tooltip, address holds the view,
+  notes button, flat twin for both 3D views.
+- **Checked by the orchestrator:** the merged app in a browser at desktop and phone size, one show followed through all
+  five tabs, no console errors. Fourteen facts compared with the two Wikipedia list pages: none contradicted, several
+  only partly visible there (season dates sit on the per-show pages).
+
+### Sanity checks
+
+| Check | Result |
+|---|---|
+| For All Mankind and Star City are one world | Yes: one world file, and each is the other's nearest neighbour |
+| House of the Dragon and A Knight of the Seven Kingdoms: one world, different sizes | Yes: Westeros, size 5 against 3, 8 to 10 episodes against 6. On the map they are nearest only on genre |
+| Shrinking and Ted Lasso share a maker | Yes: Bill Lawrence and Brett Goldstein |
+| Severance's gap is plain in Time | Yes: February 2022 to January 2025; the dot fades between. No Calendar tab this round |
+| Grief high in Shrinking season 1 | Yes: 3, tagged `said` (Lawrence, Collider, March 2023) |
+| Succession's strongest ties run through one parent | Yes: the three strongest all run through Logan |
+
+### Discovery questions: first answers, all tentative
+- **Do Apple and HBO differ in what they make, or how they arrange it?** Not in what they make, as far as this map can
+  see. Neighbours share a platform about as often as chance on every layer; only "character question" is borderline
+  (p = 0.047, one of seven tests, so probably noise). No group of shows holds on the whole concept. If there is a
+  difference it is in arrangement, which round one has no tab for.
+- **Feelings.** Apple's lead feelings are warmth and dread (5 periods each) then longing; HBO's is tension (5 of 17).
+  Apple scores higher on hope (1.6 against 1.1) and warmth, HBO on tension and anger. That fits the executives'
+  "humanity" line, but the two slates were scored by two different sessions, so the gap may be the scorer.
+- **Do executives' words match the roster?** Apple says it has no genre target: the map agrees, in the weak sense
+  that Apple's shows do not cluster by genre any more than HBO's.
+- **Cancelled shows.** Seven. They score lower on repeatable (2.3 against 3.2) and a little higher on strange
+  (3.0 against 2.4), and about the same on size. Three of the seven (Constellation, Sunny, The Idol) were bets on a star. Small sample.
+- **Where do the experiments sit?** Unanswered: no show meets the experiment rule (strange 4+, size 1 to 2). The
+  strange shows are all mid-sized or large (size 3 to 5). Either the rule is wrong or neither slate runs cheap experiments.
+- **Which show would each slate miss most?** Not answerable yet. There is no Remove-one view, and "no role" for
+  Severance in 2026 shows the role rules cannot carry this question.
+
+### What did not work
+- **Roles.** Severance has no role in 2026, The Last of Us none, Silo none until 2026, Sunny and Constellation never.
+  No rule mentions the slate, so a show gets the same role in every slate, against the guide. Nothing is ever an
+  experiment. House of the Dragon is not an extender because Game of Thrones is outside the 24.
+- **Tie shapes.** All 38 are worded differently, so "the same shape under different genres" finds nothing yet.
+- **The 3D picture.** It keeps only 51 to 74% of true neighbours side by side. The neighbour list under the map is
+  the useful part; the cloud mostly is not. Seed stability alone proved little: shuffled data also gives stable groups.
+- **Layer texts** share phrasing within a lane, and some matches are wording (A Knight of the Seven Kingdoms and
+  Shrinking on engine).
+- **Spoilers** are hidden in People but not in Feeling or the tooltip. Every tie is hidden by default because a tie
+  has one spoiler season for all its lines.
+- **Rebuilding the map on this Mac** fails (no onnxruntime build for its Python). The committed `layouts.json` came
+  from the cloud session and was built after the last change to layer texts and feelings.
+
+### Ontology: changes made and proposed
+Made by the lanes: bets `premise`, `book`, `property`; a `runtime` field; `hands_over_to` calculated from the calendar
+only (13 pairs), kept apart from any claim that viewers move.
+
+Proposed, not done:
+1. Roles take the slate as an input, and worlds count titles outside the dataset.
+2. A fixed short list of tie shapes plus free text; a `self` bond; bonds that change over time; a spoiler season per line.
+3. Lead feeling may be a tie. Consider splitting tension into pace and threat.
+4. Split "engine" into how a season is built and where new trouble comes from.
+5. Fold `book` into `property`.
+
+### Verdict per tab
+
+| Tab | Decision | Why |
+|---|---|---|
+| Roster | keep | Baseline. Showed the role gaps at a glance |
+| Meaning | change | Keep the neighbour list with the shared layer; demote the cloud |
+| Time (4D) | change | The year slider and on-air lists teach more than the moving cloud; no drift beyond chance |
+| Feeling | keep | The only tab that said something the roster could not, pending a second scorer |
+| People | keep | Works; waits on tie shapes to pay off |
+
+### Two directions for round two
+**A. Arrangement.** The round's one finding is that the slates do not differ in content, so look at how they are
+arranged. Questions: what carries the months between big shows; what does a show do for its slate; what holds the slate
+together. Tabs: Calendar, Remove one, Relations. Needs roles rewritten per slate first.
+
+**B. Trust the judgements.** Half the values are judged by one model. Questions: which judgements survive a second
+scorer; do relationship shapes repeat across genres; do the feeling differences between slates survive. Work: a second
+independent pass on layers, feelings and ties, a fixed list of tie shapes, then a tab that shows only where the two
+passes disagree. No new shows.
+
+Recommendation: B first. A builds on scores and roles that have not been checked.
+
+### One idea that is not in the guide
+**Blind pairs** (from the maps session). Show two layer texts with no titles, ask a person whether they are alike and
+in what way, then reveal the shows and what the map said. It tests the map against a person, and it collects the review
+the data needs anyway.
+
+### For the sources doc
+- Dead: the AOL pages for Eddy Cue with Ben Stiller, and for Channing Dungey (both 404).
+- Refused: both Yahoo pages (Casey Bloys 2023; "Finding the next Succession").
+- Now readable and used: the Deadline Bloys interview and the Hollywood Reporter pages listed as unread.
+- The MacRumors cost piece names no speaker, so no claim was taken from it.
