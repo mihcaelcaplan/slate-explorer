@@ -1,23 +1,49 @@
-# Myths: a third kind of parent
+# Myths: a third kind of parent, and a layer on the Meaning map
 
-506 stories from 40 traditions, each summarised in a writer's own words from one Wikipedia page (bulk dump, 1 December 2026) and
-restated as the opening situation of a series, once with names and once masked. Everything written is `judged`: writers and readers
-here are language models of one family, and their agreement is not agreement with people.
+663 stories from 40 traditions, each summarised in a writer's own words from one Wikipedia page (bulk dump, 1 December 2026) or one
+public-domain book, and restated as the opening situation of a series, with names and masked. Everything written is `judged`: writers and
+readers here are language models of one family, and their agreement is not agreement with people.
+
+## The comparative backbone (second pass, 30 December 2026)
+| File | What is in it |
+|---|---|
+| `motifs.json` | 68 motif families: name, description, traditions, and their stories, each `stated` (a page says so, linked) or `inferred` |
+| `links.json` | pairs of stories from different traditions: 122 `stated` by a page, 131 `inferred` by us. `show` is false where a story is `ask_first` |
+| `lenses.json` | 12 scholars' schemes: who, what it says, the main objection. Four were read into the stories in this pass (Campbell, Raglan, Propp, Dumézil), Booker in the first |
+| `regions.json` | 12 regions, drawn from shared motifs and from what the stories are about, named from their summaries. `regions-1.json` holds the first eight |
+| `map.json` | **for the map**: families, regions, and every story with its regions (soft), motifs, lens readings, five layer texts |
+| `motif-shows.json` | for each family its 24 nearest shows; for each show up to three families. Positions follow `public/data/pool-shows.json`: **rebuild when that changes** |
+
+- **1,140 memberships**, 272 of them stated by a page. 52 families span five traditions or more. 110 stories have no family, which is allowed.
+- **334 of the first 506 stories changed region.** The number of regions and the weights (0.4 on motifs) were chosen by looking, and the borders are soft.
+- **A stated link** means the page makes the comparison. Often it is one scholar's suggestion, not agreed fact. The 43 sentences behind "same story" and ten others drawn at random were read back against the claim and held.
+- **A lens is one scholar's reading.** For Müller, Lévi-Strauss, Eliade and Witzel the pages read gave no clear objection to the theory, and the file says so.
+- **Shows and motifs are matched by closeness in words** on engine, question and theme. It is not a claim that a show comes from a story, and nothing
+  in this pass was tested. Families about how the world came to be are kept off show cards. 174 of 3,746 shows have none close.
+- **Read:** 153 comparative pages, the stories' own pages, and five books from Project Gutenberg (West African, South African and Jamaican
+  tales, two Jataka books). Collectors of colonial times wrote four of the five; each record's `care` says so. Tales over 1,500 words were read without their middle.
+- **Not filled:** Navajo and Pacific Northwest, because `ask_first` stories are never shown. Hittite, Ugaritic and their neighbours only reached 10: few such pages exist.
+- **Left out:** Thomas the Rhymer (its writer's record was incomplete); two families with under three stories.
+
+Order: `mentions.py` · `motifs.py ask`, `keep` · `extra.py fetch`, `ask`, `keep` · `mentions.py` · `motifs.py ask2`, `keep` · `tags.py lenses`, `ask`, `keep` ·
+`parents.mjs file` · `backbone.py regions`, `build`.
+
+# The first pass
+The numbers below are for the first 506 stories and eight regions.
 
 | File | What is in it |
 |---|---|
 | `<tradition>/<id>.json` | the record: `summary`, `people`, `period`, `care`, `codes` (only those the page states), `labels`, `pilot.named`, `pilot.masked`, `evidence` |
 | `_dropped.json` | every title tried and not kept, with the reason |
 | `parents.json` | for the proposer: `shows` has the shape of `source().shows` in `scripts/propose/source.mjs`; merge it in. **Leave out entries with `myth.ask_first`** |
-| `regions.json` | influence as regions of related stories in one space with the shows, with the controls. Not a list of single myths |
-| `map.json` | **for the Meaning map**: 8 regions, and for each story its shares of them, masked premise, five layer texts, link, codes, `ask_first` |
+| `regions-1.json` | influence as regions of related stories in one space with the shows, with the controls. Not a list of single myths |
 | `layers.json`, `map-check.json` | the layer texts alone; whether they put myths and shows in one space |
 | `reliable.json`, `tests.json`, `answers.json` | two writers compared; the scores; the readers' raw answers |
 | `asked/`, `pilot/` | what every writer and reader was shown; 24 test pitches (**fiction**) with their checks |
 
 ## Care
 `standing` and `care` say whether a tradition is living and what the page says is sacred or restricted. That is this lane's caution, not a
-ruling by any community. 88 stories carry `ask_first`: those of Aboriginal Australian, Navajo, Pacific Northwest, other Native North
+ruling by any community. 89 stories carry `ask_first`: those of Aboriginal Australian, Navajo, Pacific Northwest, other Native North
 American, Māori, Hawaiian, Ainu and Ryukyuan peoples, pages that mention restriction, and one about the remembered deaths of real enslaved
 people. They are here to be read and compared, not to be made into a show without asking.
 
@@ -71,6 +97,6 @@ Thin on Wikipedia: Akan and Pacific Northwest (5 each), Caribbean (6), Navajo an
 
 ## Run it again
 Python from `scripts/embed/.venv`; `TWISTS_ROOT` at a checkout of `lane/twists` until that is merged (numbers here: dd7a61e).
-`scripts/myths/fetch.py` · `ask.py write`, `second`, then `keep` · `tests.py pool`, `regions`, `pick`, `place`, `twists`, `sort`, `score`, `voice` · `layers.py ask`, `keep` · `map.py build`, `ask`, `score` ·
+`scripts/myths/fetch.py` · `ask.py write`, `second`, then `keep` · `tests.py pool`, `regions`, `pick`, `place`, `twists`, `sort`, `score`, `voice` · `layers.py ask`, `keep` ·
 `node scripts/myths/parents.mjs file`, `match`, `prompt`, `collect`, then `scripts/propose/voice.py`. (`voice` gives 0.091 and 0.068: the twists branch masks slightly differently.)
 Wikipedia's own wording stays in the ignored work folder.
