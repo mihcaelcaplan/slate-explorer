@@ -389,7 +389,7 @@ def main():
     for n in OURS + ["_targets"]:                                   # records this script wrote earlier under another name
         d = os.path.join(OUT, n)
         for f in os.listdir(d) if os.path.isdir(d) else []:
-            if os.path.join(d, f) not in keep: os.remove(os.path.join(d, f))
+            if os.path.join(d, f) not in keep and not json.load(open(os.path.join(d, f))).get("added_by"): os.remove(os.path.join(d, f))     # records with added_by belong to another script (scripts/pool/netflix)
     line = lambda xs, f: open(os.path.join(HERE, f), "w").write("[\n" + ",\n".join(json.dumps(x, ensure_ascii=False) for x in xs) + "\n]\n")
     line(sorted(outs, key=lambda x: (x["why"], x["title"])), "excluded.json"); line(logs, "lineage_rejected.json")
     C = collections.Counter; n = len(recs) or 1; pc = lambda k: f"{100 * sum(bool(k(r)) for r in recs) / n:.0f}%"
