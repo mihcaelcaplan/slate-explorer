@@ -717,14 +717,14 @@
      0.038
     ],
     [
-     "dead",
-     0.25,
-     0.026
-    ],
-    [
      "court",
      0.25,
      0.004
+    ],
+    [
+     "dead",
+     0.25,
+     0.026
     ],
     [
      "years",
@@ -1506,6 +1506,396 @@
     ]
    ],
    "kept_from_last_round": 0.508,
+   "collapsed_onto_itself": false,
+   "collapsed_onto_real": false
+  },
+  {
+   "batch": "r3-apple",
+   "round": 3,
+   "target": "apple",
+   "control": null,
+   "n": 16,
+   "intended": 1.0,
+   "apple_score": 0.753,
+   "apple_place": 0.919,
+   "nearest_real_judge": 0.535,
+   "onto_real_show": 0.0,
+   "nearest_real": 0.579,
+   "nearest_in_batch": 0.602,
+   "variety": 0.527,
+   "different_nearest_shows": 12,
+   "nearest_shows": [
+    [
+     "Surface",
+     2
+    ],
+    [
+     "Dr. Brain",
+     2
+    ],
+    [
+     "The Staircase",
+     2
+    ],
+    [
+     "Lady in the Lake",
+     2
+    ]
+   ],
+   "nearest_is_target_studio": 0.812,
+   "axis_mean": {
+    "axis1": 0.604,
+    "axis2": -0.059,
+    "axis3": 0.809,
+    "axis4": -0.057
+   },
+   "axis_spread": {
+    "axis1": 0.372,
+    "axis2": 0.555,
+    "axis3": 0.707,
+    "axis4": 0.611
+   },
+   "words": [
+    [
+     "husband",
+     0.5,
+     0.077
+    ],
+    [
+     "engineer",
+     0.25,
+     0.004
+    ],
+    [
+     "memory",
+     0.25,
+     0.004
+    ],
+    [
+     "years",
+     0.25,
+     0.132
+    ],
+    [
+     "house",
+     0.25,
+     0.017
+    ]
+   ],
+   "kept_from_last_round": 0.669,
+   "collapsed_onto_itself": true,
+   "collapsed_onto_real": false
+  },
+  {
+   "batch": "r3-hbo",
+   "round": 3,
+   "target": "hbo",
+   "control": null,
+   "n": 16,
+   "intended": 0.938,
+   "apple_score": 0.358,
+   "apple_place": 0.214,
+   "nearest_real_judge": 0.585,
+   "onto_real_show": 0.125,
+   "nearest_real": 0.682,
+   "nearest_in_batch": 0.705,
+   "variety": 0.43,
+   "different_nearest_shows": 10,
+   "nearest_shows": [
+    [
+     "Hacks",
+     5
+    ],
+    [
+     "Youth",
+     2
+    ],
+    [
+     "Losing Alice",
+     2
+    ],
+    [
+     "Rap Sh!t",
+     1
+    ]
+   ],
+   "nearest_is_target_studio": 0.812,
+   "axis_mean": {
+    "axis1": 1.133,
+    "axis2": 0.352,
+    "axis3": 0.064,
+    "axis4": -0.303
+   },
+   "axis_spread": {
+    "axis1": 0.335,
+    "axis2": 0.496,
+    "axis3": 0.372,
+    "axis4": 0.495
+   },
+   "words": [
+    [
+     "former",
+     0.375,
+     0.043
+    ],
+    [
+     "comedian",
+     0.312,
+     0.009
+    ],
+    [
+     "moves",
+     0.312,
+     0.017
+    ],
+    [
+     "mother",
+     0.25,
+     0.047
+    ],
+    [
+     "back",
+     0.25,
+     0.051
+    ],
+    [
+     "best",
+     0.25,
+     0.021
+    ],
+    [
+     "friend",
+     0.25,
+     0.043
+    ],
+    [
+     "wife",
+     0.25,
+     0.047
+    ],
+    [
+     "years",
+     0.25,
+     0.132
+    ]
+   ],
+   "kept_from_last_round": 0.777,
+   "collapsed_onto_itself": true,
+   "collapsed_onto_real": true
+  },
+  {
+   "batch": "r3-neither",
+   "round": 3,
+   "target": "neither",
+   "control": null,
+   "n": 16,
+   "intended": 0.688,
+   "apple_score": 0.533,
+   "apple_place": 0.578,
+   "nearest_real_judge": 0.422,
+   "onto_real_show": 0.0,
+   "nearest_real": 0.475,
+   "nearest_in_batch": 0.488,
+   "variety": 0.676,
+   "different_nearest_shows": 14,
+   "nearest_shows": [
+    [
+     "The Last Frontier",
+     2
+    ],
+    [
+     "Where's Wanda?",
+     2
+    ],
+    [
+     "High Maintenance",
+     1
+    ],
+    [
+     "The Eastern Gate",
+     1
+    ]
+   ],
+   "nearest_is_target_studio": null,
+   "axis_mean": {
+    "axis1": 0.077,
+    "axis2": -0.807,
+    "axis3": -0.223,
+    "axis4": 0.093
+   },
+   "axis_spread": {
+    "axis1": 0.336,
+    "axis2": 0.431,
+    "axis3": 0.354,
+    "axis4": 0.473
+   },
+   "words": [
+    [
+     "stolen",
+     0.312,
+     0.0
+    ],
+    [
+     "night",
+     0.25,
+     0.03
+    ]
+   ],
+   "kept_from_last_round": 0.789,
+   "collapsed_onto_itself": false,
+   "collapsed_onto_real": false
+  },
+  {
+   "batch": "r3-apple-no-verdict",
+   "round": 3,
+   "target": "apple",
+   "control": "no_verdict",
+   "n": 16,
+   "intended": 0.75,
+   "apple_score": 0.595,
+   "apple_place": 0.67,
+   "nearest_real_judge": 0.512,
+   "onto_real_show": 0.0,
+   "nearest_real": 0.561,
+   "nearest_in_batch": 0.503,
+   "variety": 0.637,
+   "different_nearest_shows": 14,
+   "nearest_shows": [
+    [
+     "Gentleman Jack",
+     3
+    ],
+    [
+     "The Last Thing He Told Me",
+     1
+    ],
+    [
+     "Half Man",
+     1
+    ],
+    [
+     "Starstruck",
+     1
+    ]
+   ],
+   "nearest_is_target_studio": 0.5,
+   "axis_mean": {
+    "axis1": 0.363,
+    "axis2": -0.345,
+    "axis3": 0.341,
+    "axis4": -0.038
+   },
+   "axis_spread": {
+    "axis1": 0.402,
+    "axis2": 0.64,
+    "axis3": 0.662,
+    "axis4": 0.552
+   },
+   "words": [
+    [
+     "time",
+     0.375,
+     0.255
+    ],
+    [
+     "husband",
+     0.312,
+     0.077
+    ],
+    [
+     "false",
+     0.25,
+     0.009
+    ],
+    [
+     "hides",
+     0.25,
+     0.004
+    ]
+   ],
+   "kept_from_last_round": 0.505,
+   "collapsed_onto_itself": false,
+   "collapsed_onto_real": false
+  },
+  {
+   "batch": "r3-hbo-no-verdict",
+   "round": 3,
+   "target": "hbo",
+   "control": "no_verdict",
+   "n": 16,
+   "intended": 0.062,
+   "apple_score": 0.621,
+   "apple_place": 0.741,
+   "nearest_real_judge": 0.472,
+   "onto_real_show": 0.0,
+   "nearest_real": 0.556,
+   "nearest_in_batch": 0.53,
+   "variety": 0.591,
+   "different_nearest_shows": 13,
+   "nearest_shows": [
+    [
+     "Gentleman Jack",
+     3
+    ],
+    [
+     "Lady in the Lake",
+     2
+    ],
+    [
+     "Calls",
+     1
+    ],
+    [
+     "Vice Principals",
+     1
+    ]
+   ],
+   "nearest_is_target_studio": 0.375,
+   "axis_mean": {
+    "axis1": 0.249,
+    "axis2": -0.502,
+    "axis3": 0.469,
+    "axis4": 0.055
+   },
+   "axis_spread": {
+    "axis1": 0.616,
+    "axis2": 0.479,
+    "axis3": 0.628,
+    "axis4": 0.407
+   },
+   "words": [
+    [
+     "time",
+     0.375,
+     0.255
+    ],
+    [
+     "dead",
+     0.312,
+     0.026
+    ],
+    [
+     "runs",
+     0.312,
+     0.004
+    ],
+    [
+     "years",
+     0.25,
+     0.132
+    ],
+    [
+     "brother",
+     0.25,
+     0.03
+    ],
+    [
+     "paid",
+     0.25,
+     0.0
+    ]
+   ],
+   "kept_from_last_round": 0.549,
    "collapsed_onto_itself": false,
    "collapsed_onto_real": false
   }
