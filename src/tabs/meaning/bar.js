@@ -10,7 +10,7 @@ const tick = (k, label, on, fn) => h('label', { class: 'tick' }, h('input', { ty
 const note = (...t) => h('p', { class: 'note' }, ...t), title = t => h('h4', {}, t);
 
 export function createBar(root, a) {
-  let menu = null, asking = false;
+  let menu = null;
   const read = h('div', { class: 'dyn' }), chips = h('div', { class: 'on-line' }), foot = h('div', { class: 'foot', role: 'navigation', 'aria-label': 'Map controls' }), pop = h('div', { class: 'pop', hidden: true, role: 'dialog' });
   const search = h('input', { type: 'search', placeholder: 'Find a show', 'aria-label': 'Find a show' }), hits = h('div', { class: 'hits', hidden: true });
   const found = () => { const got = a.find(search.value); hits.hidden = !got; if (got) hits.replaceChildren(...(got.length ? got.map(([text, i]) => h('button', { type: 'button', onclick: () => { search.value = ''; found(); a.open(i); } }, text)) : [h('p', { class: 'muted' }, 'Not on this map yet.')])); };
@@ -56,5 +56,5 @@ export function createBar(root, a) {
   }
   const outside = e => { if (menu && !pop.contains(e.target) && !e.target.closest?.('.opens')) close(); };
   document.addEventListener('pointerdown', outside);
-  return { top, chips, foot, pop, draw, close, isOpen: () => !!menu, ask: () => (asking = !asking), destroy: () => document.removeEventListener('pointerdown', outside) };
+  return { top, chips, foot, pop, draw, close, isOpen: () => !!menu, openMenu: m => { if (menu !== m) open(m, `open:${m}`); }, destroy: () => document.removeEventListener('pointerdown', outside) };
 }
