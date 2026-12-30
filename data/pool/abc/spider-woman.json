@@ -23,7 +23,7 @@
   "premise_text": "According to the title sequence, Jessica Drew was bitten by a venomous spider as a child. Her father, Dr. Alex Drew, saved her life by injecting the girl with an experimental \"spider serum\", which also granted her superhuman powers. As an adult, Jessica Drew is editor of Justice Magazine, with two other employees featured, such as photographer Jeff Hunt, and Drew's teenage nephew Billy. When trouble arises, Drew slips away to change into her secret identity of Spider-Woman.",
   "premise_from": "section: premise",
   "premise_words": 78,
-  "opening_text": "Spider-Woman is an American animated television series, based on the Marvel Comics character Spider-Woman.\nAccording to the title sequence, Jessica Drew was bitten by a venomous spider as a child.\nHer father, Dr. Alex Drew, saved her life by injecting the girl with an experimental \"spider serum\", which also granted her superhuman powers.\nAs an adult, Jessica Drew is editor of Justice Magazine, with two other employees featured, such as photographer Jeff Hunt, and Drew's teenage nephew Billy.",
+  "opening_text": "Spider-Woman is an American animated television series, based on the Marvel Comics character Spider-Woman.\nAs an adult, Jessica Drew is editor of Justice Magazine, with two other employees featured, such as photographer Jeff Hunt, and Drew's teenage nephew Billy.\nWhen trouble arises, Drew slips away to change into her secret identity of Spider-Woman.",
   "opening_parts": [
     {
       "source": "lead",
@@ -32,22 +32,18 @@
     },
     {
       "source": "section: premise",
-      "words": 16,
-      "cut": false
-    },
-    {
-      "source": "section: premise",
-      "words": 23,
-      "cut": false
-    },
-    {
-      "source": "section: premise",
       "words": 25,
+      "cut": false
+    },
+    {
+      "source": "section: premise",
+      "words": 14,
       "cut": false
     }
   ],
-  "opening_words": 78,
+  "opening_words": 53,
   "opening_about": true,
+  "opening_leaks": [],
   "lineage": [
     {
       "kind": "based_on",
@@ -65,6 +61,7 @@
         "lead"
       ],
       "sourced": true,
+      "target_is_show": false,
       "pool_id": null
     }
   ],
@@ -183,11 +180,16 @@
       "tag": "calculated",
       "method": "Recorded by scripts/pool/a while copying the text."
     },
+    "opening_leaks": {
+      "tag": "calculated",
+      "method": "Recorded by scripts/pool/a while copying the text."
+    },
     "lineage": {
       "tag": "fact",
       "source": "https://en.wikipedia.org/w/index.php?oldid=1388040540",
       "date": "2026-12-30",
-      "reason": "Only links the infobox or lead states; each entry carries the words that state it."
+      "reason": "Only links the infobox or lead states; each entry carries the words that state it.",
+      "also": "target_is_show and pool_id are calculated: the target page has a television series infobox; it is in pool A, pool B or the roster."
     },
     "related": {
       "tag": "fact",

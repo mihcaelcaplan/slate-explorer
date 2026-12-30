@@ -3,7 +3,7 @@
   bash scripts/pool/a/dump.sh          reads Wikipedia's bulk dump once (about half an hour), keeps the television pages in .cache
   python3 scripts/pool/a/build.py      writes the records from .cache, using all processors (about a minute)
 """
-import collections, glob, gzip, json, multiprocessing, os, re, sys, time, unicodedata
+import collections, glob, gzip, io, json, multiprocessing, os, re, subprocess, tarfile, time, unicodedata
 import parse as P
 
 OUT = os.path.join(P.ROOT, "data", "pool")
@@ -84,6 +84,13 @@ def read(job):
     log = []
     boxed, related = P.from_box(box, me)
     lin = boxed + P.from_lead(paras, me, log) + P.franchises(paras, me, log)
+    linked = {}                                                    # a title in italics here may carry its link elsewhere in the lead or infobox
+    for x in [y for p in paras for y in P.title_spans(p) if y[4]]:
+        if x[3] and not P.is_self(x[2], x[3], me): linked.setdefault(P.norm(x[2]), x[3])
+    for x in lin + related:
+        if x["link"] and x["title"]: linked.setdefault(P.norm(x["title"]), x["link"])
+    for x in lin:
+        if x["title"] and not x["link"]: x["link"] = linked.get(P.norm(x["title"]))
     sec = P.premise_section(text)
     lp = P.lead_premise(paras)
     premise, pfrom = ("\n\n".join(p.text for p in sec[1]), f"section: {sec[0]}") if sec[1] else (lp, "lead" if lp else None)
@@ -98,7 +105,7 @@ def read(job):
                premise_text=premise, premise_from=pfrom, premise_words=len(premise.split()) if premise else 0,
                opening_text=op, opening_parts=[dict(source=p["source"], words=len(p["text"].split()), cut=p["cut"]) for p in parts], opening_words=len(op.split()) if op else 0,
                opening_about=any(not i == 0 or not p["cut"] and re.search(P.ABOUT, p["text"], re.I) or p["source"] != "lead" for i, p in enumerate(parts)),
-               lineage=lin, related=related, lineage_categories=[c for c in cats if KINCAT.search(c)],
+               opening_leaks=P.leaks(op), lineage=lin, related=related, lineage_categories=[c for c in cats if KINCAT.search(c)],
                page=dict(title=page["title"], url=rev, revid=page["revid"], revised=page["timestamp"], fetched=page["fetched"], dump=DUMP), licence=LICENCE, changes=CHANGES)
     if foreign or any(re.search(STREAM_UK, n, re.I) for n in networks): rec["pool_overlap"] = [n for n in networks if re.search(STREAM_UK, n, re.I)]
     calc = lambda m: dict(tag="calculated", method=m)
@@ -113,8 +120,9 @@ def read(job):
     ev["non_english"] = calc("True when the infobox names languages and English is not one of them.")
     ev["premise_text"] = fact(**({} if premise else {"reason": "The page has no premise section and no lead sentence that says what the show is about."}))
     ev["opening_text"] = fact(reason="Copied from the page; which sentences, and where the first is cut, is decided by the word rules in scripts/pool/a/parse.py.")
-    for k in ("premise_from", "premise_words", "opening_parts", "opening_words", "opening_about"): ev[k] = calc("Recorded by scripts/pool/a while copying the text.")
+    for k in ("premise_from", "premise_words", "opening_parts", "opening_words", "opening_about", "opening_leaks"): ev[k] = calc("Recorded by scripts/pool/a while copying the text.")
     ev["lineage"] = fact(reason="Only links the infobox or lead states; each entry carries the words that state it.")
+    ev["lineage"]["also"] = "target_is_show and pool_id are calculated: the target page has a television series infobox; it is in pool A, pool B or the roster."
     ev["related"] = fact(reason="Infobox 'related' and 'followed by': Wikipedia gives no direction, so these are not parents.")
     ev["lineage_categories"] = fact(reason="The page's own categories about where the show came from.")
     if rec.get("pool_overlap"): ev["pool_overlap"] = calc("Networks in the infobox that pool B covers.")
@@ -125,7 +133,7 @@ def read(job):
     return "keep", rec, nets, log, page["title"]
 
 
-def tidy_links(rec, true, ids):
+def tidy_links(rec, true, ids, shows):
     """Merge what infobox and lead both say, give every target its real page, drop links to the show itself."""
     def target(x):
         t = (x["link"] or "").split("#")[0].strip(); t = t[:1].upper() + t[1:]
@@ -140,10 +148,10 @@ def tidy_links(rec, true, ids):
         if same:
             d = done[same]; d["where"] = sorted(set(d["where"]) | {x["where"]}); d["sourced"] = d["sourced"] or bool(x.get("sourced"))
             for a, b in (("sentence", x.get("sentence")), ("by", x.get("by")), ("target_type", x.get("target_type"))): d[a] = d[a] or b
-            if page and not d["wikipedia_url"]: d["wikipedia_url"] = "https://en.wikipedia.org/wiki/" + page.replace(" ", "_"); d["pool_id"] = ids.get(page)
+            if page and not d["wikipedia_url"]: d["wikipedia_url"] = "https://en.wikipedia.org/wiki/" + page.replace(" ", "_"); d["pool_id"] = ids.get(page); d["target_is_show"] = page in shows
             continue
         done[key] = dict(kind=x["kind"], title=name, wikipedia_url="https://en.wikipedia.org/wiki/" + page.replace(" ", "_") if page else None, by=x.get("by"), target_type=x.get("target_type"),
-                         stated=x["stated"], sentence=x.get("sentence"), where=[x["where"]], sourced=bool(x.get("sourced")), pool_id=ids.get(page) if page else None)
+                         stated=x["stated"], sentence=x.get("sentence"), where=[x["where"]], sourced=bool(x.get("sourced")), target_is_show=page in shows if page else None, pool_id=ids.get(page) if page else None)
     named = [d for d in done.values() if d["title"] and d["kind"] in ("based_on", "inspired_by")]
     rec["lineage"] = [d for d in done.values() if d["title"] or not named]      # "a novel by X" adds nothing once the novel is named
     rel = []
@@ -179,6 +187,31 @@ def one_file(path):
     return out
 
 
+def show_titles(path):
+    """Every page with a television series infobox, whatever its network: tells whether a linked target is itself a show."""
+    out = []
+    for line in gzip.open(path, "rt"):
+        t = json.loads(line[:line.index(', "revid"')] + "}")["title"]
+        if not re.search(r"\((?:film|\d{4} film|franchise|comics?)\)$|season \d+", t): out.append(t)
+    return out
+
+
+def others():
+    """{page title: id} for shows in data/roster and, when its branch is fetched, in pool B."""
+    out = {}
+    for f in glob.glob(os.path.join(P.ROOT, "data", "roster", "*", "*.json")):
+        r = json.load(open(f)); u = r.get("wikipedia_url")
+        if u: out[u.split("/wiki/")[-1].replace("_", " ")] = "roster/" + "/".join(f[:-5].split(os.sep)[-2:])
+    git = lambda *a: subprocess.run(["git", "-C", P.ROOT, *a], capture_output=True)
+    tar = git("archive", "origin/lane/pool-b", "data/pool").stdout
+    if tar:
+        for m in (t := tarfile.open(fileobj=io.BytesIO(tar))).getmembers():
+            if not m.name.endswith(".json") or m.name.split("/")[2] in CATS: continue
+            r = json.load(t.extractfile(m))
+            if isinstance(r, dict) and r.get("wikipedia_url"): out[r["wikipedia_url"].split("/wiki/")[-1].replace("_", " ")] = m.name[10:-5]
+    return out
+
+
 def targets_of(rows):
     return {t[:1].upper() + t[1:] for r in rows for x in r["lineage"] + r["related"] if x["link"] for t in [x["link"].split("#")[0].strip()] if t}
 
@@ -201,6 +234,7 @@ def main():
         for g in got:
             if g[0] == "out": outs.append(dict(title=g[1], networks=g[2], why=g[3], first=g[4]))
             else: recs.append(g[1]); logs += [dict(show=g[4], **x) for x in g[3]]
+        shows = {t for l in pool.imap_unordered(show_titles, files) for t in l}
         linked = targets_of(recs); true = {}
         for d in pool.imap_unordered(one_redirect, [(f.replace(".tv.jsonl", ".redir.tsv"), linked) for f in files]): true.update(d)
     named = {true.get(t, t) for r in recs if not r.get("ended_before_1980") for x in r["lineage"] if x["link"] for t in [x["link"].split("#")[0].strip()] for t in [t[:1].upper() + t[1:]]}
@@ -211,9 +245,9 @@ def main():
         if (r["network"], r["id"]) in used and not r["id"].endswith(r["first_release"][:4]): r["id"] += "-" + r["first_release"][:4]
         while (r["network"], r["id"]) in used: r["id"] += "-b"
         used.add((r["network"], r["id"]))
-    ids = {r["page"]["title"]: f"{r['network']}/{r['id']}" for r in recs}; keep = set()
+    ids = {**others(), **{r["page"]["title"]: f"{r['network']}/{r['id']}" for r in recs}}; keep = set()
     for r in recs:
-        tidy_links(r, true, ids)
+        tidy_links(r, true, ids, shows)
         d = os.path.join(OUT, r["network"]); os.makedirs(d, exist_ok=True); f = os.path.join(d, r["id"] + ".json"); keep.add(f)
         with open(f, "w") as h: h.write(json.dumps(r, indent=2, ensure_ascii=False) + "\n")
     for n in CATS:                                                 # records this script wrote earlier under another name
@@ -222,6 +256,8 @@ def main():
             if os.path.join(d, f) not in keep: os.remove(os.path.join(d, f)); print("dropped", n, f)
     json.dump(sorted(outs, key=lambda x: (x["networks"][0], x["title"])), open(os.path.join(P.HERE, "excluded.json"), "w"), indent=1, ensure_ascii=False)
     json.dump(sorted(logs, key=lambda x: (x["show"], x["kind"])), open(os.path.join(P.HERE, "lineage_rejected.json"), "w"), indent=1, ensure_ascii=False)
+    links = [x for r in recs for x in r["lineage"]]; show = [x for x in links if x["target_is_show"]]
+    print(f"{len(links)} lineage links, {len(show)} to a show, {sum(bool(x['pool_id']) for x in show)} of those in a pool or the roster")
     print(f"{len(files)} of 71 dump files, {len(recs)} records, {len(outs)} excluded, {len(linked) - len(true)} linked titles without a page, {time.time() - start:.0f}s")
 
 

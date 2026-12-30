@@ -36,6 +36,7 @@
   ],
   "opening_words": 33,
   "opening_about": true,
+  "opening_leaks": [],
   "lineage": [],
   "related": [],
   "lineage_categories": [],
@@ -149,11 +150,16 @@
       "tag": "calculated",
       "method": "Recorded by scripts/pool/a while copying the text."
     },
+    "opening_leaks": {
+      "tag": "calculated",
+      "method": "Recorded by scripts/pool/a while copying the text."
+    },
     "lineage": {
       "tag": "fact",
       "source": "https://en.wikipedia.org/w/index.php?oldid=1388737988",
       "date": "2026-12-30",
-      "reason": "Only links the infobox or lead states; each entry carries the words that state it."
+      "reason": "Only links the infobox or lead states; each entry carries the words that state it.",
+      "also": "target_is_show and pool_id are calculated: the target page has a television series infobox; it is in pool A, pool B or the roster."
     },
     "related": {
       "tag": "fact",

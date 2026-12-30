@@ -213,7 +213,10 @@ def premise_section(text):
 
 ABOUT = r"\b(follow(?:s|ing|ed)?|cent(?:er|re)(?:s|ed|ing)?|revolve[sd]?|revolving|tells?|telling|told|depict(?:s|ing|ed)?|chronicl(?:es|ed|ing)|explor(?:es|ed|ing)|focus(?:es|ed|ing|ses|sed)?|set (?:in|at|on|during|within|around|against|aboard|\d+)|about|concern(?:s|ed|ing)|examine[sd]|portray(?:s|ed|ing)|takes? place|took place|dramati[sz]e[sd]|detail(?:s|ed|ing)|features?|featured|traces|story of|involve[sd]|premise|deal(?:s|t) with|adventures of|lives of|life of)\b|\bas (?:[A-Z][\w’'.\" ]+, )?(?:an?|the) [^.]*?\b(?:who|whose|which)\b|\bstar(?:s|ring|red)\b.*\bas\b.*(?:,| )(?:an?|the|who|two|three)\b|\bplay(?:s|ed) (?:an?|the)\b"
 # Anything that tells how the run went, or that is not about what the show is.
-NOT_ABOUT = r"\b(premier\w*|renew\w*|cancel\w*|critic\w*|acclaim\w*|awards?|nominat\w*|Emmys?|Golden Globes?|Peabody|filmed|filming|taped|shot (?:in|on|at)|order(?:ed)?|rating|ratings|rated|Nielsen|viewers?|viewership|audiences?|directed by|composed|theme song|released|debut\w*|reviews?|reception|syndicat\w*|reruns?|spawned|spin-?offs?|revival|reboot|remake|DVD|Blu-ray|stream(?:ing|ed)|popular\w*|success\w*|hiatus|aired|airs|airing|broadcast\w*|network|pilot|seasons?|episodes?|finale|final|eventually|later|last(?:ed)?|ran|run|originally|replaced|joined|departed|left the|return(?:ed)? to|executive produc\w*|produc(?:ed|tion|er|ers)|showrunner|created by|writers?|longest|cult|greatest|best|sequel|years? (?:after|later)|midseason|time ?slot|ended|conclu\w+|subsequent\w*|initial(?:ly)?|first (?:year|few)|by the (?:end|time))\b"
+NOT_ABOUT = r"\b(premier\w*|renew\w*|cancel\w*|critic\w*|acclaim\w*|awards?|nominat\w*|Emmys?|Golden Globes?|Peabody|filmed|filming|taped|shot (?:in|on|at)|order(?:ed)?|rating|ratings|rated|Nielsen|viewers?|viewership|audiences?|directed by|composed|theme song|released|debut\w*|reviews?|reception|syndicat\w*|reruns?|spawned|spin-?offs?|revival|reboot|remake|DVD|Blu-ray|stream(?:ing|ed)|popular\w*|success\w*|hiatus|aired|airs|airing|broadcast\w*|network|pilot|seasons?|episodes?|finale|final|eventually|later|last(?:ed)?|ran|run|originally|replaced|joined|departed|left the|return(?:ed)? to|executive produc\w*|produc(?:ed|tion|er|ers)|showrunner|created by|writers?|longest|cult|greatest|best|sequel|years? (?:after|later)|midseason|time ?slot|ended|conclu\w+|subsequent\w*|initial(?:ly)?|first (?:year|few)|by the (?:end|time)|guest[- ]star\w*|cameos?|opening titles|title sequence|opening credits|co-?stars)\b"
+# Words in an opening that still give the run away and cannot be cut without rewriting the sentence. Same field as pool B.
+LEAK = r"\b(?:short-lived|long-running|longest-running|hit (?:series|show|sitcom|drama|comedy)|award-winning|critically|cult|popular|ratings|seasons?|(?:one|two|three|four|five|six|seven|eight|nine|ten|\d+)[- ](?:season|year run)|premier\w+|renewed|cancell?ed|cancellation|revived|revival|returned|ended|spawned|iconic|classic|beloved|influential|landmark|groundbreaking|finale|final|\d+ episodes|syndicat\w+)\b"
+def leaks(t): return sorted({m[0].lower() for m in re.finditer(LEAK, t or "", re.I)})
 # Where an identity sentence stops saying what the show is and starts saying how its run went.
 STOP = re.compile(rf"(?:,|;|\s[–—-])?\s*\(?(?:\b(?:and|that|which|who|it|as|where)\s+)*(?:\b(?:has|have|had|was|were|is|are|also|first|originally|initially|currently|formerly|previously|subsequently|then|later|has been|being)\s+)*"
                   rf"(?:\b(?:aired|airs|airing|air|ran|run|runs|running|premier\w+|debut\w*|broadcast|broadcasts|broadcasted|televised|shown|seen|lasted|lasting|cancel\w*|renewed|conclud\w+|ended|ending|consist\w*|compris\w*|spann\w+|syndicated|released|screened|distributed|originated|streamed|streaming)\b"
@@ -342,10 +345,11 @@ def from_lead(paras, me, log):
                     if re.search(r"^(?:An?|Another|Two|Three|Several|Its|In \w+(?: \d+)?, an?|On .*?, an?) (?:[\w-]+ ){0,5}$", before) and kind not in ("based_on", "inspired_by", "parody_of"): why = "sentence is about a later show"
                     if re.search(r"\b(?:led to|spawned|produced|followed by|resulted in|received|inspired|launched|had|has|have|generated|get|got|announced|developing|development|planned|proposed|considered|discuss\w*|attempt\w*|with|there (?:was|were)|as well as|including)\s+(?:an? |two |three |several |its |the )?(?:[\w-]+ ){0,4}$", before) and kind not in ("based_on", "inspired_by"): why = "sentence is about a later show"
                     if re.search(r"\b(?:characters?|theme(?: song| music)?|song|episodes?|title|pilot|role|name|films?|movies?|novels?|books?|seasons?|storylines?|spin-?offs?|plots?|house|set|setting|town|format|video games?|comics?|version|remakes?|adaptation|scripts?|stories|cases|some|many|several|most|segments?|sketch(?:es)?|games?)\b(?: [\w'’-]+){0,6}? (?:is|was|are|were|being|been)(?: \w+)?\s*$", before, re.I) and not re.search(r"^\W*(?:the |this )?(?:series|show|program|sitcom|miniseries)\b", before, re.I): why = "the sentence is about a part of the show"
+                    if re.search(r"\b(?:itself|in turn|themselves)\b(?: \w+){0,3}\s*$", before): why = "another title is the subject"
                     if re.search(r"\bnot\b(?: \w+){0,2}\s*$", before): why = "denied"
                     if ident and kind in ("based_on", "inspired_by") and re.search(r"\b(?:character|detective|doctor|lawyer|family|man|woman|person)\s*$", before): why = "a character is the subject"
                     after = s.text[m.end():]
-                    stop = re.search(r"\b(?:that (?:aired|ran|was|starred|had)|which|who|starring|created by|developed by|produced by|premier\w+|aired|broadcast|spawned|stars?|is set|follows?|centers?|focus\w*|about|tells|written|with|where|while|following|but|although|when|after|before)\b|[;:]", after)
+                    stop = re.search(r"\b(?:that (?:aired|ran|was|starred|had)|which|who|starring|created by|developed by|produced by|premier\w+|aired|broadcast|spawned|stars?|is set|follows?|centers?|focus\w*|about|tells|written|with|where|while|following|itself|but|although|when|after|before)\b|[;:]", after)
                     end = m.end() + (stop.start() if stop else len(after))
                     by = re.search(r"\b(?:by|from)\b", s.text[m.end():end]); by_at = m.end() + by.start() if by else end
                     cand = [x for x in spans if m.end() <= x[0] < end and not is_self(x[2], x[3], me) and not (x[3] and GENERIC.match(x[3].split("#")[0].strip()))]
@@ -396,6 +400,10 @@ def franchises(paras, me, log):
     return out
 
 
+# "An original idea by X", "Characters created by X": a credit, not an earlier work.
+CREDIT = re.compile(r"\W*(?:(?:an?|the|his|her|their) )?(?:original )?(?:ideas?|concepts?|creation|created|format created|screenplay|teleplay|script|stand-?up (?:comedy|act|material|routines?)|life|lives|experiences?|(?:real[- ])?life (?:story|experiences?)|true (?:story|events)|(?:actual|real) events?)\b(?! (?:of|&))", re.I)
+
+
 def from_box(box, me):
     """based_on, inspired_by and preceded_by are parents; related and followed_by are kept apart because they give no direction."""
     out, rel = [], []
@@ -412,6 +420,7 @@ def from_box(box, me):
                 works = [x for x in found if x[4]] or found[:1]
                 if not works and r.text.strip(): works = [(0, 0, r.text.strip(" '\"“”"), None, False)]
                 if works and not found and re.fullmatch(r"(?:the |a |original )?(?:novels?|books?|films?|characters?.*|comics?|stories|concept.*|works?|short stories)", works[0][2], re.I): works = [(0, 0, None, None, False)]
+                if not any(x[3] for x in works) and CREDIT.match(r.text): continue
                 for x in works:
                     if x[2] and norm(x[2]) in me["names"] and x[3] is None and not by and not re.search(MEDIA, r.text, re.I): continue
                     med = re.search(MEDIA, r.text[:x[0]] + " " + r.text[x[1]:], re.I) if x[1] else None
@@ -421,6 +430,7 @@ def from_box(box, me):
                 r = rich(piece); cutoff = re.search(r"\bby\b", r.text); lim = cutoff.start() if cutoff else len(r.text)
                 found = [x for x in title_spans(r) if x[0] < max(lim, 1) and not is_self(x[2], x[3], me) and not (x[3] and GENERIC.match(x[3].split("#")[0].strip()))]
                 works = [x for x in found if x[4]] or found[:1]
+                if not works and CREDIT.match(r.text): continue
                 who = r.text[cutoff.end():].strip(" .") if cutoff else None
                 if not works:
                     if cutoff and cutoff.start() < 3: continue

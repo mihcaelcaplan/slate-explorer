@@ -17,10 +17,11 @@ the show is about; if none, `null`. It may describe later seasons.
 **`opening_text`** The fair text. Parts are separated by a line break:
 1. The lead's "X is a ..." sentence, **cut** where it starts on dates, seasons, episodes or broadcast. The cut part is a verbatim beginning, with no full stop added.
 2. Up to three sentences that say what the show is about and mention nothing about its run, from the lead, else from the start of the premise section.
-`opening_parts` says where each part came from and whether it was cut. `opening_about: false` means only part 1 was found: a label, not a premise.
+`opening_leaks` lists words that still give the run away ('short-lived') and could not be cut without rewriting. `opening_parts` says where each part came from and whether it was cut. `opening_about: false` means only part 1 was found: a label, not a premise.
 
 **`lineage`** Only what the infobox or lead states, each with the words that state it (`stated`, `sentence`). Kinds: `based_on`, `inspired_by`,
 `spin_off_of`, `remake_of`, `reboot_of`, `revival_of`, `sequel_to`, `prequel_to`, `preceded_by`, `parody_of`, `same_universe_as`, `part_of_franchise`.
 The last two are kin, not parents. `inspired_by` is kept only with a footnote or an infobox entry. Sentences about a later show are refused; see `lineage_rejected.json`.
 `related` is the infobox's own list, which gives no direction, so it is **not** ground truth. `lineage_categories` are the page's categories, a check on what was missed.
+`target_is_show`: the target is itself a television series. `pool_id`: where it is, in pool A, pool B (`bbc/...`) or `roster/...`.
 `parent_named_in` lists the texts that name a parent. Mask those before scoring a parent finder.
