@@ -13,7 +13,7 @@ UK_RUN = rf"{ORD} (?:\w+ )?series(?! of\b)|{ORD} (?:one-hour|half-hour|[\w-]+-pa
 UK_ONLY = rf"{ORD} series(?! of\b)|series (?:one|two|three|four|five|six|\d+)\b|BAFTAs?|transmitted|broadcast (?:on|in|by|from|between)"
 A.NOT_ABOUT = NOT_ABOUT = A.NOT_ABOUT[:-3] + "|" + UK_RUN + r")\b"
 A.STOP = re.compile(A.STOP.pattern.replace(r"\b(?:aired|airs", r"\b(?:transmitted|commissioned|first-run|shot|filmed|recorded|repeated|aired|airs").replace(r"|\bnow in its", rf"|\b(?:over|across|with|for|in) {ORD} series\b|\bnow in its"), re.I)
-A.STOP = re.compile(A.STOP.pattern[:-1] + rf"|\b(?:between|from|for|on|in) (?:\d{{1,2}} (?:{MON})|(?:the )?(?:first|last|second|third) (?:two|three|four|\w+)? ?series\b|series \d)|\(series \d|,? ?\b(?:(?:that|which|and|it|is|was) )*(?:will\b|(?:set|scheduled|slated|due|expected|planned) (?:to (?:premiere|air|debut|be|start|begin|launch|broadcast|return|run|star)|for)\b))", re.I)
+A.STOP = re.compile(A.STOP.pattern[:-1] + rf"|\b(?:between|from|for|on|in) (?:\d{{1,2}} (?:{MON})|(?:the )?(?:first|last|second|third) (?:two|three|four|\w+)? ?series\b|series \d)|\(series \d|,? ?\b(?:(?:that|which|and|it|is|was) )*(?:(?-i:will)\b(?! [A-Z])|(?:set|scheduled|slated|due|expected|planned) (?:to (?:premiere|air|debut|be|start|begin|launch|broadcast|return|run|star)|for)\b))", re.I)
 A.MEDIA = A.MEDIA.replace(r"\b(graphic novels?", r"\b(graphic novels?|manhwa|webtoons?|light novels?|autobiograph(?:y|ies)|diar(?:y|ies)|radio (?:sitcom|comedy|play|programme)|stage show|one-(?:wo)?man show|serial|programme|novel series|trilogy|video game series|film series|YouTube")
 _new = {
     "spin_off_of": (r"(?:series|show|sitcom|miniseries)", r"(?:series|show|sitcom|miniseries|drama|programme|serial)"),
