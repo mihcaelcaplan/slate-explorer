@@ -1,0 +1,57 @@
+{
+ "evidence": {
+  "tag": "calculated",
+  "method": "Distance between shows on the ten-feeling reading of their reviews; for each linked pair, the share of all pairs that are further apart. 0.5 is chance."
+ },
+ "caution": "Five pairs cannot settle this. The test is here so it can be rerun when more linked shows have reviews.",
+ "pairs": {
+  "spin-off or same world": [
+   [
+    "star-city",
+    "for-all-mankind"
+   ],
+   [
+    "a-knight-of-the-seven-kingdoms",
+    "house-of-the-dragon"
+   ]
+  ],
+  "named by a critic": [
+   [
+    "shrinking",
+    "ted-lasso"
+   ],
+   [
+    "winning-time",
+    "for-all-mankind"
+   ],
+   [
+    "pluribus",
+    "severance"
+   ]
+  ]
+ },
+ "models": {
+  "minilm": {
+   "closer_than_this_share_of_pairs": {
+    "star-city / for-all-mankind": 0.66,
+    "a-knight-of-the-seven-kingdoms / house-of-the-dragon": 0.94,
+    "shrinking / ted-lasso": 0.11,
+    "winning-time / for-all-mankind": 0.39,
+    "pluribus / severance": 0.57
+   },
+   "mean": 0.534,
+   "p": 0.39212157568486306
+  },
+  "bge-small": {
+   "closer_than_this_share_of_pairs": {
+    "star-city / for-all-mankind": 0.88,
+    "a-knight-of-the-seven-kingdoms / house-of-the-dragon": 0.13,
+    "shrinking / ted-lasso": 0.72,
+    "winning-time / for-all-mankind": 0.64,
+    "pluribus / severance": 0.88
+   },
+   "mean": 0.65,
+   "p": 0.11737652469506099
+  }
+ }
+}

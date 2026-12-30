@@ -14,6 +14,8 @@ Run in this order, with Python and `scripts/embed/requirements.txt` plus `lxml`:
 | `measure.py` | measures, vectors, clusters and their tests | `shows/`, `pulled.json`, `vectors.npz`, `findings.json` |
 | `control.py` | the same reading made from plot summaries instead | `control.json` |
 | `coverage.py` | counts by studio side, outcome and year | `coverage.json` |
+| `parents.py` | checks and counts the earlier works critics name (`pairs.txt`) | `parents.json` |
+| `alike.py` | do linked shows read alike in tone? five pairs so far | `alike.json` |
 | `cast.py` | what each lead had done before the premiere | `data/cast/` |
 
 **What is read.** Not paid outlets, not pages marked as not free, and not outlets whose robots file bars this script or
