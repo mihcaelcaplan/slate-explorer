@@ -10,7 +10,7 @@ const SURE = ['a stray likeness', 'a loose likeness', 'that show with a change',
 
 export function card(ctx, { i, slug, extra, kin, btn, near, region, tone, evidence }) {
   const { data, store } = ctx, x = extra.shows[i] || {}, file = data.feelings[slug], p = file && mainPeriod(data, slug, currentYear(data, store.get()));
-  const made = (data.shows[slug]?.people || []).filter(m => /creator|showrunner|developer|writer/.test(m.role));
+  const known = !!data.shows[slug];      // the card already says who made it and what kind of cast it has
   const family = (side, how) => kin.filter(e => e[side] === i && (how ? e[2] === 0 : e[2] !== 0));
   const kinLine = (label, side) => {
     const sure = family(side, true), guess = family(side, false).sort((a, b) => b[3] - a[3]).slice(0, 4), other = side === 0 ? 1 : 0;
@@ -19,9 +19,9 @@ export function card(ctx, { i, slug, extra, kin, btn, near, region, tone, eviden
   };
   const said = tone && ['wonder', 'dread'].map(f => [f, { 1: 'more than most', '-1': 'less than most' }[tone[f][i]]]).filter(t => t[1]);
   return h('div', { class: 'cards n1' }, [
-    made.length ? line('Makers', made.map(m => `${m.name} (${m.role})`).join(', '), ' ', tag(data.shows[slug].evidence?.people)) : x.makers ? line('Makers', x.makers.join(', '), ' ', tag(extra.evidence.makers)) : null,
+    !known && x.makers ? line('Makers', x.makers.join(', '), ' ', tag(extra.evidence.makers)) : null,
     kinLine('Comes from', 0), kinLine('Led to', 1),
-    x.lead ? line('Kind of lead', `${x.lead[0]}${x.lead[1] ? `, ${x.lead[1]}` : ''}; ${x.lead[2]} `, tag(extra.evidence.lead)) : null,
+    !known && x.lead ? line('Kind of lead', `${x.lead[0]}${x.lead[1] ? `, ${x.lead[1]}` : ''}; ${x.lead[2]} `, tag(extra.evidence.lead)) : null,
     p ? line('Feeling', h('div', { style: 'display:flex;gap:10px;align-items:flex-start;flex-wrap:wrap' }, glyph(vec(p), { size: 104, lead: p.lead, counter: p.counter, labels: true, title: `Feelings, ${periodName(p)}` }),
       h('div', { style: 'flex:1 1 180px;min-width:0' }, h('div', {}, `Leads with ${p.lead}, countered by ${p.counter} (${periodName(p)}) `, tag(periodEvidence(file, p, 'lead'))),
         LINES.map(([label, f]) => p[f] && h('div', {}, h('span', { class: 'label' }, label), p[f], ' ', tag(periodEvidence(file, p, f)))))))
