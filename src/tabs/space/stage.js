@@ -72,7 +72,7 @@ export function createStage(el, { label, onpick, titles, onradius, onhover, onpl
   }
   // The idle turn: wanted or not is the reader's choice; a hand on it, a menu or the card in use, or a hidden page only hold it. It goes on by itself, easing in from
   // the angle it was left at, once nothing has moved for QUIET milliseconds.
-  const QUIET = 1500, turns = () => idle && !!sc && !sc.flat && !sc.calm; let pace = 0, handled = -1e9, down = false, chosen = null, waiting = 0;
+  const QUIET = 1500, turns = () => idle && !!sc && !sc.flat && !sc.calm; let pace = 0, handled = -1e9, down = false, chosen = null, waiting = 0, flipped = -1e9;
   const inUse = () => { const f = document.activeElement; return document.hidden || !!document.querySelector('dialog[open], details.older[open]') || !!f && f !== chosen && (f.matches('select, input[type=search], input[type=text]') || !!f.closest('#dock')); };
   const free = at => !down && !fingers.size && at - handled > QUIET && !inUse();
   const watchful = () => { waiting ||= setTimeout(() => { waiting = 0; if (!turns()) return; if (free(performance.now())) ask(); else watchful(); }, 200); };      // held: looks again now and then, without drawing
@@ -112,9 +112,10 @@ export function createStage(el, { label, onpick, titles, onradius, onhover, onpl
     // Runs the playhead to a place; then is called when it gets there and nothing else was started meanwhile.
     play(to, ms = 1600, then) { if (still()) ms = 1; run = { from: t, to, ms: Math.max(1, ms * Math.abs(to - t)), k: 0, then }; ask(); },
     stop() { run = null; onplay?.(t, false); }, seek(x) { run = null; t = x; onplay?.(t, false); ask(); }, playing: () => !!run, t: () => t, ask,
-    idle(on) { if (on != null) { idle = on; pace = 0; handled = -1e9; ask(); } return idle; }, turning: () => pace > 0, free: () => free(performance.now()),
+    idle(on) { if (on != null) { idle = on; pace = 0; handled = -1e9; flipped = performance.now(); ask(); } return idle; }, turning: () => pace > 0, free: () => free(performance.now()),
     // The rest of the tab says when a hand is on it (held: until let go), and when a menu has been answered.
-    touched, held(on) { down = on; touched(); }, answered(f) { chosen = f; if (f) touched(); }, trails(on) { trails = on; ask(); }, near(on) { if (on != null) { wantNear = on ? 1 : 0; if (still()) near = wantNear; ask(); } return !!wantNear; }, flowing(on) { flowing = on; ask(); },
+    touched, scrolled() { if (performance.now() - flipped > 400) touched(); },      // the page settling after the toggle was pressed is not a hand
+    held(on) { down = on; touched(); }, answered(f) { chosen = f; if (f) touched(); }, trails(on) { trails = on; ask(); }, near(on) { if (on != null) { wantNear = on ? 1 : 0; if (still()) near = wantNear; ask(); } return !!wantNear; }, flowing(on) { flowing = on; ask(); },
     home() { back = { zoom: 1, ox: 0, oy: 0 }; O = sc?.flat ? [[1, 0, 0], [0, 1, 0], [0, 0, 1]] : START; ask(); }, centre() { back = { zoom, ox: 0, oy: 0 }; ask(); }, zoomTo(z) { back = { zoom: z, ox: 0, oy: 0 }; ask(); },
     // The shows drawn nearest to row i, in the plane of the picture as seen now.
     around(i, n) { if (!sc || !now_) return []; const s = shot(place(i, now_)); return sc.order.filter(j => j !== i && there(j) > .25).map(j => { const q = shot(place(j, now_)); return [Math.hypot(q[0] - s[0], q[1] - s[1]), j]; }).sort((a, b) => a[0] - b[0]).slice(0, n).map(x => x[1]); },
