@@ -79,9 +79,33 @@ def main():
     B = np.round(X * 127 / np.abs(X).max(1, keepdims=True)).astype(np.int8)
     g = [" ".join(map(str, R[u].get("genres") or [])).lower() + " " + str(R[u].get("format") or "").lower() + (" anim" if R[u].get("animated") else "") for u in order]
     ev = dict(tag="calculated", method=f"Five layer texts per show joined and embedded with {vectors.MODELS['minilm']['id']}. The texts are judged: by hand for the 24, by {' and '.join(sorted(by))} from the Wikipedia opening and premise for the rest.")
-    res = dict(evidence=ev, families=[n for n, _ in KINDS], family=[sum(1 << k for k, (_, p) in enumerate(KINDS) if re.search(p, t)) for t in g], tier=tier, umap=UMAP, layers=M.LAYERS, edges=lineage(order))
-    dump(dict(evidence=ev, dims=X.shape[1], shows=shows), "pool-shows.json"); B.tofile(os.path.join(OUT, "pool-vectors.bin")); dump(res, "map.json"); dump(myths(X), "map-myths.json")
+    res = dict(evidence=ev, families=[n for n, _ in KINDS], family=[sum(1 << k for k, (_, p) in enumerate(KINDS) if re.search(p, t)) for t in g], tier=tier, umap=UMAP, layers=M.LAYERS, edges=lineage(order), tone=tone(R, order))
+    dump(dict(evidence=ev, dims=X.shape[1], shows=shows), "pool-shows.json"); B.tofile(os.path.join(OUT, "pool-vectors.bin")); dump(res, "map.json"); my = myths(X); of = my.pop("of"); dump(my, "map-myths.json"); dump(cards(R, order) | dict(regions=[dict(name=r["name"], evidence=r["evidence"]) for r in my["regions"]], region=of), "map-cards.json")
     say(f"{len(res['edges'])} lineage edges; " + ", ".join(f"{f} {os.path.getsize(os.path.join(OUT, f)) // 1024} KB" for f in sorted(x for x in os.listdir(OUT) if x.startswith(("pool-", "map")))))
+
+
+def tone(R, order):
+    """wonder and dread as data/tone/shows.json reads them from a show's opening: -1 low, 1 high, 0 cannot say, null not read"""
+    d = load("data/tone/shows.json")["shows"]; at = {}
+    for u, x in R.items():
+        t = d.get(f"{x['_net']}/{x['id']}") or (d.get(x["id"]) if x["_net"] in ("apple", "hbo") else None)
+        if t and t.get("title") == x["title"] and t.get("from_opening"): at[u] = t["from_opening"]
+    return {f: [{"low": -1, "high": 1}.get(at[u][f]["says"], 0) if u in at else None for u in order] for f in ("wonder", "dread")}
+
+
+def cards(R, order):
+    """what the pinned card adds: makers as the Wikipedia page credits them, and the kind of lead (kinds only, no performers' names)"""
+    by = collections.defaultdict(list)
+    for n, us in source.makers(R).items():
+        for u in us: by[u].append(n)
+    cast = {}
+    for f in glob.glob(os.path.join(ROOT, "data/cast/*.json")):
+        d = json.load(open(f))
+        if isinstance(d, dict) and d.get("profile"): cast[d["show"]] = d["profile"]
+    slug = {u: d["id"] for u, d in R.items() if d["_net"] in ("apple", "hbo")}; out = []
+    for u in order:
+        c = cast.get(slug.get(u)); x = dict(makers=sorted(by[u]) or None, lead=[c["first_lead"], c["first_lead_known"], c["shape"]] if c else None); out.append({k: v for k, v in x.items() if v} or 0)
+    return dict(evidence=dict(makers=dict(tag="fact", source="the show's Wikipedia page", reason="Read from “created by”, “written by” or “developed by” in its text."), lead=dict(tag="judged", reason="A kind of casting read off the leads before the premiere, by the rules in scripts/reviews/cast.py. Kinds only.")), shows=out)
 
 
 def myths(X):
@@ -98,7 +122,8 @@ def myths(X):
         k = x["region"]; near = np.argsort(-(S @ C[k]))[:40]; mine = np.flatnonzero(g == k); mine = mine[np.argsort(-(Y[mine] @ C[k]))]; n = reg["names"][str(k)]
         out.append(dict(id=k, name=x["name"], drives=n["drives"], evidence=n["evidence"], state=x["state"], pull=x["pull"], pull_if_random=x["pull_if_random"], near=near.tolist(),
                         myths=[dict(title=R[i]["title"], tradition=R[i]["tradition_name"], url=R[i]["wikipedia_url"], opening=R[i]["pilot"]["named"]["opening"], near=np.argsort(-(S @ Y[i]))[:10].tolist()) for i in mine]))
-    return dict(evidence=dict(tag="calculated", method="Masked opening situations of the myths and layer texts of the shows, one embedding model, each kind measured from its own middle; closeness in words, not proof of descent. The regions and their names are from data/myths/regions.json. The openings are judged: written by a language model from one Wikipedia page each."), count=len(R), left_out_ask_first=len(ask), regions=out)
+    of = np.argmax(S @ np.array([C[x["region"]] for x in reg["list"]]).T, 1).tolist()
+    return dict(of=of, evidence=dict(tag="calculated", method="Masked opening situations of the myths and layer texts of the shows, one embedding model, each kind measured from its own middle; closeness in words, not proof of descent. The regions and their names are from data/myths/regions.json. The openings are judged: written by a language model from one Wikipedia page each."), count=len(R), left_out_ask_first=len(ask), regions=out)
 
 
 def lineage(order):
