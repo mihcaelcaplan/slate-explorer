@@ -19,9 +19,9 @@
   "animated": false,
   "non_english": false,
   "wikipedia_url": "https://en.wikipedia.org/wiki/CSI:_Vegas",
-  "premise_text": "<onlyinclude>{{Series overview | infoA = Rank | infoB = Viewers(in millions)",
-  "premise_from": "section: series overview",
-  "premise_words": 11,
+  "premise_text": null,
+  "premise_from": null,
+  "premise_words": 0,
   "opening_text": "CSI: Vegas (Crime Scene Investigation: Vegas) is an American crime drama series",
   "opening_parts": [
     {
@@ -48,8 +48,8 @@
         "infobox"
       ],
       "sourced": false,
-      "target_is_show": false,
-      "pool_id": null
+      "target_is_show": true,
+      "pool_id": "cbs/csi-crime-scene-investigation"
     },
     {
       "kind": "revival_of",
@@ -63,8 +63,8 @@
         "lead"
       ],
       "sourced": false,
-      "target_is_show": false,
-      "pool_id": null
+      "target_is_show": true,
+      "pool_id": "cbs/csi-crime-scene-investigation"
     },
     {
       "kind": "part_of_franchise",
@@ -90,7 +90,7 @@
       "note": null,
       "field": "related",
       "stated": "CSI: Crime Scene Investigation",
-      "pool_id": null
+      "pool_id": "cbs/csi-crime-scene-investigation"
     },
     {
       "title": "CSI: Miami",
@@ -98,7 +98,7 @@
       "note": null,
       "field": "related",
       "stated": "CSI: Miami",
-      "pool_id": null
+      "pool_id": "cbs/csi-miami"
     },
     {
       "title": "CSI: NY",
@@ -106,7 +106,7 @@
       "note": null,
       "field": "related",
       "stated": "CSI: NY",
-      "pool_id": null
+      "pool_id": "cbs/csi-ny"
     },
     {
       "title": "CSI: Cyber",
@@ -122,7 +122,7 @@
       "note": null,
       "field": "related",
       "stated": "Cold Case",
-      "pool_id": null
+      "pool_id": "cbs/cold-case"
     },
     {
       "title": "Without a Trace",
@@ -130,7 +130,7 @@
       "note": null,
       "field": "related",
       "stated": "Without a Trace",
-      "pool_id": null
+      "pool_id": "cbs/without-a-trace"
     }
   ],
   "lineage_categories": [
@@ -220,7 +220,8 @@
     "premise_text": {
       "tag": "fact",
       "source": "https://en.wikipedia.org/w/index.php?oldid=1387998729",
-      "date": "2026-12-30"
+      "date": "2026-12-30",
+      "reason": "The page has no premise section and no lead sentence that says what the show is about."
     },
     "opening_text": {
       "tag": "fact",
