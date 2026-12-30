@@ -4,7 +4,7 @@
 
 | Step | Does |
 |---|---|
-| `pool` | fetches the pool branches into `.cache` and moves the snapshot; then update `data/twists/snapshot.json` |
+| `pool` | counts; with `--move` takes the pool branches as they are now and moves `snapshot.json`. Everything else reads the frozen commits |
 | `parents` | scores the finder on stated parents and our own `resembles` pairs |
 | `pick ask all`, `pick keep "<who>"`, `pick score` | the blind reader chooses among the finder's first fifteen |
 | `reader ask / keep` | the same reader for any child and any candidates |

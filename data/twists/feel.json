@@ -1,0 +1,234 @@
+{
+ "evidence": {
+  "tag": "calculated",
+  "method": "A second finder: which earlier show does this one FEEL most like, not descend from? Writes data/twists/feel.json.    feel.py              both finders on both answer keys (stated origins, critics' comparisons)   feel.py ask          prompts for the blind reader, two questions over the same lists (premise, feel)   feel.py keep <who>   answers -> feel-reads.json, then scored by feel.py Feel = tone profile (closeness to the maps lane's probe sentences, ten feelings, less the text's own mean, two models) + genre + treatment (comedy or not, animated, language, sketch or anthology or serial). Weights equal and set before any scoring: there are 26 shows with a critic's parent, far too few to tune on. Only wonder and dread passed that lane's tests, so a version with those two alone is scored too. `fame` (pages with long premises, many seasons) is there because critics name shows people know."
+ },
+ "stated by Wikipedia": {
+  "premise": {
+   "shows": 311,
+   "top1": 0.151,
+   "top3": 0.257,
+   "top10": 0.36,
+   "mean_reciprocal_rank": 0.228,
+   "median_place": 40.0,
+   "candidates": 3761.0,
+   "top15": 0.395,
+   "closer_than": 0.895
+  },
+  "feel": {
+   "shows": 311,
+   "top1": 0.055,
+   "top3": 0.093,
+   "top10": 0.219,
+   "mean_reciprocal_rank": 0.106,
+   "median_place": 90.0,
+   "candidates": 3761.0,
+   "top15": 0.264,
+   "closer_than": 0.895
+  },
+  "feel, wonder and dread only": {
+   "shows": 311,
+   "top1": 0.061,
+   "top3": 0.106,
+   "top10": 0.183,
+   "mean_reciprocal_rank": 0.108,
+   "median_place": 88.0,
+   "candidates": 3761.0,
+   "top15": 0.241,
+   "closer_than": 0.89
+  },
+  "tone alone": {
+   "shows": 311,
+   "top1": 0.019,
+   "top3": 0.032,
+   "top10": 0.051,
+   "mean_reciprocal_rank": 0.035,
+   "median_place": 466.0,
+   "candidates": 3761.0,
+   "top15": 0.064,
+   "closer_than": 0.726
+  },
+  "genre and treatment alone (no tone)": {
+   "shows": 311,
+   "top1": 0.039,
+   "top3": 0.093,
+   "top10": 0.177,
+   "mean_reciprocal_rank": 0.088,
+   "median_place": 114.0,
+   "candidates": 3761.0,
+   "top15": 0.209,
+   "closer_than": 0.883
+  },
+  "premise and feel together": {
+   "shows": 311,
+   "top1": 0.148,
+   "top3": 0.232,
+   "top10": 0.354,
+   "mean_reciprocal_rank": 0.219,
+   "median_place": 31.0,
+   "candidates": 3761.0,
+   "top15": 0.395,
+   "closer_than": 0.914
+  },
+  "fame alone": {
+   "shows": 311,
+   "top1": 0.0,
+   "top3": 0.003,
+   "top10": 0.013,
+   "mean_reciprocal_rank": 0.008,
+   "median_place": 926.0,
+   "candidates": 3761.0,
+   "top15": 0.023,
+   "closer_than": 0.495
+  },
+  "feel and fame": {
+   "shows": 311,
+   "top1": 0.051,
+   "top3": 0.109,
+   "top10": 0.209,
+   "mean_reciprocal_rank": 0.104,
+   "median_place": 174.0,
+   "candidates": 3761.0,
+   "top15": 0.238,
+   "closer_than": 0.788
+  },
+  "premise and fame": {
+   "shows": 311,
+   "top1": 0.058,
+   "top3": 0.138,
+   "top10": 0.222,
+   "mean_reciprocal_rank": 0.119,
+   "median_place": 170.0,
+   "candidates": 3761.0,
+   "top15": 0.257,
+   "closer_than": 0.727
+  },
+  "baseline: same genre, nearest year": {
+   "shows": 311,
+   "top1": 0.058,
+   "top3": 0.106,
+   "top10": 0.167,
+   "mean_reciprocal_rank": 0.101,
+   "median_place": 93.0,
+   "candidates": 3761.0,
+   "top15": 0.232,
+   "closer_than": 0.874
+  }
+ },
+ "named by critics": {
+  "premise": {
+   "shows": 26,
+   "top1": 0.038,
+   "top3": 0.038,
+   "top10": 0.077,
+   "mean_reciprocal_rank": 0.052,
+   "median_place": 242.5,
+   "candidates": 4133.5,
+   "top15": 0.077,
+   "closer_than": 0.852
+  },
+  "feel": {
+   "shows": 26,
+   "top1": 0.038,
+   "top3": 0.077,
+   "top10": 0.115,
+   "mean_reciprocal_rank": 0.075,
+   "median_place": 185.5,
+   "candidates": 4133.5,
+   "top15": 0.115,
+   "closer_than": 0.837
+  },
+  "feel, wonder and dread only": {
+   "shows": 26,
+   "top1": 0.0,
+   "top3": 0.077,
+   "top10": 0.077,
+   "mean_reciprocal_rank": 0.042,
+   "median_place": 174.0,
+   "candidates": 4133.5,
+   "top15": 0.115,
+   "closer_than": 0.859
+  },
+  "tone alone": {
+   "shows": 26,
+   "top1": 0.0,
+   "top3": 0.0,
+   "top10": 0.038,
+   "mean_reciprocal_rank": 0.01,
+   "median_place": 944.0,
+   "candidates": 4133.5,
+   "top15": 0.038,
+   "closer_than": 0.682
+  },
+  "genre and treatment alone (no tone)": {
+   "shows": 26,
+   "top1": 0.077,
+   "top3": 0.077,
+   "top10": 0.192,
+   "mean_reciprocal_rank": 0.098,
+   "median_place": 346.0,
+   "candidates": 4133.5,
+   "top15": 0.192,
+   "closer_than": 0.87
+  },
+  "premise and feel together": {
+   "shows": 26,
+   "top1": 0.038,
+   "top3": 0.038,
+   "top10": 0.077,
+   "mean_reciprocal_rank": 0.059,
+   "median_place": 186.0,
+   "candidates": 4133.5,
+   "top15": 0.154,
+   "closer_than": 0.866
+  },
+  "fame alone": {
+   "shows": 26,
+   "top1": 0.0,
+   "top3": 0.0,
+   "top10": 0.0,
+   "mean_reciprocal_rank": 0.006,
+   "median_place": 614.5,
+   "candidates": 4133.5,
+   "top15": 0.0,
+   "closer_than": 0.784
+  },
+  "feel and fame": {
+   "shows": 26,
+   "top1": 0.077,
+   "top3": 0.077,
+   "top10": 0.154,
+   "mean_reciprocal_rank": 0.102,
+   "median_place": 249.0,
+   "candidates": 4133.5,
+   "top15": 0.192,
+   "closer_than": 0.853
+  },
+  "premise and fame": {
+   "shows": 26,
+   "top1": 0.038,
+   "top3": 0.038,
+   "top10": 0.038,
+   "mean_reciprocal_rank": 0.052,
+   "median_place": 117.0,
+   "candidates": 4133.5,
+   "top15": 0.077,
+   "closer_than": 0.854
+  },
+  "baseline: same genre, nearest year": {
+   "shows": 26,
+   "top1": 0.0,
+   "top3": 0.077,
+   "top10": 0.077,
+   "mean_reciprocal_rank": 0.051,
+   "median_place": 259.5,
+   "candidates": 4133.5,
+   "top15": 0.154,
+   "closer_than": 0.868
+  }
+ },
+ "feel closer than premise, critics": {
+  "gain": -0.015,
+  "p": 0.641
+ }
+}
