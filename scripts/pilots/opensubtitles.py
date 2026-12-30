@@ -33,7 +33,12 @@ def main():
     core = {os.path.basename(f)[:-5] for f in glob.glob(os.path.join(D, "shows", "*.json"))}; todo = [i for i in S if i not in have and i in imdb]
     rank = {"cancelled": 0, "ended": 1, "running": 2, "limited": 3}; rest = [sorted((i for i in todo if i not in core and not S[i]["non_english"] and S[i]["studio"].startswith(s)), key=lambda i: (rank[S[i]["status_kind"]], -S[i]["year"], i)) for s in ("Apple", "HBO")]
     order = sorted(i for i in todo if i in core) + [i for p in itertools.zip_longest(*rest) for i in p if i]
-    left = min(a.downloads, call("infos/user")["data"]["remaining_downloads"]); none = []; print("downloads left today:", left)
+    none = []
+    try: left = min(a.downloads, call("infos/user")["data"]["remaining_downloads"])
+    except urllib.error.HTTPError as e:
+        if e.code != 401: raise
+        left = min(a.downloads, 1); print("no user token: one download first, then the allowance the API reports")   # the key's own allowance is only given in the reply; print("downloads left today:", left)
+    used = 0
     for i in order:
         p = os.path.join(RAW, i + "-01.json")
         if os.path.exists(p): continue
@@ -42,7 +47,7 @@ def main():
             q = urllib.parse.urlencode(sorted(dict(parent_imdb_id=int(imdb[i][2:]), season_number=1, episode_number=1, languages="en").items())); F = [x["attributes"] for x in call("subtitles?" + q)["data"]]
             F = [f for f in F if not (f.get("machine_translated") or f.get("ai_translated") or f.get("foreign_parts_only")) and len(f["files"]) == 1]
             if not F: none.append(i); continue
-            f = max(F, key=lambda f: f["download_count"]); d = call("download", {"file_id": f["files"][0]["file_id"]}); left = d["remaining"]
+            f = max(F, key=lambda f: f["download_count"]); d = call("download", {"file_id": f["files"][0]["file_id"]}); used += 1; left = min(d["remaining"], a.downloads - used)
             text = urllib.request.urlopen(urllib.request.Request(d["link"], headers=UA), timeout=60).read().decode("utf8", "replace")
             json.dump(dict(file_id=f["files"][0]["file_id"], offered=len(F), srt=text), open(p, "w")); print(" ", i, "ok,", left, "left")
         except urllib.error.HTTPError as e:
