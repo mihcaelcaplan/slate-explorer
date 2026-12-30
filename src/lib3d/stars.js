@@ -1,10 +1,9 @@
 // Thousands of points. Drag turns (3D) or moves (flat), pinch or wheel zooms, tap picks. Nothing per point in the page.
 //   const sky = createStars(el, { label, onpick(q, deep), onhover(q | null) })      q: { i }, { shape } { pole: [axis, 0 low or 1 high] } or { node: [step, number] }; deep: a double tap
 //   sky.draw({ flat, pos: Int16 values, radius, shown: Uint8 per point, years: Float32 per point, groups: [{ color, size, alpha, points: [i] }],
-//              marks: [{ i, ring, color }], lines: [{ from, to, color, dash, width }], paths: [{ color, pts: [[x, y, z, year]] }],
+//              marks: [{ i, ring, color }], lines: [{ from, to (points) or a, b (x, y, z), color, dash, width }], paths: [{ color, pts: [[x, y, z, year]] }],
 //              shapes: [{ xyz, color, on, r, text }] (diamonds), labels: see labels.js,
-//              links: { pairs: Uint16 (a, b, a, b …), strength: 0 to 1 per pair, color(a, b), quiet: fainter,
-//                at: for ends that are not shows, Float32 x, y, z per end } or a list of such sets, gain: 0 to 1, axes: see axes.js,
+//              links: { pairs: Uint16 (a, b, a, b …), strength: 0 to 1 per pair, color(a, b), quiet: fainter }, gain: 0 to 1, axes: see axes.js,
 //              theme: { bg, ink, halo, glow, tone(color) }, under: [(g, view) => names of areas, see themes.js], quick: these are cheap, draw them every frame,
 //              other: Float32 x, y, z per point, to mix with (see mix), arrows(zoom), bundled(zoom): links are drawn as bundles, fade(zoom) of small dots })
 //   sky.fit(rows) shows them all; sky.goto(i, zoom) glides to one; sky.centre(i, all) moves the point the view turns around just far
@@ -56,11 +55,11 @@ export function createStars(el, { label, onpick, onhover }) {
     const p = new Float32Array(3 * m), b = sc.other && new Float32Array(3 * m), c = new Uint8Array(4 * m), a = new Float32Array(2 * m); let j = 0;
     for (const q of sc.groups) { const base = q.colors ? null : bytes(tone(q.color)); q.live.forEach((i, at) => { const col = base || bytes(tone(q.colors(i))); for (let k = 0; k < 3; k++) { p[3 * j + k] = A[3 * i + k]; if (b) b[3 * j + k] = sc.other[3 * i + k]; } c.set(col, 4 * j); c[4 * j + 3] = 255 * q.alpha; a[2 * j] = q.size; a[2 * j + 1] = sc.years?.[i] ?? 0; j++; }); }
     gl.dots({ p, c, m: a, q: b, n: m });
-    const sets = [].concat(sc.links || []).map(L => ({ L, e: Array.from(L.strength.keys()).filter(k => L.at || (sc.shown[L.pairs[2 * k]] && sc.shown[L.pairs[2 * k + 1]])) })), all = sets.reduce((t, q) => t + q.e.length, 0);
+    const L = sc.links, e = L ? Array.from(L.strength.keys()).filter(k => sc.shown[L.pairs[2 * k]] && sc.shown[L.pairs[2 * k + 1]]) : [], all = e.length;
     const lp = new Float32Array(6 * all), lc = new Uint8Array(8 * all), lm = new Float32Array(4 * all); let at = 0;
-    for (const { L, e } of sets) for (const k of e) {
-      const A = L.pairs[2 * k], B = L.pairs[2 * k + 1], Q = L.at || P, col = bytes(tone(L.color(A, B))), t = L.strength[k], when = L.at ? 0 : Math.max(sc.years?.[A] ?? 0, sc.years?.[B] ?? 0);
-      [A, B].forEach((i, w) => { lp.set([Q[3 * i], Q[3 * i + 1], Q[3 * i + 2]], 6 * at + 3 * w); lc.set([...col, (18 + 112 * t * t) * (L.quiet ? .4 : 1) * (sc.theme?.glow ? 1.5 : 1)], 8 * at + 4 * w); lm.set([t, when], 4 * at + 2 * w); }); at++;
+    for (const k of e) {
+      const A = L.pairs[2 * k], B = L.pairs[2 * k + 1], col = bytes(tone(L.color(A, B))), t = L.strength[k], when = Math.max(sc.years?.[A] ?? 0, sc.years?.[B] ?? 0);
+      [A, B].forEach((i, w) => { lp.set([P[3 * i], P[3 * i + 1], P[3 * i + 2]], 6 * at + 3 * w); lc.set([...col, (18 + 112 * t * t) * (L.quiet ? .4 : 1) * (sc.theme?.glow ? 1.5 : 1)], 8 * at + 4 * w); lm.set([t, when], 4 * at + 2 * w); }); at++;
     }
     gl.lines({ p: lp, c: lc, m: lm, n: 2 * all });
   }
@@ -82,16 +81,16 @@ export function createStars(el, { label, onpick, onhover }) {
     if (has && drawn?.look !== look) {
       if (fly && !quick && drawn && sc.flat && sc.under?.length) { const z = v.zoom / drawn.zoom, [x, y] = project(...drawn.C); back.style.transformOrigin = '0 0'; back.style.transform = `translate(${x - (W / 2 + drawn.ox) * z}px, ${y - (H / 2 + drawn.oy) * z}px) scale(${z})`; }
       else if (!fly || quick || !drawn || now - drawn.t > 180) {
-        place(); fresh = true; back.style.transform = ''; gb.setTransform(dpr, 0, 0, dpr, 0, 0); gb.globalAlpha = 1; gb.clearRect(0, 0, W, H); if (th.bg) { gb.fillStyle = th.bg; gb.fillRect(0, 0, W, H); }
+        place(); fresh = inked = true; back.style.transform = ''; gb.setTransform(dpr, 0, 0, dpr, 0, 0); gb.globalAlpha = 1; gb.clearRect(0, 0, W, H); if (th.bg) { gb.fillStyle = th.bg; gb.fillRect(0, 0, W, H); }
         areas = (sc.under || []).flatMap(f => f(gb, { W, H, zoom: v.zoom, X, Y, K, visible, alive, project, gain: sc.gain ?? 1 }) || []); gb.setLineDash([]); if (!gl) dots2d(gb);
         drawn = { look, t: now, zoom: v.zoom, C: [...v.C], ox: v.ox, oy: v.oy };
       }
-    } else if (!has && drawn) { back.style.transform = ''; gb.setTransform(1, 0, 0, 1, 0, 0); gb.clearRect(0, 0, back.width, back.height); drawn = null; areas = []; }
+    } else if (!has && inked) { inked = false; back.style.transform = ''; gb.setTransform(1, 0, 0, 1, 0, 0); gb.clearRect(0, 0, back.width, back.height); drawn = null; areas = []; }
     gl?.render({ ...v, W, H, R: scale(), asp: wide(), flat: sc.flat, year, grow: G, dpr, glow: !!th.glow, mix: sc.other ? t_ : 0, fade: sc.fade ? sc.fade(v.zoom) : 1, gain: sc.bundled?.(v.zoom) ? 0 : sc.gain ?? 1, cut: Math.max(0, .62 - .26 * Math.log2(Math.max(.6, v.zoom)) - .5 * (sc.gain ?? 0)) });
 
     // In front: marks, own lines, shapes, names.
     g.setTransform(dpr, 0, 0, dpr, 0, 0); g.globalAlpha = 1; g.clearRect(0, 0, W, H);
-    for (const l of sc.lines || []) { const a = of(l.from), b = of(l.to); g.globalAlpha = l.alpha ?? 1; g.strokeStyle = tone(l.color); g.lineWidth = l.width || 1; g.setLineDash(l.dash || []); g.beginPath(); g.moveTo(a[0], a[1]); g.lineTo(b[0], b[1]); g.stroke(); }
+    for (const l of sc.lines || []) { const a = l.a ? project(...l.a) : of(l.from), b = l.b ? project(...l.b) : of(l.to); g.globalAlpha = l.alpha ?? 1; g.strokeStyle = tone(l.color); g.lineWidth = l.width || 1; g.setLineDash(l.dash || []); g.beginPath(); g.moveTo(a[0], a[1]); g.lineTo(b[0], b[1]); g.stroke(); }
     g.setLineDash([]); g.globalAlpha = 1;
     for (const q of sc.paths || []) {      // a line that thickens towards now, with a square at its end
       const T = q.pts.filter(x => x[3] <= year).map(x => project(x[0], x[1], x[2])); g.strokeStyle = g.fillStyle = tone(q.color);
@@ -117,6 +116,7 @@ export function createStars(el, { label, onpick, onhover }) {
     for (const t of tags) { const s = of(t.i); t.box = [s[0] + t.dx - 3, s[1] + t.dy - 8, s[0] + t.dx + t.w + 3, s[1] + t.dy + 8]; if (alive(t.i)) stamp(g, t, s[0] + t.dx, s[1] + t.dy, ink, halo); }
   }
   const queue = () => { frame ||= requestAnimationFrame(paint); };
+  let inked = false;      // something stands on the sheet behind; only wiping it resets this
   let kept = false;      // a zoom is under way that must keep the held show in the frame
   function stir() { moving = true; clearTimeout(rest); rest = setTimeout(() => { if (fingers.size) return stir(); moving = false; if (kept && !glide) { kept = false; if (held != null) centre(held); } queue(); }, REST); queue(); }
 
