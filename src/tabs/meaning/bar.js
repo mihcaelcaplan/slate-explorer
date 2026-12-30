@@ -46,7 +46,7 @@ export function createBar(root, a) {
   const TITLES = { look: 'Look', add: 'Add', analyse: 'Analyse' };
   const open = (m, from) => { menu = menu === m ? null : m; draw(); if (menu) { const now = from && [...root.querySelectorAll('[data-k]')].find(x => x.dataset.k === from); if (now && matchMedia('(min-width: 761px)').matches) pop.style.left = `${Math.max(12, Math.min(now.offsetLeft, root.clientWidth - pop.offsetWidth - 12))}px`; pop.scrollTop = 0; } };
   const close = () => { if (menu) { menu = null; draw(); } };
-  const opener = (m, text, k = m) => h('button', { type: 'button', class: 'menu', 'data-k': `open:${k}`, 'aria-expanded': String(menu === m), onclick: () => open(m, `open:${k}`) }, text);
+  const opener = (m, text, k = m) => h('button', { type: 'button', class: 'opens', 'data-k': `open:${k}`, 'aria-expanded': String(menu === m), onclick: () => open(m, `open:${k}`) }, text);
   function draw() {
     const n = a.filters(), F = `Filters${n ? ` (${n})` : ''}`, on = a.chips(), [shown, all] = a.count();
     redraw(read, pick('layer', 'Placed by', a.layers().map(l => [l, NAMES[l]]), a.layer(), a.setLayer), pick('by', 'Colour', a.colours(), a.by(), a.setBy), opener('filters', F), h('span', { class: 'gap' }), opener('look', 'Look'), opener('add', 'Add'), opener('analyse', 'Analyse'));
@@ -54,7 +54,7 @@ export function createBar(root, a) {
     redraw(foot, opener('layer', 'Placed by', 'f1'), opener('colour', 'Colour', 'f2'), opener('filters', F, 'f3'), opener('more', 'More', 'f4'));
     pop.hidden = !menu; if (menu) { pop.className = `pop pop-${menu}`; const at = pop.scrollTop; redraw(pop, h('button', { type: 'button', class: 'shut', 'data-k': 'shut', 'aria-label': 'Close', onclick: close }, '×'), MENUS[menu]()); pop.scrollTop = at; } else pop.replaceChildren();
   }
-  const outside = e => { if (menu && !pop.contains(e.target) && !e.target.closest?.('.menu')) close(); };
+  const outside = e => { if (menu && !pop.contains(e.target) && !e.target.closest?.('.opens')) close(); };
   document.addEventListener('pointerdown', outside);
   return { top, chips, foot, pop, draw, close, isOpen: () => !!menu, ask: () => (asking = !asking), destroy: () => document.removeEventListener('pointerdown', outside) };
 }
