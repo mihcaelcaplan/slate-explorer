@@ -4,7 +4,7 @@
 import { crossings } from './themes.js';
 
 const WAVES = 90, SIDE = 1.3, GRID = 104;
-function dice(seed) { let a = seed; return () => { a = (a + 0x6d2b79f5) | 0; let t = Math.imul(a ^ (a >>> 15), 1 | a); t = (t + Math.imul(t ^ (t >>> 7), 61 | t)) ^ t; return ((t ^ (t >>> 14)) >>> 0) / 4294967296; }; }
+export function dice(seed) { let a = seed; return () => { a = (a + 0x6d2b79f5) | 0; let t = Math.imul(a ^ (a >>> 15), 1 | a); t = (t + Math.imul(t ^ (t >>> 7), 61 | t)) ^ t; return ((t ^ (t >>> 14)) >>> 0) / 4294967296; }; }
 const WAVE = (() => { const r = dice(7), bell = () => Math.sqrt(-2 * Math.log(1 - r())) * Math.cos(2 * Math.PI * r()), s = Math.sqrt(2 * 2.5); return Array.from({ length: WAVES }, () => [s * bell(), s * bell(), 2 * Math.PI * r()]); })();      // width of the kernel: gamma 2.5 on a picture of radius 1
 const D = WAVES + 1;
 function lift(xy, n) { const F = new Float32Array(n * D), s = Math.sqrt(2 / WAVES); for (let i = 0; i < n; i++) { for (let k = 0; k < WAVES; k++) { const w = WAVE[k]; F[i * D + k] = s * Math.cos(w[0] * xy[2 * i] + w[1] * xy[2 * i + 1] + w[2]); } F[i * D + WAVES] = 1; } return F; }

@@ -10,6 +10,7 @@ import './style.css';
 import { align, bundled, bundles, groups, HELD, moves, step } from '../../lib3d/pyramid.js';
 import { density, EIGHT, night, THEMES } from '../../lib3d/themes.js';
 import { sits, word as pole } from '../../lib3d/axes.js';
+import { hulls, neural } from '../../lib3d/net.js';
 import { boundaries, regions } from '../../lib3d/svm.js';
 import { classesOf, EXTRA, layerOf, menu, ramp } from './classes.js';
 import { LAYERS, PARTS, PICTURES } from './explain.js';
@@ -117,6 +118,7 @@ export function mount(el, ctx) {
         grouped('Colour by', menu(CHOICES, more_), byNow(), v => store.set({ filters: { 'wide.by': v || null, 'wide.only': null } })),
         picker('Compare with', [['', 'nothing'], ...SPACES.filter(([l]) => l !== layerNow() && (l === 'whole' || map.layers.includes(l))).map(([l, t]) => [`l:${l}`, `layer: ${t}`]), ...[['refit', 'PCA'], ['fixed', 'PCA of the 24'], ['umap', 'UMAP']].filter(([k]) => k !== picNow()).map(([k, t]) => [`p:${k}`, `picture: ${t}`]), ...[1980, 2000, 2010, 2020].map(y => [`y:${y}`, `up to ${y} and since`])], f('vs'), v => { mixed = 0; node = null; put('vs', v); }),
         picker('Boundaries', [['', 'none'], ['by', 'between the colours'], ['liked', 'liked or not'], ['filter', 'the filter against the rest']], f('svm'), v => put('svm', v)),
+        f('svm') ? picker('found by', [['', 'SVM'], ['net', 'neural net']], f('how'), v => put('how', v)) : '',
         picker('Theme', THEMES, f('theme'), v => put('theme', v)),
         ...(f('myths') === 'on' && myths ? [picker('Motif', [['', 'any'], ...myths.families.map((x, k) => [k, x.name, Object.values(myths.of).filter(m => m.motifs[k]).length]).sort((a, b) => b[2] - a[2]).map(([k, n, c]) => [k, `${n} (${c})`])], f('motif'), v => { region = tale = null; put('motif', v); }), picker('Stories by', [['', 'region'], ...myths.lenses.map(l => [l.id, l.name])], f('lens'), v => put('lens', v)), tick('Parallels between stories', 'ties')] : []),
         h('button', { type: 'button', 'aria-pressed': String(store.get().flat), onclick: () => store.set({ flat: !store.get().flat }) }, store.get().flat ? 'Show in 3D' : 'Show flat'),
@@ -260,16 +262,22 @@ export function mount(el, ctx) {
   }
 
   // ---- boundaries: an SVM on the flat picture between the classes chosen (lib3d/svm.js), trained again when they or the filters change ----
-  let trained = {};
+  let trained = {}, learner = 0; const saying = h('span');
+  // The net learns over about a second, a little per frame, and its shapes are drawn as they form.
+  function learn(t) { cancelAnimationFrame(learner); const go = () => { if (dead || trained !== t) return; t.net.train(9); sky.again(); if (t.net.done()) { t.right = t.net.right(); saying.textContent = netSays(t); } else learner = requestAnimationFrame(go); }; learner = requestAnimationFrame(go); }
+  const netSays = t => (t.right == null ? 'learning …' : `${pct(t.right)} of shows held back fall on the right side, each class counted equally; the SVM gets ${pct(t.got.right)}, guessing ${pct(t.got.chance)}.${t.right <= t.got.right + .02 ? ' No better than the simpler SVM.' : ''}`);
   function fence(sort, liked) {
     const kind = f('svm'), { st, at, ax, keep, layer } = now; if (!kind) return null;
     if (!st.flat) return { say: 'Boundaries (SVM) show on the flat map only.' };
     const ok = passes(), c = kind === 'liked' ? classesOf('liked', { p, map, at, liked, slateOf, more: more_ }) : kind === 'filter' ? { classes: [{ name: 'in the filter', color: '#0f766e' }, { name: 'the rest', color: '#7a7a7a' }], of: i => (ok(i) ? 0 : 1) } : sort || classesOf(f('by'), { p, map, at, liked, slateOf, more: more_ });
     if (!c) return { say: 'No boundaries for this colouring: only 24 shows have it.' };
     if (kind === 'filter' && !['of', 'net', 'decade', 'genre', 'only'].some(f)) return { say: 'Boundaries: set a filter first.' };
-    const y = [], xy = []; p.shows.forEach((_, i) => { if (kind === 'filter' ? at.gone.has(i) : !keep(i)) return; const q = c.of(i); if (q < 0) return; y.push(q); xy.push(at[ax][2 * i] / (1000 * at.radius[ax]), at[ax][2 * i + 1] / (1000 * at.radius[ax])); });
+    const y = [], xy = [], tiny = []; p.shows.forEach((_, i) => { if (kind === 'filter' ? at.gone.has(i) : !keep(i)) return; const q = c.of(i); if (q < 0) return; y.push(q); tiny.push(at.clusters.tiny[i]); xy.push(at[ax][2 * i] / (1000 * at.radius[ax]), at[ax][2 * i + 1] / (1000 * at.radius[ax])); });
     const id = [layer, ax, kind, kind === 'by' ? f('by') || f('theme') : '', ...['of', 'net', 'decade', 'genre', 'only'].map(f), kind === 'liked' ? liked.join() : ''].join('|'); if (trained.id !== id) trained = { id, got: boundaries(xy, y, c.classes.length) };
     const b = trained.got; if (!b) return { say: 'Boundaries need at least four shows in each of two classes.' };
+    if (f('how') === 'net') {
+      const say = [`Boundaries (small neural net${kind === 'by' ? '' : `, ${c.classes.map(x => x.name).join(' against ')}`}): `, saying]; if (!trained.net) { trained.net = neural(xy, y, c.classes.length, tiny); learn(trained); } saying.textContent = netSays(trained); return { settle: true, under: hulls(trained.net, c.classes.map(x => x.color), f('theme') === 'night' ? night.tone : x => x), say };
+    }
     return { under: regions(b.score, c.classes.map(x => x.color), f('theme') === 'night' ? night.tone : x => x), say: `Boundaries (SVM${kind === 'by' ? '' : `, ${c.classes.map(x => x.name).join(' against ')}`}): ${pct(b.right)} of shows held back fall on the right side, each class counted equally; guessing gives ${pct(b.chance)}.` };
   }
 
@@ -328,7 +336,7 @@ export function mount(el, ctx) {
     const net = wantLinks(layer), tints = sort ? (a, b) => { const c = sort.of(a); return c >= 0 && c === sort.of(b) ? sort.classes[c].color : '#64748b'; } : null;      // a link inside one class has its colour
     const own = []; if (net && sel.length) net.strength.forEach((t, k) => { const a = net.pairs[2 * k], b = net.pairs[2 * k + 1]; if ((sel.includes(a) || sel.includes(b)) && shown[a] && shown[b]) own.push({ from: a, to: b, color: '#0f766e', width: 1.2 + 2 * t, alpha: .45 + .5 * t }); });
     const vs = versus(), wall = fence(sort, liked), axes = vs && vs.kind !== 'y' ? null : namesOf(now), far = theme === 'islands', toned = theme === 'night' ? night.tone : c => c; duelBar(vs); if (!axes?.[end?.[0]]?.low) end = null;
-    sky.draw({ axes, other: vs && vs.kind !== 'y' ? vs.b : null, arrows: vs?.arrows, bundled: net && cur == null ? bundled : null, fade: far || vs ? z => Math.min(1, Math.max(far ? .3 : .45, .3 + .35 * Math.log2(Math.max(1, z)))) : null, quick: theme !== 'density',
+    sky.draw({ axes, other: vs && vs.kind !== 'y' ? vs.b : null, arrows: vs?.arrows, bundled: net && cur == null ? bundled : null, fade: far || vs ? z => Math.min(1, Math.max(far ? .3 : .45, .3 + .35 * Math.log2(Math.max(1, z)))) : null, quick: theme !== 'density', settle: wall?.settle,
       flat: st.flat, pos: at[ax], radius: at.radius[ax], shown, years: born, paths, gain: gainNow(), links: net && { ...net, quiet: cur != null, color: (a, b) => (tints ? tints(a, b) : '#64748b') }, theme: theme === 'night' ? night : null, under: [wall?.under, theme === 'density' ? density(rows) : far ? groups(rows, at.clusters, tinting(by, sort), toned) : null, net && cur == null ? bundles(net, at.clusters, pass, toned('#64748b')) : null].filter(Boolean),
       groups: [...base, { color: MYTH, size: 3.6, alpha: .85, points: lit }, { color: NEXT, size: 4, alpha: 1, points: recs }, { color: LIKE, size: 5.5, alpha: 1, points: liked }],
       lines: [...ties, ...own, ...kin.map(([c, q, how, conf]) => ({ from: c, to: q, color: LINE, width: how === 0 ? 1.8 : 1, dash: how === 0 ? null : [4, 4], alpha: how === 0 ? .9 : conf >= 2 ? .6 : .3 }))],
@@ -353,5 +361,5 @@ labels: { order, name, bold: new Set(sel.filter(i => !at.gone.has(i))), off: () 
     ].flat(Infinity).filter(Boolean));
     if (tooltip.extend) tooltip.refresh();
   }
-  return () => { dead = true; pause(); halt(); stops.forEach(s => s()); sky?.destroy(); tooltip.hide(); };
+  return () => { dead = true; pause(); halt(); cancelAnimationFrame(learner); stops.forEach(s => s()); sky?.destroy(); tooltip.hide(); };
 }
