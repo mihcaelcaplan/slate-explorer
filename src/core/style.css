@@ -60,3 +60,7 @@ nav button[aria-current] { border-color: transparent transparent var(--ink); bor
 .older > div { position: absolute; right: 0; top: 100%; z-index: 15; background: #fff; border: 1px solid var(--axis); border-radius: 6px; padding: 4px; display: grid; min-width: 140px; }
 .older button { border-color: transparent; text-align: left; min-height: 40px; } .older button[aria-current] { font-weight: 600; }
 @media (max-width: 760px) { .wide-only { display: none; } .top { gap: 5px; } nav { flex: 1 0 auto; } nav button { padding: 5px 4px; } .top > button { padding: 5px 8px; } .older > div { right: auto; left: 0; } }
+.menu { position: fixed; z-index: 40; min-width: 180px; max-width: min(320px, calc(100vw - 8px)); max-height: calc(100dvh - 8px); overflow: auto; background: #fff; border: 1px solid var(--axis); border-radius: 6px; box-shadow: 0 4px 16px #0003; padding: 4px; }
+.menu button { display: block; width: 100%; border: 0; text-align: left; min-height: 36px; overflow-wrap: anywhere; } .menu button:hover, .menu button:focus { background: #eef2f8; } .menu hr { border: 0; border-top: 1px solid var(--line); margin: 4px 0; }
+.menu-title { font-weight: 600; font-size: 13px; padding: 4px 10px; } .menu-tick { display: inline-block; width: 1.3em; } .has-menu { -webkit-touch-callout: none; -webkit-user-select: none; user-select: none; }
+@media (pointer: coarse) { .menu button { min-height: 44px; } }

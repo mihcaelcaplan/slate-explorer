@@ -6,6 +6,8 @@ import { createNotes } from './notes.js';
 import { createTaste } from './taste.js';
 import { createPool } from './pool.js';
 import { createForYou } from './for-you.js';
+import { createMenu } from './menu.js';
+import { showActions } from './show-actions.js';
 import { tabs, ARCHIVE, FRONT } from '../tabs/index.js';
 
 const app = document.getElementById('app');
@@ -29,7 +31,11 @@ async function start() {
   const ctx = { data, layouts, store };
   ctx.taste = createTaste();
   ctx.pool = createPool(ctx);
+  // The same show and layer in another tab. sel and layer are shared, so going back keeps them too.
+  ctx.open = (tab, id) => { const { sel } = store.get(); store.set({ tab, ...(id ? { sel: [...sel.filter(x => x !== id), id] } : {}) }); };
+  ctx.menu = createMenu();
   ctx.tooltip = createTooltip(ctx, dock);
+  ctx.menu.provide(showActions(ctx));
   ctx.notes = createNotes(ctx);
   ctx.forYou = createForYou(ctx);
 

@@ -13,7 +13,7 @@ export function cards(ctx, st, items, skip = []) {
 }
 
 export function createTooltip(ctx, dock) {
-  const { store, data, taste, pool } = ctx;
+  const { store, data, taste, pool, menu } = ctx;
   const titleOf = id => data.shows[id]?.title || data.more?.[id]?.title || pool.find(id)?.title || decodeURIComponent(id.split('/').at(-1)).replaceAll('_', ' ');
   // One tap: like a show, tap again to take it back.
   const like = id => h('button', { type: 'button', class: 'like', 'aria-pressed': String(taste.has(id)), 'aria-label': `Like ${titleOf(id)}`, onclick: () => taste.toggle(id) }, taste.has(id) ? '♥ Liked' : '♡ Like');
@@ -53,6 +53,7 @@ export function createTooltip(ctx, dock) {
     el.addEventListener('click', e => { if (!e.target.closest('a')) { hide(); justPicked = `${kind}:${id}`; pick(); } });
     el.addEventListener('keydown', e => { if (e.target === el && !el.matches('button') && (e.key === 'Enter' || e.key === ' ')) { e.preventDefault(); hide(); pick(); } });
     if (!el.matches('button')) { el.setAttribute('tabindex', '0'); el.setAttribute('role', 'button'); }
+    menu.label(el, kind, id);
     return el;
   }
 
@@ -67,7 +68,7 @@ export function createTooltip(ctx, dock) {
     if (dock.hidden) return dock.replaceChildren();
     dock.replaceChildren(
       h('div', { class: 'dock-bar' },
-        st.sel.map(id => h('span', { class: 'pin' }, titleOf(id), like(id),
+        st.sel.map(id => h('span', { class: 'pin' }, menu.label(h('span', { tabindex: '0' }, titleOf(id)), 'show', id), like(id),
           h('button', { type: 'button', 'aria-label': `Unpin ${titleOf(id)}`, onclick: () => pin('show', id) }, '×'))),
         st.sel.length < 2 ? h('span', { class: 'hint' }, 'pick another to compare') : null,
         h('button', { type: 'button', class: 'fold', 'aria-expanded': String(open), onclick: () => { open = !open; drawDock(); } }, open ? 'Fold' : 'Details')),
@@ -85,5 +86,5 @@ export function createTooltip(ctx, dock) {
   store.subscribe((_, changed) => { if (changed.includes('sel')) need(); });
   need();
   drawDock();
-  return { show, hide, pin, bind, extend, refresh: drawDock };
+  return { titleOf, show, hide, pin, bind, extend, refresh: drawDock };
 }
