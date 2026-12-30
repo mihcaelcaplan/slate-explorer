@@ -3,6 +3,10 @@ import { h, picker, tag } from '../../core/dom.js';
 import { legend, SPACES, swatch } from '../../lib3d/map.js';
 import { EIGHT } from '../../lib3d/themes.js';
 import { axes } from './axes.js';
+import { between } from './between.js';
+import { closeup } from './closeup.js';
+import { flows } from './flows.js';
+import { layers } from './layers.js';
 import { createStage } from './stage.js';
 import { openSpaces, RANK } from './spaces.js';
 import './style.css';
@@ -14,7 +18,7 @@ export const meta = {
   status: 'sketch', verdict: null, covers: ['show'],
 };
 
-const EXPERIMENTS = [['axes', 'Turn the axes', axes]];
+const EXPERIMENTS = [['axes', 'Turn the axes', axes], ['closeup', 'Its own frame', closeup], ['layers', 'Change the layer', layers], ['flows', 'Flows', flows], ['between', 'Between two', between]];
 const plain = t => t.toLowerCase().normalize('NFD').replace(/&/g, ' and ').replace(/[^a-z0-9 ]/g, '').replace(/\s+/g, ' ').trim().replace(/^the (?=.)/, '');
 
 export function mount(el, ctx) {
@@ -27,14 +31,14 @@ export function mount(el, ctx) {
     el.append(tabsBar, h('div', { class: 'space-head' }, top, own), hits, hold, playbar, under, honest, said, look, key, below);
     const pins = () => store.get().sel.map(row).filter(i => i != null), first = p.index.get(p.short.get('severance')) ?? 0, pinned = () => pins().at(-1) ?? first;
     const layerOf = l => (sp.layers.includes(l) ? l : 'whole'), layerName = l => SPACES.find(x => x[0] === l)[1];
-    const button = i => { const b = h('button', { type: 'button', onclick: () => lab.pick(i) }, lab.name(i)); b.addEventListener('pointerenter', e => { if (e.pointerType === 'mouse') tooltip.show('show', idOf(i), b); }); b.addEventListener('pointerleave', () => tooltip.hide()); return b; };
+    const button = i => { const b = h('button', { type: 'button', onclick: () => { lab.pick(i); if (innerWidth < 760) stage.box.scrollIntoView({ block: 'start' }); } }, lab.name(i)); b.addEventListener('pointerenter', e => { if (e.pointerType === 'mouse') tooltip.show('show', idOf(i), b); }); b.addEventListener('pointerleave', () => tooltip.hide()); return b; };
     const lab = {
       ...sp, get, put, button, layerName, pinned, pins, name: i => p.shows[i].title, year: i => p.shows[i].year, colour: () => get('colour') || 'near', group: (S, i) => EIGHT[Math.max(0, S.clusters.big[i]) % 8],
-      say: x => said.replaceChildren(...x), list: (...x) => below.replaceChildren(...x.flat(9).filter(Boolean)), key: x => key.replaceChildren(x),
+      say: x => said.replaceChildren(...x), list: (...x) => below.replaceChildren(...x.flat(9).filter(Boolean)), key: x => key.replaceChildren(x), add: (...x) => below.append(...x.flat(9).filter(Boolean)), layer_: () => store.get().layer, find: id => row(id),
       // Looking from another show: it becomes the last pin; the one before stays pinned, as in the rest of the app.
-      pick(i) { tooltip.hide(); if (i === pinned() && pins().length) return; store.set({ sel: [...store.get().sel.filter(x => row(x) !== i), idOf(i)].slice(-2) }); },
+      pick(i) { tooltip.hide(); if (exp.pick?.(i)) return; if (i === pinned() && pins().length) return; store.set({ sel: [...store.get().sel.filter(x => row(x) !== i), idOf(i)].slice(-2) }); },
     };
-    const play = h('button', { type: 'button', onclick: () => (stage.playing() ? stage.stop() : (exp.replay || (() => stage.play(stage.t() > .5 ? 0 : 1)))()) }, 'Play'), bar = h('input', { type: 'range', min: 0, max: 1000, value: 0, 'aria-label': 'By hand: from the first state to the second', oninput: e => { exp.touch?.(); stage.seek(e.target.value / 1000); } });
+    const play = h('button', { type: 'button', onclick: () => (stage.playing() ? (exp.halt?.(), exp.touch?.(), stage.stop()) : (exp.replay || (() => stage.play(stage.t() > .5 ? 0 : 1)))()) }, 'Play'), bar = h('input', { type: 'range', min: 0, max: 1000, value: 0, 'aria-label': 'By hand: from the first state to the second', oninput: e => { exp.touch?.(); stage.seek(e.target.value / 1000); } });
     playbar.append(play, bar);
     stage = lab.stage = createStage(hold, { label: 'Shows around the pinned one. The lists below say the same in words.', onpick: i => lab.pick(i),
       onhover: i => (i == null ? tooltip.hide() : tooltip.show('show', idOf(i), stage.where(i))),

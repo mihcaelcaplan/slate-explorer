@@ -27,7 +27,7 @@ def main():
                 assert abs(c) > .98, (l, k, c); sign = np.sign(c)
             else: sign = np.sign(U[k][np.abs(U[k]).argmax()]) if not a else np.sign(np.mean([Z[row[u], k] for u in a["high"]["shows"]]) - np.mean([Z[row[u], k] for u in a["low"]["shows"]]))
             U[k] *= sign; Z[:, k] *= sign
-            axes.append(dict(share=round(whole * float(s[k] ** 2 / (s ** 2).sum()), 4), **({e: a[e]["word"] for e in ("low", "high")} if a and a["clear"] else {}), **({"right": a["right"], "of": a["of"]} if a and a["clear"] else {})))
+            axes.append(dict(share=round(whole * float(s[k] ** 2 / (s ** 2).sum()), 4), **({e: a[e]["word"] for e in ("low", "high")} if a and a["clear"] else {}), **({"right": a["right"], "of": a["of"]} if a and a["clear"] else {"like": [row[a[e]["shows"][0]] for e in ("low", "high")]} if a and k > 2 else {})))
         blob += np.round(U * 32767).astype("<i2").tobytes(); out[l] = dict(dims=V.shape[1], axes=axes); print(l, V.shape[1], [x["share"] for x in axes], sum("low" in x for x in axes), "named")
     open(os.path.join(D, "space-directions.bin"), "wb").write(blob)
     json.dump(dict(k=K, layers=out, names=said["evidence"]), open(os.path.join(D, "space.json"), "w"), ensure_ascii=False, separators=(",", ":"))
