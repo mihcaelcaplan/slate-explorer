@@ -47,7 +47,7 @@ export function controls(ctx, extra = []) {
 export const swatch = (color, hollow) => h('span', { 'aria-hidden': 'true',
   style: `display:inline-block;width:11px;height:11px;border-radius:50%;margin-right:5px;vertical-align:-1px;${hollow ? `border:2px dashed ${color}` : `background:${color}`}` });
 
-export const legend = items => h('p', { class: 'muted', style: 'display:flex;flex-wrap:wrap;gap:2px 14px;font-size:13px' }, items.map(i => h('span', {}, i)));
+export const legend = items => h('p', { class: 'muted map-legend', style: 'font-size:13px' }, items.map(i => h('span', {}, i)));
 
 export const showButton = (ctx, id) => ctx.tooltip.bind(h('button', { type: 'button', style: 'padding:3px 8px;margin:2px 4px 2px 0' }, ctx.data.shows[id]?.title || id), 'show', id);
 

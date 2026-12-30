@@ -2,7 +2,8 @@
 //   const sky = createStars(el, { label, onpick(i), onhover(i | null, event) })
 //   sky.draw({ flat, pos: Int16 values, radius, shown: Uint8 per point, groups: [{ color, size, alpha, points: [i] }],
 //              marks: [{ i, ring, color }], lines: [{ from, to, color, dash, width }], paths: [{ color, pts: [xyz] }],
-//              shapes: [{ xyz, color, on, r, text }] (diamonds), labels: see labels.js, onview(zoom, at) })
+//              shapes: [{ xyz, color, on, r, text }] (diamonds), labels: see labels.js, onview(zoom, at),
+//              theme: { bg, ink, halo, glow, tone(color) }, under: [(g, view) => names of areas, see themes.js] })
 //   sky.fit(rows) shows them all; sky.goto(i) glides to one; sky.reveal(i) moves the map only if the card or the edge hides it.
 import { h } from '../core/dom.js';
 import { free, measure, names, write } from './labels.js';
@@ -11,7 +12,7 @@ export function createStars(el, { label, onpick, onhover }) {
   const canvas = h('canvas', { role: 'img', 'aria-label': label, style: 'display:block;width:100%;height:100%;touch-action:none' });
   const box = h('div', { style: 'position:relative;height:var(--map-height,58vh);min-height:320px;border:1px solid var(--line);border-radius:4px;overflow:hidden' }, canvas);
   el.append(box);
-  const g = canvas.getContext('2d'), css = n => getComputedStyle(document.documentElement).getPropertyValue(n).trim(), ink = css('--ink') || '#191919';
+  const g = canvas.getContext('2d'), css = n => getComputedStyle(document.documentElement).getPropertyValue(n).trim(), INK = css('--ink') || '#191919';
   let sc = null, W = 0, H = 0, frame = 0, yaw = 0.5, pitch = 0.3, zoom = 1, px = 0, py = 0, X = new Float32Array(0), Y = X, K = X, size = new Float32Array(0), tags = [], glide = 0;
 
   const put = (x, y, z) => {
@@ -30,32 +31,48 @@ export function createStars(el, { label, onpick, onhover }) {
   function paint() {
     frame = 0;
     if (!W || !sc) return;
-    place(); g.setTransform(devicePixelRatio, 0, 0, devicePixelRatio, 0, 0); g.clearRect(0, 0, W, H);
+    place(); g.setTransform(devicePixelRatio, 0, 0, devicePixelRatio, 0, 0); const th = sc.theme || {}, tone = th.tone || (c => c), ink = th.ink || INK, halo = th.halo || '#fff';
+    g.globalAlpha = 1; g.clearRect(0, 0, W, H); if (th.bg) { g.fillStyle = th.bg; g.fillRect(0, 0, W, H); }
+    const areas = (sc.under || []).flatMap(f => f(g, { W, H, zoom, X, Y, K, visible, put }) || []); g.setLineDash([]);
     const grow = growth();
     if (size.length !== X.length) size = new Float32Array(X.length); size.fill(0);
     for (const q of sc.groups) {
       for (const i of q.points) if (q.size > size[i]) size[i] = q.size;
-      g.fillStyle = q.color; g.globalAlpha = q.alpha;
+      g.fillStyle = tone(q.color); g.globalAlpha = q.alpha;
+      if (th.glow) {
+        const im = glow(tone(q.color)); g.globalCompositeOperation = 'lighter';
+        for (const i of q.points) if (visible(i)) { const r = (q.size * 2.2 + 1.5) * K[i] * grow; g.drawImage(im, X[i] - r, Y[i] - r, 2 * r, 2 * r); }
+        g.globalCompositeOperation = 'source-over'; g.globalAlpha = Math.min(1, q.alpha * 1.3);
+      }
       if (q.size < 3) for (const i of q.points) { if (!visible(i)) continue; const r = q.size * K[i] * grow; g.fillRect(X[i] - r, Y[i] - r, 2 * r, 2 * r); }
       else for (const i of q.points) if (visible(i)) { g.beginPath(); g.arc(X[i], Y[i], q.size * K[i] * grow, 0, 7); g.fill(); }
     }
-    for (const l of sc.lines || []) { g.globalAlpha = l.alpha ?? 1; g.strokeStyle = l.color; g.lineWidth = l.width || 1; g.setLineDash(l.dash || []); g.beginPath(); g.moveTo(X[l.from], Y[l.from]); g.lineTo(X[l.to], Y[l.to]); g.stroke(); }
+    for (const l of sc.lines || []) { g.globalAlpha = l.alpha ?? 1; g.strokeStyle = tone(l.color); g.lineWidth = l.width || 1; g.setLineDash(l.dash || []); g.beginPath(); g.moveTo(X[l.from], Y[l.from]); g.lineTo(X[l.to], Y[l.to]); g.stroke(); }
     g.setLineDash([]); g.globalAlpha = 1;
     for (const q of sc.paths || []) {      // a line that thickens towards now, with a square at its end
-      const P = q.pts.map(v => put(v[0], v[1], v[2] || 0)); g.strokeStyle = g.fillStyle = q.color;
+      const P = q.pts.map(v => put(v[0], v[1], v[2] || 0)); g.strokeStyle = g.fillStyle = tone(q.color);
       for (let k = 1; k < P.length; k++) { g.lineWidth = 1 + 2 * k / P.length; g.beginPath(); g.moveTo(P[k - 1][0], P[k - 1][1]); g.lineTo(P[k][0], P[k][1]); g.stroke(); }
       if (P.length) { const [x, y] = P.at(-1); g.fillRect(x - 6, y - 6, 12, 12); g.strokeStyle = '#fff'; g.lineWidth = 1.5; g.strokeRect(x - 6, y - 6, 12, 12); }
     }
-    sc.at = (sc.shapes || []).map(q => { const p = put(q.xyz[0], q.xyz[1], q.xyz[2] || 0), r = (q.r || 5) * p[2] * grow; g.beginPath(); g.moveTo(p[0], p[1] - r); g.lineTo(p[0] + r, p[1]); g.lineTo(p[0], p[1] + r); g.lineTo(p[0] - r, p[1]); g.closePath(); g.fillStyle = q.fill || '#fff'; g.fill(); g.strokeStyle = q.color; g.lineWidth = q.on ? 2.5 : 1.5; g.stroke(); return p; });
-    for (const m of sc.marks || []) { g.strokeStyle = m.color || ink; g.lineWidth = m.width || 2; g.beginPath(); g.arc(X[m.i], Y[m.i], m.ring * grow, 0, 7); g.stroke(); }
-    const taken = [], halo = '#fff'; g.textBaseline = 'middle';
+    sc.at = (sc.shapes || []).map(q => { const p = put(q.xyz[0], q.xyz[1], q.xyz[2] || 0), r = (q.r || 5) * p[2] * grow; g.beginPath(); g.moveTo(p[0], p[1] - r); g.lineTo(p[0] + r, p[1]); g.lineTo(p[0], p[1] + r); g.lineTo(p[0] - r, p[1]); g.closePath(); g.fillStyle = q.fill ? tone(q.fill) : halo; g.fill(); g.strokeStyle = tone(q.color); g.lineWidth = q.on ? 2.5 : 1.5; g.stroke(); return p; });
+    for (const m of sc.marks || []) { g.strokeStyle = m.color ? tone(m.color) : ink; g.lineWidth = m.width || 2; g.beginPath(); g.arc(X[m.i], Y[m.i], m.ring * grow, 0, 7); g.stroke(); }
+    const taken = []; g.textBaseline = 'middle';
+    for (const a of areas) {      // names of areas, largest first; those that do not fit wait for a closer look
+      const font = `700 ${a.px || 14}px system-ui, sans-serif`, w = measure(g, font, a.text), b = [a.x - w / 2 - 4, a.y - 10, a.x + w / 2 + 4, a.y + 10];
+      if (free(taken, b, W, H)) { taken.push(b); g.font = font; g.globalAlpha = .95; write(g, a.text, a.x - w / 2, a.y, tone(a.color), halo, 5); g.globalAlpha = 1; }
+    }
     sc.shapes?.forEach((q, j) => {      // their names come first, kept inside the frame
       if (!q.text) return;
       const font = '600 13px system-ui, sans-serif', w = measure(g, font, q.text), [px0, py0] = sc.at[j], x = Math.max(4, Math.min(W - w - 4, px0 - w / 2)); g.font = font;
-      for (const y of [py0 - 16, py0 + 17, py0 - 32, py0 + 33]) { const b = [x - 2, y - 8, x + w + 2, y + 8]; if (free(taken, b, W, H)) { taken.push(b); write(g, q.text, x, y, q.color, halo, 4); break; } }
+      for (const y of [py0 - 16, py0 + 17, py0 - 32, py0 + 33]) { const b = [x - 2, y - 8, x + w + 2, y + 8]; if (free(taken, b, W, H)) { taken.push(b); write(g, q.text, x, y, tone(q.color), halo, 4); break; } }
     });
     tags = sc.labels ? names(g, sc.labels, { X, Y, K, visible, dot: i => size[i] * K[i] * grow }, { W, H, zoom, flat: sc.flat, taken, before: new Set(tags.map(t => t.i)), ink, halo }) : [];
     sc.onview?.(zoom, i => (visible(i) ? [X[i], Y[i]] : [-99, -99]));
+  }
+  const glows = new Map();
+  function glow(c) {
+    if (!glows.has(c)) { const im = document.createElement('canvas'), n = 32; im.width = im.height = n; const q = im.getContext('2d'), r = q.createRadialGradient(n / 2, n / 2, 0, n / 2, n / 2, n / 2); r.addColorStop(0, c); r.addColorStop(.35, `${c}66`); r.addColorStop(1, `${c}00`); q.globalAlpha = .3; q.fillStyle = r; q.fillRect(0, 0, n, n); glows.set(c, im); }
+    return glows.get(c);
   }
   const queue = () => { frame ||= requestAnimationFrame(paint); };
 

@@ -75,7 +75,7 @@ def main():
             pos[f"refit{d}"] = M.turn_to((V - mid) @ U2[:d].T, pos[f"fixed{d}"]); sh[f"refit{d}"] = float((s[:d] ** 2).sum()) / total
             Z = flat[name, d]; pos[f"umap{d}"] = M.turn_to(Z / np.quantile(np.linalg.norm(Z, axis=1), .98), pos[f"refit{d}"])
         def full(p): q = np.zeros((len(has), p.shape[1])); q[has] = p; return r3(q).ravel().tolist()
-        share[name] = sh; dump(dict(radius={k: float(np.quantile(np.linalg.norm(p, axis=1), .98)) for k, p in pos.items()}, share=sh, without=np.flatnonzero(~has).tolist(), **{k: full(p) for k, p in pos.items()}), f"map-{name}.json")
+        share[name] = sh; dump(dict(radius={k: float(np.quantile(np.linalg.norm(p, axis=1), .98)) for k, p in pos.items()}, share=sh, without=np.flatnonzero(~has).tolist(), **{k: full(p) for k, p in pos.items()}, clusters=clusters(V, has, [spaces[name][i] for i in range(len(has))], [R[u].get("genres") or [] for u in order])), f"map-{name}.json")
         if name != "whole":     # for the lists by one layer: 128 numbers a show are enough
             Y = unit(V @ U2[:128].T + 0) if len(V) > 128 else V; Q = np.zeros((len(has), Y.shape[1]), np.int8); Q[has] = np.round(Y * 127 / np.abs(Y).max(1, keepdims=True)); Q.tofile(os.path.join(OUT, f"map-{name}.bin"))
     assert off < 0.01, f"the rebuilt axes miss the committed picture by {off}"
@@ -85,6 +85,26 @@ def main():
     res = dict(evidence=ev, families=[n for n, _ in KINDS], family=[sum(1 << k for k, (_, p) in enumerate(KINDS) if re.search(p, t)) for t in g], tier=tier, umap=UMAP, layers=[*M.LAYERS, "story"], rank=ranks(R, order), edges=lineage(order), tone=tone(R, order))
     dump(dict(evidence=ev, dims=X.shape[1], shows=shows), "pool-shows.json"); B.tofile(os.path.join(OUT, "pool-vectors.bin")); dump(res, "map.json"); my = myths(jobs); of = my.pop("of"); dump(my, "map-myths.json"); dump(cards(R, order) | dict(regions=[dict(name=r["name"], evidence=r["evidence"]) for r in my["regions"]], region=of), "map-cards.json")
     say(f"{len(res['edges'])} lineage edges; " + ", ".join(f"{f} {os.path.getsize(os.path.join(OUT, f)) // 1024} KB" for f in sorted(x for x in os.listdir(OUT) if x.startswith(("pool-", "map")))))
+
+
+TOLD = set("comedy comedies drama dramas television story starts when main character characters question whether season seasons episode episodes each trouble comes from about asks tone series show shows their they them that this with have into while what more than must being other others where which only after before over does doing between both keep keeps still like will between can".split())
+
+
+def clusters(V, has, texts, genres):
+    """Groups in the full vectors of one layer, not on the picture: 40 by k-means, gathered into 8 by Ward's method. Each is named by the genre and
+    the words that set it apart from the rest (share inside, times the log of how much more common that is than overall)."""
+    from sklearn.cluster import KMeans, AgglomerativeClustering
+    C = V - V.mean(0); _, _, U = np.linalg.svd(C, full_matrices=False); Z = C @ U[:50].T; k = KMeans(40, n_init=4, random_state=7).fit(Z); up = AgglomerativeClustering(8).fit_predict(k.cluster_centers_)
+    small = np.full(len(has), -1); small[has] = k.labels_; big = np.where(small >= 0, up[small], -1); sizes = np.bincount(big[big >= 0], minlength=8); new = np.empty(8, int); new[np.argsort(-sizes)] = np.arange(8); big = np.where(big >= 0, new[big], -1)
+    tidy = lambda g: re.sub(r" (?:(?:television|tv) )?series$", "", str(g).lower()).strip(); G = [{tidy(x) for x in g} for g in genres]
+    W = [{w for w in re.findall(r"[a-z]{4,}", t.lower()) if w not in TOLD} for t in texts]; W = [{(w[:-1] if w.endswith("s") and not w.endswith("ss") and len(w) > 4 else w) for w in x} for x in W]
+    said = collections.defaultdict(collections.Counter); _ = [said[w[:-1] if w.endswith("s") and not w.endswith("ss") and len(w) > 4 else w].update([w]) for t in texts for w in re.findall(r"[a-z]{4,}", t.lower())]; full = lambda w: said[w].most_common(1)[0][0]      # the commonest spelling of each word
+    allG, allW = (collections.Counter(x for i, s in enumerate(X) if has[i] for x in s) for X in (G, W)); n = int(has.sum())
+    def best(X, all_, rows, least):
+        c = collections.Counter(x for i in rows for x in X[i]); return sorted((x for x in c if all_[x] >= least and c[x] > 2), key=lambda x: -(c[x] / len(rows)) * np.log((c[x] / len(rows)) / (all_[x] / n)))
+    def name(rows):
+        g = best(G, allG, rows, 5)[:1]; w = [x for x in best(W, allW, rows, 8) if not g or x[:5] not in g[0]]; w = w[:1] + [x for x in w[1:6] if x[:5] != w[0][:5]][:1]; return (g[0] if g else "shows") + (f": {', '.join(map(full, w))}" if w else "")
+    return dict(big=big.tolist(), small=small.tolist(), names=dict(big=[name(np.flatnonzero(big == j)) for j in range(8)], small=[name(np.flatnonzero(small == j)) for j in range(40)]))
 
 
 def ranks(R, order):
