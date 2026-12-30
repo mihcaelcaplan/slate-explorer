@@ -24,10 +24,10 @@ A layer the text says nothing about is empty.
 A shared maker stands in for taste here. No person's taste has been tested. The percentages are for 151 shows and will be lower in a larger pool.
 
 ## The full run
-3,414 shows are on the map: the 24, 245 more from the Apple and HBO rosters, 3,145 others. Best known first; as nothing records how known a show
+3,746 shows are on the map: the 24, 245 more from the Apple and HBO rosters, 3,477 others. Best known first; as nothing records how known a show
 is, the order comes from seasons, being named as a parent, page length and a judged list (`scripts/layers/well-known.txt`).
 `run-5`, `run-7`, `run-10` and `run-15` hold shows whose pool record says too little; they were written from longer sections of the dump of 1 December 2026.
-44 shows with fewer than three layers are left off. The checks below were made at 1,709 shows and not repeated since.
+62 shows with fewer than three layers are left off. The checks below were made at 1,709 shows and not repeated since.
 
 **The same show written twice** (`the-24-again.json`). The 24 have texts from an earlier round, by another writer (model sessions too), so this run's writer wrote them again. 19 of 24 land nearest to
 their own first text among 1,709. The writer had seen three of the 24 as finished examples, so 19 is a little flattered.
