@@ -37,6 +37,11 @@ Without `move` you get `to_write` (ask a fresh model, keep its `move`); with it 
 - **Studios do not differ in the moves they buy** (p = 0.59, 12 networks). They differ in the kinds of parent, and that is the genre
   of their shows: with the child's genre held fixed it goes (p = 0.77).
 - **The parent's run** predicts nothing once the child's own text is known. No move goes with longer or shorter runs (352 shows).
+- **Does the opening text predict the run?** Weakly on today's pages: 0.60 alone, 0.64 with network, period and genre, against 0.61 for
+  those facts alone (2,461 shows, 0.5 is a coin). Tense and status words are not the cause: without them it is the same. On pages as
+  they stood before the premiere (`premiere.json`, 88 usable of 150 fetched) it scores 0.52 to 0.53, and today's text of the same 88
+  shows 0.54 to 0.55. All four ranges run from about 0.42 to 0.65, so this **neither confirms the signal nor kills it**. Text adds
+  nothing over the plain facts there. Do not build on it.
 - **Tone** forms no twists of its own.
 - **Critics' parents are not found.** Of 26 shows, the finder puts a critic's parent first for 1. It finds like premises, not what a
   show feels like to watch.

@@ -1,0 +1,64 @@
+{
+  "id": "netflix--jupiters-legacy",
+  "wikipedia_url": "https://en.wikipedia.org/wiki/Jupiter's_Legacy_(TV_series)",
+  "pool_id": "netflix/jupiters-legacy",
+  "first_release": "2021-05-07",
+  "seasons": 1,
+  "page_then": "article",
+  "as_of_premiere": true,
+  "revision": {
+    "revid": 1021780309,
+    "date": "2021-05-06T16:58:48Z",
+    "when": "before",
+    "url": "https://en.wikipedia.org/w/index.php?oldid=1021780309"
+  },
+  "premise_text": "Jupiter's Legacy follows the story of the world's first superheroes who received their powers in the 1930s. In the present day, they are the revered elder guard but their superpowered children struggle to live up to the legendary feats of their parents.",
+  "premise_from": "section: synopsis",
+  "premise_words": 42,
+  "opening_text": "Jupiter's Legacy is an upcoming American superhero\nJupiter's Legacy follows the story of the world's first superheroes who received their powers in the 1930s.\nIn the present day, they are the revered elder guard but their superpowered children struggle to live up to the legendary feats of their parents.",
+  "opening_parts": [
+    {
+      "source": "lead",
+      "words": 7,
+      "cut": true
+    },
+    {
+      "source": "section: synopsis",
+      "words": 17,
+      "cut": false
+    },
+    {
+      "source": "section: synopsis",
+      "words": 25,
+      "cut": false
+    }
+  ],
+  "opening_words": 49,
+  "opening_leaks": [],
+  "page_words": 477,
+  "licence": "CC BY-SA 4.0, by the contributors to the Wikipedia page listed",
+  "changes": "Markup, links and footnotes removed. Wording unchanged. Whole sentences, except where opening_parts says a sentence was cut short.",
+  "evidence": {
+    "page": {
+      "tag": "fact",
+      "source": "https://en.wikipedia.org/w/index.php?oldid=1021780309",
+      "date": "2026-12-30",
+      "reason": "The text as it stood at that revision."
+    },
+    "opening_text": {
+      "tag": "fact"
+    },
+    "premise_text": {
+      "tag": "fact"
+    },
+    "seasons": {
+      "tag": "fact",
+      "source": "https://en.wikipedia.org/wiki/Jupiter's_Legacy_(TV_series)",
+      "reason": "From the pool record, as the page stands in December 2026."
+    },
+    "page_then": {
+      "tag": "calculated",
+      "method": "From the page's revision history. A page created later, or moved over from a draft, reads as 'no page yet'."
+    }
+  }
+}

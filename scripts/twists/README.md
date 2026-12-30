@@ -12,7 +12,7 @@
 | `coding book A`, `coding book B`, `coding sort s1 M`, `coding sort s2 M`, `coding keep` | the list of moves, and two blind sorters. Merging the two lists into `M` is done by hand |
 | `reliable`, `tests`, `tone`, `outcome`, `critics` | the tests |
 | `feel`, `feel ask`, `feel keep "<who>"` | a second finder by tone and treatment, and a reader asked about feel |
-| `premiere` | does the opening text of before the premiere predict the run? Waits for `data/pool/_premiere` |
+| `premiere` | does the opening text of before the premiere predict the run? Then `status`: is it only tense and status words? |
 | `vocabulary`, `graph` | the files for others |
 | `ask` (`npm run twist`) | a new pitch |
 

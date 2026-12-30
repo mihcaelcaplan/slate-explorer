@@ -1,0 +1,59 @@
+{
+  "id": "itv--professor-t",
+  "wikipedia_url": "https://en.wikipedia.org/wiki/Professor_T._(British_TV_series)",
+  "pool_id": "itv/professor-t",
+  "first_release": "2021-07-18",
+  "seasons": 5,
+  "page_then": "article",
+  "as_of_premiere": true,
+  "revision": {
+    "revid": 1034032394,
+    "date": "2021-07-17T10:50:04Z",
+    "when": "before",
+    "url": "https://en.wikipedia.org/w/index.php?oldid=1034032394"
+  },
+  "premise_text": "Professor Jasper Tempest, a genius Cambridge University criminologist with OCD and an overbearing mother, assists the police in solving crimes.",
+  "premise_from": "section: plot synopsis",
+  "premise_words": 20,
+  "opening_text": "Professor T. is a British crime drama television series starring Ben Miller and Frances de la Tour.\nProfessor Jasper Tempest, a genius Cambridge University criminologist with OCD and an overbearing mother, assists the police in solving crimes.",
+  "opening_parts": [
+    {
+      "source": "lead",
+      "words": 17,
+      "cut": false
+    },
+    {
+      "source": "section: plot synopsis",
+      "words": 20,
+      "cut": false
+    }
+  ],
+  "opening_words": 37,
+  "opening_leaks": [],
+  "page_words": 73,
+  "licence": "CC BY-SA 4.0, by the contributors to the Wikipedia page listed",
+  "changes": "Markup, links and footnotes removed. Wording unchanged. Whole sentences, except where opening_parts says a sentence was cut short.",
+  "evidence": {
+    "page": {
+      "tag": "fact",
+      "source": "https://en.wikipedia.org/w/index.php?oldid=1034032394",
+      "date": "2026-12-30",
+      "reason": "The text as it stood at that revision."
+    },
+    "opening_text": {
+      "tag": "fact"
+    },
+    "premise_text": {
+      "tag": "fact"
+    },
+    "seasons": {
+      "tag": "fact",
+      "source": "https://en.wikipedia.org/wiki/Professor_T._(British_TV_series)",
+      "reason": "From the pool record, as the page stands in December 2026."
+    },
+    "page_then": {
+      "tag": "calculated",
+      "method": "From the page's revision history. A page created later, or moved over from a draft, reads as 'no page yet'."
+    }
+  }
+}

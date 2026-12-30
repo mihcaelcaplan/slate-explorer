@@ -1,0 +1,59 @@
+{
+  "id": "the-cw--life-sentence",
+  "wikipedia_url": "https://en.wikipedia.org/wiki/Life_Sentence_(TV_series)",
+  "pool_id": "the-cw/life-sentence",
+  "first_release": "2018-03-07",
+  "seasons": 1,
+  "page_then": "article",
+  "as_of_premiere": true,
+  "revision": {
+    "revid": 829141303,
+    "date": "2018-03-06T22:15:49Z",
+    "when": "before",
+    "url": "https://en.wikipedia.org/w/index.php?oldid=829141303"
+  },
+  "premise_text": "When Stella finds out her terminal cancer is cured, she's going to have to learn to live with all the choices she made when she decided to \"live like she was dying\".",
+  "premise_from": "section: premise",
+  "premise_words": 32,
+  "opening_text": "Life Sentence (styled as L!fe Sentence) is an upcoming American comedy-drama series, created by Erin Cardillo & Richard Keith, that will\nWhen Stella finds out her terminal cancer is cured, she's going to have to learn to live with all the choices she made when she decided to \"live like she was dying\".",
+  "opening_parts": [
+    {
+      "source": "lead",
+      "words": 21,
+      "cut": true
+    },
+    {
+      "source": "section: premise",
+      "words": 32,
+      "cut": false
+    }
+  ],
+  "opening_words": 53,
+  "opening_leaks": [],
+  "page_words": 404,
+  "licence": "CC BY-SA 4.0, by the contributors to the Wikipedia page listed",
+  "changes": "Markup, links and footnotes removed. Wording unchanged. Whole sentences, except where opening_parts says a sentence was cut short.",
+  "evidence": {
+    "page": {
+      "tag": "fact",
+      "source": "https://en.wikipedia.org/w/index.php?oldid=829141303",
+      "date": "2026-12-30",
+      "reason": "The text as it stood at that revision."
+    },
+    "opening_text": {
+      "tag": "fact"
+    },
+    "premise_text": {
+      "tag": "fact"
+    },
+    "seasons": {
+      "tag": "fact",
+      "source": "https://en.wikipedia.org/wiki/Life_Sentence_(TV_series)",
+      "reason": "From the pool record, as the page stands in December 2026."
+    },
+    "page_then": {
+      "tag": "calculated",
+      "method": "From the page's revision history. A page created later, or moved over from a draft, reads as 'no page yet'."
+    }
+  }
+}

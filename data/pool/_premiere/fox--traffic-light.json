@@ -1,0 +1,69 @@
+{
+  "id": "fox--traffic-light",
+  "wikipedia_url": "https://en.wikipedia.org/wiki/Traffic_Light_(TV_series)",
+  "pool_id": "fox/traffic-light",
+  "first_release": "2011-02-08",
+  "seasons": 1,
+  "page_then": "article",
+  "as_of_premiere": true,
+  "revision": {
+    "revid": 411341085,
+    "date": "2011-02-01T08:31:42Z",
+    "when": "before",
+    "url": "https://en.wikipedia.org/w/index.php?oldid=411341085"
+  },
+  "premise_text": "Traffic Light revolves around three best friends since college, Mike, Adam, and Ethan, who are now in their thirties. Each man finds himself in a different stage of life. Ethan is perpetually single, while Adam just moved in with his girlfriend, and Mike is married and has a son. The series follows the group as they try to balance their friendship with the different demands in each of their romantic relationships.",
+  "premise_from": "section: premise",
+  "premise_words": 71,
+  "opening_text": "Traffic Light (previously called Mixed Signals) is an upcoming comedy television series that will\nTraffic Light revolves around three best friends since college, Mike, Adam, and Ethan, who are now in their thirties.\nEach man finds himself in a different stage of life.\nEthan is perpetually single, while Adam just moved in with his girlfriend, and Mike is married and has a son.",
+  "opening_parts": [
+    {
+      "source": "lead",
+      "words": 14,
+      "cut": true
+    },
+    {
+      "source": "section: premise",
+      "words": 19,
+      "cut": false
+    },
+    {
+      "source": "section: premise",
+      "words": 10,
+      "cut": false
+    },
+    {
+      "source": "section: premise",
+      "words": 20,
+      "cut": false
+    }
+  ],
+  "opening_words": 63,
+  "opening_leaks": [],
+  "page_words": 150,
+  "licence": "CC BY-SA 4.0, by the contributors to the Wikipedia page listed",
+  "changes": "Markup, links and footnotes removed. Wording unchanged. Whole sentences, except where opening_parts says a sentence was cut short.",
+  "evidence": {
+    "page": {
+      "tag": "fact",
+      "source": "https://en.wikipedia.org/w/index.php?oldid=411341085",
+      "date": "2026-12-30",
+      "reason": "The text as it stood at that revision."
+    },
+    "opening_text": {
+      "tag": "fact"
+    },
+    "premise_text": {
+      "tag": "fact"
+    },
+    "seasons": {
+      "tag": "fact",
+      "source": "https://en.wikipedia.org/wiki/Traffic_Light_(TV_series)",
+      "reason": "From the pool record, as the page stands in December 2026."
+    },
+    "page_then": {
+      "tag": "calculated",
+      "method": "From the page's revision history. A page created later, or moved over from a draft, reads as 'no page yet'."
+    }
+  }
+}

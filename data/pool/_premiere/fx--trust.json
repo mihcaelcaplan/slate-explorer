@@ -1,0 +1,59 @@
+{
+  "id": "fx--trust",
+  "wikipedia_url": "https://en.wikipedia.org/wiki/Trust_(American_TV_series)",
+  "pool_id": "fx/trust",
+  "first_release": "2018-03-25",
+  "seasons": 1,
+  "page_then": "article",
+  "as_of_premiere": true,
+  "revision": {
+    "revid": 832277551,
+    "date": "2018-03-24T23:39:57Z",
+    "when": "before",
+    "url": "https://en.wikipedia.org/w/index.php?oldid=832277551"
+  },
+  "premise_text": "Trust follows \"the trials and triumphs of one of America’s wealthiest and unhappiest families, the Gettys. Told over multiple seasons and spanning the 20th century, the series begins in 1973 with the kidnapping of John Paul Getty III, an heir to the Getty oil fortune, by the Italian mafia in Rome.\"",
+  "premise_from": "section: premise",
+  "premise_words": 51,
+  "opening_text": "Trust is an upcoming American television anthology series that will\nTrust follows \"the trials and triumphs of one of America’s wealthiest and unhappiest families, the Gettys.",
+  "opening_parts": [
+    {
+      "source": "lead",
+      "words": 10,
+      "cut": true
+    },
+    {
+      "source": "section: premise",
+      "words": 16,
+      "cut": false
+    }
+  ],
+  "opening_words": 26,
+  "opening_leaks": [],
+  "page_words": 661,
+  "licence": "CC BY-SA 4.0, by the contributors to the Wikipedia page listed",
+  "changes": "Markup, links and footnotes removed. Wording unchanged. Whole sentences, except where opening_parts says a sentence was cut short.",
+  "evidence": {
+    "page": {
+      "tag": "fact",
+      "source": "https://en.wikipedia.org/w/index.php?oldid=832277551",
+      "date": "2026-12-30",
+      "reason": "The text as it stood at that revision."
+    },
+    "opening_text": {
+      "tag": "fact"
+    },
+    "premise_text": {
+      "tag": "fact"
+    },
+    "seasons": {
+      "tag": "fact",
+      "source": "https://en.wikipedia.org/wiki/Trust_(American_TV_series)",
+      "reason": "From the pool record, as the page stands in December 2026."
+    },
+    "page_then": {
+      "tag": "calculated",
+      "method": "From the page's revision history. A page created later, or moved over from a draft, reads as 'no page yet'."
+    }
+  }
+}

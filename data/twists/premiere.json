@@ -3,13 +3,289 @@
   "tag": "calculated",
   "method": "Does the opening text still predict a long run when it is the page as it stood BEFORE the premiere? Reads data/pool/_premiere (pool-b lane) and its fixed sample; writes data/twists/premiere.json.  The predictor learns from today's openings of other shows (the whole sample is held out), then scores each sampled show twice: on the text of before the premiere and on today's text, the SAME shows, story sentences only, tense and status words out, one length. Beside both: network, period and genre alone, and whether a page existed at all. Sample is balanced, so 0.5 is a coin."
  },
- "fetched": 9,
+ "fetched": 150,
  "of": 558,
  "page_existed": {
-  "shows": 9,
-  "share": 0.889,
-  "auc": 0.6
+  "shows": 150,
+  "share": 0.867,
+  "auc": 0.567
  },
- "usable": 5,
- "trained_on": 2080
+ "usable": 88,
+ "trained_on": 2080,
+ "scores": {
+  "all": {
+   "shows": 88,
+   "ran_long": 47,
+   "facts": {
+    "auc": 0.604,
+    "low_high": [
+     0.505,
+     0.712
+    ]
+   },
+   "bge-small, today": {
+    "auc": 0.547,
+    "low_high": [
+     0.438,
+     0.652
+    ]
+   },
+   "bge-small with facts, today": {
+    "auc": 0.596,
+    "low_high": [
+     0.495,
+     0.694
+    ]
+   },
+   "bge-small, before the premiere": {
+    "auc": 0.523,
+    "low_high": [
+     0.424,
+     0.621
+    ]
+   },
+   "bge-small with facts, before the premiere": {
+    "auc": 0.584,
+    "low_high": [
+     0.488,
+     0.685
+    ]
+   },
+   "minilm, today": {
+    "auc": 0.539,
+    "low_high": [
+     0.432,
+     0.648
+    ]
+   },
+   "minilm with facts, today": {
+    "auc": 0.606,
+    "low_high": [
+     0.507,
+     0.709
+    ]
+   },
+   "minilm, before the premiere": {
+    "auc": 0.529,
+    "low_high": [
+     0.419,
+     0.636
+    ]
+   },
+   "minilm with facts, before the premiere": {
+    "auc": 0.576,
+    "low_high": [
+     0.473,
+     0.682
+    ]
+   }
+  },
+  "UK": {
+   "shows": 21,
+   "ran_long": 13,
+   "facts": {
+    "auc": 0.688,
+    "low_high": null
+   },
+   "bge-small, today": {
+    "auc": 0.394,
+    "low_high": null
+   },
+   "bge-small with facts, today": {
+    "auc": 0.596,
+    "low_high": null
+   },
+   "bge-small, before the premiere": {
+    "auc": 0.49,
+    "low_high": null
+   },
+   "bge-small with facts, before the premiere": {
+    "auc": 0.635,
+    "low_high": null
+   },
+   "minilm, today": {
+    "auc": 0.567,
+    "low_high": null
+   },
+   "minilm with facts, today": {
+    "auc": 0.663,
+    "low_high": null
+   },
+   "minilm, before the premiere": {
+    "auc": 0.529,
+    "low_high": null
+   },
+   "minilm with facts, before the premiere": {
+    "auc": 0.644,
+    "low_high": null
+   }
+  },
+  "US networks and cable": {
+   "shows": 57,
+   "ran_long": 28,
+   "facts": {
+    "auc": 0.536,
+    "low_high": null
+   },
+   "bge-small, today": {
+    "auc": 0.581,
+    "low_high": null
+   },
+   "bge-small with facts, today": {
+    "auc": 0.552,
+    "low_high": null
+   },
+   "bge-small, before the premiere": {
+    "auc": 0.521,
+    "low_high": null
+   },
+   "bge-small with facts, before the premiere": {
+    "auc": 0.544,
+    "low_high": null
+   },
+   "minilm, today": {
+    "auc": 0.55,
+    "low_high": null
+   },
+   "minilm with facts, today": {
+    "auc": 0.578,
+    "low_high": null
+   },
+   "minilm, before the premiere": {
+    "auc": 0.546,
+    "low_high": null
+   },
+   "minilm with facts, before the premiere": {
+    "auc": 0.541,
+    "low_high": null
+   }
+  },
+  "page strictly before the premiere": {
+   "shows": 79,
+   "ran_long": 41,
+   "facts": {
+    "auc": 0.581,
+    "low_high": null
+   },
+   "bge-small, today": {
+    "auc": 0.537,
+    "low_high": null
+   },
+   "bge-small with facts, today": {
+    "auc": 0.578,
+    "low_high": null
+   },
+   "bge-small, before the premiere": {
+    "auc": 0.506,
+    "low_high": null
+   },
+   "bge-small with facts, before the premiere": {
+    "auc": 0.564,
+    "low_high": null
+   },
+   "minilm, today": {
+    "auc": 0.537,
+    "low_high": null
+   },
+   "minilm with facts, today": {
+    "auc": 0.59,
+    "low_high": null
+   },
+   "minilm, before the premiere": {
+    "auc": 0.509,
+    "low_high": null
+   },
+   "minilm with facts, before the premiere": {
+    "auc": 0.548,
+    "low_high": null
+   }
+  },
+  "both halves of the matched pair": {
+   "shows": 58,
+   "ran_long": 29,
+   "facts": {
+    "auc": 0.636,
+    "low_high": null
+   },
+   "bge-small, today": {
+    "auc": 0.533,
+    "low_high": null
+   },
+   "bge-small with facts, today": {
+    "auc": 0.616,
+    "low_high": null
+   },
+   "bge-small, before the premiere": {
+    "auc": 0.524,
+    "low_high": null
+   },
+   "bge-small with facts, before the premiere": {
+    "auc": 0.62,
+    "low_high": null
+   },
+   "minilm, today": {
+    "auc": 0.553,
+    "low_high": null
+   },
+   "minilm with facts, today": {
+    "auc": 0.631,
+    "low_high": null
+   },
+   "minilm, before the premiere": {
+    "auc": 0.535,
+    "low_high": null
+   },
+   "minilm with facts, before the premiere": {
+    "auc": 0.612,
+    "low_high": null
+   }
+  }
+ },
+ "trained_within_these_shows": {
+  "bge-small, today": 0.539,
+  "bge-small, before the premiere": 0.482,
+  "minilm, today": 0.6,
+  "minilm, before the premiere": 0.496
+ },
+ "overlap_of_the_two_texts": 0.427,
+ "the predictor on its own training shows, held out": 0.571,
+ "change": {
+  "bge-small": {
+   "today_less_before": 0.025,
+   "low_high": [
+    -0.089,
+    0.127
+   ]
+  },
+  "minilm": {
+   "today_less_before": 0.01,
+   "low_high": [
+    -0.081,
+    0.099
+   ]
+  }
+ },
+ "status_words": {
+  "shows": 2461,
+  "as used before, bge-small": {
+   "facts": 0.607,
+   "text_alone": 0.602,
+   "both": 0.645
+  },
+  "as used before, minilm": {
+   "facts": 0.607,
+   "text_alone": 0.581,
+   "both": 0.637
+  },
+  "tense and status words out, bge-small": {
+   "facts": 0.607,
+   "text_alone": 0.599,
+   "both": 0.643
+  },
+  "tense and status words out, minilm": {
+   "facts": 0.607,
+   "text_alone": 0.586,
+   "both": 0.637
+  }
+ }
 }

@@ -1,0 +1,59 @@
+{
+  "id": "hulu--battleground",
+  "wikipedia_url": "https://en.wikipedia.org/wiki/Battleground_(American_TV_series)",
+  "pool_id": "hulu/battleground",
+  "first_release": "2012-02-14",
+  "seasons": 1,
+  "page_then": "article",
+  "as_of_premiere": true,
+  "revision": {
+    "revid": 476068537,
+    "date": "2012-02-10T04:39:03Z",
+    "when": "before",
+    "url": "https://en.wikipedia.org/w/index.php?oldid=476068537"
+  },
+  "premise_text": "The series chronicles the inner workings of a Democratic Party primary campaign for a U.S. Senate seat in Wisconsin. Led by campaign manager Chris \"Tak\" Davis, the team battles against corrupt politicians and staff infighting while campaigning for a distant third-place candidate.",
+  "premise_from": "section: overview",
+  "premise_words": 42,
+  "opening_text": "Battleground is a documentary-style drama television series created by J. D. Walsh that will be\nThe show follows a group of political campaign staffers working to elect a dark horse candidate to the U.S. Senate in the battleground state of Wisconsin.",
+  "opening_parts": [
+    {
+      "source": "lead",
+      "words": 15,
+      "cut": true
+    },
+    {
+      "source": "lead",
+      "words": 26,
+      "cut": false
+    }
+  ],
+  "opening_words": 41,
+  "opening_leaks": [],
+  "page_words": 485,
+  "licence": "CC BY-SA 4.0, by the contributors to the Wikipedia page listed",
+  "changes": "Markup, links and footnotes removed. Wording unchanged. Whole sentences, except where opening_parts says a sentence was cut short.",
+  "evidence": {
+    "page": {
+      "tag": "fact",
+      "source": "https://en.wikipedia.org/w/index.php?oldid=476068537",
+      "date": "2026-12-30",
+      "reason": "The text as it stood at that revision."
+    },
+    "opening_text": {
+      "tag": "fact"
+    },
+    "premise_text": {
+      "tag": "fact"
+    },
+    "seasons": {
+      "tag": "fact",
+      "source": "https://en.wikipedia.org/wiki/Battleground_(American_TV_series)",
+      "reason": "From the pool record, as the page stands in December 2026."
+    },
+    "page_then": {
+      "tag": "calculated",
+      "method": "From the page's revision history. A page created later, or moved over from a draft, reads as 'no page yet'."
+    }
+  }
+}
