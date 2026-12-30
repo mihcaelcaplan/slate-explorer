@@ -18,21 +18,33 @@ WORDS = 35                       # the cut scripts/axes uses: what could have be
 OWNER = {"apple": "apple", "hbo": "hbo"}
 
 
-def fetch():         # fetching moves the snapshot: data/twists/snapshot.json says which commits the published files stand on
+def fetch():         # this MOVES the snapshot: every file in data/twists then has to be rebuilt
     got = {}
     for b in BRANCHES:
         ref = f"refs/remotes/origin/{b}"
         subprocess.run(["git", "fetch", "-q", "origin", f"+refs/heads/{b}:{ref}"], cwd=ROOT, capture_output=True)
         sha = subprocess.run(["git", "rev-parse", "-q", "--verify", ref], cwd=ROOT, capture_output=True, text=True).stdout.strip()
         if not sha: got[b] = None; continue
-        tar = subprocess.run(["git", "archive", sha, "data/pool"], cwd=ROOT, capture_output=True)
-        if tar.returncode: got[b] = None; continue
-        where = os.path.join(CACHE, b.split("/")[1])
-        subprocess.run(["rm", "-rf", where]); os.makedirs(where)
-        tarfile.open(fileobj=io.BytesIO(tar.stdout)).extractall(where, filter="data")
-        got[b] = sha
-    os.makedirs(CACHE, exist_ok=True); json.dump(got, open(os.path.join(CACHE, "branches.json"), "w"))
+        got[b] = sha if unpack(sha, os.path.join(CACHE, b.split("/")[1])) else None
+    os.makedirs(CACHE, exist_ok=True); json.dump(got, open(os.path.join(CACHE, "branches.json"), "w")); json.dump(got, open(os.path.join(OUT, "snapshot.json"), "w"))
     return got
+
+
+def unpack(sha, where):
+    tar = subprocess.run(["git", "archive", sha, "data/pool"], cwd=ROOT, capture_output=True)
+    if tar.returncode: return False
+    subprocess.run(["rm", "-rf", where]); os.makedirs(where); tarfile.open(fileobj=io.BytesIO(tar.stdout)).extractall(where, filter="data"); return True
+
+
+def frozen():
+    """The pool at exactly the commits in data/twists/snapshot.json, whatever data/pool in this checkout has grown to."""
+    snap = json.load(open(os.path.join(OUT, "snapshot.json"))); have = os.path.join(CACHE, "branches.json")
+    if not os.path.exists(have) or json.load(open(have)) != snap:
+        for b, sha in snap.items():
+            subprocess.run(["git", "fetch", "-q", "origin", f"+refs/heads/{b}:refs/remotes/origin/{b}"], cwd=ROOT, capture_output=True)
+            if not unpack(sha, os.path.join(CACHE, b.split("/")[1])): sys.exit(f"cannot read {b} at {sha}")
+        json.dump(snap, open(have, "w"))
+    return [os.path.join(CACHE, b.split("/")[1], "data/pool") for b in snap]
 
 
 def plain(t):
@@ -53,9 +65,9 @@ def earlier(p, c):
     return p[0] < c[0] or (p[0] == c[0] and p[1] is not None and c[1] is not None and p[1] < c[1])
 
 
-def records():
+def records(roots=None):
     files = [(o, f, "roster") for o in ("apple", "hbo") for f in sorted(glob.glob(os.path.join(ROOT, "data/roster", o, "*.json")))]
-    roots = [os.path.join(CACHE, b.split("/")[1], "data/pool") for b in BRANCHES] + [os.path.join(ROOT, "data/pool")]
+    roots = roots or frozen()
     files += [(os.path.basename(os.path.dirname(f)), f, "pool") for r in roots for f in sorted(glob.glob(os.path.join(r, "*", "*.json")))]
     out, seen, pages = [], {}, {}
     for owner, f, src in files:
@@ -106,6 +118,15 @@ def telling(t):
     return " ".join(out)
 
 
+BRACKETS = re.compile(r"\s*\((?:someone|something|somewhere|a group|[\s,&]|and|as)+\)")        # the cast in brackets, already masked
+
+
+def kinds(r):
+    k = [k for k, e in GRE.items() if any(e.search(str(g)) for g in r["genres"] + [r["list_genre"] or ""])] or ["other"]
+    if len(k) > 1 and "drama" in k: k.remove("drama")
+    return k
+
+
 def load():
     """Shows with a date and enough masked opening words. `text` is masked and cut; `named` is the same words unmasked."""
     R = [r for r in records() if r["when"] and (r["opening_raw"] or r["premise"])]
@@ -120,10 +141,9 @@ def load():
         r["text_from"] = "opening_text" if r["opening_raw"] else "premise_text, first words"
         if FIELD == "premise" and n: m = telling(n); r["text_from"] = "premise_text, first words"
         elif len(roster.opening(m, WORDS).split()) < 20 and n and len(telling(n).split()) > len(m.split()): m = telling(n); r["text_from"] = "premise_text, first words"
-        m = re.sub(r"\s*\((?:someone|something|somewhere|a group|[\s,&]|and|as)+\)", "", m)        # the cast in brackets, already masked
+        m = BRACKETS.sub("", m)
         r["text"] = roster.opening(m, WORDS); r["named"] = " ".join(w.split()[:WORDS])
-        r["kinds"] = [k for k, e in GRE.items() if any(e.search(str(g)) for g in r["genres"] + [r["list_genre"] or ""])] or ["other"]
-        if len(r["kinds"]) > 1 and "drama" in r["kinds"]: r["kinds"].remove("drama")
+        r["kinds"] = kinds(r)
         if len(r["text"].split()) >= roster.SHORT: keep.append(r)
     ids = [r["id"] for r in keep]; assert len(set(ids)) == len(ids), "an id appears twice"
     return keep
@@ -153,7 +173,7 @@ def save(name, d):
 
 
 if __name__ == "__main__":
-    print(fetch()); import collections
+    import collections; print(fetch() if "--move" in sys.argv else "frozen; --move takes the branches as they are now")
     R = records(); K = load()
     print(len(R), "shows,", len(K), "usable;", sum(bool(r["lineage"]) for r in R), "with stated lineage")
     print(collections.Counter(r["owner"] for r in K)); print(collections.Counter(k for r in K for k in r["kinds"]))

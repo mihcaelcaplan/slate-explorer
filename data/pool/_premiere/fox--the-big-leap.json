@@ -1,0 +1,54 @@
+{
+  "id": "fox--the-big-leap",
+  "wikipedia_url": "https://en.wikipedia.org/wiki/The_Big_Leap",
+  "pool_id": "fox/the-big-leap",
+  "first_release": "2021-09-20",
+  "seasons": 1,
+  "page_then": "article",
+  "as_of_premiere": true,
+  "revision": {
+    "revid": 1044984857,
+    "date": "2021-09-18T04:30:45Z",
+    "when": "before",
+    "url": "https://en.wikipedia.org/w/index.php?oldid=1044984857"
+  },
+  "premise_text": null,
+  "premise_from": null,
+  "premise_words": 0,
+  "opening_text": "The Big Leap is an upcoming American musical comedy-drama television series created by Liz Heldens",
+  "opening_parts": [
+    {
+      "source": "lead",
+      "words": 15,
+      "cut": true
+    }
+  ],
+  "opening_words": 15,
+  "opening_leaks": [],
+  "page_words": 458,
+  "licence": "CC BY-SA 4.0, by the contributors to the Wikipedia page listed",
+  "changes": "Markup, links and footnotes removed. Wording unchanged. Whole sentences, except where opening_parts says a sentence was cut short.",
+  "evidence": {
+    "page": {
+      "tag": "fact",
+      "source": "https://en.wikipedia.org/w/index.php?oldid=1044984857",
+      "date": "2026-12-30",
+      "reason": "The text as it stood at that revision."
+    },
+    "opening_text": {
+      "tag": "fact"
+    },
+    "premise_text": {
+      "tag": "fact"
+    },
+    "seasons": {
+      "tag": "fact",
+      "source": "https://en.wikipedia.org/wiki/The_Big_Leap",
+      "reason": "From the pool record, as the page stands in December 2026."
+    },
+    "page_then": {
+      "tag": "calculated",
+      "method": "From the page's revision history. A page created later, or moved over from a draft, reads as 'no page yet'."
+    }
+  }
+}

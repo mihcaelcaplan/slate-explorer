@@ -200,3 +200,22 @@ and syndication added), casting, the critics' scoring set and the parent graph.
   borderline. Claims resting on sites that exclude the crawler stay (person's decision).
 - **Started.** Myths lane (comparative myths as masked pilot premises, a third kind of parent); objection-and-rewrite
   round on the 80 proposals; film and book parents for tone; natural experiments on stated remakes and spin-offs.
+
+### 03:50 UTC: twists rebuilt on the wide pool; the person steers toward the maps
+- **Vocabulary.** 21 moves became 33, 24 hold; a move is not a genre in disguise (10% against 10%). 13% of real twists
+  fit none. Only 3 usable empty cells against about 1 by luck: nothing may be sold as "nobody has done this". Moves do
+  not predict run length; networks do not differ in moves. Withdrawn: writers agreeing more on a real parent.
+- **Critics' parents.** Finder 1 of 26, reader 2 of 23: it finds like premises, not what a show feels like. A second
+  finder for feel is being tried.
+- **Tone.** 287 stated pairs: a child keeps its parent's wonder (87%) and dread (97%); a same-genre stranger agrees
+  less than half as well. Opposite tone is the rare move.
+- **Casting.** Shape for 252 of 312 shows. English-language live action since 2019: little-known ensemble HBO 13 of
+  97, Apple 1 of 97. A lead; plan for 11 networks fixed before looking.
+- **Rewrites.** Told the objection, it goes in 56 of 78 (1 of 40 untold); twist read-back falls 45 to 26. Guarding the
+  twist halves that. Read-back itself loses 10 of 45 with nothing changed.
+- **Person steering, after using the UI:** only Meaning and Feeling work; they see their own taste in Meaning's PCA
+  and want more of the corpus there; proposals give them little; Feeling needs a better viewer. Proposal generation
+  stopped. Maps puts the wide pool into Meaning; app builds taste marking and nearest-unmarked; a new lane rebuilds
+  the Feeling viewer; myths become a layer on the map. A built copy of the app is kept as an artifact.
+- **Running.** Pages as they stood before premiere, 558 shows at about 2 a minute, to test whether opening text
+  predicts the run or was written after it.

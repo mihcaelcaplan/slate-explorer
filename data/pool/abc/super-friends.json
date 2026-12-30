@@ -1,0 +1,218 @@
+{
+  "id": "super-friends",
+  "title": "Super Friends",
+  "network": "abc",
+  "networks": [
+    "ABC"
+  ],
+  "first_release": "1973-09-08",
+  "last_release": "1985-10-26",
+  "running": false,
+  "seasons": 9,
+  "episodes": 93,
+  "genres": [
+    "Superhero"
+  ],
+  "format": "American animated television series",
+  "childrens": true,
+  "animated": true,
+  "non_english": false,
+  "wikipedia_url": "https://en.wikipedia.org/wiki/Super_Friends",
+  "premise_text": null,
+  "premise_from": null,
+  "premise_words": 0,
+  "opening_text": "Super Friends is an American animated television series about a team of superheroes",
+  "opening_parts": [
+    {
+      "source": "lead",
+      "words": 13,
+      "cut": true
+    }
+  ],
+  "opening_words": 13,
+  "opening_about": false,
+  "opening_leaks": [],
+  "lineage": [
+    {
+      "kind": "based_on",
+      "title": null,
+      "wikipedia_url": null,
+      "by": null,
+      "target_type": null,
+      "stated": "based on the Justice League of America",
+      "sentence": "It was produced by Hanna-Barbera and was based on the Justice League of America and associated comic book characters published by DC Comics.",
+      "where": [
+        "lead"
+      ],
+      "sourced": true,
+      "target_is_show": null,
+      "pool_id": null
+    }
+  ],
+  "inspired_by_unsourced": [],
+  "related": [
+    {
+      "title": "The New Scooby-Doo Movies",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/The_New_Scooby-Doo_Movies",
+      "note": null,
+      "field": "related",
+      "stated": "The New Scooby-Doo Movies",
+      "pool_id": "cbs/the-new-scooby-doo-movies"
+    },
+    {
+      "title": "Harvey Birdman, Attorney at Law",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Harvey_Birdman,_Attorney_at_Law",
+      "note": null,
+      "field": "related",
+      "stated": "Harvey Birdman, Attorney at Law",
+      "pool_id": null
+    }
+  ],
+  "lineage_categories": [],
+  "page": {
+    "title": "Super Friends",
+    "url": "https://en.wikipedia.org/w/index.php?oldid=1387254170",
+    "revid": 1387254170,
+    "revised": "2026-11-23T04:42:45Z",
+    "fetched": "2026-12-30",
+    "dump": "enwiki-20261201"
+  },
+  "licence": "CC BY-SA 4.0, by the contributors to the Wikipedia page listed",
+  "changes": "Markup, links and footnotes removed. Wording unchanged. Whole sentences, except where opening_parts says a sentence was cut short.",
+  "evidence": {
+    "title": {
+      "tag": "fact",
+      "source": "https://en.wikipedia.org/w/index.php?oldid=1387254170",
+      "date": "2026-12-30"
+    },
+    "wikipedia_url": {
+      "tag": "fact",
+      "source": "https://en.wikipedia.org/w/index.php?oldid=1387254170",
+      "date": "2026-12-30"
+    },
+    "networks": {
+      "tag": "fact",
+      "source": "https://en.wikipedia.org/w/index.php?oldid=1387254170",
+      "date": "2026-12-30"
+    },
+    "network": {
+      "tag": "fact",
+      "source": "https://en.wikipedia.org/w/index.php?oldid=1387254170",
+      "date": "2026-12-30"
+    },
+    "seasons": {
+      "tag": "fact",
+      "source": "https://en.wikipedia.org/w/index.php?oldid=1387254170",
+      "date": "2026-12-30"
+    },
+    "episodes": {
+      "tag": "fact",
+      "source": "https://en.wikipedia.org/w/index.php?oldid=1387254170",
+      "date": "2026-12-30"
+    },
+    "genres": {
+      "tag": "fact",
+      "source": "https://en.wikipedia.org/w/index.php?oldid=1387254170",
+      "date": "2026-12-30"
+    },
+    "running": {
+      "tag": "fact",
+      "source": "https://en.wikipedia.org/w/index.php?oldid=1387254170",
+      "date": "2026-12-30"
+    },
+    "first_release": {
+      "tag": "fact",
+      "source": "https://en.wikipedia.org/w/index.php?oldid=1387254170",
+      "date": "2026-12-30"
+    },
+    "last_release": {
+      "tag": "fact",
+      "source": "https://en.wikipedia.org/w/index.php?oldid=1387254170",
+      "date": "2026-12-30"
+    },
+    "format": {
+      "tag": "fact",
+      "source": "https://en.wikipedia.org/w/index.php?oldid=1387254170",
+      "date": "2026-12-30",
+      "reason": "The words after 'is a' or 'was a' in the first sentence of the lead."
+    },
+    "childrens": {
+      "tag": "calculated",
+      "method": "A word in the page's own Wikipedia categories, genres or format."
+    },
+    "animated": {
+      "tag": "calculated",
+      "method": "A word in the page's own Wikipedia categories, genres or format."
+    },
+    "non_english": {
+      "tag": "calculated",
+      "method": "True when the infobox names languages and English is not one of them."
+    },
+    "premise_text": {
+      "tag": "fact",
+      "source": "https://en.wikipedia.org/w/index.php?oldid=1387254170",
+      "date": "2026-12-30",
+      "reason": "The page has no premise section and no lead sentence that says what the show is about."
+    },
+    "opening_text": {
+      "tag": "fact",
+      "source": "https://en.wikipedia.org/w/index.php?oldid=1387254170",
+      "date": "2026-12-30",
+      "reason": "Copied from the page; which sentences, and where the first is cut, is decided by the word rules in scripts/pool/a/parse.py."
+    },
+    "premise_from": {
+      "tag": "calculated",
+      "method": "Recorded by scripts/pool/a while copying the text."
+    },
+    "premise_words": {
+      "tag": "calculated",
+      "method": "Recorded by scripts/pool/a while copying the text."
+    },
+    "opening_parts": {
+      "tag": "calculated",
+      "method": "Recorded by scripts/pool/a while copying the text."
+    },
+    "opening_words": {
+      "tag": "calculated",
+      "method": "Recorded by scripts/pool/a while copying the text."
+    },
+    "opening_about": {
+      "tag": "calculated",
+      "method": "Recorded by scripts/pool/a while copying the text."
+    },
+    "opening_leaks": {
+      "tag": "calculated",
+      "method": "Recorded by scripts/pool/a while copying the text."
+    },
+    "lineage": {
+      "tag": "fact",
+      "source": "https://en.wikipedia.org/w/index.php?oldid=1387254170",
+      "date": "2026-12-30",
+      "reason": "Only links the infobox or lead states; each entry carries the words that state it.",
+      "also": "target_is_show and pool_id are calculated: the target page has a television series infobox; it is in pool A, pool B or the roster."
+    },
+    "related": {
+      "tag": "fact",
+      "source": "https://en.wikipedia.org/w/index.php?oldid=1387254170",
+      "date": "2026-12-30",
+      "reason": "Infobox 'related' and 'followed by': Wikipedia gives no direction, so these are not parents."
+    },
+    "inspired_by_unsourced": {
+      "tag": "fact",
+      "source": "https://en.wikipedia.org/w/index.php?oldid=1387254170",
+      "date": "2026-12-30",
+      "reason": "The lead says 'inspired by' without a footnote, so it is kept out of lineage."
+    },
+    "lineage_categories": {
+      "tag": "fact",
+      "source": "https://en.wikipedia.org/w/index.php?oldid=1387254170",
+      "date": "2026-12-30",
+      "reason": "The page's own categories about where the show came from."
+    },
+    "parent_named_in": {
+      "tag": "calculated",
+      "method": "A title from lineage appears in that text. Mask it before testing a parent finder."
+    }
+  },
+  "parent_named_in": []
+}

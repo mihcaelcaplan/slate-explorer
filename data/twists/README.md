@@ -40,6 +40,10 @@ Without `move` you get `to_write` (ask a fresh model, keep its `move`); with it 
 - **Tone** forms no twists of its own.
 - **Critics' parents are not found.** Of 26 shows, the finder puts a critic's parent first for 1. It finds like premises, not what a
   show feels like to watch.
+- **A "feel" finder does not find them either** (`feel.json`: tone, genre and treatment instead of premise). Right parent in its first
+  fifteen: critics' 12% (premise finder 8%), stated 26% (premise finder 40%). Tone alone is close to useless. With the right parent
+  put on a list of fifteen, a reader asked about feel picks a critic's parent 5 times in 26 and one asked about premise 6 in 26 (chance:
+  under 2). So there is no basis yet for a second, "feel" parent: 35 words of plot do not carry how a show feels.
 
 ## The empty cells
 Three: science fiction told another way (parody, interviews), a crime parent whose ordinary troubles turn dangerous, a drama parent

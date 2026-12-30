@@ -9,7 +9,7 @@ through. The dump is Wikimedia's own route for bulk reading. It means text is as
 **In:** NBC, ABC, CBS, Fox, The CW, FX (with FXX), AMC, Showtime, Starz, USA, TNT, HBO before 2005, The WB, UPN,
 Syfy (and Sci Fi Channel), Comedy Central, and first-run syndication (`syndication`). A show is filed under the first of these its infobox names. A page belongs to a network by its own
 Wikipedia categories, or because it is American and its infobox names that network first. Series, miniseries, soaps, sketch and cartoons;
-`childrens` and `animated` let you leave some out. On air in 1980 or later; an older show is kept only when another record names it as its source (`ended_before_1980`).
+`childrens` and `animated` let you leave some out. On air in 1980 or later; an older show is kept only when another record names it in `lineage`, `related` or `inspired_by_unsourced` (`ended_before_1980`).
 **Out:** everything in `excluded.json`, each with its reason.
 
 **`premise_text`** The premise, plot, synopsis or overview section up to its first sub-heading; if none, the lead sentences that say what

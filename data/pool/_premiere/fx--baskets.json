@@ -1,0 +1,64 @@
+{
+  "id": "fx--baskets",
+  "wikipedia_url": "https://en.wikipedia.org/wiki/Baskets_(TV_series)",
+  "pool_id": "fx/baskets",
+  "first_release": "2016-01-21",
+  "seasons": 4,
+  "page_then": "article",
+  "as_of_premiere": true,
+  "revision": {
+    "revid": 700828358,
+    "date": "2016-01-20T21:43:46Z",
+    "when": "before",
+    "url": "https://en.wikipedia.org/w/index.php?oldid=700828358"
+  },
+  "premise_text": "Set in Bakersfield, California, With hopes and dreams, Chip Baskets sets out on becoming a professional clown. After failing to get a degree at a prestigious clowning school in Paris, he is stuck with a job at a local rodeo.",
+  "premise_from": "section: premise",
+  "premise_words": 40,
+  "opening_text": "Baskets is an upcoming American comedy television series\nSet in Bakersfield, California, With hopes and dreams, Chip Baskets sets out on becoming a professional clown.\nAfter failing to get a degree at a prestigious clowning school in Paris, he is stuck with a job at a local rodeo.",
+  "opening_parts": [
+    {
+      "source": "lead",
+      "words": 8,
+      "cut": true
+    },
+    {
+      "source": "section: premise",
+      "words": 17,
+      "cut": false
+    },
+    {
+      "source": "section: premise",
+      "words": 23,
+      "cut": false
+    }
+  ],
+  "opening_words": 48,
+  "opening_leaks": [],
+  "page_words": 254,
+  "licence": "CC BY-SA 4.0, by the contributors to the Wikipedia page listed",
+  "changes": "Markup, links and footnotes removed. Wording unchanged. Whole sentences, except where opening_parts says a sentence was cut short.",
+  "evidence": {
+    "page": {
+      "tag": "fact",
+      "source": "https://en.wikipedia.org/w/index.php?oldid=700828358",
+      "date": "2026-12-30",
+      "reason": "The text as it stood at that revision."
+    },
+    "opening_text": {
+      "tag": "fact"
+    },
+    "premise_text": {
+      "tag": "fact"
+    },
+    "seasons": {
+      "tag": "fact",
+      "source": "https://en.wikipedia.org/wiki/Baskets_(TV_series)",
+      "reason": "From the pool record, as the page stands in December 2026."
+    },
+    "page_then": {
+      "tag": "calculated",
+      "method": "From the page's revision history. A page created later, or moved over from a draft, reads as 'no page yet'."
+    }
+  }
+}
