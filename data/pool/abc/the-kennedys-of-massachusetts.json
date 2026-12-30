@@ -40,7 +40,23 @@
   "opening_words": 47,
   "opening_about": true,
   "opening_leaks": [],
-  "lineage": [],
+  "lineage": [
+    {
+      "kind": "based_on",
+      "title": "The Fitzgeralds and the Kennedys: An American Saga",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/The_Fitzgeralds_and_the_Kennedys",
+      "by": null,
+      "target_type": "book",
+      "stated": "based upon the book by Doris Kearns Goodwin titled The Fitzgeralds and the Kennedys: An American Saga",
+      "sentence": "The events depicted in the series are based upon the book by Doris Kearns Goodwin titled The Fitzgeralds and the Kennedys: An American Saga.",
+      "where": [
+        "lead"
+      ],
+      "sourced": true,
+      "target_is_show": false,
+      "pool_id": null
+    }
+  ],
   "inspired_by_unsourced": [],
   "related": [],
   "lineage_categories": [],
@@ -189,5 +205,7 @@
       "method": "A title from lineage appears in that text. Mask it before testing a parent finder."
     }
   },
-  "parent_named_in": []
+  "parent_named_in": [
+    "opening_text"
+  ]
 }

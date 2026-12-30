@@ -67,7 +67,8 @@ def read(job):
     cs = [c for c in kc if re.search(r"sitcom|drama|comedy|soap opera|miniseries|animated|science fiction|fantasy|horror|Western|crime|police|legal|medical|thriller|action|adventure|superhero|anthology|mystery|sketch", c) and not re.search(UNSCRIPTED, c, re.I)]
     cu = [c for c in kc if re.search(r"reality|game shows|talk shows|news|documentary|variety|sports|quiz|court shows|dating", c)]
     sketch = re.search(r"sketch|docudrama|mockumentary", head + catline, re.I)
-    if form and re.search(r"talk show|unscripted|\bdocumentary|docuseries|\breality\b|\bnews\b|game show|video clip|educational program|stand-?up|quiz", form, re.I): return out("not scripted: " + form)
+    if form and re.search(r"talk (?:show|and)|unscripted|\bdocumentary|docuseries|\breality\b|\bnews\b|game show|video clip|educational program|stand-?up|quiz", form, re.I): return out("not scripted: " + form)
+    if genres and all(re.fullmatch(r"true crime|legal|crime", x, re.I) for x in genres) and re.search("true crime", g, re.I) and not re.search(r"drama|anthology|scripted", f"{form} {catline}", re.I): return out("not scripted: " + g)
     if gu and not sketch and (not gs or cu or (form and re.search(UNSCRIPTED, form, re.I))): return out("not scripted: " + ", ".join(gu))
     if not gs and form and re.search(UNSCRIPTED, form, re.I) and not sketch: return out("not scripted: " + form)
     kf = any(re.search(r"\bfilms\b", c) for c in cats)
@@ -86,7 +87,7 @@ def read(job):
 
     rev = f"https://en.wikipedia.org/w/index.php?oldid={page['revid']}"
     fact = lambda **k: dict(tag="fact", source=rev, date=page["fetched"], **k)
-    me = dict(page=page["title"], title=title, names={P.norm(title), P.norm(P.text_of(box.get("show_name") or box.get("name") or title))})
+    me = dict(page=page["title"], title=title, names={P.norm(title), P.norm(P.text_of(box.get("show_name") or box.get("name") or title))} | ({P.norm(title.split(": ")[-1])} if ": " in title and len(title.split(": ")[-1].split()) > 1 else set()))
     log = []
     boxed, related = P.from_box(box, me)
     lin = boxed + P.from_lead(paras, me, log) + P.franchises(paras, me, log)
@@ -181,7 +182,7 @@ def networks_of(text):
     """Which of our networks a page belongs to: its own categories, or an American show whose infobox names the network first."""
     cats = P.categories(text)
     nets = [n for n, p in CATS.items() if any(re.match(p, c) and re.match(WORDS, c) and not re.search(r"\bradio\b", c) for c in cats)]
-    if not nets and any(re.search(r"\bAmerican\b", c) for c in cats):
+    if not nets and any(re.match(r"(?:\d{4}s? )?American (?!.*based on)", c) for c in cats):
         named = P.plain_items(P.infobox(text).get("network"))
         if named: nets = [n for n, p in MINE.items() if re.search(p, named[0], re.I)]
     return nets

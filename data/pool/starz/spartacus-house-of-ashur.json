@@ -1,68 +1,79 @@
 {
-  "id": "merhaba-hayat",
-  "title": "Merhaba Hayat",
-  "network": "fox",
+  "id": "spartacus-house-of-ashur",
+  "title": "Spartacus: House of Ashur",
+  "network": "starz",
   "networks": [
-    "Fox"
+    "Starz"
   ],
-  "first_release": "2012-10-09",
-  "last_release": "2013-02-13",
+  "first_release": "2025-12-05",
+  "last_release": "2026-02-06",
   "running": false,
   "seasons": 1,
-  "episodes": 13,
+  "episodes": 10,
   "genres": [
-    "Medical drama"
+    "Historical drama",
+    "Sword-and-sandal"
   ],
-  "format": "Turkish medical drama television series",
+  "format": "American historical drama television series",
   "childrens": false,
   "animated": false,
-  "non_english": true,
-  "wikipedia_url": "https://en.wikipedia.org/wiki/Merhaba_Hayat",
-  "premise_text": null,
-  "premise_from": null,
-  "premise_words": 0,
-  "opening_text": "Merhaba Hayat is a Turkish medical drama television series",
+  "non_english": false,
+  "wikipedia_url": "https://en.wikipedia.org/wiki/Spartacus:_House_of_Ashur",
+  "premise_text": "The series follows an alternate timeline for the former gladiator Ashur, where he was not killed on Mount Vesuvius during the second season of Spartacus. Instead, he is gifted the ludus that belonged to his former master as a reward for aiding the Romans in ending a slave rebellion.",
+  "premise_from": "section: premise",
+  "premise_words": 49,
+  "opening_text": "Spartacus: House of Ashur is an American historical drama television series created by Steven S. DeKnight that serves as a sequel to DeKnight's previous series Spartacus\nIt follows the character Ashur in an alternate timeline in which he was not killed on Mount Vesuvius.",
   "opening_parts": [
     {
       "source": "lead",
-      "words": 9,
+      "words": 26,
       "cut": true
+    },
+    {
+      "source": "lead",
+      "words": 18,
+      "cut": false
     }
   ],
-  "opening_words": 9,
-  "opening_about": false,
+  "opening_words": 44,
+  "opening_about": true,
   "opening_leaks": [],
   "lineage": [
     {
-      "kind": "based_on",
-      "title": "Private Practice",
-      "wikipedia_url": "https://en.wikipedia.org/wiki/Private_Practice_(TV_series)",
-      "by": [
-        "Shonda Rhimes"
-      ],
-      "target_type": null,
-      "stated": "Private Practice by Shonda Rhimes",
-      "sentence": "It was the first localized licensed adaptation of Private Practice (a spin-off of Grey's Anatomy), created by Shonda Rhimes.",
+      "kind": "sequel_to",
+      "title": "Spartacus",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Spartacus_(TV_series)",
+      "by": null,
+      "target_type": "series",
+      "stated": "sequel to DeKnight's previous series Spartacus",
+      "sentence": "Spartacus: House of Ashur is an American historical drama television series created by Steven S. DeKnight that serves as a sequel to DeKnight's previous series Spartacus (2010–2013).",
       "where": [
-        "infobox",
         "lead"
       ],
-      "sourced": true,
+      "sourced": false,
       "target_is_show": true,
-      "pool_id": "abc/private-practice"
+      "pool_id": "starz/spartacus"
     }
   ],
   "inspired_by_unsourced": [],
-  "related": [],
+  "related": [
+    {
+      "title": "Spartacus",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Spartacus_(TV_series)",
+      "note": null,
+      "field": "related",
+      "stated": "Spartacus",
+      "pool_id": "starz/spartacus"
+    }
+  ],
   "lineage_categories": [
-    "Turkish television series based on American television series",
-    "Television franchises"
+    "American sequel television series"
   ],
   "page": {
-    "title": "Merhaba Hayat",
-    "url": "https://en.wikipedia.org/w/index.php?oldid=1384178777",
-    "revid": 1384178777,
-    "revised": "2026-11-07T00:38:39Z",
+    "title": "Spartacus: House of Ashur",
+    "url": "https://en.wikipedia.org/w/index.php?oldid=1387251968",
+    "revid": 1387251968,
+    "revised": "2026-11-23T04:31:30Z",
     "fetched": "2026-12-30",
     "dump": "enwiki-20261201"
   },
@@ -71,57 +82,57 @@
   "evidence": {
     "title": {
       "tag": "fact",
-      "source": "https://en.wikipedia.org/w/index.php?oldid=1384178777",
+      "source": "https://en.wikipedia.org/w/index.php?oldid=1387251968",
       "date": "2026-12-30"
     },
     "wikipedia_url": {
       "tag": "fact",
-      "source": "https://en.wikipedia.org/w/index.php?oldid=1384178777",
+      "source": "https://en.wikipedia.org/w/index.php?oldid=1387251968",
       "date": "2026-12-30"
     },
     "networks": {
       "tag": "fact",
-      "source": "https://en.wikipedia.org/w/index.php?oldid=1384178777",
+      "source": "https://en.wikipedia.org/w/index.php?oldid=1387251968",
       "date": "2026-12-30"
     },
     "network": {
       "tag": "fact",
-      "source": "https://en.wikipedia.org/w/index.php?oldid=1384178777",
+      "source": "https://en.wikipedia.org/w/index.php?oldid=1387251968",
       "date": "2026-12-30"
     },
     "seasons": {
       "tag": "fact",
-      "source": "https://en.wikipedia.org/w/index.php?oldid=1384178777",
+      "source": "https://en.wikipedia.org/w/index.php?oldid=1387251968",
       "date": "2026-12-30"
     },
     "episodes": {
       "tag": "fact",
-      "source": "https://en.wikipedia.org/w/index.php?oldid=1384178777",
+      "source": "https://en.wikipedia.org/w/index.php?oldid=1387251968",
       "date": "2026-12-30"
     },
     "genres": {
       "tag": "fact",
-      "source": "https://en.wikipedia.org/w/index.php?oldid=1384178777",
+      "source": "https://en.wikipedia.org/w/index.php?oldid=1387251968",
       "date": "2026-12-30"
     },
     "running": {
       "tag": "fact",
-      "source": "https://en.wikipedia.org/w/index.php?oldid=1384178777",
+      "source": "https://en.wikipedia.org/w/index.php?oldid=1387251968",
       "date": "2026-12-30"
     },
     "first_release": {
       "tag": "fact",
-      "source": "https://en.wikipedia.org/w/index.php?oldid=1384178777",
+      "source": "https://en.wikipedia.org/w/index.php?oldid=1387251968",
       "date": "2026-12-30"
     },
     "last_release": {
       "tag": "fact",
-      "source": "https://en.wikipedia.org/w/index.php?oldid=1384178777",
+      "source": "https://en.wikipedia.org/w/index.php?oldid=1387251968",
       "date": "2026-12-30"
     },
     "format": {
       "tag": "fact",
-      "source": "https://en.wikipedia.org/w/index.php?oldid=1384178777",
+      "source": "https://en.wikipedia.org/w/index.php?oldid=1387251968",
       "date": "2026-12-30",
       "reason": "The words after 'is a' or 'was a' in the first sentence of the lead."
     },
@@ -139,13 +150,12 @@
     },
     "premise_text": {
       "tag": "fact",
-      "source": "https://en.wikipedia.org/w/index.php?oldid=1384178777",
-      "date": "2026-12-30",
-      "reason": "The page has no premise section and no lead sentence that says what the show is about."
+      "source": "https://en.wikipedia.org/w/index.php?oldid=1387251968",
+      "date": "2026-12-30"
     },
     "opening_text": {
       "tag": "fact",
-      "source": "https://en.wikipedia.org/w/index.php?oldid=1384178777",
+      "source": "https://en.wikipedia.org/w/index.php?oldid=1387251968",
       "date": "2026-12-30",
       "reason": "Copied from the page; which sentences, and where the first is cut, is decided by the word rules in scripts/pool/a/parse.py."
     },
@@ -175,26 +185,26 @@
     },
     "lineage": {
       "tag": "fact",
-      "source": "https://en.wikipedia.org/w/index.php?oldid=1384178777",
+      "source": "https://en.wikipedia.org/w/index.php?oldid=1387251968",
       "date": "2026-12-30",
       "reason": "Only links the infobox or lead states; each entry carries the words that state it.",
       "also": "target_is_show and pool_id are calculated: the target page has a television series infobox; it is in pool A, pool B or the roster."
     },
     "related": {
       "tag": "fact",
-      "source": "https://en.wikipedia.org/w/index.php?oldid=1384178777",
+      "source": "https://en.wikipedia.org/w/index.php?oldid=1387251968",
       "date": "2026-12-30",
       "reason": "Infobox 'related' and 'followed by': Wikipedia gives no direction, so these are not parents."
     },
     "inspired_by_unsourced": {
       "tag": "fact",
-      "source": "https://en.wikipedia.org/w/index.php?oldid=1384178777",
+      "source": "https://en.wikipedia.org/w/index.php?oldid=1387251968",
       "date": "2026-12-30",
       "reason": "The lead says 'inspired by' without a footnote, so it is kept out of lineage."
     },
     "lineage_categories": {
       "tag": "fact",
-      "source": "https://en.wikipedia.org/w/index.php?oldid=1384178777",
+      "source": "https://en.wikipedia.org/w/index.php?oldid=1387251968",
       "date": "2026-12-30",
       "reason": "The page's own categories about where the show came from."
     },
@@ -203,5 +213,8 @@
       "method": "A title from lineage appears in that text. Mask it before testing a parent finder."
     }
   },
-  "parent_named_in": []
+  "parent_named_in": [
+    "opening_text",
+    "premise_text"
+  ]
 }

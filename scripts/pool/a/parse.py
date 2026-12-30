@@ -301,7 +301,7 @@ LINKS = [
     ("same_universe_as", r"\b(?:set in|shar(?:es|ing)|takes place in|part of|within|in) the same (?:\w+ )?(?:universe|continuity|world)(?: (?:as|of|with|created|established))?(?: (?:in|by))?\b|\bsharing continuity with\b|\bshares (?:its )?continuity with\b"),
     ("parody_of", r"\b(?:parody|spoof|satire|send-up) of\b|\bparodies\b"),
     ("inspired_by", r"\b(?:loosely |partly |partially |directly |also )?inspired by\b"),
-    ("based_on", r"\b(?:loosely |partly |partially |directly |also |itself |in part )?(?:based|adapted)(?: (?:loosely|partly|in part|partially|directly))? (?:up)?(?:on|from)\b|\badaptation of\b|\badapts\b|\bTV version of\b|\btelevision version of\b"),
+    ("based_on", r"\b(?:loosely |partly |partially |directly |also |itself |in part )?(?:based|adapted)(?: (?:loosely|partly|in part|partially|directly))? (?:up)?(?:on|from)\b|\badapted by [^.;]{3,110}? from\b|\badaptation of\b|\badapts\b|\bTV version of\b|\btelevision version of\b"),
 ]
 MEDIA = r"\b(graphic novels?|comic (?:book|strip)s?|comics?|webcomic|manga|novellas?|novels?|short stor(?:y|ies)|book series|books?|memoirs?|biograph(?:y|ies)|feature film|films?|movies?|telenovelas?|web series|television series|TV series|television show|miniseries|sitcoms?|series|show|video games?|stage play|plays?|musical|podcasts?|radio (?:program|show|series|drama)|toy line|toys?|characters?|stand-up(?: comedy)?|article|poems?|format|true (?:story|events)|real[- ]life|life of|sketch(?:es)?|board game|song|short|franchise|universe)\b"
 # Linked words that describe the source and do not name it.
@@ -313,6 +313,7 @@ def title_spans(s):
     """Places in the sentence that name a work: italics and quoted or plain links, with the linked page if there is one."""
     out = []
     for a, b in s.ital:
+        while b > a and s.text[b - 1] in " ,;": b -= 1              # "''Grey's Anatomy,''": the comma is not part of the title
         t = s.text[a:b].strip(" ,'\""); t = t if re.search(r"[A-Z]\.[A-Z]\.$", t) else t.rstrip(" .,")
         if not t: continue
         link = next((l[2] for l in s.links if l[0] < b and l[1] > a), None)
@@ -365,7 +366,7 @@ def from_lead(paras, me, log):
                     if re.search(r"\b(?:led to|spawned|produced|followed by|resulted in|received|inspired|launched|had|has|have|generated|get|got|announced|developing|development|planned|proposed|considered|discuss\w*|attempt\w*|with|there (?:was|were)|as well as|including)\s+(?:an? |two |three |several |its |the )?(?:[\w-]+ ){0,4}$", before) and kind not in ("based_on", "inspired_by"): why = "sentence is about a later show"
                     if re.search(r"\b(?:characters?|theme(?: song| music)?|song|episodes?|title|pilot|role|name|films?|movies?|novels?|books?|seasons?|storylines?|spin-?offs?|plots?|house|set|setting|town|format|video games?|comics?|version|remakes?|adaptation|scripts?|stories|cases|some|many|several|most|segments?|sketch(?:es)?|games?)\b(?: [\w'’-]+){0,6}? (?:is|was|are|were|being|been)(?: \w+)?\s*$", before, re.I) and not re.search(r"^\W*(?:the |this )?(?:(?!of |for |to |from )[\w-]+ ){0,2}(?:series|show|program|sitcom|miniseries)\b", before, re.I): why = "the sentence is about a part of the show"
                     if re.search(r"\b(?:itself|in turn|themselves)\b(?: \w+){0,3}\s*$", before): why = "another title is the subject"
-                    if works_named_after(s, m.end(), me): why = "sentence is about a later show"
+                    if kind not in ("based_on", "inspired_by") and works_named_after(s, m.end(), me): why = "sentence is about a later show"
                     if re.search(r"\bnot\b(?: \w+){0,2}\s*$", before): why = "denied"
                     if ident and kind in ("based_on", "inspired_by") and re.search(r"\b(?:character|detective|doctor|lawyer|family|man|woman|person)\s*$", before): why = "a character is the subject"
                     after = s.text[m.end():]
@@ -394,7 +395,7 @@ def from_lead(paras, me, log):
                         works = [(m.end(), m.end() + same.end(), me["title"], None, False)]; same_by = [who[2]] if who else [named[1].strip()] if named else None
                     else: same_by = None
                     if why == "sentence is about a later show" and re.match(r"(?:An?|Another)\b", before) and works and not re.match(rf"\s*{SELFWORD}", s.text[m.end():works[0][0]] + " x") or why == "sentence is about a later show" and works and re.match(r"An? ", before) and "original" in s.text[m.end():works[0][0]]:
-                        if re.search(r",\s*(?:the (?:[\w-]+ )?(?:series|show|sitcom|program|miniseries)|it|this|" + re.escape(me["title"]) + r")(?!\w)", s.text[works[-1][1]:]): why = None     # "A spin-off of X, the series follows ..."
+                        if re.search(r",\s*(?:the (?:[\w-]+ )?(?:series|show|sitcom|program|miniseries)|it|this|" + "|".join(map(re.escape, [me["title"], me["title"].split(": ")[-1]])) + r")(?!\w)", s.text[works[-1][1]:]): why = None     # "A spin-off of X, the series follows ..."
                     said = s.text[m.start():min(len(s.text), (works[-1][1] if works else min(end, m.end() + 90)))]
                     if works and re.match(rf"\s*{SELFWORD}[^,]{{0,12}}(?:,| titled| called| named)", s.text[m.end():works[0][0]]) and not ident: why = why or "sentence is about a later show"
                     sourced = any(r >= m.start() for r in s.refs)
