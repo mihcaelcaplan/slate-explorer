@@ -14,7 +14,8 @@
     "clusters": "node scripts/clusters/index.mjs",
     "axes": "node scripts/axes/index.mjs",
     "judge": "node scripts/axes/judge.mjs",
-    "propose": "node scripts/propose/build.mjs"
+    "propose": "node scripts/propose/build.mjs",
+    "shapes": "node scripts/shapes/index.mjs"
   },
   "dependencies": {
     "three": "^0.188.0"
