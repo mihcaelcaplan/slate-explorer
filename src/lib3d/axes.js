@@ -12,10 +12,10 @@ function mark(g, k, high, x, y, color, halo) { g.save(); g.translate(x, y); g.li
 
 const FONT = '700 13px system-ui, sans-serif', OUT = 1.16, unit = (k, t) => [0, 1, 2].map(n => (n === k ? t : 0));
 // Faint lines through the middle of the map, each end with its sign and word, kept inside the frame. Returns where the words stand, for tapping.
-export function poles(g, axes, { project, W, H, tone, halo, taken }) {
+export function poles(g, axes, { project, W, H, tone, halo, taken, dim = 1 }) {
   const out = [];
   axes.forEach((a, k) => {
-    const c = tone(AXIS[k]), from = project(...unit(k, -OUT)), to = project(...unit(k, OUT)); g.globalAlpha = .4; g.strokeStyle = c; g.lineWidth = 1; g.beginPath(); g.moveTo(from[0], from[1]); g.lineTo(to[0], to[1]); g.stroke(); g.globalAlpha = 1;
+    const c = tone(AXIS[k]), from = project(...unit(k, -OUT)), to = project(...unit(k, OUT)); g.globalAlpha = .4 * dim; g.strokeStyle = c; g.lineWidth = 1; g.beginPath(); g.moveTo(from[0], from[1]); g.lineTo(to[0], to[1]); g.stroke(); g.globalAlpha = dim;
     if (!a.low || !a.high || Math.hypot(to[0] - from[0], to[1] - from[1]) < 90) return;      // seen end on, the words would only cover the middle
     [a.low, a.high].forEach((word, high) => {
       const w = measure(g, FONT, word) + 17;
@@ -26,13 +26,13 @@ export function poles(g, axes, { project, W, H, tone, halo, taken }) {
       }
     });
   });
-  return out;
+  g.globalAlpha = 1; return out;
 }
 // The same three lines small in the corner, turning with the view.
-export function triad(g, axes, { turn, W, H, tone, halo, taken }) {
+export function triad(g, axes, { turn, W, H, tone, halo, taken, dim = 1 }) {
   const R = 27, x = W - R - 13, y = H - R - 13; taken.push([x - R - 12, y - R - 12, W, H]);
   axes.map((a, k) => ({ a, k, d: turn(...unit(k, 1)) })).sort((p, q) => Math.abs(q.d[2]) - Math.abs(p.d[2])).forEach(({ a, k, d }) => {
-    const c = tone(AXIS[k]); g.strokeStyle = c; g.lineWidth = 1.6; g.globalAlpha = a.low ? 1 : .35; g.beginPath(); g.moveTo(x - d[0] * R, y - d[1] * R); g.lineTo(x + d[0] * R, y + d[1] * R); g.stroke();
+    const c = tone(AXIS[k]); g.strokeStyle = c; g.lineWidth = 1.6; g.globalAlpha = dim * (a.low ? 1 : .35); g.beginPath(); g.moveTo(x - d[0] * R, y - d[1] * R); g.lineTo(x + d[0] * R, y + d[1] * R); g.stroke();
     if (a.low) [-1, 1].forEach((s, n) => mark(g, k, n, x + s * d[0] * R, y + s * d[1] * R, c, halo)); g.globalAlpha = 1;
   });
 }
