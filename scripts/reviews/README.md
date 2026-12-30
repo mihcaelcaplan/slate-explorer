@@ -1,6 +1,7 @@
 # Reviews: what critics wrote before anyone knew the outcome
 
-First-season reviews dated from 30 days before to 31 days after the premiere, for the 24 shows. **No review text is
+First-season reviews dated from 30 days before to 31 days after the premiere, for the 24 shows,
+plus 17 linked shows in `extra.json` (a shared world, or a parent a critic named). **No review text is
 committed.** Fetched pages stay in `.cache/` (ignored by git); `data/reviews/` holds dates, addresses, hashes and numbers.
 
 Run in this order, with Python and `scripts/embed/requirements.txt` plus `lxml`:
@@ -15,7 +16,7 @@ Run in this order, with Python and `scripts/embed/requirements.txt` plus `lxml`:
 | `control.py` | the same reading made from plot summaries instead | `control.json` |
 | `coverage.py` | counts by studio side, outcome and year | `coverage.json` |
 | `parents.py` | checks and counts the earlier works critics name (`pairs.txt`) | `parents.json` |
-| `alike.py` | do linked shows read alike in tone? five pairs so far | `alike.json` |
+| `alike.py` | is a child nearer to its parent than to other shows, in their reviews? 23 links | `alike.json` |
 | `cast.py` | what each lead had done before the premiere | `data/cast/` |
 
 **What is read.** Not paid outlets, not pages marked as not free, and not outlets whose robots file bars this script or
@@ -27,6 +28,15 @@ many reviews of hits and few of quiet shows.
 bad. `performers`: who is discussed, with words from a fixed list found near the name; the words are not always praise, and
 not always about the performer. `mentions_renewal` marks reviews that already knew of another season. `panel`: the eight
 open outlets that cover most shows; clusters use only those, so The Last of Us does not outweigh the rest.
+
+**The 17 linked shows** are used only by `alike.py`. `findings.json`, `control.json` and `coverage.json` stay on the 24, and
+adding shows cannot move them. That had to be made true: at first the extra shows changed which words counted as names, and
+those few changed words were enough to turn one holding cluster into two. Do not build on the number of clusters.
+
+**Does a child play like its parent?** In whole passages, yes: the parent is nearer than about 84% of other shows (50% by
+chance), and still 82% with the pair's shared subject words blanked. In the ten feelings, no: 47% on one model and 61% on the other.
+So critics write about the pair in like terms, but it is not a tone we can name. Critics chose many of these links
+themselves, often in the same outlets, which flatters the result; passages that name the other show are left out.
 
 **Known limits.** Labels were given by a language model and await a person. The held-out set was scored a few times as
 name matching was fixed; no setting was chosen on it. A sentence with a verdict in it usually also describes something, so

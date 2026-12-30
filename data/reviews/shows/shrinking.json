@@ -245,6 +245,16 @@
   ],
   "performers": [
     {
+      "name": "Harrison Ford",
+      "reviews": 5,
+      "judged_in": 5,
+      "words": [
+        "funny",
+        "stiff",
+        "tender"
+      ]
+    },
+    {
       "name": "Jason Segel",
       "reviews": 5,
       "judged_in": 5,
@@ -253,23 +263,13 @@
       ]
     },
     {
-      "name": "Harrison Ford",
-      "reviews": 5,
-      "judged_in": 5,
-      "words": [
-        "stiff",
-        "tender",
-        "funny"
-      ]
-    },
-    {
       "name": "Jessica Williams",
       "reviews": 4,
       "judged_in": 4,
       "words": [
         "charming",
-        "natural",
-        "funny"
+        "funny",
+        "natural"
       ]
     },
     {
@@ -287,6 +287,7 @@
       ]
     }
   ],
+  "in_the_24": true,
   "evidence": {
     "premiere": {
       "tag": "fact",

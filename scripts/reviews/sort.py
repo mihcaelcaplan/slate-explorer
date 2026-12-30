@@ -30,6 +30,7 @@ def performers():
     out, billed = {}, {}
     store = json.load(open(os.path.join(F.CACHE, "pages.json"))); shows = json.load(open(os.path.join(F.CACHE, "found.json")))
     for sid in shows:
+        if not os.path.exists(os.path.join(F.ROOT, f"data/shows/{sid}.json")): out[sid], billed[sid] = set(), set(); continue      # extra.json: names come from the reviews alone
         d = json.load(open(os.path.join(F.ROOT, f"data/shows/{sid}.json"))); page = d["evidence"]["title"]["source"].split("/wiki/")[1].replace("_", " ")
         base = re.sub(r" \((?:.*TV series|miniseries)\)$", "", page); names, sure = set(), set()
         for k in (page, base + " season 1"):
@@ -48,7 +49,7 @@ def load():
         joined = " ".join(r["paragraphs"])
         for m in re.finditer(r"\(((?:[A-Z][\w.'’-]+ ){1,3}[A-Z][\w'’-]+)\)", joined): cast[r["show"]].add(re.sub(r"^.*['’]s ", "", m[1]))
     for sid in cast:             # makers and titles also stand in brackets; they stay only if the page bills them as cast
-        d = json.load(open(os.path.join(F.ROOT, f"data/shows/{sid}.json"))); makers = {p["name"] for p in d["people"]} | {d["title"]}
+        f = os.path.join(F.ROOT, f"data/shows/{sid}.json"); d = json.load(open(f)) if os.path.exists(f) else dict(people=[], title=""); makers = {p["name"] for p in d["people"]} | {d["title"]}
         cast[sid] = {n for n in cast[sid] if len(n.split()) > 1 and (n in billed[sid] or n not in makers) and n.title() not in TITLES and not re.search(r"\bof\b", n, re.I)}
     for r in R:
         for p, s in text.sentences(r): S.append(dict(id=text.sid(r, s), show=r["show"], review=r["id"], outlet=r["outlet"], para=p, text=s))
@@ -64,7 +65,9 @@ def masked(S):
         for x, h in zip([s for s in S if s["id"] not in store], mask.ner(todo, MODELS)): store[x["id"]] = h
         json.dump(store, open(path, "w"))
     hits = [{int(k): v for k, v in store[s["id"]].items()} for s in S]
-    out = mask.mask_names([s["text"] for s in S], [s["show"] for s in S], hits)
+    # the list of ordinary words comes from the 24 alone, so adding shows cannot move their results
+    low = mask.lower_counts([s["text"] for s in S if os.path.exists(os.path.join(F.ROOT, f"data/shows/{s['show']}.json"))])
+    out = mask.mask_names([s["text"] for s in S], [s["show"] for s in S], hits, low)
     return [" ".join(t.split()[:120]) for t in out]        # a few run-on blocks are longer than the models read
 
 

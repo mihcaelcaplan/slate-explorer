@@ -307,6 +307,12 @@
   ],
   "performers": [
     {
+      "name": "Jason Clarke",
+      "reviews": 5,
+      "judged_in": 4,
+      "words": []
+    },
+    {
       "name": "John C. Reilly",
       "reviews": 5,
       "judged_in": 5,
@@ -317,19 +323,13 @@
       ]
     },
     {
-      "name": "Jason Clarke",
-      "reviews": 5,
-      "judged_in": 4,
-      "words": []
-    },
-    {
       "name": "Quincy Isaiah",
       "reviews": 4,
       "judged_in": 4,
       "words": [
+        "believable",
         "charismatic",
         "charming",
-        "believable",
         "earnest"
       ]
     },
@@ -338,20 +338,20 @@
       "reviews": 4,
       "judged_in": 3,
       "words": [
-        "stiff",
-        "grounded"
+        "grounded",
+        "stiff"
       ]
-    },
-    {
-      "name": "Larry Bird",
-      "reviews": 3,
-      "judged_in": 1,
-      "words": []
     },
     {
       "name": "Adrien Brody",
       "reviews": 3,
       "judged_in": 2,
+      "words": []
+    },
+    {
+      "name": "Larry Bird",
+      "reviews": 3,
+      "judged_in": 1,
       "words": []
     },
     {
@@ -361,6 +361,7 @@
       "words": []
     }
   ],
+  "in_the_24": true,
   "evidence": {
     "premiere": {
       "tag": "fact",
