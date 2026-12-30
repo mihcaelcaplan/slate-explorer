@@ -5,11 +5,12 @@
 const rows = (v, m, e) => `vec3 ${v} = vec3(${[0, 1, 2].map(r => ['p0', 'p1', 'p2', 'q0', 'q1', 'q2'].map((a, k) => `dot(${m}[${6 * r + k}], ${a})`).join(' + ')).join(', ')}) - uC[${e}];`;
 const VS = `precision highp float;
 attribute vec4 p0, p1, p2, q0, q1, q2, c, m, d;      // m: size, end of streak (0 or 1), phase, streak strength; d: true distance in A and in B, how much it is there in A and in B
-uniform vec4 M[18], N[18]; uniform vec3 uC[2]; uniform vec2 uT, uS; uniform vec4 uView; uniform vec2 uShift; uniform float uTrue, uGrow, uDpr, uLine, uW, uFlow, uTime, uFog;
+uniform vec4 M[18], N[18]; uniform vec3 uC[2]; uniform vec2 uT, uS; uniform vec4 uView; uniform vec2 uShift; uniform float uTrue, uGrow, uDpr, uLine, uW, uFlow, uTime, uFog, uFlat;
 varying vec4 v; varying float r;
 void main() {
   ${rows('a', 'M', 0)}
   ${rows('b', 'N', 1)}
+  a.z *= 1. - uFlat; b.z *= 1. - uFlat;
   a *= mix(1., uS.x * mix(d.x, d.y, uT.x) / max(1e-4, length(a)), uTrue); b *= mix(1., uS.y * mix(d.x, d.y, uT.y) / max(1e-4, length(b)), uTrue);
   float w = uLine > .5 ? m.y : uW, there = mix(d.z, d.w, mix(uT.x, uT.y, w)), fade = 1.;
   if (uFlow > .5 && uLine < .5) { float t = fract(uTime + m.z); w = t * t * (3. - 2. * t); fade = smoothstep(0., .12, t) * (1. - smoothstep(.88, 1., t)); there = min(d.z, d.w); }
@@ -40,10 +41,10 @@ export function createGL(canvas) {
     },
     size(w, h) { canvas.width = w; canvas.height = h; g.viewport(0, 0, w, h); },
     // a, b: { M: 18 vec4, c, t, S } for the two moments, the turn of the hand and the scale S already in M and c; streaks: draw the lines between them
-    render({ a, b, W, H, R, ox, oy, near, grow, dpr, w, flow, time, streaks, fog }) {
+    render({ a, b, W, H, R, ox, oy, near, grow, dpr, w, flow, time, streaks, fog, flat }) {
       g.clearColor(0, 0, 0, 0); g.clear(g.COLOR_BUFFER_BIT); if (!n) return;
       g.uniform4fv(u.M, a.M); g.uniform4fv(u.N, b.M); g.uniform3fv(u.uC, [...a.c, ...b.c]); g.uniform2f(u.uT, a.t, b.t); g.uniform2f(u.uS, a.S, b.S);
-      g.uniform4f(u.uView, W, H, R, 0); g.uniform2f(u.uShift, ox, oy); g.uniform1f(u.uTrue, near); g.uniform1f(u.uGrow, grow); g.uniform1f(u.uDpr, dpr); g.uniform1f(u.uW, w); g.uniform1f(u.uFlow, flow ? 1 : 0); g.uniform1f(u.uTime, time); g.uniform1f(u.uFog, fog);
+      g.uniform4f(u.uView, W, H, R, 0); g.uniform2f(u.uShift, ox, oy); g.uniform1f(u.uTrue, near); g.uniform1f(u.uGrow, grow); g.uniform1f(u.uDpr, dpr); g.uniform1f(u.uW, w); g.uniform1f(u.uFlow, flow ? 1 : 0); g.uniform1f(u.uTime, time); g.uniform1f(u.uFog, fog); g.uniform1f(u.uFlat, flat ? 1 : 0);
       if (streaks) { g.bindBuffer(g.ARRAY_BUFFER, buf); point(); g.uniform1f(u.uLine, 1); g.drawArrays(g.LINES, 0, 2 * n); }
       g.bindBuffer(g.ARRAY_BUFFER, one); point(); g.uniform1f(u.uLine, 0); g.drawArrays(g.POINTS, 0, n);
     },

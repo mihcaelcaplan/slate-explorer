@@ -25,8 +25,8 @@ export function knots(vec, rows) {
 
 // What a knot shares: up to two words or genres that at least two in five of its shows have, and that are rarer both among the other shows in the radius and overall.
 // terms(i) -> list of terms; share(term) -> how common it is overall
-export function common(group, rest, terms, share) {
+export function common(group, rest, terms, share, most = 2) {
   const tally = l => { const c = new Map(); for (const i of l) for (const t of new Set(terms(i))) c.set(t, (c.get(t) || 0) + 1); return c; }, own = tally(group), other = tally(rest), out = [];
   const got = [...own].filter(([, c]) => c >= 2 && c / group.length >= .4).map(([t, c]) => { const a = c / group.length, b = Math.max(.02, share(t), rest.length ? (other.get(t) || 0) / rest.length : 0); return [t, a * Math.log(a / b), a]; }).filter(x => x[1] > .12).sort((a, b) => b[1] - a[1]);
-  for (const [t] of got) { if (out.length < 2 && !out.some(o => o.includes(t.slice(0, 5)) || t.includes(o.slice(0, 5)))) out.push(t); } return out;
+  for (const [t] of got) { if (out.length < most && !out.some(o => o.includes(t.slice(0, 5)) || t.includes(o.slice(0, 5)))) out.push(t); } return out;
 }

@@ -82,7 +82,7 @@ export function createTitles(lab, { onchange }) {
     } g.globalAlpha = 1;
   }
   function tell(q) { const key = [q.main.S.id, q.main.i, q.main.R.toFixed(4), q.main.members.length, q.main.key || '', q.other?.i, q.other?.members.length, open].join('|'); if (key === told) return; told = key; onchange(q, { open, name, slider: ends(q) }); }
-  const ends = q => { const S = q.main.S, i = q.main.i ?? sc.inside.point(0)[0][0], { order, dist } = S.near(i); return [Math.max(.05, dist[order[0]] * .8), dist[order[149]] ?? 1.4]; };
+  const ends = q => { const S = (sc?.inside ? q.main : q.parts[0][0]).S, i = q.main.i ?? sc.inside.point(0)[0][0], { order, dist } = S.near(i); return [Math.max(.05, dist[order[0]] * .8), dist[order[149]] ?? 1.4]; };
 
   return {
     on: () => on && !!sc?.inside, wanted: () => on, set(x) { on = x; open = null; told = ''; }, moving: () => on && stay,
@@ -91,6 +91,8 @@ export function createTitles(lab, { onchange }) {
     radius(x, layer) { r = x; home = layer; open = null; when = 0; }, now: () => seen, under, over,
     hit(x, y) { for (const p of [...placed].reverse()) if (x >= p.box[0] - 2 && x <= p.box[2] + 2 && y >= p.box[1] - 3 && y <= p.box[3] + 3) return p; return null; },
     // A knot's name opens it: all its titles, the others folded. Pressed again, one walks to its most typical show.
-    press(G) { if (open === G.id) lab.pick(G.middle); else { open = G.id; when = 0; told = ''; } }, close() { open = null; when = 0; told = ''; },
+    // For a scene that draws its own neighbours (morph.js): the sets of a layer, and the words beside the slider.
+    state, name, tell(q) { seen = q; told = ''; tell(q); }, stop() { seen = null; placed = []; },
+    press(G) { if (!sc?.inside) return lab.pick(G.middle); if (open === G.id) lab.pick(G.middle); else { open = G.id; when = 0; told = ''; } }, close() { open = null; when = 0; told = ''; },
   };
 }

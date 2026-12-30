@@ -28,8 +28,8 @@ export function mount(el, ctx) {
 
   function start(sp) {
     const { p } = sp, get = k => store.get().filters[`space.${k}`] || '', put = (k, v) => store.set({ filters: { [`space.${k}`]: v || null } }), row = id => p.index.get(p.short.get(id) ?? id), idOf = i => p.shows[i].slug || p.shows[i].id;
-    const tabsBar = h('div', { class: 'space-tabs' }), top = h('div', { class: 'controls' }), hits = h('div', { class: 'space-hits' }), own = h('div'), under = h('div'), look = h('div', { class: 'controls' }), hold = h('div'), ring = h('div', { class: 'space-ring' }), knotList = h('div', { class: 'space-list' }), playbar = h('div', { class: 'space-play' }), honest = h('p', { class: 'space-say' }), said = h('p', { class: 'space-say muted' }), key = h('div'), below = h('div', { class: 'space-list' });
-    el.append(tabsBar, h('div', { class: 'space-head' }, top, own), hits, hold, ring, playbar, under, honest, said, look, key, knotList, below);
+    const tabsBar = h('div', { class: 'space-tabs' }), top = h('div', { class: 'controls' }), hits = h('div', { class: 'space-hits' }), own = h('div'), words = h('div'), under = h('div'), look = h('div', { class: 'controls' }), hold = h('div'), ring = h('div', { class: 'space-ring' }), knotList = h('div', { class: 'space-list' }), playbar = h('div', { class: 'space-play' }), honest = h('p', { class: 'space-say' }), said = h('p', { class: 'space-say muted' }), key = h('div'), below = h('div', { class: 'space-list' });
+    el.append(tabsBar, h('div', { class: 'space-head' }, top, own), hits, hold, words, playbar, under, ring, honest, said, look, key, knotList, below);
     const pins = () => store.get().sel.map(row).filter(i => i != null), first = p.index.get(p.short.get('severance')) ?? 0, pinned = () => pins().at(-1) ?? first;
     const layerOf = l => (sp.layers.includes(l) ? l : 'whole'), layerName = l => SPACES.find(x => x[0] === l)[1];
     const button = i => { const b = h('button', { type: 'button', onclick: () => { lab.pick(i); if (innerWidth < 760) stage.box.scrollIntoView({ block: 'start' }); } }, lab.name(i)); b.addEventListener('pointerenter', e => { if (e.pointerType === 'mouse') tooltip.show('show', idOf(i), b); }); b.addEventListener('pointerleave', () => tooltip.hide()); return b; };
@@ -42,7 +42,7 @@ export function mount(el, ctx) {
     // ---- the radius: every show inside it gets its title ----
     const rad = h('input', { type: 'range', min: 0, max: 1000, 'aria-label': 'Radius', oninput: e => widen(span[0] + (span[1] - span[0]) * e.target.value / 1000) }), show = h('button', { type: 'button', onclick: () => { titles.set(!titles.wanted()); put('titles', titles.wanted() ? null : 'off'); ringed(); draw([]).catch(fail); } }, 'Titles'), counts = h('span'); let span = [0, 1], layerIn = 'whole';
     ring.append(show, rad, counts);
-    const widen = r => { const x = Math.max(span[0], Math.min(span[1], r)); titles.radius(x, layerIn); clearTimeout(widen.t); widen.t = setTimeout(() => put('radius', `${layerIn}:${x.toFixed(3)}`), 300); stage.ask(); };
+    const widen = r => { const x = Math.max(span[0], Math.min(span[1], r)); titles.radius(x, layerIn); exp?.resize?.(); clearTimeout(widen.t); widen.t = setTimeout(() => put('radius', `${layerIn}:${x.toFixed(3)}`), 300); stage.ask(); };
     function ringed() { const on = titles.wanted(); show.setAttribute('aria-pressed', String(on)); rad.hidden = counts.hidden = !on; if (!on) knotList.replaceChildren(); }
     const titles = lab.titles = createTitles(lab, { onchange(q, { open, name: say, slider }) {
       const m = q.main, S = m.S, who = m.i == null ? 'the point on the line' : say(m.i), d = m.R.toFixed(2), first = m.i == null ? null : S.near(m.i); span = slider; layerIn = S.id; if (document.activeElement !== rad || !rad.matches(':active')) rad.value = 1000 * (m.R - span[0]) / (span[1] - span[0]);
@@ -75,7 +75,7 @@ export function mount(el, ctx) {
     function drawTop() {
       search.placeholder = `Pinned: ${lab.name(pinned())}`;
       top.replaceChildren(search, ...(exp?.wants?.includes('layer') ? [picker('Layer', SPACES.filter(([l]) => sp.layers.includes(l)), layerOf(store.get().layer), v => store.set({ layer: v }))] : []), ...(exp?.extra?.() || []));
-      look.replaceChildren(exp?.nofar ? '' : toggle('True distance', stage.near(), on => stage.near(on), 'Put every show at its true distance from the pinned one'), toggle('Idle turn', stage.idle(), on => stage.idle(on)), toggle('Trails', trails, on => { trails = on; stage.trails(on); }),
+      look.replaceChildren(exp?.nofar ? '' : toggle('True distance', stage.near(), on => stage.near(on), 'Put every show at its true distance from the pinned one'), exp?.plain ? '' : toggle('Idle turn', stage.idle(), on => stage.idle(on)), toggle('Trails', trails, on => { trails = on; stage.trails(on); }),
         exp?.colours === false ? '' : picker('Colour', [['near', 'true nearness'], ['groups', 'groups of the layer']], lab.colour(), v => put('colour', v === 'near' ? null : v)), h('button', { type: 'button', onclick: () => stage.home() }, 'Reset view'));
     }
     function drawTabs() { const now = EXPERIMENTS.find(x => x[0] === get('do')) || EXPERIMENTS[0]; tabsBar.replaceChildren(...EXPERIMENTS.map(([id, text]) => h('button', { type: 'button', 'aria-pressed': String(id === now[0]), onclick: () => put('do', id === EXPERIMENTS[0][0] ? null : id) }, text))); return now; }
@@ -86,7 +86,7 @@ export function mount(el, ctx) {
     let running = '', space = null, turn = 0;
     async function draw(changed) {
       const [id, , make] = drawTabs(), mine = ++turn;
-      if (running !== id) { exp?.end?.(); exp = make(lab); running = id; own.replaceChildren(exp.controls || ''); under.replaceChildren(exp.under || ''); below.replaceChildren(); hits.replaceChildren(); said.replaceChildren(); space = null; }
+      if (running !== id) { exp?.end?.(); exp = make(lab); running = id; own.replaceChildren(exp.controls || ''); under.replaceChildren(exp.under || ''); words.replaceChildren(exp.caption || ''); el.classList.toggle('says', !!exp.caption); below.replaceChildren(); hits.replaceChildren(); said.replaceChildren(); space = null; }
       drawTop(); const need = exp.layers?.() || [layerOf(store.get().layer)], got = await Promise.all(need.map(sp.layer)); if (dead || mine !== turn) return;
       const i = pinned(), gone = got.find(S => !S.has[i]); if (gone) { said.replaceChildren(`${lab.name(i)} has no text for ${layerName(gone.id).toLowerCase()}, so it has no place there. Pin another show or choose another layer.`); return; }
       space = got; if (exp.colours !== false) keyOf(); if (!exp.lists) nearList(got[0]); exp.pose(got, i, changed); drawTop(); later();

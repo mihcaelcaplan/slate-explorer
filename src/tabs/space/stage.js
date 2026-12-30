@@ -15,17 +15,18 @@ const START = spin([[1, 0, 0], [0, 1, 0], [0, 0, 1]], .45, .3);
 export function createStage(el, { label, onpick, titles, onradius, onhover, onplay, onrest, onidle }) {
   const sheet = 'position:absolute;inset:0;width:100%;height:100%', mid = h('canvas', { 'aria-hidden': 'true', style: sheet }), canvas = h('canvas', { role: 'img', 'aria-label': label, style: `${sheet};touch-action:none;cursor:grab` }), box = h('div', { class: 'space-box' }, mid, canvas); el.append(box);
   const g = canvas.getContext('2d'), gl = createGL(mid); if (!gl) { box.remove(); throw new Error('This view needs WebGL, which this browser does not offer.'); }
-  let sc = null, W = 0, H = 0, frame = 0, last = 0, t = 0, O = START, zoom = 1, ox = 0, oy = 0, near = 0, wantNear = 0, idle = !still(), trails = true, run = null, spinX = 0, spinY = 0, quiet = 0, past = [], tags = new Map(), time = 0, now_ = null, resting = 0, back = null;
+  let sc = null, W = 0, H = 0, frame = 0, last = 0, t = 0, O = START, zoom = 1, ox = 0, oy = 0, near = 0, wantNear = 0, idle = !still(), trails = true, run = null, spinX = 0, spinY = 0, quiet = 0, past = [], tags = new Map(), time = 0, now_ = null, held = null, resting = 0, back = null;
   let frames = [];      // time between frames, for the reader who wants to know how it runs
 
   const baked = u => {      // the scene at u, turned by the hand and scaled
     const p = sc.at(u), S = p.S ** (1 - near) * (sc.trueS || p.S) ** near, M = new Float32Array(72), c = [0, 0, 0];
     for (let r = 0; r < 3; r++) { const o = O[r]; c[r] = S * (o[0] * p.c[0] + o[1] * p.c[1] + o[2] * p.c[2]); for (let k = 0; k < 24; k++) M[24 * r + k] = S * (o[0] * p.M[k] + o[1] * p.M[24 + k] + o[2] * p.M[48 + k]); }
-    return { M, c, t: u, S };
+    return { M, c, t: p.mix ?? u, S };
   };
   const R = () => Math.min(W, H) / 2 * .9 * zoom, L = () => sc.load;
   function place(i, p) {      // the same sums as in the shader, for the few shows that are named and for tapping
     const { P, Q, dist } = L(), v = [0, 1, 2].map(r => { let s = -p.c[r]; for (let k = 0; k < 12; k++) { s += p.M[24 * r + k] * P[12 * i + k]; if (Q) s += p.M[24 * r + 12 + k] * Q[12 * i + k]; } return s; });
+    if (sc.flat) v[2] = 0;
     if (near && dist[0]) { const l = Math.max(1e-4, Math.hypot(...v)), f = 1 + near * (p.S * (dist[0][i] + ((dist[1] || dist[0])[i] - dist[0][i]) * p.t) / l - 1); for (let r = 0; r < 3; r++) v[r] *= f; } return v;
   }
   const shot = v => { const z = Math.min(v[2], 2.6), k = 3.2 / (3.2 - z); return [W / 2 + ox + v[0] * k * R(), H / 2 + oy - v[1] * k * R(), k]; };
@@ -38,11 +39,11 @@ export function createStage(el, { label, onpick, titles, onradius, onhover, onpl
     if (near !== wantNear) { near += Math.sign(wantNear - near) * Math.min(Math.abs(wantNear - near), dt * 1.4); busy = true; }
     if (back) { const k = Math.min(1, dt * 7); zoom += (back.zoom - zoom) * k; ox += (back.ox - ox) * k; oy += (back.oy - oy) * k; if (Math.abs(zoom - back.zoom) + Math.abs(ox - back.ox) / 200 + Math.abs(oy - back.oy) / 200 < .002) { ({ zoom, ox, oy } = back); back = null; } busy = true; }
     if (!fingers.size && Math.hypot(spinX, spinY) > .02) { O = spin(O, spinX * dt, spinY * dt); const f = Math.exp(-dt * 2.6); spinX *= f; spinY *= f; busy = true; } else if (!fingers.size) spinX = spinY = 0;
-    if (idle && !fingers.size) { O = spin(O, dt * .13, 0); busy = true; }
+    if (idle && !sc.flat && !sc.calm && !fingers.size) { O = spin(O, dt * .13, 0); busy = true; }
     if (sc.flow && flowing) { time += dt / 3.4; busy = true; }
     if (fingers.size) busy = true;
     if (!sc) return; const p = now_ = baked(t); past.push({ at, p }); while (past.length > 2 && at - past[1].at > 110) past.shift(); const old = past[0].p, grow = Math.min(2.4, Math.max(.8, zoom ** .45)) * (W < 500 ? .85 : 1);
-    const same = { W, H, R: R(), ox, oy, near, grow, dpr: devicePixelRatio, fog: 1, time };
+    const same = { W, H, R: R(), ox, oy, near, grow, dpr: devicePixelRatio, fog: sc.flat ? 0 : 1, flat: !!sc.flat, time };
     if (sc.flow) gl.render({ ...same, a: baked(0), b: baked(1), w: 1, flow: true, streaks: true }); else gl.render({ ...same, a: old, b: p, w: 1, flow: false, streaks: trails && past.length > 1 });
     front(p, at, busy || !!titles?.moving()); if (titles?.moving()) busy = true; if (busy) { clearTimeout(resting); resting = 0; ask(); } else { past = [{ at, p }]; last = 0; if (!resting) resting = setTimeout(() => { resting = 0; onrest?.(); }, 150); }
   }
@@ -56,7 +57,7 @@ export function createStage(el, { label, onpick, titles, onradius, onhover, onpl
     }
     const inside = titles?.on(sc);      // titles.js: names, knots and outlines of the shows within the radius
     if (!inside) for (const q of sc.ties || []) { const a = there(q.i) * (q.fade ? q.fade(t) : 1); if (a < .05) continue; const s = kit.place(q.i); g.globalAlpha = .5 * a; g.strokeStyle = q.color; g.lineWidth = 1.2; g.beginPath(); g.moveTo(zero[0], zero[1]); g.lineTo(s[0], s[1]); g.stroke(); } g.globalAlpha = 1;
-    sc.marks?.(kit, t);
+    sc.marks?.({ ...kit, R: R() }, t, at_);
     if (inside) titles.under({ ...kit, zero, near, t, P: p.S, R: R() });
     for (const m of (typeof sc.rings === 'function' ? sc.rings(t) : sc.rings) || []) { const s = kit.place(m.i); g.strokeStyle = m.color || INK; g.lineWidth = m.width || 2; g.beginPath(); g.arc(s[0], s[1], m.r * s[2], 0, 7); g.stroke(); }
     // Names keep the side they had, so that they do not flicker while the space turns.
@@ -79,7 +80,7 @@ export function createStage(el, { label, onpick, titles, onradius, onhover, onpl
     for (const i of sc.order) { if (there(i) < .25) continue; const s = shot(place(i, now_)), d = Math.hypot(s[0] - x, s[1] - y) - Math.min(6, L().size[i]); if (d < far) { far = d; best = i; } }
     if (best == null || far > 4) for (const [i, b] of boxes) if (x >= b[0] && x <= b[2] && y >= b[1] && y <= b[3]) return i; return best;
   }
-  const caught = e => { const r = canvas.getBoundingClientRect(); return titles?.on(sc) ? titles.hit(e.clientX - r.left, e.clientY - r.top) : null; };
+  const caught = e => { const r = canvas.getBoundingClientRect(); if (sc?.hit) return sc.hit(e.clientX - r.left, e.clientY - r.top); return titles?.on(sc) ? titles.hit(e.clientX - r.left, e.clientY - r.top) : null; };
   const zoomBy = f => { back = null; zoom = Math.min(14, Math.max(.35, zoom * f)); };
   canvas.addEventListener('contextmenu', e => e.preventDefault());
   canvas.addEventListener('pointerdown', e => { if (idle) { idle = false; onidle?.(false); } back = null; spinX = spinY = 0; slide = e.shiftKey || e.button === 2; fingers.set(e.pointerId, [e.clientX, e.clientY]); canvas.setPointerCapture(e.pointerId); moved = fingers.size === 1 ? 0 : 99; spread = 0; onhover?.(null); ask(); });
@@ -97,14 +98,15 @@ export function createStage(el, { label, onpick, titles, onradius, onhover, onpl
 
   return {
     box,
-    show(scene, at = 0) { sc = scene; titles?.scene(scene); run = null; t = at; past = []; gl.load(scene.order, scene.load); if (scene.trueS == null) near = wantNear = 0; onplay?.(t, false); ask(); },
+    // A flat scene is seen face on and always at true distance; the turn and the choice made elsewhere come back after it.
+    show(scene, at = 0) { if (!!scene.flat !== !!sc?.flat) { if (scene.flat) { held = [O, wantNear]; O = [[1, 0, 0], [0, 1, 0], [0, 0, 1]]; near = wantNear = 1; } else if (held) { O = held[0]; near = wantNear = held[1]; } spinX = spinY = 0; } sc = scene; titles?.scene(scene); run = null; t = at; past = []; gl.load(scene.order, scene.load); if (scene.trueS == null) near = wantNear = 0; onplay?.(t, false); ask(); },
     scene: () => sc,
     recolour() { gl.load(sc.order, sc.load); ask(); },
     // Runs the playhead to a place; then is called when it gets there and nothing else was started meanwhile.
     play(to, ms = 1600, then) { if (still()) ms = 1; run = { from: t, to, ms: Math.max(1, ms * Math.abs(to - t)), k: 0, then }; ask(); },
     stop() { run = null; onplay?.(t, false); }, seek(x) { run = null; t = x; onplay?.(t, false); ask(); }, playing: () => !!run, t: () => t, ask,
     idle(on) { if (on != null) { idle = on; ask(); } return idle; }, trails(on) { trails = on; ask(); }, near(on) { if (on != null) { wantNear = on ? 1 : 0; if (still()) near = wantNear; ask(); } return !!wantNear; }, flowing(on) { flowing = on; ask(); },
-    home() { back = { zoom: 1, ox: 0, oy: 0 }; O = START; ask(); }, centre() { back = { zoom, ox: 0, oy: 0 }; ask(); }, zoomTo(z) { back = { zoom: z, ox: 0, oy: 0 }; ask(); },
+    home() { back = { zoom: 1, ox: 0, oy: 0 }; O = sc?.flat ? [[1, 0, 0], [0, 1, 0], [0, 0, 1]] : START; ask(); }, centre() { back = { zoom, ox: 0, oy: 0 }; ask(); }, zoomTo(z) { back = { zoom: z, ox: 0, oy: 0 }; ask(); },
     // The shows drawn nearest to row i, in the plane of the picture as seen now.
     around(i, n) { if (!sc || !now_) return []; const s = shot(place(i, now_)); return sc.order.filter(j => j !== i && there(j) > .25).map(j => { const q = shot(place(j, now_)); return [Math.hypot(q[0] - s[0], q[1] - s[1]), j]; }).sort((a, b) => a[0] - b[0]).slice(0, n).map(x => x[1]); },
     where: i => { const r = canvas.getBoundingClientRect(), s = shot(place(i, now_)); return { x: r.left + s[0], y: r.top + s[1] }; },
