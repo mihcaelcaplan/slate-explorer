@@ -36,11 +36,13 @@ def reading(each, z, i, f, e, r, ref):
 
 
 def everyone():
-    rows = [dict(id=r["id"], title=r["title"], text=r["raw"], where="roster") for r in T.roster.read() if r["raw"]]; have = {r["id"] for r in rows}
+    rows = [dict(id=r["id"], title=r["title"], text=r["raw"], where="roster", record=r["record"]) for r in T.roster.read() if r["raw"]]; have = {r["id"] for r in rows}
     for f in sorted(glob.glob(os.path.join(T.ROOT, "data/pool/**/*.json"), recursive=True)):
         d = json.load(open(f))
         for p in d if isinstance(d, list) else d.get("shows", [d]) if isinstance(d, dict) else []:
-            if isinstance(p, dict) and p.get("id") and p.get("opening_text") and p["id"] not in have: have.add(p["id"]); rows.append(dict(id=p["id"], title=p.get("title"), text=p["opening_text"], where="pool"))
+            # the pool names its records network/id, because two networks can have a show of the same name
+            i = f"{os.path.basename(os.path.dirname(f))}/{p['id']}" if isinstance(p, dict) and p.get("id") else None
+            if i and p.get("opening_text") and i not in have: have.add(i); rows.append(dict(id=i, title=p.get("title"), text=p["opening_text"], where="pool", record=p))
     return rows
 
 
