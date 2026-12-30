@@ -8,7 +8,7 @@ def clean(t):
     t = re.sub(r"\{\{\s*'(s?)\s*\}\}", r"'\1", t); t = re.sub(r"\{\{\s*nbsp\s*\}\}|&nbsp;| ", " ", t); t = re.sub(r"\[\[(?:[^\]|]*\|)?([^\]]*)\]\]", r"\1", t); return re.sub(r"'{2,}", "", t)
 
 FILM = r"\b(?:the|this|its|a|action|animated|feature)\s+(?:[\w-]+\s+)?(?:film|movie)\b(?!\s+(?:critic|review|and television))"
-COUNT = r"(\d[\d,]*)\s+(?:\w+\s+){0,2}(?:reviews|critics|reviewers)"
+COUNT = r"(?<![/.\d])(\d[\d,]*)\s+(?:\w+\s+){0,2}(?:reviews|critics|reviewers)"
 def prose(t, name, other, value, ahead):
     """Sentences that name the site: "a 93% rating on <site>", else the first number after the name, before a site is named again or the paragraph ends."""
     out = []
@@ -52,5 +52,5 @@ def table(t, key, value):
 def critics(text):
     t = clean(text)
     r = table(t, r"(?:rotten_?tomatoes|rt)", r"(\d{1,3})\s*(?:%|\{\{)") or grid(t, True) or templates(t, r"rotten tomatoes prose|rt prose") + prose(t, RT, MC, r"(\d{1,3})\s*(?:%|percent|per cent)", r"(\d{1,3})\s*(?:%|percent)(?![^.\n;]*%)[^.\n;]{0,110}\b(?:on|at|from|by)\s[^.\n;%]{0,60}$")
-    m = table(t, r"(?:metacritic|mc)", r"^\s*(\d{1,3})\b") or grid(t, False) or templates(t, r"metacritic prose|mc prose") + prose(t, MC, RT, r"(\d{1,3})\s*(?:out of|/|of)\s*(?:a\s+(?:possible\s+)?)?100|(?:score|rating|average|metascore)\s+(?:of|was|is)?\s*(\d{2,3})(?![\d.]|\s*(?:%|reviews|critics|out|/))", r"\b(\d{2,3})(?!\s*(?:%|reviews|critics|\d|\.\d))(?:\s*(?:/|out of)\s*(?:a possible )?100)?[^.\n;\d]{0,60}\b(?:on|at|from|by)\s[^.\n;%\d]{0,60}$")
+    m = table(t, r"(?:metacritic|mc)", r"^\s*(\d{1,3})\b") or grid(t, False) or templates(t, r"metacritic prose|mc prose") + prose(t, MC, RT, r"(\d{1,3})\s*(?:out of|/|of)\s*(?:a\s+(?:possible\s+)?)?100|(?:score|rating|average|metascore)\s+(?:of|was|is)?\s*(\d{2,3})(?![\d.]|\s*(?:%|reviews|critics|out|/))", r"(?<![/.\d])(\d{2,3})(?!\s*(?:%|/\s*\d\b|/\s*10\b|reviews|critics|\d|\.\d))(?:\s*(?:/|out of)\s*(?:a possible )?100)?[^.\n;\d]{0,60}\b(?:on|at|from|by)\s[^.\n;%\d]{0,60}$")
     return dict(rotten_tomatoes=[x for x in r if x[0] <= 100], metacritic=[x for x in m if 10 <= x[0] <= 100])
