@@ -3,19 +3,20 @@
 // times a second while the point slides); titles choose their places when the view rests and about three times a second while it moves, and ride along in between.
 import { drawNames, gather, LOOSE, neighbours, placeNames, SECOND, within } from './neighbours.js';
 
+export const LEAST = 5, MOST = 60, START = 25;      // how many shows the radius can take in
 
 export function createTitles(lab, { onchange }) {
-  let on = true, r = null, count = 25, home = null, sc = null, open = null, placed = [], tags = [], when = 0, kept = new Map(), slid = null, colour = new Map(), stay = false, told = '', shades = new Map();
+  let on = true, count = START, sc = null, open = null, placed = [], tags = [], when = 0, kept = new Map(), slid = null, colour = new Map(), stay = false, told = '', shades = new Map();
   const name = lab.title;
   const second = i => lab.pins().find(j => j !== i);
 
   // ---- who is inside ----
-  const radius = (S, i) => { const { order, dist } = S.near(i), far = dist[order[Math.min(149, order.length - 1)]]; return Math.min(far, r != null && home === S.id ? r : dist[order[Math.min(count, order.length) - 1]] + 1e-6); };
-  const state = (S, i, take = null, was = null) => neighbours(S, i, take == null ? { radius: radius(S, i), was } : { count: take, was });
+  // The radius is set as a number of shows, so that it means as much around a show in a crowd as around one on its own, and in every layer.
+  const state = (S, i, take = null, was = null) => neighbours(S, i, { count: take ?? count, was });
   function sliding(t) {      // around a point between shows, scaled to length 1 so that distances mean the same as from a show
-    const { S, point } = sc.inside, w = point(t), key = `${S.id}/${w}/${r}/${count}`; if (slid?.key === key) return slid; const now = performance.now(); if (slid && slid.sc === sc && now - slid.when < 260) { stay = true; return slid; } stay = false;
+    const { S, point } = sc.inside, w = point(t), key = `${S.id}/${w}/${count}`; if (slid?.key === key) return slid; const now = performance.now(); if (slid && slid.sc === sc && now - slid.when < 260) { stay = true; return slid; } stay = false;
     const sim = w.map(([i]) => S.near(i).sim); let l = 0; for (const [i, x] of w) for (const [j, y] of w) l += x * y * (i === j ? 1 : S.near(i).sim[j]); l = Math.sqrt(Math.max(1e-9, l)); const dist = new Float32Array(lab.n).fill(9), rows = []; for (const j of S.rows) { let s = 0; for (let k = 0; k < w.length; k++) s += w[k][1] * sim[k][j]; dist[j] = Math.sqrt(Math.max(0, 2 - 2 * s / l)); }
-    rows.push(...S.rows); rows.sort((a, b) => dist[a] - dist[b]); const R = Math.min(dist[rows[149]], r != null && home === S.id ? r : dist[rows[count - 1]] + 1e-6);      // a point between shows is nearer to everything than a show is, so by default it takes in the same number, not the same distance
+    rows.push(...S.rows); rows.sort((a, b) => dist[a] - dist[b]); const R = dist[rows[count - 1]] + 1e-6;
     slid = { ...gather(S, within(rows, dist, R), slid?.sc === sc ? slid : null), key, sc, R, when: now, i: null }; return slid;
   }
   // What counts at playhead t: [[state, how strongly]], and the second pin's own radius.
@@ -38,14 +39,12 @@ export function createTitles(lab, { onchange }) {
     if (!seen) return; const q = seen, spot = i => shades.get(i)?.at || k.place(i); if (!k.moving || at - when > 330) { tags = placeNames({ g: k.g, W: k.W, H: k.H, near: q.main, at: spot, name, taken: k.taken, skip: new Set(lab.pins()), open, second: q.other, memory: kept }); when = at; }
     placed = drawNames({ g: k.g, names: tags, at: spot, open, alpha: i => Math.max(.25, shades.get(i)?.w ?? (q.other?.at.has(i) ? .85 : 0)) });
   }
-  function tell(q) { const key = [q.main.S.id, q.main.i, q.main.R.toFixed(4), q.main.members.length, q.main.key || '', q.other?.i, q.other?.members.length, open].join('|'); if (key === told) return; told = key; onchange(q, { open, name, slider: ends(q) }); }
-  const ends = q => { const S = (sc?.inside ? q.main : q.parts[0][0]).S, i = q.main.i ?? sc.inside.point(0)[0][0], { order, dist } = S.near(i); return [Math.max(.05, dist[order[0]] * .8), dist[order[149]] ?? 1.4]; };
+  function tell(q) { const key = [q.main.S.id, q.main.i, q.main.R.toFixed(4), q.main.members.length, q.main.key || '', q.other?.i, q.other?.members.length, open].join('|'); if (key === told) return; told = key; onchange(q, { open, name }); }
 
   return {
     on: () => on && !!sc?.inside, wanted: () => on, set(x) { on = x; open = null; told = ''; }, moving: () => on && stay,
     scene(s) { if (!sc || JSON.stringify(s.inside?.states?.map(x => [x[0].id, x[1]])) !== JSON.stringify(sc.inside?.states?.map(x => [x[0].id, x[1]]))) open = null; sc = s; told = ''; when = 0; stay = false; },
-    // The radius is a distance in one layer. In another, where distances run differently, it starts again at the 25 nearest.
-    radius(x, layer) { r = x; home = layer; open = null; when = 0; }, now: () => seen, under, over,
+    count(n) { if (n != null) { count = n; open = null; when = 0; } return count; }, now: () => seen, under, over,
     hit(x, y) { for (const p of [...placed].reverse()) if (x >= p.box[0] - 2 && x <= p.box[2] + 2 && y >= p.box[1] - 3 && y <= p.box[3] + 3) return p; return null; },
     // A knot's name opens it: all its titles, the others folded. Pressed again, one walks to its most typical show.
     // For a scene that draws its own neighbours (morph.js): the sets of a layer, and the words beside the slider.
