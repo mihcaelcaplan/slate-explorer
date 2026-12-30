@@ -15,6 +15,7 @@ export const labelActions = a => (kind, id) => {
     const c = a.entry(kind, id); if (!c) return null;
     return { title: c.name, items: [c.wrong && it('Shows on the wrong side', c.wrong), it(c.end ? 'Only the fifty furthest at this end' : 'Show only this', () => a.set({ in: c.token })), !c.end && it('Hide this', () => a.hide(c.token)), !c.end && kind === 'legend' && it('Border between this and the rest', () => a.fence(c.token))] };
   }
+  if (kind === 'knot') { const G = a.knot(id[1]); return G && { title: G.text, items: [it('All its titles', G.open), it(`Pin ${G.typical}, its most typical show`, G.pin), it('Zoom to it', G.zoom)] }; }
   if (kind === 'chip') { const c = a.chips().find(x => x.k === id); return c && { title: c.text, items: [it('Remove', c.off), a.chips().length > 1 && it('Remove all others', () => a.chips().filter(x => x.k !== id).forEach(x => x.off()))] }; }
   if (kind === 'map') return { title: 'Map', items: [it('Fit what is shown', a.fit), it(a.flat() ? 'Show in 3D' : 'Show flat', () => a.setFlat(!a.flat())), it('Find a show', a.focusFind)] };
   return null;

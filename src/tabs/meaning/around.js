@@ -15,7 +15,7 @@ export function createAround({ pool, count, put, changed, again }) {
   bar.addEventListener('input', () => { held = +bar.value; clearTimeout(wait); wait = setTimeout(() => { const v = held; held = null; put(v === USUAL ? null : v); }, 140); word.textContent = `${held} shows`; });
   const at = w => i => [w.X[i], w.Y[i]];
   return {
-    slot, stop: () => clearTimeout(wait), step: d => put(Math.max(FROM, Math.min(TO, Math.round(many() * (d > 0 ? 1.5 : 1 / 1.5))))), press(id) { open = open === id ? null : id; when = 0; again(); },
+    knot: id => near?.groups.find(G => G.id === id), slot, stop: () => clearTimeout(wait), step: d => put(Math.max(FROM, Math.min(TO, Math.round(many() * (d > 0 ? 1.5 : 1 / 1.5))))), press(id) { open = open === id ? null : id; when = 0; again(); },
     // k: the pinned row; second: another pinned row, whose own neighbours are named faintly. -> null, or what neighbours() returns, plus `second`
     around(layer, k, second) {
       const S = space(layer); if (!S || !S.has[k]) return near = null; if (near?.i !== k || near.S !== S) { open = null; memory.clear(); } near = neighbours(S, k, { count: many(), was: near }); other = second != null && S.has[second] ? neighbours(S, second, { count: many() }) : null; when = 0; say(); return { ...near, second: other };
