@@ -9,7 +9,7 @@ import { labelActions } from './actions.js';
 import { createAround } from './around.js';
 import { createBar } from './bar.js';
 import { createGroups, outlines } from './groups.js';
-import { card } from './card.js';
+import { card, twoScores } from './card.js';
 import './style.css';
 import { align, bundled, bundles, groups, HELD, moves, step } from '../../lib3d/pyramid.js';
 import { density, EIGHT, night } from '../../lib3d/themes.js';
@@ -48,7 +48,7 @@ export function mount(el, ctx) {
   const raw = k => store.get().filters[`wide.${k}`] || '', many_ = o => store.set({ filters: Object.fromEntries(Object.entries(o).map(([k, v]) => [`wide.${k}`, v || null])) }), put = (k, v) => many_({ [k]: v });
   // While two maps are compared, what belongs to one of them only waits; it comes back afterwards.
   const WAIT = ['time', 'b1', 'b2', 'b3', 'myths', 'motif', 'lens', 'ties', 'svm'], comparing = () => !!raw('vs'), f = k => (WAIT.includes(k) && comparing() ? '' : raw(k));
-  const FILTERS = ['of', 'net', 'decade', 'genre', 'only', 'in', 'out', 'my'], filtering = (k, g = raw) => (k === 'my' ? /(^|,)[oh]:/.test(g('my')) : !!g(k)), unfiltered = () => ({ ...Object.fromEntries(FILTERS.map(k => [k, null])), my: modes().filter(m => m[0] === 'l').map(m => m.join(':')).join(','), myall: null });
+  const SCORES = [['critics', 'Critics'], ['audience', 'Audience']], FILTERS = ['of', 'net', 'decade', 'genre', 'critics', 'audience', 'only', 'in', 'out', 'my'], filtering = (k, g = raw) => (k === 'my' ? /(^|,)[oh]:/.test(g('my')) : !!g(k)), unfiltered = () => ({ ...Object.fromEntries(FILTERS.map(k => [k, null])), my: modes().filter(m => m[0] === 'l').map(m => m.join(':')).join(','), myall: null });
   // The reader's groups in use: [[o only, h hide or l outline, id]].
   const modes = () => raw('my').split(',').filter(Boolean).map(x => x.split(':')), modeOf = id => modes().find(m => m[1] === id)?.[0] || '', setMode = (id, m) => put('my', [...modes().filter(x => x[1] !== id), ...(m ? [[m, id]] : [])].map(x => x.join(':')).join(','));
   // Values that no longer exist, or that contradict each other, as in old addresses. Returns true if it changed something: a new draw follows.
@@ -64,6 +64,7 @@ export function mount(el, ctx) {
   let bent = false, lent = true;      // bent: borders flattened the map; lent: the slate switched the years on. Each undoes what it did.
   function mend() {
     const kept = modes().filter(m => mine.find(m[1]) && 'ohl'.includes(m[0])).map(m => m.join(':')).join(','); const st = store.get(), o = {}, [kind, what] = raw('vs').split(':'), okVs = !raw('vs') || (kind === 'l' && what !== layerNow() && (what === 'whole' || map.layers.includes(what))) || (kind === 'p' && ['refit', 'fixed', 'umap'].includes(what) && what !== picNow()) || (kind === 'y' && +what > 1900 && +what < 2100);
+    for (const [k] of SCORES) if (raw(k) && !(more_[k] && /^\d+$/.test(raw(k)) && +raw(k) <= 100)) o[k] = null;
     if (!okVs) o.vs = null; if (raw('by') && !menu(CHOICES, more_).some(g => g[1].some(x => x[0] === raw('by')))) { o.by = null; o.only = null; }
     if (raw('theme') === 'night') { o.theme = null; o.night = 'on'; } else if (raw('theme') && !['density', 'islands'].includes(raw('theme'))) o.theme = null; if (raw('svm') && raw('theme')) o.theme = null; if (raw('svm') && !['by', 'filter', 'liked'].includes(raw('svm'))) o.svm = null; if (kept !== raw('my')) o.my = kept || null; { const w = mine.write(used()); unsent = w.left; if (w.text !== raw('sets')) o.sets = w.text || null; } if (raw('in').startsWith('m:') && !setOf(raw('in'))) o.in = null; if (raw('myall') && !kept) o.myall = null; if (raw('in') && !/^[gctrm]:/.test(raw('in'))) o.in = null; if (raw('pic') && !['pca24', 'umap'].includes(raw('pic'))) o.pic = null;
     if (raw('b1') && !bigNets().some(x => x[0] === raw('b1'))) Object.assign(o, { b1: null, b2: null, b3: null }); if (bent && !raw('svm') && st.flat) { bent = false; store.set({ flat: false }); return true; }      // borders had flattened the map
@@ -117,13 +118,14 @@ export function mount(el, ctx) {
   const picNow = () => ({ umap: 'umap', pca24: 'fixed' }[f('pic')] || 'refit');
 
   function passes() {
+    const least = SCORES.filter(([k]) => f(k) && more_[k]).map(([k]) => [more_[k].values, +f(k)]);      // a show without the score is not among them
     const net = f('net'), dec = +f('decade') || 0, fam = map.families.indexOf(f('genre')), of = f('of'), k = f('only') === '' ? null : klass(), one = +f('only'), exact = k && (k.exact || k.of), only = f('in') && setOf(f('in'))?.rows, not = f('out').split(',').filter(Boolean).map(t => setOf(t)?.rows).filter(Boolean), my = f('my') && mine ? modes().map(([m, id]) => [m, mine.find(id)]).filter(x => x[1]).map(([m, g]) => [m, mine.rows(g)]) : [], ins = my.filter(x => x[0] === 'o').map(x => x[1]), outs = my.filter(x => x[0] === 'h').map(x => x[1]), every = f('myall') === 'on';
-    return i => { const x = p.shows[i]; return (!of || map.tier[i] <= (of === '24' ? 0 : 1)) && (!net || x.network === net) && (!dec || Math.floor(x.year / 10) * 10 === dec) && (fam < 0 || (map.family[i] >> fam) & 1) && (!exact || exact(i) === one) && (!only || only.has(i)) && !not.some(q => q.has(i)) && (!ins.length || (every ? ins.every(q => q.has(i)) : ins.some(q => q.has(i)))) && !outs.some(q => q.has(i)); };
+    return i => { const x = p.shows[i]; return least.every(([v, n]) => v[i] != null && v[i] >= n) && (!of || map.tier[i] <= (of === '24' ? 0 : 1)) && (!net || x.network === net) && (!dec || Math.floor(x.year / 10) * 10 === dec) && (fam < 0 || (map.family[i] >> fam) & 1) && (!exact || exact(i) === one) && (!only || only.has(i)) && !not.some(q => q.has(i)) && (!ins.length || (every ? ins.every(q => q.has(i)) : ins.some(q => q.has(i)))) && !outs.some(q => q.has(i)); };
   }
 
   const klass = () => { const at = places[layerNow()]; return at && layerOf(byNow(), more_)?.kind !== 'scale' ? classesOf(byNow(), { p, map, at, liked: [], slateOf, more: more_ }) : null; };
   let closeCard = null, nearFor = null;
-  const makeAround = () => createAround({ pool, count: () => +raw('near') || null, put: v => put('near', v && String(v)), changed: () => !dead && draw(), again: () => sky.again(), focus: () => store.get().filters['space.focus'] || '', setFocus: v => store.set({ filters: { 'space.focus': v } }), tint: () => raw('knots') === 'on' });
+  const makeAround = () => createAround({ pool, count: () => +raw('near') || null, put: v => put('near', v && String(v)), changed: () => !dead && draw(), again: () => sky.again(), focus: () => store.get().filters['space.focus'] || '', setFocus: v => store.set({ filters: { 'space.focus': v } }), tint: () => raw('knots') === 'on', on: () => raw('nb') !== 'off', off: () => put('nb', 'off') });
   // The slow turn: as the reader chose on this device (shared with Space), else while a show is pinned.
   let chose = null; try { chose = localStorage.getItem('slate-explorer.idle'); } catch { /* a sandboxed page has no storage */ }
   const idleNow = () => (chose ? chose === 'on' : store.get().sel.length > 0);
@@ -150,6 +152,7 @@ export function mount(el, ctx) {
     stage.append(empty); const tally = fn => { const m = new Map(); p.shows.forEach((x, i) => { for (const v of fn(x, i)) m.set(v, (m.get(v) || 0) + 1); }); return [...m].sort((a, b) => b[1] - a[1]); };
     const lists = { nets: tally(x => (x.network ? [x.network] : [])).map(([n, c]) => [n, `${networkName(n)} (${c})`]), decs: tally(x => (x.year ? [Math.floor(x.year / 10) * 10] : [])).sort((a, b) => b[0] - a[0]).map(([d, c]) => [d, `${d}s (${c})`]), fams: tally((_, i) => map.families.filter((_, k) => (map.family[i] >> k) & 1)).map(([g, c]) => [g, `${g} (${c})`]) };
     const text = (l, v) => (l.find(x => String(x[0]) === v)?.[1] || v).replace(/ \(\d+\)$/, ''), kinds = () => { const k = klass(); if (!k) return null; const all = k.each || k.classes.map(c => c.name), n = all.map(() => 0); p.shows.forEach((_, i) => { const c = (k.exact || k.of)(i); if (c >= 0) n[c]++; }); return { name: k.name, options: all.map((t, i) => [i, `${t} (${n[i]})`]).filter((_, i) => n[i]) }; };
+    for (const [k, t] of SCORES) if (more_[k]) (lists.scores ||= []).push([k, t, n => more_[k].values.filter(v => v != null && v >= n).length]);
     // How many shows a colour covers stands in the menu, and those that cover few come last.
     const few = v => { const x = layerOf(v, more_); return x ? x.have : READ.includes(v) ? map.tone[v].filter(Boolean).length : CHOICES.some(c => c[0] === v && v) ? 24 : null; };
     const colours = menu(CHOICES, more_).map(([g, l]) => [g, l.map(([v, t]) => [v, few(v) != null && few(v) < p.shows.length * .8 ? `${t} (${few(v).toLocaleString('en')})` : t, few(v) ?? 1e9]).sort((a, b) => (a[2] < 250) - (b[2] < 250)).map(x => x.slice(0, 2))]).sort((a, b) => (a[0] === 'Feeling') - (b[0] === 'Feeling'));
@@ -169,7 +172,7 @@ export function mount(el, ctx) {
       filters: () => FILTERS.filter(k => filtering(k)).length, count: () => [now ? now.total ?? p.shows.length : p.shows.length, p.shows.length],
       chips() {
         const c = [], add = (k, t, ...keys) => c.push({ k, text: t, waits: WAIT.includes(k) && comparing(), off: () => many_(Object.fromEntries([k, ...keys].map(x => [x, null]))) }), k = raw('only') !== '' && kinds();
-        if (raw('of')) add('of', raw('of') === '24' ? 'only the 24' : 'Apple and HBO'); if (raw('net')) add('net', text(lists.nets, raw('net'))); if (raw('decade')) add('decade', text(lists.decs, raw('decade'))); if (raw('genre')) add('genre', raw('genre')); if (k) add('only', text(k.options, raw('only'))); if (raw('in')) add('in', setOf(raw('in'))?.title || 'a group'); raw('out').split(',').filter(Boolean).forEach((t, n, l) => c.push({ k: `out:${t}`, text: `without ${setOf(t)?.title || 'a group'}`, off: () => put('out', l.filter(x => x !== t).join(',')) }));
+        if (raw('of')) add('of', raw('of') === '24' ? 'only the 24' : 'Apple and HBO'); if (raw('net')) add('net', text(lists.nets, raw('net'))); if (raw('decade')) add('decade', text(lists.decs, raw('decade'))); if (raw('genre')) add('genre', raw('genre')); for (const [n, t] of SCORES) if (raw(n)) add(n, `${t.toLowerCase()} ${raw(n)}+`); if (k) add('only', text(k.options, raw('only'))); if (raw('in')) add('in', setOf(raw('in'))?.title || 'a group'); raw('out').split(',').filter(Boolean).forEach((t, n, l) => c.push({ k: `out:${t}`, text: `without ${setOf(t)?.title || 'a group'}`, off: () => put('out', l.filter(x => x !== t).join(',')) }));
         for (const [m, id] of modes()) { const g = mine.find(id); if (g) c.push({ k: `my:${id}`, mine: id, text: { o: `${g.name} (${g.made?.from || 'group'})`, h: `without ${g.name}`, l: `outline: ${g.name}` }[m], note: unsent.includes(id) ? 'Too many groups for the address: this one stays on your device' : null, off: () => setMode(id, '') }); } if (raw('myall') === 'on' && modes().filter(m => m[0] === 'o').length > 1) add('myall', 'in all of them');
         if (raw('theme')) add('theme', raw('theme') === 'density' ? 'crowding' : 'groups'); if (raw('svm')) add('svm', 'borders'); if (raw('vs')) add('vs', `compared: ${raw('vs').startsWith('l:') ? SHORT[raw('vs').slice(2)] : api.others().flatMap(g => g[1]).find(x => x[0] === raw('vs'))?.[1] || ''}`);
         if (raw('time') && !raw('b1')) add('time', 'years'); if (raw('b1')) c.push({ k: 'b1', text: `slate: ${picked(raw).map(networkName).join(', ')}`, waits: comparing(), off: () => many_({ b1: null, b2: null, b3: null, ...(lent ? { time: null, year: null } : {}) }) }); if (raw('links')) add('links', 'links'); if (raw('myths')) add('myths', 'myths', 'motif', 'lens', 'ties');
@@ -196,7 +199,7 @@ export function mount(el, ctx) {
       // Only the year moved: the picture stays, the dots fade by themselves.
       const rest = JSON.stringify({ ...st.filters, 'wide.year': 0 }); if (ch.length === 1 && ch[0] === 'filters' && rest === filed && f('time') === 'on' && now) { const y = yearNow(); yearBar(y); landNow(y); if (node?.[0] === 'slate') draw(); return sky.year(y); }
       filed = rest; if (ch.some(k => ['sel', 'flat', 'filters', 'layer', 'year'].includes(k))) draw(); }), taste.subscribe(draw));
-    stops.push(tooltip.extend(id => cardFor(row(id))), tooltip.extend(id => wordsFor(row(id)), { at: 'top', without: [] }));
+    stops.push(tooltip.extend(id => cardFor(row(id))), tooltip.extend(id => scoresFor(row(id)), { at: 'top', without: [] }), tooltip.extend(id => wordsFor(row(id)), { at: 'top', without: [] }));
     if (import.meta.env?.DEV) Object.assign(window, { __sky: sky, __menu: (kind, id, x, y) => ctx.menu.at(kind, kind === 'show' ? idOf(id) : id, x, y) });
     draw();
   }
@@ -292,7 +295,7 @@ export function mount(el, ctx) {
   let territory = null, work = 0;
   function slatesNow() {
     const chosen = picked(); if (!chosen.length) { territory = null; clearTimeout(work); return null; }
-    const { layer, at, keep } = now, all = f('bin') === 'all', id = [layer, chosen, f('bin'), ...['of', 'decade', 'genre', 'only', 'net'].map(f)].join('|'); if (territory?.id === id) return territory;
+    const { layer, at, keep } = now, all = f('bin') === 'all', id = [layer, chosen, f('bin'), ...['of', 'decade', 'genre', 'critics', 'audience', 'only', 'net'].map(f)].join('|'); if (territory?.id === id) return territory;
     const V = pools[layer] || p, usual = usualDistance(V.vectors, V.dims, p.shows.flatMap((_, i) => (at.gone.has(i) || i % 3 ? [] : [i]))), [lo, hi] = span(); clearTimeout(work);
     const slates = chosen.map((n, k) => {
       const rows = p.shows.flatMap((x, i) => (x.network === n && x.year && keep(i) ? [i] : [])), color = { apple: slates_('apple'), hbo: slates_('hbo') }[n] || HUES[k], from = Math.max(lo, Math.min(hi, ...rows.map(i => p.shows[i].year))), years = Array.from({ length: hi - from + 1 }, (_, i) => from + i), inside = y => rows.filter(i => p.shows[i].year <= y && (all || lastYear(p.shows[i]) >= y));
@@ -354,7 +357,7 @@ export function mount(el, ctx) {
     if (t.t === 'slate') { const q = territory?.slates.find(x => x.n === t.n); return q ? q.inside(yearNow()) : null; }
     const nb = now.nb; if (!nb) return null; if (t.t === 'near') return [nb.i, ...nb.members.map(m => m.i)]; if (t.t === 'knot') { const old = new Set(t.shows.map(id => p.index.get(id))); return nb.groups.map(G => G.rows).sort((a, b) => b.filter(i => old.has(i)).length - a.filter(i => old.has(i)).length)[0] || []; } return null;
   }
-  const VIEW = ['pic', 'by', 'of', 'net', 'decade', 'genre', 'only', 'in', 'out', 'my', 'myall', 'svm', 'how', 'b1', 'b2', 'b3', 'bin', 'time', 'year', 'near', 'nb', 'vs', 'sets'], snap = keys => { const st = store.get(); return { layer: st.layer, flat: st.flat, sel: st.sel, filters: Object.fromEntries(keys.map(k => [k, raw(k)]).filter(x => x[1])) }; };
+  const VIEW = ['pic', 'by', 'of', 'net', 'decade', 'genre', 'critics', 'audience', 'only', 'in', 'out', 'my', 'myall', 'svm', 'how', 'b1', 'b2', 'b3', 'bin', 'time', 'year', 'near', 'nb', 'vs', 'sets'], snap = keys => { const st = store.get(); return { layer: st.layer, flat: st.flat, sel: st.sel, filters: Object.fromEntries(keys.map(k => [k, raw(k)]).filter(x => x[1])) }; };
   function keepSet(from, name_, t, more = []) {
     const rows = take(t); if (!rows?.length) return null; const view = snap(VIEW), only = bar.filterName(), set = new Set(rows), twin = mine.all().find(g => g.made?.from === from && mine.rows(g).size === set.size && [...mine.rows(g)].every(i => set.has(i))); if (twin) { news = [twin.id, 'You had kept this one already.']; return twin.id; }
     const g = mine.keep(name_, rows, { from, take: t, view, lines: [...more, `Placed by ${NAMES[layerNow()]}, arranged by ${{ refit: 'main differences', fixed: 'differences among the 24', umap: 'neighbourhoods' }[picNow()]}, ${store.get().flat ? 'flat' : '3D'}.`, only ? `Filter in force: ${only}.` : 'No filter in force.'] });
@@ -438,6 +441,7 @@ export function mount(el, ctx) {
 
   // The words that place a show on the layer, at the very top of its card.
   const wordsFor = i => (i == null || !now || now.at.gone.has(i) || !textOf(i) ? null : [h('span', { class: 'label' }, now.layer === 'whole' ? 'How it starts and its theme (all five texts place it here)' : `Placed by ${NAMES[now.layer]}`), textOf(i), ' ', tag(JUDGED)]);
+  const scoresFor = i => { const l = i == null ? [] : SCORES.flatMap(([k, t]) => (more_[k] ? [[t, more_[k].values[i], more_[k]]] : [])); return l.length ? twoScores(l) : null; };
   const regionAt = (x, y) => { const w = now?.wall, q = stage.querySelector('canvas').getBoundingClientRect(); return w?.ready ? w.at(x - q.left, y - q.top) : -1; };
   function cardFor(i) {
     if (i == null || !now) return null;

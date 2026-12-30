@@ -8,6 +8,10 @@ import { vec } from '../feeling/model.js';
 const line = (label, ...kids) => h('div', { class: 'line' }, h('span', { class: 'label' }, label), ...kids);
 const SURE = ['a stray likeness', 'a loose likeness', 'that show with a change', 'as close as a remake or spin-off'];
 
+// Two scores of a show, side by side and never blended. scores: [[name, value or null, layer]]
+export const twoScores = scores => line('Scores', h('span', { class: 'scores' }, scores.map(([t, v, x], n) => [n ? ' · ' : '', `${t} `, v == null ? h('span', { class: 'muted' }, 'no score') : [h('strong', {}, String(v)), ' ', tag(x.evidence)]])),
+  h('details', {}, h('summary', {}, 'What these are'), scores.map(([t, , x]) => h('p', {}, `${t}: ${x.note}`))));
+
 export function card(ctx, { i, slug, centre, extra, kin, btn, near, region, motifs, tone, evidence, sits, because }) {
   const { data, store } = ctx, x = extra.shows[i] || {}, file = data.feelings[slug], p = file && mainPeriod(data, slug, currentYear(data, store.get()));
   const known = !!data.shows[slug];      // the card already says who made it
