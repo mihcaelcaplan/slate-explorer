@@ -4,7 +4,7 @@ import { showsIn, slatePicker } from '../../core/slates.js';
 import { currentYear } from '../../core/lines.js';
 import { glyphAt, key } from './glyph.js';
 import { COLOR, items, pca, seasonLabel, dist } from './model.js';
-import { profile } from './profile.js';
+import { jump, pinned, toggle } from './compare.js';
 
 const cut = (t, n) => (t.length > n ? `${t.slice(0, n - 1).trimEnd()}…` : t);
 
@@ -98,28 +98,29 @@ export function mount(el, ctx) {
       const on = sel.includes(p.id), dim = st.filters.slate && !inSlate.has(p.id);
       const t = data.shows[p.id].title, sl = seasonLabel(p.p);
       const g = s('g', { class: `feel-dot${on ? ' on' : ''}`, opacity: dim ? 0.25 : 1, 'data-show': p.id, 'data-k': `map/${p.id}`, 'aria-label': `${t}${sl ? `, ${sl}` : ''}: leads with ${p.p.lead}, countered by ${p.p.counter}`, 'aria-pressed': String(on) },
+        s('rect', { x: p.x - p.hw, y: p.y - p.up, width: p.hw * 2, height: p.up + p.down, fill: 'transparent' }),   // the name is part of the target
         s('circle', { cx: p.x, cy: p.y, r: size / 2 + 1, fill: '#fff', stroke: on ? '#191919' : COLOR[p.p.lead], 'stroke-width': on ? 3 : 1.6 }),
         glyphAt(p.v, p.x, p.y, size, { lead: p.p.lead, counter: p.p.counter }),
         s('text', { x: p.x, y: p.y + size / 2 + 11, 'text-anchor': 'middle', 'font-size': font, 'font-weight': on ? 700 : 400, fill: '#191919', stroke: '#fff', 'stroke-width': 3, 'paint-order': 'stroke' }, p.label));
-      svg.append(tooltip.bind(g, 'show', p.id));
+      svg.append(tooltip.bind(g, 'show', p.id, () => toggle(ctx, p.id)));
     }
     svg.append(...late.map(n => { n.setAttribute('pointer-events', 'none'); return n; }));
     const share = Math.round((m.axes[0].share + m.axes[1].share) * 100);
-    redraw(head, h('div', { class: 'controls' }, slatePicker(ctx)));
+    redraw(head, h('div', { class: 'controls' }, slatePicker(ctx), jump(ctx)));
     redraw(stage, svg);
     if (import.meta.env?.DEV) window.__feelMs = laid.ms; window.__feel = mains.map(p => ({ id: p.id, moved: Math.round(Math.hypot(p.x - p.tx, p.y - p.ty)) }));
     const others = id => { const me = pts.find(p => p.id === id && p.main); if (!me) return [];
       return mains.filter(p => p.id !== id).map(p => [p.id, dist(p.v, me.v)]).sort((a, b) => a[1] - b[1]); };
-    const btn = id => tooltip.bind(h('button', { type: 'button', class: 'chip', 'data-k': `near/${id}` }, data.shows[id].title), 'show', id);
+    const btn = id => tooltip.bind(h('button', { type: 'button', class: 'chip', 'data-k': `near/${id}` }, data.shows[id].title), 'show', id, () => toggle(ctx, id));
     redraw(below,
-      h('p', { class: 'muted' }, 'Each flower is one show: ten petals, always in the same place, as long as the score (0 to 3). The ring around it has the colour of its lead feeling; black dot: the lead petal. Dashed outline and ring: the counter. Shows drawn close feel alike. A dashed line joins the seasons of one show where the mix changed; the flower is the period on air in the chosen year, the small circle an earlier or later one. Crowded flowers are moved apart, and a thin line leads back to the true spot. Tap a flower to pin it.'),
+      h('p', { class: 'muted' }, 'Each flower is a show. Petal length is the score, 0 to 3; ring colour and black dot are the lead feeling. Shows drawn close feel alike.'),
       key(h),
-      h('p', { class: 'muted' }, `Left to right and top to bottom are the two directions in which these ${m.n} profiles differ most; together they hold ${share}% of the differences, so the full flower says more than the place. `,
-        tag({ tag: 'calculated', method: `Principal components of the ten scores, each show counting once. First axis ${Math.round(m.axes[0].share * 100)}%, second ${Math.round(m.axes[1].share * 100)}% of the variance. One direction may be drawn up to 1.35 times wider than the other to fit the screen. The scores themselves are judged.` })),
+      h('details', { class: 'muted' }, h('summary', {}, 'How to read the map'), h('p', {}, 'The ten petals always sit in the same place. Dashed outline and small ring: the counter. A dashed line joins the seasons of one show where the mix changed; the flower is the period on air in the chosen year, the small circle an earlier or later one. Crowded flowers are moved apart, and a thin line leads back to the true spot.'),
+      h('p', {}, `Left to right and top to bottom are the two directions in which these ${m.n} profiles differ most; together they hold ${share}% of the differences, so the full flower says more than the place. `,
+        tag({ tag: 'calculated', method: `Principal components of the ten scores, each show counting once. First axis ${Math.round(m.axes[0].share * 100)}%, second ${Math.round(m.axes[1].share * 100)}% of the variance. One direction may be drawn up to 1.35 times wider than the other to fit the screen. The scores themselves are judged.` }))),
       cur && data.feelings[cur] ? (() => { const o = others(cur); return h('p', {}, 'Closest in feeling to ', h('strong', {}, data.shows[cur].title), ' on all ten scores: ', o.slice(0, 3).map(x => btn(x[0])), ' Furthest: ', o.slice(-2).reverse().map(x => btn(x[0])), ' ',
         tag({ tag: 'calculated', method: 'Straight-line distance between the ten scores of the periods shown, not the distance on the picture.' })); })() : null,
-      sel.filter(id => data.feelings[id]).reverse().map(id => profile(ctx, id)),
-      sel.length ? null : h('p', {}, 'Nothing pinned yet. Tap a flower for its reasons and its four lines.'));
+      pinned(ctx));
   }
 
   draw();
