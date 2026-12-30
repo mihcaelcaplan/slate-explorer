@@ -40,3 +40,7 @@ something to say, a reason or method.
 
 **Any article by title.** `lookup.py` reads any Wikipedia article from the same dump without the API: `python3 scripts/pool/b/lookup.py
 "Idris Elba"`, or `from lookup import pages`. The first run downloads the dump's index (about 270 MB).
+
+**On the eve of the premiere.** `premiere.py` reads, from the live API, each sampled page as it stood just before the first release (or
+within a week after), and writes `data/pool/_premiere/` with the same extraction. `page_then` says whether there was an article. The
+sample list has 558 shows in random matched pairs; the first 150 were fetched, then it was stopped to save time.
