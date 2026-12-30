@@ -1,0 +1,83 @@
+{
+ "source": "origin/lane/maps",
+ "evidence": {
+  "tag": "calculated",
+  "method": "data/tone readings of child less parent"
+ },
+ "wonder": {
+  "pairs": 248,
+  "gap_to_parent": 0.782,
+  "gap_to_random": 1.197,
+  "p": 0.0,
+  "says_against_parent": {
+   "cannot say": 218,
+   "same": 28,
+   "more": 1,
+   "less": 1
+  },
+  "says_against_random": {
+   "cannot say": 222,
+   "more": 10,
+   "same": 10,
+   "less": 6
+  },
+  "story_move_explains": {
+   "share": 0.034,
+   "by_chance": 0.041,
+   "p": 0.618,
+   "means": {
+    "everyday-to-danger": -0.099,
+    "implicated-to-solver": 0.126,
+    "insider-to-outsider": 0.115,
+    "many-to-one": -0.313,
+    "none": -0.047,
+    "one-to-many": 0.391,
+    "outsider-to-insider": 0.305,
+    "private-to-public": 0.036,
+    "shifted-moment": -0.284,
+    "solver-to-implicated": -0.209,
+    "striving-to-coping": -0.415
+   }
+  }
+ },
+ "dread": {
+  "pairs": 248,
+  "gap_to_parent": 0.905,
+  "gap_to_random": 1.114,
+  "p": 0.0,
+  "says_against_parent": {
+   "cannot say": 224,
+   "more": 3,
+   "same": 21
+  },
+  "says_against_random": {
+   "cannot say": 227,
+   "less": 3,
+   "more": 7,
+   "same": 11
+  },
+  "story_move_explains": {
+   "share": 0.059,
+   "by_chance": 0.041,
+   "p": 0.157,
+   "means": {
+    "everyday-to-danger": 1.09,
+    "implicated-to-solver": 0.179,
+    "insider-to-outsider": 0.299,
+    "many-to-one": -0.306,
+    "none": 0.301,
+    "one-to-many": -0.265,
+    "outsider-to-insider": 0.288,
+    "private-to-public": 0.153,
+    "shifted-moment": 0.638,
+    "solver-to-implicated": -0.202,
+    "striving-to-coping": 0.343
+   }
+  }
+ },
+ "groups": {
+  "silhouette": 0.37,
+  "smooth_cloud": 0.359,
+  "p": 0.129
+ }
+}

@@ -11,7 +11,7 @@ from joblib import Parallel, delayed
 from sklearn.linear_model import LogisticRegression
 from sklearn.model_selection import StratifiedKFold, cross_val_predict
 import coding
-import pairs, parents, pool, tests, words
+import pairs, parents, pool, tests, tone, words
 from parents import unit
 from tests import main_kind
 
@@ -79,12 +79,13 @@ def main():
     method = f"{len(kids)} worded comparisons sorted into a list of {k - 1} moves by two blind readers; the first reader's choice is used, `clear` says whether the second agreed. scripts/twists/README.md"
     pool.save("vocabulary.json", dict(evidence=dict(names="judged", tag="calculated", method=method), pool=pairs.about_pool(R), real_against_random=dict(p=pall, reads="Small: a real parent calls for other moves than a random earlier show."),
         plain_facts=fs, twists=voc))
-    byid = {r["id"]: r for r in R}; at = {c: j for j, c in enumerate(kids)}; rows = []
+    T, _ = tone.readings(); byid = {r["id"]: r for r in R}; at = {c: j for j, c in enumerate(kids)}; rows = []
     for c in d["kids"]:
         s, j = (S[at[c]], at[c]) if c in at else (None, None); p0 = d["parent"][c]
         rows.append(dict(id=R[c]["id"], title=R[c]["title"], owner=R[c]["owner"], also=R[c]["also"], platform=R[c]["platform"], year=R[c]["year"], kind=main_kind(R[c]), kinds=R[c]["kinds"],
             parents=[dict(id=R[p]["id"], title=R[p]["title"], year=R[p]["year"], kind=main_kind(R[p]), how=h, score=float(d["F"][pairs.CHOSEN][c, p])) for p, h in d["ranked"][c]],
             plain_changes=[t for t, x in (("animated now", R[c]["animated"] and not R[p0]["animated"]), ("live action now", R[p0]["animated"] and not R[c]["animated"]), ("another language", R[c]["non_english"] != R[p0]["non_english"]), ("ten years or more later", R[c]["year"] - R[p0]["year"] >= 10), ("another genre", not set(R[c]["kinds"]) & set(R[p0]["kinds"]))) if x],
+            tone_change=tone.change(T, R[c], R[p0]),
             twist=None if s is None else dict(id=names[a[j]], second_reader=names[a2[j]], clear=bool(clear[j]), sentence=s["twist"], move=s["move"], keeps=s["keeps"], evidence=s["evidence"])))
     pool.save("shows.json", dict(evidence=dict(tag="calculated", method="parents.py and vocabulary.py; sentence, move, keeps and the sorting are judged; plain_changes come from the records"), pool=pairs.about_pool(R), shows=rows))
 

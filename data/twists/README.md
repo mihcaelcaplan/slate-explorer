@@ -8,6 +8,7 @@ cells will change when the wider pool lands. Read them from the files, do not co
 | `vocabulary.json` | `twists[]`: `id`, `name`, `description`, `axis` (moves come in opposed pairs), `kind` (`story` or `format`), `holds`, `tests`, `examples` (both sorters agreed first). `plain_facts`: can genre, year and format predict the move? |
 | `shows.json` | `shows[]`: `parents[]` (best first; `how` is `stated: ...` or `found`), `plain_changes` (format, language, decade, genre: kept apart from the twist), `twist`: `id`, `clear` (both readers agree), `sentence` ("Like A, but ..."), `move`, `keeps`. `id` is `unlisted` when no move fits |
 | `grid.json` | `cells[]`: `parent_kind` by `twist`, with `shows`, `expected`, `p`, `state`. **Use only `empty`**, not `empty, perhaps impossible`: a comedy with no investigator cannot have its investigator accused |
+| `tone.json` | is there a tone half to a twist? Tests, below |
 | `studios.json` | per studio: share of each twist and parent kind, against the same years in the pool |
 | `reliable.json` | do two sorters, and two writers, see the same twist? |
 | `tests.json` | clustering of every twist representation, against random parents and dealt-out numbers |
@@ -25,6 +26,10 @@ only about 3 times in 10. When you built the pitch from a parent, pass its id as
   agree on it 69% of the time for the found parent and 55% for a random earlier show (15% and 8% by chance).
 - Against the found parent, moves come in another mix than against a random show, and fewer of them are changes of sheer scale.
 - About three in ten real twists are on no list. The list will be redrawn from the wide pool.
+
+- **Tone does not form twists of its own.** Only `wonder` and `dread` can be read (maps lane), and a clear change in either shows in
+  about 5 of 248 pairs. The changes are one smooth cloud, not groups, and no story move brings one with it. `tone_change` in
+  `shows.json` is there to describe a pair; do not build on it. "A comedy now" comes from the listed genre: a plain fact.
 
 ## What cannot count yet
 - A parent can only be an earlier Apple or HBO show, so most real parents are missing.
