@@ -6,7 +6,7 @@ import { createNotes } from './notes.js';
 import { createTaste } from './taste.js';
 import { createPool } from './pool.js';
 import { createForYou } from './for-you.js';
-import { tabs, ARCHIVE } from '../tabs/index.js';
+import { tabs, ARCHIVE, HOME } from '../tabs/index.js';
 
 const app = document.getElementById('app');
 
@@ -19,6 +19,9 @@ async function start() {
   if (gone) store.set({ tab: gone.now, filters: gone.filters });
 
   const nav = h('nav', { 'aria-label': 'Tabs' });
+  const older = h('details', { class: 'older' });
+  addEventListener('click', e => { if (!older.contains(e.target)) older.open = false; });
+  older.addEventListener('keydown', e => { if (e.key === 'Escape') { older.open = false; older.querySelector('summary').focus(); } });
   const question = h('p', { class: 'question' });
   const yearBox = h('span');
   const main = h('main', { id: 'tab' });
@@ -32,15 +35,17 @@ async function start() {
 
   app.replaceChildren(
     h('header', {},
-      h('div', { class: 'top' }, nav, yearBox, h('button', { type: 'button', onclick: () => ctx.forYou.open() }, 'For you'), h('button', { type: 'button', onclick: () => ctx.notes.open() }, 'Note')),
+      h('div', { class: 'top' }, nav, older, yearBox, h('button', { type: 'button', onclick: () => ctx.forYou.open() }, 'For you'), h('button', { type: 'button', onclick: () => ctx.notes.open() }, 'Note')),
       question),
     h('div', { id: 'body' }, main, dock));
 
   let clean = null, mounted = null;
   function drawHead(st) {
-    nav.replaceChildren(...tabs.map(t => h('button', { type: 'button', 'aria-current': t.meta.id === mounted ? 'page' : null,
-      onclick: () => store.set({ tab: t.meta.id }) }, t.meta.title)));
-    nav.querySelector('[aria-current]')?.scrollIntoView({ block: 'nearest', inline: 'nearest' });
+    const go = t => h('button', { type: 'button', 'aria-current': t.meta.id === mounted ? 'page' : null,
+      onclick: () => { older.open = false; store.set({ tab: t.meta.id }); } }, t.meta.title);
+    const old = tabs.filter(t => t.meta.id !== HOME), here = old.find(t => t.meta.id === mounted);
+    nav.replaceChildren(...tabs.filter(t => t.meta.id === HOME).map(go));
+    older.replaceChildren(h('summary', {}, here ? here.meta.title : ['Older', h('span', { class: 'wide-only' }, ' views')]), h('div', {}, old.map(go)));
     yearBox.replaceChildren(picker('Year', data.meta.years.map(y => [y, y]), st.year ?? data.meta.default_year,
       v => store.set({ year: +v === data.meta.default_year ? null : +v })));
   }

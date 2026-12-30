@@ -1,6 +1,8 @@
-// The tab registry. A tab appears when src/tabs/<id>/index.js exists, in this order.
+// The tab registry. Meaning is the view; the others sit under "Older views" and keep their addresses.
+// A tab appears when src/tabs/<id>/index.js exists, in this order.
 // To add one: create the folder and put its id here. To drop one: take its id out.
-const ORDER = ['roster', 'propose', 'meaning', 'patterns', 'feeling', 'people'];
+const ORDER = ['meaning', 'roster', 'propose', 'patterns', 'feeling', 'people'];
+export const HOME = 'meaning';
 
 // Archive: tabs that are gone, one line on why, and where their addresses lead now.
 export const ARCHIVE = {

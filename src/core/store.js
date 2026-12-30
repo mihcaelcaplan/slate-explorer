@@ -4,7 +4,7 @@
 // who   up to two pinned people in the People tab: "character:<show>/<id>" or "maker:<id>".
 // spoilers  the season the reader has seen up to. 0 hides everything that gives something away.
 // filters   free for tabs. Prefix a key with the tab id if only one tab uses it.
-const DEFAULTS = { tab: 'roster', sel: [], hover: null, year: null, layer: 'whole', flat: false, spoilers: 0, who: [], filters: {} };
+const DEFAULTS = { tab: 'meaning', sel: [], hover: null, year: null, layer: 'whole', flat: false, spoilers: 0, who: [], filters: {} };
 
 // Show ids may be Wikipedia addresses, and some of those hold a comma.
 const list = v => (v ? v.split(',').filter(Boolean).map(x => x.replaceAll('%2C', ',')).slice(-2) : []);

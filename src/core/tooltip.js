@@ -74,8 +74,8 @@ export function createTooltip(ctx, dock) {
     if (changed.some(k => k !== 'hover' && k !== 'filters')) drawDock();
   });
   taste.subscribe(drawDock);
-  // A pinned address needs the pool for its card.
-  const need = () => { if (!pool.loaded() && store.get().sel.some(id => /^https?:/.test(id))) pool.load().then(drawDock, () => {}); };
+  // The card's nearest show, and every show that is not one of the 24, come from the pool.
+  const need = () => { if (!pool.loaded() && store.get().sel.length) pool.load().then(drawDock, () => {}); };
   store.subscribe((_, changed) => { if (changed.includes('sel')) need(); });
   need();
   drawDock();
