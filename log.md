@@ -240,3 +240,17 @@ and syndication added), casting, the critics' scoring set and the parent graph.
   Taste marking and a "For you" list are in; not a recommender (misses about 9 in 10 on stand-in sets).
 - **Feeling.** New viewer: map of ten-petal flowers, by lead, compare, slates, table. No scores changed.
 - **Pools final.** A 3,835, B 6,254. Usage limit stopped maps, pool B and myths at about 04:10; restarted 05:32.
+
+### 17:30 UTC: one map, a Space tab, and two scores for each show
+- **Direction (the person's).** Everything happens in Meaning; feeling projects onto it. Proposals are put away. Light checks only.
+- **Data.** Pool A 4,745 shows after new networks (CBC, Adult Swim, PBS and others) and 908 more Netflix shows; the map holds
+  4,654. Wonder and dread are read for 3,238 of them by a model. Myths: 663 stories, 574 on the map; ask_first ones stay out.
+- **Meaning.** Titles by zoom like a map, borders (SVM or a small net), neighbours of a pinned show, compare with movement,
+  years, slate bubbles, saved groups, right-click menus. New bar: Find, Placed by, Colour, Filters, Look, Add, Analyse, Fit.
+- **Space.** A pinned show at the centre: turn twelve axes, change the layer and watch who stays, same move, between two.
+  After every map rebuild run `sh scripts/space/build.sh`, then `node scripts/space/check.mjs`.
+- **UI review.** Three passes in docs/ui-review.md. Not tried: a real phone, a screen reader.
+- **Scores.** Two for each show, critics and audience, never blended (the person's word). Critics: Rotten Tomatoes and
+  Metacritic as the show's Wikipedia page quotes them, seasons averaged first. Audience: TVmaze (CC BY-SA) in the repo;
+  IMDb allows personal use and no republishing and the repo is public, so IMDb is added only to a private build by
+  `scripts/scores/private.py dist-N`, and never committed. Order: `scripts/scores/fetch.sh`, `build.py`, `scripts/map/layers.py`.
