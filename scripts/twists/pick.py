@@ -3,13 +3,13 @@
   pick.py ask test|all    prompts: for shows with a stated parent only, or for every show we word a twist for
   pick.py keep <writer>   answers into data/twists/picks.json
   pick.py score           against the stated parents, next to the finder and the baselines -> data/twists/picks-score.json
-The shortlist is the finder's first ten, so a parent the finder has below tenth place is lost before the reader starts.
+The shortlist is the finder's first fifteen, so a parent the finder has below fifteenth place is lost before the reader starts.
 """
 import json, os, sys
 import numpy as np
 import coding, pairs, parents, pool, words
 
-LIST, PER = 10, 40; PICKS = os.path.join(pool.OUT, "picks.json")
+LIST, PER = 15, 35; PICKS = os.path.join(pool.OUT, "picks.json")
 PROMPT = """Below are {n} television shows (B), each with {k} earlier shows (1 to {k}). The texts are the opening words of a description,
 cut off after a fixed length; names were replaced by "someone", "somewhere", "a group" and "something".
 
@@ -54,7 +54,7 @@ def keep(writer):
         for r in rows:
             x = got.get(r["show"])
             if not x or not all(isinstance(x.get(q), int) and 1 <= x[q] <= len(r["list"]) for q in ("best", "second")): bad.append((n, r["show"])); continue
-            P[r["child"]] = dict(best=r["list"][x["best"] - 1], second=r["list"][x["second"] - 1], fit=x.get("fit"), list=r["list"], evidence=dict(tag="judged", by=writer, reason="Chosen from the finder's first ten, from masked opening words alone, in shuffled order."))
+            P[r["child"]] = dict(best=r["list"][x["best"] - 1], second=r["list"][x["second"] - 1], fit=x.get("fit"), list=r["list"], evidence=dict(tag="judged", by=writer, reason="Chosen from the finder's first fifteen, from masked opening words alone, in shuffled order."))
     json.dump(P, open(PICKS, "w"), indent=0); print(len(P), "picks; problems", bad[:5])
 
 
