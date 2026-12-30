@@ -12,7 +12,7 @@
   "seasons": 1,
   "episodes": 13,
   "genres": [],
-  "format": "British science fiction anthology television series made",
+  "format": "British science fiction anthology television series",
   "short_description": "1962 British TV sci-fi anthology series",
   "country": [
     "United Kingdom"
@@ -38,7 +38,25 @@
   "opening_words": 22,
   "opening_about": false,
   "opening_leaks": [],
-  "lineage": [],
+  "lineage": [
+    {
+      "kind": "spin_off_of",
+      "title": "Armchair Theatre",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Armchair_Theatre",
+      "by": null,
+      "target_type": "series",
+      "target_description": "British TV drama series (1956–1974)",
+      "title_from": null,
+      "stated": "spin-off from the Armchair Theatre",
+      "sentence": "A spin-off from the Armchair Theatre anthology series, each episode was introduced by the actor Boris Karloff.",
+      "where": [
+        "lead"
+      ],
+      "sourced": false,
+      "pool_id": "itv/armchair-theatre",
+      "target_is_show": true
+    }
+  ],
   "inspired_by_unsourced": [],
   "related": [
     {

@@ -27,9 +27,9 @@
   "animated": false,
   "non_english": false,
   "wikipedia_url": "https://en.wikipedia.org/wiki/The_Last_Detective",
-  "premise_text": "<onlyinclude>{{Series overview | color1 = #FF5F5F | link1 = The Last Detective#Series 1 (2003) | episodes1 = 4 | start1 = | end1 =",
-  "premise_from": "section: series overview",
-  "premise_words": 24,
+  "premise_text": null,
+  "premise_from": null,
+  "premise_words": 0,
   "opening_text": "The Last Detective is a British TV comedy drama series",
   "opening_parts": [
     {
@@ -140,7 +140,8 @@
       "method": "True when the infobox names languages and English is not one of them."
     },
     "premise_text": {
-      "tag": "fact"
+      "tag": "fact",
+      "reason": "The page has no premise section and no lead sentence that says what the show is about."
     },
     "opening_text": {
       "tag": "fact",

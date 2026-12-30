@@ -369,6 +369,14 @@ def main():
             z = byurl.get(x["wikipedia_url"])
             if z and not x["pool_id"]: x["pool_id"] = "_targets/" + z["id"]; z["named_by"].append(f"{r['network']}/{r['id']}")
             x["target_is_show"] = bool(x["pool_id"])
+    # a source cannot have begun after the show; a prequel or a shared world can
+    began = {f"{r['network']}/{r['id']}": r["first_release"] for r in recs}; began.update({"_targets/" + z["id"]: z["first_release"] or "" for z in stubs})
+    for r in recs:
+        for x in [x for x in r["lineage"] if x["pool_id"] and x["kind"] not in ("prequel_to", "same_universe_as", "part_of_franchise") and began.get(x["pool_id"], "")[:4] > r["first_release"][:4]]:
+            r["lineage"].remove(x); logs.append(dict(show=r["page"]["title"], kind=x["kind"], why=f"the target began later: {x['title']} ({began[x['pool_id']][:4]})", sentence=x["sentence"] or x["stated"]))
+            for z in stubs:
+                if "_targets/" + z["id"] == x["pool_id"]: z["named_by"].remove(f"{r['network']}/{r['id']}")
+    stubs = [z for z in stubs if z["named_by"]]
     keep = set()
     for r in recs:
         d = os.path.join(OUT, r["network"]); os.makedirs(d, exist_ok=True); f = os.path.join(d, r["id"] + ".json"); keep.add(f)
