@@ -1,0 +1,5864 @@
+{
+ "evidence": {
+  "rows": {
+   "tag": "said",
+   "reason": "Published comparisons; the quote for each is in parents.json under the same review id."
+  },
+  "about": {
+   "tag": "judged",
+   "reason": "Read from the sentence around the quote by a language model; no person has checked it."
+  },
+  "parent_refs": {
+   "tag": "calculated",
+   "method": "Same title, on the air before the child; doubtful cases settled by hand in truth.py."
+  },
+  "wikipedia": {
+   "tag": "fact",
+   "date": "2026-12-30",
+   "reason": "Page revision beside each show; formal or body is judged."
+  }
+ },
+ "how_to_score": "Take edges with parent_refs, child_ref and a grade other than contrast. Any of parent_refs is a hit. Report grade whole and part apart, and pairs with a shared maker or franchise apart. A contrast can still be a true parent (Girls against Sex and the City); it is left out because the critic says the child plays differently. Critics name what comes to mind, not every parent, so a finder's other answers are not wrong: count hits, not misses. Source works (the novel, the comic) were left out when the pairs were collected.",
+ "pools": "ce8c531",
+ "counts": {
+  "rows": 133,
+  "edges": 113,
+  "children": 39,
+  "series": 78,
+  "not_series": {
+   "film": 28,
+   "not one work": 2,
+   "comics": 1,
+   "book": 3,
+   "game": 1
+  },
+  "series_in_pools": 55,
+  "different_series": 57,
+  "different_series_in_pools": 38,
+  "usable_for_scoring": 51,
+  "usable_children": 29,
+  "usable_whole": 32,
+  "usable_new_makers": 42,
+  "missing_series": [
+   "Alias",
+   "Andor",
+   "Arrested Development",
+   "Better Call Saul",
+   "Breaking Bad",
+   "Cougar Town",
+   "Curb Your Enthusiasm",
+   "Dark Shadows",
+   "ER",
+   "Friday Night Lights",
+   "Grey's Anatomy",
+   "Homeland",
+   "Mad Men",
+   "Melrose Place",
+   "One Mississippi",
+   "Skins",
+   "The OA",
+   "The Prisoner",
+   "The Wire"
+  ],
+  "children_not_in_pools": [
+   "andor",
+   "better-call-saul"
+  ]
+ },
+ "edges": [
+  {
+   "child": "a-knight-of-the-seven-kingdoms",
+   "child_ref": "roster/hbo/a-knight-of-the-seven-kingdoms",
+   "in_the_24": true,
+   "parent": "Andor",
+   "medium": "series",
+   "parent_refs": [],
+   "note": null,
+   "about": [
+    "unclear"
+   ],
+   "outlets": [
+    "variety.com"
+   ],
+   "grade": "whole",
+   "same_source_franchise_or_maker": false
+  },
+  {
+   "child": "a-knight-of-the-seven-kingdoms",
+   "child_ref": "roster/hbo/a-knight-of-the-seven-kingdoms",
+   "in_the_24": true,
+   "parent": "Game of Thrones",
+   "medium": "series",
+   "parent_refs": [
+    "roster/hbo/game-of-thrones"
+   ],
+   "note": null,
+   "about": [
+    "maker",
+    "tone"
+   ],
+   "outlets": [
+    "tvguide.com"
+   ],
+   "grade": "contrast",
+   "same_source_franchise_or_maker": true
+  },
+  {
+   "child": "andor",
+   "child_ref": null,
+   "in_the_24": false,
+   "parent": "Blade Runner",
+   "medium": "film",
+   "parent_refs": [],
+   "note": null,
+   "about": [
+    "tone"
+   ],
+   "outlets": [
+    "thewrap.com"
+   ],
+   "grade": "part",
+   "same_source_franchise_or_maker": false
+  },
+  {
+   "child": "andor",
+   "child_ref": null,
+   "in_the_24": false,
+   "parent": "Star Wars series",
+   "medium": "not one work",
+   "parent_refs": [],
+   "note": null,
+   "about": [
+    "maker",
+    "tone"
+   ],
+   "outlets": [
+    "denofgeek.com",
+    "variety.com"
+   ],
+   "grade": "contrast",
+   "same_source_franchise_or_maker": true
+  },
+  {
+   "child": "andor",
+   "child_ref": null,
+   "in_the_24": false,
+   "parent": "The Mandalorian",
+   "medium": "series",
+   "parent_refs": [
+    "pool/disney-plus/the-mandalorian"
+   ],
+   "note": null,
+   "about": [
+    "maker",
+    "story"
+   ],
+   "outlets": [
+    "tvguide.com"
+   ],
+   "grade": "contrast",
+   "same_source_franchise_or_maker": true
+  },
+  {
+   "child": "andor",
+   "child_ref": null,
+   "in_the_24": false,
+   "parent": "The Wire",
+   "medium": "series",
+   "parent_refs": [],
+   "note": null,
+   "about": [
+    "story"
+   ],
+   "outlets": [
+    "slantmagazine.com"
+   ],
+   "grade": "whole",
+   "same_source_franchise_or_maker": false
+  },
+  {
+   "child": "baskets",
+   "child_ref": "pool/fx/baskets",
+   "in_the_24": false,
+   "parent": "Girls",
+   "medium": "series",
+   "parent_refs": [
+    "roster/hbo/girls"
+   ],
+   "note": null,
+   "about": [
+    "tone"
+   ],
+   "outlets": [
+    "variety.com"
+   ],
+   "grade": "whole",
+   "same_source_franchise_or_maker": false
+  },
+  {
+   "child": "baskets",
+   "child_ref": "pool/fx/baskets",
+   "in_the_24": false,
+   "parent": "Louie",
+   "medium": "series",
+   "parent_refs": [
+    "pool/fx/louie"
+   ],
+   "note": null,
+   "about": [
+    "tone"
+   ],
+   "outlets": [
+    "variety.com"
+   ],
+   "grade": "whole",
+   "same_source_franchise_or_maker": false
+  },
+  {
+   "child": "baskets",
+   "child_ref": "pool/fx/baskets",
+   "in_the_24": false,
+   "parent": "Togetherness",
+   "medium": "series",
+   "parent_refs": [
+    "roster/hbo/togetherness"
+   ],
+   "note": null,
+   "about": [
+    "tone"
+   ],
+   "outlets": [
+    "variety.com"
+   ],
+   "grade": "whole",
+   "same_source_franchise_or_maker": false
+  },
+  {
+   "child": "better-call-saul",
+   "child_ref": null,
+   "in_the_24": false,
+   "parent": "Breaking Bad",
+   "medium": "series",
+   "parent_refs": [],
+   "note": null,
+   "about": [
+    "maker",
+    "story",
+    "tone"
+   ],
+   "outlets": [
+    "denofgeek.com",
+    "slantmagazine.com",
+    "thewrap.com"
+   ],
+   "grade": "whole",
+   "same_source_franchise_or_maker": true
+  },
+  {
+   "child": "better-call-saul",
+   "child_ref": null,
+   "in_the_24": false,
+   "parent": "Mad Men",
+   "medium": "series",
+   "parent_refs": [],
+   "note": null,
+   "about": [
+    "story"
+   ],
+   "outlets": [
+    "slantmagazine.com"
+   ],
+   "grade": "whole",
+   "same_source_franchise_or_maker": false
+  },
+  {
+   "child": "constellation",
+   "child_ref": "roster/apple/constellation",
+   "in_the_24": true,
+   "parent": "Black Mirror",
+   "medium": "series",
+   "parent_refs": [
+    "pool/channel-4/black-mirror"
+   ],
+   "note": null,
+   "about": [
+    "story"
+   ],
+   "outlets": [
+    "avclub.com"
+   ],
+   "grade": "part",
+   "same_source_franchise_or_maker": false
+  },
+  {
+   "child": "constellation",
+   "child_ref": "roster/apple/constellation",
+   "in_the_24": true,
+   "parent": "Gravity",
+   "medium": "film",
+   "parent_refs": [],
+   "note": null,
+   "about": [
+    "story"
+   ],
+   "outlets": [
+    "variety.com"
+   ],
+   "grade": "part",
+   "same_source_franchise_or_maker": false
+  },
+  {
+   "child": "constellation",
+   "child_ref": "roster/apple/constellation",
+   "in_the_24": true,
+   "parent": "Inception",
+   "medium": "film",
+   "parent_refs": [],
+   "note": null,
+   "about": [
+    "story"
+   ],
+   "outlets": [
+    "avclub.com"
+   ],
+   "grade": "part",
+   "same_source_franchise_or_maker": false
+  },
+  {
+   "child": "constellation",
+   "child_ref": "roster/apple/constellation",
+   "in_the_24": true,
+   "parent": "Interstellar",
+   "medium": "film",
+   "parent_refs": [],
+   "note": null,
+   "about": [
+    "story"
+   ],
+   "outlets": [
+    "avclub.com"
+   ],
+   "grade": "part",
+   "same_source_franchise_or_maker": false
+  },
+  {
+   "child": "constellation",
+   "child_ref": "roster/apple/constellation",
+   "in_the_24": true,
+   "parent": "The OA",
+   "medium": "series",
+   "parent_refs": [],
+   "note": null,
+   "about": [
+    "story"
+   ],
+   "outlets": [
+    "avclub.com"
+   ],
+   "grade": "part",
+   "same_source_franchise_or_maker": false
+  },
+  {
+   "child": "creature-commandos",
+   "child_ref": "roster/hbo/creature-commandos",
+   "in_the_24": false,
+   "parent": "Invincible",
+   "medium": "series",
+   "parent_refs": [
+    "pool/amazon/invincible"
+   ],
+   "note": null,
+   "about": [
+    "tone"
+   ],
+   "outlets": [
+    "avclub.com"
+   ],
+   "grade": "part",
+   "same_source_franchise_or_maker": false
+  },
+  {
+   "child": "creature-commandos",
+   "child_ref": "roster/hbo/creature-commandos",
+   "in_the_24": false,
+   "parent": "The Suicide Squad",
+   "medium": "film",
+   "parent_refs": [],
+   "note": null,
+   "about": [
+    "maker",
+    "story"
+   ],
+   "outlets": [
+    "thewrap.com",
+    "variety.com"
+   ],
+   "grade": "whole",
+   "same_source_franchise_or_maker": true
+  },
+  {
+   "child": "daredevil",
+   "child_ref": "pool/netflix/daredevil",
+   "in_the_24": false,
+   "parent": "Batman",
+   "medium": "comics",
+   "parent_refs": [],
+   "note": null,
+   "about": [
+    "story",
+    "tone"
+   ],
+   "outlets": [
+    "variety.com"
+   ],
+   "grade": "part",
+   "same_source_franchise_or_maker": false
+  },
+  {
+   "child": "daredevil",
+   "child_ref": "pool/netflix/daredevil",
+   "in_the_24": false,
+   "parent": "Law & Order",
+   "medium": "series",
+   "parent_refs": [
+    "pool/_targets/law-and-order"
+   ],
+   "note": null,
+   "about": [
+    "tone"
+   ],
+   "outlets": [
+    "indiewire.com"
+   ],
+   "grade": "whole",
+   "same_source_franchise_or_maker": false
+  },
+  {
+   "child": "daredevil",
+   "child_ref": "pool/netflix/daredevil",
+   "in_the_24": false,
+   "parent": "True Detective",
+   "medium": "series",
+   "parent_refs": [
+    "roster/hbo/true-detective"
+   ],
+   "note": null,
+   "about": [
+    "tone"
+   ],
+   "outlets": [
+    "denofgeek.com"
+   ],
+   "grade": "part",
+   "same_source_franchise_or_maker": false
+  },
+  {
+   "child": "for-all-mankind",
+   "child_ref": "roster/apple/for-all-mankind",
+   "in_the_24": true,
+   "parent": "Mad Men",
+   "medium": "series",
+   "parent_refs": [],
+   "note": null,
+   "about": [
+    "tone"
+   ],
+   "outlets": [
+    "pastemagazine.com"
+   ],
+   "grade": "whole",
+   "same_source_franchise_or_maker": false
+  },
+  {
+   "child": "for-all-mankind",
+   "child_ref": "roster/apple/for-all-mankind",
+   "in_the_24": true,
+   "parent": "The Martian",
+   "medium": "film",
+   "parent_refs": [],
+   "note": null,
+   "about": [
+    "story"
+   ],
+   "outlets": [
+    "pastemagazine.com"
+   ],
+   "grade": "whole",
+   "same_source_franchise_or_maker": false
+  },
+  {
+   "child": "game-of-thrones",
+   "child_ref": "roster/hbo/game-of-thrones",
+   "in_the_24": false,
+   "parent": "The Lord of the Rings",
+   "medium": "film",
+   "parent_refs": [],
+   "note": null,
+   "about": [
+    "story"
+   ],
+   "outlets": [
+    "pastemagazine.com",
+    "slantmagazine.com"
+   ],
+   "grade": "whole",
+   "same_source_franchise_or_maker": false
+  },
+  {
+   "child": "game-of-thrones",
+   "child_ref": "roster/hbo/game-of-thrones",
+   "in_the_24": false,
+   "parent": "The Tudors",
+   "medium": "series",
+   "parent_refs": [
+    "pool/showtime/the-tudors"
+   ],
+   "note": null,
+   "about": [
+    "unclear"
+   ],
+   "outlets": [
+    "pastemagazine.com"
+   ],
+   "grade": "whole",
+   "same_source_franchise_or_maker": false
+  },
+  {
+   "child": "girls",
+   "child_ref": "roster/hbo/girls",
+   "in_the_24": false,
+   "parent": "Sex and the City",
+   "medium": "series",
+   "parent_refs": [
+    "pool/hbo/sex-and-the-city"
+   ],
+   "note": null,
+   "about": [
+    "story",
+    "tone"
+   ],
+   "outlets": [
+    "indiewire.com",
+    "slantmagazine.com"
+   ],
+   "grade": "contrast",
+   "same_source_franchise_or_maker": false
+  },
+  {
+   "child": "house-of-the-dragon",
+   "child_ref": "roster/hbo/house-of-the-dragon",
+   "in_the_24": true,
+   "parent": "Dark Shadows",
+   "medium": "series",
+   "parent_refs": [],
+   "note": null,
+   "about": [
+    "tone"
+   ],
+   "outlets": [
+    "thewrap.com"
+   ],
+   "grade": "whole",
+   "same_source_franchise_or_maker": false
+  },
+  {
+   "child": "industry",
+   "child_ref": "roster/hbo/industry",
+   "in_the_24": true,
+   "parent": "Girls",
+   "medium": "series",
+   "parent_refs": [
+    "roster/hbo/girls"
+   ],
+   "note": null,
+   "about": [
+    "maker",
+    "tone"
+   ],
+   "outlets": [
+    "denofgeek.com"
+   ],
+   "grade": "part",
+   "same_source_franchise_or_maker": false
+  },
+  {
+   "child": "industry",
+   "child_ref": "roster/hbo/industry",
+   "in_the_24": true,
+   "parent": "Grey's Anatomy",
+   "medium": "series",
+   "parent_refs": [],
+   "note": null,
+   "about": [
+    "story"
+   ],
+   "outlets": [
+    "variety.com"
+   ],
+   "grade": "whole",
+   "same_source_franchise_or_maker": false
+  },
+  {
+   "child": "industry",
+   "child_ref": "roster/hbo/industry",
+   "in_the_24": true,
+   "parent": "Margin Call",
+   "medium": "film",
+   "parent_refs": [],
+   "note": null,
+   "about": [
+    "story",
+    "tone"
+   ],
+   "outlets": [
+    "indiewire.com"
+   ],
+   "grade": "whole",
+   "same_source_franchise_or_maker": false
+  },
+  {
+   "child": "industry",
+   "child_ref": "roster/hbo/industry",
+   "in_the_24": true,
+   "parent": "Melrose Place",
+   "medium": "series",
+   "parent_refs": [],
+   "note": null,
+   "about": [
+    "story",
+    "tone"
+   ],
+   "outlets": [
+    "variety.com"
+   ],
+   "grade": "whole",
+   "same_source_franchise_or_maker": false
+  },
+  {
+   "child": "industry",
+   "child_ref": "roster/hbo/industry",
+   "in_the_24": true,
+   "parent": "Skins",
+   "medium": "series",
+   "parent_refs": [],
+   "note": null,
+   "about": [
+    "story"
+   ],
+   "outlets": [
+    "denofgeek.com"
+   ],
+   "grade": "whole",
+   "same_source_franchise_or_maker": false
+  },
+  {
+   "child": "industry",
+   "child_ref": "roster/hbo/industry",
+   "in_the_24": true,
+   "parent": "Succession",
+   "medium": "series",
+   "parent_refs": [
+    "roster/hbo/succession"
+   ],
+   "note": null,
+   "about": [
+    "story"
+   ],
+   "outlets": [
+    "variety.com"
+   ],
+   "grade": "whole",
+   "same_source_franchise_or_maker": false
+  },
+  {
+   "child": "industry",
+   "child_ref": "roster/hbo/industry",
+   "in_the_24": true,
+   "parent": "The Wolf of Wall Street",
+   "medium": "film",
+   "parent_refs": [],
+   "note": null,
+   "about": [
+    "story",
+    "tone"
+   ],
+   "outlets": [
+    "variety.com"
+   ],
+   "grade": "whole",
+   "same_source_franchise_or_maker": false
+  },
+  {
+   "child": "industry",
+   "child_ref": "roster/hbo/industry",
+   "in_the_24": true,
+   "parent": "This Life",
+   "medium": "series",
+   "parent_refs": [
+    "pool/bbc/this-life-1996"
+   ],
+   "note": null,
+   "about": [
+    "story"
+   ],
+   "outlets": [
+    "denofgeek.com"
+   ],
+   "grade": "whole",
+   "same_source_franchise_or_maker": false
+  },
+  {
+   "child": "lanterns",
+   "child_ref": "roster/hbo/lanterns",
+   "in_the_24": false,
+   "parent": "Fargo",
+   "medium": "series",
+   "parent_refs": [
+    "pool/fx/fargo"
+   ],
+   "note": "The critic may mean the 1996 film.",
+   "about": [
+    "story"
+   ],
+   "outlets": [
+    "thewrap.com"
+   ],
+   "grade": "whole",
+   "same_source_franchise_or_maker": false
+  },
+  {
+   "child": "lanterns",
+   "child_ref": "roster/hbo/lanterns",
+   "in_the_24": false,
+   "parent": "Friday Night Lights",
+   "medium": "series",
+   "parent_refs": [],
+   "note": null,
+   "about": [
+    "maker",
+    "story"
+   ],
+   "outlets": [
+    "avclub.com",
+    "thewrap.com"
+   ],
+   "grade": "whole",
+   "same_source_franchise_or_maker": false
+  },
+  {
+   "child": "lanterns",
+   "child_ref": "roster/hbo/lanterns",
+   "in_the_24": false,
+   "parent": "True Detective",
+   "medium": "series",
+   "parent_refs": [
+    "roster/hbo/true-detective"
+   ],
+   "note": null,
+   "about": [
+    "maker",
+    "story"
+   ],
+   "outlets": [
+    "denofgeek.com"
+   ],
+   "grade": "whole",
+   "same_source_franchise_or_maker": true
+  },
+  {
+   "child": "lanterns",
+   "child_ref": "roster/hbo/lanterns",
+   "in_the_24": false,
+   "parent": "Watchmen",
+   "medium": "series",
+   "parent_refs": [
+    "roster/hbo/watchmen"
+   ],
+   "note": null,
+   "about": [
+    "maker",
+    "tone"
+   ],
+   "outlets": [
+    "variety.com"
+   ],
+   "grade": "whole",
+   "same_source_franchise_or_maker": true
+  },
+  {
+   "child": "pachinko",
+   "child_ref": "roster/apple/pachinko",
+   "in_the_24": true,
+   "parent": "The Godfather Part II",
+   "medium": "film",
+   "parent_refs": [],
+   "note": null,
+   "about": [
+    "story"
+   ],
+   "outlets": [
+    "tvguide.com"
+   ],
+   "grade": "part",
+   "same_source_franchise_or_maker": false
+  },
+  {
+   "child": "peacemaker",
+   "child_ref": "roster/hbo/peacemaker",
+   "in_the_24": false,
+   "parent": "The Office",
+   "medium": "series",
+   "parent_refs": [
+    "pool/_targets/the-office"
+   ],
+   "note": null,
+   "about": [
+    "story"
+   ],
+   "outlets": [
+    "pastemagazine.com"
+   ],
+   "grade": "part",
+   "same_source_franchise_or_maker": false
+  },
+  {
+   "child": "peacemaker",
+   "child_ref": "roster/hbo/peacemaker",
+   "in_the_24": false,
+   "parent": "The Suicide Squad",
+   "medium": "film",
+   "parent_refs": [],
+   "note": null,
+   "about": [
+    "maker",
+    "story"
+   ],
+   "outlets": [
+    "indiewire.com"
+   ],
+   "grade": "whole",
+   "same_source_franchise_or_maker": true
+  },
+  {
+   "child": "perry-mason",
+   "child_ref": "roster/hbo/perry-mason",
+   "in_the_24": true,
+   "parent": "Law & Order",
+   "medium": "series",
+   "parent_refs": [
+    "pool/_targets/law-and-order"
+   ],
+   "note": null,
+   "about": [
+    "story"
+   ],
+   "outlets": [
+    "denofgeek.com"
+   ],
+   "grade": "part",
+   "same_source_franchise_or_maker": false
+  },
+  {
+   "child": "perry-mason",
+   "child_ref": "roster/hbo/perry-mason",
+   "in_the_24": true,
+   "parent": "Penny Dreadful: City of Angels",
+   "medium": "series",
+   "parent_refs": [
+    "pool/showtime/penny-dreadful-city-of-angels"
+   ],
+   "note": null,
+   "about": [
+    "story"
+   ],
+   "outlets": [
+    "variety.com"
+   ],
+   "grade": "part",
+   "same_source_franchise_or_maker": false
+  },
+  {
+   "child": "pluribus",
+   "child_ref": "roster/apple/pluribus",
+   "in_the_24": true,
+   "parent": "Better Call Saul",
+   "medium": "series",
+   "parent_refs": [],
+   "note": null,
+   "about": [
+    "maker",
+    "unclear"
+   ],
+   "outlets": [
+    "indiewire.com"
+   ],
+   "grade": "whole",
+   "same_source_franchise_or_maker": true
+  },
+  {
+   "child": "pluribus",
+   "child_ref": "roster/apple/pluribus",
+   "in_the_24": true,
+   "parent": "Brave New World",
+   "medium": "book",
+   "parent_refs": [],
+   "note": null,
+   "about": [
+    "story"
+   ],
+   "outlets": [
+    "tvguide.com"
+   ],
+   "grade": "part",
+   "same_source_franchise_or_maker": false
+  },
+  {
+   "child": "pluribus",
+   "child_ref": "roster/apple/pluribus",
+   "in_the_24": true,
+   "parent": "Breaking Bad",
+   "medium": "series",
+   "parent_refs": [],
+   "note": null,
+   "about": [
+    "maker",
+    "unclear"
+   ],
+   "outlets": [
+    "indiewire.com"
+   ],
+   "grade": "whole",
+   "same_source_franchise_or_maker": true
+  },
+  {
+   "child": "pluribus",
+   "child_ref": "roster/apple/pluribus",
+   "in_the_24": true,
+   "parent": "Invasion of the Body Snatchers",
+   "medium": "film",
+   "parent_refs": [],
+   "note": null,
+   "about": [
+    "story"
+   ],
+   "outlets": [
+    "slantmagazine.com",
+    "tvguide.com"
+   ],
+   "grade": "part",
+   "same_source_franchise_or_maker": false
+  },
+  {
+   "child": "pluribus",
+   "child_ref": "roster/apple/pluribus",
+   "in_the_24": true,
+   "parent": "Severance",
+   "medium": "series",
+   "parent_refs": [
+    "roster/apple/severance"
+   ],
+   "note": null,
+   "about": [
+    "story"
+   ],
+   "outlets": [
+    "pastemagazine.com"
+   ],
+   "grade": "whole",
+   "same_source_franchise_or_maker": false
+  },
+  {
+   "child": "pluribus",
+   "child_ref": "roster/apple/pluribus",
+   "in_the_24": true,
+   "parent": "The Andromeda Strain",
+   "medium": "film",
+   "parent_refs": [],
+   "note": null,
+   "about": [
+    "story"
+   ],
+   "outlets": [
+    "slantmagazine.com"
+   ],
+   "grade": "part",
+   "same_source_franchise_or_maker": false
+  },
+  {
+   "child": "pluribus",
+   "child_ref": "roster/apple/pluribus",
+   "in_the_24": true,
+   "parent": "The Good Place",
+   "medium": "series",
+   "parent_refs": [
+    "pool/nbc/the-good-place"
+   ],
+   "note": null,
+   "about": [
+    "story"
+   ],
+   "outlets": [
+    "tvguide.com"
+   ],
+   "grade": "whole",
+   "same_source_franchise_or_maker": false
+  },
+  {
+   "child": "pluribus",
+   "child_ref": "roster/apple/pluribus",
+   "in_the_24": true,
+   "parent": "The X-Files",
+   "medium": "series",
+   "parent_refs": [
+    "pool/fox/the-x-files"
+   ],
+   "note": null,
+   "about": [
+    "maker",
+    "story"
+   ],
+   "outlets": [
+    "tvguide.com"
+   ],
+   "grade": "part",
+   "same_source_franchise_or_maker": true
+  },
+  {
+   "child": "severance",
+   "child_ref": "roster/apple/severance",
+   "in_the_24": true,
+   "parent": "Being John Malkovich",
+   "medium": "film",
+   "parent_refs": [],
+   "note": null,
+   "about": [
+    "tone"
+   ],
+   "outlets": [
+    "avclub.com"
+   ],
+   "grade": "part",
+   "same_source_franchise_or_maker": false
+  },
+  {
+   "child": "severance",
+   "child_ref": "roster/apple/severance",
+   "in_the_24": true,
+   "parent": "Office Space",
+   "medium": "film",
+   "parent_refs": [],
+   "note": null,
+   "about": [
+    "story"
+   ],
+   "outlets": [
+    "thewrap.com"
+   ],
+   "grade": "contrast",
+   "same_source_franchise_or_maker": false
+  },
+  {
+   "child": "severance",
+   "child_ref": "roster/apple/severance",
+   "in_the_24": true,
+   "parent": "The Office",
+   "medium": "series",
+   "parent_refs": [
+    "pool/_targets/the-office",
+    "pool/bbc/the-office"
+   ],
+   "note": "The critic does not say which version. The American one is listed first because the review is American.",
+   "about": [
+    "story"
+   ],
+   "outlets": [
+    "avclub.com",
+    "thewrap.com"
+   ],
+   "grade": "whole",
+   "same_source_franchise_or_maker": false
+  },
+  {
+   "child": "severance",
+   "child_ref": "roster/apple/severance",
+   "in_the_24": true,
+   "parent": "The Prisoner",
+   "medium": "series",
+   "parent_refs": [],
+   "note": "The critic means the 1967 series; the pools hold only the 2009 remake and a 2026 namesake.",
+   "about": [
+    "story"
+   ],
+   "outlets": [
+    "avclub.com"
+   ],
+   "grade": "part",
+   "same_source_franchise_or_maker": false
+  },
+  {
+   "child": "severance",
+   "child_ref": "roster/apple/severance",
+   "in_the_24": true,
+   "parent": "The X-Files",
+   "medium": "series",
+   "parent_refs": [
+    "pool/fox/the-x-files"
+   ],
+   "note": null,
+   "about": [
+    "tone"
+   ],
+   "outlets": [
+    "avclub.com"
+   ],
+   "grade": "part",
+   "same_source_franchise_or_maker": false
+  },
+  {
+   "child": "shrinking",
+   "child_ref": "roster/apple/shrinking",
+   "in_the_24": true,
+   "parent": "Cougar Town",
+   "medium": "series",
+   "parent_refs": [],
+   "note": null,
+   "about": [
+    "maker",
+    "tone"
+   ],
+   "outlets": [
+    "tvguide.com"
+   ],
+   "grade": "whole",
+   "same_source_franchise_or_maker": true
+  },
+  {
+   "child": "shrinking",
+   "child_ref": "roster/apple/shrinking",
+   "in_the_24": true,
+   "parent": "Ted Lasso",
+   "medium": "series",
+   "parent_refs": [
+    "roster/apple/ted-lasso"
+   ],
+   "note": null,
+   "about": [
+    "maker",
+    "tone"
+   ],
+   "outlets": [
+    "indiewire.com",
+    "tvguide.com"
+   ],
+   "grade": "whole",
+   "same_source_franchise_or_maker": true
+  },
+  {
+   "child": "silo",
+   "child_ref": "roster/apple/silo",
+   "in_the_24": true,
+   "parent": "Fallout (games)",
+   "medium": "game",
+   "parent_refs": [],
+   "note": null,
+   "about": [
+    "story"
+   ],
+   "outlets": [
+    "slantmagazine.com"
+   ],
+   "grade": "part",
+   "same_source_franchise_or_maker": false
+  },
+  {
+   "child": "silo",
+   "child_ref": "roster/apple/silo",
+   "in_the_24": true,
+   "parent": "Justified",
+   "medium": "series",
+   "parent_refs": [
+    "pool/fx/justified"
+   ],
+   "note": null,
+   "about": [
+    "maker",
+    "story"
+   ],
+   "outlets": [
+    "slantmagazine.com"
+   ],
+   "grade": "part",
+   "same_source_franchise_or_maker": true
+  },
+  {
+   "child": "silo",
+   "child_ref": "roster/apple/silo",
+   "in_the_24": true,
+   "parent": "Lost",
+   "medium": "series",
+   "parent_refs": [
+    "pool/abc/lost"
+   ],
+   "note": null,
+   "about": [
+    "story"
+   ],
+   "outlets": [
+    "chicago.suntimes.com"
+   ],
+   "grade": "part",
+   "same_source_franchise_or_maker": false
+  },
+  {
+   "child": "slow-horses",
+   "child_ref": "roster/apple/slow-horses",
+   "in_the_24": true,
+   "parent": "24",
+   "medium": "series",
+   "parent_refs": [
+    "pool/fox/24"
+   ],
+   "note": null,
+   "about": [
+    "tone"
+   ],
+   "outlets": [
+    "slantmagazine.com"
+   ],
+   "grade": "part",
+   "same_source_franchise_or_maker": false
+  },
+  {
+   "child": "slow-horses",
+   "child_ref": "roster/apple/slow-horses",
+   "in_the_24": true,
+   "parent": "George Smiley stories",
+   "medium": "book",
+   "parent_refs": [],
+   "note": null,
+   "about": [
+    "story"
+   ],
+   "outlets": [
+    "indiewire.com",
+    "slantmagazine.com"
+   ],
+   "grade": "part",
+   "same_source_franchise_or_maker": false
+  },
+  {
+   "child": "slow-horses",
+   "child_ref": "roster/apple/slow-horses",
+   "in_the_24": true,
+   "parent": "The Americans",
+   "medium": "series",
+   "parent_refs": [
+    "pool/fx/the-americans"
+   ],
+   "note": null,
+   "about": [
+    "maker",
+    "story",
+    "tone"
+   ],
+   "outlets": [
+    "slantmagazine.com"
+   ],
+   "grade": "whole",
+   "same_source_franchise_or_maker": false
+  },
+  {
+   "child": "somebody-somewhere",
+   "child_ref": "roster/hbo/somebody-somewhere",
+   "in_the_24": true,
+   "parent": "Baskets",
+   "medium": "series",
+   "parent_refs": [
+    "pool/fx/baskets"
+   ],
+   "note": null,
+   "about": [
+    "story",
+    "tone"
+   ],
+   "outlets": [
+    "variety.com"
+   ],
+   "grade": "whole",
+   "same_source_franchise_or_maker": false
+  },
+  {
+   "child": "somebody-somewhere",
+   "child_ref": "roster/hbo/somebody-somewhere",
+   "in_the_24": true,
+   "parent": "One Mississippi",
+   "medium": "series",
+   "parent_refs": [],
+   "note": null,
+   "about": [
+    "story",
+    "tone"
+   ],
+   "outlets": [
+    "variety.com"
+   ],
+   "grade": "whole",
+   "same_source_franchise_or_maker": false
+  },
+  {
+   "child": "star-city",
+   "child_ref": "roster/apple/star-city",
+   "in_the_24": true,
+   "parent": "Chernobyl",
+   "medium": "series",
+   "parent_refs": [
+    "roster/hbo/chernobyl"
+   ],
+   "note": null,
+   "about": [
+    "story"
+   ],
+   "outlets": [
+    "thewrap.com"
+   ],
+   "grade": "whole",
+   "same_source_franchise_or_maker": false
+  },
+  {
+   "child": "star-city",
+   "child_ref": "roster/apple/star-city",
+   "in_the_24": true,
+   "parent": "The Conversation",
+   "medium": "film",
+   "parent_refs": [],
+   "note": null,
+   "about": [
+    "story",
+    "tone"
+   ],
+   "outlets": [
+    "thewrap.com"
+   ],
+   "grade": "part",
+   "same_source_franchise_or_maker": false
+  },
+  {
+   "child": "succession",
+   "child_ref": "roster/hbo/succession",
+   "in_the_24": true,
+   "parent": "Arrested Development",
+   "medium": "series",
+   "parent_refs": [],
+   "note": null,
+   "about": [
+    "story"
+   ],
+   "outlets": [
+    "denofgeek.com"
+   ],
+   "grade": "whole",
+   "same_source_franchise_or_maker": false
+  },
+  {
+   "child": "succession",
+   "child_ref": "roster/hbo/succession",
+   "in_the_24": true,
+   "parent": "The Bourne films",
+   "medium": "film",
+   "parent_refs": [],
+   "note": null,
+   "about": [
+    "tone"
+   ],
+   "outlets": [
+    "tvguide.com"
+   ],
+   "grade": "whole",
+   "same_source_franchise_or_maker": false
+  },
+  {
+   "child": "succession",
+   "child_ref": "roster/hbo/succession",
+   "in_the_24": true,
+   "parent": "The Thick of It",
+   "medium": "series",
+   "parent_refs": [
+    "pool/bbc/the-thick-of-it"
+   ],
+   "note": null,
+   "about": [
+    "maker",
+    "tone"
+   ],
+   "outlets": [
+    "tvguide.com"
+   ],
+   "grade": "whole",
+   "same_source_franchise_or_maker": true
+  },
+  {
+   "child": "succession",
+   "child_ref": "roster/hbo/succession",
+   "in_the_24": true,
+   "parent": "Veep",
+   "medium": "series",
+   "parent_refs": [
+    "roster/hbo/veep"
+   ],
+   "note": null,
+   "about": [
+    "maker",
+    "tone"
+   ],
+   "outlets": [
+    "tvguide.com"
+   ],
+   "grade": "whole",
+   "same_source_franchise_or_maker": true
+  },
+  {
+   "child": "sunny",
+   "child_ref": "roster/apple/sunny",
+   "in_the_24": true,
+   "parent": "A.I.",
+   "medium": "film",
+   "parent_refs": [],
+   "note": null,
+   "about": [
+    "story"
+   ],
+   "outlets": [
+    "thewrap.com"
+   ],
+   "grade": "part",
+   "same_source_franchise_or_maker": false
+  },
+  {
+   "child": "sunny",
+   "child_ref": "roster/apple/sunny",
+   "in_the_24": true,
+   "parent": "Black Mirror",
+   "medium": "series",
+   "parent_refs": [
+    "pool/channel-4/black-mirror"
+   ],
+   "note": null,
+   "about": [
+    "story"
+   ],
+   "outlets": [
+    "avclub.com"
+   ],
+   "grade": "whole",
+   "same_source_franchise_or_maker": false
+  },
+  {
+   "child": "sunny",
+   "child_ref": "roster/apple/sunny",
+   "in_the_24": true,
+   "parent": "Her",
+   "medium": "film",
+   "parent_refs": [],
+   "note": null,
+   "about": [
+    "tone"
+   ],
+   "outlets": [
+    "thewrap.com",
+    "variety.com"
+   ],
+   "grade": "part",
+   "same_source_franchise_or_maker": false
+  },
+  {
+   "child": "sunny",
+   "child_ref": "roster/apple/sunny",
+   "in_the_24": true,
+   "parent": "The Flight Attendant",
+   "medium": "series",
+   "parent_refs": [
+    "roster/hbo/the-flight-attendant"
+   ],
+   "note": null,
+   "about": [
+    "story",
+    "tone"
+   ],
+   "outlets": [
+    "tvguide.com"
+   ],
+   "grade": "whole",
+   "same_source_franchise_or_maker": false
+  },
+  {
+   "child": "ted-lasso",
+   "child_ref": "roster/apple/ted-lasso",
+   "in_the_24": true,
+   "parent": "Major League",
+   "medium": "film",
+   "parent_refs": [],
+   "note": null,
+   "about": [
+    "story"
+   ],
+   "outlets": [
+    "denofgeek.com",
+    "indiewire.com",
+    "pastemagazine.com"
+   ],
+   "grade": "whole",
+   "same_source_franchise_or_maker": false
+  },
+  {
+   "child": "the-americans",
+   "child_ref": "pool/fx/the-americans",
+   "in_the_24": false,
+   "parent": "Alias",
+   "medium": "series",
+   "parent_refs": [],
+   "note": null,
+   "about": [
+    "tone"
+   ],
+   "outlets": [
+    "indiewire.com"
+   ],
+   "grade": "contrast",
+   "same_source_franchise_or_maker": false
+  },
+  {
+   "child": "the-americans",
+   "child_ref": "pool/fx/the-americans",
+   "in_the_24": false,
+   "parent": "Homeland",
+   "medium": "series",
+   "parent_refs": [],
+   "note": null,
+   "about": [
+    "story",
+    "tone"
+   ],
+   "outlets": [
+    "slantmagazine.com"
+   ],
+   "grade": "whole",
+   "same_source_franchise_or_maker": false
+  },
+  {
+   "child": "the-americans",
+   "child_ref": "pool/fx/the-americans",
+   "in_the_24": false,
+   "parent": "No Way Out",
+   "medium": "film",
+   "parent_refs": [],
+   "note": null,
+   "about": [
+    "story"
+   ],
+   "outlets": [
+    "variety.com"
+   ],
+   "grade": "part",
+   "same_source_franchise_or_maker": false
+  },
+  {
+   "child": "the-americans",
+   "child_ref": "pool/fx/the-americans",
+   "in_the_24": false,
+   "parent": "The Riches",
+   "medium": "series",
+   "parent_refs": [
+    "pool/fx/the-riches"
+   ],
+   "note": null,
+   "about": [
+    "story"
+   ],
+   "outlets": [
+    "variety.com"
+   ],
+   "grade": "part",
+   "same_source_franchise_or_maker": false
+  },
+  {
+   "child": "the-flight-attendant",
+   "child_ref": "roster/hbo/the-flight-attendant",
+   "in_the_24": false,
+   "parent": "USA Network's light dramas",
+   "medium": "not one work",
+   "parent_refs": [],
+   "note": null,
+   "about": [
+    "tone"
+   ],
+   "outlets": [
+    "avclub.com"
+   ],
+   "grade": "whole",
+   "same_source_franchise_or_maker": false
+  },
+  {
+   "child": "the-good-place",
+   "child_ref": "pool/nbc/the-good-place",
+   "in_the_24": false,
+   "parent": "Lost",
+   "medium": "series",
+   "parent_refs": [
+    "pool/abc/lost"
+   ],
+   "note": null,
+   "about": [
+    "story"
+   ],
+   "outlets": [
+    "avclub.com",
+    "thewrap.com"
+   ],
+   "grade": "whole",
+   "same_source_franchise_or_maker": false
+  },
+  {
+   "child": "the-good-place",
+   "child_ref": "pool/nbc/the-good-place",
+   "in_the_24": false,
+   "parent": "Parks and Recreation",
+   "medium": "series",
+   "parent_refs": [
+    "pool/nbc/parks-and-recreation"
+   ],
+   "note": null,
+   "about": [
+    "maker",
+    "tone"
+   ],
+   "outlets": [
+    "variety.com"
+   ],
+   "grade": "contrast",
+   "same_source_franchise_or_maker": true
+  },
+  {
+   "child": "the-idol",
+   "child_ref": "roster/hbo/the-idol",
+   "in_the_24": true,
+   "parent": "Blonde",
+   "medium": "film",
+   "parent_refs": [],
+   "note": null,
+   "about": [
+    "story",
+    "tone"
+   ],
+   "outlets": [
+    "variety.com"
+   ],
+   "grade": "whole",
+   "same_source_franchise_or_maker": false
+  },
+  {
+   "child": "the-idol",
+   "child_ref": "roster/hbo/the-idol",
+   "in_the_24": true,
+   "parent": "In the Loop",
+   "medium": "film",
+   "parent_refs": [],
+   "note": null,
+   "about": [
+    "story"
+   ],
+   "outlets": [
+    "variety.com"
+   ],
+   "grade": "part",
+   "same_source_franchise_or_maker": false
+  },
+  {
+   "child": "the-idol",
+   "child_ref": "roster/hbo/the-idol",
+   "in_the_24": true,
+   "parent": "Veep",
+   "medium": "series",
+   "parent_refs": [
+    "roster/hbo/veep"
+   ],
+   "note": null,
+   "about": [
+    "story"
+   ],
+   "outlets": [
+    "variety.com"
+   ],
+   "grade": "part",
+   "same_source_franchise_or_maker": false
+  },
+  {
+   "child": "the-last-of-us",
+   "child_ref": "roster/hbo/the-last-of-us",
+   "in_the_24": true,
+   "parent": "Black Mirror",
+   "medium": "series",
+   "parent_refs": [
+    "pool/channel-4/black-mirror"
+   ],
+   "note": null,
+   "about": [
+    "unclear"
+   ],
+   "outlets": [
+    "variety.com"
+   ],
+   "grade": "part",
+   "same_source_franchise_or_maker": false
+  },
+  {
+   "child": "the-last-of-us",
+   "child_ref": "roster/hbo/the-last-of-us",
+   "in_the_24": true,
+   "parent": "The Leftovers",
+   "medium": "series",
+   "parent_refs": [
+    "roster/hbo/the-leftovers"
+   ],
+   "note": null,
+   "about": [
+    "story",
+    "tone"
+   ],
+   "outlets": [
+    "indiewire.com"
+   ],
+   "grade": "whole",
+   "same_source_franchise_or_maker": false
+  },
+  {
+   "child": "the-last-of-us",
+   "child_ref": "roster/hbo/the-last-of-us",
+   "in_the_24": true,
+   "parent": "The Walking Dead",
+   "medium": "series",
+   "parent_refs": [
+    "pool/amc/the-walking-dead"
+   ],
+   "note": null,
+   "about": [
+    "story"
+   ],
+   "outlets": [
+    "digitalspy.com",
+    "indiewire.com"
+   ],
+   "grade": "whole",
+   "same_source_franchise_or_maker": false
+  },
+  {
+   "child": "the-leftovers",
+   "child_ref": "roster/hbo/the-leftovers",
+   "in_the_24": false,
+   "parent": "Lost",
+   "medium": "series",
+   "parent_refs": [
+    "pool/abc/lost"
+   ],
+   "note": null,
+   "about": [
+    "maker",
+    "tone"
+   ],
+   "outlets": [
+    "pastemagazine.com"
+   ],
+   "grade": "part",
+   "same_source_franchise_or_maker": true
+  },
+  {
+   "child": "the-leftovers",
+   "child_ref": "roster/hbo/the-leftovers",
+   "in_the_24": false,
+   "parent": "True Detective",
+   "medium": "series",
+   "parent_refs": [
+    "roster/hbo/true-detective"
+   ],
+   "note": null,
+   "about": [
+    "tone"
+   ],
+   "outlets": [
+    "thewrap.com"
+   ],
+   "grade": "whole",
+   "same_source_franchise_or_maker": false
+  },
+  {
+   "child": "the-leftovers",
+   "child_ref": "roster/hbo/the-leftovers",
+   "in_the_24": false,
+   "parent": "Twin Peaks",
+   "medium": "series",
+   "parent_refs": [
+    "pool/abc/twin-peaks"
+   ],
+   "note": null,
+   "about": [
+    "tone"
+   ],
+   "outlets": [
+    "thewrap.com"
+   ],
+   "grade": "whole",
+   "same_source_franchise_or_maker": false
+  },
+  {
+   "child": "the-penguin",
+   "child_ref": "roster/hbo/the-penguin",
+   "in_the_24": true,
+   "parent": "Breaking Bad",
+   "medium": "series",
+   "parent_refs": [],
+   "note": null,
+   "about": [
+    "story"
+   ],
+   "outlets": [
+    "thewrap.com"
+   ],
+   "grade": "part",
+   "same_source_franchise_or_maker": false
+  },
+  {
+   "child": "the-penguin",
+   "child_ref": "roster/hbo/the-penguin",
+   "in_the_24": true,
+   "parent": "Daredevil",
+   "medium": "series",
+   "parent_refs": [
+    "pool/netflix/daredevil"
+   ],
+   "note": null,
+   "about": [
+    "story"
+   ],
+   "outlets": [
+    "tvguide.com"
+   ],
+   "grade": "whole",
+   "same_source_franchise_or_maker": false
+  },
+  {
+   "child": "the-penguin",
+   "child_ref": "roster/hbo/the-penguin",
+   "in_the_24": true,
+   "parent": "Joker",
+   "medium": "film",
+   "parent_refs": [],
+   "note": null,
+   "about": [
+    "tone"
+   ],
+   "outlets": [
+    "tvguide.com"
+   ],
+   "grade": "whole",
+   "same_source_franchise_or_maker": false
+  },
+  {
+   "child": "the-penguin",
+   "child_ref": "roster/hbo/the-penguin",
+   "in_the_24": true,
+   "parent": "Scarface (1932)",
+   "medium": "film",
+   "parent_refs": [],
+   "note": null,
+   "about": [
+    "story"
+   ],
+   "outlets": [
+    "standard.co.uk"
+   ],
+   "grade": "whole",
+   "same_source_franchise_or_maker": false
+  },
+  {
+   "child": "the-penguin",
+   "child_ref": "roster/hbo/the-penguin",
+   "in_the_24": true,
+   "parent": "The Sopranos",
+   "medium": "series",
+   "parent_refs": [
+    "pool/hbo/the-sopranos"
+   ],
+   "note": null,
+   "about": [
+    "tone"
+   ],
+   "outlets": [
+    "filmfare.com"
+   ],
+   "grade": "part",
+   "same_source_franchise_or_maker": false
+  },
+  {
+   "child": "the-pitt",
+   "child_ref": "roster/hbo/the-pitt",
+   "in_the_24": true,
+   "parent": "24",
+   "medium": "series",
+   "parent_refs": [
+    "pool/fox/24"
+   ],
+   "note": null,
+   "about": [
+    "story"
+   ],
+   "outlets": [
+    "pastemagazine.com"
+   ],
+   "grade": "whole",
+   "same_source_franchise_or_maker": false
+  },
+  {
+   "child": "the-pitt",
+   "child_ref": "roster/hbo/the-pitt",
+   "in_the_24": true,
+   "parent": "ER",
+   "medium": "series",
+   "parent_refs": [],
+   "note": null,
+   "about": [
+    "maker",
+    "story"
+   ],
+   "outlets": [
+    "indiewire.com",
+    "pastemagazine.com",
+    "thewrap.com"
+   ],
+   "grade": "whole",
+   "same_source_franchise_or_maker": false
+  },
+  {
+   "child": "the-studio",
+   "child_ref": "roster/apple/the-studio",
+   "in_the_24": true,
+   "parent": "Birdman",
+   "medium": "film",
+   "parent_refs": [],
+   "note": null,
+   "about": [
+    "tone"
+   ],
+   "outlets": [
+    "thewrap.com"
+   ],
+   "grade": "part",
+   "same_source_franchise_or_maker": false
+  },
+  {
+   "child": "the-studio",
+   "child_ref": "roster/apple/the-studio",
+   "in_the_24": true,
+   "parent": "Curb Your Enthusiasm",
+   "medium": "series",
+   "parent_refs": [],
+   "note": null,
+   "about": [
+    "story",
+    "tone"
+   ],
+   "outlets": [
+    "pastemagazine.com"
+   ],
+   "grade": "whole",
+   "same_source_franchise_or_maker": false
+  },
+  {
+   "child": "the-studio",
+   "child_ref": "roster/apple/the-studio",
+   "in_the_24": true,
+   "parent": "The Office",
+   "medium": "series",
+   "parent_refs": [
+    "pool/_targets/the-office"
+   ],
+   "note": null,
+   "about": [
+    "story"
+   ],
+   "outlets": [
+    "thewrap.com"
+   ],
+   "grade": "part",
+   "same_source_franchise_or_maker": false
+  },
+  {
+   "child": "the-studio",
+   "child_ref": "roster/apple/the-studio",
+   "in_the_24": true,
+   "parent": "The Player",
+   "medium": "film",
+   "parent_refs": [],
+   "note": null,
+   "about": [
+    "story",
+    "tone"
+   ],
+   "outlets": [
+    "pastemagazine.com",
+    "thewrap.com"
+   ],
+   "grade": "part",
+   "same_source_franchise_or_maker": false
+  },
+  {
+   "child": "the-walking-dead",
+   "child_ref": "pool/amc/the-walking-dead",
+   "in_the_24": false,
+   "parent": "Lost",
+   "medium": "series",
+   "parent_refs": [
+    "pool/abc/lost"
+   ],
+   "note": null,
+   "about": [
+    "tone"
+   ],
+   "outlets": [
+    "avclub.com"
+   ],
+   "grade": "part",
+   "same_source_franchise_or_maker": false
+  },
+  {
+   "child": "the-white-lotus",
+   "child_ref": "roster/hbo/the-white-lotus",
+   "in_the_24": true,
+   "parent": "Agatha Christie whodunits",
+   "medium": "book",
+   "parent_refs": [],
+   "note": null,
+   "about": [
+    "story"
+   ],
+   "outlets": [
+    "slantmagazine.com"
+   ],
+   "grade": "part",
+   "same_source_franchise_or_maker": false
+  },
+  {
+   "child": "veep",
+   "child_ref": "roster/hbo/veep",
+   "in_the_24": false,
+   "parent": "Curb Your Enthusiasm",
+   "medium": "series",
+   "parent_refs": [],
+   "note": null,
+   "about": [
+    "story",
+    "tone"
+   ],
+   "outlets": [
+    "variety.com"
+   ],
+   "grade": "whole",
+   "same_source_franchise_or_maker": false
+  },
+  {
+   "child": "veep",
+   "child_ref": "roster/hbo/veep",
+   "in_the_24": false,
+   "parent": "Parks and Recreation",
+   "medium": "series",
+   "parent_refs": [
+    "pool/nbc/parks-and-recreation"
+   ],
+   "note": null,
+   "about": [
+    "story",
+    "tone"
+   ],
+   "outlets": [
+    "pastemagazine.com"
+   ],
+   "grade": "whole",
+   "same_source_franchise_or_maker": false
+  },
+  {
+   "child": "veep",
+   "child_ref": "roster/hbo/veep",
+   "in_the_24": false,
+   "parent": "The Office",
+   "medium": "series",
+   "parent_refs": [
+    "pool/_targets/the-office",
+    "pool/bbc/the-office"
+   ],
+   "note": "The critic does not say which version. The American one is listed first because the review is American.",
+   "about": [
+    "story",
+    "tone"
+   ],
+   "outlets": [
+    "avclub.com",
+    "variety.com"
+   ],
+   "grade": "whole",
+   "same_source_franchise_or_maker": false
+  },
+  {
+   "child": "veep",
+   "child_ref": "roster/hbo/veep",
+   "in_the_24": false,
+   "parent": "The Thick of It",
+   "medium": "series",
+   "parent_refs": [
+    "pool/bbc/the-thick-of-it"
+   ],
+   "note": null,
+   "about": [
+    "maker",
+    "story"
+   ],
+   "outlets": [
+    "pastemagazine.com"
+   ],
+   "grade": "whole",
+   "same_source_franchise_or_maker": true
+  },
+  {
+   "child": "winning-time",
+   "child_ref": "roster/hbo/winning-time",
+   "in_the_24": true,
+   "parent": "For All Mankind",
+   "medium": "series",
+   "parent_refs": [
+    "roster/apple/for-all-mankind"
+   ],
+   "note": null,
+   "about": [
+    "story"
+   ],
+   "outlets": [
+    "pastemagazine.com"
+   ],
+   "grade": "whole",
+   "same_source_franchise_or_maker": false
+  },
+  {
+   "child": "winning-time",
+   "child_ref": "roster/hbo/winning-time",
+   "in_the_24": true,
+   "parent": "The Big Short",
+   "medium": "film",
+   "parent_refs": [],
+   "note": null,
+   "about": [
+    "maker",
+    "tone"
+   ],
+   "outlets": [
+    "avclub.com"
+   ],
+   "grade": "part",
+   "same_source_franchise_or_maker": true
+  }
+ ],
+ "rows": [
+  {
+   "child": "sunny",
+   "child_ref": "roster/apple/sunny",
+   "parent": "Her",
+   "medium": "film",
+   "parent_refs": [],
+   "note": null,
+   "about": [
+    "tone"
+   ],
+   "same_source_franchise_or_maker": false,
+   "relation": "likeness",
+   "voice": "critic",
+   "scope": "part",
+   "change": null,
+   "outlet": "variety.com",
+   "critic": "Alison Herman",
+   "date": "2024-07-10",
+   "url": "https://variety.com/2024/tv/tv-reviews/sunny-review-rashida-jones-robot-apple-tv-1236064215/",
+   "review": "0b1b30910ea4758e"
+  },
+  {
+   "child": "sunny",
+   "child_ref": "roster/apple/sunny",
+   "parent": "Black Mirror",
+   "medium": "series",
+   "parent_refs": [
+    "pool/channel-4/black-mirror"
+   ],
+   "note": null,
+   "about": [
+    "story"
+   ],
+   "same_source_franchise_or_maker": false,
+   "relation": "likeness",
+   "voice": "critic",
+   "scope": "whole",
+   "change": "one episode stretched to a season",
+   "outlet": "avclub.com",
+   "critic": "Saloni Gajjar",
+   "date": "2024-07-08",
+   "url": "https://www.avclub.com/sunny-review-apple-tv-plus-rashida-jones-1851572227",
+   "review": "2c86eae8aef3faa9"
+  },
+  {
+   "child": "sunny",
+   "child_ref": "roster/apple/sunny",
+   "parent": "The Flight Attendant",
+   "medium": "series",
+   "parent_refs": [
+    "roster/hbo/the-flight-attendant"
+   ],
+   "note": null,
+   "about": [
+    "tone",
+    "story"
+   ],
+   "same_source_franchise_or_maker": false,
+   "relation": "likeness",
+   "voice": "critic",
+   "scope": "whole",
+   "change": null,
+   "outlet": "tvguide.com",
+   "critic": "Keith Phipps",
+   "date": "2024-07-01",
+   "url": "https://www.tvguide.com/news/sunny-review-apple-tv/",
+   "review": "d50fd4e0035cebcd"
+  },
+  {
+   "child": "sunny",
+   "child_ref": "roster/apple/sunny",
+   "parent": "Her",
+   "medium": "film",
+   "parent_refs": [],
+   "note": null,
+   "about": [
+    "tone"
+   ],
+   "same_source_franchise_or_maker": false,
+   "relation": "likeness",
+   "voice": "critic",
+   "scope": "part",
+   "change": null,
+   "outlet": "thewrap.com",
+   "critic": null,
+   "date": "2024-07-09",
+   "url": "https://www.thewrap.com/sunny-review-rashida-jones-apple-tv-plus/",
+   "review": "15b8d5be149eae34"
+  },
+  {
+   "child": "sunny",
+   "child_ref": "roster/apple/sunny",
+   "parent": "A.I.",
+   "medium": "film",
+   "parent_refs": [],
+   "note": null,
+   "about": [
+    "story"
+   ],
+   "same_source_franchise_or_maker": false,
+   "relation": "likeness",
+   "voice": "critic",
+   "scope": "part",
+   "change": null,
+   "outlet": "thewrap.com",
+   "critic": null,
+   "date": "2024-07-09",
+   "url": "https://www.thewrap.com/sunny-review-rashida-jones-apple-tv-plus/",
+   "review": "15b8d5be149eae34"
+  },
+  {
+   "child": "constellation",
+   "child_ref": "roster/apple/constellation",
+   "parent": "Gravity",
+   "medium": "film",
+   "parent_refs": [],
+   "note": null,
+   "about": [
+    "story"
+   ],
+   "same_source_franchise_or_maker": false,
+   "relation": "likeness",
+   "voice": "critic",
+   "scope": "part",
+   "change": "stretched from 90 minutes into two episodes",
+   "outlet": "variety.com",
+   "critic": "Alison Herman",
+   "date": "2024-02-21",
+   "url": "https://variety.com/2024/tv/reviews/constellation-review-noomi-rapace-jonathan-banks-1235918429/",
+   "review": "33f88434c7cd8bbd"
+  },
+  {
+   "child": "constellation",
+   "child_ref": "roster/apple/constellation",
+   "parent": "Interstellar",
+   "medium": "film",
+   "parent_refs": [],
+   "note": null,
+   "about": [
+    "story"
+   ],
+   "same_source_franchise_or_maker": false,
+   "relation": "likeness",
+   "voice": "critic",
+   "scope": "part",
+   "change": null,
+   "outlet": "avclub.com",
+   "critic": "Saloni Gajjar",
+   "date": "2024-02-15",
+   "url": "https://www.avclub.com/constellation-review-apple-tv-plus-sci-fi-1851248458",
+   "review": "f7137085c5bffd81"
+  },
+  {
+   "child": "constellation",
+   "child_ref": "roster/apple/constellation",
+   "parent": "Inception",
+   "medium": "film",
+   "parent_refs": [],
+   "note": null,
+   "about": [
+    "story"
+   ],
+   "same_source_franchise_or_maker": false,
+   "relation": "likeness",
+   "voice": "critic",
+   "scope": "part",
+   "change": null,
+   "outlet": "avclub.com",
+   "critic": "Saloni Gajjar",
+   "date": "2024-02-15",
+   "url": "https://www.avclub.com/constellation-review-apple-tv-plus-sci-fi-1851248458",
+   "review": "f7137085c5bffd81"
+  },
+  {
+   "child": "constellation",
+   "child_ref": "roster/apple/constellation",
+   "parent": "The OA",
+   "medium": "series",
+   "parent_refs": [],
+   "note": null,
+   "about": [
+    "story"
+   ],
+   "same_source_franchise_or_maker": false,
+   "relation": "likeness",
+   "voice": "critic",
+   "scope": "part",
+   "change": null,
+   "outlet": "avclub.com",
+   "critic": "Saloni Gajjar",
+   "date": "2024-02-15",
+   "url": "https://www.avclub.com/constellation-review-apple-tv-plus-sci-fi-1851248458",
+   "review": "f7137085c5bffd81"
+  },
+  {
+   "child": "constellation",
+   "child_ref": "roster/apple/constellation",
+   "parent": "Black Mirror",
+   "medium": "series",
+   "parent_refs": [
+    "pool/channel-4/black-mirror"
+   ],
+   "note": null,
+   "about": [
+    "story"
+   ],
+   "same_source_franchise_or_maker": false,
+   "relation": "likeness",
+   "voice": "critic",
+   "scope": "part",
+   "change": null,
+   "outlet": "avclub.com",
+   "critic": "Saloni Gajjar",
+   "date": "2024-02-15",
+   "url": "https://www.avclub.com/constellation-review-apple-tv-plus-sci-fi-1851248458",
+   "review": "f7137085c5bffd81"
+  },
+  {
+   "child": "industry",
+   "child_ref": "roster/hbo/industry",
+   "parent": "Succession",
+   "medium": "series",
+   "parent_refs": [
+    "roster/hbo/succession"
+   ],
+   "note": null,
+   "about": [
+    "story"
+   ],
+   "same_source_franchise_or_maker": false,
+   "relation": "likeness",
+   "voice": "critic",
+   "scope": "whole",
+   "change": null,
+   "outlet": "variety.com",
+   "critic": "Amber Dowling",
+   "date": "2020-11-09",
+   "url": "https://variety.com/2020/tv/reviews/industry-puts-a-hazy-sexual-spin-on-high-end-investment-banking-tv-review-1234826338/",
+   "review": "a1acdf5a5bf16b97"
+  },
+  {
+   "child": "industry",
+   "child_ref": "roster/hbo/industry",
+   "parent": "Grey's Anatomy",
+   "medium": "series",
+   "parent_refs": [],
+   "note": null,
+   "about": [
+    "story"
+   ],
+   "same_source_franchise_or_maker": false,
+   "relation": "likeness",
+   "voice": "critic",
+   "scope": "whole",
+   "change": null,
+   "outlet": "variety.com",
+   "critic": "Amber Dowling",
+   "date": "2020-11-09",
+   "url": "https://variety.com/2020/tv/reviews/industry-puts-a-hazy-sexual-spin-on-high-end-investment-banking-tv-review-1234826338/",
+   "review": "a1acdf5a5bf16b97"
+  },
+  {
+   "child": "industry",
+   "child_ref": "roster/hbo/industry",
+   "parent": "The Wolf of Wall Street",
+   "medium": "film",
+   "parent_refs": [],
+   "note": null,
+   "about": [
+    "story",
+    "tone"
+   ],
+   "same_source_franchise_or_maker": false,
+   "relation": "likeness",
+   "voice": "reported",
+   "scope": "whole",
+   "change": null,
+   "outlet": "variety.com",
+   "critic": "Amber Dowling",
+   "date": "2020-11-09",
+   "url": "https://variety.com/2020/tv/reviews/industry-puts-a-hazy-sexual-spin-on-high-end-investment-banking-tv-review-1234826338/",
+   "review": "a1acdf5a5bf16b97"
+  },
+  {
+   "child": "industry",
+   "child_ref": "roster/hbo/industry",
+   "parent": "Melrose Place",
+   "medium": "series",
+   "parent_refs": [],
+   "note": null,
+   "about": [
+    "story",
+    "tone"
+   ],
+   "same_source_franchise_or_maker": false,
+   "relation": "likeness",
+   "voice": "reported",
+   "scope": "whole",
+   "change": null,
+   "outlet": "variety.com",
+   "critic": "Amber Dowling",
+   "date": "2020-11-09",
+   "url": "https://variety.com/2020/tv/reviews/industry-puts-a-hazy-sexual-spin-on-high-end-investment-banking-tv-review-1234826338/",
+   "review": "a1acdf5a5bf16b97"
+  },
+  {
+   "child": "industry",
+   "child_ref": "roster/hbo/industry",
+   "parent": "Margin Call",
+   "medium": "film",
+   "parent_refs": [],
+   "note": null,
+   "about": [
+    "tone",
+    "story"
+   ],
+   "same_source_franchise_or_maker": false,
+   "relation": "likeness",
+   "voice": "critic",
+   "scope": "whole",
+   "change": "set in Britain",
+   "outlet": "indiewire.com",
+   "critic": "Ben Travers",
+   "date": "2020-11-09",
+   "url": "https://www.indiewire.com/criticism/shows/industry-hbo-review-tv-series-1234597325/",
+   "review": "1c5332d7f092ca7d"
+  },
+  {
+   "child": "industry",
+   "child_ref": "roster/hbo/industry",
+   "parent": "Skins",
+   "medium": "series",
+   "parent_refs": [],
+   "note": null,
+   "about": [
+    "story"
+   ],
+   "same_source_franchise_or_maker": false,
+   "relation": "likeness",
+   "voice": "critic",
+   "scope": "whole",
+   "change": null,
+   "outlet": "denofgeek.com",
+   "critic": null,
+   "date": "2020-11-09",
+   "url": "https://www.denofgeek.com/tv/industry-review-hbo-finance-drama-is-softer-hearted-than-youd-expect/",
+   "review": "14dbf45025483533"
+  },
+  {
+   "child": "industry",
+   "child_ref": "roster/hbo/industry",
+   "parent": "This Life",
+   "medium": "series",
+   "parent_refs": [
+    "pool/bbc/this-life-1996"
+   ],
+   "note": null,
+   "about": [
+    "story"
+   ],
+   "same_source_franchise_or_maker": false,
+   "relation": "likeness",
+   "voice": "critic",
+   "scope": "whole",
+   "change": null,
+   "outlet": "denofgeek.com",
+   "critic": null,
+   "date": "2020-11-09",
+   "url": "https://www.denofgeek.com/tv/industry-review-hbo-finance-drama-is-softer-hearted-than-youd-expect/",
+   "review": "14dbf45025483533"
+  },
+  {
+   "child": "industry",
+   "child_ref": "roster/hbo/industry",
+   "parent": "Girls",
+   "medium": "series",
+   "parent_refs": [
+    "roster/hbo/girls"
+   ],
+   "note": null,
+   "about": [
+    "tone",
+    "maker"
+   ],
+   "same_source_franchise_or_maker": false,
+   "relation": "likeness",
+   "voice": "critic",
+   "scope": "part",
+   "change": null,
+   "outlet": "denofgeek.com",
+   "critic": null,
+   "date": "2020-11-09",
+   "url": "https://www.denofgeek.com/tv/industry-review-hbo-finance-drama-is-softer-hearted-than-youd-expect/",
+   "review": "14dbf45025483533"
+  },
+  {
+   "child": "perry-mason",
+   "child_ref": "roster/hbo/perry-mason",
+   "parent": "Penny Dreadful: City of Angels",
+   "medium": "series",
+   "parent_refs": [
+    "pool/showtime/penny-dreadful-city-of-angels"
+   ],
+   "note": null,
+   "about": [
+    "story"
+   ],
+   "same_source_franchise_or_maker": false,
+   "relation": "likeness",
+   "voice": "critic",
+   "scope": "part",
+   "change": null,
+   "outlet": "variety.com",
+   "critic": "Daniel D&#039;Addario",
+   "date": "2020-06-19",
+   "url": "https://variety.com/2020/tv/reviews/perry-mason-matthew-rhys-1234641974/",
+   "review": "c96c7323f1c14564"
+  },
+  {
+   "child": "perry-mason",
+   "child_ref": "roster/hbo/perry-mason",
+   "parent": "Law & Order",
+   "medium": "series",
+   "parent_refs": [
+    "pool/_targets/law-and-order"
+   ],
+   "note": null,
+   "about": [
+    "story"
+   ],
+   "same_source_franchise_or_maker": false,
+   "relation": "likeness",
+   "voice": "critic",
+   "scope": "part",
+   "change": null,
+   "outlet": "denofgeek.com",
+   "critic": null,
+   "date": "2020-06-17",
+   "url": "https://www.denofgeek.com/tv/perry-mason-review/",
+   "review": "c7dc12ed20cf14d4"
+  },
+  {
+   "child": "somebody-somewhere",
+   "child_ref": "roster/hbo/somebody-somewhere",
+   "parent": "One Mississippi",
+   "medium": "series",
+   "parent_refs": [],
+   "note": null,
+   "about": [
+    "story",
+    "tone"
+   ],
+   "same_source_franchise_or_maker": false,
+   "relation": "likeness",
+   "voice": "critic",
+   "scope": "whole",
+   "change": null,
+   "outlet": "variety.com",
+   "critic": "Daniel D&#039;Addario",
+   "date": "2022-01-07",
+   "url": "https://variety.com/2022/tv/reviews/bridget-everett-hbo-somebody-somewhere-1235141514/",
+   "review": "ada986ae05b2bf3b"
+  },
+  {
+   "child": "somebody-somewhere",
+   "child_ref": "roster/hbo/somebody-somewhere",
+   "parent": "Baskets",
+   "medium": "series",
+   "parent_refs": [
+    "pool/fx/baskets"
+   ],
+   "note": null,
+   "about": [
+    "story",
+    "tone"
+   ],
+   "same_source_franchise_or_maker": false,
+   "relation": "likeness",
+   "voice": "critic",
+   "scope": "whole",
+   "change": null,
+   "outlet": "variety.com",
+   "critic": "Daniel D&#039;Addario",
+   "date": "2022-01-07",
+   "url": "https://variety.com/2022/tv/reviews/bridget-everett-hbo-somebody-somewhere-1235141514/",
+   "review": "ada986ae05b2bf3b"
+  },
+  {
+   "child": "the-idol",
+   "child_ref": "roster/hbo/the-idol",
+   "parent": "Blonde",
+   "medium": "film",
+   "parent_refs": [],
+   "note": null,
+   "about": [
+    "tone",
+    "story"
+   ],
+   "same_source_franchise_or_maker": false,
+   "relation": "likeness",
+   "voice": "critic",
+   "scope": "whole",
+   "change": "written as an erotic thriller, with better music",
+   "outlet": "variety.com",
+   "critic": "Peter Debruge",
+   "date": "2023-05-23",
+   "url": "https://variety.com/2023/tv/reviews/the-idol-review-the-weeknd-lily-rose-depp-1235622311/",
+   "review": "15e9482bed0abd3a"
+  },
+  {
+   "child": "the-idol",
+   "child_ref": "roster/hbo/the-idol",
+   "parent": "In the Loop",
+   "medium": "film",
+   "parent_refs": [],
+   "note": null,
+   "about": [
+    "story"
+   ],
+   "same_source_franchise_or_maker": false,
+   "relation": "likeness",
+   "voice": "critic",
+   "scope": "part",
+   "change": null,
+   "outlet": "variety.com",
+   "critic": "Peter Debruge",
+   "date": "2023-05-23",
+   "url": "https://variety.com/2023/tv/reviews/the-idol-review-the-weeknd-lily-rose-depp-1235622311/",
+   "review": "15e9482bed0abd3a"
+  },
+  {
+   "child": "the-idol",
+   "child_ref": "roster/hbo/the-idol",
+   "parent": "Veep",
+   "medium": "series",
+   "parent_refs": [
+    "roster/hbo/veep"
+   ],
+   "note": null,
+   "about": [
+    "story"
+   ],
+   "same_source_franchise_or_maker": false,
+   "relation": "likeness",
+   "voice": "critic",
+   "scope": "part",
+   "change": null,
+   "outlet": "variety.com",
+   "critic": "Peter Debruge",
+   "date": "2023-05-23",
+   "url": "https://variety.com/2023/tv/reviews/the-idol-review-the-weeknd-lily-rose-depp-1235622311/",
+   "review": "15e9482bed0abd3a"
+  },
+  {
+   "child": "a-knight-of-the-seven-kingdoms",
+   "child_ref": "roster/hbo/a-knight-of-the-seven-kingdoms",
+   "parent": "Andor",
+   "medium": "series",
+   "parent_refs": [],
+   "note": null,
+   "about": [
+    "unclear"
+   ],
+   "same_source_franchise_or_maker": false,
+   "relation": "likeness",
+   "voice": "critic",
+   "scope": "whole",
+   "change": "inside the Game of Thrones world",
+   "outlet": "variety.com",
+   "critic": "Alison Herman",
+   "date": "2026-01-13",
+   "url": "https://variety.com/2026/tv/reviews/knight-of-the-seven-kingdoms-review-game-of-thrones-prequel-1236621563/",
+   "review": "ef55fd7b9b8f465e"
+  },
+  {
+   "child": "a-knight-of-the-seven-kingdoms",
+   "child_ref": "roster/hbo/a-knight-of-the-seven-kingdoms",
+   "parent": "Game of Thrones",
+   "medium": "series",
+   "parent_refs": [
+    "roster/hbo/game-of-thrones"
+   ],
+   "note": null,
+   "about": [
+    "tone",
+    "maker"
+   ],
+   "same_source_franchise_or_maker": true,
+   "relation": "contrast",
+   "voice": "critic",
+   "scope": "whole",
+   "change": "smaller, and openly comic",
+   "outlet": "tvguide.com",
+   "critic": "Liam Mathews",
+   "date": "2026-01-13",
+   "url": "https://www.tvguide.com/news/knight-of-the-seven-kingdoms-review-game-of-thrones-prequel-hbo/",
+   "review": "144f8d74d6e81390"
+  },
+  {
+   "child": "slow-horses",
+   "child_ref": "roster/apple/slow-horses",
+   "parent": "George Smiley stories",
+   "medium": "book",
+   "parent_refs": [],
+   "note": null,
+   "about": [
+    "story"
+   ],
+   "same_source_franchise_or_maker": false,
+   "relation": "likeness",
+   "voice": "critic",
+   "scope": "part",
+   "change": "unruly and rude",
+   "outlet": "indiewire.com",
+   "critic": "Steve Greene",
+   "date": "2022-03-25",
+   "url": "https://www.indiewire.com/criticism/shows/slow-horses-review-gary-oldman-apple-tv-plus-spy-show-1234710974/",
+   "review": "27c64553b3fd14c4"
+  },
+  {
+   "child": "slow-horses",
+   "child_ref": "roster/apple/slow-horses",
+   "parent": "George Smiley stories",
+   "medium": "book",
+   "parent_refs": [],
+   "note": null,
+   "about": [
+    "story"
+   ],
+   "same_source_franchise_or_maker": false,
+   "relation": "likeness",
+   "voice": "critic",
+   "scope": "part",
+   "change": "a distorted mirror image",
+   "outlet": "slantmagazine.com",
+   "critic": null,
+   "date": "2022-03-27",
+   "url": "https://www.slantmagazine.com/tv/slow-horses-review-gary-oldman/",
+   "review": "6f03ae775a5d41a0"
+  },
+  {
+   "child": "slow-horses",
+   "child_ref": "roster/apple/slow-horses",
+   "parent": "24",
+   "medium": "series",
+   "parent_refs": [
+    "pool/fox/24"
+   ],
+   "note": null,
+   "about": [
+    "tone"
+   ],
+   "same_source_franchise_or_maker": false,
+   "relation": "likeness",
+   "voice": "critic",
+   "scope": "part",
+   "change": null,
+   "outlet": "slantmagazine.com",
+   "critic": null,
+   "date": "2022-03-27",
+   "url": "https://www.slantmagazine.com/tv/slow-horses-review-gary-oldman/",
+   "review": "6f03ae775a5d41a0"
+  },
+  {
+   "child": "slow-horses",
+   "child_ref": "roster/apple/slow-horses",
+   "parent": "The Americans",
+   "medium": "series",
+   "parent_refs": [
+    "pool/fx/the-americans"
+   ],
+   "note": null,
+   "about": [
+    "story",
+    "tone",
+    "maker"
+   ],
+   "same_source_franchise_or_maker": false,
+   "relation": "likeness",
+   "voice": "critic",
+   "scope": "whole",
+   "change": null,
+   "outlet": "slantmagazine.com",
+   "critic": null,
+   "date": "2022-03-27",
+   "url": "https://www.slantmagazine.com/tv/slow-horses-review-gary-oldman/",
+   "review": "6f03ae775a5d41a0"
+  },
+  {
+   "child": "shrinking",
+   "child_ref": "roster/apple/shrinking",
+   "parent": "Ted Lasso",
+   "medium": "series",
+   "parent_refs": [
+    "roster/apple/ted-lasso"
+   ],
+   "note": null,
+   "about": [
+    "tone",
+    "maker"
+   ],
+   "same_source_franchise_or_maker": true,
+   "relation": "likeness",
+   "voice": "critic",
+   "scope": "whole",
+   "change": "a second one, lifted by one actor",
+   "outlet": "indiewire.com",
+   "critic": "Ben Travers",
+   "date": "2023-01-23",
+   "url": "https://www.indiewire.com/criticism/shows/shrinking-review-apple-tv-plus-harrison-ford-ted-lasso-1234801517/",
+   "review": "172b142009d4399c"
+  },
+  {
+   "child": "shrinking",
+   "child_ref": "roster/apple/shrinking",
+   "parent": "Ted Lasso",
+   "medium": "series",
+   "parent_refs": [
+    "roster/apple/ted-lasso"
+   ],
+   "note": null,
+   "about": [
+    "tone",
+    "maker"
+   ],
+   "same_source_franchise_or_maker": true,
+   "relation": "likeness",
+   "voice": "critic",
+   "scope": "whole",
+   "change": "skips the scene-setting first season",
+   "outlet": "tvguide.com",
+   "critic": "Keith Phipps",
+   "date": "2023-01-23",
+   "url": "https://www.tvguide.com/news/shrinking-review-ted-lasso-team-wins-again-easygoing-jason-segel-sitcom/",
+   "review": "24b41efb1996d25d"
+  },
+  {
+   "child": "shrinking",
+   "child_ref": "roster/apple/shrinking",
+   "parent": "Cougar Town",
+   "medium": "series",
+   "parent_refs": [],
+   "note": null,
+   "about": [
+    "tone",
+    "maker"
+   ],
+   "same_source_franchise_or_maker": true,
+   "relation": "likeness",
+   "voice": "critic",
+   "scope": "whole",
+   "change": "skips the scene-setting first season",
+   "outlet": "tvguide.com",
+   "critic": "Keith Phipps",
+   "date": "2023-01-23",
+   "url": "https://www.tvguide.com/news/shrinking-review-ted-lasso-team-wins-again-easygoing-jason-segel-sitcom/",
+   "review": "24b41efb1996d25d"
+  },
+  {
+   "child": "ted-lasso",
+   "child_ref": "roster/apple/ted-lasso",
+   "parent": "Major League",
+   "medium": "film",
+   "parent_refs": [],
+   "note": null,
+   "about": [
+    "story"
+   ],
+   "same_source_franchise_or_maker": false,
+   "relation": "likeness",
+   "voice": "critic",
+   "scope": "whole",
+   "change": "soccer, a divorce, and a kinder attitude",
+   "outlet": "indiewire.com",
+   "critic": "Ben Travers",
+   "date": "2020-08-14",
+   "url": "https://www.indiewire.com/criticism/shows/ted-lasso-review-jason-sudeikis-apple-tv-plus-1234579113/",
+   "review": "3ec8b629b111523e"
+  },
+  {
+   "child": "ted-lasso",
+   "child_ref": "roster/apple/ted-lasso",
+   "parent": "Major League",
+   "medium": "film",
+   "parent_refs": [],
+   "note": null,
+   "about": [
+    "story"
+   ],
+   "same_source_franchise_or_maker": false,
+   "relation": "likeness",
+   "voice": "critic",
+   "scope": "whole",
+   "change": "a nice guy in over his head",
+   "outlet": "denofgeek.com",
+   "critic": null,
+   "date": "2020-08-13",
+   "url": "https://www.denofgeek.com/tv/ted-lasso-review-spoiler-free/",
+   "review": "f2dea43350fd18ee"
+  },
+  {
+   "child": "ted-lasso",
+   "child_ref": "roster/apple/ted-lasso",
+   "parent": "Major League",
+   "medium": "film",
+   "parent_refs": [],
+   "note": null,
+   "about": [
+    "story"
+   ],
+   "same_source_franchise_or_maker": false,
+   "relation": "likeness",
+   "voice": "critic",
+   "scope": "part",
+   "change": null,
+   "outlet": "pastemagazine.com",
+   "critic": "Shane Ryan",
+   "date": "2020-08-14",
+   "url": "https://www.pastemagazine.com/comedy/ted-lasso/ted-lasso-review-jason-sudeikis",
+   "review": "e09eccfd134d835e"
+  },
+  {
+   "child": "severance",
+   "child_ref": "roster/apple/severance",
+   "parent": "The Office",
+   "medium": "series",
+   "parent_refs": [
+    "pool/_targets/the-office",
+    "pool/bbc/the-office"
+   ],
+   "note": "The critic does not say which version. The American one is listed first because the review is American.",
+   "about": [
+    "story"
+   ],
+   "same_source_franchise_or_maker": false,
+   "relation": "likeness",
+   "voice": "critic",
+   "scope": "whole",
+   "change": "directed like a Hitchcock film",
+   "outlet": "avclub.com",
+   "critic": "Stephen Robinson",
+   "date": "2022-02-07",
+   "url": "https://www.avclub.com/severance-review-apple-tv-plus-1848475563",
+   "review": "8578fd52cc1d333f"
+  },
+  {
+   "child": "severance",
+   "child_ref": "roster/apple/severance",
+   "parent": "The Prisoner",
+   "medium": "series",
+   "parent_refs": [],
+   "note": "The critic means the 1967 series; the pools hold only the 2009 remake and a 2026 namesake.",
+   "about": [
+    "story"
+   ],
+   "same_source_franchise_or_maker": false,
+   "relation": "likeness",
+   "voice": "critic",
+   "scope": "part",
+   "change": null,
+   "outlet": "avclub.com",
+   "critic": "Stephen Robinson",
+   "date": "2022-02-07",
+   "url": "https://www.avclub.com/severance-review-apple-tv-plus-1848475563",
+   "review": "8578fd52cc1d333f"
+  },
+  {
+   "child": "severance",
+   "child_ref": "roster/apple/severance",
+   "parent": "Being John Malkovich",
+   "medium": "film",
+   "parent_refs": [],
+   "note": null,
+   "about": [
+    "tone"
+   ],
+   "same_source_franchise_or_maker": false,
+   "relation": "likeness",
+   "voice": "critic",
+   "scope": "part",
+   "change": null,
+   "outlet": "avclub.com",
+   "critic": "Stephen Robinson",
+   "date": "2022-02-07",
+   "url": "https://www.avclub.com/severance-review-apple-tv-plus-1848475563",
+   "review": "8578fd52cc1d333f"
+  },
+  {
+   "child": "severance",
+   "child_ref": "roster/apple/severance",
+   "parent": "The X-Files",
+   "medium": "series",
+   "parent_refs": [
+    "pool/fox/the-x-files"
+   ],
+   "note": null,
+   "about": [
+    "tone"
+   ],
+   "same_source_franchise_or_maker": false,
+   "relation": "likeness",
+   "voice": "critic",
+   "scope": "part",
+   "change": null,
+   "outlet": "avclub.com",
+   "critic": "Stephen Robinson",
+   "date": "2022-02-07",
+   "url": "https://www.avclub.com/severance-review-apple-tv-plus-1848475563",
+   "review": "8578fd52cc1d333f"
+  },
+  {
+   "child": "severance",
+   "child_ref": "roster/apple/severance",
+   "parent": "Office Space",
+   "medium": "film",
+   "parent_refs": [],
+   "note": null,
+   "about": [
+    "story"
+   ],
+   "same_source_franchise_or_maker": false,
+   "relation": "contrast",
+   "voice": "critic",
+   "scope": "part",
+   "change": null,
+   "outlet": "thewrap.com",
+   "critic": null,
+   "date": "2022-02-16",
+   "url": "https://www.thewrap.com/severance-apple-series-review-adam-scott-ben-stiller/",
+   "review": "42f48441d18df71d"
+  },
+  {
+   "child": "severance",
+   "child_ref": "roster/apple/severance",
+   "parent": "The Office",
+   "medium": "series",
+   "parent_refs": [
+    "pool/_targets/the-office",
+    "pool/bbc/the-office"
+   ],
+   "note": "The critic does not say which version. The American one is listed first because the review is American.",
+   "about": [
+    "story"
+   ],
+   "same_source_franchise_or_maker": false,
+   "relation": "contrast",
+   "voice": "critic",
+   "scope": "part",
+   "change": null,
+   "outlet": "thewrap.com",
+   "critic": null,
+   "date": "2022-02-16",
+   "url": "https://www.thewrap.com/severance-apple-series-review-adam-scott-ben-stiller/",
+   "review": "42f48441d18df71d"
+  },
+  {
+   "child": "pluribus",
+   "child_ref": "roster/apple/pluribus",
+   "parent": "Severance",
+   "medium": "series",
+   "parent_refs": [
+    "roster/apple/severance"
+   ],
+   "note": null,
+   "about": [
+    "story"
+   ],
+   "same_source_franchise_or_maker": false,
+   "relation": "likeness",
+   "voice": "reported",
+   "scope": "whole",
+   "change": null,
+   "outlet": "pastemagazine.com",
+   "critic": "Lacy Baugher Milas",
+   "date": "2025-11-07",
+   "url": "https://www.pastemagazine.com/tv/apple-tv/pluribus-review",
+   "review": "ea4f19fac32b1dca"
+  },
+  {
+   "child": "pluribus",
+   "child_ref": "roster/apple/pluribus",
+   "parent": "The Andromeda Strain",
+   "medium": "film",
+   "parent_refs": [],
+   "note": null,
+   "about": [
+    "story"
+   ],
+   "same_source_franchise_or_maker": false,
+   "relation": "likeness",
+   "voice": "critic",
+   "scope": "part",
+   "change": null,
+   "outlet": "slantmagazine.com",
+   "critic": null,
+   "date": "2025-11-07",
+   "url": "https://www.slantmagazine.com/tv/pluribus-review-vince-gilligan-rhea-seehorn/",
+   "review": "0d20fed1e9eacaff"
+  },
+  {
+   "child": "pluribus",
+   "child_ref": "roster/apple/pluribus",
+   "parent": "Invasion of the Body Snatchers",
+   "medium": "film",
+   "parent_refs": [],
+   "note": null,
+   "about": [
+    "story"
+   ],
+   "same_source_franchise_or_maker": false,
+   "relation": "likeness",
+   "voice": "critic",
+   "scope": "part",
+   "change": null,
+   "outlet": "slantmagazine.com",
+   "critic": null,
+   "date": "2025-11-07",
+   "url": "https://www.slantmagazine.com/tv/pluribus-review-vince-gilligan-rhea-seehorn/",
+   "review": "0d20fed1e9eacaff"
+  },
+  {
+   "child": "pluribus",
+   "child_ref": "roster/apple/pluribus",
+   "parent": "Brave New World",
+   "medium": "book",
+   "parent_refs": [],
+   "note": null,
+   "about": [
+    "story"
+   ],
+   "same_source_franchise_or_maker": false,
+   "relation": "likeness",
+   "voice": "critic",
+   "scope": "part",
+   "change": null,
+   "outlet": "tvguide.com",
+   "critic": "Kelly Connolly",
+   "date": "2025-11-07",
+   "url": "https://www.tvguide.com/news/pluribus-review-rhea-seehorn-vince-gilligan-sci-fi-show/",
+   "review": "5bc13ed9866d4b11"
+  },
+  {
+   "child": "pluribus",
+   "child_ref": "roster/apple/pluribus",
+   "parent": "Invasion of the Body Snatchers",
+   "medium": "film",
+   "parent_refs": [],
+   "note": null,
+   "about": [
+    "story"
+   ],
+   "same_source_franchise_or_maker": false,
+   "relation": "likeness",
+   "voice": "critic",
+   "scope": "part",
+   "change": null,
+   "outlet": "tvguide.com",
+   "critic": "Kelly Connolly",
+   "date": "2025-11-07",
+   "url": "https://www.tvguide.com/news/pluribus-review-rhea-seehorn-vince-gilligan-sci-fi-show/",
+   "review": "5bc13ed9866d4b11"
+  },
+  {
+   "child": "pluribus",
+   "child_ref": "roster/apple/pluribus",
+   "parent": "The X-Files",
+   "medium": "series",
+   "parent_refs": [
+    "pool/fox/the-x-files"
+   ],
+   "note": null,
+   "about": [
+    "story",
+    "maker"
+   ],
+   "same_source_franchise_or_maker": true,
+   "relation": "likeness",
+   "voice": "critic",
+   "scope": "part",
+   "change": null,
+   "outlet": "tvguide.com",
+   "critic": "Kelly Connolly",
+   "date": "2025-11-07",
+   "url": "https://www.tvguide.com/news/pluribus-review-rhea-seehorn-vince-gilligan-sci-fi-show/",
+   "review": "5bc13ed9866d4b11"
+  },
+  {
+   "child": "pluribus",
+   "child_ref": "roster/apple/pluribus",
+   "parent": "The Good Place",
+   "medium": "series",
+   "parent_refs": [
+    "pool/nbc/the-good-place"
+   ],
+   "note": null,
+   "about": [
+    "story"
+   ],
+   "same_source_franchise_or_maker": false,
+   "relation": "likeness",
+   "voice": "critic",
+   "scope": "whole",
+   "change": "done in the manner of The Twilight Zone",
+   "outlet": "tvguide.com",
+   "critic": "Kelly Connolly",
+   "date": "2025-11-07",
+   "url": "https://www.tvguide.com/news/pluribus-review-rhea-seehorn-vince-gilligan-sci-fi-show/",
+   "review": "5bc13ed9866d4b11"
+  },
+  {
+   "child": "pluribus",
+   "child_ref": "roster/apple/pluribus",
+   "parent": "Breaking Bad",
+   "medium": "series",
+   "parent_refs": [],
+   "note": null,
+   "about": [
+    "unclear",
+    "maker"
+   ],
+   "same_source_franchise_or_maker": true,
+   "relation": "likeness",
+   "voice": "critic",
+   "scope": "whole",
+   "change": null,
+   "outlet": "indiewire.com",
+   "critic": "Ben Travers",
+   "date": "2025-11-07",
+   "url": "https://www.indiewire.com/criticism/shows/pluribus-review-vince-gilligan-series-1235159034/",
+   "review": "3aa5a23c434d86cd"
+  },
+  {
+   "child": "pluribus",
+   "child_ref": "roster/apple/pluribus",
+   "parent": "Better Call Saul",
+   "medium": "series",
+   "parent_refs": [],
+   "note": null,
+   "about": [
+    "unclear",
+    "maker"
+   ],
+   "same_source_franchise_or_maker": true,
+   "relation": "likeness",
+   "voice": "critic",
+   "scope": "whole",
+   "change": null,
+   "outlet": "indiewire.com",
+   "critic": "Ben Travers",
+   "date": "2025-11-07",
+   "url": "https://www.indiewire.com/criticism/shows/pluribus-review-vince-gilligan-series-1235159034/",
+   "review": "3aa5a23c434d86cd"
+  },
+  {
+   "child": "pachinko",
+   "child_ref": "roster/apple/pachinko",
+   "parent": "The Godfather Part II",
+   "medium": "film",
+   "parent_refs": [],
+   "note": null,
+   "about": [
+    "story"
+   ],
+   "same_source_franchise_or_maker": false,
+   "relation": "likeness",
+   "voice": "critic",
+   "scope": "part",
+   "change": null,
+   "outlet": "tvguide.com",
+   "critic": "Keith Phipps",
+   "date": "2022-03-18",
+   "url": "https://www.tvguide.com/news/pachinko-series-review-apple-tv-korean-immigrant-epic/",
+   "review": "300c9bc1d2cf2a11"
+  },
+  {
+   "child": "the-pitt",
+   "child_ref": "roster/hbo/the-pitt",
+   "parent": "ER",
+   "medium": "series",
+   "parent_refs": [],
+   "note": null,
+   "about": [
+    "story"
+   ],
+   "same_source_franchise_or_maker": false,
+   "relation": "likeness",
+   "voice": "reported",
+   "scope": "whole",
+   "change": null,
+   "outlet": "pastemagazine.com",
+   "critic": "Terry Terrones",
+   "date": "2025-01-08",
+   "url": "https://www.pastemagazine.com/tv/the-pitt/noah-wyle-is-sensational-in-scrubs-in-new-er-drama-the-pitt",
+   "review": "b7067010123f10aa"
+  },
+  {
+   "child": "the-pitt",
+   "child_ref": "roster/hbo/the-pitt",
+   "parent": "24",
+   "medium": "series",
+   "parent_refs": [
+    "pool/fox/24"
+   ],
+   "note": null,
+   "about": [
+    "story"
+   ],
+   "same_source_franchise_or_maker": false,
+   "relation": "likeness",
+   "voice": "reported",
+   "scope": "whole",
+   "change": null,
+   "outlet": "pastemagazine.com",
+   "critic": "Terry Terrones",
+   "date": "2025-01-08",
+   "url": "https://www.pastemagazine.com/tv/the-pitt/noah-wyle-is-sensational-in-scrubs-in-new-er-drama-the-pitt",
+   "review": "b7067010123f10aa"
+  },
+  {
+   "child": "the-pitt",
+   "child_ref": "roster/hbo/the-pitt",
+   "parent": "ER",
+   "medium": "series",
+   "parent_refs": [],
+   "note": null,
+   "about": [
+    "story"
+   ],
+   "same_source_franchise_or_maker": false,
+   "relation": "likeness",
+   "voice": "critic",
+   "scope": "whole",
+   "change": null,
+   "outlet": "indiewire.com",
+   "critic": "Ben Travers",
+   "date": "2025-01-09",
+   "url": "https://www.indiewire.com/criticism/shows/the-pitt-review-er-tv-series-1235083277/",
+   "review": "f92b0fc1cf623ea2"
+  },
+  {
+   "child": "the-pitt",
+   "child_ref": "roster/hbo/the-pitt",
+   "parent": "ER",
+   "medium": "series",
+   "parent_refs": [],
+   "note": null,
+   "about": [
+    "story",
+    "maker"
+   ],
+   "same_source_franchise_or_maker": false,
+   "relation": "likeness",
+   "voice": "critic",
+   "scope": "whole",
+   "change": "same doctor and actor type under another name",
+   "outlet": "thewrap.com",
+   "critic": null,
+   "date": "2025-01-09",
+   "url": "https://www.thewrap.com/the-pitt-review-max-noah-wyle-er/",
+   "review": "36306017bcc77d1d"
+  },
+  {
+   "child": "for-all-mankind",
+   "child_ref": "roster/apple/for-all-mankind",
+   "parent": "Mad Men",
+   "medium": "series",
+   "parent_refs": [],
+   "note": null,
+   "about": [
+    "tone"
+   ],
+   "same_source_franchise_or_maker": false,
+   "relation": "likeness",
+   "voice": "critic",
+   "scope": "whole",
+   "change": null,
+   "outlet": "pastemagazine.com",
+   "critic": "Jacob Oller",
+   "date": "2019-10-28",
+   "url": "https://www.pastemagazine.com/articles/2019/10/for-all-mankind-review-apple.html",
+   "review": "bc50d422ded619c4"
+  },
+  {
+   "child": "for-all-mankind",
+   "child_ref": "roster/apple/for-all-mankind",
+   "parent": "The Martian",
+   "medium": "film",
+   "parent_refs": [],
+   "note": null,
+   "about": [
+    "story"
+   ],
+   "same_source_franchise_or_maker": false,
+   "relation": "likeness",
+   "voice": "critic",
+   "scope": "whole",
+   "change": null,
+   "outlet": "pastemagazine.com",
+   "critic": "Jacob Oller",
+   "date": "2019-10-28",
+   "url": "https://www.pastemagazine.com/articles/2019/10/for-all-mankind-review-apple.html",
+   "review": "bc50d422ded619c4"
+  },
+  {
+   "child": "winning-time",
+   "child_ref": "roster/hbo/winning-time",
+   "parent": "For All Mankind",
+   "medium": "series",
+   "parent_refs": [
+    "roster/apple/for-all-mankind"
+   ],
+   "note": null,
+   "about": [
+    "story"
+   ],
+   "same_source_franchise_or_maker": false,
+   "relation": "likeness",
+   "voice": "critic",
+   "scope": "whole",
+   "change": "about basketball",
+   "outlet": "pastemagazine.com",
+   "critic": "Alexis Gunderson",
+   "date": "2022-03-04",
+   "url": "https://www.pastemagazine.com/tv/winning-time/winning-time-the-rise-of-the-lakers-dynasty-review",
+   "review": "bba2b5375711779f"
+  },
+  {
+   "child": "winning-time",
+   "child_ref": "roster/hbo/winning-time",
+   "parent": "The Big Short",
+   "medium": "film",
+   "parent_refs": [],
+   "note": null,
+   "about": [
+    "tone",
+    "maker"
+   ],
+   "same_source_franchise_or_maker": true,
+   "relation": "likeness",
+   "voice": "critic",
+   "scope": "part",
+   "change": null,
+   "outlet": "avclub.com",
+   "critic": "Noel Murray",
+   "date": "2022-03-03",
+   "url": "https://www.avclub.com/winning-time-review-adam-mckay-hbo-1848608019",
+   "review": "b5a16e753f800268"
+  },
+  {
+   "child": "the-studio",
+   "child_ref": "roster/apple/the-studio",
+   "parent": "Curb Your Enthusiasm",
+   "medium": "series",
+   "parent_refs": [],
+   "note": null,
+   "about": [
+    "story",
+    "tone"
+   ],
+   "same_source_franchise_or_maker": false,
+   "relation": "likeness",
+   "voice": "critic",
+   "scope": "whole",
+   "change": null,
+   "outlet": "pastemagazine.com",
+   "critic": "Garrett Martin",
+   "date": "2025-03-27",
+   "url": "https://www.pastemagazine.com/tv/the-studio/seth-rogens-show-biz-parody-the-studio-loves-movies-more-than-it-hates-hollywood",
+   "review": "37d91b116de95a7f"
+  },
+  {
+   "child": "the-studio",
+   "child_ref": "roster/apple/the-studio",
+   "parent": "The Player",
+   "medium": "film",
+   "parent_refs": [],
+   "note": null,
+   "about": [
+    "story"
+   ],
+   "same_source_franchise_or_maker": false,
+   "relation": "likeness",
+   "voice": "critic",
+   "scope": "part",
+   "change": null,
+   "outlet": "pastemagazine.com",
+   "critic": "Garrett Martin",
+   "date": "2025-03-27",
+   "url": "https://www.pastemagazine.com/tv/the-studio/seth-rogens-show-biz-parody-the-studio-loves-movies-more-than-it-hates-hollywood",
+   "review": "37d91b116de95a7f"
+  },
+  {
+   "child": "the-studio",
+   "child_ref": "roster/apple/the-studio",
+   "parent": "Birdman",
+   "medium": "film",
+   "parent_refs": [],
+   "note": null,
+   "about": [
+    "tone"
+   ],
+   "same_source_franchise_or_maker": false,
+   "relation": "likeness",
+   "voice": "critic",
+   "scope": "part",
+   "change": null,
+   "outlet": "thewrap.com",
+   "critic": null,
+   "date": "2025-03-08",
+   "url": "https://www.thewrap.com/the-studio-review-seth-rogen-apple-tv-plus/",
+   "review": "0e477222fd6da2fa"
+  },
+  {
+   "child": "the-studio",
+   "child_ref": "roster/apple/the-studio",
+   "parent": "The Player",
+   "medium": "film",
+   "parent_refs": [],
+   "note": null,
+   "about": [
+    "story",
+    "tone"
+   ],
+   "same_source_franchise_or_maker": false,
+   "relation": "likeness",
+   "voice": "critic",
+   "scope": "part",
+   "change": null,
+   "outlet": "thewrap.com",
+   "critic": null,
+   "date": "2025-03-08",
+   "url": "https://www.thewrap.com/the-studio-review-seth-rogen-apple-tv-plus/",
+   "review": "0e477222fd6da2fa"
+  },
+  {
+   "child": "the-studio",
+   "child_ref": "roster/apple/the-studio",
+   "parent": "The Office",
+   "medium": "series",
+   "parent_refs": [
+    "pool/_targets/the-office"
+   ],
+   "note": null,
+   "about": [
+    "story"
+   ],
+   "same_source_franchise_or_maker": false,
+   "relation": "likeness",
+   "voice": "critic",
+   "scope": "part",
+   "change": null,
+   "outlet": "thewrap.com",
+   "critic": null,
+   "date": "2025-03-08",
+   "url": "https://www.thewrap.com/the-studio-review-seth-rogen-apple-tv-plus/",
+   "review": "0e477222fd6da2fa"
+  },
+  {
+   "child": "silo",
+   "child_ref": "roster/apple/silo",
+   "parent": "Lost",
+   "medium": "series",
+   "parent_refs": [
+    "pool/abc/lost"
+   ],
+   "note": null,
+   "about": [
+    "story"
+   ],
+   "same_source_franchise_or_maker": false,
+   "relation": "likeness",
+   "voice": "critic",
+   "scope": "part",
+   "change": null,
+   "outlet": "chicago.suntimes.com",
+   "critic": "Richard Roeper",
+   "date": "2023-05-04",
+   "url": "https://chicago.suntimes.com/movies-and-tv/2023/5/4/23709661/silo-review-apple-series-rebecca-ferguson-hugh-howey",
+   "review": "c7faad9f2f2d74be"
+  },
+  {
+   "child": "silo",
+   "child_ref": "roster/apple/silo",
+   "parent": "Fallout (games)",
+   "medium": "game",
+   "parent_refs": [],
+   "note": null,
+   "about": [
+    "story"
+   ],
+   "same_source_franchise_or_maker": false,
+   "relation": "likeness",
+   "voice": "critic",
+   "scope": "part",
+   "change": "without the comedy and retro-futurism",
+   "outlet": "slantmagazine.com",
+   "critic": null,
+   "date": "2023-05-04",
+   "url": "https://www.slantmagazine.com/tv/silo-review-rebecca-ferguson/",
+   "review": "436ad34937b2cc0c"
+  },
+  {
+   "child": "silo",
+   "child_ref": "roster/apple/silo",
+   "parent": "Justified",
+   "medium": "series",
+   "parent_refs": [
+    "pool/fx/justified"
+   ],
+   "note": null,
+   "about": [
+    "story",
+    "maker"
+   ],
+   "same_source_franchise_or_maker": true,
+   "relation": "likeness",
+   "voice": "critic",
+   "scope": "part",
+   "change": null,
+   "outlet": "slantmagazine.com",
+   "critic": null,
+   "date": "2023-05-04",
+   "url": "https://www.slantmagazine.com/tv/silo-review-rebecca-ferguson/",
+   "review": "436ad34937b2cc0c"
+  },
+  {
+   "child": "succession",
+   "child_ref": "roster/hbo/succession",
+   "parent": "Arrested Development",
+   "medium": "series",
+   "parent_refs": [],
+   "note": null,
+   "about": [
+    "story"
+   ],
+   "same_source_franchise_or_maker": false,
+   "relation": "likeness",
+   "voice": "critic",
+   "scope": "whole",
+   "change": "darker",
+   "outlet": "denofgeek.com",
+   "critic": null,
+   "date": "2018-06-04",
+   "url": "https://www.denofgeek.com/tv/succession-review-hbo-satire-of-wealthy-elite-more-dark-than-comical/",
+   "review": "36f57a2869b3a139"
+  },
+  {
+   "child": "succession",
+   "child_ref": "roster/hbo/succession",
+   "parent": "The Bourne films",
+   "medium": "film",
+   "parent_refs": [],
+   "note": null,
+   "about": [
+    "tone"
+   ],
+   "same_source_franchise_or_maker": false,
+   "relation": "likeness",
+   "voice": "critic",
+   "scope": "whole",
+   "change": "with no action",
+   "outlet": "tvguide.com",
+   "critic": "Liam Mathews",
+   "date": "2018-06-01",
+   "url": "https://www.tvguide.com/news/succession-hbo-review/",
+   "review": "450624b521aa5a68"
+  },
+  {
+   "child": "succession",
+   "child_ref": "roster/hbo/succession",
+   "parent": "Veep",
+   "medium": "series",
+   "parent_refs": [
+    "roster/hbo/veep"
+   ],
+   "note": null,
+   "about": [
+    "tone",
+    "maker"
+   ],
+   "same_source_franchise_or_maker": true,
+   "relation": "likeness",
+   "voice": "critic",
+   "scope": "whole",
+   "change": null,
+   "outlet": "tvguide.com",
+   "critic": "Liam Mathews",
+   "date": "2018-06-01",
+   "url": "https://www.tvguide.com/news/succession-hbo-review/",
+   "review": "450624b521aa5a68"
+  },
+  {
+   "child": "succession",
+   "child_ref": "roster/hbo/succession",
+   "parent": "The Thick of It",
+   "medium": "series",
+   "parent_refs": [
+    "pool/bbc/the-thick-of-it"
+   ],
+   "note": null,
+   "about": [
+    "tone",
+    "maker"
+   ],
+   "same_source_franchise_or_maker": true,
+   "relation": "likeness",
+   "voice": "critic",
+   "scope": "whole",
+   "change": null,
+   "outlet": "tvguide.com",
+   "critic": "Liam Mathews",
+   "date": "2018-06-01",
+   "url": "https://www.tvguide.com/news/succession-hbo-review/",
+   "review": "450624b521aa5a68"
+  },
+  {
+   "child": "the-white-lotus",
+   "child_ref": "roster/hbo/the-white-lotus",
+   "parent": "Agatha Christie whodunits",
+   "medium": "book",
+   "parent_refs": [],
+   "note": null,
+   "about": [
+    "story"
+   ],
+   "same_source_franchise_or_maker": false,
+   "relation": "likeness",
+   "voice": "critic",
+   "scope": "part",
+   "change": null,
+   "outlet": "slantmagazine.com",
+   "critic": null,
+   "date": "2021-06-30",
+   "url": "https://www.slantmagazine.com/tv/the-white-lotus-review/",
+   "review": "f4c081b6668d54cc"
+  },
+  {
+   "child": "star-city",
+   "child_ref": "roster/apple/star-city",
+   "parent": "Chernobyl",
+   "medium": "series",
+   "parent_refs": [
+    "roster/hbo/chernobyl"
+   ],
+   "note": null,
+   "about": [
+    "story"
+   ],
+   "same_source_franchise_or_maker": false,
+   "relation": "likeness",
+   "voice": "critic",
+   "scope": "whole",
+   "change": "moved to the space race",
+   "outlet": "thewrap.com",
+   "critic": null,
+   "date": "2026-05-28",
+   "url": "https://www.thewrap.com/creative-content/tv-shows/star-city-review-for-all-mankind-spinoff-apple/",
+   "review": "b90e7ce5f60d71f9"
+  },
+  {
+   "child": "star-city",
+   "child_ref": "roster/apple/star-city",
+   "parent": "The Conversation",
+   "medium": "film",
+   "parent_refs": [],
+   "note": null,
+   "about": [
+    "tone",
+    "story"
+   ],
+   "same_source_franchise_or_maker": false,
+   "relation": "likeness",
+   "voice": "critic",
+   "scope": "part",
+   "change": null,
+   "outlet": "thewrap.com",
+   "critic": null,
+   "date": "2026-05-28",
+   "url": "https://www.thewrap.com/creative-content/tv-shows/star-city-review-for-all-mankind-spinoff-apple/",
+   "review": "b90e7ce5f60d71f9"
+  },
+  {
+   "child": "house-of-the-dragon",
+   "child_ref": "roster/hbo/house-of-the-dragon",
+   "parent": "Dark Shadows",
+   "medium": "series",
+   "parent_refs": [],
+   "note": null,
+   "about": [
+    "tone"
+   ],
+   "same_source_franchise_or_maker": false,
+   "relation": "likeness",
+   "voice": "critic",
+   "scope": "whole",
+   "change": "with dragons",
+   "outlet": "thewrap.com",
+   "critic": null,
+   "date": "2022-08-19",
+   "url": "https://www.thewrap.com/house-of-the-dragon-review-hbo-game-of-thrones/",
+   "review": "a312037455dc8061"
+  },
+  {
+   "child": "the-last-of-us",
+   "child_ref": "roster/hbo/the-last-of-us",
+   "parent": "The Walking Dead",
+   "medium": "series",
+   "parent_refs": [
+    "pool/amc/the-walking-dead"
+   ],
+   "note": null,
+   "about": [
+    "story"
+   ],
+   "same_source_franchise_or_maker": false,
+   "relation": "likeness",
+   "voice": "reported",
+   "scope": "whole",
+   "change": null,
+   "outlet": "indiewire.com",
+   "critic": "Ben Travers",
+   "date": "2023-01-10",
+   "url": "https://indiewire.com/2023/01/last-of-us-hbo-review-1234797493",
+   "review": "a7d2cbd271f564c6"
+  },
+  {
+   "child": "the-last-of-us",
+   "child_ref": "roster/hbo/the-last-of-us",
+   "parent": "The Leftovers",
+   "medium": "series",
+   "parent_refs": [
+    "roster/hbo/the-leftovers"
+   ],
+   "note": null,
+   "about": [
+    "story",
+    "tone"
+   ],
+   "same_source_franchise_or_maker": false,
+   "relation": "likeness",
+   "voice": "critic",
+   "scope": "whole",
+   "change": null,
+   "outlet": "indiewire.com",
+   "critic": "Ben Travers",
+   "date": "2023-01-10",
+   "url": "https://indiewire.com/2023/01/last-of-us-hbo-review-1234797493",
+   "review": "a7d2cbd271f564c6"
+  },
+  {
+   "child": "the-last-of-us",
+   "child_ref": "roster/hbo/the-last-of-us",
+   "parent": "The Walking Dead",
+   "medium": "series",
+   "parent_refs": [
+    "pool/amc/the-walking-dead"
+   ],
+   "note": null,
+   "about": [
+    "story"
+   ],
+   "same_source_franchise_or_maker": false,
+   "relation": "likeness",
+   "voice": "critic",
+   "scope": "whole",
+   "change": "more money and more time",
+   "outlet": "digitalspy.com",
+   "critic": "David Opie",
+   "date": "2023-01-10",
+   "url": "https://www.digitalspy.com/tv/ustv/a42429477/last-of-us-review-tv/",
+   "review": "2e6a25dabd9115ab"
+  },
+  {
+   "child": "the-last-of-us",
+   "child_ref": "roster/hbo/the-last-of-us",
+   "parent": "Black Mirror",
+   "medium": "series",
+   "parent_refs": [
+    "pool/channel-4/black-mirror"
+   ],
+   "note": null,
+   "about": [
+    "unclear"
+   ],
+   "same_source_franchise_or_maker": false,
+   "relation": "likeness",
+   "voice": "critic",
+   "scope": "part",
+   "change": null,
+   "outlet": "variety.com",
+   "critic": "Daniel D&#039;Addario",
+   "date": "2023-01-10",
+   "url": "https://variety.com/2023/tv/reviews/the-last-of-us-hbo-review-1235480139/",
+   "review": "7da10f79e3fef2d2"
+  },
+  {
+   "child": "the-penguin",
+   "child_ref": "roster/hbo/the-penguin",
+   "parent": "Scarface (1932)",
+   "medium": "film",
+   "parent_refs": [],
+   "note": null,
+   "about": [
+    "story"
+   ],
+   "same_source_franchise_or_maker": false,
+   "relation": "likeness",
+   "voice": "critic",
+   "scope": "whole",
+   "change": "on a larger scale",
+   "outlet": "standard.co.uk",
+   "critic": "Martin Robinson",
+   "date": "2024-09-12",
+   "url": "https://www.standard.co.uk/culture/tvfilm/colin-farrell-the-penguin-review-batman-b1181219.html",
+   "review": "4209d2817453cbf0"
+  },
+  {
+   "child": "the-penguin",
+   "child_ref": "roster/hbo/the-penguin",
+   "parent": "Joker",
+   "medium": "film",
+   "parent_refs": [],
+   "note": null,
+   "about": [
+    "tone"
+   ],
+   "same_source_franchise_or_maker": false,
+   "relation": "likeness",
+   "voice": "critic",
+   "scope": "whole",
+   "change": null,
+   "outlet": "tvguide.com",
+   "critic": "Gavia Baker-Whitelaw",
+   "date": "2024-09-16",
+   "url": "https://www.tvguide.com/news/the-penguin-review-hbo-series-colin-farrell-cristin-milioti/",
+   "review": "ba077d33d6a62934"
+  },
+  {
+   "child": "the-penguin",
+   "child_ref": "roster/hbo/the-penguin",
+   "parent": "Daredevil",
+   "medium": "series",
+   "parent_refs": [
+    "pool/netflix/daredevil"
+   ],
+   "note": null,
+   "about": [
+    "story"
+   ],
+   "same_source_franchise_or_maker": false,
+   "relation": "likeness",
+   "voice": "critic",
+   "scope": "whole",
+   "change": null,
+   "outlet": "tvguide.com",
+   "critic": "Gavia Baker-Whitelaw",
+   "date": "2024-09-16",
+   "url": "https://www.tvguide.com/news/the-penguin-review-hbo-series-colin-farrell-cristin-milioti/",
+   "review": "ba077d33d6a62934"
+  },
+  {
+   "child": "the-penguin",
+   "child_ref": "roster/hbo/the-penguin",
+   "parent": "The Sopranos",
+   "medium": "series",
+   "parent_refs": [
+    "pool/hbo/the-sopranos"
+   ],
+   "note": null,
+   "about": [
+    "tone"
+   ],
+   "same_source_franchise_or_maker": false,
+   "relation": "likeness",
+   "voice": "critic",
+   "scope": "part",
+   "change": null,
+   "outlet": "filmfare.com",
+   "critic": "Tanzim Pardiwalla",
+   "date": "2024-09-20",
+   "url": "https://www.filmfare.com/reviews/web-series/the-penguin-review-colin-farrells-crime-drama-is-peak-superhero-tv-68550.html",
+   "review": "60036dbb88215c2e"
+  },
+  {
+   "child": "the-penguin",
+   "child_ref": "roster/hbo/the-penguin",
+   "parent": "Breaking Bad",
+   "medium": "series",
+   "parent_refs": [],
+   "note": null,
+   "about": [
+    "story"
+   ],
+   "same_source_franchise_or_maker": false,
+   "relation": "likeness",
+   "voice": "critic",
+   "scope": "part",
+   "change": null,
+   "outlet": "thewrap.com",
+   "critic": null,
+   "date": "2024-09-19",
+   "url": "https://www.thewrap.com/the-penguin-review-colin-farrell-hbo/",
+   "review": "50ae8630b8bd0b3a"
+  },
+  {
+   "child": "the-americans",
+   "child_ref": "pool/fx/the-americans",
+   "parent": "No Way Out",
+   "medium": "film",
+   "parent_refs": [],
+   "note": null,
+   "about": [
+    "story"
+   ],
+   "same_source_franchise_or_maker": false,
+   "relation": "likeness",
+   "voice": "critic",
+   "scope": "part",
+   "change": null,
+   "outlet": "variety.com",
+   "critic": "Brian Lowry",
+   "date": "2013-01-29",
+   "url": "https://variety.com/2013/tv/reviews/the-americans-1117949116/",
+   "review": "a71af7c79f93235c"
+  },
+  {
+   "child": "the-americans",
+   "child_ref": "pool/fx/the-americans",
+   "parent": "The Riches",
+   "medium": "series",
+   "parent_refs": [
+    "pool/fx/the-riches"
+   ],
+   "note": null,
+   "about": [
+    "story"
+   ],
+   "same_source_franchise_or_maker": false,
+   "relation": "likeness",
+   "voice": "critic",
+   "scope": "part",
+   "change": null,
+   "outlet": "variety.com",
+   "critic": "Brian Lowry",
+   "date": "2013-01-29",
+   "url": "https://variety.com/2013/tv/reviews/the-americans-1117949116/",
+   "review": "a71af7c79f93235c"
+  },
+  {
+   "child": "the-americans",
+   "child_ref": "pool/fx/the-americans",
+   "parent": "Alias",
+   "medium": "series",
+   "parent_refs": [],
+   "note": null,
+   "about": [
+    "tone"
+   ],
+   "same_source_franchise_or_maker": false,
+   "relation": "contrast",
+   "voice": "critic",
+   "scope": "part",
+   "change": "nearer the ground",
+   "outlet": "indiewire.com",
+   "critic": "Alison Willmore",
+   "date": "2013-01-31",
+   "url": "https://www.indiewire.com/criticism/shows/the-americans-an-immigrant-tale-as-sexy-russian-spy-story-41481/",
+   "review": "b6bbccf459c91ef5"
+  },
+  {
+   "child": "the-americans",
+   "child_ref": "pool/fx/the-americans",
+   "parent": "Homeland",
+   "medium": "series",
+   "parent_refs": [],
+   "note": null,
+   "about": [
+    "tone",
+    "story"
+   ],
+   "same_source_franchise_or_maker": false,
+   "relation": "likeness",
+   "voice": "critic",
+   "scope": "whole",
+   "change": "lighter, at risk of being thinner",
+   "outlet": "slantmagazine.com",
+   "critic": null,
+   "date": "2013-01-17",
+   "url": "https://www.slantmagazine.com/tv/the-americans-season-one/",
+   "review": "5adb4ec556a31b30"
+  },
+  {
+   "child": "baskets",
+   "child_ref": "pool/fx/baskets",
+   "parent": "Louie",
+   "medium": "series",
+   "parent_refs": [
+    "pool/fx/louie"
+   ],
+   "note": null,
+   "about": [
+    "tone"
+   ],
+   "same_source_franchise_or_maker": false,
+   "relation": "likeness",
+   "voice": "critic",
+   "scope": "whole",
+   "change": null,
+   "outlet": "variety.com",
+   "critic": "Maureen Ryan",
+   "date": "2016-01-19",
+   "url": "https://variety.com/2016/tv/reviews/zach-galifianakis-baskets-review-1201675963/",
+   "review": "43c7417e0647639f"
+  },
+  {
+   "child": "baskets",
+   "child_ref": "pool/fx/baskets",
+   "parent": "Girls",
+   "medium": "series",
+   "parent_refs": [
+    "roster/hbo/girls"
+   ],
+   "note": null,
+   "about": [
+    "tone"
+   ],
+   "same_source_franchise_or_maker": false,
+   "relation": "likeness",
+   "voice": "critic",
+   "scope": "whole",
+   "change": null,
+   "outlet": "variety.com",
+   "critic": "Maureen Ryan",
+   "date": "2016-01-19",
+   "url": "https://variety.com/2016/tv/reviews/zach-galifianakis-baskets-review-1201675963/",
+   "review": "43c7417e0647639f"
+  },
+  {
+   "child": "baskets",
+   "child_ref": "pool/fx/baskets",
+   "parent": "Togetherness",
+   "medium": "series",
+   "parent_refs": [
+    "roster/hbo/togetherness"
+   ],
+   "note": null,
+   "about": [
+    "tone"
+   ],
+   "same_source_franchise_or_maker": false,
+   "relation": "likeness",
+   "voice": "critic",
+   "scope": "whole",
+   "change": null,
+   "outlet": "variety.com",
+   "critic": "Maureen Ryan",
+   "date": "2016-01-19",
+   "url": "https://variety.com/2016/tv/reviews/zach-galifianakis-baskets-review-1201675963/",
+   "review": "43c7417e0647639f"
+  },
+  {
+   "child": "creature-commandos",
+   "child_ref": "roster/hbo/creature-commandos",
+   "parent": "The Suicide Squad",
+   "medium": "film",
+   "parent_refs": [],
+   "note": null,
+   "about": [
+    "story",
+    "maker"
+   ],
+   "same_source_franchise_or_maker": true,
+   "relation": "likeness",
+   "voice": "critic",
+   "scope": "whole",
+   "change": "done again, animated",
+   "outlet": "variety.com",
+   "critic": "Alison Herman",
+   "date": "2024-12-05",
+   "url": "https://variety.com/2024/tv/tv-reviews/creature-commandos-review-james-gunn-dcu-1236235477/",
+   "review": "beeb15e7c796bab3"
+  },
+  {
+   "child": "creature-commandos",
+   "child_ref": "roster/hbo/creature-commandos",
+   "parent": "The Suicide Squad",
+   "medium": "film",
+   "parent_refs": [],
+   "note": null,
+   "about": [
+    "story",
+    "maker"
+   ],
+   "same_source_franchise_or_maker": true,
+   "relation": "likeness",
+   "voice": "critic",
+   "scope": "whole",
+   "change": null,
+   "outlet": "thewrap.com",
+   "critic": null,
+   "date": "2024-12-04",
+   "url": "https://www.thewrap.com/creature-commandos-review-james-gunn-max/",
+   "review": "9721ed16b0a52317"
+  },
+  {
+   "child": "creature-commandos",
+   "child_ref": "roster/hbo/creature-commandos",
+   "parent": "Invincible",
+   "medium": "series",
+   "parent_refs": [
+    "pool/amazon/invincible"
+   ],
+   "note": null,
+   "about": [
+    "tone"
+   ],
+   "same_source_franchise_or_maker": false,
+   "relation": "likeness",
+   "voice": "critic",
+   "scope": "part",
+   "change": "more nimble between mayhem and whimsy",
+   "outlet": "avclub.com",
+   "critic": "Jarrod Jones",
+   "date": "2024-12-02",
+   "url": "https://www.avclub.com/creature-commandos-review-max-tv-dc",
+   "review": "cf9061556980eef3"
+  },
+  {
+   "child": "lanterns",
+   "child_ref": "roster/hbo/lanterns",
+   "parent": "Watchmen",
+   "medium": "series",
+   "parent_refs": [
+    "roster/hbo/watchmen"
+   ],
+   "note": null,
+   "about": [
+    "tone",
+    "maker"
+   ],
+   "same_source_franchise_or_maker": true,
+   "relation": "likeness",
+   "voice": "critic",
+   "scope": "whole",
+   "change": null,
+   "outlet": "variety.com",
+   "critic": "Alison Herman",
+   "date": "2026-08-14",
+   "url": "https://variety.com/2026/tv/reviews/lanterns-review-kyle-chandler-aaron-pierre-hbo-dc-1236833207/",
+   "review": "96bfdf3a94263ab8"
+  },
+  {
+   "child": "lanterns",
+   "child_ref": "roster/hbo/lanterns",
+   "parent": "Friday Night Lights",
+   "medium": "series",
+   "parent_refs": [],
+   "note": null,
+   "about": [
+    "story",
+    "maker"
+   ],
+   "same_source_franchise_or_maker": false,
+   "relation": "likeness",
+   "voice": "critic",
+   "scope": "part",
+   "change": null,
+   "outlet": "avclub.com",
+   "critic": "Dennis Perkins",
+   "date": "2026-08-14",
+   "url": "https://www.avclub.com/lanterns-review-hbo-kyle-chandler-aaron-pierre",
+   "review": "e2003d0bcc451414"
+  },
+  {
+   "child": "lanterns",
+   "child_ref": "roster/hbo/lanterns",
+   "parent": "True Detective",
+   "medium": "series",
+   "parent_refs": [
+    "roster/hbo/true-detective"
+   ],
+   "note": null,
+   "about": [
+    "story",
+    "maker"
+   ],
+   "same_source_franchise_or_maker": true,
+   "relation": "likeness",
+   "voice": "critic",
+   "scope": "whole",
+   "change": null,
+   "outlet": "denofgeek.com",
+   "critic": null,
+   "date": "2026-08-17",
+   "url": "https://www.denofgeek.com/tv/lanterns-episode-1-review-hued-detective/",
+   "review": "f7d65126b21b0437"
+  },
+  {
+   "child": "lanterns",
+   "child_ref": "roster/hbo/lanterns",
+   "parent": "Friday Night Lights",
+   "medium": "series",
+   "parent_refs": [],
+   "note": null,
+   "about": [
+    "story"
+   ],
+   "same_source_franchise_or_maker": false,
+   "relation": "likeness",
+   "voice": "critic",
+   "scope": "whole",
+   "change": null,
+   "outlet": "thewrap.com",
+   "critic": null,
+   "date": "2026-08-14",
+   "url": "https://www.thewrap.com/creative-content/reviews/lanterns-review-hbo-kyle-chandler-aaron-pierre/",
+   "review": "839177cd8fc48f01"
+  },
+  {
+   "child": "lanterns",
+   "child_ref": "roster/hbo/lanterns",
+   "parent": "Fargo",
+   "medium": "series",
+   "parent_refs": [
+    "pool/fx/fargo"
+   ],
+   "note": "The critic may mean the 1996 film.",
+   "about": [
+    "story"
+   ],
+   "same_source_franchise_or_maker": false,
+   "relation": "likeness",
+   "voice": "critic",
+   "scope": "whole",
+   "change": null,
+   "outlet": "thewrap.com",
+   "critic": null,
+   "date": "2026-08-14",
+   "url": "https://www.thewrap.com/creative-content/reviews/lanterns-review-hbo-kyle-chandler-aaron-pierre/",
+   "review": "839177cd8fc48f01"
+  },
+  {
+   "child": "daredevil",
+   "child_ref": "pool/netflix/daredevil",
+   "parent": "Batman",
+   "medium": "comics",
+   "parent_refs": [],
+   "note": null,
+   "about": [
+    "story",
+    "tone"
+   ],
+   "same_source_franchise_or_maker": false,
+   "relation": "likeness",
+   "voice": "critic",
+   "scope": "part",
+   "change": "from the other comics house",
+   "outlet": "variety.com",
+   "critic": "Brian Lowry",
+   "date": "2015-04-01",
+   "url": "https://variety.com/2015/tv/reviews/tv-review-marvels-daredevil-1201460066/",
+   "review": "bd3b04e69c5a8c2c"
+  },
+  {
+   "child": "daredevil",
+   "child_ref": "pool/netflix/daredevil",
+   "parent": "Law & Order",
+   "medium": "series",
+   "parent_refs": [
+    "pool/_targets/law-and-order"
+   ],
+   "note": null,
+   "about": [
+    "tone"
+   ],
+   "same_source_franchise_or_maker": false,
+   "relation": "likeness",
+   "voice": "critic",
+   "scope": "whole",
+   "change": "darker, among superheroes",
+   "outlet": "indiewire.com",
+   "critic": "Nikola Grozdanovic",
+   "date": "2015-04-13",
+   "url": "https://www.indiewire.com/2015/04/netflixs-daredevil-is-an-awesome-achievement-and-marvels-most-graphic-grounded-effort-to-date-265129/",
+   "review": "ba9afaa3fd9bf543"
+  },
+  {
+   "child": "daredevil",
+   "child_ref": "pool/netflix/daredevil",
+   "parent": "True Detective",
+   "medium": "series",
+   "parent_refs": [
+    "roster/hbo/true-detective"
+   ],
+   "note": null,
+   "about": [
+    "tone"
+   ],
+   "same_source_franchise_or_maker": false,
+   "relation": "likeness",
+   "voice": "critic",
+   "scope": "part",
+   "change": null,
+   "outlet": "denofgeek.com",
+   "critic": null,
+   "date": "2015-04-10",
+   "url": "https://www.denofgeek.com/comics/marvels-daredevil-netflix-series-a-spoiler-free-review/",
+   "review": "163be6c2b8c263ab"
+  },
+  {
+   "child": "veep",
+   "child_ref": "roster/hbo/veep",
+   "parent": "Curb Your Enthusiasm",
+   "medium": "series",
+   "parent_refs": [],
+   "note": null,
+   "about": [
+    "tone",
+    "story"
+   ],
+   "same_source_franchise_or_maker": false,
+   "relation": "likeness",
+   "voice": "critic",
+   "scope": "whole",
+   "change": "set in Washington, and limper",
+   "outlet": "variety.com",
+   "critic": "Brian Lowry",
+   "date": "2012-04-20",
+   "url": "https://variety.com/2012/tv/reviews/veep-1117947412/",
+   "review": "48981a3532c0ebcc"
+  },
+  {
+   "child": "veep",
+   "child_ref": "roster/hbo/veep",
+   "parent": "The Office",
+   "medium": "series",
+   "parent_refs": [
+    "pool/_targets/the-office",
+    "pool/bbc/the-office"
+   ],
+   "note": "The critic does not say which version. The American one is listed first because the review is American.",
+   "about": [
+    "story",
+    "tone"
+   ],
+   "same_source_franchise_or_maker": false,
+   "relation": "likeness",
+   "voice": "critic",
+   "scope": "whole",
+   "change": "swearing, in government",
+   "outlet": "variety.com",
+   "critic": "Brian Lowry",
+   "date": "2012-04-20",
+   "url": "https://variety.com/2012/tv/reviews/veep-1117947412/",
+   "review": "48981a3532c0ebcc"
+  },
+  {
+   "child": "veep",
+   "child_ref": "roster/hbo/veep",
+   "parent": "The Office",
+   "medium": "series",
+   "parent_refs": [
+    "pool/_targets/the-office",
+    "pool/bbc/the-office"
+   ],
+   "note": "The critic does not say which version. The American one is listed first because the review is American.",
+   "about": [
+    "story"
+   ],
+   "same_source_franchise_or_maker": false,
+   "relation": "likeness",
+   "voice": "reported",
+   "scope": "whole",
+   "change": null,
+   "outlet": "avclub.com",
+   "critic": "Meredith Blake",
+   "date": "2012-04-22",
+   "url": "https://www.avclub.com/veep-fundraiser-1798172503",
+   "review": "6b5daa3612bd20cd"
+  },
+  {
+   "child": "veep",
+   "child_ref": "roster/hbo/veep",
+   "parent": "Parks and Recreation",
+   "medium": "series",
+   "parent_refs": [
+    "pool/nbc/parks-and-recreation"
+   ],
+   "note": null,
+   "about": [
+    "story",
+    "tone"
+   ],
+   "same_source_franchise_or_maker": false,
+   "relation": "likeness",
+   "voice": "critic",
+   "scope": "whole",
+   "change": "swearing, and everyone hates each other",
+   "outlet": "pastemagazine.com",
+   "critic": "Garrett Martin",
+   "date": "2012-04-23",
+   "url": "https://www.pastemagazine.com/tv/veep/veep-review-fundraiser-episode-101",
+   "review": "5cbcc77666006b09"
+  },
+  {
+   "child": "veep",
+   "child_ref": "roster/hbo/veep",
+   "parent": "The Thick of It",
+   "medium": "series",
+   "parent_refs": [
+    "pool/bbc/the-thick-of-it"
+   ],
+   "note": null,
+   "about": [
+    "story",
+    "maker"
+   ],
+   "same_source_franchise_or_maker": true,
+   "relation": "likeness",
+   "voice": "critic",
+   "scope": "whole",
+   "change": "retooled for an American network",
+   "outlet": "pastemagazine.com",
+   "critic": "Garrett Martin",
+   "date": "2012-04-23",
+   "url": "https://www.pastemagazine.com/tv/veep/veep-review-fundraiser-episode-101",
+   "review": "5cbcc77666006b09"
+  },
+  {
+   "child": "girls",
+   "child_ref": "roster/hbo/girls",
+   "parent": "Sex and the City",
+   "medium": "series",
+   "parent_refs": [
+    "pool/hbo/sex-and-the-city"
+   ],
+   "note": null,
+   "about": [
+    "tone"
+   ],
+   "same_source_franchise_or_maker": false,
+   "relation": "contrast",
+   "voice": "critic",
+   "scope": "whole",
+   "change": "without the sheen",
+   "outlet": "indiewire.com",
+   "critic": "Maggie Lange",
+   "date": "2012-04-16",
+   "url": "https://www.indiewire.com/criticism/shows/sex-the-gritty-lena-dunhams-girls-pilot-is-coarse-sensitive-and-promising-181878/",
+   "review": "cfcf26a61e9e9db8"
+  },
+  {
+   "child": "girls",
+   "child_ref": "roster/hbo/girls",
+   "parent": "Sex and the City",
+   "medium": "series",
+   "parent_refs": [
+    "pool/hbo/sex-and-the-city"
+   ],
+   "note": null,
+   "about": [
+    "story"
+   ],
+   "same_source_franchise_or_maker": false,
+   "relation": "contrast",
+   "voice": "critic",
+   "scope": "whole",
+   "change": "more complicated aims",
+   "outlet": "slantmagazine.com",
+   "critic": null,
+   "date": "2012-04-13",
+   "url": "https://www.slantmagazine.com/tv/girls-season-one/",
+   "review": "f3fe0646f8da40cd"
+  },
+  {
+   "child": "game-of-thrones",
+   "child_ref": "roster/hbo/game-of-thrones",
+   "parent": "The Tudors",
+   "medium": "series",
+   "parent_refs": [
+    "pool/showtime/the-tudors"
+   ],
+   "note": null,
+   "about": [
+    "unclear"
+   ],
+   "same_source_franchise_or_maker": false,
+   "relation": "likeness",
+   "voice": "critic",
+   "scope": "whole",
+   "change": null,
+   "outlet": "pastemagazine.com",
+   "critic": "Josh Jackson",
+   "date": "2011-04-18",
+   "url": "https://www.pastemagazine.com/tv/game-of-thrones/game-of-thrones-series-premiere-review",
+   "review": "cf1a7c1fa8600411"
+  },
+  {
+   "child": "game-of-thrones",
+   "child_ref": "roster/hbo/game-of-thrones",
+   "parent": "The Lord of the Rings",
+   "medium": "film",
+   "parent_refs": [],
+   "note": null,
+   "about": [
+    "unclear"
+   ],
+   "same_source_franchise_or_maker": false,
+   "relation": "contrast",
+   "voice": "critic",
+   "scope": "whole",
+   "change": null,
+   "outlet": "pastemagazine.com",
+   "critic": "Josh Jackson",
+   "date": "2011-04-18",
+   "url": "https://www.pastemagazine.com/tv/game-of-thrones/game-of-thrones-series-premiere-review",
+   "review": "cf1a7c1fa8600411"
+  },
+  {
+   "child": "game-of-thrones",
+   "child_ref": "roster/hbo/game-of-thrones",
+   "parent": "The Lord of the Rings",
+   "medium": "film",
+   "parent_refs": [],
+   "note": null,
+   "about": [
+    "story"
+   ],
+   "same_source_franchise_or_maker": false,
+   "relation": "likeness",
+   "voice": "critic",
+   "scope": "whole",
+   "change": null,
+   "outlet": "slantmagazine.com",
+   "critic": null,
+   "date": "2011-04-16",
+   "url": "https://www.slantmagazine.com/tv/game-of-thrones-season-one/",
+   "review": "c846865db2fba19d"
+  },
+  {
+   "child": "the-walking-dead",
+   "child_ref": "pool/amc/the-walking-dead",
+   "parent": "Lost",
+   "medium": "series",
+   "parent_refs": [
+    "pool/abc/lost"
+   ],
+   "note": null,
+   "about": [
+    "tone"
+   ],
+   "same_source_franchise_or_maker": false,
+   "relation": "likeness",
+   "voice": "critic",
+   "scope": "part",
+   "change": null,
+   "outlet": "avclub.com",
+   "critic": "Leonard Pierce",
+   "date": "2010-10-31",
+   "url": "https://www.avclub.com/the-walking-dead-days-gone-bye-1798166397",
+   "review": "ba2f69f74ca84caa"
+  },
+  {
+   "child": "the-leftovers",
+   "child_ref": "roster/hbo/the-leftovers",
+   "parent": "Lost",
+   "medium": "series",
+   "parent_refs": [
+    "pool/abc/lost"
+   ],
+   "note": null,
+   "about": [
+    "tone",
+    "maker"
+   ],
+   "same_source_franchise_or_maker": true,
+   "relation": "likeness",
+   "voice": "critic",
+   "scope": "part",
+   "change": null,
+   "outlet": "pastemagazine.com",
+   "critic": "Robert Ham",
+   "date": "2014-06-30",
+   "url": "https://www.pastemagazine.com/articles/2014/06/the-leftovers-pilot.html",
+   "review": "7d04a339bc36ccd6"
+  },
+  {
+   "child": "the-leftovers",
+   "child_ref": "roster/hbo/the-leftovers",
+   "parent": "Twin Peaks",
+   "medium": "series",
+   "parent_refs": [
+    "pool/abc/twin-peaks"
+   ],
+   "note": null,
+   "about": [
+    "tone"
+   ],
+   "same_source_franchise_or_maker": false,
+   "relation": "likeness",
+   "voice": "reported",
+   "scope": "whole",
+   "change": null,
+   "outlet": "thewrap.com",
+   "critic": null,
+   "date": "2014-06-27",
+   "url": "https://www.thewrap.com/the-leftovers-review-damon-lindelof-explores-the-great-spiritual-unknown-in-moody-hbo-series/",
+   "review": "3a753fd08e6b9b3c"
+  },
+  {
+   "child": "the-leftovers",
+   "child_ref": "roster/hbo/the-leftovers",
+   "parent": "True Detective",
+   "medium": "series",
+   "parent_refs": [
+    "roster/hbo/true-detective"
+   ],
+   "note": null,
+   "about": [
+    "tone"
+   ],
+   "same_source_franchise_or_maker": false,
+   "relation": "likeness",
+   "voice": "reported",
+   "scope": "whole",
+   "change": null,
+   "outlet": "thewrap.com",
+   "critic": null,
+   "date": "2014-06-27",
+   "url": "https://www.thewrap.com/the-leftovers-review-damon-lindelof-explores-the-great-spiritual-unknown-in-moody-hbo-series/",
+   "review": "3a753fd08e6b9b3c"
+  },
+  {
+   "child": "the-good-place",
+   "child_ref": "pool/nbc/the-good-place",
+   "parent": "Lost",
+   "medium": "series",
+   "parent_refs": [
+    "pool/abc/lost"
+   ],
+   "note": null,
+   "about": [
+    "story"
+   ],
+   "same_source_franchise_or_maker": false,
+   "relation": "likeness",
+   "voice": "critic",
+   "scope": "part",
+   "change": null,
+   "outlet": "avclub.com",
+   "critic": "Erik Adams",
+   "date": "2016-09-16",
+   "url": "https://www.avclub.com/kristen-bell-and-ted-danson-find-a-great-home-in-a-good-1798188961",
+   "review": "8b5c81d170062e84"
+  },
+  {
+   "child": "the-good-place",
+   "child_ref": "pool/nbc/the-good-place",
+   "parent": "Lost",
+   "medium": "series",
+   "parent_refs": [
+    "pool/abc/lost"
+   ],
+   "note": null,
+   "about": [
+    "story"
+   ],
+   "same_source_franchise_or_maker": false,
+   "relation": "likeness",
+   "voice": "critic",
+   "scope": "whole",
+   "change": "meant to be funny",
+   "outlet": "thewrap.com",
+   "critic": null,
+   "date": "2016-09-16",
+   "url": "https://www.thewrap.com/the-good-place-review-kristen-bell-goes-to-heaven-and-finds-ted-danson/",
+   "review": "7619eb9a3f72ca2c"
+  },
+  {
+   "child": "the-good-place",
+   "child_ref": "pool/nbc/the-good-place",
+   "parent": "Parks and Recreation",
+   "medium": "series",
+   "parent_refs": [
+    "pool/nbc/parks-and-recreation"
+   ],
+   "note": null,
+   "about": [
+    "tone",
+    "maker"
+   ],
+   "same_source_franchise_or_maker": true,
+   "relation": "contrast",
+   "voice": "critic",
+   "scope": "part",
+   "change": "gentler, no one stands out as much",
+   "outlet": "variety.com",
+   "critic": "Maureen Ryan",
+   "date": "2016-09-15",
+   "url": "https://variety.com/2016/tv/reviews/tv-review-good-place-kristen-bell-ted-danson-michael-schur-1201854191/",
+   "review": "670bc65ac66d521c"
+  },
+  {
+   "child": "the-flight-attendant",
+   "child_ref": "roster/hbo/the-flight-attendant",
+   "parent": "USA Network's light dramas",
+   "medium": "not one work",
+   "parent_refs": [],
+   "note": null,
+   "about": [
+    "tone"
+   ],
+   "same_source_franchise_or_maker": false,
+   "relation": "likeness",
+   "voice": "critic",
+   "scope": "whole",
+   "change": null,
+   "outlet": "avclub.com",
+   "critic": "Danette Chavez",
+   "date": "2020-11-26",
+   "url": "https://www.avclub.com/kaley-cuoco-takes-a-trip-back-to-blue-sky-tv-on-the-fli-1845738157",
+   "review": "cdbad83d4f148175"
+  },
+  {
+   "child": "better-call-saul",
+   "child_ref": null,
+   "parent": "Breaking Bad",
+   "medium": "series",
+   "parent_refs": [],
+   "note": null,
+   "about": [
+    "story",
+    "maker"
+   ],
+   "same_source_franchise_or_maker": true,
+   "relation": "likeness",
+   "voice": "critic",
+   "scope": "whole",
+   "change": null,
+   "outlet": "slantmagazine.com",
+   "critic": null,
+   "date": "2015-02-02",
+   "url": "https://www.slantmagazine.com/tv/better-call-saul-season-one/",
+   "review": "8b26cd3226abd6b3"
+  },
+  {
+   "child": "better-call-saul",
+   "child_ref": null,
+   "parent": "Mad Men",
+   "medium": "series",
+   "parent_refs": [],
+   "note": null,
+   "about": [
+    "story"
+   ],
+   "same_source_franchise_or_maker": false,
+   "relation": "likeness",
+   "voice": "critic",
+   "scope": "whole",
+   "change": null,
+   "outlet": "slantmagazine.com",
+   "critic": null,
+   "date": "2015-02-02",
+   "url": "https://www.slantmagazine.com/tv/better-call-saul-season-one/",
+   "review": "8b26cd3226abd6b3"
+  },
+  {
+   "child": "better-call-saul",
+   "child_ref": null,
+   "parent": "Breaking Bad",
+   "medium": "series",
+   "parent_refs": [],
+   "note": null,
+   "about": [
+    "tone",
+    "maker"
+   ],
+   "same_source_franchise_or_maker": true,
+   "relation": "likeness",
+   "voice": "critic",
+   "scope": "whole",
+   "change": "much lighter",
+   "outlet": "denofgeek.com",
+   "critic": null,
+   "date": "2015-02-09",
+   "url": "https://www.denofgeek.com/tv/better-call-saul-premiere-review/",
+   "review": "01533a543aecc5c0"
+  },
+  {
+   "child": "better-call-saul",
+   "child_ref": null,
+   "parent": "Breaking Bad",
+   "medium": "series",
+   "parent_refs": [],
+   "note": null,
+   "about": [
+    "tone",
+    "maker"
+   ],
+   "same_source_franchise_or_maker": true,
+   "relation": "likeness",
+   "voice": "critic",
+   "scope": "whole",
+   "change": null,
+   "outlet": "thewrap.com",
+   "critic": null,
+   "date": "2015-02-06",
+   "url": "https://www.thewrap.com/better-call-saul-review-bob-odenkirk-leads-worthy-successor-to-breaking-bad/",
+   "review": "002bcbc0e8898c98"
+  },
+  {
+   "child": "peacemaker",
+   "child_ref": "roster/hbo/peacemaker",
+   "parent": "The Suicide Squad",
+   "medium": "film",
+   "parent_refs": [],
+   "note": null,
+   "about": [
+    "story",
+    "maker"
+   ],
+   "same_source_franchise_or_maker": true,
+   "relation": "likeness",
+   "voice": "critic",
+   "scope": "whole",
+   "change": null,
+   "outlet": "indiewire.com",
+   "critic": "Ben Travers",
+   "date": "2022-01-13",
+   "url": "https://www.indiewire.com/criticism/shows/peacemaker-review-hbo-max-james-gunn-1234689873/",
+   "review": "fcc7768c16364739"
+  },
+  {
+   "child": "peacemaker",
+   "child_ref": "roster/hbo/peacemaker",
+   "parent": "The Office",
+   "medium": "series",
+   "parent_refs": [
+    "pool/_targets/the-office"
+   ],
+   "note": null,
+   "about": [
+    "story"
+   ],
+   "same_source_franchise_or_maker": false,
+   "relation": "likeness",
+   "voice": "critic",
+   "scope": "part",
+   "change": "swearing and killing, among superheroes",
+   "outlet": "pastemagazine.com",
+   "critic": "Terry Terrones",
+   "date": "2022-01-11",
+   "url": "https://pastemagazine.com/tv/hbo-max/peacemaker-review-john-cena-james-gunn",
+   "review": "1b4ebafee9475c4a"
+  },
+  {
+   "child": "andor",
+   "child_ref": null,
+   "parent": "The Wire",
+   "medium": "series",
+   "parent_refs": [],
+   "note": null,
+   "about": [
+    "story"
+   ],
+   "same_source_franchise_or_maker": false,
+   "relation": "likeness",
+   "voice": "critic",
+   "scope": "whole",
+   "change": "set in space",
+   "outlet": "slantmagazine.com",
+   "critic": null,
+   "date": "2022-09-20",
+   "url": "https://www.slantmagazine.com/tv/andor-review-star-wars/",
+   "review": "001d9893d9632b59"
+  },
+  {
+   "child": "andor",
+   "child_ref": null,
+   "parent": "Blade Runner",
+   "medium": "film",
+   "parent_refs": [],
+   "note": null,
+   "about": [
+    "tone"
+   ],
+   "same_source_franchise_or_maker": false,
+   "relation": "likeness",
+   "voice": "critic",
+   "scope": "part",
+   "change": null,
+   "outlet": "thewrap.com",
+   "critic": null,
+   "date": "2022-09-20",
+   "url": "https://www.thewrap.com/andor-review-star-wars-disney-plus-diego-luna/",
+   "review": "202b7273a78a751c"
+  },
+  {
+   "child": "andor",
+   "child_ref": null,
+   "parent": "Star Wars series",
+   "medium": "not one work",
+   "parent_refs": [],
+   "note": null,
+   "about": [
+    "tone",
+    "maker"
+   ],
+   "same_source_franchise_or_maker": true,
+   "relation": "contrast",
+   "voice": "critic",
+   "scope": "whole",
+   "change": "more tangible and lived-in",
+   "outlet": "variety.com",
+   "critic": "Caroline Framke",
+   "date": "2022-09-20",
+   "url": "https://variety.com/2022/tv/reviews/andor-review-star-wars-rogue-one-disney-plus-1235376955/",
+   "review": "58811f26fca47c34"
+  },
+  {
+   "child": "andor",
+   "child_ref": null,
+   "parent": "Star Wars series",
+   "medium": "not one work",
+   "parent_refs": [],
+   "note": null,
+   "about": [
+    "tone",
+    "maker"
+   ],
+   "same_source_franchise_or_maker": true,
+   "relation": "contrast",
+   "voice": "critic",
+   "scope": "whole",
+   "change": "no nostalgia",
+   "outlet": "denofgeek.com",
+   "critic": null,
+   "date": "2022-09-21",
+   "url": "https://www.denofgeek.com/tv/star-wars-andor-review/",
+   "review": "4e0ec845b4c25c51"
+  },
+  {
+   "child": "andor",
+   "child_ref": null,
+   "parent": "The Mandalorian",
+   "medium": "series",
+   "parent_refs": [
+    "pool/disney-plus/the-mandalorian"
+   ],
+   "note": null,
+   "about": [
+    "story",
+    "maker"
+   ],
+   "same_source_franchise_or_maker": true,
+   "relation": "contrast",
+   "voice": "critic",
+   "scope": "part",
+   "change": "one long story, not single adventures",
+   "outlet": "tvguide.com",
+   "critic": "Andrew James Myers",
+   "date": "2022-09-20",
+   "url": "https://www.tvguide.com/news/andor-review-star-wars-prequel-series-anti-fascist-anthem-disney-plus/",
+   "review": "f66fb412fe1b7c12"
+  }
+ ],
+ "beside_wikipedia": {
+  "summary": {
+   "critics_parents": 38,
+   "also_formal_on_wikipedia": 4,
+   "also_in_the_body": 4,
+   "not_on_wikipedia": 30,
+   "formal_screen_parents": 7,
+   "of_those_named_by_critics": 4,
+   "formal_page_sources": 7,
+   "body_mentions": 7,
+   "of_those_named_by_critics_body": 4,
+   "about_when_both": {
+    "story": 7,
+    "maker": 6,
+    "tone": 3
+   },
+   "about_when_only_critics": {
+    "tone": 20,
+    "story": 14,
+    "maker": 5,
+    "unclear": 1
+   }
+  },
+  "shows": [
+   {
+    "show": "chernobyl",
+    "page": {
+     "title": "Chernobyl (miniseries)",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1387198696",
+     "revid": 1387198696
+    },
+    "wikipedia": [],
+    "critics": []
+   },
+   {
+    "show": "game-of-thrones",
+    "page": {
+     "title": "Game of Thrones",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1391202897",
+     "revid": 1391202897
+    },
+    "wikipedia": [
+     {
+      "title": "A Song of Ice and Fire",
+      "medium": "novels",
+      "where": "formal",
+      "how": "adapted from",
+      "critics_name_it": false
+     }
+    ],
+    "critics": [
+     {
+      "parent": "The Lord of the Rings",
+      "about": [
+       "story"
+      ],
+      "grade": "whole",
+      "outlets": 2,
+      "wikipedia": null
+     },
+     {
+      "parent": "The Tudors",
+      "about": [
+       "unclear"
+      ],
+      "grade": "whole",
+      "outlets": 1,
+      "wikipedia": null
+     }
+    ]
+   },
+   {
+    "show": "the-leftovers",
+    "page": {
+     "title": "The Leftovers (TV series)",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1387230013",
+     "revid": 1387230013
+    },
+    "wikipedia": [
+     {
+      "title": "The Leftovers",
+      "medium": "novel",
+      "where": "formal",
+      "how": "adapted from",
+      "critics_name_it": false
+     }
+    ],
+    "critics": [
+     {
+      "parent": "Lost",
+      "about": [
+       "maker",
+       "tone"
+      ],
+      "grade": "part",
+      "outlets": 1,
+      "wikipedia": null
+     },
+     {
+      "parent": "True Detective",
+      "about": [
+       "tone"
+      ],
+      "grade": "whole",
+      "outlets": 1,
+      "wikipedia": null
+     },
+     {
+      "parent": "Twin Peaks",
+      "about": [
+       "tone"
+      ],
+      "grade": "whole",
+      "outlets": 1,
+      "wikipedia": null
+     }
+    ]
+   },
+   {
+    "show": "the-walking-dead",
+    "page": {
+     "title": "The Walking Dead (TV series)",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1389034838",
+     "revid": 1389034838
+    },
+    "wikipedia": [
+     {
+      "title": "The Walking Dead",
+      "medium": "comics",
+      "where": "formal",
+      "how": "adapted from",
+      "critics_name_it": false
+     }
+    ],
+    "critics": [
+     {
+      "parent": "Lost",
+      "about": [
+       "tone"
+      ],
+      "grade": "part",
+      "outlets": 1,
+      "wikipedia": null
+     }
+    ]
+   },
+   {
+    "show": "the-americans",
+    "page": {
+     "title": "The Americans",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1389136360",
+     "revid": 1389136360
+    },
+    "wikipedia": [],
+    "critics": [
+     {
+      "parent": "Alias",
+      "about": [
+       "tone"
+      ],
+      "grade": "contrast",
+      "outlets": 1,
+      "wikipedia": null
+     },
+     {
+      "parent": "Homeland",
+      "about": [
+       "story",
+       "tone"
+      ],
+      "grade": "whole",
+      "outlets": 1,
+      "wikipedia": null
+     },
+     {
+      "parent": "No Way Out",
+      "about": [
+       "story"
+      ],
+      "grade": "part",
+      "outlets": 1,
+      "wikipedia": null
+     },
+     {
+      "parent": "The Riches",
+      "about": [
+       "story"
+      ],
+      "grade": "part",
+      "outlets": 1,
+      "wikipedia": null
+     }
+    ]
+   },
+   {
+    "show": "andor",
+    "page": {
+     "title": "Andor",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1388784558",
+     "revid": 1388784558
+    },
+    "wikipedia": [
+     {
+      "title": "Rogue One",
+      "medium": "film",
+      "where": "formal",
+      "how": "prequel to",
+      "critics_name_it": false
+     },
+     {
+      "title": "Star Wars series",
+      "medium": "franchise",
+      "where": "formal",
+      "how": "part of",
+      "critics_name_it": true
+     }
+    ],
+    "critics": [
+     {
+      "parent": "Blade Runner",
+      "about": [
+       "tone"
+      ],
+      "grade": "part",
+      "outlets": 1,
+      "wikipedia": null
+     },
+     {
+      "parent": "Star Wars series",
+      "about": [
+       "maker",
+       "tone"
+      ],
+      "grade": "contrast",
+      "outlets": 2,
+      "wikipedia": "formal"
+     },
+     {
+      "parent": "The Mandalorian",
+      "about": [
+       "maker",
+       "story"
+      ],
+      "grade": "contrast",
+      "outlets": 1,
+      "wikipedia": null
+     },
+     {
+      "parent": "The Wire",
+      "about": [
+       "story"
+      ],
+      "grade": "whole",
+      "outlets": 1,
+      "wikipedia": null
+     }
+    ]
+   },
+   {
+    "show": "the-good-place",
+    "page": {
+     "title": "The Good Place",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1388605561",
+     "revid": 1388605561
+    },
+    "wikipedia": [
+     {
+      "title": "The Prisoner",
+      "medium": "series",
+      "where": "body",
+      "how": "critics saw a likeness",
+      "critics_name_it": false
+     }
+    ],
+    "critics": [
+     {
+      "parent": "Lost",
+      "about": [
+       "story"
+      ],
+      "grade": "whole",
+      "outlets": 2,
+      "wikipedia": null
+     },
+     {
+      "parent": "Parks and Recreation",
+      "about": [
+       "maker",
+       "tone"
+      ],
+      "grade": "contrast",
+      "outlets": 1,
+      "wikipedia": null
+     }
+    ]
+   },
+   {
+    "show": "better-call-saul",
+    "page": {
+     "title": "Better Call Saul",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1388627188",
+     "revid": 1388627188
+    },
+    "wikipedia": [
+     {
+      "title": "Breaking Bad",
+      "medium": "series",
+      "where": "formal",
+      "how": "spin-off of",
+      "critics_name_it": true
+     }
+    ],
+    "critics": [
+     {
+      "parent": "Breaking Bad",
+      "about": [
+       "maker",
+       "story",
+       "tone"
+      ],
+      "grade": "whole",
+      "outlets": 3,
+      "wikipedia": "formal"
+     },
+     {
+      "parent": "Mad Men",
+      "about": [
+       "story"
+      ],
+      "grade": "whole",
+      "outlets": 1,
+      "wikipedia": null
+     }
+    ]
+   },
+   {
+    "show": "the-flight-attendant",
+    "page": {
+     "title": "The Flight Attendant",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1393769533",
+     "revid": 1393769533
+    },
+    "wikipedia": [
+     {
+      "title": "The Flight Attendant",
+      "medium": "novel",
+      "where": "formal",
+      "how": "adapted from",
+      "critics_name_it": false
+     }
+    ],
+    "critics": [
+     {
+      "parent": "USA Network's light dramas",
+      "about": [
+       "tone"
+      ],
+      "grade": "whole",
+      "outlets": 1,
+      "wikipedia": null
+     }
+    ]
+   },
+   {
+    "show": "one-mississippi",
+    "page": {
+     "title": "One Mississippi (TV series)",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1377079480",
+     "revid": 1377079480
+    },
+    "wikipedia": [],
+    "critics": []
+   },
+   {
+    "show": "baskets",
+    "page": {
+     "title": "Baskets (TV series)",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1387191645",
+     "revid": 1387191645
+    },
+    "wikipedia": [],
+    "critics": [
+     {
+      "parent": "Girls",
+      "about": [
+       "tone"
+      ],
+      "grade": "whole",
+      "outlets": 1,
+      "wikipedia": null
+     },
+     {
+      "parent": "Louie",
+      "about": [
+       "tone"
+      ],
+      "grade": "whole",
+      "outlets": 1,
+      "wikipedia": null
+     },
+     {
+      "parent": "Togetherness",
+      "about": [
+       "tone"
+      ],
+      "grade": "whole",
+      "outlets": 1,
+      "wikipedia": null
+     }
+    ]
+   },
+   {
+    "show": "peacemaker",
+    "page": {
+     "title": "Peacemaker (TV series)",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1393929890",
+     "revid": 1393929890
+    },
+    "wikipedia": [
+     {
+      "title": "The Suicide Squad",
+      "medium": "film",
+      "where": "formal",
+      "how": "spin-off of",
+      "critics_name_it": true
+     }
+    ],
+    "critics": [
+     {
+      "parent": "The Office",
+      "about": [
+       "story"
+      ],
+      "grade": "part",
+      "outlets": 1,
+      "wikipedia": null
+     },
+     {
+      "parent": "The Suicide Squad",
+      "about": [
+       "maker",
+       "story"
+      ],
+      "grade": "whole",
+      "outlets": 1,
+      "wikipedia": "formal"
+     }
+    ]
+   },
+   {
+    "show": "creature-commandos",
+    "page": {
+     "title": "Creature Commandos (TV series)",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1392001926",
+     "revid": 1392001926
+    },
+    "wikipedia": [
+     {
+      "title": "DC comics",
+      "medium": "comics",
+      "where": "formal",
+      "how": "adapted from",
+      "critics_name_it": false
+     },
+     {
+      "title": "Lost",
+      "medium": "series",
+      "where": "body",
+      "how": "episode structure likened",
+      "critics_name_it": false
+     },
+     {
+      "title": "The Suicide Squad",
+      "medium": "film",
+      "where": "body",
+      "how": "style likened, same maker",
+      "critics_name_it": true
+     }
+    ],
+    "critics": [
+     {
+      "parent": "Invincible",
+      "about": [
+       "tone"
+      ],
+      "grade": "part",
+      "outlets": 1,
+      "wikipedia": null
+     },
+     {
+      "parent": "The Suicide Squad",
+      "about": [
+       "maker",
+       "story"
+      ],
+      "grade": "whole",
+      "outlets": 2,
+      "wikipedia": "body"
+     }
+    ]
+   },
+   {
+    "show": "lanterns",
+    "page": {
+     "title": "Lanterns (TV series)",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1393239743",
+     "revid": 1393239743
+    },
+    "wikipedia": [
+     {
+      "title": "DC comics",
+      "medium": "comics",
+      "where": "formal",
+      "how": "adapted from",
+      "critics_name_it": false
+     },
+     {
+      "title": "True Detective",
+      "medium": "series",
+      "where": "body",
+      "how": "inspired by, says the maker",
+      "critics_name_it": true
+     },
+     {
+      "title": "Slow Horses",
+      "medium": "series",
+      "where": "body",
+      "how": "inspired by, says the maker",
+      "critics_name_it": false
+     },
+     {
+      "title": "Fargo",
+      "medium": "film",
+      "where": "body",
+      "how": "compared by a director",
+      "critics_name_it": true
+     }
+    ],
+    "critics": [
+     {
+      "parent": "Fargo",
+      "about": [
+       "story"
+      ],
+      "grade": "whole",
+      "outlets": 1,
+      "wikipedia": "body"
+     },
+     {
+      "parent": "Friday Night Lights",
+      "about": [
+       "maker",
+       "story"
+      ],
+      "grade": "whole",
+      "outlets": 2,
+      "wikipedia": null
+     },
+     {
+      "parent": "True Detective",
+      "about": [
+       "maker",
+       "story"
+      ],
+      "grade": "whole",
+      "outlets": 1,
+      "wikipedia": "body"
+     },
+     {
+      "parent": "Watchmen",
+      "about": [
+       "maker",
+       "tone"
+      ],
+      "grade": "whole",
+      "outlets": 1,
+      "wikipedia": null
+     }
+    ]
+   },
+   {
+    "show": "daredevil",
+    "page": {
+     "title": "Daredevil (TV series)",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1387644702",
+     "revid": 1387644702
+    },
+    "wikipedia": [
+     {
+      "title": "Daredevil",
+      "medium": "comics",
+      "where": "formal",
+      "how": "adapted from",
+      "critics_name_it": false
+     },
+     {
+      "title": "Marvel Cinematic Universe",
+      "medium": "franchise",
+      "where": "formal",
+      "how": "part of",
+      "critics_name_it": false
+     }
+    ],
+    "critics": [
+     {
+      "parent": "Batman",
+      "about": [
+       "story",
+       "tone"
+      ],
+      "grade": "part",
+      "outlets": 1,
+      "wikipedia": null
+     },
+     {
+      "parent": "Law & Order",
+      "about": [
+       "tone"
+      ],
+      "grade": "whole",
+      "outlets": 1,
+      "wikipedia": null
+     },
+     {
+      "parent": "True Detective",
+      "about": [
+       "tone"
+      ],
+      "grade": "part",
+      "outlets": 1,
+      "wikipedia": null
+     }
+    ]
+   },
+   {
+    "show": "veep",
+    "page": {
+     "title": "Veep",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1393847540",
+     "revid": 1393847540
+    },
+    "wikipedia": [
+     {
+      "title": "The Thick of It",
+      "medium": "series",
+      "where": "formal",
+      "how": "listed as related",
+      "critics_name_it": true
+     },
+     {
+      "title": "In the Loop",
+      "medium": "film",
+      "where": "formal",
+      "how": "listed as related",
+      "critics_name_it": false
+     }
+    ],
+    "critics": [
+     {
+      "parent": "Curb Your Enthusiasm",
+      "about": [
+       "story",
+       "tone"
+      ],
+      "grade": "whole",
+      "outlets": 1,
+      "wikipedia": null
+     },
+     {
+      "parent": "Parks and Recreation",
+      "about": [
+       "story",
+       "tone"
+      ],
+      "grade": "whole",
+      "outlets": 1,
+      "wikipedia": null
+     },
+     {
+      "parent": "The Office",
+      "about": [
+       "story",
+       "tone"
+      ],
+      "grade": "whole",
+      "outlets": 2,
+      "wikipedia": null
+     },
+     {
+      "parent": "The Thick of It",
+      "about": [
+       "maker",
+       "story"
+      ],
+      "grade": "whole",
+      "outlets": 1,
+      "wikipedia": "formal"
+     }
+    ]
+   },
+   {
+    "show": "girls",
+    "page": {
+     "title": "Girls (TV series)",
+     "url": "https://en.wikipedia.org/w/index.php?oldid=1391476718",
+     "revid": 1391476718
+    },
+    "wikipedia": [
+     {
+      "title": "Sex and the City",
+      "medium": "series",
+      "where": "body",
+      "how": "inspired by, says the page",
+      "critics_name_it": true
+     }
+    ],
+    "critics": [
+     {
+      "parent": "Sex and the City",
+      "about": [
+       "story",
+       "tone"
+      ],
+      "grade": "contrast",
+      "outlets": 2,
+      "wikipedia": "body"
+     }
+    ]
+   }
+  ]
+ }
+}
