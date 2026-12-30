@@ -9,7 +9,7 @@
     "preview": "vite preview",
     "data": "node scripts/build-data.mjs",
     "check": "node scripts/check-data.mjs",
-    "check:taste": "node scripts/check-taste.mjs",
+    "check:taste": "node scripts/taste/check.mjs",
     "embed": "node scripts/embed/index.mjs",
     "corpus": "node scripts/corpus/index.mjs",
     "clusters": "node scripts/clusters/index.mjs",

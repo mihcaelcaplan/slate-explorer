@@ -7,7 +7,7 @@
 // A hidden show that is a sequel, spin-off, remake or related page of a liked one is left out: finding it is too easy.
 //   npm run check:taste      about a minute; writes data/taste/check.json
 import { readFileSync, writeFileSync, mkdirSync, readdirSync } from 'node:fs';
-import { unpack, near, spread, genresOf } from '../src/core/taste-maths.js';
+import { unpack, near, spread, genresOf } from '../../src/core/taste-maths.js';
 const SPLITS = 10, TOPS = [20, 50], MIN = 4;
 const read = f => JSON.parse(readFileSync(f, 'utf8'));
 const file = read('public/data/pool-shows.json'), bytes = readFileSync('public/data/pool-vectors.bin');

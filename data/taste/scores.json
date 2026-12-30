@@ -1,0 +1,1081 @@
+{
+ "evidence": {
+  "tag": "calculated",
+  "method": "how many of the other shows sit closer to a than b does (0 = b is the closest, 0.5 = chance), leaving out a's other relations. place the average of that over pairs, both ways round, every maker counting the same same genre the same among shows that share a genre with a: what a way adds beyond the genre label top 5% share of pairs where b is among the closest 5% The range in brackets is 90% from redrawing whole makers (or pairs, for sequels and critics). Overlapping ranges do not separate two ways; \"against\" gives the range of the difference from the first way listed, which is the fairer comparison."
+ },
+ "pairs": "data/taste/pairs.json; no person's marks",
+ "all": {
+  "shows": 5451,
+  "compared_with": "35 masked words",
+  "table": {
+   "maker": {
+    "genre labels alone": {
+     "place": {
+      "value": 0.413,
+      "range": [
+       0.39,
+       0.436
+      ],
+      "against": [
+       0.03,
+       0.094
+      ]
+     },
+     "same_genre": {
+      "value": 0.441,
+      "range": [
+       0.402,
+       0.477
+      ],
+      "against": [
+       0.022,
+       0.126
+      ]
+     },
+     "top_5pc": {
+      "value": 0.141,
+      "range": [
+       0.117,
+       0.169
+      ],
+      "against": [
+       -0.078,
+       0.007
+      ]
+     }
+    },
+    "35 masked words": {
+     "place": {
+      "value": 0.351,
+      "range": [
+       0.325,
+       0.374
+      ],
+      "against": [
+       0.0,
+       0.0
+      ]
+     },
+     "same_genre": {
+      "value": 0.367,
+      "range": [
+       0.332,
+       0.404
+      ],
+      "against": [
+       0.0,
+       0.0
+      ]
+     },
+     "top_5pc": {
+      "value": 0.176,
+      "range": [
+       0.146,
+       0.21
+      ],
+      "against": [
+       0.0,
+       0.0
+      ]
+     }
+    },
+    "35 masked words + genre": {
+     "place": {
+      "value": 0.32,
+      "range": [
+       0.294,
+       0.345
+      ],
+      "against": [
+       -0.045,
+       -0.017
+      ]
+     },
+     "same_genre": {
+      "value": 0.36,
+      "range": [
+       0.322,
+       0.394
+      ],
+      "against": [
+       -0.037,
+       0.02
+      ]
+     },
+     "top_5pc": {
+      "value": 0.2,
+      "range": [
+       0.172,
+       0.229
+      ],
+      "against": [
+       -0.009,
+       0.059
+      ]
+     }
+    },
+    "whole synopsis, names out": {
+     "place": {
+      "value": 0.396,
+      "range": [
+       0.371,
+       0.419
+      ],
+      "against": [
+       0.019,
+       0.071
+      ]
+     },
+     "same_genre": {
+      "value": 0.413,
+      "range": [
+       0.372,
+       0.453
+      ],
+      "against": [
+       -0.001,
+       0.089
+      ]
+     },
+     "top_5pc": {
+      "value": 0.144,
+      "range": [
+       0.117,
+       0.174
+      ],
+      "against": [
+       -0.066,
+       0.002
+      ]
+     }
+    },
+    "whole synopsis, names out + genre": {
+     "place": {
+      "value": 0.36,
+      "range": [
+       0.334,
+       0.386
+      ],
+      "against": [
+       -0.018,
+       0.036
+      ]
+     },
+     "same_genre": {
+      "value": 0.395,
+      "range": [
+       0.356,
+       0.432
+      ],
+      "against": [
+       -0.02,
+       0.072
+      ]
+     },
+     "top_5pc": {
+      "value": 0.183,
+      "range": [
+       0.155,
+       0.215
+      ],
+      "against": [
+       -0.032,
+       0.047
+      ]
+     }
+    }
+   },
+   "kin": {
+    "genre labels alone": {
+     "place": {
+      "value": 0.155,
+      "range": [
+       0.125,
+       0.186
+      ],
+      "against": [
+       -0.075,
+       0.011
+      ]
+     },
+     "same_genre": {
+      "value": 0.231,
+      "range": [
+       0.192,
+       0.263
+      ],
+      "against": [
+       -0.064,
+       0.032
+      ]
+     },
+     "top_5pc": {
+      "value": 0.611,
+      "range": [
+       0.556,
+       0.67
+      ],
+      "against": [
+       0.043,
+       0.21
+      ]
+     }
+    },
+    "35 masked words": {
+     "place": {
+      "value": 0.188,
+      "range": [
+       0.157,
+       0.221
+      ],
+      "against": [
+       0.0,
+       0.0
+      ]
+     },
+     "same_genre": {
+      "value": 0.246,
+      "range": [
+       0.209,
+       0.283
+      ],
+      "against": [
+       0.0,
+       0.0
+      ]
+     },
+     "top_5pc": {
+      "value": 0.488,
+      "range": [
+       0.423,
+       0.549
+      ],
+      "against": [
+       0.0,
+       0.0
+      ]
+     }
+    },
+    "35 masked words + genre": {
+     "place": {
+      "value": 0.081,
+      "range": [
+       0.059,
+       0.105
+      ],
+      "against": [
+       -0.132,
+       -0.083
+      ]
+     },
+     "same_genre": {
+      "value": 0.161,
+      "range": [
+       0.132,
+       0.19
+      ],
+      "against": [
+       -0.111,
+       -0.061
+      ]
+     },
+     "top_5pc": {
+      "value": 0.719,
+      "range": [
+       0.667,
+       0.772
+      ],
+      "against": [
+       0.176,
+       0.293
+      ]
+     }
+    },
+    "whole synopsis, names out": {
+     "place": {
+      "value": 0.211,
+      "range": [
+       0.177,
+       0.249
+      ],
+      "against": [
+       -0.016,
+       0.063
+      ]
+     },
+     "same_genre": {
+      "value": 0.247,
+      "range": [
+       0.212,
+       0.287
+      ],
+      "against": [
+       -0.042,
+       0.046
+      ]
+     },
+     "top_5pc": {
+      "value": 0.417,
+      "range": [
+       0.355,
+       0.472
+      ],
+      "against": [
+       -0.136,
+       0.0
+      ]
+     }
+    },
+    "whole synopsis, names out + genre": {
+     "place": {
+      "value": 0.096,
+      "range": [
+       0.071,
+       0.122
+      ],
+      "against": [
+       -0.129,
+       -0.057
+      ]
+     },
+     "same_genre": {
+      "value": 0.163,
+      "range": [
+       0.133,
+       0.196
+      ],
+      "against": [
+       -0.122,
+       -0.041
+      ]
+     },
+     "top_5pc": {
+      "value": 0.685,
+      "range": [
+       0.63,
+       0.741
+      ],
+      "against": [
+       0.127,
+       0.275
+      ]
+     }
+    }
+   },
+   "critic": {
+    "genre labels alone": {
+     "place": {
+      "value": 0.284,
+      "range": [
+       0.212,
+       0.364
+      ],
+      "against": [
+       -0.08,
+       0.123
+      ]
+     },
+     "same_genre": {
+      "value": 0.581,
+      "range": [
+       0.446,
+       0.713
+      ],
+      "against": [
+       0.063,
+       0.4
+      ]
+     },
+     "top_5pc": {
+      "value": 0.258,
+      "range": [
+       0.152,
+       0.379
+      ],
+      "against": [
+       -0.076,
+       0.242
+      ]
+     }
+    },
+    "35 masked words": {
+     "place": {
+      "value": 0.262,
+      "range": [
+       0.203,
+       0.328
+      ],
+      "against": [
+       0.0,
+       0.0
+      ]
+     },
+     "same_genre": {
+      "value": 0.352,
+      "range": [
+       0.258,
+       0.455
+      ],
+      "against": [
+       0.0,
+       0.0
+      ]
+     },
+     "top_5pc": {
+      "value": 0.182,
+      "range": [
+       0.076,
+       0.288
+      ],
+      "against": [
+       0.0,
+       0.0
+      ]
+     }
+    },
+    "35 masked words + genre": {
+     "place": {
+      "value": 0.195,
+      "range": [
+       0.142,
+       0.252
+      ],
+      "against": [
+       -0.125,
+       -0.019
+      ]
+     },
+     "same_genre": {
+      "value": 0.387,
+      "range": [
+       0.294,
+       0.486
+      ],
+      "against": [
+       -0.045,
+       0.11
+      ]
+     },
+     "top_5pc": {
+      "value": 0.379,
+      "range": [
+       0.242,
+       0.515
+      ],
+      "against": [
+       0.076,
+       0.318
+      ]
+     }
+    },
+    "whole synopsis, names out": {
+     "place": {
+      "value": 0.265,
+      "range": [
+       0.197,
+       0.339
+      ],
+      "against": [
+       -0.069,
+       0.087
+      ]
+     },
+     "same_genre": {
+      "value": 0.382,
+      "range": [
+       0.294,
+       0.483
+      ],
+      "against": [
+       -0.06,
+       0.128
+      ]
+     },
+     "top_5pc": {
+      "value": 0.152,
+      "range": [
+       0.061,
+       0.242
+      ],
+      "against": [
+       -0.152,
+       0.076
+      ]
+     }
+    },
+    "whole synopsis, names out + genre": {
+     "place": {
+      "value": 0.181,
+      "range": [
+       0.126,
+       0.241
+      ],
+      "against": [
+       -0.16,
+       0.003
+      ]
+     },
+     "same_genre": {
+      "value": 0.37,
+      "range": [
+       0.279,
+       0.469
+      ],
+      "against": [
+       -0.089,
+       0.131
+      ]
+     },
+     "top_5pc": {
+      "value": 0.348,
+      "range": [
+       0.212,
+       0.485
+      ],
+      "against": [
+       0.015,
+       0.318
+      ]
+     }
+    }
+   }
+  }
+ },
+ "trial": {
+  "shows": 150,
+  "compared_with": "35 masked words",
+  "table": {
+   "maker": {
+    "genre labels alone": {
+     "place": {
+      "value": 0.421,
+      "range": [
+       0.38,
+       0.457
+      ],
+      "against": [
+       0.034,
+       0.133
+      ]
+     },
+     "same_genre": {
+      "value": 0.314,
+      "range": [
+       0.228,
+       0.404
+      ],
+      "against": [
+       -0.151,
+       0.051
+      ]
+     },
+     "top_5pc": {
+      "value": 0.2,
+      "range": [
+       0.138,
+       0.271
+      ],
+      "against": [
+       -0.046,
+       0.117
+      ]
+     }
+    },
+    "35 masked words": {
+     "place": {
+      "value": 0.335,
+      "range": [
+       0.296,
+       0.373
+      ],
+      "against": [
+       0.0,
+       0.0
+      ]
+     },
+     "same_genre": {
+      "value": 0.363,
+      "range": [
+       0.271,
+       0.456
+      ],
+      "against": [
+       0.0,
+       0.0
+      ]
+     },
+     "top_5pc": {
+      "value": 0.162,
+      "range": [
+       0.097,
+       0.24
+      ],
+      "against": [
+       0.0,
+       0.0
+      ]
+     }
+    },
+    "35 masked words + genre": {
+     "place": {
+      "value": 0.311,
+      "range": [
+       0.266,
+       0.355
+      ],
+      "against": [
+       -0.046,
+       -0.004
+      ]
+     },
+     "same_genre": {
+      "value": 0.306,
+      "range": [
+       0.208,
+       0.408
+      ],
+      "against": [
+       -0.1,
+       -0.014
+      ]
+     },
+     "top_5pc": {
+      "value": 0.242,
+      "range": [
+       0.164,
+       0.325
+      ],
+      "against": [
+       0.027,
+       0.136
+      ]
+     }
+    },
+    "whole synopsis, names out": {
+     "place": {
+      "value": 0.413,
+      "range": [
+       0.363,
+       0.46
+      ],
+      "against": [
+       0.033,
+       0.119
+      ]
+     },
+     "same_genre": {
+      "value": 0.441,
+      "range": [
+       0.33,
+       0.548
+      ],
+      "against": [
+       -0.023,
+       0.174
+      ]
+     },
+     "top_5pc": {
+      "value": 0.18,
+      "range": [
+       0.118,
+       0.248
+      ],
+      "against": [
+       -0.064,
+       0.109
+      ]
+     }
+    },
+    "whole synopsis, names out + genre": {
+     "place": {
+      "value": 0.37,
+      "range": [
+       0.322,
+       0.417
+      ],
+      "against": [
+       -0.008,
+       0.074
+      ]
+     },
+     "same_genre": {
+      "value": 0.348,
+      "range": [
+       0.243,
+       0.449
+      ],
+      "against": [
+       -0.097,
+       0.066
+      ]
+     },
+     "top_5pc": {
+      "value": 0.254,
+      "range": [
+       0.186,
+       0.322
+      ],
+      "against": [
+       0.015,
+       0.17
+      ]
+     }
+    }
+   },
+   "kin": {
+    "genre labels alone": {
+     "place": {
+      "value": 0.08,
+      "range": [
+       0.017,
+       0.157
+      ],
+      "against": [
+       -0.18,
+       0.051
+      ]
+     },
+     "same_genre": {
+      "value": 0.193,
+      "range": [
+       0.093,
+       0.289
+      ],
+      "against": [
+       -0.043,
+       0.183
+      ]
+     },
+     "top_5pc": {
+      "value": 0.821,
+      "range": [
+       0.643,
+       0.964
+      ],
+      "against": [
+       -0.071,
+       0.357
+      ]
+     }
+    },
+    "35 masked words": {
+     "place": {
+      "value": 0.144,
+      "range": [
+       0.039,
+       0.265
+      ],
+      "against": [
+       0.0,
+       0.0
+      ]
+     },
+     "same_genre": {
+      "value": 0.125,
+      "range": [
+       0.029,
+       0.264
+      ],
+      "against": [
+       0.0,
+       0.0
+      ]
+     },
+     "top_5pc": {
+      "value": 0.679,
+      "range": [
+       0.464,
+       0.857
+      ],
+      "against": [
+       0.0,
+       0.0
+      ]
+     }
+    },
+    "35 masked words + genre": {
+     "place": {
+      "value": 0.081,
+      "range": [
+       0.004,
+       0.194
+      ],
+      "against": [
+       -0.125,
+       -0.011
+      ]
+     },
+     "same_genre": {
+      "value": 0.123,
+      "range": [
+       0.021,
+       0.267
+      ],
+      "against": [
+       -0.029,
+       0.015
+      ]
+     },
+     "top_5pc": {
+      "value": 0.857,
+      "range": [
+       0.714,
+       1.0
+      ],
+      "against": [
+       0.036,
+       0.357
+      ]
+     }
+    },
+    "whole synopsis, names out": {
+     "place": {
+      "value": 0.176,
+      "range": [
+       0.077,
+       0.288
+      ],
+      "against": [
+       -0.041,
+       0.108
+      ]
+     },
+     "same_genre": {
+      "value": 0.22,
+      "range": [
+       0.068,
+       0.4
+      ],
+      "against": [
+       -0.005,
+       0.234
+      ]
+     },
+     "top_5pc": {
+      "value": 0.536,
+      "range": [
+       0.321,
+       0.75
+      ],
+      "against": [
+       -0.357,
+       0.107
+      ]
+     }
+    },
+    "whole synopsis, names out + genre": {
+     "place": {
+      "value": 0.089,
+      "range": [
+       0.022,
+       0.174
+      ],
+      "against": [
+       -0.128,
+       0.008
+      ]
+     },
+     "same_genre": {
+      "value": 0.152,
+      "range": [
+       0.024,
+       0.303
+      ],
+      "against": [
+       -0.032,
+       0.112
+      ]
+     },
+     "top_5pc": {
+      "value": 0.75,
+      "range": [
+       0.571,
+       0.929
+      ],
+      "against": [
+       -0.143,
+       0.286
+      ]
+     }
+    }
+   },
+   "critic": {
+    "genre labels alone": {
+     "place": {
+      "value": 0.306,
+      "range": [
+       0.186,
+       0.425
+      ],
+      "against": [
+       -0.165,
+       0.134
+      ]
+     },
+     "same_genre": {
+      "value": 0.475,
+      "range": [
+       0.273,
+       0.671
+      ],
+      "against": [
+       -0.109,
+       0.424
+      ]
+     },
+     "top_5pc": {
+      "value": 0.306,
+      "range": [
+       0.139,
+       0.472
+      ],
+      "against": [
+       -0.083,
+       0.417
+      ]
+     }
+    },
+    "35 masked words": {
+     "place": {
+      "value": 0.317,
+      "range": [
+       0.224,
+       0.407
+      ],
+      "against": [
+       0.0,
+       0.0
+      ]
+     },
+     "same_genre": {
+      "value": 0.32,
+      "range": [
+       0.188,
+       0.457
+      ],
+      "against": [
+       0.0,
+       0.0
+      ]
+     },
+     "top_5pc": {
+      "value": 0.139,
+      "range": [
+       0.028,
+       0.278
+      ],
+      "against": [
+       0.0,
+       0.0
+      ]
+     }
+    },
+    "35 masked words + genre": {
+     "place": {
+      "value": 0.215,
+      "range": [
+       0.135,
+       0.291
+      ],
+      "against": [
+       -0.197,
+       -0.02
+      ]
+     },
+     "same_genre": {
+      "value": 0.291,
+      "range": [
+       0.172,
+       0.422
+      ],
+      "against": [
+       -0.166,
+       0.1
+      ]
+     },
+     "top_5pc": {
+      "value": 0.361,
+      "range": [
+       0.194,
+       0.556
+      ],
+      "against": [
+       0.056,
+       0.417
+      ]
+     }
+    },
+    "whole synopsis, names out": {
+     "place": {
+      "value": 0.265,
+      "range": [
+       0.178,
+       0.363
+      ],
+      "against": [
+       -0.125,
+       0.024
+      ]
+     },
+     "same_genre": {
+      "value": 0.348,
+      "range": [
+       0.223,
+       0.47
+      ],
+      "against": [
+       -0.062,
+       0.119
+      ]
+     },
+     "top_5pc": {
+      "value": 0.167,
+      "range": [
+       0.056,
+       0.306
+      ],
+      "against": [
+       -0.111,
+       0.167
+      ]
+     }
+    },
+    "whole synopsis, names out + genre": {
+     "place": {
+      "value": 0.156,
+      "range": [
+       0.103,
+       0.214
+      ],
+      "against": [
+       -0.261,
+       -0.065
+      ]
+     },
+     "same_genre": {
+      "value": 0.293,
+      "range": [
+       0.167,
+       0.431
+      ],
+      "against": [
+       -0.18,
+       0.136
+      ]
+     },
+     "top_5pc": {
+      "value": 0.333,
+      "range": [
+       0.167,
+       0.5
+      ],
+      "against": [
+       0.0,
+       0.389
+      ]
+     }
+    }
+   }
+  }
+ }
+}

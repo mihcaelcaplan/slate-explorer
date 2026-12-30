@@ -10,28 +10,28 @@
  "dims": 128,
  "maker": {
   "sets": 46,
-  "shows": 239,
+  "shows": 241,
   "share_of_hidden_found": {
    "closest": {
-    "top_20": 0.03,
-    "top_50": 0.088
+    "top_20": 0.027,
+    "top_50": 0.101
    },
    "text_only": {
-    "top_20": 0.007,
-    "top_50": 0.028
+    "top_20": 0.025,
+    "top_50": 0.053
    },
    "middle": {
-    "top_20": 0.049,
-    "top_50": 0.11
+    "top_20": 0.057,
+    "top_50": 0.13
    },
    "random": {
     "top_20": 0.007,
-    "top_50": 0.017
+    "top_50": 0.018
    }
   },
-  "sets_with_no_hit_in_top_50": 30,
-  "same_genre_shows": 2576,
-  "tighter_than_random_sets": 0.821,
+  "sets_with_no_hit_in_top_50": 25,
+  "same_genre_shows": 2549,
+  "tighter_than_random_sets": 0.842,
   "each": [
    {
     "set": "credited to Aitor Gabilondo",
@@ -50,12 +50,20 @@
     "tighter_than": 0.585
    },
    {
-    "set": "credited to Ben Elton",
-    "shows": 7,
+    "set": "credited to Amy Sherman-Palladino",
+    "shows": 4,
     "closest_top_20": 0,
     "closest_top_50": 0,
-    "random_top_50": 0.02,
-    "tighter_than": 0.64
+    "random_top_50": 0.018,
+    "tighter_than": 0.725
+   },
+   {
+    "set": "credited to Ben Elton",
+    "shows": 8,
+    "closest_top_20": 0,
+    "closest_top_50": 0.111,
+    "random_top_50": 0.019,
+    "tighter_than": 0.745
    },
    {
     "set": "credited to Bob Larbey",
@@ -70,14 +78,14 @@
     "shows": 4,
     "closest_top_20": 0,
     "closest_top_50": 0,
-    "random_top_50": 0.012,
+    "random_top_50": 0.01,
     "tighter_than": 0.425
    },
    {
     "set": "credited to Bruce Helford",
     "shows": 4,
-    "closest_top_20": 0.2,
-    "closest_top_50": 0.7,
+    "closest_top_20": 0.05,
+    "closest_top_50": 0.55,
     "random_top_50": 0.021,
     "tighter_than": 0.995
    },
@@ -86,21 +94,21 @@
     "shows": 4,
     "closest_top_20": 0,
     "closest_top_50": 0,
-    "random_top_50": 0.009,
+    "random_top_50": 0.014,
     "tighter_than": 0.785
    },
    {
     "set": "credited to Charlie Brooker",
     "shows": 4,
     "closest_top_20": 0,
-    "closest_top_50": 0,
+    "closest_top_50": 0.2,
     "random_top_50": 0.018,
     "tighter_than": 0.96
    },
    {
     "set": "credited to Chuck Lorre",
     "shows": 5,
-    "closest_top_20": 0.3,
+    "closest_top_20": 0.2,
     "closest_top_50": 0.3,
     "random_top_50": 0.021,
     "tighter_than": 0.94
@@ -110,7 +118,7 @@
     "shows": 8,
     "closest_top_20": 0,
     "closest_top_50": 0.025,
-    "random_top_50": 0.01,
+    "random_top_50": 0.013,
     "tighter_than": 0.98
    },
    {
@@ -125,8 +133,8 @@
     "set": "credited to Dave Filoni",
     "shows": 4,
     "closest_top_20": 0.3,
-    "closest_top_50": 0.8,
-    "random_top_50": 0.032,
+    "closest_top_50": 0.4,
+    "random_top_50": 0.029,
     "tighter_than": 0.985
    },
    {
@@ -150,7 +158,7 @@
     "shows": 4,
     "closest_top_20": 0,
     "closest_top_50": 0,
-    "random_top_50": 0.009,
+    "random_top_50": 0.007,
     "tighter_than": 0.905
    },
    {
@@ -158,15 +166,23 @@
     "shows": 4,
     "closest_top_20": 0,
     "closest_top_50": 0,
-    "random_top_50": 0.013,
+    "random_top_50": 0.02,
     "tighter_than": 0.515
+   },
+   {
+    "set": "credited to Dick Wolf",
+    "shows": 4,
+    "closest_top_20": 0,
+    "closest_top_50": 0.45,
+    "random_top_50": 0.046,
+    "tighter_than": 1
    },
    {
     "set": "credited to George Kay",
     "shows": 8,
     "closest_top_20": 0,
     "closest_top_50": 0,
-    "random_top_50": 0.015,
+    "random_top_50": 0.02,
     "tighter_than": 1
    },
    {
@@ -174,23 +190,23 @@
     "shows": 4,
     "closest_top_20": 0,
     "closest_top_50": 0,
-    "random_top_50": 0.011,
+    "random_top_50": 0.01,
     "tighter_than": 0.44
    },
    {
     "set": "credited to Greg Daniels",
     "shows": 4,
     "closest_top_20": 0,
-    "closest_top_50": 0.1,
+    "closest_top_50": 0.15,
     "random_top_50": 0.02,
     "tighter_than": 0.785
    },
    {
     "set": "credited to Jack Thorne",
     "shows": 11,
-    "closest_top_20": 0.027,
-    "closest_top_50": 0.108,
-    "random_top_50": 0.014,
+    "closest_top_20": 0.025,
+    "closest_top_50": 0.175,
+    "random_top_50": 0.013,
     "tighter_than": 0.96
    },
    {
@@ -205,8 +221,8 @@
     "set": "credited to Jimmy McGovern",
     "shows": 9,
     "closest_top_20": 0,
-    "closest_top_50": 0,
-    "random_top_50": 0.017,
+    "closest_top_50": 0.083,
+    "random_top_50": 0.019,
     "tighter_than": 0.92
    },
    {
@@ -222,7 +238,7 @@
     "shows": 4,
     "closest_top_20": 0,
     "closest_top_50": 0,
-    "random_top_50": 0.041,
+    "random_top_50": 0.034,
     "tighter_than": 0.925
    },
    {
@@ -230,7 +246,7 @@
     "shows": 4,
     "closest_top_20": 0,
     "closest_top_50": 0,
-    "random_top_50": 0.021,
+    "random_top_50": 0.022,
     "tighter_than": 0.84
    },
    {
@@ -253,8 +269,8 @@
     "set": "credited to Manolo Caro",
     "shows": 4,
     "closest_top_20": 0,
-    "closest_top_50": 0.45,
-    "random_top_50": 0.013,
+    "closest_top_50": 0.25,
+    "random_top_50": 0.007,
     "tighter_than": 0.99
    },
    {
@@ -293,16 +309,16 @@
     "set": "credited to Mike Flanagan",
     "shows": 6,
     "closest_top_20": 0,
-    "closest_top_50": 0.077,
-    "random_top_50": 0.024,
+    "closest_top_50": 0.179,
+    "random_top_50": 0.025,
     "tighter_than": 0.995
    },
    {
     "set": "credited to Neeraj Pandey",
     "shows": 5,
     "closest_top_20": 0,
-    "closest_top_50": 0.25,
-    "random_top_50": 0.025,
+    "closest_top_50": 0.333,
+    "random_top_50": 0.024,
     "tighter_than": 1
    },
    {
@@ -318,39 +334,31 @@
     "shows": 5,
     "closest_top_20": 0,
     "closest_top_50": 0,
-    "random_top_50": 0.017,
+    "random_top_50": 0.016,
     "tighter_than": 0.505
    },
    {
     "set": "credited to Richard Curtis",
-    "shows": 4,
+    "shows": 5,
     "closest_top_20": 0,
-    "closest_top_50": 0,
+    "closest_top_50": 0.3,
     "random_top_50": 0.021,
-    "tighter_than": 0.785
+    "tighter_than": 0.915
    },
    {
     "set": "credited to Ricky Gervais",
     "shows": 4,
-    "closest_top_20": 0.3,
-    "closest_top_50": 0.3,
+    "closest_top_20": 0.45,
+    "closest_top_50": 0.45,
     "random_top_50": 0.021,
     "tighter_than": 0.85
-   },
-   {
-    "set": "credited to Robert Carlock",
-    "shows": 4,
-    "closest_top_20": 0,
-    "closest_top_50": 0,
-    "random_top_50": 0.02,
-    "tighter_than": 0.76
    },
    {
     "set": "credited to Roy Clarke",
     "shows": 8,
     "closest_top_20": 0,
-    "closest_top_50": 0,
-    "random_top_50": 0.019,
+    "closest_top_50": 0.025,
+    "random_top_50": 0.018,
     "tighter_than": 0.985
    },
    {
@@ -358,7 +366,7 @@
     "shows": 8,
     "closest_top_20": 0,
     "closest_top_50": 0,
-    "random_top_50": 0.01,
+    "random_top_50": 0.009,
     "tighter_than": 0.73
    },
    {
@@ -366,14 +374,14 @@
     "shows": 5,
     "closest_top_20": 0,
     "closest_top_50": 0,
-    "random_top_50": 0.005,
+    "random_top_50": 0.004,
     "tighter_than": 0.98
    },
    {
     "set": "credited to Stephen Poliakoff",
     "shows": 4,
     "closest_top_20": 0,
-    "closest_top_50": 0.357,
+    "closest_top_50": 0.214,
     "random_top_50": 0.043,
     "tighter_than": 0.99
    },
@@ -381,25 +389,17 @@
     "set": "credited to Steven Knight",
     "shows": 7,
     "closest_top_20": 0,
-    "closest_top_50": 0.1,
+    "closest_top_50": 0.033,
     "random_top_50": 0.02,
     "tighter_than": 0.795
    },
    {
     "set": "credited to Taylor Sheridan",
     "shows": 7,
-    "closest_top_20": 0.08,
-    "closest_top_50": 0.08,
-    "random_top_50": 0.014,
+    "closest_top_20": 0.043,
+    "closest_top_50": 0.174,
+    "random_top_50": 0.01,
     "tighter_than": 0.955
-   },
-   {
-    "set": "credited to Tina Fey",
-    "shows": 4,
-    "closest_top_20": 0,
-    "closest_top_50": 0.167,
-    "random_top_50": 0.021,
-    "tighter_than": 0.245
    }
   ]
  },
@@ -408,16 +408,16 @@
   "shows": 20,
   "share_of_hidden_found": {
    "closest": {
-    "top_20": 0.025,
-    "top_50": 0.071
+    "top_20": 0.038,
+    "top_50": 0.083
    },
    "text_only": {
-    "top_20": 0.013,
-    "top_50": 0.113
+    "top_20": 0.025,
+    "top_50": 0.1
    },
    "middle": {
     "top_20": 0,
-    "top_50": 0.063
+    "top_50": 0.05
    },
    "random": {
     "top_20": 0.005,
@@ -425,15 +425,15 @@
    }
   },
   "sets_with_no_hit_in_top_50": 2,
-  "same_genre_shows": 3963,
+  "same_genre_shows": 3953,
   "tighter_than_random_sets": 0.889,
   "each": [
    {
     "set": "critics link Industry and 4 more",
     "shows": 5,
-    "closest_top_20": 0.1,
-    "closest_top_50": 0.25,
-    "random_top_50": 0.012,
+    "closest_top_20": 0.15,
+    "closest_top_50": 0.3,
+    "random_top_50": 0.01,
     "tighter_than": 0.98
    },
    {
@@ -441,7 +441,7 @@
     "shows": 4,
     "closest_top_20": 0,
     "closest_top_50": 0,
-    "random_top_50": 0.014,
+    "random_top_50": 0.015,
     "tighter_than": 0.795
    },
    {
@@ -449,7 +449,7 @@
     "shows": 6,
     "closest_top_20": 0,
     "closest_top_50": 0.033,
-    "random_top_50": 0.011,
+    "random_top_50": 0.01,
     "tighter_than": 0.805
    },
    {
@@ -464,92 +464,100 @@
  },
  "mixed": {
   "sets": 23,
-  "shows": 239,
+  "shows": 241,
   "share_of_hidden_found": {
    "closest": {
-    "top_20": 0.014,
-    "top_50": 0.049
+    "top_20": 0.019,
+    "top_50": 0.069
    },
    "text_only": {
-    "top_20": 0.003,
-    "top_50": 0.01
+    "top_20": 0.021,
+    "top_50": 0.037
    },
    "middle": {
-    "top_20": 0.023,
-    "top_50": 0.037
+    "top_20": 0.019,
+    "top_50": 0.053
    },
    "random": {
     "top_20": 0.005,
     "top_50": 0.012
    }
   },
-  "sets_with_no_hit_in_top_50": 13,
-  "same_genre_shows": 3688,
-  "tighter_than_random_sets": 0.862,
+  "sets_with_no_hit_in_top_50": 12,
+  "same_genre_shows": 3641,
+  "tighter_than_random_sets": 0.871,
   "each": [
    {
     "set": "credited to Aitor Gabilondo + Alan Plater",
     "shows": 9,
-    "closest_top_20": 0.056,
-    "closest_top_50": 0.056,
-    "random_top_50": 0.008,
+    "closest_top_20": 0.086,
+    "closest_top_50": 0.086,
+    "random_top_50": 0.007,
     "tighter_than": 0.925
    },
    {
-    "set": "credited to Ben Elton + Bob Larbey",
-    "shows": 11,
-    "closest_top_20": 0,
-    "closest_top_50": 0,
+    "set": "credited to Amy Sherman-Palladino + Ben Elton",
+    "shows": 12,
+    "closest_top_20": 0.02,
+    "closest_top_50": 0.041,
     "random_top_50": 0.017,
-    "tighter_than": 0.815
+    "tighter_than": 0.87
    },
    {
-    "set": "credited to Brad Falchuk + Bruce Helford",
+    "set": "credited to Bob Larbey + Brad Falchuk",
+    "shows": 8,
+    "closest_top_20": 0,
+    "closest_top_50": 0,
+    "random_top_50": 0.013,
+    "tighter_than": 0.56
+   },
+   {
+    "set": "credited to Bruce Helford + Bryan Fuller",
     "shows": 8,
     "closest_top_20": 0.05,
-    "closest_top_50": 0.25,
-    "random_top_50": 0.013,
-    "tighter_than": 0.985
+    "closest_top_50": 0.225,
+    "random_top_50": 0.01,
+    "tighter_than": 0.96
    },
    {
-    "set": "credited to Bryan Fuller + Charlie Brooker",
-    "shows": 8,
+    "set": "credited to Charlie Brooker + Chuck Lorre",
+    "shows": 9,
+    "closest_top_20": 0.125,
+    "closest_top_50": 0.175,
+    "random_top_50": 0.018,
+    "tighter_than": 0.885
+   },
+   {
+    "set": "credited to Danny Brocklehurst + Darren Star",
+    "shows": 12,
     "closest_top_20": 0,
     "closest_top_50": 0,
-    "random_top_50": 0.011,
-    "tighter_than": 0.875
-   },
-   {
-    "set": "credited to Chuck Lorre + Danny Brocklehurst",
-    "shows": 13,
-    "closest_top_20": 0,
-    "closest_top_50": 0.117,
     "random_top_50": 0.009,
-    "tighter_than": 0.995
+    "tighter_than": 0.83
    },
    {
-    "set": "credited to Darren Star + Dave Filoni",
-    "shows": 8,
-    "closest_top_20": 0.15,
-    "closest_top_50": 0.15,
-    "random_top_50": 0.015,
-    "tighter_than": 0.925
+    "set": "credited to Dave Filoni + David Croft",
+    "shows": 9,
+    "closest_top_20": 0,
+    "closest_top_50": 0.125,
+    "random_top_50": 0.014,
+    "tighter_than": 0.955
    },
    {
-    "set": "credited to David Croft + David E. Kelley",
-    "shows": 15,
+    "set": "credited to David E. Kelley + Debbie Horsfield",
+    "shows": 14,
     "closest_top_20": 0,
     "closest_top_50": 0,
     "random_top_50": 0.01,
-    "tighter_than": 0.995
+    "tighter_than": 0.99
    },
    {
-    "set": "credited to Debbie Horsfield + Dennis Potter",
+    "set": "credited to Dennis Potter + Dick Wolf",
     "shows": 8,
-    "closest_top_20": 0,
-    "closest_top_50": 0,
-    "random_top_50": 0.01,
-    "tighter_than": 0.845
+    "closest_top_20": 0.057,
+    "closest_top_50": 0.143,
+    "random_top_50": 0.019,
+    "tighter_than": 0.985
    },
    {
     "set": "credited to George Kay + Greg Berlanti",
@@ -562,17 +570,17 @@
    {
     "set": "credited to Greg Daniels + Jack Thorne",
     "shows": 15,
-    "closest_top_20": 0.034,
-    "closest_top_50": 0.085,
+    "closest_top_20": 0,
+    "closest_top_50": 0.081,
     "random_top_50": 0.009,
     "tighter_than": 0.92
    },
    {
     "set": "credited to Jim Field Smith + Jimmy McGovern",
     "shows": 14,
-    "closest_top_20": 0.039,
-    "closest_top_50": 0.098,
-    "random_top_50": 0.012,
+    "closest_top_20": 0,
+    "closest_top_50": 0.182,
+    "random_top_50": 0.013,
     "tighter_than": 1
    },
    {
@@ -596,7 +604,7 @@
     "shows": 8,
     "closest_top_20": 0,
     "closest_top_50": 0,
-    "random_top_50": 0.012,
+    "random_top_50": 0.014,
     "tighter_than": 0.505
    },
    {
@@ -612,7 +620,7 @@
     "shows": 8,
     "closest_top_20": 0,
     "closest_top_50": 0,
-    "random_top_50": 0.011,
+    "random_top_50": 0.01,
     "tighter_than": 0.865
    },
    {
@@ -620,56 +628,48 @@
     "shows": 11,
     "closest_top_20": 0,
     "closest_top_50": 0,
-    "random_top_50": 0.018,
+    "random_top_50": 0.016,
     "tighter_than": 0.93
    },
    {
     "set": "credited to Paul Abbott + Paula Milne",
     "shows": 12,
     "closest_top_20": 0,
-    "closest_top_50": 0.017,
-    "random_top_50": 0.008,
+    "closest_top_50": 0,
+    "random_top_50": 0.009,
     "tighter_than": 0.94
    },
    {
     "set": "credited to Richard Curtis + Ricky Gervais",
-    "shows": 8,
-    "closest_top_20": 0,
-    "closest_top_50": 0.2,
+    "shows": 9,
+    "closest_top_20": 0.032,
+    "closest_top_50": 0.258,
     "random_top_50": 0.021,
-    "tighter_than": 0.645
+    "tighter_than": 0.795
    },
    {
-    "set": "credited to Robert Carlock + Roy Clarke",
-    "shows": 12,
-    "closest_top_20": 0,
-    "closest_top_50": 0.018,
-    "random_top_50": 0.017,
-    "tighter_than": 0.995
-   },
-   {
-    "set": "credited to Ryan Murphy + Sally Wainwright",
-    "shows": 13,
+    "set": "credited to Roy Clarke + Ryan Murphy",
+    "shows": 16,
     "closest_top_20": 0,
     "closest_top_50": 0,
     "random_top_50": 0.01,
-    "tighter_than": 0.96
+    "tighter_than": 0.94
    },
    {
-    "set": "credited to Stephen Poliakoff + Steven Knight",
-    "shows": 11,
-    "closest_top_20": 0,
-    "closest_top_50": 0,
-    "random_top_50": 0.017,
-    "tighter_than": 0.56
+    "set": "credited to Sally Wainwright + Stephen Poliakoff",
+    "shows": 9,
+    "closest_top_20": 0.057,
+    "closest_top_50": 0.229,
+    "random_top_50": 0.009,
+    "tighter_than": 0.99
    },
    {
-    "set": "credited to Taylor Sheridan + Tina Fey",
-    "shows": 11,
+    "set": "credited to Steven Knight + Taylor Sheridan",
+    "shows": 14,
     "closest_top_20": 0,
-    "closest_top_50": 0.135,
-    "random_top_50": 0.01,
-    "tighter_than": 0.905
+    "closest_top_50": 0.045,
+    "random_top_50": 0.014,
+    "tighter_than": 0.945
    }
   ]
  }

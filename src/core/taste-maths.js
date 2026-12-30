@@ -1,4 +1,4 @@
-// What sits near a set of liked shows. Uses the text vectors, never positions on a map. Pure: also runs in node (scripts/check-taste.mjs).
+// What sits near a set of liked shows. Uses the text vectors, never positions on a map. Pure: also runs in node (scripts/taste/check.mjs).
 // pool = { shows, index: Map id -> row, vectors: Float32Array of unit rows, dims }
 
 const dot = (p, i, j) => { let s = 0; for (let k = 0, a = i * p.dims, b = j * p.dims; k < p.dims; k++) s += p.vectors[a + k] * p.vectors[b + k]; return s; };
