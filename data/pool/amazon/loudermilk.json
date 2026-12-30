@@ -1,0 +1,196 @@
+{
+  "id": "loudermilk",
+  "title": "Loudermilk",
+  "network": "amazon",
+  "networks": [
+    "Audience (seasons 1–2)",
+    "Amazon Prime Video (season 3)"
+  ],
+  "elsewhere_first": true,
+  "first_release": "2017-10-17",
+  "last_release": "2020-12-31",
+  "running": false,
+  "seasons": 3,
+  "episodes": 30,
+  "genres": [
+    "Comedy-drama",
+    "Black comedy"
+  ],
+  "format": "American comedy-drama television series",
+  "short_description": "American comedy-drama TV series",
+  "country": [
+    "United States"
+  ],
+  "language": [
+    "English"
+  ],
+  "childrens": false,
+  "animated": false,
+  "non_english": false,
+  "wikipedia_url": "https://en.wikipedia.org/wiki/Loudermilk_(TV_series)",
+  "premise_text": "Sam Loudermilk, a former music critic and a recovering alcoholic, is a substance abuse support group leader living in Seattle, who regularly doles out clever but acid-tongued critiques to his clients, his friends, and any random person he interacts with. Loudermilk, who does not have his life together in the way one might expect of a counselor, is somewhat nicer to the few people close to him, including his best friend and (usually) sober sponsor, Ben Burns, and his sponsee and unplanned roommate, Claire Wilkes.\n\nFrequent scenes depict Loudermilk's group sessions at a local church, with subplots deriving from the group members' lives. Farrelly expressed particular pride at the arc of Mugsy (Brian Regan) during season 3, where the character gradually rebuilds his relationship with his children before relapsing. The character of Cutter (Danny Wattley) features in a prominent subplot in season 1; Wattley was unable to reprise the role in seasons 2 and 3 after himself relapsing, but after going through recovery was planned to appear in a fourth season.",
+  "premise_from": "section: premise",
+  "premise_words": 171,
+  "opening_text": "Loudermilk is an American comedy-drama television series created by Peter Farrelly and Bobby Mort.\nSam Loudermilk, a former music critic and a recovering alcoholic, is a substance abuse support group leader living in Seattle, who regularly doles out clever but acid-tongued critiques to his clients, his friends, and any random person he interacts with.\nLoudermilk, who does not have his life together in the way one might expect of a counselor, is somewhat nicer to the few people close to him, including his best friend and (usually) sober sponsor, Ben Burns, and his sponsee and unplanned roommate, Claire Wilkes.",
+  "opening_parts": [
+    {
+      "source": "lead",
+      "words": 14,
+      "cut": false
+    },
+    {
+      "source": "section: premise",
+      "words": 40,
+      "cut": false
+    },
+    {
+      "source": "section: premise",
+      "words": 45,
+      "cut": false
+    }
+  ],
+  "opening_words": 99,
+  "opening_about": true,
+  "opening_leaks": [],
+  "lineage": [],
+  "inspired_by_unsourced": [],
+  "related": [],
+  "lineage_categories": [],
+  "page": {
+    "title": "Loudermilk (TV series)",
+    "url": "https://en.wikipedia.org/w/index.php?oldid=1387232434",
+    "revid": 1387232434,
+    "revised": "2026-11-23T02:47:15Z",
+    "fetched": "2026-12-30",
+    "dump": "2026-12-01"
+  },
+  "licence": "CC BY-SA 4.0, by the contributors to the Wikipedia page listed",
+  "changes": "Markup, links and footnotes removed. Wording unchanged. Whole sentences, except where opening_parts says a sentence was cut short.",
+  "pool_overlap": [
+    "Audience (seasons 1–2)"
+  ],
+  "evidence": {
+    "page": {
+      "tag": "fact",
+      "source": "https://en.wikipedia.org/w/index.php?oldid=1387232434",
+      "date": "2026-12-30",
+      "reason": "The source of every field tagged fact, unless it names another."
+    },
+    "title": {
+      "tag": "fact"
+    },
+    "wikipedia_url": {
+      "tag": "fact"
+    },
+    "networks": {
+      "tag": "fact"
+    },
+    "network": {
+      "tag": "fact",
+      "reason": "The infobox names Audience (seasons 1–2) first; the page's categories file it as an original of this network. Kept because pool A does not hold it."
+    },
+    "seasons": {
+      "tag": "fact"
+    },
+    "episodes": {
+      "tag": "fact"
+    },
+    "genres": {
+      "tag": "fact"
+    },
+    "running": {
+      "tag": "fact"
+    },
+    "country": {
+      "tag": "fact"
+    },
+    "language": {
+      "tag": "fact"
+    },
+    "short_description": {
+      "tag": "fact"
+    },
+    "first_release": {
+      "tag": "fact"
+    },
+    "last_release": {
+      "tag": "fact"
+    },
+    "format": {
+      "tag": "fact",
+      "reason": "The words after 'is a' or 'was a' in the first sentence of the lead."
+    },
+    "childrens": {
+      "tag": "calculated",
+      "method": "A word in the page's own Wikipedia categories, genres, format or channel."
+    },
+    "animated": {
+      "tag": "calculated",
+      "method": "A word in the page's own Wikipedia categories, genres, format or channel."
+    },
+    "elsewhere_first": {
+      "tag": "calculated",
+      "method": "True when the infobox lists a network outside this pool before ours: a co-production, or a show that moved here."
+    },
+    "non_english": {
+      "tag": "calculated",
+      "method": "True when the infobox names languages and English is not one of them."
+    },
+    "premise_text": {
+      "tag": "fact"
+    },
+    "opening_text": {
+      "tag": "fact",
+      "reason": "Copied from the page; which sentences, and where the first is cut, is decided by the word rules in scripts/pool/b/parse.py."
+    },
+    "premise_from": {
+      "tag": "calculated",
+      "method": "Recorded by scripts/pool/b while copying the text."
+    },
+    "premise_words": {
+      "tag": "calculated",
+      "method": "Recorded by scripts/pool/b while copying the text."
+    },
+    "opening_parts": {
+      "tag": "calculated",
+      "method": "Recorded by scripts/pool/b while copying the text."
+    },
+    "opening_words": {
+      "tag": "calculated",
+      "method": "Recorded by scripts/pool/b while copying the text."
+    },
+    "opening_about": {
+      "tag": "calculated",
+      "method": "Recorded by scripts/pool/b while copying the text."
+    },
+    "opening_leaks": {
+      "tag": "calculated",
+      "method": "Recorded by scripts/pool/b while copying the text."
+    },
+    "lineage": {
+      "tag": "fact",
+      "reason": "Only links the infobox or lead states, or a footnoted 'inspired by' further down; each entry carries the words that state it."
+    },
+    "inspired_by_unsourced": {
+      "tag": "fact",
+      "reason": "The lead says 'inspired by' without a footnote, so it is kept out of lineage."
+    },
+    "related": {
+      "tag": "fact",
+      "reason": "Infobox 'related' and 'followed by': Wikipedia gives no direction, so these are not parents."
+    },
+    "lineage_categories": {
+      "tag": "fact",
+      "reason": "The page's own categories about where the show came from."
+    },
+    "pool_overlap": {
+      "tag": "calculated",
+      "method": "US networks in the infobox, which pool A covers."
+    },
+    "parent_named_in": {
+      "tag": "calculated",
+      "method": "A title from lineage appears in that text. Mask it before testing a parent finder."
+    }
+  },
+  "parent_named_in": []
+}

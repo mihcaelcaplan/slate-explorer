@@ -1,0 +1,84 @@
+{
+  "id": "the-fresh-prince-of-bel-air",
+  "title": "The Fresh Prince of Bel-Air",
+  "network": "_targets",
+  "networks": [
+    "NBC"
+  ],
+  "first_release": "1990-09-10",
+  "genres": [
+    "Family sitcom",
+    "Comedy-drama"
+  ],
+  "format": "American television sitcom",
+  "wikipedia_url": "https://en.wikipedia.org/wiki/The_Fresh_Prince_of_Bel-Air",
+  "opening_text": "The Fresh Prince of Bel-Air is an American television sitcom created by Andy and Susan Borowitz\nThe series stars Will Smith as a fictionalized version of himself, a street-smart teenager born and raised in West Philadelphia who is sent to live with his wealthy uncle and aunt in Bel-Air, Los Angeles, where his lifestyle often clashes with that of his upper-class relatives.",
+  "opening_parts": [
+    {
+      "source": "lead",
+      "words": 16,
+      "cut": true
+    },
+    {
+      "source": "lead",
+      "words": 46,
+      "cut": false
+    }
+  ],
+  "opening_leaks": [],
+  "named_by": [
+    "peacock/bel-air",
+    "peacock/bel-air"
+  ],
+  "page": {
+    "title": "The Fresh Prince of Bel-Air",
+    "url": "https://en.wikipedia.org/w/index.php?oldid=1387924726",
+    "revid": 1387924726,
+    "revised": "2026-11-26T01:22:53Z",
+    "fetched": "2026-12-30",
+    "dump": "2026-12-01"
+  },
+  "licence": "CC BY-SA 4.0, by the contributors to the Wikipedia page listed",
+  "changes": "Markup, links and footnotes removed. Wording unchanged. Whole sentences, except where opening_parts says a sentence was cut short.",
+  "evidence": {
+    "page": {
+      "tag": "fact",
+      "source": "https://en.wikipedia.org/w/index.php?oldid=1387924726",
+      "date": "2026-12-30",
+      "reason": "The source of every field tagged fact."
+    },
+    "title": {
+      "tag": "fact"
+    },
+    "networks": {
+      "tag": "fact"
+    },
+    "first_release": {
+      "tag": "fact"
+    },
+    "genres": {
+      "tag": "fact"
+    },
+    "format": {
+      "tag": "fact"
+    },
+    "wikipedia_url": {
+      "tag": "fact"
+    },
+    "opening_text": {
+      "tag": "fact"
+    },
+    "opening_parts": {
+      "tag": "calculated",
+      "method": "Recorded by scripts/pool/b while copying the text."
+    },
+    "opening_leaks": {
+      "tag": "calculated",
+      "method": "Word list in scripts/pool/b/parse.py."
+    },
+    "named_by": {
+      "tag": "calculated",
+      "method": "Records in this pool whose lineage names this show."
+    }
+  }
+}

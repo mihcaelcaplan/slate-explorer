@@ -1,0 +1,77 @@
+{
+  "id": "airline-1998",
+  "title": "Airline",
+  "network": "_targets",
+  "networks": [
+    "ITV"
+  ],
+  "first_release": "1998-03-06",
+  "genres": [
+    "Documentary"
+  ],
+  "format": "British fly",
+  "wikipedia_url": "https://en.wikipedia.org/wiki/Airline_(1998_TV_series)",
+  "opening_text": "Airline is a British fly on the wall television programme produced by LWT that showcases the daily happenings of passengers, ground workers and flight crew of Britannia Airways",
+  "opening_parts": [
+    {
+      "source": "lead",
+      "words": 28,
+      "cut": true
+    }
+  ],
+  "opening_leaks": [],
+  "named_by": [
+    "bbc/come-fly-with-me-2010"
+  ],
+  "page": {
+    "title": "Airline (1998 TV series)",
+    "url": "https://en.wikipedia.org/w/index.php?oldid=1387272778",
+    "revid": 1387272778,
+    "revised": "2026-11-23T06:45:31Z",
+    "fetched": "2026-12-30",
+    "dump": "2026-12-01"
+  },
+  "licence": "CC BY-SA 4.0, by the contributors to the Wikipedia page listed",
+  "changes": "Markup, links and footnotes removed. Wording unchanged. Whole sentences, except where opening_parts says a sentence was cut short.",
+  "evidence": {
+    "page": {
+      "tag": "fact",
+      "source": "https://en.wikipedia.org/w/index.php?oldid=1387272778",
+      "date": "2026-12-30",
+      "reason": "The source of every field tagged fact."
+    },
+    "title": {
+      "tag": "fact"
+    },
+    "networks": {
+      "tag": "fact"
+    },
+    "first_release": {
+      "tag": "fact"
+    },
+    "genres": {
+      "tag": "fact"
+    },
+    "format": {
+      "tag": "fact"
+    },
+    "wikipedia_url": {
+      "tag": "fact"
+    },
+    "opening_text": {
+      "tag": "fact"
+    },
+    "opening_parts": {
+      "tag": "calculated",
+      "method": "Recorded by scripts/pool/b while copying the text."
+    },
+    "opening_leaks": {
+      "tag": "calculated",
+      "method": "Word list in scripts/pool/b/parse.py."
+    },
+    "named_by": {
+      "tag": "calculated",
+      "method": "Records in this pool whose lineage names this show."
+    }
+  }
+}

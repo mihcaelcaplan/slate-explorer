@@ -1,0 +1,94 @@
+{
+  "id": "reboot",
+  "title": "ReBoot",
+  "network": "_targets",
+  "networks": [
+    "YTV"
+  ],
+  "first_release": "1994-09-10",
+  "genres": [
+    "Science fiction",
+    "Action-adventure",
+    "Cyberpunk"
+  ],
+  "format": "Canadian animated television series",
+  "wikipedia_url": "https://en.wikipedia.org/wiki/ReBoot",
+  "opening_text": "ReBoot is a Canadian animated television series created by Gavin Blair, Ian Pearson, Phil Mitchell, and John Grace, with the visuals designed by Brendan McCarthy after an initial attempt by Ian Gibson.\nThe first Paradigms Lost issue opens with the aftermath of the Hunt: Mainframe is devastated and overrun with Zombinomes, the User is missing, and the entire population is being evacuated to the Super Computer.\nWorse still, the weakened Guardian Collective is facing viral attacks and uprisings across the entire Net.\nTurbo blames Bob for this, saying that his views on viruses became widespread and left them weakened.",
+  "opening_parts": [
+    {
+      "source": "lead",
+      "words": 32,
+      "cut": false
+    },
+    {
+      "source": "section: synopsis",
+      "words": 34,
+      "cut": false
+    },
+    {
+      "source": "section: synopsis",
+      "words": 16,
+      "cut": false
+    },
+    {
+      "source": "section: synopsis",
+      "words": 17,
+      "cut": false
+    }
+  ],
+  "opening_leaks": [],
+  "named_by": [
+    "netflix/reboot-the-guardian-code"
+  ],
+  "page": {
+    "title": "ReBoot",
+    "url": "https://en.wikipedia.org/w/index.php?oldid=1386590127",
+    "revid": 1386590127,
+    "revised": "2026-11-19T09:29:48Z",
+    "fetched": "2026-12-30",
+    "dump": "2026-12-01"
+  },
+  "licence": "CC BY-SA 4.0, by the contributors to the Wikipedia page listed",
+  "changes": "Markup, links and footnotes removed. Wording unchanged. Whole sentences, except where opening_parts says a sentence was cut short.",
+  "evidence": {
+    "page": {
+      "tag": "fact",
+      "source": "https://en.wikipedia.org/w/index.php?oldid=1386590127",
+      "date": "2026-12-30",
+      "reason": "The source of every field tagged fact."
+    },
+    "title": {
+      "tag": "fact"
+    },
+    "networks": {
+      "tag": "fact"
+    },
+    "first_release": {
+      "tag": "fact"
+    },
+    "genres": {
+      "tag": "fact"
+    },
+    "format": {
+      "tag": "fact"
+    },
+    "wikipedia_url": {
+      "tag": "fact"
+    },
+    "opening_text": {
+      "tag": "fact"
+    },
+    "opening_parts": {
+      "tag": "calculated",
+      "method": "Recorded by scripts/pool/b while copying the text."
+    },
+    "opening_leaks": {
+      "tag": "calculated",
+      "method": "Word list in scripts/pool/b/parse.py."
+    },
+    "named_by": {
+      "tag": "calculated",
+      "method": "Records in this pool whose lineage names this show."
+    }
+  }
+}

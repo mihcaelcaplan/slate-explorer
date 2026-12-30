@@ -1,0 +1,222 @@
+{
+  "id": "boiling-point-2023",
+  "title": "Boiling Point",
+  "network": "bbc",
+  "networks": [
+    "BBC One"
+  ],
+  "elsewhere_first": false,
+  "first_release": "2023-10-01",
+  "last_release": "2023-10-22",
+  "running": false,
+  "seasons": 1,
+  "episodes": 4,
+  "genres": [
+    "Drama"
+  ],
+  "format": "four-part British television drama miniseries",
+  "short_description": "2023 British television series",
+  "country": [
+    "United Kingdom"
+  ],
+  "language": [
+    "English"
+  ],
+  "childrens": false,
+  "animated": false,
+  "non_english": false,
+  "wikipedia_url": "https://en.wikipedia.org/wiki/Boiling_Point_(2023_TV_series)",
+  "premise_text": "The series picks up six months after the film ends with Carly (Robinson) now running her own restaurant, Point North, with most of former boss Andy's (Graham) staff.",
+  "premise_from": "section: synopsis",
+  "premise_words": 28,
+  "opening_text": "Boiling Point is a four-part British television drama miniseries created by Philip Barantini, James Cummings, and Stephen Graham.\nThe series picks up six months after the film ends with Carly (Robinson) now running her own restaurant, Point North, with most of former boss Andy's (Graham) staff.",
+  "opening_parts": [
+    {
+      "source": "lead",
+      "words": 18,
+      "cut": false
+    },
+    {
+      "source": "section: synopsis",
+      "words": 28,
+      "cut": false
+    }
+  ],
+  "opening_words": 46,
+  "opening_about": true,
+  "opening_leaks": [],
+  "lineage": [
+    {
+      "kind": "based_on",
+      "title": "Boiling Point",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Boiling_Point_(2021_film)",
+      "by": [
+        "Philip Barantini",
+        "James Cummings"
+      ],
+      "target_type": null,
+      "target_description": "2021 British film by Philip Barantini",
+      "title_from": null,
+      "stated": "Boiling Point by Philip Barantini, James Cummings",
+      "sentence": null,
+      "where": [
+        "infobox"
+      ],
+      "sourced": false,
+      "pool_id": null,
+      "target_is_show": false
+    },
+    {
+      "kind": "sequel_to",
+      "title": "Boiling Point",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Boiling_Point_(2021_film)",
+      "by": null,
+      "target_type": "film",
+      "target_description": "2021 British film by Philip Barantini",
+      "title_from": null,
+      "stated": "sequel of the 2021 film Boiling Point",
+      "sentence": "Directed by Barantini and Mounia Akl, it is a continuation and standalone sequel of the 2021 film Boiling Point, also directed by Barantini and featuring many of the same cast.",
+      "where": [
+        "lead"
+      ],
+      "sourced": false,
+      "pool_id": null,
+      "target_is_show": false
+    }
+  ],
+  "inspired_by_unsourced": [],
+  "related": [],
+  "lineage_categories": [
+    "Live action television shows based on films",
+    "Sequel television series"
+  ],
+  "page": {
+    "title": "Boiling Point (2023 TV series)",
+    "url": "https://en.wikipedia.org/w/index.php?oldid=1388511701",
+    "revid": 1388511701,
+    "revised": "2026-11-28T14:32:25Z",
+    "fetched": "2026-12-30",
+    "dump": "2026-12-01"
+  },
+  "licence": "CC BY-SA 4.0, by the contributors to the Wikipedia page listed",
+  "changes": "Markup, links and footnotes removed. Wording unchanged. Whole sentences, except where opening_parts says a sentence was cut short.",
+  "evidence": {
+    "page": {
+      "tag": "fact",
+      "source": "https://en.wikipedia.org/w/index.php?oldid=1388511701",
+      "date": "2026-12-30",
+      "reason": "The source of every field tagged fact, unless it names another."
+    },
+    "title": {
+      "tag": "fact"
+    },
+    "wikipedia_url": {
+      "tag": "fact"
+    },
+    "networks": {
+      "tag": "fact"
+    },
+    "network": {
+      "tag": "fact"
+    },
+    "seasons": {
+      "tag": "fact"
+    },
+    "episodes": {
+      "tag": "fact"
+    },
+    "genres": {
+      "tag": "fact"
+    },
+    "running": {
+      "tag": "fact"
+    },
+    "country": {
+      "tag": "fact"
+    },
+    "language": {
+      "tag": "fact"
+    },
+    "short_description": {
+      "tag": "fact"
+    },
+    "first_release": {
+      "tag": "fact"
+    },
+    "last_release": {
+      "tag": "fact"
+    },
+    "format": {
+      "tag": "fact",
+      "reason": "The words after 'is a' or 'was a' in the first sentence of the lead."
+    },
+    "childrens": {
+      "tag": "calculated",
+      "method": "A word in the page's own Wikipedia categories, genres, format or channel."
+    },
+    "animated": {
+      "tag": "calculated",
+      "method": "A word in the page's own Wikipedia categories, genres, format or channel."
+    },
+    "elsewhere_first": {
+      "tag": "calculated",
+      "method": "True when the infobox lists a network outside this pool before ours: a co-production, or a show that moved here."
+    },
+    "non_english": {
+      "tag": "calculated",
+      "method": "True when the infobox names languages and English is not one of them."
+    },
+    "premise_text": {
+      "tag": "fact"
+    },
+    "opening_text": {
+      "tag": "fact",
+      "reason": "Copied from the page; which sentences, and where the first is cut, is decided by the word rules in scripts/pool/b/parse.py."
+    },
+    "premise_from": {
+      "tag": "calculated",
+      "method": "Recorded by scripts/pool/b while copying the text."
+    },
+    "premise_words": {
+      "tag": "calculated",
+      "method": "Recorded by scripts/pool/b while copying the text."
+    },
+    "opening_parts": {
+      "tag": "calculated",
+      "method": "Recorded by scripts/pool/b while copying the text."
+    },
+    "opening_words": {
+      "tag": "calculated",
+      "method": "Recorded by scripts/pool/b while copying the text."
+    },
+    "opening_about": {
+      "tag": "calculated",
+      "method": "Recorded by scripts/pool/b while copying the text."
+    },
+    "opening_leaks": {
+      "tag": "calculated",
+      "method": "Recorded by scripts/pool/b while copying the text."
+    },
+    "lineage": {
+      "tag": "fact",
+      "reason": "Only links the infobox or lead states, or a footnoted 'inspired by' further down; each entry carries the words that state it."
+    },
+    "inspired_by_unsourced": {
+      "tag": "fact",
+      "reason": "The lead says 'inspired by' without a footnote, so it is kept out of lineage."
+    },
+    "related": {
+      "tag": "fact",
+      "reason": "Infobox 'related' and 'followed by': Wikipedia gives no direction, so these are not parents."
+    },
+    "lineage_categories": {
+      "tag": "fact",
+      "reason": "The page's own categories about where the show came from."
+    },
+    "parent_named_in": {
+      "tag": "calculated",
+      "method": "A title from lineage appears in that text. Mask it before testing a parent finder."
+    }
+  },
+  "parent_named_in": []
+}

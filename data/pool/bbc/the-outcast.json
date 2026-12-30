@@ -1,0 +1,214 @@
+{
+  "id": "the-outcast",
+  "title": "The Outcast",
+  "network": "bbc",
+  "networks": [
+    "BBC One"
+  ],
+  "elsewhere_first": false,
+  "first_release": "2015-07-12",
+  "last_release": "2015-07-19",
+  "running": false,
+  "seasons": 1,
+  "episodes": 2,
+  "genres": [
+    "Drama"
+  ],
+  "format": "British two-part television",
+  "short_description": null,
+  "country": [
+    "United Kingdom"
+  ],
+  "language": [
+    "English"
+  ],
+  "childrens": false,
+  "animated": false,
+  "non_english": false,
+  "wikipedia_url": "https://en.wikipedia.org/wiki/The_Outcast_(British_TV_series)",
+  "premise_text": "Lewis Aldridge (Finn Elliot) is ten years old when he goes on a picnic with his mother (Hattie Morahan) and witnesses her drowning. His emotionally distant father (Greg Wise) struggles to deal with the situation and is soon remarried, to Alice (Jessica Brown Findlay). Lewis' young and well-meaning new stepmother tries her best, but is unable to reach Lewis emotionally. In adolescence, Lewis (George MacKay) is taunted about the circumstances surrounding his mother's death and begins to self-harm. He subsequently sets the local church on fire and spends time in prison for committing arson. On his release from prison, he has increasingly complicated relationships with his stepmother, with Tamsin Carmichael (Daisy Bevan), and with Kit Carmichael (Jessica Barden). Lewis separately confronts his father and the bullying Dicky Carmichael (Nathaniel Parker), before Kit and Lewis declare their love for each other, as Lewis is leaving to complete his National Service.",
+  "premise_from": "section: plot summary",
+  "premise_words": 149,
+  "opening_text": "The Outcast is a British two-part television adaptation of Sadie Jones' 2008\nLewis Aldridge (Finn Elliot) is ten years old when he goes on a picnic with his mother (Hattie Morahan) and witnesses her drowning.\nHis emotionally distant father (Greg Wise) struggles to deal with the situation and is soon remarried, to Alice (Jessica Brown Findlay).\nLewis' young and well-meaning new stepmother tries her best, but is unable to reach Lewis emotionally.",
+  "opening_parts": [
+    {
+      "source": "lead",
+      "words": 12,
+      "cut": true
+    },
+    {
+      "source": "section: plot summary",
+      "words": 23,
+      "cut": false
+    },
+    {
+      "source": "section: plot summary",
+      "words": 21,
+      "cut": false
+    },
+    {
+      "source": "section: plot summary",
+      "words": 16,
+      "cut": false
+    }
+  ],
+  "opening_words": 72,
+  "opening_about": true,
+  "opening_leaks": [],
+  "lineage": [
+    {
+      "kind": "based_on",
+      "title": "The Outcast",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/The_Outcast_(Jones_novel)",
+      "by": [
+        "Sadie Jones"
+      ],
+      "target_type": null,
+      "target_description": "2007 novel by Sadie Jones",
+      "title_from": null,
+      "stated": "The Outcast by Sadie Jones",
+      "sentence": "The Outcast is a British two-part television adaptation of Sadie Jones' 2008 debut novel of the same name.",
+      "where": [
+        "infobox",
+        "lead"
+      ],
+      "sourced": false,
+      "pool_id": null,
+      "target_is_show": false
+    }
+  ],
+  "inspired_by_unsourced": [],
+  "related": [],
+  "lineage_categories": [
+    "Television shows based on British novels"
+  ],
+  "page": {
+    "title": "The Outcast (British TV series)",
+    "url": "https://en.wikipedia.org/w/index.php?oldid=1387297127",
+    "revid": 1387297127,
+    "revised": "2026-11-23T09:11:49Z",
+    "fetched": "2026-12-30",
+    "dump": "2026-12-01"
+  },
+  "licence": "CC BY-SA 4.0, by the contributors to the Wikipedia page listed",
+  "changes": "Markup, links and footnotes removed. Wording unchanged. Whole sentences, except where opening_parts says a sentence was cut short.",
+  "evidence": {
+    "page": {
+      "tag": "fact",
+      "source": "https://en.wikipedia.org/w/index.php?oldid=1387297127",
+      "date": "2026-12-30",
+      "reason": "The source of every field tagged fact, unless it names another."
+    },
+    "title": {
+      "tag": "fact"
+    },
+    "wikipedia_url": {
+      "tag": "fact"
+    },
+    "networks": {
+      "tag": "fact"
+    },
+    "network": {
+      "tag": "fact"
+    },
+    "seasons": {
+      "tag": "fact"
+    },
+    "episodes": {
+      "tag": "fact"
+    },
+    "genres": {
+      "tag": "fact"
+    },
+    "running": {
+      "tag": "fact"
+    },
+    "country": {
+      "tag": "fact"
+    },
+    "language": {
+      "tag": "fact"
+    },
+    "short_description": {
+      "tag": "fact"
+    },
+    "first_release": {
+      "tag": "fact"
+    },
+    "last_release": {
+      "tag": "fact"
+    },
+    "format": {
+      "tag": "fact",
+      "reason": "The words after 'is a' or 'was a' in the first sentence of the lead."
+    },
+    "childrens": {
+      "tag": "calculated",
+      "method": "A word in the page's own Wikipedia categories, genres, format or channel."
+    },
+    "animated": {
+      "tag": "calculated",
+      "method": "A word in the page's own Wikipedia categories, genres, format or channel."
+    },
+    "elsewhere_first": {
+      "tag": "calculated",
+      "method": "True when the infobox lists a network outside this pool before ours: a co-production, or a show that moved here."
+    },
+    "non_english": {
+      "tag": "calculated",
+      "method": "True when the infobox names languages and English is not one of them."
+    },
+    "premise_text": {
+      "tag": "fact"
+    },
+    "opening_text": {
+      "tag": "fact",
+      "reason": "Copied from the page; which sentences, and where the first is cut, is decided by the word rules in scripts/pool/b/parse.py."
+    },
+    "premise_from": {
+      "tag": "calculated",
+      "method": "Recorded by scripts/pool/b while copying the text."
+    },
+    "premise_words": {
+      "tag": "calculated",
+      "method": "Recorded by scripts/pool/b while copying the text."
+    },
+    "opening_parts": {
+      "tag": "calculated",
+      "method": "Recorded by scripts/pool/b while copying the text."
+    },
+    "opening_words": {
+      "tag": "calculated",
+      "method": "Recorded by scripts/pool/b while copying the text."
+    },
+    "opening_about": {
+      "tag": "calculated",
+      "method": "Recorded by scripts/pool/b while copying the text."
+    },
+    "opening_leaks": {
+      "tag": "calculated",
+      "method": "Recorded by scripts/pool/b while copying the text."
+    },
+    "lineage": {
+      "tag": "fact",
+      "reason": "Only links the infobox or lead states, or a footnoted 'inspired by' further down; each entry carries the words that state it."
+    },
+    "inspired_by_unsourced": {
+      "tag": "fact",
+      "reason": "The lead says 'inspired by' without a footnote, so it is kept out of lineage."
+    },
+    "related": {
+      "tag": "fact",
+      "reason": "Infobox 'related' and 'followed by': Wikipedia gives no direction, so these are not parents."
+    },
+    "lineage_categories": {
+      "tag": "fact",
+      "reason": "The page's own categories about where the show came from."
+    },
+    "parent_named_in": {
+      "tag": "calculated",
+      "method": "A title from lineage appears in that text. Mask it before testing a parent finder."
+    }
+  },
+  "parent_named_in": []
+}

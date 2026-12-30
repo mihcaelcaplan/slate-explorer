@@ -1,0 +1,86 @@
+{
+  "id": "the-amazing-world-of-gumball",
+  "title": "The Amazing World of Gumball",
+  "network": "_targets",
+  "networks": [
+    "Cartoon Network"
+  ],
+  "first_release": "2011-05-03",
+  "genres": [
+    "Animated sitcom",
+    "Satire",
+    "Slapstick",
+    "Surreal comedy",
+    "Black comedy"
+  ],
+  "format": "animated sitcom",
+  "wikipedia_url": "https://en.wikipedia.org/wiki/The_Amazing_World_of_Gumball",
+  "opening_text": "The Amazing World of Gumball (also known simply as Gumball or by its abbreviation TAWOG) is an animated sitcom created by Ben Bocquelet for Cartoon Network.\nThe series follows 12-year-old Gumball Watterson, an anthropomorphic blue cat, and his adoptive goldfish brother Darwin at middle school in the fictional city of Elmore, alongside younger sister Anais, mother Nicole, father Richard, and a supporting cast.",
+  "opening_parts": [
+    {
+      "source": "lead",
+      "words": 26,
+      "cut": false
+    },
+    {
+      "source": "lead",
+      "words": 37,
+      "cut": false
+    }
+  ],
+  "opening_leaks": [],
+  "named_by": [
+    "hulu/the-wonderfully-weird-world-of-gumball"
+  ],
+  "page": {
+    "title": "The Amazing World of Gumball",
+    "url": "https://en.wikipedia.org/w/index.php?oldid=1388195391",
+    "revid": 1388195391,
+    "revised": "2026-11-27T00:39:22Z",
+    "fetched": "2026-12-30",
+    "dump": "2026-12-01"
+  },
+  "licence": "CC BY-SA 4.0, by the contributors to the Wikipedia page listed",
+  "changes": "Markup, links and footnotes removed. Wording unchanged. Whole sentences, except where opening_parts says a sentence was cut short.",
+  "evidence": {
+    "page": {
+      "tag": "fact",
+      "source": "https://en.wikipedia.org/w/index.php?oldid=1388195391",
+      "date": "2026-12-30",
+      "reason": "The source of every field tagged fact."
+    },
+    "title": {
+      "tag": "fact"
+    },
+    "networks": {
+      "tag": "fact"
+    },
+    "first_release": {
+      "tag": "fact"
+    },
+    "genres": {
+      "tag": "fact"
+    },
+    "format": {
+      "tag": "fact"
+    },
+    "wikipedia_url": {
+      "tag": "fact"
+    },
+    "opening_text": {
+      "tag": "fact"
+    },
+    "opening_parts": {
+      "tag": "calculated",
+      "method": "Recorded by scripts/pool/b while copying the text."
+    },
+    "opening_leaks": {
+      "tag": "calculated",
+      "method": "Word list in scripts/pool/b/parse.py."
+    },
+    "named_by": {
+      "tag": "calculated",
+      "method": "Records in this pool whose lineage names this show."
+    }
+  }
+}

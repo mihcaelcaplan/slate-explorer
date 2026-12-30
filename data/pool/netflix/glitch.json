@@ -1,0 +1,190 @@
+{
+  "id": "glitch",
+  "title": "Glitch",
+  "network": "netflix",
+  "networks": [
+    "ABC",
+    "Netflix"
+  ],
+  "elsewhere_first": true,
+  "first_release": "2015-07-09",
+  "last_release": "2019-09-29",
+  "running": false,
+  "seasons": 3,
+  "episodes": 18,
+  "genres": [
+    "Supernatural drama"
+  ],
+  "format": "Australian supernatural drama television series",
+  "short_description": "Australian paranormal drama television series",
+  "country": [
+    "Australia"
+  ],
+  "language": [
+    "English"
+  ],
+  "childrens": false,
+  "animated": false,
+  "non_english": false,
+  "wikipedia_url": "https://en.wikipedia.org/wiki/Glitch_(Australian_TV_series)",
+  "premise_text": "James Hayes is a small town policeman in Yoorana, Victoria. He is called to the local cemetery in the middle of the night, only to discover some people that have risen from the dead in perfect health but with no memory of their identities or past. They are determined to find out who they are and what has happened to them. James struggles to keep the mysterious case hidden from his colleagues, family, and the world, with the help of local doctor Elishia McKellar. The people are all linked in some way, and the search begins for someone who knows the truth about how and why they have returned.",
+  "premise_from": "section: plot",
+  "premise_words": 109,
+  "opening_text": "Glitch is an Australian supernatural drama television series developed by Tony Ayres and Louise Fox.\nSet in the fictional country town of Yoorana, Victoria, it follows seven people who return from the dead in perfect health but with no memory.",
+  "opening_parts": [
+    {
+      "source": "lead",
+      "words": 15,
+      "cut": false
+    },
+    {
+      "source": "lead",
+      "words": 25,
+      "cut": false
+    }
+  ],
+  "opening_words": 40,
+  "opening_about": true,
+  "opening_leaks": [],
+  "lineage": [],
+  "inspired_by_unsourced": [],
+  "related": [],
+  "lineage_categories": [],
+  "page": {
+    "title": "Glitch (Australian TV series)",
+    "url": "https://en.wikipedia.org/w/index.php?oldid=1388613093",
+    "revid": 1388613093,
+    "revised": "2026-11-29T01:18:50Z",
+    "fetched": "2026-12-30",
+    "dump": "2026-12-01"
+  },
+  "licence": "CC BY-SA 4.0, by the contributors to the Wikipedia page listed",
+  "changes": "Markup, links and footnotes removed. Wording unchanged. Whole sentences, except where opening_parts says a sentence was cut short.",
+  "pool_overlap": [
+    "ABC"
+  ],
+  "evidence": {
+    "page": {
+      "tag": "fact",
+      "source": "https://en.wikipedia.org/w/index.php?oldid=1388613093",
+      "date": "2026-12-30",
+      "reason": "The source of every field tagged fact, unless it names another."
+    },
+    "title": {
+      "tag": "fact"
+    },
+    "wikipedia_url": {
+      "tag": "fact"
+    },
+    "networks": {
+      "tag": "fact"
+    },
+    "network": {
+      "tag": "fact",
+      "reason": "The infobox names ABC first; the page's categories file it as an original of this network. Kept because pool A does not hold it."
+    },
+    "seasons": {
+      "tag": "fact"
+    },
+    "episodes": {
+      "tag": "fact"
+    },
+    "genres": {
+      "tag": "fact"
+    },
+    "running": {
+      "tag": "fact"
+    },
+    "country": {
+      "tag": "fact"
+    },
+    "language": {
+      "tag": "fact"
+    },
+    "short_description": {
+      "tag": "fact"
+    },
+    "first_release": {
+      "tag": "fact"
+    },
+    "last_release": {
+      "tag": "fact"
+    },
+    "format": {
+      "tag": "fact",
+      "reason": "The words after 'is a' or 'was a' in the first sentence of the lead."
+    },
+    "childrens": {
+      "tag": "calculated",
+      "method": "A word in the page's own Wikipedia categories, genres, format or channel."
+    },
+    "animated": {
+      "tag": "calculated",
+      "method": "A word in the page's own Wikipedia categories, genres, format or channel."
+    },
+    "elsewhere_first": {
+      "tag": "calculated",
+      "method": "True when the infobox lists a network outside this pool before ours: a co-production, or a show that moved here."
+    },
+    "non_english": {
+      "tag": "calculated",
+      "method": "True when the infobox names languages and English is not one of them."
+    },
+    "premise_text": {
+      "tag": "fact"
+    },
+    "opening_text": {
+      "tag": "fact",
+      "reason": "Copied from the page; which sentences, and where the first is cut, is decided by the word rules in scripts/pool/b/parse.py."
+    },
+    "premise_from": {
+      "tag": "calculated",
+      "method": "Recorded by scripts/pool/b while copying the text."
+    },
+    "premise_words": {
+      "tag": "calculated",
+      "method": "Recorded by scripts/pool/b while copying the text."
+    },
+    "opening_parts": {
+      "tag": "calculated",
+      "method": "Recorded by scripts/pool/b while copying the text."
+    },
+    "opening_words": {
+      "tag": "calculated",
+      "method": "Recorded by scripts/pool/b while copying the text."
+    },
+    "opening_about": {
+      "tag": "calculated",
+      "method": "Recorded by scripts/pool/b while copying the text."
+    },
+    "opening_leaks": {
+      "tag": "calculated",
+      "method": "Recorded by scripts/pool/b while copying the text."
+    },
+    "lineage": {
+      "tag": "fact",
+      "reason": "Only links the infobox or lead states, or a footnoted 'inspired by' further down; each entry carries the words that state it."
+    },
+    "inspired_by_unsourced": {
+      "tag": "fact",
+      "reason": "The lead says 'inspired by' without a footnote, so it is kept out of lineage."
+    },
+    "related": {
+      "tag": "fact",
+      "reason": "Infobox 'related' and 'followed by': Wikipedia gives no direction, so these are not parents."
+    },
+    "lineage_categories": {
+      "tag": "fact",
+      "reason": "The page's own categories about where the show came from."
+    },
+    "pool_overlap": {
+      "tag": "calculated",
+      "method": "US networks in the infobox, which pool A covers."
+    },
+    "parent_named_in": {
+      "tag": "calculated",
+      "method": "A title from lineage appears in that text. Mask it before testing a parent finder."
+    }
+  },
+  "parent_named_in": []
+}

@@ -1,0 +1,954 @@
+{
+ "evidence": {
+  "tag": "calculated",
+  "method": "See scripts/reviews/alike.py. Shows with at least 8 passages from the eight open outlets; names masked and the praise direction removed; passages naming the other show left out."
+ },
+ "links": [
+  {
+   "child": "star-city",
+   "parent": "for-all-mankind",
+   "kind": "same world",
+   "passages_left_out": 13
+  },
+  {
+   "child": "a-knight-of-the-seven-kingdoms",
+   "parent": "house-of-the-dragon",
+   "kind": "same world",
+   "passages_left_out": 1
+  },
+  {
+   "child": "a-knight-of-the-seven-kingdoms",
+   "parent": "game-of-thrones",
+   "kind": "same world",
+   "passages_left_out": 10
+  },
+  {
+   "child": "house-of-the-dragon",
+   "parent": "game-of-thrones",
+   "kind": "same world",
+   "passages_left_out": 8
+  },
+  {
+   "child": "creature-commandos",
+   "parent": "peacemaker",
+   "kind": "same world",
+   "passages_left_out": 1
+  },
+  {
+   "child": "lanterns",
+   "parent": "peacemaker",
+   "kind": "same world",
+   "passages_left_out": 0
+  },
+  {
+   "child": "lanterns",
+   "parent": "creature-commandos",
+   "kind": "same world",
+   "passages_left_out": 0
+  },
+  {
+   "child": "star-city",
+   "parent": "chernobyl",
+   "kind": "named by a critic",
+   "passages_left_out": 2
+  },
+  {
+   "child": "a-knight-of-the-seven-kingdoms",
+   "parent": "andor",
+   "kind": "named by a critic",
+   "passages_left_out": 0
+  },
+  {
+   "child": "the-last-of-us",
+   "parent": "the-walking-dead",
+   "kind": "named by a critic",
+   "passages_left_out": 0
+  },
+  {
+   "child": "the-last-of-us",
+   "parent": "the-leftovers",
+   "kind": "named by a critic",
+   "passages_left_out": 0
+  },
+  {
+   "child": "slow-horses",
+   "parent": "the-americans",
+   "kind": "named by a critic",
+   "passages_left_out": 1
+  },
+  {
+   "child": "pluribus",
+   "parent": "the-good-place",
+   "kind": "named by a critic",
+   "passages_left_out": 1
+  },
+  {
+   "child": "pluribus",
+   "parent": "better-call-saul",
+   "kind": "named by a critic",
+   "passages_left_out": 5
+  },
+  {
+   "child": "pluribus",
+   "parent": "severance",
+   "kind": "named by a critic",
+   "passages_left_out": 0
+  },
+  {
+   "child": "sunny",
+   "parent": "the-flight-attendant",
+   "kind": "named by a critic",
+   "passages_left_out": 1
+  },
+  {
+   "child": "somebody-somewhere",
+   "parent": "baskets",
+   "kind": "named by a critic",
+   "passages_left_out": 0
+  },
+  {
+   "child": "the-penguin",
+   "parent": "daredevil",
+   "kind": "named by a critic",
+   "passages_left_out": 1
+  },
+  {
+   "child": "succession",
+   "parent": "veep",
+   "kind": "named by a critic",
+   "passages_left_out": 2
+  },
+  {
+   "child": "industry",
+   "parent": "succession",
+   "kind": "named by a critic",
+   "passages_left_out": 2
+  },
+  {
+   "child": "industry",
+   "parent": "girls",
+   "kind": "named by a critic",
+   "passages_left_out": 2
+  },
+  {
+   "child": "shrinking",
+   "parent": "ted-lasso",
+   "kind": "named by a critic",
+   "passages_left_out": 5
+  },
+  {
+   "child": "winning-time",
+   "parent": "for-all-mankind",
+   "kind": "named by a critic",
+   "passages_left_out": 0
+  }
+ ],
+ "shows": {
+  "a-knight-of-the-seven-kingdoms": {
+   "passages": 20,
+   "comedy": true
+  },
+  "andor": {
+   "passages": 44,
+   "comedy": false
+  },
+  "baskets": {
+   "passages": 28,
+   "comedy": true
+  },
+  "better-call-saul": {
+   "passages": 30,
+   "comedy": false
+  },
+  "chernobyl": {
+   "passages": 28,
+   "comedy": false
+  },
+  "constellation": {
+   "passages": 33,
+   "comedy": false
+  },
+  "creature-commandos": {
+   "passages": 26,
+   "comedy": true
+  },
+  "daredevil": {
+   "passages": 42,
+   "comedy": false
+  },
+  "for-all-mankind": {
+   "passages": 36,
+   "comedy": false
+  },
+  "game-of-thrones": {
+   "passages": 45,
+   "comedy": false
+  },
+  "girls": {
+   "passages": 23,
+   "comedy": true
+  },
+  "house-of-the-dragon": {
+   "passages": 32,
+   "comedy": false
+  },
+  "industry": {
+   "passages": 19,
+   "comedy": false
+  },
+  "lanterns": {
+   "passages": 36,
+   "comedy": false
+  },
+  "pachinko": {
+   "passages": 39,
+   "comedy": false
+  },
+  "peacemaker": {
+   "passages": 30,
+   "comedy": true
+  },
+  "perry-mason": {
+   "passages": 33,
+   "comedy": false
+  },
+  "pluribus": {
+   "passages": 31,
+   "comedy": false
+  },
+  "severance": {
+   "passages": 45,
+   "comedy": true
+  },
+  "shrinking": {
+   "passages": 25,
+   "comedy": true
+  },
+  "slow-horses": {
+   "passages": 36,
+   "comedy": true
+  },
+  "somebody-somewhere": {
+   "passages": 16,
+   "comedy": true
+  },
+  "star-city": {
+   "passages": 34,
+   "comedy": false
+  },
+  "succession": {
+   "passages": 11,
+   "comedy": true
+  },
+  "sunny": {
+   "passages": 26,
+   "comedy": true
+  },
+  "ted-lasso": {
+   "passages": 29,
+   "comedy": true
+  },
+  "the-americans": {
+   "passages": 33,
+   "comedy": false
+  },
+  "the-flight-attendant": {
+   "passages": 25,
+   "comedy": true
+  },
+  "the-good-place": {
+   "passages": 24,
+   "comedy": true
+  },
+  "the-idol": {
+   "passages": 26,
+   "comedy": false
+  },
+  "the-last-of-us": {
+   "passages": 75,
+   "comedy": false
+  },
+  "the-leftovers": {
+   "passages": 35,
+   "comedy": false
+  },
+  "the-penguin": {
+   "passages": 26,
+   "comedy": false
+  },
+  "the-pitt": {
+   "passages": 32,
+   "comedy": false
+  },
+  "the-studio": {
+   "passages": 44,
+   "comedy": true
+  },
+  "the-walking-dead": {
+   "passages": 28,
+   "comedy": false
+  },
+  "the-white-lotus": {
+   "passages": 35,
+   "comedy": true
+  },
+  "veep": {
+   "passages": 26,
+   "comedy": true
+  },
+  "winning-time": {
+   "passages": 54,
+   "comedy": true
+  }
+ },
+ "tests": {
+  "minilm, ten feelings, against all shows": {
+   "all links": {
+    "mean": 0.47,
+    "p": 0.658,
+    "links": 23,
+    "chance_90": [
+     0.39,
+     0.62
+    ]
+   },
+   "same world": {
+    "mean": 0.6,
+    "p": 0.256,
+    "links": 7,
+    "chance_90": [
+     0.28,
+     0.73
+    ]
+   },
+   "named by a critic": {
+    "mean": 0.42,
+    "p": 0.862,
+    "links": 16,
+    "chance_90": [
+     0.38,
+     0.62
+    ]
+   },
+   "each": {
+    "star-city < for-all-mankind": 0.92,
+    "a-knight-of-the-seven-kingdoms < house-of-the-dragon": 0.86,
+    "a-knight-of-the-seven-kingdoms < game-of-thrones": 0.27,
+    "house-of-the-dragon < game-of-thrones": 0.41,
+    "creature-commandos < peacemaker": 0.43,
+    "lanterns < peacemaker": 0.32,
+    "lanterns < creature-commandos": 0.97,
+    "star-city < chernobyl": 0.16,
+    "a-knight-of-the-seven-kingdoms < andor": 0.41,
+    "the-last-of-us < the-walking-dead": 0.27,
+    "the-last-of-us < the-leftovers": 0.35,
+    "slow-horses < the-americans": 0.41,
+    "pluribus < the-good-place": 0.32,
+    "pluribus < better-call-saul": 0.46,
+    "pluribus < severance": 0.54,
+    "sunny < the-flight-attendant": 0.51,
+    "somebody-somewhere < baskets": 0.97,
+    "the-penguin < daredevil": 0.78,
+    "succession < veep": 0.7,
+    "industry < succession": 0.16,
+    "industry < girls": 0.24,
+    "shrinking < ted-lasso": 0.22,
+    "winning-time < for-all-mankind": 0.19
+   }
+  },
+  "minilm, ten feelings, against the same kind": {
+   "all links": {
+    "mean": 0.47,
+    "p": 0.632,
+    "links": 23,
+    "chance_90": [
+     0.38,
+     0.62
+    ]
+   },
+   "same world": {
+    "mean": 0.66,
+    "p": 0.136,
+    "links": 7,
+    "chance_90": [
+     0.27,
+     0.73
+    ]
+   },
+   "named by a critic": {
+    "mean": 0.39,
+    "p": 0.927,
+    "links": 16,
+    "chance_90": [
+     0.38,
+     0.63
+    ]
+   },
+   "each": {
+    "star-city < for-all-mankind": 0.89,
+    "a-knight-of-the-seven-kingdoms < house-of-the-dragon": 1.0,
+    "a-knight-of-the-seven-kingdoms < game-of-thrones": 0.4,
+    "house-of-the-dragon < game-of-thrones": 0.42,
+    "creature-commandos < peacemaker": 0.5,
+    "lanterns < peacemaker": 0.41,
+    "lanterns < creature-commandos": 1.0,
+    "star-city < chernobyl": 0.11,
+    "a-knight-of-the-seven-kingdoms < andor": 0.4,
+    "the-last-of-us < the-walking-dead": 0.16,
+    "the-last-of-us < the-leftovers": 0.32,
+    "slow-horses < the-americans": 0.35,
+    "pluribus < the-good-place": 0.41,
+    "pluribus < better-call-saul": 0.42,
+    "pluribus < severance": 0.59,
+    "sunny < the-flight-attendant": 0.44,
+    "somebody-somewhere < baskets": 0.94,
+    "the-penguin < daredevil": 0.89,
+    "succession < veep": 0.5,
+    "industry < succession": 0.12,
+    "industry < girls": 0.24,
+    "shrinking < ted-lasso": 0.19,
+    "winning-time < for-all-mankind": 0.2
+   }
+  },
+  "minilm, whole passage, against all shows": {
+   "all links": {
+    "mean": 0.84,
+    "p": 0.0,
+    "links": 23,
+    "chance_90": [
+     0.39,
+     0.61
+    ]
+   },
+   "same world": {
+    "mean": 0.92,
+    "p": 0.0,
+    "links": 7,
+    "chance_90": [
+     0.31,
+     0.71
+    ]
+   },
+   "named by a critic": {
+    "mean": 0.81,
+    "p": 0.0,
+    "links": 16,
+    "chance_90": [
+     0.36,
+     0.62
+    ]
+   },
+   "each": {
+    "star-city < for-all-mankind": 1.0,
+    "a-knight-of-the-seven-kingdoms < house-of-the-dragon": 0.95,
+    "a-knight-of-the-seven-kingdoms < game-of-thrones": 0.73,
+    "house-of-the-dragon < game-of-thrones": 1.0,
+    "creature-commandos < peacemaker": 0.97,
+    "lanterns < peacemaker": 0.86,
+    "lanterns < creature-commandos": 0.92,
+    "star-city < chernobyl": 0.81,
+    "a-knight-of-the-seven-kingdoms < andor": 1.0,
+    "the-last-of-us < the-walking-dead": 1.0,
+    "the-last-of-us < the-leftovers": 0.89,
+    "slow-horses < the-americans": 0.78,
+    "pluribus < the-good-place": 0.62,
+    "pluribus < better-call-saul": 0.0,
+    "pluribus < severance": 0.54,
+    "sunny < the-flight-attendant": 0.86,
+    "somebody-somewhere < baskets": 1.0,
+    "the-penguin < daredevil": 0.95,
+    "succession < veep": 1.0,
+    "industry < succession": 0.95,
+    "industry < girls": 0.97,
+    "shrinking < ted-lasso": 1.0,
+    "winning-time < for-all-mankind": 0.54
+   }
+  },
+  "minilm, whole passage, against the same kind": {
+   "all links": {
+    "mean": 0.84,
+    "p": 0.0,
+    "links": 23,
+    "chance_90": [
+     0.39,
+     0.61
+    ]
+   },
+   "same world": {
+    "mean": 0.95,
+    "p": 0.0,
+    "links": 7,
+    "chance_90": [
+     0.29,
+     0.71
+    ]
+   },
+   "named by a critic": {
+    "mean": 0.79,
+    "p": 0.0,
+    "links": 16,
+    "chance_90": [
+     0.37,
+     0.63
+    ]
+   },
+   "each": {
+    "star-city < for-all-mankind": 1.0,
+    "a-knight-of-the-seven-kingdoms < house-of-the-dragon": 0.9,
+    "a-knight-of-the-seven-kingdoms < game-of-thrones": 0.9,
+    "house-of-the-dragon < game-of-thrones": 1.0,
+    "creature-commandos < peacemaker": 1.0,
+    "lanterns < peacemaker": 0.88,
+    "lanterns < creature-commandos": 0.94,
+    "star-city < chernobyl": 0.63,
+    "a-knight-of-the-seven-kingdoms < andor": 1.0,
+    "the-last-of-us < the-walking-dead": 1.0,
+    "the-last-of-us < the-leftovers": 0.79,
+    "slow-horses < the-americans": 0.8,
+    "pluribus < the-good-place": 0.71,
+    "pluribus < better-call-saul": 0.0,
+    "pluribus < severance": 0.65,
+    "sunny < the-flight-attendant": 0.75,
+    "somebody-somewhere < baskets": 1.0,
+    "the-penguin < daredevil": 0.95,
+    "succession < veep": 1.0,
+    "industry < succession": 0.88,
+    "industry < girls": 0.94,
+    "shrinking < ted-lasso": 1.0,
+    "winning-time < for-all-mankind": 0.55
+   }
+  },
+  "minilm, whole passage, the pair's own words blanked, against all shows": {
+   "all links": {
+    "mean": 0.82,
+    "p": 0.0,
+    "links": 23,
+    "chance_90": [
+     0.39,
+     0.61
+    ]
+   },
+   "same world": {
+    "mean": 0.92,
+    "p": 0.0,
+    "links": 7,
+    "chance_90": [
+     0.31,
+     0.7
+    ]
+   },
+   "named by a critic": {
+    "mean": 0.78,
+    "p": 0.0,
+    "links": 16,
+    "chance_90": [
+     0.36,
+     0.62
+    ]
+   },
+   "each": {
+    "star-city < for-all-mankind": 1.0,
+    "a-knight-of-the-seven-kingdoms < house-of-the-dragon": 0.95,
+    "a-knight-of-the-seven-kingdoms < game-of-thrones": 0.7,
+    "house-of-the-dragon < game-of-thrones": 1.0,
+    "creature-commandos < peacemaker": 0.97,
+    "lanterns < peacemaker": 0.86,
+    "lanterns < creature-commandos": 0.92,
+    "star-city < chernobyl": 0.78,
+    "a-knight-of-the-seven-kingdoms < andor": 1.0,
+    "the-last-of-us < the-walking-dead": 0.95,
+    "the-last-of-us < the-leftovers": 0.86,
+    "slow-horses < the-americans": 0.11,
+    "pluribus < the-good-place": 0.59,
+    "pluribus < better-call-saul": 0.0,
+    "pluribus < severance": 0.92,
+    "sunny < the-flight-attendant": 0.86,
+    "somebody-somewhere < baskets": 1.0,
+    "the-penguin < daredevil": 0.95,
+    "succession < veep": 1.0,
+    "industry < succession": 0.89,
+    "industry < girls": 1.0,
+    "shrinking < ted-lasso": 1.0,
+    "winning-time < for-all-mankind": 0.59
+   }
+  },
+  "minilm, whole passage, the pair's own words blanked, against the same kind": {
+   "all links": {
+    "mean": 0.82,
+    "p": 0.0,
+    "links": 23,
+    "chance_90": [
+     0.39,
+     0.61
+    ]
+   },
+   "same world": {
+    "mean": 0.94,
+    "p": 0.0,
+    "links": 7,
+    "chance_90": [
+     0.29,
+     0.71
+    ]
+   },
+   "named by a critic": {
+    "mean": 0.77,
+    "p": 0.0,
+    "links": 16,
+    "chance_90": [
+     0.37,
+     0.63
+    ]
+   },
+   "each": {
+    "star-city < for-all-mankind": 1.0,
+    "a-knight-of-the-seven-kingdoms < house-of-the-dragon": 0.9,
+    "a-knight-of-the-seven-kingdoms < game-of-thrones": 0.85,
+    "house-of-the-dragon < game-of-thrones": 1.0,
+    "creature-commandos < peacemaker": 1.0,
+    "lanterns < peacemaker": 0.88,
+    "lanterns < creature-commandos": 0.94,
+    "star-city < chernobyl": 0.63,
+    "a-knight-of-the-seven-kingdoms < andor": 1.0,
+    "the-last-of-us < the-walking-dead": 0.95,
+    "the-last-of-us < the-leftovers": 0.79,
+    "slow-horses < the-americans": 0.2,
+    "pluribus < the-good-place": 0.65,
+    "pluribus < better-call-saul": 0.0,
+    "pluribus < severance": 1.0,
+    "sunny < the-flight-attendant": 0.75,
+    "somebody-somewhere < baskets": 1.0,
+    "the-penguin < daredevil": 0.95,
+    "succession < veep": 1.0,
+    "industry < succession": 0.88,
+    "industry < girls": 1.0,
+    "shrinking < ted-lasso": 1.0,
+    "winning-time < for-all-mankind": 0.55
+   }
+  },
+  "bge-small, ten feelings, against all shows": {
+   "all links": {
+    "mean": 0.61,
+    "p": 0.043,
+    "links": 23,
+    "chance_90": [
+     0.39,
+     0.61
+    ]
+   },
+   "same world": {
+    "mean": 0.63,
+    "p": 0.175,
+    "links": 7,
+    "chance_90": [
+     0.29,
+     0.69
+    ]
+   },
+   "named by a critic": {
+    "mean": 0.61,
+    "p": 0.076,
+    "links": 16,
+    "chance_90": [
+     0.38,
+     0.62
+    ]
+   },
+   "each": {
+    "star-city < for-all-mankind": 0.65,
+    "a-knight-of-the-seven-kingdoms < house-of-the-dragon": 0.24,
+    "a-knight-of-the-seven-kingdoms < game-of-thrones": 0.38,
+    "house-of-the-dragon < game-of-thrones": 0.89,
+    "creature-commandos < peacemaker": 0.78,
+    "lanterns < peacemaker": 0.51,
+    "lanterns < creature-commandos": 0.92,
+    "star-city < chernobyl": 0.0,
+    "a-knight-of-the-seven-kingdoms < andor": 0.51,
+    "the-last-of-us < the-walking-dead": 0.46,
+    "the-last-of-us < the-leftovers": 1.0,
+    "slow-horses < the-americans": 0.46,
+    "pluribus < the-good-place": 0.78,
+    "pluribus < better-call-saul": 0.59,
+    "pluribus < severance": 0.84,
+    "sunny < the-flight-attendant": 0.27,
+    "somebody-somewhere < baskets": 0.68,
+    "the-penguin < daredevil": 0.89,
+    "succession < veep": 0.97,
+    "industry < succession": 0.68,
+    "industry < girls": 0.16,
+    "shrinking < ted-lasso": 0.95,
+    "winning-time < for-all-mankind": 0.51
+   }
+  },
+  "bge-small, ten feelings, against the same kind": {
+   "all links": {
+    "mean": 0.61,
+    "p": 0.051,
+    "links": 23,
+    "chance_90": [
+     0.39,
+     0.61
+    ]
+   },
+   "same world": {
+    "mean": 0.65,
+    "p": 0.124,
+    "links": 7,
+    "chance_90": [
+     0.28,
+     0.7
+    ]
+   },
+   "named by a critic": {
+    "mean": 0.59,
+    "p": 0.125,
+    "links": 16,
+    "chance_90": [
+     0.38,
+     0.63
+    ]
+   },
+   "each": {
+    "star-city < for-all-mankind": 0.42,
+    "a-knight-of-the-seven-kingdoms < house-of-the-dragon": 0.3,
+    "a-knight-of-the-seven-kingdoms < game-of-thrones": 0.5,
+    "house-of-the-dragon < game-of-thrones": 0.84,
+    "creature-commandos < peacemaker": 0.81,
+    "lanterns < peacemaker": 0.65,
+    "lanterns < creature-commandos": 1.0,
+    "star-city < chernobyl": 0.0,
+    "a-knight-of-the-seven-kingdoms < andor": 0.5,
+    "the-last-of-us < the-walking-dead": 0.21,
+    "the-last-of-us < the-leftovers": 1.0,
+    "slow-horses < the-americans": 0.3,
+    "pluribus < the-good-place": 0.76,
+    "pluribus < better-call-saul": 0.53,
+    "pluribus < severance": 0.82,
+    "sunny < the-flight-attendant": 0.44,
+    "somebody-somewhere < baskets": 0.62,
+    "the-penguin < daredevil": 0.95,
+    "succession < veep": 0.94,
+    "industry < succession": 0.82,
+    "industry < girls": 0.29,
+    "shrinking < ted-lasso": 0.88,
+    "winning-time < for-all-mankind": 0.45
+   }
+  },
+  "bge-small, whole passage, against all shows": {
+   "all links": {
+    "mean": 0.86,
+    "p": 0.0,
+    "links": 23,
+    "chance_90": [
+     0.4,
+     0.6
+    ]
+   },
+   "same world": {
+    "mean": 0.92,
+    "p": 0.001,
+    "links": 7,
+    "chance_90": [
+     0.32,
+     0.7
+    ]
+   },
+   "named by a critic": {
+    "mean": 0.83,
+    "p": 0.0,
+    "links": 16,
+    "chance_90": [
+     0.37,
+     0.62
+    ]
+   },
+   "each": {
+    "star-city < for-all-mankind": 1.0,
+    "a-knight-of-the-seven-kingdoms < house-of-the-dragon": 0.86,
+    "a-knight-of-the-seven-kingdoms < game-of-thrones": 0.73,
+    "house-of-the-dragon < game-of-thrones": 1.0,
+    "creature-commandos < peacemaker": 0.97,
+    "lanterns < peacemaker": 0.89,
+    "lanterns < creature-commandos": 0.95,
+    "star-city < chernobyl": 0.86,
+    "a-knight-of-the-seven-kingdoms < andor": 0.89,
+    "the-last-of-us < the-walking-dead": 1.0,
+    "the-last-of-us < the-leftovers": 0.78,
+    "slow-horses < the-americans": 0.86,
+    "pluribus < the-good-place": 0.92,
+    "pluribus < better-call-saul": 0.11,
+    "pluribus < severance": 0.86,
+    "sunny < the-flight-attendant": 0.81,
+    "somebody-somewhere < baskets": 1.0,
+    "the-penguin < daredevil": 0.97,
+    "succession < veep": 1.0,
+    "industry < succession": 0.97,
+    "industry < girls": 0.86,
+    "shrinking < ted-lasso": 1.0,
+    "winning-time < for-all-mankind": 0.43
+   }
+  },
+  "bge-small, whole passage, against the same kind": {
+   "all links": {
+    "mean": 0.84,
+    "p": 0.0,
+    "links": 23,
+    "chance_90": [
+     0.39,
+     0.61
+    ]
+   },
+   "same world": {
+    "mean": 0.95,
+    "p": 0.0,
+    "links": 7,
+    "chance_90": [
+     0.3,
+     0.72
+    ]
+   },
+   "named by a critic": {
+    "mean": 0.79,
+    "p": 0.0,
+    "links": 16,
+    "chance_90": [
+     0.37,
+     0.63
+    ]
+   },
+   "each": {
+    "star-city < for-all-mankind": 1.0,
+    "a-knight-of-the-seven-kingdoms < house-of-the-dragon": 0.9,
+    "a-knight-of-the-seven-kingdoms < game-of-thrones": 0.9,
+    "house-of-the-dragon < game-of-thrones": 1.0,
+    "creature-commandos < peacemaker": 1.0,
+    "lanterns < peacemaker": 0.88,
+    "lanterns < creature-commandos": 1.0,
+    "star-city < chernobyl": 0.74,
+    "a-knight-of-the-seven-kingdoms < andor": 0.9,
+    "the-last-of-us < the-walking-dead": 1.0,
+    "the-last-of-us < the-leftovers": 0.68,
+    "slow-horses < the-americans": 0.8,
+    "pluribus < the-good-place": 0.94,
+    "pluribus < better-call-saul": 0.11,
+    "pluribus < severance": 0.82,
+    "sunny < the-flight-attendant": 0.62,
+    "somebody-somewhere < baskets": 1.0,
+    "the-penguin < daredevil": 0.95,
+    "succession < veep": 1.0,
+    "industry < succession": 0.94,
+    "industry < girls": 0.82,
+    "shrinking < ted-lasso": 1.0,
+    "winning-time < for-all-mankind": 0.35
+   }
+  },
+  "bge-small, whole passage, the pair's own words blanked, against all shows": {
+   "all links": {
+    "mean": 0.83,
+    "p": 0.0,
+    "links": 23,
+    "chance_90": [
+     0.4,
+     0.6
+    ]
+   },
+   "same world": {
+    "mean": 0.91,
+    "p": 0.001,
+    "links": 7,
+    "chance_90": [
+     0.31,
+     0.7
+    ]
+   },
+   "named by a critic": {
+    "mean": 0.8,
+    "p": 0.0,
+    "links": 16,
+    "chance_90": [
+     0.37,
+     0.62
+    ]
+   },
+   "each": {
+    "star-city < for-all-mankind": 1.0,
+    "a-knight-of-the-seven-kingdoms < house-of-the-dragon": 0.78,
+    "a-knight-of-the-seven-kingdoms < game-of-thrones": 0.73,
+    "house-of-the-dragon < game-of-thrones": 1.0,
+    "creature-commandos < peacemaker": 0.97,
+    "lanterns < peacemaker": 0.89,
+    "lanterns < creature-commandos": 0.97,
+    "star-city < chernobyl": 0.84,
+    "a-knight-of-the-seven-kingdoms < andor": 0.86,
+    "the-last-of-us < the-walking-dead": 0.95,
+    "the-last-of-us < the-leftovers": 0.78,
+    "slow-horses < the-americans": 0.27,
+    "pluribus < the-good-place": 0.86,
+    "pluribus < better-call-saul": 0.14,
+    "pluribus < severance": 1.0,
+    "sunny < the-flight-attendant": 0.84,
+    "somebody-somewhere < baskets": 1.0,
+    "the-penguin < daredevil": 0.97,
+    "succession < veep": 1.0,
+    "industry < succession": 0.86,
+    "industry < girls": 0.89,
+    "shrinking < ted-lasso": 1.0,
+    "winning-time < for-all-mankind": 0.49
+   }
+  },
+  "bge-small, whole passage, the pair's own words blanked, against the same kind": {
+   "all links": {
+    "mean": 0.82,
+    "p": 0.0,
+    "links": 23,
+    "chance_90": [
+     0.39,
+     0.61
+    ]
+   },
+   "same world": {
+    "mean": 0.95,
+    "p": 0.0,
+    "links": 7,
+    "chance_90": [
+     0.3,
+     0.71
+    ]
+   },
+   "named by a critic": {
+    "mean": 0.76,
+    "p": 0.001,
+    "links": 16,
+    "chance_90": [
+     0.37,
+     0.63
+    ]
+   },
+   "each": {
+    "star-city < for-all-mankind": 1.0,
+    "a-knight-of-the-seven-kingdoms < house-of-the-dragon": 0.85,
+    "a-knight-of-the-seven-kingdoms < game-of-thrones": 0.9,
+    "house-of-the-dragon < game-of-thrones": 1.0,
+    "creature-commandos < peacemaker": 1.0,
+    "lanterns < peacemaker": 0.88,
+    "lanterns < creature-commandos": 1.0,
+    "star-city < chernobyl": 0.68,
+    "a-knight-of-the-seven-kingdoms < andor": 0.85,
+    "the-last-of-us < the-walking-dead": 0.95,
+    "the-last-of-us < the-leftovers": 0.68,
+    "slow-horses < the-americans": 0.45,
+    "pluribus < the-good-place": 0.82,
+    "pluribus < better-call-saul": 0.11,
+    "pluribus < severance": 1.0,
+    "sunny < the-flight-attendant": 0.62,
+    "somebody-somewhere < baskets": 1.0,
+    "the-penguin < daredevil": 0.95,
+    "succession < veep": 1.0,
+    "industry < succession": 0.82,
+    "industry < girls": 0.88,
+    "shrinking < ted-lasso": 1.0,
+    "winning-time < for-all-mankind": 0.4
+   }
+  }
+ }
+}

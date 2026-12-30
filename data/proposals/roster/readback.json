@@ -1,0 +1,895 @@
+{
+ "arms": {
+  "cell": {
+   "n": 64,
+   "read_as_given": 36,
+   "read_as_the_cell": 36
+  },
+  "no_twist": {
+   "n": 32,
+   "read_as_given": null,
+   "read_as_the_cell": 1
+  },
+  "wrong_twist": {
+   "n": 32,
+   "read_as_given": 13,
+   "read_as_the_cell": 0
+  },
+  "other_tone": {
+   "n": 16,
+   "read_as_given": 9,
+   "read_as_the_cell": 9
+  }
+ },
+ "read": {
+  "no-twist-2-05": {
+   "twist": "many-to-one",
+   "move": "Instead of everyone being overtaken by events together, one member sees it coming and is asked to stay silent.",
+   "sentence": "Like A, but one man spots the illness early in the files at his job and is asked to keep quiet about it.",
+   "keeps": "Gay friends who left home, struck by a spreading illness"
+  },
+  "cell-2-12": {
+   "twist": "real-to-impossible",
+   "move": "Instead of searching one place in the present, the seeker follows the trail through the same place in other times.",
+   "sentence": "Like A, but the missing child's trail leads through doorways into the same streets in other centuries.",
+   "keeps": "A medic in an evacuated war zone searching for her lost child"
+  },
+  "no-twist-1-15": {
+   "twist": null,
+   "move": "Instead of the watcher holding the only big secret, the people being watched hide a far bigger one.",
+   "sentence": "Like A, but the refugees have a secret of their own: a homemade radio telescope that has received an answer.",
+   "keeps": "An informer secretly reporting on his fellow refugees"
+  },
+  "fill-2-01": {
+   "twist": "grown-to-young",
+   "move": "Instead of an independent adult burdened alone, a dependent youngster hides the burden and finds others carrying the same one.",
+   "sentence": "Like A, but the one landed with the baby is a schoolgirl who hides him and is not alone, since other teenagers have babies like him.",
+   "keeps": "A baby with violent powers, landed on someone who seeks its origin"
+  },
+  "cell-2-04": {
+   "twist": "separate-to-joined",
+   "move": "Instead of a larger plot running beside the small stories, every small story unknowingly uncovers part of it.",
+   "sentence": "Like A, but the small stories are about struggling human residents, and each one brings somebody closer to exposing the politician's theft.",
+   "keeps": "Separate city stories linked by a corrupt politician's re-election"
+  },
+  "cell-1-15": {
+   "twist": "joined-to-separate",
+   "move": "Instead of following the one who watches, each story follows different people being watched, with the watcher at the edge.",
+   "sentence": "Like A, but each story belongs to a different watched family, and the informer is only the neighbour upstairs who records them.",
+   "keeps": "Refugees in a new land, secretly informed on by one of them"
+  },
+  "wrong-twist-2-08": {
+   "twist": "outsider-to-insider",
+   "move": "Instead of a newcomer climbing to the top position, a long-established holder struggles to keep it as support drains away.",
+   "sentence": "Like A, but she has held the top job for two centuries and is losing it as children stop wanting her and deputies hide the truth.",
+   "keeps": "A woman and the top job in a magical gift-giving workshop"
+  },
+  "fill-1-15": {
+   "twist": "joined-to-separate",
+   "move": "Instead of one long rivalry over one prize, a neutral overseer meets new rivals and a new prize each time.",
+   "sentence": "Like A, but the executor is the constant figure, and every will brings a new family, a new collection and a more ridiculous contest.",
+   "keeps": "Heirs competing in tests of expertise for a dead collector's treasure"
+  },
+  "fill-2-10": {
+   "twist": "solver-to-implicated",
+   "move": "Instead of looking into a wrong as an outsider, the lead is blamed for it and must prove innocence.",
+   "sentence": "Like A, but she is the one accused of taking the girls and must find them to clear her own name.",
+   "keeps": "A troubled reporter back in her hometown, with two girls victimised"
+  },
+  "wrong-twist-2-13": {
+   "twist": "one-to-many",
+   "move": "Instead of two people working out private feelings alone, a whole circle rules on each member's feelings by agreed procedure.",
+   "sentence": "Like A, but five friends decide each other's romances by group vote, and the verdicts keep being overturned.",
+   "keeps": "Teenagers discovering first love on a military base"
+  },
+  "other-tone-1-11": {
+   "twist": "chance-to-intent",
+   "move": "Instead of the lead's own behaviour causing the upheaval, a trusted associate secretly stages situations to bring the lead down.",
+   "sentence": "Like A, but his office partner secretly wrecked his marriage and now sends him actors with made-up problems to ruin him.",
+   "keeps": "A counsellor who loses his wife and turns brutally honest with clients"
+  },
+  "wrong-twist-2-10": {
+   "twist": "danger-to-everyday",
+   "move": "Instead of one deadly threat hanging over everything, a string of dismissed little puzzles each ends in a silly explanation.",
+   "sentence": "Like A, but they are handed supposed hauntings and curses that always turn out to be leaky pipes or petty swindles.",
+   "keeps": "Four women joining a city's first female police unit"
+  },
+  "cell-2-10": {
+   "twist": "danger-to-everyday",
+   "move": "Instead of hunting a dangerous stranger, the group pursues a harmless personal secret kept by the person giving them orders.",
+   "sentence": "Like A, but the mystery they chase on patrol is who is courting a widowed mother, and the culprit is their own sergeant.",
+   "keeps": "Four women in the city's first female police squad"
+  },
+  "wrong-twist-1-13": {
+   "twist": null,
+   "move": "Instead of slowly finding out who they are, the group must keep up a false identity that others take seriously.",
+   "sentence": "Like A, but the teenagers are stuck pretending to be a band after a lie told to dodge detention gets them booked everywhere.",
+   "keeps": "Teenagers growing up together on a military base"
+  },
+  "wrong-twist-1-03": {
+   "twist": "real-to-impossible",
+   "move": "Instead of uncovering the past through questions, the characters physically enter it, and each visit exposes one of them.",
+   "sentence": "Like A, but the friends look for the killer themselves by going down a tidal stair into their own harbour in other years.",
+   "keeps": "Three old friends, a husband's murder, and secrets between them"
+  },
+  "fill-2-12": {
+   "twist": "outsider-to-insider",
+   "move": "Instead of beginners fighting their way in, those in charge know it is collapsing and betray each other to escape.",
+   "sentence": "Like A, but it follows the three partners at the top, who know the bank is doomed and are each secretly selling out.",
+   "keeps": "Ambitious colleagues inside a powerful investment bank"
+  },
+  "no-twist-1-16": {
+   "twist": null,
+   "move": "Instead of a pursuit driven by duty, the pursuers share a petty personal grudge against the person they suspect.",
+   "sentence": "Like A, but the detectives are feuding craft fair losers, and their suspect is the judge who disqualified them both.",
+   "keeps": "Two detectives chasing one eerie killer for nearly two decades"
+  },
+  "wrong-twist-1-10": {
+   "twist": "danger-to-everyday",
+   "move": "Instead of a frightening enemy threatening everyone, a ridiculous one keeps embarrassing the superior who underestimates the leads.",
+   "sentence": "Like A, but the men dump supposedly supernatural cases on them, while the serious criminal is a costumed burglar robbing their own captain.",
+   "keeps": "Four women joining the first female police squad"
+  },
+  "fill-1-16": {
+   "twist": "everyday-to-danger",
+   "move": "Instead of struggling to be accepted by a closed circle, the newcomers are inside and sense it may kill them.",
+   "sentence": "Like A, but the newcomers are widowed mothers already married to the lords, and the servants will not explain how the earlier wives died.",
+   "keeps": "Outsider women marrying into a titled, closed society"
+  },
+  "fill-1-05": {
+   "twist": "solver-to-implicated",
+   "move": "Instead of paying someone to find answers, the lead is the wanted suspect and stumbles on answers while in hiding.",
+   "sentence": "Like A, but the woman at the centre caused the explosion and is hunted for the disappearance while hiding in tunnels under the houses.",
+   "keeps": "A suburban explosion and a child missing on the same night"
+  },
+  "wrong-twist-1-16": {
+   "twist": "solver-to-implicated",
+   "move": "Instead of partners jointly seeking an unknown culprit, one partner is the culprit and helps search for himself.",
+   "sentence": "Like A, but the great case is an anonymous valentine to one detective's wife, and his partner is hiding that he sent it.",
+   "keeps": "A pair of detectives working a case together"
+  },
+  "fill-1-04": {
+   "twist": "insider-to-outsider",
+   "move": "Instead of leaders managing a drifting crowd, one helpless observer watches a small trapped group fall apart from within.",
+   "sentence": "Like A, but the ship is frozen in place through seventy days of darkness, and a doctor watches the crew lose body and mind.",
+   "keeps": "A stranded ship, short of supplies, with order breaking down"
+  },
+  "no-twist-2-08": {
+   "twist": "everyday-to-danger",
+   "move": "Instead of fighting to win a coveted position, the lead is given it and discovers what became of earlier holders.",
+   "sentence": "Like A, but she is handed the succession, and then finds buried coats hinting at what happened to those chosen before her.",
+   "keeps": "A woman set to become the first to hold a legendary post"
+  },
+  "no-twist-2-15": {
+   "twist": "real-to-impossible",
+   "move": "Instead of being torn by divided loyalty alone, the informer witnesses something impossible that no report could make believable.",
+   "sentence": "Like A, but the refugees are building a boat in a barn, and he sees it do something impossible.",
+   "keeps": "An informer reporting on fellow refugees to the government they fled"
+  },
+  "cell-2-15": {
+   "twist": "joined-to-separate",
+   "move": "Instead of one continuing inner conflict, each instalment enters a new home whose wonders baffle the visitor's distant masters.",
+   "sentence": "Like A, but his piano-tuning work takes him into a different household each time, full of eccentric projects he cannot explain to his superiors.",
+   "keeps": "A spy living among refugees and reporting home"
+  },
+  "cell-1-05": {
+   "twist": "outsider-to-insider",
+   "move": "Instead of young people at the mercy of events, the leads hold power and make things worse by protecting themselves.",
+   "sentence": "Like A, but the friends are powerful men in their fifties who use their influence to hush the illness up.",
+   "keeps": "A circle of gay friends as an unnamed illness arrives"
+  },
+  "cell-2-01": {
+   "twist": "shifted-moment",
+   "move": "Instead of showing someone at the height of power, it begins after they lose everything and pretend otherwise.",
+   "sentence": "Like A, but it starts after his fall, when he is back from prison, washing dishes and hiding that he has no favors left.",
+   "keeps": "The boss of a resort town and the people he ruled"
+  },
+  "no-twist-1-04": {
+   "twist": null,
+   "move": "Instead of two worlds running side by side, one group misunderstands the other's deception and acts on the mistake.",
+   "sentence": "Like A, but one household of animals shares a single roof and misreads the human owner's faked haunting as a real ghost.",
+   "keeps": "City animals living alongside troubled humans"
+  },
+  "wrong-twist-2-03": {
+   "twist": "real-to-impossible",
+   "move": "Instead of the scene of the loss being a fixed spot, it becomes a passage to different times each visit.",
+   "sentence": "Like A, but the cave where he died opens onto a different past day at each low tide, letting them search centuries of village life.",
+   "keeps": "Three lifelong friends, a murdered husband and hidden truths"
+  },
+  "cell-1-11": {
+   "twist": "chance-to-intent",
+   "move": "Instead of a loss nobody planned, someone close caused it, and the audience knows while the lead does not.",
+   "sentence": "Like A, but his practice partner arranged the wife's death and is using his bluntness to turn his patients against him.",
+   "keeps": "A widowed therapist who begins telling patients the blunt truth"
+  },
+  "wrong-twist-1-05": {
+   "twist": "chance-to-intent",
+   "move": "Instead of an impersonal disaster, a hidden person is picking people off and has begun approaching the leads' own home.",
+   "sentence": "Like A, but the men are being taken by an unknown person whom the police ignore, and who now has a key to the friends' house.",
+   "keeps": "Gay friends sharing a city life while men around them are lost"
+  },
+  "cell-1-06": {
+   "twist": "real-to-impossible",
+   "move": "Instead of the contested prize being merely valuable, it starts doing something impossible that none of the rivals understands.",
+   "sentence": "Like A, but the business is a broadcasting signal that mysteriously reaches farther each night, drawing replies from places no map shows.",
+   "keeps": "Four grown children competing to run their father's media business"
+  },
+  "other-tone-1-10": {
+   "twist": "many-to-one",
+   "move": "Instead of a team facing an unknown menace outside, one person faces a known menace returning to the family home.",
+   "sentence": "Like A, but there is one policewoman, and the danger is her own stepfather, who is moving back in with her silent sister.",
+   "keeps": "One of the first policewomen facing a menacing man"
+  },
+  "cell-2-11": {
+   "twist": "chance-to-intent",
+   "move": "Instead of those the lead helps being changed by him, one is a hidden enemy who caused his grief.",
+   "sentence": "Like A, but one of the patients secretly caused the wife's death and turns each outburst into a weapon against him.",
+   "keeps": "A grieving therapist who drops all tact with his patients"
+  },
+  "fill-1-10": {
+   "twist": "striving-to-coping",
+   "move": "Instead of many rivals still fighting for the prize, one loser sits shut in afterwards, refusing to accept the loss.",
+   "sentence": "Like A, but the war is already lost, and one defeated queen sits snowed in, laying supper places for her dead sons.",
+   "keeps": "A war for the crown, winter, and something in the northern wilds"
+  },
+  "fill-1-01": {
+   "twist": "young-to-grown",
+   "move": "Instead of a youngster entering a dream world to find herself, a weary adult enters and finds its occupants trapped.",
+   "sentence": "Like A, but she is a middle-aged mother, and the frightened singers need her help while hiding what happened to a sixth member.",
+   "keeps": "A bereaved daughter whose cupboard opens into a famous pop group's dormitory"
+  },
+  "cell-1-07": {
+   "twist": "separate-to-joined",
+   "move": "Instead of generations each enduring their own hardships in turn, they join together to solve one old wrong.",
+   "sentence": "Like A, but all four generations team up to find who cheated them of their house, and relatives keep confessing to the wrong misdeeds.",
+   "keeps": "Four generations of an immigrant family facing discrimination in a new country"
+  },
+  "wrong-twist-2-02": {
+   "twist": null,
+   "move": "Instead of a stable closed world hiding a lie, that world is visibly shrinking and there is a countdown.",
+   "sentence": "Like A, but the shelter itself is flooding, and the council is closing it off gallery by gallery while one worker measures the losing race.",
+   "keeps": "An underground community ruled by a story about the surface"
+  },
+  "other-tone-1-15": {
+   "twist": "joined-to-separate",
+   "move": "Instead of one person's long double life, each instalment takes a new person, linked by one visitor who ends things.",
+   "sentence": "Like A, but each story has a different informer, and each goes silent after a visit from the same courier.",
+   "keeps": "Refugees who secretly report on their neighbours to a distant government"
+  },
+  "wrong-twist-2-06": {
+   "twist": "implicated-to-solver",
+   "move": "Instead of all heirs chasing the prize, one drops out to learn who engineered the vacancy and what it hides.",
+   "sentence": "Like A, but the father's decline is deliberate poisoning, and one daughter leaves the contest to trace the strange places he kept secret.",
+   "keeps": "Children competing to replace the failing founder of a family company"
+  },
+  "wrong-twist-2-04": {
+   "twist": "many-to-one",
+   "move": "Instead of many loosely linked characters, one hunted figure depends on companions who would each gain by handing him over.",
+   "sentence": "Like A, but it follows one raccoon reporter on the run, wrongly suspected over a missing penguin because of his own petty theft.",
+   "keeps": "Talking city animals with institutions of their own"
+  },
+  "fill-2-16": {
+   "twist": "joined-to-separate",
+   "move": "Instead of one household running towards uncertain safety, different ones follow a predecessor's directions to places where escape already succeeded.",
+   "sentence": "Like A, but a new family runs each time, and the inventor's map leads them to working cities built by earlier fugitives.",
+   "keeps": "A family fleeing the law with an inventor's guidance"
+  },
+  "no-twist-2-04": {
+   "twist": "many-to-one",
+   "move": "Instead of a sprawling picture of a whole society, two small-time cheats face everyone they have cheated at once.",
+   "sentence": "Like A, but it stays with two animals whose insurance business has never paid a claim and suddenly faces forty at once.",
+   "keeps": "City animals running human-style institutions"
+  },
+  "no-twist-1-14": {
+   "twist": null,
+   "move": "Instead of the lead hiding successfully among strangers, the strangers seem to know exactly who she is from the start.",
+   "sentence": "Like A, but her only contact is dead, and every stranger she visits already knows her childhood nickname.",
+   "keeps": "A female agent undercover in the hostile city of her birth"
+  },
+  "cell-1-16": {
+   "twist": null,
+   "move": "Instead of the culprit being distant and unknown, the culprit is a friendly helper the searchers never suspect.",
+   "sentence": "Like A, but the killer is right beside them all along, joining every search party and bringing them lunch.",
+   "keeps": "Two detectives hunting one ritualistic killer for almost two decades"
+  },
+  "no-twist-2-03": {
+   "twist": "real-to-impossible",
+   "move": "Instead of a death that is final, the trail continues somewhere impossible and hints the lost person went on.",
+   "sentence": "Like A, but the friends slip past the police into the cave and come out in another world, where his footprints carry on.",
+   "keeps": "Three longtime women friends and one husband's murder"
+  },
+  "cell-1-13": {
+   "twist": "everyday-to-danger",
+   "move": "Instead of quiet private discoveries, one innocent blunder with somebody else's loot puts the leads in absurd mortal danger.",
+   "sentence": "Like A, but the two accidentally raffle off a chaplain's stolen diamonds and must dodge the killers he recruits from his handbell choir.",
+   "keeps": "Two teenagers living on a military base"
+  },
+  "no-twist-2-10": {
+   "twist": "insider-to-outsider",
+   "move": "Instead of being let in to face a grave threat, the leads are sidelined and secretly outdo a foolish superior.",
+   "sentence": "Like A, but the criminal only steals statues, and the women, sharing one pair of boots, must investigate behind their clueless chief's back.",
+   "keeps": "The first female police officers and a criminal at large"
+  },
+  "cell-1-12": {
+   "twist": "real-to-impossible",
+   "move": "Instead of a fixed place to search, the place grows new, unexplained parts every night.",
+   "sentence": "Like A, but the abandoned city itself keeps changing, growing new streets, rivers and lit houses full of injured people every night.",
+   "keeps": "A medic searching an emptied, demilitarized war zone for her lost child."
+  },
+  "fill-2-02": {
+   "twist": "private-to-public",
+   "move": "Instead of one person privately suffering the side effect, everyone catches it and public life turns ridiculous.",
+   "sentence": "Like A, but the memory mix-up spreads from the scientist to the whole country, with absurd results for ministers, courts and marriages.",
+   "keeps": "A bereaved brain scientist reading dead people's memories to explain his loss."
+  },
+  "no-twist-2-01": {
+   "twist": "danger-to-everyday",
+   "move": "Instead of fearing powerful enemies, the wrongdoer mainly fears being found out by a parent at home.",
+   "sentence": "Like A, but he is a small-town smuggler whose main worry is hiding it from his temperance-leading mother, who lives with him.",
+   "keeps": "A public official secretly running bootleg liquor while federal agents investigate."
+  },
+  "fill-2-14": {
+   "twist": "grown-to-young",
+   "move": "Instead of qualified adults handling grown-up problems, children take on the same roles with complete seriousness.",
+   "sentence": "Like A, but the counsellor and her clients are teenagers, and she works out of a school chemistry storeroom.",
+   "keeps": "Three couples in counselling with someone whose own relationship is troubled."
+  },
+  "fill-1-02": {
+   "twist": "insider-to-outsider",
+   "move": "Instead of scrambling for status at the centre, the sidelined lead is sent out to neglected people who need her.",
+   "sentence": "Like A, but she is seventeen and is sent round forgotten islands whose odd residents actually need her help.",
+   "keeps": "A powerless female deputy, unhelpful staff, and the leader who sidelines her."
+  },
+  "wrong-twist-2-15": {
+   "twist": "many-to-one",
+   "move": "Instead of watching a whole community, the watcher is given one person and gets drawn into her life's work.",
+   "sentence": "Like A, but he spends nine years watching one astronomer, and becomes her assistant in listening for a signal from space.",
+   "keeps": "A spy hidden among refugees, reporting home while his loyalties shift."
+  },
+  "fill-1-12": {
+   "twist": "real-to-impossible",
+   "move": "Instead of being haunted by past glory, the lead must work beside her younger self in the flesh.",
+   "sentence": "Like A, but the statue of her seventeen-year-old self comes to life and joins the case as her disapproving partner.",
+   "keeps": "A divorced detective, once a local sports hero, failing to solve murder."
+  },
+  "no-twist-1-09": {
+   "twist": "real-to-impossible",
+   "move": "Instead of clinging to a stand-in for the lost one, the bereaved find signs that the lost one is near.",
+   "sentence": "Like A, but there is no substitute child; the helper grows an impossible garden where the dead daughter's footprints appear.",
+   "keeps": "Grieving parents take in a strange live-in helper whom one partner distrusts."
+  },
+  "no-twist-2-07": {
+   "twist": null,
+   "move": "Instead of inheriting hardship, each generation inherits a lie and must go to absurd lengths to maintain it.",
+   "sentence": "Like A, but what passes down the generations is a boastful lie about owning a hotel, which each must comically keep up.",
+   "keeps": "An emigrant woman and generations of her family facing prejudice abroad."
+  },
+  "other-tone-1-01": {
+   "twist": "solver-to-implicated",
+   "move": "Instead of guarding power and wealth, the lead hides a death he caused from the person closest to him.",
+   "sentence": "Like A, but his only son has drowned on one of his own boats, and he hides the death from his wife.",
+   "keeps": "A county official running the liquor trade under a federal agent's eye."
+  },
+  "cell-2-03": {
+   "twist": "implicated-to-solver",
+   "move": "Instead of staying put while others investigate, the bereaved travel the dead person's hidden life, keeping discoveries from each other.",
+   "sentence": "Like A, but the two friends travel together through the dead husband's second life, each hiding what she learns from the other.",
+   "keeps": "A killing exposes secrets within a decades-long friendship between women."
+  },
+  "fill-1-14": {
+   "twist": "implicated-to-solver",
+   "move": "Instead of preparing to face a returning enemy, the lead searches for a lost parent nobody else remembers.",
+   "sentence": "Like A, but there is no villain to fight; he is trying to find out what happened to his forgotten mother.",
+   "keeps": "An orphan and two friends at a school for young magicians."
+  },
+  "cell-1-02": {
+   "twist": "solver-to-implicated",
+   "move": "Instead of everyone being deceived from above, the lead is the hidden culprit working beside the chief hunter.",
+   "sentence": "Like A, but the hero has already broken the oldest rule and must work beside the chief warden hunting the culprit.",
+   "keeps": "Thousands living underground under rules they are told protect them."
+  },
+  "wrong-twist-2-14": {
+   "twist": "everyday-to-danger",
+   "move": "Instead of carrying out an assignment, the lead is cut off from support while danger closes in door by door.",
+   "sentence": "Like A, but her handlers have gone silent, leaving her stuck in one building as its tenants are arrested floor by floor.",
+   "keeps": "A female agent undercover in the hostile city where she was born."
+  },
+  "cell-2-07": {
+   "twist": "separate-to-joined",
+   "move": "Instead of each generation living its own story, all of them pursue one unanswered question handed down.",
+   "sentence": "Like A, but every generation is hunting for the same missing husband, who disappeared with the village band's money.",
+   "keeps": "Four generations of an immigrant family, starting with a woman facing discrimination."
+  },
+  "no-twist-2-11": {
+   "twist": "everyday-to-danger",
+   "move": "Instead of blunt honesty shaking up lives, one listener obeys it too well and becomes a threat.",
+   "sentence": "Like A, but one client takes the advice as licence for menace and starts sending him photographs of front doors.",
+   "keeps": "A widowed counsellor who starts telling clients bluntly what he thinks."
+  },
+  "wrong-twist-2-11": {
+   "twist": null,
+   "move": "Instead of the lead meddling in others' lives, an unseen person has arranged those others around the lead.",
+   "sentence": "Like A, but her patients were planted by an unknown caller who is connected to her husband's death and knows where she lives.",
+   "keeps": "A grieving, widowed therapist who breaks professional rules with patients."
+  },
+  "wrong-twist-1-01": {
+   "twist": "joined-to-separate",
+   "move": "Instead of following one powerful figure throughout, new bungling visitors take the lead each time while he stays behind.",
+   "sentence": "Like A, but each weekend brings new hotel guests whose foolish schemes to profit take over, with the treasurer as a bungling fixture.",
+   "keeps": "A bribe-taking county treasurer in a resort town living on smuggled liquor."
+  },
+  "fill-2-13": {
+   "twist": "implicated-to-solver",
+   "move": "Instead of living with an unexplainable loss, the lead finds physical traces and methodically maps where the lost went.",
+   "sentence": "Like A, but the vanished went through doorways, and a woman who measures land starts mapping the impossible rooms they may have entered.",
+   "keeps": "A mass vanishing, a silent sect, and a family split by it."
+  },
+  "no-twist-1-07": {
+   "twist": null,
+   "move": "Instead of a brave, chosen new start, the family's whole life rests on a silly mistake nobody will admit.",
+   "sentence": "Like A, but the founder got off the ship in the wrong country, and the family keeps covering up his embarrassing mistake.",
+   "keeps": "An emigrant and the generations after them making a life abroad."
+  },
+  "cell-2-13": {
+   "twist": "everyday-to-danger",
+   "move": "Instead of working out who they are, the young leads must escape dangerous people their oblivious parents keep welcoming.",
+   "sentence": "Like A, but they accidentally sell a crime family's cocaine at a bake sale and must dodge gunmen their parents invite to dinner.",
+   "keeps": "Two teenagers growing up together on a military base."
+  },
+  "no-twist-2-09": {
+   "twist": "real-to-impossible",
+   "move": "Instead of suspicion tightening inside the home, quiet wonders open it onto a much larger world.",
+   "sentence": "Like A, but the strangeness is gentle and outdoors, with frost flowers, watching deer and an orchard that goes on for miles.",
+   "keeps": "Bereaved parents, a comforting baby substitute, and a strange hired carer."
+  },
+  "fill-2-07": {
+   "twist": "danger-to-everyday",
+   "move": "Instead of the newcomers being truly dangerous, they are harmless people with a hidden home worth seeing.",
+   "sentence": "Like A, but the hidden people are ordinary human descendants of miners, with an underground world for her to discover, not predators.",
+   "keeps": "A waitress and a newly revealed hidden people whose rights divide everyone."
+  },
+  "other-tone-1-06": {
+   "twist": "solver-to-implicated",
+   "move": "Instead of competing for a prize, the rivals race a deadline to bury evidence that incriminates each of them.",
+   "sentence": "Like A, but they have ninety days to go through incriminating company records before a court opens them, while former employees vanish.",
+   "keeps": "Rival siblings, their father, and the family company."
+  },
+  "cell-2-14": {
+   "twist": "danger-to-everyday",
+   "move": "Instead of hiding who she is from enemies, the lead hides bad news from the family sheltering her.",
+   "sentence": "Like A, but she is no spy; her secret is that the building her own relatives live in is unsafe and must be emptied.",
+   "keeps": "A woman's first foreign assignment, in her birthplace, keeping a secret."
+  },
+  "fill-1-07": {
+   "twist": "many-to-one",
+   "move": "Instead of several strangers under suspicion, one couple shares it while evidence impossibly piles up in their home.",
+   "sentence": "Like A, but the suspects are one married couple, and the victim's belongings keep turning up inside their locked house.",
+   "keeps": "Ordinary people suspected of kidnapping someone from a rich family."
+  },
+  "wrong-twist-1-14": {
+   "twist": "shifted-moment",
+   "move": "Instead of starting a task, the story begins after it fails, with the lead living beside the person she wronged.",
+   "sentence": "Like A, but the mission is already over and botched, and she is living with the widow of the man wrongly killed.",
+   "keeps": "A female agent under a false name in her birth city."
+  },
+  "wrong-twist-1-08": {
+   "twist": "outsider-to-insider",
+   "move": "Instead of striving to win the top position, the lead already holds it and hides the crime that secured it.",
+   "sentence": "Like A, but she has held the top job for 211 years, and the predecessor she secretly buried under ice has woken.",
+   "keeps": "A woman, a festive gift-giving operation, and a troublesome predecessor."
+  },
+  "wrong-twist-2-05": {
+   "twist": "chance-to-intent",
+   "move": "Instead of a blind misfortune striking at random, someone picks the victims and gives a warning sign each time.",
+   "sentence": "Like A, but the men are being taken one by one, each a week after his photograph disappears from the pub wall.",
+   "keeps": "Gay men who move to a city, become friends and face losses."
+  },
+  "wrong-twist-1-12": {
+   "twist": null,
+   "move": "Instead of a child lost in a catastrophe, the child chose to go and is found through his kindnesses.",
+   "sentence": "Like A, but there is no war; her teenager has simply left home, and she traces him through the patients he cooks for.",
+   "keeps": "A medical worker looking for her son while caring for people."
+  },
+  "no-twist-2-13": {
+   "twist": "private-to-public",
+   "move": "Instead of honest self-discovery, the leads tell a small lie that grows until those in charge believe it.",
+   "sentence": "Like A, but the plot runs on a prank: the exchange student they invented to skip a dance becomes class president.",
+   "keeps": "Two teenagers living on a military base abroad."
+  },
+  "other-tone-1-13": {
+   "twist": "everyday-to-danger",
+   "move": "Instead of closeness tested by growing up, the pair share a dangerous secret that a parent is trying to uncover.",
+   "sentence": "Like A, but they witness officers burying a body, and one's father is leading the hunt for whoever saw it.",
+   "keeps": "Two teenagers who grow close on a military base."
+  },
+  "no-twist-2-12": {
+   "twist": null,
+   "move": "Instead of a ruined place in need of rescue, the forbidden area has become a marvel worth exploring.",
+   "sentence": "Like A, but the zone holds a strange, peaceful society with living lamps and an uphill river, and her brother left a trail through it.",
+   "keeps": "A medic searching a war's no-go zone for a missing relative."
+  },
+  "no-twist-2-14": {
+   "twist": "solver-to-implicated",
+   "move": "Instead of the lead secretly watching others, someone unseen already knows her past and shows it.",
+   "sentence": "Like A, but someone there already knows who she is, and has put her childhood bed in her hotel room.",
+   "keeps": "A female spy undercover in the city where she was born."
+  },
+  "fill-2-15": {
+   "twist": "chance-to-intent",
+   "move": "Instead of the ally being a true friend, he secretly commits the harm and makes the lead look guilty.",
+   "sentence": "Like A, but the clergyman she trusts is the killer, and he is planting her belongings to frame her.",
+   "keeps": "A widowed naturalist, a rumoured beast, a clergyman ally and accusing locals."
+  },
+  "wrong-twist-1-11": {
+   "twist": "implicated-to-solver",
+   "move": "Instead of breaking rules to help others, the lead breaks them to get answers, and those who answer vanish.",
+   "sentence": "Like A, but she uses sessions to investigate her husband's suspicious death, and the patients who answer her stop turning up.",
+   "keeps": "A bereaved therapist who misuses sessions with patients."
+  },
+  "cell-1-09": {
+   "twist": "private-to-public",
+   "move": "Instead of one household's private mystery, the same impossible event happens everywhere and society must rule on it.",
+   "sentence": "Like A, but the doll really comes alive, and so does every other one on earth, forcing governments to decide what they are.",
+   "keeps": "Bereaved parents, a lifelike doll replacing their son, and a distrusted nanny."
+  },
+  "wrong-twist-1-02": {
+   "twist": "everyday-to-danger",
+   "move": "Instead of a slow search for the truth, the truth comes out early and sets everyone fighting over survival.",
+   "sentence": "Like A, but the water is rising, and once she reveals it, the floors turn on each other for survival.",
+   "keeps": "Thousands sealed in one structure by rulers who lie about their safety."
+  },
+  "no-twist-1-03": {
+   "twist": "real-to-impossible",
+   "move": "Instead of secrets buried in people's pasts, the answer lies in a hidden place that is only sometimes reachable.",
+   "sentence": "Like A, but the secret is an island that appears only in fog, where the one witness lives and cannot leave.",
+   "keeps": "A murder tests the decades-long friendship of three women and reveals secrets."
+  },
+  "other-tone-1-08": {
+   "twist": "one-to-many",
+   "move": "Instead of one ambitious person seeking the position, two who disagree must pass themselves off as one.",
+   "sentence": "Like A, but two bickering women apply as a single candidate, sharing one rabbit suit in front of a board of hares.",
+   "keeps": "An underdog bids for a holiday figure's job after the heir defects."
+  },
+  "cell-2-06": {
+   "twist": "shifted-moment",
+   "move": "Instead of fighting over something big as its founder fades, the family builds it from nothing, full of curiosity.",
+   "sentence": "Like A, but it shows the empire being born, with the family amazed by voices their first wireless masts pick up from afar.",
+   "keeps": "A father, his four competing children and the family media company."
+  },
+  "wrong-twist-1-15": {
+   "twist": "insider-to-outsider",
+   "move": "Instead of being torn between loyalties inside a closed community, the watcher is drawn outward into an unfamiliar land.",
+   "sentence": "Like A, but his reports lead him out of the refugee hotel into a strange winter country of masked dancers and bone chapels.",
+   "keeps": "A double agent evacuated among defeated refugees, still reporting on them."
+  },
+  "cell-1-03": {
+   "twist": null,
+   "move": "Instead of friends united in grief, the crime sets them on opposite sides while a shared task makes them cooperate.",
+   "sentence": "Like A, but the killer is one friend's son and the victim the other's husband, and they must rope together to explore his caves.",
+   "keeps": "A killing strains a decades-long friendship between women and uncovers secrets."
+  },
+  "wrong-twist-1-07": {
+   "twist": "shifted-moment",
+   "move": "Instead of living events as they unfold, relatives argue over them decades later while the only witness keeps quiet.",
+   "sentence": "Like A, but it looks back from her old age, as her descendants squabble over false versions of a past only she remembers.",
+   "keeps": "An immigrant woman and the generations descended from her."
+  },
+  "fill-2-06": {
+   "twist": "chance-to-intent",
+   "move": "Instead of the survivors healing together, someone who knew beforehand is picking off the group.",
+   "sentence": "Like A, but someone is sending the mourners photographs taken just before the fall, and they are disappearing one by one.",
+   "keeps": "A bereaved boy joins others grieving the same disaster."
+  },
+  "other-tone-1-05": {
+   "twist": "outsider-to-insider",
+   "move": "Instead of newcomers overwhelmed by disaster, stubborn old hands organise against it, badly and funnily.",
+   "sentence": "Like A, but they are quarrelsome middle-aged club founders who turn their committee into a hopelessly inept but devoted care service.",
+   "keeps": "A group of gay friends whose circle is hit by an epidemic."
+  },
+  "wrong-twist-2-09": {
+   "twist": "one-to-many",
+   "move": "Instead of the newcomer being a source of suspicion, she and the lead become partners chasing the same wonder.",
+   "sentence": "Like A, but the doll travels somewhere each night and brings things back, and the two women team up to find out where.",
+   "keeps": "A mother who believes a doll is her baby hires a nurse."
+  },
+  "fill-1-13": {
+   "twist": "everyday-to-danger",
+   "move": "Instead of two people choosing to reunite, neither admits starting it, and people around them begin to die.",
+   "sentence": "Like A, but he says she texted first, so someone else may have summoned them, and passengers around them are dying.",
+   "keeps": "A woman leaves her family when an ex texts their agreed word."
+  },
+  "other-tone-1-12": {
+   "twist": "real-to-impossible",
+   "move": "Instead of a setting that stays put while people struggle, the setting itself disappears piece by piece.",
+   "sentence": "Like A, but the zone itself is vanishing, one whole street every night, with everyone in it and no explanation.",
+   "keeps": "A medic mother seeks her lost child in neutral ground, inspiring hope."
+  },
+  "wrong-twist-2-01": {
+   "twist": "joined-to-separate",
+   "move": "Instead of following the powerful figure, each story follows someone new who asks that figure for something.",
+   "sentence": "Like A, but each story belongs to a different person who asks the boss a favor and gets it absurdly wrong.",
+   "keeps": "A treasurer running a town's illegal liquor and politics, watched by agents."
+  },
+  "wrong-twist-2-07": {
+   "twist": "shifted-moment",
+   "move": "Instead of showing the past as it happened, one unreliable teller keeps changing it for people who need it.",
+   "sentence": "Like A, but the family's past is told by an old woman who changes her story daily while everyone needs a different version.",
+   "keeps": "An immigrant woman's hard start, and the generations that follow her."
+  },
+  "no-twist-2-06": {
+   "twist": null,
+   "move": "Instead of rivals fighting over what everyone can see, each rival is given a secret part of it to explore.",
+   "sentence": "Like A, but each heir is handed a key to a hidden line, and the first leads to staff waiting there for ages.",
+   "keeps": "An ailing company head and the grown children competing to take over."
+  },
+  "no-twist-1-10": {
+   "twist": null,
+   "move": "Instead of a long search for the culprit, the answer comes immediately and an awkward personal tie blocks action.",
+   "sentence": "Like A, but the culprit is known at once, and the obstacle is that he is in the middle of treating their chief's teeth.",
+   "keeps": "The first women in a police force, with a criminal at large."
+  },
+  "fill-2-09": {
+   "twist": "separate-to-joined",
+   "move": "Instead of many separate viewpoints on a vast problem, one household lives through all of it and divides.",
+   "sentence": "Like A, but the whole span is lived by one family in one sinking city, split over a warning that was buried.",
+   "keeps": "A changing climate followed across several decades."
+  },
+  "wrong-twist-1-06": {
+   "twist": "chance-to-intent",
+   "move": "Instead of a misfortune that simply happens, someone close is secretly causing it and must be found.",
+   "sentence": "Like A, but the founder's decline is deliberate: someone in the house has been poisoning him, and a child sets out to learn why.",
+   "keeps": "A failing founder and his children competing to replace him."
+  },
+  "other-tone-1-09": {
+   "twist": "private-to-public",
+   "move": "Instead of one household choosing to believe something false, the authorities force everyone to believe it.",
+   "sentence": "Like A, but the pretence is imposed by law on every bereaved home, and those who question the dolls disappear.",
+   "keeps": "Bereaved parents, a lifelike doll treated as real, a young live-in carer."
+  },
+  "no-twist-1-06": {
+   "twist": null,
+   "move": "Instead of the contenders settling it among themselves, unknown outsiders with their own terms get to choose.",
+   "sentence": "Like A, but the company turns out to serve a hidden country miles below, whose people will deal with only one heir.",
+   "keeps": "A stricken patriarch and three children fighting over the family company."
+  },
+  "no-twist-1-12": {
+   "twist": "real-to-impossible",
+   "move": "Instead of the search leading only to the lost person, it uncovers an impossible living secret enemies protect together.",
+   "sentence": "Like A, but the search uncovers a living herd of long-extinct animals, guarded by deserters from both sides.",
+   "keeps": "A medic crosses a war's dividing line to find missing family."
+  },
+  "other-tone-1-04": {
+   "twist": null,
+   "move": "Instead of the overlooked ones acting for themselves, their suffering is the evidence of a danger being covered up.",
+   "sentence": "Like A, but the animals are victims rather than characters, and their deaths warn of poisoned ground the mayor is hiding.",
+   "keeps": "City animals, separate stories, and a corrupt mayor seeking reelection."
+  },
+  "fill-2-03": {
+   "twist": null,
+   "move": "Instead of hiding a past from new friends, the newcomer hides the harm about to reach those same friends.",
+   "sentence": "Like A, but he brings job losses rather than death, and his new friends are the very people on his list.",
+   "keeps": "A lonely ex-soldier follows his target into a class and stays, lying."
+  },
+  "other-tone-1-14": {
+   "twist": "danger-to-everyday",
+   "move": "Instead of hiding from dangerous enemies, the lead hides from affectionate people who know them too well.",
+   "sentence": "Like A, but her false identity protects her from nothing worse than forty relatives, one of whom is already her landlord.",
+   "keeps": "A woman sent for work to the city where she was born."
+  },
+  "cell-1-01": {
+   "twist": null,
+   "move": "Instead of a guilty person evading blame, the guilty person begs for it and nobody will listen.",
+   "sentence": "Like A, but the boss is desperate to be punished for a friend's death, and nobody he has bought will accept his confession.",
+   "keeps": "A treasurer running a resort's liquor and politics, pursued by federal agents."
+  },
+  "fill-1-11": {
+   "twist": "one-to-many",
+   "move": "Instead of one person searching alone, a couple searches together, following the trail the missing person left.",
+   "sentence": "Like A, but a married couple investigates, and the missing man's notebooks draw them through places the official records leave out.",
+   "keeps": "A wealthy man hires a private investigator to find a missing grandchild."
+  },
+  "no-twist-1-01": {
+   "twist": null,
+   "move": "Instead of living openly with wrongdoing, the lead must make an innocent cover story come true for a parent.",
+   "sentence": "Like A, but he must keep his mother believing he sells hymnals, and living up to that lie causes his worst troubles.",
+   "keeps": "An official profiting from illegal whiskey while a federal agent closes in."
+  },
+  "cell-2-09": {
+   "twist": "one-to-many",
+   "move": "Instead of one couple divided by a strange event, many families share it and study it together.",
+   "sentence": "Like A, but the dolls grow in homes nationwide, and the parents work together to record what they say about an unknown coast.",
+   "keeps": "A couple who lost a baby, a lifelike doll and a nanny."
+  },
+  "fill-1-03": {
+   "twist": null,
+   "move": "Instead of a group seen from outside, one member tells everything and cannot be believed.",
+   "sentence": "Like A, but one boy fresh from rehab tells it all, mostly lying, while everyone sinks money and trust into his alcohol-free club.",
+   "keeps": "High schoolers in a particular town."
+  },
+  "no-twist-2-16": {
+   "twist": null,
+   "move": "Instead of partners sharing what they find, they communicate only through someone who has cheerfully joined the other side.",
+   "sentence": "Like A, but the partners are not speaking, and their only go-between has joined the cult for the food.",
+   "keeps": "A pair of detectives on ritual killings linked to a cult."
+  },
+  "no-twist-1-02": {
+   "twist": null,
+   "move": "Instead of doubting whether the rules are true, someone measures a disaster coming closer that nobody may mention.",
+   "sentence": "Like A, but the refuge is being dragged under, link by link, and the inspector who last reported it vanished.",
+   "keeps": "A sealed community whose protective rules conceal the truth."
+  },
+  "cell-1-10": {
+   "twist": "public-to-private",
+   "move": "Instead of serving the public against a grave threat, the team uses its position to settle one member's heartbreak.",
+   "sentence": "Like A, but with no cases to work, they spend every patrol hunting the man who jilted one of them.",
+   "keeps": "Four recruits in the first women's police unit."
+  },
+  "other-tone-1-07": {
+   "twist": "separate-to-joined",
+   "move": "Instead of each generation living its own struggles, one unanswered question is handed down until somebody solves it.",
+   "sentence": "Like A, but every generation inherits one unsolved question: what happened to a brother and eleven other men who vanished.",
+   "keeps": "Four generations of an immigrant family facing hardship and hostility."
+  },
+  "fill-2-04": {
+   "twist": "one-to-many",
+   "move": "Instead of one gifted person being used, an inseparable trio is used, and separation is the main danger.",
+   "sentence": "Like A, but fame and spying belong to three foundlings raised together, whose tasks need all of them while rivals try to part them.",
+   "keeps": "Sudden fame leads politicians to use a celebrity as a spy."
+  },
+  "no-twist-1-05": {
+   "twist": "chance-to-intent",
+   "move": "Instead of a blameless disaster, people are deliberately listing the group, and one member sabotages it from inside.",
+   "sentence": "Like A, but the threat is a secret list of names, and one friend inside police headquarters is quietly removing their cards.",
+   "keeps": "Gay friends in one city, threatened by something closing in on them."
+  },
+  "cell-2-02": {
+   "twist": "implicated-to-solver",
+   "move": "Instead of slowly questioning the rules, the lead breaks one at once and joins the hunt for the culprit.",
+   "sentence": "Like A, but the heroine has already broken the rule, people died the next morning, and she must help hunt for herself.",
+   "keeps": "Thousands living sealed away under rules said to protect them."
+  },
+  "other-tone-1-03": {
+   "twist": null,
+   "move": "Instead of outsiders gradually exposing secrets, two close people each silently know what the other knows.",
+   "sentence": "Like A, but one friend finds evidence against the other straight away and hides that she knows, and the other notices.",
+   "keeps": "Long friendship between women shaken by a murder and its secrets."
+  },
+  "other-tone-1-16": {
+   "twist": null,
+   "move": "Instead of the pursuers closing in on the threat, the threat moves closer to the pursuers each time.",
+   "sentence": "Like A, but every body is left closer to the detectives' own homes, so the killer is steadily approaching them.",
+   "keeps": "Two detectives pursue one ritual killer across many years."
+  },
+  "fill-1-06": {
+   "twist": "insider-to-outsider",
+   "move": "Instead of an underrated expert teaching others, a confident know-nothing leads while the real expert goes ignored.",
+   "sentence": "Like A, but the host knows nothing about housework, and the housekeeper who has every answer is never asked.",
+   "keeps": "A woman brings science to household problems for an audience."
+  },
+  "no-twist-1-08": {
+   "twist": "striving-to-coping",
+   "move": "Instead of striving to rise in a beloved institution, a junior discovers that those it serves now fear it.",
+   "sentence": "Like A, but she wants no promotion; she has noticed that children are begging him not to come, and her superiors burn the letters.",
+   "keeps": "A young woman working under a famous gift-giver before his big night."
+  },
+  "wrong-twist-1-04": {
+   "twist": "many-to-one",
+   "move": "Instead of many separate lives, one guilty blunderer hides from the entire community with a hopeless accomplice.",
+   "sentence": "Like A, but it follows one raccoon on the run from every other species for a disaster he caused by accident.",
+   "keeps": "City animals with their own society, alongside a human mayor."
+  },
+  "cell-2-05": {
+   "twist": "outsider-to-insider",
+   "move": "Instead of young newcomers with nothing, the group are older insiders whose influence depends on keeping their secret.",
+   "sentence": "Like A, but the friends are established men in their fifties who hold power and must hide why they are using it to help.",
+   "keeps": "Gay friends whose lives are overtaken by a spreading illness."
+  },
+  "cell-2-08": {
+   "twist": "one-to-many",
+   "move": "Instead of one person chasing a prize, two chase it together as the prize's foundations secretly give way.",
+   "sentence": "Like A, but two sisters bid for it jointly, while the ice beneath the works splits and they are forbidden to say so.",
+   "keeps": "A female elf seeks the top post after the heir defects."
+  },
+  "cell-1-04": {
+   "twist": null,
+   "move": "Instead of the unusual ones having their own inner lives, ordinary people cope with the disruption they cause.",
+   "sentence": "Like A, but the people are the main characters, and the animals are ordinary creatures that upset their homes and relationships.",
+   "keeps": "Separate city stories involving animals, plus a mayor seeking reelection."
+  },
+  "fill-2-05": {
+   "twist": "coping-to-striving",
+   "move": "Instead of stumbling into importance, the rejects chase a fixed target by a deadline that would restore them.",
+   "sentence": "Like A, but the outcasts have a way back: solve ten cold cases in a year while headquarters and their boss sabotage them.",
+   "keeps": "Disgraced officers dumped in a dull outpost under an abusive boss."
+  },
+  "no-twist-1-11": {
+   "twist": "real-to-impossible",
+   "move": "Instead of the lead's grief making them act differently, their grief seems to appear inside other people's minds.",
+   "sentence": "Like A, but it is the patients who change first: strangers to one another, they all dream of her office under water.",
+   "keeps": "A therapist returns to patients while grieving a dead spouse."
+  },
+  "other-tone-1-02": {
+   "twist": "solver-to-implicated",
+   "move": "Instead of a brave search for truth, a petty mistake snowballs as its maker leads the search for the culprit.",
+   "sentence": "Like A, but the great breach is a careless smoke break that let in a goose, and the culprit joins the hunt for himself.",
+   "keeps": "Thousands in a deep underground shelter ruled by strict regulations."
+  },
+  "fill-2-11": {
+   "twist": null,
+   "move": "Instead of a masterful wrongdoer hunted by determined enemies, hopeless wrongdoers are chased by an admirer.",
+   "sentence": "Like A, but the robbers are bunglers, and the detective chasing them is a fan who wants their autographs.",
+   "keeps": "A robbery, its aftermath and a pursuit across the land."
+  },
+  "fill-1-09": {
+   "twist": "young-to-grown",
+   "move": "Instead of secrets that could ruin young lives, the secrets have expired and their owners feel slighted.",
+   "sentence": "Like A, but the victims are now in their forties, and the threatened secrets are so stale that the blackmail is merely insulting.",
+   "keeps": "Five female targets of an anonymous tormentor connected to school days."
+  },
+  "wrong-twist-2-16": {
+   "twist": "danger-to-everyday",
+   "move": "Instead of using their skills on a terrible wrong, two colleagues use them on a petty rivalry between themselves.",
+   "sentence": "Like A, but the mystery they investigate is which of them their shared ex-wife disliked more.",
+   "keeps": "Two detectives, partnered for seventeen years, on a long investigation."
+  },
+  "no-twist-1-13": {
+   "twist": null,
+   "move": "Instead of young people quietly discovering who they are, their small lie sends every adult into needless action.",
+   "sentence": "Like A, but the plot runs on one fib, an invented inspection to dodge sports day that the whole base takes seriously.",
+   "keeps": "Two teenagers living together on a military base abroad."
+  },
+  "wrong-twist-1-09": {
+   "twist": "many-to-one",
+   "move": "Instead of suspicion between people sharing a home, one person alone is guided deeper into the home itself.",
+   "sentence": "Like A, but the father is alone with it, and rather than distrust anyone he follows where it turns to find hidden rooms.",
+   "keeps": "A grieving parent living with an artificial baby that behaves strangely."
+  },
+  "cell-1-14": {
+   "twist": null,
+   "move": "Instead of facing enemies in a familiar place, the lead must decide which of their own people get hurt.",
+   "sentence": "Like A, but her task is choosing which local workers lose their jobs, while she stays with an aunt who may be one.",
+   "keeps": "A woman's first assignment takes her back to her birthplace."
+  },
+  "cell-2-16": {
+   "twist": null,
+   "move": "Instead of a hidden culprit, the audience knows the culprit sits beside the oblivious searchers every day.",
+   "sentence": "Like A, but the killer drives the detectives' carpool, and in nineteen years neither of them has noticed.",
+   "keeps": "Two detectives chase one ritual killer for nearly two decades."
+  },
+  "fill-1-08": {
+   "twist": "shifted-moment",
+   "move": "Instead of living through events with those involved, a doubtful outsider pieces them together afterwards from conflicting interests.",
+   "sentence": "Like A, but the troublemaker is already dead, and a clerk of the rulers must question witnesses to learn where his body went.",
+   "keeps": "Occupying rulers troubled by a preacher who unsettles their authority."
+  },
+  "cell-1-08": {
+   "twist": null,
+   "move": "Instead of unfairness being the barrier to the prize, the prize itself has destroyed everyone who tried it.",
+   "sentence": "Like A, but two sisters apply together and learn that nobody who stood in for the old man ever returned.",
+   "keeps": "A woman seeks the top role after the chosen heir leaves."
+  },
+  "fill-2-08": {
+   "twist": null,
+   "move": "Instead of newcomers fighting for acceptance by the established, the fallen and the risen share a home, needing each other.",
+   "sentence": "Like A, but the old-money widow is now a lodger in her own mansion, and the bewildered new owners beg her to stay.",
+   "keeps": "Old money and new money colliding as technology changes society."
+  },
+  "wrong-twist-2-12": {
+   "twist": "danger-to-everyday",
+   "move": "Instead of one desperate search amid danger, a small daily search in safety keeps revealing wonders.",
+   "sentence": "Like A, but the war is over and the boy is only skipping school, so each search becomes a visit to somewhere marvellous.",
+   "keeps": "A nurse on a former war zone looking for her son."
+  },
+  "no-twist-2-02": {
+   "twist": "outsider-to-insider",
+   "move": "Instead of the deceived uncovering a lie, the person who records it daily turns against it.",
+   "sentence": "Like A, but the heroine helps tell the lie, writing down a false figure every morning until she begins measuring in secret.",
+   "keeps": "A sealed community protected by a barrier and misled by its leaders."
+  }
+ },
+ "evidence": {
+  "tag": "judged",
+  "by": "two fresh language models, one after the other",
+  "reason": "One put the change from parent to pitch into words, the other sorted that sentence into the vocabulary. Neither knew what was asked for."
+ }
+}

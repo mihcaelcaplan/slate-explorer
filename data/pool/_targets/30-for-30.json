@@ -1,0 +1,81 @@
+{
+  "id": "30-for-30",
+  "title": "30 for 30",
+  "network": "_targets",
+  "networks": [
+    "ESPN",
+    "ESPN2",
+    "ABC",
+    "ESPN Deportes",
+    "ESPN+"
+  ],
+  "first_release": "2009-10-06",
+  "genres": [
+    "Sports documentary"
+  ],
+  "format": "series of documentary films",
+  "wikipedia_url": "https://en.wikipedia.org/wiki/30_for_30",
+  "opening_text": "30 for 30 is a series of documentary films",
+  "opening_parts": [
+    {
+      "source": "lead",
+      "words": 9,
+      "cut": true
+    }
+  ],
+  "opening_leaks": [],
+  "named_by": [
+    "hulu/clipped"
+  ],
+  "page": {
+    "title": "30 for 30",
+    "url": "https://en.wikipedia.org/w/index.php?oldid=1386889156",
+    "revid": 1386889156,
+    "revised": "2026-11-21T06:00:25Z",
+    "fetched": "2026-12-30",
+    "dump": "2026-12-01"
+  },
+  "licence": "CC BY-SA 4.0, by the contributors to the Wikipedia page listed",
+  "changes": "Markup, links and footnotes removed. Wording unchanged. Whole sentences, except where opening_parts says a sentence was cut short.",
+  "evidence": {
+    "page": {
+      "tag": "fact",
+      "source": "https://en.wikipedia.org/w/index.php?oldid=1386889156",
+      "date": "2026-12-30",
+      "reason": "The source of every field tagged fact."
+    },
+    "title": {
+      "tag": "fact"
+    },
+    "networks": {
+      "tag": "fact"
+    },
+    "first_release": {
+      "tag": "fact"
+    },
+    "genres": {
+      "tag": "fact"
+    },
+    "format": {
+      "tag": "fact"
+    },
+    "wikipedia_url": {
+      "tag": "fact"
+    },
+    "opening_text": {
+      "tag": "fact"
+    },
+    "opening_parts": {
+      "tag": "calculated",
+      "method": "Recorded by scripts/pool/b while copying the text."
+    },
+    "opening_leaks": {
+      "tag": "calculated",
+      "method": "Word list in scripts/pool/b/parse.py."
+    },
+    "named_by": {
+      "tag": "calculated",
+      "method": "Records in this pool whose lineage names this show."
+    }
+  }
+}

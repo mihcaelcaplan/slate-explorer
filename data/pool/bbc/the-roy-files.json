@@ -1,0 +1,226 @@
+{
+  "id": "the-roy-files",
+  "title": "The Roy Files",
+  "network": "bbc",
+  "networks": [
+    "TRTÉ",
+    "RTÉ TWO",
+    "CBBC",
+    "ABC Me"
+  ],
+  "elsewhere_first": true,
+  "first_release": "2015-12-07",
+  "last_release": "2016-03-25",
+  "running": false,
+  "seasons": 1,
+  "episodes": 15,
+  "genres": [
+    "Comedy drama",
+    "Mockumentary"
+  ],
+  "format": "Irish children's television series",
+  "short_description": null,
+  "country": [
+    "Ireland"
+  ],
+  "language": [
+    "English"
+  ],
+  "childrens": true,
+  "animated": true,
+  "non_english": false,
+  "wikipedia_url": "https://en.wikipedia.org/wiki/The_Roy_Files",
+  "premise_text": "The show gives an insight into Roy O'Brien's personal life. The episodes consist of O'Brien creating a scrapbook of his life - one which he has to hand in to History teacher and vice-principal, Mr Hammond. It features highlights from all the four series of ROY, as well as new scenes. The series also talks about life living with teachers, coping with bullying and being yourself.",
+  "premise_from": "section: plot",
+  "premise_words": 66,
+  "opening_text": "The ROY Files is an Irish children's television series\nThe show centres on the title character Roy O'Brien, the 11-year-old animated son of a live-action family.",
+  "opening_parts": [
+    {
+      "source": "lead",
+      "words": 9,
+      "cut": true
+    },
+    {
+      "source": "lead",
+      "words": 17,
+      "cut": false
+    }
+  ],
+  "opening_words": 26,
+  "opening_about": true,
+  "opening_leaks": [],
+  "lineage": [
+    {
+      "kind": "spin_off_of",
+      "title": "ROY",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Roy_(TV_series)",
+      "by": null,
+      "target_type": null,
+      "target_description": "Irish animated children's television series",
+      "title_from": null,
+      "stated": "spin-off from ROY",
+      "sentence": "The series is a spin-off from ROY, which ran from 1 July 2009 to 7 April 2015.",
+      "where": [
+        "lead"
+      ],
+      "sourced": false,
+      "pool_id": "bbc/roy",
+      "target_is_show": true
+    }
+  ],
+  "inspired_by_unsourced": [],
+  "related": [
+    {
+      "title": "ROY (2009-15)",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Roy_(TV_series)",
+      "target_description": "Irish animated children's television series",
+      "note": "2009-15",
+      "field": "related",
+      "stated": "ROY (2009-15)",
+      "pool_id": "bbc/roy"
+    },
+    {
+      "title": "Little Roy",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Little_Roy_(TV_series)",
+      "target_description": "Animated television series by Rob Burke and Ronan Burke",
+      "note": "2016-2017",
+      "field": "related",
+      "stated": "Little Roy (2016-2017)",
+      "pool_id": null
+    }
+  ],
+  "lineage_categories": [],
+  "page": {
+    "title": "The Roy Files",
+    "url": "https://en.wikipedia.org/w/index.php?oldid=1292358497",
+    "revid": 1292358497,
+    "revised": "2025-05-26T15:23:26Z",
+    "fetched": "2026-12-30",
+    "dump": "2026-12-01"
+  },
+  "licence": "CC BY-SA 4.0, by the contributors to the Wikipedia page listed",
+  "changes": "Markup, links and footnotes removed. Wording unchanged. Whole sentences, except where opening_parts says a sentence was cut short.",
+  "evidence": {
+    "page": {
+      "tag": "fact",
+      "source": "https://en.wikipedia.org/w/index.php?oldid=1292358497",
+      "date": "2026-12-30",
+      "reason": "The source of every field tagged fact, unless it names another."
+    },
+    "title": {
+      "tag": "fact"
+    },
+    "wikipedia_url": {
+      "tag": "fact"
+    },
+    "networks": {
+      "tag": "fact"
+    },
+    "network": {
+      "tag": "fact",
+      "reason": "The infobox names TRTÉ first; the page's categories file it under this network too."
+    },
+    "seasons": {
+      "tag": "fact"
+    },
+    "episodes": {
+      "tag": "fact"
+    },
+    "genres": {
+      "tag": "fact"
+    },
+    "running": {
+      "tag": "fact"
+    },
+    "country": {
+      "tag": "fact"
+    },
+    "language": {
+      "tag": "fact"
+    },
+    "short_description": {
+      "tag": "fact"
+    },
+    "first_release": {
+      "tag": "fact"
+    },
+    "last_release": {
+      "tag": "fact"
+    },
+    "format": {
+      "tag": "fact",
+      "reason": "The words after 'is a' or 'was a' in the first sentence of the lead."
+    },
+    "childrens": {
+      "tag": "calculated",
+      "method": "A word in the page's own Wikipedia categories, genres, format or channel."
+    },
+    "animated": {
+      "tag": "calculated",
+      "method": "A word in the page's own Wikipedia categories, genres, format or channel."
+    },
+    "elsewhere_first": {
+      "tag": "calculated",
+      "method": "True when the infobox lists a network outside this pool before ours: a co-production, or a show that moved here."
+    },
+    "non_english": {
+      "tag": "calculated",
+      "method": "True when the infobox names languages and English is not one of them."
+    },
+    "premise_text": {
+      "tag": "fact"
+    },
+    "opening_text": {
+      "tag": "fact",
+      "reason": "Copied from the page; which sentences, and where the first is cut, is decided by the word rules in scripts/pool/b/parse.py."
+    },
+    "premise_from": {
+      "tag": "calculated",
+      "method": "Recorded by scripts/pool/b while copying the text."
+    },
+    "premise_words": {
+      "tag": "calculated",
+      "method": "Recorded by scripts/pool/b while copying the text."
+    },
+    "opening_parts": {
+      "tag": "calculated",
+      "method": "Recorded by scripts/pool/b while copying the text."
+    },
+    "opening_words": {
+      "tag": "calculated",
+      "method": "Recorded by scripts/pool/b while copying the text."
+    },
+    "opening_about": {
+      "tag": "calculated",
+      "method": "Recorded by scripts/pool/b while copying the text."
+    },
+    "opening_leaks": {
+      "tag": "calculated",
+      "method": "Recorded by scripts/pool/b while copying the text."
+    },
+    "lineage": {
+      "tag": "fact",
+      "reason": "Only links the infobox or lead states, or a footnoted 'inspired by' further down; each entry carries the words that state it."
+    },
+    "inspired_by_unsourced": {
+      "tag": "fact",
+      "reason": "The lead says 'inspired by' without a footnote, so it is kept out of lineage."
+    },
+    "related": {
+      "tag": "fact",
+      "reason": "Infobox 'related' and 'followed by': Wikipedia gives no direction, so these are not parents."
+    },
+    "lineage_categories": {
+      "tag": "fact",
+      "reason": "The page's own categories about where the show came from."
+    },
+    "parent_named_in": {
+      "tag": "calculated",
+      "method": "A title from lineage appears in that text. Mask it before testing a parent finder."
+    }
+  },
+  "parent_named_in": [
+    "opening_text",
+    "premise_text"
+  ]
+}

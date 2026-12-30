@@ -1,0 +1,216 @@
+{
+  "id": "insatiable",
+  "title": "Insatiable",
+  "network": "netflix",
+  "networks": [
+    "Netflix"
+  ],
+  "elsewhere_first": false,
+  "first_release": "2018-08-10",
+  "last_release": "2019-10-11",
+  "running": false,
+  "seasons": 2,
+  "episodes": 22,
+  "genres": [
+    "Dark comedy",
+    "Comedy drama",
+    "Teen drama"
+  ],
+  "format": "American dark comedy drama television series",
+  "short_description": "2018 American dark comedy-drama television series",
+  "country": [
+    "United States"
+  ],
+  "language": [
+    "English"
+  ],
+  "childrens": false,
+  "animated": false,
+  "non_english": false,
+  "wikipedia_url": "https://en.wikipedia.org/wiki/Insatiable_(TV_series)",
+  "premise_text": "Set in the fictional town of Masonville, Georgia, 17-year-old Patty Bladell is violently assaulted by a homeless man and consequently has her jaw wired shut, losing 70 pounds of weight for doing a liquid diet as a result. Before her senior year, she is taken under the wing of Bob Armstrong, a disgraced lawyer and beauty pageant coach. The two quickly become a recipe for disaster as Bob slowly realizes how deep Patty's rage runs and how far she will go to exact revenge on those she believes have wronged her.",
+  "premise_from": "section: plot",
+  "premise_words": 91,
+  "opening_text": "Insatiable is an American dark comedy drama television series created by Lauren Gussis, starring Dallas Roberts and Debby Ryan.\nSet in the fictional town of Masonville, Georgia, 17-year-old Patty Bladell is violently assaulted by a homeless man and consequently has her jaw wired shut, losing 70 pounds of weight for doing a liquid diet as a result.\nBefore her senior year, she is taken under the wing of Bob Armstrong, a disgraced lawyer and beauty pageant coach.\nThe two quickly become a recipe for disaster as Bob slowly realizes how deep Patty's rage runs and how far she will go to exact revenge on those she believes have wronged her.",
+  "opening_parts": [
+    {
+      "source": "lead",
+      "words": 19,
+      "cut": false
+    },
+    {
+      "source": "section: plot",
+      "words": 38,
+      "cut": false
+    },
+    {
+      "source": "section: plot",
+      "words": 20,
+      "cut": false
+    },
+    {
+      "source": "section: plot",
+      "words": 33,
+      "cut": false
+    }
+  ],
+  "opening_words": 110,
+  "opening_about": true,
+  "opening_leaks": [],
+  "lineage": [
+    {
+      "kind": "based_on",
+      "title": "The Pageant King of Alabama",
+      "wikipedia_url": null,
+      "by": [
+        "Jeff Chu"
+      ],
+      "target_type": "article",
+      "target_description": null,
+      "title_from": null,
+      "stated": "\"The Pageant King of Alabama\" by Jeff Chu",
+      "sentence": "It is based on Jeff Chu's article \"The Pageant King of Alabama\", published in July 2014 in The New York Times Magazine.",
+      "where": [
+        "infobox",
+        "lead"
+      ],
+      "sourced": true,
+      "pool_id": null,
+      "target_is_show": false
+    }
+  ],
+  "inspired_by_unsourced": [],
+  "related": [],
+  "lineage_categories": [
+    "Works based on periodical articles"
+  ],
+  "page": {
+    "title": "Insatiable (TV series)",
+    "url": "https://en.wikipedia.org/w/index.php?oldid=1387223656",
+    "revid": 1387223656,
+    "revised": "2026-11-23T02:12:18Z",
+    "fetched": "2026-12-30",
+    "dump": "2026-12-01"
+  },
+  "licence": "CC BY-SA 4.0, by the contributors to the Wikipedia page listed",
+  "changes": "Markup, links and footnotes removed. Wording unchanged. Whole sentences, except where opening_parts says a sentence was cut short.",
+  "evidence": {
+    "page": {
+      "tag": "fact",
+      "source": "https://en.wikipedia.org/w/index.php?oldid=1387223656",
+      "date": "2026-12-30",
+      "reason": "The source of every field tagged fact, unless it names another."
+    },
+    "title": {
+      "tag": "fact"
+    },
+    "wikipedia_url": {
+      "tag": "fact"
+    },
+    "networks": {
+      "tag": "fact"
+    },
+    "network": {
+      "tag": "fact"
+    },
+    "seasons": {
+      "tag": "fact"
+    },
+    "episodes": {
+      "tag": "fact"
+    },
+    "genres": {
+      "tag": "fact"
+    },
+    "running": {
+      "tag": "fact"
+    },
+    "country": {
+      "tag": "fact"
+    },
+    "language": {
+      "tag": "fact"
+    },
+    "short_description": {
+      "tag": "fact"
+    },
+    "first_release": {
+      "tag": "fact"
+    },
+    "last_release": {
+      "tag": "fact"
+    },
+    "format": {
+      "tag": "fact",
+      "reason": "The words after 'is a' or 'was a' in the first sentence of the lead."
+    },
+    "childrens": {
+      "tag": "calculated",
+      "method": "A word in the page's own Wikipedia categories, genres, format or channel."
+    },
+    "animated": {
+      "tag": "calculated",
+      "method": "A word in the page's own Wikipedia categories, genres, format or channel."
+    },
+    "elsewhere_first": {
+      "tag": "calculated",
+      "method": "True when the infobox lists a network outside this pool before ours: a co-production, or a show that moved here."
+    },
+    "non_english": {
+      "tag": "calculated",
+      "method": "True when the infobox names languages and English is not one of them."
+    },
+    "premise_text": {
+      "tag": "fact"
+    },
+    "opening_text": {
+      "tag": "fact",
+      "reason": "Copied from the page; which sentences, and where the first is cut, is decided by the word rules in scripts/pool/b/parse.py."
+    },
+    "premise_from": {
+      "tag": "calculated",
+      "method": "Recorded by scripts/pool/b while copying the text."
+    },
+    "premise_words": {
+      "tag": "calculated",
+      "method": "Recorded by scripts/pool/b while copying the text."
+    },
+    "opening_parts": {
+      "tag": "calculated",
+      "method": "Recorded by scripts/pool/b while copying the text."
+    },
+    "opening_words": {
+      "tag": "calculated",
+      "method": "Recorded by scripts/pool/b while copying the text."
+    },
+    "opening_about": {
+      "tag": "calculated",
+      "method": "Recorded by scripts/pool/b while copying the text."
+    },
+    "opening_leaks": {
+      "tag": "calculated",
+      "method": "Recorded by scripts/pool/b while copying the text."
+    },
+    "lineage": {
+      "tag": "fact",
+      "reason": "Only links the infobox or lead states, or a footnoted 'inspired by' further down; each entry carries the words that state it."
+    },
+    "inspired_by_unsourced": {
+      "tag": "fact",
+      "reason": "The lead says 'inspired by' without a footnote, so it is kept out of lineage."
+    },
+    "related": {
+      "tag": "fact",
+      "reason": "Infobox 'related' and 'followed by': Wikipedia gives no direction, so these are not parents."
+    },
+    "lineage_categories": {
+      "tag": "fact",
+      "reason": "The page's own categories about where the show came from."
+    },
+    "parent_named_in": {
+      "tag": "calculated",
+      "method": "A title from lineage appears in that text. Mask it before testing a parent finder."
+    }
+  },
+  "parent_named_in": []
+}

@@ -1,0 +1,93 @@
+{
+  "id": "someday-or-one-day",
+  "title": "Someday or One Day",
+  "network": "_targets",
+  "networks": [
+    "CTV"
+  ],
+  "first_release": "2019-11-23",
+  "genres": [
+    "Romance",
+    "Comedy",
+    "Time travel",
+    "Inference",
+    "Suspense",
+    "Thriller",
+    "Mystery"
+  ],
+  "format": "Taiwanese TV drama released",
+  "wikipedia_url": "https://en.wikipedia.org/wiki/Someday_or_One_Day",
+  "opening_text": "Someday or One Day is a Taiwanese TV drama\nAfter the death of her boyfriend, Wang Chuan-sheng (Greg Hsu), Huang Yu-hsuan (Ko Chia-yen) misses and longs to see her deceased boyfriend.\nOut of grief, Yu-hsuan frequently sends him text messages, hoping that he will somehow receive them.",
+  "opening_parts": [
+    {
+      "source": "lead",
+      "words": 9,
+      "cut": true
+    },
+    {
+      "source": "section: premise",
+      "words": 22,
+      "cut": false
+    },
+    {
+      "source": "section: premise",
+      "words": 16,
+      "cut": false
+    }
+  ],
+  "opening_leaks": [],
+  "named_by": [
+    "netflix/a-time-called-you"
+  ],
+  "page": {
+    "title": "Someday or One Day",
+    "url": "https://en.wikipedia.org/w/index.php?oldid=1384129203",
+    "revid": 1384129203,
+    "revised": "2026-11-06T19:14:41Z",
+    "fetched": "2026-12-30",
+    "dump": "2026-12-01"
+  },
+  "licence": "CC BY-SA 4.0, by the contributors to the Wikipedia page listed",
+  "changes": "Markup, links and footnotes removed. Wording unchanged. Whole sentences, except where opening_parts says a sentence was cut short.",
+  "evidence": {
+    "page": {
+      "tag": "fact",
+      "source": "https://en.wikipedia.org/w/index.php?oldid=1384129203",
+      "date": "2026-12-30",
+      "reason": "The source of every field tagged fact."
+    },
+    "title": {
+      "tag": "fact"
+    },
+    "networks": {
+      "tag": "fact"
+    },
+    "first_release": {
+      "tag": "fact"
+    },
+    "genres": {
+      "tag": "fact"
+    },
+    "format": {
+      "tag": "fact"
+    },
+    "wikipedia_url": {
+      "tag": "fact"
+    },
+    "opening_text": {
+      "tag": "fact"
+    },
+    "opening_parts": {
+      "tag": "calculated",
+      "method": "Recorded by scripts/pool/b while copying the text."
+    },
+    "opening_leaks": {
+      "tag": "calculated",
+      "method": "Word list in scripts/pool/b/parse.py."
+    },
+    "named_by": {
+      "tag": "calculated",
+      "method": "Records in this pool whose lineage names this show."
+    }
+  }
+}

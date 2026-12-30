@@ -1,0 +1,219 @@
+{
+  "id": "soul-music",
+  "title": "Soul Music",
+  "network": "channel-4",
+  "networks": [
+    "Channel 4"
+  ],
+  "elsewhere_first": false,
+  "first_release": "1997-06-06",
+  "last_release": "1997-07-18",
+  "running": false,
+  "seasons": 1,
+  "episodes": 7,
+  "genres": [
+    "Fantasy",
+    "comedy"
+  ],
+  "format": "seven-part animated television",
+  "short_description": null,
+  "country": [
+    "United Kingdom"
+  ],
+  "language": [
+    "English"
+  ],
+  "childrens": true,
+  "animated": true,
+  "non_english": false,
+  "wikipedia_url": "https://en.wikipedia.org/wiki/Soul_Music_(TV_series)",
+  "premise_text": "The series closely follows the plot of the novel, which, like many of Pratchett's novels, introduces an element of modern society into the magical and vaguely late medieval / early modern world of the Disc - in this case rock and roll music and stardom - with nearly disastrous consequences. It also introduces Susan Sto Helit, daughter of Mort and Ysabell and granddaughter of Death.",
+  "premise_from": "section: plot",
+  "premise_words": 65,
+  "opening_text": "Soul Music is a seven-part animated television adaptation of the 1994 book by Terry Pratchett, produced by Channel 4 Television Corporation, Cosgrove Hall Films, ITEL, and Ventureworld Films.\nIt was the first film adaptation of an entire Discworld novel (following the Welcome to the Discworld short, which was based on a fragment of the novel Reaper Man).",
+  "opening_parts": [
+    {
+      "source": "lead",
+      "words": 28,
+      "cut": false
+    },
+    {
+      "source": "lead",
+      "words": 29,
+      "cut": false
+    }
+  ],
+  "opening_words": 57,
+  "opening_about": true,
+  "opening_leaks": [],
+  "lineage": [
+    {
+      "kind": "based_on",
+      "title": "Soul Music",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Soul_Music_(novel)",
+      "by": null,
+      "target_type": null,
+      "target_description": "1994 Discworld novel by Terry Pratchett",
+      "title_from": null,
+      "stated": "adaptation of the 1994 book by Terry Pratchett",
+      "sentence": "Soul Music is a seven-part animated television adaptation of the 1994 book by Terry Pratchett, produced by Channel 4 Television Corporation, Cosgrove Hall Films, ITEL, and Ventureworld Films.",
+      "where": [
+        "lead"
+      ],
+      "sourced": false,
+      "pool_id": null,
+      "target_is_show": false
+    }
+  ],
+  "inspired_by_unsourced": [],
+  "related": [
+    {
+      "title": "Welcome to the Discworld",
+      "wikipedia_url": null,
+      "target_description": null,
+      "note": null,
+      "field": "related",
+      "stated": "Welcome to the Discworld",
+      "pool_id": null
+    },
+    {
+      "title": "Wyrd Sisters",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Wyrd_Sisters_(TV_series)",
+      "target_description": null,
+      "note": null,
+      "field": "related",
+      "stated": "Wyrd Sisters",
+      "pool_id": "channel-4/wyrd-sisters"
+    }
+  ],
+  "lineage_categories": [],
+  "page": {
+    "title": "Soul Music (TV series)",
+    "url": "https://en.wikipedia.org/w/index.php?oldid=1388285009",
+    "revid": 1388285009,
+    "revised": "2026-11-27T12:05:31Z",
+    "fetched": "2026-12-30",
+    "dump": "2026-12-01"
+  },
+  "licence": "CC BY-SA 4.0, by the contributors to the Wikipedia page listed",
+  "changes": "Markup, links and footnotes removed. Wording unchanged. Whole sentences, except where opening_parts says a sentence was cut short.",
+  "evidence": {
+    "page": {
+      "tag": "fact",
+      "source": "https://en.wikipedia.org/w/index.php?oldid=1388285009",
+      "date": "2026-12-30",
+      "reason": "The source of every field tagged fact, unless it names another."
+    },
+    "title": {
+      "tag": "fact"
+    },
+    "wikipedia_url": {
+      "tag": "fact"
+    },
+    "networks": {
+      "tag": "fact"
+    },
+    "network": {
+      "tag": "fact"
+    },
+    "seasons": {
+      "tag": "fact"
+    },
+    "episodes": {
+      "tag": "fact"
+    },
+    "genres": {
+      "tag": "fact"
+    },
+    "running": {
+      "tag": "fact"
+    },
+    "country": {
+      "tag": "fact"
+    },
+    "language": {
+      "tag": "fact"
+    },
+    "short_description": {
+      "tag": "fact"
+    },
+    "first_release": {
+      "tag": "fact"
+    },
+    "last_release": {
+      "tag": "fact"
+    },
+    "format": {
+      "tag": "fact",
+      "reason": "The words after 'is a' or 'was a' in the first sentence of the lead."
+    },
+    "childrens": {
+      "tag": "calculated",
+      "method": "A word in the page's own Wikipedia categories, genres, format or channel."
+    },
+    "animated": {
+      "tag": "calculated",
+      "method": "A word in the page's own Wikipedia categories, genres, format or channel."
+    },
+    "elsewhere_first": {
+      "tag": "calculated",
+      "method": "True when the infobox lists a network outside this pool before ours: a co-production, or a show that moved here."
+    },
+    "non_english": {
+      "tag": "calculated",
+      "method": "True when the infobox names languages and English is not one of them."
+    },
+    "premise_text": {
+      "tag": "fact"
+    },
+    "opening_text": {
+      "tag": "fact",
+      "reason": "Copied from the page; which sentences, and where the first is cut, is decided by the word rules in scripts/pool/b/parse.py."
+    },
+    "premise_from": {
+      "tag": "calculated",
+      "method": "Recorded by scripts/pool/b while copying the text."
+    },
+    "premise_words": {
+      "tag": "calculated",
+      "method": "Recorded by scripts/pool/b while copying the text."
+    },
+    "opening_parts": {
+      "tag": "calculated",
+      "method": "Recorded by scripts/pool/b while copying the text."
+    },
+    "opening_words": {
+      "tag": "calculated",
+      "method": "Recorded by scripts/pool/b while copying the text."
+    },
+    "opening_about": {
+      "tag": "calculated",
+      "method": "Recorded by scripts/pool/b while copying the text."
+    },
+    "opening_leaks": {
+      "tag": "calculated",
+      "method": "Recorded by scripts/pool/b while copying the text."
+    },
+    "lineage": {
+      "tag": "fact",
+      "reason": "Only links the infobox or lead states, or a footnoted 'inspired by' further down; each entry carries the words that state it."
+    },
+    "inspired_by_unsourced": {
+      "tag": "fact",
+      "reason": "The lead says 'inspired by' without a footnote, so it is kept out of lineage."
+    },
+    "related": {
+      "tag": "fact",
+      "reason": "Infobox 'related' and 'followed by': Wikipedia gives no direction, so these are not parents."
+    },
+    "lineage_categories": {
+      "tag": "fact",
+      "reason": "The page's own categories about where the show came from."
+    },
+    "parent_named_in": {
+      "tag": "calculated",
+      "method": "A title from lineage appears in that text. Mask it before testing a parent finder."
+    }
+  },
+  "parent_named_in": []
+}

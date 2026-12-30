@@ -1,0 +1,213 @@
+{
+  "id": "malory-towers",
+  "title": "Malory Towers",
+  "network": "bbc",
+  "networks": [
+    "BBC iPlayer and CBBC (United Kingdom)",
+    "Family Channel (Canada)",
+    "BYUtv (United States)"
+  ],
+  "elsewhere_first": false,
+  "first_release": "2020-04-06",
+  "last_release": "2025-11-18",
+  "running": false,
+  "seasons": 7,
+  "episodes": 94,
+  "genres": [
+    "Historical drama"
+  ],
+  "format": "historical drama television series",
+  "short_description": "2020 drama television series",
+  "country": [
+    "United Kingdom",
+    "Canada"
+  ],
+  "language": [
+    "English"
+  ],
+  "childrens": true,
+  "animated": false,
+  "non_english": false,
+  "wikipedia_url": "https://en.wikipedia.org/wiki/Malory_Towers_(TV_series)",
+  "premise_text": "Set in 1940s post-World War II England - beginning in 1947 - the show follows the adventures of 12-year-old Darrell Rivers as she leaves home to attend an all-girls' boarding school and explores a nostalgic world of midnight feasts, lacrosse, pranks, a mystery ghost and lasting friendships. The TV series updates Blyton's post-war period piece for a modern audience with a racially diverse and inclusive cast.",
+  "premise_from": "section: premise",
+  "premise_words": 66,
+  "opening_text": "Malory Towers is a historical drama television series based on the book series of the same name by Enid Blyton.\nSet in 1940s post-World War II England - beginning in 1947 - the show follows the adventures of 12-year-old Darrell Rivers as she leaves home to attend an all-girls' boarding school and explores a nostalgic world of midnight feasts, lacrosse, pranks, a mystery ghost and lasting friendships.\nThe TV series updates Blyton's post-war period piece for a modern audience with a racially diverse and inclusive cast.",
+  "opening_parts": [
+    {
+      "source": "lead",
+      "words": 20,
+      "cut": false
+    },
+    {
+      "source": "section: premise",
+      "words": 47,
+      "cut": false
+    },
+    {
+      "source": "section: premise",
+      "words": 19,
+      "cut": false
+    }
+  ],
+  "opening_words": 86,
+  "opening_about": true,
+  "opening_leaks": [],
+  "lineage": [
+    {
+      "kind": "based_on",
+      "title": "Malory Towers",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Malory_Towers",
+      "by": [
+        "Enid Blyton"
+      ],
+      "target_type": null,
+      "target_description": "Children's novels by Enid Blyton",
+      "title_from": null,
+      "stated": "Malory Towers by Enid Blyton",
+      "sentence": "Malory Towers is a historical drama television series based on the book series of the same name by Enid Blyton.",
+      "where": [
+        "infobox",
+        "lead"
+      ],
+      "sourced": false,
+      "pool_id": null,
+      "target_is_show": false
+    }
+  ],
+  "inspired_by_unsourced": [],
+  "related": [],
+  "lineage_categories": [
+    "Adaptations of works by Enid Blyton",
+    "Television shows based on British novels"
+  ],
+  "page": {
+    "title": "Malory Towers (TV series)",
+    "url": "https://en.wikipedia.org/w/index.php?oldid=1388522221",
+    "revid": 1388522221,
+    "revised": "2026-11-28T15:51:28Z",
+    "fetched": "2026-12-30",
+    "dump": "2026-12-01"
+  },
+  "licence": "CC BY-SA 4.0, by the contributors to the Wikipedia page listed",
+  "changes": "Markup, links and footnotes removed. Wording unchanged. Whole sentences, except where opening_parts says a sentence was cut short.",
+  "evidence": {
+    "page": {
+      "tag": "fact",
+      "source": "https://en.wikipedia.org/w/index.php?oldid=1388522221",
+      "date": "2026-12-30",
+      "reason": "The source of every field tagged fact, unless it names another."
+    },
+    "title": {
+      "tag": "fact"
+    },
+    "wikipedia_url": {
+      "tag": "fact"
+    },
+    "networks": {
+      "tag": "fact"
+    },
+    "network": {
+      "tag": "fact"
+    },
+    "seasons": {
+      "tag": "fact"
+    },
+    "episodes": {
+      "tag": "fact"
+    },
+    "genres": {
+      "tag": "fact"
+    },
+    "running": {
+      "tag": "fact"
+    },
+    "country": {
+      "tag": "fact"
+    },
+    "language": {
+      "tag": "fact"
+    },
+    "short_description": {
+      "tag": "fact"
+    },
+    "first_release": {
+      "tag": "fact"
+    },
+    "last_release": {
+      "tag": "fact"
+    },
+    "format": {
+      "tag": "fact",
+      "reason": "The words after 'is a' or 'was a' in the first sentence of the lead."
+    },
+    "childrens": {
+      "tag": "calculated",
+      "method": "A word in the page's own Wikipedia categories, genres, format or channel."
+    },
+    "animated": {
+      "tag": "calculated",
+      "method": "A word in the page's own Wikipedia categories, genres, format or channel."
+    },
+    "elsewhere_first": {
+      "tag": "calculated",
+      "method": "True when the infobox lists a network outside this pool before ours: a co-production, or a show that moved here."
+    },
+    "non_english": {
+      "tag": "calculated",
+      "method": "True when the infobox names languages and English is not one of them."
+    },
+    "premise_text": {
+      "tag": "fact"
+    },
+    "opening_text": {
+      "tag": "fact",
+      "reason": "Copied from the page; which sentences, and where the first is cut, is decided by the word rules in scripts/pool/b/parse.py."
+    },
+    "premise_from": {
+      "tag": "calculated",
+      "method": "Recorded by scripts/pool/b while copying the text."
+    },
+    "premise_words": {
+      "tag": "calculated",
+      "method": "Recorded by scripts/pool/b while copying the text."
+    },
+    "opening_parts": {
+      "tag": "calculated",
+      "method": "Recorded by scripts/pool/b while copying the text."
+    },
+    "opening_words": {
+      "tag": "calculated",
+      "method": "Recorded by scripts/pool/b while copying the text."
+    },
+    "opening_about": {
+      "tag": "calculated",
+      "method": "Recorded by scripts/pool/b while copying the text."
+    },
+    "opening_leaks": {
+      "tag": "calculated",
+      "method": "Recorded by scripts/pool/b while copying the text."
+    },
+    "lineage": {
+      "tag": "fact",
+      "reason": "Only links the infobox or lead states, or a footnoted 'inspired by' further down; each entry carries the words that state it."
+    },
+    "inspired_by_unsourced": {
+      "tag": "fact",
+      "reason": "The lead says 'inspired by' without a footnote, so it is kept out of lineage."
+    },
+    "related": {
+      "tag": "fact",
+      "reason": "Infobox 'related' and 'followed by': Wikipedia gives no direction, so these are not parents."
+    },
+    "lineage_categories": {
+      "tag": "fact",
+      "reason": "The page's own categories about where the show came from."
+    },
+    "parent_named_in": {
+      "tag": "calculated",
+      "method": "A title from lineage appears in that text. Mask it before testing a parent finder."
+    }
+  },
+  "parent_named_in": []
+}

@@ -1,0 +1,95 @@
+{
+  "id": "hostages",
+  "title": "Hostages",
+  "network": "_targets",
+  "networks": [
+    "Channel 10",
+    "Netflix"
+  ],
+  "first_release": "2013-10-13",
+  "genres": [
+    "Drama",
+    "Thriller"
+  ],
+  "format": "Israeli drama television series",
+  "wikipedia_url": "https://en.wikipedia.org/wiki/Hostages_(Israeli_TV_series)",
+  "opening_text": "Hostages is an Israeli drama television series\nFour masked men break into the Danon family home and take the family hostage.\nThe intruders demand that Yael (Ayelet Zurer), the family matriarch and a brilliant surgeon, kill the prime minister in what is meant to be a routine surgery.\nThe operation is scheduled for the following day.",
+  "opening_parts": [
+    {
+      "source": "lead",
+      "words": 7,
+      "cut": true
+    },
+    {
+      "source": "section: synopsis",
+      "words": 14,
+      "cut": false
+    },
+    {
+      "source": "section: synopsis",
+      "words": 27,
+      "cut": false
+    },
+    {
+      "source": "section: synopsis",
+      "words": 8,
+      "cut": false
+    }
+  ],
+  "opening_leaks": [],
+  "named_by": [
+    "disney-plus/hostages",
+    "disney-plus/hostages"
+  ],
+  "page": {
+    "title": "Hostages (Israeli TV series)",
+    "url": "https://en.wikipedia.org/w/index.php?oldid=1371686747",
+    "revid": 1371686747,
+    "revised": "2026-08-27T21:48:08Z",
+    "fetched": "2026-12-30",
+    "dump": "2026-12-01"
+  },
+  "licence": "CC BY-SA 4.0, by the contributors to the Wikipedia page listed",
+  "changes": "Markup, links and footnotes removed. Wording unchanged. Whole sentences, except where opening_parts says a sentence was cut short.",
+  "evidence": {
+    "page": {
+      "tag": "fact",
+      "source": "https://en.wikipedia.org/w/index.php?oldid=1371686747",
+      "date": "2026-12-30",
+      "reason": "The source of every field tagged fact."
+    },
+    "title": {
+      "tag": "fact"
+    },
+    "networks": {
+      "tag": "fact"
+    },
+    "first_release": {
+      "tag": "fact"
+    },
+    "genres": {
+      "tag": "fact"
+    },
+    "format": {
+      "tag": "fact"
+    },
+    "wikipedia_url": {
+      "tag": "fact"
+    },
+    "opening_text": {
+      "tag": "fact"
+    },
+    "opening_parts": {
+      "tag": "calculated",
+      "method": "Recorded by scripts/pool/b while copying the text."
+    },
+    "opening_leaks": {
+      "tag": "calculated",
+      "method": "Word list in scripts/pool/b/parse.py."
+    },
+    "named_by": {
+      "tag": "calculated",
+      "method": "Records in this pool whose lineage names this show."
+    }
+  }
+}

@@ -1,0 +1,220 @@
+{
+  "id": "endeavour",
+  "title": "Endeavour",
+  "network": "itv",
+  "networks": [
+    "ITV"
+  ],
+  "elsewhere_first": false,
+  "first_release": "2012-01-02",
+  "last_release": "2023-03-12",
+  "running": false,
+  "seasons": 9,
+  "episodes": 36,
+  "genres": [
+    "Detective"
+  ],
+  "format": "British television detective drama series",
+  "short_description": "British television detective series (2012–2023)",
+  "country": [
+    "United Kingdom"
+  ],
+  "language": [
+    "English"
+  ],
+  "childrens": false,
+  "animated": false,
+  "non_english": false,
+  "wikipedia_url": "https://en.wikipedia.org/wiki/Endeavour_(TV_series)",
+  "premise_text": "Set in the 1960s and 1970s in Oxford, the series centres on the early career of Endeavour Morse (Shaun Evans) after he left Lonsdale College in Oxford University late in his third year without completing his degree, spent a short time in the Royal Corps of Signals as a cipher clerk and then joined the Carshall-Newtown Police.",
+  "premise_from": "section: plot",
+  "premise_words": 57,
+  "opening_text": "Endeavour is a British television detective drama series on ITV.\nSet in the 1960s and 1970s in Oxford, the series centres on the early career of Endeavour Morse (Shaun Evans) after he left Lonsdale College in Oxford University late in his third year without completing his degree, spent a short time in the Royal Corps of Signals as a cipher clerk and then joined the Carshall-Newtown Police.",
+  "opening_parts": [
+    {
+      "source": "lead",
+      "words": 10,
+      "cut": false
+    },
+    {
+      "source": "section: plot",
+      "words": 57,
+      "cut": false
+    }
+  ],
+  "opening_words": 67,
+  "opening_about": true,
+  "opening_leaks": [],
+  "lineage": [
+    {
+      "kind": "prequel_to",
+      "title": "Inspector Morse",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Inspector_Morse_(TV_series)",
+      "by": null,
+      "target_type": "series",
+      "target_description": "British television detective series (1987–2000)",
+      "title_from": null,
+      "stated": "prequel to the long-running Inspector Morse",
+      "sentence": "It is a prequel to the long-running Inspector Morse series.",
+      "where": [
+        "lead"
+      ],
+      "sourced": false,
+      "pool_id": "itv/inspector-morse",
+      "target_is_show": true
+    }
+  ],
+  "inspired_by_unsourced": [],
+  "related": [
+    {
+      "title": "Inspector Morse",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Inspector_Morse_(TV_series)",
+      "target_description": "British television detective series (1987–2000)",
+      "note": null,
+      "field": "related",
+      "stated": "Inspector Morse",
+      "pool_id": "itv/inspector-morse"
+    },
+    {
+      "title": "Lewis",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Lewis_(TV_series)",
+      "target_description": "British television detective series (2006–2015)",
+      "note": null,
+      "field": "related",
+      "stated": "Lewis",
+      "pool_id": "itv/lewis"
+    }
+  ],
+  "lineage_categories": [
+    "Prequel television series"
+  ],
+  "page": {
+    "title": "Endeavour (TV series)",
+    "url": "https://en.wikipedia.org/w/index.php?oldid=1387281508",
+    "revid": 1387281508,
+    "revised": "2026-11-23T07:43:28Z",
+    "fetched": "2026-12-30",
+    "dump": "2026-12-01"
+  },
+  "licence": "CC BY-SA 4.0, by the contributors to the Wikipedia page listed",
+  "changes": "Markup, links and footnotes removed. Wording unchanged. Whole sentences, except where opening_parts says a sentence was cut short.",
+  "evidence": {
+    "page": {
+      "tag": "fact",
+      "source": "https://en.wikipedia.org/w/index.php?oldid=1387281508",
+      "date": "2026-12-30",
+      "reason": "The source of every field tagged fact, unless it names another."
+    },
+    "title": {
+      "tag": "fact"
+    },
+    "wikipedia_url": {
+      "tag": "fact"
+    },
+    "networks": {
+      "tag": "fact"
+    },
+    "network": {
+      "tag": "fact"
+    },
+    "seasons": {
+      "tag": "fact"
+    },
+    "episodes": {
+      "tag": "fact"
+    },
+    "genres": {
+      "tag": "fact"
+    },
+    "running": {
+      "tag": "fact"
+    },
+    "country": {
+      "tag": "fact"
+    },
+    "language": {
+      "tag": "fact"
+    },
+    "short_description": {
+      "tag": "fact"
+    },
+    "first_release": {
+      "tag": "fact"
+    },
+    "last_release": {
+      "tag": "fact"
+    },
+    "format": {
+      "tag": "fact",
+      "reason": "The words after 'is a' or 'was a' in the first sentence of the lead."
+    },
+    "childrens": {
+      "tag": "calculated",
+      "method": "A word in the page's own Wikipedia categories, genres, format or channel."
+    },
+    "animated": {
+      "tag": "calculated",
+      "method": "A word in the page's own Wikipedia categories, genres, format or channel."
+    },
+    "elsewhere_first": {
+      "tag": "calculated",
+      "method": "True when the infobox lists a network outside this pool before ours: a co-production, or a show that moved here."
+    },
+    "non_english": {
+      "tag": "calculated",
+      "method": "True when the infobox names languages and English is not one of them."
+    },
+    "premise_text": {
+      "tag": "fact"
+    },
+    "opening_text": {
+      "tag": "fact",
+      "reason": "Copied from the page; which sentences, and where the first is cut, is decided by the word rules in scripts/pool/b/parse.py."
+    },
+    "premise_from": {
+      "tag": "calculated",
+      "method": "Recorded by scripts/pool/b while copying the text."
+    },
+    "premise_words": {
+      "tag": "calculated",
+      "method": "Recorded by scripts/pool/b while copying the text."
+    },
+    "opening_parts": {
+      "tag": "calculated",
+      "method": "Recorded by scripts/pool/b while copying the text."
+    },
+    "opening_words": {
+      "tag": "calculated",
+      "method": "Recorded by scripts/pool/b while copying the text."
+    },
+    "opening_about": {
+      "tag": "calculated",
+      "method": "Recorded by scripts/pool/b while copying the text."
+    },
+    "opening_leaks": {
+      "tag": "calculated",
+      "method": "Recorded by scripts/pool/b while copying the text."
+    },
+    "lineage": {
+      "tag": "fact",
+      "reason": "Only links the infobox or lead states, or a footnoted 'inspired by' further down; each entry carries the words that state it."
+    },
+    "inspired_by_unsourced": {
+      "tag": "fact",
+      "reason": "The lead says 'inspired by' without a footnote, so it is kept out of lineage."
+    },
+    "related": {
+      "tag": "fact",
+      "reason": "Infobox 'related' and 'followed by': Wikipedia gives no direction, so these are not parents."
+    },
+    "lineage_categories": {
+      "tag": "fact",
+      "reason": "The page's own categories about where the show came from."
+    },
+    "parent_named_in": {
+      "tag": "calculated",
+      "method": "A title from lineage appears in that text. Mask it before testing a parent finder."
+    }
+  },
+  "parent_named_in": []
+}
