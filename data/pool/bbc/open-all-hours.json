@@ -1,0 +1,196 @@
+{
+  "id": "open-all-hours",
+  "title": "Open All Hours",
+  "network": "bbc",
+  "networks": [
+    "BBC2 (1976)",
+    "BBC1 (1981–1985)"
+  ],
+  "elsewhere_first": false,
+  "first_release": "1976-03-23",
+  "last_release": "1985-10-06",
+  "running": false,
+  "seasons": 4,
+  "episodes": 26,
+  "genres": [
+    "Sitcom"
+  ],
+  "format": "British television sitcom",
+  "short_description": "British TV sitcom (1976–1985)",
+  "country": [
+    "United Kingdom"
+  ],
+  "language": [
+    "English"
+  ],
+  "childrens": false,
+  "animated": false,
+  "non_english": false,
+  "wikipedia_url": "https://en.wikipedia.org/wiki/Open_All_Hours",
+  "premise_text": "The show's setting is a small grocer's shop in Balby, a suburb of Doncaster in South Yorkshire. The owner, Albert Arkwright (Ronnie Barker), is a middle-aged miser with a stammer and a knack for selling. His nephew Granville (David Jason) is his beleaguered put-upon errand boy who blames his work schedule for his lacklustre social life.\n\nAcross the road lives nurse Gladys Emmanuel (Lynda Baron), largely occupied by her professional rounds, and her elderly mother. Arkwright longs to marry Gladys, but she resists his persistent pressures. In later episodes it is explained that the two have been engaged for many years but have been unable to wed because of the advanced age of her mother, for whom she cares at home, as well as the mutual loathing between her mother and Arkwright. Though short-tempered with her fiancé, she is concerned for his and Granville's welfare. In order to avoid Gladys's mother, Arkwright frequently attempts to 'visit' Gladys via a ladder to an upstairs window, which often ends in catastrophe.\n\nEvery episode ended with Arkwright delivering a monologue to himself reflecting on the day's events as he closed the shop for the evening.",
+  "premise_from": "section: premise",
+  "premise_words": 192,
+  "opening_text": "Open All Hours is a British television sitcom created and written by Roy Clarke for the BBC, starring Ronnie Barker as penny-pinching corner-shopkeeper Albert Arkwright and David Jason as his assistant and nephew Granville.\nSet in a small grocer’s shop in Balby, Doncaster, the programme follows Arkwright’s attempts to maximise profits and pursue nurse Gladys Emmanuel (Lynda Baron), while Granville struggles with long hours and a stalled social life.",
+  "opening_parts": [
+    {
+      "source": "lead",
+      "words": 34,
+      "cut": false
+    },
+    {
+      "source": "lead",
+      "words": 35,
+      "cut": false
+    }
+  ],
+  "opening_words": 69,
+  "opening_about": true,
+  "opening_leaks": [],
+  "lineage": [],
+  "related": [
+    {
+      "title": "Still Open All Hours",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Still_Open_All_Hours",
+      "target_description": "British TV sitcom (2013–2019)",
+      "note": null,
+      "field": "related",
+      "stated": "Still Open All Hours",
+      "pool_id": "bbc/still-open-all-hours"
+    },
+    {
+      "title": "Seven of One",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Seven_of_One",
+      "target_description": "1973 British comedy television series",
+      "note": null,
+      "field": "related",
+      "stated": "Seven of One",
+      "pool_id": null
+    }
+  ],
+  "lineage_categories": [],
+  "page": {
+    "title": "Open All Hours",
+    "url": "https://en.wikipedia.org/w/index.php?oldid=1387500865",
+    "revid": 1387500865,
+    "revised": "2026-11-24T06:16:34Z",
+    "fetched": "2026-12-30",
+    "dump": "2026-12-01"
+  },
+  "licence": "CC BY-SA 4.0, by the contributors to the Wikipedia page listed",
+  "changes": "Markup, links and footnotes removed. Wording unchanged. Whole sentences, except where opening_parts says a sentence was cut short.",
+  "evidence": {
+    "page": {
+      "tag": "fact",
+      "source": "https://en.wikipedia.org/w/index.php?oldid=1387500865",
+      "date": "2026-12-30",
+      "reason": "The source of every field tagged fact, unless it names another."
+    },
+    "title": {
+      "tag": "fact"
+    },
+    "wikipedia_url": {
+      "tag": "fact"
+    },
+    "networks": {
+      "tag": "fact"
+    },
+    "network": {
+      "tag": "fact"
+    },
+    "seasons": {
+      "tag": "fact"
+    },
+    "episodes": {
+      "tag": "fact"
+    },
+    "genres": {
+      "tag": "fact"
+    },
+    "running": {
+      "tag": "fact"
+    },
+    "country": {
+      "tag": "fact"
+    },
+    "language": {
+      "tag": "fact"
+    },
+    "short_description": {
+      "tag": "fact"
+    },
+    "first_release": {
+      "tag": "fact"
+    },
+    "last_release": {
+      "tag": "fact"
+    },
+    "format": {
+      "tag": "fact",
+      "reason": "The words after 'is a' or 'was a' in the first sentence of the lead."
+    },
+    "childrens": {
+      "tag": "calculated",
+      "method": "A word in the page's own Wikipedia categories, genres, format or channel."
+    },
+    "animated": {
+      "tag": "calculated",
+      "method": "A word in the page's own Wikipedia categories, genres, format or channel."
+    },
+    "elsewhere_first": {
+      "tag": "calculated",
+      "method": "True when the infobox lists a network outside this pool before ours: a co-production, or a show that moved here."
+    },
+    "non_english": {
+      "tag": "calculated",
+      "method": "True when the infobox names languages and English is not one of them."
+    },
+    "premise_text": {
+      "tag": "fact"
+    },
+    "opening_text": {
+      "tag": "fact",
+      "reason": "Copied from the page; which sentences, and where the first is cut, is decided by the word rules in scripts/pool/b/parse.py."
+    },
+    "premise_from": {
+      "tag": "calculated",
+      "method": "Recorded by scripts/pool/b while copying the text."
+    },
+    "premise_words": {
+      "tag": "calculated",
+      "method": "Recorded by scripts/pool/b while copying the text."
+    },
+    "opening_parts": {
+      "tag": "calculated",
+      "method": "Recorded by scripts/pool/b while copying the text."
+    },
+    "opening_words": {
+      "tag": "calculated",
+      "method": "Recorded by scripts/pool/b while copying the text."
+    },
+    "opening_about": {
+      "tag": "calculated",
+      "method": "Recorded by scripts/pool/b while copying the text."
+    },
+    "opening_leaks": {
+      "tag": "calculated",
+      "method": "Recorded by scripts/pool/b while copying the text."
+    },
+    "lineage": {
+      "tag": "fact",
+      "reason": "Only links the infobox or lead states, or a footnoted 'inspired by' further down; each entry carries the words that state it."
+    },
+    "related": {
+      "tag": "fact",
+      "reason": "Infobox 'related' and 'followed by': Wikipedia gives no direction, so these are not parents."
+    },
+    "lineage_categories": {
+      "tag": "fact",
+      "reason": "The page's own categories about where the show came from."
+    },
+    "parent_named_in": {
+      "tag": "calculated",
+      "method": "A title from lineage appears in that text. Mask it before testing a parent finder."
+    }
+  },
+  "parent_named_in": []
+}

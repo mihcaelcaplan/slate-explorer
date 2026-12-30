@@ -1,0 +1,224 @@
+{
+  "id": "nancherrow",
+  "title": "Nancherrow",
+  "network": "itv",
+  "networks": [
+    "ITV"
+  ],
+  "elsewhere_first": false,
+  "first_release": "1999-04-04",
+  "last_release": "1999-04-05",
+  "running": false,
+  "seasons": null,
+  "episodes": 2,
+  "genres": [],
+  "format": "British miniseries",
+  "short_description": null,
+  "country": [
+    "Great Britain"
+  ],
+  "language": [
+    "English"
+  ],
+  "childrens": false,
+  "animated": false,
+  "non_english": false,
+  "wikipedia_url": "https://en.wikipedia.org/wiki/Nancherrow",
+  "premise_text": "After the Colonel dies it is his daughter, Loveday, who inherits the house and all of its problems, including dry rot. Bewitched by the magic of Nancherrow, Loveday fights to keep the estate going so that, in time, her young son Nat may inherit same, while dealing with the reappearance of her one true love Gus and her failing marriage to Walter.\n\nJudith is finding life as the wife of a doctor difficult, especially after suffering multiple miscarriages. It is a time of change and expectation for everyone at Nancherrow.",
+  "premise_from": "section: synopsis",
+  "premise_words": 90,
+  "opening_text": "Nancherrow is a British miniseries\nAfter the Colonel dies it is his daughter, Loveday, who inherits the house and all of its problems, including dry rot.\nBewitched by the magic of Nancherrow, Loveday fights to keep the estate going so that, in time, her young son Nat may inherit same, while dealing with the reappearance of her one true love Gus and her failing marriage to Walter.\nJudith is finding life as the wife of a doctor difficult, especially after suffering multiple miscarriages.",
+  "opening_parts": [
+    {
+      "source": "lead",
+      "words": 5,
+      "cut": true
+    },
+    {
+      "source": "section: synopsis",
+      "words": 21,
+      "cut": false
+    },
+    {
+      "source": "section: synopsis",
+      "words": 41,
+      "cut": false
+    },
+    {
+      "source": "section: synopsis",
+      "words": 16,
+      "cut": false
+    }
+  ],
+  "opening_words": 83,
+  "opening_about": true,
+  "opening_leaks": [],
+  "lineage": [
+    {
+      "kind": "based_on",
+      "title": "Nancherrow",
+      "wikipedia_url": null,
+      "by": [
+        "Rosamunde Pilcher"
+      ],
+      "target_type": null,
+      "target_description": null,
+      "title_from": null,
+      "stated": "Nancherrow by Rosamunde Pilcher",
+      "sentence": null,
+      "where": [
+        "infobox"
+      ],
+      "sourced": false,
+      "pool_id": null,
+      "target_is_show": false
+    },
+    {
+      "kind": "sequel_to",
+      "title": "Coming Home",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Coming_Home_(1998_serial)",
+      "by": null,
+      "target_type": null,
+      "target_description": "1998 British TV series",
+      "title_from": null,
+      "stated": "sequel to the previous year's Coming Home",
+      "sentence": "The story is set in the country mansion called Nancherrow on the Cornish coast and is a sequel to the previous year's Coming Home.",
+      "where": [
+        "lead"
+      ],
+      "sourced": false,
+      "pool_id": "itv/coming-home-1998",
+      "target_is_show": true
+    }
+  ],
+  "related": [],
+  "lineage_categories": [
+    "Television shows based on British novels"
+  ],
+  "page": {
+    "title": "Nancherrow",
+    "url": "https://en.wikipedia.org/w/index.php?oldid=1388924628",
+    "revid": 1388924628,
+    "revised": "2026-11-30T23:00:31Z",
+    "fetched": "2026-12-30",
+    "dump": "2026-12-01"
+  },
+  "licence": "CC BY-SA 4.0, by the contributors to the Wikipedia page listed",
+  "changes": "Markup, links and footnotes removed. Wording unchanged. Whole sentences, except where opening_parts says a sentence was cut short.",
+  "evidence": {
+    "page": {
+      "tag": "fact",
+      "source": "https://en.wikipedia.org/w/index.php?oldid=1388924628",
+      "date": "2026-12-30",
+      "reason": "The source of every field tagged fact, unless it names another."
+    },
+    "title": {
+      "tag": "fact"
+    },
+    "wikipedia_url": {
+      "tag": "fact"
+    },
+    "networks": {
+      "tag": "fact"
+    },
+    "network": {
+      "tag": "fact"
+    },
+    "seasons": {
+      "tag": "fact",
+      "reason": "Not stated in the infobox."
+    },
+    "episodes": {
+      "tag": "fact"
+    },
+    "genres": {
+      "tag": "fact"
+    },
+    "running": {
+      "tag": "fact"
+    },
+    "country": {
+      "tag": "fact"
+    },
+    "language": {
+      "tag": "fact"
+    },
+    "short_description": {
+      "tag": "fact"
+    },
+    "first_release": {
+      "tag": "fact"
+    },
+    "last_release": {
+      "tag": "fact"
+    },
+    "format": {
+      "tag": "fact",
+      "reason": "The words after 'is a' or 'was a' in the first sentence of the lead."
+    },
+    "childrens": {
+      "tag": "calculated",
+      "method": "A word in the page's own Wikipedia categories, genres, format or channel."
+    },
+    "animated": {
+      "tag": "calculated",
+      "method": "A word in the page's own Wikipedia categories, genres, format or channel."
+    },
+    "elsewhere_first": {
+      "tag": "calculated",
+      "method": "True when the infobox lists a network outside this pool before ours: a co-production, or a show that moved here."
+    },
+    "non_english": {
+      "tag": "calculated",
+      "method": "True when the infobox names languages and English is not one of them."
+    },
+    "premise_text": {
+      "tag": "fact"
+    },
+    "opening_text": {
+      "tag": "fact",
+      "reason": "Copied from the page; which sentences, and where the first is cut, is decided by the word rules in scripts/pool/b/parse.py."
+    },
+    "premise_from": {
+      "tag": "calculated",
+      "method": "Recorded by scripts/pool/b while copying the text."
+    },
+    "premise_words": {
+      "tag": "calculated",
+      "method": "Recorded by scripts/pool/b while copying the text."
+    },
+    "opening_parts": {
+      "tag": "calculated",
+      "method": "Recorded by scripts/pool/b while copying the text."
+    },
+    "opening_words": {
+      "tag": "calculated",
+      "method": "Recorded by scripts/pool/b while copying the text."
+    },
+    "opening_about": {
+      "tag": "calculated",
+      "method": "Recorded by scripts/pool/b while copying the text."
+    },
+    "opening_leaks": {
+      "tag": "calculated",
+      "method": "Recorded by scripts/pool/b while copying the text."
+    },
+    "lineage": {
+      "tag": "fact",
+      "reason": "Only links the infobox or lead states, or a footnoted 'inspired by' further down; each entry carries the words that state it."
+    },
+    "related": {
+      "tag": "fact",
+      "reason": "Infobox 'related' and 'followed by': Wikipedia gives no direction, so these are not parents."
+    },
+    "lineage_categories": {
+      "tag": "fact",
+      "reason": "The page's own categories about where the show came from."
+    },
+    "parent_named_in": {
+      "tag": "calculated",
+      "method": "A title from lineage appears in that text. Mask it before testing a parent finder."
+    }
+  },
+  "parent_named_in": []
+}

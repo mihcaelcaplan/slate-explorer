@@ -1,0 +1,213 @@
+{
+  "id": "lupin",
+  "title": "Lupin",
+  "network": "netflix",
+  "networks": [
+    "Netflix"
+  ],
+  "elsewhere_first": false,
+  "first_release": "2021-01-08",
+  "last_release": null,
+  "running": true,
+  "seasons": 3,
+  "episodes": 25,
+  "genres": [
+    "Crime drama",
+    "Thriller",
+    "Mystery"
+  ],
+  "format": "French mystery thriller television series",
+  "short_description": "French mystery thriller television series",
+  "country": [
+    "France"
+  ],
+  "language": [
+    "French"
+  ],
+  "childrens": false,
+  "animated": false,
+  "non_english": true,
+  "wikipedia_url": "https://en.wikipedia.org/wiki/Lupin_(French_TV_series)",
+  "premise_text": "The story follows professional thief Assane Diop, the only son of an immigrant from Senegal who had come to France to seek a better life for himself and his child. Assane's father is framed for the theft of an expensive diamond necklace by his employer, the wealthy and powerful Hubert Pellegrini, and takes his own life in his prison cell, leaving the fourteen-year-old Assane to fend for himself on the streets of Paris. Twenty-five years later, inspired by a book about gentleman thief Arsène Lupin his father had given him on his birthday, Assane sets out to clear his father's name and get revenge on the Pellegrini family, using his charisma and mastery of thievery, subterfuge, and disguise to expose Pellegrini's crimes.\n\nThe second part focuses on the search for Assane's kidnapped son, Raoul, and the plan to take Pellegrini down; the latter was not killed but imprisoned. The third part revolves around the theft of \"the priceless Black Pearl\" by Assane, and his attempt to mend the relationships with his wife and son. The fourth part involves a hacker posing as Assane less than a week before he is going to be released from prison, as he tried to reconnect with his son, his friend, and ex-wife.",
+  "premise_from": "section: synopsis",
+  "premise_words": 208,
+  "opening_text": "Lupin is a French mystery thriller television series created by George Kay and François Uzan.\nThe story follows professional thief Assane Diop, the only son of an immigrant from Senegal who had come to France to seek a better life for himself and his child.\nAssane's father is framed for the theft of an expensive diamond necklace by his employer, the wealthy and powerful Hubert Pellegrini, and takes his own life in his prison cell, leaving the fourteen-year-old Assane to fend for himself on the streets of Paris.\nTwenty-five years later, inspired by a book about gentleman thief Arsène Lupin his father had given him on his birthday, Assane sets out to clear his father's name and get revenge on the Pellegrini family, using his charisma and mastery of thievery, subterfuge, and disguise to expose Pellegrini's crimes.",
+  "opening_parts": [
+    {
+      "source": "lead",
+      "words": 15,
+      "cut": false
+    },
+    {
+      "source": "section: synopsis",
+      "words": 30,
+      "cut": false
+    },
+    {
+      "source": "section: synopsis",
+      "words": 43,
+      "cut": false
+    },
+    {
+      "source": "section: synopsis",
+      "words": 49,
+      "cut": false
+    }
+  ],
+  "opening_words": 137,
+  "opening_about": true,
+  "opening_leaks": [],
+  "lineage": [
+    {
+      "kind": "based_on",
+      "title": "Arsène Lupin",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Arsène_Lupin",
+      "by": [
+        "Maurice Leblanc"
+      ],
+      "target_type": null,
+      "target_description": "Fictional gentleman thief created by Maurice Leblanc",
+      "title_from": null,
+      "stated": "Arsène Lupin by Maurice Leblanc",
+      "sentence": null,
+      "where": [
+        "infobox"
+      ],
+      "sourced": false,
+      "pool_id": null,
+      "target_is_show": false
+    }
+  ],
+  "related": [],
+  "lineage_categories": [
+    "Television shows based on Arsène Lupin"
+  ],
+  "page": {
+    "title": "Lupin (French TV series)",
+    "url": "https://en.wikipedia.org/w/index.php?oldid=1387205248",
+    "revid": 1387205248,
+    "revised": "2026-11-23T01:01:50Z",
+    "fetched": "2026-12-30",
+    "dump": "2026-12-01"
+  },
+  "licence": "CC BY-SA 4.0, by the contributors to the Wikipedia page listed",
+  "changes": "Markup, links and footnotes removed. Wording unchanged. Whole sentences, except where opening_parts says a sentence was cut short.",
+  "evidence": {
+    "page": {
+      "tag": "fact",
+      "source": "https://en.wikipedia.org/w/index.php?oldid=1387205248",
+      "date": "2026-12-30",
+      "reason": "The source of every field tagged fact, unless it names another."
+    },
+    "title": {
+      "tag": "fact"
+    },
+    "wikipedia_url": {
+      "tag": "fact"
+    },
+    "networks": {
+      "tag": "fact"
+    },
+    "network": {
+      "tag": "fact"
+    },
+    "seasons": {
+      "tag": "fact"
+    },
+    "episodes": {
+      "tag": "fact"
+    },
+    "genres": {
+      "tag": "fact"
+    },
+    "running": {
+      "tag": "fact"
+    },
+    "country": {
+      "tag": "fact"
+    },
+    "language": {
+      "tag": "fact"
+    },
+    "short_description": {
+      "tag": "fact"
+    },
+    "first_release": {
+      "tag": "fact"
+    },
+    "last_release": {
+      "tag": "fact"
+    },
+    "format": {
+      "tag": "fact",
+      "reason": "The words after 'is a' or 'was a' in the first sentence of the lead."
+    },
+    "childrens": {
+      "tag": "calculated",
+      "method": "A word in the page's own Wikipedia categories, genres, format or channel."
+    },
+    "animated": {
+      "tag": "calculated",
+      "method": "A word in the page's own Wikipedia categories, genres, format or channel."
+    },
+    "elsewhere_first": {
+      "tag": "calculated",
+      "method": "True when the infobox lists a network outside this pool before ours: a co-production, or a show that moved here."
+    },
+    "non_english": {
+      "tag": "calculated",
+      "method": "True when the infobox names languages and English is not one of them."
+    },
+    "premise_text": {
+      "tag": "fact"
+    },
+    "opening_text": {
+      "tag": "fact",
+      "reason": "Copied from the page; which sentences, and where the first is cut, is decided by the word rules in scripts/pool/b/parse.py."
+    },
+    "premise_from": {
+      "tag": "calculated",
+      "method": "Recorded by scripts/pool/b while copying the text."
+    },
+    "premise_words": {
+      "tag": "calculated",
+      "method": "Recorded by scripts/pool/b while copying the text."
+    },
+    "opening_parts": {
+      "tag": "calculated",
+      "method": "Recorded by scripts/pool/b while copying the text."
+    },
+    "opening_words": {
+      "tag": "calculated",
+      "method": "Recorded by scripts/pool/b while copying the text."
+    },
+    "opening_about": {
+      "tag": "calculated",
+      "method": "Recorded by scripts/pool/b while copying the text."
+    },
+    "opening_leaks": {
+      "tag": "calculated",
+      "method": "Recorded by scripts/pool/b while copying the text."
+    },
+    "lineage": {
+      "tag": "fact",
+      "reason": "Only links the infobox or lead states, or a footnoted 'inspired by' further down; each entry carries the words that state it."
+    },
+    "related": {
+      "tag": "fact",
+      "reason": "Infobox 'related' and 'followed by': Wikipedia gives no direction, so these are not parents."
+    },
+    "lineage_categories": {
+      "tag": "fact",
+      "reason": "The page's own categories about where the show came from."
+    },
+    "parent_named_in": {
+      "tag": "calculated",
+      "method": "A title from lineage appears in that text. Mask it before testing a parent finder."
+    }
+  },
+  "parent_named_in": [
+    "opening_text",
+    "premise_text"
+  ]
+}

@@ -1,0 +1,287 @@
+{
+  "r0-apple": {
+    "target": "apple",
+    "control": null,
+    "shown": {
+      "prompt": "prompts/r0-apple.md",
+      "studio_name": "Apple TV",
+      "premises": [
+        "apple/imperfect-women",
+        "apple/little-america",
+        "apple/the-afterparty",
+        "apple/margos-got-money-troubles",
+        "apple/before",
+        "apple/calls",
+        "apple/franklin",
+        "apple/murderbot",
+        "apple/women-in-blue",
+        "apple/servant",
+        "apple/pluribus",
+        "apple/palm-royale",
+        "apple/disclaimer",
+        "apple/the-mosquito-coast",
+        "apple/sunny",
+        "apple/monarch-legacy-of-monsters",
+        "apple/land-of-women",
+        "apple/dr-brain",
+        "apple/ted-lasso",
+        "apple/masters-of-the-air",
+        "apple/extrapolations",
+        "apple/severance",
+        "apple/lucky",
+        "apple/berlin-er"
+      ],
+      "previous": null,
+      "verdicts": false
+    }
+  },
+  "r0-hbo": {
+    "target": "hbo",
+    "control": null,
+    "shown": {
+      "prompt": "prompts/r0-hbo.md",
+      "studio_name": "HBO",
+      "premises": [
+        "hbo/santa-inc",
+        "hbo/our-boys",
+        "hbo/dtf-st-louis",
+        "hbo/the-sex-lives-of-college-girls",
+        "hbo/divorce",
+        "hbo/when-no-one-sees-us",
+        "hbo/the-regime",
+        "hbo/hacks",
+        "hbo/room-104",
+        "hbo/velma",
+        "hbo/scars-of-beauty",
+        "hbo/young-love",
+        "hbo/mosaic",
+        "hbo/white-house-plumbers",
+        "hbo/mare-of-easttown",
+        "hbo/chernobyl",
+        "hbo/generation",
+        "hbo/the-deuce",
+        "hbo/i-may-destroy-you",
+        "hbo/mrs-fletcher",
+        "hbo/the-pitt",
+        "hbo/raised-by-wolves",
+        "hbo/beartown",
+        "hbo/the-staircase"
+      ],
+      "previous": null,
+      "verdicts": false
+    }
+  },
+  "r0-neither": {
+    "target": "neither",
+    "control": null,
+    "shown": {
+      "prompt": "prompts/r0-neither.md",
+      "studio_name": null,
+      "premises": [
+        "apple/imperfect-women",
+        "apple/little-america",
+        "apple/the-afterparty",
+        "apple/margos-got-money-troubles",
+        "apple/before",
+        "apple/calls",
+        "apple/franklin",
+        "apple/murderbot",
+        "apple/women-in-blue",
+        "apple/servant",
+        "apple/pluribus",
+        "apple/palm-royale",
+        "hbo/santa-inc",
+        "hbo/our-boys",
+        "hbo/dtf-st-louis",
+        "hbo/the-sex-lives-of-college-girls",
+        "hbo/divorce",
+        "hbo/when-no-one-sees-us",
+        "hbo/the-regime",
+        "hbo/hacks",
+        "hbo/room-104",
+        "hbo/velma",
+        "hbo/scars-of-beauty",
+        "hbo/young-love"
+      ],
+      "previous": null,
+      "verdicts": false
+    }
+  },
+  "r0-apple-name-only": {
+    "target": "apple",
+    "control": "name_only",
+    "shown": {
+      "prompt": "prompts/r0-apple-name-only.md",
+      "studio_name": "Apple TV",
+      "premises": [],
+      "previous": null,
+      "verdicts": false
+    }
+  },
+  "r0-hbo-name-only": {
+    "target": "hbo",
+    "control": "name_only",
+    "shown": {
+      "prompt": "prompts/r0-hbo-name-only.md",
+      "studio_name": "HBO",
+      "premises": [],
+      "previous": null,
+      "verdicts": false
+    }
+  },
+  "r0-apple-premises-only": {
+    "target": "apple",
+    "control": "premises_only",
+    "shown": {
+      "prompt": "prompts/r0-apple-premises-only.md",
+      "studio_name": null,
+      "premises": [
+        "apple/imperfect-women",
+        "apple/little-america",
+        "apple/the-afterparty",
+        "apple/margos-got-money-troubles",
+        "apple/before",
+        "apple/calls",
+        "apple/franklin",
+        "apple/murderbot",
+        "apple/women-in-blue",
+        "apple/servant",
+        "apple/pluribus",
+        "apple/palm-royale",
+        "apple/disclaimer",
+        "apple/the-mosquito-coast",
+        "apple/sunny",
+        "apple/monarch-legacy-of-monsters",
+        "apple/land-of-women",
+        "apple/dr-brain",
+        "apple/ted-lasso",
+        "apple/masters-of-the-air",
+        "apple/extrapolations",
+        "apple/severance",
+        "apple/lucky",
+        "apple/berlin-er"
+      ],
+      "previous": null,
+      "verdicts": false
+    }
+  },
+  "r0-hbo-premises-only": {
+    "target": "hbo",
+    "control": "premises_only",
+    "shown": {
+      "prompt": "prompts/r0-hbo-premises-only.md",
+      "studio_name": null,
+      "premises": [
+        "hbo/santa-inc",
+        "hbo/our-boys",
+        "hbo/dtf-st-louis",
+        "hbo/the-sex-lives-of-college-girls",
+        "hbo/divorce",
+        "hbo/when-no-one-sees-us",
+        "hbo/the-regime",
+        "hbo/hacks",
+        "hbo/room-104",
+        "hbo/velma",
+        "hbo/scars-of-beauty",
+        "hbo/young-love",
+        "hbo/mosaic",
+        "hbo/white-house-plumbers",
+        "hbo/mare-of-easttown",
+        "hbo/chernobyl",
+        "hbo/generation",
+        "hbo/the-deuce",
+        "hbo/i-may-destroy-you",
+        "hbo/mrs-fletcher",
+        "hbo/the-pitt",
+        "hbo/raised-by-wolves",
+        "hbo/beartown",
+        "hbo/the-staircase"
+      ],
+      "previous": null,
+      "verdicts": false
+    }
+  },
+  "r0-apple-swapped": {
+    "target": "apple",
+    "control": "swapped",
+    "shown": {
+      "prompt": "prompts/r0-apple-swapped.md",
+      "studio_name": "Apple TV",
+      "premises": [
+        "hbo/santa-inc",
+        "hbo/our-boys",
+        "hbo/dtf-st-louis",
+        "hbo/the-sex-lives-of-college-girls",
+        "hbo/divorce",
+        "hbo/when-no-one-sees-us",
+        "hbo/the-regime",
+        "hbo/hacks",
+        "hbo/room-104",
+        "hbo/velma",
+        "hbo/scars-of-beauty",
+        "hbo/young-love",
+        "hbo/mosaic",
+        "hbo/white-house-plumbers",
+        "hbo/mare-of-easttown",
+        "hbo/chernobyl",
+        "hbo/generation",
+        "hbo/the-deuce",
+        "hbo/i-may-destroy-you",
+        "hbo/mrs-fletcher",
+        "hbo/the-pitt",
+        "hbo/raised-by-wolves",
+        "hbo/beartown",
+        "hbo/the-staircase"
+      ],
+      "previous": null,
+      "verdicts": false
+    }
+  },
+  "r0-hbo-swapped": {
+    "target": "hbo",
+    "control": "swapped",
+    "shown": {
+      "prompt": "prompts/r0-hbo-swapped.md",
+      "studio_name": "HBO",
+      "premises": [
+        "apple/imperfect-women",
+        "apple/little-america",
+        "apple/the-afterparty",
+        "apple/margos-got-money-troubles",
+        "apple/before",
+        "apple/calls",
+        "apple/franklin",
+        "apple/murderbot",
+        "apple/women-in-blue",
+        "apple/servant",
+        "apple/pluribus",
+        "apple/palm-royale",
+        "apple/disclaimer",
+        "apple/the-mosquito-coast",
+        "apple/sunny",
+        "apple/monarch-legacy-of-monsters",
+        "apple/land-of-women",
+        "apple/dr-brain",
+        "apple/ted-lasso",
+        "apple/masters-of-the-air",
+        "apple/extrapolations",
+        "apple/severance",
+        "apple/lucky",
+        "apple/berlin-er"
+      ],
+      "previous": null,
+      "verdicts": false
+    }
+  },
+  "r0-nothing": {
+    "target": null,
+    "control": "nothing",
+    "shown": {
+      "prompt": "prompts/r0-nothing.md",
+      "studio_name": null,
+      "premises": [],
+      "previous": null,
+      "verdicts": false
+    }
+  }
+}

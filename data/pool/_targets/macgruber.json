@@ -1,0 +1,81 @@
+{
+  "id": "macgruber",
+  "title": "MacGruber",
+  "network": "_targets",
+  "networks": [
+    "Saturday Night Live (2006–2010)",
+    "Super Bowl XLIII (2009)"
+  ],
+  "first_release": "2007-01-20",
+  "genres": [],
+  "format": "recurring sketch",
+  "wikipedia_url": "https://en.wikipedia.org/wiki/MacGruber",
+  "opening_text": "MacGruber is a recurring sketch on the NBC television series Saturday Night Live, first appearing on the show\nMacGruber's female assistant (played in 2007 by Maya Rudolph and later by Kristen Wiig and then by Chloe Fineman) and another assistant (usually played by that week's SNL host) \"recap\" their situation, explaining that they are in an abandoned mine, abandoned factory, or other adventure-type setting (it is a running gag that they are always locked in the control room, no matter how illogical the idea of a control room is in the context of the location where they are trapped), and that the bomb will detonate in about 15–20 seconds.",
+  "opening_parts": [
+    {
+      "source": "lead",
+      "words": 18,
+      "cut": true
+    },
+    {
+      "source": "section: premise",
+      "words": 91,
+      "cut": false
+    }
+  ],
+  "opening_leaks": [],
+  "named_by": [
+    "peacock/macgruber"
+  ],
+  "page": {
+    "title": "MacGruber",
+    "url": "https://en.wikipedia.org/w/index.php?oldid=1359046758",
+    "revid": 1359046758,
+    "revised": "2026-06-12T18:39:16Z",
+    "fetched": "2026-12-30",
+    "dump": "2026-12-01"
+  },
+  "licence": "CC BY-SA 4.0, by the contributors to the Wikipedia page listed",
+  "changes": "Markup, links and footnotes removed. Wording unchanged. Whole sentences, except where opening_parts says a sentence was cut short.",
+  "evidence": {
+    "page": {
+      "tag": "fact",
+      "source": "https://en.wikipedia.org/w/index.php?oldid=1359046758",
+      "date": "2026-12-30",
+      "reason": "The source of every field tagged fact."
+    },
+    "title": {
+      "tag": "fact"
+    },
+    "networks": {
+      "tag": "fact"
+    },
+    "first_release": {
+      "tag": "fact"
+    },
+    "genres": {
+      "tag": "fact"
+    },
+    "format": {
+      "tag": "fact"
+    },
+    "wikipedia_url": {
+      "tag": "fact"
+    },
+    "opening_text": {
+      "tag": "fact"
+    },
+    "opening_parts": {
+      "tag": "calculated",
+      "method": "Recorded by scripts/pool/b while copying the text."
+    },
+    "opening_leaks": {
+      "tag": "calculated",
+      "method": "Word list in scripts/pool/b/parse.py."
+    },
+    "named_by": {
+      "tag": "calculated",
+      "method": "Records in this pool whose lineage names this show."
+    }
+  }
+}

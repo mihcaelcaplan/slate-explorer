@@ -1,0 +1,169 @@
+{
+  "show": "industry",
+  "premiere": "2020-11-09",
+  "reviews": [
+    {
+      "id": "a1acdf5a5bf16b97",
+      "outlet": "variety.com",
+      "critic": "Amber Dowling",
+      "date": "2020-11-09",
+      "days_from_premiere": 0,
+      "url": "https://variety.com/2020/tv/reviews/industry-puts-a-hazy-sexual-spin-on-high-end-investment-banking-tv-review-1234826338/",
+      "retrieved": "2026-12-30",
+      "sha256": "4a13c231fcac923857640f6e57bb61e963065e3e1fc1d52cf0f861fed293b03d",
+      "words": 878,
+      "found_through": "search",
+      "panel": true,
+      "mentions_renewal": false,
+      "shares": {
+        "story": 0.4,
+        "performance": 0.03,
+        "experience": 0.06,
+        "craft": 0.34,
+        "background": 0.14,
+        "verdict": 0.0
+      },
+      "judging": 0.26,
+      "performers": [
+        "Myha’la Herrold"
+      ],
+      "evidence": {
+        "date": {
+          "tag": "fact",
+          "source": "https://variety.com/2020/tv/reviews/industry-puts-a-hazy-sexual-spin-on-high-end-investment-banking-tv-review-1234826338/",
+          "reason": "Publication date from the page itself, checked against the premiere."
+        },
+        "shares": {
+          "tag": "calculated",
+          "method": "Sentences sorted by a small classifier trained on data/reviews/labels.json; held-out accuracy is in findings.json."
+        },
+        "judging": {
+          "tag": "calculated",
+          "method": "Sentences sorted by a small classifier trained on data/reviews/labels.json; held-out accuracy is in findings.json."
+        },
+        "performers": {
+          "tag": "calculated",
+          "method": "Sentences sorted by a small classifier trained on data/reviews/labels.json; held-out accuracy is in findings.json."
+        }
+      }
+    },
+    {
+      "id": "1c5332d7f092ca7d",
+      "outlet": "indiewire.com",
+      "critic": "Ben Travers",
+      "date": "2020-11-09",
+      "days_from_premiere": 0,
+      "url": "https://www.indiewire.com/criticism/shows/industry-hbo-review-tv-series-1234597325/",
+      "retrieved": "2026-12-30",
+      "sha256": "7c35d3e60fa63ac95b875d8723d5db7b836068e4328710fa0cad98216af894fa",
+      "words": 1068,
+      "found_through": "search",
+      "panel": true,
+      "mentions_renewal": false,
+      "shares": {
+        "story": 0.44,
+        "performance": 0.02,
+        "experience": 0.06,
+        "craft": 0.23,
+        "background": 0.19,
+        "verdict": 0.0
+      },
+      "judging": 0.21,
+      "performers": [
+        "Myha’la Herrold"
+      ],
+      "evidence": {
+        "date": {
+          "tag": "fact",
+          "source": "https://www.indiewire.com/criticism/shows/industry-hbo-review-tv-series-1234597325/",
+          "reason": "Publication date from the page itself, checked against the premiere."
+        },
+        "shares": {
+          "tag": "calculated",
+          "method": "Sentences sorted by a small classifier trained on data/reviews/labels.json; held-out accuracy is in findings.json."
+        },
+        "judging": {
+          "tag": "calculated",
+          "method": "Sentences sorted by a small classifier trained on data/reviews/labels.json; held-out accuracy is in findings.json."
+        },
+        "performers": {
+          "tag": "calculated",
+          "method": "Sentences sorted by a small classifier trained on data/reviews/labels.json; held-out accuracy is in findings.json."
+        }
+      }
+    },
+    {
+      "id": "14dbf45025483533",
+      "outlet": "denofgeek.com",
+      "critic": null,
+      "date": "2020-11-09",
+      "days_from_premiere": 0,
+      "url": "https://www.denofgeek.com/tv/industry-review-hbo-finance-drama-is-softer-hearted-than-youd-expect/",
+      "retrieved": "2026-12-30",
+      "sha256": "18b5517087f3bf9e665a94397e940f9352986a75d81d6efa1570eae5aba9888b",
+      "words": 942,
+      "found_through": "search",
+      "panel": true,
+      "mentions_renewal": false,
+      "shares": {
+        "story": 0.4,
+        "performance": 0.14,
+        "experience": 0.12,
+        "craft": 0.16,
+        "background": 0.16,
+        "verdict": 0.02
+      },
+      "judging": 0.23,
+      "performers": [
+        "David Jonsson",
+        "Freya Mavor",
+        "Harry Lawtey",
+        "Marisa Abela",
+        "Myha’la Herrold",
+        "Nabhaan Rizwan",
+        "Will Tudor"
+      ],
+      "evidence": {
+        "date": {
+          "tag": "fact",
+          "source": "https://www.denofgeek.com/tv/industry-review-hbo-finance-drama-is-softer-hearted-than-youd-expect/",
+          "reason": "Publication date from the page itself, checked against the premiere."
+        },
+        "shares": {
+          "tag": "calculated",
+          "method": "Sentences sorted by a small classifier trained on data/reviews/labels.json; held-out accuracy is in findings.json."
+        },
+        "judging": {
+          "tag": "calculated",
+          "method": "Sentences sorted by a small classifier trained on data/reviews/labels.json; held-out accuracy is in findings.json."
+        },
+        "performers": {
+          "tag": "calculated",
+          "method": "Sentences sorted by a small classifier trained on data/reviews/labels.json; held-out accuracy is in findings.json."
+        }
+      }
+    }
+  ],
+  "performers": [
+    {
+      "name": "Myha’la Herrold",
+      "reviews": 3,
+      "judged_in": 3,
+      "words": [
+        "understated"
+      ]
+    }
+  ],
+  "in_the_24": true,
+  "evidence": {
+    "premiere": {
+      "tag": "fact",
+      "source": "https://en.wikipedia.org/wiki/Industry_(TV_series)"
+    },
+    "performers": {
+      "tag": "calculated",
+      "method": "Sentences sorted by a small classifier trained on data/reviews/labels.json; held-out accuracy is in findings.json.",
+      "reason": "How many reviews discuss a performer, in how many of them with a judgement, and which words from a fixed list stand in sentences about that performer alone. The words are not always praise."
+    }
+  }
+}

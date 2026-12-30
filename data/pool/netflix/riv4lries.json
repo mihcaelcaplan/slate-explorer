@@ -1,0 +1,226 @@
+{
+  "id": "riv4lries",
+  "title": "Riv4lries",
+  "network": "netflix",
+  "networks": [
+    "Netflix"
+  ],
+  "elsewhere_first": false,
+  "first_release": "2025-10-01",
+  "last_release": null,
+  "running": true,
+  "seasons": 1,
+  "episodes": 14,
+  "genres": [
+    "Coming-of-age",
+    "Teen drama"
+  ],
+  "format": "Italian coming-of-age television series",
+  "short_description": "2025 Italian television series",
+  "country": [
+    "Italy"
+  ],
+  "language": [
+    "Italian"
+  ],
+  "childrens": true,
+  "animated": false,
+  "non_english": true,
+  "wikipedia_url": "https://en.wikipedia.org/wiki/Riv4lries",
+  "premise_text": "The series tells the story of class 3D. At the center of attention are two rival groups: the Insiders, led by the popular Claudio and his best friend Dario, and the Outsiders, a new clique centered on the bold Terry, who has just arrived at the school from Rome and her new best friend Marzia, the class \"nerd\". A real conflict breaks out between the two groups, so intense that it seems as if an invisible wall divides the school into two factions. But little by little, Claudio, Terry, Dario, Marzia and their classmates – including Sabrina, Luca, Alessio and Paolo – realize that arguing and distancing themselves is not the right path. Only together can they break down the walls between them, both physical and emotional.",
+  "premise_from": "section: story",
+  "premise_words": 127,
+  "opening_text": "Riv4lries (stylized in all caps; ) is an Italian coming-of-age television series created by Simona Ercolani and spin-off of the series Di4ries.\nThe series tells the story of class 3D.\nAt the center of attention are two rival groups: the Insiders, led by the popular Claudio and his best friend Dario, and the Outsiders, a new clique centered on the bold Terry, who has just arrived at the school from Rome and her new best friend Marzia, the class \"nerd\".\nA real conflict breaks out between the two groups, so intense that it seems as if an invisible wall divides the school into two factions.",
+  "opening_parts": [
+    {
+      "source": "lead",
+      "words": 22,
+      "cut": false
+    },
+    {
+      "source": "section: story",
+      "words": 8,
+      "cut": false
+    },
+    {
+      "source": "section: story",
+      "words": 50,
+      "cut": false
+    },
+    {
+      "source": "section: story",
+      "words": 25,
+      "cut": false
+    }
+  ],
+  "opening_words": 105,
+  "opening_about": true,
+  "opening_leaks": [
+    "popular"
+  ],
+  "lineage": [
+    {
+      "kind": "inspired_by",
+      "title": "Di4ries",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Di4ries",
+      "by": null,
+      "target_type": null,
+      "target_description": "Italian teen drama television series",
+      "title_from": null,
+      "stated": "Di4ries",
+      "sentence": null,
+      "where": [
+        "infobox"
+      ],
+      "sourced": false,
+      "pool_id": "netflix/di4ries",
+      "target_is_show": true
+    },
+    {
+      "kind": "spin_off_of",
+      "title": "Di4ries",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Di4ries",
+      "by": null,
+      "target_type": "series",
+      "target_description": "Italian teen drama television series",
+      "title_from": null,
+      "stated": "spin-off of the series Di4ries",
+      "sentence": "Riv4lries (stylized in all caps; ) is an Italian coming-of-age television series created by Simona Ercolani and spin-off of the series Di4ries.",
+      "where": [
+        "lead"
+      ],
+      "sourced": true,
+      "pool_id": "netflix/di4ries",
+      "target_is_show": true
+    }
+  ],
+  "related": [],
+  "lineage_categories": [],
+  "page": {
+    "title": "Riv4lries",
+    "url": "https://en.wikipedia.org/w/index.php?oldid=1381129929",
+    "revid": 1381129929,
+    "revised": "2026-10-20T05:11:01Z",
+    "fetched": "2026-12-30",
+    "dump": "2026-12-01"
+  },
+  "licence": "CC BY-SA 4.0, by the contributors to the Wikipedia page listed",
+  "changes": "Markup, links and footnotes removed. Wording unchanged. Whole sentences, except where opening_parts says a sentence was cut short.",
+  "evidence": {
+    "page": {
+      "tag": "fact",
+      "source": "https://en.wikipedia.org/w/index.php?oldid=1381129929",
+      "date": "2026-12-30",
+      "reason": "The source of every field tagged fact, unless it names another."
+    },
+    "title": {
+      "tag": "fact"
+    },
+    "wikipedia_url": {
+      "tag": "fact"
+    },
+    "networks": {
+      "tag": "fact"
+    },
+    "network": {
+      "tag": "fact"
+    },
+    "seasons": {
+      "tag": "fact"
+    },
+    "episodes": {
+      "tag": "fact"
+    },
+    "genres": {
+      "tag": "fact"
+    },
+    "running": {
+      "tag": "fact"
+    },
+    "country": {
+      "tag": "fact"
+    },
+    "language": {
+      "tag": "fact"
+    },
+    "short_description": {
+      "tag": "fact"
+    },
+    "first_release": {
+      "tag": "fact"
+    },
+    "last_release": {
+      "tag": "fact"
+    },
+    "format": {
+      "tag": "fact",
+      "reason": "The words after 'is a' or 'was a' in the first sentence of the lead."
+    },
+    "childrens": {
+      "tag": "calculated",
+      "method": "A word in the page's own Wikipedia categories, genres, format or channel."
+    },
+    "animated": {
+      "tag": "calculated",
+      "method": "A word in the page's own Wikipedia categories, genres, format or channel."
+    },
+    "elsewhere_first": {
+      "tag": "calculated",
+      "method": "True when the infobox lists a network outside this pool before ours: a co-production, or a show that moved here."
+    },
+    "non_english": {
+      "tag": "calculated",
+      "method": "True when the infobox names languages and English is not one of them."
+    },
+    "premise_text": {
+      "tag": "fact"
+    },
+    "opening_text": {
+      "tag": "fact",
+      "reason": "Copied from the page; which sentences, and where the first is cut, is decided by the word rules in scripts/pool/b/parse.py."
+    },
+    "premise_from": {
+      "tag": "calculated",
+      "method": "Recorded by scripts/pool/b while copying the text."
+    },
+    "premise_words": {
+      "tag": "calculated",
+      "method": "Recorded by scripts/pool/b while copying the text."
+    },
+    "opening_parts": {
+      "tag": "calculated",
+      "method": "Recorded by scripts/pool/b while copying the text."
+    },
+    "opening_words": {
+      "tag": "calculated",
+      "method": "Recorded by scripts/pool/b while copying the text."
+    },
+    "opening_about": {
+      "tag": "calculated",
+      "method": "Recorded by scripts/pool/b while copying the text."
+    },
+    "opening_leaks": {
+      "tag": "calculated",
+      "method": "Recorded by scripts/pool/b while copying the text."
+    },
+    "lineage": {
+      "tag": "fact",
+      "reason": "Only links the infobox or lead states, or a footnoted 'inspired by' further down; each entry carries the words that state it."
+    },
+    "related": {
+      "tag": "fact",
+      "reason": "Infobox 'related' and 'followed by': Wikipedia gives no direction, so these are not parents."
+    },
+    "lineage_categories": {
+      "tag": "fact",
+      "reason": "The page's own categories about where the show came from."
+    },
+    "parent_named_in": {
+      "tag": "calculated",
+      "method": "A title from lineage appears in that text. Mask it before testing a parent finder."
+    }
+  },
+  "parent_named_in": [
+    "opening_text"
+  ]
+}

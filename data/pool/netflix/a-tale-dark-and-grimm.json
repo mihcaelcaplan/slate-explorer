@@ -1,0 +1,219 @@
+{
+  "id": "a-tale-dark-and-grimm",
+  "title": "A Tale Dark & Grimm",
+  "network": "netflix",
+  "networks": [
+    "Netflix"
+  ],
+  "elsewhere_first": false,
+  "first_release": "2021-10-08",
+  "last_release": "2021",
+  "running": false,
+  "seasons": null,
+  "episodes": 10,
+  "genres": [
+    "Fantasy",
+    "Action",
+    "Adventure",
+    "Comedy drama"
+  ],
+  "format": "Canadian-American animated television series",
+  "short_description": "American animated television series",
+  "country": [
+    "United States",
+    "Canada"
+  ],
+  "language": [
+    "English"
+  ],
+  "childrens": true,
+  "animated": true,
+  "non_english": false,
+  "wikipedia_url": "https://en.wikipedia.org/wiki/A_Tale_Dark_&_Grimm",
+  "premise_text": "A trio of talking ravens narrate the real story of Hansel and Gretel, who are a prince and a princess. After being beheaded by their parents, the twins run away and search for a new and happy family. The pair embark on a winding and wickedly witty tale with elements of several other stories from the Brothers Grimm.",
+  "premise_from": "section: plot",
+  "premise_words": 58,
+  "opening_text": "A Tale Dark & Grimm is a Canadian-American animated television series based on the children's book of the same name by Adam Gidwitz, itself a loose adaptation of the Brothers Grimm's fairy tale \"Hansel and Gretel\".\nA trio of talking ravens narrate the real story of Hansel and Gretel, who are a prince and a princess.\nAfter being beheaded by their parents, the twins run away and search for a new and happy family.\nThe pair embark on a winding and wickedly witty tale with elements of several other stories from the Brothers Grimm.",
+  "opening_parts": [
+    {
+      "source": "lead",
+      "words": 36,
+      "cut": false
+    },
+    {
+      "source": "section: plot",
+      "words": 20,
+      "cut": false
+    },
+    {
+      "source": "section: plot",
+      "words": 18,
+      "cut": false
+    },
+    {
+      "source": "section: plot",
+      "words": 20,
+      "cut": false
+    }
+  ],
+  "opening_words": 94,
+  "opening_about": true,
+  "opening_leaks": [],
+  "lineage": [
+    {
+      "kind": "based_on",
+      "title": "A Tale Dark & Grimm",
+      "wikipedia_url": null,
+      "by": [
+        "Adam Gidwitz"
+      ],
+      "target_type": "book",
+      "target_description": null,
+      "title_from": null,
+      "stated": "A Tale Dark & Grimm by Adam Gidwitz",
+      "sentence": "A Tale Dark & Grimm is a Canadian-American animated television series based on the children's book of the same name by Adam Gidwitz, itself a loose adaptation of the Brothers Grimm's fairy tale \"Hansel and Gretel\".",
+      "where": [
+        "infobox",
+        "lead"
+      ],
+      "sourced": false,
+      "pool_id": null,
+      "target_is_show": false
+    }
+  ],
+  "related": [],
+  "lineage_categories": [
+    "American television shows based on children's books",
+    "Animated series based on books",
+    "Canadian television shows based on children's books",
+    "Works based on Hansel and Gretel",
+    "Television series based on Grimms' Fairy Tales"
+  ],
+  "page": {
+    "title": "A Tale Dark & Grimm",
+    "url": "https://en.wikipedia.org/w/index.php?oldid=1387255019",
+    "revid": 1387255019,
+    "revised": "2026-11-23T04:47:09Z",
+    "fetched": "2026-12-30",
+    "dump": "2026-12-01"
+  },
+  "licence": "CC BY-SA 4.0, by the contributors to the Wikipedia page listed",
+  "changes": "Markup, links and footnotes removed. Wording unchanged. Whole sentences, except where opening_parts says a sentence was cut short.",
+  "evidence": {
+    "page": {
+      "tag": "fact",
+      "source": "https://en.wikipedia.org/w/index.php?oldid=1387255019",
+      "date": "2026-12-30",
+      "reason": "The source of every field tagged fact, unless it names another."
+    },
+    "title": {
+      "tag": "fact"
+    },
+    "wikipedia_url": {
+      "tag": "fact"
+    },
+    "networks": {
+      "tag": "fact"
+    },
+    "network": {
+      "tag": "fact"
+    },
+    "seasons": {
+      "tag": "fact",
+      "reason": "Not stated in the infobox."
+    },
+    "episodes": {
+      "tag": "fact"
+    },
+    "genres": {
+      "tag": "fact"
+    },
+    "running": {
+      "tag": "fact"
+    },
+    "country": {
+      "tag": "fact"
+    },
+    "language": {
+      "tag": "fact"
+    },
+    "short_description": {
+      "tag": "fact"
+    },
+    "first_release": {
+      "tag": "fact"
+    },
+    "last_release": {
+      "tag": "fact",
+      "reason": "Year only, from the page's 'endings' category."
+    },
+    "format": {
+      "tag": "fact",
+      "reason": "The words after 'is a' or 'was a' in the first sentence of the lead."
+    },
+    "childrens": {
+      "tag": "calculated",
+      "method": "A word in the page's own Wikipedia categories, genres, format or channel."
+    },
+    "animated": {
+      "tag": "calculated",
+      "method": "A word in the page's own Wikipedia categories, genres, format or channel."
+    },
+    "elsewhere_first": {
+      "tag": "calculated",
+      "method": "True when the infobox lists a network outside this pool before ours: a co-production, or a show that moved here."
+    },
+    "non_english": {
+      "tag": "calculated",
+      "method": "True when the infobox names languages and English is not one of them."
+    },
+    "premise_text": {
+      "tag": "fact"
+    },
+    "opening_text": {
+      "tag": "fact",
+      "reason": "Copied from the page; which sentences, and where the first is cut, is decided by the word rules in scripts/pool/b/parse.py."
+    },
+    "premise_from": {
+      "tag": "calculated",
+      "method": "Recorded by scripts/pool/b while copying the text."
+    },
+    "premise_words": {
+      "tag": "calculated",
+      "method": "Recorded by scripts/pool/b while copying the text."
+    },
+    "opening_parts": {
+      "tag": "calculated",
+      "method": "Recorded by scripts/pool/b while copying the text."
+    },
+    "opening_words": {
+      "tag": "calculated",
+      "method": "Recorded by scripts/pool/b while copying the text."
+    },
+    "opening_about": {
+      "tag": "calculated",
+      "method": "Recorded by scripts/pool/b while copying the text."
+    },
+    "opening_leaks": {
+      "tag": "calculated",
+      "method": "Recorded by scripts/pool/b while copying the text."
+    },
+    "lineage": {
+      "tag": "fact",
+      "reason": "Only links the infobox or lead states, or a footnoted 'inspired by' further down; each entry carries the words that state it."
+    },
+    "related": {
+      "tag": "fact",
+      "reason": "Infobox 'related' and 'followed by': Wikipedia gives no direction, so these are not parents."
+    },
+    "lineage_categories": {
+      "tag": "fact",
+      "reason": "The page's own categories about where the show came from."
+    },
+    "parent_named_in": {
+      "tag": "calculated",
+      "method": "A title from lineage appears in that text. Mask it before testing a parent finder."
+    }
+  },
+  "parent_named_in": []
+}

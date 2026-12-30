@@ -46,3 +46,4 @@ nav button[aria-current] { border-color: transparent transparent var(--ink); bor
   .ev { padding: 4px 6px; }
   .top .picker span { display: none; }
 }
+.switch button[aria-pressed=true] { background: var(--ink); color: #fff; }

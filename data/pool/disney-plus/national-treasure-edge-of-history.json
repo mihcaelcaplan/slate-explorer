@@ -1,0 +1,227 @@
+{
+  "id": "national-treasure-edge-of-history",
+  "title": "National Treasure: Edge of History",
+  "network": "disney-plus",
+  "networks": [
+    "Disney+"
+  ],
+  "elsewhere_first": false,
+  "first_release": "2022-12-14",
+  "last_release": "2023-02-08",
+  "running": false,
+  "seasons": 1,
+  "episodes": 10,
+  "genres": [
+    "Action-adventure"
+  ],
+  "format": "American action-adventure television series",
+  "short_description": "2022 American action-adventure television series",
+  "country": [
+    "United States"
+  ],
+  "language": [
+    "English"
+  ],
+  "childrens": false,
+  "animated": false,
+  "non_english": false,
+  "wikipedia_url": "https://en.wikipedia.org/wiki/National_Treasure:_Edge_of_History",
+  "premise_text": "The series stars Lisette Olivera, with Catherine Zeta-Jones as the apparent lead antagonist, and with Justin Bartha reprising his role from the films as a recurring character, while Harvey Keitel appears in the beginning, also reprising his film role.",
+  "premise_from": "lead",
+  "premise_words": 39,
+  "opening_text": "National Treasure: Edge of History is an American action-adventure television series developed for and globally\nThe series stars Lisette Olivera, with Catherine Zeta-Jones as the apparent lead antagonist, and with Justin Bartha reprising his role from the films as a recurring character, while Harvey Keitel appears in the beginning, also reprising his film role.",
+  "opening_parts": [
+    {
+      "source": "lead",
+      "words": 15,
+      "cut": true
+    },
+    {
+      "source": "lead",
+      "words": 39,
+      "cut": false
+    }
+  ],
+  "opening_words": 54,
+  "opening_about": true,
+  "opening_leaks": [],
+  "lineage": [
+    {
+      "kind": "revival_of",
+      "title": "National Treasure",
+      "wikipedia_url": null,
+      "by": null,
+      "target_type": "franchise",
+      "target_description": null,
+      "title_from": null,
+      "stated": "continuation of, the National Treasure",
+      "sentence": "It is based on, and a continuation of, the National Treasure franchise.",
+      "where": [
+        "lead"
+      ],
+      "sourced": false,
+      "pool_id": null,
+      "target_is_show": false
+    },
+    {
+      "kind": "based_on",
+      "title": "National Treasure",
+      "wikipedia_url": null,
+      "by": null,
+      "target_type": "franchise",
+      "target_description": null,
+      "title_from": null,
+      "stated": "based on, and a continuation of, the National Treasure",
+      "sentence": "It is based on, and a continuation of, the National Treasure franchise.",
+      "where": [
+        "lead"
+      ],
+      "sourced": false,
+      "pool_id": null,
+      "target_is_show": false
+    }
+  ],
+  "related": [
+    {
+      "title": "National Treasure",
+      "wikipedia_url": null,
+      "target_description": null,
+      "note": null,
+      "field": "related",
+      "stated": "National Treasure",
+      "pool_id": null
+    }
+  ],
+  "lineage_categories": [
+    "Live action television shows based on films",
+    "American prequel television series",
+    "American sequel television series"
+  ],
+  "page": {
+    "title": "National Treasure: Edge of History",
+    "url": "https://en.wikipedia.org/w/index.php?oldid=1387239570",
+    "revid": 1387239570,
+    "revised": "2026-11-23T03:19:03Z",
+    "fetched": "2026-12-30",
+    "dump": "2026-12-01"
+  },
+  "licence": "CC BY-SA 4.0, by the contributors to the Wikipedia page listed",
+  "changes": "Markup, links and footnotes removed. Wording unchanged. Whole sentences, except where opening_parts says a sentence was cut short.",
+  "evidence": {
+    "page": {
+      "tag": "fact",
+      "source": "https://en.wikipedia.org/w/index.php?oldid=1387239570",
+      "date": "2026-12-30",
+      "reason": "The source of every field tagged fact, unless it names another."
+    },
+    "title": {
+      "tag": "fact"
+    },
+    "wikipedia_url": {
+      "tag": "fact"
+    },
+    "networks": {
+      "tag": "fact"
+    },
+    "network": {
+      "tag": "fact"
+    },
+    "seasons": {
+      "tag": "fact"
+    },
+    "episodes": {
+      "tag": "fact"
+    },
+    "genres": {
+      "tag": "fact"
+    },
+    "running": {
+      "tag": "fact"
+    },
+    "country": {
+      "tag": "fact"
+    },
+    "language": {
+      "tag": "fact"
+    },
+    "short_description": {
+      "tag": "fact"
+    },
+    "first_release": {
+      "tag": "fact"
+    },
+    "last_release": {
+      "tag": "fact"
+    },
+    "format": {
+      "tag": "fact",
+      "reason": "The words after 'is a' or 'was a' in the first sentence of the lead."
+    },
+    "childrens": {
+      "tag": "calculated",
+      "method": "A word in the page's own Wikipedia categories, genres, format or channel."
+    },
+    "animated": {
+      "tag": "calculated",
+      "method": "A word in the page's own Wikipedia categories, genres, format or channel."
+    },
+    "elsewhere_first": {
+      "tag": "calculated",
+      "method": "True when the infobox lists a network outside this pool before ours: a co-production, or a show that moved here."
+    },
+    "non_english": {
+      "tag": "calculated",
+      "method": "True when the infobox names languages and English is not one of them."
+    },
+    "premise_text": {
+      "tag": "fact"
+    },
+    "opening_text": {
+      "tag": "fact",
+      "reason": "Copied from the page; which sentences, and where the first is cut, is decided by the word rules in scripts/pool/b/parse.py."
+    },
+    "premise_from": {
+      "tag": "calculated",
+      "method": "Recorded by scripts/pool/b while copying the text."
+    },
+    "premise_words": {
+      "tag": "calculated",
+      "method": "Recorded by scripts/pool/b while copying the text."
+    },
+    "opening_parts": {
+      "tag": "calculated",
+      "method": "Recorded by scripts/pool/b while copying the text."
+    },
+    "opening_words": {
+      "tag": "calculated",
+      "method": "Recorded by scripts/pool/b while copying the text."
+    },
+    "opening_about": {
+      "tag": "calculated",
+      "method": "Recorded by scripts/pool/b while copying the text."
+    },
+    "opening_leaks": {
+      "tag": "calculated",
+      "method": "Recorded by scripts/pool/b while copying the text."
+    },
+    "lineage": {
+      "tag": "fact",
+      "reason": "Only links the infobox or lead states, or a footnoted 'inspired by' further down; each entry carries the words that state it."
+    },
+    "related": {
+      "tag": "fact",
+      "reason": "Infobox 'related' and 'followed by': Wikipedia gives no direction, so these are not parents."
+    },
+    "lineage_categories": {
+      "tag": "fact",
+      "reason": "The page's own categories about where the show came from."
+    },
+    "parent_named_in": {
+      "tag": "calculated",
+      "method": "A title from lineage appears in that text. Mask it before testing a parent finder."
+    }
+  },
+  "parent_named_in": [
+    "opening_text"
+  ]
+}

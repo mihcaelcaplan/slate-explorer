@@ -1,0 +1,3489 @@
+{
+ "note": "Sentence ids are <review id>:<start of the hash of the sentence>; the text itself is not stored. topic: S story, P casting and performance, E how it feels to watch, C how it is made and what it is about, B background, V verdict on the whole, J page furniture or reader comments. judges: does the sentence say good or bad. part: test sentences were drawn at random and used once; 'train, chosen' ones were picked by a first sorter to find rare kinds, so their mix is not the mix of reviews.",
+ "evidence": {
+  "tag": "judged",
+  "reason": "Labelled one by one by a language model reading each sentence, before any classifier was built; not yet checked by a person. A sentence that does two things got the one it does most, so about one in ten could go either way."
+ },
+ "labels": [
+  {
+   "id": "d05dffe9331e5c14:5ed5f5284f",
+   "topic": "S",
+   "judges": false,
+   "part": "train"
+  },
+  {
+   "id": "44c178b8c41033e7:6437f43325",
+   "topic": "S",
+   "judges": false,
+   "part": "train"
+  },
+  {
+   "id": "c7faad9f2f2d74be:f5e090d561",
+   "topic": "S",
+   "judges": false,
+   "part": "train"
+  },
+  {
+   "id": "f2dea43350fd18ee:93cc448ef0",
+   "topic": "B",
+   "judges": false,
+   "part": "train"
+  },
+  {
+   "id": "450624b521aa5a68:bf1115de59",
+   "topic": "P",
+   "judges": true,
+   "part": "train"
+  },
+  {
+   "id": "ef55fd7b9b8f465e:461f9bebcd",
+   "topic": "S",
+   "judges": false,
+   "part": "train"
+  },
+  {
+   "id": "c7faad9f2f2d74be:7bbccad90a",
+   "topic": "S",
+   "judges": false,
+   "part": "train"
+  },
+  {
+   "id": "50ae8630b8bd0b3a:a73e7b3f3c",
+   "topic": "C",
+   "judges": true,
+   "part": "train"
+  },
+  {
+   "id": "44c178b8c41033e7:31b6fa6286",
+   "topic": "S",
+   "judges": false,
+   "part": "train"
+  },
+  {
+   "id": "c7dc12ed20cf14d4:f90db53618",
+   "topic": "S",
+   "judges": false,
+   "part": "train"
+  },
+  {
+   "id": "ffceb4e1ab1e3f30:214b0797d0",
+   "topic": "J",
+   "judges": false,
+   "part": "train"
+  },
+  {
+   "id": "be921c9e80eca1da:3770e2215d",
+   "topic": "S",
+   "judges": false,
+   "part": "train"
+  },
+  {
+   "id": "450624b521aa5a68:8d07807e11",
+   "topic": "C",
+   "judges": true,
+   "part": "train"
+  },
+  {
+   "id": "172b142009d4399c:b29db64559",
+   "topic": "S",
+   "judges": false,
+   "part": "train"
+  },
+  {
+   "id": "e09eccfd134d835e:315eba76fd",
+   "topic": "E",
+   "judges": true,
+   "part": "train"
+  },
+  {
+   "id": "144f8d74d6e81390:0beec7ebb7",
+   "topic": "S",
+   "judges": false,
+   "part": "train"
+  },
+  {
+   "id": "185d34005aa90b77:b69715425e",
+   "topic": "C",
+   "judges": false,
+   "part": "train"
+  },
+  {
+   "id": "bba2b5375711779f:e316209f12",
+   "topic": "C",
+   "judges": true,
+   "part": "train"
+  },
+  {
+   "id": "172b142009d4399c:ed46846d25",
+   "topic": "P",
+   "judges": true,
+   "part": "train"
+  },
+  {
+   "id": "b5a16e753f800268:98b693b380",
+   "topic": "C",
+   "judges": false,
+   "part": "train"
+  },
+  {
+   "id": "c7dc12ed20cf14d4:c8020ccca2",
+   "topic": "B",
+   "judges": false,
+   "part": "train"
+  },
+  {
+   "id": "46b39f4b76cc8e2c:5291554fcf",
+   "topic": "P",
+   "judges": true,
+   "part": "train"
+  },
+  {
+   "id": "436ad34937b2cc0c:9adf252a21",
+   "topic": "C",
+   "judges": true,
+   "part": "train"
+  },
+  {
+   "id": "4d0aaf59b5f2a422:52f9d9d510",
+   "topic": "C",
+   "judges": true,
+   "part": "train"
+  },
+  {
+   "id": "bba2b5375711779f:ba2d12695a",
+   "topic": "B",
+   "judges": false,
+   "part": "train"
+  },
+  {
+   "id": "70d72b53c1752094:84e979ae8e",
+   "topic": "C",
+   "judges": true,
+   "part": "train"
+  },
+  {
+   "id": "70a3f40b50d5464e:659e48bac3",
+   "topic": "C",
+   "judges": false,
+   "part": "train"
+  },
+  {
+   "id": "06f4b00559ce6bfa:01e910a2f3",
+   "topic": "C",
+   "judges": true,
+   "part": "train"
+  },
+  {
+   "id": "77ad91f3169682b1:3fabc19add",
+   "topic": "S",
+   "judges": false,
+   "part": "train"
+  },
+  {
+   "id": "3aa5a23c434d86cd:8a8275778a",
+   "topic": "C",
+   "judges": true,
+   "part": "train"
+  },
+  {
+   "id": "ea4f19fac32b1dca:b002b8c107",
+   "topic": "E",
+   "judges": true,
+   "part": "train"
+  },
+  {
+   "id": "cf7802502342ab28:c5442837d6",
+   "topic": "S",
+   "judges": false,
+   "part": "train"
+  },
+  {
+   "id": "f604eb9705eb4432:0ad3b26f4f",
+   "topic": "C",
+   "judges": true,
+   "part": "train"
+  },
+  {
+   "id": "d2d8e5186268b279:21cc4c95a9",
+   "topic": "B",
+   "judges": false,
+   "part": "train"
+  },
+  {
+   "id": "e8eaeb787ce6a4ca:88da6be722",
+   "topic": "S",
+   "judges": false,
+   "part": "train"
+  },
+  {
+   "id": "e93ef6d1c530bdee:bf63116c42",
+   "topic": "B",
+   "judges": false,
+   "part": "train"
+  },
+  {
+   "id": "a15461cd79c84943:4d2e15afb5",
+   "topic": "P",
+   "judges": true,
+   "part": "train"
+  },
+  {
+   "id": "be921c9e80eca1da:021bb22910",
+   "topic": "B",
+   "judges": false,
+   "part": "train"
+  },
+  {
+   "id": "bc50d422ded619c4:44b6c55822",
+   "topic": "E",
+   "judges": true,
+   "part": "train"
+  },
+  {
+   "id": "bc50d422ded619c4:f687011425",
+   "topic": "C",
+   "judges": true,
+   "part": "train"
+  },
+  {
+   "id": "a0a35c1b2121eec3:ed122c8514",
+   "topic": "P",
+   "judges": true,
+   "part": "train"
+  },
+  {
+   "id": "d50fd4e0035cebcd:5e9a2587ef",
+   "topic": "B",
+   "judges": false,
+   "part": "train"
+  },
+  {
+   "id": "6b3a234e27f4fee3:e45cdb77a9",
+   "topic": "C",
+   "judges": true,
+   "part": "train"
+  },
+  {
+   "id": "6b011e135a44ba3e:3e2a78d168",
+   "topic": "S",
+   "judges": false,
+   "part": "train"
+  },
+  {
+   "id": "f5e52dd900ef450e:c23a25c226",
+   "topic": "B",
+   "judges": false,
+   "part": "train"
+  },
+  {
+   "id": "a3ab2e4b07c18f74:b7e6f59d91",
+   "topic": "C",
+   "judges": true,
+   "part": "train"
+  },
+  {
+   "id": "05b114405820806f:c85d1f4b33",
+   "topic": "C",
+   "judges": true,
+   "part": "train"
+  },
+  {
+   "id": "3ec8b629b111523e:283f62a5cf",
+   "topic": "J",
+   "judges": false,
+   "part": "train"
+  },
+  {
+   "id": "172b142009d4399c:e8cc6a1a11",
+   "topic": "E",
+   "judges": true,
+   "part": "train"
+  },
+  {
+   "id": "46b39f4b76cc8e2c:1735d7b93b",
+   "topic": "E",
+   "judges": false,
+   "part": "train"
+  },
+  {
+   "id": "245e733a949e0d4a:a720095adc",
+   "topic": "E",
+   "judges": true,
+   "part": "train"
+  },
+  {
+   "id": "73fadbdf042a48d8:5e95ea25f6",
+   "topic": "S",
+   "judges": false,
+   "part": "train"
+  },
+  {
+   "id": "92b052b4fe8c1247:551d5280cb",
+   "topic": "P",
+   "judges": true,
+   "part": "train"
+  },
+  {
+   "id": "ef55fd7b9b8f465e:5f3544ff62",
+   "topic": "V",
+   "judges": true,
+   "part": "train"
+  },
+  {
+   "id": "8578fd52cc1d333f:f0c3ad8735",
+   "topic": "E",
+   "judges": false,
+   "part": "train"
+  },
+  {
+   "id": "e8eaeb787ce6a4ca:f50e400bf9",
+   "topic": "C",
+   "judges": true,
+   "part": "train"
+  },
+  {
+   "id": "5bc13ed9866d4b11:0f9f0dca9f",
+   "topic": "C",
+   "judges": false,
+   "part": "train"
+  },
+  {
+   "id": "ada986ae05b2bf3b:137cc4645c",
+   "topic": "S",
+   "judges": false,
+   "part": "train"
+  },
+  {
+   "id": "71ab17a7e9ebc8ca:9457340743",
+   "topic": "P",
+   "judges": true,
+   "part": "train"
+  },
+  {
+   "id": "f7137085c5bffd81:8964c9501c",
+   "topic": "C",
+   "judges": true,
+   "part": "train"
+  },
+  {
+   "id": "766db46611cd1200:232260e307",
+   "topic": "C",
+   "judges": true,
+   "part": "train"
+  },
+  {
+   "id": "3aa5a23c434d86cd:ac835d9c40",
+   "topic": "E",
+   "judges": true,
+   "part": "train"
+  },
+  {
+   "id": "d50fd4e0035cebcd:440f116fd0",
+   "topic": "E",
+   "judges": false,
+   "part": "train"
+  },
+  {
+   "id": "c998d9f706991b84:fdc8078b78",
+   "topic": "C",
+   "judges": true,
+   "part": "train"
+  },
+  {
+   "id": "87337090113cf688:51cc48ef8e",
+   "topic": "P",
+   "judges": true,
+   "part": "train"
+  },
+  {
+   "id": "f7104d723d2a6523:6f7045cf8a",
+   "topic": "V",
+   "judges": true,
+   "part": "train"
+  },
+  {
+   "id": "0d23d9f68e1e9410:15e5705c6d",
+   "topic": "P",
+   "judges": false,
+   "part": "train"
+  },
+  {
+   "id": "436ad34937b2cc0c:e90104e815",
+   "topic": "C",
+   "judges": true,
+   "part": "train"
+  },
+  {
+   "id": "87337090113cf688:9b83b2059d",
+   "topic": "S",
+   "judges": false,
+   "part": "train"
+  },
+  {
+   "id": "be921c9e80eca1da:f6d9b18725",
+   "topic": "S",
+   "judges": false,
+   "part": "train"
+  },
+  {
+   "id": "300c9bc1d2cf2a11:c2965b7a82",
+   "topic": "P",
+   "judges": true,
+   "part": "train"
+  },
+  {
+   "id": "450624b521aa5a68:8fb8a678c5",
+   "topic": "S",
+   "judges": false,
+   "part": "train"
+  },
+  {
+   "id": "77b49c268ce789c4:cca55b8088",
+   "topic": "C",
+   "judges": false,
+   "part": "train"
+  },
+  {
+   "id": "c4cf67c6a32b495e:a948a011ea",
+   "topic": "C",
+   "judges": true,
+   "part": "train"
+  },
+  {
+   "id": "dbdcacbd7134423c:68df96b1cf",
+   "topic": "P",
+   "judges": true,
+   "part": "train"
+  },
+  {
+   "id": "5adfe9e75f1468d4:f7d34bbb8d",
+   "topic": "S",
+   "judges": false,
+   "part": "train"
+  },
+  {
+   "id": "c7dc12ed20cf14d4:277adaf59c",
+   "topic": "S",
+   "judges": false,
+   "part": "train"
+  },
+  {
+   "id": "73fadbdf042a48d8:00beae00e5",
+   "topic": "B",
+   "judges": false,
+   "part": "train"
+  },
+  {
+   "id": "3aa5a23c434d86cd:c7361279a4",
+   "topic": "V",
+   "judges": true,
+   "part": "train"
+  },
+  {
+   "id": "1c5332d7f092ca7d:65b910ca99",
+   "topic": "S",
+   "judges": false,
+   "part": "train"
+  },
+  {
+   "id": "80d05d32ed78074c:2881d01664",
+   "topic": "S",
+   "judges": false,
+   "part": "train"
+  },
+  {
+   "id": "ffceb4e1ab1e3f30:1ea7dee744",
+   "topic": "C",
+   "judges": true,
+   "part": "train"
+  },
+  {
+   "id": "de6764ac5458e360:e62ba822e2",
+   "topic": "P",
+   "judges": true,
+   "part": "train"
+  },
+  {
+   "id": "33f88434c7cd8bbd:2d70533c6a",
+   "topic": "C",
+   "judges": true,
+   "part": "train"
+  },
+  {
+   "id": "7bbff53b4fa2f180:7592f59d9d",
+   "topic": "C",
+   "judges": true,
+   "part": "train"
+  },
+  {
+   "id": "128bb59fa65ad3a8:320ea9b683",
+   "topic": "P",
+   "judges": true,
+   "part": "train"
+  },
+  {
+   "id": "7c1fc6baac1b4a4b:706eaf736c",
+   "topic": "B",
+   "judges": false,
+   "part": "train"
+  },
+  {
+   "id": "b6110a07f90e1df4:b69273a9b9",
+   "topic": "V",
+   "judges": true,
+   "part": "train"
+  },
+  {
+   "id": "70a3f40b50d5464e:b6dc3b9baf",
+   "topic": "S",
+   "judges": false,
+   "part": "train"
+  },
+  {
+   "id": "87337090113cf688:283f62a5cf",
+   "topic": "J",
+   "judges": false,
+   "part": "train"
+  },
+  {
+   "id": "d50fd4e0035cebcd:dc569e199c",
+   "topic": "S",
+   "judges": false,
+   "part": "train"
+  },
+  {
+   "id": "ba077d33d6a62934:29ce738bf7",
+   "topic": "P",
+   "judges": true,
+   "part": "train"
+  },
+  {
+   "id": "f7104d723d2a6523:323f9441bc",
+   "topic": "P",
+   "judges": true,
+   "part": "train"
+  },
+  {
+   "id": "ef55fd7b9b8f465e:d804593717",
+   "topic": "S",
+   "judges": false,
+   "part": "train"
+  },
+  {
+   "id": "36306017bcc77d1d:039bc2e757",
+   "topic": "V",
+   "judges": false,
+   "part": "train"
+  },
+  {
+   "id": "d05dffe9331e5c14:f8e1bd1259",
+   "topic": "P",
+   "judges": true,
+   "part": "train"
+  },
+  {
+   "id": "172b142009d4399c:8508a8a714",
+   "topic": "S",
+   "judges": false,
+   "part": "train"
+  },
+  {
+   "id": "6b3a234e27f4fee3:ce1eda26aa",
+   "topic": "S",
+   "judges": false,
+   "part": "train"
+  },
+  {
+   "id": "80d05d32ed78074c:283f62a5cf",
+   "topic": "J",
+   "judges": false,
+   "part": "train"
+  },
+  {
+   "id": "7ea4fe7474363540:ba5700ff2a",
+   "topic": "C",
+   "judges": true,
+   "part": "train"
+  },
+  {
+   "id": "8578fd52cc1d333f:9dfc6e05ea",
+   "topic": "C",
+   "judges": false,
+   "part": "train"
+  },
+  {
+   "id": "c7dc12ed20cf14d4:5ff465c4fc",
+   "topic": "B",
+   "judges": false,
+   "part": "train"
+  },
+  {
+   "id": "d34d3d1f24fe112f:c876222747",
+   "topic": "S",
+   "judges": false,
+   "part": "train"
+  },
+  {
+   "id": "5bc13ed9866d4b11:f457a806e4",
+   "topic": "E",
+   "judges": false,
+   "part": "train"
+  },
+  {
+   "id": "f7137085c5bffd81:7930e95b5b",
+   "topic": "C",
+   "judges": true,
+   "part": "train"
+  },
+  {
+   "id": "450624b521aa5a68:60a261b8e0",
+   "topic": "S",
+   "judges": false,
+   "part": "train"
+  },
+  {
+   "id": "7b9ddba12c865f4e:38d5feb8f7",
+   "topic": "S",
+   "judges": false,
+   "part": "train"
+  },
+  {
+   "id": "f7104d723d2a6523:7e38a2e91e",
+   "topic": "B",
+   "judges": false,
+   "part": "train"
+  },
+  {
+   "id": "a1acdf5a5bf16b97:8694fc1125",
+   "topic": "S",
+   "judges": false,
+   "part": "train"
+  },
+  {
+   "id": "c4cf67c6a32b495e:368cf66e78",
+   "topic": "P",
+   "judges": true,
+   "part": "train"
+  },
+  {
+   "id": "c7faad9f2f2d74be:28700d7c38",
+   "topic": "S",
+   "judges": false,
+   "part": "train"
+  },
+  {
+   "id": "8e89c116a365638d:fb3cbd6863",
+   "topic": "C",
+   "judges": false,
+   "part": "train"
+  },
+  {
+   "id": "8578fd52cc1d333f:7b8b416125",
+   "topic": "E",
+   "judges": false,
+   "part": "train"
+  },
+  {
+   "id": "46b39f4b76cc8e2c:3dbd4a664a",
+   "topic": "C",
+   "judges": true,
+   "part": "train"
+  },
+  {
+   "id": "6f03ae775a5d41a0:b25e3682a8",
+   "topic": "C",
+   "judges": true,
+   "part": "train"
+  },
+  {
+   "id": "3b3b7276f970c59d:f3b6308e7f",
+   "topic": "S",
+   "judges": false,
+   "part": "train"
+  },
+  {
+   "id": "73fadbdf042a48d8:958e80c1c0",
+   "topic": "S",
+   "judges": false,
+   "part": "train"
+  },
+  {
+   "id": "65b7ba10768a938c:3ee9239931",
+   "topic": "B",
+   "judges": false,
+   "part": "train"
+  },
+  {
+   "id": "6f03ae775a5d41a0:0ef09d4504",
+   "topic": "S",
+   "judges": false,
+   "part": "train"
+  },
+  {
+   "id": "185d34005aa90b77:ecb44ab4a8",
+   "topic": "S",
+   "judges": false,
+   "part": "train"
+  },
+  {
+   "id": "436ad34937b2cc0c:844e427a45",
+   "topic": "S",
+   "judges": false,
+   "part": "train"
+  },
+  {
+   "id": "92b052b4fe8c1247:3dbbbeca1a",
+   "topic": "S",
+   "judges": false,
+   "part": "train"
+  },
+  {
+   "id": "bc50d422ded619c4:689ec36de2",
+   "topic": "E",
+   "judges": false,
+   "part": "train"
+  },
+  {
+   "id": "77ad91f3169682b1:6417a865bc",
+   "topic": "P",
+   "judges": true,
+   "part": "train"
+  },
+  {
+   "id": "f7104d723d2a6523:1dd7fca024",
+   "topic": "P",
+   "judges": false,
+   "part": "train"
+  },
+  {
+   "id": "1b14d2fc1e5855c4:2e80cac74a",
+   "topic": "S",
+   "judges": false,
+   "part": "train"
+  },
+  {
+   "id": "ffceb4e1ab1e3f30:7d0524eca3",
+   "topic": "C",
+   "judges": true,
+   "part": "train"
+  },
+  {
+   "id": "4d0aaf59b5f2a422:e9644038c3",
+   "topic": "P",
+   "judges": true,
+   "part": "train"
+  },
+  {
+   "id": "bc50d422ded619c4:1d9bc0a1a0",
+   "topic": "S",
+   "judges": false,
+   "part": "train"
+  },
+  {
+   "id": "5adfe9e75f1468d4:f6691904c7",
+   "topic": "B",
+   "judges": false,
+   "part": "train"
+  },
+  {
+   "id": "3aa5a23c434d86cd:fed6c0c4a4",
+   "topic": "C",
+   "judges": false,
+   "part": "train"
+  },
+  {
+   "id": "2c86eae8aef3faa9:fcf745e1c1",
+   "topic": "S",
+   "judges": false,
+   "part": "train"
+  },
+  {
+   "id": "6535a533751e9dfd:62be1ff721",
+   "topic": "C",
+   "judges": false,
+   "part": "train"
+  },
+  {
+   "id": "533992c6fd7bebb8:05a5424a4a",
+   "topic": "E",
+   "judges": false,
+   "part": "train"
+  },
+  {
+   "id": "c4cf67c6a32b495e:009aca5c2a",
+   "topic": "C",
+   "judges": true,
+   "part": "train"
+  },
+  {
+   "id": "436ad34937b2cc0c:f173c546db",
+   "topic": "J",
+   "judges": false,
+   "part": "train"
+  },
+  {
+   "id": "0e477222fd6da2fa:f881ce9cf9",
+   "topic": "B",
+   "judges": false,
+   "part": "train"
+  },
+  {
+   "id": "a3b43e0c1c91f75c:7fe3b6b0c1",
+   "topic": "S",
+   "judges": false,
+   "part": "train"
+  },
+  {
+   "id": "4209d2817453cbf0:1cf99f9a40",
+   "topic": "B",
+   "judges": false,
+   "part": "train"
+  },
+  {
+   "id": "77ad91f3169682b1:f132975408",
+   "topic": "E",
+   "judges": true,
+   "part": "train"
+  },
+  {
+   "id": "436ad34937b2cc0c:682c52f37b",
+   "topic": "C",
+   "judges": false,
+   "part": "train"
+  },
+  {
+   "id": "14dbf45025483533:378394b88b",
+   "topic": "C",
+   "judges": false,
+   "part": "train"
+  },
+  {
+   "id": "450624b521aa5a68:61bc86896d",
+   "topic": "E",
+   "judges": true,
+   "part": "train"
+  },
+  {
+   "id": "128bb59fa65ad3a8:7cab25d671",
+   "topic": "C",
+   "judges": false,
+   "part": "train"
+  },
+  {
+   "id": "77ad91f3169682b1:d3e4e40804",
+   "topic": "C",
+   "judges": true,
+   "part": "train"
+  },
+  {
+   "id": "ef55fd7b9b8f465e:e245cb24b9",
+   "topic": "C",
+   "judges": false,
+   "part": "train"
+  },
+  {
+   "id": "128bb59fa65ad3a8:404540d118",
+   "topic": "S",
+   "judges": false,
+   "part": "train"
+  },
+  {
+   "id": "e93ef6d1c530bdee:10ecada4cf",
+   "topic": "S",
+   "judges": false,
+   "part": "train"
+  },
+  {
+   "id": "bc50d422ded619c4:53fd8be4ed",
+   "topic": "E",
+   "judges": true,
+   "part": "train"
+  },
+  {
+   "id": "b6110a07f90e1df4:5bd36feafa",
+   "topic": "B",
+   "judges": false,
+   "part": "train"
+  },
+  {
+   "id": "70a3f40b50d5464e:f6e8f3c05d",
+   "topic": "C",
+   "judges": false,
+   "part": "train"
+  },
+  {
+   "id": "3ec8b629b111523e:e0e927571d",
+   "topic": "P",
+   "judges": true,
+   "part": "train"
+  },
+  {
+   "id": "a312037455dc8061:c94f9134d8",
+   "topic": "C",
+   "judges": false,
+   "part": "train"
+  },
+  {
+   "id": "be921c9e80eca1da:72392242bb",
+   "topic": "C",
+   "judges": true,
+   "part": "train"
+  },
+  {
+   "id": "b18369dc78f0d6ab:d8e9e2350f",
+   "topic": "C",
+   "judges": true,
+   "part": "train"
+  },
+  {
+   "id": "36306017bcc77d1d:b6f443bf81",
+   "topic": "E",
+   "judges": false,
+   "part": "train"
+  },
+  {
+   "id": "172b142009d4399c:9be013a7cf",
+   "topic": "S",
+   "judges": false,
+   "part": "train"
+  },
+  {
+   "id": "7bbff53b4fa2f180:aaeda729fd",
+   "topic": "S",
+   "judges": false,
+   "part": "train"
+  },
+  {
+   "id": "7c1fc6baac1b4a4b:22728e3a62",
+   "topic": "V",
+   "judges": true,
+   "part": "train"
+  },
+  {
+   "id": "670bdd722c6890eb:14a7da71ac",
+   "topic": "P",
+   "judges": true,
+   "part": "train"
+  },
+  {
+   "id": "128bb59fa65ad3a8:18fb873843",
+   "topic": "C",
+   "judges": true,
+   "part": "train"
+  },
+  {
+   "id": "36306017bcc77d1d:8f3b680770",
+   "topic": "P",
+   "judges": true,
+   "part": "train"
+  },
+  {
+   "id": "8578fd52cc1d333f:5defe7596c",
+   "topic": "C",
+   "judges": true,
+   "part": "train"
+  },
+  {
+   "id": "60036dbb88215c2e:6cd2538dda",
+   "topic": "S",
+   "judges": false,
+   "part": "train"
+  },
+  {
+   "id": "e8eec997bbbc77ea:cbe93f8d96",
+   "topic": "C",
+   "judges": false,
+   "part": "train"
+  },
+  {
+   "id": "d34d3d1f24fe112f:853d14c1a8",
+   "topic": "S",
+   "judges": false,
+   "part": "train"
+  },
+  {
+   "id": "05b114405820806f:6432e93660",
+   "topic": "J",
+   "judges": false,
+   "part": "train"
+  },
+  {
+   "id": "7b9ddba12c865f4e:77aed927bb",
+   "topic": "S",
+   "judges": false,
+   "part": "train"
+  },
+  {
+   "id": "766db46611cd1200:fd202c1a5a",
+   "topic": "P",
+   "judges": true,
+   "part": "train"
+  },
+  {
+   "id": "44c178b8c41033e7:1b020ca639",
+   "topic": "S",
+   "judges": false,
+   "part": "train"
+  },
+  {
+   "id": "1c5332d7f092ca7d:4383a1cb92",
+   "topic": "C",
+   "judges": true,
+   "part": "train"
+  },
+  {
+   "id": "a3ab2e4b07c18f74:b2b55459ee",
+   "topic": "B",
+   "judges": false,
+   "part": "train"
+  },
+  {
+   "id": "7bbff53b4fa2f180:075de11994",
+   "topic": "C",
+   "judges": true,
+   "part": "train"
+  },
+  {
+   "id": "0b1b30910ea4758e:ae76860fe8",
+   "topic": "C",
+   "judges": true,
+   "part": "train"
+  },
+  {
+   "id": "a312037455dc8061:a8f0e5ff39",
+   "topic": "B",
+   "judges": false,
+   "part": "train"
+  },
+  {
+   "id": "27c64553b3fd14c4:d52a5b763a",
+   "topic": "J",
+   "judges": false,
+   "part": "train"
+  },
+  {
+   "id": "8578fd52cc1d333f:d5d9c8fcce",
+   "topic": "P",
+   "judges": false,
+   "part": "train"
+  },
+  {
+   "id": "05b114405820806f:db846aea00",
+   "topic": "B",
+   "judges": false,
+   "part": "train"
+  },
+  {
+   "id": "14dbf45025483533:f0b90654c4",
+   "topic": "E",
+   "judges": false,
+   "part": "train"
+  },
+  {
+   "id": "ed888e29dbba007c:2cdab7da71",
+   "topic": "C",
+   "judges": true,
+   "part": "train"
+  },
+  {
+   "id": "24b41efb1996d25d:aa03aeae64",
+   "topic": "S",
+   "judges": false,
+   "part": "train"
+  },
+  {
+   "id": "6535a533751e9dfd:bbc319aa36",
+   "topic": "C",
+   "judges": false,
+   "part": "train"
+  },
+  {
+   "id": "c7faad9f2f2d74be:5be78204bd",
+   "topic": "S",
+   "judges": false,
+   "part": "train"
+  },
+  {
+   "id": "ba077d33d6a62934:28f9e433c1",
+   "topic": "C",
+   "judges": true,
+   "part": "train"
+  },
+  {
+   "id": "ed888e29dbba007c:0c2dc82f34",
+   "topic": "S",
+   "judges": false,
+   "part": "train"
+  },
+  {
+   "id": "450624b521aa5a68:097840d198",
+   "topic": "C",
+   "judges": true,
+   "part": "train"
+  },
+  {
+   "id": "1b14d2fc1e5855c4:e7c3bdecb6",
+   "topic": "C",
+   "judges": false,
+   "part": "train"
+  },
+  {
+   "id": "65b7ba10768a938c:50be7da1f6",
+   "topic": "E",
+   "judges": true,
+   "part": "train"
+  },
+  {
+   "id": "73fadbdf042a48d8:6f4cb867a6",
+   "topic": "S",
+   "judges": false,
+   "part": "train"
+  },
+  {
+   "id": "0d23d9f68e1e9410:8c29eb5142",
+   "topic": "C",
+   "judges": true,
+   "part": "train"
+  },
+  {
+   "id": "de6764ac5458e360:02d13eff96",
+   "topic": "B",
+   "judges": false,
+   "part": "train"
+  },
+  {
+   "id": "ada986ae05b2bf3b:a649db355e",
+   "topic": "S",
+   "judges": false,
+   "part": "train"
+  },
+  {
+   "id": "62bee05c0191351b:ee91371807",
+   "topic": "B",
+   "judges": false,
+   "part": "train"
+  },
+  {
+   "id": "144f8d74d6e81390:56b3920903",
+   "topic": "B",
+   "judges": false,
+   "part": "train"
+  },
+  {
+   "id": "0b1b30910ea4758e:81f7acb08e",
+   "topic": "C",
+   "judges": true,
+   "part": "train"
+  },
+  {
+   "id": "c7faad9f2f2d74be:ce0482f8d9",
+   "topic": "B",
+   "judges": false,
+   "part": "train"
+  },
+  {
+   "id": "50ae8630b8bd0b3a:840ab47b55",
+   "topic": "P",
+   "judges": true,
+   "part": "train"
+  },
+  {
+   "id": "0d20fed1e9eacaff:a32bc8311c",
+   "topic": "S",
+   "judges": false,
+   "part": "train"
+  },
+  {
+   "id": "37d91b116de95a7f:abf44c6d3c",
+   "topic": "S",
+   "judges": false,
+   "part": "train"
+  },
+  {
+   "id": "66f190076dfa434c:4eb6e5e9e4",
+   "topic": "S",
+   "judges": false,
+   "part": "train"
+  },
+  {
+   "id": "7bbff53b4fa2f180:dbfe5e71dc",
+   "topic": "S",
+   "judges": false,
+   "part": "train"
+  },
+  {
+   "id": "0d20fed1e9eacaff:354d45b0df",
+   "topic": "C",
+   "judges": false,
+   "part": "train"
+  },
+  {
+   "id": "7bbff53b4fa2f180:5c30507bd6",
+   "topic": "V",
+   "judges": true,
+   "part": "train"
+  },
+  {
+   "id": "f92b0fc1cf623ea2:076d356596",
+   "topic": "C",
+   "judges": false,
+   "part": "train"
+  },
+  {
+   "id": "33f88434c7cd8bbd:ef9c49900d",
+   "topic": "P",
+   "judges": true,
+   "part": "train"
+  },
+  {
+   "id": "71ab17a7e9ebc8ca:7258b3e9ad",
+   "topic": "S",
+   "judges": false,
+   "part": "train"
+  },
+  {
+   "id": "1f9da783d67a6863:aa32a737b8",
+   "topic": "B",
+   "judges": false,
+   "part": "train"
+  },
+  {
+   "id": "0d23d9f68e1e9410:f108c2a8b8",
+   "topic": "P",
+   "judges": false,
+   "part": "train"
+  },
+  {
+   "id": "0b1b30910ea4758e:565bd803d1",
+   "topic": "V",
+   "judges": true,
+   "part": "train"
+  },
+  {
+   "id": "a3b43e0c1c91f75c:e802d98f02",
+   "topic": "B",
+   "judges": false,
+   "part": "train"
+  },
+  {
+   "id": "36f57a2869b3a139:1e509a04ac",
+   "topic": "B",
+   "judges": false,
+   "part": "train"
+  },
+  {
+   "id": "c7faad9f2f2d74be:11ca700b97",
+   "topic": "E",
+   "judges": true,
+   "part": "train"
+  },
+  {
+   "id": "ef55fd7b9b8f465e:9e177e85bf",
+   "topic": "B",
+   "judges": false,
+   "part": "train"
+  },
+  {
+   "id": "1c5332d7f092ca7d:405e7e41dd",
+   "topic": "C",
+   "judges": true,
+   "part": "train"
+  },
+  {
+   "id": "f7137085c5bffd81:58dda59d81",
+   "topic": "C",
+   "judges": true,
+   "part": "train"
+  },
+  {
+   "id": "36306017bcc77d1d:b170ec6be4",
+   "topic": "B",
+   "judges": false,
+   "part": "train"
+  },
+  {
+   "id": "02ecb8f22252c8ab:702276d3d9",
+   "topic": "C",
+   "judges": true,
+   "part": "train"
+  },
+  {
+   "id": "7b9ddba12c865f4e:61f86a61c7",
+   "topic": "V",
+   "judges": true,
+   "part": "train"
+  },
+  {
+   "id": "185d34005aa90b77:5d5cd9374f",
+   "topic": "S",
+   "judges": false,
+   "part": "train"
+  },
+  {
+   "id": "1f9da783d67a6863:d52a5b763a",
+   "topic": "J",
+   "judges": false,
+   "part": "train"
+  },
+  {
+   "id": "1c5332d7f092ca7d:856044763a",
+   "topic": "S",
+   "judges": false,
+   "part": "train"
+  },
+  {
+   "id": "33f88434c7cd8bbd:b41880e7e4",
+   "topic": "S",
+   "judges": false,
+   "part": "train"
+  },
+  {
+   "id": "05b114405820806f:ea7722e9ff",
+   "topic": "J",
+   "judges": false,
+   "part": "train"
+  },
+  {
+   "id": "7b9ddba12c865f4e:e72a76eab9",
+   "topic": "E",
+   "judges": true,
+   "part": "train"
+  },
+  {
+   "id": "f92b0fc1cf623ea2:dc4a22db70",
+   "topic": "E",
+   "judges": true,
+   "part": "train"
+  },
+  {
+   "id": "f604eb9705eb4432:bd75011823",
+   "topic": "C",
+   "judges": true,
+   "part": "train"
+  },
+  {
+   "id": "e09eccfd134d835e:f729456192",
+   "topic": "E",
+   "judges": true,
+   "part": "train"
+  },
+  {
+   "id": "d2d8e5186268b279:7f9710e6de",
+   "topic": "S",
+   "judges": false,
+   "part": "train"
+  },
+  {
+   "id": "38067e0a2510fecb:a275686127",
+   "topic": "C",
+   "judges": true,
+   "part": "train"
+  },
+  {
+   "id": "44c178b8c41033e7:94da8bea20",
+   "topic": "P",
+   "judges": true,
+   "part": "train"
+  },
+  {
+   "id": "b5a16e753f800268:5d0115ea2d",
+   "topic": "C",
+   "judges": true,
+   "part": "train"
+  },
+  {
+   "id": "cce37af5aa609185:cb3f741c12",
+   "topic": "S",
+   "judges": false,
+   "part": "train"
+  },
+  {
+   "id": "b18369dc78f0d6ab:29d67410f3",
+   "topic": "B",
+   "judges": false,
+   "part": "train"
+  },
+  {
+   "id": "a3ab2e4b07c18f74:eec3e136d1",
+   "topic": "P",
+   "judges": true,
+   "part": "train"
+  },
+  {
+   "id": "50ae8630b8bd0b3a:ba91b32c11",
+   "topic": "P",
+   "judges": true,
+   "part": "train"
+  },
+  {
+   "id": "a3b43e0c1c91f75c:cbbae89893",
+   "topic": "C",
+   "judges": false,
+   "part": "train"
+  },
+  {
+   "id": "245e733a949e0d4a:4e2015746d",
+   "topic": "S",
+   "judges": false,
+   "part": "train"
+  },
+  {
+   "id": "be921c9e80eca1da:4150288356",
+   "topic": "P",
+   "judges": false,
+   "part": "train"
+  },
+  {
+   "id": "f2dea43350fd18ee:e7dbca6d61",
+   "topic": "S",
+   "judges": false,
+   "part": "train"
+  },
+  {
+   "id": "ed888e29dbba007c:0e3d29019c",
+   "topic": "S",
+   "judges": false,
+   "part": "train"
+  },
+  {
+   "id": "185d34005aa90b77:0120eede1d",
+   "topic": "B",
+   "judges": false,
+   "part": "test"
+  },
+  {
+   "id": "b7067010123f10aa:899986e614",
+   "topic": "S",
+   "judges": false,
+   "part": "test"
+  },
+  {
+   "id": "ef55fd7b9b8f465e:b20bf5bc02",
+   "topic": "S",
+   "judges": false,
+   "part": "test"
+  },
+  {
+   "id": "14dbf45025483533:aac1d51355",
+   "topic": "S",
+   "judges": false,
+   "part": "test"
+  },
+  {
+   "id": "1c5332d7f092ca7d:564e144646",
+   "topic": "C",
+   "judges": true,
+   "part": "test"
+  },
+  {
+   "id": "a7b51a2719e97c94:9670f5d2ae",
+   "topic": "S",
+   "judges": false,
+   "part": "test"
+  },
+  {
+   "id": "670bdd722c6890eb:fdd3b6689f",
+   "topic": "P",
+   "judges": true,
+   "part": "test"
+  },
+  {
+   "id": "36f57a2869b3a139:eb804b0bc7",
+   "topic": "V",
+   "judges": true,
+   "part": "test"
+  },
+  {
+   "id": "71ab17a7e9ebc8ca:11dfd08279",
+   "topic": "S",
+   "judges": false,
+   "part": "test"
+  },
+  {
+   "id": "3b3b7276f970c59d:9f760f9e37",
+   "topic": "C",
+   "judges": true,
+   "part": "test"
+  },
+  {
+   "id": "8e4e2614278ba9fe:0774f22724",
+   "topic": "S",
+   "judges": false,
+   "part": "test"
+  },
+  {
+   "id": "670bdd722c6890eb:fe360d37f8",
+   "topic": "B",
+   "judges": false,
+   "part": "test"
+  },
+  {
+   "id": "46b39f4b76cc8e2c:eb4a082f34",
+   "topic": "S",
+   "judges": false,
+   "part": "test"
+  },
+  {
+   "id": "3ec8b629b111523e:ab0a255106",
+   "topic": "C",
+   "judges": true,
+   "part": "test"
+  },
+  {
+   "id": "c448838fd2cad12b:c7ed2b59dd",
+   "topic": "S",
+   "judges": false,
+   "part": "test"
+  },
+  {
+   "id": "c7faad9f2f2d74be:57b5273edf",
+   "topic": "S",
+   "judges": false,
+   "part": "test"
+  },
+  {
+   "id": "dbdcacbd7134423c:3289da2419",
+   "topic": "S",
+   "judges": false,
+   "part": "test"
+  },
+  {
+   "id": "d34d3d1f24fe112f:d2fbf5e76b",
+   "topic": "B",
+   "judges": false,
+   "part": "test"
+  },
+  {
+   "id": "36306017bcc77d1d:2ba6db2235",
+   "topic": "S",
+   "judges": false,
+   "part": "test"
+  },
+  {
+   "id": "b5a16e753f800268:b2aa85fb9f",
+   "topic": "B",
+   "judges": false,
+   "part": "test"
+  },
+  {
+   "id": "bba2b5375711779f:14e1651d15",
+   "topic": "B",
+   "judges": false,
+   "part": "test"
+  },
+  {
+   "id": "cf7802502342ab28:03bc60d740",
+   "topic": "S",
+   "judges": false,
+   "part": "test"
+  },
+  {
+   "id": "b5a16e753f800268:1db9d3ace8",
+   "topic": "S",
+   "judges": false,
+   "part": "test"
+  },
+  {
+   "id": "f4c081b6668d54cc:92f1d54930",
+   "topic": "S",
+   "judges": false,
+   "part": "test"
+  },
+  {
+   "id": "71ab17a7e9ebc8ca:3c28ab95e1",
+   "topic": "C",
+   "judges": true,
+   "part": "test"
+  },
+  {
+   "id": "c7faad9f2f2d74be:358c6a6940",
+   "topic": "V",
+   "judges": true,
+   "part": "test"
+  },
+  {
+   "id": "77ad91f3169682b1:64567bccd3",
+   "topic": "S",
+   "judges": false,
+   "part": "test"
+  },
+  {
+   "id": "c96c7323f1c14564:4b509f3e9e",
+   "topic": "V",
+   "judges": true,
+   "part": "test"
+  },
+  {
+   "id": "b5a16e753f800268:31403de498",
+   "topic": "E",
+   "judges": false,
+   "part": "test"
+  },
+  {
+   "id": "27c64553b3fd14c4:a2a69618af",
+   "topic": "V",
+   "judges": true,
+   "part": "test"
+  },
+  {
+   "id": "d34d3d1f24fe112f:75c1fb29d6",
+   "topic": "C",
+   "judges": true,
+   "part": "test"
+  },
+  {
+   "id": "4d0aaf59b5f2a422:65b6afdc41",
+   "topic": "P",
+   "judges": true,
+   "part": "test"
+  },
+  {
+   "id": "a3ab2e4b07c18f74:1956c69d48",
+   "topic": "S",
+   "judges": false,
+   "part": "test"
+  },
+  {
+   "id": "70a3f40b50d5464e:cb1ddafa3d",
+   "topic": "S",
+   "judges": false,
+   "part": "test"
+  },
+  {
+   "id": "3aa5a23c434d86cd:9c5a1dd09b",
+   "topic": "B",
+   "judges": false,
+   "part": "test"
+  },
+  {
+   "id": "70a3f40b50d5464e:ff0e2c8819",
+   "topic": "S",
+   "judges": false,
+   "part": "test"
+  },
+  {
+   "id": "f2dea43350fd18ee:8cde3f2a70",
+   "topic": "S",
+   "judges": false,
+   "part": "test"
+  },
+  {
+   "id": "a3b43e0c1c91f75c:ee9434c32b",
+   "topic": "B",
+   "judges": false,
+   "part": "test"
+  },
+  {
+   "id": "ffceb4e1ab1e3f30:91783f7c38",
+   "topic": "J",
+   "judges": false,
+   "part": "test"
+  },
+  {
+   "id": "7c1fc6baac1b4a4b:f1350f23e3",
+   "topic": "B",
+   "judges": false,
+   "part": "test"
+  },
+  {
+   "id": "8e4e2614278ba9fe:e7b210665e",
+   "topic": "P",
+   "judges": true,
+   "part": "test"
+  },
+  {
+   "id": "77b49c268ce789c4:68055db767",
+   "topic": "C",
+   "judges": false,
+   "part": "test"
+  },
+  {
+   "id": "b6b20fe279f59580:efd7912ee3",
+   "topic": "S",
+   "judges": false,
+   "part": "test"
+  },
+  {
+   "id": "a1acdf5a5bf16b97:a2befd3bac",
+   "topic": "S",
+   "judges": false,
+   "part": "test"
+  },
+  {
+   "id": "77ad91f3169682b1:3467286dca",
+   "topic": "S",
+   "judges": false,
+   "part": "test"
+  },
+  {
+   "id": "fcac361532d20e9f:d0b51adc86",
+   "topic": "E",
+   "judges": true,
+   "part": "test"
+  },
+  {
+   "id": "e93ef6d1c530bdee:45f6dd8a57",
+   "topic": "C",
+   "judges": false,
+   "part": "test"
+  },
+  {
+   "id": "436ad34937b2cc0c:39bca0f7bf",
+   "topic": "C",
+   "judges": true,
+   "part": "test"
+  },
+  {
+   "id": "5bc13ed9866d4b11:811b5726df",
+   "topic": "B",
+   "judges": false,
+   "part": "test"
+  },
+  {
+   "id": "ba077d33d6a62934:b288d2a619",
+   "topic": "P",
+   "judges": true,
+   "part": "test"
+  },
+  {
+   "id": "a3ab2e4b07c18f74:8e2008ea11",
+   "topic": "B",
+   "judges": false,
+   "part": "test"
+  },
+  {
+   "id": "80d05d32ed78074c:68095fba66",
+   "topic": "S",
+   "judges": false,
+   "part": "test"
+  },
+  {
+   "id": "245e733a949e0d4a:3b88dc9fb5",
+   "topic": "C",
+   "judges": true,
+   "part": "test"
+  },
+  {
+   "id": "c7faad9f2f2d74be:f1c9d8bed9",
+   "topic": "S",
+   "judges": false,
+   "part": "test"
+  },
+  {
+   "id": "b6110a07f90e1df4:29ac1a88c2",
+   "topic": "P",
+   "judges": false,
+   "part": "test"
+  },
+  {
+   "id": "d34d3d1f24fe112f:4f07a691d1",
+   "topic": "S",
+   "judges": false,
+   "part": "test"
+  },
+  {
+   "id": "14dbf45025483533:d733abf222",
+   "topic": "B",
+   "judges": false,
+   "part": "test"
+  },
+  {
+   "id": "a3ab2e4b07c18f74:c1b0b52259",
+   "topic": "B",
+   "judges": false,
+   "part": "test"
+  },
+  {
+   "id": "1c5332d7f092ca7d:2109c7b1e2",
+   "topic": "C",
+   "judges": true,
+   "part": "test"
+  },
+  {
+   "id": "2c86eae8aef3faa9:c7add4aeba",
+   "topic": "S",
+   "judges": false,
+   "part": "test"
+  },
+  {
+   "id": "6b3a234e27f4fee3:4648b7d22e",
+   "topic": "E",
+   "judges": false,
+   "part": "test"
+  },
+  {
+   "id": "a7b51a2719e97c94:1eaee48d29",
+   "topic": "C",
+   "judges": true,
+   "part": "test"
+  },
+  {
+   "id": "8e89c116a365638d:a48598b928",
+   "topic": "P",
+   "judges": false,
+   "part": "test"
+  },
+  {
+   "id": "15e9482bed0abd3a:275327d079",
+   "topic": "S",
+   "judges": false,
+   "part": "test"
+  },
+  {
+   "id": "42f48441d18df71d:684a36331b",
+   "topic": "C",
+   "judges": true,
+   "part": "test"
+  },
+  {
+   "id": "b6110a07f90e1df4:52c25bea62",
+   "topic": "C",
+   "judges": true,
+   "part": "test"
+  },
+  {
+   "id": "cce37af5aa609185:4a03959443",
+   "topic": "P",
+   "judges": true,
+   "part": "test"
+  },
+  {
+   "id": "45f4baef6248a223:f3f9302367",
+   "topic": "B",
+   "judges": false,
+   "part": "test"
+  },
+  {
+   "id": "4d0aaf59b5f2a422:b5bdf6ec2e",
+   "topic": "S",
+   "judges": false,
+   "part": "test"
+  },
+  {
+   "id": "b6110a07f90e1df4:a0f5c72fa4",
+   "topic": "E",
+   "judges": false,
+   "part": "test"
+  },
+  {
+   "id": "37d91b116de95a7f:952a058e29",
+   "topic": "E",
+   "judges": false,
+   "part": "test"
+  },
+  {
+   "id": "87337090113cf688:59c3c28219",
+   "topic": "C",
+   "judges": false,
+   "part": "test"
+  },
+  {
+   "id": "cf7802502342ab28:909cf25939",
+   "topic": "V",
+   "judges": true,
+   "part": "test"
+  },
+  {
+   "id": "44c178b8c41033e7:3c5384772b",
+   "topic": "S",
+   "judges": false,
+   "part": "test"
+  },
+  {
+   "id": "cf7802502342ab28:f586d70ae8",
+   "topic": "B",
+   "judges": false,
+   "part": "test"
+  },
+  {
+   "id": "44c178b8c41033e7:3ae414948f",
+   "topic": "S",
+   "judges": false,
+   "part": "test"
+  },
+  {
+   "id": "31fee430dad9e468:66508af5af",
+   "topic": "C",
+   "judges": true,
+   "part": "test"
+  },
+  {
+   "id": "15b8d5be149eae34:96308530bc",
+   "topic": "P",
+   "judges": true,
+   "part": "test"
+  },
+  {
+   "id": "73fadbdf042a48d8:a24123f67e",
+   "topic": "S",
+   "judges": false,
+   "part": "test"
+  },
+  {
+   "id": "ef55fd7b9b8f465e:0125ce9071",
+   "topic": "S",
+   "judges": false,
+   "part": "test"
+  },
+  {
+   "id": "ba077d33d6a62934:626ab7b861",
+   "topic": "C",
+   "judges": false,
+   "part": "test"
+  },
+  {
+   "id": "d50fd4e0035cebcd:ed5b44f383",
+   "topic": "S",
+   "judges": false,
+   "part": "test"
+  },
+  {
+   "id": "cf7802502342ab28:103d714296",
+   "topic": "S",
+   "judges": false,
+   "part": "test"
+  },
+  {
+   "id": "ffceb4e1ab1e3f30:503394f9e1",
+   "topic": "V",
+   "judges": true,
+   "part": "test"
+  },
+  {
+   "id": "46b39f4b76cc8e2c:c6f2329df1",
+   "topic": "S",
+   "judges": false,
+   "part": "test"
+  },
+  {
+   "id": "172b142009d4399c:a5aba284b3",
+   "topic": "S",
+   "judges": false,
+   "part": "test"
+  },
+  {
+   "id": "87337090113cf688:0794edbc41",
+   "topic": "C",
+   "judges": false,
+   "part": "test"
+  },
+  {
+   "id": "8e89c116a365638d:c1cf7c594b",
+   "topic": "S",
+   "judges": false,
+   "part": "test"
+  },
+  {
+   "id": "46b39f4b76cc8e2c:fda7a78600",
+   "topic": "J",
+   "judges": false,
+   "part": "test"
+  },
+  {
+   "id": "50ae8630b8bd0b3a:fc85bcdeda",
+   "topic": "P",
+   "judges": true,
+   "part": "test"
+  },
+  {
+   "id": "ffceb4e1ab1e3f30:26c846ed57",
+   "topic": "C",
+   "judges": true,
+   "part": "test"
+  },
+  {
+   "id": "e09eccfd134d835e:9afd16cc9d",
+   "topic": "B",
+   "judges": false,
+   "part": "test"
+  },
+  {
+   "id": "31fee430dad9e468:d52a5b763a",
+   "topic": "J",
+   "judges": false,
+   "part": "test"
+  },
+  {
+   "id": "92b052b4fe8c1247:9870294847",
+   "topic": "C",
+   "judges": false,
+   "part": "test"
+  },
+  {
+   "id": "cf7802502342ab28:8c60f3c254",
+   "topic": "E",
+   "judges": true,
+   "part": "test"
+  },
+  {
+   "id": "27c64553b3fd14c4:bded0e5636",
+   "topic": "B",
+   "judges": false,
+   "part": "test"
+  },
+  {
+   "id": "38067e0a2510fecb:49eb05302a",
+   "topic": "C",
+   "judges": false,
+   "part": "test"
+  },
+  {
+   "id": "02ecb8f22252c8ab:1f26e74077",
+   "topic": "J",
+   "judges": false,
+   "part": "test"
+  },
+  {
+   "id": "1c5332d7f092ca7d:360cb2bdaa",
+   "topic": "S",
+   "judges": false,
+   "part": "test"
+  },
+  {
+   "id": "6b011e135a44ba3e:cb82b482bc",
+   "topic": "V",
+   "judges": true,
+   "part": "test"
+  },
+  {
+   "id": "3ec8b629b111523e:1bb4c4151b",
+   "topic": "P",
+   "judges": true,
+   "part": "test"
+  },
+  {
+   "id": "1c5332d7f092ca7d:9f711e943b",
+   "topic": "C",
+   "judges": true,
+   "part": "test"
+  },
+  {
+   "id": "e8eaeb787ce6a4ca:1037a61189",
+   "topic": "S",
+   "judges": false,
+   "part": "test"
+  },
+  {
+   "id": "66f190076dfa434c:5532b3a558",
+   "topic": "S",
+   "judges": false,
+   "part": "test"
+  },
+  {
+   "id": "144f8d74d6e81390:879d003b4a",
+   "topic": "B",
+   "judges": false,
+   "part": "test"
+  },
+  {
+   "id": "f92b0fc1cf623ea2:6015be8570",
+   "topic": "C",
+   "judges": true,
+   "part": "test"
+  },
+  {
+   "id": "c7dc12ed20cf14d4:1b1fe996ed",
+   "topic": "S",
+   "judges": false,
+   "part": "test"
+  },
+  {
+   "id": "70d72b53c1752094:af1459aaf2",
+   "topic": "B",
+   "judges": false,
+   "part": "test"
+  },
+  {
+   "id": "766db46611cd1200:3e0f71998f",
+   "topic": "S",
+   "judges": false,
+   "part": "test"
+  },
+  {
+   "id": "4d0aaf59b5f2a422:3f52e83959",
+   "topic": "C",
+   "judges": true,
+   "part": "test"
+  },
+  {
+   "id": "cf7802502342ab28:9d698c5b43",
+   "topic": "S",
+   "judges": false,
+   "part": "test"
+  },
+  {
+   "id": "66f190076dfa434c:0f148d43b3",
+   "topic": "S",
+   "judges": false,
+   "part": "test"
+  },
+  {
+   "id": "05b114405820806f:61338b0e86",
+   "topic": "J",
+   "judges": false,
+   "part": "test"
+  },
+  {
+   "id": "1c5332d7f092ca7d:7e6a52ee3f",
+   "topic": "S",
+   "judges": false,
+   "part": "test"
+  },
+  {
+   "id": "cf7802502342ab28:3867ca631b",
+   "topic": "C",
+   "judges": true,
+   "part": "test"
+  },
+  {
+   "id": "36f57a2869b3a139:6da3b0a5c2",
+   "topic": "S",
+   "judges": false,
+   "part": "test"
+  },
+  {
+   "id": "4d0aaf59b5f2a422:bf23026257",
+   "topic": "C",
+   "judges": true,
+   "part": "test"
+  },
+  {
+   "id": "ba077d33d6a62934:1aa232557a",
+   "topic": "S",
+   "judges": false,
+   "part": "test"
+  },
+  {
+   "id": "de6764ac5458e360:d167f225ca",
+   "topic": "C",
+   "judges": false,
+   "part": "test"
+  },
+  {
+   "id": "d50fd4e0035cebcd:0bcfb8eef2",
+   "topic": "S",
+   "judges": false,
+   "part": "test"
+  },
+  {
+   "id": "b7067010123f10aa:3e4aefd452",
+   "topic": "B",
+   "judges": false,
+   "part": "train, chosen"
+  },
+  {
+   "id": "2e6a25dabd9115ab:206d0dabb8",
+   "topic": "E",
+   "judges": true,
+   "part": "train, chosen"
+  },
+  {
+   "id": "b90e7ce5f60d71f9:1601a51079",
+   "topic": "C",
+   "judges": true,
+   "part": "train, chosen"
+  },
+  {
+   "id": "ba077d33d6a62934:d666003b73",
+   "topic": "C",
+   "judges": true,
+   "part": "train, chosen"
+  },
+  {
+   "id": "46b39f4b76cc8e2c:0020dadd5c",
+   "topic": "P",
+   "judges": true,
+   "part": "train, chosen"
+  },
+  {
+   "id": "d05dffe9331e5c14:22d8d7e48a",
+   "topic": "P",
+   "judges": true,
+   "part": "train, chosen"
+  },
+  {
+   "id": "e8eec997bbbc77ea:710e0834fd",
+   "topic": "C",
+   "judges": false,
+   "part": "train, chosen"
+  },
+  {
+   "id": "80d05d32ed78074c:644bb10d63",
+   "topic": "C",
+   "judges": true,
+   "part": "train, chosen"
+  },
+  {
+   "id": "42f48441d18df71d:2ee17661cb",
+   "topic": "E",
+   "judges": false,
+   "part": "train, chosen"
+  },
+  {
+   "id": "6c7fd77c6b089da8:c5d65c614b",
+   "topic": "E",
+   "judges": true,
+   "part": "train, chosen"
+  },
+  {
+   "id": "f604eb9705eb4432:7b5a69219d",
+   "topic": "S",
+   "judges": false,
+   "part": "train, chosen"
+  },
+  {
+   "id": "36f57a2869b3a139:eca9096967",
+   "topic": "E",
+   "judges": true,
+   "part": "train, chosen"
+  },
+  {
+   "id": "ffceb4e1ab1e3f30:e5f269f887",
+   "topic": "V",
+   "judges": true,
+   "part": "train, chosen"
+  },
+  {
+   "id": "a3b43e0c1c91f75c:9277523763",
+   "topic": "C",
+   "judges": false,
+   "part": "train, chosen"
+  },
+  {
+   "id": "670bdd722c6890eb:681215adc6",
+   "topic": "C",
+   "judges": true,
+   "part": "train, chosen"
+  },
+  {
+   "id": "f2dea43350fd18ee:09a2d5fc06",
+   "topic": "P",
+   "judges": false,
+   "part": "train, chosen"
+  },
+  {
+   "id": "6b3a234e27f4fee3:fa1209d1ba",
+   "topic": "C",
+   "judges": false,
+   "part": "train, chosen"
+  },
+  {
+   "id": "77b49c268ce789c4:0f59bbacd8",
+   "topic": "B",
+   "judges": false,
+   "part": "train, chosen"
+  },
+  {
+   "id": "6535a533751e9dfd:0798bf50d8",
+   "topic": "V",
+   "judges": true,
+   "part": "train, chosen"
+  },
+  {
+   "id": "533992c6fd7bebb8:2d3d74219c",
+   "topic": "C",
+   "judges": false,
+   "part": "train, chosen"
+  },
+  {
+   "id": "33f88434c7cd8bbd:bc7b875029",
+   "topic": "C",
+   "judges": true,
+   "part": "train, chosen"
+  },
+  {
+   "id": "0b1b30910ea4758e:1aff2e4757",
+   "topic": "B",
+   "judges": false,
+   "part": "train, chosen"
+  },
+  {
+   "id": "2e6a25dabd9115ab:3064a62f3a",
+   "topic": "V",
+   "judges": true,
+   "part": "train, chosen"
+  },
+  {
+   "id": "1f9da783d67a6863:bb4040e9a4",
+   "topic": "C",
+   "judges": false,
+   "part": "train, chosen"
+  },
+  {
+   "id": "6c7fd77c6b089da8:b3d444dec7",
+   "topic": "C",
+   "judges": true,
+   "part": "train, chosen"
+  },
+  {
+   "id": "f646103f3e9e6495:8040dc2198",
+   "topic": "E",
+   "judges": true,
+   "part": "train, chosen"
+  },
+  {
+   "id": "24b41efb1996d25d:83753b8501",
+   "topic": "E",
+   "judges": true,
+   "part": "train, chosen"
+  },
+  {
+   "id": "46b39f4b76cc8e2c:9b97e453f9",
+   "topic": "C",
+   "judges": false,
+   "part": "train, chosen"
+  },
+  {
+   "id": "31fee430dad9e468:149feacf0d",
+   "topic": "V",
+   "judges": true,
+   "part": "train, chosen"
+  },
+  {
+   "id": "f7104d723d2a6523:3a5e80c5b2",
+   "topic": "C",
+   "judges": true,
+   "part": "train, chosen"
+  },
+  {
+   "id": "2c86eae8aef3faa9:04bed92ae7",
+   "topic": "E",
+   "judges": true,
+   "part": "train, chosen"
+  },
+  {
+   "id": "31fee430dad9e468:5e5fc65a8b",
+   "topic": "S",
+   "judges": false,
+   "part": "train, chosen"
+  },
+  {
+   "id": "d05dffe9331e5c14:3be5d28b6c",
+   "topic": "P",
+   "judges": true,
+   "part": "train, chosen"
+  },
+  {
+   "id": "46b39f4b76cc8e2c:0f7941196a",
+   "topic": "P",
+   "judges": true,
+   "part": "train, chosen"
+  },
+  {
+   "id": "80d05d32ed78074c:f9bdde6e18",
+   "topic": "E",
+   "judges": true,
+   "part": "train, chosen"
+  },
+  {
+   "id": "ed888e29dbba007c:9682157f18",
+   "topic": "C",
+   "judges": true,
+   "part": "train, chosen"
+  },
+  {
+   "id": "38067e0a2510fecb:ba86158cc0",
+   "topic": "C",
+   "judges": false,
+   "part": "train, chosen"
+  },
+  {
+   "id": "7b9ddba12c865f4e:ed8de7b41f",
+   "topic": "P",
+   "judges": true,
+   "part": "train, chosen"
+  },
+  {
+   "id": "62bee05c0191351b:be91b07551",
+   "topic": "C",
+   "judges": false,
+   "part": "train, chosen"
+  },
+  {
+   "id": "a7d2cbd271f564c6:d5d3165aa7",
+   "topic": "E",
+   "judges": false,
+   "part": "train, chosen"
+  },
+  {
+   "id": "0e477222fd6da2fa:551f6d2dd2",
+   "topic": "C",
+   "judges": true,
+   "part": "train, chosen"
+  },
+  {
+   "id": "e8eaeb787ce6a4ca:50834dc148",
+   "topic": "P",
+   "judges": true,
+   "part": "train, chosen"
+  },
+  {
+   "id": "3ec8b629b111523e:2c7e764caa",
+   "topic": "C",
+   "judges": true,
+   "part": "train, chosen"
+  },
+  {
+   "id": "15b8d5be149eae34:f1eb1ecdcf",
+   "topic": "P",
+   "judges": true,
+   "part": "train, chosen"
+  },
+  {
+   "id": "e93ef6d1c530bdee:ecd0acbc4c",
+   "topic": "P",
+   "judges": true,
+   "part": "train, chosen"
+  },
+  {
+   "id": "14dbf45025483533:0fe3cc82ee",
+   "topic": "E",
+   "judges": true,
+   "part": "train, chosen"
+  },
+  {
+   "id": "77ad91f3169682b1:618c1f5822",
+   "topic": "S",
+   "judges": false,
+   "part": "train, chosen"
+  },
+  {
+   "id": "766db46611cd1200:71d2128e86",
+   "topic": "P",
+   "judges": true,
+   "part": "train, chosen"
+  },
+  {
+   "id": "ed888e29dbba007c:969ebf77ae",
+   "topic": "S",
+   "judges": false,
+   "part": "train, chosen"
+  },
+  {
+   "id": "3ec8b629b111523e:95ee2326a2",
+   "topic": "P",
+   "judges": true,
+   "part": "train, chosen"
+  },
+  {
+   "id": "450624b521aa5a68:834a10e5ea",
+   "topic": "C",
+   "judges": true,
+   "part": "train, chosen"
+  },
+  {
+   "id": "cce37af5aa609185:7552489745",
+   "topic": "C",
+   "judges": false,
+   "part": "train, chosen"
+  },
+  {
+   "id": "a3b43e0c1c91f75c:8cee4f395c",
+   "topic": "E",
+   "judges": true,
+   "part": "train, chosen"
+  },
+  {
+   "id": "84954291089484cc:62a38141c6",
+   "topic": "E",
+   "judges": false,
+   "part": "train, chosen"
+  },
+  {
+   "id": "a7b51a2719e97c94:6d2dee285e",
+   "topic": "B",
+   "judges": false,
+   "part": "train, chosen"
+  },
+  {
+   "id": "d34d3d1f24fe112f:d8c7056157",
+   "topic": "C",
+   "judges": false,
+   "part": "train, chosen"
+  },
+  {
+   "id": "06f4b00559ce6bfa:5e7a71830f",
+   "topic": "C",
+   "judges": true,
+   "part": "train, chosen"
+  },
+  {
+   "id": "6f7c89b500ac4c90:90e5960e06",
+   "topic": "V",
+   "judges": true,
+   "part": "train, chosen"
+  },
+  {
+   "id": "ef55fd7b9b8f465e:d344f442fc",
+   "topic": "B",
+   "judges": false,
+   "part": "train, chosen"
+  },
+  {
+   "id": "87337090113cf688:ed5d11ecfb",
+   "topic": "C",
+   "judges": true,
+   "part": "train, chosen"
+  },
+  {
+   "id": "8578fd52cc1d333f:28c892c782",
+   "topic": "E",
+   "judges": false,
+   "part": "train, chosen"
+  },
+  {
+   "id": "c448838fd2cad12b:fd35135907",
+   "topic": "B",
+   "judges": false,
+   "part": "train, chosen"
+  },
+  {
+   "id": "31fee430dad9e468:ef95514603",
+   "topic": "S",
+   "judges": false,
+   "part": "train, chosen"
+  },
+  {
+   "id": "d50fd4e0035cebcd:53e7700133",
+   "topic": "E",
+   "judges": false,
+   "part": "train, chosen"
+  },
+  {
+   "id": "05b114405820806f:25a4c2e33e",
+   "topic": "J",
+   "judges": false,
+   "part": "train, chosen"
+  },
+  {
+   "id": "c998d9f706991b84:dee8623e6c",
+   "topic": "P",
+   "judges": true,
+   "part": "train, chosen"
+  },
+  {
+   "id": "70a3f40b50d5464e:eb3b7a67da",
+   "topic": "P",
+   "judges": true,
+   "part": "train, chosen"
+  },
+  {
+   "id": "6535a533751e9dfd:b91b5afd1a",
+   "topic": "C",
+   "judges": true,
+   "part": "train, chosen"
+  },
+  {
+   "id": "cce37af5aa609185:3ec8f16844",
+   "topic": "S",
+   "judges": false,
+   "part": "train, chosen"
+  },
+  {
+   "id": "ba077d33d6a62934:c4a59c5edc",
+   "topic": "C",
+   "judges": true,
+   "part": "train, chosen"
+  },
+  {
+   "id": "c998d9f706991b84:10785f43f4",
+   "topic": "C",
+   "judges": true,
+   "part": "train, chosen"
+  },
+  {
+   "id": "ea4f19fac32b1dca:e21ca7bee1",
+   "topic": "B",
+   "judges": false,
+   "part": "train, chosen"
+  },
+  {
+   "id": "ffceb4e1ab1e3f30:5c205751da",
+   "topic": "C",
+   "judges": true,
+   "part": "train, chosen"
+  },
+  {
+   "id": "ea4f19fac32b1dca:7143a16f1a",
+   "topic": "P",
+   "judges": true,
+   "part": "train, chosen"
+  },
+  {
+   "id": "e8eaeb787ce6a4ca:86fa69a7bf",
+   "topic": "C",
+   "judges": true,
+   "part": "train, chosen"
+  },
+  {
+   "id": "bc50d422ded619c4:fb61c8b80e",
+   "topic": "C",
+   "judges": true,
+   "part": "train, chosen"
+  },
+  {
+   "id": "1b14d2fc1e5855c4:9b32d271f7",
+   "topic": "C",
+   "judges": true,
+   "part": "train, chosen"
+  },
+  {
+   "id": "c7dc12ed20cf14d4:44d04f4520",
+   "topic": "V",
+   "judges": true,
+   "part": "train, chosen"
+  },
+  {
+   "id": "7b9ddba12c865f4e:1138d59a39",
+   "topic": "V",
+   "judges": true,
+   "part": "train, chosen"
+  },
+  {
+   "id": "a3b43e0c1c91f75c:b1f9d3a749",
+   "topic": "C",
+   "judges": false,
+   "part": "train, chosen"
+  },
+  {
+   "id": "14dbf45025483533:1eb2d37fc0",
+   "topic": "E",
+   "judges": true,
+   "part": "train, chosen"
+  },
+  {
+   "id": "71ab17a7e9ebc8ca:a1251ea96e",
+   "topic": "C",
+   "judges": true,
+   "part": "train, chosen"
+  },
+  {
+   "id": "05b114405820806f:25d4ad09c8",
+   "topic": "E",
+   "judges": false,
+   "part": "train, chosen"
+  },
+  {
+   "id": "f92b0fc1cf623ea2:4f6debcdbc",
+   "topic": "V",
+   "judges": true,
+   "part": "train, chosen"
+  },
+  {
+   "id": "a312037455dc8061:b483522144",
+   "topic": "C",
+   "judges": true,
+   "part": "train, chosen"
+  },
+  {
+   "id": "e8eaeb787ce6a4ca:724906254e",
+   "topic": "C",
+   "judges": true,
+   "part": "train, chosen"
+  },
+  {
+   "id": "450624b521aa5a68:b87b922da1",
+   "topic": "E",
+   "judges": true,
+   "part": "train, chosen"
+  },
+  {
+   "id": "300c9bc1d2cf2a11:da24879c75",
+   "topic": "C",
+   "judges": true,
+   "part": "train, chosen"
+  },
+  {
+   "id": "7b9ddba12c865f4e:4dab9cc9c4",
+   "topic": "P",
+   "judges": true,
+   "part": "train, chosen"
+  },
+  {
+   "id": "ada986ae05b2bf3b:7c66d0074b",
+   "topic": "P",
+   "judges": false,
+   "part": "train, chosen"
+  },
+  {
+   "id": "7c1fc6baac1b4a4b:0515fae473",
+   "topic": "S",
+   "judges": false,
+   "part": "train, chosen"
+  },
+  {
+   "id": "33f88434c7cd8bbd:f04024062d",
+   "topic": "C",
+   "judges": false,
+   "part": "train, chosen"
+  },
+  {
+   "id": "e09eccfd134d835e:d676ab9bb3",
+   "topic": "P",
+   "judges": true,
+   "part": "train, chosen"
+  },
+  {
+   "id": "33f88434c7cd8bbd:c606290469",
+   "topic": "C",
+   "judges": false,
+   "part": "train, chosen"
+  },
+  {
+   "id": "f7137085c5bffd81:86ce438886",
+   "topic": "E",
+   "judges": true,
+   "part": "train, chosen"
+  },
+  {
+   "id": "0e477222fd6da2fa:3c6a547ba7",
+   "topic": "B",
+   "judges": false,
+   "part": "train, chosen"
+  },
+  {
+   "id": "b6110a07f90e1df4:3210accda9",
+   "topic": "P",
+   "judges": false,
+   "part": "train, chosen"
+  },
+  {
+   "id": "70a3f40b50d5464e:5880eca756",
+   "topic": "B",
+   "judges": false,
+   "part": "train, chosen"
+  },
+  {
+   "id": "670bdd722c6890eb:d9fa84a703",
+   "topic": "P",
+   "judges": true,
+   "part": "train, chosen"
+  },
+  {
+   "id": "45f4baef6248a223:8140b6c08e",
+   "topic": "C",
+   "judges": true,
+   "part": "train, chosen"
+  },
+  {
+   "id": "bba2b5375711779f:ceccb8a2f2",
+   "topic": "P",
+   "judges": true,
+   "part": "train, chosen"
+  },
+  {
+   "id": "65b7ba10768a938c:77ace94d33",
+   "topic": "B",
+   "judges": false,
+   "part": "train, chosen"
+  },
+  {
+   "id": "ba077d33d6a62934:f636a1be7f",
+   "topic": "P",
+   "judges": false,
+   "part": "train, chosen"
+  },
+  {
+   "id": "bba2b5375711779f:9536159be6",
+   "topic": "P",
+   "judges": true,
+   "part": "train, chosen"
+  },
+  {
+   "id": "15b8d5be149eae34:bf54a0801e",
+   "topic": "C",
+   "judges": true,
+   "part": "train, chosen"
+  },
+  {
+   "id": "36f57a2869b3a139:5dba5fb9b3",
+   "topic": "C",
+   "judges": false,
+   "part": "train, chosen"
+  },
+  {
+   "id": "ea4f19fac32b1dca:0949a8b179",
+   "topic": "P",
+   "judges": true,
+   "part": "train, chosen"
+  },
+  {
+   "id": "ffceb4e1ab1e3f30:e591f61047",
+   "topic": "C",
+   "judges": true,
+   "part": "train, chosen"
+  },
+  {
+   "id": "144f8d74d6e81390:f7aea5595e",
+   "topic": "C",
+   "judges": true,
+   "part": "train, chosen"
+  },
+  {
+   "id": "bba2b5375711779f:ef9e875882",
+   "topic": "B",
+   "judges": false,
+   "part": "train, chosen"
+  },
+  {
+   "id": "1c5332d7f092ca7d:7cbc990bd2",
+   "topic": "C",
+   "judges": true,
+   "part": "train, chosen"
+  },
+  {
+   "id": "ffceb4e1ab1e3f30:957263499e",
+   "topic": "C",
+   "judges": true,
+   "part": "train, chosen"
+  },
+  {
+   "id": "c448838fd2cad12b:fc438b4e0f",
+   "topic": "P",
+   "judges": true,
+   "part": "train, chosen"
+  },
+  {
+   "id": "38067e0a2510fecb:f5efb4e48a",
+   "topic": "C",
+   "judges": true,
+   "part": "train, chosen"
+  },
+  {
+   "id": "77ad91f3169682b1:38d986dd33",
+   "topic": "P",
+   "judges": true,
+   "part": "train, chosen"
+  },
+  {
+   "id": "3aa5a23c434d86cd:b5aababe93",
+   "topic": "B",
+   "judges": false,
+   "part": "train, chosen"
+  },
+  {
+   "id": "d34d3d1f24fe112f:446efb4aa7",
+   "topic": "C",
+   "judges": true,
+   "part": "train, chosen"
+  },
+  {
+   "id": "f604eb9705eb4432:a757351890",
+   "topic": "C",
+   "judges": true,
+   "part": "train, chosen"
+  },
+  {
+   "id": "766db46611cd1200:bf35634980",
+   "topic": "P",
+   "judges": true,
+   "part": "train, chosen"
+  },
+  {
+   "id": "128bb59fa65ad3a8:a3f53b97cd",
+   "topic": "P",
+   "judges": true,
+   "part": "train, chosen"
+  },
+  {
+   "id": "36306017bcc77d1d:83c4e9ffb4",
+   "topic": "P",
+   "judges": true,
+   "part": "train, chosen"
+  },
+  {
+   "id": "37d91b116de95a7f:af98efa54a",
+   "topic": "C",
+   "judges": false,
+   "part": "train, chosen"
+  },
+  {
+   "id": "0e477222fd6da2fa:a42f09a101",
+   "topic": "C",
+   "judges": true,
+   "part": "train, chosen"
+  },
+  {
+   "id": "1b14d2fc1e5855c4:8f79a9eda4",
+   "topic": "C",
+   "judges": false,
+   "part": "train, chosen"
+  },
+  {
+   "id": "ed888e29dbba007c:697666fa72",
+   "topic": "E",
+   "judges": false,
+   "part": "train, chosen"
+  },
+  {
+   "id": "ea4f19fac32b1dca:2de4b83209",
+   "topic": "S",
+   "judges": false,
+   "part": "train, chosen"
+  },
+  {
+   "id": "b7067010123f10aa:31885084e3",
+   "topic": "E",
+   "judges": false,
+   "part": "train, chosen"
+  },
+  {
+   "id": "31fee430dad9e468:56a021fcab",
+   "topic": "J",
+   "judges": false,
+   "part": "train, chosen"
+  },
+  {
+   "id": "7b9ddba12c865f4e:f8c36e8642",
+   "topic": "C",
+   "judges": true,
+   "part": "train, chosen"
+  },
+  {
+   "id": "92b052b4fe8c1247:2de9e1cd63",
+   "topic": "E",
+   "judges": true,
+   "part": "train, chosen"
+  },
+  {
+   "id": "c998d9f706991b84:2701db65d9",
+   "topic": "P",
+   "judges": true,
+   "part": "train, chosen"
+  },
+  {
+   "id": "44c178b8c41033e7:c4e79af2c3",
+   "topic": "C",
+   "judges": true,
+   "part": "train, chosen"
+  },
+  {
+   "id": "ef55fd7b9b8f465e:1e8c58b193",
+   "topic": "B",
+   "judges": false,
+   "part": "train, chosen"
+  },
+  {
+   "id": "ef55fd7b9b8f465e:63d4903c81",
+   "topic": "C",
+   "judges": false,
+   "part": "train, chosen"
+  },
+  {
+   "id": "436ad34937b2cc0c:211920b19b",
+   "topic": "P",
+   "judges": true,
+   "part": "train, chosen"
+  },
+  {
+   "id": "dbdcacbd7134423c:fde3873990",
+   "topic": "C",
+   "judges": true,
+   "part": "train, chosen"
+  },
+  {
+   "id": "b6b20fe279f59580:7d5d9975f2",
+   "topic": "C",
+   "judges": true,
+   "part": "train, chosen"
+  },
+  {
+   "id": "450624b521aa5a68:7c537c1cb6",
+   "topic": "C",
+   "judges": true,
+   "part": "train, chosen"
+  },
+  {
+   "id": "70a3f40b50d5464e:33c6f99f72",
+   "topic": "P",
+   "judges": true,
+   "part": "train, chosen"
+  },
+  {
+   "id": "70a3f40b50d5464e:e75f36f8a0",
+   "topic": "C",
+   "judges": false,
+   "part": "train, chosen"
+  },
+  {
+   "id": "50ae8630b8bd0b3a:46503069ba",
+   "topic": "P",
+   "judges": false,
+   "part": "train, chosen"
+  },
+  {
+   "id": "be921c9e80eca1da:ea9c3efb65",
+   "topic": "P",
+   "judges": false,
+   "part": "train, chosen"
+  },
+  {
+   "id": "766db46611cd1200:b1e8e2cf8a",
+   "topic": "P",
+   "judges": true,
+   "part": "train, chosen"
+  },
+  {
+   "id": "be921c9e80eca1da:dd95681e4c",
+   "topic": "S",
+   "judges": false,
+   "part": "train, chosen"
+  },
+  {
+   "id": "dbdcacbd7134423c:6fea2f9add",
+   "topic": "C",
+   "judges": true,
+   "part": "train, chosen"
+  },
+  {
+   "id": "b90e7ce5f60d71f9:7a22d30d3e",
+   "topic": "C",
+   "judges": false,
+   "part": "train, chosen"
+  },
+  {
+   "id": "d2d8e5186268b279:20890a5000",
+   "topic": "P",
+   "judges": true,
+   "part": "train, chosen"
+  },
+  {
+   "id": "87337090113cf688:912016694c",
+   "topic": "J",
+   "judges": false,
+   "part": "train, chosen"
+  },
+  {
+   "id": "129ec4e4996d852a:5b1b0b31fc",
+   "topic": "S",
+   "judges": false,
+   "part": "train, chosen"
+  },
+  {
+   "id": "5bc13ed9866d4b11:212631805e",
+   "topic": "S",
+   "judges": false,
+   "part": "train, chosen"
+  },
+  {
+   "id": "a1acdf5a5bf16b97:b24dee93ce",
+   "topic": "C",
+   "judges": true,
+   "part": "train, chosen"
+  },
+  {
+   "id": "d34d3d1f24fe112f:fbdbe7de90",
+   "topic": "C",
+   "judges": true,
+   "part": "train, chosen"
+  },
+  {
+   "id": "fcac361532d20e9f:04570b0a90",
+   "topic": "C",
+   "judges": false,
+   "part": "train, chosen"
+  },
+  {
+   "id": "ef55fd7b9b8f465e:81fc8bc8e8",
+   "topic": "C",
+   "judges": true,
+   "part": "train, chosen"
+  },
+  {
+   "id": "e8eec997bbbc77ea:a9ce003e20",
+   "topic": "J",
+   "judges": false,
+   "part": "train, chosen"
+  },
+  {
+   "id": "de6764ac5458e360:5b9c6602f7",
+   "topic": "C",
+   "judges": true,
+   "part": "train, chosen"
+  },
+  {
+   "id": "37d91b116de95a7f:6f2d0f904e",
+   "topic": "C",
+   "judges": false,
+   "part": "train, chosen"
+  },
+  {
+   "id": "5adfe9e75f1468d4:3227ae079b",
+   "topic": "B",
+   "judges": false,
+   "part": "train, chosen"
+  },
+  {
+   "id": "70a3f40b50d5464e:c2054dab7b",
+   "topic": "C",
+   "judges": true,
+   "part": "train, chosen"
+  },
+  {
+   "id": "b7067010123f10aa:92cb3a675e",
+   "topic": "E",
+   "judges": true,
+   "part": "train, chosen"
+  },
+  {
+   "id": "a3b43e0c1c91f75c:6c6c780f89",
+   "topic": "E",
+   "judges": true,
+   "part": "train, chosen"
+  },
+  {
+   "id": "a1acdf5a5bf16b97:676cf26df4",
+   "topic": "C",
+   "judges": true,
+   "part": "train, chosen"
+  },
+  {
+   "id": "d34d3d1f24fe112f:3499bf76d5",
+   "topic": "E",
+   "judges": true,
+   "part": "train, chosen"
+  },
+  {
+   "id": "5bc13ed9866d4b11:540ed1bf13",
+   "topic": "J",
+   "judges": false,
+   "part": "train, chosen"
+  },
+  {
+   "id": "ea4f19fac32b1dca:1dc00a3195",
+   "topic": "V",
+   "judges": true,
+   "part": "train, chosen"
+  },
+  {
+   "id": "d05dffe9331e5c14:614fcd35c0",
+   "topic": "E",
+   "judges": false,
+   "part": "train, chosen"
+  },
+  {
+   "id": "533992c6fd7bebb8:b49599b645",
+   "topic": "E",
+   "judges": true,
+   "part": "train, chosen"
+  },
+  {
+   "id": "33f88434c7cd8bbd:21a74dfa05",
+   "topic": "V",
+   "judges": true,
+   "part": "train, chosen"
+  },
+  {
+   "id": "a312037455dc8061:270bbc0015",
+   "topic": "C",
+   "judges": false,
+   "part": "train, chosen"
+  },
+  {
+   "id": "7bbff53b4fa2f180:0110ec5b33",
+   "topic": "E",
+   "judges": true,
+   "part": "train, chosen"
+  },
+  {
+   "id": "efbf4a8ce1f721a1:5cdebb078d",
+   "topic": "E",
+   "judges": true,
+   "part": "train, chosen"
+  },
+  {
+   "id": "37d91b116de95a7f:ce7932b91f",
+   "topic": "C",
+   "judges": false,
+   "part": "train, chosen"
+  },
+  {
+   "id": "44c178b8c41033e7:f909ce2a90",
+   "topic": "C",
+   "judges": false,
+   "part": "train, chosen"
+  },
+  {
+   "id": "e09eccfd134d835e:05d13cceef",
+   "topic": "C",
+   "judges": true,
+   "part": "train, chosen"
+  },
+  {
+   "id": "73fadbdf042a48d8:19dd4dd575",
+   "topic": "C",
+   "judges": false,
+   "part": "train, chosen"
+  },
+  {
+   "id": "71ab17a7e9ebc8ca:f1c05cb652",
+   "topic": "S",
+   "judges": false,
+   "part": "train, chosen"
+  },
+  {
+   "id": "1c5332d7f092ca7d:948849cd3c",
+   "topic": "E",
+   "judges": true,
+   "part": "train, chosen"
+  },
+  {
+   "id": "f4c081b6668d54cc:70d8dec34a",
+   "topic": "C",
+   "judges": true,
+   "part": "train, chosen"
+  },
+  {
+   "id": "8e89c116a365638d:4f679207dd",
+   "topic": "E",
+   "judges": false,
+   "part": "train, chosen"
+  },
+  {
+   "id": "46b39f4b76cc8e2c:6a21fddbc9",
+   "topic": "S",
+   "judges": false,
+   "part": "train, chosen"
+  },
+  {
+   "id": "533992c6fd7bebb8:ab900c487c",
+   "topic": "B",
+   "judges": false,
+   "part": "train, chosen"
+  },
+  {
+   "id": "5adfe9e75f1468d4:82d4386807",
+   "topic": "V",
+   "judges": true,
+   "part": "train, chosen"
+  },
+  {
+   "id": "6c7fd77c6b089da8:be14107266",
+   "topic": "C",
+   "judges": true,
+   "part": "train, chosen"
+  },
+  {
+   "id": "77b49c268ce789c4:097224faa9",
+   "topic": "P",
+   "judges": true,
+   "part": "train, chosen"
+  },
+  {
+   "id": "b6b20fe279f59580:a8e5603b12",
+   "topic": "B",
+   "judges": false,
+   "part": "train, chosen"
+  },
+  {
+   "id": "a3b43e0c1c91f75c:39d0c88d21",
+   "topic": "B",
+   "judges": false,
+   "part": "train, chosen"
+  },
+  {
+   "id": "5bc13ed9866d4b11:647c770d1f",
+   "topic": "C",
+   "judges": true,
+   "part": "train, chosen"
+  },
+  {
+   "id": "b6b20fe279f59580:decda881f1",
+   "topic": "P",
+   "judges": true,
+   "part": "train, chosen"
+  },
+  {
+   "id": "87337090113cf688:3fd01e9cc2",
+   "topic": "C",
+   "judges": true,
+   "part": "train, chosen"
+  },
+  {
+   "id": "ea4f19fac32b1dca:5bc9a64641",
+   "topic": "V",
+   "judges": true,
+   "part": "train, chosen"
+  },
+  {
+   "id": "3aa5a23c434d86cd:9e5e24e0ba",
+   "topic": "C",
+   "judges": false,
+   "part": "train, chosen"
+  },
+  {
+   "id": "24b41efb1996d25d:fcdddec415",
+   "topic": "C",
+   "judges": false,
+   "part": "train, chosen"
+  },
+  {
+   "id": "15e9482bed0abd3a:26c14da1e3",
+   "topic": "C",
+   "judges": true,
+   "part": "train, chosen"
+  },
+  {
+   "id": "7b9ddba12c865f4e:ce93df310b",
+   "topic": "P",
+   "judges": true,
+   "part": "train, chosen"
+  },
+  {
+   "id": "c780b16a0bab4601:6654894b5a",
+   "topic": "V",
+   "judges": true,
+   "part": "train, chosen"
+  },
+  {
+   "id": "3aa5a23c434d86cd:42746e9c7b",
+   "topic": "C",
+   "judges": true,
+   "part": "train, chosen"
+  },
+  {
+   "id": "f4c081b6668d54cc:cf0bf80996",
+   "topic": "C",
+   "judges": false,
+   "part": "train, chosen"
+  },
+  {
+   "id": "7ea4fe7474363540:6be7b9e407",
+   "topic": "P",
+   "judges": true,
+   "part": "train, chosen"
+  },
+  {
+   "id": "ffceb4e1ab1e3f30:be9fa0f415",
+   "topic": "C",
+   "judges": false,
+   "part": "train, chosen"
+  },
+  {
+   "id": "7ea4fe7474363540:62c4503cab",
+   "topic": "P",
+   "judges": true,
+   "part": "train, chosen"
+  },
+  {
+   "id": "ea4f19fac32b1dca:7fedb042ff",
+   "topic": "P",
+   "judges": true,
+   "part": "train, chosen"
+  },
+  {
+   "id": "80d05d32ed78074c:573fb05074",
+   "topic": "E",
+   "judges": true,
+   "part": "train, chosen"
+  },
+  {
+   "id": "ef55fd7b9b8f465e:88b2c0e188",
+   "topic": "P",
+   "judges": true,
+   "part": "train, chosen"
+  },
+  {
+   "id": "e09eccfd134d835e:e3b05fdc68",
+   "topic": "C",
+   "judges": false,
+   "part": "train, chosen"
+  },
+  {
+   "id": "de6764ac5458e360:63366b105a",
+   "topic": "V",
+   "judges": true,
+   "part": "train, chosen"
+  },
+  {
+   "id": "62bee05c0191351b:f32a654155",
+   "topic": "P",
+   "judges": true,
+   "part": "train, chosen"
+  },
+  {
+   "id": "d05dffe9331e5c14:fe0b30b882",
+   "topic": "E",
+   "judges": true,
+   "part": "train, chosen"
+  },
+  {
+   "id": "de6764ac5458e360:d1bec6541e",
+   "topic": "E",
+   "judges": false,
+   "part": "train, chosen"
+  },
+  {
+   "id": "f604eb9705eb4432:8758dc2430",
+   "topic": "P",
+   "judges": true,
+   "part": "train, chosen"
+  },
+  {
+   "id": "46b39f4b76cc8e2c:5992841593",
+   "topic": "P",
+   "judges": false,
+   "part": "train, chosen"
+  },
+  {
+   "id": "128bb59fa65ad3a8:c0117c143d",
+   "topic": "C",
+   "judges": false,
+   "part": "train, chosen"
+  },
+  {
+   "id": "06f4b00559ce6bfa:28caf4244c",
+   "topic": "E",
+   "judges": true,
+   "part": "train, chosen"
+  },
+  {
+   "id": "cf7802502342ab28:b34850ea70",
+   "topic": "B",
+   "judges": false,
+   "part": "train, chosen"
+  },
+  {
+   "id": "15b8d5be149eae34:1a14c84800",
+   "topic": "C",
+   "judges": true,
+   "part": "train, chosen"
+  },
+  {
+   "id": "80d05d32ed78074c:9886234084",
+   "topic": "P",
+   "judges": true,
+   "part": "train, chosen"
+  },
+  {
+   "id": "37d91b116de95a7f:831f4d2aa5",
+   "topic": "C",
+   "judges": false,
+   "part": "train, chosen"
+  },
+  {
+   "id": "8e4e2614278ba9fe:f281535ee7",
+   "topic": "E",
+   "judges": true,
+   "part": "train, chosen"
+  },
+  {
+   "id": "a7b51a2719e97c94:6e4225e4aa",
+   "topic": "C",
+   "judges": false,
+   "part": "train, chosen"
+  },
+  {
+   "id": "7b9ddba12c865f4e:493b9d93b6",
+   "topic": "C",
+   "judges": true,
+   "part": "train, chosen"
+  },
+  {
+   "id": "ada986ae05b2bf3b:8cfb72305d",
+   "topic": "C",
+   "judges": true,
+   "part": "train, chosen"
+  }
+ ]
+}

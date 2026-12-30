@@ -1,0 +1,223 @@
+{
+  "id": "danger-mouse-1981",
+  "title": "Danger Mouse",
+  "network": "itv",
+  "networks": [
+    "ITV"
+  ],
+  "elsewhere_first": false,
+  "first_release": "1981-09-28",
+  "last_release": "1992-03-19",
+  "running": false,
+  "seasons": 10,
+  "episodes": 89,
+  "genres": [
+    "Action",
+    "Adventure",
+    "Comedy",
+    "Spy-fi"
+  ],
+  "format": "British animated television series",
+  "short_description": "British animated television series",
+  "country": [
+    "United Kingdom"
+  ],
+  "language": [
+    "English"
+  ],
+  "childrens": true,
+  "animated": true,
+  "non_english": false,
+  "wikipedia_url": "https://en.wikipedia.org/wiki/Danger_Mouse_(1981_TV_series)",
+  "premise_text": "Danger Mouse is a secret agent with the British Secret Service and, together with his sidekick Penfold, is repeatedly ordered by Colonel K, the head of the Secret Service, to save the world.\n\nThey work underneath Scotland Yard on Baker Street in London, hidden inside a red pillar box. Their arch-enemies are Baron Silas Greenback and his criminal organization, who try to achieve world domination by unconventional means such as stealing all famous buildings, or creating giant robots, etc.\n\nA special role is played by the off-screen narrator, Isambard Sinclair, who accompanies the action by commenting on it sarcastically, talking to the characters or musing about his private life.",
+  "premise_from": "section: plot",
+  "premise_words": 109,
+  "opening_text": "Danger Mouse is a British animated television series produced by Cosgrove Hall Productions for Thames Television.\nIt features the eponymous Danger Mouse, who worked as a secret agent and is a parody of British spy fiction, particularly the Danger Man series and James Bond.",
+  "opening_parts": [
+    {
+      "source": "lead",
+      "words": 16,
+      "cut": false
+    },
+    {
+      "source": "lead",
+      "words": 28,
+      "cut": false
+    }
+  ],
+  "opening_words": 44,
+  "opening_about": true,
+  "opening_leaks": [],
+  "lineage": [
+    {
+      "kind": "parody_of",
+      "title": "Danger Man",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Danger_Man",
+      "by": null,
+      "target_type": "series",
+      "target_description": "British TV drama series, 1960–1968",
+      "title_from": null,
+      "stated": "parody of British spy fiction, particularly the Danger Man",
+      "sentence": "It features the eponymous Danger Mouse, who worked as a secret agent and is a parody of British spy fiction, particularly the Danger Man series and James Bond.",
+      "where": [
+        "lead"
+      ],
+      "sourced": false,
+      "pool_id": "_targets/danger-man",
+      "target_is_show": true
+    }
+  ],
+  "related": [
+    {
+      "title": "Count Duckula",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Count_Duckula",
+      "target_description": "British children's TV series, 1988–1993",
+      "note": "spin-off",
+      "field": "related",
+      "stated": "Count Duckula (spin-off)",
+      "pool_id": "itv/count-duckula"
+    },
+    {
+      "title": "Danger Mouse",
+      "wikipedia_url": null,
+      "target_description": null,
+      "note": "reboot",
+      "field": "related",
+      "stated": "Danger Mouse (reboot)",
+      "pool_id": null
+    }
+  ],
+  "lineage_categories": [
+    "Comedy franchises",
+    "Media franchises introduced in 1981",
+    "Television shows adapted into comics",
+    "Television shows adapted into video games"
+  ],
+  "page": {
+    "title": "Danger Mouse (1981 TV series)",
+    "url": "https://en.wikipedia.org/w/index.php?oldid=1387279473",
+    "revid": 1387279473,
+    "revised": "2026-11-23T07:29:54Z",
+    "fetched": "2026-12-30",
+    "dump": "2026-12-01"
+  },
+  "licence": "CC BY-SA 4.0, by the contributors to the Wikipedia page listed",
+  "changes": "Markup, links and footnotes removed. Wording unchanged. Whole sentences, except where opening_parts says a sentence was cut short.",
+  "evidence": {
+    "page": {
+      "tag": "fact",
+      "source": "https://en.wikipedia.org/w/index.php?oldid=1387279473",
+      "date": "2026-12-30",
+      "reason": "The source of every field tagged fact, unless it names another."
+    },
+    "title": {
+      "tag": "fact"
+    },
+    "wikipedia_url": {
+      "tag": "fact"
+    },
+    "networks": {
+      "tag": "fact"
+    },
+    "network": {
+      "tag": "fact"
+    },
+    "seasons": {
+      "tag": "fact"
+    },
+    "episodes": {
+      "tag": "fact"
+    },
+    "genres": {
+      "tag": "fact"
+    },
+    "running": {
+      "tag": "fact"
+    },
+    "country": {
+      "tag": "fact"
+    },
+    "language": {
+      "tag": "fact"
+    },
+    "short_description": {
+      "tag": "fact"
+    },
+    "first_release": {
+      "tag": "fact"
+    },
+    "last_release": {
+      "tag": "fact"
+    },
+    "format": {
+      "tag": "fact",
+      "reason": "The words after 'is a' or 'was a' in the first sentence of the lead."
+    },
+    "childrens": {
+      "tag": "calculated",
+      "method": "A word in the page's own Wikipedia categories, genres, format or channel."
+    },
+    "animated": {
+      "tag": "calculated",
+      "method": "A word in the page's own Wikipedia categories, genres, format or channel."
+    },
+    "elsewhere_first": {
+      "tag": "calculated",
+      "method": "True when the infobox lists a network outside this pool before ours: a co-production, or a show that moved here."
+    },
+    "non_english": {
+      "tag": "calculated",
+      "method": "True when the infobox names languages and English is not one of them."
+    },
+    "premise_text": {
+      "tag": "fact"
+    },
+    "opening_text": {
+      "tag": "fact",
+      "reason": "Copied from the page; which sentences, and where the first is cut, is decided by the word rules in scripts/pool/b/parse.py."
+    },
+    "premise_from": {
+      "tag": "calculated",
+      "method": "Recorded by scripts/pool/b while copying the text."
+    },
+    "premise_words": {
+      "tag": "calculated",
+      "method": "Recorded by scripts/pool/b while copying the text."
+    },
+    "opening_parts": {
+      "tag": "calculated",
+      "method": "Recorded by scripts/pool/b while copying the text."
+    },
+    "opening_words": {
+      "tag": "calculated",
+      "method": "Recorded by scripts/pool/b while copying the text."
+    },
+    "opening_about": {
+      "tag": "calculated",
+      "method": "Recorded by scripts/pool/b while copying the text."
+    },
+    "opening_leaks": {
+      "tag": "calculated",
+      "method": "Recorded by scripts/pool/b while copying the text."
+    },
+    "lineage": {
+      "tag": "fact",
+      "reason": "Only links the infobox or lead states, or a footnoted 'inspired by' further down; each entry carries the words that state it."
+    },
+    "related": {
+      "tag": "fact",
+      "reason": "Infobox 'related' and 'followed by': Wikipedia gives no direction, so these are not parents."
+    },
+    "lineage_categories": {
+      "tag": "fact",
+      "reason": "The page's own categories about where the show came from."
+    },
+    "parent_named_in": {
+      "tag": "calculated",
+      "method": "A title from lineage appears in that text. Mask it before testing a parent finder."
+    }
+  },
+  "parent_named_in": [
+    "opening_text"
+  ]
+}

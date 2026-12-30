@@ -1,0 +1,203 @@
+{
+  "id": "paradise-pd",
+  "title": "Paradise PD",
+  "network": "netflix",
+  "networks": [
+    "Netflix"
+  ],
+  "elsewhere_first": false,
+  "first_release": "2018-08-31",
+  "last_release": "2022-12-16",
+  "running": false,
+  "seasons": 4,
+  "episodes": 40,
+  "genres": [
+    "Adult animation",
+    "Animated sitcom",
+    "Crime comedy",
+    "Satire"
+  ],
+  "format": "American adult animated sitcom",
+  "short_description": "2018 American adult animated comedy streaming television series",
+  "country": [
+    "United States"
+  ],
+  "language": [
+    "English"
+  ],
+  "childrens": false,
+  "animated": true,
+  "non_english": false,
+  "wikipedia_url": "https://en.wikipedia.org/wiki/Paradise_PD",
+  "premise_text": "Paradise PD follows Kevin Crawford joining the small-town police department in the crime-ridden town of Paradise with his mother Karen as the mayor, his estranged father Chief Randall Crawford initially against his son joining the force as he blamed him for his numerous shortcomings since Kevin accidentally shot his testicles.\n\nThe other police officers themselves are presented as equally incompetent and morally corrupt, consisting of the violent Gina Jabowski, the PTSD-afflicted Gerald \"Fitz\" Fitzgerald, morbidly obese Dusty Marlow, senior citizen Stanley Hopson, and the drug-addicted drug dog Bullet. The town is also home to many regulars that include the hillbillies Robby and Delbert, Hobo Cop, Dr. Funtlicher, Preacher Paul, Frank Flipperfist and his son Jerry.\n\nThe overarching storyline of the first two seasons focuses on Kevin trying to earn his father's love by cracking down on a crime boss known only as \"The Kingpin\", eventually revealed to be an alternate personality of Fitz's whose master scheme is turning Paradise into a giant deep-dish pizza. The third season covers a series of events that include Kevin entering into a relationship with Gina despite her fat man fetish and violent streak, Randall and Karen rekindling their relationship with the latter pregnant, and Fitz and Bullet in a relationship with a dolphin before raising the latter's biological dog/dolphin hybrid son together. But Gina runs off on her wedding day with the police force fired after another disaster strikes Paradise. The fourth and final season depicts the former officers ending up in a series of events from Kevin's newborn baby brother trying to have him killed to an eccentric CEO named Charles Lovely moving to Paradise with sinister plans in mind.",
+  "premise_from": "section: premise",
+  "premise_words": 277,
+  "opening_text": "Paradise PD is an American adult animated sitcom created by Waco O'Guin and Roger Black\nParadise PD follows Kevin Crawford joining the small-town police department in the crime-ridden town of Paradise with his mother Karen as the mayor, his estranged father Chief Randall Crawford initially against his son joining the force as he blamed him for his numerous shortcomings since Kevin accidentally shot his testicles.\nThe other police officers themselves are presented as equally incompetent and morally corrupt, consisting of the violent Gina Jabowski, the PTSD-afflicted Gerald \"Fitz\" Fitzgerald, morbidly obese Dusty Marlow, senior citizen Stanley Hopson, and the drug-addicted drug dog Bullet.",
+  "opening_parts": [
+    {
+      "source": "lead",
+      "words": 15,
+      "cut": true
+    },
+    {
+      "source": "section: premise",
+      "words": 50,
+      "cut": false
+    },
+    {
+      "source": "section: premise",
+      "words": 38,
+      "cut": false
+    }
+  ],
+  "opening_words": 103,
+  "opening_about": true,
+  "opening_leaks": [],
+  "lineage": [],
+  "related": [
+    {
+      "title": "Brickleberry",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Brickleberry",
+      "target_description": "American adult animated comedy series",
+      "note": null,
+      "field": "related",
+      "stated": "Brickleberry",
+      "pool_id": null
+    },
+    {
+      "title": "Farzar",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Farzar",
+      "target_description": "2022 American adult animated comedy streaming television series",
+      "note": null,
+      "field": "related",
+      "stated": "Farzar",
+      "pool_id": "netflix/farzar"
+    }
+  ],
+  "lineage_categories": [],
+  "page": {
+    "title": "Paradise PD",
+    "url": "https://en.wikipedia.org/w/index.php?oldid=1388989706",
+    "revid": 1388989706,
+    "revised": "2026-12-01T06:30:10Z",
+    "fetched": "2026-12-30",
+    "dump": "2026-12-01"
+  },
+  "licence": "CC BY-SA 4.0, by the contributors to the Wikipedia page listed",
+  "changes": "Markup, links and footnotes removed. Wording unchanged. Whole sentences, except where opening_parts says a sentence was cut short.",
+  "evidence": {
+    "page": {
+      "tag": "fact",
+      "source": "https://en.wikipedia.org/w/index.php?oldid=1388989706",
+      "date": "2026-12-30",
+      "reason": "The source of every field tagged fact, unless it names another."
+    },
+    "title": {
+      "tag": "fact"
+    },
+    "wikipedia_url": {
+      "tag": "fact"
+    },
+    "networks": {
+      "tag": "fact"
+    },
+    "network": {
+      "tag": "fact"
+    },
+    "seasons": {
+      "tag": "fact"
+    },
+    "episodes": {
+      "tag": "fact"
+    },
+    "genres": {
+      "tag": "fact"
+    },
+    "running": {
+      "tag": "fact"
+    },
+    "country": {
+      "tag": "fact"
+    },
+    "language": {
+      "tag": "fact"
+    },
+    "short_description": {
+      "tag": "fact"
+    },
+    "first_release": {
+      "tag": "fact"
+    },
+    "last_release": {
+      "tag": "fact"
+    },
+    "format": {
+      "tag": "fact",
+      "reason": "The words after 'is a' or 'was a' in the first sentence of the lead."
+    },
+    "childrens": {
+      "tag": "calculated",
+      "method": "A word in the page's own Wikipedia categories, genres, format or channel."
+    },
+    "animated": {
+      "tag": "calculated",
+      "method": "A word in the page's own Wikipedia categories, genres, format or channel."
+    },
+    "elsewhere_first": {
+      "tag": "calculated",
+      "method": "True when the infobox lists a network outside this pool before ours: a co-production, or a show that moved here."
+    },
+    "non_english": {
+      "tag": "calculated",
+      "method": "True when the infobox names languages and English is not one of them."
+    },
+    "premise_text": {
+      "tag": "fact"
+    },
+    "opening_text": {
+      "tag": "fact",
+      "reason": "Copied from the page; which sentences, and where the first is cut, is decided by the word rules in scripts/pool/b/parse.py."
+    },
+    "premise_from": {
+      "tag": "calculated",
+      "method": "Recorded by scripts/pool/b while copying the text."
+    },
+    "premise_words": {
+      "tag": "calculated",
+      "method": "Recorded by scripts/pool/b while copying the text."
+    },
+    "opening_parts": {
+      "tag": "calculated",
+      "method": "Recorded by scripts/pool/b while copying the text."
+    },
+    "opening_words": {
+      "tag": "calculated",
+      "method": "Recorded by scripts/pool/b while copying the text."
+    },
+    "opening_about": {
+      "tag": "calculated",
+      "method": "Recorded by scripts/pool/b while copying the text."
+    },
+    "opening_leaks": {
+      "tag": "calculated",
+      "method": "Recorded by scripts/pool/b while copying the text."
+    },
+    "lineage": {
+      "tag": "fact",
+      "reason": "Only links the infobox or lead states, or a footnoted 'inspired by' further down; each entry carries the words that state it."
+    },
+    "related": {
+      "tag": "fact",
+      "reason": "Infobox 'related' and 'followed by': Wikipedia gives no direction, so these are not parents."
+    },
+    "lineage_categories": {
+      "tag": "fact",
+      "reason": "The page's own categories about where the show came from."
+    },
+    "parent_named_in": {
+      "tag": "calculated",
+      "method": "A title from lineage appears in that text. Mask it before testing a parent finder."
+    }
+  },
+  "parent_named_in": []
+}

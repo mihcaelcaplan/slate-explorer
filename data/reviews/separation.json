@@ -1,0 +1,86 @@
+{
+ "evidence": {
+  "tag": "calculated",
+  "method": "Trained on 456 labelled sentences, scored on 116 random ones it never saw. Labels were given by a language model, not a person."
+ },
+ "held_out": {
+  "topic": {
+   "right": 0.6379310344827587,
+   "always_commonest": 0.4051724137931034,
+   "per_kind": {
+    "B": {
+     "in_sample": 16,
+     "found": 10,
+     "called": 20
+    },
+    "C": {
+     "in_sample": 26,
+     "found": 18,
+     "called": 33
+    },
+    "E": {
+     "in_sample": 6,
+     "found": 2,
+     "called": 8
+    },
+    "J": {
+     "in_sample": 4,
+     "found": 2,
+     "called": 3
+    },
+    "P": {
+     "in_sample": 10,
+     "found": 8,
+     "called": 10
+    },
+    "S": {
+     "in_sample": 47,
+     "found": 33,
+     "called": 38
+    },
+    "V": {
+     "in_sample": 7,
+     "found": 1,
+     "called": 4
+    }
+   }
+  },
+  "three groups": {
+   "right": 0.7672413793103449,
+   "always_commonest": 0.5775862068965517,
+   "per_kind": {
+    "experience, craft or performance": {
+     "in_sample": 42,
+     "found": 35,
+     "called": 53
+    },
+    "story, background or furniture": {
+     "in_sample": 67,
+     "found": 53,
+     "called": 59
+    },
+    "verdict": {
+     "in_sample": 7,
+     "found": 1,
+     "called": 4
+    }
+   }
+  },
+  "judges": {
+   "right": 0.8362068965517241,
+   "always_commonest": 0.6982758620689655,
+   "per_kind": {
+    "False": {
+     "in_sample": 81,
+     "found": 67,
+     "called": 72
+    },
+    "True": {
+     "in_sample": 35,
+     "found": 30,
+     "called": 44
+    }
+   }
+  }
+ }
+}

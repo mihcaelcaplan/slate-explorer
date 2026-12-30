@@ -1,0 +1,92 @@
+{
+  "id": "crime-scene-cleaner",
+  "title": "Crime Scene Cleaner",
+  "network": "_targets",
+  "networks": [
+    "Norddeutscher Rundfunk"
+  ],
+  "first_release": "2011-12-23",
+  "genres": [
+    "Comedy"
+  ],
+  "format": "German comedy TV series",
+  "wikipedia_url": "https://en.wikipedia.org/wiki/Crime_Scene_Cleaner",
+  "opening_text": "Crime Scene Cleaner is a German comedy TV series\nBjarne Mädel plays the crime scene cleaner Heiko \"Schotty\" Schotte.\nHe works as a facility cleaner (specialized on crime scenes) whose job it is to remove the last traces of the living, in and around Hamburg.\nIt is not a crime thriller nor detective story, it rather takes a closer look at the work of the crime scene cleaner in a humorous way, where the criminal cases have a rather subordinate importance.",
+  "opening_parts": [
+    {
+      "source": "lead",
+      "words": 9,
+      "cut": true
+    },
+    {
+      "source": "section: plot",
+      "words": 10,
+      "cut": false
+    },
+    {
+      "source": "section: plot",
+      "words": 26,
+      "cut": false
+    },
+    {
+      "source": "section: plot",
+      "words": 36,
+      "cut": false
+    }
+  ],
+  "opening_leaks": [],
+  "named_by": [
+    "bbc/the-cleaner"
+  ],
+  "page": {
+    "title": "Crime Scene Cleaner",
+    "url": "https://en.wikipedia.org/w/index.php?oldid=1372414225",
+    "revid": 1372414225,
+    "revised": "2026-08-31T17:01:05Z",
+    "fetched": "2026-12-30",
+    "dump": "2026-12-01"
+  },
+  "licence": "CC BY-SA 4.0, by the contributors to the Wikipedia page listed",
+  "changes": "Markup, links and footnotes removed. Wording unchanged. Whole sentences, except where opening_parts says a sentence was cut short.",
+  "evidence": {
+    "page": {
+      "tag": "fact",
+      "source": "https://en.wikipedia.org/w/index.php?oldid=1372414225",
+      "date": "2026-12-30",
+      "reason": "The source of every field tagged fact."
+    },
+    "title": {
+      "tag": "fact"
+    },
+    "networks": {
+      "tag": "fact"
+    },
+    "first_release": {
+      "tag": "fact"
+    },
+    "genres": {
+      "tag": "fact"
+    },
+    "format": {
+      "tag": "fact"
+    },
+    "wikipedia_url": {
+      "tag": "fact"
+    },
+    "opening_text": {
+      "tag": "fact"
+    },
+    "opening_parts": {
+      "tag": "calculated",
+      "method": "Recorded by scripts/pool/b while copying the text."
+    },
+    "opening_leaks": {
+      "tag": "calculated",
+      "method": "Word list in scripts/pool/b/parse.py."
+    },
+    "named_by": {
+      "tag": "calculated",
+      "method": "Records in this pool whose lineage names this show."
+    }
+  }
+}

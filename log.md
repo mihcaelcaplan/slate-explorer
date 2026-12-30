@@ -101,3 +101,78 @@ the data needs anyway.
 - Refused: both Yahoo pages (Casey Bloys 2023; "Finding the next Succession").
 - Now readable and used: the Deadline Bloys interview and the Hollywood Reporter pages listed as unread.
 - The MacRumors cost piece names no speaker, so no claim was taken from it.
+
+## After round one: unsupervised passes, 30 December 2026
+
+Not a numbered round: the person steering redirected from hand labels to coordinates found in the data.
+
+- **Patterns (passage clusters).** 1,125 Wikipedia episode-summary passages from 22 shows. Four groups hold, but they
+  are kinds of event, not feelings, and mostly track the show: with each show's average removed, no group holds.
+- **Rosters.** 118 scripted Apple TV shows; 193 HBO and HBO Max shows since 2015, plus 53 from 2005 to 2014.
+  Premise text verbatim from Wikipedia.
+- **Discriminator** on 235 shows, scored on unseen pairs (coin 50%). Studio: premise 68%, but year, length, genre and
+  format alone 72%; 60% with those removed, 55% by a second model. Cancelled: nothing beyond plain facts. One season
+  against three-plus: 73%, but the text knew the outcome (premises grow while a show runs); on the opening 35 words it
+  falls to 53%. No signal to build on.
+- **Axes that hold:** group or one person; case or closeness; making it or murder. Together about 18% of the
+  differences between shows.
+- **Generator.** 560 pitches over round 0 and five feedback rounds. The generator has one voice: its pitches read as
+  Apple whatever it is told (0.72 to 0.87, against 0.61 for real Apple shows and 0.41 for real HBO shows). Neither the
+  studio's name nor its real premises moved it; only the judge's verdicts did. HBO pitches went from 12% to 94% judged
+  HBO by round 3 and collapsed from round 2 onto one type; some late pitches are real shows renamed.
+- **Lesson.** Position in an embedding of descriptions finds the show, plain facts and Wikipedia's editing history.
+  The literature (Toubia et al. 2021, Reagan et al. 2016) measures the shape of the full text over time instead.
+- **In progress:** pilot full text (authorised scripts, subtitles as second source) and premiere-time reviews with
+  casting facts. No script, subtitle or review text is committed: hashes, counts and derived numbers only.
+
+## Parent plus twist: direction set 30 December 2026, about 02:40 UTC
+
+The person steering set the goal: a machine that proposes the show. Approach: each show is its parents (earlier shows it
+descends from) plus a twist (what changed); learn the twists across a wide pool; propose into the empty cells.
+
+Finished and merged before the swarm had data (main 4fe943c):
+- **Shapes (maps).** On episode summaries, seasons run 2 to 3% calmer than the same episodes shuffled (53 seasons, three
+  models), one effect, gone two episodes apart. No link to studio, cancellation or run length. Arcs and relationships
+  are too thin to measure on summaries. Parked until full text and many more shows.
+- **Pilots (data-apple).** Sites holding authorised pilots exclude the crawler: 15 scripts from 2 shows, none of the 24.
+  Whether the OpenSubtitles secret works is still not reported.
+- **Reviews (data-hbo).** 133 premiere-time reviews of the 24 shows, no text stored. After masking, the show explains
+  about 9% of review passages (39% for summaries). Read against a plain sentence per feeling, reviews track the hand
+  scores for amusement (0.78 to 0.80), dread (0.70 to 0.75) and wonder (0.61 to 0.70); plot text does as well or better
+  on wonder, grief, longing and shame. Caution: the hand scores came from language models that may have read the reviews.
+
+What that changed in the approach:
+- A twist has two parts, story and tone. Tone becomes a tested coordinate for every show (maps, `data/tone/`).
+- Format, length and decade changes are kept apart from story twists, since plain facts did most of the studio work.
+- No proposal score rests on order-based shape.
+- Casting enters as described profiles of leads from facts (data-hbo, `data/cast/`); never a real person on a proposal.
+- Critics' own "X meets Y" comparisons are collected as a second ground truth for parents.
+
+### 03:05 UTC: first proposer, on the roster alone
+Merged twists, tone, pilots (subtitles) and the proposer. Propose is a tab; Time is folded into Meaning.
+- **Twists.** Subtracting the parent's vector fails (worse than a random parent). Worded twists: two sorters agree 81%
+  (chance 9%); two writers agree 69% for the found parent, 55% for a random earlier show. 21 moves in opposed pairs;
+  about three in ten real twists fit none. Tone forms no twists of its own. Parent finding cannot be scored yet: four
+  stated parents inside the roster. No studio differs in its twists beyond chance.
+- **Proposer.** 80 proposals into empty cells. Parent and twist loosen the one voice (0.085 to 0.053, real shows -0.03),
+  most of it from the parent; twist against no twist is within noise. Wanted twist read back in 36 of 64. Copy check
+  found 40 of 40 disguised real shows; 2 of 80 proposals are copies, 5 too close to the parent, 27 pass every check.
+  23 of 117 empty cells are empty because no parent has what the change starts from. Readers see an obstacle in 78 of 80.
+- **Pilots.** 182 from the Helsinki research copy of OpenSubtitles (16 of the 24, nothing after 2023); no studio or
+  outcome difference in pace, shape or mood. The OpenSubtitles secret is still refused: host must be api.opensubtitles.com.
+- **Pools.** A 195, B 934 records from the 1 December 2026 dump, both still reading it. Not merged yet.
+
+### 03:25 UTC: orchestration moved to a cloud session
+The orchestrator now runs in the cloud beside the workers, so lanes can report to it directly. Merged data-apple, maps
+and data-hbo; pools and twists are still filling and stay unmerged.
+- **Pools.** A 643 records from 29 of 71 dump files; B 3,937 from 43 of 71 (BBC 1,204, Netflix 802, ITV 726, Amazon 296,
+  Channel 4 242, Disney+ 235). In B, 34% have a stated origin and 220 links run from one show to another.
+- **Parents (twists, not merged).** A blind reader finds the stated parent nearly twice as often as closeness does, on
+  139 shows with a stated parent. Full pass waits for pool A to pass 1,000 records.
+- **Tone (maps).** 1,487 shows read, pool included; two in three readings are "cannot say". Parent and child: 29 pairs,
+  too few for a rate (about 160 needed for wonder, 260 for dread). Most stated origins are books or films.
+- **Pilots (data-apple).** OpenSubtitles works for search; downloads need the login token and count 20 a day, not 100.
+  All 24 core shows now have pilot text, 200 usable pilots in all, 52 English-language shows left. Apple pilots use
+  slightly more positive words than HBO's; passes on one word list, misses on the other. Retest when the 52 are in.
+- **Reviews and cast (data-hbo).** Critic-named parents for 17 linked shows, 106 pairs. Casting is a partial build of
+  22 shows while pages are read from the dump.

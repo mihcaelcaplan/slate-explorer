@@ -59,9 +59,22 @@ const roleEvidence = role => ({ tag: 'calculated',
   method: `Rule applied to ${role.matched[0].inputs.map(i => `${i.name} = ${i.value} (${i.tag})`).join('; ')}.`
     + (role.matched.length > 1 ? ` Also matched: ${role.matched.slice(1).map(m => human(m.role)).join(', ')}.` : '') });
 
+// Shows on the full rosters but not among the 24 detailed ones. The Patterns tab puts them in data.more when it loads.
+function rosterLines(data, id) {
+  const x = data.more?.[id];
+  if (!x) return [{ label: 'Show', parts: [none(`Not one of the detailed shows: ${id}. Open Patterns to load the full rosters.`)] }];
+  const fact = { tag: 'fact', source: x.url || 'https://en.wikipedia.org/wiki/Special:Search?search=' + encodeURIComponent(x.title) };
+  const near = x.near?.[0];
+  return [
+    { label: 'Title', parts: [{ text: join(x.title, x.year, x.seasons ? `${x.seasons} season${x.seasons > 1 ? 's' : ''}` : '', x.status), ev: fact, strong: true }, { text: x.studio === 'apple' ? 'Apple TV' : x.studio === 'hbo' ? 'HBO' : x.platform || 'platform not recorded', ev: fact }] },
+    { label: 'Premise', parts: [x.text ? { text: x.text, ev: fact } : none('no premise recorded')] },
+    { label: 'Nearest', parts: [near ? { text: data.more[near[0]]?.title || near[0], ev: { tag: 'calculated', method: `Closest masked premise, cosine ${near[1].toFixed(2)}.` } } : none('none')] },
+  ];
+}
+
 function showLines({ data, layouts }, st, id) {
   const show = data.shows[id];
-  if (!show) return [{ label: 'Show', parts: [none(`Unknown show: ${id}`)] }];
+  if (!show) return rosterLines(data, id);
   const ev = f => evidenceFor(show, f);
   const file = data.feelings[id];
   const year = currentYear(data, st);

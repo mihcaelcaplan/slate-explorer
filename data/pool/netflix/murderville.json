@@ -1,0 +1,202 @@
+{
+  "id": "murderville",
+  "title": "Murderville",
+  "network": "netflix",
+  "networks": [
+    "Netflix"
+  ],
+  "elsewhere_first": false,
+  "first_release": "2022-02-03",
+  "last_release": "2022-12-15",
+  "running": false,
+  "seasons": 1,
+  "episodes": 7,
+  "genres": [
+    "Murder-mystery",
+    "Procedural crime",
+    "Surreal humor"
+  ],
+  "format": "American comedic murder-mystery television series",
+  "short_description": "Comedic murder-mystery television series",
+  "country": [
+    "United States"
+  ],
+  "language": [
+    "English"
+  ],
+  "childrens": false,
+  "animated": false,
+  "non_english": false,
+  "wikipedia_url": "https://en.wikipedia.org/wiki/Murderville",
+  "premise_text": "In the town of Murderville, Terry Seattle is a senior detective of the Murderville Police Department and the ex-husband of Rhonda Jenkins-Seattle who works as the chief of police. In each episode, a guest star plays the role of a rookie detective that Rhonda assigns to Terry on a murder investigation. However, the guest is not given a script beforehand and must improvise through the police procedural while attempting to solve the crime.\n\nAfter meeting at the police station, the detectives visit the murder scene or coroner, then interview three suspects. Typically, the first suspect is questioned in an interrogation room or private office, the second in a location with numerous distractions, and the third involves undercover operations in disguise – often with Terry feeding questions to the rookie through an earpiece. The three suspects are then brought together and Rhonda arrives with uniformed police officers to hear the rookie explain who committed the crime and what clues led them to their determination. Rhonda then reveals if they are correct or not, the clues that were available, and orders the culprit arrested – while firing the rookie if they chose the wrong suspect.",
+  "premise_from": "section: premise",
+  "premise_words": 193,
+  "opening_text": "Murderville is an American comedic murder-mystery television series with improvised elements developed by Krister Johnson for Netflix.\nIn the town of Murderville, Terry Seattle is a senior detective of the Murderville Police Department and the ex-husband of Rhonda Jenkins-Seattle who works as the chief of police.",
+  "opening_parts": [
+    {
+      "source": "lead",
+      "words": 17,
+      "cut": false
+    },
+    {
+      "source": "section: premise",
+      "words": 29,
+      "cut": false
+    }
+  ],
+  "opening_words": 46,
+  "opening_about": true,
+  "opening_leaks": [],
+  "lineage": [
+    {
+      "kind": "based_on",
+      "title": "Murder in Successville",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/Murder_in_Successville",
+      "by": [
+        "Andy Brereton",
+        "Avril Spary"
+      ],
+      "target_type": "television series",
+      "target_description": "British television series",
+      "title_from": null,
+      "stated": "Murder in Successville by Andy Brereton, Avril Spary",
+      "sentence": "The series is based on the BBC Three television series Murder in Successville.",
+      "where": [
+        "infobox",
+        "lead"
+      ],
+      "sourced": false,
+      "pool_id": "bbc/murder-in-successville",
+      "target_is_show": true
+    }
+  ],
+  "related": [],
+  "lineage_categories": [
+    "American television series based on British television series"
+  ],
+  "page": {
+    "title": "Murderville",
+    "url": "https://en.wikipedia.org/w/index.php?oldid=1387238649",
+    "revid": 1387238649,
+    "revised": "2026-11-23T03:14:22Z",
+    "fetched": "2026-12-30",
+    "dump": "2026-12-01"
+  },
+  "licence": "CC BY-SA 4.0, by the contributors to the Wikipedia page listed",
+  "changes": "Markup, links and footnotes removed. Wording unchanged. Whole sentences, except where opening_parts says a sentence was cut short.",
+  "evidence": {
+    "page": {
+      "tag": "fact",
+      "source": "https://en.wikipedia.org/w/index.php?oldid=1387238649",
+      "date": "2026-12-30",
+      "reason": "The source of every field tagged fact, unless it names another."
+    },
+    "title": {
+      "tag": "fact"
+    },
+    "wikipedia_url": {
+      "tag": "fact"
+    },
+    "networks": {
+      "tag": "fact"
+    },
+    "network": {
+      "tag": "fact"
+    },
+    "seasons": {
+      "tag": "fact"
+    },
+    "episodes": {
+      "tag": "fact"
+    },
+    "genres": {
+      "tag": "fact"
+    },
+    "running": {
+      "tag": "fact"
+    },
+    "country": {
+      "tag": "fact"
+    },
+    "language": {
+      "tag": "fact"
+    },
+    "short_description": {
+      "tag": "fact"
+    },
+    "first_release": {
+      "tag": "fact"
+    },
+    "last_release": {
+      "tag": "fact"
+    },
+    "format": {
+      "tag": "fact",
+      "reason": "The words after 'is a' or 'was a' in the first sentence of the lead."
+    },
+    "childrens": {
+      "tag": "calculated",
+      "method": "A word in the page's own Wikipedia categories, genres, format or channel."
+    },
+    "animated": {
+      "tag": "calculated",
+      "method": "A word in the page's own Wikipedia categories, genres, format or channel."
+    },
+    "elsewhere_first": {
+      "tag": "calculated",
+      "method": "True when the infobox lists a network outside this pool before ours: a co-production, or a show that moved here."
+    },
+    "non_english": {
+      "tag": "calculated",
+      "method": "True when the infobox names languages and English is not one of them."
+    },
+    "premise_text": {
+      "tag": "fact"
+    },
+    "opening_text": {
+      "tag": "fact",
+      "reason": "Copied from the page; which sentences, and where the first is cut, is decided by the word rules in scripts/pool/b/parse.py."
+    },
+    "premise_from": {
+      "tag": "calculated",
+      "method": "Recorded by scripts/pool/b while copying the text."
+    },
+    "premise_words": {
+      "tag": "calculated",
+      "method": "Recorded by scripts/pool/b while copying the text."
+    },
+    "opening_parts": {
+      "tag": "calculated",
+      "method": "Recorded by scripts/pool/b while copying the text."
+    },
+    "opening_words": {
+      "tag": "calculated",
+      "method": "Recorded by scripts/pool/b while copying the text."
+    },
+    "opening_about": {
+      "tag": "calculated",
+      "method": "Recorded by scripts/pool/b while copying the text."
+    },
+    "opening_leaks": {
+      "tag": "calculated",
+      "method": "Recorded by scripts/pool/b while copying the text."
+    },
+    "lineage": {
+      "tag": "fact",
+      "reason": "Only links the infobox or lead states, or a footnoted 'inspired by' further down; each entry carries the words that state it."
+    },
+    "related": {
+      "tag": "fact",
+      "reason": "Infobox 'related' and 'followed by': Wikipedia gives no direction, so these are not parents."
+    },
+    "lineage_categories": {
+      "tag": "fact",
+      "reason": "The page's own categories about where the show came from."
+    },
+    "parent_named_in": {
+      "tag": "calculated",
+      "method": "A title from lineage appears in that text. Mask it before testing a parent finder."
+    }
+  },
+  "parent_named_in": []
+}

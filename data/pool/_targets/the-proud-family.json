@@ -1,0 +1,90 @@
+{
+  "id": "the-proud-family",
+  "title": "The Proud Family",
+  "network": "_targets",
+  "networks": [
+    "Disney Channel"
+  ],
+  "first_release": "2001-09-15",
+  "genres": [
+    "Adventure",
+    "Animated sitcom",
+    "Coming-of-age"
+  ],
+  "format": "American animated sitcom",
+  "wikipedia_url": "https://en.wikipedia.org/wiki/The_Proud_Family",
+  "opening_text": "The Proud Family is an American animated sitcom created by Bruce W. Smith\nThe series centers on the life of the titular family, including the show's main protagonist, Penny Proud, a 14-year-old African-American teenage girl who navigates her adolescence while dealing with her friends and family.\nBased on his experiences with a middle-class African-American family in Los Angeles, the series featured several elements in animated sitcoms that explored socially relevant themes.",
+  "opening_parts": [
+    {
+      "source": "lead",
+      "words": 13,
+      "cut": true
+    },
+    {
+      "source": "lead",
+      "words": 33,
+      "cut": false
+    },
+    {
+      "source": "lead",
+      "words": 25,
+      "cut": false
+    }
+  ],
+  "opening_leaks": [],
+  "named_by": [
+    "disney-plus/the-proud-family-louder-and-prouder",
+    "disney-plus/the-proud-family-louder-and-prouder"
+  ],
+  "page": {
+    "title": "The Proud Family",
+    "url": "https://en.wikipedia.org/w/index.php?oldid=1387939776",
+    "revid": 1387939776,
+    "revised": "2026-11-26T02:44:16Z",
+    "fetched": "2026-12-30",
+    "dump": "2026-12-01"
+  },
+  "licence": "CC BY-SA 4.0, by the contributors to the Wikipedia page listed",
+  "changes": "Markup, links and footnotes removed. Wording unchanged. Whole sentences, except where opening_parts says a sentence was cut short.",
+  "evidence": {
+    "page": {
+      "tag": "fact",
+      "source": "https://en.wikipedia.org/w/index.php?oldid=1387939776",
+      "date": "2026-12-30",
+      "reason": "The source of every field tagged fact."
+    },
+    "title": {
+      "tag": "fact"
+    },
+    "networks": {
+      "tag": "fact"
+    },
+    "first_release": {
+      "tag": "fact"
+    },
+    "genres": {
+      "tag": "fact"
+    },
+    "format": {
+      "tag": "fact"
+    },
+    "wikipedia_url": {
+      "tag": "fact"
+    },
+    "opening_text": {
+      "tag": "fact"
+    },
+    "opening_parts": {
+      "tag": "calculated",
+      "method": "Recorded by scripts/pool/b while copying the text."
+    },
+    "opening_leaks": {
+      "tag": "calculated",
+      "method": "Word list in scripts/pool/b/parse.py."
+    },
+    "named_by": {
+      "tag": "calculated",
+      "method": "Records in this pool whose lineage names this show."
+    }
+  }
+}

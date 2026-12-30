@@ -59,8 +59,8 @@ export function createTooltip(ctx, dock) {
     if (dock.hidden) return dock.replaceChildren();
     dock.replaceChildren(
       h('div', { class: 'dock-bar' },
-        st.sel.map(id => h('span', { class: 'pin' }, data.shows[id]?.title || id,
-          h('button', { type: 'button', 'aria-label': `Unpin ${data.shows[id]?.title || id}`, onclick: () => pin('show', id) }, '×'))),
+        st.sel.map(id => h('span', { class: 'pin' }, data.shows[id]?.title || data.more?.[id]?.title || id,
+          h('button', { type: 'button', 'aria-label': `Unpin ${data.shows[id]?.title || data.more?.[id]?.title || id}`, onclick: () => pin('show', id) }, '×'))),
         st.sel.length < 2 ? h('span', { class: 'hint' }, 'pick another to compare') : null,
         h('button', { type: 'button', class: 'fold', 'aria-expanded': String(open), onclick: () => { open = !open; drawDock(); } }, open ? 'Fold' : 'Details')),
       open ? cards(ctx, st, st.sel.map(id => ['show', id])) : '');
@@ -71,5 +71,5 @@ export function createTooltip(ctx, dock) {
     if (changed.some(k => k !== 'hover' && k !== 'filters')) drawDock();
   });
   drawDock();
-  return { show, hide, pin, bind };
+  return { show, hide, pin, bind, refresh: drawDock };
 }

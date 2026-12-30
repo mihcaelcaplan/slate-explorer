@@ -1,0 +1,75 @@
+{
+  "id": "comedy-playhouse",
+  "title": "Comedy Playhouse",
+  "network": "_targets",
+  "networks": [
+    "BBC1"
+  ],
+  "first_release": "1961-12-15",
+  "genres": [],
+  "format": "long-running British anthology series of one-off unrelated sitcoms",
+  "wikipedia_url": "https://en.wikipedia.org/wiki/Comedy_Playhouse",
+  "opening_text": "Comedy Playhouse is a long",
+  "opening_parts": [
+    {
+      "source": "lead",
+      "words": 5,
+      "cut": true
+    }
+  ],
+  "opening_leaks": [],
+  "named_by": [
+    "bbc/dont-wait-up"
+  ],
+  "page": {
+    "title": "Comedy Playhouse",
+    "url": "https://en.wikipedia.org/w/index.php?oldid=1387278514",
+    "revid": 1387278514,
+    "revised": "2026-11-23T07:23:56Z",
+    "fetched": "2026-12-30",
+    "dump": "2026-12-01"
+  },
+  "licence": "CC BY-SA 4.0, by the contributors to the Wikipedia page listed",
+  "changes": "Markup, links and footnotes removed. Wording unchanged. Whole sentences, except where opening_parts says a sentence was cut short.",
+  "evidence": {
+    "page": {
+      "tag": "fact",
+      "source": "https://en.wikipedia.org/w/index.php?oldid=1387278514",
+      "date": "2026-12-30",
+      "reason": "The source of every field tagged fact."
+    },
+    "title": {
+      "tag": "fact"
+    },
+    "networks": {
+      "tag": "fact"
+    },
+    "first_release": {
+      "tag": "fact"
+    },
+    "genres": {
+      "tag": "fact"
+    },
+    "format": {
+      "tag": "fact"
+    },
+    "wikipedia_url": {
+      "tag": "fact"
+    },
+    "opening_text": {
+      "tag": "fact"
+    },
+    "opening_parts": {
+      "tag": "calculated",
+      "method": "Recorded by scripts/pool/b while copying the text."
+    },
+    "opening_leaks": {
+      "tag": "calculated",
+      "method": "Word list in scripts/pool/b/parse.py."
+    },
+    "named_by": {
+      "tag": "calculated",
+      "method": "Records in this pool whose lineage names this show."
+    }
+  }
+}

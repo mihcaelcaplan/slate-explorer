@@ -1,0 +1,229 @@
+{
+  "id": "the-legend-of-vox-machina",
+  "title": "The Legend of Vox Machina",
+  "network": "amazon",
+  "networks": [
+    "Amazon Prime Video"
+  ],
+  "elsewhere_first": false,
+  "first_release": "2022-01-28",
+  "last_release": null,
+  "running": true,
+  "seasons": 4,
+  "episodes": 48,
+  "genres": [
+    "Action adventure",
+    "Comedy drama",
+    "Fantasy"
+  ],
+  "format": "American adult animated fantasy television series",
+  "short_description": "2022 fantasy animated series",
+  "country": [
+    "United States"
+  ],
+  "language": [
+    "English"
+  ],
+  "childrens": false,
+  "animated": true,
+  "non_english": false,
+  "wikipedia_url": "https://en.wikipedia.org/wiki/The_Legend_of_Vox_Machina",
+  "premise_text": "The first two episodes of the series depict \"an all-new story about the seven-member Vox Machina team at D&D Level 7 on their first 'grown-up' mission, which occurs prior to Critical Role's first RPG show\". The series then adapts the Briarwood arc from the original web series, \"in which the Vox Machina crew avenge the murder of the rulers of the town of Whitestone and most of their offspring by the evil Lord and Lady Briarwood\". In the second and third season the series also adapts \"other classic Vox Machina story arcs\", such as the Chroma Conclave arc. Season four picks up a year after the events of season three. During that time the members of Vox Machina have parted ways to focus on themselves.",
+  "premise_from": "section: synopsis",
+  "premise_words": 125,
+  "opening_text": "The Legend of Vox Machina is an American adult animated fantasy television series produced by Metapigeon, Titmouse, Inc., and Amazon MGM Studios\nThe series then adapts the Briarwood arc from the original web series, \"in which the Vox Machina crew avenge the murder of the rulers of the town of Whitestone and most of their offspring by the evil Lord and Lady Briarwood\".",
+  "opening_parts": [
+    {
+      "source": "lead",
+      "words": 22,
+      "cut": true
+    },
+    {
+      "source": "section: synopsis",
+      "words": 41,
+      "cut": false
+    }
+  ],
+  "opening_words": 63,
+  "opening_about": true,
+  "opening_leaks": [],
+  "lineage": [
+    {
+      "kind": "based_on",
+      "title": "Critical Role",
+      "wikipedia_url": null,
+      "by": null,
+      "target_type": null,
+      "target_description": null,
+      "title_from": null,
+      "stated": "Critical Role (campaign one)Dungeons & Dragons",
+      "sentence": null,
+      "where": [
+        "infobox"
+      ],
+      "sourced": false,
+      "pool_id": null,
+      "target_is_show": false
+    },
+    {
+      "kind": "based_on",
+      "title": "Dungeons & Dragons",
+      "wikipedia_url": null,
+      "by": null,
+      "target_type": "series",
+      "target_description": null,
+      "title_from": null,
+      "stated": "Critical Role (campaign one)Dungeons & Dragons",
+      "sentence": "The series is based on the first campaign of the Dungeons & Dragons web series Critical Role.",
+      "where": [
+        "infobox",
+        "lead"
+      ],
+      "sourced": false,
+      "pool_id": null,
+      "target_is_show": false
+    }
+  ],
+  "related": [
+    {
+      "title": "The Mighty Nein",
+      "wikipedia_url": "https://en.wikipedia.org/wiki/The_Mighty_Nein",
+      "target_description": "Fantasy animated series",
+      "note": null,
+      "field": "related",
+      "stated": "The Mighty Nein",
+      "pool_id": "amazon/the-mighty-nein"
+    }
+  ],
+  "lineage_categories": [
+    "Television shows based on role-playing games",
+    "Works based on Dungeons & Dragons"
+  ],
+  "page": {
+    "title": "The Legend of Vox Machina",
+    "url": "https://en.wikipedia.org/w/index.php?oldid=1387230107",
+    "revid": 1387230107,
+    "revised": "2026-11-23T02:37:35Z",
+    "fetched": "2026-12-30",
+    "dump": "2026-12-01"
+  },
+  "licence": "CC BY-SA 4.0, by the contributors to the Wikipedia page listed",
+  "changes": "Markup, links and footnotes removed. Wording unchanged. Whole sentences, except where opening_parts says a sentence was cut short.",
+  "evidence": {
+    "page": {
+      "tag": "fact",
+      "source": "https://en.wikipedia.org/w/index.php?oldid=1387230107",
+      "date": "2026-12-30",
+      "reason": "The source of every field tagged fact, unless it names another."
+    },
+    "title": {
+      "tag": "fact"
+    },
+    "wikipedia_url": {
+      "tag": "fact"
+    },
+    "networks": {
+      "tag": "fact"
+    },
+    "network": {
+      "tag": "fact"
+    },
+    "seasons": {
+      "tag": "fact"
+    },
+    "episodes": {
+      "tag": "fact"
+    },
+    "genres": {
+      "tag": "fact"
+    },
+    "running": {
+      "tag": "fact"
+    },
+    "country": {
+      "tag": "fact"
+    },
+    "language": {
+      "tag": "fact"
+    },
+    "short_description": {
+      "tag": "fact"
+    },
+    "first_release": {
+      "tag": "fact"
+    },
+    "last_release": {
+      "tag": "fact"
+    },
+    "format": {
+      "tag": "fact",
+      "reason": "The words after 'is a' or 'was a' in the first sentence of the lead."
+    },
+    "childrens": {
+      "tag": "calculated",
+      "method": "A word in the page's own Wikipedia categories, genres, format or channel."
+    },
+    "animated": {
+      "tag": "calculated",
+      "method": "A word in the page's own Wikipedia categories, genres, format or channel."
+    },
+    "elsewhere_first": {
+      "tag": "calculated",
+      "method": "True when the infobox lists a network outside this pool before ours: a co-production, or a show that moved here."
+    },
+    "non_english": {
+      "tag": "calculated",
+      "method": "True when the infobox names languages and English is not one of them."
+    },
+    "premise_text": {
+      "tag": "fact"
+    },
+    "opening_text": {
+      "tag": "fact",
+      "reason": "Copied from the page; which sentences, and where the first is cut, is decided by the word rules in scripts/pool/b/parse.py."
+    },
+    "premise_from": {
+      "tag": "calculated",
+      "method": "Recorded by scripts/pool/b while copying the text."
+    },
+    "premise_words": {
+      "tag": "calculated",
+      "method": "Recorded by scripts/pool/b while copying the text."
+    },
+    "opening_parts": {
+      "tag": "calculated",
+      "method": "Recorded by scripts/pool/b while copying the text."
+    },
+    "opening_words": {
+      "tag": "calculated",
+      "method": "Recorded by scripts/pool/b while copying the text."
+    },
+    "opening_about": {
+      "tag": "calculated",
+      "method": "Recorded by scripts/pool/b while copying the text."
+    },
+    "opening_leaks": {
+      "tag": "calculated",
+      "method": "Recorded by scripts/pool/b while copying the text."
+    },
+    "lineage": {
+      "tag": "fact",
+      "reason": "Only links the infobox or lead states, or a footnoted 'inspired by' further down; each entry carries the words that state it."
+    },
+    "related": {
+      "tag": "fact",
+      "reason": "Infobox 'related' and 'followed by': Wikipedia gives no direction, so these are not parents."
+    },
+    "lineage_categories": {
+      "tag": "fact",
+      "reason": "The page's own categories about where the show came from."
+    },
+    "parent_named_in": {
+      "tag": "calculated",
+      "method": "A title from lineage appears in that text. Mask it before testing a parent finder."
+    }
+  },
+  "parent_named_in": [
+    "premise_text"
+  ]
+}

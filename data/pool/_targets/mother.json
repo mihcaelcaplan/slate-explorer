@@ -1,0 +1,92 @@
+{
+  "id": "mother",
+  "title": "Mother",
+  "network": "_targets",
+  "networks": [
+    "NNS (NTV)"
+  ],
+  "first_release": "2010-04-14",
+  "genres": [
+    "Drama"
+  ],
+  "format": "Japanese television drama",
+  "wikipedia_url": "https://en.wikipedia.org/wiki/Mother_(Japanese_TV_series)",
+  "opening_text": "Mother is a Japanese television drama starring Yasuko Matsuyuki\nNao Suzuhara is a temporary elementary school teacher.\nWhen she realizes that one of her students is being physically abused by her mother, Nao's maternal instincts kick in, and she impulsively decides to bring the girl into her own care.\nServing as a substitute mother, Nao takes the child on a trip from Muroran to Tokyo, and the two experience various events together along the way.",
+  "opening_parts": [
+    {
+      "source": "lead",
+      "words": 9,
+      "cut": true
+    },
+    {
+      "source": "section: plot",
+      "words": 8,
+      "cut": false
+    },
+    {
+      "source": "section: plot",
+      "words": 32,
+      "cut": false
+    },
+    {
+      "source": "section: plot",
+      "words": 26,
+      "cut": false
+    }
+  ],
+  "opening_leaks": [],
+  "named_by": [
+    "amazon/saving-grace"
+  ],
+  "page": {
+    "title": "Mother (Japanese TV series)",
+    "url": "https://en.wikipedia.org/w/index.php?oldid=1362495640",
+    "revid": 1362495640,
+    "revised": "2026-07-04T09:32:05Z",
+    "fetched": "2026-12-30",
+    "dump": "2026-12-01"
+  },
+  "licence": "CC BY-SA 4.0, by the contributors to the Wikipedia page listed",
+  "changes": "Markup, links and footnotes removed. Wording unchanged. Whole sentences, except where opening_parts says a sentence was cut short.",
+  "evidence": {
+    "page": {
+      "tag": "fact",
+      "source": "https://en.wikipedia.org/w/index.php?oldid=1362495640",
+      "date": "2026-12-30",
+      "reason": "The source of every field tagged fact."
+    },
+    "title": {
+      "tag": "fact"
+    },
+    "networks": {
+      "tag": "fact"
+    },
+    "first_release": {
+      "tag": "fact"
+    },
+    "genres": {
+      "tag": "fact"
+    },
+    "format": {
+      "tag": "fact"
+    },
+    "wikipedia_url": {
+      "tag": "fact"
+    },
+    "opening_text": {
+      "tag": "fact"
+    },
+    "opening_parts": {
+      "tag": "calculated",
+      "method": "Recorded by scripts/pool/b while copying the text."
+    },
+    "opening_leaks": {
+      "tag": "calculated",
+      "method": "Word list in scripts/pool/b/parse.py."
+    },
+    "named_by": {
+      "tag": "calculated",
+      "method": "Records in this pool whose lineage names this show."
+    }
+  }
+}

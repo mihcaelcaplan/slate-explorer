@@ -1,0 +1,119 @@
+{
+ "real": {
+  "variety": {
+   "mean": 0.647,
+   "low": 0.592,
+   "high": 0.697
+  },
+  "voice": {
+   "mean": -0.03,
+   "low": -0.047,
+   "high": -0.013
+  },
+  "place_spread": {
+   "mean": 0.281,
+   "low": 0.226,
+   "high": 0.335
+  }
+ },
+ "batches": {
+  "cell-1": {
+   "arm": "cell",
+   "variety": 0.7,
+   "voice": 0.052,
+   "nearest_real": 0.565,
+   "apple_place": 0.737,
+   "place_spread": 0.172,
+   "across": 0.675
+  },
+  "no-twist-1": {
+   "arm": "no_twist",
+   "variety": 0.69,
+   "voice": 0.08,
+   "nearest_real": 0.496,
+   "apple_place": 0.696,
+   "place_spread": 0.263,
+   "across": 0.668
+  },
+  "wrong-twist-1": {
+   "arm": "wrong_twist",
+   "variety": 0.711,
+   "voice": 0.056,
+   "nearest_real": 0.536,
+   "apple_place": 0.719,
+   "place_spread": 0.161,
+   "across": 0.67
+  },
+  "nothing-1": {
+   "arm": "nothing",
+   "variety": 0.624,
+   "voice": 0.093,
+   "nearest_real": 0.546,
+   "apple_place": 0.798,
+   "place_spread": 0.148,
+   "across": 0.616
+  },
+  "cell-2": {
+   "arm": "cell",
+   "variety": 0.682,
+   "voice": 0.065,
+   "nearest_real": 0.556,
+   "apple_place": 0.74,
+   "place_spread": 0.235,
+   "across": 0.67
+  },
+  "no-twist-2": {
+   "arm": "no_twist",
+   "variety": 0.684,
+   "voice": 0.072,
+   "nearest_real": 0.535,
+   "apple_place": 0.668,
+   "place_spread": 0.223,
+   "across": 0.668
+  },
+  "wrong-twist-2": {
+   "arm": "wrong_twist",
+   "variety": 0.67,
+   "voice": 0.063,
+   "nearest_real": 0.572,
+   "apple_place": 0.801,
+   "place_spread": 0.155,
+   "across": 0.67
+  },
+  "nothing-2": {
+   "arm": "nothing",
+   "variety": 0.649,
+   "voice": 0.078,
+   "nearest_real": 0.564,
+   "apple_place": 0.809,
+   "place_spread": 0.158,
+   "across": 0.616
+  },
+  "other-tone-1": {
+   "arm": "other_tone",
+   "variety": 0.694,
+   "voice": 0.06,
+   "nearest_real": 0.557,
+   "apple_place": 0.666,
+   "place_spread": 0.209,
+   "across": null
+  },
+  "fill-1": {
+   "arm": "cell",
+   "variety": 0.681,
+   "voice": 0.044,
+   "nearest_real": 0.594,
+   "apple_place": 0.567,
+   "place_spread": 0.247,
+   "across": 0.676
+  }
+ },
+ "same_cell_twice": {
+  "closeness": 0.644,
+  "pairs": 34
+ },
+ "evidence": {
+  "tag": "calculated",
+  "method": "all-mpnet-base-v2 vectors of masked text; real shows from the two rosters drawn 400 times, 16 at a time; judge from scripts/axes."
+ }
+}

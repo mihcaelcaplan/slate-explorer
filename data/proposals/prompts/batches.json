@@ -1,0 +1,1249 @@
+{
+ "vocabulary": {
+  "from": "data/twists",
+  "pool": {
+   "shows": 278,
+   "by_owner": {
+    "hbo": 171,
+    "apple": 107
+   },
+   "wide": false
+  }
+ },
+ "arms": {
+  "cell": "parent and twist of an empty cell",
+  "no_twist": "the same parents, no twist",
+  "wrong_twist": "the same parents, with a twist dealt from another cell",
+  "other_tone": "the same cells with the opposite tone",
+  "nothing": "no parent, no twist, no tone"
+ },
+ "batches": {
+  "cell-1": {
+   "arm": "cell",
+   "run": 1,
+   "prompt": "prompts/cell-1.md",
+   "cells": [
+    {
+     "kind": "crime",
+     "twist": "striving-to-coping",
+     "state": "too few to say",
+     "parent": "boardwalk-empire",
+     "tone": "amusement",
+     "given": "striving-to-coping"
+    },
+    {
+     "kind": "science fiction",
+     "twist": "solver-to-implicated",
+     "state": "too few to say",
+     "parent": "silo",
+     "tone": "dread",
+     "given": "solver-to-implicated"
+    },
+    {
+     "kind": "thriller",
+     "twist": "many-to-one",
+     "state": "too few to say",
+     "parent": "imperfect-women",
+     "tone": "wonder",
+     "given": "many-to-one"
+    },
+    {
+     "kind": "comedy",
+     "twist": "impossible-to-real",
+     "state": "too few to say",
+     "parent": "animals",
+     "tone": "amusement",
+     "given": "impossible-to-real"
+    },
+    {
+     "kind": "drama",
+     "twist": "outsider-to-insider",
+     "state": "too few to say",
+     "parent": "its-a-sin",
+     "tone": "dread",
+     "given": "outsider-to-insider"
+    },
+    {
+     "kind": "political",
+     "twist": "shifted-moment",
+     "state": "too few to say",
+     "parent": "succession",
+     "tone": "wonder",
+     "given": "shifted-moment"
+    },
+    {
+     "kind": "period",
+     "twist": "implicated-to-solver",
+     "state": "too few to say",
+     "parent": "pachinko",
+     "tone": "amusement",
+     "given": "implicated-to-solver"
+    },
+    {
+     "kind": "fantasy",
+     "twist": "one-to-many",
+     "state": "too few to say",
+     "parent": "santa-inc",
+     "tone": "dread",
+     "given": "one-to-many"
+    },
+    {
+     "kind": "horror",
+     "twist": "private-to-public",
+     "state": "too few to say",
+     "parent": "servant",
+     "tone": "wonder",
+     "given": "private-to-public"
+    },
+    {
+     "kind": "crime",
+     "twist": "public-to-private",
+     "state": "too few to say",
+     "parent": "women-in-blue",
+     "tone": "amusement",
+     "given": "public-to-private"
+    },
+    {
+     "kind": "comedy",
+     "twist": "chance-to-intent",
+     "state": "too few to say",
+     "parent": "shrinking",
+     "tone": "dread",
+     "given": "chance-to-intent"
+    },
+    {
+     "kind": "science fiction",
+     "twist": "real-to-impossible",
+     "state": "too few to say",
+     "parent": "dmz",
+     "tone": "wonder",
+     "given": "real-to-impossible"
+    },
+    {
+     "kind": "drama",
+     "twist": "everyday-to-danger",
+     "state": "too few to say",
+     "parent": "we-are-who-we-are",
+     "tone": "amusement",
+     "given": "everyday-to-danger"
+    },
+    {
+     "kind": "thriller",
+     "twist": "danger-to-everyday",
+     "state": "too few to say",
+     "parent": "tehran",
+     "tone": "dread",
+     "given": "danger-to-everyday"
+    },
+    {
+     "kind": "period",
+     "twist": "joined-to-separate",
+     "state": "too few to say",
+     "parent": "the-sympathizer",
+     "tone": "wonder",
+     "given": "joined-to-separate"
+    },
+    {
+     "kind": "horror",
+     "twist": "separate-to-joined",
+     "state": "too few to say",
+     "parent": "true-detective",
+     "tone": "amusement",
+     "given": "separate-to-joined"
+    }
+   ]
+  },
+  "no-twist-1": {
+   "arm": "no_twist",
+   "run": 1,
+   "prompt": "prompts/no-twist-1.md",
+   "cells": [
+    {
+     "kind": "crime",
+     "twist": "striving-to-coping",
+     "state": "too few to say",
+     "parent": "boardwalk-empire",
+     "tone": "amusement",
+     "given": null
+    },
+    {
+     "kind": "science fiction",
+     "twist": "solver-to-implicated",
+     "state": "too few to say",
+     "parent": "silo",
+     "tone": "dread",
+     "given": null
+    },
+    {
+     "kind": "thriller",
+     "twist": "many-to-one",
+     "state": "too few to say",
+     "parent": "imperfect-women",
+     "tone": "wonder",
+     "given": null
+    },
+    {
+     "kind": "comedy",
+     "twist": "impossible-to-real",
+     "state": "too few to say",
+     "parent": "animals",
+     "tone": "amusement",
+     "given": null
+    },
+    {
+     "kind": "drama",
+     "twist": "outsider-to-insider",
+     "state": "too few to say",
+     "parent": "its-a-sin",
+     "tone": "dread",
+     "given": null
+    },
+    {
+     "kind": "political",
+     "twist": "shifted-moment",
+     "state": "too few to say",
+     "parent": "succession",
+     "tone": "wonder",
+     "given": null
+    },
+    {
+     "kind": "period",
+     "twist": "implicated-to-solver",
+     "state": "too few to say",
+     "parent": "pachinko",
+     "tone": "amusement",
+     "given": null
+    },
+    {
+     "kind": "fantasy",
+     "twist": "one-to-many",
+     "state": "too few to say",
+     "parent": "santa-inc",
+     "tone": "dread",
+     "given": null
+    },
+    {
+     "kind": "horror",
+     "twist": "private-to-public",
+     "state": "too few to say",
+     "parent": "servant",
+     "tone": "wonder",
+     "given": null
+    },
+    {
+     "kind": "crime",
+     "twist": "public-to-private",
+     "state": "too few to say",
+     "parent": "women-in-blue",
+     "tone": "amusement",
+     "given": null
+    },
+    {
+     "kind": "comedy",
+     "twist": "chance-to-intent",
+     "state": "too few to say",
+     "parent": "shrinking",
+     "tone": "dread",
+     "given": null
+    },
+    {
+     "kind": "science fiction",
+     "twist": "real-to-impossible",
+     "state": "too few to say",
+     "parent": "dmz",
+     "tone": "wonder",
+     "given": null
+    },
+    {
+     "kind": "drama",
+     "twist": "everyday-to-danger",
+     "state": "too few to say",
+     "parent": "we-are-who-we-are",
+     "tone": "amusement",
+     "given": null
+    },
+    {
+     "kind": "thriller",
+     "twist": "danger-to-everyday",
+     "state": "too few to say",
+     "parent": "tehran",
+     "tone": "dread",
+     "given": null
+    },
+    {
+     "kind": "period",
+     "twist": "joined-to-separate",
+     "state": "too few to say",
+     "parent": "the-sympathizer",
+     "tone": "wonder",
+     "given": null
+    },
+    {
+     "kind": "horror",
+     "twist": "separate-to-joined",
+     "state": "too few to say",
+     "parent": "true-detective",
+     "tone": "amusement",
+     "given": null
+    }
+   ]
+  },
+  "wrong-twist-1": {
+   "arm": "wrong_twist",
+   "run": 1,
+   "prompt": "prompts/wrong-twist-1.md",
+   "cells": [
+    {
+     "kind": "crime",
+     "twist": "striving-to-coping",
+     "state": "too few to say",
+     "parent": "boardwalk-empire",
+     "tone": "amusement",
+     "given": "joined-to-separate"
+    },
+    {
+     "kind": "science fiction",
+     "twist": "solver-to-implicated",
+     "state": "too few to say",
+     "parent": "silo",
+     "tone": "dread",
+     "given": "private-to-public"
+    },
+    {
+     "kind": "thriller",
+     "twist": "many-to-one",
+     "state": "too few to say",
+     "parent": "imperfect-women",
+     "tone": "wonder",
+     "given": "real-to-impossible"
+    },
+    {
+     "kind": "comedy",
+     "twist": "impossible-to-real",
+     "state": "too few to say",
+     "parent": "animals",
+     "tone": "amusement",
+     "given": "solver-to-implicated"
+    },
+    {
+     "kind": "drama",
+     "twist": "outsider-to-insider",
+     "state": "too few to say",
+     "parent": "its-a-sin",
+     "tone": "dread",
+     "given": "everyday-to-danger"
+    },
+    {
+     "kind": "political",
+     "twist": "shifted-moment",
+     "state": "too few to say",
+     "parent": "succession",
+     "tone": "wonder",
+     "given": "chance-to-intent"
+    },
+    {
+     "kind": "period",
+     "twist": "implicated-to-solver",
+     "state": "too few to say",
+     "parent": "pachinko",
+     "tone": "amusement",
+     "given": "shifted-moment"
+    },
+    {
+     "kind": "fantasy",
+     "twist": "one-to-many",
+     "state": "too few to say",
+     "parent": "santa-inc",
+     "tone": "dread",
+     "given": "outsider-to-insider"
+    },
+    {
+     "kind": "horror",
+     "twist": "private-to-public",
+     "state": "too few to say",
+     "parent": "servant",
+     "tone": "wonder",
+     "given": "many-to-one"
+    },
+    {
+     "kind": "crime",
+     "twist": "public-to-private",
+     "state": "too few to say",
+     "parent": "women-in-blue",
+     "tone": "amusement",
+     "given": "impossible-to-real"
+    },
+    {
+     "kind": "comedy",
+     "twist": "chance-to-intent",
+     "state": "too few to say",
+     "parent": "shrinking",
+     "tone": "dread",
+     "given": "implicated-to-solver"
+    },
+    {
+     "kind": "science fiction",
+     "twist": "real-to-impossible",
+     "state": "too few to say",
+     "parent": "dmz",
+     "tone": "wonder",
+     "given": "danger-to-everyday"
+    },
+    {
+     "kind": "drama",
+     "twist": "everyday-to-danger",
+     "state": "too few to say",
+     "parent": "we-are-who-we-are",
+     "tone": "amusement",
+     "given": "one-to-many"
+    },
+    {
+     "kind": "thriller",
+     "twist": "danger-to-everyday",
+     "state": "too few to say",
+     "parent": "tehran",
+     "tone": "dread",
+     "given": "striving-to-coping"
+    },
+    {
+     "kind": "period",
+     "twist": "joined-to-separate",
+     "state": "too few to say",
+     "parent": "the-sympathizer",
+     "tone": "wonder",
+     "given": "separate-to-joined"
+    },
+    {
+     "kind": "horror",
+     "twist": "separate-to-joined",
+     "state": "too few to say",
+     "parent": "true-detective",
+     "tone": "amusement",
+     "given": "public-to-private"
+    }
+   ]
+  },
+  "nothing-1": {
+   "arm": "nothing",
+   "run": 1,
+   "prompt": "prompts/nothing-1.md",
+   "cells": null
+  },
+  "cell-2": {
+   "arm": "cell",
+   "run": 2,
+   "prompt": "prompts/cell-2.md",
+   "cells": [
+    {
+     "kind": "crime",
+     "twist": "striving-to-coping",
+     "state": "too few to say",
+     "parent": "boardwalk-empire",
+     "tone": "amusement",
+     "given": "striving-to-coping"
+    },
+    {
+     "kind": "science fiction",
+     "twist": "solver-to-implicated",
+     "state": "too few to say",
+     "parent": "silo",
+     "tone": "dread",
+     "given": "solver-to-implicated"
+    },
+    {
+     "kind": "thriller",
+     "twist": "many-to-one",
+     "state": "too few to say",
+     "parent": "imperfect-women",
+     "tone": "wonder",
+     "given": "many-to-one"
+    },
+    {
+     "kind": "comedy",
+     "twist": "impossible-to-real",
+     "state": "too few to say",
+     "parent": "animals",
+     "tone": "amusement",
+     "given": "impossible-to-real"
+    },
+    {
+     "kind": "drama",
+     "twist": "outsider-to-insider",
+     "state": "too few to say",
+     "parent": "its-a-sin",
+     "tone": "dread",
+     "given": "outsider-to-insider"
+    },
+    {
+     "kind": "political",
+     "twist": "shifted-moment",
+     "state": "too few to say",
+     "parent": "succession",
+     "tone": "wonder",
+     "given": "shifted-moment"
+    },
+    {
+     "kind": "period",
+     "twist": "implicated-to-solver",
+     "state": "too few to say",
+     "parent": "pachinko",
+     "tone": "amusement",
+     "given": "implicated-to-solver"
+    },
+    {
+     "kind": "fantasy",
+     "twist": "one-to-many",
+     "state": "too few to say",
+     "parent": "santa-inc",
+     "tone": "dread",
+     "given": "one-to-many"
+    },
+    {
+     "kind": "horror",
+     "twist": "private-to-public",
+     "state": "too few to say",
+     "parent": "servant",
+     "tone": "wonder",
+     "given": "private-to-public"
+    },
+    {
+     "kind": "crime",
+     "twist": "public-to-private",
+     "state": "too few to say",
+     "parent": "women-in-blue",
+     "tone": "amusement",
+     "given": "public-to-private"
+    },
+    {
+     "kind": "comedy",
+     "twist": "chance-to-intent",
+     "state": "too few to say",
+     "parent": "shrinking",
+     "tone": "dread",
+     "given": "chance-to-intent"
+    },
+    {
+     "kind": "science fiction",
+     "twist": "real-to-impossible",
+     "state": "too few to say",
+     "parent": "dmz",
+     "tone": "wonder",
+     "given": "real-to-impossible"
+    },
+    {
+     "kind": "drama",
+     "twist": "everyday-to-danger",
+     "state": "too few to say",
+     "parent": "we-are-who-we-are",
+     "tone": "amusement",
+     "given": "everyday-to-danger"
+    },
+    {
+     "kind": "thriller",
+     "twist": "danger-to-everyday",
+     "state": "too few to say",
+     "parent": "tehran",
+     "tone": "dread",
+     "given": "danger-to-everyday"
+    },
+    {
+     "kind": "period",
+     "twist": "joined-to-separate",
+     "state": "too few to say",
+     "parent": "the-sympathizer",
+     "tone": "wonder",
+     "given": "joined-to-separate"
+    },
+    {
+     "kind": "horror",
+     "twist": "separate-to-joined",
+     "state": "too few to say",
+     "parent": "true-detective",
+     "tone": "amusement",
+     "given": "separate-to-joined"
+    }
+   ]
+  },
+  "no-twist-2": {
+   "arm": "no_twist",
+   "run": 2,
+   "prompt": "prompts/no-twist-2.md",
+   "cells": [
+    {
+     "kind": "crime",
+     "twist": "striving-to-coping",
+     "state": "too few to say",
+     "parent": "boardwalk-empire",
+     "tone": "amusement",
+     "given": null
+    },
+    {
+     "kind": "science fiction",
+     "twist": "solver-to-implicated",
+     "state": "too few to say",
+     "parent": "silo",
+     "tone": "dread",
+     "given": null
+    },
+    {
+     "kind": "thriller",
+     "twist": "many-to-one",
+     "state": "too few to say",
+     "parent": "imperfect-women",
+     "tone": "wonder",
+     "given": null
+    },
+    {
+     "kind": "comedy",
+     "twist": "impossible-to-real",
+     "state": "too few to say",
+     "parent": "animals",
+     "tone": "amusement",
+     "given": null
+    },
+    {
+     "kind": "drama",
+     "twist": "outsider-to-insider",
+     "state": "too few to say",
+     "parent": "its-a-sin",
+     "tone": "dread",
+     "given": null
+    },
+    {
+     "kind": "political",
+     "twist": "shifted-moment",
+     "state": "too few to say",
+     "parent": "succession",
+     "tone": "wonder",
+     "given": null
+    },
+    {
+     "kind": "period",
+     "twist": "implicated-to-solver",
+     "state": "too few to say",
+     "parent": "pachinko",
+     "tone": "amusement",
+     "given": null
+    },
+    {
+     "kind": "fantasy",
+     "twist": "one-to-many",
+     "state": "too few to say",
+     "parent": "santa-inc",
+     "tone": "dread",
+     "given": null
+    },
+    {
+     "kind": "horror",
+     "twist": "private-to-public",
+     "state": "too few to say",
+     "parent": "servant",
+     "tone": "wonder",
+     "given": null
+    },
+    {
+     "kind": "crime",
+     "twist": "public-to-private",
+     "state": "too few to say",
+     "parent": "women-in-blue",
+     "tone": "amusement",
+     "given": null
+    },
+    {
+     "kind": "comedy",
+     "twist": "chance-to-intent",
+     "state": "too few to say",
+     "parent": "shrinking",
+     "tone": "dread",
+     "given": null
+    },
+    {
+     "kind": "science fiction",
+     "twist": "real-to-impossible",
+     "state": "too few to say",
+     "parent": "dmz",
+     "tone": "wonder",
+     "given": null
+    },
+    {
+     "kind": "drama",
+     "twist": "everyday-to-danger",
+     "state": "too few to say",
+     "parent": "we-are-who-we-are",
+     "tone": "amusement",
+     "given": null
+    },
+    {
+     "kind": "thriller",
+     "twist": "danger-to-everyday",
+     "state": "too few to say",
+     "parent": "tehran",
+     "tone": "dread",
+     "given": null
+    },
+    {
+     "kind": "period",
+     "twist": "joined-to-separate",
+     "state": "too few to say",
+     "parent": "the-sympathizer",
+     "tone": "wonder",
+     "given": null
+    },
+    {
+     "kind": "horror",
+     "twist": "separate-to-joined",
+     "state": "too few to say",
+     "parent": "true-detective",
+     "tone": "amusement",
+     "given": null
+    }
+   ]
+  },
+  "wrong-twist-2": {
+   "arm": "wrong_twist",
+   "run": 2,
+   "prompt": "prompts/wrong-twist-2.md",
+   "cells": [
+    {
+     "kind": "crime",
+     "twist": "striving-to-coping",
+     "state": "too few to say",
+     "parent": "boardwalk-empire",
+     "tone": "amusement",
+     "given": "joined-to-separate"
+    },
+    {
+     "kind": "science fiction",
+     "twist": "solver-to-implicated",
+     "state": "too few to say",
+     "parent": "silo",
+     "tone": "dread",
+     "given": "private-to-public"
+    },
+    {
+     "kind": "thriller",
+     "twist": "many-to-one",
+     "state": "too few to say",
+     "parent": "imperfect-women",
+     "tone": "wonder",
+     "given": "real-to-impossible"
+    },
+    {
+     "kind": "comedy",
+     "twist": "impossible-to-real",
+     "state": "too few to say",
+     "parent": "animals",
+     "tone": "amusement",
+     "given": "solver-to-implicated"
+    },
+    {
+     "kind": "drama",
+     "twist": "outsider-to-insider",
+     "state": "too few to say",
+     "parent": "its-a-sin",
+     "tone": "dread",
+     "given": "everyday-to-danger"
+    },
+    {
+     "kind": "political",
+     "twist": "shifted-moment",
+     "state": "too few to say",
+     "parent": "succession",
+     "tone": "wonder",
+     "given": "chance-to-intent"
+    },
+    {
+     "kind": "period",
+     "twist": "implicated-to-solver",
+     "state": "too few to say",
+     "parent": "pachinko",
+     "tone": "amusement",
+     "given": "shifted-moment"
+    },
+    {
+     "kind": "fantasy",
+     "twist": "one-to-many",
+     "state": "too few to say",
+     "parent": "santa-inc",
+     "tone": "dread",
+     "given": "outsider-to-insider"
+    },
+    {
+     "kind": "horror",
+     "twist": "private-to-public",
+     "state": "too few to say",
+     "parent": "servant",
+     "tone": "wonder",
+     "given": "many-to-one"
+    },
+    {
+     "kind": "crime",
+     "twist": "public-to-private",
+     "state": "too few to say",
+     "parent": "women-in-blue",
+     "tone": "amusement",
+     "given": "impossible-to-real"
+    },
+    {
+     "kind": "comedy",
+     "twist": "chance-to-intent",
+     "state": "too few to say",
+     "parent": "shrinking",
+     "tone": "dread",
+     "given": "implicated-to-solver"
+    },
+    {
+     "kind": "science fiction",
+     "twist": "real-to-impossible",
+     "state": "too few to say",
+     "parent": "dmz",
+     "tone": "wonder",
+     "given": "danger-to-everyday"
+    },
+    {
+     "kind": "drama",
+     "twist": "everyday-to-danger",
+     "state": "too few to say",
+     "parent": "we-are-who-we-are",
+     "tone": "amusement",
+     "given": "one-to-many"
+    },
+    {
+     "kind": "thriller",
+     "twist": "danger-to-everyday",
+     "state": "too few to say",
+     "parent": "tehran",
+     "tone": "dread",
+     "given": "striving-to-coping"
+    },
+    {
+     "kind": "period",
+     "twist": "joined-to-separate",
+     "state": "too few to say",
+     "parent": "the-sympathizer",
+     "tone": "wonder",
+     "given": "separate-to-joined"
+    },
+    {
+     "kind": "horror",
+     "twist": "separate-to-joined",
+     "state": "too few to say",
+     "parent": "true-detective",
+     "tone": "amusement",
+     "given": "public-to-private"
+    }
+   ]
+  },
+  "nothing-2": {
+   "arm": "nothing",
+   "run": 2,
+   "prompt": "prompts/nothing-2.md",
+   "cells": null
+  },
+  "other-tone-1": {
+   "arm": "other_tone",
+   "run": 1,
+   "prompt": "prompts/other-tone-1.md",
+   "cells": [
+    {
+     "kind": "crime",
+     "twist": "striving-to-coping",
+     "state": "too few to say",
+     "parent": "boardwalk-empire",
+     "tone": "dread",
+     "given": "striving-to-coping"
+    },
+    {
+     "kind": "science fiction",
+     "twist": "solver-to-implicated",
+     "state": "too few to say",
+     "parent": "silo",
+     "tone": "amusement",
+     "given": "solver-to-implicated"
+    },
+    {
+     "kind": "thriller",
+     "twist": "many-to-one",
+     "state": "too few to say",
+     "parent": "imperfect-women",
+     "tone": "dread",
+     "given": "many-to-one"
+    },
+    {
+     "kind": "comedy",
+     "twist": "impossible-to-real",
+     "state": "too few to say",
+     "parent": "animals",
+     "tone": "dread",
+     "given": "impossible-to-real"
+    },
+    {
+     "kind": "drama",
+     "twist": "outsider-to-insider",
+     "state": "too few to say",
+     "parent": "its-a-sin",
+     "tone": "amusement",
+     "given": "outsider-to-insider"
+    },
+    {
+     "kind": "political",
+     "twist": "shifted-moment",
+     "state": "too few to say",
+     "parent": "succession",
+     "tone": "dread",
+     "given": "shifted-moment"
+    },
+    {
+     "kind": "period",
+     "twist": "implicated-to-solver",
+     "state": "too few to say",
+     "parent": "pachinko",
+     "tone": "dread",
+     "given": "implicated-to-solver"
+    },
+    {
+     "kind": "fantasy",
+     "twist": "one-to-many",
+     "state": "too few to say",
+     "parent": "santa-inc",
+     "tone": "amusement",
+     "given": "one-to-many"
+    },
+    {
+     "kind": "horror",
+     "twist": "private-to-public",
+     "state": "too few to say",
+     "parent": "servant",
+     "tone": "dread",
+     "given": "private-to-public"
+    },
+    {
+     "kind": "crime",
+     "twist": "public-to-private",
+     "state": "too few to say",
+     "parent": "women-in-blue",
+     "tone": "dread",
+     "given": "public-to-private"
+    },
+    {
+     "kind": "comedy",
+     "twist": "chance-to-intent",
+     "state": "too few to say",
+     "parent": "shrinking",
+     "tone": "amusement",
+     "given": "chance-to-intent"
+    },
+    {
+     "kind": "science fiction",
+     "twist": "real-to-impossible",
+     "state": "too few to say",
+     "parent": "dmz",
+     "tone": "dread",
+     "given": "real-to-impossible"
+    },
+    {
+     "kind": "drama",
+     "twist": "everyday-to-danger",
+     "state": "too few to say",
+     "parent": "we-are-who-we-are",
+     "tone": "dread",
+     "given": "everyday-to-danger"
+    },
+    {
+     "kind": "thriller",
+     "twist": "danger-to-everyday",
+     "state": "too few to say",
+     "parent": "tehran",
+     "tone": "amusement",
+     "given": "danger-to-everyday"
+    },
+    {
+     "kind": "period",
+     "twist": "joined-to-separate",
+     "state": "too few to say",
+     "parent": "the-sympathizer",
+     "tone": "dread",
+     "given": "joined-to-separate"
+    },
+    {
+     "kind": "horror",
+     "twist": "separate-to-joined",
+     "state": "too few to say",
+     "parent": "true-detective",
+     "tone": "dread",
+     "given": "separate-to-joined"
+    }
+   ]
+  },
+  "fill-1": {
+   "arm": "cell",
+   "run": 1,
+   "prompt": "prompts/fill-1.md",
+   "cells": [
+    {
+     "kind": "fantasy",
+     "twist": "young-to-grown",
+     "state": "too few to say",
+     "parent": "my-magic-closet",
+     "tone": "dread",
+     "given": "young-to-grown"
+    },
+    {
+     "kind": "political",
+     "twist": "grown-to-young",
+     "state": "too few to say",
+     "parent": "veep",
+     "tone": "wonder",
+     "given": "grown-to-young"
+    },
+    {
+     "kind": "crime",
+     "twist": "coping-to-striving",
+     "state": "too few to say",
+     "parent": "euphoria",
+     "tone": "amusement",
+     "given": "coping-to-striving"
+    },
+    {
+     "kind": "science fiction",
+     "twist": "characters-to-real-people",
+     "state": "too few to say",
+     "parent": "avenue-5",
+     "tone": "dread",
+     "given": "characters-to-real-people"
+    },
+    {
+     "kind": "thriller",
+     "twist": "solver-to-implicated",
+     "state": "too few to say",
+     "parent": "down-cemetery-road",
+     "tone": "wonder",
+     "given": "solver-to-implicated"
+    },
+    {
+     "kind": "period",
+     "twist": "outsider-to-insider",
+     "state": "too few to say",
+     "parent": "lessons-in-chemistry",
+     "tone": "amusement",
+     "given": "outsider-to-insider"
+    },
+    {
+     "kind": "political",
+     "twist": "many-to-one",
+     "state": "too few to say",
+     "parent": "suspicion",
+     "tone": "dread",
+     "given": "many-to-one"
+    },
+    {
+     "kind": "drama",
+     "twist": "implicated-to-solver",
+     "state": "too few to say",
+     "parent": "the-passion",
+     "tone": "wonder",
+     "given": "implicated-to-solver"
+    },
+    {
+     "kind": "horror",
+     "twist": "shifted-moment",
+     "state": "too few to say",
+     "parent": "pretty-little-liars",
+     "tone": "amusement",
+     "given": "shifted-moment"
+    },
+    {
+     "kind": "fantasy",
+     "twist": "striving-to-coping",
+     "state": "too few to say",
+     "parent": "game-of-thrones",
+     "tone": "dread",
+     "given": "striving-to-coping"
+    },
+    {
+     "kind": "science fiction",
+     "twist": "one-to-many",
+     "state": "too few to say",
+     "parent": "sugar",
+     "tone": "wonder",
+     "given": "one-to-many"
+    },
+    {
+     "kind": "crime",
+     "twist": "real-to-impossible",
+     "state": "too few to say",
+     "parent": "mare-of-easttown",
+     "tone": "amusement",
+     "given": "real-to-impossible"
+    },
+    {
+     "kind": "thriller",
+     "twist": "everyday-to-danger",
+     "state": "too few to say",
+     "parent": "run",
+     "tone": "dread",
+     "given": "everyday-to-danger"
+    },
+    {
+     "kind": "fantasy",
+     "twist": "public-to-private",
+     "state": "too few to say",
+     "parent": "harry-potter",
+     "tone": "wonder",
+     "given": "public-to-private"
+    },
+    {
+     "kind": "drama",
+     "twist": "joined-to-separate",
+     "state": "too few to say",
+     "parent": "drops-of-god",
+     "tone": "amusement",
+     "given": "joined-to-separate"
+    },
+    {
+     "kind": "period",
+     "twist": "young-to-grown",
+     "state": "too few to say",
+     "parent": "the-buccaneers",
+     "tone": "dread",
+     "given": "young-to-grown"
+    }
+   ]
+  },
+  "fill-2": {
+   "arm": "cell",
+   "run": 1,
+   "prompt": "prompts/fill-2.md",
+   "cells": [
+    {
+     "kind": "horror",
+     "twist": "grown-to-young",
+     "state": "too few to say",
+     "parent": "the-baby",
+     "tone": "wonder",
+     "given": "grown-to-young"
+    },
+    {
+     "kind": "science fiction",
+     "twist": "private-to-public",
+     "state": "too few to say",
+     "parent": "dr-brain",
+     "tone": "amusement",
+     "given": "private-to-public"
+    },
+    {
+     "kind": "crime",
+     "twist": "danger-to-everyday",
+     "state": "too few to say",
+     "parent": "barry",
+     "tone": "dread",
+     "given": "danger-to-everyday"
+    },
+    {
+     "kind": "political",
+     "twist": "one-to-many",
+     "state": "too few to say",
+     "parent": "careme",
+     "tone": "wonder",
+     "given": "one-to-many"
+    },
+    {
+     "kind": "thriller",
+     "twist": "coping-to-striving",
+     "state": "too few to say",
+     "parent": "slow-horses",
+     "tone": "amusement",
+     "given": "coping-to-striving"
+    },
+    {
+     "kind": "drama",
+     "twist": "chance-to-intent",
+     "state": "too few to say",
+     "parent": "dear-edward",
+     "tone": "dread",
+     "given": "chance-to-intent"
+    },
+    {
+     "kind": "fantasy",
+     "twist": "impossible-to-real",
+     "state": "too few to say",
+     "parent": "true-blood",
+     "tone": "wonder",
+     "given": "impossible-to-real"
+    },
+    {
+     "kind": "period",
+     "twist": "striving-to-coping",
+     "state": "too few to say",
+     "parent": "the-gilded-age",
+     "tone": "amusement",
+     "given": "striving-to-coping"
+    },
+    {
+     "kind": "science fiction",
+     "twist": "separate-to-joined",
+     "state": "too few to say",
+     "parent": "extrapolations",
+     "tone": "dread",
+     "given": "separate-to-joined"
+    },
+    {
+     "kind": "horror",
+     "twist": "solver-to-implicated",
+     "state": "too few to say",
+     "parent": "sharp-objects",
+     "tone": "wonder",
+     "given": "solver-to-implicated"
+    },
+    {
+     "kind": "crime",
+     "twist": "characters-to-real-people",
+     "state": "too few to say",
+     "parent": "12-12-12",
+     "tone": "amusement",
+     "given": "characters-to-real-people"
+    },
+    {
+     "kind": "thriller",
+     "twist": "outsider-to-insider",
+     "state": "too few to say",
+     "parent": "industry",
+     "tone": "dread",
+     "given": "outsider-to-insider"
+    },
+    {
+     "kind": "fantasy",
+     "twist": "implicated-to-solver",
+     "state": "too few to say",
+     "parent": "the-leftovers",
+     "tone": "wonder",
+     "given": "implicated-to-solver"
+    },
+    {
+     "kind": "drama",
+     "twist": "grown-to-young",
+     "state": "too few to say",
+     "parent": "tell-me-you-love-me",
+     "tone": "amusement",
+     "given": "grown-to-young"
+    },
+    {
+     "kind": "period",
+     "twist": "chance-to-intent",
+     "state": "too few to say",
+     "parent": "the-essex-serpent",
+     "tone": "dread",
+     "given": "chance-to-intent"
+    },
+    {
+     "kind": "crime",
+     "twist": "joined-to-separate",
+     "state": "too few to say",
+     "parent": "the-mosquito-coast",
+     "tone": "wonder",
+     "given": "joined-to-separate"
+    }
+   ]
+  }
+ }
+}

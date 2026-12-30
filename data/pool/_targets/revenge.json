@@ -1,0 +1,90 @@
+{
+  "id": "revenge",
+  "title": "Revenge",
+  "network": "_targets",
+  "networks": [
+    "ABC"
+  ],
+  "first_release": "2011-09-21",
+  "genres": [
+    "Soap opera",
+    "Psychological thriller",
+    "Mystery",
+    "Drama"
+  ],
+  "format": "American drama television series",
+  "wikipedia_url": "https://en.wikipedia.org/wiki/Revenge_(TV_series)",
+  "opening_text": "Revenge is an American drama television series created by Mike Kelley and starring Madeleine Stowe and Emily VanCamp\nA young woman poses as a new resident and returns to an affluent beachside town, the Hamptons, in order to seek revenge on the families that wronged her 20 years earlier.\nIn the midst of her plan, she uncovers secrets, lies, and affairs, and finds herself in multiple dangerous situations that could tear the beachside town apart.",
+  "opening_parts": [
+    {
+      "source": "lead",
+      "words": 18,
+      "cut": true
+    },
+    {
+      "source": "section: premise",
+      "words": 31,
+      "cut": false
+    },
+    {
+      "source": "section: premise",
+      "words": 26,
+      "cut": false
+    }
+  ],
+  "opening_leaks": [],
+  "named_by": [
+    "disney-plus/karmma-calling"
+  ],
+  "page": {
+    "title": "Revenge (TV series)",
+    "url": "https://en.wikipedia.org/w/index.php?oldid=1389133144",
+    "revid": 1389133144,
+    "revised": "2026-12-02T00:08:16Z",
+    "fetched": "2026-12-30",
+    "dump": "2026-12-01"
+  },
+  "licence": "CC BY-SA 4.0, by the contributors to the Wikipedia page listed",
+  "changes": "Markup, links and footnotes removed. Wording unchanged. Whole sentences, except where opening_parts says a sentence was cut short.",
+  "evidence": {
+    "page": {
+      "tag": "fact",
+      "source": "https://en.wikipedia.org/w/index.php?oldid=1389133144",
+      "date": "2026-12-30",
+      "reason": "The source of every field tagged fact."
+    },
+    "title": {
+      "tag": "fact"
+    },
+    "networks": {
+      "tag": "fact"
+    },
+    "first_release": {
+      "tag": "fact"
+    },
+    "genres": {
+      "tag": "fact"
+    },
+    "format": {
+      "tag": "fact"
+    },
+    "wikipedia_url": {
+      "tag": "fact"
+    },
+    "opening_text": {
+      "tag": "fact"
+    },
+    "opening_parts": {
+      "tag": "calculated",
+      "method": "Recorded by scripts/pool/b while copying the text."
+    },
+    "opening_leaks": {
+      "tag": "calculated",
+      "method": "Word list in scripts/pool/b/parse.py."
+    },
+    "named_by": {
+      "tag": "calculated",
+      "method": "Records in this pool whose lineage names this show."
+    }
+  }
+}
