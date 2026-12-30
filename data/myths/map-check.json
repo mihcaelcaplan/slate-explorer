@@ -1,0 +1,687 @@
+{
+ "evidence": {
+  "tag": "calculated",
+  "method": "scripts/myths/map.py build"
+ },
+ "shows": 1709,
+ "myths": 506,
+ "mixing": {
+  "note": "Share of a point's ten nearest that are of the other kind; expected if style and subject did not matter. Centred: each kind moved to its own mean.",
+  "show": 0.06881217086015214,
+  "show_expected": 0.22854561878952123,
+  "myth": 0.3531620553359684,
+  "myth_expected": 0.7719060523938572,
+  "show_centred": 0.06998244587478057,
+  "myth_centred": 0.48399209486166006,
+  "myth_with_all_five_layers": 0.15849802371541502
+ },
+ "space": "engine, character question and theme",
+ "regions_hold_here": {
+  "minilm": {
+   "shared": 0.413,
+   "dealt": 0.134
+  },
+  "bge-small": {
+   "shared": 0.406,
+   "dealt": 0.134
+  },
+  "mpnet": {
+   "shared": 0.427,
+   "dealt": 0.135
+  }
+ },
+ "myth_in_its_own_region": 0.6897233201581028,
+ "tradition_shared": {
+  "shared": 0.134,
+  "dealt": 0.027
+ },
+ "regrouped_from_layers": {
+  "agrees_with_regions": 0.16814037703759543,
+  "kept_without_a_fifth": 0.5656830578892988,
+  "note": "0 chance, 1 the same"
+ },
+ "blind_readers": {
+  "shows": 60,
+  "readers": {
+   "agree": 0.55,
+   "chance": 0.15083333333333335
+  },
+  "reader_against_measure": [
+   {
+    "agree": 0.4166666666666667,
+    "chance": 0.1413888888888889,
+    "p": 0.0001999600079984003,
+    "in_first_two": 0.6833333333333333
+   },
+   {
+    "agree": 0.4666666666666667,
+    "chance": 0.14305555555555555,
+    "p": 0.0001999600079984003,
+    "in_first_two": 0.6666666666666666
+   }
+  ],
+  "where_readers_agree": {
+   "agree": 0.5454545454545454,
+   "chance": 0.1414141414141414,
+   "shows": 33
+  },
+  "fit": [
+   {
+    "1": 31,
+    "0": 22,
+    "2": 7
+   },
+   {
+    "1": 51,
+    "2": 8,
+    "0": 1
+   }
+  ],
+  "answers": [
+   [
+    {
+     "show": "s01",
+     "group": "E",
+     "fit": 1
+    },
+    {
+     "show": "s02",
+     "group": "C",
+     "fit": 0
+    },
+    {
+     "show": "s03",
+     "group": "C",
+     "fit": 0
+    },
+    {
+     "show": "s04",
+     "group": "F",
+     "fit": 0
+    },
+    {
+     "show": "s05",
+     "group": "A",
+     "fit": 0
+    },
+    {
+     "show": "s06",
+     "group": "A",
+     "fit": 1
+    },
+    {
+     "show": "s07",
+     "group": "D",
+     "fit": 1
+    },
+    {
+     "show": "s08",
+     "group": "E",
+     "fit": 0
+    },
+    {
+     "show": "s09",
+     "group": "D",
+     "fit": 2
+    },
+    {
+     "show": "s10",
+     "group": "C",
+     "fit": 2
+    },
+    {
+     "show": "s11",
+     "group": "G",
+     "fit": 1
+    },
+    {
+     "show": "s12",
+     "group": "C",
+     "fit": 0
+    },
+    {
+     "show": "s13",
+     "group": "E",
+     "fit": 1
+    },
+    {
+     "show": "s14",
+     "group": "E",
+     "fit": 0
+    },
+    {
+     "show": "s15",
+     "group": "G",
+     "fit": 1
+    },
+    {
+     "show": "s16",
+     "group": "E",
+     "fit": 1
+    },
+    {
+     "show": "s17",
+     "group": "E",
+     "fit": 0
+    },
+    {
+     "show": "s18",
+     "group": "B",
+     "fit": 1
+    },
+    {
+     "show": "s19",
+     "group": "E",
+     "fit": 1
+    },
+    {
+     "show": "s20",
+     "group": "C",
+     "fit": 0
+    },
+    {
+     "show": "s21",
+     "group": "B",
+     "fit": 1
+    },
+    {
+     "show": "s22",
+     "group": "E",
+     "fit": 0
+    },
+    {
+     "show": "s23",
+     "group": "G",
+     "fit": 2
+    },
+    {
+     "show": "s24",
+     "group": "B",
+     "fit": 1
+    },
+    {
+     "show": "s25",
+     "group": "C",
+     "fit": 1
+    },
+    {
+     "show": "s26",
+     "group": "G",
+     "fit": 2
+    },
+    {
+     "show": "s27",
+     "group": "G",
+     "fit": 0
+    },
+    {
+     "show": "s28",
+     "group": "F",
+     "fit": 1
+    },
+    {
+     "show": "s29",
+     "group": "G",
+     "fit": 2
+    },
+    {
+     "show": "s30",
+     "group": "G",
+     "fit": 1
+    },
+    {
+     "show": "s31",
+     "group": "E",
+     "fit": 1
+    },
+    {
+     "show": "s32",
+     "group": "D",
+     "fit": 1
+    },
+    {
+     "show": "s33",
+     "group": "B",
+     "fit": 1
+    },
+    {
+     "show": "s34",
+     "group": "F",
+     "fit": 0
+    },
+    {
+     "show": "s35",
+     "group": "C",
+     "fit": 1
+    },
+    {
+     "show": "s36",
+     "group": "A",
+     "fit": 0
+    },
+    {
+     "show": "s37",
+     "group": "G",
+     "fit": 2
+    },
+    {
+     "show": "s38",
+     "group": "E",
+     "fit": 2
+    },
+    {
+     "show": "s39",
+     "group": "A",
+     "fit": 0
+    },
+    {
+     "show": "s40",
+     "group": "H",
+     "fit": 0
+    },
+    {
+     "show": "s41",
+     "group": "D",
+     "fit": 1
+    },
+    {
+     "show": "s42",
+     "group": "E",
+     "fit": 0
+    },
+    {
+     "show": "s43",
+     "group": "A",
+     "fit": 1
+    },
+    {
+     "show": "s44",
+     "group": "B",
+     "fit": 1
+    },
+    {
+     "show": "s45",
+     "group": "F",
+     "fit": 0
+    },
+    {
+     "show": "s46",
+     "group": "C",
+     "fit": 1
+    },
+    {
+     "show": "s47",
+     "group": "B",
+     "fit": 1
+    },
+    {
+     "show": "s48",
+     "group": "E",
+     "fit": 1
+    },
+    {
+     "show": "s49",
+     "group": "E",
+     "fit": 0
+    },
+    {
+     "show": "s50",
+     "group": "G",
+     "fit": 1
+    },
+    {
+     "show": "s51",
+     "group": "B",
+     "fit": 1
+    },
+    {
+     "show": "s52",
+     "group": "E",
+     "fit": 0
+    },
+    {
+     "show": "s53",
+     "group": "E",
+     "fit": 1
+    },
+    {
+     "show": "s54",
+     "group": "B",
+     "fit": 1
+    },
+    {
+     "show": "s55",
+     "group": "E",
+     "fit": 1
+    },
+    {
+     "show": "s56",
+     "group": "C",
+     "fit": 0
+    },
+    {
+     "show": "s57",
+     "group": "D",
+     "fit": 1
+    },
+    {
+     "show": "s58",
+     "group": "B",
+     "fit": 1
+    },
+    {
+     "show": "s59",
+     "group": "B",
+     "fit": 0
+    },
+    {
+     "show": "s60",
+     "group": "E",
+     "fit": 0
+    }
+   ],
+   [
+    {
+     "show": "s01",
+     "group": "E",
+     "fit": 1
+    },
+    {
+     "show": "s02",
+     "group": "G",
+     "fit": 1
+    },
+    {
+     "show": "s03",
+     "group": "C",
+     "fit": 1
+    },
+    {
+     "show": "s04",
+     "group": "F",
+     "fit": 1
+    },
+    {
+     "show": "s05",
+     "group": "A",
+     "fit": 1
+    },
+    {
+     "show": "s06",
+     "group": "D",
+     "fit": 1
+    },
+    {
+     "show": "s07",
+     "group": "D",
+     "fit": 1
+    },
+    {
+     "show": "s08",
+     "group": "B",
+     "fit": 1
+    },
+    {
+     "show": "s09",
+     "group": "D",
+     "fit": 1
+    },
+    {
+     "show": "s10",
+     "group": "G",
+     "fit": 2
+    },
+    {
+     "show": "s11",
+     "group": "G",
+     "fit": 1
+    },
+    {
+     "show": "s12",
+     "group": "B",
+     "fit": 1
+    },
+    {
+     "show": "s13",
+     "group": "G",
+     "fit": 1
+    },
+    {
+     "show": "s14",
+     "group": "E",
+     "fit": 1
+    },
+    {
+     "show": "s15",
+     "group": "E",
+     "fit": 1
+    },
+    {
+     "show": "s16",
+     "group": "D",
+     "fit": 1
+    },
+    {
+     "show": "s17",
+     "group": "B",
+     "fit": 1
+    },
+    {
+     "show": "s18",
+     "group": "B",
+     "fit": 1
+    },
+    {
+     "show": "s19",
+     "group": "E",
+     "fit": 2
+    },
+    {
+     "show": "s20",
+     "group": "C",
+     "fit": 1
+    },
+    {
+     "show": "s21",
+     "group": "B",
+     "fit": 2
+    },
+    {
+     "show": "s22",
+     "group": "C",
+     "fit": 1
+    },
+    {
+     "show": "s23",
+     "group": "C",
+     "fit": 2
+    },
+    {
+     "show": "s24",
+     "group": "B",
+     "fit": 1
+    },
+    {
+     "show": "s25",
+     "group": "C",
+     "fit": 1
+    },
+    {
+     "show": "s26",
+     "group": "D",
+     "fit": 1
+    },
+    {
+     "show": "s27",
+     "group": "G",
+     "fit": 1
+    },
+    {
+     "show": "s28",
+     "group": "C",
+     "fit": 1
+    },
+    {
+     "show": "s29",
+     "group": "G",
+     "fit": 2
+    },
+    {
+     "show": "s30",
+     "group": "G",
+     "fit": 1
+    },
+    {
+     "show": "s31",
+     "group": "E",
+     "fit": 1
+    },
+    {
+     "show": "s32",
+     "group": "D",
+     "fit": 1
+    },
+    {
+     "show": "s33",
+     "group": "C",
+     "fit": 1
+    },
+    {
+     "show": "s34",
+     "group": "F",
+     "fit": 1
+    },
+    {
+     "show": "s35",
+     "group": "C",
+     "fit": 1
+    },
+    {
+     "show": "s36",
+     "group": "B",
+     "fit": 1
+    },
+    {
+     "show": "s37",
+     "group": "G",
+     "fit": 2
+    },
+    {
+     "show": "s38",
+     "group": "E",
+     "fit": 2
+    },
+    {
+     "show": "s39",
+     "group": "B",
+     "fit": 1
+    },
+    {
+     "show": "s40",
+     "group": "H",
+     "fit": 1
+    },
+    {
+     "show": "s41",
+     "group": "D",
+     "fit": 1
+    },
+    {
+     "show": "s42",
+     "group": "E",
+     "fit": 0
+    },
+    {
+     "show": "s43",
+     "group": "D",
+     "fit": 1
+    },
+    {
+     "show": "s44",
+     "group": "B",
+     "fit": 1
+    },
+    {
+     "show": "s45",
+     "group": "C",
+     "fit": 1
+    },
+    {
+     "show": "s46",
+     "group": "C",
+     "fit": 1
+    },
+    {
+     "show": "s47",
+     "group": "C",
+     "fit": 2
+    },
+    {
+     "show": "s48",
+     "group": "E",
+     "fit": 1
+    },
+    {
+     "show": "s49",
+     "group": "F",
+     "fit": 1
+    },
+    {
+     "show": "s50",
+     "group": "G",
+     "fit": 1
+    },
+    {
+     "show": "s51",
+     "group": "G",
+     "fit": 1
+    },
+    {
+     "show": "s52",
+     "group": "B",
+     "fit": 1
+    },
+    {
+     "show": "s53",
+     "group": "B",
+     "fit": 1
+    },
+    {
+     "show": "s54",
+     "group": "B",
+     "fit": 1
+    },
+    {
+     "show": "s55",
+     "group": "B",
+     "fit": 1
+    },
+    {
+     "show": "s56",
+     "group": "C",
+     "fit": 1
+    },
+    {
+     "show": "s57",
+     "group": "H",
+     "fit": 1
+    },
+    {
+     "show": "s58",
+     "group": "B",
+     "fit": 1
+    },
+    {
+     "show": "s59",
+     "group": "C",
+     "fit": 1
+    },
+    {
+     "show": "s60",
+     "group": "H",
+     "fit": 1
+    }
+   ]
+  ]
+ }
+}

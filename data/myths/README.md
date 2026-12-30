@@ -10,6 +10,8 @@ here are language models of one family, and their agreement is not agreement wit
 | `_dropped.json` | every title tried and not kept, with the reason |
 | `parents.json` | for the proposer: `shows` has the shape of `source().shows` in `scripts/propose/source.mjs`; merge it in. **Leave out entries with `myth.ask_first`** |
 | `regions.json` | influence as regions of related stories in one space with the shows, with the controls. Not a list of single myths |
+| `map.json` | **for the Meaning map**: 8 regions, and for each story its shares of them, masked premise, five layer texts, link, codes, `ask_first` |
+| `layers.json`, `map-check.json` | the layer texts alone; whether they put myths and shows in one space |
 | `reliable.json`, `tests.json`, `answers.json` | two writers compared; the scores; the readers' raw answers |
 | `asked/`, `pilot/` | what every writer and reader was shown; 24 test pitches (**fiction**) with their checks |
 
@@ -37,16 +39,29 @@ proves himself** and **outcast youths and unwilling brides at sea** (the most M�
 Blind readers put a show in its measured region 38 and 44% of the time (chance 14%), mostly as a loose fit. The borders are soft: regrouping
 without a fifth of the stories agrees 0.56 (dealt-out numbers 0.39), and two of the three models agree on pull only 0.33.
 
-**c. Labels against the 21 moves: they cut across.** 240 changes from a myth to a show, two sorters (76% agreement, 29% by chance). Booker's
-plot, Thompson's chapter and the journey shape say nothing about the move (p 0.43 to 0.94), but only 82 pairs had an agreed move, so a small link could be
-missed. No move fits 47% of changes from a near myth and 43% from a random one: the list was drawn from show to show and is too
-narrow here. The labels do describe stories: nearest stories share one more often than chance (Booker 0.29 against 0.18). Tale types
-cannot be tested: 72 records have one and 58 of those are tales of magic.
+**c. Labels against the moves: they cut across.** On the rebuilt list of 33 moves, 240 changes from a myth to a show: Booker's plot, Thompson's
+chapter and the journey shape say nothing about the move (p 0.17 to 0.87). Weak test: the two sorters agree only 32% of the time (8% by
+chance), which leaves 60 pairs. The earlier 21-move list gave the same answer (p 0.43 to 0.94, 82 pairs). Both sorters find no move for 12% of
+changes now, against about 45% on the old list. The labels do describe stories: nearest stories share one more often than chance
+(Booker 0.29 against 0.18). Tale types cannot be tested: 72 records have one and 58 of those are tales of magic.
 
-**d. Pilot.** 12 pitches from myths, 12 from shows, same writer model, moves of the same list. Not more varied (0.65 both; real shows 0.65). **Voice is no better:** 0.089 from
+**d. Pilot** (dropped from the brief after it was written; kept as a record). 12 pitches from myths, 12 from shows, same writer model, moves of the same list. Not more varied (0.65 both; real shows 0.65). **Voice is no better:** 0.089 from
 myths, 0.063 from shows, -0.03 for real shows, lower is better; the gap could be chance (p 0.10). Copies: none of 12 from myths, 1 of 12
 from shows, and all 8 disguised real shows caught. Tone read back 11 of 12 in both. So a myth parent buys distance from existing shows,
 not a looser voice. `match.md` drew twelve traditions from the regions shows gather around least.
+
+## On the Meaning map, and "your taste sits near these stories"
+All 506 have the five layer texts a show has, by the maps lane's brief word for word, written by Claude Sonnet.
+- **Same template, still two crowds.** With all five layers 16% of a myth's ten nearest are shows (77% if kind did not matter). So the gap
+  is what the stories are set among, not how they are told. Without `hook` and `genre`, which carry the setting, it is 35%, and 48% with each kind
+  measured from its own middle. Use **engine, character question and theme** to compare across kinds.
+- **The regions hold there**: nearest stories share one 0.41 of the time (0.13 dealt out), in all three models. Tradition counts for less (0.13).
+  Regrouping from these texts would draw other borders (0.17 alike), so the regions are one reading of the space, not the only one.
+- **The measure agrees with readers.** 60 shows, two blind readers: they choose the measured region 42 and 47% of the time (chance 14%, p < 0.001) and one
+  of its first two 68 and 67%. They agree with each other 55%. Most fits are loose.
+
+`scripts/embed/.venv/bin/python scripts/myths/map.py taste severance silo pluribus` prints the regions nearest to a set of liked shows, against
+how usual each region is, with example stories. Trust the region, not the single story: only the region was tested, and no person's taste has been.
 
 ## Blocked or missing
 Not worked around: the ATU database at mftd.org (its certificate names another host), sacred-texts.com (403), the Alberta copy of Thompson's
@@ -56,6 +71,6 @@ Thin on Wikipedia: Akan and Pacific Northwest (5 each), Caribbean (6), Navajo an
 
 ## Run it again
 Python from `scripts/embed/.venv`; `TWISTS_ROOT` at a checkout of `lane/twists` until that is merged (numbers here: dd7a61e).
-`scripts/myths/fetch.py` · `ask.py write`, `second`, then `keep` · `tests.py pool`, `regions`, `pick`, `place`, `twists`, `sort`, `score`, `voice` ·
+`scripts/myths/fetch.py` · `ask.py write`, `second`, then `keep` · `tests.py pool`, `regions`, `pick`, `place`, `twists`, `sort`, `score`, `voice` · `layers.py ask`, `keep` · `map.py build`, `ask`, `score` ·
 `node scripts/myths/parents.mjs file`, `match`, `prompt`, `collect`, then `scripts/propose/voice.py`. (`voice` gives 0.091 and 0.068: the twists branch masks slightly differently.)
 Wikipedia's own wording stays in the ignored work folder.

@@ -27,12 +27,21 @@ def ask(brief):
     json.dump(K, open(os.path.join(OUT, "asked", "layers-key.json"), "w"), indent=0); print({k: len(v) for k, v in K.items()})
 
 
+# Personal names the writers let through, said as what the person is.
+FIX = [("King Arthur's court", "a great king's court"), ("the court of King Arthur", "the court of a great king"), ("in the days of King Arthur", "in a legendary age of kings"), ("King Arthur's", "a great king's"), ("King Arthur", "a great king"), ("before Genghis Khan", "before the empire"), ("in the Buddha's lifetime", "in the lifetime of a great teacher"), ("the pharaohs", "the ancient kings"), ("the pharaoh", "the king")]
+
+
+def fixed(t):
+    for a, b in FIX: t = t.replace(a, b)
+    return t
+
+
 def keep():
     K = json.load(open(os.path.join(OUT, "asked", "layers-key.json"))); M = {m["id"]: m for m in myths()}; out, left, empty = {}, collections.defaultdict(set), collections.Counter()
     for name, ids in K.items():
         A = {x["n"]: x for x in json.load(open(os.path.join(WORK, "answers", name + ".json")))}; assert set(A) == set(range(1, len(ids) + 1)), name
         for j, i in enumerate(ids):
-            x = {l: re.sub(r"\s+", " ", A[j + 1][l]).strip() for l in LAYERS}; assert all(len(t.split()) <= 60 for t in x.values()), (name, i)
+            x = {l: fixed(re.sub(r"\s+", " ", A[j + 1][l]).strip()) for l in LAYERS}; assert all(len(t.split()) <= 60 for t in x.values()), (name, i)
             own = {w for w in re.findall(r"[A-ZÀ-ÞĀ-Ž][\w’'-]{2,}", " ".join(M[i]["pilot"]["named"].values()) + " " + M[i]["title"])}
             for l, t in x.items():
                 empty[l] += not t
